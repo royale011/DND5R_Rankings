@@ -1,5 +1,15 @@
 # Smuggler（GuideDrakkenheim）
 
+## 目录
+
+- [概述](#概述)
+- [队伍定位调整](#队伍定位调整)
+- [详细评价](#详细评价)
+- [分项评分](#分项评分)
+- [综合评分](#综合评分)
+- [设计评分](#设计评分)
+- [更新记录](#更新记录)
+
 ## 概述
 
 `Smuggler`出自`Sebastian Crowe's Guide to Drakkenheim`（本地5etools源为`GuideDrakkenheim`），本地`DND5e_chm`未定位到可靠中文译名，因此本轮保留英文名。它是一个把游荡者的潜入、藏匿、临场道具和逆风偷袭放在前台的城市/走私主题子职；强度曲线在3-13级偏功能型，17级`Smuggled Spells`才真正打开高阶上限。
