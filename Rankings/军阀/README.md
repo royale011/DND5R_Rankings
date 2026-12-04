@@ -33,13 +33,13 @@
 
 军阀的战场存在让自己让出的一击，在能看见或听见命令的队友下次攻击动作中兑现。清点当轮的进攻时，先确认执行者还有那个动作，再花领导骰安排救援或移动。
 
-印本按 KT-CLL 识别，第 84 页，规则条目为 `/class/3`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 84 页，规则条目为 `/class/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json) · [warlord-publication.md](../../docs/work-notes/published-coverage/warlord-publication.md)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json) · [warlord-publication.md](../../docs/work-notes/published-coverage/warlord-publication.md)。
 
 ## 职业定位、增量与代价
 
-316 数字包采用 KCLL 军阀底盘。自己让出的攻击交给能看见或听见自己的友军，在对方下一个攻击动作兑现；契约当下的支援、治疗或移动另按指挥骰和对应动作支付。 [Battlefield Presence、Leadership Dice、Extra Attack、Prepare for Battle、Press the Attack、Shift the Field、Tireless Leader](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+316 数字包采用 KCLL 军阀底盘。自己让出的攻击交给能看见或听见自己的友军，在对方下一个攻击动作兑现；契约当下的支援、治疗或移动另按指挥骰和对应动作支付。 [Battlefield Presence、Leadership Dice、Extra Attack、Prepare for Battle、Press the Attack、Shift the Field、Tireless Leader](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算摘要
 
@@ -214,7 +214,7 @@
 | 主题与能力关联度 | S | 玩家要选择让谁攻击、何时移走谁，又会牺牲本人行动。即使一次没有造成伤害，决策也能把带队这一主题完整交到桌面。 |
 | 结构成熟度 | S- | 额外攻击把一次让击扩成可拆分的两次机会，后续升级既强化固有命令也保留大范围调动。终阶免费小骰限具名用途，长程交接回合仍须队伍协同。 |
 
-[Battlefield Presence、Leadership Dice、Extra Attack、Prepare for Battle、Press the Attack、Shift the Field、Tireless Leader](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Battlefield Presence、Leadership Dice、Extra Attack、Prepare for Battle、Press the Attack、Shift the Field、Tireless Leader](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 
@@ -226,7 +226,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 39.290 · P0.0（低于下沿 0.262 分，公开 P16.7） | [Packleader's Presence（KT-CLL）](Packleader%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 三级隐蔽接近需要合适的观察与准备窗口。行动已经暴露时，不能补记一次开场隐匿优势。 五种冒险日对两队的计权贡献为 +4.640 个百分点，比同环境本职高 1.492。 |
 | T1 | 38.583 · P0.0（低于下沿 0.969 分，公开 P13.5） | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 三级召集与领袖训练需要有人能够接令；不适合当场行动的同伴，不能凭空换成一轮攻击。 五种冒险日对两队的计权贡献为 +4.090 个百分点，比同环境本职高 0.941。 |
@@ -239,7 +239,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 45.592 · P7.0 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 七级紧急命令支付足够骰后可让目标获得特定攻击机会。祝福术等同样使用领导骰，并保留法术自身的专注条件。 五种冒险日对两队的计权贡献为 +8.568 个百分点，比同环境本职高 0.996。 |
 | T2 | 44.469 · P0.0（低于下沿 0.408 分，公开 P14.8） | [Dreadlord's Presence（KT-CLL）](Dreadlord%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 七级可用领导骰施展惊恐术，铁面另保护本人的情绪不被洞悉。花骰施法要放弃这次支援用途。 五种冒险日对两队的计权贡献为 +8.070 个百分点，比同环境本职高 0.498。 |
@@ -252,7 +252,7 @@
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 50.597 · P34.4 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十一级激励狂热按三十尺内所选生物真正命中的武器攻击逐次加光耀伤害；十五级庇护也会因自己的后续行为中断。 五种冒险日对两队的计权贡献为 +12.711 个百分点，比同环境本职高 4.573。 |
 | T3 | 49.729 · P25.8 | [Dreadlord's Presence（KT-CLL）](Dreadlord%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十一级惩戒标记与十五级威压距离扩张让军阀更容易指向危险目标，敌人通过豁免后可用的畏缩须按独立触发结算。 五种冒险日对两队的计权贡献为 +11.917 个百分点，比同环境本职高 3.780。 |
@@ -265,7 +265,7 @@
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 50.656 · P33.4 | [Dancer's Presence（KT-CLL）](Dancer%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十八级优雅换位要有愿意的近处队友并保留反应。完整持旗配置中近距持续可低于保留原武器的配置，旗的救援价值见其他岗位。 五种冒险日对两队的计权贡献为 +12.851 个百分点，比同环境本职高 3.225。 |
 | T4 | 49.390 · P28.5 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十八级大敕令带来命令术的特殊施放。抵达范围、理解命令与对手的豁免仍控制这项效果在关键场中的兑现率。 五种冒险日对两队的计权贡献为 +11.857 个百分点，比同环境本职高 2.231。 |
@@ -280,7 +280,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 39.290 · P0.0（低于下沿 0.262 分，公开 P16.7） | [Packleader's Presence（KT-CLL）](Packleader%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 三级隐蔽接近需要合适的观察与准备窗口。行动已经暴露时，不能补记一次开场隐匿优势。 五种冒险日对两队的计权贡献为 +4.640 个百分点，比同环境本职高 1.492。 |
 | T1 | 38.583 · P0.0（低于下沿 0.969 分，公开 P13.5） | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 三级召集与领袖训练需要有人能够接令；不适合当场行动的同伴，不能凭空换成一轮攻击。 五种冒险日对两队的计权贡献为 +4.090 个百分点，比同环境本职高 0.941。 |
@@ -293,7 +293,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 45.592 · P7.0 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 七级紧急命令支付足够骰后可让目标获得特定攻击机会。祝福术等同样使用领导骰，并保留法术自身的专注条件。 五种冒险日对两队的计权贡献为 +8.568 个百分点，比同环境本职高 0.996。 |
 | T2 | 44.469 · P0.0（低于下沿 0.408 分，公开 P14.8） | [Dreadlord's Presence（KT-CLL）](Dreadlord%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 七级可用领导骰施展惊恐术，铁面另保护本人的情绪不被洞悉。花骰施法要放弃这次支援用途。 五种冒险日对两队的计权贡献为 +8.070 个百分点，比同环境本职高 0.498。 |
@@ -306,7 +306,7 @@
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 50.597 · P34.4 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十一级激励狂热按三十尺内所选生物真正命中的武器攻击逐次加光耀伤害；十五级庇护也会因自己的后续行为中断。 五种冒险日对两队的计权贡献为 +12.711 个百分点，比同环境本职高 4.573。 |
 | T3 | 49.729 · P25.8 | [Dreadlord's Presence（KT-CLL）](Dreadlord%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十一级惩戒标记与十五级威压距离扩张让军阀更容易指向危险目标，敌人通过豁免后可用的畏缩须按独立触发结算。 五种冒险日对两队的计权贡献为 +11.917 个百分点，比同环境本职高 3.780。 |
@@ -319,7 +319,7 @@
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 50.656 · P33.4 | [Dancer's Presence（KT-CLL）](Dancer%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十八级优雅换位要有愿意的近处队友并保留反应。完整持旗配置中近距持续可低于保留原武器的配置，旗的救援价值见其他岗位。 五种冒险日对两队的计权贡献为 +12.851 个百分点，比同环境本职高 3.225。 |
 | T4 | 49.390 · P28.5 | [Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 十八级大敕令带来命令术的特殊施放。抵达范围、理解命令与对手的豁免仍控制这项效果在关键场中的兑现率。 五种冒险日对两队的计权贡献为 +11.857 个百分点，比同环境本职高 2.231。 |

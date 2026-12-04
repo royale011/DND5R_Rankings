@@ -22,9 +22,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 61 页，规则条目为 `/subclass/24`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 61 页，规则条目为 `/subclass/24`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -176,7 +176,7 @@ Path of the Primal Spirit是一个伙伴型野蛮人。3级`Primal Companion`召
 | 主题与能力关联度 | A | 几乎所有能力都围绕兽灵伙伴、动物交流、附身野兽和形态适应展开，机制与题材高度一致；扣分点只是最优玩法有时会变成“可刷新血量的战术棋子”，稍微压过精神共鸣叙事。 |
 | 结构成熟度 | A | 指令与共享狂暴先让伙伴承担守卫或打手，附身和重塑再改写人兽分工。两份生命、命令时点与重塑后的状态需要分别交接。 |
 
-[Primal Companion、Shared Rage、Skinrider's Trance、Shape of the Wild](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Primal%20Spirit%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Primal Companion、Shared Rage、Skinrider's Trance、Shape of the Wild](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Primal%20Spirit%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

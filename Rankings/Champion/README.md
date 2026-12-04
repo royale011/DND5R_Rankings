@@ -29,9 +29,9 @@
 
 中土 Champion 的体能爆发可以在同一套规则中换攻击、疾走、撤离、回避或自疗。它的判断在于本轮是否值得把有限爆发投给攻势。
 
-印本按 TLotRR 识别，第 48 页，规则条目为 `/class/1`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 48 页，规则条目为 `/class/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 队伍定位摘要
 
@@ -198,14 +198,14 @@ Champion 按第三方新基础职业口径评分，不因非WotC来源自动降�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.041 · P0.0（低于下沿 1.511 分，公开 P11.5） | [Slayer（TLotRR）](Slayer%EF%BC%88TLotRR%EF%BC%89.md) | 三级战斗狂怒在本回合首次攻击时决定是否鲁莽，新生命上限提高的是承伤余裕。本回合的优势不能脱离返给敌人的机会来读。 个人伤害对两队的计权贡献为 +0.532 个百分点，比同环境本职高 0.101。 |
 | T1 | 37.277 · P0.0（低于下沿 2.275 分，公开 P7.4） | [Sharp-Shooter（TLotRR）](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md) | 三级强射须在攻击前掷武器伤害骰并从命中中扣除，命中后才加两枚武器骰，每回合只有一次额外伤害。察觉训练也可在开战前交付。 五种冒险日对两队的计权贡献为 +2.390 个百分点，比同环境本职低 0.579。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 41.172 · P0.0（低于下沿 3.705 分，公开 P3.3） | [Slayer（TLotRR）](Slayer%EF%BC%88TLotRR%EF%BC%89.md) | 七级百战老练改善先攻、力量检定与力量豁免并预防突袭，但失明、失聪或失能会妨碍获益。额外攻击使开局抢近身更有价值。 个人伤害对两队的计权贡献为 +0.765 个百分点，比同环境本职高 0.238。 |
 | T2 | 37.713 · P0.0（低于下沿 7.164 分，公开 P0.1） | [Sharp-Shooter（TLotRR）](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md) | 七级真射花掉攻击动作中的一击，令本回合下一次实际命中的远程攻击成为重击。没有后续命中便不能记作保证削血。 五种冒险日对两队的计权贡献为 +3.548 个百分点，比同环境本职低 2.618。 |
@@ -214,14 +214,14 @@ Champion 按第三方新基础职业口径评分，不因非WotC来源自动降�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.041 · P0.0（低于下沿 1.511 分，公开 P11.5） | [Slayer（TLotRR）](Slayer%EF%BC%88TLotRR%EF%BC%89.md) | 三级战斗狂怒在本回合首次攻击时决定是否鲁莽，新生命上限提高的是承伤余裕。本回合的优势不能脱离返给敌人的机会来读。 个人伤害对两队的计权贡献为 +0.532 个百分点，比同环境本职高 0.101。 |
 | T1 | 37.277 · P0.0（低于下沿 2.275 分，公开 P7.4） | [Sharp-Shooter（TLotRR）](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md) | 三级强射须在攻击前掷武器伤害骰并从命中中扣除，命中后才加两枚武器骰，每回合只有一次额外伤害。察觉训练也可在开战前交付。 五种冒险日对两队的计权贡献为 +2.390 个百分点，比同环境本职低 0.579。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 41.172 · P0.0（低于下沿 3.705 分，公开 P3.3） | [Slayer（TLotRR）](Slayer%EF%BC%88TLotRR%EF%BC%89.md) | 七级百战老练改善先攻、力量检定与力量豁免并预防突袭，但失明、失聪或失能会妨碍获益。额外攻击使开局抢近身更有价值。 个人伤害对两队的计权贡献为 +0.765 个百分点，比同环境本职高 0.238。 |
 | T2 | 37.713 · P0.0（低于下沿 7.164 分，公开 P0.1） | [Sharp-Shooter（TLotRR）](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md) | 七级真射花掉攻击动作中的一击，令本回合下一次实际命中的远程攻击成为重击。没有后续命中便不能记作保证削血。 五种冒险日对两队的计权贡献为 +3.548 个百分点，比同环境本职低 2.618。 |

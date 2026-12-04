@@ -22,9 +22,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026VillainousOptionsUpdate 识别，第 4 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
+印本按 XUA2026VillainousOptionsUpdate 识别，第 4 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（10 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（10 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -175,7 +175,7 @@ Hell Knight（UA）是2026年Villainous Options UA的战士子职。本地未定
 | 主题与能力关联度 | A | 每个主要能力都在表达九狱武装、契约惩罚和残酷处刑；机械行为和主题高度一致。 |
 | 结构成熟度 | A | 地狱兵器建立创伤，进阶伤口与动作如潮继续强化，抗性互动有针对性修正。后段多次增加同一伤口骰，新的战术分工偏少。 |
 
-[Hell-Forged Weapon、Infernal Wound、Advanced Wounds、Infernal Equipment、Hellfire Surge、Infernal Bargain](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) [原稿证据](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)
+[Hell-Forged Weapon、Infernal Wound、Advanced Wounds、Infernal Equipment、Hellfire Surge、Infernal Bargain](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) [原稿证据](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

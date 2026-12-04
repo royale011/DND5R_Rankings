@@ -20,13 +20,13 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026UnderdarkOptions 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+印本按 XUA2026UnderdarkOptions 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（8 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
 
 ## 职业定位、增量与代价
 
-狂暴让无光者成为移动光源。反光伤害要求确实被近战攻击命中；六级狂暴中的盲视与自身强光半径关联，十级感染另占一次凶蛮打击的选择。 [Radiant Rage、Unlight Revelation、Infectious Unlight、Brilliant Rage](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+狂暴让无光者成为移动光源。反光伤害要求确实被近战攻击命中；六级狂暴中的盲视与自身强光半径关联，十级感染另占一次凶蛮打击的选择。 [Radiant Rage、Unlight Revelation、Infectious Unlight、Brilliant Rage](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## DPR计算差异
 
@@ -146,7 +146,7 @@
 | 主题与能力关联度 | A+ | 发光会改变同行者的潜伏计划，也改变本人在混战中能看见谁；把被动现象变成侦查与追猎的真实工具。 |
 | 结构成熟度 | A+ | 照明半径先建立，随后承载盲视与扩大的致盲范围；凶蛮打击另有进攻出口。单独的光耀抗性更像旁线补足。 |
 
-[Radiant Rage、Unlight Revelation、Infectious Unlight、Brilliant Rage](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+[Radiant Rage、Unlight Revelation、Infectious Unlight、Brilliant Rage](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## 开放改进问题
 

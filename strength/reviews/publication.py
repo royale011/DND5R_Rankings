@@ -40,6 +40,8 @@ def links(path,text):
 
 def verify(*,write=False):
     from . import day_checks
+    from .source_links import PublicationLinks
+    from .prose_checks import verify_prose
     from ..boards import Boards
     from ..report import grades
     from tools.update_readme_toc import add_or_update_toc
@@ -52,7 +54,7 @@ def verify(*,write=False):
     expected=set(boards.all_results);passed=[];errors={};broken={};phasetotal=0;alternates=0
     cards=day_checks.card_names()
     day_values={bank:day_checks.read_levels(bank,results,expected) for bank,results in ((main,main_scores),(build,build_scores))}
-    checked_days=Counter()
+    checked_days=Counter();source_check=PublicationLinks.from_release(folder);checked_sources=Counter();prose_followups={}
     from ..formal_measures import percent_position
     from ..report import table
     other={}
@@ -67,6 +69,9 @@ def verify(*,write=False):
             body=path.read_text('utf8');subject=boards.all_results[k];record=authors[k]
             if registry.get(Path(*rel.parts[1:]).as_posix())!=checksum(path):raise ValueError('formal file fingerprint')
             if f'<!-- strength_edition: {edition} -->' not in body:raise ValueError('strength edition')
+            checked_sources.update(source_check.verify(rel,body,k,record['sources']))
+            if ambiguous:=verify_prose(body,identity=k):
+                prose_followups[k]=[{'section':f.section,'text':f.text} for f in ambiguous]
             review=parse_overall_review_text(body,path);design=parse_design_review_text(body,path)
             if design.version!=ACTIVE_DESIGN_RUBRIC_VERSION or len(design.axis_rows)!=5:raise ValueError('five design axes')
             stages=[boards.stages[k,t] for t in range(1,5) if (k,t) in boards.stages]
@@ -92,6 +97,8 @@ def verify(*,write=False):
             'roster':len(expected),'individually_verified':len(passed),'stage_scores':phasetotal,'alternate_shelf_stages':alternates,'errors':errors,'missing_links':broken,
             'roles':dict(Counter(boards.all_results[k].kind for k in passed)),'adventure_days':dict(checked_days),
             'verified_files':{k:boards.named[k].as_posix() for k in passed}}
+    report['publication_links']=dict(checked_sources)
+    report['prose_for_review']=prose_followups
     if write:
         where=PUBLIC/'formal-publication.json' if report['complete'] else ROOT/'tmp/strength-vectors/formal-review-current/publication-pending.json'
         write_json(where,report)

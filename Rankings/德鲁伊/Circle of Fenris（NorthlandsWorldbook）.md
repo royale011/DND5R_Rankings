@@ -21,13 +21,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-花荒野形态次数和动作披上巨狼之姿，后续撕咬能破坏物体。保卫狼群要花反应和另一次荒野形态，敌人攻击盟友即可触发；终阶披狼时还能召唤眷属。 [Mantle of The Wolf、Improved Mantle、Defend the Pack、Children of the Great Wolf](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+花荒野形态次数和动作披上巨狼之姿，后续撕咬能破坏物体。保卫狼群要花反应和另一次荒野形态，敌人攻击盟友即可触发；终阶披狼时还能召唤眷属。 [Mantle of The Wolf、Improved Mantle、Defend the Pack、Children of the Great Wolf](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -175,7 +175,7 @@
 | 主题与能力关联度 | S- | 撕裂结构、反击袭向同伴的敌人，再与巨狼同战，狼群与破链意象都成了打法。 |
 | 结构成熟度 | A+ | 披狼建立主体，六级增强原形，十级给护群出口，十四级把眷属并入启动。保卫与变身共用资源。 |
 
-[Mantle of The Wolf、Improved Mantle、Defend the Pack、Children of the Great Wolf](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Mantle of The Wolf、Improved Mantle、Defend the Pack、Children of the Great Wolf](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

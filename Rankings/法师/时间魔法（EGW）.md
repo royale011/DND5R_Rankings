@@ -40,9 +40,9 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 EGW 识别，规则条目为 `/subclass/19`。[原始资料](../../5etools-src/data/class/class-wizard.json)
+印本按 EGW 识别，规则条目为 `/subclass/19`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-wizard.json)
 
-本篇核对的资料见 [class-wizard.json（2 处条目）](../../5etools-src/data/class/class-wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [class-wizard.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本锁定
 
@@ -178,7 +178,7 @@ XPHB力竭每级令所有d20检定-2、速度-5尺，6级死亡；每次长休�
 
 ## 锚点检验：强度与破界分离
 
-“能做，所以能处理”的部分主要是法师底盘：伤害、控制、召唤、设施、情报、`拟像术`与`祈愿术`形成广泛覆盖，其他顶级施法者也能在若干领域提供替代。`灵敏之赐`的8小时无专注先攻很强，时间法师有原生、低机会成本入口，但并非绝对独占：启用EGW法术时，`妖精触碰`可选一环预言/惑控法术，正文也允许DM把少量秘迹学法术作为奖励。真正接近“同等代价下只有它能做”的增量，是`奥法暂滞`把施法者/位置/动作/专注交给另一个身体，以及`收束未来`在触发后直接指定一次d20是否跨过门槛。这些稀缺权限足以解释它为什么在同为S+的角色里更靠近上沿。
+“能做，所以能处理”的部分主要是法师底盘：伤害、控制、召唤、设施、情报、`拟像术`与`祈愿术`形成广泛覆盖，其他顶级施法者也能在若干领域提供替代。`灵敏之赐`的8小时无专注先攻很强，时间法师有原生、低机会成本入口，但并非绝对独占：启用EGW法术时，`妖精触碰`可选一环预言/惑控法术，正文也允许DM把少量秘迹学法术作为奖励。真正接近“同等代价下只有它能做”的增量，是`奥法暂滞`把施法者/位置/动作/专注交给另一个身体，以及`收束未来`在触发后直接指定一次d20是否跨过门槛。这些权限改变了少数关键行动的结果，收益须连同反应和力竭一起计算。
 
 ## DPR计算差异
 

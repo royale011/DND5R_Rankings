@@ -24,13 +24,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-城市结社三级即可花荒野形态施展穿墙术等具名法术。六级能变活化物，墙体屏障在真实攻击造成伤害时以反应介入。 [Urban Druid、City Shape、Object Shape、Wall Warp、Urban Colossus](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+城市结社三级即可花荒野形态施展穿墙术等具名法术。六级能变活化物，墙体屏障在真实攻击造成伤害时以反应介入。 [Urban Druid、City Shape、Object Shape、Wall Warp、Urban Colossus](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## DPR计算差异
 
@@ -199,7 +199,7 @@
 | 主题与能力关联度 | S | 穿墙、变成城市物件、在攻击线上立墙保护人，一座城市的结构本身就是这名德鲁伊的工具。 |
 | 结构成熟度 | A | 通行、隐蔽与掩体各有完整用途，变物至终阶得到深化。早早开放穿墙削弱了一部分后续探索成长的必要性。 |
 
-[Urban Druid、City Shape、Object Shape、Wall Warp、Urban Colossus](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+[Urban Druid、City Shape、Object Shape、Wall Warp、Urban Colossus](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## 开放改进问题
 

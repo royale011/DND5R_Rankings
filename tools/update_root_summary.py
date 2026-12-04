@@ -114,6 +114,8 @@ def build_entries():
     if not build_dir.exists():
         return entries
     for p in sorted(build_dir.glob("*.md"), key=lambda x: x.name):
+        if p.name == SUMMARY_FILE:
+            continue
         scores = extract_overall(p)
         entries.append({
             "class_name": "构筑",
@@ -195,8 +197,6 @@ def main():
     classes = class_scores()
     builds = [(e["item_name"], e["scores"]) for e in build_entries()]
     official_subclasses, nonfirst_subclasses = subclass_entries()
-    build_es = build_entries()
-    official_plus_builds = official_subclasses + build_es
 
     doc = []
     doc.append("# 5.5e / 2024 职业、子职与构筑总评")
@@ -211,9 +211,9 @@ def main():
     doc.append("")
     doc.append(rank_table("构筑综合强度表", "构筑", builds))
     doc.append("")
-    doc.append(leaderboard("分阶段子职排行榜", official_plus_builds))
+    doc.append(leaderboard("分阶段子职排行榜", official_subclasses))
     doc.append("")
-    doc.append("本节把官方第一方子职、项目例外的EGW子职，以及`Rankings\\构筑`中的有效构筑放在同一竞争池。构筑在`职业`列标为`构筑`，方便和单职业子职区分；每条理由来自对应单文件`综合评分`。")
+    doc.append("本节收官方第一方子职和 EGW 对照。每条理由来自对应单篇的综合评分。")
     doc.append("")
     doc.append(leaderboard("UA/合作方/第三方子职分阶段排行榜", nonfirst_subclasses))
     doc.append("")
@@ -227,7 +227,7 @@ def main():
     doc.append("如果以队伍胜率和解题能力为唯一标准，Tier 3-4的S层仍主要由法师、牧师、德鲁伊、术士、吟游诗人、灵能使和少数高强构筑占据；如果以Tier 1-2的桌面体验和战斗贡献看，2024武僧、战士、圣武士、游侠和野蛮人都比2014更值得玩。5.5e的最大成功是让多数职业更好玩；最大失败是没有真正解决高等级施法者统治。")
     doc.append("")
     doc.append("## 更新说明")
-    doc.append("本次总评从当前各职业、子职与构筑文件的`综合评分`表回读生成排行榜。根`分阶段子职排行榜`已按新标准加入构筑，使其直接与官方子职竞争；UA、合作方、第三方子职仍保留在独立排行榜中，EGW子职按项目例外同时出现在两个排行榜。")
+    doc.append("本表从各篇的综合评分回读旧版结果。具名构筑单列。官方子职与扩展子职分表，EGW 对照可以在两处查到。")
     doc.append("")
     (ROOT / SUMMARY_FILE).write_bytes(add_or_update_toc("\n".join(doc).rstrip() + "\n").encode("utf-8"))
 

@@ -21,9 +21,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 74 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 74 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -168,7 +168,7 @@ Bulwark Warrior 是少见的纯防线战士：它不靠花哨机动或高爆发�
 | 主题与能力关联度 | A | 几乎每个机制都在迫使敌人攻击你、让你承受攻击或用承受攻击换收益，主题和实战行为高度一致。 |
 | 结构成熟度 | B+ | 先以挑衅保护近邻，再用风暴承伤与截停攻击维持阵地。群体威胁的持续时间未明，直接影响何时还需要重开保护。 |
 
-[Protective Taunt、Weather the Storm、Threatening Presence、Aggressive Defense、Halt the Assault](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Bulwark%20Warrior%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Protective Taunt、Weather the Storm、Threatening Presence、Aggressive Defense、Halt the Assault](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Bulwark%20Warrior%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025ApocalypticSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
+印本按 XUA2025ApocalypticSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -191,7 +191,7 @@
 | 主题与能力关联度 | A- | 保护土地、复原生命、阻止亵渎者进入区域的玩法确实成立；扣分点在于最优实战常常表现为“神圣光耀堡垒/团队专注数学引擎”，比自然保育者主题更硬、更牧师化。 |
 | 结构成熟度 | A+ | 保护土地以可移动区域承载，随后增加豁免支持、反应保护与终阶强化。区域内效果多，但离开范围就失去相应权利，没有分散成多套独立资源。 |
 
-[Preserved Land、Improved Preservation、Facilitated Restoration、Sacrosanct Land](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) [原稿证据](%E6%81%A9%E6%8A%A4%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md)
+[Preserved Land、Improved Preservation、Facilitated Restoration、Sacrosanct Land](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) [原稿证据](%E6%81%A9%E6%8A%A4%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

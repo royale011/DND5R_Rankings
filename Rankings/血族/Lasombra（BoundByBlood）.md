@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-勒森魃能看穿魔法黑暗并以附赠动作躲藏，也能付血点制造黑暗或暗影触须。一次 D20 掷出 1 会令短时间内的下一次检定劣势，队友的视野并不自动分享。 [Lasombra Bane、Taste of Oblivion、Shadow Mastery、Force of Will、Crush Weakness、Tenebrous Form](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+勒森魃能看穿魔法黑暗并以附赠动作躲藏，也能付血点制造黑暗或暗影触须。一次 D20 掷出 1 会令短时间内的下一次检定劣势，队友的视野并不自动分享。 [Lasombra Bane、Taste of Oblivion、Shadow Mastery、Force of Will、Crush Weakness、Tenebrous Form](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -163,7 +163,7 @@
 | 主题与能力关联度 | A+ | 借黑暗取得不对称视野，再以心灵压制或惩罚失败掌控局面，暗影支配确实进入通常玩法。 |
 | 结构成熟度 | A+ | 内置特殊视觉解决自造黑暗的核心接口，后期实体暗影装甲继续强化守位。力量强化另开血点支线，与视野优势的衔接较弱。 |
 
-[Lasombra Bane、Taste of Oblivion、Shadow Mastery、Force of Will、Crush Weakness、Tenebrous Form](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Lasombra Bane、Taste of Oblivion、Shadow Mastery、Force of Will、Crush Weakness、Tenebrous Form](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

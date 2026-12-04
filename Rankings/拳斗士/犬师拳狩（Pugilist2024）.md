@@ -22,9 +22,9 @@
 
 本职底盘见[拳斗士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Pugilist2024 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Pugilist%20-%202024.json)
+印本按 Pugilist2024 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Pugilist%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Pugilist - 2024.json（7 处条目）](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Pugilist%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Pugilist - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Pugilist%20-%202024.json)。
 
 ## 队伍定位调整
 

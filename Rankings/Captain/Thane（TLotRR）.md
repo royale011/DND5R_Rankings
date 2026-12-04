@@ -23,9 +23,9 @@
 
 本职底盘见[Captain](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 47 页，规则条目为 `/subclass/11`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 47 页，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -132,7 +132,7 @@ Thane 是《The Lord of the Rings Roleplaying》中 Captain 的 Title 子职。�
 | 主题与能力关联度 | A- | 能力确实让Thane先击中目标、引导队友攻击并支撑旅途耐力；力竭光环更偏冒险流程而非战斗循环，但仍符合中洲题材。 |
 | 结构成熟度 | A+ | 以明刃给近战与队友制造窗口，不倦领袖则维系长途作战；在中土已发表的等级以内，旗手职责不依赖未经出版的后续节点。 |
 
-[Bright Blade、Tireless Leader](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Thane%EF%BC%88TLotRR%EF%BC%89.md)
+[Bright Blade、Tireless Leader](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Thane%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

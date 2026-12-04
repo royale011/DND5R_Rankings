@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 71 页，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 71 页，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -194,7 +194,7 @@ Circle of Entropy把德鲁伊推向毁灭化身、武器攻击和法术位转伤
 | 主题与能力关联度 | A- | 易伤、地震、破坏结构和毁灭化身都紧扣熵增主题；武器三打和高AC更多是强战斗外壳，稍微稀释了“腐朽/崩解”的表达。 |
 | 结构成熟度 | A- | 毁灭化身将普通德鲁伊转换为武器前锋，之后强化打击与地面灾变，终阶多击收束。低级多攻与后续斩击表述叠加，使形态如何与普通施法轮替略显生硬。 |
 
-[Catastrophic Power、Ruin Incarnate、Many Roads to Ruin、Shake the Earth、Entropy's Apex](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Circle%20of%20Entropy%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Catastrophic Power、Ruin Incarnate、Many Roads to Ruin、Shake the Earth、Entropy's Apex](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Circle%20of%20Entropy%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

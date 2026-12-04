@@ -23,9 +23,9 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -43,7 +43,7 @@ Purification Domain神圣奇术是火焰净化、单体标记压豁免和疾病/
 
 10级`Ward Against Corruption`给你避免或结束疾病、以及抵抗改变形态效果的豁免优势；你还可以用魔法动作接触一名自愿生物，让其受到等同智力调整值、无视抗性/免疫的火焰伤害，并获得同样收益1小时，直到你再次授予。它在疾病、变形、畸变、突变和诅咒肉体主题战役里很有价值，但标准高等级战斗中更像防护补丁，不是主力防线。
 
-14级`Sear Imperfections`允许你对自愿生物无槽、免材料施放`次等复原术`和`高等复原术`，但目标会在施法后按该法术环级受到火焰伤害，且无视抗性/免疫。这个能力的战役价值不低：无槽复原可以解除麻痹、中毒、疾病、致盲、耳聋、魅惑、石化、诅咒、属性降低等一系列问题，并省去`高等复原术`昂贵材料。可是它不是遭遇内即时结果改写，仍需要动作和目标愿意，也会造成伤害；它提高团队长线韧性，但不把本映射推到S或S+。
+14级`Sear Imperfections`允许你对自愿生物无槽、免材料施放`次等复原术`和`高等复原术`，但目标会在施法后按该法术环级受到火焰伤害，且无视抗性/免疫。这个能力的战役价值不低：无槽复原可以解除麻痹、中毒、疾病、致盲、耳聋、魅惑、石化、诅咒、属性降低等一系列问题，并省去`高等复原术`昂贵材料。可是它不是遭遇内即时结果改写，仍需要动作和目标愿意，也会造成伤害；它提高团队长线韧性，无法随之覆盖其他类型的团队任务。
 
 社区校准方面，本轮检索`Purification Domain`、`Grim Hollow Player's Guide`、`Unclean Brand`、`Cleanse with Fire`、`Ward Against Corruption`、`Sear Imperfections`、`Flash Fever`、Reddit与DDB论坛方向，未找到稳定同版本强度讨论；本评审按本地`GrimHollowPG24`文本、神圣奇术有效规则和已重评Theurgy横向样本独立判断。结论上，Purification有很高的单体上限，但它把关键强度放在近战命中门槛上，横向低于Eldritch/Mind这类更自然压豁免或防错映射。
 

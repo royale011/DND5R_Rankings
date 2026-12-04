@@ -21,13 +21,13 @@
 
 本职底盘见[游侠](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-刑讯结社依出版的虚构技术和游戏内豁免取得压制。后续心灵干扰须由本人技术实际造成伤害，终阶进一步读取目标豁免失败；情报场景不能把一次成功自动扩写为真相。 [Tools of the Trade、Torturer Techniques、Depraved Mind、Veil of Pain、Mental Agony](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+刑讯结社依出版的虚构技术和游戏内豁免取得压制。后续心灵干扰须由本人技术实际造成伤害，终阶进一步读取目标豁免失败；情报场景不能把一次成功自动扩写为真相。 [Tools of the Trade、Torturer Techniques、Depraved Mind、Veil of Pain、Mental Agony](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | A | 压制后再施加心理干扰与自我精神防护和其组织主题一致，非战交互适用面非常专门。 |
 | 结构成熟度 | A- | 三级技术是十一、十五级的明确前置，防护补足近身调查者。关键后续要等目标确实受伤并失败，常规遭遇的触发较紧。 |
 
-[Tools of the Trade、Torturer Techniques、Depraved Mind、Veil of Pain、Mental Agony](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Tools of the Trade、Torturer Techniques、Depraved Mind、Veil of Pain、Mental Agony](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

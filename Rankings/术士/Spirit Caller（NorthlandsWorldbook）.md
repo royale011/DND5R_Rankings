@@ -21,13 +21,13 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-通灵者能以附赠动作求祖灵辅助技能检定，可把十尺灵光放在自己或愿意的盟友身上；十四阶所谓灵界秘密实际提供的是失败后重掷，不能直接宣布知道答案。 [Occult Expertise、Spirit Guidance、Spirit Aura、Spiritual Secrets、Spiritual Storm](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+通灵者能以附赠动作求祖灵辅助技能检定，可把十尺灵光放在自己或愿意的盟友身上；十四阶所谓灵界秘密实际提供的是失败后重掷，不能直接宣布知道答案。 [Occult Expertise、Spirit Guidance、Spirit Aura、Spiritual Secrets、Spiritual Storm](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | A+ | 请先人指引、把护灵送到同伴身边、令其守护范围在终阶反击敌人，支援在实际选择中可见。 |
 | 结构成熟度 | A | 指引、灵光、失败补救分别有明晰职责，终阶直接增强灵光。重掷不包含情报取得机制，与“灵界秘密”的描述连接较弱。 |
 
-[Occult Expertise、Spirit Guidance、Spirit Aura、Spiritual Secrets、Spiritual Storm](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Occult Expertise、Spirit Guidance、Spirit Aura、Spiritual Secrets、Spiritual Storm](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

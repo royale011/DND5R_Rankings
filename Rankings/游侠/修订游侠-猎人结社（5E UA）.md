@@ -23,9 +23,9 @@
 
 本职底盘见[重制游侠（试验底盘）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0%E6%9C%AC%E8%81%8C%EF%BC%885E%20UA%EF%BC%89.md)。下文按同环境的完整角色比较。
 
-印本按 UATheRangerRevised 识别，第 7 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
+印本按 UATheRangerRevised 识别，第 7 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
 
-本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
+本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
 
 ## 队伍定位调整
 

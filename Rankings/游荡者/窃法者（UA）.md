@@ -29,9 +29,9 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026MysticSubclasses 识别，第 4 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)
+印本按 XUA2026MysticSubclasses 识别，第 4 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Mystic Subclasses.json（11 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Mystic Subclasses.json（11 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)。
 
 ## 队伍定位摘要
 

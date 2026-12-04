@@ -73,7 +73,7 @@ def _related(bank,stages,results):
     return lines
 
 
-def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,comments,boards,days):
+def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,comments,boards,days,source_links):
     from .formal_assessments import evidence_links,prepare
     from .editorial import scored_overall
     from .formal_measures import contributions,field_section,numerical_reason
@@ -83,7 +83,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
     if set(note['tiers'])!={str(t) for t in stages}:raise ValueError(('author assessment tier scope',subject.key,stages))
     parent=_parent(bank,subject)
     if subject.kind=='subclass' and not parent:raise ValueError(('missing same-chassis comparison',subject.key))
-    context=evidence_links(note['sources'],doc['path'])
+    context=evidence_links(source_links.sources(note['sources']),doc['path'])
     sections,design=prepare(doc,ed,additions,note)
     blocks=['# '+(doc['title'] or display_name(subject)),f'<!-- strength_edition: {epoch} -->',
             '## 定位与规则依据',note['overview']]
@@ -124,6 +124,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
 def render(folder,*,output=None,subjects=None,bands='current',collect_errors=False):
     from .formal_assessments import notes as load_notes
     from .formal_measures import Facets
+    from .reviews.source_links import PublicationLinks
     from .reviews.adventure_days import DayTables
     from .boards import Boards
     from . import build_careers
@@ -146,6 +147,7 @@ def render(folder,*,output=None,subjects=None,bands='current',collect_errors=Fal
         raise ValueError(('formal notes do not cover the requested editions',sorted(wanted-editorial.keys()),sorted(editorial.keys()-roster.keys())))
     last=ROOT/'data/strength/formal-review-files.json' if live else output/'.formal-review-files.json'
     previous=json.loads(last.read_bytes()) if last.is_file() else {}
+    source_links=PublicationLinks.from_release(folder)
     completed=[];changed=0;errors={}
     with ExitStack() as stack:
         ed=stack.enter_context(closing(read_only(folder/'review-index.sqlite3')))
@@ -161,7 +163,8 @@ def render(folder,*,output=None,subjects=None,bands='current',collect_errors=Fal
         for key in sorted(wanted):
             try:
                 subject,b,stage_results=roster[key];doc=boards.docs[key];note=editorial[key]
-                rel,text=_draft(b,stage_results,subject,doc,ed,additions,note,facets,rules,descriptions[b],epoch,comments,boards,day_tables[b])
+                rel,text=_draft(b,stage_results,subject,doc,ed,additions,note,facets,rules,descriptions[b],epoch,comments,boards,day_tables[b],source_links)
+                text=source_links.render(doc['path'],text)
                 # The public Git manuscripts use LF, including embedded paragraphs from earlier Windows drafts.
                 text=text.replace('\r\n','\n')
                 path=(output/rel).resolve()

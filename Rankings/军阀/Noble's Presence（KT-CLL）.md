@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 91 页，规则条目为 `/subclass/28`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 91 页，规则条目为 `/subclass/28`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-贵族流派把指挥骰分给号令、祝福和友军反应攻击。十一级的三十尺群体武器命中光耀附伤按真实武器命中逐次兑现，支付与早期命令分别处理。 [Call to Arms、Divine Right、Imperative Order、Words of Conviction、Inspired Zeal、Grand Decree](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+贵族流派把指挥骰分给号令、祝福和友军反应攻击。十一级的三十尺群体武器命中光耀附伤按真实武器命中逐次兑现，支付与早期命令分别处理。 [Call to Arms、Divine Right、Imperative Order、Words of Conviction、Inspired Zeal、Grand Decree](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -175,7 +175,7 @@
 | 主题与能力关联度 | A+ | 从点名一人响应命令到让整支近卫更敢进攻，权威通过他人的行动展现；高阶被动光环有时无需领袖再作新选择。 |
 | 结构成熟度 | A | 同一骰池连接军令、护持和法术，十一阶把影响从单人推向群体。群体附伤另开常驻通道，和主动命令的支付、选择各走一线。 |
 
-[Call to Arms、Divine Right、Imperative Order、Words of Conviction、Inspired Zeal、Grand Decree](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Call to Arms、Divine Right、Imperative Order、Words of Conviction、Inspired Zeal、Grand Decree](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

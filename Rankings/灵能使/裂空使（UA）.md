@@ -22,9 +22,9 @@
 
 本职底盘见[灵能使](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025PsionUpdate 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
+印本按 XUA2025PsionUpdate 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [Unearthed Arcana 2025 - The Psion.json（2 处条目）](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20The%20Psion.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [Unearthed Arcana 2025 - The Psion.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20The%20Psion.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -41,7 +41,7 @@
 
 6 级 `扭曲空间`强化 `粉碎音波`，扩大半径并把失败目标拉向球心。`传送战法`则让你在施放 `迷踪步`后，作为同一附赠动作的一部分施放一个施法时间为动作的灵能使戏法。这是很强的动作经济压缩：它不等于多施放一个高环法术，但可以让位移回合仍有输出/干扰。10 级 `诡谲易位`用反应和 `灵能骰`把针对自己的攻击转给 30 尺内一个自愿且未失能的生物，同时交换位置；这既能保命，也能把有防御能力的队友放到正确位置，但需要队友愿意承担风险。
 
-14 级 `群体瞬间移动`是裂空使进入 S 的理由。以魔法动作消耗 4 枚 `灵能骰`，选择 30 尺内多个不超过巨型的生物，传送到 150 尺内你可见的未占据空间；非自愿目标通过感知豁免才免受影响。它可以救队友、拆包围、把敌人送进墙体/区域控制/危险地形附近，或者把关键目标拉出保护圈。它不是 S+，因为它仍要动作、骰资源、可见落点、体型限制和豁免；遇到传送限制、开阔空地或少地形战斗时，上限会下降。
+14级的群体瞬间移动既能让同伴转移阵地，也能尝试挪开敌人。以魔法动作消耗 4 枚 `灵能骰`，选择 30 尺内多个不超过巨型的生物，传送到 150 尺内你可见的未占据空间；非自愿目标通过感知豁免才免受影响。它可以救队友、拆包围、把敌人送进墙体/区域控制/危险地形附近，或者把关键目标拉出保护圈。它仍有使用限制，因为它仍要动作、骰资源、可见落点、体型限制和豁免；遇到传送限制、开阔空地或少地形战斗时，上限会下降。
 
 社区对裂空使的反馈偏正面，二期发布后也有讨论认为它“没被删，只是已经足够稳定所以没重测”。我的判断是：按实际强度应给足，不因一期 UA 降权；但设计评分要承认它没有经过二期清理，部分 wording 和地图依赖比二期三子职更粗糙。
 

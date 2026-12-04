@@ -23,9 +23,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAModernMagic 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json)
+印本按 UAModernMagic 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json)
 
-本篇核对的资料见 [Unearthed Arcana - Modern Magic.json](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) · [Unearthed Arcana - Class Feature Variants.json](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Modern Magic.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -197,7 +197,7 @@
 | 主题与能力关联度 | A | 公共设施感应、交通移动、现代法术和都市武装都把“城市本身是神职领域”落到桌面选择，主题和机制连接强。 |
 | 结构成熟度 | A- | 借城市灵、街区守望与极速运输逐步扩大城市神职的影响范围。交通或现代设施缺席会使整个高阶环节断开，适用范围必须与世界设定一起公布。 |
 
-[Channel Divinity: Spirits of the City、Heart of the City、Block Watch、Express Transit](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) [原稿证据](%E5%9F%8E%E5%B8%82%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md)
+[Channel Divinity: Spirits of the City、Heart of the City、Block Watch、Express Transit](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) [原稿证据](%E5%9F%8E%E5%B8%82%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

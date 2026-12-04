@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
+印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -197,7 +197,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | 主题与能力关联度 | A | 法术显化、虫群形态、防伤牺牲、兴奋剂治疗和虫群感知都直接表达共生体主题，少数奥术法术也通过虫群显化说明接回主题。 |
 | 结构成熟度 | A- | 蜂群形态、护蜂王与末阶群感都能表现一个集群单位；实桌须先确定该集群数据块如何接入新版荒野形态，否则防护与位移的主体会不够清楚。 |
 
-[Swarm Shape、Symbiotic Biosphere、Protect the Monarch、Swarmsense](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](Circle%20of%20the%20Hive%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
+[Swarm Shape、Symbiotic Biosphere、Protect the Monarch、Swarmsense](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](Circle%20of%20the%20Hive%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
 
 ## 开放改进问题
 

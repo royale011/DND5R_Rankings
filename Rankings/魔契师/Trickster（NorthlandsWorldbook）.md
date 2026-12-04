@@ -21,13 +21,13 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-诡仙受近战攻击时才可反应换位，须有合格替身，不愿意的对象可豁免。六级扩大换位选择；十级自动辨幻仍要求真的采取研究动作。 [Context Switch、Nimble Trickery、Distant Switch、Painful Unreality、Harbinger of Chaos](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+诡仙受近战攻击时才可反应换位，须有合格替身，不愿意的对象可豁免。六级扩大换位选择；十级自动辨幻仍要求真的采取研究动作。 [Context Switch、Nimble Trickery、Distant Switch、Painful Unreality、Harbinger of Chaos](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | S- | 位置可以偷换、物品可以调包、真相需要被识破，从物理到认知都奖励玩家主动利用误会。 |
 | 结构成熟度 | A+ | 换位从五尺扩到三十尺，之后才发展洞察虚假与制造集体错觉。替身的实际可用性保持为有意义的条件。 |
 
-[Context Switch、Nimble Trickery、Distant Switch、Painful Unreality、Harbinger of Chaos](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Context Switch、Nimble Trickery、Distant Switch、Painful Unreality、Harbinger of Chaos](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

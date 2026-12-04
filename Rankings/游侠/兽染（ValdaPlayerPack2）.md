@@ -23,13 +23,13 @@
 
 本职底盘见[游侠](README.md)。下文按同环境的完整角色比较。
 
-印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-兽裔把渐变程度写成单独的形态等级。七级先攻掷骰能提前推进，十一级把猎人印记并入提升兽态的附赠动作，十五级减伤也读取当前兽态。 [Bestial Aspect、Lycanthrope、Feral Howl、Bloodthirsty Fury、Monstrous Resilience](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+兽裔把渐变程度写成单独的形态等级。七级先攻掷骰能提前推进，十一级把猎人印记并入提升兽态的附赠动作，十五级减伤也读取当前兽态。 [Bestial Aspect、Lycanthrope、Feral Howl、Bloodthirsty Fury、Monstrous Resilience](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## DPR计算差异
 
@@ -189,7 +189,7 @@
 | 主题与能力关联度 | S- | 玩家要决定何时放任野性增加，随后攻防都会读取同一程度，诅咒的变化在桌面上可见。 |
 | 结构成熟度 | A+ | 先建立兽态计量，随后改善启动、解决印记抢动作，再把累计成果接入防御，成长有层次。 |
 
-[Bestial Aspect、Lycanthrope、Feral Howl、Bloodthirsty Fury、Monstrous Resilience](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+[Bestial Aspect、Lycanthrope、Feral Howl、Bloodthirsty Fury、Monstrous Resilience](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## 开放改进问题
 

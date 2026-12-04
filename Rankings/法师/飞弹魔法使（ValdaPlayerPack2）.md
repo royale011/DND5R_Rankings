@@ -24,13 +24,13 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-魔法飞弹专精把飞弹加入法术书，之后可以选择额外效果，或改让飞弹绕身防御。终阶按每一枚飞弹加入智力修正，仅在实际使用受限增强时兑现。 [Magic Missile Savant、Versatile Missiles、Shield of Missiles、Giga-Missile](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+魔法飞弹专精把飞弹加入法术书，之后可以选择额外效果，或改让飞弹绕身防御。终阶按每一枚飞弹加入智力修正，仅在实际使用受限增强时兑现。 [Magic Missile Savant、Versatile Missiles、Shield of Missiles、Giga-Missile](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## DPR计算差异
 
@@ -198,7 +198,7 @@
 | 主题与能力关联度 | S | 进攻、选择击中部位效果和防御都直接重新安排飞弹的用途，几乎每个子职决策都在钻研同一法术。 |
 | 结构成熟度 | A+ | 从增加数量，到赋予功能、将资源改作保护，最终按枚放大，成长连贯。无法或不愿施展魔法飞弹时大部分额外职责一起停用。 |
 
-[Magic Missile Savant、Versatile Missiles、Shield of Missiles、Giga-Missile](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+[Magic Missile Savant、Versatile Missiles、Shield of Missiles、Giga-Missile](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## 开放改进问题
 

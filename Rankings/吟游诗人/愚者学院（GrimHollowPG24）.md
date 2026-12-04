@@ -23,9 +23,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 65 页，规则条目为 `/subclass/7`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 65 页，规则条目为 `/subclass/7`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -197,7 +197,7 @@
 | 主题与能力关联度 | A- | 机制确实在表现嘲笑恐惧、从死亡中找笑点、濒死时反而更可怕；只是大量心智/语言/反应条件会让主题在构装、无语言怪物或高阶免疫场景里显得断续。 |
 | 结构成熟度 | A- | 失败后施加下一次不利、死亡时讲笑话、濒危时发动终幕，都有各自阶段。中后段强依赖死亡、语言与近危，日常回合仍主要靠最早的诙谐技法。 |
 
-[Antagonistic Antics、Cruel Jest、Gallows Humor、Last Laugh](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E6%84%9A%E8%80%85%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Antagonistic Antics、Cruel Jest、Gallows Humor、Last Laugh](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E6%84%9A%E8%80%85%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

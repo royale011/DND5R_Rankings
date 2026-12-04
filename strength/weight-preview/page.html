@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DND 5R · 调权预览</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf6;--paper:#fff;--fg:#172c2a;--muted:#495c57;--rule:#bbc9bf;--accent:#175e4d;--tint:#e1eee4}
+@media(prefers-color-scheme:dark){:root{--bg:#13201e;--paper:#192a27;--fg:#ecf3ea;--muted:#b7cabc;--rule:#546c61;--accent:#96dfbe;--tint:#263e34}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:970px;margin:auto;padding:clamp(18px,4vw,48px)}h1{font:600 clamp(2rem,5vw,3rem)/1.25 Georgia,"Songti SC","SimSun",serif;margin:.2em 0}h2{font-size:1.3rem;margin:.25em 0}.eyebrow{font-size:.8rem;color:var(--accent);letter-spacing:.1em}p{margin:.5em 0 1em}small,.muted{color:var(--muted)}.panel,fieldset{border:1px solid var(--rule);border-radius:8px;background:var(--paper);margin:1em 0;padding:1em 1.25em}legend{font-weight:650;padding:0 .4em}.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:.6em 1.4em}label{display:block}.lab{display:flex;justify-content:space-between;font-weight:550}input[type=range]{display:block;width:100%;accent-color:var(--accent);margin:.4em 0 1em}
+button,select,input[type=search]{font:inherit;background:var(--paper);color:var(--fg);border:1px solid var(--rule);border-radius:5px;padding:.25em .55em;max-width:100%}button{cursor:pointer}button:hover{background:var(--tint)}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.row{display:flex;flex-wrap:wrap;align-items:center;gap:.5em 1em}.roll{overflow:auto}table{border-collapse:collapse;min-width:37em;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.5em .55em;border-bottom:1px solid var(--rule);text-align:right}th{background:var(--tint);white-space:nowrap}td.name,th.name{text-align:left}td.name{overflow-wrap:anywhere;min-width:9em}.num{font-weight:650}.fine{font-size:.85em}details{margin-top:1em}summary{cursor:pointer;color:var(--accent)}#message{font-weight:550}a{color:var(--accent)}[hidden]{display:none!important}
+</style>
+<main>
+  <header><div class="eyebrow">DND 5R · 强度评测</div><h1>换一种团风，席位会怎样变化？</h1>
+  <p>本页用已测的队伍和任务重新计分。选择一个阶段，调整你的队伍更看重的事情，再看谁会换位。整页可离线打开。</p></header>
+  <noscript>需要启用 JavaScript 才能重新计分。仓库中的 Markdown 正式榜可直接阅读。</noscript>
+  <p id="message" role="status">正在读取随页保存的公开成绩…</p>
+  <section id="app" hidden>
+    <fieldset><legend>四组任务的权重</legend>
+      <p class="fine muted">拖动一项，其他三项按原比例分摊余量，合计 100%。各组内的任务比例保持原样。</p>
+      <div class="sliders" id="weights"></div>
+      <label for="party"><span class="lab" style="flex-wrap:wrap;gap:.1em .7em">队伍比例 <output id="mixout"></output></span></label>
+      <input type="range" min="0" max="100" step="1" value="50" id="party" aria-label="混合队权重">
+      <div class="row"><button id="reset" type="button">恢复项目权重</button><small>分数与官方 P 随权重改变。原始测量始终保留。</small></div>
+    </fieldset>
+    <section class="panel"><h2>比较同阶角色</h2>
+      <div class="row">
+        <label>阶段 <select id="tier"><option value="0">T1 · 1–4 级</option><option selected value="1">T2 · 5–10 级</option><option value="2">T3 · 11–16 级</option><option value="3">T4 · 17–20 级</option></select></label>
+        <label>榜单 <select id="kind"><option value="subclass">子职</option><option value="base">本职</option><option value="build">具名构筑</option></select></label>
+        <label>收录范围 <select id="family"><option value="">全部来源</option><option>官方</option><option value="@XPHB">出自 2024 玩家手册</option><option>UA</option><option>合作方与出版第三方</option></select></label>
+        <label>查找 <input type="search" id="query" placeholder="名称、英文名或出版代号"></label>
+      </div>
+      <p class="fine muted">收录范围只筛选显示的角色。禁用某本书、限制物品或改变遭遇需要重新检查人物和替补的可选行动。</p>
+      <div class="row"><span aria-live="polite" id="status"></span><button id="prev" type="button">上一页</button><button id="next" type="button">下一页</button></div>
+      <div class="roll"><table><thead><tr><th scope="col">次序</th><th class="name" scope="col">角色</th><th scope="col">默认分</th><th scope="col">定制分</th><th scope="col">官方同阶 P<br><small>默认 → 定制</small></th><th scope="col">主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
+    </section>
+    <details><summary>这些分数可以怎样使用？</summary>
+      <p>本页收录公开本职、子职及具名构筑的主路线，按各自出版的实际等级计算。官方同阶 P 查项目冻结的同阶官方子职分布，筛选名单不会改变参照。定制权重适用于整条生涯，依各阶段实际覆盖等级在标准与设定加权环境中选一次。超出固定参照的分数仍然可以不同。</p>
+      <p>页面保留已签收的任务资格和门槛，支持四组偏好和队伍比例的重算。想单独调整某道任务、比较另一条书目路线或试一个新模组，请用仓库的数值工具。生成正式结论时保留人物书目、规则与场景依据。</p>
+      <small id="version"></small>
+    </details>
+  </section>
+</main>
+<script id="model" type="application/octet-stream">@@DATA@@</script>
+<script>@@ENGINE@@</script>
+<script>@@UI@@</script>
+</html>

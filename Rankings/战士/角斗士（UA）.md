@@ -23,9 +23,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025ApocalypticSubclasses 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
+印本按 XUA2025ApocalypticSubclasses 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（14 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（14 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -183,7 +183,7 @@
 | 主题与能力关联度 | A | 残暴技法、战斗演出、华丽格挡、反击和创残都直接服务角斗士的表演式近战压迫。 |
 | 结构成熟度 | A+ | 残酷技从普通武器命中接入，中期扩充效果，反应招架和后期回补让攻防都能继续。末阶的伤势消退要看是否真正得到治疗。 |
 
-[Brutality、Combat Theatrics、Flourish Parry、Bolder Brutalities、Brutal Resurgence、Mutilate](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) [原稿证据](%E8%A7%92%E6%96%97%E5%A3%AB%EF%BC%88UA%EF%BC%89.md)
+[Brutality、Combat Theatrics、Flourish Parry、Bolder Brutalities、Brutal Resurgence、Mutilate](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) [原稿证据](%E8%A7%92%E6%96%97%E5%A3%AB%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

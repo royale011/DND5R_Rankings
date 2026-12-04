@@ -22,9 +22,9 @@
 
 本职底盘见[灵能使](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025PsionUpdate 识别，第 7 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
+印本按 XUA2025PsionUpdate 识别，第 7 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json（2 处条目）](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -43,7 +43,7 @@
 
 10 级 `进阶可变形态`延长形态持续并加入更强适应性，14 级 `扭命武器`把命中、骰资源和恢复绑定起来，提高持久战能力。高等级时，蜕变者的实际强度仍然来自灵能使高环法术；子职提供的是个人近战、自保、治疗补位和主题表达，而不是念动使/裂空使那种直接改变战场结构的能力。
 
-社区对蜕变者的反馈通常是“概念很酷，但怎么活在近战里？”这个问题客观存在。它的主题表达强于很多 UA 子职，但玩法上会诱导 d6 满施法者靠近危险目标。起源专长、`护盾术`、队友保护和魔法物品可以缓和问题，却不能把它变成无风险前排。因此本次保持其高阶 S-：不是弱，而是强度主要由灵能使底盘兜底，子职增量偏个人且有站位风险。
+社区对蜕变者的反馈通常是“概念很酷，但怎么活在近战里？”这个问题客观存在。它的主题表达强于很多 UA 子职，但玩法上会诱导 d6 满施法者靠近危险目标。起源专长、`护盾术`、队友保护和魔法物品可以缓和问题，却不能把它变成无风险前排。因此高阶的主要收益仍取决于这类目标。不是弱，而是强度主要由灵能使底盘兜底，子职增量偏个人且有站位风险。
 
 ## DPR计算差异
 

@@ -21,13 +21,13 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 LoRDToB 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+印本按 LoRDToB 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
-本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
 
 ## 职业定位、增量与代价
 
-比港赌客按选定游戏工具获得一套赌局手段。九级的近距爆发撤离要花附赠，区域内每个生物分别豁免；十三阶另能调换先攻，涉及盟友须获其同意。 [Wild Card's Gambit、Tricks Up the Sleeve、Shifting the Odds、Twist of Fate、Joker Wild](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+比港赌客按选定游戏工具获得一套赌局手段。九级的近距爆发撤离要花附赠，区域内每个生物分别豁免；十三阶另能调换先攻，涉及盟友须获其同意。 [Wild Card's Gambit、Tricks Up the Sleeve、Shifting the Odds、Twist of Fate、Joker Wild](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## DPR计算差异
 
@@ -164,7 +164,7 @@
 | 主题与能力关联度 | A+ | 自己选玩的局、介入谁先动、最危险时化作脱身的王牌，符合赌客改换赔率和及时止损的行为。 |
 | 结构成熟度 | A | 初选工具、支援、撤离和终阶刷新赌局均可独立运作。先攻改序是另一项机制，与早期工具分型的衔接较松。 |
 
-[Wild Card's Gambit、Tricks Up the Sleeve、Shifting the Odds、Twist of Fate、Joker Wild](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+[Wild Card's Gambit、Tricks Up the Sleeve、Shifting the Odds、Twist of Fate、Joker Wild](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## 开放改进问题
 

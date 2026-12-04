@@ -22,13 +22,13 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](../../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-神圣奇术在3级可组织整队脱困，6级才接上无甲的领域收益，10级获无碍移动与敏捷豁免训练，14级取得高阶机动光环。受益者的反应仍由受益者支付。 [Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](../../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) [神圣奇术规则（by 落雨随枫）](README.md)
+神圣奇术在3级可组织整队脱困，6级才接上无甲的领域收益，10级获无碍移动与敏捷豁免训练，14级取得高阶机动光环。受益者的反应仍由受益者支付。 [Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | S- | 以释放别人的行动替代自己的一次强控，能从玩家选择看出信条；无甲的自保更多支撑而非直接交付解放。 |
 | 结构成熟度 | A+ | 团队操作在3级即完整，后面分别补自身生存与整队通行。原牧师内部按等级扩宽的效果还需按引导映射单独查表。 |
 
-[Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](../../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) [神圣奇术规则（by 落雨随枫）](README.md)
+[Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## 开放改进问题
 

@@ -21,9 +21,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 148 页，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 148 页，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（7 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -159,7 +159,7 @@ Path of the Demonshard是以恶魔碎片寄宿和反伤惩罚为核心的近身�
 | 主题与能力关联度 | B+ | 能力基本都在表达“寄宿邪魔借你的伤痛惩罚周围生命”；扣分在机制更像小额荆棘反伤和恐惧插件，缺少主动释放恶魔力量、代价累积或失控风险。 |
 | 结构成熟度 | B+ | 惩罚受击延伸为溅射和恐慌，触发链可追踪；中后段须先遭相应伤害，扩散又能波及队友，保护前排的职责会和自身升级顶撞。 |
 
-[Fiendish Punishment、Overflowing Malice、Aspect of Tyranny](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](Path%20of%20the%20Demonshard%EF%BC%88FoEQuickstone%EF%BC%89.md)
+[Fiendish Punishment、Overflowing Malice、Aspect of Tyranny](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](Path%20of%20the%20Demonshard%EF%BC%88FoEQuickstone%EF%BC%89.md)
 
 ## 开放改进问题
 

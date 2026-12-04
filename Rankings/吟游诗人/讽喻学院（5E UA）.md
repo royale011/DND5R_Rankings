@@ -25,9 +25,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAKitsOfOld 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json)
+印本按 UAKitsOfOld 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json)
 
-本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（2 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源
 
@@ -208,7 +208,7 @@ Tier 3获得`魔法奥秘`和14级`愚人的好运`。`愚人的好运`很好，
 | 主题与能力关联度 | A | 所有能力都服务“用滑稽外壳接近真相、用失态揭穿权威、用好运逃出尴尬”的身份；扣分是高阶没有把这个身份扩展成队伍级工具。 |
 | 结构成熟度 | A- | 翻滚负责日常接近与撤离，读心另给讽刺者社交入口。高阶补救的后续反噬交由DM选择，和原本可预期的资源账连接较松。 |
 
-[Tumbling Fool、Fool's Insight、Fool's Luck](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) [原稿证据](%E8%AE%BD%E5%96%BB%E5%AD%A6%E9%99%A2%EF%BC%885E%20UA%EF%BC%89.md)
+[Tumbling Fool、Fool's Insight、Fool's Luck](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) [原稿证据](%E8%AE%BD%E5%96%BB%E5%AD%A6%E9%99%A2%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

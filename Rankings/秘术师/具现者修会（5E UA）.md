@@ -21,9 +21,9 @@
 
 本职底盘见[秘术师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UATheMysticClass 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-src/data/class/class-mystic.json)
+印本按 UATheMysticClass 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-mystic.json)
 
-本篇核对的资料见 [class-mystic.json](../../5etools-src/data/class/class-mystic.json)。
+本篇核对的资料见 [class-mystic.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-mystic.json)。
 
 ## 队伍定位调整
 

@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-梵卓必须预先选定偏好的血源，对不符条件者进食时减半进食骰。其支配术从单人命令到多目标暗示不断扩展，另能让饮下自己血液的人得到保护。 [Ventrue Bane、Voice of Authority、Dare Not Falter、Domineering Control、Mass Manipulation、Sanguine Fortification、Lordly Power](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+梵卓必须预先选定偏好的血源，对不符条件者进食时减半进食骰。其支配术从单人命令到多目标暗示不断扩展，另能让饮下自己血液的人得到保护。 [Ventrue Bane、Voice of Authority、Dare Not Falter、Domineering Control、Mass Manipulation、Sanguine Fortification、Lordly Power](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -158,7 +158,7 @@
 | 主题与能力关联度 | S- | 选择进食对象、命令他人、让受保护的人饮下自己的血，三件事都在反复建立统治者与依附者的关系。 |
 | 结构成熟度 | A+ | 个人命令升为群体控制，保护盟友则要预先建立饮血接口。氏族经济能够独立运行，血源偏好仍是外部场景提供的关键一环。 |
 
-[Ventrue Bane、Voice of Authority、Dare Not Falter、Domineering Control、Mass Manipulation、Sanguine Fortification、Lordly Power](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Ventrue Bane、Voice of Authority、Dare Not Falter、Domineering Control、Mass Manipulation、Sanguine Fortification、Lordly Power](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

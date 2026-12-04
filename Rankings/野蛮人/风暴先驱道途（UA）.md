@@ -22,9 +22,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025SubclassesUpdate 识别，第 2 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
+印本按 XUA2025SubclassesUpdate 识别，第 2 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（15 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（15 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -46,7 +46,7 @@ XUA2025版风暴先驱是对XGE风暴先驱的直接重做。它保留沙漠、�
 
 14级`狂怒风暴`按环境强化灵光。沙漠每轮一次，当你可见的生物未通过风暴灵光豁免时，可让其燃烧1分钟或直到狂暴结束；燃烧生物在每回合开始时额外受到1d4火焰伤害，合计2d4火焰伤害。海洋无论第一目标豁免成功或失败，闪电都可跳至第一目标30尺内另一个目标，并让新目标进行同样敏捷豁免。冻原每轮一次，当你可见的生物未通过风暴灵光豁免时，可让其受到2d4冷冻伤害，且速度到其下回合结束前减半。三者终于让高阶风暴不只是小数值灵光，但仍依赖敌人站位、豁免失败、元素抗性和你能贴近关键目标。
 
-横向上，这个UA版应高于XGE旧版风暴先驱，尤其低级和14级后的表现更明确。它不如`精魂守卫`那样稳定保护单个关键队友，也不如`世界树`那样补目标接入和整队位移；但作为元素灵光型野蛮人，它已经不该停在旧评的终局C档。
+横向上，这个UA版应高于XGE旧版风暴先驱，尤其低级和14级后的表现更明确。它不如`精魂守卫`那样稳定保护单个关键队友，也不如`世界树`那样补目标接入和整队位移；但作为元素灵光型野蛮人，这给终局提供了过去评语漏掉的用途。
 
 ## DPR计算差异
 
@@ -175,7 +175,7 @@ XUA2025版风暴先驱是对XGE风暴先驱的直接重做。它保留沙漠、�
 | 主题与能力关联度 | A- | 能力都围绕风暴灵光、元素环境和自然灾害展开；只是桌面尺度仍是10尺小灵光，不完全兑现“风暴先驱”的大范围压迫感。 |
 | 结构成熟度 | A+ | 选定风暴后，狂暴灵光、本人抗性、同伴防护与高阶环境效果沿同一选择成长。十尺圈与反复附赠会限制覆盖，却没有悬空的成长节点。 |
 
-[Storm Aura、Storm Soul、Shielding Storm、Raging Storm](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) [原稿证据](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)
+[Storm Aura、Storm Soul、Shielding Storm、Raging Storm](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) [原稿证据](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

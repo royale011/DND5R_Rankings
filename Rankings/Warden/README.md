@@ -28,9 +28,9 @@
 
 中土守土者同时选择守护地域与熟悉敌类。地点、敌人都对应时，跟踪、探知和近战能够接续；离开其土地后仍保留一般的武器能力。
 
-印本按 TLotRR 识别，第 60 页，规则条目为 `/class/5`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 60 页，规则条目为 `/class/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 队伍定位摘要
 
@@ -193,14 +193,14 @@ Warden 是《The Lord of the Rings Roleplaying》的10级守土者、猎手和�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.541 · P0.0（低于下沿 1.011 分，公开 P13.3） | [Hunter（TLotRR）](Hunter%EF%BC%88TLotRR%EF%BC%89.md) | 三级狩猎熟练在特定跟踪中强化。猎物特性可偏向强敌或其他局面，一场中不能临时合并全部选项。 五种冒险日对两队的计权贡献为 +2.982 个百分点，比同环境本职高 0.319。 |
 | T1 | 38.359 · P0.0（低于下沿 1.193 分，公开 P12.1） | [Forayer（TLotRR）](Forayer%EF%BC%88TLotRR%EF%BC%89.md) | 三级感知加先攻，对尚未行动者的攻击有优势；合格武器与偷袭次数仍要满足原规则。守护领地中的隐匿另有专长。 个人伤害对两队的计权贡献为 +0.567 个百分点，比同环境本职高 0.310。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.757 · P0.0（低于下沿 2.120 分，公开 P8.1） | [Hunter（TLotRR）](Hunter%EF%BC%88TLotRR%EF%BC%89.md) | 七级防御战术另选其一。若选多重攻击防御，须先经同一对手攻击才提高对其后续出手的防护，无法保护所有队友或阻止第一击。 五种冒险日对两队的计权贡献为 +7.123 个百分点，比同环境本职高 0.313。 |
 | T2 | 42.199 · P0.0（低于下沿 2.679 分，公开 P6.4） | [Forayer（TLotRR）](Forayer%EF%BC%88TLotRR%EF%BC%89.md) | 七级附赠隐藏有利于下一次接近或选位，必须有可隐藏的条件。在已行动的敌人面前，首轮优势不会自动延续。 个人伤害对两队的计权贡献为 +0.492 个百分点，比同环境本职高 0.151。 |
@@ -209,14 +209,14 @@ Warden 是《The Lord of the Rings Roleplaying》的10级守土者、猎手和�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.541 · P0.0（低于下沿 1.011 分，公开 P13.3） | [Hunter（TLotRR）](Hunter%EF%BC%88TLotRR%EF%BC%89.md) | 三级狩猎熟练在特定跟踪中强化。猎物特性可偏向强敌或其他局面，一场中不能临时合并全部选项。 五种冒险日对两队的计权贡献为 +2.982 个百分点，比同环境本职高 0.319。 |
 | T1 | 38.359 · P0.0（低于下沿 1.193 分，公开 P12.1） | [Forayer（TLotRR）](Forayer%EF%BC%88TLotRR%EF%BC%89.md) | 三级感知加先攻，对尚未行动者的攻击有优势；合格武器与偷袭次数仍要满足原规则。守护领地中的隐匿另有专长。 个人伤害对两队的计权贡献为 +0.567 个百分点，比同环境本职高 0.310。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.757 · P0.0（低于下沿 2.120 分，公开 P8.1） | [Hunter（TLotRR）](Hunter%EF%BC%88TLotRR%EF%BC%89.md) | 七级防御战术另选其一。若选多重攻击防御，须先经同一对手攻击才提高对其后续出手的防护，无法保护所有队友或阻止第一击。 五种冒险日对两队的计权贡献为 +7.123 个百分点，比同环境本职高 0.313。 |
 | T2 | 42.199 · P0.0（低于下沿 2.679 分，公开 P6.4） | [Forayer（TLotRR）](Forayer%EF%BC%88TLotRR%EF%BC%89.md) | 七级附赠隐藏有利于下一次接近或选位，必须有可隐藏的条件。在已行动的敌人面前，首轮优势不会自动延续。 个人伤害对两队的计权贡献为 +0.492 个百分点，比同环境本职高 0.151。 |

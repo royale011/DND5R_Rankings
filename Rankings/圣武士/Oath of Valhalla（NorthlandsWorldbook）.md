@@ -20,13 +20,13 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（8 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-英灵殿之誓斩击后可再付引导，令附近选定盟友针对同一敌人获得短时优势与雷鸣附伤。十五级的士气效果要求本人以近战放倒敌人，之后的群体优势持续更久。 [Encouraging Smite、Guardian of the Dead、Thunderous Aura、Valorous Soul、Spirit of the Valkyrie](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+英灵殿之誓斩击后可再付引导，令附近选定盟友针对同一敌人获得短时优势与雷鸣附伤。十五级的士气效果要求本人以近战放倒敌人，之后的群体优势持续更久。 [Encouraging Smite、Guardian of the Dead、Thunderous Aura、Valorous Soul、Spirit of the Valkyrie](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -166,7 +166,7 @@
 | 主题与能力关联度 | A+ | 守护倒下者和以战果激励战友都合乎誓言；追求最容易取得的最后一击，有时反而偏离荣耀强敌的叙事。 |
 | 结构成熟度 | A | 从单敌集火扩大到队伍士气，终阶形态也有清楚开启时机。保护亡者与强化攻击是并行职责，部分作战段只会体现其一。 |
 
-[Encouraging Smite、Guardian of the Dead、Thunderous Aura、Valorous Soul、Spirit of the Valkyrie](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Encouraging Smite、Guardian of the Dead、Thunderous Aura、Valorous Soul、Spirit of the Valkyrie](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

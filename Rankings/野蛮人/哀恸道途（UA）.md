@@ -21,9 +21,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026VillainousOptions2 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
+印本按 XUA2026VillainousOptions2 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（7 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（7 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -161,7 +161,7 @@
 | 主题与能力关联度 | A | 从心灵哀嚎到亡灵化吸血，机制几乎都直接表达哀恸和亡者力量，主题落地很完整。 |
 | 结构成熟度 | A | 哀嚎先提供范围手段，随后能问死者、将恐惧接入命中，最后以形态深化。遇免疫恐惧者时伤害与调查仍可独立工作。 |
 
-[Banshee's Wail、Commune with the Dead、Horrifying Strike、Sorrow Form](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) [原稿证据](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)
+[Banshee's Wail、Commune with the Dead、Horrifying Strike、Sorrow Form](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) [原稿证据](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -22,9 +22,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAGothicHeroes 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json)
+印本按 UAGothicHeroes 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json)
 
-本篇核对的资料见 [Unearthed Arcana - Gothic Heroes.json（9 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana - Gothic Heroes.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -171,7 +171,7 @@
 | 主题与能力关联度 | A | 玩家实际会调查怪物、识别谎言、保护自己免受邪异影响，并在命中后破坏敌方专注；桌面行为基本就是猎魔人的职责。 |
 | 结构成熟度 | A- | 优越骰同时支持调查、关键豁免和干扰专注，高阶回复保证可重复。真正对怪物最大化的部分只认特定类型，反魔职责又未继续长成驱散或追猎。 |
 
-[Combat Superiority、Hunter's Mysticism、Monster Slayer、Improved Combat Superiority、Relentless](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json) [原稿证据](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)
+[Combat Superiority、Hunter's Mysticism、Monster Slayer、Improved Combat Superiority、Relentless](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json) [原稿证据](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -23,9 +23,9 @@
 
 本职底盘见[Treasure Hunter](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 59 页，规则条目为 `/subclass/10`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 59 页，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概要
 

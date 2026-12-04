@@ -29,13 +29,13 @@
 
 2016 修订游侠把早期警觉和野外移动交给自然探索者，五级作战成长由结社自行提供。因此无子职的比较底盘不能提前领取猎人或野兽结社的专属攻击。
 
-印本按 UATheRangerRevised 识别，第 1 页，规则条目为 `/class/0`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
+印本按 UATheRangerRevised 识别，第 1 页，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
 
-本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
+本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
 
 ## 职业定位、增量与代价
 
-修订游侠将追踪与开战警觉放在自然探索者上，五级额外作战能力交给所选结社。野兽结社同伴另有先攻，不能把主人和同伴动作假定在同一回合。 [Favored Enemy、Natural Explorer、Primeval Awareness、Ranger Conclave、Fleet of Foot、Hide in Plain Sight、Feral Senses、Foe Slayer](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
+修订游侠将追踪与开战警觉放在自然探索者上，五级额外作战能力交给所选结社。野兽结社同伴另有先攻，不能把主人和同伴动作假定在同一回合。 [Favored Enemy、Natural Explorer、Primeval Awareness、Ranger Conclave、Fleet of Foot、Hide in Plain Sight、Feral Senses、Foe Slayer](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
 
 ## DPR计算摘要
 
@@ -194,7 +194,7 @@
 | 主题与能力关联度 | A | 调查和选择敌人能改变追踪与攻击；开战普遍取得的优势则较少要求每次确实做过侦察。 |
 | 结构成熟度 | A- | 本职探索、法术和结社作战分工可以完成完整角色，晚期感知与终阶进攻也能接续。五级把关键攻击接口完全交给结社，使单独底盘留有显著空位。 |
 
-[Favored Enemy、Natural Explorer、Primeval Awareness、Ranger Conclave、Fleet of Foot、Hide in Plain Sight、Feral Senses、Foe Slayer](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
+[Favored Enemy、Natural Explorer、Primeval Awareness、Ranger Conclave、Fleet of Foot、Hide in Plain Sight、Feral Senses、Foe Slayer](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
 
 ## 开放改进问题
 
@@ -206,28 +206,28 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 40.457 · P2.8 | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 三级取得伙伴后任务从一个行动者变成两个，伙伴生存、视线与接敌必须分别确认。 五种冒险日对两队的计权贡献为 +3.775 个百分点，比同环境本职高 0.471。 |
 | T1 | 39.906 · P0.8 | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 三级猎物选项分别适应已受伤、巨型敌人或紧邻的不同敌人。一张角色卡只拥有实际选中的那一项。 个人伤害对两队的计权贡献为 +0.465 个百分点，比同环境本职高 0.043。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 44.013 · P0.0（低于下沿 0.864 分，公开 P13.9） | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 五级主人正常攻击动作可让看得见自己的伙伴用反应近战一次。七级伙伴的豁免优势以能看见主人为条件。 五种冒险日对两队的计权贡献为 +7.133 个百分点，比同环境本职高 1.456。 |
 | T2 | 43.868 · P0.0（低于下沿 1.009 分，公开 P13.1） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 五级额外攻击提供普通主动作的第二击，七级另选防御战术。第二次攻击不与别的同名额外攻击叠加。 五种冒险日对两队的计权贡献为 +6.716 个百分点，比同环境本职高 1.038。 |
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 44.093 · P2.8 | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 十一级爪牙风暴用伙伴动作分别攻击身边合格目标；十五级伙伴可以用自己的反应减半可见攻击者的命中伤害。 五种冒险日对两队的计权贡献为 +7.277 个百分点，比同环境本职高 2.673。 |
 | T3 | 43.264 · P0.0（低于下沿 0.593 分，公开 P1.8） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 十一级齐射或旋风攻击须按所选分支改用相应动作并满足聚集或触及条件。十五级高级防御同样只选一种。 五种冒险日对两队的计权贡献为 +6.119 个百分点，比同环境本职高 1.515。 |
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 46.095 · P0.0（低于下沿 0.122 分，公开 P8.8） | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 高阶主人与伙伴可分处不同位置，也可能互相失去视线。特别是在伙伴已经为防御耗反应时，不能再取得同一轮的协同攻击。 五种冒险日对两队的计权贡献为 +11.014 个百分点，比同环境本职高 2.087。 |
 | T4 | 43.813 · P0.0（低于下沿 2.404 分，公开 P7.0） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 终局仍是原先选定的猎人组合叠加修订游侠的感知与追猎能力；面对单个远端目标时不能把围攻手段按满目标数兑现。 五种冒险日对两队的计权贡献为 +9.137 个百分点，比同环境本职高 0.211。 |
@@ -236,28 +236,28 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 40.457 · P2.8 | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 三级取得伙伴后任务从一个行动者变成两个，伙伴生存、视线与接敌必须分别确认。 五种冒险日对两队的计权贡献为 +3.775 个百分点，比同环境本职高 0.471。 |
 | T1 | 39.906 · P0.8 | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 三级猎物选项分别适应已受伤、巨型敌人或紧邻的不同敌人。一张角色卡只拥有实际选中的那一项。 个人伤害对两队的计权贡献为 +0.465 个百分点，比同环境本职高 0.043。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 44.013 · P0.0（低于下沿 0.864 分，公开 P13.9） | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 五级主人正常攻击动作可让看得见自己的伙伴用反应近战一次。七级伙伴的豁免优势以能看见主人为条件。 五种冒险日对两队的计权贡献为 +7.133 个百分点，比同环境本职高 1.456。 |
 | T2 | 43.868 · P0.0（低于下沿 1.009 分，公开 P13.1） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 五级额外攻击提供普通主动作的第二击，七级另选防御战术。第二次攻击不与别的同名额外攻击叠加。 五种冒险日对两队的计权贡献为 +6.716 个百分点，比同环境本职高 1.038。 |
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 44.093 · P2.8 | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 十一级爪牙风暴用伙伴动作分别攻击身边合格目标；十五级伙伴可以用自己的反应减半可见攻击者的命中伤害。 五种冒险日对两队的计权贡献为 +7.277 个百分点，比同环境本职高 2.673。 |
 | T3 | 43.264 · P0.0（低于下沿 0.593 分，公开 P1.8） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 十一级齐射或旋风攻击须按所选分支改用相应动作并满足聚集或触及条件。十五级高级防御同样只选一种。 五种冒险日对两队的计权贡献为 +6.119 个百分点，比同环境本职高 1.515。 |
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 46.095 · P0.0（低于下沿 0.122 分，公开 P8.8） | [修订游侠-野兽结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E9%87%8E%E5%85%BD%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 高阶主人与伙伴可分处不同位置，也可能互相失去视线。特别是在伙伴已经为防御耗反应时，不能再取得同一轮的协同攻击。 五种冒险日对两队的计权贡献为 +11.014 个百分点，比同环境本职高 2.087。 |
 | T4 | 43.813 · P0.0（低于下沿 2.404 分，公开 P7.0） | [修订游侠-猎人结社（5E UA）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0-%E7%8C%8E%E4%BA%BA%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md) | 终局仍是原先选定的猎人组合叠加修订游侠的感知与追猎能力；面对单个远端目标时不能把围攻手段按满目标数兑现。 五种冒险日对两队的计权贡献为 +9.137 个百分点，比同环境本职高 0.211。 |

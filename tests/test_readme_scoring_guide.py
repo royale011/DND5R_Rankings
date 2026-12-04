@@ -17,6 +17,31 @@ def fighter_rows(path):
 
 
 class ReaderGuideTests(unittest.TestCase):
+    def test_reader_comparison_uses_true_contributions_and_coverage(self):
+        text=(ROOT/'README.md').read_text('utf8')
+        section=text.split('<summary>为什么 T2 的无子职游荡者会排在圣武士之前？</summary>',1)[1].split('</details>',1)[0]
+        release=json.loads((PUBLIC/'current.json').read_bytes())['release']
+        folder=PUBLIC/'score-tables'/release
+        with (folder/'全部阶段与环境.csv').open(encoding='utf-8-sig',newline='') as f:
+            rows=[r for r in csv.DictReader(f) if r['书目']=='same' and r['主副版本']=='采用']
+        chars={r['身份'] for r in rows}
+        self.assertIn(f'{len(chars)} 个公开本职和子职',text)
+        self.assertGreaterEqual(min(float(r['未舍入综合分']) for r in rows),35)
+        t4=[float(r['未舍入综合分']) for r in rows if r['Tier']=='4']
+        self.assertIn(f'T4 的 {len(t4)} 个身份中有 {sum(55<=v<60 for v in t4)} 个处于 55 分至不足 60 分之间',text)
+        from strength.formal_measures import minimum_folder
+        from strength.scoring import Scores
+        bank=Scores(minimum_folder())
+        for name,key in [('游荡者','Rogue'),('圣武士','Paladin')]:
+            r=next(r for r in rows if r['Tier']=='2' and r['身份']==key)
+            pp=approved()[1][2].position(float(r['未舍入综合分']))[0]
+            self.assertIn(f"{r['综合分']} · P{pp:.1f}",section)
+            parts=[name,*[f"{float(r[col]):+.3f}" for col in ('冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp')]]
+            self.assertIn('| '+' | '.join(parts)+' |',section)
+            vs=[next(t.raw_seat_pp for t in bank.level_terms(key,lv,'standard',team) if t.term_id=='day.5')
+                for lv in range(5,11) for team in ('mixed','bard')]
+            self.assertIn(f'{sum(vs)/len(vs):+.2f}',section)
+
     def test_homepage_carries_the_approved_five_design_tables_and_valid_toc(self):
         sync(check=True)
         text=(ROOT/'README.md').read_text('utf8');amount=text.split(BEGIN,1)[1].split(END,1)[0]

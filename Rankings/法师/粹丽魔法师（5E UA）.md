@@ -23,9 +23,9 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/7`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/7`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -39,7 +39,7 @@
 
 粹丽法师是“机动和元素生存更好的完整法师”，不是高强度法术数学、行动经济或法术书生态子职。它让法师更容易脱离近战、绕过敌人、保持关键专注、预判元素伤害并在高阶稳定通过敏捷豁免；这些都很有用，尤其对脆弱但需要选择站位的控制法师。
 
-它的短板同样清楚：没有额外法术表，没有免费入书，没有提高法术DC或命中，没有额外专注，没有伙伴/召唤，也没有强反制。和衡鉴法师、量析法师、学识掌控、预言师、防护师、幻术师或时间魔法相比，粹丽的子职增量更像稳定性和表现力补丁。强度由法师底盘托到S-，但子职本身不能把它推入S线。
+它的短板同样清楚：没有额外法术表，没有免费入书，没有提高法术DC或命中，没有额外专注，没有伙伴/召唤，也没有强反制。和衡鉴法师、量析法师、学识掌控、预言师、防护师、幻术师或时间魔法相比，粹丽的子职增量更像稳定性和表现力补丁。多数高阶解题仍来自法师本职。
 
 ## DPR计算差异
 

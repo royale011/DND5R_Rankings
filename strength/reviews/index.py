@@ -198,7 +198,7 @@ def main(out):
  for row in csvmeta(out/'public-scope-shelves.csv'):
   if row['status']=='included':db.execute('INSERT OR IGNORE INTO variant VALUES(?,?)',(row['identity'],row['variant']))
  for p,info in docs.items():
-  if Path(p).parent!=Path('Rankings/构筑'):continue
+  if Path(p).parent!=Path('Rankings/构筑') or Path(p).name=='README.md':continue
   k='build:'+Path(p).stem
   segs=emit(k,p,p,'existing published-resource build manuscript',False,'build','separate build series',info[0])
   rows=[(a,b,line) for a,b,line in segs if '等级路线' in a or '可执行构筑' in a or '构筑总表' in a or '固定构筑' in a]

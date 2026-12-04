@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 ExploringEberron24 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
+印本按 ExploringEberron24 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -192,7 +192,7 @@ Circle of the Forged把德鲁伊推向“战争锻造兽形”路线：它提高
 | 主题与能力关联度 | A | 几乎每个能力都在表达“活体构装野兽”：钢皮、元素灌注、精金外壳与构装完满都和主题吻合。 |
 | 结构成熟度 | A+ | 钢皮先让兽形站稳，元素注能让命中有战术后果，精金与完构再保护这个形态。个人前锋职责很完整，六级多状态并存略重。 |
 
-[Skin of Steel、Elementally Imbued、Adamantine Hide、Construction Perfection](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](Circle%20of%20the%20Forged%EF%BC%88ExploringEberron24%EF%BC%89.md)
+[Skin of Steel、Elementally Imbued、Adamantine Hide、Construction Perfection](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](Circle%20of%20the%20Forged%EF%BC%88ExploringEberron24%EF%BC%89.md)
 
 ## 开放改进问题
 

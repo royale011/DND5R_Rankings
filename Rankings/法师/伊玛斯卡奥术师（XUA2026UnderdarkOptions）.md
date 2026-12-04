@@ -22,13 +22,13 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026UnderdarkOptions 识别，第 3 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+印本按 XUA2026UnderdarkOptions 识别，第 3 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-深伊玛斯卡法师能把指定元素伤害改为光耀，并以自己的生命骰为自愿同伴增援或疗愈；终阶须由自己的法术实际造成光耀伤害后才能用反应施咒。 [Unlight Adept、Unlight Invigoration、Unlight Restoration、Secrets of Deep Imaskar、Doom Of Unlight](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+深伊玛斯卡法师能把指定元素伤害改为光耀，并以自己的生命骰为自愿同伴增援或疗愈；终阶须由自己的法术实际造成光耀伤害后才能用反应施咒。 [Unlight Adept、Unlight Invigoration、Unlight Restoration、Secrets of Deep Imaskar、Doom Of Unlight](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | A+ | 把体力化为无光的馈赠，又以同种力量伤敌，玩家得在恢复自己与帮助别人之间作可见取舍。 |
 | 结构成熟度 | A+ | 三级增援与转光、六级恢复、十四级由光耀触发诅咒互相支持。十级快速同调是偏向遗迹研究的另一条小支线。 |
 
-[Unlight Adept、Unlight Invigoration、Unlight Restoration、Secrets of Deep Imaskar、Doom Of Unlight](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+[Unlight Adept、Unlight Invigoration、Unlight Restoration、Secrets of Deep Imaskar、Doom Of Unlight](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## 开放改进问题
 

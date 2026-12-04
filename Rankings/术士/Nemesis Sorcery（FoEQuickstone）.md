@@ -23,9 +23,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 153 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 153 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -35,9 +35,9 @@ Nemesis Sorcery 是《Frontiers of Eberron: Quickstone》里的决斗型/魔杖�
 
 3级`Nemesis Spells`给`Compelled Duel`、`Mirror Image`、`See Invisibility`、`Shield`，后续给`Counterspell`、`Slow`、`Fire Shield`、`Otiluke's Resilient Sphere`、`Circle of Power`和`Mislead`。这张表的质量很高：`Shield`和`Mirror Image`解决低级生存，`See Invisibility`处理隐形对手，`Counterspell`和`Slow`是T2关键工具，`Circle of Power`更是术士平时很难拿到的团队级防护。仅扩表本身就足以让Nemesis明显强于普通术士准备压力下的防御/反制能力。
 
-14级`Always Ready`是最重要的中高阶跃迁：你可以用附赠动作像用动作一样预备一个法术；若以此方式预备并消耗法术位，该法术位不计入通常每回合只能消耗一个法术位施法的限制。每短休或长休一次，也可花4术法点恢复。由于`Readied Magic`使触发后的预备法术不消耗反应，这相当于让Nemesis在一个关键回合中用动作正常施法，再用附赠动作挂出一个条件触发的第二个法术位法术，并保留反应。触发条件、集中、预判和敌方是否配合仍是真实限制；但从行动经济和法术位节奏看，这是明确S级子职增量。
+14级`Always Ready`是最重要的中高阶跃迁：你可以用附赠动作像用动作一样预备一个法术；若以此方式预备并消耗法术位，该法术位不计入通常每回合只能消耗一个法术位施法的限制。每短休或长休一次，也可花4术法点恢复。由于`Readied Magic`使触发后的预备法术不消耗反应，这相当于让Nemesis在一个关键回合中用动作正常施法，再用附赠动作挂出一个条件触发的第二个法术位法术，并保留反应。触发条件、集中、预判和敌方是否配合仍是真实限制；但从行动经济和法术位节奏看，这些收益可以明确从术士本职的能力中分离出来。
 
-18级`Mindset of Perfect Prediction`非常强，但也非常有边界。以动作启动后，你获得三项收益：掷先攻时可直接选择先攻31；可以同时专注任意数量的法术，若因伤害等原因进行专注豁免，只做一次体质豁免，失败则所有专注都断；并始终准备`Counterspell`，且能以6环施放而不消耗法术位。从启动后下一回合开始，你每个自己回合结束时都要做魅力豁免，DC为8+魅力调整值+熟练加值；失败时状态结束，若正在专注多个法术，只能保留一个。这个终局形态叠加17级后术士可取得的`Wish`非常吓人：多重专注、免费高环反制和固定超高先攻都能改写关键战斗。但它一天一次、动作启动、持续长度不稳定，且多重专注失败会一起崩盘，所以是S+而非EX。
+18级`Mindset of Perfect Prediction`非常强，但也非常有边界。以动作启动后，你获得三项收益：掷先攻时可直接选择先攻31；可以同时专注任意数量的法术，若因伤害等原因进行专注豁免，只做一次体质豁免，失败则所有专注都断；并始终准备`Counterspell`，且能以6环施放而不消耗法术位。从启动后下一回合开始，你每个自己回合结束时都要做魅力豁免，DC为8+魅力调整值+熟练加值；失败时状态结束，若正在专注多个法术，只能保留一个。这个终局形态叠加17级后术士可取得的`Wish`非常吓人：多重专注、免费高环反制和固定超高先攻都能改写关键战斗。但它一天一次、动作启动、持续长度不稳定，且多重专注失败会一起崩盘，一场关键战斗的峰值不能当作每次都可用。
 
 ## 校准说明
 

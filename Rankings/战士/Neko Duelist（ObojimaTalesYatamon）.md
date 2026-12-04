@@ -20,13 +20,13 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
-本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（9 处条目）](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-猫之决斗者的徒手推撞不受对方体型限制，失败豁免后依推开或击倒分别处理。高阶连击从已命中的近战武器攻击开始，随后每一击都可能终止整串。 [Cat Whisperer、Feline Nature、Outsized Trickery、Evasive Maneuvers、Cautious Tenacity、Swatting Flurry](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+猫之决斗者的徒手推撞不受对方体型限制，失败豁免后依推开或击倒分别处理。高阶连击从已命中的近战武器攻击开始，随后每一击都可能终止整串。 [Cat Whisperer、Feline Nature、Outsized Trickery、Evasive Maneuvers、Cautious Tenacity、Swatting Flurry](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## DPR计算差异
 
@@ -155,7 +155,7 @@
 | 主题与能力关联度 | S | 选择何时闪、何时推倒比自己巨大的敌人、何时连击，配上攀爬和猫语，动作与生活两面都像在向猫学习。 |
 | 结构成熟度 | A+ | 早期推撞与躲闪基础由回气防护和连击深化。无体型限的推撞在某些地图会成为压倒性的近距选择，仍有真实豁免和动作成本。 |
 
-[Cat Whisperer、Feline Nature、Outsized Trickery、Evasive Maneuvers、Cautious Tenacity、Swatting Flurry](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+[Cat Whisperer、Feline Nature、Outsized Trickery、Evasive Maneuvers、Cautious Tenacity、Swatting Flurry](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## 开放改进问题
 

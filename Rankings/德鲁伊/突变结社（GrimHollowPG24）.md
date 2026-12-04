@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 72 页，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 72 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -193,7 +193,7 @@
 | 主题与能力关联度 | A | 从飞行、盲视、毒性攻击、再生到突变野兽，绝大多数机制都直接表达“不稳定进化”。 |
 | 结构成熟度 | A- | 先定义兽形可购的突变，再扩展可长期保持和组合的选项，核心筹划完整。重复购买、进化点与返还法术位同时可动，导致换形后须重新核对账目。 |
 
-[Circle Forms、Mutate Shape、Endless Evolution、Apex Predator](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E7%AA%81%E5%8F%98%E7%BB%93%E7%A4%BE%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Circle Forms、Mutate Shape、Endless Evolution、Apex Predator](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E7%AA%81%E5%8F%98%E7%BB%93%E7%A4%BE%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

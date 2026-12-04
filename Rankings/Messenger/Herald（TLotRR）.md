@@ -24,9 +24,9 @@
 
 本职底盘见[Messenger](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 53 页，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 53 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -147,7 +147,7 @@ Herald 的限制也很清楚。它没有Champion的三打、Surge of Vigour或�
 | 主题与能力关联度 | A- | 实际玩法确实是更能冲锋和护送消息的Messenger，但除先攻外，很多能力也可直接套给任意轻武器专家。 |
 | 结构成熟度 | A | 武器与护具训练、战斗风格先支持使者走上前线，之后额外攻击明确增加同一职责。已发表的十级内成长简短却闭合，不需要虚设高阶模块。 |
 
-[Fighting Style、Herald、Extra Attack](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Herald%EF%BC%88TLotRR%EF%BC%89.md)
+[Fighting Style、Herald、Extra Attack](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Herald%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -21,13 +21,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-共生结社以肢体嫁接选择体能、感知或移动方向，战斗中进入柳骨巨兽。额外攻击、进攻换来的物理防护和终阶附赠骨术鼓励主动近身。 [Grafted Powers、Wickerbone Behemoth、Extra Attack、Nature's Wrath、Briarheart](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+共生结社以肢体嫁接选择体能、感知或移动方向，战斗中进入柳骨巨兽。额外攻击、进攻换来的物理防护和终阶附赠骨术鼓励主动近身。 [Grafted Powers、Wickerbone Behemoth、Extra Attack、Nature's Wrath、Briarheart](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | S- | 选哪种肢体、如何用双臂压制人、何时以骨术收尾，都要求用改造后的身躯行动。 |
 | 结构成熟度 | A+ | 低阶植入、六级多击、十级攻击维持防护、十四级术武同轮有连续成长。末段需同时具备形态和合格骨术。 |
 
-[Grafted Powers、Wickerbone Behemoth、Extra Attack、Nature's Wrath、Briarheart](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Grafted Powers、Wickerbone Behemoth、Extra Attack、Nature's Wrath、Briarheart](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

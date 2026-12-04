@@ -21,9 +21,9 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 81 页，规则条目为 `/subclass/20`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 81 页，规则条目为 `/subclass/20`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
 
 ## 队伍定位摘要
 
@@ -41,7 +41,7 @@ Oath of Slaughter 是围绕血线、反应攻击和近战屠戮展开的进攻�
 
 20级 `Blood Knight` 是10分钟附赠动作形态，长休一次，也可无动作花5环法术位恢复。形态期间，当 `守护灵光` 内生物被敌人打成 `Bloodied` 时，你获得30临时生命；当生物用攻击检定命中你时，你可以用反应对其做一次近战武器或徒手攻击；当你近战命中一个生物时，可以选择原目标5尺内且在你触及内的任意数量生物，使它们各自受到魅力调整值+熟练加值的力场伤害。这个形态把自己变成真正的混战收割者：队友或敌人进入浴血给你续命，被打能反击，命中还能小范围溅射。限制是这些收益仍围绕近战和灵光范围，临时生命不叠加，反击吃反应，溅射需要敌人贴团。
 
-综合来看，Oath of Slaughter 是强A+到S-线的近战进攻誓言。它比普通圣武士更擅长把混战、低血线和未命中回合转成额外攻击或伤害，但它没有守护/反法/全队豁免级的生态重构，也不像 Oath of Pestilence 那样用无初始豁免失能和任意D20劣势直接接管敌方回合。社区检索覆盖 `Oath of Slaughter`、`Grim Hollow`、`Frenzied Slaughter`、`Bloodthirst Aura`、`Blood Knight`、Reddit 与 D&D Beyond 方向关键词，未定位到稳定同版本强度讨论；以下评分主要依据本地 `GrimHollowPG24` 文本、XPHB圣武士底盘及当前圣武士官方/UA/合作方/第三方子职横向校准。
+综合来看，屠戮之誓以近战进攻为主。它比普通圣武士更擅长把混战、低血线和未命中回合转成额外攻击或伤害，但它没有守护/反法/全队豁免级的生态重构，也不像 Oath of Pestilence 那样用无初始豁免失能和任意D20劣势直接接管敌方回合。社区检索覆盖 `Oath of Slaughter`、`Grim Hollow`、`Frenzied Slaughter`、`Bloodthirst Aura`、`Blood Knight`、Reddit 与 D&D Beyond 方向关键词，未定位到稳定同版本强度讨论；以下评分主要依据本地 `GrimHollowPG24` 文本、XPHB圣武士底盘及当前圣武士官方/UA/合作方/第三方子职横向校准。
 
 ## DPR计算差异
 

@@ -25,9 +25,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/11`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -208,7 +208,7 @@ Tier 3的判断取决于14级选择。若选10+的`辩力注法`，当你施放�
 | 主题与能力关联度 | A | 说服、羞辱、语言压迫、心灵/光耀伤害和把失败转化为鼓舞都在服务银毫主题；少数扣分来自UA模板化分发，而非主题跑偏。 |
 | 结构成熟度 | B+ | 银毫的反应援护、墨幕与后续真言各有位置，但诗人的末阶只能承接两个高阶节点之一；早期激励与反应也要分开支付。 |
 
-[Silvery Barbs、Inky Shroud、Infusion of Eloquence、Word of Power](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) [原稿证据](%E9%93%B6%E6%AF%AB%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md)
+[Silvery Barbs、Inky Shroud、Infusion of Eloquence、Word of Power](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) [原稿证据](%E9%93%B6%E6%AF%AB%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

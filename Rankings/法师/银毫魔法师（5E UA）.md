@@ -23,9 +23,9 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/14`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/14`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -39,7 +39,7 @@
 
 银毫法师是“反应结果干预和短时情绪控制”的完整法师。它不像量析那样给大型扩表，也不像衡鉴那样给伙伴、`精魂守卫`和易伤窗口；它的独特价值集中在`银色羽枝`：等敌人已经成功后再逼重掷，若改写成失败，还能把下一次d20高取交给友方。对法师而言，这可以保护关键豁免法术、挡掉敌方命中或救一次队友检定。
 
-它也被清楚地限制住。魅惑免疫会让`银色羽枝`失效；造成失败后要长休恢复，或花法术位续用；所有高价值保护和`威力真言`都抢反应；`墨水帷幕`的强化只适用于1/长休无槽黑暗；`辩力注法`面对魅惑/恐慌免疫时价值下降。银毫因此是强S-法师，而不是S级法师生态引擎。
+它也被清楚地限制住。魅惑免疫会让`银色羽枝`失效；造成失败后要长休恢复，或花法术位续用；所有高价值保护和`威力真言`都抢反应；`墨水帷幕`的强化只适用于1/长休无槽黑暗；`辩力注法`面对魅惑/恐慌免疫时价值下降。银毫主要补强了法师的几种现有打法。
 
 ## DPR计算差异
 

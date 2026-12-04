@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 95 页，规则条目为 `/subclass/15`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 95 页，规则条目为 `/subclass/15`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-舞者以不穿甲、不持盾的闪避动作换取免费命令，敌人失手又补回指挥骰并提供位移。轻武器的附赠攻击与其他附赠指令争用动作，高阶换位要保留反应。 [Graceful Entrance、Bewildering Steps、Dancer's Dodge、Battlefield Grace、Whirling Thorns、Furious Tempo、Elegant Exchange](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+舞者以不穿甲、不持盾的闪避动作换取免费命令，敌人失手又补回指挥骰并提供位移。轻武器的附赠攻击与其他附赠指令争用动作，高阶换位要保留反应。 [Graceful Entrance、Bewildering Steps、Dancer's Dodge、Battlefield Grace、Whirling Thorns、Furious Tempo、Elegant Exchange](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -173,7 +173,7 @@
 | 主题与能力关联度 | S | 靠移动吸睛、避开来击后恢复指挥能力，最终用换位替同伴接招。若只站桩输出，反而用不好流派的大部分工具。 |
 | 结构成熟度 | S- | 入场跑位、闪避给令、被打失手回骰和高阶代位连成循环。进攻用轻武器与闪避的取舍保留了可辨的两种拍子。 |
 
-[Graceful Entrance、Bewildering Steps、Dancer's Dodge、Battlefield Grace、Whirling Thorns、Furious Tempo、Elegant Exchange](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Graceful Entrance、Bewildering Steps、Dancer's Dodge、Battlefield Grace、Whirling Thorns、Furious Tempo、Elegant Exchange](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

@@ -21,13 +21,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 FGoFD24 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+印本按 FGoFD24 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
-本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-繁花结社把书中具名花龙加入可变形态，只有列出的形态享有挑战等级与移动方式例外。花型决定常备能力和盛放终点，短休花圈要求本人留在现场。 [Draconic Wild Shape、Floral Form、Dendrology Defenses、Flower Circle、Full Bloom](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+繁花结社把书中具名花龙加入可变形态，只有列出的形态享有挑战等级与移动方式例外。花型决定常备能力和盛放终点，短休花圈要求本人留在现场。 [Draconic Wild Shape、Floral Form、Dendrology Defenses、Flower Circle、Full Bloom](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## DPR计算差异
 
@@ -174,7 +174,7 @@
 | 主题与能力关联度 | A+ | 变身探索、扎营开花、按花种成熟，持续表现植物与龙的结合。部分盛放选项以准备通用法术呈现。 |
 | 结构成熟度 | A | 花型从初阶通向盛放，另有龙形与营地。部分施法取向在高阶得到近战附毒，和原先职责衔接较松。 |
 
-[Draconic Wild Shape、Floral Form、Dendrology Defenses、Flower Circle、Full Bloom](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+[Draconic Wild Shape、Floral Form、Dendrology Defenses、Flower Circle、Full Bloom](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## 开放改进问题
 

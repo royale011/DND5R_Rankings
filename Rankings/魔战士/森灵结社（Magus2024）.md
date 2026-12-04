@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-森灵结社把德鲁伊戏法并入自身施法。自然面具可对自己免位、免专注变形八小时，短休或长休恢复；生命源泉另以附赠动作启动，每轮按十五尺实际位置治疗。 [Agrestal Spirit、Emerald Mark、Nature's Mask、Font of Life、Sylvan Savant](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+森灵结社把德鲁伊戏法并入自身施法。自然面具可对自己免位、免专注变形八小时，短休或长休恢复；生命源泉另以附赠动作启动，每轮按十五尺实际位置治疗。 [Agrestal Spirit、Emerald Mark、Nature's Mask、Font of Life、Sylvan Savant](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -172,7 +172,7 @@
 | 主题与能力关联度 | A+ | 变形决定如何亲自进入荒野，源泉要求守卫把同伴聚在自己身边。两种玩法都兑现同一承诺，只是在不同形态间转换。 |
 | 结构成熟度 | A- | 探索形态和近距守护各有完整接口，短休面具与长休源泉分工清楚。高阶守队与兽形取代原有施法的时间段有明显分流。 |
 
-[Agrestal Spirit、Emerald Mark、Nature's Mask、Font of Life、Sylvan Savant](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Agrestal Spirit、Emerald Mark、Nature's Mask、Font of Life、Sylvan Savant](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

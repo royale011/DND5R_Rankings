@@ -22,9 +22,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2023PlayersHandbookP7 识别，第 4 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json)
+印本按 XUA2023PlayersHandbookP7 识别，第 4 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json)
 
-本篇核对的资料见 [Unearthed Arcana 2023 - Player's Handbook Playtest 7.json（8 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana 2023 - Player's Handbook Playtest 7.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -173,7 +173,7 @@
 | 主题与能力关联度 | A- | 徒手打击、临时武器、擒抱、推撞和脏斗优势都直接服务打手主题；问题不是跑题，而是执行边界和装备生态没有完全铺好。 |
 | 结构成熟度 | A- | 徒手和临时武器在擒抱后各有兑现途径，后段专门增强两线。早期临时武器要靠现场物件及其裁定，较晚方有稳定的专精支撑。 |
 
-[Improvised Expert、Unarmed Expert、Grappling Expert、Improvised Specialist、Unarmed Specialist](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json) [原稿证据](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)
+[Improvised Expert、Unarmed Expert、Grappling Expert、Improvised Specialist、Unarmed Specialist](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json) [原稿证据](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

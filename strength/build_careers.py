@@ -1,7 +1,7 @@
 """Use the same calibrated task matrix for attested multiclass careers and keep each variant distinct."""
 from __future__ import annotations
 
-from collections import defaultdict
+from collections import Counter,defaultdict
 from contextlib import closing
 import json
 
@@ -105,6 +105,25 @@ def build(folder,*,build_dir=None):
 def load(folder,policy=None):
     bank = Scores(folder, MATRIX, baseline_name=ROSTER)
     return bank, bank.evaluate(policy)
+
+
+def first_multiclass(folder):
+    """Identify the actual first added class on each attested route, not the order in the title."""
+    routes=defaultdict(dict)
+    with closing(read_only(folder/ROSTER)) as db:
+        for r in db.execute('SELECT v.subject,v.identity,v.variant,s.level_limit FROM build_variant v JOIN subject s ON s.id=v.subject'):
+            progression=db.execute('SELECT level,added_class,class_levels FROM progression WHERE subject=? ORDER BY level',(r['subject'],)).fetchall()
+            if [p[0] for p in progression]!=list(range(1,r['level_limit']+1)) or not progression:
+                raise ValueError(('incomplete build progression',r['identity'],r['variant']))
+            start=progression[0][1];switch=None;counts=Counter()
+            for level,cl,encoded in progression:
+                counts[cl]+=1
+                if json.loads(encoded)!=dict(counts):
+                    raise ValueError(('build progression disagrees with paid classes',r['identity'],r['variant'],level))
+                if switch is None and cl!=start:switch=(level,cl)
+            routes[r['identity']][r['variant']]=(start,switch)
+    if any('default' not in variants for variants in routes.values()):raise ValueError('missing default build path')
+    return dict(routes)
 
 
 def tables(folder,output,*,policy=None):

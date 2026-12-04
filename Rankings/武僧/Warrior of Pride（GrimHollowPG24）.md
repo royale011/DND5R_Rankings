@@ -21,9 +21,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 78 页，规则条目为 `/subclass/36`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 78 页，规则条目为 `/subclass/36`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -37,7 +37,7 @@ Warrior of Pride 是高风险自我强化武僧。它把受伤、傲慢和复仇
 
 11级`Ever Prideful`很危险也很有辨识度：当你被降到0生命且未直接死亡时，可花1点专注点进入恍惚。恍惚中你免疫昏迷、不能说话、不能施法或专注，被重击伤害只承受1次死亡豁免失败而不是2次；每当你以0生命开始回合，必须再花1点专注点维持恍惚，并照常进行死亡豁免。它让武僧可以在0生命状态下继续用行动和攻击兑现回合，短期容错极高；但死亡豁免仍在推进，资源也在持续流血。它不是无脑不死，而是把“多活一两轮”换成实战输出与救援窗口。
 
-17级`Egotistical`把你“当前生命低于最大生命”时就视为浴血。这是终局跃升：只要不是满血，你就获得`Assertive Attacker`的感知附伤，并且`Bruised Ego`的临时生命翻倍。对多段攻击武僧来说，几乎常驻每击+感知的伤害非常可观，也让每次花专注点的护盾更厚。它仍不到S线，因为没有反制、传送、复活、群体控制或队伍行动经济；但作为个人近战输出/续航套件，终局稳在A+。
+17级`Egotistical`把你“当前生命低于最大生命”时就视为浴血。这是终局跃升：只要不是满血，你就获得`Assertive Attacker`的感知附伤，并且`Bruised Ego`的临时生命翻倍。对多段攻击武僧来说，几乎常驻每击+感知的伤害非常可观，也让每次花专注点的护盾更厚。武僧本人不是满血时，近战附伤和临时生命都得到加强。队友需要反制、传送、复活或群控时，仍得另找解法。
 
 ## DPR计算差异
 
@@ -157,7 +157,7 @@ Warrior of Pride 是高风险自我强化武僧。它把受伤、傲慢和复仇
 | 主题与能力关联度 | A | 所有强按钮都围绕“我不能输、你冒犯了我、我还没倒下”展开，机制和傲慢主题高度一致。 |
 | 结构成熟度 | B+ | 受伤强化、浴血攻击与自尊反扑形成冒险循环，但零生命还能行动的阶段要与死亡豁免并管，也会鼓励特意维持危险血线。部分中阶重击回报接不上这个节奏。 |
 
-[Assertive Attacker、Bruised Ego、Irrational Retaliation、Redoubled Efforts、Egotistical](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Warrior%20of%20Pride%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Assertive Attacker、Bruised Ego、Irrational Retaliation、Redoubled Efforts、Egotistical](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Warrior%20of%20Pride%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -21,9 +21,9 @@
 
 本职底盘见[游侠](README.md)。下文按同环境的完整角色比较。
 
-印本按 PartneredDDDoD 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+印本按 PartneredDDDoD 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
-本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
+本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
 
 ## 队伍定位摘要
 

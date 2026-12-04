@@ -24,9 +24,9 @@
 
 本职底盘见[Messenger](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 52 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 52 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -137,7 +137,7 @@ Counsellor 是《The Lord of the Rings Roleplaying》中 Messenger 的 Path 子�
 | 主题与能力关联度 | A | 角色实际玩法就是用言语、洞察和建议帮助队友行动，主题与机制高度一致。 |
 | 结构成熟度 | A | 指引以可听懂的言语在交涉及战斗帮助他人，额外礼遇在议会中兑现。受中土十级封顶限制，两段能独立工作，但议会规则不会自动出现在普通遭遇。 |
 
-[Bonus Proficiencies、Words of Guard and Guiding、A Dangerous Gift](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Counsellor%EF%BC%88TLotRR%EF%BC%89.md)
+[Bonus Proficiencies、Words of Guard and Guiding、A Dangerous Gift](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Counsellor%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

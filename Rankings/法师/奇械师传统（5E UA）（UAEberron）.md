@@ -22,13 +22,13 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAEberron 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Eberron.json)
+印本按 UAEberron 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json)
 
-本篇核对的资料见 [Unearthed Arcana - Eberron.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Eberron.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Eberron.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-早期 UA 的奇械师是一项法师传承。它用法术位和制作时段准备药水、卷轴或临时附魔，再将物品交给受益人；十四级制一件具名表中物品需一周，之后休整一月方可再用。 [Infuse Potions、Infuse Scrolls、Infuse Weapons and Armor、Superior Artificer、Master Artificer](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Eberron.json)
+早期 UA 的奇械师是一项法师传承。它用法术位和制作时段准备药水、卷轴或临时附魔，再将物品交给受益人；十四级制一件具名表中物品需一周，之后休整一月方可再用。 [Infuse Potions、Infuse Scrolls、Infuse Weapons and Armor、Superior Artificer、Master Artificer](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | A+ | 刻卷、调药、给队友武器附魔和长期生产，行动与资源都通过实物交付。 |
 | 结构成熟度 | A- | 早期耗位制品、中期扩大并存装备、末期长期制作构成梯次。最后一项转为周与月的日程，与普通冒险日的连接很弱。 |
 
-[Infuse Potions、Infuse Scrolls、Infuse Weapons and Armor、Superior Artificer、Master Artificer](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Eberron.json)
+[Infuse Potions、Infuse Scrolls、Infuse Weapons and Armor、Superior Artificer、Master Artificer](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json)
 
 ## 开放改进问题
 

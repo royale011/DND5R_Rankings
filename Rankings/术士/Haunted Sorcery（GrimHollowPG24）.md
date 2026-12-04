@@ -23,9 +23,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 95 页，规则条目为 `/subclass/13`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 95 页，规则条目为 `/subclass/13`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -35,7 +35,7 @@ Haunted Sorcery 是《Grim Hollow: Player's Guide - 2024》里的幽魂伙伴型
 
 3级`Haunted Spells`始终准备`Bane`、`Chill Touch`、`Invisibility`、`See Invisibility`、`Unseen Servant`，5级给`Fly`和`Speak with Dead`，7级给`Death Ward`和`Greater Invisibility`，9级给`Little Death`和`Telekinesis`；同时每天一次额外取得`Find Familiar`。这张扩表很强：低级有减益、侦查、隐形和仆役，高级有飞行、死者交谈、死亡防护、高等隐形和念控。它比纯输出扩表更偏潜入、亡灵、控制和保护，但功能覆盖非常宽。
 
-6级是主要强度跃迁。`Strength of Spirit`让魔宠最大生命值增加术士等级4倍，你可以如同身处魔宠空间一样施法，并且当你用动作施放法术时，可用附赠动作命令魔宠用反应发动`Life Drain`。这把幽魂从侦查工具变成进攻平台：你能安全地从魔宠位置投送触及/视线相关法术，也能在施法回合追加一次近战死灵攻击和生命上限削减。`Deathly Pallor`同时给黯蚀伤害抗性，并让你施放造成伤害的术士法术时改为黯蚀或保留原类型。这个节点有伤害类型、侦查、投送点和小伙伴动作经济，足以进入S-；限制是魔宠仍会被AoE、阳光敏感、反制定位和敌人攻击处理，`Life Drain`命中也不是稳定控制。
+6级是主要强度跃迁。`Strength of Spirit`让魔宠最大生命值增加术士等级4倍，你可以如同身处魔宠空间一样施法，并且当你用动作施放法术时，可用附赠动作命令魔宠用反应发动`Life Drain`。这把幽魂从侦查工具变成进攻平台：你能安全地从魔宠位置投送触及/视线相关法术，也能在施法回合追加一次近战死灵攻击和生命上限削减。`Deathly Pallor`同时给黯蚀伤害抗性，并让你施放造成伤害的术士法术时改为黯蚀或保留原类型。这个节点有伤害类型、侦查、投送点和小伙伴动作经济，为同一席位增加了额外的工作机会。限制是魔宠仍会被AoE、阳光敏感、反制定位和敌人攻击处理，`Life Drain`命中也不是稳定控制。
 
 18级`Become Death`在你被降至0生命值且未被秒杀时触发：你改为降至1生命值，并获得等于最大生命值一半的临时生命；每回合开始失去10点临时生命，30尺内自选生物受10点黯蚀伤害。持有这些临时生命期间，你对所有伤害有抗性，获得30尺飞行和悬停，并可像困难地形一样穿过占据空间；若在占据空间结束回合，会被推到最后所在的未占据空间。每长休一次。它是优秀的终局保险和短时幽魂化，但属于濒死触发，不是主动开场压制；终局仍主要靠`Wish`、扩表、魔宠施法原点和14级附身支撑。
 

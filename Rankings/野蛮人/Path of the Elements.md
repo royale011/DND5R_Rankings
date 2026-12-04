@@ -20,13 +20,13 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 WoW 识别，第 60 页，规则条目为 `/subclass/22`。[原始资料](../../5etools-src/data/class/class-barbarian.json)
+印本按 WoW 识别，第 60 页，规则条目为 `/subclass/22`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json)
 
-本篇核对的资料见 [class-barbarian.json（6 处条目）](../../5etools-src/data/class/class-barbarian.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+本篇核对的资料见 [class-barbarian.json（6 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
 
 ## 职业定位、增量与代价
 
-野蛮人于开狂暴的同一附赠动作选一种元素表现，持续期间可再用附赠动作运用。六级另外可以狂暴次数施展通行、照明或风墙，规则仍需区分施法与狂暴中的能力。 [Raging Elements、Echo of the Elements、Primordial Bond、Elemental Overload](../../5etools-src/data/class/class-barbarian.json)
+野蛮人于开狂暴的同一附赠动作选一种元素表现，持续期间可再用附赠动作运用。六级另外可以狂暴次数施展通行、照明或风墙，规则仍需区分施法与狂暴中的能力。 [Raging Elements、Echo of the Elements、Primordial Bond、Elemental Overload](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json)
 
 ## DPR计算差异
 
@@ -145,7 +145,7 @@
 | 主题与能力关联度 | A+ | 对不同敌阵选择冰火雷、在无战斗时调风渡水，能以行动表现与元素的联系，三抗也让前排亲自承受它们。 |
 | 结构成熟度 | A+ | 三项早期元素各有高阶升级，六级工具保障战场外职责。十级统一获得三抗，较少回扣玩家当次所选元素。 |
 
-[Raging Elements、Echo of the Elements、Primordial Bond、Elemental Overload](../../5etools-src/data/class/class-barbarian.json)
+[Raging Elements、Echo of the Elements、Primordial Bond、Elemental Overload](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json)
 
 ## 开放改进问题
 

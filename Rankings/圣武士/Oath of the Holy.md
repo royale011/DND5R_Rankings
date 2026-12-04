@@ -21,13 +21,13 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 WoW 识别，第 48 页，规则条目为 `/subclass/25`。[原始资料](../../5etools-src/data/class/class-paladin.json)
+印本按 WoW 识别，第 48 页，规则条目为 `/subclass/25`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-paladin.json)
 
-本篇核对的资料见 [class-paladin.json（7 处条目）](../../5etools-src/data/class/class-paladin.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [class-paladin.json（7 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-paladin.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-神圣之誓先以魔法动作和引导给一名盟友设灯塔，此后治疗别人时分流部分恢复。十五级施展造成光耀伤害的法术回补圣疗池，仍需另找机会真正施予圣疗。 [Beacon of Light、Lightbringer's Aura、Infusion of Light、Holy Deliverance](../../5etools-src/data/class/class-paladin.json)
+神圣之誓先以魔法动作和引导给一名盟友设灯塔，此后治疗别人时分流部分恢复。十五级施展造成光耀伤害的法术回补圣疗池，仍需另找机会真正施予圣疗。 [Beacon of Light、Lightbringer's Aura、Infusion of Light、Holy Deliverance](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-paladin.json)
 
 ## DPR计算差异
 
@@ -169,7 +169,7 @@
 | 主题与能力关联度 | S- | 不必放弃近战进攻才能持续救人：何时点灯、何时救另一人、何时以圣光补池，均体现照料队伍。 |
 | 结构成熟度 | A+ | 灯塔分流、浴血治疗再增益和进攻补池有明晰流向。起手布置与圣疗的实际用法留有独立行动成本。 |
 
-[Beacon of Light、Lightbringer's Aura、Infusion of Light、Holy Deliverance](../../5etools-src/data/class/class-paladin.json)
+[Beacon of Light、Lightbringer's Aura、Infusion of Light、Holy Deliverance](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-paladin.json)
 
 ## 开放改进问题
 

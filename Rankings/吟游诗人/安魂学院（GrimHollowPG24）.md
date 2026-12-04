@@ -23,9 +23,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 66 页，规则条目为 `/subclass/8`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 66 页，规则条目为 `/subclass/8`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -195,7 +195,7 @@
 | 主题与能力关联度 | S | 每个核心能力都把哀歌、死灵、亡者指挥和生命弦线转成实际玩法，几乎没有偏离主题的泛用数值填充。 |
 | 结构成熟度 | A- | 挽歌先用激励影响战局，再把激励交由亡灵兑现，高阶才扩展死灵术目标。没有尸体或没准备合格单体法术时，这两段难以连续起来。 |
 
-[Chilling Melody、Pluck the Heartstrings、Stir the Bones、Dual Death](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E5%AE%89%E9%AD%82%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Chilling Melody、Pluck the Heartstrings、Stir the Bones、Dual Death](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](%E5%AE%89%E9%AD%82%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

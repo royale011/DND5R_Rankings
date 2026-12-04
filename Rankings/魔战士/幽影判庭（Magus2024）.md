@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-影庭兼有潜行、工具与战斗中的替身术。七级附赠动作施展镜影，十四级在真正被攻击命中时花反应，把这次伤害降至一点并隐形传送。 [Hand and Foot Training、Jade Mark、Broken Mirror Jutsu、False Body Jutsu、Enshadowed Sifu](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+影庭兼有潜行、工具与战斗中的替身术。七级附赠动作施展镜影，十四级在真正被攻击命中时花反应，把这次伤害降至一点并隐形传送。 [Hand and Foot Training、Jade Mark、Broken Mirror Jutsu、False Body Jutsu、Enshadowed Sifu](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -168,7 +168,7 @@
 | 主题与能力关联度 | S- | 对手击中的是镜影还是本人会导致完全不同的后果，玩家可以亲自设计脱身路径；潜行和工具也让非战部分相称。 |
 | 结构成熟度 | A+ | 伪装接近、镜像拖延和高阶替身退场各司其职，同一防御策略有后备层。幻影与显形时机在多来源共存时增加维护。 |
 
-[Hand and Foot Training、Jade Mark、Broken Mirror Jutsu、False Body Jutsu、Enshadowed Sifu](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Hand and Foot Training、Jade Mark、Broken Mirror Jutsu、False Body Jutsu、Enshadowed Sifu](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

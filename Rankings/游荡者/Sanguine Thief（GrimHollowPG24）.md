@@ -23,9 +23,9 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 91 页，规则条目为 `/subclass/30`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 91 页，规则条目为 `/subclass/30`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
 
 ## 概述
 
@@ -35,7 +35,7 @@ Sanguine Thief 是血魔法版诡术游荡者：它获得智力施法的三分�
 
 这使它明显强于普通只给若干战斗招式的第三方游荡者。低级已有`护盾术`、`易容术`、`云雾术`、`Find Familiar`类低环工具以及`Blood Rush`/`Somnolence`等血术；中阶进入2环法术后，`Wilting Smite`把命中后的附赠动作爆发、移除抗性和偷袭回合合在一起；13级以后，3环法术与`Reanimate`带来普通游荡者很少见的复活入口；17级`Bloody Exit`则给一次短休级别的自动闪避、传送和反击。
 
-它没有进入S档的原因也很清楚：法术进度仍是三分之一施法，槽位很少，智力有属性压力；Sangromancy Dice 虽然缓解血术成本，但不是额外法术位；很多血术仍要消耗动作、专注、材料、近身位置或合适目标。它是一个宽而强的A+级魔法游荡者，而不是能替代满施法者、团队核心防线或终局战役改写器的子职。
+更广的队伍工作仍受这些条件制约。法术进度仍是三分之一施法，槽位很少，智力有属性压力；Sangromancy Dice 虽然缓解血术成本，但不是额外法术位；很多血术仍要消耗动作、专注、材料、近身位置或合适目标。它是能借魔法拓宽任务范围的游荡者，而不是能替代满施法者、团队核心防线或终局战役改写器的子职。
 
 ## 核心机制
 

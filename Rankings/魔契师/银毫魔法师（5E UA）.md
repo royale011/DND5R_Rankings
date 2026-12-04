@@ -21,9 +21,9 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/13`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/13`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -33,7 +33,7 @@
 
 3级`银色羽枝`很强：当你60尺内可见生物成功通过攻击检定、属性检定或豁免时，你能用反应迫使它重掷d20并取低，除非目标免疫魅惑；若这导致失败，你还能让另一个60尺内可见生物在1分钟内一次攻击/检定/豁免重掷取高。这个触发点比普通“给劣势”更锋利，因为它只在敌人已经成功后出手。限制同样真实：反应竞争非常激烈，魅惑免疫会直接挡住效果，一旦它真的造成失败，本特性就要等长休，除非你再消耗法术位。魔契师的短休契约位能缓解续用压力，但低级槽位数量少，拿它续`银色羽枝`意味着少一次控制、召唤、防护或爆发法术。
 
-6级`墨水帷幕`让你学会`黑暗术`，并且1/长休无槽施放一次强化版：你能正常看穿该黑暗，且你可见并在黑暗中开始回合的生物受2d10心灵伤害。这个版本适合做自带视线优势、封锁远程和惩罚困在黑暗内的敌人；但它仍是`黑暗术`生态，容易影响队友视线，也要解决敌人离开区域、盲视/魔法黑暗对策和专注竞争。用法术位正常施放时没有额外看穿与伤害，因此不能把它当作无限强化黑暗引擎。和衡鉴的短休`精魂守卫`相比，银毫中阶的战场压力更窄，所以维持A+。
+6级`墨水帷幕`让你学会`黑暗术`，并且1/长休无槽施放一次强化版：你能正常看穿该黑暗，且你可见并在黑暗中开始回合的生物受2d10心灵伤害。这个版本适合做自带视线优势、封锁远程和惩罚困在黑暗内的敌人；但它仍是`黑暗术`生态，容易影响队友视线，也要解决敌人离开区域、盲视/魔法黑暗对策和专注竞争。用法术位正常施放时没有额外看穿与伤害，因此不能把它当作无限强化黑暗引擎。和衡鉴的短休`精魂守卫`相比，银毫中阶的战场压力更窄，这道法术仍须等合适的场合使用。
 
 10级`辩力注法`开始把银毫从“低级强反应”推进到高阶支援宗主。你施放造成伤害的法术时，可以PB/长休次把伤害类型改为心灵或光耀；受伤生物额外承受PB伤害，并分别被你恐慌或魅惑到你下回合开始。它的强点是多目标法术可以同时附加短时情绪控制，且不额外要求一次豁免；限制是必须先有伤害法术命中或造成伤害，恐慌/魅惑免疫常见，魔契师可反复投放的AoE和法术位数量也有限。14级`威力真言`再补两种反应高点：`绝望之言`在`银色羽枝`导致失败时给目标一种伤害易伤到你下回合开始，`无私祷言`则在60尺内可见生物受伤时用反应给其该伤害抗性，而你承受等量心灵伤害。前者爆发高但依赖`银色羽枝`真的制造失败，后者能救命但会把压力转到自己身上。
 

@@ -22,13 +22,13 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [class-cleric.json（2 处条目）](../../../5etools-src/data/class/class-cleric.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [class-cleric.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-神圣奇术在法师3级先得圣箭，6级才有赎罪，10级才可布屏障，14级先取得原17级的终极忏悔。要让多名队友先受祝福，仍需真正学到、准备并支付能治疗的法术。 [Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](../../../5etools-src/data/class/class-cleric.json) [神圣奇术规则（by 落雨随枫）](README.md)
+神圣奇术在法师3级先得圣箭，6级才有赎罪，10级才可布屏障，14级先取得原17级的终极忏悔。要让多名队友先受祝福，仍需真正学到、准备并支付能治疗的法术。 [Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | A+ | 能在实际施放进攻法术时为先前救过的人续命，但若出发卡缺治疗，玩法大半会留在纸上。 |
 | 结构成熟度 | A | 3／6／10／14级的接口都能接通，最高阶圣箭提早取得。修好整条攻护链仍依赖另外支付的治疗书页与短促祝福时窗。 |
 
-[Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](../../../5etools-src/data/class/class-cleric.json) [神圣奇术规则（by 落雨随枫）](README.md)
+[Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## 开放改进问题
 

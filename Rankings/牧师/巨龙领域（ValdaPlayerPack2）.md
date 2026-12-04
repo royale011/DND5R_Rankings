@@ -23,13 +23,13 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-巨龙牧师在长休选定一种元素，将符合条件的黯蚀或光耀转成该属性。引导除了龙威，也可在自己身上免专注放龙息或防护能量；传奇姿态改在别人的回合之后行动。 [Chromatic Affinity、Draconic Majesty、Wyrm's Blessing、Legendary Aspect](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+巨龙牧师在长休选定一种元素，将符合条件的黯蚀或光耀转成该属性。引导除了龙威，也可在自己身上免专注放龙息或防护能量；传奇姿态改在别人的回合之后行动。 [Chromatic Affinity、Draconic Majesty、Wyrm's Blessing、Legendary Aspect](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## DPR计算差异
 
@@ -189,7 +189,7 @@
 | 主题与能力关联度 | S | 玩家选哪种龙的元素、何时以恐惧或魅惑施威、何时在他人回合后展现爪尾，通常选择都在扮演巨龙。 |
 | 结构成熟度 | A+ | 转属性、免专注自持龙法和回合外姿态把元素与化龙接得很紧。龙威与自我变身是同一引导池的替代路线，不会同时免费。 |
 
-[Chromatic Affinity、Draconic Majesty、Wyrm's Blessing、Legendary Aspect](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+[Chromatic Affinity、Draconic Majesty、Wyrm's Blessing、Legendary Aspect](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## 开放改进问题
 

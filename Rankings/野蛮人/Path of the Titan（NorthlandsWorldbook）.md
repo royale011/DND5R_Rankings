@@ -20,13 +20,13 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（6 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（6 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
 
 ## 职业定位、增量与代价
 
-泰坦狂暴在空间容许时变大，以体型优势穿越较小生物占据的空间；进阶改造凶蛮打击的推移与减速，终阶巨大化也要检查场地。 [Rage of the Giants、Crushing Steps、Titanic Strikes、Rage of the Titans](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+泰坦狂暴在空间容许时变大，以体型优势穿越较小生物占据的空间；进阶改造凶蛮打击的推移与减速，终阶巨大化也要检查场地。 [Rage of the Giants、Crushing Steps、Titanic Strikes、Rage of the Titans](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -146,7 +146,7 @@
 | 主题与能力关联度 | S- | 大步跨过小敌、把人击退更远、在容得下的地方进一步长大，几乎所有战术都在运用巨人的体量。 |
 | 结构成熟度 | S- | 增大体型先打开通行权限，再强化已有击法，最终扩大能影响的对象；室内与开阔处的差异是保有体型意义的取舍。 |
 
-[Rage of the Giants、Crushing Steps、Titanic Strikes、Rage of the Titans](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Rage of the Giants、Crushing Steps、Titanic Strikes、Rage of the Titans](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

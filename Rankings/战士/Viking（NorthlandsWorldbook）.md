@@ -21,13 +21,13 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/7`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/7`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（8 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-维京战士为实际精通的战斧、长剑或矛提供每回合一次的附伤。迅猛冲锋是一整个攻击动作的一击，命中后还要付附赠动作才能疾走穿过敌人。 [Seaborne、Viking Weapon Mastery、Savage Charge、Call of the Northlands、Marauder's Reprisal、Unstoppable Assault](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+维京战士为实际精通的战斧、长剑或矛提供每回合一次的附伤。迅猛冲锋是一整个攻击动作的一击，命中后还要付附赠动作才能疾走穿过敌人。 [Seaborne、Viking Weapon Mastery、Savage Charge、Call of the Northlands、Marauder's Reprisal、Unstoppable Assault](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -165,7 +165,7 @@
 | 主题与能力关联度 | A+ | 稳住甲板、迎头冲击、受伤仍报复的激励适合掠袭；长休选防护也联系北地气候和遭遇。 |
 | 结构成熟度 | A- | 武器专精与高阶连续攻势能接上，机动和反击有独立职责。但冲锋以单击替整项攻击，随多击成长其战斗机会成本上升。 |
 
-[Seaborne、Viking Weapon Mastery、Savage Charge、Call of the Northlands、Marauder's Reprisal、Unstoppable Assault](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Seaborne、Viking Weapon Mastery、Savage Charge、Call of the Northlands、Marauder's Reprisal、Unstoppable Assault](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

@@ -23,9 +23,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 PSK 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-src/data/class/class-sorcerer.json)
+印本按 PSK 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sorcerer.json)
 
-本篇核对的资料见 [class-sorcerer.json（2 处条目）](../../5etools-src/data/class/class-sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [class-sorcerer.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -41,7 +41,7 @@
 
 ## 校准说明
 
-本次按`5etools-src\data\class\class-sorcerer.json`确认 PSK 文本，并按 XPHB 术士兼容入口将旧版1级子职入口视为3级取得。`5etools-cn\data\book\book-ps-k.json`可见本地/中文资料使用“烈焰士”路径，故沿用现有文件名。横向校准后，烈焰士仍低于有扩表、反制、豁免压制或队伍功能的术士子职；高阶S-主要来自XPHB术士与`Wish`底盘，而不是子职自身跃迁。
+本次按`5etools-src\data\class\class-sorcerer.json`确认 PSK 文本，并按 XPHB 术士兼容入口将旧版1级子职入口视为3级取得。`5etools-cn\data\book\book-ps-k.json`可见本地/中文资料使用“烈焰士”路径，故沿用现有文件名。横向校准后，烈焰士仍低于有扩表、反制、豁免压制或队伍功能的术士子职；高阶的一般解题能力主要来自 XPHB 术士和祈愿术，而不是子职自身跃迁。
 
 ## DPR计算差异
 

@@ -23,9 +23,9 @@
 
 本职底盘见[Warden](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 62 页，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 62 页，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概要
 
@@ -41,7 +41,7 @@ Hunter 的强度来自可选模块：3级 `Hunter's Prey` 可在Foe-Hammer、Gob
 
 7级 `Defensive Tactics` 再选一项防御。`Multiattack Defence` 在某生物命中或未命中你一次后，本回合该生物后续攻击对你时AC加熟练，面对多重攻击怪物很好。`Stout Resistance` 给任意豁免熟练，是最泛用防线。`Swift to Fly` 给附赠动作Disengage，适合游击和撤离。这里的设计很像旧版游侠Hunter的模块化路线，强度取决于选择是否符合战役敌人。
 
-综合来看，Hunter是Warden家族中最强的正面战斗路线。它不进入S线的原因是模块不能同时拥有，最强额外攻击选项依赖敌人站位或体型，且职业本体仍没有施法、反制、10级三打或11级以上职业表。
+综合来看，Hunter是Warden家族中最强的正面战斗路线。这些模块不能同时拥有，最强额外攻击选项依赖敌人站位或体型，且职业本体仍没有施法、反制、10级三打或11级以上职业表。
 
 ## DPR计算差异
 

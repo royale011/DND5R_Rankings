@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 94 页，规则条目为 `/subclass/40`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 94 页，规则条目为 `/subclass/40`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-战术家能与愿意的友方交换已掷的先攻，再用调查对敌人的欺瞒判断破绽；主动命令可在动作与附赠动作间选时，进阶指令还要相应同伴愿意花反应。 [Battle Plans、Tactical Insight、Tactical Flexibility、Control the Field、Tactical Strike、Advanced Orders、Multilayered Tactics](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+战术家能与愿意的友方交换已掷的先攻，再用调查对敌人的欺瞒判断破绽；主动命令可在动作与附赠动作间选时，进阶指令还要相应同伴愿意花反应。 [Battle Plans、Tactical Insight、Tactical Flexibility、Control the Field、Tactical Strike、Advanced Orders、Multilayered Tactics](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -161,7 +161,7 @@
 | 主题与能力关联度 | S | 最有意义的选择是让哪名盟友先动、诱使敌人走到哪里、用谁的反应搜索或躲藏。常态决策本身就是制定计划。 |
 | 结构成熟度 | A+ | 早期情报与动作互换向后长出额外打击和双重战术，主线闭合。高阶另添多个替代反应，玩家须反复在同一队友资源上取舍。 |
 
-[Battle Plans、Tactical Insight、Tactical Flexibility、Control the Field、Tactical Strike、Advanced Orders、Multilayered Tactics](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Battle Plans、Tactical Insight、Tactical Flexibility、Control the Field、Tactical Strike、Advanced Orders、Multilayered Tactics](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

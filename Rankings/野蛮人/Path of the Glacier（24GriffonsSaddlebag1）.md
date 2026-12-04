@@ -22,9 +22,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/8`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/8`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（7 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -171,7 +171,7 @@ Path of the Glacier是一个“移动冰堡”式野蛮人：用低级额外AC�
 | 主题与能力关联度 | A- | 机制很好地表达寒冷、迟滞、坚硬和冬眠；只是高阶“雪崩践踏”的桌面效果不够有雪崩级压迫感。 |
 | 结构成熟度 | B+ | 减速接冰堡守位从前两段便可运作；冬眠转去后勤，末阶践踏再以整项动作换近处控制，两项后续都很难深化已成型的守位循环。 |
 
-[Frostbite、Cold Fortress、Deep Sleep、Avalanche Stomp](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Path%20of%20the%20Glacier%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
+[Frostbite、Cold Fortress、Deep Sleep、Avalanche Stomp](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Path%20of%20the%20Glacier%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
 
 ## 开放改进问题
 

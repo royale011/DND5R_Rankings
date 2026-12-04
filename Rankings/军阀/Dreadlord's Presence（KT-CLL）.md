@@ -22,13 +22,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 96 页，规则条目为 `/subclass/16`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 96 页，规则条目为 `/subclass/16`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-恐惧领主花指挥骰时取得对应的威压骰，库存的维持和使用另有期限。受惊、打击指定目标及成功抵抗后的畏缩各有不同触发；高阶强化恐惧仍要先使目标真正陷入恐慌。 [Demoralization Dice、Unapproachable、Supernatural Dread、Punish the Weak、Expanded Dominion、Instinctive Flinch、Dreadful Terror](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+恐惧领主花指挥骰时取得对应的威压骰，库存的维持和使用另有期限。受惊、打击指定目标及成功抵抗后的畏缩各有不同触发；高阶强化恐惧仍要先使目标真正陷入恐慌。 [Demoralization Dice、Unapproachable、Supernatural Dread、Punish the Weak、Expanded Dominion、Instinctive Flinch、Dreadful Terror](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -159,7 +159,7 @@
 | 主题与能力关联度 | A+ | 扶住己方士气的同时积起恫吓敌手的资源，用恐惧创造进攻窗口；面对不能恐惧的敌人仍可标记追击。 |
 | 结构成熟度 | A- | 指挥支出供给威压，后续强化范围与豁免成功后的备用效果都接得上。恐惧叠加的终阶小分支还需桌面确定支付细节。 |
 
-[Demoralization Dice、Unapproachable、Supernatural Dread、Punish the Weak、Expanded Dominion、Instinctive Flinch、Dreadful Terror](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Demoralization Dice、Unapproachable、Supernatural Dread、Punish the Weak、Expanded Dominion、Instinctive Flinch、Dreadful Terror](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

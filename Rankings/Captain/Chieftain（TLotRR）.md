@@ -23,9 +23,9 @@
 
 本职底盘见[Captain](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 46 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 46 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -132,7 +132,7 @@ Chieftain 是《The Lord of the Rings Roleplaying》中 Captain 的 Title 子职
 | 主题与能力关联度 | A | 玩法确实让角色站在前方与强敌缠斗，主题与战斗循环高度一致。 |
 | 结构成熟度 | A- | 挑战先锁定对手，随后追惩其脱离，已发表阶段有明确闭环。但盟友集火会破坏部分挑战庇护，首领保护队伍和大家打同一目标有持续摩擦。 |
 
-[Challenge、Pursuer of Foes](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Chieftain%EF%BC%88TLotRR%EF%BC%89.md)
+[Challenge、Pursuer of Foes](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Chieftain%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

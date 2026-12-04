@@ -23,9 +23,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 94 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 94 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -39,7 +39,7 @@ Apocalypse Sorcery 是《Grim Hollow: Player's Guide - 2024》里的XPHB术士�
 
 14级`Forbidden Magic`在你用法术位施放术士法术时三选一。`Excessive`允许无视带花费的材料成分，施法后承受等于法术位环级4倍、无视抗性和免疫的力场伤害；这会让`Revivify`等昂贵材料法术在紧急场合更可靠。`Inexorable`让该法术的专注不会因受到伤害而中断，法术结束时获得1级力竭；这对`Banishment`、`Insect Plague`以及术士本体高环专注法术的价值很大。`Pyrrhic`则让需要攻击检定的法术自动命中且该攻击检定为重击，施法后最大生命值降低法术位环级4倍直到长休。三项都很有“末日代价”味道，也都很强；但它们分别引入昂贵材料生态、专注破坏免疫和攻击法术多次攻击/重击边界等桌面裁定压力。
 
-18级`The End is Nigh`以`Magic`动作宣告末日，30尺自身发散内自选生物进行感知豁免；失败受6d6心灵和6d6力场伤害并恐慌1分钟，每回合结束可重复豁免，成功只受半伤。若该伤害把生物降至0生命值，只能由`True Resurrection`或`Wish`复活。每长休一次，也可花6术法点恢复使用。它是合格的终局场面技：友方豁免、混合伤害、恐慌和复活封锁都不错，且能用术法点续用；但30尺自我发散要求站位，伤害和控制对18级来说并不离谱，重复豁免也给了敌人恢复窗口。因此终局强度主要仍来自XPHB术士高环底盘、卷轴行动经济和14级禁忌施法，而不是18级本身单独压到S+。
+18级`The End is Nigh`以`Magic`动作宣告末日，30尺自身发散内自选生物进行感知豁免；失败受6d6心灵和6d6力场伤害并恐慌1分钟，每回合结束可重复豁免，成功只受半伤。若该伤害把生物降至0生命值，只能由`True Resurrection`或`Wish`复活。每长休一次，也可花6术法点恢复使用。它是合格的终局场面技：友方豁免、混合伤害、恐慌和复活封锁都不错，且能用术法点续用；但30尺自我发散要求站位，伤害和控制对18级来说并不离谱，重复豁免也给了敌人恢复窗口。因此终局强度主要仍来自XPHB术士高环底盘、卷轴行动经济和14级禁忌施法，18级特性只是晚期补充。
 
 ## 校准说明
 

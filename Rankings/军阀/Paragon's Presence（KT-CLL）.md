@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 92 页，规则条目为 `/subclass/30`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 92 页，规则条目为 `/subclass/30`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-楷模在自己冲锋的一击上施加集火标志，从身边战友造成或承受的伤害积起另一池骰。高阶在自己或盟友将倒时出手，有各自的次数与生存条件。 [Lead the Charge、Heroic Strike、Stand Defiant、Inspired Warrior、Dauntless Resolve、Invincible Legion](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+楷模在自己冲锋的一击上施加集火标志，从身边战友造成或承受的伤害积起另一池骰。高阶在自己或盟友将倒时出手，有各自的次数与生存条件。 [Lead the Charge、Heroic Strike、Stand Defiant、Inspired Warrior、Dauntless Resolve、Invincible Legion](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -183,7 +183,7 @@
 | 主题与能力关联度 | S | 带头冲锋的动作能给同伴针对同一敌人的理由；支撑自己不倒的能力最终延伸到战友身上，成长兑现早期承诺。 |
 | 结构成熟度 | S- | 开场承压、中期反哺、本人拒绝倒下和团队保命层层展开。双骰池各自有来有去，仍有少量重要的跨回合维护。 |
 
-[Lead the Charge、Heroic Strike、Stand Defiant、Inspired Warrior、Dauntless Resolve、Invincible Legion](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Lead the Charge、Heroic Strike、Stand Defiant、Inspired Warrior、Dauntless Resolve、Invincible Legion](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

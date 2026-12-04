@@ -22,9 +22,9 @@
 
 本职底盘见[重制游侠（试验底盘）](%E4%BF%AE%E8%AE%A2%E6%B8%B8%E4%BE%A0%E6%9C%AC%E8%81%8C%EF%BC%885E%20UA%EF%BC%89.md)。下文按同环境的完整角色比较。
 
-印本按 UATheRangerRevised 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
+印本按 UATheRangerRevised 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)
 
-本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
+本篇核对的资料见 [Unearthed Arcana - The Ranger, Revised.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20The%20Ranger%2C%20Revised.json)。
 
 ## 队伍定位调整
 
@@ -38,7 +38,7 @@
 
 这确实解决了2014驯兽师“用自己的动作换一只脆伙伴”的核心痛点。低中级有前置先攻/首轮优势、半施法、侦察和第二身体；在开阔地、追踪和持续战里很有存在感。它的代价是旧规则颗粒度很粗：伙伴自带先攻会制造行动顺序和控制权负担，伙伴名单/复活/装备/魔法攻击等问题仍然吃DM执行，且修订游侠没有2024游侠的武器精通与新版法术/子职整合。
 
-因此本轮把它放在强A线而不是S线。它明显优于2014驯兽师，也能和2024驯兽师在伙伴行动经济上互有胜负；但2024正式版有更稳定的职业框架、法术与武器生态，野兽结社则更像一次必要但粗糙的公开修补。
+选择野兽结社时，关键要比较整套游侠与伙伴的行动安排。它明显优于2014驯兽师，也能和2024驯兽师在伙伴行动经济上互有胜负；但2024正式版有更稳定的职业框架、法术与武器生态，野兽结社则更像一次必要但粗糙的公开修补。
 
 ## 校准说明
 

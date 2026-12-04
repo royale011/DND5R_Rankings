@@ -25,9 +25,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -51,7 +51,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 
 ## 校准说明
 
-横向上，它不进入S，是因为它没有雄辩的持续压豁免、逸闻的提前奥秘、舞蹈学院的全队先攻/反应重排链，也没有悲剧学院的命运式关键回合修正。它更接近皓月、精魂、剑舞、勇气这类“吟游诗人强底盘+明确防线/站位增量”的S-区间。
+横向上，它缺少雄辩的持续压豁免、逸闻的提前跨表，以及舞蹈学院的全队先攻与反应调度，也没有悲剧学院的命运式关键回合修正。与皓月、精魂、剑舞、勇气等学院比较时，更值得看各自怎样保护队伍、调整站位。
 
 ## DPR计算差异
 
@@ -208,7 +208,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | 主题与能力关联度 | A- | 高速、反应移动、Dodge、魅惑和舞步反伤都能表达舞者身份；但高阶没有进一步把舞台、群舞或Festerwood背景做成更独特的机制。 |
 | 结构成熟度 | A | 舞蹈把发放激励与移动串起来，终阶进一步延展；中阶的反伤与魅惑各走独立路径，未完全融入“同伴响应舞步”的主线。 |
 
-[Fast Movement、Inspirational Dance、Entrancing Movement、Endless Dance](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](College%20of%20Choreography%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
+[Fast Movement、Inspirational Dance、Entrancing Movement、Endless Dance](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](College%20of%20Choreography%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
 
 ## 开放改进问题
 

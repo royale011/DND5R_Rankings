@@ -22,9 +22,9 @@
 
 本职底盘见[游侠](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 152 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 152 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（8 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)。
 
 ## 队伍定位摘要
 

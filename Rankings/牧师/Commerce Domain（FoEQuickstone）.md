@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 150 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 150 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -189,7 +189,7 @@ Commerce Domain是交易、信息、社交控制和魔法豁免保险牧师。�
 | 主题与能力关联度 | A- | 实际玩法确实围绕“用价值交换改变结果”展开；只是高等级最强回合常回到牧师通用神术，领域交易系统更像副轴而非终局核心。 |
 | 结构成熟度 | A- | 神圣硬币先当媒介再成为可以讨价还价的生命交易，高阶才扩成市场。非自愿交易与同一次效果牵涉多名买卖方时，结算比单币复杂。 |
 
-[Divine Wealth、Money Spinner、Divine Bargain、Open Market](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](Commerce%20Domain%EF%BC%88FoEQuickstone%EF%BC%89.md)
+[Divine Wealth、Money Spinner、Divine Bargain、Open Market](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](Commerce%20Domain%EF%BC%88FoEQuickstone%EF%BC%89.md)
 
 ## 开放改进问题
 

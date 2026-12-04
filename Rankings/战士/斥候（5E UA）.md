@@ -22,9 +22,9 @@ UA斥候同时能带队穿越特定荒野和在关键时刻保住武器命中。
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAKitsOfOld 识别，第 4 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json)
+印本按 UAKitsOfOld 识别，第 4 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json)
 
-本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（10 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（10 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -167,7 +167,7 @@ UA斥候同时能带队穿越特定荒野和在关键时刻保住武器命中。
 | 主题与能力关联度 | B+ | 额外技能、自然探索者、侦察检定补骰和轻中甲防御贴合斥候；缺少伏击、信息传递、标记猎物或队伍机动，主题没有被推到很锋利。 |
 | 结构成熟度 | A- | 优越骰同时管理命中、轻中甲防护与技能补救，之后增加骰量和恢复。自然探索者依另一套地形条件，高阶没有把侦察所得直接转为行动。 |
 
-[Combat Superiority、Natural Explorer、Improved Combat Superiority、Relentless](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) [原稿证据](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md)
+[Combat Superiority、Natural Explorer、Improved Combat Superiority、Relentless](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) [原稿证据](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

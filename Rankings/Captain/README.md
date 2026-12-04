@@ -28,9 +28,9 @@
 
 中土 Captain 是掌旗近战阵线的领袖。号令要求听见或看见且能理解自己，勇武灵光则让已经能在近处命中的友军受益。
 
-印本按 TLotRR 识别，第 45 页，规则条目为 `/class/0`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 45 页，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 队伍定位摘要
 
@@ -193,14 +193,14 @@ Captain 是《The Lord of the Rings Roleplaying》的10级武职领袖型新基�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.189 · P0.0（低于下沿 2.363 分，公开 P5.6） | [Chieftain（TLotRR）](Chieftain%EF%BC%88TLotRR%EF%BC%89.md) | 三级以附赠动作挑战十尺内可见敌人。本人对它的近战攻击有优势，敌人是否真的受制而较难袭击别人，要过印本规定的洞悉检定并维持条件。 五种冒险日对两队的计权贡献为 +2.559 个百分点，比同环境本职高 0.200。 |
 | T1 | 37.098 · P0.0（低于下沿 2.454 分，公开 P5.1） | [Thane（TLotRR）](Thane%EF%BC%88TLotRR%EF%BC%89.md) | 三级用附赠动作灌注手持近战武器，魅力改善这把武器的命中。下一击的优势属于别人，且须赶在本人下回合前。 五种冒险日对两队的计权贡献为 +2.500 个百分点，比同环境本职高 0.140。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.971 · P0.0（低于下沿 1.906 分，公开 P8.9） | [Thane（TLotRR）](Thane%EF%BC%88TLotRR%EF%BC%89.md) | 七级疲劳减轻覆盖本人及十尺内友军，按少一级力竭承受效果，原有力竭等级仍在。与队伍共同赶路之后尤其可见价值。 五种冒险日对两队的计权贡献为 +7.687 个百分点，比同环境本职高 0.763。 |
 | T2 | 42.959 · P0.0（低于下沿 1.918 分，公开 P8.5） | [Chieftain（TLotRR）](Chieftain%EF%BC%88TLotRR%EF%BC%89.md) | 七级追敌使撤离也可能引发自己的借机攻击，借机命中后才把速度降至零。单个反应很适合守一处通道，无法锁住所有离开的敌人。 五种冒险日对两队的计权贡献为 +7.633 个百分点，比同环境本职高 0.710。 |
@@ -209,14 +209,14 @@ Captain 是《The Lord of the Rings Roleplaying》的10级武职领袖型新基�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.189 · P0.0（低于下沿 2.363 分，公开 P5.6） | [Chieftain（TLotRR）](Chieftain%EF%BC%88TLotRR%EF%BC%89.md) | 三级以附赠动作挑战十尺内可见敌人。本人对它的近战攻击有优势，敌人是否真的受制而较难袭击别人，要过印本规定的洞悉检定并维持条件。 五种冒险日对两队的计权贡献为 +2.559 个百分点，比同环境本职高 0.200。 |
 | T1 | 37.098 · P0.0（低于下沿 2.454 分，公开 P5.1） | [Thane（TLotRR）](Thane%EF%BC%88TLotRR%EF%BC%89.md) | 三级用附赠动作灌注手持近战武器，魅力改善这把武器的命中。下一击的优势属于别人，且须赶在本人下回合前。 五种冒险日对两队的计权贡献为 +2.500 个百分点，比同环境本职高 0.140。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.971 · P0.0（低于下沿 1.906 分，公开 P8.9） | [Thane（TLotRR）](Thane%EF%BC%88TLotRR%EF%BC%89.md) | 七级疲劳减轻覆盖本人及十尺内友军，按少一级力竭承受效果，原有力竭等级仍在。与队伍共同赶路之后尤其可见价值。 五种冒险日对两队的计权贡献为 +7.687 个百分点，比同环境本职高 0.763。 |
 | T2 | 42.959 · P0.0（低于下沿 1.918 分，公开 P8.5） | [Chieftain（TLotRR）](Chieftain%EF%BC%88TLotRR%EF%BC%89.md) | 七级追敌使撤离也可能引发自己的借机攻击，借机命中后才把速度降至零。单个反应很适合守一处通道，无法锁住所有离开的敌人。 五种冒险日对两队的计权贡献为 +7.633 个百分点，比同环境本职高 0.710。 |

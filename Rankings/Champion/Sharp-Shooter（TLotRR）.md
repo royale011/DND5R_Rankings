@@ -24,9 +24,9 @@
 
 本职底盘见[Champion](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 49 页，规则条目为 `/subclass/8`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 49 页，规则条目为 `/subclass/8`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -151,7 +151,7 @@ Sharp-Shooter 是《The Lord of the Rings Roleplaying》中 Champion 的 Way 子
 | 主题与能力关联度 | A | 机制几乎全部服务远程狙击和关键一箭。 |
 | 结构成熟度 | A | 真射以放弃攻击换一次可靠机会，强射另在命中与伤害间下注。多击提供真实可牺牲的资源，两种下注叠加时价值需要重新衡量。 |
 
-[Mighty Shot、True Shot](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md)
+[Mighty Shot、True Shot](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Sharp-Shooter%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

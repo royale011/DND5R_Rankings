@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-托瑞朵善于调查、察觉、感受情绪和读取痕迹。调查或察觉的 D20 面值不高于 9 时，诅咒可能使本人陷入束缚，之后依实际回合豁免解除，成功总值不能替代这个骰面条件。 [An Artist's Soul、Toreador Bane、Depth of Feelings、Visionary、Truly Majestic、Magnum Opus](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+托瑞朵善于调查、察觉、感受情绪和读取痕迹。调查或察觉的 D20 面值不高于 9 时，诅咒可能使本人陷入束缚，之后依实际回合豁免解除，成功总值不能替代这个骰面条件。 [An Artist's Soul、Toreador Bane、Depth of Feelings、Visionary、Truly Majestic、Magnum Opus](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -159,7 +159,7 @@
 | 主题与能力关联度 | A+ | 艺术观察与情绪洞察落实在侦查和交涉中；诅咒虽呈现审美桎梏，却也可能诱导玩家少做体现此幻想的检定。 |
 | 结构成熟度 | A- | 感官、三项专精与影响他人的职责都能兑现。核心调查技能反复触发束缚，与其应承担的调查职责直接打架，是持续的接口摩擦。 |
 
-[An Artist's Soul、Toreador Bane、Depth of Feelings、Visionary、Truly Majestic、Magnum Opus](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[An Artist's Soul、Toreador Bane、Depth of Feelings、Visionary、Truly Majestic、Magnum Opus](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

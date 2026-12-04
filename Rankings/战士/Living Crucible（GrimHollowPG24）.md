@@ -21,9 +21,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 75 页，规则条目为 `/subclass/16`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 75 页，规则条目为 `/subclass/16`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -37,7 +37,7 @@ Living Crucible 是自我炼金强化型战士：它不直接给队友资源，�
 
 7级 `Living Cauldron` 把安全饮用上限提高到 `3 + 体质调整值`，18级再提高到 `5 + 体质调整值`。这比单个新增特征更重要，因为它让你可以在一场关键战斗中叠 `Liquid Rage`、`Steelskin Ointment`、`Liquid Courage`、`Presto Powder`、某项豁免优势药剂和感知/侦测工具。10级 `Rapid Consumption` 进一步把一次附赠动作饮用改成两瓶，显著缓解开场启动压力。这个阶段的强度高于多数只给战士一个小数值的子职：你可以用 `Draught of Bear's Endurance`、`Draught of Cat's Grace` 或 `Draught of Owl's Wisdom` 针对体质、敏捷、感知检定和豁免取得10分钟优势，用 `Presto Powder` 获得先攻优势和附赠动作疾走/撤离，用 `Spellshine Ointment` 针对力场、黯蚀、心灵、光耀伤害取得抗性，用 `Tenmen Tincture` 把可用武器精通临时替换成 `Topple`。
 
-15级 `Toxin Transmutation` 给毒素伤害抗性，并允许用附赠动作结束自己的中毒；若这样结束中毒，可选择获得等同战士等级的临时生命，每长休一次。这个特征在遭遇毒素/中毒主题敌人时很好，但日常强度窄，且与饮用化合剂同样争附赠动作。18级 `Living Catalyst` 让长休后替换一个已知化合剂，配合上限提高到 `5 + 体质调整值`，终局适应性更好；但它不是额外动作、反制、传送、复活或群体战场改写。20级四次攻击确实让 `Liquid Rage` 的每击1d4更吃香，问题是上限仍停在强个人武器前线，而不是S级队伍引擎。
+15级 `Toxin Transmutation` 给毒素伤害抗性，并允许用附赠动作结束自己的中毒；若这样结束中毒，可选择获得等同战士等级的临时生命，每长休一次。这个特征在遭遇毒素/中毒主题敌人时很好，但日常强度窄，且与饮用化合剂同样争附赠动作。18级 `Living Catalyst` 让长休后替换一个已知化合剂，配合上限提高到 `5 + 体质调整值`，终局适应性更好；但它不是额外动作、反制、传送、复活或群体战场改写。20级四次攻击确实让 `Liquid Rage` 的每击1d4更吃香，但多出的仍是个人武器压力，不能代替整队的反制、复苏或移动。
 
 社区讨论方面，本轮检索了 `Living Crucible`、`Grim Hollow`、`Compound Creator`、`Living Cauldron`、`Rapid Consumption`、`Liquid Rage`、`Steelskin Ointment` 以及 Reddit/DDB 方向关键词，没有稳定定位到同版本的深入强度讨论。最终校准主要依据本地 `GrimHollowPG24` 文本、XPHB战士底盘，以及当前已重评的 Bulwark Warrior、钢隼、英雄、陵墓守卫等战士合作方/第三方子职。
 
@@ -168,7 +168,7 @@ Living Crucible 是自我炼金强化型战士：它不直接给队友资源，�
 | 主题与能力关联度 | A- | 实战行为确实是战前/开场注射药剂并用身体承受风险换战斗表现，和主题高度一致；只是中高阶缺少更有戏剧性的炼金副作用或转化机制。 |
 | 结构成熟度 | A+ | 配制、有限安全饮用、快速服用和高阶催化先后解决材料、过量与启动问题。强效化合剂共享库存，无法把整个药单同时拿来护身。 |
 
-[Compound Creator、Living Cauldron、Rapid Consumption、Toxin Transmutation、Living Catalyst](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Living%20Crucible%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Compound Creator、Living Cauldron、Rapid Consumption、Toxin Transmutation、Living Catalyst](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Living%20Crucible%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

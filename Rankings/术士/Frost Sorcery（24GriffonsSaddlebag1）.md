@@ -23,9 +23,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -37,7 +37,7 @@ Frost Sorcery 是寒冰控场型术士。它用始终准备法术补足术士法
 
 6级`Cold-Hearted`是中期核心。`Cryomancy`在你用法术造成寒冷伤害时，可以花术法点让大型或更小生物速度每点降低15尺直到其下回合结束；减到0时还追加2d6寒冷伤害。这个减速没有豁免，和`冰刃`、`寒冰锥`、`冰风暴`、`火焰护盾`冷盾和寒冷元素召唤配合都很好，但也确实吃寒冷伤害入口、术法点、敌人体型与抗免。`Freeze Water`把造冰扩展到水面，战役场景中很有辨识度；寒冷抗性则是稳定防御补件。
 
-14级`Flash Freeze`让你在冰面上移动不触发借机攻击，并能在5尺内敌人命中你时用反应造成少量寒冷伤害，同时以反应附带`Create Ice`。它把“站在自己的冰面上游走”做出来了，但触发距离很近，和术士安全站位有拉扯。18级`Frozen Soul`给寒冷免疫、火焰抗性，并始终准备`冰墙术`；每天一次免槽免材料施放，且选择平面形态时冰墙板不必连续。终局很实用，但仍是强防御和一次战场分隔，不是S+级的豁免劣势、无组件施法、反制强化或全队防线。
+14级`Flash Freeze`让你在冰面上移动不触发借机攻击，并能在5尺内敌人命中你时用反应造成少量寒冷伤害，同时以反应附带`Create Ice`。它把“站在自己的冰面上游走”做出来了，但触发距离很近，和术士安全站位有拉扯。18级`Frozen Soul`给寒冷免疫、火焰抗性，并始终准备`冰墙术`；每天一次免槽免材料施放，且选择平面形态时冰墙板不必连续。终局很实用，但仍是强防御和一次战场分隔，对豁免、无组件施法、反制或全队防护也没有相同的帮助。
 
 ## 校准说明
 

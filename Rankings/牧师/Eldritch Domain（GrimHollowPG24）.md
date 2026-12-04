@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 67 页，规则条目为 `/subclass/11`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 67 页，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -193,7 +193,7 @@ Eldritch Domain是异界心智污染、随机减益和短休群控爆发牧师�
 | 主题与能力关联度 | A | 实际玩法确实围绕异界污染、精神扰乱、语言/感知破坏和末日预言展开，主题与桌面行为一致。 |
 | 结构成熟度 | A- | 以耗位施法携带异界传染，预言与高阶终歌再提供主动控制；传染随机结果难预先对接，末段的大范围决胜也另走一条支付线。 |
 
-[Eldritch Contagion、Prophecy of Doom、Otherworldly Calm、Sing the Song that Ends the World](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Eldritch%20Domain%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Eldritch Contagion、Prophecy of Doom、Otherworldly Calm、Sing the Song that Ends the World](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Eldritch%20Domain%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

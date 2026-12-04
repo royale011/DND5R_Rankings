@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-诺斯费拉图真容被非亡灵目睹时交互受阻。伪装术与有限次数的隐形为潜入提供出口，之后可花血点隐匿物品，或选择更深的怪物天赋。 [Nosferatu Bane、Hidden in Plain Sight、Monstrous Gifts、The Concealing、Greater Monstrous Gifts、What Goes Bump in the Night](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+诺斯费拉图真容被非亡灵目睹时交互受阻。伪装术与有限次数的隐形为潜入提供出口，之后可花血点隐匿物品，或选择更深的怪物天赋。 [Nosferatu Bane、Hidden in Plain Sight、Monstrous Gifts、The Concealing、Greater Monstrous Gifts、What Goes Bump in the Night](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -171,7 +171,7 @@
 | 主题与能力关联度 | S- | 玩家必须选择何时易容、消失或直接展露怪物能力；遮蔽从自己扩至物与同伴，潜伏成为一种团队职责。 |
 | 结构成熟度 | A+ | 真容限制与低阶伪装成对，隐匿对象逐级扩展，高阶怪物馈赠保留正面行动。部分力量强化与潜入线并行，仍各有使用场合。 |
 
-[Nosferatu Bane、Hidden in Plain Sight、Monstrous Gifts、The Concealing、Greater Monstrous Gifts、What Goes Bump in the Night](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Nosferatu Bane、Hidden in Plain Sight、Monstrous Gifts、The Concealing、Greater Monstrous Gifts、What Goes Bump in the Night](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

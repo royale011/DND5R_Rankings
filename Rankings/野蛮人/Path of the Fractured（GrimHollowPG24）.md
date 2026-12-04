@@ -22,9 +22,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 60 页，规则条目为 `/subclass/23`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 60 页，规则条目为 `/subclass/23`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -175,7 +175,7 @@ Path of the Fractured是一个“文明面具/暴怒真身”双人格野蛮人�
 | 主题与能力关联度 | A- | 机制确实把“理性人格”和“怪物人格”分开表达；扣分在实际最强玩法常变成广谱抗性的徒手坦克，心理分裂和社会伪装侧在高等级逐渐被数值防御盖过。 |
 | 结构成熟度 | B+ | 平时的技能面与狂暴后的徒手面各自完整，但终阶救命会结束已经启动的狂暴，反而切断以徒手重击为重点的战斗段。 |
 
-[Face of Rage、Mask of Civility、Brains and Brawn、Cunning and Brutal、Better Half](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Fractured%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Face of Rage、Mask of Civility、Brains and Brawn、Cunning and Brutal、Better Half](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Fractured%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

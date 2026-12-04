@@ -22,9 +22,9 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025SubclassesUpdate 识别，第 5 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
+印本按 XUA2025SubclassesUpdate 识别，第 5 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（8 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)。
 
 ## 队伍定位调整
 

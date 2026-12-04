@@ -22,9 +22,9 @@
 
 施法者协力者用简化的已知法术与施法进度承担单一施法岗位。所选施法方向和原生物的特征都要固定，不能临场轮流采用所有可选法表。
 
-印本按 TCE 识别，第 144 页，规则条目为 `/class/1`。[原始资料](../../5etools-src/data/class/class-sidekick.json)
+印本按 TCE 识别，第 144 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)
 
-本篇核对的资料见 [class-sidekick.json](../../5etools-src/data/class/class-sidekick.json)。
+本篇核对的资料见 [class-sidekick.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)。
 
 ## 队伍定位摘要
 

@@ -21,13 +21,13 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026UnderdarkOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+印本按 XUA2026UnderdarkOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（9 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
 
 ## 职业定位、增量与代价
 
-家族特工以徽记施展指定法术，能把影响行动压成附赠。背刺优势要求五尺内目标本来友好或被魅惑，不能把普通隐匿开启的一击当成“背叛”。 [House Insignia、Charming Presence、Backstab、Infiltration Partner、Silver Tongue、Subtle Manipulator](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+家族特工以徽记施展指定法术，能把影响行动压成附赠。背刺优势要求五尺内目标本来友好或被魅惑，不能把普通隐匿开启的一击当成“背叛”。 [House Insignia、Charming Presence、Backstab、Infiltration Partner、Silver Tongue、Subtle Manipulator](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## DPR计算差异
 
@@ -164,7 +164,7 @@
 | 主题与能力关联度 | S- | 玩家要先获得信任、决定是否背叛、用徽记和侦察伙伴维持掩护，社会关系会改变实战而非停留在背景。 |
 | 结构成熟度 | A+ | 徽记与社交入口先建立，九级兑现背刺，十三、十七级扩大侦察与支配。和敌对怪物直接遭遇时，部分模块合理转为备用。 |
 
-[House Insignia、Charming Presence、Backstab、Infiltration Partner、Silver Tongue、Subtle Manipulator](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
+[House Insignia、Charming Presence、Backstab、Infiltration Partner、Silver Tongue、Subtle Manipulator](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 ## 开放改进问题
 

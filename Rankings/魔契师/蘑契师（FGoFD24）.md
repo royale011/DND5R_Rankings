@@ -21,13 +21,13 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 FGoFD24 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+印本按 FGoFD24 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
-本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-真菌宗主施法伤害敌人后可把对象纳入短时脆弱网络；蘑菇侦察另需接触表面创建。十五尺盲视与造成黯蚀伤害取得的临时生命并不依赖队友共享视觉。 [Spread the Network、Mushroom Scouts、Seeing Unseen Threads、Cycle of Decay](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+真菌宗主施法伤害敌人后可把对象纳入短时脆弱网络；蘑菇侦察另需接触表面创建。十五尺盲视与造成黯蚀伤害取得的临时生命并不依赖队友共享视觉。 [Spread the Network、Mushroom Scouts、Seeing Unseen Threads、Cycle of Decay](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | A+ | 让法术目标彼此相连、播种侦察并从腐朽中延续，能实际表现菌丝宗主；终阶临时生命不要求维持网络。 |
 | 结构成熟度 | A | 连接、观察、近距盲视和黯蚀续航都合法可用。后两项更偏个人强化，较少回扣低阶网络的建设。 |
 
-[Spread the Network、Mushroom Scouts、Seeing Unseen Threads、Cycle of Decay](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+[Spread the Network、Mushroom Scouts、Seeing Unseen Threads、Cycle of Decay](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## 开放改进问题
 

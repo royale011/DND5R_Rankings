@@ -21,13 +21,13 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 PartneredDDDoD 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+印本按 PartneredDDDoD 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
-本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（15 处条目）](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（15 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-骨匠要从合格尸体取得不同材料，长休打造武具或构装。只用自己制作的武器才可按正文改用智力作战；可否获得遗体、能否携带材料及构装的指令是分别的前提。 [Grim Harvest、Melder of Flesh and Bone、Construct of Flesh、Body Modification、Combat Bonesmithing、Minion Master](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+骨匠要从合格尸体取得不同材料，长休打造武具或构装。只用自己制作的武器才可按正文改用智力作战；可否获得遗体、能否携带材料及构装的指令是分别的前提。 [Grim Harvest、Melder of Flesh and Bone、Construct of Flesh、Body Modification、Combat Bonesmithing、Minion Master](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
 ## DPR计算差异
 
@@ -165,7 +165,7 @@
 | 主题与能力关联度 | S- | 亲自回收猎物造器、武装自己、再给构装增添第二特征，题材直接决定战利品与成长选择。 |
 | 结构成熟度 | A- | 材料消耗、长休制作、物品成长和构装升级都已连通。中晚阶同时维护自身体改与仆从库存，在缺少合适掉落时多条成长一起放慢。 |
 
-[Grim Harvest、Melder of Flesh and Bone、Construct of Flesh、Body Modification、Combat Bonesmithing、Minion Master](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+[Grim Harvest、Melder of Flesh and Bone、Construct of Flesh、Body Modification、Combat Bonesmithing、Minion Master](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
 ## 开放改进问题
 

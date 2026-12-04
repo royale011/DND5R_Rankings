@@ -30,13 +30,13 @@
 
 血族必须真实取得血源。可供吸食的目标、同伴意愿、日光与行动先后会改变同一张角色卡的表现。
 
-印本按 BoundByBlood 识别，规则条目为 `/class/0`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)。
 
 ## 职业定位、增量与代价
 
-血点依赖有资格的供血者，休息本身不补。释放心兽以附赠动作换到下一回合开始前的 D20 优势，期间失败可能诱发饥狂。日光、饥饿与同伴是否愿意供血，使标准环境和专属战役的表现有实质差别。 [Blood Potency、Feed、Kindred Biology、The Beast、Improved Feed、Efficient Feeding](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+血点依赖有资格的供血者，休息本身不补。释放心兽以附赠动作换到下一回合开始前的 D20 优势，期间失败可能诱发饥狂。日光、饥饿与同伴是否愿意供血，使标准环境和专属战役的表现有实质差别。 [Blood Potency、Feed、Kindred Biology、The Beast、Improved Feed、Efficient Feeding](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算摘要
 
@@ -196,7 +196,7 @@
 | 主题与能力关联度 | S | 玩家会主动安排何时进食、在谁身边释放心兽、是否花血点保住理智；吸血鬼的约束直接塑造行动与关系。 |
 | 结构成熟度 | A+ | 供血、血点、心兽失控与再度进食接成自洽循环，五级补上战中进食动作。没有可靠血源的长期行程会让数个职责一同受限，必须由战役提供可互动的条件。 |
 
-[Blood Potency、Feed、Kindred Biology、The Beast、Improved Feed、Efficient Feeding](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Blood Potency、Feed、Kindred Biology、The Beast、Improved Feed、Efficient Feeding](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 
@@ -208,7 +208,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.119 · P0.0（低于下沿 2.434 分，公开 P5.3） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 3级命令术与暗示术共用按熟练次数的短休额度，并得感知豁免优势。血源必须预选具体特征，向其他对象进食会把进食骰减半。 五种冒险日对两队的计权贡献为 +2.500 个百分点，比同环境本职高 0.657。 |
 | T1 | 36.595 · P0.0（低于下沿 2.957 分，公开 P3.1） | [Brujah（BoundByBlood）](Brujah%EF%BC%88BoundByBlood%EF%BC%89.md) | 3级花1血点开一分钟战斗狂热，自身回合第一次近战武器或徒手攻击造优。附赠动作可改疾走或回避。得先接近猎物，才能同时兑现速度和首击。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.001。 |
@@ -219,7 +219,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.044 · P0.0（低于下沿 2.834 分，公开 P5.1） | [Brujah（BoundByBlood）](Brujah%EF%BC%88BoundByBlood%EF%BC%89.md) | 6级能付血点施展恐惧术，平时威吓有优势。9级可花3血点给自己加速，结束时免去通常的失能与速度归零。仍须维持法术。 个人伤害对两队的计权贡献为 +0.272 个百分点，比同环境本职低 0.019。 |
 | T2 | 41.706 · P0.0（低于下沿 3.172 分，公开 P4.4） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 6级增厚生命上限，抗魅惑、恐惧、震慑失败时可重掷。9级催眠图纹针对智力至少4者令其豁免劣势。智力至多3者自动成功，遭遇构成能直接翻转表现。 五种冒险日对两队的计权贡献为 +6.288 个百分点，比同环境本职低 0.709。 |
@@ -230,7 +230,7 @@
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 43.029 · P0.0（低于下沿 0.828 分，公开 P1.6） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 11级已有群体暗示，15级能付更多血点换较长的法术版本。受伤时可用反应支付2点减半或4点归零，明确排除火焰与光耀。同一反应也可能留给饮血盟友。 五种冒险日对两队的计权贡献为 +8.106 个百分点，比同环境本职高 1.989。 |
 | T3 | 42.101 · P0.0（低于下沿 1.756 分，公开 P1.4） | [Toreador（BoundByBlood）](Toreador%EF%BC%88BoundByBlood%EF%BC%89.md) | 11级再选三项既有熟练取得专精，触物可问等于熟练加值的问题。15级的特殊庇护术可在攻击、施法后维持，使已找到线索的调查者更有机会安全撤离。 独立岗位对两队的计权贡献为 +1.234 个百分点，比同环境本职高 0.589。 |
@@ -241,7 +241,7 @@
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 40.506 · P0.0（低于下沿 5.710 分，公开 P4.4） | [Toreador（BoundByBlood）](Toreador%EF%BC%88BoundByBlood%EF%BC%89.md) | 18级四项杰作只选两项。不可察觉的远观传感器、长时心灵通讯和远距群体暗示分别服务侦察、协作与操控，不能把四套权限同时写进同一人物。 受控题对两队的计权贡献为 +1.393 个百分点，比同环境本职高 0.377。 |
 | T4 | 40.146 · P0.0（低于下沿 6.071 分，公开 P3.8） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 18级近身来袭者须通过感知豁免或改选目标，成功者免疫此灵光24小时。召唤要先触碰过对方、同位面且目标豁免失败。到场后提供服务依然需要交涉。 受控题对两队的计权贡献为 +1.211 个百分点，比同环境本职高 0.195。 |
@@ -254,7 +254,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.119 · P0.0（低于下沿 2.434 分，公开 P5.3） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 3级命令术与暗示术共用按熟练次数的短休额度，并得感知豁免优势。血源必须预选具体特征，向其他对象进食会把进食骰减半。 五种冒险日对两队的计权贡献为 +2.500 个百分点，比同环境本职高 0.657。 |
 | T1 | 36.595 · P0.0（低于下沿 2.957 分，公开 P3.1） | [Brujah（BoundByBlood）](Brujah%EF%BC%88BoundByBlood%EF%BC%89.md) | 3级花1血点开一分钟战斗狂热，自身回合第一次近战武器或徒手攻击造优。附赠动作可改疾走或回避。得先接近猎物，才能同时兑现速度和首击。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.001。 |
@@ -265,7 +265,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.044 · P0.0（低于下沿 2.834 分，公开 P5.1） | [Brujah（BoundByBlood）](Brujah%EF%BC%88BoundByBlood%EF%BC%89.md) | 6级能付血点施展恐惧术，平时威吓有优势。9级可花3血点给自己加速，结束时免去通常的失能与速度归零。仍须维持法术。 个人伤害对两队的计权贡献为 +0.272 个百分点，比同环境本职低 0.019。 |
 | T2 | 41.706 · P0.0（低于下沿 3.172 分，公开 P4.4） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 6级增厚生命上限，抗魅惑、恐惧、震慑失败时可重掷。9级催眠图纹针对智力至少4者令其豁免劣势。智力至多3者自动成功，遭遇构成能直接翻转表现。 五种冒险日对两队的计权贡献为 +6.288 个百分点，比同环境本职低 0.709。 |
@@ -276,7 +276,7 @@
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T3 | 43.029 · P0.0（低于下沿 0.828 分，公开 P1.6） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 11级已有群体暗示，15级能付更多血点换较长的法术版本。受伤时可用反应支付2点减半或4点归零，明确排除火焰与光耀。同一反应也可能留给饮血盟友。 五种冒险日对两队的计权贡献为 +8.106 个百分点，比同环境本职高 1.989。 |
 | T3 | 42.101 · P0.0（低于下沿 1.756 分，公开 P1.4） | [Toreador（BoundByBlood）](Toreador%EF%BC%88BoundByBlood%EF%BC%89.md) | 11级再选三项既有熟练取得专精，触物可问等于熟练加值的问题。15级的特殊庇护术可在攻击、施法后维持，使已找到线索的调查者更有机会安全撤离。 独立岗位对两队的计权贡献为 +1.234 个百分点，比同环境本职高 0.589。 |
@@ -287,7 +287,7 @@
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T4 | 40.506 · P0.0（低于下沿 5.710 分，公开 P4.4） | [Toreador（BoundByBlood）](Toreador%EF%BC%88BoundByBlood%EF%BC%89.md) | 18级四项杰作只选两项。不可察觉的远观传感器、长时心灵通讯和远距群体暗示分别服务侦察、协作与操控，不能把四套权限同时写进同一人物。 受控题对两队的计权贡献为 +1.393 个百分点，比同环境本职高 0.377。 |
 | T4 | 40.146 · P0.0（低于下沿 6.071 分，公开 P3.8） | [Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) | 18级近身来袭者须通过感知豁免或改选目标，成功者免疫此灵光24小时。召唤要先触碰过对方、同位面且目标豁免失败。到场后提供服务依然需要交涉。 受控题对两队的计权贡献为 +1.211 个百分点，比同环境本职高 0.195。 |

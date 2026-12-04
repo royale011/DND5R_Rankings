@@ -29,9 +29,9 @@
 
 中土寻宝者把专精、偷袭与灵巧动作投入潜入和撤离。它在分开侦察、接近物件或辨认通路时最能补队伍空缺。
 
-印本按 TLotRR 识别，第 57 页，规则条目为 `/class/4`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 57 页，规则条目为 `/class/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 队伍定位摘要
 
@@ -200,14 +200,14 @@ Treasure Hunter 按第三方新基础职业口径评分，不因非WotC来源自
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 36.581 · P0.0（低于下沿 2.971 分，公开 P2.8） | [Spy（TLotRR）](Spy%EF%BC%88TLotRR%EF%BC%89.md) | 三级可把智力加入洞悉和察觉，附赠搜索与识破弱点需择时。弱点对抗还要看得见三十尺内的目标并通过检定。 独立岗位对两队的计权贡献为 -0.082 个百分点，比同环境本职高 0.033。 |
 | T1 | 36.545 · P0.0（低于下沿 3.007 分，公开 P2.3） | [Burglar（TLotRR）](Burglar%EF%BC%88TLotRR%EF%BC%89.md) | 三级巧手允许用灵巧动作做相应巧手检定或使用物品。普通使用物品与由物品规定的魔法动作须分别核对。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +2.926 个百分点。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 40.106 · P0.0（低于下沿 4.771 分，公开 P1.9） | [Burglar（TLotRR）](Burglar%EF%BC%88TLotRR%EF%BC%89.md) | 七级当回合移动不超过半速，才能为巧手与隐匿取得优势；选择赶路速度便放弃这份精细操作。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +6.664 个百分点。 |
 | T2 | 40.106 · P0.0（低于下沿 4.771 分，公开 P1.9） | [Spy（TLotRR）](Spy%EF%BC%88TLotRR%EF%BC%89.md) | 七级锐眼在不超过半速移动的回合改善调查与察觉，对搜查位置和找线索有益；高速追逐中无法无条件套用。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +6.664 个百分点。 |
@@ -216,14 +216,14 @@ Treasure Hunter 按第三方新基础职业口径评分，不因非WotC来源自
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 36.581 · P0.0（低于下沿 2.971 分，公开 P2.8） | [Spy（TLotRR）](Spy%EF%BC%88TLotRR%EF%BC%89.md) | 三级可把智力加入洞悉和察觉，附赠搜索与识破弱点需择时。弱点对抗还要看得见三十尺内的目标并通过检定。 独立岗位对两队的计权贡献为 -0.082 个百分点，比同环境本职高 0.033。 |
 | T1 | 36.545 · P0.0（低于下沿 3.007 分，公开 P2.3） | [Burglar（TLotRR）](Burglar%EF%BC%88TLotRR%EF%BC%89.md) | 三级巧手允许用灵巧动作做相应巧手检定或使用物品。普通使用物品与由物品规定的魔法动作须分别核对。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +2.926 个百分点。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 40.106 · P0.0（低于下沿 4.771 分，公开 P1.9） | [Burglar（TLotRR）](Burglar%EF%BC%88TLotRR%EF%BC%89.md) | 七级当回合移动不超过半速，才能为巧手与隐匿取得优势；选择赶路速度便放弃这份精细操作。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +6.664 个百分点。 |
 | T2 | 40.106 · P0.0（低于下沿 4.771 分，公开 P1.9） | [Spy（TLotRR）](Spy%EF%BC%88TLotRR%EF%BC%89.md) | 七级锐眼在不超过半速移动的回合改善调查与察觉，对搜查位置和找线索有益；高速追逐中无法无条件套用。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +6.664 个百分点。 |

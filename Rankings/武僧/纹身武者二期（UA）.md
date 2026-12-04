@@ -22,9 +22,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025ArcaneUpdates 识别，第 4 页，规则条目为 `/subclass/4`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json)
+印本按 XUA2025ArcaneUpdates 识别，第 4 页，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Updates.json（21 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Updates.json（21 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -160,7 +160,7 @@
 | 主题与能力关联度 | A | “纹身即能力”的表达明确，野兽、自然和怪物纹身都能被玩家直观看懂；只是机械上更像模块库，修行成长感略散。 |
 | 结构成熟度 | A- | 按休息更换同类纹身让配置可迭代，野兽、天界、自然与怪物纹身按级增加。若干中阶选择只是独立的小工具，较少深化先前的武僧出手。 |
 
-[Beast Tattoos、Magic Tattoos、Celestial Tattoo、Nature Tattoo、Monster Tattoo](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json) [原稿证据](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)
+[Beast Tattoos、Magic Tattoos、Celestial Tattoo、Nature Tattoo、Monster Tattoo](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Updates.json) [原稿证据](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

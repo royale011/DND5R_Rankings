@@ -20,13 +20,13 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-血击每回合限一次，由攻击动作中的武器攻击带出；血价为不可规避的黯蚀伤害。七级后失手可花附赠动作引爆血涂武器，友军若在作用范围也须按原文核对。 [Blood Strike、Blood Armament、Blood Explosion、Blood of Creation、Blood Symphony、Improved Blood Strike](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+血击每回合限一次，由攻击动作中的武器攻击带出；血价为不可规避的黯蚀伤害。七级后失手可花附赠动作引爆血涂武器，友军若在作用范围也须按原文核对。 [Blood Strike、Blood Armament、Blood Explosion、Blood of Creation、Blood Symphony、Improved Blood Strike](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -155,7 +155,7 @@
 | 主题与能力关联度 | S- | 把不可避免的自伤留在真正出手时，再逐步学会用身体控制其代价，诅咒是打法而非背景描述。 |
 | 结构成熟度 | A+ | 早期选血击，中期失手得到出口，再降低费用波动，终期逐项提升原招。局部回血与自伤来回结算较为繁琐。 |
 
-[Blood Strike、Blood Armament、Blood Explosion、Blood of Creation、Blood Symphony、Improved Blood Strike](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Blood Strike、Blood Armament、Blood Explosion、Blood of Creation、Blood Symphony、Improved Blood Strike](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

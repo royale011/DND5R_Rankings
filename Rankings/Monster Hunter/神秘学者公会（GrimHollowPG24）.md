@@ -21,13 +21,13 @@
 
 本职底盘见[怪物猎人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 56 页，规则条目为 `/subclass/22`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 56 页，规则条目为 `/subclass/22`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-秘法猎人针对图鉴内的施法敌人。七级把能施法的类人纳入，终阶研究反制可带一道施法时间为动作且只针对触发者的法术。 [Arcane Interference、Spellcasting、Mage Hunter、Occult Knowledge、Magical Aegis、Arcane Response](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+秘法猎人针对图鉴内的施法敌人。七级把能施法的类人纳入，终阶研究反制可带一道施法时间为动作且只针对触发者的法术。 [Arcane Interference、Spellcasting、Mage Hunter、Occult Knowledge、Magical Aegis、Arcane Response](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
 ## DPR计算差异
 
@@ -174,7 +174,7 @@
 | 主题与能力关联度 | A+ | 研究图鉴会决定自己最擅长抵抗谁，学习仪式又鼓励先调查再迎战。多项特色确实需要敌方施法。 |
 | 结构成熟度 | A+ | 先学法，再将人形施法者纳入图鉴，随后发展团防与反应施法。专业机制集中，对普通猎杀仍留本职入口。 |
 
-[Arcane Interference、Spellcasting、Mage Hunter、Occult Knowledge、Magical Aegis、Arcane Response](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+[Arcane Interference、Spellcasting、Mage Hunter、Occult Knowledge、Magical Aegis、Arcane Response](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
 ## 开放改进问题
 

@@ -21,13 +21,13 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
-本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（7 处条目）](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
 
 ## 职业定位、增量与代价
 
-运势游荡者用专门的幸运检定替换部分行为。十三阶可在任何目标掷豁免之前以一个已记录数值替换该效应的 DC，改变整个效应；末阶把一次至多100的伤害改为已记录数字。 [Beyond Coincidence、Cup Half Full、Lucky Strike、Boon of Fortuity、The Skin of Your Teeth](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+运势游荡者用专门的幸运检定替换部分行为。十三阶可在任何目标掷豁免之前以一个已记录数值替换该效应的 DC，改变整个效应；末阶把一次至多100的伤害改为已记录数字。 [Beyond Coincidence、Cup Half Full、Lucky Strike、Boon of Fortuity、The Skin of Your Teeth](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## DPR计算差异
 
@@ -164,7 +164,7 @@
 | 主题与能力关联度 | S- | 受眷顾者花运气攻击、看见别人好运又能恢复，最后甚至把灾难改成擦伤，实际操作就是改写机缘。 |
 | 结构成熟度 | A | 幸运骰与长休预存数的用途有清楚区分。高阶从修正一人的机会跃为替换整项效应，场景范围成为需要单独审视的结构转折。 |
 
-[Beyond Coincidence、Cup Half Full、Lucky Strike、Boon of Fortuity、The Skin of Your Teeth](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+[Beyond Coincidence、Cup Half Full、Lucky Strike、Boon of Fortuity、The Skin of Your Teeth](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## 开放改进问题
 

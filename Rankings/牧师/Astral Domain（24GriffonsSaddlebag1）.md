@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -189,7 +189,7 @@ Astral Domain 是位移、空间控制和触及法术支援牧师。它不像和
 | 主题与能力关联度 | A- | 位移、换位、真空牵引和跨位面法术表都直接服务星界/空间主题；少量强度来自通用奥术控制法术，而不是领域专属机制本身。 |
 | 结构成熟度 | A+ | 制造虚空、延长施法触及、交换位置及末阶交换后压缩动作，让“谁站在何处”逐步成为团队资源。引导与施法资格仍要各自支付。 |
 
-[Create Void、Planar Reach、Spatial Exchange、Supreme Switching](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Astral%20Domain%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
+[Create Void、Planar Reach、Spatial Exchange、Supreme Switching](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Astral%20Domain%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -21,9 +21,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025SubclassesUpdate 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
+印本按 XUA2025SubclassesUpdate 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（9 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -168,7 +168,7 @@ Tier 2 中，5级 `额外攻击`让骁骑士可以给多个近战目标施压。
 | 主题与能力关联度 | A | 机制几乎都直接表达“挡在队友前方、逼敌人尊重防线”的骁骑士身份。 |
 | 结构成熟度 | S- | 标记敌人、以反应护卫、在其离阵时停速，最后扩充机会攻击，骑乘或步战都能执行核心。狭窄近战阵地是换取稳定防线的条件。 |
 
-[Born to the Saddle、Unwavering Mark、Warding Maneuver、Hold the Line、Vigilant Defender](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) [原稿证据](%E9%AA%81%E9%AA%91%E5%A3%AB%EF%BC%88UA%EF%BC%89.md)
+[Born to the Saddle、Unwavering Mark、Warding Maneuver、Hold the Line、Vigilant Defender](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) [原稿证据](%E9%AA%81%E9%AA%91%E5%A3%AB%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

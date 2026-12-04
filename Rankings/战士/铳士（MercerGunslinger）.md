@@ -20,13 +20,13 @@ Mercer枪手是战士子职。它用同一本规则里的勇气、故障与装�
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 MercerGunslinger 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
+印本按 MercerGunslinger 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
 
-本篇核对的资料见 [Matthew Mercer; Gunslinger.json（13 处条目）](../../5etools-homebrew/subclass/Matthew%20Mercer%3B%20Gunslinger.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [Matthew Mercer; Gunslinger.json（13 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/subclass/Matthew%20Mercer%3B%20Gunslinger.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-这是 D&D Beyond 的 Mercer 战士子职，不同于瓦尔达铳士本职。花勇气的特技射击在掷攻击前声明，原表的故障、修复与装填继续消耗游戏内行动。 [Adept Marksman、Gunsmith、Quickdraw、Rapid Repair、Lightning Reload、Vicious Intent、Hemorrhaging Critical](../../5etools-homebrew/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
+这是 D&D Beyond 的 Mercer 战士子职，不同于瓦尔达铳士本职。花勇气的特技射击在掷攻击前声明，原表的故障、修复与装填继续消耗游戏内行动。 [Adept Marksman、Gunsmith、Quickdraw、Rapid Repair、Lightning Reload、Vicious Intent、Hemorrhaging Critical](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
 
 ## DPR计算差异
 
@@ -155,7 +155,7 @@ Mercer枪手是战士子职。它用同一本规则里的勇气、故障与装�
 | 主题与能力关联度 | A+ | 为一击先押勇气、迅速拔换、紧急抢修或持续输出，通常决策正体现不稳定技术下的枪手。 |
 | 结构成熟度 | A- | 特技选项持续增加，装填与危急修复解决前段实际瓶颈。部分升级只为归还常规战士本已拥有的攻击节奏。 |
 
-[Adept Marksman、Gunsmith、Quickdraw、Rapid Repair、Lightning Reload、Vicious Intent、Hemorrhaging Critical](../../5etools-homebrew/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
+[Adept Marksman、Gunsmith、Quickdraw、Rapid Repair、Lightning Reload、Vicious Intent、Hemorrhaging Critical](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/subclass/Matthew%20Mercer%3B%20Gunslinger.json)
 
 ## 开放改进问题
 

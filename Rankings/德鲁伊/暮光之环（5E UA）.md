@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 UADruid 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Druid.json)
+印本按 UADruid 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Druid.json)
 
-本篇核对的资料见 [Unearthed Arcana - Druid.json（2 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Druid.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Druid.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Druid.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -189,7 +189,7 @@
 | 主题与能力关联度 | A- | 追加黯蚀、击杀回血、死者交谈、死亡豁免光环和以太化都服务“死亡阈限”主题；扣分点在于最强战斗循环仍是通用法术增伤，而非更完整的生死循环或反亡灵专属机制。 |
 | 结构成熟度 | A- | 收割之镰用同一生命能量包处理伤害与符合条件的击杀治疗，后段问亡、守阈和以太旅行则另有职责。任务需要不同时，后两层不直接深化原有镰池。 |
 
-[Harvest's Scythe、Speech Beyond the Grave、Watcher at the Threshold、Paths of the Dead](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Druid.json) [原稿证据](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)
+[Harvest's Scythe、Speech Beyond the Grave、Watcher at the Threshold、Paths of the Dead](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Druid.json) [原稿证据](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

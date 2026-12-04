@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-布鲁赫以血点换取战斗狂热、加速与徒手攻势，失控时压住心兽更费血。力量提升和情绪影响各有适用场合；几个身体强化要为自己的启动留出附赠动作。 [Brujah Bane、Fighting Fury、Fearsome、Fleetness、Burning Wrath、Rouse Emotions、Puissant Might](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+布鲁赫以血点换取战斗狂热、加速与徒手攻势，失控时压住心兽更费血。力量提升和情绪影响各有适用场合；几个身体强化要为自己的启动留出附赠动作。 [Brujah Bane、Fighting Fury、Fearsome、Fleetness、Burning Wrath、Rouse Emotions、Puissant Might](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -169,7 +169,7 @@
 | 主题与能力关联度 | A+ | 昂贵的克制与即时的力量奖励让玩家亲自面对冲动，后期又能把激昂情绪传给他人。早期反抗什么更多凭剧情落实。 |
 | 结构成熟度 | A | 近战强化逐渐延伸到机动、威嚇和影响人群。几个增益争用血点与附赠动作但能分别用于不同战况，并未使本职进食失效。 |
 
-[Brujah Bane、Fighting Fury、Fearsome、Fleetness、Burning Wrath、Rouse Emotions、Puissant Might](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Brujah Bane、Fighting Fury、Fearsome、Fleetness、Burning Wrath、Rouse Emotions、Puissant Might](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

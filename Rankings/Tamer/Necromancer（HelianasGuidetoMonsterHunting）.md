@@ -22,9 +22,9 @@
 
 本职底盘见[Tamer](README.md)。下文按同环境的完整角色比较。
 
-印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
+印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
 
 ## 概览
 

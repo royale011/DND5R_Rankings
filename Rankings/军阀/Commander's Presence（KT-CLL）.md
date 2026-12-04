@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 87 页，规则条目为 `/subclass/14`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 87 页，规则条目为 `/subclass/14`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-指挥官在未受突袭的先攻时整队，借战场上的救援命令扶起近邻。高阶能趁救援靠近倒下的同伴；壁垒只在本人也对同一效应成功豁免时帮助队友。 [Form Up!、Keen Pointer、On Your Feet!、Bulwark、No One Left Behind!](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+指挥官在未受突袭的先攻时整队，借战场上的救援命令扶起近邻。高阶能趁救援靠近倒下的同伴；壁垒只在本人也对同一效应成功豁免时帮助队友。 [Form Up!、Keen Pointer、On Your Feet!、Bulwark、No One Left Behind!](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -183,7 +183,7 @@
 | 主题与能力关联度 | S | 先布阵、指出突破口、撑住同一波打击并带回掉队者，让同伴留下来继续作战就是玩家的通常打法。 |
 | 结构成熟度 | S- | 起初只能扶起脚边盟友，终阶把接近、本人承伤与救起接成完整行动。中阶近邻武器附伤偏向本人，与命令线的关系较松。 |
 
-[Form Up!、Keen Pointer、On Your Feet!、Bulwark、No One Left Behind!](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Form Up!、Keen Pointer、On Your Feet!、Bulwark、No One Left Behind!](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

@@ -21,13 +21,13 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 LoRDToB 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+印本按 LoRDToB 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
-本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-比尔吉沃特浪客在固定射击形式上自行选择书内升级；长休更换升级的能力十五级才到。十级借回气得到防护和移动，终阶区域爆发另外花附赠动作。 [Gunfighter Form、Weapon of Choice、Cunning Shot、Grin and Bear It、Right Gun for the Job、Light 'Em Up](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+比尔吉沃特浪客在固定射击形式上自行选择书内升级；长休更换升级的能力十五级才到。十级借回气得到防护和移动，终阶区域爆发另外花附赠动作。 [Gunfighter Form、Weapon of Choice、Cunning Shot、Grin and Bear It、Right Gun for the Job、Light 'Em Up](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## DPR计算差异
 
@@ -165,7 +165,7 @@
 | 主题与能力关联度 | A+ | 先靠诡辩接近，再用事前选好的装置对付特定敌阵；变更装备的计划是真实准备成本。 |
 | 结构成熟度 | A- | 分型—升级—后期换装的成长能运行，回气与爆发补上急救和范围职责。灵活换装延至十五级，让中段选择错误不易修正。 |
 
-[Gunfighter Form、Weapon of Choice、Cunning Shot、Grin and Bear It、Right Gun for the Job、Light 'Em Up](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+[Gunfighter Form、Weapon of Choice、Cunning Shot、Grin and Bear It、Right Gun for the Job、Light 'Em Up](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## 开放改进问题
 

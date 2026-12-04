@@ -23,9 +23,9 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/10`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -39,7 +39,7 @@
 
 量析法师是Strixhaven Wizard里最接近“高影响奥术学派”的路线：它给法师新的法术答案、一次随施法挂载的d6概率干预、反应传送、体质豁免压制和高阶常见武器伤害抗性。它的强度不是简单伤害，而是把敌我位置、攻击/豁免数学、地形控制和队伍保护揉进法师原本已经很强的控制体系。
 
-它仍不是S+或EX。`函数概率`要求有槽且“以生物为目标”的法术，不能挂在所有区域控制上；`速度转移`吃反应、PB次数、30尺范围和魅力豁免；`空值方程`吃PB次数、先造成伤害和体质豁免；扩表对法师是免费入书与准备选项，而不是已知法术职业那种直接大幅扩容。它强到进入S线，但仍在法师既有生态内优化，而非像学识掌控、时间魔法或顶层幻术那样改写规则边界。
+`函数概率`要求有槽且“以生物为目标”的法术，不能挂在所有区域控制上；`速度转移`吃反应、PB次数、30尺范围和魅力豁免；`空值方程`吃PB次数、先造成伤害和体质豁免；扩表对法师是免费入书与准备选项，而不是已知法术职业那种直接大幅扩容。它能够在相应场景中稳定发挥，但仍在法师既有生态内优化，而非像学识掌控、时间魔法或顶层幻术那样改写规则边界。
 
 ## DPR计算差异
 

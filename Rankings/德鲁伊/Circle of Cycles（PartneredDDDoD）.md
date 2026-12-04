@@ -21,13 +21,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 PartneredDDDoD 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+印本按 PartneredDDDoD 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
-本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（2 处条目）](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-轮回结社从兽形祖先或后代借来适应特征，能以反应警告听懂自己的盟友。深度休眠至少一天，延长演化需要实际维持专注。 [Adaptive Wild Shape、Glimpse Future、Deep Hibernation、Improved Evolution/Devolution、Guided Evolution、Future Sight](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+轮回结社从兽形祖先或后代借来适应特征，能以反应警告听懂自己的盟友。深度休眠至少一天，延长演化需要实际维持专注。 [Adaptive Wild Shape、Glimpse Future、Deep Hibernation、Improved Evolution/Devolution、Guided Evolution、Future Sight](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | A+ | 兽形适应、预警和以时间改变生物，都是有具体结果的时间知识；单纯增强敏捷豁免的表达较通用。 |
 | 结构成熟度 | A- | 预知和演化各自升级并能运行。深眠和宇宙事件另起场景，缺乏长跨度时与日常循环联系较疏。 |
 
-[Adaptive Wild Shape、Glimpse Future、Deep Hibernation、Improved Evolution/Devolution、Guided Evolution、Future Sight](../../5etools-homebrew/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
+[Adaptive Wild Shape、Glimpse Future、Deep Hibernation、Improved Evolution/Devolution、Guided Evolution、Future Sight](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
 ## 开放改进问题
 

@@ -22,13 +22,13 @@
 
 本职底盘见[法师](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-骨术师必须看见有骨骼的合格目标，先经力量豁免才可操控其行动。十四级延长控制并削弱对盟友出手的保护，但目标每回合末仍可再豁免，本人仍须维持这项专注。 [Anatomical Expert、Brittle Bone Armor、Bone Puppetry、Skeletal Mastery、Improved Bone Puppetry](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+骨术师必须看见有骨骼的合格目标，先经力量豁免才可操控其行动。十四级延长控制并削弱对盟友出手的保护，但目标每回合末仍可再豁免，本人仍须维持这项专注。 [Anatomical Expert、Brittle Bone Armor、Bone Puppetry、Skeletal Mastery、Improved Bone Puppetry](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | S- | 研究骨骼能影响跟踪与诊察、个人防护、改貌和支配，最常见的战术也能表现学派对象。 |
 | 结构成熟度 | A | 先有自保再有短控，随后个人重塑与延长控敌都能兑现。高阶控制的硬边界很强，而对无骨目标另一条进攻结构相对有限。 |
 
-[Anatomical Expert、Brittle Bone Armor、Bone Puppetry、Skeletal Mastery、Improved Bone Puppetry](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Anatomical Expert、Brittle Bone Armor、Bone Puppetry、Skeletal Mastery、Improved Bone Puppetry](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

@@ -23,9 +23,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 64 页，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 64 页，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -195,7 +195,7 @@ College of Adventurers是“把其他职业的代表性能力做成天赋包”�
 | 主题与能力关联度 | A | 机制确实在表达“把队伍职业经验汇聚到自己身上”；只是实战中最优解常会收束到`Wizard`等少数高强度模块，主题的多职业宽度容易被优化压力压窄。 |
 | 结构成熟度 | B | 组织小队与借职业天赋有清楚骨架；把游吟职业接入不同法表、祈唤和超魔后，部分特征还按原职业等级结算，并非每个借来接口都完整。 |
 
-[Party Planner、Talented Adventurer、Well-Rounded、Improvisational Talent](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](College%20of%20Adventurers%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Party Planner、Talented Adventurer、Well-Rounded、Improvisational Talent](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](College%20of%20Adventurers%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

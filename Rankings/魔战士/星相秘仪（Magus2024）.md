@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-星相秘仪把一次长休记录的预兆骰用于掷前替换，又能在六十尺内的实际 D20 检定之后耗环位增减结果。封定命运处理已经具有优劣势的一次掷骰。 [Starlit Sight、Celestial Clockwork Control、Seal Fate、Starfinder](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+星相秘仪把一次长休记录的预兆骰用于掷前替换，又能在六十尺内的实际 D20 检定之后耗环位增减结果。封定命运处理已经具有优劣势的一次掷骰。 [Starlit Sight、Celestial Clockwork Control、Seal Fate、Starfinder](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -167,7 +167,7 @@
 | 主题与能力关联度 | S | 长休先看到某个未来，临场再决定接受、偏移或放大结果，三种命运操作都要求玩家亲自择时。 |
 | 结构成熟度 | A+ | 替换骰、修正数值和扩展已有优劣势互补，高级增加可用频率。几个反应窗口紧邻但并非同一付款，仍需依次辨清。 |
 
-[Starlit Sight、Celestial Clockwork Control、Seal Fate、Starfinder](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Starlit Sight、Celestial Clockwork Control、Seal Fate、Starfinder](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

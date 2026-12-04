@@ -22,9 +22,9 @@
 
 本职底盘见[伏击游侠（试验底盘）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0%E6%9C%AC%E8%81%8C%EF%BC%885E%20UA%EF%BC%89.md)。下文按同环境的完整角色比较。
 
-印本按 UARanger 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json)
+印本按 UARanger 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json)
 
-本篇核对的资料见 [Unearthed Arcana - Ranger.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json)。
+本篇核对的资料见 [Unearthed Arcana - Ranger.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json)。
 
 ## 队伍定位调整
 

@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 93 页，规则条目为 `/subclass/29`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 93 页，规则条目为 `/subclass/29`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-群猎领袖需要准备时间才能把观察转成集体潜行优势。用指挥骰施展行动无踪会占专注，高阶藏匿与移动攻击在保持遮蔽时取得额外价值。 [Concealed Approach、Nature's Gift、Shroud of Nature、Trackless Trails、Fleeting Strikers、Ghosts of the Wild、Warlord of the Wilds](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+群猎领袖需要准备时间才能把观察转成集体潜行优势。用指挥骰施展行动无踪会占专注，高阶藏匿与移动攻击在保持遮蔽时取得额外价值。 [Concealed Approach、Nature's Gift、Shroud of Nature、Trackless Trails、Fleeting Strikers、Ghosts of the Wild、Warlord of the Wilds](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -179,7 +179,7 @@
 | 主题与能力关联度 | S | 行动无踪让整队潜入，游击附伤鼓励持续换位，高阶又能指挥同伴消失。玩家选择接战位置本身就在完成群猎。 |
 | 结构成熟度 | A+ | 同一条侦察—接近—突袭线得到数次深化；十五阶的额外藏匿依系于维持一道具名法术，脱离该状态时高阶连接会变窄。 |
 
-[Concealed Approach、Nature's Gift、Shroud of Nature、Trackless Trails、Fleeting Strikers、Ghosts of the Wild、Warlord of the Wilds](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Concealed Approach、Nature's Gift、Shroud of Nature、Trackless Trails、Fleeting Strikers、Ghosts of the Wild、Warlord of the Wilds](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

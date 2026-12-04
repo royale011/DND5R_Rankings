@@ -25,13 +25,13 @@
 
 这份五级 UA 把伏击写成先攻时的特殊回合。能提早攻击或躲藏是核心优势；受突袭时改为避免突袭，不能额外保留这个回合。
 
-印本按 UARanger 识别，第 2 页，规则条目为 `/class/0`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json)
+印本按 UARanger 识别，第 2 页，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json)
 
-本篇核对的资料见 [Unearthed Arcana - Ranger.json](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json)。
+本篇核对的资料见 [Unearthed Arcana - Ranger.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json)。
 
 ## 职业定位、增量与代价
 
-2015试测仅公开1–5级。未受突袭时先行动一次，只准攻击或躲藏，随后仍按正常先攻行动；原本会受突袭时改为不受突袭、同时失去这额外回合。 [Ambuscade、Skirmisher's Stealth、Spirit Path](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json) [Natural Explorer、Extra Attack](../../5etools-src/data/class/class-ranger.json)
+2015试测仅公开1–5级。未受突袭时先行动一次，只准攻击或躲藏，随后仍按正常先攻行动；原本会受突袭时改为不受突袭、同时失去这额外回合。 [Ambuscade、Skirmisher's Stealth、Spirit Path](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json) [Natural Explorer、Extra Attack](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-ranger.json)
 
 ## DPR计算摘要
 
@@ -153,7 +153,7 @@
 | 主题与能力关联度 | A+ | 先决定藏身或出手，再按正常先攻战斗，侦察是否发现危险直接改变玩家获得的行动。 |
 | 结构成熟度 | A- | 已发表的五级里，先行回合、隐匿和多击都能合法衔接。起点的额外回合在低阶极集中，只能就已发表阶段判断成长。 |
 
-[Ambuscade、Skirmisher's Stealth、Spirit Path](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%20-%20Ranger.json) [Natural Explorer、Extra Attack](../../5etools-src/data/class/class-ranger.json)
+[Ambuscade、Skirmisher's Stealth、Spirit Path](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%20-%20Ranger.json) [Natural Explorer、Extra Attack](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-ranger.json)
 
 ## 开放改进问题
 
@@ -165,7 +165,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.599 · P0.0（低于下沿 0.953 分，公开 P13.7） | [伏击游侠-追猎者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E8%BF%BD%E7%8C%8E%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 三级附赠选择自己或可见生物。下次武器攻击命中才结算额外斩击，不能让被选者的每次攻击都加同一包伤害。 五种冒险日对两队的计权贡献为 +3.337 个百分点，比同环境本职高 1.106。 |
 | T1 | 37.993 · P0.0（低于下沿 1.560 分，公开 P11.4） | [伏击游侠-探索者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E6%8E%A2%E7%B4%A2%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 三级用附赠动作指认一名可见生物，至自己下回合结束前对它的所有攻击具有优势。分散攻击或目标提前退场会缩小覆盖。 五种冒险日对两队的计权贡献为 +2.927 个百分点，比同环境本职高 0.696。 |
@@ -173,7 +173,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.490 · P0.0（低于下沿 2.387 分，公开 P7.6） | [伏击游侠-追猎者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E8%BF%BD%E7%8C%8E%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 五级是唯一的 T2 样本；额外攻击提供另一种命中尝试，若上一击已经兑现灵牙，第二击就没有第二份附伤。 个人伤害对两队的计权贡献为 +0.893 个百分点，比同环境本职高 0.321。 |
 | T2 | 42.357 · P0.0（低于下沿 2.520 分，公开 P7.2） | [伏击游侠-探索者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E6%8E%A2%E7%B4%A2%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 本阶只有五级。额外攻击加大自己利用窗口的机会，但已有稳定优势的盟友不会再得到第二份同种优势。 五种冒险日对两队的计权贡献为 +6.497 个百分点，比同环境本职高 0.383。 |
@@ -183,7 +183,7 @@
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 38.599 · P0.0（低于下沿 0.953 分，公开 P13.7） | [伏击游侠-追猎者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E8%BF%BD%E7%8C%8E%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 三级附赠选择自己或可见生物。下次武器攻击命中才结算额外斩击，不能让被选者的每次攻击都加同一包伤害。 五种冒险日对两队的计权贡献为 +3.337 个百分点，比同环境本职高 1.106。 |
 | T1 | 37.993 · P0.0（低于下沿 1.560 分，公开 P11.4） | [伏击游侠-探索者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E6%8E%A2%E7%B4%A2%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 三级用附赠动作指认一名可见生物，至自己下回合结束前对它的所有攻击具有优势。分散攻击或目标提前退场会缩小覆盖。 五种冒险日对两队的计权贡献为 +2.927 个百分点，比同环境本职高 0.696。 |
@@ -191,7 +191,7 @@
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.490 · P0.0（低于下沿 2.387 分，公开 P7.6） | [伏击游侠-追猎者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E8%BF%BD%E7%8C%8E%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 五级是唯一的 T2 样本；额外攻击提供另一种命中尝试，若上一击已经兑现灵牙，第二击就没有第二份附伤。 个人伤害对两队的计权贡献为 +0.893 个百分点，比同环境本职高 0.321。 |
 | T2 | 42.357 · P0.0（低于下沿 2.520 分，公开 P7.2） | [伏击游侠-探索者（5E UA）](%E4%BC%8F%E5%87%BB%E6%B8%B8%E4%BE%A0-%E6%8E%A2%E7%B4%A2%E8%80%85%EF%BC%885E%20UA%EF%BC%89.md) | 本阶只有五级。额外攻击加大自己利用窗口的机会，但已有稳定优势的盟友不会再得到第二份同种优势。 五种冒险日对两队的计权贡献为 +6.497 个百分点，比同环境本职高 0.383。 |

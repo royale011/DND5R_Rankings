@@ -21,13 +21,13 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 LoRDToB 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+印本按 LoRDToB 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
-本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
 
 ## 职业定位、增量与代价
 
-深渊道途狂暴时能附赠拖拽敌人，陆上也可水遁传送并在前后攻击一次。水遁占整项动作，能攻击一次不等于取得完整攻击动作。 [Dredge Line、Gift of the Drowned Ones、Ghostwater Dive、Manifestations of the Deep、Depth Charge](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+深渊道途狂暴时能附赠拖拽敌人，陆上也可水遁传送并在前后攻击一次。水遁占整项动作，能攻击一次不等于取得完整攻击动作。 [Dredge Line、Gift of the Drowned Ones、Ghostwater Dive、Manifestations of the Deep、Depth Charge](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## DPR计算差异
 
@@ -165,7 +165,7 @@
 | 主题与能力关联度 | S- | 把人拖向自己或化水出现在敌后，玩家能通过移动方式表现潮汐与巨海兽，而不必等待整场水战。 |
 | 结构成熟度 | A+ | 水下生存、主动控位、可替换的深海变异和强化水遁的终点自然递进；钩索与水遁分别花不同动作，仍留选择。 |
 
-[Dredge Line、Gift of the Drowned Ones、Ghostwater Dive、Manifestations of the Deep、Depth Charge](../../5etools-homebrew/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
+[Dredge Line、Gift of the Drowned Ones、Ghostwater Dive、Manifestations of the Deep、Depth Charge](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 ## 开放改进问题
 

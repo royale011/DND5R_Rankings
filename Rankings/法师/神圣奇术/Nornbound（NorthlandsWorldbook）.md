@@ -22,13 +22,13 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Kobold Press; Northlands Worldbook.json（2 处条目）](../../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-法师3级先给队伍拨动命运，6级获得预存的两枚命运骰，10级接上双目标生命转移，14级已能施加敌方的持续不利。保命与反制也会争用同一次反应。 [Tailor the Skein、Plucking at Threads、Intertwined Fate、Skein Weaver](../../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) [神圣奇术规则（by 落雨随枫）](README.md)
+法师3级先给队伍拨动命运，6级获得预存的两枚命运骰，10级接上双目标生命转移，14级已能施加敌方的持续不利。保命与反制也会争用同一次反应。 [Tailor the Skein、Plucking at Threads、Intertwined Fate、Skein Weaver](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | S- | 从保住一名盟友的结果到同时改变两方处境，核心决定都在“谁的命运值得干预”。 |
 | 结构成熟度 | A+ | 3／6／10／14级逐次接上团队、个人和双目标层，早期没有预存骰仍能独立援护。反应竞争在法师底盘上比牧师更经常。 |
 
-[Tailor the Skein、Plucking at Threads、Intertwined Fate、Skein Weaver](../../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) [神圣奇术规则（by 落雨随枫）](README.md)
+[Tailor the Skein、Plucking at Threads、Intertwined Fate、Skein Weaver](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) [神圣奇术规则（by 落雨随枫）](README.md)
 
 ## 开放改进问题
 

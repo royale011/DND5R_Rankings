@@ -23,9 +23,9 @@ UA狙击手把附赠动作、可见射程和指定目标绑在一起。多攻和
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAFighter 识别，第 3 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Fighter.json)
+印本按 UAFighter 识别，第 3 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter.json)
 
-本篇核对的资料见 [Unearthed Arcana - Fighter.json（7 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Fighter.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Unearthed Arcana - Fighter.json（7 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -181,7 +181,7 @@ UA狙击手把附赠动作、可见射程和指定目标绑在一起。多攻和
 | 主题与能力关联度 | A | 玩家实际会寻找射线、瞄准关键目标、无视掩护并在首轮倾泻攻击；机制基本没有偏离狙击手主题。 |
 | 结构成熟度 | B+ | 低阶瞄准和近距离射击消除不同射手困境，末段快速射击却与起手瞄准争同一附赠；首轮额外攻击与动作如潮亦需确认计量窗口。 |
 
-[Steady Aim、Close-Quarters Shooting、Rapid Strike、Snap Shot](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Fighter.json) [原稿证据](%E7%8B%99%E5%87%BB%E6%89%8B%EF%BC%885E%20UA%EF%BC%89.md)
+[Steady Aim、Close-Quarters Shooting、Rapid Strike、Snap Shot](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter.json) [原稿证据](%E7%8B%99%E5%87%BB%E6%89%8B%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

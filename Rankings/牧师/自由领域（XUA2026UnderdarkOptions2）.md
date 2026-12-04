@@ -21,13 +21,13 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026UnderdarkOptions2 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+印本按 XUA2026UnderdarkOptions2 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-自由牧师用魔法动作解除范围内盟友选定的一种不利状态，各人可另付反应脱离。自身不穿甲时有另一套基础AC，后续豁免训练与光环机动继续处理通行障碍。 [Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+自由牧师用魔法动作解除范围内盟友选定的一种不利状态，各人可另付反应脱离。自身不穿甲时有另一套基础AC，后续豁免训练与光环机动继续处理通行障碍。 [Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
 ## DPR计算差异
 
@@ -174,7 +174,7 @@
 | 主题与能力关联度 | S | 被救者自己决定解除哪项状态、是否立刻移动，保护自由意志在桌面上成为获得选择权的实际操作。 |
 | 结构成熟度 | A+ | 自己无甲机动、全队脱困、个人通行和高阶机动光环各有层次。地形顺畅时后两者略有重合。 |
 
-[Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+[Invoke Liberty、Unencumbered Grace、Unstoppable、Avatar of Freedom](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
 ## 开放改进问题
 

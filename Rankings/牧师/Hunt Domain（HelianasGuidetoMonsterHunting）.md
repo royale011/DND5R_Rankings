@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
+印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -197,7 +197,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | 主题与能力关联度 | A- | 实战会围绕找出猎物、标记目标、组织队友撤离/围攻和控制追逐距离展开；扣分是牧师最强回合仍常常是通用专注法术，武器猎杀轴只是副线。 |
 | 结构成熟度 | A- | 标记、读猎物、号召围攻与追猎仪式都围绕同一目标。队友响应和本人武器命中各有前提，在缺多击的牧师身上武器一段相对难接。 |
 
-[Channel Divinity: Honed Instincts、Mark Prey、Pack Hunter、Rite of the Hunt](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](Hunt%20Domain%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
+[Channel Divinity: Honed Instincts、Mark Prey、Pack Hunter、Rite of the Hunt](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](Hunt%20Domain%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -22,9 +22,9 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 62 页，规则条目为 `/subclass/25`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 62 页，规则条目为 `/subclass/25`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
 
 ## 队伍定位摘要
 
@@ -176,7 +176,7 @@ Path of the Wrathful Dead是一个“亡魂情绪/幽影狂暴”型野蛮人。
 | 主题与能力关联度 | A | 机制基本都围绕亡魂、死亡方式、濒死抗拒和情绪执念展开，实际玩法也会表现为幽影穿行、死亡灵光和怨念控制；只有`Hate`的19-20重击稍微更像通用武斗强化。 |
 | 结构成熟度 | B+ | 亡魂狂暴和死亡后的回归都有清楚职责，但中阶每次狂暴启动的持续效果缺少可靠结束点，末阶专用恐惧状态又须额外约定。 |
 
-[Rage of the Dead、Dark Doom Revisited、Death Is but a Door、Powered by Pathos](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Wrathful%20Dead%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Rage of the Dead、Dark Doom Revisited、Death Is but a Door、Powered by Pathos](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Path%20of%20the%20Wrathful%20Dead%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

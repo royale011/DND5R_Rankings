@@ -22,9 +22,9 @@
 
 本职底盘见[灵能使](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2025PsionUpdate 识别，第 10 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
+印本按 XUA2025PsionUpdate 识别，第 10 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json（2 处条目）](../../5etools-unearthed-arcana/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -39,7 +39,7 @@
 
 3 级 `信号干扰`是很干净的防御反应：看到生物命中时掷 `灵能骰`并降低命中值，而且只有在确实让攻击失手时才消耗。它不如 `护盾术`那样保护自己一整轮，但能保护队友，也不会浪费资源。6 级 `强韧心智`在自身回合开始用 `灵能骰`进入模式，提供精神伤害抗性，并把骰值加入智力、感知或魅力豁免；这是传心师最符合主题的防线。6 级 `思维潜能`把心灵感应范围扩到 60 尺，并让灵能使戏法伤害加智力，保证无槽回合不空转。
 
-10 级 `心灵援助`是传心师真正进入 A+ 的理由。它能用反应把自己或心灵感应范围内可见生物失败的属性检定、失手的攻击补回成功，并且同样只在成功改写结果时消耗骰子。它覆盖战斗命中、关键技能和部分探索节点，但仍吃反应、可见目标、范围与骰资源。14 级 `扰乱心智`用 4 枚 `灵能骰`无槽施放强化 `困惑术`，范围扩大到 30 尺，并可让友方自动成功；受术生物回合开始时由你直接选择行为结果，而不是让骰子随机决定。这个特性强，但高阶常见的心灵免疫、传奇抗力、高感知豁免和“困惑不是硬定身”的问题仍然存在。
+10级的心灵援助扩大了反应的用途。它能用反应把自己或心灵感应范围内可见生物失败的属性检定、失手的攻击补回成功，并且同样只在成功改写结果时消耗骰子。它覆盖战斗命中、关键技能和部分探索节点，但仍吃反应、可见目标、范围与骰资源。14 级 `扰乱心智`用 4 枚 `灵能骰`无槽施放强化 `困惑术`，范围扩大到 30 尺，并可让友方自动成功；受术生物回合开始时由你直接选择行为结果，而不是让骰子随机决定。这个特性强，但高阶常见的心灵免疫、传奇抗力、高感知豁免和“困惑不是硬定身”的问题仍然存在。
 
 ## DPR计算差异
 

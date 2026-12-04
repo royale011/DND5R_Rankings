@@ -24,9 +24,9 @@
 
 本职底盘见[Champion](README.md)。下文按同环境的完整角色比较。
 
-印本按 TLotRR 识别，第 50 页，规则条目为 `/subclass/9`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 50 页，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 概览
 
@@ -144,7 +144,7 @@ Slayer 是《The Lord of the Rings Roleplaying》中 Champion 的 Way 子职。�
 | 主题与能力关联度 | A | 能力全部推动“冲上去硬吃伤害并砍倒敌人”的玩法。 |
 | 结构成熟度 | A- | 战狂一次开启就供应进攻与物理抗性，随后钢铁意志补生存。倒是其暴露代价也被同次获得的抗性抵消一部分，攻防取舍偏向同一个按钮。 |
 
-[Battle-Fury、Sterner Than Steel、War-Hardened](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Slayer%EF%BC%88TLotRR%EF%BC%89.md)
+[Battle-Fury、Sterner Than Steel、War-Hardened](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json) [原稿证据](Slayer%EF%BC%88TLotRR%EF%BC%89.md)
 
 ## 开放改进问题
 

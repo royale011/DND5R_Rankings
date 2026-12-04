@@ -24,9 +24,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 149 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 149 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -205,7 +205,7 @@
 | 主题与能力关联度 | A | 每项能力都服务“拿魔杖出手、气势压人、决斗控场”的主题；少量扣分来自`罩着你`更像泛用支援补丁，而非魔杖决斗本身的核心表达。 |
 | 结构成熟度 | A- | 魔杖戏法提供主动作，激励在加伤和保护同伴间分配，高阶声势追加恐慌。前段谈话与交战的衔接吃场景，兑现并不总和戏法射击同步。 |
 
-[At Your Fingertips、Wandslinger's Presence、Got Your Back、Ain't Big Enough for the Both of Us](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](College%20of%20Wands%EF%BC%88FoEQuickstone%EF%BC%89.md)
+[At Your Fingertips、Wandslinger's Presence、Got Your Back、Ain't Big Enough for the Both of Us](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) [原稿证据](College%20of%20Wands%EF%BC%88FoEQuickstone%EF%BC%89.md)
 
 ## 开放改进问题
 

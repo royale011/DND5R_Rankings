@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 69 页，规则条目为 `/subclass/28`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 69 页，规则条目为 `/subclass/28`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -193,7 +193,7 @@ Purification Domain是火焰净化、单体烙印压豁免和疾病/变形防护
 | 主题与能力关联度 | A- | 实际玩法确实围绕烙印、火焰、病变防护和灼烧式复原展开；扣分是最强战术会把“净化”压缩成单体易伤/豁免劣势输出窗口。 |
 | 结构成熟度 | A- | 污秽烙印先指定敌人，再由净化火与近战兑现，腐化防护另给守位。烙印所需的命中、火伤和实际抗免交互使整条进攻较难换目标。 |
 
-[Cleanse with Fire、Unclean Brand、Ward Against Corruption、Sear Imperfections](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Purification%20Domain%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Cleanse with Fire、Unclean Brand、Ward Against Corruption、Sear Imperfections](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Purification%20Domain%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

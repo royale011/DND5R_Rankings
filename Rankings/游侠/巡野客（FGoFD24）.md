@@ -20,13 +20,13 @@
 
 本职底盘见[游侠](README.md)。下文按同环境的完整角色比较。
 
-印本按 FGoFD24 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+印本按 FGoFD24 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
-本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（8 处条目）](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-田野研究员能以感知加值协助智力调查，也能花反应支援相邻同伴的一次攻击或技能检定。把动物法术扩到植物或龙时，须限于正文列举的法术。 [Case Study、Research Skills、Research Team、Hands-on Analysis、Floral Collaboration](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+田野研究员能以感知加值协助智力调查，也能花反应支援相邻同伴的一次攻击或技能检定。把动物法术扩到植物或龙时，须限于正文列举的法术。 [Case Study、Research Skills、Research Team、Hands-on Analysis、Floral Collaboration](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## DPR计算差异
 
@@ -166,7 +166,7 @@
 | 主题与能力关联度 | A+ | 调查靠观察，协作须实地靠近，驯服或召唤研究对象有前期学识作铺垫。 |
 | 结构成熟度 | A+ | 个人研究先建立，团队协作、法术类型拓展和末阶召龙逐级扩大应用。调查与支援相互独立，即使无龙仍能工作。 |
 
-[Case Study、Research Skills、Research Team、Hands-on Analysis、Floral Collaboration](../../5etools-homebrew/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
+[Case Study、Research Skills、Research Team、Hands-on Analysis、Floral Collaboration](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 ## 开放改进问题
 

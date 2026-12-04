@@ -24,9 +24,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 96 页，规则条目为 `/subclass/39`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 96 页，规则条目为 `/subclass/39`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -40,11 +40,11 @@ Wretched Bloodline Sorcery 是《Grim Hollow: Player's Guide - 2024》里的诅�
 
 同级的`Blood Ties`给`Detect Evil and Good`常备与免槽施放，并从精类、邪魔、不死中选择祖先诅咒来源。维持该法术专注时，所选类型对你的攻击劣势，且不能使你被附身、魅惑或恐慌。这个防线在对应战役很强，在普通遭遇中偏窄。`Wretched Curse`则从`Hulking`、`Nocturnal`、`Plaguebearer`中选择缺陷和补偿：额外生命/负重、120尺魔法与非魔法黑暗视觉、或中毒免疫和黯蚀抗性。三个选项都有真实代价，但`Nocturnal`和`Plaguebearer`的实战收益尤其明显。
 
-6级`Share the Burden`让你常备`Bestow Curse`，并可花3点术法点施放；这样施放时不需要专注，射程变成60尺。这是子职的主要跃迁：原本近战触及、专注、对术士来说准备压力较大的诅咒，变成可远程叠加在其他专注控制之外的单体压制。它仍然要动作、要目标未过感知豁免，且3点术法点不是小成本，但一旦命中，削弱豁免、攻击或行动的收益足以支撑S-线。
+6级`Share the Burden`让你常备`Bestow Curse`，并可花3点术法点施放；这样施放时不需要专注，射程变成60尺。这是子职的主要跃迁：原本近战触及、专注、对术士来说准备压力较大的诅咒，变成可远程叠加在其他专注控制之外的单体压制。它仍然要动作、要目标未过感知豁免，且3点术法点不是小成本，但一旦命中，削弱豁免、攻击或行动可以帮助同伴兑现后续效果。
 
 14级`Terrifying Visage`以附赠动作开启10分钟，1/长休。期间你能用魔法动作让30尺内可看见你的自选生物感知豁免，失败则恐慌到你下回合结束；同时按`Blood Ties`选择获得精类30尺附赠动作传送、邪魔寒冷/火焰抗性，或不死反应减伤半术士等级。这个特性主题很好，但强度不算爆炸：群体恐慌要持续投入动作，持续只有一轮；精类版本的机动最好，但会和`Bad Luck Charm`抢附赠动作；邪魔/不死版本更像防御补丁。
 
-18级`Vengeful Summons`允许用魔法动作和5点术法点召唤与诅咒来源匹配的仆从，持续10分钟，不需专注，且无需动作命令。可选生物包括精类路线的`Lamia`或`Troll`，邪魔路线的`Barbed Devil`、`Incubus`或`Succubus`，不死路线的`Ghost`或`Wraith`。它的优点是免专注、命令免费、可补控制/飞行/穿墙/魅惑等功能；缺点是单只召唤物的CR和终局敌人相比并不高，5点术法点成本也不轻。因此终局主要仍由XPHB术士的九环法术与`Wish`托底，召唤是有用增量而不是S+级新生态。
+18级`Vengeful Summons`允许用魔法动作和5点术法点召唤与诅咒来源匹配的仆从，持续10分钟，不需专注，且无需动作命令。可选生物包括精类路线的`Lamia`或`Troll`，邪魔路线的`Barbed Devil`、`Incubus`或`Succubus`，不死路线的`Ghost`或`Wraith`。它的优点是免专注、命令免费、可补控制/飞行/穿墙/魅惑等功能；缺点是单只召唤物的CR和终局敌人相比并不高，5点术法点成本也不轻。因此终局主要仍由XPHB术士的九环法术与`Wish`托底，召唤能补充行动，但仍由同一套施法资源供给。
 
 ## 来源与社区校准
 

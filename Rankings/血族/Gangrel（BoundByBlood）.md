@@ -22,13 +22,13 @@
 
 本职底盘见[血族](README.md)。下文按同环境的完整角色比较。
 
-印本按 BoundByBlood 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+印本按 BoundByBlood 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
 
 ## 职业定位、增量与代价
 
-冈格罗用远视、兽爪、与动物交流和形体变化追猎；野性外露会妨碍部分社交。九级减伤要预留反应，也没有替其消除火焰和光耀等明确弱点。 [Gangrel Bane、Gifts of the Beast、Feral Spirit、Gifts of Survival、Corporeal Mastery、Command the Beast](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+冈格罗用远视、兽爪、与动物交流和形体变化追猎；野性外露会妨碍部分社交。九级减伤要预留反应，也没有替其消除火焰和光耀等明确弱点。 [Gangrel Bane、Gifts of the Beast、Feral Spirit、Gifts of Survival、Corporeal Mastery、Command the Beast](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## DPR计算差异
 
@@ -162,7 +162,7 @@
 | 主题与能力关联度 | S- | 观察、对话、捕猎和变形都要求利用环境中的野兽，失控留下的兽态又直接影响与人相处。 |
 | 结构成熟度 | A+ | 感官和自卫从低阶一直深化到变身、驾驭其他野兽。控兽不是自身变形的前置，缺乏合适动物时仍可保住主要职责。 |
 
-[Gangrel Bane、Gifts of the Beast、Feral Spirit、Gifts of Survival、Corporeal Mastery、Command the Beast](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
+[Gangrel Bane、Gifts of the Beast、Feral Spirit、Gifts of Survival、Corporeal Mastery、Command the Beast](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 ## 开放改进问题
 

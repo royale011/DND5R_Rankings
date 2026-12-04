@@ -29,9 +29,9 @@
 
 中土信使的强项是送达。民俗知识、持久机动与可承担的差事使它能离开队伍办事，单体偷袭则补足途中遇战的低资源输出。
 
-印本按 TLotRR 识别，第 51 页，规则条目为 `/class/2`。[原始资料](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
+印本按 TLotRR 识别，第 51 页，规则条目为 `/class/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
-本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](../../5etools-homebrew/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
 
 ## 队伍定位摘要
 
@@ -200,14 +200,14 @@ Messenger 按第三方新基础职业口径评分，不因非WotC来源自动降
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.360 · P0.0（低于下沿 2.192 分，公开 P8.3） | [Counsellor（TLotRR）](Counsellor%EF%BC%88TLotRR%EF%BC%89.md) | 三级取得所选社交熟练并能附赠作魅力检定或稳定伤者；用帮助指引攻击时，目标可在三十尺内。 五种冒险日对两队的计权贡献为 +2.629 个百分点，比同环境本职低 0.005。 |
 | T1 | 37.357 · P0.0（低于下沿 2.196 分，公开 P8.1） | [Herald（TLotRR）](Herald%EF%BC%88TLotRR%EF%BC%89.md) | 三级中甲、盾和军用武器训练增加防御与打击方式，魅力还可提高本人先攻。选择战斗风格要与所用武器一致。 五种冒险日对两队的计权贡献为 +2.625 个百分点，比同环境本职低 0.009。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.500 · P0.0（低于下沿 2.378 分，公开 P7.8） | [Herald（TLotRR）](Herald%EF%BC%88TLotRR%EF%BC%89.md) | 七级额外攻击为单回合提供第二次命中机会，偷袭依旧按其次数限制。把同一信使派去送信或留在战区，得分来源会不同。 五种冒险日对两队的计权贡献为 +7.176 个百分点，比同环境本职高 1.108。 |
 | T2 | 41.025 · P0.0（低于下沿 3.853 分，公开 P3.0） | [Counsellor（TLotRR）](Counsellor%EF%BC%88TLotRR%EF%BC%89.md) | 七级谜语与洞悉优势帮助识人，议会互动阶段另有一次失败检定可重掷。把这一机会放进每次市集聊天会高估通用成绩。 独立岗位对两队的计权贡献为 +0.493 个百分点，比同环境本职低 0.027。 |
@@ -216,14 +216,14 @@ Messenger 按第三方新基础职业口径评分，不因非WotC来源自动降
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T1 | 37.360 · P0.0（低于下沿 2.192 分，公开 P8.3） | [Counsellor（TLotRR）](Counsellor%EF%BC%88TLotRR%EF%BC%89.md) | 三级取得所选社交熟练并能附赠作魅力检定或稳定伤者；用帮助指引攻击时，目标可在三十尺内。 五种冒险日对两队的计权贡献为 +2.629 个百分点，比同环境本职低 0.005。 |
 | T1 | 37.357 · P0.0（低于下沿 2.196 分，公开 P8.1） | [Herald（TLotRR）](Herald%EF%BC%88TLotRR%EF%BC%89.md) | 三级中甲、盾和军用武器训练增加防御与打击方式，魅力还可提高本人先攻。选择战斗风格要与所用武器一致。 五种冒险日对两队的计权贡献为 +2.625 个百分点，比同环境本职低 0.009。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合分 · 官方同阶 P | 子职或构筑 | 具体理由 |
+| 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
 | T2 | 42.500 · P0.0（低于下沿 2.378 分，公开 P7.8） | [Herald（TLotRR）](Herald%EF%BC%88TLotRR%EF%BC%89.md) | 七级额外攻击为单回合提供第二次命中机会，偷袭依旧按其次数限制。把同一信使派去送信或留在战区，得分来源会不同。 五种冒险日对两队的计权贡献为 +7.176 个百分点，比同环境本职高 1.108。 |
 | T2 | 41.025 · P0.0（低于下沿 3.853 分，公开 P3.0） | [Counsellor（TLotRR）](Counsellor%EF%BC%88TLotRR%EF%BC%89.md) | 七级谜语与洞悉优势帮助识人，议会互动阶段另有一次失败检定可重掷。把这一机会放进每次市集聊天会高估通用成绩。 独立岗位对两队的计权贡献为 +0.493 个百分点，比同环境本职低 0.027。 |

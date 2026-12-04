@@ -21,13 +21,13 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+印本按 ObojimaTalesYatamon 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
-本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（2 处条目）](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [1985 Games; Obojima - Tales from Yatamon.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-巫会宗主以每日借来一次不熟练技能或工具、或改学一门语言体现共享知识。交换已准备法术要花十分钟并确实换出原有选择；远程守护须达到敌人造成伤害的触发门槛并付反应。 [Collective Knowledge、Coven's Bond、Distant Protections、Voice of the Many](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+巫会宗主以每日借来一次不熟练技能或工具、或改学一门语言体现共享知识。交换已准备法术要花十分钟并确实换出原有选择；远程守护须达到敌人造成伤害的触发门槛并付反应。 [Collective Knowledge、Coven's Bond、Distant Protections、Voice of the Many](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | S- | 今天借谁的本领、遇险靠谁守护、与哪个目标建立纽带，通常决定都围绕共同体。 |
 | 结构成熟度 | A+ | 借技、交换、结缚及远方防护逐步扩大关系用途。换术能否满足当场需求仍受十分钟准备窗口限制。 |
 
-[Collective Knowledge、Coven's Bond、Distant Protections、Voice of the Many](../../5etools-homebrew/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
+[Collective Knowledge、Coven's Bond、Distant Protections、Voice of the Many](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/1985%20Games%3B%20Obojima%20-%20Tales%20from%20Yatamon.json)
 
 ## 开放改进问题
 

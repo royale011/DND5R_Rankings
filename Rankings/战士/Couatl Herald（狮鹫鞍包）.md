@@ -22,9 +22,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（8 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -176,7 +176,7 @@ Couatl Herald 把战士改成非致命压制、社交调停和后期小队激励
 | 主题与能力关联度 | A- | `Calm Emotions`、非致命击倒、免疫魅惑/恐慌和长期昏迷都直连和平执法主题；力场附伤则更像高阶补数值，主题表达稍弱。 |
 | 结构成熟度 | A- | 怜悯骰从调停、临时生命逐步扩展到指挥同伴，多个职责共用一池。反应攻击较晚才出现，早期停战与中段护持较难接成同场循环。 |
 
-[Agent of Mercy、One of the People、Peacebringer、Paragon、Heraldic Enforcer](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Couatl%20Herald%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md)
+[Agent of Mercy、One of the People、Peacebringer、Paragon、Heraldic Enforcer](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](Couatl%20Herald%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md)
 
 ## 开放改进问题
 

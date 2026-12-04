@@ -22,13 +22,13 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-北地吟游诗人能以武器作法器，恶言相加若令目标豁免失败，还为接下来一次精神属性豁免埋下劣势。终阶需花一分钟传唱战歌，受益者要在范围内并能听见。 [Martial Training、Poetic Provocation、Bragi's Rune of Speech、Battle Sagas](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+北地吟游诗人能以武器作法器，恶言相加若令目标豁免失败，还为接下来一次精神属性豁免埋下劣势。终阶需花一分钟传唱战歌，受益者要在范围内并能听见。 [Martial Training、Poetic Provocation、Bragi's Rune of Speech、Battle Sagas](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## DPR计算差异
 
@@ -185,7 +185,7 @@
 | 主题与能力关联度 | S- | 用诗使对手动摇、用史诗定军心，表演在交涉与战斗中都能改变结果；通用武器训练更多为此提供基础。 |
 | 结构成熟度 | A+ | 早期恶言准备精神弱点，中期符文与终阶群体战歌扩展影响规模。战前布置很强，但突发战斗仍有完整的日常循环。 |
 
-[Martial Training、Poetic Provocation、Bragi's Rune of Speech、Battle Sagas](../../5etools-homebrew/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
+[Martial Training、Poetic Provocation、Bragi's Rune of Speech、Battle Sagas](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 ## 开放改进问题
 

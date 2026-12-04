@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-冥河骑士能识别浴血目标，甚至看见已经浴血的隐形生物。开启冥门后，作用区域内敌人回合开始时的伤害与其浴血状态有关，进一步恐吓另占附赠动作。 [Doombringer、Obsidian Mark、Face of Fear、Open the Iron Gates、Darkest Knight](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+冥河骑士能识别浴血目标，甚至看见已经浴血的隐形生物。开启冥门后，作用区域内敌人回合开始时的伤害与其浴血状态有关，进一步恐吓另占附赠动作。 [Doombringer、Obsidian Mark、Face of Fear、Open the Iron Gates、Darkest Knight](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -170,7 +170,7 @@
 | 主题与能力关联度 | A+ | 玩家会挑出已经负伤或企图藏匿的敌人，开门封锁退路，利用恐惧收尾；残酷追猎是实际战术。 |
 | 结构成熟度 | A+ | 早期观察到的浴血状态正是高阶冥门的增幅条件，标记反伤给守位以回报。额外生命骰的回补另走一条较松的线。 |
 
-[Doombringer、Obsidian Mark、Face of Fear、Open the Iron Gates、Darkest Knight](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Doombringer、Obsidian Mark、Face of Fear、Open the Iron Gates、Darkest Knight](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

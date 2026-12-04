@@ -22,9 +22,9 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/9`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（7 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)。
 
 ## 队伍定位调整
 
@@ -42,7 +42,7 @@ Runetagger是近战标记、短休减益和涂鸦潜入路线。它没有把游�
 
 13级`Resourceful`是中高阶质变点：掷先攻时若Rune Points少于2点，回复到2点；并且每当你造成偷袭伤害并加入一种`诡诈打击`效果时，可以花1点或更多Rune Points，每花1点就减少1枚必须放弃的偷袭伤害骰。2024游荡者的强度核心之一正是`诡诈打击`，这个特性把符文点转化为控制成本折扣，让`绊倒`、`淬毒`、`撤离`以及高阶`凶狡打击`更容易在不牺牲太多DPR的情况下频繁使用。
 
-17级`Lead Paint`让你命中已被自己符文标记的生物，或在该次攻击中花Rune Point标记目标时，不需要优势或目标5尺内盟友也能对其使用偷袭；仍不能在攻击劣势时偷袭。若这样偷袭，偷袭伤害额外增加2d6。它显著改善终局近战游荡者的偷袭稳定性和单体DPR，但仍绑定命中、近战接触、符文点和游荡者一回合一次偷袭结构；横向比较终局高环解法、全队防线和大范围战场重写时，它仍不是S线引擎。
+17级`Lead Paint`让你命中已被自己符文标记的生物，或在该次攻击中花Rune Point标记目标时，不需要优势或目标5尺内盟友也能对其使用偷袭；仍不能在攻击劣势时偷袭。若这样偷袭，偷袭伤害额外增加2d6。它显著改善终局近战游荡者的偷袭稳定性和单体DPR，但仍绑定命中、近战接触、符文点和游荡者一回合一次偷袭结构；横向比较终局高环解法、全队防线和大范围战场重写时，这些优势仍有适用条件。
 
 ## DPR计算差异
 

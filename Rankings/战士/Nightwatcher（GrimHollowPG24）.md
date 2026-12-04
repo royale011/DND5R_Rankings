@@ -21,9 +21,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 76 页，规则条目为 `/subclass/18`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 76 页，规则条目为 `/subclass/18`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -37,7 +37,7 @@ Nightwatcher 是侦察/守夜/先手型战士。它把战士从单纯武器执�
 
 10级 `Night Stalker` 分两块。其一是短休或长休一次，附赠动作获得10分钟30尺盲视；这对隐形、黑暗、遮蔽、雾气和夜战都有实际价值。其二是 `Slippery`：借机攻击对你具有劣势，且当你完全处于昏暗或黑暗中时，你移动不会引发借机攻击。这让 Nightwatcher 更像暗处巡猎者，可以在黑暗地形中换位、贴人或撤离；但它依赖光照条件，不能替全队解决开放明亮战场的机动问题。
 
-15级 `Ready for Action` 很锋利：先攻掷骰的d20为9或更低时视为10；若先攻掷骰为18-20，你首回合可额外执行一个动作，但不能是 `Magic` 动作。因为 Nightwatcher 本身先攻有优势，18-20触发率明显高于普通角色；一旦触发，首轮能在完整攻击、`Action Surge` 和额外非魔法动作之间制造很强的爆发或战术动作。不过它仍是概率触发，且额外动作禁止 `Magic`，因此不是每战稳定的S级开场改写。
+15级 `Ready for Action` 很锋利：先攻掷骰的d20为9或更低时视为10；若先攻掷骰为18-20，你首回合可额外执行一个动作，但不能是 `Magic` 动作。因为 Nightwatcher 本身先攻有优势，18-20触发率明显高于普通角色；一旦触发，首轮能在完整攻击、`Action Surge` 和额外非魔法动作之间制造很强的爆发或战术动作。不过它仍是概率触发，且额外动作禁止 `Magic`，遇到没有触发的战斗，仍要按普通战士的首轮安排。
 
 18级 `Beat Down` 让你在攻击受 `Size Up` 影响的生物失手后，可以立刻用附赠动作或反应对其进行一次近战攻击，且新攻击有优势。它把 `Size Up` 从防御读招扩展成近战命中保险：终局四攻时只要对被点名目标失手，就能用反应或附赠动作补一次优势近战攻击。它对近战Nightwatcher非常可靠，但仍需要先用 `Size Up` 点名，且只补近战攻击；远程路线、豁免型威胁和传送/飞行问题并不会因此被解决。
 
@@ -170,7 +170,7 @@ Nightwatcher 是侦察/守夜/先手型战士。它把战士从单纯武器执�
 | 主题与能力关联度 | A | 实战行为就是抢先发现危险、让队友重排、盯住威胁、在黑暗里换位并反击失误，机制和主题贴合度很高。 |
 | 结构成熟度 | A | 先攻防备、估量对手与黑暗追踪都适合值夜人；读招须同时留下附赠与反应，高阶失手追击又加一层条件。光天化日仍有预警功能。 |
 
-[Ever Vigilant、Size Up、Night Stalker、Ready for Action、Beat Down](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Nightwatcher%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Ever Vigilant、Size Up、Night Stalker、Ready for Action、Beat Down](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Nightwatcher%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2022GiantOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json)
+印本按 UA2022GiantOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2022 - Giant Options.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2022 - Giant Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与译名
 
@@ -193,7 +193,7 @@
 | 主题与能力关联度 | A- | 体型成长、原初伙伴、历史检定和巨兽灾厄都贴合主题；实际玩法有时会退化为“耐久宠物+法术炮台角度”，古代研究和遗迹守护表达较弱。 |
 | 结构成熟度 | A+ | 原初伙伴随主人长大并成为施法导体，后续扩大体型、承伤和封锁范围。给伙伴命令与付费强化争用自身资源，巨型数据并不能绕过场地。 |
 
-[Primeval Companion、Prehistoric Conduit、Titanic Bond、Scourge of the Ancients](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) [原稿证据](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)
+[Primeval Companion、Prehistoric Conduit、Titanic Bond、Scourge of the Ancients](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) [原稿证据](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [读取结果](#读取结果)
+- [离线调权预览](#离线调权预览)
 - [调整规则或团风](#调整规则或团风)
 - [重加权、重放和全新计算各需要什么](#重加权重放和全新计算各需要什么)
 - [构建与验证](#构建与验证)
@@ -32,6 +33,12 @@ py -3.12 -m strength rank --format json --out scores.json
 从全体职业的已签数值库运行 `python -m strength scores --facets` 可另存六项 DPR 及十一项受控能力的分数和现行档。伤害表保留普通档、整阶 EX 和条件见证数。功能表一并列本人、普通替补和固定诗人的完成率，区分零增量、无法交付和对照已满。
 
 公开榜按每个出版版本的来源清单过滤。`--historical` 可查本次迁移见证的原有全样本。自家作品用 `python -m strength private rank` 和 `python -m strength private scores`，数据、原文和详细稿均在忽略的私有目录中。公共发布与私有发布各有自己的来源、权限和清单。
+
+## 离线调权预览
+
+[下载预览页](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)后直接打开，或在检出中打开 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、资格门槛与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
+
+变更组权重或两队比例时，页面重新比较整段生涯的两种环境，用未舍入分查官方百分位。只筛榜单会保留角色原有的书目。关联书目、逐题改权、换怪或禁书的影响仍用下节的数值流程计算。运行 `python -m strength.weight_preview --check` 可校验页面与当前发行逐值一致。单测另以 JavaScript 和 Python 对照默认、单组满权、单队及混合权重下的所有阶段。
 
 ## 调整规则或团风
 

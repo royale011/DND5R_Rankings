@@ -24,9 +24,9 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](../../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -42,7 +42,7 @@ Pestilence Domain神圣奇术不是前排瘟疫牧师，而是后排控制法师
 
 3级`Plague Blessing`是最先到手的映射核心。它用魔法动作消耗`引导奥秘`，让自己或触碰到的自愿生物获得5尺疫病发散，持续1分钟且不需要专注；你选择的生物若在发散内开始回合，体质豁免失败会获得1级力竭，上限按智力调整值替换。放在Wizard上，最佳用法通常不是自己冲进怪堆，而是把它交给高AC前排、召唤物式锁位角色或能擒抱/推拉/定身的队友，然后自己继续施放控制法术。
 
-这个光环的数学很危险，但执行条件也很硬。敌人必须在5尺内开始回合，必须失败体质豁免，且它与`神圣奥能`共用引导资源；若战斗以远程、飞行、大体型机动、传送或高体质敌人为主，收益会明显下降。它比普通A+映射强，因为无专注力竭能和Wizard控制并行；但它不像和平、暮光或Fate那样低成本覆盖全队或关键豁免结果。
+这个光环的数学很危险，但执行条件也很硬。敌人必须在5尺内开始回合，必须失败体质豁免，且它与`神圣奥能`共用引导资源；若战斗以远程、飞行、大体型机动、传送或高体质敌人为主，收益会明显下降。它在这类目标上有明显优势，因为无专注力竭能和Wizard控制并行；但它不像和平、暮光或Fate那样低成本覆盖全队或关键豁免结果。
 
 6级`Blight Weaver`给黯蚀和毒素抗性、魔法传染病免疫，并让你的法术和特性造成的黯蚀/毒素伤害无视抗性、且可在两种伤害类型之间互换。按Theurgy规则，指向牧师法术的部分转到你的Wizard法术，因此它会让`枯萎术`、`致病射线`、`吸血鬼之触`、部分死灵/毒素法术和领域法术更稳定。限制是它仍不能突破免疫，且Wizard的最强控制并不主要靠黯蚀/毒素伤害兑现。
 

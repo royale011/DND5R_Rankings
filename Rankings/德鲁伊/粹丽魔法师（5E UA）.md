@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -192,7 +192,7 @@
 | 主题与能力关联度 | A- | 位移、元素媒介、爆发式动作和表演性骑乘基本都在表达Prismari艺术；扣分点是德鲁伊实战常把它当站位/专注补丁，校园艺术训练本身没有形成独立团队循环。 |
 | 结构成熟度 | A | 德鲁伊3／6／10／14都能按门槛学到学院节点，元素移动、防御媒体与最终身体技巧没有缺槽。小灵光和限定伤害类型决定其与本职施法能否联动。 |
 
-[Kinetic Artistry、Favored Medium、Focused Expression、Impeccable Physicality](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) [原稿证据](%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md)
+[Kinetic Artistry、Favored Medium、Focused Expression、Impeccable Physicality](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) [原稿证据](%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -22,9 +22,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 GrimHollowPG24 识别，第 79 页，规则条目为 `/subclass/37`。[原始资料](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
+印本按 GrimHollowPG24 识别，第 79 页，规则条目为 `/subclass/37`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [25-maturity-130-154.json](../../strength/reviews/authored/25-maturity-130-154.json)。
 
 ## 队伍定位调整
 
@@ -169,7 +169,7 @@ Warrior of Regret 是影子分身、忏悔支援和强续航武僧。它用1点�
 | 主题与能力关联度 | A | 主要能力都围绕悔恨、弥补、阴影同行和以过去罪责压迫敌人展开，机制表达没有明显跑题。 |
 | 结构成熟度 | C+ | 影身、换位和后期控制可连成可靠骨架；错失援助的治疗却未规定使用预算和对象边界，会直接决定冒险间能否无限恢复，需先补好这一核心接口。 |
 
-[Shade of Regret、The Road Not Traveled、Aid Not Given、Crushing Guilt、Relive the Past](../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Warrior%20of%20Regret%EF%BC%88GrimHollowPG24%EF%BC%89.md)
+[Shade of Regret、The Road Not Traveled、Aid Not Given、Crushing Guilt、Relive the Past](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) [原稿证据](Warrior%20of%20Regret%EF%BC%88GrimHollowPG24%EF%BC%89.md)
 
 ## 开放改进问题
 

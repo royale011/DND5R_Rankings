@@ -23,9 +23,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
+印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [cuisine-current-ready.json](../../data/strength/corrections/cuisine-20261204/cuisine-current-ready.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [cuisine-current-ready.json](../../data/strength/corrections/cuisine-20261204/cuisine-current-ready.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -199,7 +199,7 @@ College of Cuisine是把吟游诗人的激励、短休节奏和队伍协作包�
 | 主题与能力关联度 | A | 点心、厨具、食材和主厨命令都直接转化为玩法；少数扣分来自`Patissier`的任意表法术更像泛用奥秘扩展，和料理主题的具体连接弱于点心/烹饪部分。 |
 | 结构成熟度 | B+ | 点心与主厨的队伍指挥有清楚前后关系；六级三条专精中，回槽加跨表选法能持续改变施法，另两条的餐刀或护具职责明显较难接上后期。 |
 
-[Petit Fours、Culinary Specialisation、Executive Chef](../../5etools-homebrew/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](College%20of%20Cuisine%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
+[Petit Fours、Culinary Specialisation、Executive Chef](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) [原稿证据](College%20of%20Cuisine%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)
 
 ## 开放改进问题
 

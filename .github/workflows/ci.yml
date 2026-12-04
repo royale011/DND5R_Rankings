@@ -1,0 +1,45 @@
+name: 公开评测验收
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-reviews-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+      GIT_TERMINAL_PROMPT: "0"
+    steps:
+      - name: 只取当前提交
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          submodules: false
+      - name: 准备 Python 3.12
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: 单元测试及浏览器计分和 Python 的等值性
+        run: |
+          node --version
+          python -m unittest discover -s tests -p 'test_*.py'
+      - name: 读取公开原文永久链接对应的 Git 树
+        run: python -m strength.reviews.ci_sources
+      - name: 逐篇核对正式评测和全部分榜
+        run: python -m strength.reviews.publication --boards
+      - name: 复核静态调权页并确认已跟踪文件未改变
+        run: |
+          python -m strength.weight_preview --check
+          git diff --exit-code --ignore-submodules=all HEAD --

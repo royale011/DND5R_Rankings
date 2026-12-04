@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAClericDivineDomains 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json)
+印本按 UAClericDivineDomains 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json)
 
-本篇核对的资料见 [Unearthed Arcana - Cleric Divine Domains.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [Unearthed Arcana - Class Feature Variants.json](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Cleric Divine Domains.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -187,7 +187,7 @@
 | 主题与能力关联度 | A- | 多数能力能解释为保护领域；反击伤害与纯保护之间有轻微错位，但未偏离大方向。 |
 | 结构成熟度 | B+ | 邻接护卫和辉耀反伤都在队友受袭时工作，但一项真正预防、一项等对手先出手，两者并不总能互补；旧重甲在新底盘重复。 |
 
-[Channel Divinity: Radiant Defense、Shield of the Faithful、Blessed Healer、Indomitable Defense](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) [原稿证据](%E4%BF%9D%E6%8A%A4%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md)
+[Channel Divinity: Radiant Defense、Shield of the Faithful、Blessed Healer、Indomitable Defense](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) [原稿证据](%E4%BF%9D%E6%8A%A4%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

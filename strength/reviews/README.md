@@ -6,6 +6,7 @@
 
 - [输入和归因](#输入和归因)
 - [生成与验收](#生成与验收)
+- [持续集成](#持续集成)
 
 ## 输入和归因
 
@@ -32,3 +33,11 @@ python -m strength.reviews.publication --record --checklist --boards
 最后一条核对每篇的真实身份、出版阶段、分数、固定参照、五项设计、各阶理由、目录、正文链接和文件指纹。查看[公开验收清单](../../data/strength/formal-publication.json)。私人作者记录、原文和验收单独留在 Git 忽略目录。
 
 `python -m strength.reviews.index <未发布目录>` 用于索引原稿，`strength.reviews.queue` 用于挑出仍需作者判断的条目。它们不会替代逐篇设计评审，也不会覆盖已封存的证据。
+
+## 持续集成
+
+[公开评测验收工作流](../../.github/workflows/ci.yml)在向 `main` 推送、打开或更新拉取请求、手动运行时启动。Python 3.12 先运行 `python -m unittest discover -s tests -p 'test_*.py'`。工作流先确认 Node.js 可执行，使浏览器计分和 Python 的等值性测试实际运行。
+
+随后运行 `python -m strength.reviews.publication --boards`，从仓内精简数值块核对单篇、分榜、逐日表和来源。规则原文的网页链接固定到已签发行所用的 Git 提交。CI 只取实际引用的子模块提交及文件树，按路径核对，省去完整原文工作树与逐轮推演档案的下载。成文时，作者记录的 `sources` 可以用 `data/strength/score-tables/@current/` 指代本次数值发行的成绩表。需要引用某次旧实测或冻结的 P 参照时，仍写具体版本的路径。
+
+最后运行 `python -m strength.weight_preview --check`，核对随仓发布的页面、系数和计分脚本。工作流只有读取仓库内容的权限，不写验收单、不提交，也不部署 Pages。

@@ -22,9 +22,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026VillainousOptions2 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
+印本按 XUA2026VillainousOptions2 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（8 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)。
 
 ## 队伍定位调整
 

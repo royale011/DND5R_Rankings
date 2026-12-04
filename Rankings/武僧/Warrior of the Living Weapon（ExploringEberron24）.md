@@ -21,9 +21,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 ExploringEberron24 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
+印本按 ExploringEberron24 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（7 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)。
 
 ## 队伍定位调整
 
@@ -37,7 +37,7 @@ Warrior of the Living Weapon 是自我变形/自然武器武僧。它不提供�
 
 11级`Reflexive Adaptation`把`Self-Restoration`可移除状态扩展到目盲、耳聋和被擒抱，并让短休移除1级力竭、长休移除所有力竭。它是非常实用的自我维护，尤其是被擒抱和力竭处理对近战武僧很重要；但它只保护自己，不像命流、天衡或天界武者那样直接救队友。综合强度更多是守住已有近战引擎，而不是开新职责。
 
-17级`Perfect Form`在进入`Martial Form`时可额外花3点专注，在形态期间同时获得三个收益：`疾风连击`授予的徒手打击有优势、每回合开始恢复一个武艺骰生命、AC+2。由于形态持续10分钟，这个4点专注总启动成本换来的终局个人强化很划算，尤其和武僧多攻、拨挡、防御动作以及6级模块叠加后，能形成高命中、高AC、持续回血的强近战体。它仍不是S线，因为没有跨场景移动、复活、反制施法、队伍行动经济或无豁免终结技；但作为个人前线/游击武僧，终局足够站到A+。
+17级`Perfect Form`在进入`Martial Form`时可额外花3点专注，在形态期间同时获得三个收益：`疾风连击`授予的徒手打击有优势、每回合开始恢复一个武艺骰生命、AC+2。由于形态持续10分钟，这个4点专注总启动成本换来的终局个人强化很划算，尤其和武僧多攻、拨挡、防御动作以及6级模块叠加后，能形成高命中、高AC、持续回血的强近战体。跨场移动、复活、反制施法和整队行动仍需别人提供。终局的收益集中在本人前线与游击。
 
 ## DPR计算差异
 

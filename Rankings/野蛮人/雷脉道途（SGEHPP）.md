@@ -20,13 +20,13 @@
 
 本职底盘见[野蛮人](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
 
 ## 职业定位、增量与代价
 
-雷电载体可在狂暴中用附赠动作布电锁，实际命中后才缚住对手，目标企图移动时还要检定。跳落和冲击的收益随场地高差而变。 [Galvanic Heart、Unbound Storm、Roaring Crash、Electric Beast](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+雷电载体可在狂暴中用附赠动作布电锁，实际命中后才缚住对手，目标企图移动时还要检定。跳落和冲击的收益随场地高差而变。 [Galvanic Heart、Unbound Storm、Roaring Crash、Electric Beast](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -146,7 +146,7 @@
 | 主题与能力关联度 | A+ | 玩家会看落差、选择钉住谁、决定何时释放蓄电；雷电确实改变位置选择。 |
 | 结构成熟度 | A | 三阶雷电选项由后期直接深化，跃击补足进场。地形跳落与持续锁敌有分工，条件叠加让连接不总能连续兑现。 |
 
-[Galvanic Heart、Unbound Storm、Roaring Crash、Electric Beast](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Galvanic Heart、Unbound Storm、Roaring Crash、Electric Beast](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

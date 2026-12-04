@@ -21,13 +21,13 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026UnderdarkOptions2 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+印本按 XUA2026UnderdarkOptions2 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-第二版幽暗地域 UA 的共生体用附赠动作和荒野形态唤醒，十分钟的终止条件另列。合格尸体能以反应再起并承接本人的临时生命，己方造出的亡灵死亡可触发孢爆。 [Halo of Spores、Symbiotic Entity、Fungal Infestation、Explosive Burst、Fungal Body](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+第二版幽暗地域 UA 的共生体用附赠动作和荒野形态唤醒，十分钟的终止条件另列。合格尸体能以反应再起并承接本人的临时生命，己方造出的亡灵死亡可触发孢爆。 [Halo of Spores、Symbiotic Entity、Fungal Infestation、Explosive Burst、Fungal Body](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
 ## DPR计算差异
 
@@ -175,7 +175,7 @@
 | 主题与能力关联度 | S | 先与孢子共生、把庇护送给倒下的躯壳、再让它的死亡改变战场，转化循环直接驱动选择。 |
 | 结构成熟度 | A+ | 守位孢环、可分配临时生命、活化与孢爆环环相扣。无合适兽或类人尸体时仍可守位，中段则不会凭空成立。 |
 
-[Halo of Spores、Symbiotic Entity、Fungal Infestation、Explosive Burst、Fungal Body](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
+[Halo of Spores、Symbiotic Entity、Fungal Infestation、Explosive Burst、Fungal Body](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
 ## 开放改进问题
 

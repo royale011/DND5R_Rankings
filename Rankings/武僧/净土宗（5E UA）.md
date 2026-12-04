@@ -21,9 +21,9 @@
 
 本职底盘见[武僧](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAMonk 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Monk.json)
+印本按 UAMonk 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Monk.json)
 
-本篇核对的资料见 [Unearthed Arcana - Monk.json（7 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Monk.json)。
+本篇核对的资料见 [Unearthed Arcana - Monk.json（7 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Monk.json)。
 
 ## 队伍定位调整
 

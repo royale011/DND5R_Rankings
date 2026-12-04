@@ -29,8 +29,10 @@ def refresh():
     if report['checklist_rows']!=report['roster']:raise ValueError('Review checklist count')
     write_json(PUBLIC/'formal-publication.json',report)
     portable=review_distribution.select();review_distribution.score_guide()
+    from ..weight_preview import sync as refresh_preview
+    preview=refresh_preview()
     return {'edition':edition,'public_reviews':len(written['completed']),'rewritten':written['written'],'tiers':report['stage_scores'],
-            'alternate_stages':report['alternate_shelf_stages'],'boards':report['boards'],'distribution':portable}
+            'alternate_stages':report['alternate_shelf_stages'],'boards':report['boards'],'distribution':portable,'offline_preview':preview}
 
 
 if __name__=='__main__':print(json.dumps(refresh(),ensure_ascii=False))

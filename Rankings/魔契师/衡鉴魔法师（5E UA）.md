@@ -23,9 +23,9 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -35,7 +35,7 @@
 
 3级的低阶包已经很宽：`神圣火焰`、`通晓语言`、`敲击术`和`物品定位术`补了魔契师平时不擅长的神术戏法、语言、开锁和找物；`上古伙伴`则在短休或长休后绑定一个中型独立雕像伙伴。伙伴共享先攻、在你之后行动，能自行移动和使用反应，默认只会闪避；要它攻击、给临时生命或做其他动作，需要你花附赠动作指挥。这个机制对魔契师很有价值，但并非免费第二角色：它和`妖术`、部分祈唤、宗主能力、药水/魔法物品使用都竞争附赠动作，且伙伴本体有站位、生命值和雕像可用性的表面成本。
 
-5-10级是衡鉴魔契师真正抬升的阶段。法术表在5级给`死者交谈`与`精魂守卫`，7级给`奥术眼`与`塑石术`，9级给`破坏波`与`传说知识`。其中最改变战斗的是`精魂守卫`：魔契师契约法术位短休恢复，能用3-5环槽反复部署这类近身专注区域，配合护甲、`魔能爆`推拉或队友阵线会非常强。6级`昔日教诲`按伙伴类型给三条路线：治疗者提高自身最大生命并让法术治疗多1d8，贤者给奥秘/历史/自然/宗教检定优势并让1环及以上伤害法术每回合一次多1d8力场伤害，武者让你用动作施放戏法时同动作做一次武器攻击并附加1d8光耀伤害。魔契师能按短休和队伍需要切换伙伴，因此它在中阶不是普通A+宗主，而是明确进入S-线的战斗/支援混合宗主。
+5-10级是衡鉴魔契师真正抬升的阶段。法术表在5级给`死者交谈`与`精魂守卫`，7级给`奥术眼`与`塑石术`，9级给`破坏波`与`传说知识`。其中最改变战斗的是`精魂守卫`：魔契师契约法术位短休恢复，能用3-5环槽反复部署这类近身专注区域，配合护甲、`魔能爆`推拉或队友阵线会非常强。6级`昔日教诲`按伙伴类型给三条路线：治疗者提高自身最大生命并让法术治疗多1d8，贤者给奥秘/历史/自然/宗教检定优势并让1环及以上伤害法术每回合一次多1d8力场伤害，武者让你用动作施放戏法时同动作做一次武器攻击并附加1d8光耀伤害。魔契师能按短休和队伍需要切换伙伴，因此中阶的宗主手段既能参战，也能为盟友提供支援。
 
 10级`战争回响`是一个很强但有限的爆发按钮：当你可见生物用攻击检定命中目标时，你用反应迫使目标进行感知豁免；失败后，目标对该攻击造成的一种伤害类型获得易伤，且易伤影响触发攻击并持续到目标下回合结束。它可以把队友的重击、圣武士斩击、战士爆发或自己的关键命中放大成很夸张的伤害窗口。限制同样硬：PB/长休次数、反应、感知豁免、传奇抗力，以及“触发攻击实际造成什么伤害类型”的队伍结构。14级`历史的反复无常`再用附赠动作开启时间混沌状态，并在进入状态和后续每回合开始时选择一项：对造成伤害效果的豁免加1d6，获得钝击/穿刺/挥砍抗性，或移动速度+15尺且不触发借机攻击。完整包很实用，但它仍是强宗主，不是巨灵/契灵式资源生态改写。
 

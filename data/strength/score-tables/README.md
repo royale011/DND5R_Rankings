@@ -15,6 +15,7 @@
 - [T3 的所有子职](v2.41.4-strength-90de897ca7fe0abc/T3-子职.csv)
 - [T4 的所有子职](v2.41.4-strength-90de897ca7fe0abc/T4-子职.csv)
 - [两种环境、书架、队伍与连续分](v2.41.4-strength-90de897ca7fe0abc/全部阶段与环境.csv)
+- [各阶段的兼容档位分布](v2.41.4-strength-90de897ca7fe0abc/现行分段分布.csv)
 - [六项 DPR 的削血比例、显示档和条件见证](v2.41.4-strength-90de897ca7fe0abc/分项/六项DPR.csv)
 - [十一项受控功能的实值及对照](v2.41.4-strength-90de897ca7fe0abc/分项/十一项受控能力.csv)
 - [收录范围和等级上限](v2.41.4-strength-90de897ca7fe0abc/收录范围.csv)

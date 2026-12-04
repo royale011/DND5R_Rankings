@@ -22,9 +22,9 @@
 
 本职底盘见[战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
+印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（7 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（7 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
 
 ## 队伍定位调整
 
@@ -171,7 +171,7 @@ Tier 3-4继续放大这个矛盾。11级三次攻击、16级每击1d8、15级重
 | 主题与能力关联度 | B | 每击加伤、豁免补骰、重击加伤和半血恢复都贴合莽夫主题；但它没有形成更具体的粗野战斗风格、压制动作或战场存在感。 |
 | 结构成熟度 | A | 每击蛮力、豁免耐久与重伤恢复三个常驻模块均能直接执行；高阶主要放大与维持本人，不会产生新的协作或目标选择。简单不妨碍结构完整。 |
 
-[Brute Force、Brutish Durability、Devastating Critical、Survivor](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) [原稿证据](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md)
+[Brute Force、Brutish Durability、Devastating Critical、Survivor](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) [原稿证据](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md)
 
 ## 开放改进问题
 

@@ -24,9 +24,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/2`。[原始资料](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
+印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -202,7 +202,7 @@ XPHB`橡棍术`本身已经在5/11/17级把伤害骰提高到d10/d12/2d6，因�
 | 主题与能力关联度 | A | 玩家实际会持武器、用自然魔法强化武器、在前线承压并靠荒野魔力恢复，玩法和“不破结社”式守护者概念高度一致。 |
 | 结构成熟度 | A- | 改良橡棍先形成近战循环，恢复、武斗智慧和自然甲保持站场。旧版橡棍的骰阶与新版戏法自身成长重叠，部分升级不再提供原拟的增量。 |
 
-[Improved Shillelagh、Wild Recovery、Shillelagh Mastery、War Druid、Nature Armor](../../5etools-homebrew/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](The%20Unbroken%20Circle%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
+[Improved Shillelagh、Wild Recovery、Shillelagh Mastery、War Druid、Nature Armor](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) [原稿证据](The%20Unbroken%20Circle%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)
 
 ## 开放改进问题
 

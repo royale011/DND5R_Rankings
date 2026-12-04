@@ -23,13 +23,13 @@
 
 本职底盘见[Warlord](README.md)。下文按同环境的完整角色比较。
 
-印本按 KT-CLL 识别，第 89 页，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+印本按 KT-CLL 识别，第 89 页，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
-本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
 
 ## 职业定位、增量与代价
 
-酋长随友军首次移动带队抢位，战吼可替换一次攻击。七级后队友能将来自酋长的临时生命换成伤害，保护和追击由受益者决定。 [Wolfpack Rush、Warcry、Reckless Assault、Wolfpack Tactics、Bloody Victory](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+酋长随友军首次移动带队抢位，战吼可替换一次攻击。七级后队友能将来自酋长的临时生命换成伤害，保护和追击由受益者决定。 [Wolfpack Rush、Warcry、Reckless Assault、Wolfpack Tactics、Bloody Victory](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## DPR计算差异
 
@@ -183,7 +183,7 @@
 | 主题与能力关联度 | S- | 队友真的要决定保住庇护还是弃守猛攻，狼群战术又奖励共同追猎；高阶胜利触发仍依赖特定敌手。 |
 | 结构成熟度 | A+ | 战吼的供给、临时生命的转换和杀敌后的再供给互相接上。开场推进依赖第一次盟友移动，少数先攻顺序会隔开这些节点。 |
 
-[Wolfpack Rush、Warcry、Reckless Assault、Wolfpack Tactics、Bloody Victory](../../5etools-homebrew/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
+[Wolfpack Rush、Warcry、Reckless Assault、Wolfpack Tactics、Bloody Victory](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 ## 开放改进问题
 

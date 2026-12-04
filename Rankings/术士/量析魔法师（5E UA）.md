@@ -22,9 +22,9 @@
 
 本职底盘见[术士](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/9`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
+印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -34,9 +34,9 @@
 
 3级的第一组价值主要来自两个层面。第一，额外法术表对术士这种已知法术职业非常值钱，尤其`荆棘丛生`、`加速术`、`活力灵光`和`威能法阵`本来不是术士常规答案。第二，`函数概率`在你用法术位施放至少以一个生物为目标的法术时，可选择目标或其30尺内另一生物，附加一次“削弱下一次攻击d6”或“在下一次攻击/豁免上加d6”的概率修正。它不是无豁免的常驻祝福，削弱侧需要感知豁免，增益侧也只在下回合前兑现一次；但术士可以把它挂在本来就要施放的控制、爆发或保护法术之后，因此低级就有明显的团队数学增量。
 
-6级`速度转移`是本子职真正进入 S 线的节点：当可见生物开始其回合或移动到你30尺内时，你能用反应迫使其进行魅力豁免，失败则传送到你可见的30尺内空位；自愿目标可以选择失败。这个效果既能把队友拉出危险区，也能把敌人送回`荆棘丛生`、墙体边缘或队伍集火位置。它仍受反应、PB/长休次数、30尺范围、可见空位和魅力豁免约束，所以不是无条件控制；但放在术士高 DC、超魔和中环控制法术旁边，足以成为中期遭遇的核心站位工具。
+6级的速度转移改变了反应动作的选择。当可见生物开始其回合或移动到你30尺内时，你能用反应迫使其进行魅力豁免，失败则传送到你可见的30尺内空位；自愿目标可以选择失败。这个效果既能把队友拉出危险区，也能把敌人送回`荆棘丛生`、墙体边缘或队伍集火位置。它仍受反应、PB/长休次数、30尺范围、可见空位和魅力豁免约束，所以不是无条件控制；但放在术士高 DC、超魔和中环控制法术旁边，足以成为中期遭遇的核心站位工具。
 
-14级以后，术士按 Strixhaven 映射只能在`空值方程`与`量子隧穿`中先选一个。`空值方程`是在每回合造成伤害后迫使体质豁免，失败者到你下回合开始前力量/敏捷豁免劣势，且武器攻击只造成一半伤害，适合配合后续控制与压制武器敌人；`量子隧穿`则给钝击、穿刺、挥砍抗性，并允许穿过生物和物体但按距离承受力场伤害。18级才可能补齐剩余特性。终局维持 S，是因为它把九环术士、超魔、扩表、反应传送和概率修正整合得非常顺；不进 S+，则是因为后段来得晚、使用次数有限，且没有改写传奇抗性、专注容量或行动经济上限。
+14级以后，术士按 Strixhaven 映射只能在`空值方程`与`量子隧穿`中先选一个。`空值方程`是在每回合造成伤害后迫使体质豁免，失败者到你下回合开始前力量/敏捷豁免劣势，且武器攻击只造成一半伤害，适合配合后续控制与压制武器敌人；`量子隧穿`则给钝击、穿刺、挥砍抗性，并允许穿过生物和物体但按距离承受力场伤害。18级才可能补齐剩余特性。终局可以把九环法术、超魔、扩表、反应传送和概率修正组合起来。后段能力来得晚、次数有限，且没有改写传奇抗性、专注容量或行动经济上限。
 
 ## DPR计算差异
 

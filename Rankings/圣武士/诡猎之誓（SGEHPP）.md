@@ -21,13 +21,13 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/3`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
 
 ## 职业定位、增量与代价
 
-诡猎誓约付引导标记看得见的敌人，以附赠传送到其身旁。十五级只在这样传送后立即以近战命中标记目标时，才接上特设的至圣斩路径。 [Hunt the Prey、Stolen Eldritch Gift、Sharpened Senses、Relentless Pursuit、Perfect Hunter](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+诡猎誓约付引导标记看得见的敌人，以附赠传送到其身旁。十五级只在这样传送后立即以近战命中标记目标时，才接上特设的至圣斩路径。 [Hunt the Prey、Stolen Eldritch Gift、Sharpened Senses、Relentless Pursuit、Perfect Hunter](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -176,7 +176,7 @@
 | 主题与能力关联度 | S | 先以真知摸清猎物、持续贴身、抓住现身瞬间出剑，追猎而不是普通近战加值成为通常选择。 |
 | 结构成熟度 | A+ | 低阶标记和追近由灵光情报及十五级连携深化，终阶继续服务追猎。换标要看目标倒下而非任意转火。 |
 
-[Hunt the Prey、Stolen Eldritch Gift、Sharpened Senses、Relentless Pursuit、Perfect Hunter](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Hunt the Prey、Stolen Eldritch Gift、Sharpened Senses、Relentless Pursuit、Perfect Hunter](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

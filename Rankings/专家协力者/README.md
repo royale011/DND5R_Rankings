@@ -22,9 +22,9 @@
 
 专家协力者把帮助变成附赠动作，同时保留主动作处理自己熟练的事务。协力者以前置合格生物为底盘，评测采用同样受限的角色与装备条件。
 
-印本按 TCE 识别，第 142 页，规则条目为 `/class/0`。[原始资料](../../5etools-src/data/class/class-sidekick.json)
+印本按 TCE 识别，第 142 页，规则条目为 `/class/0`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)
 
-本篇核对的资料见 [class-sidekick.json](../../5etools-src/data/class/class-sidekick.json)。
+本篇核对的资料见 [class-sidekick.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)。
 
 ## 队伍定位摘要
 

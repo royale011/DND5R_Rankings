@@ -23,9 +23,9 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](../../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -45,7 +45,7 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 
 10级`奥术祭司`取得`Gestalt Anchor`。这是以自身为起点的10尺灵光，你和灵光内盟友对智力、感知、魅力豁免获得+2加值，失能时关闭，且不能从多个Mind Domain牧师处叠加。放在Theurgy法师上，它的范围很小，要求队伍愿意靠近法师；但它不消耗动作、不占专注、不限次数，覆盖的三种豁免又正是高阶控制、恐惧、魅惑、心灵和放逐类威胁的重点。它不像和平/暮光那样重塑整队生存数学，但作为后排集群防线非常扎实。
 
-14级`奥术大祭司`提前取得`Bend Reality`，这是本映射越过普通S线的原因。当30尺内你能看见的盟友失败一次豁免时，你可以把掷骰替换为20，可能改变结果，短休或长休恢复。它不是加值，也不是重掷，而是失败后直接改20；对队友的专注豁免、即死/放逐/支配/麻痹/石化等高压豁免都有极高救援价值。文本没有写动作、反应或“你未失能”限制，按RAW接近无动作短休救援；本评审仍按需要看见、盟友、30尺、失败豁免和短休一次来限制它。它对自己无效，所以不能完全替代法师个人防线。
+14级`奥术大祭司`提前取得`Bend Reality`，这项能力给同伴的失败豁免留下补救机会。当30尺内你能看见的盟友失败一次豁免时，你可以把掷骰替换为20，可能改变结果，短休或长休恢复。它不是加值，也不是重掷，而是失败后直接改20；对队友的专注豁免、即死/放逐/支配/麻痹/石化等高压豁免都有极高救援价值。文本没有写动作、反应或“你未失能”限制，按RAW接近无动作短休救援；本评审仍按需要看见、盟友、30尺、失败豁免和短休一次来限制它。它对自己无效，所以不能完全替代法师个人防线。
 
 ## DPR计算差异
 

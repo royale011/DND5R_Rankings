@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-奥术序会用额外法师戏法、两项法师环法和每日一次的小型法术涌动扩充工具。涌动施展实际已准备的一道魔战士法术，按本人最高环位处理，两项外来术共用同一次免费施放。 [Amethyst Mark、Mystic Insights、Occult Savant、Lesser Spell Surge、Arcane Vortex](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+奥术序会用额外法师戏法、两项法师环法和每日一次的小型法术涌动扩充工具。涌动施展实际已准备的一道魔战士法术，按本人最高环位处理，两项外来术共用同一次免费施放。 [Amethyst Mark、Mystic Insights、Occult Savant、Lesser Spell Surge、Arcane Vortex](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -169,7 +169,7 @@
 | 主题与能力关联度 | A | 日常靠借入法术和奥秘学识解决问题，空间漩涡又能保护整队；保卫多元宇宙本身更依赖战役内容。 |
 | 结构成熟度 | A+ | 常备工具与一次高价免费施放相互支撑，高阶漩涡有新的团队职责。顶级的额外涌动选项仍和旧法术竞争同一机会。 |
 
-[Amethyst Mark、Mystic Insights、Occult Savant、Lesser Spell Surge、Arcane Vortex](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Amethyst Mark、Mystic Insights、Occult Savant、Lesser Spell Surge、Arcane Vortex](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

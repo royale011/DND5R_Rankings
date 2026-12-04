@@ -21,13 +21,13 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 WoW 识别，第 53 页，规则条目为 `/subclass/45`。[原始资料](../../5etools-src/data/class/class-cleric.json)
+印本按 WoW 识别，第 53 页，规则条目为 `/subclass/45`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json)
 
-本篇核对的资料见 [class-cleric.json（2 处条目）](../../5etools-src/data/class/class-cleric.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [class-cleric.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
-戒律牧师先以环法实疗留下短时祝福，再以耗位伤害术为仍受祝福者回血。神圣新星可在三十尺内一次照顾多名伤者，实际人数与站位决定屏障能够保护多少人。 [Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](../../5etools-src/data/class/class-cleric.json)
+戒律牧师先以环法实疗留下短时祝福，再以耗位伤害术为仍受祝福者回血。神圣新星可在三十尺内一次照顾多名伤者，实际人数与站位决定屏障能够保护多少人。 [Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json)
 
 ## DPR计算差异
 
@@ -173,7 +173,7 @@
 | 主题与能力关联度 | S | 为了保护谁而先给谁治疗、随后向谁出手都是核心操作；终阶加强神圣箭，延续同一种攻护兼行的体验。 |
 | 结构成熟度 | A+ | 赎罪指定受益者，屏障消费已布好的祝福，终阶再扩充攻击窗口。大群体同祝福时，短时状态和临时生命的来源是主要记录成本。 |
 
-[Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](../../5etools-src/data/class/class-cleric.json)
+[Atonement、Holy Bolt、Luminous Barrier、Ultimate Penitence](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json)
 
 ## 开放改进问题
 

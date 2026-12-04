@@ -20,13 +20,13 @@
 
 本职底盘见[游荡者](README.md)。下文按同环境的完整角色比较。
 
-印本按 SGEHPP 识别，规则条目为 `/subclass/0`。[原始资料](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+印本按 SGEHPP 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
 
 ## 职业定位、增量与代价
 
-光刃在短休仪式中祝圣一件符合伤害类别的近战武器，武器才为其获得灵巧，并在面对具名生物类型时忽略抗性。神圣点另行支出，不能只凭受训就把所有武器都当偷袭载体。 [Sanctified Champion、Divine Blessings、Righteous Armament、Saintly Revelations、Final Judgement](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+光刃在短休仪式中祝圣一件符合伤害类别的近战武器，武器才为其获得灵巧，并在面对具名生物类型时忽略抗性。神圣点另行支出，不能只凭受训就把所有武器都当偷袭载体。 [Sanctified Champion、Divine Blessings、Righteous Armament、Saintly Revelations、Final Judgement](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## DPR计算差异
 
@@ -154,7 +154,7 @@
 | 主题与能力关联度 | A+ | 亲自选择和祝圣武器，以其束缚、惩罚异怪并展现信仰，宗教职责经常进入战斗决策。 |
 | 结构成熟度 | A | 同一件圣刃贯穿祝福、束缚和末阶审判。中阶补常备法术较晚，不能全面替代早期的指定装备入口。 |
 
-[Sanctified Champion、Divine Blessings、Righteous Armament、Saintly Revelations、Final Judgement](../../5etools-homebrew/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
+[Sanctified Champion、Divine Blessings、Righteous Armament、Saintly Revelations、Final Judgement](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 ## 开放改进问题
 

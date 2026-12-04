@@ -22,9 +22,9 @@
 
 本职底盘见[圣武士](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026MysticSubclasses 识别，第 3 页，规则条目为 `/subclass/1`。[原始资料](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)
+印本按 XUA2026MysticSubclasses 识别，第 3 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Mystic Subclasses.json（8 处条目）](../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Mystic Subclasses.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Mystic%20Subclasses.json)。
 
 ## 队伍定位调整
 
@@ -42,7 +42,7 @@
 
 15级`破法之刃（Spell-Breaking Blade）`让你用`护法打击`命中后，能作为同一反应的一部分施放`法术反制`；且当你用法术位施放`法术反制`时，如果该法术未能阻止目标法术，法术位不消耗。这条把前线触及、武器命中和反制法术合在一起：敌人若在你旁边施法，先吃攻击，再面对更低风险的反制。限制是必须在触及内、看见施法、法术有V/S/M成分，并且反应只有一次。
 
-20级`永恒护法（Eternal Spellguard）`用附赠动作强化`防护灵光`1分钟，长休一次，也可花5环槽恢复。强化期间，`护卫连结`目标若在灵光内则获得全伤害抗性；你和灵光内盟友对法术豁免有优势；针对你和盟友的法术攻击有劣势。终局形态很强，但不是无条件S+：它持续1分钟，依赖灵光范围和法术战环境，且圣武士仍是半施法者。
+20级`永恒护法（Eternal Spellguard）`用附赠动作强化`防护灵光`1分钟，长休一次，也可花5环槽恢复。强化期间，`护卫连结`目标若在灵光内则获得全伤害抗性；你和灵光内盟友对法术豁免有优势；针对你和盟友的法术攻击有劣势。终局形态很强，仍须满足这些条件。它持续1分钟，依赖灵光范围和法术战环境，且圣武士仍是半施法者。
 
 ## DPR计算差异
 

@@ -22,6 +22,18 @@ END = '<!-- strength_leaderboards:end -->'
 MAIN = '分阶段子职排行榜'
 EXPANDED = 'UA/合作方/第三方子职分阶段排行榜'
 FIRST_PARTY = {'wotc_official', 'wotc_official_digital'}
+BUILD_BOARD = '构筑分阶段排行'
+TIER_SECTIONS = ('官方子职', '扩展子职')
+PREVIEW_SIZE = 5
+
+
+def training_description(variants,class_names):
+    rows=[]
+    for variant,(first,switch) in sorted(variants.items(),key=lambda x:(x[0]!='default',x[0])):
+        route=('原稿主线' if variant=='default' else '战士 2 级爆发变体' if variant=='Fighter2_turret' else variant)+'从'
+        end=f'{switch[0]} 级兼{class_names[switch[1]]}' if switch else '全程单职'
+        rows.append(f'{route}{class_names[first]}起步，{end}')
+    return '<br>'.join(rows)
 
 
 class Boards:
@@ -95,35 +107,91 @@ class Boards:
         first, expanded = [], []
         for key in keys:
             s = self.all_results[key]
+            if s.kind != 'subclass':
+                raise ValueError(('subclass board received a different kind of character',key))
             official = self.docs[s.identity_key]['authority'] in FIRST_PARTY
             guest = s.category == 'EGW对照'
-            if official or guest or parent_is_expanded or s.kind == 'build':
+            if official or guest or parent_is_expanded:
                 first.append(key)
-            if s.kind == 'subclass' and (not official or guest):
+            if not official or guest:
                 expanded.append(key)
         return first, expanded
 
-    def tier_board(self, title, keys, current, *, include_class=False):
-        from tools.ranking_scale import TIER_LABELS
+    def ordered(self, keys, t):
+        return sorted((self.stages[k,t] for k in keys if (k,t) in self.stages),
+                      key=lambda r:(-r.primary.continuous,-r.primary.net_pp,r.subject.key))
+
+    def tier_entries(self, rows, current, *, include_class=False, item='子职'):
         from .formal_measures import percent_position
+        headers=['阶段','综合分 · 官方同阶 P',*(['职业'] if include_class else []),item,'具体理由']
+        return table(headers,([f'T{r.tier}',percent_position(r.tier,r.primary),
+                               *([self.named[r.subject.key].parts[1]] if include_class else []),
+                               self.link(r.subject.key,current),self.reason(r)] for r in rows))
+
+    def tier_board(self, title, keys, current, *, item='子职'):
+        from tools.ranking_scale import TIER_LABELS
         if not keys:
             return ''
         out = ['## ' + title]
         for t, title in enumerate(TIER_LABELS, 1):
-            rows = sorted((self.stages[k, t] for k in keys if (k, t) in self.stages),
-                          key=lambda r: (-r.primary.continuous, -r.primary.net_pp, r.subject.key))
+            rows = self.ordered(keys,t)
             if not rows:
                 continue
-            output = []
-            for r in rows:
-                key = r.subject.key
-                entry = [f'T{t}', percent_position(t,r.primary)]
-                if include_class:
-                    entry.append('构筑' if r.subject.kind == 'build' else self.named[key].parts[1])
-                output.append([*entry, self.link(key, current), self.reason(r)])
-            headers = ['阶段', '综合分 · 官方同阶 P', *(['职业'] if include_class else []), '子职或构筑', '具体理由']
-            out.extend(['', '### ' + title, '', *table(headers, output)])
+            out.extend(['', '### ' + title, '', *self.tier_entries(rows,current,item=item)])
         return '\n'.join(out)
+
+    def subclass_groups(self):
+        return self.partition(k for k,s in self.all_results.items() if s.kind=='subclass')
+
+    def stage_page(self, epoch, t):
+        """One portable, complete pair of publication lists; parent-class and full-book limits still apply."""
+        from tools.ranking_scale import TIER_LABELS
+        from tools.update_readme_toc import add_or_update_toc
+        if not 1<=t<=len(TIER_LABELS):raise ValueError(('unpublished tier',t))
+        current=Path(f'Rankings/Tier-{t}.md')
+        stages=' · '.join(f'**T{x}**' if x==t else f'[T{x}](Tier-{x}.md)' for x in range(1,5))
+        parts=[f'# {TIER_LABELS[t-1]} 子职完整排行','',f'<!-- strength_edition: {epoch} -->','',
+               '[返回总榜](README.md) · '+stages+f' · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T{t}-子职.md) · [具名构筑另表](构筑/README.md)','',
+               '两张表都按本阶的未舍入综合分排列。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
+               '展开单篇可见该阶段实际覆盖的等级、依据与限制。']
+        for title,keys in zip(TIER_SECTIONS,self.subclass_groups(),strict=True):
+            rows=self.ordered(keys,t)
+            parts+=['','## '+title,'',f'本阶有 {len(rows)} 项。','',*self.tier_entries(rows,current,include_class=True)]
+        return add_or_update_toc('\n'.join(parts).rstrip()+'\n')
+
+    def build_hub(self,epoch,*,repository=ROOT):
+        from tools.update_readme_toc import add_or_update_toc
+        from .reviews.original import source_path
+        from .formal_measures import percent_position
+        from .build_careers import first_multiclass
+        current=Path('Rankings/构筑/README.md')
+        keys=sorted(k for k,s in self.all_results.items() if s.kind=='build')
+        routes=first_multiclass(self.folder)
+        if set(routes)!=set(keys):raise ValueError('different manuscript and class progression rosters')
+        names={k:s.zh for k,s in self.all_results.items() if s.kind=='base'}
+        items=[]
+        for key in keys:
+            original=source_path(key,directory=repository/'data/strength/inputs/build-manuscripts').relative_to(repository)
+            href=quote(os.path.relpath(original,current.parent).replace('\\','/'),safe='/-._()')
+            items.append((self.link(key,current),training_description(routes[key],names),f'[已核成长原稿]({href})'))
+        example='build:战士 ／ 游侠：远程武器专家'
+        parts=['# 具名构筑的四阶段评测','',f'<!-- strength_edition: {epoch} -->','',
+               '[返回职业与子职总榜](../README.md) · [构筑四阶综合分速查](../README.md#构筑综合强度表)','',
+               '这里比较有明确成长约定的完整人物。起源、逐级职业、购点、专长与装备按各自原稿核定，因此起源本身带来的收益也在综合分内。'
+               '每阶 P 沿用固定的官方子职参照，构筑不会加入参照样本。','',
+               '## 选了这套配法，改变的是什么','',
+               '构筑页列出规则来源、实际采用的路线及可另查的实测变体。表中的原稿保存当时的成长选择，现行成绩见对应评测。']
+        standard='Fighter/Battle Master/XPHB'
+        if example in keys and (standard,1) in self.stages:
+            first,switch=routes[example]['default']
+            if first=='Fighter' and switch and switch[1]=='Ranger' and switch[0]>4:
+                n=switch[0]-1
+                parts+=['',f'{self.link(example,current)}前 {n} 级全升战士，第 {n+1} 级才兼游侠。T1 的固定配卡为 '
+                         f'{percent_position(1,self.stages[example,1].primary)}，{self.link(standard,current)}的常规配卡为 '
+                         f'{percent_position(1,self.stages[standard,1].primary)}。此时两张卡的差距不能计作兼职收益。'
+                         '若前几级的所有选择和任务都相同，可以沿用同一人物的实测。首次兼职后，须另测同种族、同背景、同购点、同起源专长、同物资和同队伍的纯职路线。该对照尚未签收。']
+        parts+=['','## 评测与成长原稿','',*table(('现行评测','逐级路线与首次兼职','成长来源'),items),'',self.tier_board(BUILD_BOARD,keys,current,item='构筑')]
+        return add_or_update_toc('\n'.join(parts).rstrip()+'\n')
 
     def class_block(self, subject):
         path = self.named[subject.key]
@@ -153,7 +221,7 @@ class Boards:
 
     def root(self, epoch, *, old_text='',repository=ROOT):
         from tools.update_readme_toc import add_or_update_toc
-        from .editorial import split_document
+        from tools.ranking_scale import TIER_LABELS
         from .formal_measures import percent_position
         from .percentiles import REFERENCE_ID
         current = Path('Rankings/README.md')
@@ -175,10 +243,20 @@ class Boards:
         summary('扩展职业与协力者', [s.key for s in sorted(expansion, key=lambda s: (s.en, s.key))], '职业')
         builds = sorted(k for k, s in self.all_results.items() if s.kind == 'build')
         summary('构筑综合强度表', builds, '构筑')
-        pool = [k for k, s in self.all_results.items() if s.kind in ('subclass', 'build')]
-        first, other = self.partition(pool)
-        for title, keys in ((MAIN, first), (EXPANDED, other)):
-            lines.extend(['', self.tier_board(title, keys, current, include_class=True)])
+        lines+=['','[具名构筑的收录范围、成长原稿和各阶独立排名](构筑/README.md)。固定起源与逐级选择会影响成绩。']
+        for title,section,keys in zip((MAIN,EXPANDED),TIER_SECTIONS,self.subclass_groups(),strict=True):
+            lines+=['','## '+title,'',
+                    ('官方表含正式子职和 EGW 的三个既定对照。' if section==TIER_SECTIONS[0] else
+                     '扩展表含 UA、合作方、独立出版第三方和 EGW 对照。神圣奇术领域按法师、跨职子职按实际职业列出。')+
+                    f'每阶预览排在前 {PREVIEW_SIZE} 的条目，末位并列同分者一并显示。全表保留每篇的同阶理由。']
+            for t,label in enumerate(TIER_LABELS,1):
+                rows=self.ordered(keys,t)
+                if not rows:continue
+                threshold=rows[min(PREVIEW_SIZE,len(rows))-1].primary.continuous
+                top=[r for r in rows if r.primary.continuous>=threshold]
+                lines+=['','### '+label,'',f'[查看 T{t} {section}全表，共 {len(rows)} 项](Tier-{t}.md#{section})','',
+                        *table(('阶段','综合分 · 官方同阶 P','职业','子职'),
+                               ((f'T{t}',percent_position(t,r.primary),self.named[r.subject.key].parts[1],self.link(r.subject.key,current)) for r in top))]
         from tools.audit_design_scores import parse_design_review_text
         from .reviews.index import AXES
         design_rows=[]
@@ -209,7 +287,12 @@ def published_boards(part, *, root=ROOT, folder=None, build_data=None):
         if any(r['role'] == 'build' for r in boards.docs.values()) and not any(s.kind == 'build' for s in boards.all_results.values()):
             raise ValueError('The independently measured builds are required for the root ecosystem leaderboard')
         previous = path.read_text('utf8') if path.exists() else ''
-        atomic_bytes(path, boards.root(edition, old_text=previous,repository=root).encode('utf8'))
+        pages={path:boards.root(edition,old_text=previous,repository=root),
+               root/'Rankings/构筑/README.md':boards.build_hub(edition,repository=root),
+               **{root/f'Rankings/Tier-{t}.md':boards.stage_page(edition,t) for t in range(1,5)}}
+        for destination,body in pages.items():
+            data=body.encode('utf8')
+            if not destination.is_file() or destination.read_bytes()!=data:atomic_bytes(destination,data)
         boards.hubs(root,edition)
         return
     registry = root / 'data/strength/formal-review-files.json'

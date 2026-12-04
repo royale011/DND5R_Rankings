@@ -24,9 +24,9 @@
 
 本职底盘见[吟游诗人](README.md)。下文按同环境的完整角色比较。
 
-印本按 ExploringEberron24 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
+印本按 ExploringEberron24 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -46,7 +46,7 @@
 
 ## 校准说明
 
-横向比较中，`命令之声`比普通激励更主动，但仍依赖队友武器/徒手攻击质量和反应可用性；`战歌`比很多单次救场更稳定，但只影响检定/豁免、不影响攻击，且范围、听觉和附赠动作都是真实成本。因此综合不进入S+。
+横向比较中，`命令之声`比普通激励更主动，但仍依赖队友武器/徒手攻击质量和反应可用性；`战歌`比很多单次救场更稳定，但只影响检定/豁免、不影响攻击，且范围、听觉和附赠动作都是真实成本。这些资源无法在同一轮里全部交付。
 
 ## DPR计算差异
 
@@ -203,7 +203,7 @@
 | 主题与能力关联度 | S | 每个能力都在做“用历史与军歌让部队更稳、更敢打、更会抓战机”，几乎没有偏离成泛用数值拼贴。 |
 | 结构成熟度 | A+ | 广发激励先指定潜在响应者，命令用他们自己的反应兑换攻击，末阶战歌另护全队。武器队比施法队更常响应，是明确的阵容取舍。 |
 
-[Broad Inspiration、Keeper of History、Commanding Voice、Battle Hymn](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](College%20of%20the%20Dirge%20Singer%EF%BC%88ExploringEberron24%EF%BC%89.md)
+[Broad Inspiration、Keeper of History、Commanding Voice、Battle Hymn](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](College%20of%20the%20Dirge%20Singer%EF%BC%88ExploringEberron24%EF%BC%89.md)
 
 ## 开放改进问题
 

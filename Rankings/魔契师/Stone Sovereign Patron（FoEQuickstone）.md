@@ -23,9 +23,9 @@
 
 本职底盘见[魔契师](README.md)。下文按同环境的完整角色比较。
 
-印本按 FoEQuickstone 识别，第 154 页，规则条目为 `/subclass/5`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
+印本按 FoEQuickstone 识别，第 154 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -45,7 +45,7 @@ Stone Sovereign Patron 是石化、防御反应、地形法术、休整潜藏和
 
 14级`Stone Servant`是最有问题也最强的特性：你触碰一个石化生物，使其变成受你控制的土元素灵体，效果如同你以6环施放`Summon Elemental`，不改变体型，不需要维持专注，直到对它施放`Greater Restoration`、灵体降到0生命值，或你再次使用本特性。它和3级`Eternity in Stone`自然串联：你可以把被你降到0生命的生物石化，再转成一个长期存在、无专注的6环土元素召唤物。战力上这给了魔契师一个额外实体、占位、阻挡和伤害来源；设计上则有明显边界压力，因为文本没有限定目标CR、意识、同意、体型适配、是否需要敌人仍存活，或石化0生命目标如何被转化。正常桌面把它当作“每次保有一个无专注6环土元素仆从”已经很强；若允许用小动物、俘虏或剧情石像随意预制，会出现不必要的桌面争议。
 
-整体结论：Stone Sovereign Patron 是强工具/防御宗主。低阶靠`Spike Growth`、击杀临时生命和石头调查达到A+；中阶靠`Slow`与一次短休级石化减伤稳住A+；高阶在`Meld into Stone`团队休整和无专注`Stone Servant`后进入S-。它没有角之王宗主的团队诅咒扩散、巨灵宗主的团队短休/有限祈愿，或契灵宗主的完整伙伴/领域资源体系；但它的地形控制、防御按钮和长期仆从足以明显高于普通魔契师宗主。
+整体结论：Stone Sovereign Patron 是强工具/防御宗主。低阶靠荆棘丛生、击杀临时生命和石头调查分担战斗与探索。中阶增加缓慢术和按短休恢复的石化减伤，高阶再通过融身入石安排休整，并取得无专注的石仆。它没有角之王宗主的团队诅咒扩散、巨灵宗主的团队短休/有限祈愿，或契灵宗主的完整伙伴/领域资源体系；但它的地形控制、防御按钮和长期仆从足以明显高于普通魔契师宗主。
 
 ## 校准说明
 

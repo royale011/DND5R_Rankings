@@ -23,9 +23,9 @@
 
 本职底盘见[法师](../README.md)。下文按同环境的完整角色比较。
 
-印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
+印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](../../../5etools-unearthed-arcana/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](../../../5etools-homebrew/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -43,7 +43,7 @@ Eldritch Domain神圣奇术是“高DC法师控制 + 异界随机减益 + 短休
 
 10级`Otherworldly Calm`给心灵伤害抗性、避免或结束魅惑/恐慌的豁免优势，并让思想不能被心灵感应或其他方式读取；尝试者自动失败，并需通过你的法术DC感知豁免，否则受等同法师等级的心灵伤害。这个节点不如W6和W14爆炸，但它很好地保护后排法师免受心智战役和恐惧/魅惑反控影响，也符合异界静默主题。
 
-14级`Sing the Song that Ends the World`把映射推入高位：当生物对`Prophecy of Doom`的感知豁免失败时，你可以对其造成10d10心灵伤害；同一生物受此伤害后10分钟内免疫该伤害。因为`Prophecy of Doom`本身是15尺半径区域，这相当于短休级群体控制附带高额心灵爆发，且不需要额外动作。限制仍然真实：它只绑定`Prophecy of Doom`，吃感知豁免和传奇抗力，心灵免疫/抗性会影响结果，15尺半径比许多高环法师AOE窄，随机表项可能无法配合当前战术。但放在完整法师14级、`神圣奥能`、高重叠领域法术和逐步打开的牧师表旁边，它已经超过普通S线。
+14级`Sing the Song that Ends the World`把映射推入高位：当生物对`Prophecy of Doom`的感知豁免失败时，你可以对其造成10d10心灵伤害；同一生物受此伤害后10分钟内免疫该伤害。因为`Prophecy of Doom`本身是15尺半径区域，这相当于短休级群体控制附带高额心灵爆发，且不需要额外动作。限制仍然真实：它只绑定`Prophecy of Doom`，吃感知豁免和传奇抗力，心灵免疫/抗性会影响结果，15尺半径比许多高环法师AOE窄，随机表项可能无法配合当前战术。但放在完整法师14级、`神圣奥能`、高重叠领域法术和逐步打开的牧师表旁边，因此同一席位会多出新的选择。
 
 社区校准方面，本轮检索`Eldritch Domain`、`Grim Hollow Player's Guide`、`Eldritch Contagion`、`Prophecy of Doom`、`Sing the Song that Ends the World`、Reddit与DDB论坛方向，未找到稳定同版本强度讨论；本评审按本地`GrimHollowPG24`文本、神圣奇术有效规则和已重评Theurgy横向样本独立判断。结论上，它低于和平/暮光/奥秘那类生态破界映射，但与Mind、丰收等“强控制/强防错第三方映射”处在同一高层。
 

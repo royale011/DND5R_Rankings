@@ -22,9 +22,9 @@
 
 武者协力者把指令和操作保持简单。攻势角色增加命中，防守角色给符合位置条件的队友留反应保护，二者开卡时择一。
 
-印本按 TCE 识别，第 146 页，规则条目为 `/class/2`。[原始资料](../../5etools-src/data/class/class-sidekick.json)
+印本按 TCE 识别，第 146 页，规则条目为 `/class/2`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)
 
-本篇核对的资料见 [class-sidekick.json](../../5etools-src/data/class/class-sidekick.json)。
+本篇核对的资料见 [class-sidekick.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sidekick.json)。
 
 ## 队伍定位摘要
 

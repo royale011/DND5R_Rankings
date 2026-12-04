@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UA2022WondersOfTheMultiverse 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json)
+印本按 UA2022WondersOfTheMultiverse 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json)
 
-本篇核对的资料见 [Unearthed Arcana 2022 - Wonders of the Multiverse.json](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [Unearthed Arcana - Class Feature Variants.json](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2022 - Wonders of the Multiverse.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -187,7 +187,7 @@ Fate Domain（UA）把牧师推向“命运修正”和“关键目标标记”�
 | 主题与能力关联度 | A | 绝大多数能力都直接体现预兆、牵线和未来视界；伤害/治疗加1d6也能解释为命运绑定，但在实战中更像普通数值奖励。 |
 | 结构成熟度 | A- | 牵线、改判结果与未来视都有确定的介入时点，预见与援护相互呼应。专注、反应及所连对象限制同时兑现，很多普通回合仍让位给本职施法。 |
 
-[Channel Divinity: Strands of Fate、Omens and Portents、Ties That Bind、Visions of the Future](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) [原稿证据](Fate%20Domain%EF%BC%88UA%EF%BC%89.md)
+[Channel Divinity: Strands of Fate、Omens and Portents、Ties That Bind、Visions of the Future](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) [原稿证据](Fate%20Domain%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

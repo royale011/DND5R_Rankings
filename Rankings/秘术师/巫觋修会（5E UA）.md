@@ -21,9 +21,9 @@
 
 本职底盘见[秘术师](README.md)。下文按同环境的完整角色比较。
 
-印本按 UATheMysticClass 识别，第 8 页，规则条目为 `/subclass/5`。[原始资料](../../5etools-src/data/class/class-mystic.json)
+印本按 UATheMysticClass 识别，第 8 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-mystic.json)
 
-本篇核对的资料见 [class-mystic.json](../../5etools-src/data/class/class-mystic.json)。
+本篇核对的资料见 [class-mystic.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-mystic.json)。
 
 ## 队伍定位调整
 
@@ -39,7 +39,7 @@
 
 巫觋的最大强度来自灵术选择而非某个单独修会特性。因为秘术师能把点数集中投入当下最强的元素效果，它在 5-10 级比许多传统已知法术职业更少遇到“今天带错法术”的问题。与此同时，巫觋的限制也必须讲清楚：它没有法师的法术书经济，不具备高环法术的长期战役影响，且大量强效果仍要和同一轮的动作、灵力点、心灵集中或位置要求竞争。
 
-社区对秘术师的“像法师/德鲁伊/术士的优点被揉进一个职业”批评，在巫觋上体现得很直接。但我的评分没有把它推到 S+，因为它的越界主要发生在 5e 中层法术段；到了真正高阶，它更多是一个能持续输出和控场的强灵能施法者，而不是能重写战役结构的全法师。
+社区对秘术师的“像法师/德鲁伊/术士的优点被揉进一个职业”批评，在巫觋上体现得很直接。但要看这些手段是否能在实际队伍中替代同伴，因为它的越界主要发生在 5e 中层法术段；到了真正高阶，它更多是一个能持续输出和控场的强灵能施法者，而不是能重写战役结构的全法师。
 
 ## DPR计算差异
 

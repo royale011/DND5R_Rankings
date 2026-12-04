@@ -21,13 +21,13 @@
 
 本职底盘见[魔战士](README.md)。下文按同环境的完整角色比较。
 
-印本按 Magus2024 识别，规则条目为 `/subclass/1`。[原始资料](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+印本按 Magus2024 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
-本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
+本篇核对的资料见 [Benjamin Huffman; The Magus - 2024.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)。
 
 ## 职业定位、增量与代价
 
-天穹守望通过持盾、疗愈和受击反应照看盟友。守护之翼用附赠动作飞至新位置，回合末治疗周围的人；光辉斗篷则把临时生命与持续权益给指定的其他生物。 [Alabaster Mark、Heavensent、Guardian's Wings、Cloak of Radiance、Bright as Dawn](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+天穹守望通过持盾、疗愈和受击反应照看盟友。守护之翼用附赠动作飞至新位置，回合末治疗周围的人；光辉斗篷则把临时生命与持续权益给指定的其他生物。 [Alabaster Mark、Heavensent、Guardian's Wings、Cloak of Radiance、Bright as Dawn](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## DPR计算差异
 
@@ -168,7 +168,7 @@
 | 主题与能力关联度 | S | 盾牌让守卫敢靠近，飞行的落点取决于哪些盟友需要治疗，重要防护又必须给别人。日常选位直接表现护卫承诺。 |
 | 结构成熟度 | S- | 从受击保护到赶赴伤员、再到给脆弱盟友持续防护，几个等级分别补足距离、治疗和承伤覆盖。附赠启动仍需与秘印排开。 |
 
-[Alabaster Mark、Heavensent、Guardian's Wings、Cloak of Radiance、Bright as Dawn](../../5etools-homebrew/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
+[Alabaster Mark、Heavensent、Guardian's Wings、Cloak of Radiance、Bright as Dawn](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/class/Benjamin%20Huffman%3B%20The%20Magus%20-%202024.json)
 
 ## 开放改进问题
 

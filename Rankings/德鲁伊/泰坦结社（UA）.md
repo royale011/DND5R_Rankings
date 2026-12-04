@@ -23,9 +23,9 @@
 
 本职底盘见[德鲁伊](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026VillainousOptionsUpdate 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
+印本按 XUA2026VillainousOptionsUpdate 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -193,7 +193,7 @@
 | 主题与能力关联度 | A | 巨型化、践踏、吐息、墨云、虫群心智、毒臭和吞咽都直接表达“自然泰坦”主题；个别扩表如`疗伤术`和`石肤术`更多是功能补强，但不破坏主轴。 |
 | 结构成熟度 | A | 固定巨兽模板确定身体与防线，再以体型、擒抱和吞咽逐步打开高阶动作。取得阶段明确，法术位、专注、吞下的目标与临时生命仍需并列维护。 |
 
-[Titan Form、Dire Impact、Primal Havoc、Monstrous Appetite](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) [原稿证据](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md)
+[Titan Form、Dire Impact、Primal Havoc、Monstrous Appetite](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) [原稿证据](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

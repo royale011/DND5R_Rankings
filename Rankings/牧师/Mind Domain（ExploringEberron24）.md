@@ -22,9 +22,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 ExploringEberron24 识别，规则条目为 `/subclass/4`。[原始资料](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
+印本按 ExploringEberron24 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -189,7 +189,7 @@ Mind Domain是心灵控制、关键豁免压制和心智防线牧师。它不像
 | 主题与能力关联度 | A | 实际玩法确实围绕侵入敌方心智、保护盟友心智和用意志改写失败展开，主题和桌面行为高度一致。 |
 | 结构成熟度 | A | 心灵反馈处理看得见的成功豁免，心智锚则保护团队，高阶弯折现实另有救援职责。单一豁免类型限制攻势，同时做两种反应也有代价。 |
 
-[Psychic Feedback、Psychic Force、Gestalt Anchor、Bend Reality](../../5etools-homebrew/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](Mind%20Domain%EF%BC%88ExploringEberron24%EF%BC%89.md)
+[Psychic Feedback、Psychic Force、Gestalt Anchor、Bend Reality](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) [原稿证据](Mind%20Domain%EF%BC%88ExploringEberron24%EF%BC%89.md)
 
 ## 开放改进问题
 

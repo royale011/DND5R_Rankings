@@ -23,9 +23,9 @@
 
 本职底盘见[牧师](README.md)。下文按同环境的完整角色比较。
 
-印本按 XUA2026VillainousOptions 识别，第 1 页，规则条目为 `/subclass/3`。[原始资料](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json)
+印本按 XUA2026VillainousOptions 识别，第 1 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -196,7 +196,7 @@ Pestilence Domain是偏进攻控制的牧师领域：它不提供和平/暮光�
 | 主题与能力关联度 | A | 抗病、腐败伤害、疫病光环、虫群法术和害虫形态都直接服务瘟疫领域主题，几乎没有离题能力。 |
 | 结构成熟度 | A- | 传播和敌人在邻近范围停留构成重复施压，死亡又能触发爆发，终阶虫形另保生存。没有可击杀单位或无法定住目标时，中段连锁会断。 |
 
-[Blight Weaver、Plague Blessing、Virulent Burst、Vermin Form](../../5etools-unearthed-arcana/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) [原稿证据](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md)
+[Blight Weaver、Plague Blessing、Virulent Burst、Vermin Form](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) [原稿证据](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md)
 
 ## 开放改进问题
 

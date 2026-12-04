@@ -8,9 +8,12 @@
   },
   "alternate_shelf_stages": 120,
   "boards": {
-    "indexes": 38,
+    "build_progressions": 16,
+    "indexes": 43,
+    "linked_build_originals": 15,
+    "portal_preview_rows": 40,
     "score_reason_links": 4734,
-    "tier_tables": 244
+    "tier_tables": 248
   },
   "checklist_rows": 574,
   "complete": true,
@@ -18,6 +21,13 @@
   "errors": {},
   "individually_verified": 574,
   "missing_links": {},
+  "prose_for_review": {},
+  "publication_links": {
+    "current_score_table_links": 279,
+    "pinned_source_links": 1531,
+    "reviews_with_current_score_tables": 279,
+    "reviews_with_pinned_sources": 559
+  },
   "reference": "official-subclasses-equal-class-2026-12-04-v1",
   "roles": {
     "base": 35,

@@ -22,13 +22,13 @@
 
 本职底盘见[铳士](README.md)。下文按同环境的完整角色比较。
 
-印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/6`。[原始资料](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
-双枪名义不改变手部要求：快速连射使用非双手远程武器，还须有空手，花风险骰及附赠，两发始终劣势且不能用自动精通。先攻时的决斗射击是不同的风险骰支出。 [Close-Quarters Shooting、Fan the Hammer [Maneuver\]、Disarm、Showdown [Maneuver\]、Bullet Time](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+双枪名义不改变手部要求：快速连射使用非双手远程武器，还须有空手，花风险骰及附赠，两发始终劣势且不能用自动精通。先攻时的决斗射击是不同的风险骰支出。 [Close-Quarters Shooting、Fan the Hammer [Maneuver\]、Disarm、Showdown [Maneuver\]、Bullet Time](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## DPR计算差异
 
@@ -157,7 +157,7 @@
 | 主题与能力关联度 | A+ | 是否留一只手、是否押风险骰、缴械还是保留重击原收益，都使玩家实质改变射手的出手方式。 |
 | 结构成熟度 | A+ | 贴身射击打开距离，连射和开场决斗分管持续压力与先手。高阶常规优势也能单独兑现，没有令早期特技失去选择意义。 |
 
-[Close-Quarters Shooting、Fan the Hammer [Maneuver\]、Disarm、Showdown [Maneuver\]、Bullet Time](../../5etools-homebrew/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
+[Close-Quarters Shooting、Fan the Hammer [Maneuver\]、Disarm、Showdown [Maneuver\]、Bullet Time](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 ## 开放改进问题
 
