@@ -1,0 +1,47 @@
+{
+  "all_scores_sha256_before_and_after": "74a2fc9bcf76363258775d314f0f3b552fdc23d68f5de343228946b481fba0e3",
+  "changed_values": {
+    "公开同阶P": 0,
+    "官方同阶P": 0,
+    "未舍入综合分": 0,
+    "综合分": 0
+  },
+  "compared_to_git_commit": "643d479dfbbc35f7e71ebe60eafaae2327644367",
+  "current_counterparts": 15,
+  "edition": "v2.41.4-strength-90de897ca7fe0abc",
+  "eligible_subjects": 559,
+  "homepage_design_grades_verified": 85,
+  "independent_midrank_check": {
+    "max_difference_official_P": 0.0,
+    "max_difference_published_P": 0.0
+  },
+  "main_review_hashes_unchanged": 574,
+  "numeric_manifest_sha256": "dfa98d27cfe9a7b2fda88f76e7d4711236f369c1112b533a15fdd461f03c85ee",
+  "observations": 4744,
+  "observations_by_tier": {
+    "1": 1208,
+    "2": 1208,
+    "3": 1164,
+    "4": 1164
+  },
+  "official_classes": 13,
+  "official_subclasses": 143,
+  "order_unchanged": true,
+  "percentile_reference": "official-subclasses-equal-class-2026-12-04-v1",
+  "public_reference_members_by_tier": {
+    "1": 559,
+    "2": 559,
+    "3": 537,
+    "4": 537
+  },
+  "rebuilt_admission_roster_byte_identical": true,
+  "reference_file_sha256": "a5e9c36dd5479831d9b266034027fd1c4aa3299517f45291b7bf5ad5bfa404c7",
+  "removed_formerly_in_score_roster": 0,
+  "removed_review_count": 24,
+  "retired_links_in_tracked_markdown": 0,
+  "verified_boards": {
+    "indexes": 38,
+    "score_reason_links": 4734,
+    "tier_tables": 244
+  }
+}

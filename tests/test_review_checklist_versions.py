@@ -113,14 +113,14 @@ class ChecklistVersionTests(unittest.TestCase):
         self.assertEqual(source_era("AU"), "2024")
         self.assertIn(new, rows)
         self.assertNotIn(old, rows)
-        self.assertTrue(any("same-era UA duplicate" in item for item in audit))
+        self.assertTrue(any("Fighter/Arcane Archer/AU" in item for item in audit))
 
     def test_published_wizard_successor_does_not_recreate_legacy_todo(self) -> None:
         new = Row("- [ ]", "Wizard - Conjurer", "法师 - 咒法师", "AU")
         rows, _ = cleanup_rows([new], {"AU": "2026-09-15"})
         self.assertIn(new, rows)
         self.assertFalse(any(row.name_en == "Wizard - School of Conjuration" for row in rows))
-        self.assertTrue(any(row.name_en == "Wizard - School of Enchantment" for row in rows))
+        self.assertFalse(any(row.name_en == "Wizard - School of Enchantment" for row in rows))
 
     def test_underdark_ua_retains_the_legacy_official_spores_option(self) -> None:
         old = Row("- [x]", "Druid - Circle of Spores", "孢子结社", "TCE", "legacy review", "overall-v1.0")

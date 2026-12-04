@@ -120,13 +120,6 @@ ARTIFICER_EFA_ROWS = [
 ]
 
 
-WIZARD_PHB2014_ROWS = [
-    Row("- [ ]", "Wizard - School of Conjuration", "法师 - 咒法学派", "PHB"),
-    Row("- [ ]", "Wizard - School of Enchantment", "法师 - 附魔学派", "PHB"),
-    Row("- [ ]", "Wizard - School of Necromancy", "法师 - 死灵学派", "PHB"),
-    Row("- [ ]", "Wizard - School of Transmutation", "法师 - 变化学派", "PHB"),
-]
-
 # Names verified by the PHB entries' reprintedAs links in the current EN data.
 WIZARD_PUBLISHED_SUCCESSORS = {
     "Wizard - School of Conjuration": "Wizard - Conjurer",
@@ -134,6 +127,65 @@ WIZARD_PUBLISHED_SUCCESSORS = {
     "Wizard - School of Necromancy": "Wizard - Necromancer",
     "Wizard - School of Transmutation": "Wizard - Transmuter",
 }
+
+
+def reviewed_successions():
+    """Exact printings; a shared class, theme or sourcebook is never sufficient."""
+    records = {}
+
+    def add(successor, *entries):
+        for old, manuscript in entries:
+            if old in records or old == successor:
+                raise ValueError(("invalid publication succession", old, successor))
+            records[old] = (successor, "Rankings/" + manuscript + ".md" if manuscript else None)
+
+    for school, new, former_zh, new_zh in (
+        ("Conjuration", "Conjurer", "咒法学派", "咒法师"), ("Enchantment", "Enchanter", "惑控学派", "惑控师"),
+        ("Necromancy", "Necromancer", "死灵学派", "死灵师"), ("Transmutation", "Transmuter", "变化学派", "变化师")
+    ):
+        add(f"Wizard/{new}/AU", (f"Wizard/School of {school}/PHB", f"法师/{former_zh}"),
+            (f"Wizard/{new}/XUA2025ArcaneSubclasses", None), (f"Wizard/{new}/XUA2025ArcaneUpdates", f"法师/{new_zh}（UA二期）"))
+    add("Fighter/Arcane Archer/AU", ("Fighter/Arcane Archer/XGE", "战士/魔射手"),
+        ("Fighter/Arcane Archer/XUA2025ArcaneSubclasses", None), ("Fighter/Arcane Archer/XUA2025ArcaneUpdates", "战士/魔射手（UA）"))
+    add("Cleric/Arcana Domain/AU", ("Cleric/Arcana Domain/SCAG", "牧师/奥秘领域"),
+        ("Cleric/Arcana Domain/XUA2025ArcaneSubclasses", "牧师/奥秘领域（UA）"))
+    add("Monk/Warrior of the Mystic Arts/AU", ("Monk/Warrior of the Mystic Arts/XUA2026MysticSubclasses", "武僧/秘术武者（UA）"))
+    add("Warlock/Vestige Patron/AU", ("Warlock/Vestige Patron/XUA2026MysticSubclasses", "魔契师/契灵宗主（UA）"))
+    add("Barbarian/Path of the Spiritual Guardian/WoW", ("Barbarian/Path of the Ancestral Guardian/XGE", "野蛮人/先祖守卫道途"),
+        ("Barbarian/Path of the Spiritual Guardian/XUA2025SubclassesUpdate", "野蛮人/精魂守卫道途（UA）"))
+    add("Monk/Warrior of Mystic Brews/WoW", ("Monk/Way of the Drunken Master/XGE", "武僧/醉拳宗"),
+        ("Monk/Warrior of Intoxication/XUA2025SubclassesUpdate", "武僧/醉拳僧（UA）"))
+    add("Rogue/Swashbuckler/WoW", ("Rogue/Swashbuckler/SCAG", None), ("Rogue/Swashbuckler/XGE", "游荡者/剑客"),
+        ("Rogue/Swashbuckler/XUA2023PlayersHandbookP6", None))
+    add("Fighter/Banneret/FRHoF", ("Fighter/Purple Dragon Knight (Banneret)/SCAG", None),
+        ("Fighter/Purple Dragon Knight/XUA2025ForgottenRealmsSubclasses", "战士/紫龙骑士团（UA）"))
+    add("Wizard/Bladesinger/FRHoF", ("Wizard/Bladesinging/TCE", None))
+    add("Cleric/Knowledge Domain/FRHoF", ("Cleric/Knowledge Domain (PSA)/PSA", "牧师/知识领域（阿芒凯）"))
+    # Theurgy remains a separate UA wizard. Only mappings of a retired printed domain leave its index.
+    for key, (successor, manuscript) in list(records.items()):
+        if key.startswith("Cleric/") and manuscript:
+            add(successor.replace("Cleric/", "Wizard/Theurgy/", 1),
+                (key.replace("Cleric/", "Wizard/Theurgy/", 1), "法师/神圣奇术/" + Path(manuscript).stem))
+    return records
+
+
+REVIEW_SUCCESSIONS = reviewed_successions()
+
+
+def superseded_checklist_row(row):
+    parts = source_pieces(row.source)
+    name = re.sub(r"\s*\(UA\)", "", row.name_en, flags=re.I).strip()
+    if name.startswith("Wizard - Theurgy - ") and len(parts) == 2 and parts[0] in ("UAWizardRevisited", "UAWarlockAndWizard"):
+        key = "Wizard/Theurgy/" + name.removeprefix("Wizard - Theurgy - ") + "/" + parts[1]
+    elif " - " in name and len(parts) == 1:
+        key = name.replace(" - ", "/", 1) + "/" + parts[0]
+    else:
+        return None
+    if parts[-1] == "PSA" and key in ("Cleric/Knowledge Domain/PSA", "Wizard/Theurgy/Knowledge Domain/PSA"):
+        key = key.replace("Knowledge Domain/PSA", "Knowledge Domain (PSA)/PSA")
+    if key in ("Fighter/Banneret/SCAG", "Fighter/Purple Dragon Knight/SCAG"):
+        key = "Fighter/Purple Dragon Knight (Banneret)/SCAG"
+    return REVIEW_SUCCESSIONS.get(key)
 
 
 CN_ONLY_EXTERNAL_ROWS = [
@@ -952,8 +1004,9 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
 
     for row in rows:
         row = normalize_forced_english_name(row)
-        if (row.name_en,row.source) in {('Wizard - Bladesinging','TCE'),('Fighter - Purple Dragon Knight (Banneret)','SCAG')}:
-            audit.append(f"retired by FRHoF: {row.name_en} [{row.source}]")
+        successor = superseded_checklist_row(row)
+        if successor:
+            audit.append(f"removed verified predecessor: {row.name_en} [{row.source}] -> {successor[0]}")
             continue
         if is_nonofficial_base_class_row(row):
             audit.append(f"removed non-official-base partner/third-party row: {row.name_en} [{row.source}]")
@@ -985,18 +1038,6 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
         if existing is None:
             audit.append(f"added latest EFA Artificer row: {row.name_en}")
             by_key[(row.name_en, row.source)] = row
-    for row in WIZARD_PHB2014_ROWS:
-        successor = WIZARD_PUBLISHED_SUCCESSORS[row.name_en]
-        if any(
-            candidate.name_en == successor
-            and is_official(candidate)
-            and source_era(candidate.source) == "2024"
-            for candidate in by_key.values()
-        ):
-            continue
-        if (row.name_en, row.source) not in by_key:
-            audit.append(f"added unreplaced PHB2014 Wizard row: {row.name_en}")
-        by_key.setdefault((row.name_en, row.source), row)
     cleaned = list(by_key.values())
 
     official_by_name_era: dict[tuple[str, str], Row] = {}

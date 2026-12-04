@@ -21,6 +21,8 @@
 
 ## 来源和版式
 
+项目首页的五项设计档表从正式量尺同步。修改设计标准后可运行 `python -m strength.reviews.design_guide` 更新，或加 `--check` 单独核对。整版评测发布会同步并验证这五张表。
+
 - `rebuild_official_review_checklist.py` 在当前发布中读取正式验收的项目。使用 `--discover` 检查来源新增项，复核正式版、兼容旧版、UA 与同名异书之后再纳入。
 - `ranking_scale.py` 分辨已知综合表格式，核对百分位、阶段及版本标记。旧字母档资料保留原语义。
 - `audit_design_scores.py` 独立核对五个设计项目及其理由。跨作品比较可加 `--require-single-rubric`。私人意图或旧稿不进入公开总榜。

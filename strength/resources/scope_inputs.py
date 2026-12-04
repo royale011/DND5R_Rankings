@@ -20,6 +20,7 @@ def selection_for(raw,proposed,approved_file=None,identity_digest=None):
     fields=('status','authority','evidence','reason')
     return [{**row,**{k:decisions[row['identity']][k] for k in fields}} for row in proposed],counts
 def verified_decisions(raw,proposed,approved=None,*,identity_digest=None):
+    from tools.rebuild_official_review_checklist import REVIEW_SUCCESSIONS
     by={}
     for row in raw:
         key=row['身份']
@@ -36,6 +37,8 @@ def verified_decisions(raw,proposed,approved=None,*,identity_digest=None):
         if row['source']!=matching['来源'] or row['licensed_book']!=matching['许可册']:
             raise ValueError(('publication decision refers to another source edition',k))
         if row['status']=='included' and row['authority'] not in AUTHORITY:raise ValueError(('unrecognised inclusion authority',k,row['authority']))
+        if row['status']=='included' and k in REVIEW_SUCCESSIONS:
+            raise ValueError(('superseded printing cannot enter a new public score pool',k,REVIEW_SUCCESSIONS[k][0]))
         registry[k]=row
     if set(registry)!=set(by):raise ValueError(('no publication decision for these actual source identities',sorted(set(by)-set(registry))))
     counts=Counter(row['status'] for row in registry.values())

@@ -2,6 +2,10 @@
 
 ## 同名与改名资源
 
+已核实 5R 正式版承继同一出版选项时，同时撤下旧正式版和中间 UA 的当前评测。覆盖改名、试测机制被实质改写，以及依赖旧领域文本的神圣奇术映射。判断以源文、原版设计说明和正式书目为据。仅仅同名、主题接近、同在一份 UA 或占据同一本书中的职业位置，都不足以证明承继。无正式后继的独占 UA 沿用原收录规则。
+
+清理时核对数值准入、正式文稿登记和实际评测目录。核对旧稿是否进入当阶官方参照或全收录样本，再决定是否需要重算百分位。既有官方参照保持版本化；如需重定义参照，应发布新版本。已确认的具体书目与路径见[逐项版本对照](../../../../docs/work-notes/2026-12-04-正式版取代的旧评.md)。数值、展示和原始资料分别维护，历史档案不作当前榜单入口。
+
 - Version precedence for same-name classes/subclasses is mandatory. Use these three cases:
   1. If official published and UA versions are both 2014 / 5e-era, or both 2024 / 5.5e-era, use the latest official published version as the primary review. Do not let a same-era UA replace an official version unless the user explicitly asks for a UA-only or historical comparison review.
   2. If the official published version is 2014 / 5e-era and a separate UA version is 2024 / 5.5e-era, evaluate both as standalone current-relevant options. Keep the 2014 / 5e official version in the unmarked official filename, and create a separate 2024 / 5.5e UA file with the proper `（UA）` marker. Do not let the 2024 UA erase the 2014 official review, and do not let the 2014 official status suppress the 2024 UA review when the user asks for complete current coverage.

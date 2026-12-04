@@ -4,7 +4,7 @@
 
 每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。各阶依未舍入综合分排序，先列三位小数综合分，再列官方同阶百分位。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。
 
-[四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/official-subclasses-equal-class-2026-12-04-v1.json)
+[如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/official-subclasses-equal-class-2026-12-04-v1.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)
 
 ## 目录
 

@@ -17,8 +17,15 @@ from ..scoring import Scores
 from ..storage import PUBLIC,ROOT,atomic_bytes,checksum,read_only,write_json
 from tools.audit_design_scores import ACTIVE_DESIGN_RUBRIC_VERSION,parse_design_review_text
 from tools.ranking_scale import ACTIVE_OVERALL_VERSION,parse_overall_review_text
+from tools.rebuild_official_review_checklist import REVIEW_SUCCESSIONS
 
-RETIRED={'Wizard/Bladesinging/TCE','Fighter/Purple Dragon Knight (Banneret)/SCAG'}
+
+def check_retirements(root, identities, registered):
+    """A removed printing may not survive as a score, a registered manuscript, or a loose review."""
+    for old,(successor,rel) in REVIEW_SUCCESSIONS.items():
+        if old in identities:raise ValueError(('predecessor in the current population',old,successor))
+        if rel and (rel in registered or (root/rel).exists()):
+            raise ValueError(('retired review still registered or on disk',rel,successor))
 
 
 def links(path,text):
@@ -35,6 +42,8 @@ def verify(*,write=False):
     from ..boards import Boards
     from ..report import grades
     from tools.update_readme_toc import add_or_update_toc
+    from .design_guide import sync as check_design_guide
+    check_design_guide(check=True)
     folder=minimum_folder();edition=json.loads((folder/'release.json').read_bytes())['version'];authors=notes()
     main=Scores(folder);main_scores=main.evaluate();build,build_scores=build_careers.load(folder)
     boards=Boards(folder,main,main_scores,grades('current'),build_data=(build,build_scores),assessments=authors)
@@ -47,7 +56,7 @@ def verify(*,write=False):
         for s in m.subjects.values():
             if s.shelf!='same' and s.identity_key in expected:
                 other.setdefault(s.identity_key,[]).append((s,all_stages))
-    if expected&RETIRED:raise ValueError('retired class printing is still admitted')
+    check_retirements(ROOT, expected, {'Rankings/'+rel for rel in registry})
     for k in sorted(expected):
         rel=boards.named[k];path=ROOT/rel
         try:

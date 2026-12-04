@@ -9,10 +9,11 @@ from ..formal_measures import FILES
 from ..public_reviews import render
 from ..release import SCORE_FILES,hydrate
 from ..storage import PUBLIC,ROOT,current_release,write_json
-from . import board_checks,publication
+from . import board_checks,design_guide,publication
 
 
 def refresh():
+    design_guide.sync()
     edition=current_release(PUBLIC).name
     folder=hydrate(PUBLIC,(*SCORE_FILES,*FILES,'damage-class-ready.json','damage-class-tiers.sqlite3'),version=edition)
     if not json.loads((folder/'release.json').read_bytes())['verification']['complete']:raise ValueError('Unverified numerical release')
