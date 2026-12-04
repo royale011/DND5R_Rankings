@@ -11,6 +11,8 @@ description: "评审 DND5R_Rankings 根 Rankings 的职业、子职、构筑和�
 
 涉及向量重算、调权、改变场景或生成正式强度表时，先用[数值向量与成文](references/strength-vectors.md)核对数值来源、因果分层和需重放的范围。
 
+读者询问特定模组、章节或逐日表现时，见[指定模组的评测与逐日读数](references/module-reviews.md)。其中区分已有标准题、模组专用权重和实际评到的等级。
+
 1. 锁定资源、出版日期、规则世代、职业底盘、特性等级和原文。先开 `5etools-src/data`、`5etools-cn/data` 的实际对象，用 `DND5e_chm` 核实中文名和措辞，旧版缺项再查 `DND2014_legacy`。重名、外部 JSON、译名缺失、正式版与 UA 并存或全职业清点，查[来源与版本](references/sources-and-versions.md)。旧稿、对话与历史分数只能提示核查方向。
 2. 核实实际规则后做同版本社区校准，只采用和当前源文相符的意见，引用采用的来源。逐级说明动作、资源及恢复、专注、射程、替代打法与同阶队伍席位。按相同规则、书目和代价比较完整人物，具体区分职业底盘、子职增量和限制。按[机制索引](references/rules-interactions.md)选取实际触发的专题。
 3. 综合与功能定档前通读[现行量尺](references/ranking-scale.md)，顺序和版本以[机器可读定义](references/ranking-scale.json)为准。综合用 `overall-v2.0`，其他非伤害功能用 `functional-v1.0`。保留 MIXED／SATURATED 队伍、共享资源、双环境主副行、权重与可复算证据。正式综合表按未舍入连续分查本阶固定官方参照，成文列综合分、官方同阶 P、边界读数及原因。旧综合字母量尺仅供明确标注的历史或兼容展示；破界风险另记。设计评分独立依[五项细则 v2.1](references/design-rubric-v2.md)逐项判断。当资源绑定世界观、特性继承上游歧义或设计判据难分时，查[设计校准](references/design-calibration.md)。
