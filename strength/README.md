@@ -36,7 +36,7 @@ py -3.12 -m strength rank --format json --out scores.json
 
 ## 离线调权预览
 
-[下载预览页](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)后直接打开，或在检出中打开 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、资格门槛与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
+[在线预览](https://royale011.github.io/DND5R_Rankings/)与[离线下载](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)采用同一份 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、资格门槛与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
 
 变更组权重或两队比例时，页面重新比较整段生涯的两种环境，用未舍入分查官方百分位。只筛榜单会保留角色原有的书目。关联书目、逐题改权、换怪或禁书的影响仍用下节的数值流程计算。运行 `python -m strength.weight_preview --check` 可校验页面与当前发行逐值一致。单测另以 JavaScript 和 Python 对照默认、单组满权、单队及混合权重下的所有阶段。
 

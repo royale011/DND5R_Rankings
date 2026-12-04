@@ -2,7 +2,7 @@
 
 这个项目用 D&D 2024 规则评估角色在实际冒险中能做到什么。每篇评测先说明这个选择能给同阶团队带来多少增量，再讨论创作时值得借鉴的规则和容易被忽略的限制。
 
-[分阶段总榜](Rankings/README.md) · [全收录分数与官方同阶百分位](docs/work-notes/overall-percentiles/清单/README.md) · [计算和调权](strength/README.md) · [正式评测的核验记录](docs/work-notes/2026-12-04-formal-reviews.md)
+[分阶段总榜](Rankings/README.md) · [在线调权预览](https://royale011.github.io/DND5R_Rankings/) · [全收录分数与官方同阶百分位](docs/work-notes/overall-percentiles/清单/README.md) · [计算和调权](strength/README.md) · [正式评测的核验记录](docs/work-notes/2026-12-04-formal-reviews.md)
 
 ## 目录
 
@@ -307,7 +307,7 @@ T2 战士的四组贡献分别为 **8.899、1.011、2.044、2.528** 个百分点
 
 ## 复算和定制
 
-只调四组任务的比重，或改变混合队与固定诗人的比例，可以[下载单文件调权预览](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)。保存 HTML 后用近期浏览器打开即可，离线可用，无需下载仓库。本职、子职和具名构筑各有独立榜单。拖动滑块可对照默认分、定制分和固定官方同阶 P。[页内使用的数据及验算方法](strength/README.md#离线调权预览)
+想调整四组任务的比重，或改变混合队与固定诗人的比例，可以直接[在线打开调权预览](https://royale011.github.io/DND5R_Rankings/)。也可以[下载同一份 HTML](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)，保存后用近期浏览器离线打开。本职、子职和具名构筑各有独立榜单。拖动滑块可对照默认分、定制分和固定官方同阶 P。[页内使用的数据及验算方法](strength/README.md#离线调权预览)
 
 首次检出使用随父库封存的资料版本。
 

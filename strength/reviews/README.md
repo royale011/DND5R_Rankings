@@ -41,3 +41,5 @@ python -m strength.reviews.publication --record --checklist --boards
 随后运行 `python -m strength.reviews.publication --boards`，从仓内精简数值块核对单篇、分榜、逐日表和来源。规则原文的网页链接固定到已签发行所用的 Git 提交。CI 只取实际引用的子模块提交及文件树，按路径核对，省去完整原文工作树与逐轮推演档案的下载。成文时，作者记录的 `sources` 可以用 `data/strength/score-tables/@current/` 指代本次数值发行的成绩表。需要引用某次旧实测或冻结的 P 参照时，仍写具体版本的路径。
 
 最后运行 `python -m strength.weight_preview --check`，核对随仓发布的页面、系数和计分脚本。工作流只有读取仓库内容的权限，不写验收单、不提交，也不部署 Pages。
+
+同一仓库的 `main` 最新提交验收通过后，独立的 [Pages 发布流程](../../.github/workflows/pages.yml)只取该提交的 `docs/weight-preview/index.html`，发布为[调权预览站点](https://royale011.github.io/DND5R_Rankings/)首页。提交到拉取请求不会触发部署。部署不使用个人令牌，也不上传评测目录、数据库或本机归档。
