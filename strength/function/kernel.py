@@ -103,6 +103,9 @@ def materialize(store,label):
     if heliana:
         driver=files["function_vector_driver.mjs"]
         files["function_vector_driver.mjs"]="import {metrics as helianaMetrics} from './tier-adventure-days/trial/heliana-vector.mjs';\n"+driver.replace("Number(d.ring||0)];","Number(d.ring||0),...helianaMetrics(d.party[0])];")
+    if getattr(store, 'scene_revision', False) or hasattr(store, 'workspace'):
+        from .scene_revision import install
+        files=install(files)
     file_hash={k:hashlib.sha256(v.encode()).hexdigest() for k,v in files.items()}
     version=hashlib.sha256(packed(sorted(file_hash.items())).encode()).hexdigest()
     cache=Path(getattr(store,"runtime_cache",ROOT/"tmp/strength-vectors/runtime"))/version

@@ -55,6 +55,22 @@ with FunctionStore(directory) as f:
 
 ## 更新印本、单项法术或场景
 
+### 正文有变时怎样复算
+
+先按[重评触发与增量原则](../../.codex/skills/official-dnd-ranking-review/references/strength-vectors.md#正文更新与重评)完整检查新旧原文、潜在用法、失败分支和全部比较席。将已经签收且经证明不受影响的测量留在原处。增量的单位是能独立重放的任务，重算后的分项、总分、资格、百分位及榜单仍用合并后的完整向量。改动涉及共用路线时，重新检查同场替补和固定诗人，即使受评者本身没有这项能力。
+
+### 三人投送、移动拦截和解除检定的实算
+
+[逐场说明与实测](../../docs/work-notes/2026-12-05-奇械师的功能性与冒险日.md)记录了 T3 的三道独立岗位和 T4 魔像工坊。普通装备配发、储法物品、回充与满配理论上限各自结算。三人投送允许先走到队伍中点，落点可见且没有特定关联物，按传送术的非常熟悉表重掷意外。计分只认规定地点，意外伤害另记。移动拦截采用该机器人的地面移动、实际豁免与状态免疫，原地操作仍要剥夺行动。旧程序在解除时漏了施法者自己的灵光一闪。已付过的反应不会再用。
+
+从完整父版 `v2.41.4-strength-90de897ca7fe0abc` 读取已签人物、装备和场景。[场景修正](scene_revision.py)在新版本和从规则重建的程序上生效，原发布仍可核对。[逐组确认](../../data/strength/corrections/scene-20261205/confirmed.json.gz)是 gzip 压缩的 JSON，依次保存计划和结果。每组的 `task` 为等级、抽样组、身份、环境与构筑变体。每条 `rows` 依次存任务与种子、旧发布值、旧规则重放、新规则实测、前后策略号、确认样本的花费及传送结果。意外重掷不重复收费。新规则实测保留绝对交付，汇总时再和同场新替补比较。
+
+在计算主机上可用 `python -m strength.function.scene_remeasure work/scene-confirm --workers 2` 独立重放。已有同一场景的预演目录时，另选空目录运行并用 `--reuse` 指向上次目录。只复用动作程序、整份输入、身份和原对照都吻合的确认样本。曾分别抽样后加权的两套配置，重放时要先拆回两套、各跑原种子，再按原比例合并。将两个配置池混在一起抽样会改变原来的骰序。记录中的 `shares` 和 `arms` 保留份额与两份独立结果。
+
+用 `python -m strength.function.scene_publish work/scene-stage` 把仓库内已核对的确认记录安装到由 `strength.revisions stage` 准备的独立父版副本，重核资格和具名构筑。再以该目录中的 `scene-update.json` 为凭据运行 `strength.revisions scores` 与 `seal`。所有旧值均需复现。只改评分偏好时直接走[调权流程](../README.md#调整规则或团风)。
+
+### 其他增量入口
+
 - `python -m strength.function.rebuild change <相对路径...>` 可列出受同一个输入支配的任务类别和比较席。用资源域比较两个版本拿到变化对象，再用独立工作目录重跑真正受影响的可选配置。资格要看哪些参照人物可重新购入新资源，不限于上一版已经选择的人。
 - `FunctionStore.plan(changes, identity=..., level=...)` 会返回细分题目和需要的新输入。`f.replay(...)` 对已支持的银光锐语禁用/距离、四面军旗、换装备、可执行的法术或技能授予、五日混合和若干顺序/休整变化，按同场人物共同运行。它列出缺少的动作定义。每次行动的准备、主动作、附赠、反应、专注或充能只能支付一次。
 - 仅测试某一组实际岗位或日程，可运行 `python -m strength.function.cold work/one Artificer 3 --task day.0`。用 `--changes alterations.json` 附加合法更改。`--scenario scenario.json` 可保留一个已写好的日程目标并调整简报、得分比重或指定印刷敌人的 HP、AC、豁免和传奇抗力。自定义场景文件的[可运行例子](../../docs/work-notes/function-source-rebuild/road-scenario.json)以官道遇袭任务为基础。全新遭遇的分队规则、移动路线或特殊胜利条件仍需在运行程序里明写，不能作为普通环境权重替代。

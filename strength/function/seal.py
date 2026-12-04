@@ -8,7 +8,7 @@ from .core import sha,VERSION
 from .build import verify
 from strength.storage import write_json
 
-EVIDENCE=("function-current-verification.json","function-scenario-controls.json","function-within-day-controls.json","function-resource-controls.json",
+EVIDENCE=("function-current-verification.json","function-scenario-controls.json","function-scene-revision.json","function-within-day-controls.json","function-resource-controls.json",
           "function-causal-shards.json","function-counterfactual.json","function-builds-verification.json","function-builds-reconciliation.json","function-builds-stability.json",
           "function-regional-scc-hunt-3.json","function-biomancy-windows.json","function-damage-gates.json","function-damage-gates-migration.json",
           "function-13-base-gates.json","damage-13-base-ready.json","damage-13-base-personal.csv.gz","damage-13-base-fixed.csv.gz","function-builds-steel-verification.json","function-build-gates.json")
