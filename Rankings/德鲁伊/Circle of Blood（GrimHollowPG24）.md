@@ -1,6 +1,6 @@
 # Circle of Blood（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 70 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -167,7 +167,7 @@ Circle of Blood把德鲁伊推向血月仪式、生命骰经济和近中距离�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.364 | +10.877 | +9.504 | +1.205 | +2.998 | +3.413 |
-| T3 | +31.777 | +13.078 | +11.166 | +1.358 | +5.956 | +3.947 |
+| T3 | +31.738 | +13.074 | +11.166 | +1.358 | +5.935 | +3.947 |
 | T4 | +30.421 | +15.242 | +14.087 | +1.410 | +3.214 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@ Circle of Blood把德鲁伊推向血月仪式、生命骰经济和近中距离�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级附赠开形态，取得三倍德鲁伊等级的临时生命。先开血月或先施放关键法术，比单算一次命中附伤更影响前两回合。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.148 | P81.1 | — | 6级看见60尺内生物降到零生命才可用反应取回一枚已花生命骰，并给一名队友临时生命。没有倒地事件便没有这份循环。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +17.120 个百分点。 |
-| Tier 3（11-16） | 53.576 | P47.7 | — | 10级血月获得三种物理抗性、附伤提高，14级才能把一次血赐扩大到多人。需要敌人先倒下，而且本人仍须保有反应。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.558 | P45.4 | — | 10级血月获得三种物理抗性、附伤提高，14级才能把一次血赐扩大到多人。需要敌人先倒下，而且本人仍须保有反应。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.417 | P50.8 | — | 在长日里回收生命骰能让后续短休更值。敌人少、队伍分散或无人消耗过生命骰时，群体爆发式补给会显著收窄。 五种冒险日对两队的计权贡献为 +14.087 个百分点，比同环境本职低 0.300。 |
 
 ## 设计相关评分

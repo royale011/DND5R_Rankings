@@ -1,6 +1,6 @@
 # The Parasite（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -184,7 +184,7 @@ The Parasite是Heliana体系里的寄生共生近战/防御宗主。它不是Gri
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.946 | +4.503 | +3.111 | +0.738 | +0.722 | +2.154 |
 | T2 | +19.552 | +8.322 | +7.829 | +1.545 | +2.018 | +2.545 |
-| T3 | +32.903 | +11.755 | +13.039 | +1.580 | +3.958 | +3.752 |
+| T3 | +32.816 | +11.704 | +13.039 | +1.580 | +3.890 | +3.752 |
 | T4 | +29.664 | +15.070 | +14.239 | +1.180 | +2.860 | +4.087 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -195,7 +195,7 @@ The Parasite是Heliana体系里的寄生共生近战/防御宗主。它不是Gri
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.786 | P6.9 | — | 3级附赠显形的寄生武器给长触及路线，寄生盾需要空手。临时改变持械后，仍要检查施法和其他武器所需的手。 五种冒险日对两队的计权贡献为 +3.111 个百分点，比同环境本职低 0.296。 |
 | Tier 2（5-10） | 49.177 | P26.2 | — | 6级分出寄生魔宠要一分钟，液化身体另给潜入与脱离。扩表的加速术、灵体卫士只在真正选入时才可使用。 受控题对两队的计权贡献为 +2.545 个百分点，比同环境本职低 0.186。 |
-| Tier 3（11-16） | 53.493 | P44.6 | — | 10级转移寄生体涉及队友实际接收与承伤；14级强化寄生形态和武器。黏液和护盾所承担的防线要与本体区分。 五种冒险日对两队的计权贡献为 +13.039 个百分点，比同环境本职低 0.315。 |
+| Tier 3（11-16） | 53.435 | P44.6 | — | 10级转移寄生体涉及队友实际接收与承伤；14级强化寄生形态和武器。黏液和护盾所承担的防线要与本体区分。 五种冒险日对两队的计权贡献为 +13.039 个百分点，比同环境本职低 0.315。 |
 | Tier 4（17-20） | 56.086 | P47.7 | — | 高阶多段寄生武器针对实际够到的目标。不能同时把魔宠在远端执行的事和已作为近身防护的同一实体算成两次部署。 受控题对两队的计权贡献为 +4.087 个百分点，比同环境本职高 0.050。 |
 
 ## 设计相关评分

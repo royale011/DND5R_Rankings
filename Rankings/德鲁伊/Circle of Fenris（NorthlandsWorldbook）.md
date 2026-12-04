@@ -1,6 +1,6 @@
 # Circle of Fenris
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -149,7 +149,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.327 | +7.856 | +3.828 | +1.397 | +3.478 | +2.888 |
 | T2 | +23.482 | +10.990 | +9.504 | +1.205 | +2.998 | +3.529 |
-| T3 | +32.387 | +13.477 | +11.269 | +1.358 | +5.956 | +4.349 |
+| T3 | +32.348 | +13.473 | +11.269 | +1.358 | +5.935 | +4.349 |
 | T4 | +30.480 | +15.289 | +14.091 | +1.410 | +3.214 | +4.170 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -160,7 +160,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.220 | P91.9 | — | 3级狼之披风消耗一次变形，用主动作启动十分钟。第一轮没有预部署时，咬击的回报要从后续接敌算起。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.292 | P83.0 | — | 6级狼首咬击对物体和结构造成双倍伤害并忽略其伤害阈值，夜视与速度也增长。破门毁障确有用途，对普通敌人不能套用拆建筑条文。 受控题对两队的计权贡献为 +3.529 个百分点，比同环境本职高 0.115。 |
-| Tier 3（11-16） | 54.002 | P52.3 | — | 10级30尺内有盟友被攻击时，可以反应加一次荒野变形使攻击者受力场伤害并倒地，无需命中或豁免；14级这段伤害增至6d8。 五种冒险日对两队的计权贡献为 +11.269 个百分点，比同环境本职低 0.468。 |
+| Tier 3（11-16） | 53.984 | P52.3 | — | 10级30尺内有盟友被攻击时，可以反应加一次荒野变形使攻击者受力场伤害并倒地，无需命中或豁免；14级这段伤害增至6d8。 五种冒险日对两队的计权贡献为 +11.269 个百分点，比同环境本职低 0.468。 |
 | Tier 4（17-20） | 56.451 | P50.8 | — | 每天一次，开披风时还可召芬里斯幼裔并无需动作指挥。部署的持续受披风、存活和位面位置限制，不能全天当作常驻队友。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

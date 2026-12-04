@@ -1,6 +1,6 @@
 # 伏击游侠（试验底盘）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 

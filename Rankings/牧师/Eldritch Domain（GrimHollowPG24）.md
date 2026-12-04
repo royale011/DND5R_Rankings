@@ -1,6 +1,6 @@
 # Eldritch Domain（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 GrimHollowPG24 识别，第 67 页，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -167,7 +167,7 @@ Eldritch Domain是异界心智污染、随机减益和短休群控爆发牧师�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.683 | +6.068 | +2.942 | +0.580 | +3.681 | +2.172 |
 | T2 | +21.807 | +9.026 | +7.456 | +1.030 | +3.359 | +3.572 |
-| T3 | +34.930 | +16.229 | +11.512 | +1.235 | +6.985 | +5.848 |
+| T3 | +34.895 | +16.212 | +11.512 | +1.235 | +6.959 | +5.848 |
 | T4 | +31.740 | +17.503 | +14.776 | +1.199 | +3.479 | +5.167 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@ Eldritch Domain是异界心智污染、随机减益和短休群控爆发牧师�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.746 | P79.8 | — | 3级以魔法动作耗位施展指定生物的法术，可令其中一人过感知豁免后受异秘感染。末日预言另以引导作用于120尺内一个十五尺半径区域。 五种冒险日对两队的计权贡献为 +2.942 个百分点，比同环境本职高 0.034。 |
 | Tier 2（5-10） | 51.023 | P51.6 | — | 6级异界平静给精神抗性、抵抗魅惑与恐惧的优势，并可阻止未经允许的读心。守密的谈判比单纯追求一次随机妨碍更容易兑现这份防守。 独立岗位对两队的计权贡献为 +3.359 个百分点，比同环境本职高 0.248。 |
-| Tier 3（11-16） | 55.991 | P75.3 | — | 高环施法仍能顺带尝试感染，但敌人可在各回合末重掷。预言是另一份主动作，不能跟同动作的高环施法一起结。 独立岗位对两队的计权贡献为 +6.985 个百分点，比同环境本职高 0.004。 |
+| Tier 3（11-16） | 55.976 | P73.8 | — | 高环施法仍能顺带尝试感染，但敌人可在各回合末重掷。预言是另一份主动作，不能跟同动作的高环施法一起结。 独立岗位对两队的计权贡献为 +6.959 个百分点，比同环境本职高 0.004。 |
 | Tier 4（17-20） | 57.297 | P73.5 | — | 17级敌人对末日预言感知豁免失败后可承受10d10心灵伤害，吃过这一段的个体十分钟内免疫同一效果。连续的引导不能对同一首领反复放大。 独立岗位对两队的计权贡献为 +3.479 个百分点，比同环境本职高 0.184。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Materializer（狮鹫鞍包）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -183,7 +183,7 @@ Materializer 是《The Griffon's Saddlebag, Book 1 - 2024》给XPHB法师的造�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.720 | +4.762 | +3.392 | +1.356 | +0.434 | +2.060 |
 | T2 | +21.160 | +10.365 | +9.686 | +1.206 | +1.275 | +3.595 |
-| T3 | +36.565 | +13.951 | +13.943 | +1.449 | +5.637 | +4.229 |
+| T3 | +36.596 | +14.019 | +13.943 | +1.449 | +5.687 | +4.229 |
 | T4 | +30.181 | +15.482 | +10.045 | +2.203 | +4.155 | +6.429 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -194,7 +194,7 @@ Materializer 是《The Griffon's Saddlebag, Book 1 - 2024》给XPHB法师的造�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.363 | P28.4 | — | 3级微小具现可以放置立方体，并用附赠引爆造成力场压力；用来支撑队友或封路的同一块不能又当作仍然存在的掩体。 受控题对两队的计权贡献为 +2.060 个百分点，比同环境本职高 0.141。 |
 | Tier 2（5-10） | 51.454 | P63.9 | — | 6级物质强化可给一件武器或护甲等临时重点，10级去物质化再处理较远物件。先核材质、尺寸与是否有真实对象。 受控题对两队的计权贡献为 +3.595 个百分点，比同环境本职高 0.423。 |
-| Tier 3（11-16） | 55.808 | P71.8 | — | 14级再物质化能重建符合条件的物体，配合工程、武器与临时地形选择。它不会重建任意消失的生物或无条件撤销一次死亡。 受控题对两队的计权贡献为 +4.229 个百分点，比同环境本职高 0.381。 |
+| Tier 3（11-16） | 55.838 | P71.8 | — | 14级再物质化能重建符合条件的物体，配合工程、武器与临时地形选择。它不会重建任意消失的生物或无条件撤销一次死亡。 受控题对两队的计权贡献为 +4.229 个百分点，比同环境本职高 0.381。 |
 | Tier 4（17-20） | 56.417 | P50.8 | — | 高阶团队已有好装备时，按常态叠加临时强化的机会会减少；提前研究构造、移除机关或修复物件仍可能省下整段任务。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

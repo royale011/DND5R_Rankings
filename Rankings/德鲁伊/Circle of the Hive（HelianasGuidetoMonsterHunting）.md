@@ -1,6 +1,6 @@
 # Circle of the Hive（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -100,7 +100,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | --- | --- | --- |
 | T1 | — | 社交与交涉 -1.98 pp |
 | T2 | 环境探索与操作 +30.44 pp | 魔法反制与解除 -2.89 pp |
-| T3 | 战术机动与投送 +50.00 pp | — |
+| T3 | 战术机动与投送 +41.36 pp | — |
 | T4 | 战术机动与投送 +11.66 pp | 侦察与情报 -5.34 pp |
 
 <!-- adventure_days:start -->
@@ -171,7 +171,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.093 | +7.662 | +3.706 | +1.397 | +3.478 | +2.796 |
 | T2 | +24.470 | +11.821 | +9.627 | +1.205 | +3.836 | +3.477 |
-| T3 | +33.946 | +14.084 | +11.960 | +1.358 | +6.772 | +3.925 |
+| T3 | +33.872 | +14.045 | +11.960 | +1.358 | +6.716 | +3.925 |
 | T4 | +29.744 | +14.681 | +13.400 | +1.410 | +3.358 | +4.044 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -182,7 +182,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 45.982 | P91.9 | — | 3级集群形态和固定结社法术扩大对狭窄空间、蛛网区域的处理面。单靠反伤不能让德鲁伊成为稳定的低级伤害主力。 五种冒险日对两队的计权贡献为 +3.706 个百分点，比同环境本职低 0.300。 |
 | Tier 2（5-10） | 54.427 | P94.7 | — | 6级护卫蜂后以反应减轻本人受伤，短休后才能再充分利用。飞行术和催眠图纹改善位移与控场，两道法术不能同时占同一专注。 独立岗位对两队的计权贡献为 +3.836 个百分点，比同环境本职高 0.838。 |
-| Tier 3（11-16） | 54.916 | P66.7 | — | 10级蜜肾上腺素用附赠治疗同伴，给他用反应无借机离开的位置机会；14级再获盲视等蜂群感知，适合侦察与反伏击。 独立岗位对两队的计权贡献为 +6.772 个百分点，比同环境本职高 0.816。 |
+| Tier 3（11-16） | 54.868 | P66.7 | — | 10级蜜肾上腺素用附赠治疗同伴，给他用反应无借机离开的位置机会；14级再获盲视等蜂群感知，适合侦察与反伏击。 独立岗位对两队的计权贡献为 +6.716 个百分点，比同环境本职高 0.781。 |
 | Tier 4（17-20） | 55.962 | P46.9 | — | 对抗看不见的近身威胁时，短距特殊感知很强；远端侦察仍要选真正够得到的路线。守卫、治疗、移动各自有反应或目标前提。 五种冒险日对两队的计权贡献为 +13.400 个百分点，比同环境本职低 0.988。 |
 
 ## 设计相关评分

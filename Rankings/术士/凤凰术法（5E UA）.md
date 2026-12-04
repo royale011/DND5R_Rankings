@@ -1,6 +1,6 @@
 # 凤凰术法（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UASorcerer 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json)
 
-本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.896 | +3.342 | +2.772 | +1.614 | +0.124 | +1.109 |
 | T2 | +21.516 | +8.211 | +9.364 | +1.432 | +1.225 | +2.842 |
-| T3 | +30.053 | +10.897 | +12.493 | +1.512 | +2.906 | +3.564 |
+| T3 | +30.251 | +11.048 | +12.493 | +1.512 | +3.081 | +3.564 |
 | T4 | +31.382 | +18.197 | +12.914 | +2.089 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.552 | P0.4 | — | 3级火焰斗篷提高火焰施法与对近战接触者的反伤，次数稀少；随手点火更多解决火种与环境问题。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 50.333 | P34.3 | — | 6级凤凰火花在将要降至零生命时提供求生机会。它需要真的遭受这次危险，不能为了比较伤害而默认每战都触发。 受控题对两队的计权贡献为 +2.842 个百分点，比同环境本职高 0.135。 |
-| Tier 3（11-16） | 51.929 | P39.7 | — | 14级焕发之火让施展合格火焰法术时本人恢复生命，受益和施法位、伤害类型绑定；敌人抗火时仍要决定是否改用其他攻击。 独立岗位对两队的计权贡献为 +2.906 个百分点，比同环境本职高 0.189。 |
+| Tier 3（11-16） | 52.076 | P41.5 | — | 14级焕发之火让施展合格火焰法术时本人恢复生命，受益和施法位、伤害类型绑定；敌人抗火时仍要决定是否改用其他攻击。 独立岗位对两队的计权贡献为 +3.081 个百分点，比同环境本职高 0.187。 |
 | Tier 4（17-20） | 57.358 | P75.9 | — | 18级凤凰形态在斗篷中增添飞行、抗性与强化复燃。没开斗篷的回合要依赖术士正常防御。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

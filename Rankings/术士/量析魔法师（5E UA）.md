@@ -1,6 +1,6 @@
 # 量析魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.473 | +3.851 | +3.260 | +1.614 | +0.124 | +1.164 |
 | T2 | +22.754 | +10.079 | +10.449 | +1.442 | +1.549 | +2.977 |
-| T3 | +34.779 | +12.693 | +14.142 | +1.512 | +3.808 | +4.273 |
+| T3 | +34.977 | +12.844 | +14.142 | +1.512 | +3.983 | +4.273 |
 | T4 | +31.751 | +19.028 | +13.514 | +2.089 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.159 | P0.8 | — | 3级增补函数可给一次攻击或豁免加d6。削减函数先让目标作感知豁免，仅影响其下一次攻击；往空处放无生物目标的法术不触发。 五种冒险日对两队的计权贡献为 +3.260 个百分点，比同环境本职低 0.393。 |
 | Tier 2（5-10） | 52.270 | P72.8 | — | 6级用反应把进入30尺或在其中开始回合的生物送到可见空位，队友可自愿在魅力豁免上失败。这与同回合想留给护盾术的反应冲突。 五种冒险日对两队的计权贡献为 +10.449 个百分点，比同环境本职高 1.057。 |
-| Tier 3（11-16） | 54.680 | P64.0 | — | 术士14级在虚无方程与量子穿隧中先取一项。方程先造成伤害，再过体质豁免，随后才压低武器伤害及力量、敏捷豁免；穿隧则让本人越过实体障碍。 五种冒险日对两队的计权贡献为 +14.142 个百分点，比同环境本职高 1.722。 |
+| Tier 3（11-16） | 54.827 | P65.8 | — | 术士14级在虚无方程与量子穿隧中先取一项。方程先造成伤害，再过体质豁免，随后才压低武器伤害及力量、敏捷豁免；穿隧则让本人越过实体障碍。 五种冒险日对两队的计权贡献为 +14.142 个百分点，比同环境本职高 1.722。 |
 | Tier 4（17-20） | 57.555 | P82.8 | — | 18级可从剩余合法选项补足另一项。穿隧每穿行五尺承受1d10力场伤害，路径越厚代价越大，重要目标也可能用豁免挡下方程。 五种冒险日对两队的计权贡献为 +13.514 个百分点，比同环境本职高 0.614。 |
 
 ## 设计相关评分

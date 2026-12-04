@@ -1,6 +1,6 @@
 # Hunt Domain（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -100,7 +100,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | --- | --- | --- |
 | T1 | 控场与战场分隔 +4.84 pp | — |
 | T2 | 控场与战场分隔 +22.64 pp | 护送两项交付 -0.13 pp |
-| T3 | 控场与战场分隔 +16.18 pp | 环境探索与操作 -0.05 pp |
+| T3 | 控场与战场分隔 +25.53 pp | 环境探索与操作 -0.05 pp |
 | T4 | 控场与战场分隔 +15.81 pp | — |
 
 <!-- adventure_days:start -->
@@ -171,7 +171,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +13.907 | +7.099 | +3.567 | +0.628 | +3.784 | +2.524 |
 | T2 | +23.606 | +9.983 | +8.031 | +1.054 | +3.432 | +4.278 |
-| T3 | +36.432 | +16.970 | +11.852 | +1.250 | +7.146 | +6.454 |
+| T3 | +36.522 | +17.015 | +11.852 | +1.250 | +7.213 | +6.454 |
 | T4 | +32.512 | +17.913 | +14.871 | +1.209 | +3.543 | +5.590 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -182,7 +182,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 45.005 | P90.1 | — | 3级附赠标记90尺内可见猎物，每次武器命中有附伤；锐化本能在120尺内读出一种指定类别，如抗免弱点或熟练项。知道弱点和打中目标是两件不同的事。 五种冒险日对两队的计权贡献为 +3.567 个百分点，比同环境本职高 0.659。 |
 | Tier 2（5-10） | 52.741 | P80.1 | — | 6级猎群指令以反应支援围猎。同伴打中标记者可触发加伤；标记者攻击同伴时，撤退还要对方用自己的反应移动。 受控题对两队的计权贡献为 +4.278 个百分点，比同环境本职高 0.767。 |
-| Tier 3（11-16） | 56.519 | P87.7 | — | 原牧师的标记附伤会在8级、14级成长，更看重武器命中次数和敌人持续存活。转火需重新付附赠与布置。 受控题对两队的计权贡献为 +6.454 个百分点，比同环境本职高 0.606。 |
+| Tier 3（11-16） | 56.546 | P87.7 | — | 原牧师的标记附伤会在8级、14级成长，更看重武器命中次数和敌人持续存活。转火需重新付附赠与布置。 受控题对两队的计权贡献为 +6.454 个百分点，比同环境本职高 0.606。 |
 | Tier 4（17-20） | 57.500 | P82.4 | — | 17级狩猎仪式对可见、仍有标记的猎物施加追逐或回避，须感知豁免失败且能在回合末再试。调查到合适猎物远比无差别对敌使用稳定。 受控题对两队的计权贡献为 +5.590 个百分点，比同环境本职高 0.428。 |
 
 ## 设计相关评分

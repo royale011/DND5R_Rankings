@@ -1,6 +1,6 @@
 # 巨人之魂（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAGiantSoulSorcerer 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Giant%20Soul%20Sorcerer.json)
 
-本篇核对的资料见 [Unearthed Arcana - Giant Soul Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Giant%20Soul%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Giant Soul Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Giant%20Soul%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.931 | +3.361 | +2.745 | +1.614 | +0.124 | +1.163 |
 | T2 | +21.658 | +8.286 | +9.384 | +1.432 | +1.234 | +2.922 |
-| T3 | +30.107 | +10.938 | +12.493 | +1.512 | +2.906 | +3.611 |
+| T3 | +30.310 | +11.092 | +12.493 | +1.512 | +3.085 | +3.611 |
 | T4 | +31.385 | +18.200 | +12.914 | +2.089 | +3.538 | +6.251 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.582 | P0.8 | — | 3级取得额外生命与一条印记法术路线，所选分支决定初期的位移、伤害或防守答案。 五种冒险日对两队的计权贡献为 +2.745 个百分点，比同环境本职低 0.909。 |
 | Tier 2（5-10） | 50.468 | P35.4 | — | 6级古奥斯托里亚之魂只在施展合格印记法术时给出该分支收益；原本需要维持的专注和施法位仍然存在。 受控题对两队的计权贡献为 +2.922 个百分点，比同环境本职高 0.214。 |
-| Tier 3（11-16） | 51.969 | P40.8 | — | 14级巨化改善体型、耐久、触及等前线条件，高环施法仍占自己的主要动作，个人变大不能自动替团队输送。 受控题对两队的计权贡献为 +3.611 个百分点，比同环境本职高 0.205。 |
+| Tier 3（11-16） | 52.120 | P42.3 | — | 14级巨化改善体型、耐久、触及等前线条件，高环施法仍占自己的主要动作，个人变大不能自动替团队输送。 受控题对两队的计权贡献为 +3.611 个百分点，比同环境本职高 0.205。 |
 | Tier 4（17-20） | 57.359 | P76.2 | — | 18级万父祝福改善体质与巨化的上限，适合承压的场景。若敌人始终在远处，分支法术会比巨化后的接触收益更常发挥。 受控题对两队的计权贡献为 +6.251 个百分点，比同环境本职高 0.182。 |
 
 ## 设计相关评分

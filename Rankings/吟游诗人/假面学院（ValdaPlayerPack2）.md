@@ -1,6 +1,6 @@
 # 假面学院
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -161,7 +161,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.616 | +3.934 | +3.393 | +0.955 | +2.062 | +1.864 |
 | T2 | +24.664 | +9.890 | +8.925 | +1.032 | +3.775 | +3.544 |
-| T3 | +41.912 | +15.229 | +14.468 | +1.507 | +8.328 | +4.268 |
+| T3 | +41.845 | +15.196 | +14.468 | +1.507 | +8.278 | +4.268 |
 | T4 | +38.469 | +20.719 | +15.460 | +2.085 | +5.531 | +6.518 |
 
 ## 路线对照
@@ -172,7 +172,7 @@
 | --- | --- | --- |
 | T1 | 42.517 · P55.4 | 42.517 · P55.4 |
 | T2 | 53.343 · P85.9 | 53.343 · P85.9 |
-| T3 | 57.146 · P97.4 | 57.146 · P97.4 |
+| T3 | 57.132 · P97.4 | 57.132 · P97.4 |
 | T4 | 58.393 · P97.3 | 58.393 · P97.3 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -183,7 +183,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.517 | P55.4 | — | 3级先选三张人格面具，用附赠动作更换当前佩戴的一张，长休能替换一个已知选项。开局时只能使用自己实际戴上的那组能力。 独立岗位对两队的计权贡献为 +2.062 个百分点，比同环境本职高 0.079。 |
 | Tier 2（5-10） | 53.343 | P85.9 | — | 6级每回合至多改一项D20检定为魅力，次数取魅力调整值并按长休恢复。用它过关键豁免或弥补不擅长的属性检定，取决于当天的剩余次数。 独立岗位对两队的计权贡献为 +3.775 个百分点，比同环境本职高 1.045。 |
-| Tier 3（11-16） | 57.146 | P97.4 | — | 14级准许同时佩戴两张，先前互斥的具体组合由此成立；牌库里剩余面具的能力仍要到更换之后才生效。 独立岗位对两队的计权贡献为 +8.328 个百分点，比同环境本职高 1.723。 |
+| Tier 3（11-16） | 57.132 | P97.4 | — | 14级准许同时佩戴两张，先前互斥的具体组合由此成立；牌库里剩余面具的能力仍要到更换之后才生效。 独立岗位对两队的计权贡献为 +8.278 个百分点，比同环境本职高 1.728。 |
 | Tier 4（17-20） | 58.393 | P97.3 | — | 在谈判与战斗交替的长日，预先留下一张防御面具可减少换装开销。真正稀缺的是同回合能发挥的两张面具及有限属性替换次数。 独立岗位对两队的计权贡献为 +5.531 个百分点，比同环境本职高 0.703。 |
 
 ## 设计相关评分

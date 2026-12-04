@@ -1,6 +1,6 @@
 # School of Biomancy（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/8`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -105,7 +105,7 @@ School of Biomancy 是《Heliana's Guide To Monster Hunting》中的PHB接口法
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -1.77 pp |
 | T2 | 队友防护、救援与恢复 +2.41 pp | 魔法反制与解除 -5.25 pp |
-| T3 | 战术机动与投送 +33.50 pp | 制造、补给与长期准备 -13.96 pp |
+| T3 | 战术机动与投送 +7.84 pp | 制造、补给与长期准备 -13.96 pp |
 | T4 | — | 侦察与情报 -10.83 pp |
 
 <!-- adventure_days:start -->
@@ -176,7 +176,7 @@ School of Biomancy 是《Heliana's Guide To Monster Hunting》中的PHB接口法
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.339 | +4.323 | +3.090 | +1.356 | +0.398 | +1.988 |
 | T2 | +20.827 | +10.103 | +9.631 | +1.206 | +1.244 | +3.384 |
-| T3 | +36.516 | +14.074 | +14.076 | +1.452 | +5.619 | +4.148 |
+| T3 | +36.419 | +14.014 | +14.076 | +1.452 | +5.541 | +4.148 |
 | T4 | +29.566 | +14.837 | +9.978 | +2.204 | +3.892 | +6.128 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -187,7 +187,7 @@ School of Biomancy 是《Heliana's Guide To Monster Hunting》中的PHB接口法
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.905 | P7.7 | — | 按本项目在3级取得生体刺激，合格法术才能为本人或实际受影响生物恢复与法术等级相应的生命。普通奥术攻击不因学派而通用治疗。 五种冒险日对两队的计权贡献为 +3.090 个百分点，比同环境本职低 0.265。 |
 | Tier 2（5-10） | 51.083 | P53.7 | — | 6级开始选择长期改造，10级法术分裂才可让合格的非自身射程、只指定另一生物的法师法术也影响本人；真实范围与次数均要满足。 受控题对两队的计权贡献为 +3.384 个百分点，比同环境本职高 0.212。 |
-| Tier 3（11-16） | 55.830 | P71.8 | — | 14级才可预制蛮力或迅捷胶囊，激活要附赠，一分钟后的力竭与短暂迟滞仍存在。五日实测在14–16级的首场约39.0%有可用库存，后续只有约3.7%。 受控题对两队的计权贡献为 +4.148 个百分点，比同环境本职高 0.300。 |
+| Tier 3（11-16） | 55.783 | P71.8 | — | 14级才可预制蛮力或迅捷胶囊，激活要附赠，一分钟后的力竭与短暂迟滞仍存在。五日实测在14–16级的首场约39.0%有可用库存，后续只有约3.7%。 受控题对两队的计权贡献为 +4.148 个百分点，比同环境本职高 0.300。 |
 | Tier 4（17-20） | 55.954 | P46.9 | — | 17–20级首场约17.1%、后续入场约48.4%有库存，但没有观察到「上一场已经耗掉、下一场又有机会」的分母；不能据此说每战都能重制。 独立岗位对两队的计权贡献为 +3.892 个百分点，比同环境本职低 0.429。 |
 
 ## 设计相关评分

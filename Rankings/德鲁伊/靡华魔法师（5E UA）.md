@@ -1,6 +1,6 @@
 # 靡华魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/15`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -167,7 +167,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.233 | +7.791 | +3.828 | +1.397 | +3.478 | +2.809 |
 | T2 | +23.472 | +10.987 | +9.504 | +1.205 | +3.052 | +3.469 |
-| T3 | +32.176 | +13.466 | +11.166 | +1.358 | +6.162 | +4.135 |
+| T3 | +32.137 | +13.463 | +11.166 | +1.358 | +6.141 | +4.135 |
 | T4 | +30.704 | +15.433 | +14.091 | +1.410 | +3.353 | +4.215 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.132 | P91.9 | — | 3级汲取精华用附赠动作选一分钟模式。生长能用生命骰自疗，凋零则可转死灵伤害并无视该类抗性；死灵免疫仍是实在的限制。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.285 | P83.0 | — | 6级结束长休后用草药工具和容器按熟练加值分装，药剂保效24小时。迅捷药可在实际用动作时恢复2d6并解除一种列明状态，包括震慑。 受控题对两队的计权贡献为 +3.469 个百分点，比同环境本职高 0.056。 |
-| Tier 3（11-16） | 53.908 | P50.0 | — | 10级每回合一次给一个法术目标补熟练加值的死灵伤害或治疗。14级凋零漩涡才可把一名合格受伤目标的半数伤害转给30尺内另一位可见生物。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.890 | P50.0 | — | 10级每回合一次给一个法术目标补熟练加值的死灵伤害或治疗。14级凋零漩涡才可把一名合格受伤目标的半数伤害转给30尺内另一位可见生物。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.565 | P56.9 | — | 多伤员时应先选好可用药瓶与高环疗法。漩涡要消耗法术位、真的给合格目标造成死灵伤害，还要有可见受疗者；对不死与构装不能这样汲取。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

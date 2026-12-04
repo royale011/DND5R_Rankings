@@ -1,6 +1,6 @@
 # Sangromancer（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 105 页，规则条目为 `/subclass/29`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -176,7 +176,7 @@ Sangromancer 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +21.153 | +10.335 | +9.761 | +1.206 | +1.278 | +3.498 |
-| T3 | +36.298 | +13.651 | +13.946 | +1.449 | +5.458 | +4.121 |
+| T3 | +36.330 | +13.719 | +13.946 | +1.449 | +5.508 | +4.121 |
 | T4 | +30.063 | +15.417 | +10.118 | +2.203 | +4.157 | +6.262 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -187,7 +187,7 @@ Sangromancer 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级先建立血术骰池与可学习的对应法术，须看自己是否实际把合适血术写入并准备。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 51.431 | P63.1 | — | 6级血力提高最大生命，耗位施展血术可回血。10级血债以一次伤害回合为入口，向其中一个目标额外投一枚生命骰或血术骰。 受控题对两队的计权贡献为 +3.498 个百分点，比同环境本职高 0.327。 |
-| Tier 3（11-16） | 55.633 | P67.7 | — | 14级一次短休可恢复合计半法师等级的已耗生命骰与血术骰，长休前只能这样用一次；先用了哪些资源才决定恢复价值。 受控题对两队的计权贡献为 +4.121 个百分点，比同环境本职高 0.273。 |
+| Tier 3（11-16） | 55.665 | P68.3 | — | 14级一次短休可恢复合计半法师等级的已耗生命骰与血术骰，长休前只能这样用一次；先用了哪些资源才决定恢复价值。 受控题对两队的计权贡献为 +4.121 个百分点，比同环境本职高 0.273。 |
 | Tier 4（17-20） | 56.356 | P50.8 | — | 多场有短休且实际使用血术的日程收益较高。休息不足或准备全是其他学派法术时，d12储备不等于每轮都能兑现。 独立岗位对两队的计权贡献为 +4.157 个百分点，比同环境本职低 0.164。 |
 
 ## 设计相关评分

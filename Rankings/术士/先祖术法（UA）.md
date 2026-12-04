@@ -1,6 +1,6 @@
 # 先祖术法（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2025ArcaneSubclasses 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.964 | +4.763 | +3.623 | +1.614 | +0.714 | +1.413 |
 | T2 | +23.806 | +9.501 | +9.871 | +1.442 | +2.021 | +3.319 |
-| T3 | +34.624 | +12.475 | +13.730 | +1.516 | +4.322 | +3.982 |
+| T3 | +34.860 | +12.650 | +13.730 | +1.516 | +4.527 | +3.982 |
 | T4 | +33.691 | +19.858 | +14.089 | +2.090 | +4.228 | +6.368 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.500 | P31.3 | — | 3级先取得知识、社交表现和先祖扩表。命令与灵体武器各占自己的施法或持续资源，尚未得到强化反制。 独立岗位对两队的计权贡献为 +0.714 个百分点，比同环境本职高 0.737。 |
 | Tier 2（5-10） | 52.566 | P76.3 | — | 6级常备反制与解除；在先天术法中用各自免槽机会时，前者使敌人相应体质豁免劣势，后者给解除检定优势。每种免费用法都有长休限制。 独立岗位对两队的计权贡献为 +2.021 个百分点，比同环境本职高 0.811。 |
-| Tier 3（11-16） | 54.523 | P62.3 | — | 14级伤害本身不能打断对术士法术的专注。失能、主动改专注以及其他终止条件仍会结束它，防线的作用范围十分具体。 独立岗位对两队的计权贡献为 +4.322 个百分点，比同环境本职高 1.604。 |
+| Tier 3（11-16） | 54.696 | P64.0 | — | 14级伤害本身不能打断对术士法术的专注。失能、主动改专注以及其他终止条件仍会结束它，防线的作用范围十分具体。 独立岗位对两队的计权贡献为 +4.527 个百分点，比同环境本职高 1.634。 |
 | Tier 4（17-20） | 57.913 | P87.0 | — | 18级先祖护持进一步对抗敌方魔法，需查是否已启动能力及是否还有失败补救。稳定维持一场高环控制的收益，通常比再加一发伤害显著。 五种冒险日对两队的计权贡献为 +14.089 个百分点，比同环境本职高 1.190。 |
 
 ## 设计相关评分

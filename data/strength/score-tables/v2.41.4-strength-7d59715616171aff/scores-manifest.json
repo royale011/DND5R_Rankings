@@ -1,0 +1,113 @@
+{
+  "base_classes": 35,
+  "detailed_environment_rows": 4616,
+  "display_bands": [
+    {
+      "from_inclusive": 0.0,
+      "label": "F",
+      "to": 5.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 5.0,
+      "label": "E-",
+      "to": 10.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 10.0,
+      "label": "E",
+      "to": 15.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 15.0,
+      "label": "D",
+      "to": 20.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 20.0,
+      "label": "C",
+      "to": 25.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 25.0,
+      "label": "B",
+      "to": 30.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 30.0,
+      "label": "B+",
+      "to": 35.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 35.0,
+      "label": "A-",
+      "to": 40.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 40.0,
+      "label": "A",
+      "to": 45.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 45.0,
+      "label": "A+",
+      "to": 50.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 50.0,
+      "label": "S-",
+      "to": 55.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 55.0,
+      "label": "S",
+      "to": 60.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 60.0,
+      "label": "S+",
+      "to": 65.0,
+      "upper_inclusive": false
+    },
+    {
+      "from_inclusive": 65.0,
+      "label": "S++",
+      "to": 70.0,
+      "upper_inclusive": true
+    }
+  ],
+  "edition": "v2.41.4-strength-7d59715616171aff",
+  "files": {
+    "T1-子职.csv": "41aa66e4055360719b7f0027d5459b6f144c7b4b16732995b87b7dbf9b5600e5",
+    "T2-子职.csv": "591346eec17bbc04c918d7ceb376e7f176969d55db677612357fc9b07a238191",
+    "T3-子职.csv": "9c5728cc1c7ce350560138965daa7a538da48d07dae0807c68713c94ed285a81",
+    "T4-子职.csv": "ac7fcdd5be8d06b9b6b97fe908782ebf3c9b30d7f5ff9161e457d3e9258a5f5d",
+    "全部阶段与环境.csv": "307d23a1b718098b2d4bd503a855d1ba778b5f798755740de2a62e3e5751ac99",
+    "收录范围.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "本职.csv": "06590c8591c5af9f8007f74a101a167c2035bc31e62fa25bd18a231c70b542ec",
+    "现行分段分布.csv": "1c66c0602e7a68ee92466d9e1906ef826378daf79941f45c35836f7e6eda209e"
+  },
+  "overall_scale": "overall-v2.0",
+  "published_primary_stages": 2192,
+  "scope_sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+  "score_basis_sha256": "004f1d782b327d473942745ffc77fd76431c6ad85f2c577e44b9cbd8b0e09287",
+  "subclasses": 524,
+  "subjects": 559,
+  "tier_subclasses": {
+    "T1": 524,
+    "T2": 524,
+    "T3": 509,
+    "T4": 509
+  }
+}

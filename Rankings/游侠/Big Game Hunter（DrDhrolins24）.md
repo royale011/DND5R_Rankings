@@ -1,6 +1,6 @@
 # Big Game Hunter（DrDhrolins24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 PartneredDDDoD 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
-本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
+本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
 
 ## 队伍定位摘要
 
@@ -153,7 +153,7 @@ Big Game Hunter是专门猎杀大型猎物的远程游侠。它把子职强度�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +11.821 | +5.220 | +3.573 | +1.296 | +2.331 | +1.320 |
 | T2 | +17.739 | +8.889 | +8.153 | +0.995 | +1.658 | +2.508 |
-| T3 | +23.112 | +8.398 | +8.732 | +0.774 | +3.570 | +2.678 |
+| T3 | +22.989 | +8.312 | +8.732 | +0.774 | +3.466 | +2.678 |
 | T4 | +20.887 | +10.361 | +9.950 | +0.847 | +2.195 | +2.633 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -164,7 +164,7 @@ Big Game Hunter是专门猎杀大型猎物的远程游侠。它把子职强度�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.792 | P61.0 | — | 三级长休从大型、巨型、超巨型中选一种，面对选中体型附伤更高，另两类较低。捕捉弹药的每日数量受感知限制，不能靠无穷瞄准把对手一直困住。 受控题对两队的计权贡献为 +1.320 个百分点，比同环境本职高 0.001。 |
 | Tier 2（5-10） | 48.400 | P16.0 | — | 七级弹药配额加入敏捷，捕捉DC的熟练贡献加倍。特殊射击要在出攻击骰之前声明。想提高命中就要提前冒这笔次数风险。 五种冒险日对两队的计权贡献为 +8.153 个百分点，比同环境本职高 0.003。 |
-| Tier 3（11-16） | 47.948 | P19.6 | — | 十一级可靠瞄准可在失手后重掷，每本人回合至多一次且另有每日限额。十五级在合格大型猎物上可实际获知生命，为终结技提供可用阈值。 五种冒险日对两队的计权贡献为 +8.732 个百分点，比同环境本职高 0.563。 |
+| Tier 3（11-16） | 47.859 | P19.6 | — | 十一级可靠瞄准可在失手后重掷，每本人回合至多一次且另有每日限额。十五级在合格大型猎物上可实际获知生命，为终结技提供可用阈值。 五种冒险日对两队的计权贡献为 +8.732 个百分点，比同环境本职高 0.563。 |
 | Tier 4（17-20） | 47.832 | P9.2 | — | 十五级每日一次终结一名60尺内未被遮蔽的大型以上目标。须满足台词或等效表达条件，至多100生命才直接死亡，否则固定转入10d10+30攻击伤害。高阶可继续利用追猎信息判断时机。T4远距爆发为15.76%，无子职游侠13.39%。能对指定体型作条件处决，并不意味着每场标准战斗都遇到可处决猎物。 个人伤害对两队的计权贡献为 +0.847 个百分点，比同环境本职高 0.070。 |
 
 ## 设计相关评分

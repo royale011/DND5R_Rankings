@@ -1,6 +1,6 @@
 # 巫王宗主（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2025ApocalypticSubclasses 识别，第 5 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.471 | +5.279 | +3.924 | +0.738 | +0.931 | +2.281 |
 | T2 | +21.165 | +9.670 | +8.206 | +1.545 | +2.764 | +2.903 |
-| T3 | +34.168 | +12.180 | +13.614 | +1.580 | +4.126 | +3.854 |
+| T3 | +34.081 | +12.130 | +13.614 | +1.580 | +4.057 | +3.854 |
 | T4 | +30.242 | +15.081 | +14.471 | +1.180 | +2.939 | +4.071 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.071 | P42.9 | — | 3级取得威吓专精和合格附赠命令术，仍需目标能受该法术影响并按其条文处理豁免。 五种冒险日对两队的计权贡献为 +3.924 个百分点，比同环境本职高 0.517。 |
 | Tier 2（5-10） | 51.024 | P51.6 | — | 6级真正消耗契约法术位施法时才产生鼓舞或威慑的领域效应；10级报复斥责可在本人被命中后迫使敌方重掷，另需反应。 独立岗位对两队的计权贡献为 +2.764 个百分点，比同环境本职高 0.701。 |
-| Tier 3（11-16） | 54.206 | P55.8 | — | 14级命令术可多选一人，因自己而恐慌的生物自动失败。先让对方合法恐慌才能进入这条可靠链，免疫恐慌仍是实际应对。 五种冒险日对两队的计权贡献为 +13.614 个百分点，比同环境本职高 0.261。 |
+| Tier 3（11-16） | 54.148 | P54.8 | — | 14级命令术可多选一人，因自己而恐慌的生物自动失败。先让对方合法恐慌才能进入这条可靠链，免疫恐慌仍是实际应对。 五种冒险日对两队的计权贡献为 +13.614 个百分点，比同环境本职高 0.261。 |
 | Tier 4（17-20） | 56.303 | P50.0 | — | 多个敌人已被巫王亲自吓住时，压制可以持续发挥；对没有这个前提的首领，保持反应和换用其他法术更稳。 五种冒险日对两队的计权贡献为 +14.471 个百分点，比同环境本职高 0.232。 |
 
 ## 设计相关评分

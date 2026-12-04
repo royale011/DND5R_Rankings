@@ -1,6 +1,6 @@
 # 神圣奇术 · 自由领域
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -88,7 +88,7 @@
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 控场与战场分隔 -2.52 pp |
 | T2 | 环境探索与操作 +33.12 pp | 控场与战场分隔 -39.29 pp |
-| T3 | 队友防护、救援与恢复 +44.26 pp | 控场与战场分隔 -25.99 pp |
+| T3 | 队友防护、救援与恢复 +44.26 pp | 控场与战场分隔 -22.64 pp |
 | T4 | 队友防护、救援与恢复 +10.60 pp | 魔法反制与解除 -20.56 pp |
 
 <!-- adventure_days:start -->
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.056 | +5.243 | +4.129 | +1.356 | +0.393 | +1.771 |
 | T2 | +19.663 | +10.017 | +9.456 | +1.206 | +1.412 | +2.767 |
-| T3 | +36.897 | +14.347 | +13.527 | +1.449 | +7.173 | +3.473 |
+| T3 | +36.966 | +14.449 | +13.527 | +1.449 | +7.258 | +3.473 |
 | T4 | +33.312 | +15.672 | +12.167 | +2.203 | +4.190 | +5.932 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.819 | P40.0 | — | 3级引导奥秘即可解除初版四种状态之一。原文引导在职业9级才扩大清单，依项目用法师等级读取这个增长。 五种冒险日对两队的计权贡献为 +4.129 个百分点，比同环境本职高 0.774。 |
 | Tier 2（5-10） | 50.304 | P33.9 | — | 6级无甲恩典才移入，按智力替关键属性；10级获得困难地形行走与敏捷豁免训练。盾的穿用资格仍须单独具备。 受控题对两队的计权贡献为 +2.767 个百分点，比同环境本职低 0.405。 |
-| Tier 3（11-16） | 56.013 | P76.5 | — | 14级提前得到自由化身，附赠开启十分钟光环。队员首次进入或在其中开始回合可提速，不能把单人提速写成一键群体传送。 独立岗位对两队的计权贡献为 +7.173 个百分点，比同环境本职高 1.582。 |
+| Tier 3（11-16） | 56.059 | P78.8 | — | 14级提前得到自由化身，附赠开启十分钟光环。队员首次进入或在其中开始回合可提速，不能把单人提速写成一键群体传送。 独立岗位对两队的计权贡献为 +7.258 个百分点，比同环境本职高 1.615。 |
 | Tier 4（17-20） | 57.248 | P69.5 | — | 困住多人的敌方效果能被一动作拆开，法师也可保留专注控制其他敌人；超过30尺或需要解除清单以外状态时，要改施别的法术。 五种冒险日对两队的计权贡献为 +12.167 个百分点，比同环境本职高 2.141。 |
 
 ## 设计相关评分

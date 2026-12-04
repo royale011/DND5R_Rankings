@@ -1,6 +1,6 @@
 # 飞弹魔法使
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -161,7 +161,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.811 | +5.734 | +4.224 | +1.409 | +0.629 | +2.010 |
 | T2 | +22.278 | +10.915 | +10.239 | +1.232 | +1.664 | +3.462 |
-| T3 | +36.849 | +14.820 | +14.183 | +1.549 | +5.946 | +4.157 |
+| T3 | +36.872 | +14.880 | +14.183 | +1.549 | +5.987 | +4.157 |
 | T4 | +31.861 | +15.697 | +11.011 | +2.266 | +4.278 | +6.224 |
 
 ## 路线对照
@@ -172,7 +172,7 @@
 | --- | --- | --- |
 | T1 | 42.515 · P55.4 | 42.515 · P55.4 |
 | T2 | 52.495 · P75.5 | 52.495 · P75.5 |
-| T3 | 56.124 · P79.9 | 56.124 · P79.9 |
+| T3 | 56.145 · P79.9 | 56.145 · P79.9 |
 | T4 | 56.944 · P62.6 | 56.944 · P62.6 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -183,7 +183,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.515 | P55.4 | — | 3级免费把魔法飞弹加入法术书并额外增加飞弹，一环免槽用法仍按智力次数，短休只回一次。护盾术依然能挡住这道法术。 五种冒险日对两队的计权贡献为 +4.224 个百分点，比同环境本职高 0.869。 |
 | Tier 2（5-10） | 52.495 | P75.5 | — | 6级万能飞弹需丢弃相应数量换附效，受影响者还须留至少一枚实际命中的飞弹。10级环绕飞弹转作防护，留下多少枚决定当前的护甲收益。 五种冒险日对两队的计权贡献为 +10.239 个百分点，比同环境本职高 0.600。 |
-| Tier 3（11-16） | 56.124 | P79.9 | — | 14级巨型飞弹能让每一枚符合本次强化的飞弹加智力，限次或另耗六环以上位恢复。不能把每日一次或重充的价钱扩成每一轮常态。 独立岗位对两队的计权贡献为 +5.946 个百分点，比同环境本职高 0.354。 |
+| Tier 3（11-16） | 56.145 | P79.9 | — | 14级巨型飞弹能让每一枚符合本次强化的飞弹加智力，限次或另耗六环以上位恢复。不能把每日一次或重充的价钱扩成每一轮常态。 独立岗位对两队的计权贡献为 +5.987 个百分点，比同环境本职高 0.344。 |
 | Tier 4（17-20） | 56.944 | P62.6 | — | 原书及关联书的施法选择各有机会成本，飞弹分散后擅长补掉低血量目标，集中时要对护盾、力场防护和同一次伤害结算负责。 五种冒险日对两队的计权贡献为 +11.011 个百分点，比同环境本职高 0.986。 |
 
 ## 设计相关评分

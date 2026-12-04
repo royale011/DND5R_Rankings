@@ -1,6 +1,6 @@
 # 真名师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAClericDruidWizard 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%2C%20Druid%2C%20and%20Wizard.json)
 
-本篇核对的资料见 [Unearthed Arcana - Cleric, Druid, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%2C%20Druid%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Cleric, Druid, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%2C%20Druid%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.728 | +4.746 | +3.392 | +1.356 | +0.434 | +2.055 |
 | T2 | +21.124 | +10.285 | +9.686 | +1.206 | +1.275 | +3.537 |
-| T3 | +36.291 | +13.637 | +13.944 | +1.449 | +5.426 | +4.145 |
+| T3 | +36.322 | +13.706 | +13.944 | +1.449 | +5.476 | +4.145 |
 | T4 | +30.017 | +15.320 | +10.050 | +2.203 | +4.155 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -186,7 +186,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.359 | P28.4 | — | 3级有提取名字与命名施法，祝福、灾祸及针对已知真名的用法各有条件。核心敌人给了绰号，并不等于法师已有其真名。 受控题对两队的计权贡献为 +2.055 个百分点，比同环境本职高 0.137。 |
 | Tier 2（5-10） | 51.382 | P60.8 | — | 6级从可用言灵中实际选择并使用，部分选项能压目标的豁免或改变法术递送；10级才增加已知选择。不能把同一施法视为已用全部言灵。 受控题对两队的计权贡献为 +3.537 个百分点，比同环境本职高 0.366。 |
-| Tier 3（11-16） | 55.626 | P67.7 | — | 14级无情命名强化已知真名目标身上的法术属性。先在调查阶段投入资源，才能在战斗阶段用得上这次针对性。 受控题对两队的计权贡献为 +4.145 个百分点，比同环境本职高 0.296。 |
+| Tier 3（11-16） | 55.658 | P68.3 | — | 14级无情命名强化已知真名目标身上的法术属性。先在调查阶段投入资源，才能在战斗阶段用得上这次针对性。 受控题对两队的计权贡献为 +4.145 个百分点，比同环境本职高 0.296。 |
 | Tier 4（17-20） | 56.307 | P50.0 | — | 对有明确身份、可以反复相遇的剧情目标尤其强；对短命怪物或没有可取得真名的存在，法师需改用平常的控制。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

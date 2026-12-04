@@ -1,6 +1,6 @@
 # Circle of Entropy（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 71 页，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -168,7 +168,7 @@ Circle of Entropy把德鲁伊推向毁灭化身、武器攻击和法术位转伤
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.364 | +10.877 | +9.504 | +1.205 | +2.998 | +3.413 |
-| T3 | +31.777 | +13.078 | +11.166 | +1.358 | +5.956 | +3.947 |
+| T3 | +31.738 | +13.074 | +11.166 | +1.358 | +5.935 | +3.947 |
 | T4 | +30.430 | +15.240 | +14.091 | +1.410 | +3.214 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -179,7 +179,7 @@ Circle of Entropy把德鲁伊推向毁灭化身、武器攻击和法术位转伤
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级附赠开启毁灭化身，获得额外攻击并对浴血目标占优。尚未浴血的敌人不能直接按优势命中估值。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.148 | P81.1 | — | 6级变换武器与徒手伤害类型，并改善力量、敏捷豁免。10级震地以主动作扩大体型、作用周边，与当轮攻击竞争。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +17.120 个百分点。 |
-| Tier 3（11-16） | 53.576 | P47.7 | — | 14级毁灭形态的攻击数继续增长，部分先前每长休的手段改为短休周转。重击扩大须先以指定的毁灭惩击影响目标。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.558 | P45.4 | — | 14级毁灭形态的攻击数继续增长，部分先前每长休的手段改为短休周转。重击扩大须先以指定的毁灭惩击影响目标。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.419 | P50.8 | — | 大型战场、建筑与持久目标给震地和武器三个用途。若需要的是新一轮高环控制，形态多击的回合就不能计入同一轮。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

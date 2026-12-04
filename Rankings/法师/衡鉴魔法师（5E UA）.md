@@ -1,6 +1,6 @@
 # 衡鉴魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -100,7 +100,7 @@
 | --- | --- | --- |
 | T1 | 护持不中断 +1.84 pp | 战役级解题 -0.89 pp |
 | T2 | 侦察与情报 +5.62 pp | 社交与交涉 -0.29 pp |
-| T3 | 侦察与情报 +1.31 pp | 制造、补给与长期准备 -14.14 pp |
+| T3 | 控场与战场分隔 +1.51 pp | 制造、补给与长期准备 -14.14 pp |
 | T4 | 战役级解题 +1.89 pp | 侦察与情报 -2.72 pp |
 
 <!-- adventure_days:start -->
@@ -171,7 +171,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.010 | +5.384 | +3.815 | +1.366 | +0.464 | +2.051 |
 | T2 | +22.577 | +10.971 | +10.491 | +1.191 | +1.553 | +3.539 |
-| T3 | +37.358 | +14.542 | +14.762 | +1.487 | +5.287 | +4.414 |
+| T3 | +37.396 | +14.614 | +14.762 | +1.487 | +5.342 | +4.414 |
 | T4 | +31.561 | +15.604 | +10.850 | +2.209 | +4.264 | +6.260 |
 
 ### 两种环境
@@ -180,7 +180,7 @@
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 41.872 · P40.0 | 标准 | 41.836 · P40.0 |
 | T2 | 设定加权 | 52.716 · P79.8 | 标准 | 51.504 · P64.6 |
-| T3 | 设定加权 | 56.182 · P82.6 | 标准 | 56.001 · P76.1 |
+| T3 | 设定加权 | 56.209 · P83.0 | 标准 | 56.028 · P77.6 |
 | T4 | 设定加权 | 56.848 · P60.7 | 标准 | 56.466 · P50.8 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -191,7 +191,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.872 | P40.0 | — | 3级才可绑定雕像并得到第一批学院法术；远离营地临时遇到一尊雕像，并不能马上召出作战伙伴。 五种冒险日对两队的计权贡献为 +3.815 个百分点，比同环境本职高 0.460。 |
 | Tier 2（5-10） | 52.716 | P79.8 | — | 5级的死者交谈和灵体卫士扩展可备菜单，6级教诲增加绑定收益。亲自维持灵体卫士会让法师靠近敌人，也占去原本能交给控制法术的专注。 五种冒险日对两队的计权贡献为 +10.491 个百分点，比同环境本职高 0.852。 |
-| Tier 3（11-16） | 56.182 | P82.6 | — | 10级留反应触发战争回响，14级才叠加历史奇想。回响的感知豁免和伤害类型必须与即将落下的攻击匹配，才能放大队友一轮的集火。 五种冒险日对两队的计权贡献为 +14.762 个百分点，比同环境本职高 0.668。 |
+| Tier 3（11-16） | 56.209 | P83.0 | — | 10级留反应触发战争回响，14级才叠加历史奇想。回响的感知豁免和伤害类型必须与即将落下的攻击匹配，才能放大队友一轮的集火。 五种冒险日对两队的计权贡献为 +14.762 个百分点，比同环境本职高 0.668。 |
 | Tier 4（17-20） | 56.848 | P60.7 | — | 优先准备高环解题或控制时，雕像仍可移动、反应和挡位；用附赠指令与触碰修理所挣到的另一份行动，要看雕像是否熬过同一场战斗。 五种冒险日对两队的计权贡献为 +10.850 个百分点，比同环境本职高 0.824。 |
 
 ## 设计相关评分

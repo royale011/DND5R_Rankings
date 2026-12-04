@@ -1,6 +1,6 @@
 # Primordial Patron（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2026VillainousOptions2 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -91,7 +91,7 @@ Primordial Patron是元素节点宗主。它把魔契师变成围绕一个可移
 | --- | --- | --- |
 | T1 | — | 控场与战场分隔 -0.35 pp |
 | T2 | 环境探索与操作 +7.69 pp | 控场与战场分隔 -1.28 pp |
-| T3 | 战术机动与投送 +12.57 pp | — |
+| T3 | 战术机动与投送 +10.53 pp | — |
 | T4 | 护送两项交付 +1.02 pp | — |
 
 <!-- adventure_days:start -->
@@ -162,7 +162,7 @@ Primordial Patron是元素节点宗主。它把魔契师变成围绕一个可移
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.248 | +5.158 | +3.924 | +0.878 | +0.759 | +2.143 |
 | T2 | +21.130 | +9.236 | +8.573 | +1.587 | +2.205 | +2.818 |
-| T3 | +34.293 | +12.186 | +13.542 | +1.589 | +4.276 | +3.833 |
+| T3 | +34.196 | +12.126 | +13.542 | +1.589 | +4.197 | +3.833 |
 | T4 | +29.728 | +15.141 | +14.250 | +1.184 | +2.892 | +4.109 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@ Primordial Patron是元素节点宗主。它把魔契师变成围绕一个可移
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.879 | P40.0 | — | 3级以魔法动作在60尺内可见空位设五尺半径节点，不能把布设回合也当完整输出回合。 五种冒险日对两队的计权贡献为 +3.924 个百分点，比同环境本职高 0.516。 |
 | Tier 2（5-10） | 50.732 | P41.3 | — | 6级节点内本人的AC加入魅力，并可利用节点移位；10级常态取得对应元素抗性，在节点里才提升为免疫。 五种冒险日对两队的计权贡献为 +8.573 个百分点，比同环境本职高 0.630。 |
-| Tier 3（11-16） | 54.261 | P57.3 | — | 14级节点增大、持续时间延长。身在节点内花契约法术位可产生新的拉拽机会，敌人留不留在有效区仍是条件。 独立岗位对两队的计权贡献为 +4.276 个百分点，比同环境本职高 0.195。 |
+| Tier 3（11-16） | 54.195 | P54.8 | — | 14级节点增大、持续时间延长。身在节点内花契约法术位可产生新的拉拽机会，敌人留不留在有效区仍是条件。 五种冒险日对两队的计权贡献为 +13.542 个百分点，比同环境本职高 0.189。 |
 | Tier 4（17-20） | 56.138 | P49.2 | — | 异界盟友的高阶召请有自己的时限与冷却，元素愿意提供什么帮助也不是一条固定伤害。守定点比不断转移的遭遇更能利用节点。 受控题对两队的计权贡献为 +4.109 个百分点，比同环境本职高 0.072。 |
 
 ## 设计相关评分

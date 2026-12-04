@@ -1,6 +1,6 @@
 # 衡鉴魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -160,7 +160,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.517 | +5.313 | +3.702 | +0.747 | +0.819 | +2.147 |
 | T2 | +20.936 | +10.283 | +9.018 | +1.539 | +2.212 | +2.841 |
-| T3 | +36.027 | +13.165 | +14.641 | +1.617 | +4.019 | +4.319 |
+| T3 | +35.948 | +13.120 | +14.641 | +1.617 | +3.957 | +4.319 |
 | T4 | +29.916 | +15.235 | +14.132 | +1.205 | +3.117 | +4.122 |
 
 ### 两种环境
@@ -169,7 +169,7 @@
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 41.557 · P32.8 | 标准 | 41.664 · P37.1 |
 | T2 | 设定加权 | 51.263 · P59.1 | 标准 | 51.093 · P54.5 |
-| T3 | 设定加权 | 55.375 · P66.7 | 标准 | 55.092 · P66.7 |
+| T3 | 设定加权 | 55.330 · P66.7 | 标准 | 55.035 · P66.7 |
 | T4 | 设定加权 | 56.242 · P50.0 | 标准 | 56.131 · P49.2 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -180,7 +180,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.557 | P32.8 | — | 开锁术、物件定位术可绕过一些检定。古灵的附赠指挥会挤占魔咒等开场附赠，3级取得学院后才有这项取舍。 五种冒险日对两队的计权贡献为 +3.702 个百分点，比同环境本职高 0.295。 |
 | Tier 2（5-10） | 51.263 | P59.1 | — | 6级战士教诲能在以主动作施放魔能爆之后附武器一击，仍须有合适武器及射程；贤者教诲的四项知识检定优势适合问讯和勘察日。 五种冒险日对两队的计权贡献为 +9.018 个百分点，比同环境本职高 1.075。 |
-| Tier 3（11-16） | 55.375 | P66.7 | — | 10级已有战争回响，触发他人命中后可让敌人对其中一种伤害易伤至其下回合结束。14级再得历史奇想，切换抗性与免借机移动时仍要按回合排序。 五种冒险日对两队的计权贡献为 +14.641 个百分点，比同环境本职高 1.288。 |
+| Tier 3（11-16） | 55.330 | P66.7 | — | 10级已有战争回响，触发他人命中后可让敌人对其中一种伤害易伤至其下回合结束。14级再得历史奇想，切换抗性与免借机移动时仍要按回合排序。 五种冒险日对两队的计权贡献为 +14.641 个百分点，比同环境本职高 1.288。 |
 | Tier 4（17-20） | 56.242 | P50.0 | — | 用契约位触碰修复雕像会占动作，每环实际恢复10 HP。高环战斗里保留重伤雕像要与下一发法术竞争，能否反复短休决定部署可持续多久。 独立岗位对两队的计权贡献为 +3.117 个百分点，比同环境本职高 0.257。 |
 
 ## 设计相关评分

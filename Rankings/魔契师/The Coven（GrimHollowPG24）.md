@@ -1,6 +1,6 @@
 # The Coven（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 99 页，规则条目为 `/subclass/31`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -178,7 +178,7 @@ The Coven是一个鬼婆/女巫结社主题的控制、诅咒、调查和一次�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.382 | +4.978 | +3.431 | +0.738 | +0.762 | +2.248 |
 | T2 | +20.621 | +8.737 | +8.027 | +1.545 | +2.228 | +2.880 |
-| T3 | +34.015 | +12.132 | +13.402 | +1.580 | +4.291 | +3.801 |
+| T3 | +33.928 | +12.082 | +13.402 | +1.580 | +4.222 | +3.801 |
 | T4 | +29.653 | +15.024 | +14.214 | +1.180 | +2.860 | +4.084 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -189,7 +189,7 @@ The Coven是一个鬼婆/女巫结社主题的控制、诅咒、调查和一次�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.295 | P21.9 | — | 3级得到具名鬼婆之眼及相应法术选择。它是需要保管的实物，有人能经其观察，遗失或损坏都会改变实际能力。 受控题对两队的计权贡献为 +2.248 个百分点，比同环境本职高 0.148。 |
 | Tier 2（5-10） | 50.103 | P32.5 | — | 6级鬼婆诡术给幻术与欺瞒入口，10级鬼婆面容用魔法动作开启一分钟威胁形态。要控制人形对象时，先确认目标类型和免疫。 独立岗位对两队的计权贡献为 +2.228 个百分点，比同环境本职高 0.165。 |
-| Tier 3（11-16） | 54.121 | P54.0 | — | 14级花法术位把普通容器暂变鬼婆锅，在有限时间内取三种普通、两种非普通或一种稀有药水中的一套，药效保质期同样有限。 独立岗位对两队的计权贡献为 +4.291 个百分点，比同环境本职高 0.210。 |
+| Tier 3（11-16） | 54.063 | P53.1 | — | 14级花法术位把普通容器暂变鬼婆锅，在有限时间内取三种普通、两种非普通或一种稀有药水中的一套，药效保质期同样有限。 独立岗位对两队的计权贡献为 +4.222 个百分点，比同环境本职高 0.210。 |
 | Tier 4（17-20） | 56.064 | P46.9 | — | 已知下一项任务时，临时药品可交给真正需要的成员；若必须立即开战，取药与饮用的动作、契约位不应当作零成本装备。 受控题对两队的计权贡献为 +4.084 个百分点，比同环境本职高 0.047。 |
 
 ## 设计相关评分

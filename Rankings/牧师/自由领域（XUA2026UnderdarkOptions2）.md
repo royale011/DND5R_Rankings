@@ -1,6 +1,6 @@
 # 自由领域
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 XUA2026UnderdarkOptions2 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -77,7 +77,7 @@
 | --- | --- | --- |
 | T1 | 战役级解题 +8.27 pp | — |
 | T2 | 环境探索与操作 +30.44 pp | 护送两项交付 -0.13 pp |
-| T3 | 战术机动与投送 +50.00 pp | — |
+| T3 | 战术机动与投送 +41.36 pp | — |
 | T4 | 战术机动与投送 +11.44 pp | — |
 
 <!-- adventure_days:start -->
@@ -148,7 +148,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +14.363 | +8.069 | +4.461 | +0.580 | +3.847 | +2.329 |
 | T2 | +24.483 | +13.005 | +9.555 | +1.030 | +3.718 | +4.442 |
-| T3 | +39.133 | +17.487 | +12.799 | +1.235 | +7.523 | +6.752 |
+| T3 | +39.055 | +17.427 | +12.799 | +1.235 | +7.454 | +6.752 |
 | T4 | +32.716 | +17.923 | +14.956 | +1.199 | +3.352 | +5.812 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 45.801 | P91.9 | — | 3级30尺内盟友可各自解除恐慌、擒抱、麻痹或束缚中的一种，再以反应移动且不引发借机攻击。无甲恩典的AC需要敏捷与感知共同支撑。 五种冒险日对两队的计权贡献为 +4.461 个百分点，比同环境本职高 1.552。 |
 | Tier 2（5-10） | 55.168 | P99.0 | — | 6级本人不受困难地形妨碍并获得敏捷豁免熟练，9级引导的解除清单才扩大到魅惑和石化。 五种冒险日对两队的计权贡献为 +9.555 个百分点，比同环境本职高 2.138。 |
-| Tier 3（11-16） | 57.072 | P97.4 | — | 已经被石化的队友进入解除范围很有价值，但同人身上多种状态仍要选一。队伍散得太开时，一次引导不能覆盖全场。 五种冒险日对两队的计权贡献为 +12.799 个百分点，比同环境本职高 1.291。 |
+| Tier 3（11-16） | 57.052 | P97.4 | — | 已经被石化的队友进入解除范围很有价值，但同人身上多种状态仍要选一。队伍散得太开时，一次引导不能覆盖全场。 五种冒险日对两队的计权贡献为 +12.799 个百分点，比同环境本职高 1.291。 |
 | Tier 4（17-20） | 57.533 | P82.4 | — | 17级附赠开十分钟30尺光环，提高盟友速度、免除困难地形并给敏捷检定优势。它改善到位与通过障碍的能力，不能自动变成敏捷豁免优势。 受控题对两队的计权贡献为 +5.812 个百分点，比同环境本职高 0.650。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # 量析魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.106 | +5.205 | +3.816 | +1.356 | +0.434 | +2.051 |
 | T2 | +21.229 | +10.321 | +9.747 | +1.214 | +1.275 | +3.539 |
-| T3 | +36.827 | +14.139 | +14.194 | +1.449 | +5.426 | +4.414 |
+| T3 | +36.859 | +14.207 | +14.194 | +1.449 | +5.476 | +4.414 |
 | T4 | +30.144 | +15.381 | +10.056 | +2.203 | +4.243 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -181,7 +181,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.826 | P40.0 | — | 3级学院法术写入法术书后仍须准备。以生物为目标施放环法后，把d6留给即将承受豁免的同伴，往往比再削弱一次攻击更划算。 五种冒险日对两队的计权贡献为 +3.816 个百分点，比同环境本职高 0.461。 |
 | Tier 2（5-10） | 51.470 | P63.9 | — | 6级速度迁移可以挪走自愿同伴，也可以让敌人过魅力豁免。10级虚无方程能削弱武器攻势，需要先命中或以法术造成伤害，再突破体质豁免。 受控题对两队的计权贡献为 +3.539 个百分点，比同环境本职高 0.367。 |
-| Tier 3（11-16） | 55.937 | P73.0 | — | 14级获得钝击、穿刺和挥砍抗性，并能像穿过困难地形一样穿行物体。侦察者可以跨薄墙，但每五尺1d10力场伤害与退出位置都须实算。 受控题对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.565。 |
+| Tier 3（11-16） | 55.965 | P73.8 | — | 14级获得钝击、穿刺和挥砍抗性，并能像穿过困难地形一样穿行物体。侦察者可以跨薄墙，但每五尺1d10力场伤害与退出位置都须实算。 受控题对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.565。 |
 | Tier 4（17-20） | 56.371 | P50.8 | — | 高环法师已有越障和撤离法术。穿隧在不便施法、墙体较薄的现场省下一次施法；30尺内反应搬运则能在敌人实际行动前改变站位。 受控题对两队的计权贡献为 +6.260 个百分点，比同环境本职低 0.089。 |
 
 ## 设计相关评分

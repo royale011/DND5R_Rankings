@@ -1,6 +1,6 @@
 # College of Fleshweaving（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -104,7 +104,7 @@ College of Fleshweaving是“外科改造 + 灵体缝针”的支援/控制学�
 | --- | --- | --- |
 | T1 | — | — |
 | T2 | 侦察与情报 +0.03 pp | 控场与战场分隔 -1.95 pp |
-| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -4.09 pp |
+| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -3.09 pp |
 | T4 | 自身生存与持续行动 +5.68 pp | 侦察与情报 -6.78 pp |
 
 <!-- adventure_days:start -->
@@ -175,7 +175,7 @@ College of Fleshweaving是“外科改造 + 灵体缝针”的支援/控制学�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.531 | +3.857 | +3.380 | +0.955 | +1.984 | +1.875 |
 | T2 | +22.943 | +8.183 | +8.240 | +1.033 | +2.711 | +3.579 |
-| T3 | +38.048 | +13.196 | +13.193 | +1.508 | +6.686 | +4.236 |
+| T3 | +37.987 | +13.165 | +13.193 | +1.508 | +6.640 | +4.236 |
 | T4 | +35.750 | +19.172 | +14.718 | +2.086 | +4.477 | +6.181 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -186,7 +186,7 @@ College of Fleshweaving是“外科改造 + 灵体缝针”的支援/控制学�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.427 | P51.0 | — | 3级面容改造适合潜入。缝合师的针提供每日施法与激励用法，稳定倒地者和恢复真正生命是两种不同成果。 受控题对两队的计权贡献为 +1.875 个百分点，比同环境本职高 0.001。 |
 | Tier 2（5-10） | 51.206 | P58.5 | — | 缠线先支付动作与激励，目标力量豁免失败才受束缚。休整时的换肤能把先攻、感知或水下适应交给队员，出发前就要决定给谁。 五种冒险日对两队的计权贡献为 +8.240 个百分点，比同环境本职低 0.088。 |
-| Tier 3（11-16） | 56.013 | P76.5 | — | 针刺能在命中后迫使目标作体质豁免，成功麻痹时才值得全队集中攻击。14级的魂缝移位还要求已经缝好合适对象。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
+| Tier 3（11-16） | 55.989 | P75.3 | — | 针刺能在命中后迫使目标作体质豁免，成功麻痹时才值得全队集中攻击。14级的魂缝移位还要求已经缝好合适对象。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
 | Tier 4（17-20） | 58.055 | P90.0 | — | 分线时可以利用魂缝赶去救人，但丝线离身超过100尺会断；强行互换另需对抗。维持攻势、控制和接应必须围绕同一批预先连接的对象安排。 受控题对两队的计权贡献为 +6.181 个百分点，比同环境本职低 0.493。 |
 
 ## 设计相关评分

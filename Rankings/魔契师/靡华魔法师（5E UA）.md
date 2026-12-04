@@ -1,6 +1,6 @@
 # 靡华魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/17`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -163,7 +163,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.285 | +4.878 | +3.431 | +0.738 | +0.762 | +2.150 |
 | T2 | +21.242 | +9.166 | +7.938 | +1.545 | +2.697 | +3.025 |
-| T3 | +36.435 | +13.534 | +13.353 | +1.580 | +5.799 | +4.252 |
+| T3 | +36.348 | +13.484 | +13.353 | +1.580 | +5.731 | +4.252 |
 | T4 | +30.805 | +15.565 | +14.239 | +1.180 | +3.364 | +4.402 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -174,7 +174,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.185 | P14.1 | — | 3级可以借汲取精华在附赠动作中花生命骰回自己的血，或走转死灵并穿抗的路线。稳定濒死者与真正回复生命仍要分开处理。 受控题对两队的计权贡献为 +2.150 个百分点，比同环境本职高 0.050。 |
 | Tier 2（5-10） | 50.758 | P41.3 | — | 6级长休配出的药瓶可由同伴携带，但饮用或喂药仍需动作。受控救援题比无子职魔契师高约26个百分点，集中配发药物的玩法在这里有实值。 独立岗位对两队的计权贡献为 +2.697 个百分点，比同环境本职高 0.634。 |
-| Tier 3（11-16） | 55.639 | P67.7 | — | 10级药伤或治疗的熟练附值每回合只给一名法术目标。14级凋零漩涡允许同一发已花位的死灵法术边伤敌边救援，疗量按一名目标的实际损失计算。 独立岗位对两队的计权贡献为 +5.799 个百分点，比同环境本职高 1.719。 |
+| Tier 3（11-16） | 55.595 | P67.7 | — | 10级药伤或治疗的熟练附值每回合只给一名法术目标。14级凋零漩涡允许同一发已花位的死灵法术边伤敌边救援，疗量按一名目标的实际损失计算。 独立岗位对两队的计权贡献为 +5.731 个百分点，比同环境本职高 1.719。 |
 | Tier 4（17-20） | 56.633 | P57.8 | — | 对不死或构装敌人，漩涡无从汲取生命。长休药剂、短休契约位和熟练次数分别限制一天中能承担多少次后援。 独立岗位对两队的计权贡献为 +3.364 个百分点，比同环境本职高 0.503。 |
 
 ## 设计相关评分

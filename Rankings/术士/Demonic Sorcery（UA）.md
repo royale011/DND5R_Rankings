@@ -1,6 +1,6 @@
 # Demonic Sorcery（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2026VillainousOptionsUpdate 识别，第 5 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -162,7 +162,7 @@ Demonic Sorcery 是深渊灵光与混乱控制术士。本地尚未定位到可�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.513 | +3.895 | +3.324 | +1.614 | +0.126 | +1.139 |
 | T2 | +22.268 | +8.671 | +9.529 | +1.432 | +1.405 | +3.103 |
-| T3 | +30.322 | +11.023 | +12.485 | +1.512 | +2.906 | +3.770 |
+| T3 | +30.559 | +11.198 | +12.485 | +1.512 | +3.112 | +3.770 |
 | T4 | +31.426 | +18.241 | +12.914 | +2.089 | +3.538 | +6.292 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@ Demonic Sorcery 是深渊灵光与混乱控制术士。本地尚未定位到可�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.205 | P0.8 | — | 3级启动先天术法时可在30尺内可见处制造十尺半径裂隙。对手不肯留在裂隙附近时，开场位置尤其关键。 五种冒险日对两队的计权贡献为 +3.324 个百分点，比同环境本职低 0.329。 |
 | Tier 2（5-10） | 51.089 | P54.5 | — | 6级自己回合里以魔法动作或附赠实际花费至少一点术法点，才可调用深渊层面效果。效果可围绕自己或填入裂隙，依条文分别过豁免。 受控题对两队的计权贡献为 +3.103 个百分点，比同环境本职高 0.396。 |
-| Tier 3（11-16） | 52.096 | P41.5 | — | 14级裂隙半径扩大到30尺，增加覆盖面积与站位要求。对陌生敌人仍应按选定层面的方向、状态及豁免计算。 受控题对两队的计权贡献为 +3.770 个百分点，比同环境本职高 0.363。 |
+| Tier 3（11-16） | 52.269 | P42.3 | — | 14级裂隙半径扩大到30尺，增加覆盖面积与站位要求。对陌生敌人仍应按选定层面的方向、状态及豁免计算。 受控题对两队的计权贡献为 +3.770 个百分点，比同环境本职高 0.363。 |
 | Tier 4（17-20） | 57.373 | P76.2 | — | 18级深渊爆发须主动作，体质豁免失败才会失能至自己下回合开始，非邪魔另受8d6力场伤害；重用花七点术法点或等长休。 受控题对两队的计权贡献为 +6.292 个百分点，比同环境本职高 0.224。 |
 
 ## 设计相关评分

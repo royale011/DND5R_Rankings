@@ -1,6 +1,6 @@
 # 衡鉴魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -28,7 +28,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -183,7 +183,7 @@ Tier 3主要由吟游诗人10级`魔法奥秘`、高阶法术和14级学院槽�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.471 | +4.573 | +3.621 | +0.965 | +2.005 | +1.930 |
 | T2 | +25.823 | +10.951 | +10.307 | +1.033 | +3.310 | +3.736 |
-| T3 | +42.491 | +15.365 | +15.310 | +1.510 | +7.206 | +4.902 |
+| T3 | +42.425 | +15.331 | +15.310 | +1.510 | +7.156 | +4.902 |
 | T4 | +39.184 | +20.195 | +15.833 | +2.078 | +4.913 | +6.866 |
 
 ### 两种环境
@@ -192,7 +192,7 @@ Tier 3主要由吟游诗人10级`魔法奥秘`、高阶法术和14级学院槽�
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 42.793 · P61.0 | 标准 | 42.833 · P64.6 |
 | T2 | 设定加权 | 54.727 · P96.5 | 标准 | 53.584 · P88.1 |
-| T3 | 设定加权 | 57.241 · P97.4 | 标准 | 57.074 · P97.4 |
+| T3 | 设定加权 | 57.228 · P97.4 | 标准 | 57.058 · P97.4 |
 | T4 | 设定加权 | 58.406 · P97.3 | 标准 | 58.349 · P96.1 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -203,7 +203,7 @@ Tier 3主要由吟游诗人10级`魔法奥秘`、高阶法术和14级学院槽�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.793 | P61.0 | — | 3级在短休或长休结束时，十尺内须有中型独立雕像。伙伴能自行移动和反应，指挥攻击或援助却与诗人激励共用附赠动作。 五种冒险日对两队的计权贡献为 +3.621 个百分点，比同环境本职高 0.241。 |
 | Tier 2（5-10） | 54.727 | P96.5 | — | 6级在绑定时随灵体接受一套历史教诲。贤者负责知识，战士允许施放戏法的同一动作附带一击；换灵必须重新完成休息和绑定。 五种冒险日对两队的计权贡献为 +10.307 个百分点，比同环境本职高 1.978。 |
-| Tier 3（11-16） | 57.241 | P97.4 | — | 吟游诗人10级没有学院特性槽。14级可在战争回响与历史奇想之间挑一项；要让队友命中的伤害取得易伤，还要留反应并令目标感知豁免失败。 五种冒险日对两队的计权贡献为 +15.310 个百分点，比同环境本职高 2.061。 |
+| Tier 3（11-16） | 57.228 | P97.4 | — | 吟游诗人10级没有学院特性槽。14级可在战争回响与历史奇想之间挑一项；要让队友命中的伤害取得易伤，还要留反应并令目标感知豁免失败。 五种冒险日对两队的计权贡献为 +15.310 个百分点，比同环境本职高 2.061。 |
 | Tier 4（17-20） | 58.406 | P97.3 | — | 若14级选了历史奇想，可在抗性、豁免补骰和机动间轮换，同一种收益不能连续两轮选。若走战争回响，终局仍是配合队友打击的路线，两套终点分开理解。 五种冒险日对两队的计权贡献为 +15.833 个百分点，比同环境本职高 0.672。 |
 
 ## 设计相关评分

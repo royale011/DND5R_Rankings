@@ -1,6 +1,6 @@
 # Tier 2（5-10） 子职完整排行
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 [返回总榜](README.md) · [T1](Tier-1.md) · **T2** · [T3](Tier-3.md) · [T4](Tier-4.md) · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T2-子职.md) · [具名构筑另表](构筑/README.md)
 

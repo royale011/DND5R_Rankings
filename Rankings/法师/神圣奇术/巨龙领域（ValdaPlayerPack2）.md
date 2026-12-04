@@ -1,6 +1,6 @@
 # 神圣奇术 · 巨龙领域
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -88,7 +88,7 @@
 | --- | --- | --- |
 | T1 | 控场与战场分隔 +3.73 pp | 战役级解题 -5.70 pp |
 | T2 | 环境探索与操作 +22.27 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 战术机动与投送 +50.00 pp | 控场与战场分隔 -26.87 pp |
+| T3 | 队友防护、救援与恢复 +29.28 pp | 控场与战场分隔 -23.26 pp |
 | T4 | 队友防护、救援与恢复 +10.56 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.599 | +3.997 | +3.315 | +1.356 | +0.342 | +1.786 |
 | T2 | +20.627 | +9.594 | +9.870 | +1.206 | +1.304 | +2.729 |
-| T3 | +36.331 | +14.047 | +13.730 | +1.449 | +6.724 | +3.287 |
+| T3 | +36.254 | +14.003 | +13.730 | +1.449 | +6.663 | +3.287 |
 | T4 | +28.242 | +13.927 | +8.911 | +2.203 | +4.161 | +5.810 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.869 | P7.7 | — | 3级花引导奥秘用龙威选择魅惑或恐惧，受术人可作感知豁免并在回合末再试。这个动作占去了原可用于施法的主动作。 受控题对两队的计权贡献为 +1.786 个百分点，比同环境本职低 0.133。 |
 | Tier 2（5-10） | 50.640 | P36.8 | — | 6级取得长休所选元素的转伤与有限附伤；10级才可用引导给自己免专注施展龙息术或防护能量。 受控题对两队的计权贡献为 +2.729 个百分点，比同环境本职低 0.442。 |
-| Tier 3（11-16） | 55.767 | P71.2 | — | 14级提前开传奇化身，可在另一生物的回合后以特定选项移动、扫倒目标或出手。撕裂只容许指定的戏法或近战攻击。 独立岗位对两队的计权贡献为 +6.724 个百分点，比同环境本职高 1.132。 |
+| Tier 3（11-16） | 55.730 | P69.5 | — | 14级提前开传奇化身，可在另一生物的回合后以特定选项移动、扫倒目标或出手。撕裂只容许指定的戏法或近战攻击。 独立岗位对两队的计权贡献为 +6.663 个百分点，比同环境本职高 1.019。 |
 | Tier 4（17-20） | 54.761 | P42.9 | — | 手里有高环法术并未放宽传奇动作的施法范围。敌群回合分散时，短程转位或让大型及以下敌人倒地，往往比硬追额外伤害更有用。 五种冒险日对两队的计权贡献为 +8.911 个百分点，比同环境本职低 1.115。 |
 
 ## 设计相关评分

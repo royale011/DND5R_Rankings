@@ -1,6 +1,6 @@
 # 磐石术法（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UASorcerer 识别，第 3 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json)
 
-本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.896 | +3.342 | +2.772 | +1.614 | +0.124 | +1.109 |
 | T2 | +21.516 | +8.211 | +9.364 | +1.432 | +1.225 | +2.842 |
-| T3 | +30.053 | +10.897 | +12.493 | +1.512 | +2.906 | +3.564 |
+| T3 | +30.251 | +11.048 | +12.493 | +1.512 | +3.081 | +3.564 |
 | T4 | +31.382 | +18.197 | +12.914 | +2.089 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.552 | P0.4 | — | 3级获得盾、额外生命和以体质为主的无甲防护，金属法术拓宽可选路线。想在近战发挥仍要真实持械并留得住行动。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 50.333 | P34.3 | — | 6级磐石庇护给选定同伴减伤，符合触发后才可反应传送反击。已经耗去反应施放护盾或反制时，这一段不会发生。 受控题对两队的计权贡献为 +2.842 个百分点，比同环境本职高 0.135。 |
-| Tier 3（11-16） | 51.929 | P39.7 | — | 14级磐石锋芒给合格伤害增加力场压力；护持同伴仍由早期单目标庇护承担，不能提早覆盖整队。 独立岗位对两队的计权贡献为 +2.906 个百分点，比同环境本职高 0.189。 |
+| Tier 3（11-16） | 52.076 | P41.5 | — | 14级磐石锋芒给合格伤害增加力场压力；护持同伴仍由早期单目标庇护承担，不能提早覆盖整队。 独立岗位对两队的计权贡献为 +3.081 个百分点，比同环境本职高 0.187。 |
 | Tier 4（17-20） | 57.358 | P75.9 | — | 18级大地大师庇护终于可扩到三人，仍不让术士在一个回合里获得三份反应。密集队形更容易实际挡住多次伤害。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

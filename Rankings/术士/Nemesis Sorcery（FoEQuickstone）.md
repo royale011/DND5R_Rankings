@@ -1,6 +1,6 @@
 # Nemesis Sorcery（FoEQuickstone）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 FoEQuickstone 识别，第 153 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -164,7 +164,7 @@ Nemesis Sorcery 是《Frontiers of Eberron: Quickstone》里的决斗型/魔杖�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.325 | +3.767 | +3.196 | +1.614 | +0.126 | +1.109 |
 | T2 | +21.879 | +8.470 | +9.525 | +1.432 | +1.309 | +2.908 |
-| T3 | +30.174 | +10.937 | +12.485 | +1.512 | +2.906 | +3.653 |
+| T3 | +30.410 | +11.112 | +12.485 | +1.512 | +3.112 | +3.653 |
 | T4 | +31.473 | +18.330 | +12.935 | +2.089 | +3.569 | +6.308 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -175,7 +175,7 @@ Nemesis Sorcery 是《Frontiers of Eberron: Quickstone》里的决斗型/魔杖�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.029 | P0.8 | — | 3级用动作预备法术时，本人至下一回合开始的防守与释放反应得到特殊处理；触发若没发生，预备这件事仍有真实成本。 五种冒险日对两队的计权贡献为 +3.196 个百分点，比同环境本职低 0.457。 |
 | Tier 2（5-10） | 50.721 | P40.6 | — | 6级可用反应减半法术或其他魔法效果对本人的伤害，常备的法术反制构成另一条反应路线。对非魔法武器来袭没有同样收益。 受控题对两队的计权贡献为 +2.908 个百分点，比同环境本职高 0.201。 |
-| Tier 3（11-16） | 51.997 | P41.5 | — | 14级才可附赠预备，并让这次所花的位不计入通常每回合一次耗位限制。短休或长休恢复，提前再次使用要付四点术法点。 受控题对两队的计权贡献为 +3.653 个百分点，比同环境本职高 0.246。 |
+| Tier 3（11-16） | 52.171 | P42.3 | — | 14级才可附赠预备，并让这次所花的位不计入通常每回合一次耗位限制。短休或长休恢复，提前再次使用要付四点术法点。 受控题对两队的计权贡献为 +3.653 个百分点，比同环境本职高 0.246。 |
 | Tier 4（17-20） | 57.397 | P78.5 | — | 18级掷先攻可将顺位设为31并维持多道专注；每回合结束须过魅力豁免，状态结束仅能留一道。多轮成功与首轮取胜是不同的兑现概率。 受控题对两队的计权贡献为 +6.308 个百分点，比同环境本职高 0.240。 |
 
 ## 设计相关评分

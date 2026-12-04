@@ -1,6 +1,6 @@
 # 咒剑宗主（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2025ArcaneSubclasses 识别，第 6 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.509 | +5.075 | +3.429 | +0.738 | +0.823 | +2.301 |
 | T2 | +20.662 | +8.872 | +7.997 | +1.613 | +2.258 | +2.899 |
-| T3 | +33.811 | +12.030 | +13.325 | +1.586 | +4.175 | +3.834 |
+| T3 | +33.723 | +11.979 | +13.325 | +1.586 | +4.106 | +3.834 |
 | T4 | +29.717 | +15.416 | +14.431 | +1.182 | +2.861 | +4.093 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.420 | P29.2 | — | 3级咒剑诅咒、护盾术与专注保险支持近身施法。首轮能否既标记又完成主要行动，要按实际触发时点和附赠预算展开。 受控题对两队的计权贡献为 +2.301 个百分点，比同环境本职高 0.201。 |
 | Tier 2（5-10） | 50.213 | P33.9 | — | 6级施法后可以争取附赠武器攻击，命中才打开后续合格的豁免劣势。用环法、打中并让敌人受控是不同判定。 独立岗位对两队的计权贡献为 +2.258 个百分点，比同环境本职高 0.196。 |
-| Tier 3（11-16） | 53.992 | P52.3 | — | 10级以诅咒保护自己，14级精通诅咒进一步改善重击、范围或周转。若敌人提前死亡或无法接敌，就要重算下一目标的设置成本。 独立岗位对两队的计权贡献为 +4.175 个百分点，比同环境本职高 0.094。 |
+| Tier 3（11-16） | 53.934 | P50.8 | — | 10级以诅咒保护自己，14级精通诅咒进一步改善重击、范围或周转。若敌人提前死亡或无法接敌，就要重算下一目标的设置成本。 独立岗位对两队的计权贡献为 +4.106 个百分点，比同环境本职高 0.094。 |
 | Tier 4（17-20） | 56.236 | P50.0 | — | 对同一强敌连续行动时，诅咒、武器与控制能互相支持；需要长程调查、多目标分散作战时，通常仍靠魔契师底盘。 五种冒险日对两队的计权贡献为 +14.431 个百分点，比同环境本职高 0.192。 |
 
 ## 设计相关评分

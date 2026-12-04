@@ -1,6 +1,6 @@
 # Circle of the Forged（ExploringEberron24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 ExploringEberron24 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -166,7 +166,7 @@ Circle of the Forged把德鲁伊推向“战争锻造兽形”路线：它提高
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.530 | +10.988 | +9.504 | +1.205 | +2.998 | +3.552 |
-| T3 | +31.933 | +13.196 | +11.166 | +1.358 | +5.956 | +4.084 |
+| T3 | +31.894 | +13.192 | +11.166 | +1.358 | +5.935 | +4.084 |
 | T4 | +30.659 | +15.397 | +14.091 | +1.410 | +3.214 | +4.313 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -177,7 +177,7 @@ Circle of the Forged把德鲁伊推向“战争锻造兽形”路线：它提高
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级钢铁皮肤提高可用形态的CR与护甲表现，低级能更稳地占住前线；变形动作与荒野变形次数仍是成本。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.321 | P84.6 | — | 6级能改变形态攻击伤害类型，并在符合条件时用位追加效果。先决定是否值得为这一次命中耗掉之后可能要施法的位。 受控题对两队的计权贡献为 +3.552 个百分点，比同环境本职高 0.139。 |
-| Tier 3（11-16） | 53.692 | P49.2 | — | 10级精金兽皮的物理防护和受击时的反应变形提高自保，14级构装完善再提供状态防御。自身防护不会自动覆盖邻近同伴。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.674 | P49.2 | — | 10级精金兽皮的物理防护和受击时的反应变形提高自保，14级构装完善再提供状态防御。自身防护不会自动覆盖邻近同伴。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.540 | P55.5 | — | 高阶法术需要换回适合施法的状态时，即使本人兽形安全，也不一定值得继续扑咬。长时间承压比一轮抢攻更能表现锻造路线。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

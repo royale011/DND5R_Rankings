@@ -1,6 +1,6 @@
 # 奇械师传统（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UAEberron 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json)
 
-本篇核对的资料见 [Unearthed Arcana - Eberron.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Eberron.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Eberron.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +21.035 | +10.240 | +9.686 | +1.206 | +1.275 | +3.470 |
-| T3 | +36.212 | +13.598 | +13.944 | +1.449 | +5.426 | +4.086 |
+| T3 | +36.244 | +13.667 | +13.944 | +1.449 | +5.476 | +4.086 |
 | T4 | +30.017 | +15.320 | +10.050 | +2.203 | +4.155 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级花十分钟与法术位制造药剂，相应环位在药剂饮用或失效前受锁；另可把短休奥术回想本来能恢复的额度花在已知法术卷轴。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 51.299 | P59.9 | — | 6级十分钟将环位注入一件普通武器、护甲、盾或箭矢，新件会替换旧件。10级才增加可同时持有的注入物与药剂卷轴。 受控题对两队的计权贡献为 +3.470 个百分点，比同环境本职高 0.299。 |
-| Tier 3（11-16） | 55.588 | P67.7 | — | 14级大师可花一周制造规定表中的一件物品，此后须休整一个月才能再造。作为长期后勤有价值，当日突发需求无法即做即交。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
+| Tier 3（11-16） | 55.621 | P67.7 | — | 14级大师可花一周制造规定表中的一件物品，此后须休整一个月才能再造。作为长期后勤有价值，当日突发需求无法即做即交。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
 | Tier 4（17-20） | 56.307 | P50.0 | — | 队伍补给不足时，愿意锁住法术位让同伴持物能换来实际装备。富裕、没有制造工时或要保留法师环位的环境，增量会缩小。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

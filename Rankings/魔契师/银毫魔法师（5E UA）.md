@@ -1,6 +1,6 @@
 # 银毫魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/13`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -149,7 +149,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.235 | +4.828 | +3.431 | +0.738 | +0.762 | +2.100 |
 | T2 | +20.083 | +8.501 | +7.938 | +1.561 | +2.062 | +2.731 |
-| T3 | +33.804 | +11.970 | +13.353 | +1.701 | +4.081 | +3.752 |
+| T3 | +33.717 | +11.920 | +13.353 | +1.701 | +4.012 | +3.752 |
 | T4 | +29.711 | +15.073 | +14.239 | +1.256 | +2.860 | +4.037 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -160,7 +160,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.129 | P14.1 | — | 3级习得一道学院戏法及两项限定技能。对魅惑免疫的对象，学院反应无法要求重掷；即便对象可受影响，也要真的改成失败才有后续收益。 五种冒险日对两队的计权贡献为 +3.431 个百分点，比同环境本职高 0.024。 |
 | Tier 2（5-10） | 49.620 | P28.9 | — | 6级的一次免槽墨影适合能绕开友军视线问题的小范围阵地。10级雄辩灌注按熟练次数将伤害法术转心灵或光耀，并给受伤者相应的情绪状态。 个人伤害对两队的计权贡献为 +1.561 个百分点，比同环境本职高 0.016。 |
-| Tier 3（11-16） | 53.964 | P50.8 | — | 14级力量真言给学院反应成功后再附指定伤害易伤，也能用独立反应分担同伴来伤。魔契师可自己维持魔能爆输出，触发和保护仍争当轮反应。 个人伤害对两队的计权贡献为 +1.701 个百分点，比同环境本职高 0.121。 |
+| Tier 3（11-16） | 53.906 | P50.0 | — | 14级力量真言给学院反应成功后再附指定伤害易伤，也能用独立反应分担同伴来伤。魔契师可自己维持魔能爆输出，触发和保护仍争当轮反应。 个人伤害对两队的计权贡献为 +1.701 个百分点，比同环境本职高 0.121。 |
 | Tier 4（17-20） | 56.106 | P48.5 | — | 在同伴都能赶在易伤期结束前出手时，高阶组合才放大总产出。面对免疫或单独行动，魔契位可留给原来的控制法术。 个人伤害对两队的计权贡献为 +1.256 个百分点，比同环境本职高 0.075。 |
 
 ## 设计相关评分

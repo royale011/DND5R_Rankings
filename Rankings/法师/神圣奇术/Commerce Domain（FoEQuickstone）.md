@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Commerce Domain（FoEQuickstone）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -105,7 +105,7 @@ Commerce Domain神圣奇术是交易、信息、仪式工具和短距社交/遮�
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
 | T2 | 护送两项交付 +0.21 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +38.32 pp | 控场与战场分隔 -22.56 pp |
+| T3 | 队友防护、救援与恢复 +38.32 pp | 控场与战场分隔 -22.08 pp |
 | T4 | 队友防护、救援与恢复 +10.57 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
@@ -176,7 +176,7 @@ Commerce Domain神圣奇术是交易、信息、仪式工具和短距社交/遮�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.464 | +3.795 | +3.205 | +1.356 | +0.320 | +1.750 |
 | T2 | +19.420 | +8.833 | +9.666 | +1.206 | +0.804 | +2.451 |
-| T3 | +36.541 | +13.974 | +13.803 | +1.449 | +6.841 | +3.164 |
+| T3 | +36.578 | +14.049 | +13.803 | +1.449 | +6.897 | +3.164 |
 | T4 | +28.393 | +14.017 | +9.032 | +2.203 | +4.142 | +5.828 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -187,7 +187,7 @@ Commerce Domain神圣奇术是交易、信息、仪式工具和短距社交/遮�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.680 | P6.9 | — | 3级钱能通神仍可选择一名对象，额外目标要求额外神币。没有其他合法持币来源时，就以一个目标核算。 受控题对两队的计权贡献为 +1.750 个百分点，比同环境本职低 0.169。 |
 | Tier 2（5-10） | 49.414 | P28.1 | — | 6级取得神圣财富后才有长休起始库存，10级才可附赠进行生命与神币交易，按智力替代相关领域属性。 受控题对两队的计权贡献为 +2.451 个百分点，比同环境本职低 0.721。 |
-| Tier 3（11-16） | 55.808 | P71.8 | — | 14级提前开启公开市场，每个买卖对象须在30尺内。共用一个2d8骰面并不会复制无成本治疗，库存与不可减免的自伤分别结算。 独立岗位对两队的计权贡献为 +6.841 个百分点，比同环境本职高 1.249。 |
+| Tier 3（11-16） | 55.841 | P71.8 | — | 14级提前开启公开市场，每个买卖对象须在30尺内。共用一个2d8骰面并不会复制无成本治疗，库存与不可减免的自伤分别结算。 独立岗位对两队的计权贡献为 +6.897 个百分点，比同环境本职高 1.254。 |
 | Tier 4（17-20） | 54.913 | P44.9 | — | 要与近处多人交易时，法师自己也会暴露在战线内；留位施法、留币抵御敌方魔法和用血换币在长日中互相牵制。 五种冒险日对两队的计权贡献为 +9.032 个百分点，比同环境本职低 0.993。 |
 
 ## 设计相关评分

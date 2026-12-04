@@ -1,9 +1,12 @@
 """Regenerate all public manuscript, index and score views of an already verified numerical edition."""
 import json
+import shutil
 import subprocess
 import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from .. import aspect_tables,review_distribution,score_tables
+from .. import aspect_tables,build_careers,review_distribution,score_tables
 from ..boards import published_boards
 from ..formal_measures import FILES
 from ..public_reviews import render
@@ -19,6 +22,13 @@ def refresh():
     if not json.loads((folder/'release.json').read_bytes())['verification']['complete']:raise ValueError('Unverified numerical release')
     destination=PUBLIC/'score-tables'/edition
     score_tables.public(folder,destination);aspect_tables.export(folder,destination/'分项')
+    # list_scores verifies the matching named portfolio before rendering any
+    # percentiles. Publish its own three verified inputs without freezing the
+    # read-only full-release cache in place.
+    with TemporaryDirectory(dir=PUBLIC/'local',prefix='named-refresh-') as work:
+        for name in (build_careers.MATRIX,build_careers.ROSTER,'build-score-ready.json'):
+            shutil.copyfile(folder/name,Path(work)/name)
+        build_careers.publish(Path(work),PUBLIC)
     subprocess.run([sys.executable,'-X','utf8',str(ROOT/'docs/work-notes/overall-percentiles/list_scores.py')],check=True,cwd=ROOT)
     written=render(folder)
     for group in ('classes','root'):published_boards(group,folder=folder)

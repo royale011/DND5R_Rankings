@@ -1,6 +1,6 @@
 # Tamer（HelianasGuidetoMonsterHunting）总评
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -128,7 +128,7 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | 三人豁免 | +0.00 | +0.00 | +0.00 | +0.00 |
 | 指定一人豁免 | +0.00 | +0.00 | +0.00 | +0.00 |
 | 自身生存与持续行动 | +12.48 | +2.45 | +15.69 | +11.20 |
-| 控场与战场分隔 | -3.65 | +6.16 | -1.23 | +4.99 |
+| 控场与战场分隔 | -3.65 | +6.16 | +3.78 | +4.99 |
 | 魔法反制与解除 | +0.97 | +11.23 | +18.74 | +0.48 |
 | 团队增益与行动支援 | +0.00 | +0.00 | +0.00 | +0.00 |
 | 战术机动与投送 | +0.00 | +0.00 | +0.00 | +11.84 |
@@ -207,7 +207,7 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.007 | +3.007 | +2.211 | +0.087 | +1.720 | +0.989 |
 | T2 | +11.797 | +4.839 | +4.305 | +0.109 | +2.174 | +1.730 |
-| T3 | +16.196 | +6.725 | +5.569 | +0.160 | +3.567 | +2.164 |
+| T3 | +16.259 | +6.762 | +5.569 | +0.160 | +3.617 | +2.164 |
 | T4 | +19.884 | +10.832 | +11.096 | +0.191 | +1.632 | +2.439 |
 
 ### 两种环境
@@ -216,7 +216,7 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 38.869 · P0.0（低于下沿 0.683 分，公开 P14.8） | 标准 | 38.781 · P0.0（低于下沿 0.771 分，公开 P14.7） |
 | T2 | 设定加权 | 42.169 · P0.0（低于下沿 2.709 分，公开 P6.2） | 标准 | 42.017 · P0.0（低于下沿 2.861 分，公开 P4.8） |
-| T3 | 设定加权 | 44.324 · P3.5 | 标准 | 44.242 · P3.5 |
+| T3 | 设定加权 | 44.366 · P3.5 | 标准 | 44.286 · P3.5 |
 | T4 | 设定加权 | 47.494 · P5.6 | 标准 | 47.633 · P7.0 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -227,7 +227,7 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 38.869 | P0.0 | 低于下沿 0.683 分，公开 P14.8 | 初始伙伴有体型、挑战等级与类型门槛；收服后按伙伴规则重建。2级后的施法、鼓动和心灵羁绊也要支付本人的行动。 菌洞里的出气口计入 +0.954 个百分点，两队平均席位净增 +5.007 个百分点。 |
 | Tier 2（5-10） | 42.169 | P0.0 | 低于下沿 2.709 分，公开 P6.2 | 5级增加伙伴战斗选项，7级扩大家族。已结契的多种伙伴提供换人余地，同一回合的命令不能按所有候选轮流兑现。 让失控城镇停机计入 +1.323 个百分点，两队平均席位净增 +8.318 个百分点。 |
-| Tier 3（11-16） | 44.324 | P3.5 | — | 13级交替部署及随后扩充的家族改善应对范围；受到反制或伙伴倒下的场次会减少原卡的持续交付。 两支盟军和一份作战计划计入 +1.641 个百分点，两队平均席位净增 +11.460 个百分点。 |
+| Tier 3（11-16） | 44.366 | P3.5 | — | 13级交替部署及随后扩充的家族改善应对范围；受到反制或伙伴倒下的场次会减少原卡的持续交付。 两支盟军和一份作战计划计入 +1.641 个百分点，两队平均席位净增 +11.510 个百分点。 |
 | Tier 4（17-20） | 47.494 | P5.6 | — | 19级可保有更多羁绊，20级群体召唤持续一分钟，后续向多只伙伴统一发令仍需本人的动作。把所有动作算作各自免费将高估终局。 破除钢铁法师的魔像工坊计入 +4.444 个百分点，两队平均席位净增 +15.358 个百分点。 |
 
 ## 设计相关评分
@@ -272,10 +272,10 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 | 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
-| T3 | 45.097 · P4.2 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
-| T3 | 45.060 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
-| T3 | 44.599 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
-| T3 | 44.491 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
+| T3 | 45.140 · P4.2 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
+| T3 | 45.102 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
+| T3 | 44.642 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
+| T3 | 44.534 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
 
 ### Tier 4（17-20）
 
@@ -310,10 +310,10 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 | 阶段 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- |
-| T3 | 45.097 · P4.2 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
-| T3 | 45.060 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
-| T3 | 44.599 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
-| T3 | 44.491 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
+| T3 | 45.140 · P4.2 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
+| T3 | 45.102 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
+| T3 | 44.642 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
+| T3 | 44.534 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
 
 ### Tier 4（17-20）
 

@@ -1,6 +1,6 @@
 # Trickster
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -150,7 +150,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.235 | +4.889 | +3.462 | +0.738 | +0.762 | +2.100 |
 | T2 | +20.167 | +8.592 | +7.938 | +1.545 | +2.166 | +2.731 |
-| T3 | +33.647 | +11.886 | +13.353 | +1.580 | +4.081 | +3.752 |
+| T3 | +33.560 | +11.836 | +13.353 | +1.580 | +4.012 | +3.752 |
 | T4 | +29.732 | +15.083 | +14.239 | +1.180 | +2.951 | +4.037 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -161,7 +161,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.163 | P14.1 | — | 3级情境交换由来袭攻击触发，附近有符合条件的替代目标才可用。未经同意的对象可以作感知豁免，不能指定远端任意生物挡刀。 五种冒险日对两队的计权贡献为 +3.462 个百分点，比同环境本职高 0.054。 |
 | Tier 2（5-10） | 49.730 | P28.9 | — | 6级可交换至30尺的对象，也可保留近距并使对方更难抗拒；10级研究幻象时能自动通过相应调查，仍须真实采取研究动作。 独立岗位对两队的计权贡献为 +2.166 个百分点，比同环境本职高 0.104。 |
-| Tier 3（11-16） | 53.862 | P50.0 | — | 14级混乱使者要求敌方能看见并听见宣告，再过智力豁免。相信宣告与真正改写地图或创造物品是不同后果。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +22.767 个百分点。 |
+| Tier 3（11-16） | 53.804 | P49.2 | — | 14级混乱使者要求敌方能看见并听见宣告，再过智力豁免。相信宣告与真正改写地图或创造物品是不同后果。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +22.698 个百分点。 |
 | Tier 4（17-20） | 56.118 | P49.2 | — | 面对会追踪施法者、但周边有合适替身的威胁，换位很强；分散战线与高智力敌人则更考验契约法术本身。 独立岗位对两队的计权贡献为 +2.951 个百分点，比同环境本职高 0.091。 |
 
 ## 设计相关评分

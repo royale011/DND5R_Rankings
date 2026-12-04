@@ -1,6 +1,6 @@
 # Spirit Caller
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -150,7 +150,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.161 | +3.490 | +2.772 | +1.614 | +0.124 | +1.316 |
 | T2 | +22.322 | +8.780 | +9.364 | +1.436 | +1.228 | +3.524 |
-| T3 | +32.213 | +12.413 | +12.493 | +1.512 | +3.525 | +4.783 |
+| T3 | +32.411 | +12.565 | +12.493 | +1.512 | +3.700 | +4.783 |
 | T4 | +31.454 | +18.268 | +12.914 | +2.089 | +3.538 | +6.320 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -161,7 +161,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.783 | P0.8 | — | 3级奥秘与宗教训练、祖灵协助及常备法术提供调查入口；获得技能优势按魅力次数恢复，每次只投到一次选定检定。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 51.191 | P56.8 | — | 6级附赠围绕自己或一名同伴呼唤十尺灵体区域，支援取决于宿主真实站在何处。移动宿主和扩大区域是两件事。 受控题对两队的计权贡献为 +3.524 个百分点，比同环境本职高 0.816。 |
-| Tier 3（11-16） | 53.480 | P44.6 | — | 14级灵界秘密的可量化收益，是本人已经失败的属性检定、攻击或豁免可以重掷，并必须用第二个结果；按魅力次数，耗尽后可花三点术法点再取一次。 受控题对两队的计权贡献为 +4.783 个百分点，比同环境本职高 1.377。 |
+| Tier 3（11-16） | 53.627 | P49.2 | — | 14级灵界秘密的可量化收益，是本人已经失败的属性检定、攻击或豁免可以重掷，并必须用第二个结果；按魅力次数，耗尽后可花三点术法点再取一次。 受控题对两队的计权贡献为 +4.783 个百分点，比同环境本职高 1.377。 |
 | Tier 4（17-20） | 57.383 | P77.0 | — | 18级灵体区域扩大至十五尺，敌人进入或在里面开始回合承受心灵压力。友军携带者无法靠近的战场，很难反复让同一敌人触发。 受控题对两队的计权贡献为 +6.320 个百分点，比同环境本职高 0.251。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # 原初结社（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2022GiantOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2022 - Giant Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2022 - Giant Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Giant%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与译名
 
@@ -167,7 +167,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.364 | +10.877 | +9.504 | +1.205 | +2.998 | +3.413 |
-| T3 | +31.777 | +13.078 | +11.166 | +1.358 | +5.956 | +3.947 |
+| T3 | +31.738 | +13.074 | +11.166 | +1.358 | +5.935 | +3.947 |
 | T4 | +30.430 | +15.240 | +14.091 | +1.410 | +3.214 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级需用动作和荒野变形召唤，伙伴能站位、闪避并用自己的反应分伤。主动攻击通常另要德鲁伊花附赠指挥。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.148 | P81.1 | — | 6级非自身射程法术可改从伙伴位置发出，10级伙伴成为大型并可选攀爬或游泳。近身传法与自行涉险因此有了区别。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +17.120 个百分点。 |
-| Tier 3（11-16） | 53.576 | P47.7 | — | 14级指挥伙伴的同一附赠可以花一枚环位强化它。目标存活时间太短时，高环位未必能回收这项投资。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.558 | P45.4 | — | 14级指挥伙伴的同一附赠可以花一枚环位强化它。目标存活时间太短时，高环位未必能回收这项投资。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.419 | P50.8 | — | 若伙伴有安全的前置位置，德鲁伊可在后方维持专注；若敌人先切掉部署，则施法原点与分伤机会一同失去。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Renegade
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 LoRDToB 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
-本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 
@@ -139,7 +139,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +11.400 | +7.299 | +4.449 | +0.824 | +2.225 | +1.852 |
 | T2 | +20.185 | +10.834 | +9.334 | +1.011 | +2.313 | +2.852 |
-| T3 | +25.311 | +10.165 | +10.298 | +1.176 | +3.041 | +3.223 |
+| T3 | +25.224 | +10.115 | +10.298 | +1.176 | +2.972 | +3.223 |
 | T4 | +25.097 | +14.365 | +13.101 | +0.857 | +2.463 | +3.309 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -150,7 +150,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.717 | P79.8 | — | 三级选择一种形态及一大一小升级。手枪30尺，狙击型双手120尺。远距离或多目标场景改变形态价值，不能把两套射程和成长合在一张卡。 受控题对两队的计权贡献为 +1.852 个百分点，比同环境本职高 0.103。 |
 | Tier 2（5-10） | 51.139 | P54.8 | — | 七级本职火器及其升级造成的伤害无视抗性和免疫。十级用回气的短窗提高AC和速度，在常规物理攻击被防住时仍能找到位置。 五种冒险日对两队的计权贡献为 +9.334 个百分点，比同环境本职高 0.436。 |
-| Tier 3（11-16） | 49.620 | P25.8 | — | 十五级长休可换已装升级，仍要满足前提且至多两项大型升级。知道第二天会对付什么，才能把书中的配置广度转换成当场实用性。 五种冒险日对两队的计权贡献为 +10.298 个百分点，比同环境本职高 0.997。 |
+| Tier 3（11-16） | 49.562 | P25.8 | — | 十五级长休可换已装升级，仍要满足前提且至多两项大型升级。知道第二天会对付什么，才能把书中的配置广度转换成当场实用性。 五种冒险日对两队的计权贡献为 +10.298 个百分点，比同环境本职高 0.997。 |
 | Tier 4（17-20） | 53.043 | P37.7 | — | 十八级短休一次，附赠动作可立即引发15尺半径、12d6力场的范围豁免伤害。预先放置再引发要跨两个附赠窗口，也会波及圈内同伴。T4远距范围的实测从无子职战士的约0.03%升至5.73%，表明附赠爆破确实补了原有缺口。 五种冒险日对两队的计权贡献为 +13.101 个百分点，比同环境本职高 3.353。 |
 
 ## 设计相关评分

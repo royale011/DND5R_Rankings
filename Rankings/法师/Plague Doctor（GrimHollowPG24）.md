@@ -1,6 +1,6 @@
 # Plague Doctor（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 104 页，规则条目为 `/subclass/26`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -180,7 +180,7 @@ Plague Doctor 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +21.035 | +10.240 | +9.686 | +1.206 | +1.275 | +3.470 |
-| T3 | +36.212 | +13.598 | +13.944 | +1.449 | +5.426 | +4.086 |
+| T3 | +36.244 | +13.667 | +13.944 | +1.449 | +5.476 | +4.086 |
 | T4 | +30.017 | +15.327 | +10.054 | +2.203 | +4.155 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -191,7 +191,7 @@ Plague Doctor 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级好药与药剂制作使法师获得实际治疗与分发途径。制成前须确认原法术是否属于可装入的一类，不能把整个法术书都交给队友。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 51.299 | P59.9 | — | 6级坏药补针对敌人的投送方式；10级受到死灵或毒素伤害后才按实际损失获得临时生命，并免疫中毒状态，不能提前用新临时生命抵消触发来伤。 受控题对两队的计权贡献为 +3.470 个百分点，比同环境本职高 0.299。 |
-| Tier 3（11-16） | 55.588 | P67.7 | — | 14级好药产生额外医治效果，选择要按真实病况和受益目标判断。已分给别人的药剂不能由法师在另一处再使用一次。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
+| Tier 3（11-16） | 55.621 | P67.7 | — | 14级好药产生额外医治效果，选择要按真实病况和受益目标判断。已分给别人的药剂不能由法师在另一处再使用一次。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
 | Tier 4（17-20） | 56.310 | P50.8 | — | 有停机时间且下一场需要分队时，药剂外包最有吸引力。若必须当场临时换药、快速挽救多人，应分别核对制作、使用和淡出时间。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

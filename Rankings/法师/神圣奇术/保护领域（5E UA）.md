@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - 保护领域（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana - Cleric Divine Domains.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana - Cleric Divine Domains.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,7 +103,7 @@
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
 | T2 | 到时恢复一名伤者 +35.71 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +38.06 pp | 控场与战场分隔 -25.40 pp |
+| T3 | 队友防护、救援与恢复 +38.06 pp | 控场与战场分隔 -22.57 pp |
 | T4 | 队友防护、救援与恢复 +10.58 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
@@ -174,7 +174,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.464 | +3.795 | +3.205 | +1.356 | +0.320 | +1.750 |
 | T2 | +20.712 | +9.490 | +9.671 | +1.206 | +1.539 | +2.685 |
-| T3 | +36.691 | +14.051 | +13.764 | +1.449 | +6.942 | +3.216 |
+| T3 | +36.754 | +14.148 | +13.764 | +1.449 | +7.022 | +3.216 |
 | T4 | +28.433 | +14.000 | +9.040 | +2.203 | +4.147 | +5.827 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -185,7 +185,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.680 | P6.9 | — | 3级获得光耀防护，先花主动作与引导，30尺内一名可见盟友随后首次被命中时反伤攻击者。不能把反伤读成免除那一击。 受控题对两队的计权贡献为 +1.750 个百分点，比同环境本职低 0.169。 |
 | Tier 2（5-10） | 50.629 | P36.8 | — | 6级才可用守护之盾保护五尺内另一人，10级耗位治疗别人时才附带自疗。守护反应与护盾术当轮二选一。 受控题对两队的计权贡献为 +2.685 个百分点，比同环境本职低 0.487。 |
-| Tier 3（11-16） | 55.874 | P71.8 | — | 14级提前选两项抗性，并可用动作触碰一次转交。让前排持有时本人失去这部分防御，重新安排站位才有价值。 独立岗位对两队的计权贡献为 +6.942 个百分点，比同环境本职高 1.350。 |
+| Tier 3（11-16） | 55.919 | P73.0 | — | 14级提前选两项抗性，并可用动作触碰一次转交。让前排持有时本人失去这部分防御，重新安排站位才有价值。 独立岗位对两队的计权贡献为 +7.022 个百分点，比同环境本职高 1.379。 |
 | Tier 4（17-20） | 54.928 | P44.9 | — | 休息时按将遇到的威胁重新选型很强。无法预知伤害类型，或同一轮有多个分散受击目标时，有限反应与转交次数制约覆盖。 五种冒险日对两队的计权贡献为 +9.040 个百分点，比同环境本职低 0.986。 |
 
 ## 设计相关评分

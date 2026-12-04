@@ -1,6 +1,6 @@
 # 发明学派（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +23.128 | +11.660 | +10.160 | +1.206 | +2.276 | +3.752 |
-| T3 | +38.958 | +15.814 | +14.683 | +1.451 | +6.591 | +4.660 |
+| T3 | +38.825 | +15.719 | +14.683 | +1.451 | +6.477 | +4.660 |
 | T4 | +30.429 | +15.710 | +10.122 | +2.204 | +4.439 | +6.305 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -186,7 +186,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级工具、防具与鲁莽施法给低阶法师生存与临场尝试。掷出了什么，才由那一道具体法术的射程、目标和动作产生结果。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 53.489 | P88.1 | — | 6级炼金施法可额外花位改造现有法术，10级奇想提高更换准备或随机选择的弹性。省了一项准备并不免去本次支付。 独立岗位对两队的计权贡献为 +2.276 个百分点，比同环境本职高 1.013。 |
-| Tier 3（11-16） | 56.778 | P91.0 | — | 14级掌控混乱改善鲁莽施法的上限与可控程度，仍按特性允许的实际骰表结果结算；不能把它当作法师版随意跨表。 独立岗位对两队的计权贡献为 +6.591 个百分点，比同环境本职高 1.000。 |
+| Tier 3（11-16） | 56.738 | P91.0 | — | 14级掌控混乱改善鲁莽施法的上限与可控程度，仍按特性允许的实际骰表结果结算；不能把它当作法师版随意跨表。 独立岗位对两队的计权贡献为 +6.477 个百分点，比同环境本职高 0.834。 |
 | Tier 4（17-20） | 56.566 | P56.9 | — | 高阶法师已有不少可靠答案。只有新局面不匹配已准备的法术时，随机路线的机会价值才足以抵消失败与误配风险。 独立岗位对两队的计权贡献为 +4.439 个百分点，比同环境本职高 0.118。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Haunted Sorcery（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 95 页，规则条目为 `/subclass/13`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -93,7 +93,7 @@ Haunted Sorcery 是《Grim Hollow: Player's Guide - 2024》里的幽魂伙伴型
 | --- | --- | --- |
 | T1 | 侦察与情报 +5.22 pp | — |
 | T2 | 环境探索与操作 +34.09 pp | — |
-| T3 | 战术机动与投送 +50.00 pp | — |
+| T3 | 护持不中断 +31.87 pp | — |
 | T4 | 侦察与情报 +10.61 pp | — |
 
 <!-- adventure_days:start -->
@@ -164,7 +164,7 @@ Haunted Sorcery 是《Grim Hollow: Player's Guide - 2024》里的幽魂伙伴型
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.409 | +3.804 | +2.766 | +1.614 | +0.254 | +1.472 |
 | T2 | +22.940 | +9.268 | +9.457 | +1.432 | +2.201 | +3.014 |
-| T3 | +33.470 | +12.556 | +12.968 | +1.512 | +4.343 | +4.190 |
+| T3 | +33.520 | +12.559 | +12.968 | +1.512 | +4.369 | +4.190 |
 | T4 | +32.009 | +18.976 | +13.223 | +2.089 | +3.902 | +6.278 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -175,7 +175,7 @@ Haunted Sorcery 是《Grim Hollow: Player's Guide - 2024》里的幽魂伙伴型
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.096 | P0.8 | — | 3级第六感与幻影伙伴改善先攻、探察和侦测；幽灵有自己的位置，不能因为术士看见目标就认定两者都在射程内。 五种冒险日对两队的计权贡献为 +2.766 个百分点，比同环境本职低 0.887。 |
 | Tier 2（5-10） | 51.880 | P68.4 | — | 6级增强伙伴生命，合格法术能从它的空间发出；指挥吸取生命还要附赠，并应在自己真实采取指定施法动作后结算。 独立岗位对两队的计权贡献为 +2.201 个百分点，比同环境本职高 0.991。 |
-| Tier 3（11-16） | 54.070 | P53.1 | — | 14级幻影附身给新的控制机会，先过魅力豁免并处理目标资格和结束条件。高价值敌人往往也是最难成功的对象。 独立岗位对两队的计权贡献为 +4.343 个百分点，比同环境本职高 1.625。 |
+| Tier 3（11-16） | 54.092 | P54.0 | — | 14级幻影附身给新的控制机会，先过魅力豁免并处理目标资格和结束条件。高价值敌人往往也是最难成功的对象。 独立岗位对两队的计权贡献为 +4.369 个百分点，比同环境本职高 1.475。 |
 | Tier 4（17-20） | 57.585 | P82.8 | — | 18级化身死亡在濒危时给临时生命、抗性和飞行等防护。它有真正的危急前提，平常不能用这份救命保险承担每回合的前排职责。 独立岗位对两队的计权贡献为 +3.902 个百分点，比同环境本职高 0.364。 |
 
 ## 设计相关评分

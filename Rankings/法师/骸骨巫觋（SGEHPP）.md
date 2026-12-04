@@ -1,6 +1,6 @@
 # 骸骨巫觋
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 SGEHPP 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
-本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +21.035 | +10.240 | +9.686 | +1.206 | +1.275 | +3.470 |
-| T3 | +36.212 | +13.598 | +13.944 | +1.449 | +5.426 | +4.086 |
+| T3 | +36.244 | +13.667 | +13.944 | +1.449 | +5.476 | +4.086 |
 | T4 | +30.017 | +15.320 | +10.050 | +2.203 | +4.155 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级医学与求生受解剖专长帮助。脆骨甲需无甲无盾并花动作建立，是先期防线，不是挨上一击以后再自动获得。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 51.299 | P59.9 | — | 6级骨骼傀儡要求60尺内可见、具有骨骼的生物作力量豁免。10级骸骨精通可改本人骨相与外貌，情报、伪装及战斗要分开用。 受控题对两队的计权贡献为 +3.470 个百分点，比同环境本职高 0.299。 |
-| Tier 3（11-16） | 55.588 | P67.7 | — | 14级强化的骨骼操纵可在首次豁免失败后维持一分钟，选定的动作和控制终点均按原文。硬打高力量目标的可靠性不宜高估。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
+| Tier 3（11-16） | 55.621 | P67.7 | — | 14级强化的骨骼操纵可在首次豁免失败后维持一分钟，选定的动作和控制终点均按原文。硬打高力量目标的可靠性不宜高估。 受控题对两队的计权贡献为 +4.086 个百分点，比同环境本职高 0.238。 |
 | Tier 4（17-20） | 56.307 | P50.0 | — | 面对有骨、可见的强敌，它能把控制收益集中到一个关键身体；面对泥怪、灵体或不明构造，须回到法师本职法术。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

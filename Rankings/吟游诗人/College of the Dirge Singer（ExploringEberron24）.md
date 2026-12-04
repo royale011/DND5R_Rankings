@@ -1,6 +1,6 @@
 # College of the Dirge Singer（ExploringEberron24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 ExploringEberron24 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json)
 
-本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -177,7 +177,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.531 | +3.857 | +3.380 | +0.955 | +1.984 | +1.875 |
 | T2 | +23.030 | +8.211 | +8.298 | +1.033 | +2.711 | +3.579 |
-| T3 | +38.288 | +13.274 | +13.259 | +1.508 | +6.731 | +4.283 |
+| T3 | +38.214 | +13.237 | +13.259 | +1.508 | +6.676 | +4.283 |
 | T4 | +36.800 | +19.530 | +14.902 | +2.086 | +4.653 | +6.524 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -188,7 +188,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.427 | P51.0 | — | 3级广域激励扩大受益人数，历史知识与指引术使诗人还能在两场交战之间主持调查。把同一枚激励同时重复发给同一人不会多得一次。 受控题对两队的计权贡献为 +1.875 个百分点，比同环境本职高 0.001。 |
 | Tier 2（5-10） | 51.278 | P59.5 | — | 6级命令之声可把持有激励者的反应换成攻击并将骰子用于伤害。两名弓手都在射程内时值钱，一人忙于举盾反制时只能兑现另一席。 五种冒险日对两队的计权贡献为 +8.298 个百分点，比同环境本职低 0.031。 |
-| Tier 3（11-16） | 56.097 | P78.8 | — | 14级战歌以附赠维持，支援同伴的属性检定与豁免而不占专注。它和需要每轮发送指令的打法争附赠，但能与诗人的主动作法术共存。 受控题对两队的计权贡献为 +4.283 个百分点，比同环境本职高 0.141。 |
+| Tier 3（11-16） | 56.068 | P78.8 | — | 14级战歌以附赠维持，支援同伴的属性检定与豁免而不占专注。它和需要每轮发送指令的打法争附赠，但能与诗人的主动作法术共存。 受控题对两队的计权贡献为 +4.283 个百分点，比同环境本职高 0.141。 |
 | Tier 4（17-20） | 58.181 | P90.0 | — | 多名队友连续抗豁免时，战歌的每轮维护比让一人补击更划算；只需解决一个伤害窗口时又可换回指挥攻击。 五种冒险日对两队的计权贡献为 +14.902 个百分点，比同环境本职低 0.259。 |
 
 ## 设计相关评分

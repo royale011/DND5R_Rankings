@@ -1,6 +1,6 @@
 # College of Wands（FoEQuickstone）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 FoEQuickstone 识别，第 149 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -108,7 +108,7 @@
 | --- | --- | --- |
 | T1 | — | — |
 | T2 | 侦察与情报 +0.03 pp | 控场与战场分隔 -1.95 pp |
-| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -4.09 pp |
+| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -3.09 pp |
 | T4 | 自身生存与持续行动 +5.68 pp | 侦察与情报 -6.78 pp |
 
 <!-- adventure_days:start -->
@@ -179,7 +179,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.531 | +3.857 | +3.380 | +0.955 | +1.984 | +1.875 |
 | T2 | +22.943 | +8.183 | +8.240 | +1.033 | +2.711 | +3.579 |
-| T3 | +38.048 | +13.196 | +13.193 | +1.508 | +6.686 | +4.236 |
+| T3 | +37.987 | +13.165 | +13.193 | +1.508 | +6.640 | +4.236 |
 | T4 | +35.750 | +19.172 | +14.718 | +2.086 | +4.477 | +6.181 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -190,7 +190,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.427 | P51.0 | — | 3级一条术士戏法选入诗人路线；诗人戏法攻击命中或目标豁免失败，才可耗一枚激励附伤。先前的交谈条件属于另一个威慑能力，突袭时未必满足。 受控题对两队的计权贡献为 +1.875 个百分点，比同环境本职高 0.001。 |
 | Tier 2（5-10） | 51.206 | P58.5 | — | 6级能在攻击敌人后兼顾队友下一次豁免，前提是该回合确实走进攻与激励路线，不能在另一次附赠支援后追认。 五种冒险日对两队的计权贡献为 +8.240 个百分点，比同环境本职低 0.088。 |
-| Tier 3（11-16） | 56.013 | P76.5 | — | 10级戏法附伤成长，14级能乘激励再触发敌方恐惧或帮助友方撤位。单项增益能否在同一轮落地，要逐个核对触发对象。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
+| Tier 3（11-16） | 55.989 | P75.3 | — | 10级戏法附伤成长，14级能乘激励再触发敌方恐惧或帮助友方撤位。单项增益能否在同一轮落地，要逐个核对触发对象。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
 | Tier 4（17-20） | 58.055 | P90.0 | — | 15级的高额附伤每轮只进一次。对恐惧免疫者，魔杖仍可输出，但不能把同一发射击的伤害与无条件控场一起估值。 受控题对两队的计权贡献为 +6.181 个百分点，比同环境本职低 0.493。 |
 
 ## 设计相关评分

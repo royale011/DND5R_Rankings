@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Pestilence Domain（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -112,7 +112,7 @@ Pestilence Domain神圣奇术不是前排瘟疫牧师，而是后排控制法师
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
 | T2 | 护送两项交付 +0.21 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +32.26 pp | 控场与战场分隔 -22.56 pp |
+| T3 | 队友防护、救援与恢复 +32.26 pp | 控场与战场分隔 -22.08 pp |
 | T4 | 队友防护、救援与恢复 +10.39 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
@@ -183,7 +183,7 @@ Pestilence Domain神圣奇术不是前排瘟疫牧师，而是后排控制法师
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.464 | +3.795 | +3.205 | +1.356 | +0.320 | +1.750 |
 | T2 | +19.393 | +8.807 | +9.671 | +1.206 | +0.804 | +2.419 |
-| T3 | +36.238 | +13.750 | +13.877 | +1.449 | +6.559 | +3.109 |
+| T3 | +36.275 | +13.825 | +13.877 | +1.449 | +6.615 | +3.109 |
 | T4 | +28.514 | +14.048 | +9.123 | +2.203 | +4.141 | +5.814 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -194,7 +194,7 @@ Pestilence Domain神圣奇术不是前排瘟疫牧师，而是后排控制法师
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.680 | P6.9 | — | 3级先获得五尺疫区，须敌人在区内开始回合并且体质豁免失败；法师等级与智力按映射使用，不会因为推入区域就立即叠一层。 受控题对两队的计权贡献为 +1.750 个百分点，比同环境本职低 0.169。 |
 | Tier 2（5-10） | 49.381 | P26.9 | — | 6级才获得来源限定的死灵、毒素适应和转伤；10级才有敌人倒下后的反应爆发。此反应与护盾术、法术反制争同一机会。 受控题对两队的计权贡献为 +2.419 个百分点，比同环境本职低 0.752。 |
-| Tier 3（11-16） | 55.645 | P67.7 | — | 14级提前取得虫群形态，能沿墙顶移动并进入敌人位置，对合格敌人每回合一次造成伤害。施法者仍须考虑近身后能否保持其余效果。 独立岗位对两队的计权贡献为 +6.559 个百分点，比同环境本职高 0.967。 |
+| Tier 3（11-16） | 55.681 | P68.9 | — | 14级提前取得虫群形态，能沿墙顶移动并进入敌人位置，对合格敌人每回合一次造成伤害。施法者仍须考虑近身后能否保持其余效果。 独立岗位对两队的计权贡献为 +6.615 个百分点，比同环境本职高 0.972。 |
 | Tier 4（17-20） | 55.010 | P44.9 | — | 范围法术可以配合已形成的敌群，但遭遇缺乏持续贴身、力竭与阵亡触发时，原有远程法术通常更可靠。 五种冒险日对两队的计权贡献为 +9.123 个百分点，比同环境本职低 0.903。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # 幽辉术法
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 XUA2026UnderdarkOptions2 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -150,7 +150,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.332 | +3.771 | +3.196 | +1.614 | +0.126 | +1.115 |
 | T2 | +22.980 | +9.380 | +9.580 | +1.432 | +2.191 | +2.977 |
-| T3 | +33.956 | +12.065 | +14.436 | +1.512 | +3.369 | +3.693 |
+| T3 | +34.192 | +12.239 | +14.436 | +1.512 | +3.574 | +3.693 |
 | T4 | +32.199 | +19.376 | +13.499 | +2.089 | +3.950 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -161,7 +161,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.035 | P0.8 | — | 3级以魔法动作和三点术法点，在120尺内造至多四十尺立方的辐射区，维持24小时。永久化要求连续365天对同一区域施作。 五种冒险日对两队的计权贡献为 +3.196 个百分点，比同环境本职低 0.457。 |
 | Tier 2（5-10） | 51.975 | P69.8 | — | 6级取得闪电抗性、改善黑暗视觉，并加强在辐射环境中的适应。异地临时遭遇不会自动拥有昨天布置的区域。 独立岗位对两队的计权贡献为 +2.191 个百分点，比同环境本职高 0.981。 |
-| Tier 3（11-16） | 54.068 | P53.1 | — | 14级有一名生物先对自己的法术豁免失败，才可花一点让它一分钟内不能传送或施展预言法术，并对预言豁免吃劣势；另有真实的传送术入口。 五种冒险日对两队的计权贡献为 +14.436 个百分点，比同环境本职高 2.016。 |
+| Tier 3（11-16） | 54.241 | P56.5 | — | 14级有一名生物先对自己的法术豁免失败，才可花一点让它一分钟内不能传送或施展预言法术，并对预言豁免吃劣势；另有真实的传送术入口。 五种冒险日对两队的计权贡献为 +14.436 个百分点，比同环境本职高 2.016。 |
 | Tier 4（17-20） | 57.670 | P85.6 | — | 18级纯辐射形态随先天术法发动。守固定地点与追击一名想传送脱逃的目标各有用途，永久据点不能拿来评估临时旅行。 五种冒险日对两队的计权贡献为 +13.499 个百分点，比同环境本职高 0.600。 |
 
 ## 设计相关评分

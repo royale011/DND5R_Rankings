@@ -1,6 +1,6 @@
 # 亵渎术法（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2025ApocalypticSubclasses 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.909 | +3.355 | +2.772 | +1.628 | +0.124 | +1.109 |
 | T2 | +21.536 | +8.230 | +9.364 | +1.451 | +1.225 | +2.842 |
-| T3 | +30.066 | +10.904 | +12.493 | +1.522 | +2.906 | +3.564 |
+| T3 | +30.264 | +11.056 | +12.493 | +1.522 | +3.081 | +3.564 |
 | T4 | +31.382 | +18.197 | +12.914 | +2.090 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.567 | P0.8 | — | 3级每回合一次，在真正用位的法术掷伤害时才可投入尚未耗用的生命骰。短休治疗因此少了一部分储备。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 50.357 | P34.7 | — | 6级腐化施法者在启动先天术法时取得额外保护，并拓展亵渎施法。给伤害付过的生命骰不能再当作后来休息的治疗。 受控题对两队的计权贡献为 +2.842 个百分点，比同环境本职高 0.135。 |
-| Tier 3（11-16） | 51.937 | P40.1 | — | 14级凋零光环随先天术法在15尺内展开；需把术士放在能覆盖敌人的位置。对高风险贴身场景，先看能否维持行动。 独立岗位对两队的计权贡献为 +2.906 个百分点，比同环境本职高 0.189。 |
+| Tier 3（11-16） | 52.085 | P41.5 | — | 14级凋零光环随先天术法在15尺内展开；需把术士放在能覆盖敌人的位置。对高风险贴身场景，先看能否维持行动。 独立岗位对两队的计权贡献为 +3.081 个百分点，比同环境本职高 0.187。 |
 | Tier 4（17-20） | 57.358 | P76.2 | — | 18级改良亵渎带来中毒、力竭免疫并加强资源运用。它不会返还已经用掉的法术位，比较多场冒险仍须登记生命骰与术法点。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

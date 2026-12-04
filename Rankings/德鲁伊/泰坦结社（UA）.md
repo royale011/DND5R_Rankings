@@ -1,6 +1,6 @@
 # 泰坦结社（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2026VillainousOptionsUpdate 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -167,7 +167,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.364 | +10.877 | +9.504 | +1.205 | +2.998 | +3.413 |
-| T3 | +31.777 | +13.078 | +11.166 | +1.358 | +5.956 | +3.947 |
+| T3 | +31.738 | +13.074 | +11.166 | +1.358 | +5.935 | +3.947 |
 | T4 | +30.430 | +15.240 | +14.091 | +1.410 | +3.214 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级以变形换大型泰坦及临时生命，粗壮、虫形等选项改变移动或战术。此时一次撕裂不能提前按中阶多击。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.148 | P81.1 | — | 5级撕裂次数增长，6级灾变冲击加入元素与推倒等效果；每种附带状态仍受对应命中、体型或豁免限制。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +17.120 个百分点。 |
-| Tier 3（11-16） | 53.576 | P47.7 | — | 10级原初浩劫依选型强化，14级怪物之胃才可尝试吞噬。安定擒抱、花附赠、目标豁免与持续专注都影响能否锁住它。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.558 | P45.4 | — | 10级原初浩劫依选型强化，14级怪物之胃才可尝试吞噬。安定擒抱、花附赠、目标豁免与持续专注都影响能否锁住它。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.419 | P50.8 | — | 持续吞下同一敌人的行动代价与维持高级控制法术竞争。它最适合本能能困住的单一目标，不能对每个体型和所有敌群同时生效。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

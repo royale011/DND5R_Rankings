@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Astral Domain（24GriffonsSaddlebag1）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,7 +103,7 @@ Astral Domain 神圣奇术是空间控制、位移救援和跨表支援法师。
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 控场与战场分隔 -2.52 pp |
 | T2 | 队友防护、救援与恢复 +8.23 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +44.02 pp | 控场与战场分隔 -25.99 pp |
+| T3 | 队友防护、救援与恢复 +44.02 pp | 控场与战场分隔 -22.64 pp |
 | T4 | 队友防护、救援与恢复 +7.62 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
@@ -174,7 +174,7 @@ Astral Domain 神圣奇术是空间控制、位移救援和跨表支援法师。
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.916 | +5.028 | +3.989 | +1.356 | +0.393 | +1.734 |
 | T2 | +18.305 | +7.914 | +8.483 | +1.206 | +0.838 | +2.582 |
-| T3 | +35.546 | +13.644 | +13.253 | +1.449 | +6.874 | +3.019 |
+| T3 | +35.588 | +13.719 | +13.253 | +1.449 | +6.932 | +3.019 |
 | T4 | +25.838 | +12.839 | +8.469 | +2.203 | +3.833 | +4.833 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -185,7 +185,7 @@ Astral Domain 神圣奇术是空间控制、位移救援和跨表支援法师。
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.621 | P36.4 | — | 制造虚空要求看见60尺内的中心并付引导奥秘。敌人过敏捷豁免决定是否被拉动，不能按理想聚怪图预先算满一道区域法术。 五种冒险日对两队的计权贡献为 +3.989 个百分点，比同环境本职高 0.634。 |
 | Tier 2（5-10） | 48.145 | P16.0 | — | 6级扩展触碰法术到30尺，按智力次数使用。10级才能用引导施放迷踪步并与自愿者交换，普通迷踪步仍先服务于自己。 五种冒险日对两队的计权贡献为 +8.483 个百分点，比同环境本职低 1.156。 |
-| Tier 3（11-16） | 55.374 | P66.7 | — | 14级提前取得强制换位的可能，普通用位施法也可交换愿意的同伴。狭小落点、敌方豁免及附赠竞争会降低危险换位的可靠性。 独立岗位对两队的计权贡献为 +6.874 个百分点，比同环境本职高 1.282。 |
+| Tier 3（11-16） | 55.416 | P66.7 | — | 14级提前取得强制换位的可能，普通用位施法也可交换愿意的同伴。狭小落点、敌方豁免及附赠竞争会降低危险换位的可靠性。 独立岗位对两队的计权贡献为 +6.932 个百分点，比同环境本职高 1.289。 |
 | Tier 4（17-20） | 52.545 | P36.2 | — | 当队伍只缺一名近战队员到位，换位节省整轮赶路；需长程集体运送时，处理方式仍是法师的其他传送法术。 五种冒险日对两队的计权贡献为 +8.469 个百分点，比同环境本职低 1.556。 |
 
 ## 设计相关评分

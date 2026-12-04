@@ -1,6 +1,6 @@
 # 海洋术法（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UASorcerer 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json)
 
-本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Sorcerer.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.896 | +3.342 | +2.772 | +1.614 | +0.124 | +1.109 |
 | T2 | +22.507 | +9.170 | +9.364 | +1.432 | +2.201 | +2.842 |
-| T3 | +30.053 | +10.897 | +12.493 | +1.512 | +2.906 | +3.564 |
+| T3 | +30.251 | +11.048 | +12.493 | +1.512 | +3.081 | +3.564 |
 | T4 | +31.394 | +18.216 | +12.930 | +2.089 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.552 | P0.4 | — | 3级可水下呼吸并有游泳速度。海之诅咒要求先对一个具体生物成功使用戏法，挂上之后才谈后续条件。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 51.549 | P65.4 | — | 6级取得火焰抗性并可用反应减轻合格攻击造成的物理伤害，防一次重击和保留反制是不同选择。 独立岗位对两队的计权贡献为 +2.201 个百分点，比同环境本职高 0.990。 |
-| Tier 3（11-16） | 51.929 | P39.7 | — | 14级液态移动允许穿过敌人格，借机攻击所受伤害减半，但不能在对方格子内自愿结束。逃离狭道有用，不等于可无条件穿过墙体。 独立岗位对两队的计权贡献为 +2.906 个百分点，比同环境本职高 0.189。 |
+| Tier 3（11-16） | 52.076 | P41.5 | — | 14级液态移动允许穿过敌人格，借机攻击所受伤害减半，但不能在对方格子内自愿结束。逃离狭道有用，不等于可无条件穿过墙体。 独立岗位对两队的计权贡献为 +3.081 个百分点，比同环境本职高 0.187。 |
 | Tier 4（17-20） | 57.363 | P76.2 | — | 18级水之魂取消自己受重击的额外效果并提高物理防守。对战役旅行有供应优势，伤害高峰仍受挂咒、元素和目标切换约束。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

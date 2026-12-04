@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - 城市领域（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana - Modern Magic.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana - Modern Magic.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -104,7 +104,7 @@
 | --- | --- | --- |
 | T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
 | T2 | 环境探索与操作 +2.89 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +30.78 pp | 控场与战场分隔 -24.24 pp |
+| T3 | 队友防护、救援与恢复 +30.78 pp | 控场与战场分隔 -22.37 pp |
 | T4 | 队友防护、救援与恢复 +10.60 pp | 魔法反制与解除 -28.87 pp |
 
 <!-- adventure_days:start -->
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.730 | +4.035 | +3.467 | +1.356 | +0.320 | +1.740 |
 | T2 | +20.767 | +9.442 | +10.459 | +1.206 | +1.029 | +2.411 |
-| T3 | +36.903 | +14.469 | +15.003 | +1.450 | +6.293 | +2.939 |
+| T3 | +36.956 | +14.557 | +15.003 | +1.450 | +6.364 | +2.939 |
 | T4 | +31.926 | +15.363 | +11.346 | +2.237 | +4.418 | +5.644 |
 
 ### 两种环境
@@ -184,7 +184,7 @@
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 40.963 · P8.3 | 标准 | 40.963 · P8.3 |
 | T2 | 设定加权 | 50.633 · P36.8 | 标准 | 49.515 · P28.1 |
-| T3 | 设定加权 | 56.047 · P78.4 | 标准 | 55.341 · P66.7 |
+| T3 | 设定加权 | 56.084 · P78.8 | 标准 | 55.392 · P66.7 |
 | T4 | 设定加权 | 56.879 · P62.6 | 标准 | 54.687 · P42.9 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -195,7 +195,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.963 | P8.3 | — | 3级城市之灵已经可作用于近处公用设施和合格敌人；城内的交涉优势与开关戏法属于非引导收益，要到6级才移入。 受控题对两队的计权贡献为 +1.740 个百分点，比同环境本职低 0.179。 |
 | Tier 2（5-10） | 50.633 | P36.8 | — | 6级补城市之心等训练；10级在都市中的察觉与洞悉才有双倍熟练。法师本身的情报法术仍须写入并准备。 五种冒险日对两队的计权贡献为 +10.459 个百分点，比同环境本职高 0.820。 |
-| Tier 3（11-16） | 56.047 | P78.4 | — | 14级提前用快速通勤，从实际站点到同城另一站。能帮助城市救援调度，但不可从荒野起程，也不可指定另一座城市。 五种冒险日对两队的计权贡献为 +15.003 个百分点，比同环境本职高 0.910。 |
+| Tier 3（11-16） | 56.084 | P78.8 | — | 14级提前用快速通勤，从实际站点到同城另一站。能帮助城市救援调度，但不可从荒野起程，也不可指定另一座城市。 五种冒险日对两队的计权贡献为 +15.003 个百分点，比同环境本职高 0.910。 |
 | Tier 4（17-20） | 56.879 | P62.6 | — | 位面旅行或跨国行动常已离开原交通网；在新城市先确认站点与附近设施，再决定要花引导还是施展法师传送。 五种冒险日对两队的计权贡献为 +11.346 个百分点，比同环境本职高 1.320。 |
 
 ## 设计相关评分

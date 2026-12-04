@@ -1,6 +1,6 @@
 # 粹丽魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -168,7 +168,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.081 | +3.407 | +2.842 | +1.614 | +0.176 | +1.111 |
 | T2 | +21.667 | +8.462 | +9.460 | +1.432 | +1.330 | +2.842 |
-| T3 | +30.107 | +10.943 | +12.493 | +1.531 | +2.937 | +3.564 |
+| T3 | +30.305 | +11.095 | +12.493 | +1.531 | +3.112 | +3.564 |
 | T4 | +31.440 | +18.177 | +12.910 | +2.112 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -179,7 +179,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.692 | P0.8 | — | 3级可在有限次疾走中选穿人脱离、冰面击倒或近身火焰。术士施法属性能提高火焰效果，靠近目标的风险也由本人承受。 五种冒险日对两队的计权贡献为 +2.842 个百分点，比同环境本职低 0.812。 |
 | Tier 2（5-10） | 50.584 | P36.8 | — | 6级偏好媒介先给本人单类抗性，靠一记消耗法术位的同型法术才把抗性扩到身边队友；术士10级没有学院授予槽。 受控题对两队的计权贡献为 +2.842 个百分点，比同环境本职高 0.135。 |
-| Tier 3（11-16） | 51.971 | P40.8 | — | 14级须在聚焦表现与完美体魄中选择。前者按每回合一次给元素命中后的附效，后者直接提高敏捷豁免下限，无法把两项一并算在14级。 独立岗位对两队的计权贡献为 +2.937 个百分点，比同环境本职高 0.220。 |
+| Tier 3（11-16） | 52.119 | P42.3 | — | 14级须在聚焦表现与完美体魄中选择。前者按每回合一次给元素命中后的附效，后者直接提高敏捷豁免下限，无法把两项一并算在14级。 独立岗位对两队的计权贡献为 +3.112 个百分点，比同环境本职高 0.219。 |
 | Tier 4（17-20） | 57.365 | P76.2 | — | 18级的术法特性槽可再取得此前留下的合法项。要让高环施法和元素防护共同有用，仍须选对长休时的伤害类型，并让同伴留在短暂的光环内。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

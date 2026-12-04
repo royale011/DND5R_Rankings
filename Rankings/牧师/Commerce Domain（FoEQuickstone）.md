@@ -1,6 +1,6 @@
 # Commerce Domain（FoEQuickstone）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 FoEQuickstone 识别，第 150 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
-本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -163,7 +163,7 @@ Commerce Domain是交易、信息、社交控制和魔法豁免保险牧师。�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.964 | +6.141 | +2.908 | +0.580 | +3.681 | +2.383 |
 | T2 | +22.049 | +9.034 | +7.456 | +1.030 | +3.109 | +3.947 |
-| T3 | +34.930 | +16.229 | +11.512 | +1.235 | +6.985 | +5.848 |
+| T3 | +34.895 | +16.212 | +11.512 | +1.235 | +6.959 | +5.848 |
 | T4 | +31.495 | +17.380 | +14.776 | +1.199 | +3.295 | +5.167 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -174,7 +174,7 @@ Commerce Domain是交易、信息、社交控制和魔法豁免保险牧师。�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.944 | P83.8 | — | 3级在敌方魔法效果的豁免掷出前选择花币或取币。钱能通神至少作用于一人，每多付一枚神币才能增加一个目标。 受控题对两队的计权贡献为 +2.383 个百分点，比同环境本职高 0.211。 |
 | Tier 2（5-10） | 51.179 | P56.4 | — | 6级附赠交易可以交出一枚币，从受赠目标的死灵伤害为另一人恢复；卖出时自己承受不可减免伤害换币并治疗对方。 受控题对两队的计权贡献为 +3.947 个百分点，比同环境本职高 0.436。 |
-| Tier 3（11-16） | 55.991 | P75.3 | — | 预知敌方魔法压力时，应在自保与多目标交涉间保留余额。靠损失自身生命维持货币循环，会给后续正面战斗留下缺口。 独立岗位对两队的计权贡献为 +6.985 个百分点，比同环境本职高 0.004。 |
+| Tier 3（11-16） | 55.976 | P73.8 | — | 预知敌方魔法压力时，应在自保与多目标交涉间保留余额。靠损失自身生命维持货币循环，会给后续正面战斗留下缺口。 独立岗位对两队的计权贡献为 +6.959 个百分点，比同环境本职高 0.004。 |
 | Tier 4（17-20） | 57.227 | P69.1 | — | 17级公开市场可对30尺内至多六人分别买卖，伤害或治疗用同一次2d8。对每个对象的货币和实际生命变化仍要分别记账。 五种冒险日对两队的计权贡献为 +14.776 个百分点，比同环境本职高 0.048。 |
 
 ## 设计相关评分

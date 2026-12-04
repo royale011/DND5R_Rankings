@@ -1,6 +1,6 @@
 # 银毫魔法师（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/14`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
-本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与映射
 
@@ -170,7 +170,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.913 | +4.831 | +3.558 | +1.356 | +0.434 | +2.025 |
 | T2 | +21.124 | +10.293 | +9.686 | +1.231 | +1.275 | +3.516 |
-| T3 | +36.436 | +13.747 | +13.944 | +1.570 | +5.426 | +4.152 |
+| T3 | +36.468 | +13.816 | +13.944 | +1.570 | +5.476 | +4.152 |
 | T4 | +30.211 | +15.440 | +10.050 | +2.248 | +4.155 | +6.372 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -181,7 +181,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.509 | P31.3 | — | 3级当敌人重掷仍成功时，不给队友学院重掷。面对能被魅惑且一次成功足以改变局面的目标，这项反应才值得留到其行动。 五种冒险日对两队的计权贡献为 +3.558 个百分点，比同环境本职高 0.203。 |
 | Tier 2（5-10） | 51.387 | P61.5 | — | 6级免费墨影与普通黑暗术的能见性不同；用位施放只给原法术效果。10级后可把一次伤害法术改为光耀或心灵，再按灌注条文施加对应状态。 受控题对两队的计权贡献为 +3.516 个百分点，比同环境本职高 0.344。 |
-| Tier 3（11-16） | 55.707 | P69.5 | — | 14级要用致命绝望制造易伤，前提是学院银光确实使目标转为失败。若轮到难以救回的同伴受伤，则可选择以自身生命换取他的抗性。 受控题对两队的计权贡献为 +4.152 个百分点，比同环境本职高 0.303。 |
+| Tier 3（11-16） | 55.738 | P69.5 | — | 14级要用致命绝望制造易伤，前提是学院银光确实使目标转为失败。若轮到难以救回的同伴受伤，则可选择以自身生命换取他的抗性。 受控题对两队的计权贡献为 +4.152 个百分点，比同环境本职高 0.303。 |
 | Tier 4（17-20） | 56.413 | P50.8 | — | 守在后排仍能用60尺反应保护关键回合。队伍已有别人在同一成功事件上重掷、或法师必须留反制时，重复的反应入口带来的席位净增有限。 独立岗位对两队的计权贡献为 +4.155 个百分点，比同环境本职低 0.166。 |
 
 ## 设计相关评分

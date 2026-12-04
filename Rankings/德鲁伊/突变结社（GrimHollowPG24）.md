@@ -1,6 +1,6 @@
 # 突变结社（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 72 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -167,7 +167,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.214 | +7.772 | +3.828 | +1.397 | +3.478 | +2.790 |
 | T2 | +23.364 | +10.877 | +9.504 | +1.205 | +2.998 | +3.413 |
-| T3 | +31.777 | +13.078 | +11.166 | +1.358 | +5.956 | +3.947 |
+| T3 | +31.738 | +13.074 | +11.166 | +1.358 | +5.935 | +3.947 |
 | T4 | +30.430 | +15.240 | +14.091 | +1.410 | +3.214 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.111 | P91.9 | — | 3级进入兽形时，或形态中另用附赠，才可耗位取得等于环级的变异点。离开形态或再得新点会结束原余额。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.148 | P81.1 | — | 6级付二环以上获得变异点时只回一个比原位低、且不高于五环的已用法术位。它改善消耗结构，不会原价循环。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +17.120 个百分点。 |
-| Tier 3（11-16） | 53.576 | P47.7 | — | 10级每次购买额外加入感知调整值的点数，14级顶级掠食者每回合一次为兽形命中补2d10力场伤害。选何种形体决定能否稳定命中。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.558 | P45.4 | — | 10级每次购买额外加入感知调整值的点数，14级顶级掠食者每回合一次为兽形命中补2d10力场伤害。选何种形体决定能否稳定命中。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.419 | P50.8 | — | 场景要求攀爬、承压或伤害时可把点买在不同方向；高环位若留给战役法术，其可购的变异也随之减少。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # 鸦后（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWarlockAndWizard 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json)
 
-本篇核对的资料见 [Unearthed Arcana - Warlock and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Warlock and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.848 | +4.432 | +3.111 | +0.738 | +0.722 | +2.069 |
 | T2 | +19.544 | +8.320 | +7.829 | +1.561 | +2.018 | +2.524 |
-| T3 | +33.058 | +11.913 | +13.039 | +1.588 | +3.958 | +3.900 |
+| T3 | +32.970 | +11.863 | +13.039 | +1.588 | +3.890 | +3.900 |
 | T4 | +29.580 | +15.008 | +14.239 | +1.182 | +2.860 | +4.012 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.692 | P6.9 | — | 3级起渡鸦的地点、感官与存活决定能否察觉埋伏；未派去观察的另一间房不会凭空被看见。 五种冒险日对两队的计权贡献为 +3.111 个百分点，比同环境本职低 0.296。 |
 | Tier 2（5-10） | 49.171 | P25.6 | — | 6级可以与渡鸦结合以适合潜入的方式移动，10级鸦后之盾再增强对恐慌、死灵等压力的防御。 受控题对两队的计权贡献为 +2.524 个百分点，比同环境本职低 0.206。 |
-| Tier 3（11-16） | 53.625 | P49.2 | — | 14级女王之右手让魔契师每天有一次死亡一指。它增加一次具体处决机会，仍要真实施法、处理目标的体质豁免与伤害。 五种冒险日对两队的计权贡献为 +13.039 个百分点，比同环境本职低 0.315。 |
+| Tier 3（11-16） | 53.567 | P46.9 | — | 14级女王之右手让魔契师每天有一次死亡一指。它增加一次具体处决机会，仍要真实施法、处理目标的体质豁免与伤害。 五种冒险日对两队的计权贡献为 +13.039 个百分点，比同环境本职低 0.315。 |
 | Tier 4（17-20） | 56.029 | P46.9 | — | 终局渡鸦仍能作为可信哨卫，额外死灵法术也可补日程；这些收益并没有扩大所有高环秘法的可换选择。 受控题对两队的计权贡献为 +4.012 个百分点，比同环境本职低 0.025。 |
 
 ## 设计相关评分

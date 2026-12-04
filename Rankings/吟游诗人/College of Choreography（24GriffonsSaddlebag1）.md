@@ -1,6 +1,6 @@
 # College of Choreography（24GriffonsSaddlebag1）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -27,7 +27,7 @@
 
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源与版本
 
@@ -111,7 +111,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | --- | --- | --- |
 | T1 | 战役级解题 +17.60 pp | — |
 | T2 | 队友防护、救援与恢复 +3.89 pp | — |
-| T3 | 战术机动与投送 +33.50 pp | 侦察与情报 -0.05 pp |
+| T3 | 战术机动与投送 +26.23 pp | 侦察与情报 -0.05 pp |
 | T4 | 战术机动与投送 +2.05 pp | 社交与交涉 -0.08 pp |
 
 <!-- adventure_days:start -->
@@ -182,7 +182,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +13.143 | +4.588 | +3.380 | +0.955 | +2.593 | +1.937 |
 | T2 | +23.231 | +8.812 | +8.646 | +1.033 | +2.749 | +3.594 |
-| T3 | +38.599 | +13.596 | +13.251 | +1.508 | +7.041 | +4.298 |
+| T3 | +38.489 | +13.522 | +13.251 | +1.508 | +6.949 | +4.298 |
 | T4 | +37.756 | +20.171 | +15.177 | +2.086 | +4.845 | +6.856 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -193,7 +193,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.177 | P74.3 | — | 速度提高10尺，有助于保持支援距离。把激励用于鼓励队友走出威胁区时，对方要留着反应才能立即移动。 独立岗位对两队的计权贡献为 +2.593 个百分点，比同环境本职高 0.609。 |
 | Tier 2（5-10） | 51.778 | P66.2 | — | 6级敌人在借机攻击或诗人闪避期间命中他，才会承受心灵伤害。无言施展魅惑人类另有用途，前提是对象类型合适。 五种冒险日对两队的计权贡献为 +8.646 个百分点，比同环境本职高 0.317。 |
-| Tier 3（11-16） | 56.253 | P83.6 | — | 14级队友可放弃原本那份临时生命，以反应作一次武器或徒手攻击；诗人自己在用附赠消耗激励时还可一并闪避。 独立岗位对两队的计权贡献为 +7.041 个百分点，比同环境本职高 0.436。 |
+| Tier 3（11-16） | 56.209 | P83.0 | — | 14级队友可放弃原本那份临时生命，以反应作一次武器或徒手攻击；诗人自己在用附赠消耗激励时还可一并闪避。 独立岗位对两队的计权贡献为 +6.949 个百分点，比同环境本职高 0.399。 |
 | Tier 4（17-20） | 58.306 | P93.8 | — | 带高单击收益的伙伴，紧急反击更划算；若队友要留反应施放护盾术或减伤，改给防护和移动更合适。 受控题对两队的计权贡献为 +6.856 个百分点，比同环境本职高 0.182。 |
 
 ## 设计相关评分

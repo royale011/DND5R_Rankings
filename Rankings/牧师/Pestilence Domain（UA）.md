@@ -1,6 +1,6 @@
 # Pestilence Domain（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2026VillainousOptions 识别，第 1 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json)
 
-本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -170,7 +170,7 @@ Pestilence Domain是偏进攻控制的牧师领域：它不提供和平/暮光�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.720 | +6.038 | +2.908 | +0.580 | +3.681 | +2.210 |
 | T2 | +21.490 | +8.731 | +7.456 | +1.033 | +3.109 | +3.513 |
-| T3 | +34.930 | +16.229 | +11.512 | +1.235 | +6.985 | +5.848 |
+| T3 | +34.895 | +16.212 | +11.512 | +1.235 | +6.959 | +5.848 |
 | T4 | +31.489 | +17.378 | +14.776 | +1.199 | +3.295 | +5.163 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -181,7 +181,7 @@ Pestilence Domain是偏进攻控制的牧师领域：它不提供和平/暮光�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.750 | P79.8 | — | 3级可在自己或触碰的自愿生物身上开一分钟疫区，失败给一级力竭，累计受感知调整值上限约束。死灵、毒素互换与穿抗只覆盖明示职业来源。 受控题对两队的计权贡献为 +2.210 个百分点，比同环境本职高 0.038。 |
 | Tier 2（5-10） | 50.641 | P36.8 | — | 6级60尺内有敌人降到零生命，才有反应引爆的机会；该敌人已有力竭时，扩散半径才能由十尺增至二十尺。 五种冒险日对两队的计权贡献为 +7.456 个百分点，比同环境本职高 0.039。 |
-| Tier 3（11-16） | 55.991 | P75.3 | — | 分散的敌人和高体质豁免都会压低力竭积累。保住承载疫区的前排位置、让更多目标按时进入触发窗口，才决定实际控场。 独立岗位对两队的计权贡献为 +6.985 个百分点，比同环境本职高 0.004。 |
+| Tier 3（11-16） | 55.976 | P73.8 | — | 分散的敌人和高体质豁免都会压低力竭积累。保住承载疫区的前排位置、让更多目标按时进入触发窗口，才决定实际控场。 独立岗位对两队的计权贡献为 +6.959 个百分点，比同环境本职高 0.004。 |
 | Tier 4（17-20） | 57.225 | P69.1 | — | 17级虫群形态给物理抗性、若干状态免疫与攀爬，可穿入敌人位置。虫咬对同一生物每回合只生效一次，不能靠原地来回反复收账。 五种冒险日对两队的计权贡献为 +14.776 个百分点，比同环境本职高 0.048。 |
 
 ## 设计相关评分

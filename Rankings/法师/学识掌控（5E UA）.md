@@ -1,6 +1,6 @@
 # 学识掌控（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAWarlockAndWizard 识别，第 5 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json)
 
-本篇核对的资料见 [Unearthed Arcana - Warlock and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Warlock and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Warlock%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.672 | +4.714 | +3.392 | +1.356 | +0.434 | +2.012 |
 | T2 | +21.081 | +10.266 | +9.708 | +1.206 | +1.289 | +3.470 |
-| T3 | +38.132 | +14.837 | +14.267 | +1.449 | +6.683 | +4.086 |
+| T3 | +38.147 | +14.892 | +14.267 | +1.449 | +6.718 | +4.086 |
 | T4 | +34.475 | +16.378 | +12.795 | +2.203 | +4.168 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -186,7 +186,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.310 | P21.9 | — | 3级法术秘辛可替换指定伤害类型，改豁免的特性另按休息次数使用。法师要先知道敌人哪一项较弱，再决定值得把机会投给哪道法术。 独立岗位对两队的计权贡献为 +0.434 个百分点，比同环境本职高 0.110。 |
 | Tier 2（5-10） | 51.344 | P60.8 | — | 6级炼金施法用另一枚真实法术位换取条文规定的伤害、射程或DC变化。两枚位服务于一次行动，不能把新增效果视为无代价。 受控题对两队的计权贡献为 +3.470 个百分点，比同环境本职高 0.299。 |
-| Tier 3（11-16） | 56.428 | P86.9 | — | 10级可临场调整已准备法术，14级魔法大师能用附赠暂时调用任一职业表上一道有可用环位的法术，本回合内须按正常施法规则和费用施放。 独立岗位对两队的计权贡献为 +6.683 个百分点，比同环境本职高 1.091。 |
+| Tier 3（11-16） | 56.443 | P86.9 | — | 10级可临场调整已准备法术，14级魔法大师能用附赠暂时调用任一职业表上一道有可用环位的法术，本回合内须按正常施法规则和费用施放。 独立岗位对两队的计权贡献为 +6.718 个百分点，比同环境本职高 1.074。 |
 | Tier 4（17-20） | 57.566 | P82.8 | — | 高环改豁免和当场跨表确有突破常规模型的机会，仍需逐次核法术特定限制、目标、材料及一轮行动。没有自动获得所有职业的每日准备。 五种冒险日对两队的计权贡献为 +12.795 个百分点，比同环境本职高 2.770。 |
 
 ## 设计相关评分

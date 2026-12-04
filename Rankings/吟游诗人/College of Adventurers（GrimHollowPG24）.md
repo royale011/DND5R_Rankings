@@ -1,6 +1,6 @@
 # College of Adventurers（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 64 页，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -98,7 +98,7 @@ College of Adventurers是“把其他职业的代表性能力做成天赋包”�
 | --- | --- | --- |
 | T1 | — | — |
 | T2 | 侦察与情报 +0.03 pp | 控场与战场分隔 -1.95 pp |
-| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -4.09 pp |
+| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -3.09 pp |
 | T4 | 自身生存与持续行动 +5.68 pp | 侦察与情报 -6.78 pp |
 
 <!-- adventure_days:start -->
@@ -169,7 +169,7 @@ College of Adventurers是“把其他职业的代表性能力做成天赋包”�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.531 | +3.857 | +3.380 | +0.955 | +1.984 | +1.875 |
 | T2 | +22.943 | +8.183 | +8.240 | +1.033 | +2.711 | +3.579 |
-| T3 | +38.048 | +13.196 | +13.193 | +1.508 | +6.686 | +4.236 |
+| T3 | +37.987 | +13.165 | +13.193 | +1.508 | +6.640 | +4.236 |
 | T4 | +35.832 | +19.290 | +14.818 | +2.086 | +4.477 | +6.181 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -180,7 +180,7 @@ College of Adventurers是“把其他职业的代表性能力做成天赋包”�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.427 | P51.0 | — | 3级若选法师天赋，两道额外法术能提前保护自己或控制走廊。选了这一组，就还没有战士的防御或术士的超魔。 受控题对两队的计权贡献为 +1.875 个百分点，比同环境本职高 0.001。 |
 | Tier 2（5-10） | 51.206 | P58.5 | — | 6级天赋选择增加，也获得工匠工具、技能和语言熟练。侦察日与战斗日需要的配置可能不同，原定选择不能到现场再换。 五种冒险日对两队的计权贡献为 +8.240 个百分点，比同环境本职低 0.088。 |
-| Tier 3（11-16） | 56.013 | P76.5 | — | 14级才可在长休结束替换一个已知天赋。提前接到任务的诗人能改选合适能力，临时遭遇仍用昨夜的配置。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
+| Tier 3（11-16） | 55.989 | P75.3 | — | 14级才可在长休结束替换一个已知天赋。提前接到任务的诗人能改选合适能力，临时遭遇仍用昨夜的配置。 受控题对两队的计权贡献为 +4.236 个百分点，比同环境本职高 0.094。 |
 | Tier 4（17-20） | 58.074 | P90.0 | — | 本职的魔法奥秘已经覆盖多种强法术。此时额外价值常是省出准备余位，或让保留激励的队友做一次协助，取决于对方能否腾出附赠动作。 受控题对两队的计权贡献为 +6.181 个百分点，比同环境本职低 0.493。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # 讽喻学院（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -27,7 +27,7 @@
 
 印本按 UAKitsOfOld 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json)
 
-本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Kits of Old.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Kits%20of%20Old.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 规则来源
 
@@ -182,7 +182,7 @@ Tier 3获得`魔法奥秘`和14级`愚人的好运`。`愚人的好运`很好，
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.585 | +3.872 | +3.413 | +0.955 | +1.984 | +1.876 |
 | T2 | +23.278 | +8.515 | +8.488 | +1.033 | +2.777 | +3.599 |
-| T3 | +38.294 | +13.329 | +13.268 | +1.508 | +6.728 | +4.307 |
+| T3 | +38.220 | +13.292 | +13.268 | +1.508 | +6.672 | +4.307 |
 | T4 | +37.734 | +20.145 | +15.161 | +2.086 | +4.830 | +6.862 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -193,7 +193,7 @@ Tier 3获得`魔法奥秘`和14级`愚人的好运`。`愚人的好运`很好，
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.466 | P53.3 | — | 3级翻滚用一个附赠动作同时取得疾走、撤离和攀爬等便利。盗贼工具与额外技能熟练让真正到达机关面前有后续价值。 五种冒险日对两队的计权贡献为 +3.413 个百分点，比同环境本职高 0.033。 |
 | Tier 2（5-10） | 51.621 | P66.2 | — | 6级愚者洞察可按魅力次数免费施展侦测思想。想摸清表面想法与继续深入探查仍要遵守法术各自的条件。 五种冒险日对两队的计权贡献为 +8.488 个百分点，比同环境本职高 0.159。 |
-| Tier 3（11-16） | 56.113 | P78.8 | — | 14级本人失手、检定或豁免失败时可花激励补救。若补成，DM会记下骰值，在后来一次机会使其付出代价。 受控题对两队的计权贡献为 +4.307 个百分点，比同环境本职高 0.166。 |
+| Tier 3（11-16） | 56.084 | P78.8 | — | 14级本人失手、检定或豁免失败时可花激励补救。若补成，DM会记下骰值，在后来一次机会使其付出代价。 受控题对两队的计权贡献为 +4.307 个百分点，比同环境本职高 0.166。 |
 | Tier 4（17-20） | 58.303 | P93.8 | — | 终局最可靠的是不耗法术位的个人机动。愚人好运适合一次要紧失败，队友的失败和整队撤离仍需另寻办法。 受控题对两队的计权贡献为 +6.862 个百分点，比同环境本职高 0.188。 |
 
 ## 设计相关评分

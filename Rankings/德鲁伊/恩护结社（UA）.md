@@ -1,6 +1,6 @@
 # 恩护结社（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 XUA2025ApocalypticSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -165,7 +165,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.288 | +7.823 | +3.828 | +1.397 | +3.478 | +2.852 |
 | T2 | +23.453 | +10.922 | +9.504 | +1.205 | +2.998 | +3.480 |
-| T3 | +31.833 | +13.111 | +11.166 | +1.358 | +5.926 | +4.021 |
+| T3 | +31.794 | +13.107 | +11.166 | +1.358 | +5.905 | +4.021 |
 | T4 | +30.483 | +15.266 | +14.091 | +1.410 | +3.215 | +4.159 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -176,7 +176,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.181 | P91.9 | — | 3级附赠花荒野变形，在120尺内可见地面设十五尺立方。受益者回合结束可得临时生命或解除指定恐慌、中毒，移动区域另需附赠。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.232 | P82.1 | — | 6级区内盟友体质豁免加感知调整值，维持专注尤其受益。10级才能按感知次数免槽、免成分施展次等或高等复原，短时阵地保护与清除长期状态是两种岗位。 受控题对两队的计权贡献为 +3.480 个百分点，比同环境本职高 0.067。 |
-| Tier 3（11-16） | 53.613 | P49.2 | — | 持续移动的队形要每轮付附赠才能跟上。守住固定机关的阵地更容易重复获得保护，并把本人主动作留给其他控制法术。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.595 | P47.7 | — | 持续移动的队形要每轮付附赠才能跟上。守住固定机关的阵地更容易重复获得保护，并把本人主动作留给其他控制法术。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.445 | P50.8 | — | 高阶区域扩大至三十尺立方，能用反应减半区内可见者实际所受的一击。若四人分线，范围和一轮一个反应仍限制覆盖。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分

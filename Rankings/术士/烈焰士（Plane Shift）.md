@@ -1,6 +1,6 @@
 # 烈焰士（Plane Shift）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 PSK 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sorcerer.json)
 
-本篇核对的资料见 [class-sorcerer.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [class-sorcerer.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-sorcerer.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.896 | +3.342 | +2.772 | +1.614 | +0.124 | +1.109 |
 | T2 | +21.516 | +8.211 | +9.364 | +1.432 | +1.225 | +2.842 |
-| T3 | +30.053 | +10.897 | +12.493 | +1.512 | +2.906 | +3.564 |
+| T3 | +30.251 | +11.048 | +12.493 | +1.512 | +3.081 | +3.564 |
 | T4 | +31.382 | +18.197 | +12.914 | +2.089 | +3.538 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.552 | P0.4 | — | 3级火焰之心只影响术士附近的敌人，远处施放时不能因为法术射程长就把近身溅射搬到目标周围。 五种冒险日对两队的计权贡献为 +2.772 个百分点，比同环境本职低 0.882。 |
 | Tier 2（5-10） | 50.333 | P34.3 | — | 6级取得火焰抗性，自己的合格法术忽略通常火抗。仍需分辨敌人有的是抗性还是免疫。 受控题对两队的计权贡献为 +2.842 个百分点，比同环境本职高 0.135。 |
-| Tier 3（11-16） | 51.929 | P39.7 | — | 14级烈焰反击要求先被近战攻击命中，并用掉本人的反应。敌人改为攻击同伴时，没有这份额外伤害。 独立岗位对两队的计权贡献为 +2.906 个百分点，比同环境本职高 0.189。 |
+| Tier 3（11-16） | 52.076 | P41.5 | — | 14级烈焰反击要求先被近战攻击命中，并用掉本人的反应。敌人改为攻击同伴时，没有这份额外伤害。 独立岗位对两队的计权贡献为 +3.081 个百分点，比同环境本职高 0.187。 |
 | Tier 4（17-20） | 57.358 | P75.9 | — | 18级火焰之魂才让自身免火，并使面对火免目标时的合格火焰伤害按原文转为受抗，而非不打折的满伤。 受控题对两队的计权贡献为 +6.248 个百分点，比同环境本职高 0.180。 |
 
 ## 设计相关评分

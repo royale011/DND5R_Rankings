@@ -1,6 +1,6 @@
 # 探求者（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UATheFaithful 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20The%20Faithful.json)
 
-本篇核对的资料见 [Unearthed Arcana - The Faithful.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20The%20Faithful.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - The Faithful.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20The%20Faithful.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.869 | +4.437 | +3.111 | +0.738 | +0.722 | +2.082 |
 | T2 | +19.823 | +8.692 | +7.880 | +1.545 | +2.265 | +2.567 |
-| T3 | +32.987 | +11.706 | +13.102 | +1.580 | +3.958 | +3.706 |
+| T3 | +32.900 | +11.655 | +13.102 | +1.580 | +3.890 | +3.706 |
 | T4 | +29.783 | +15.027 | +14.330 | +1.180 | +2.872 | +4.023 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -173,7 +173,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.706 | P6.9 | — | 3级护身极光给一个短暂的抗伤窗口，使用后按休息恢复。额外可选的探索法术需要真正写入人物选择。 五种冒险日对两队的计权贡献为 +3.111 个百分点，比同环境本职低 0.296。 |
 | Tier 2（5-10） | 49.577 | P28.9 | — | 6级星界避难让本人离开现场并安排符合条件的自我法术，10级远行者补环境耐受。外界队友没有随这一私人避难自动施法。 独立岗位对两队的计权贡献为 +2.265 个百分点，比同环境本职高 0.203。 |
-| Tier 3（11-16） | 53.508 | P44.6 | — | 14级星界隔离可在五分钟仪式后使队伍取得短休收益，每日次数有限。把动作如潮、契约位等实际已用资源恢复，才产生日程增量。 五种冒险日对两队的计权贡献为 +13.102 个百分点，比同环境本职低 0.251。 |
+| Tier 3（11-16） | 53.450 | P44.6 | — | 14级星界隔离可在五分钟仪式后使队伍取得短休收益，每日次数有限。把动作如潮、契约位等实际已用资源恢复，才产生日程增量。 五种冒险日对两队的计权贡献为 +13.102 个百分点，比同环境本职低 0.251。 |
 | Tier 4（17-20） | 56.116 | P49.2 | — | 有安全中场与多名短休职业时强势；不准停五分钟的追逐或队员资源全部在手时，短休压缩的回报明显变小。 五种冒险日对两队的计权贡献为 +14.330 个百分点，比同环境本职高 0.091。 |
 
 ## 设计相关评分

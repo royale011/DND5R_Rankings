@@ -1,6 +1,6 @@
 # College of Cuisine（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
-本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [cuisine-current-ready.json](../../data/strength/corrections/cuisine-20261204/cuisine-current-ready.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [cuisine-current-ready.json](../../data/strength/corrections/cuisine-20261204/cuisine-current-ready.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -102,7 +102,7 @@ College of Cuisine是把吟游诗人的激励、短休节奏和队伍协作包�
 | --- | --- | --- |
 | T1 | — | — |
 | T2 | 魔法反制与解除 +2.25 pp | 控场与战场分隔 -1.05 pp |
-| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -3.77 pp |
+| T3 | 制造、补给与长期准备 +8.18 pp | 控场与战场分隔 -2.82 pp |
 | T4 | 自身生存与持续行动 +6.36 pp | 侦察与情报 -6.78 pp |
 
 <!-- adventure_days:start -->
@@ -173,7 +173,7 @@ College of Cuisine是把吟游诗人的激励、短休节奏和队伍协作包�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.702 | +4.020 | +3.385 | +0.955 | +1.984 | +2.037 |
 | T2 | +24.032 | +8.828 | +8.752 | +1.067 | +2.731 | +3.879 |
-| T3 | +38.537 | +13.782 | +13.511 | +1.508 | +6.729 | +4.412 |
+| T3 | +38.476 | +13.751 | +13.511 | +1.508 | +6.683 | +4.412 |
 | T4 | +36.179 | +19.313 | +14.932 | +2.086 | +4.500 | +6.229 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -184,7 +184,7 @@ College of Cuisine是把吟游诗人的激励、短休节奏和队伍协作包�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 42.613 | P56.9 | — | 休息制成的小点同一批只选一种口味。给谁带走、何时吃下和是否需要反应，决定了临时生命、防护或武器附酸伤哪一项能落实。 受控题对两队的计权贡献为 +2.037 个百分点，比同环境本职高 0.163。 |
 | Tier 2（5-10） | 52.287 | P72.8 | — | 慢食换护甲、盾与临时生命，快餐取得额外攻击，糕点师才选两道跨表法术。已从塑能专家取得火球术的糕点师，在6级可把名额给反制。侦察路线本来为银光锐语付出的普通准备位，与这两项额外已知分开；两项授予带进场后，本阶段混编队和固定诗人队的交付都有小幅提高。 五种冒险日对两队的计权贡献为 +8.752 个百分点，比同环境本职高 0.424。 |
-| Tier 3（11-16） | 56.282 | P83.6 | — | 14级队友使用激励或点心时，主厨可以让他利用合格的反应攻击或移位。守住一个岗位时，能否让真正能行动的队友拿到点心比多备一道法术更关键。 受控题对两队的计权贡献为 +4.412 个百分点，比同环境本职高 0.271。 |
+| Tier 3（11-16） | 56.261 | P83.6 | — | 14级队友使用激励或点心时，主厨可以让他利用合格的反应攻击或移位。守住一个岗位时，能否让真正能行动的队友拿到点心比多备一道法术更关键。 受控题对两队的计权贡献为 +4.412 个百分点，比同环境本职高 0.271。 |
 | Tier 4（17-20） | 58.108 | P90.0 | — | 高环法术多了，开场口味和6级方向仍锁在本场配置里。糕点师回收法术位、快餐多打一击、慢食站稳前排分别比较，不能给单一诗人累加三份。 受控题对两队的计权贡献为 +6.229 个百分点，比同环境本职低 0.445。 |
 
 ## 设计相关评分

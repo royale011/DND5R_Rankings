@@ -1,6 +1,6 @@
 # The Parasite Patron（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 GrimHollowPG24 识别，第 100 页，规则条目为 `/subclass/33`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -172,7 +172,7 @@ The Parasite Patron是一个宇宙寄生虫主题的反施法、身体改造、�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.235 | +4.828 | +3.431 | +0.738 | +0.762 | +2.100 |
 | T2 | +20.063 | +8.489 | +7.938 | +1.545 | +2.062 | +2.731 |
-| T3 | +33.647 | +11.886 | +13.353 | +1.580 | +4.081 | +3.752 |
+| T3 | +33.560 | +11.836 | +13.353 | +1.580 | +4.012 | +3.752 |
 | T4 | +29.610 | +15.023 | +14.239 | +1.180 | +2.860 | +4.037 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -183,7 +183,7 @@ The Parasite Patron是一个宇宙寄生虫主题的反施法、身体改造、�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.129 | P14.1 | — | 3级肉体样本以有限次附赠选择若干身体收益，直到长休；法术虹吸要求看见60尺内生物真实施法，再用反应要求魅力豁免。 五种冒险日对两队的计权贡献为 +3.431 个百分点，比同环境本职高 0.024。 |
 | Tier 2（5-10） | 49.600 | P28.9 | — | 6级共生哨卫改善先攻并抵抗魅惑、恐慌。10级可免费支配人类且伤害不能打断对该法术的专注，仍须合格的人形目标。 五种冒险日对两队的计权贡献为 +7.938 个百分点，比同环境本职低 0.005。 |
-| Tier 3（11-16） | 53.862 | P50.0 | — | 14级宿主死亡后可以幼虫形态延续，保留指定资料却不能施法。逃离并重新建立宿主与在原地继续施展高环法术是不同结果。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +22.767 个百分点。 |
+| Tier 3（11-16） | 53.804 | P49.2 | — | 14级宿主死亡后可以幼虫形态延续，保留指定资料却不能施法。逃离并重新建立宿主与在原地继续施展高环法术是不同结果。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +22.698 个百分点。 |
 | Tier 4（17-20） | 56.047 | P46.9 | — | 有敌方施法者和可支配目标时，虹吸与操纵很有用途。死亡后的幼虫路线改善长期存续，却无法立刻恢复一个满状态施法席。 四组任务的计权贡献均与同环境本职持平，两队平均席位净增 +22.317 个百分点。 |
 
 ## 设计相关评分

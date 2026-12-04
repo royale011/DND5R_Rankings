@@ -1,6 +1,6 @@
 # Purification Domain（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 GrimHollowPG24 识别，第 69 页，规则条目为 `/subclass/28`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -167,7 +167,7 @@ Purification Domain是火焰净化、单体烙印压豁免和疾病/变形防护
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.743 | +6.061 | +2.908 | +0.640 | +3.681 | +2.172 |
 | T2 | +21.672 | +8.877 | +7.590 | +1.064 | +3.109 | +3.511 |
-| T3 | +35.758 | +16.396 | +11.828 | +1.254 | +7.147 | +5.848 |
+| T3 | +35.723 | +16.379 | +11.828 | +1.254 | +7.121 | +5.848 |
 | T4 | +31.523 | +17.475 | +14.776 | +1.212 | +3.349 | +5.162 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -178,7 +178,7 @@ Purification Domain是火焰净化、单体烙印压豁免和疾病/变形防护
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.776 | P81.3 | — | 3级不洁烙印须先打中，才花引导维持一分钟。本人造成的火伤可让目标易伤，即使它原本抗火或免火；同伴并不因此免费穿免。 个人伤害对两队的计权贡献为 +0.640 个百分点，比同环境本职高 0.060。 |
 | Tier 2（5-10） | 50.846 | P43.9 | — | 6级守护腐化保障对疾病、改变形态效果的豁免；以动作触碰把防护送给自愿者时，对方承受一笔不能用抗性或免疫消掉的火焰代价。 五种冒险日对两队的计权贡献为 +7.590 个百分点，比同环境本职高 0.173。 |
-| Tier 3（11-16） | 56.243 | P83.6 | — | 法术需自己施放才能让已标记者在豁免上劣势。跨多个敌人或没能安全贴身时，应把单体上限与通常场面分开。 五种冒险日对两队的计权贡献为 +11.828 个百分点，比同环境本职高 0.320。 |
+| Tier 3（11-16） | 56.231 | P83.6 | — | 法术需自己施放才能让已标记者在豁免上劣势。跨多个敌人或没能安全贴身时，应把单体上限与通常场面分开。 五种冒险日对两队的计权贡献为 +11.828 个百分点，比同环境本职高 0.320。 |
 | Tier 4（17-20） | 57.251 | P69.5 | — | 17级可对自愿者免槽、免材料施展次等或高等复原，结算后受益者仍按法术环级受不可减免火伤；生命不足时尤其不能只算资源节省。 独立岗位对两队的计权贡献为 +3.349 个百分点，比同环境本职高 0.054。 |
 
 ## 设计相关评分

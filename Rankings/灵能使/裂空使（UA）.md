@@ -1,6 +1,6 @@
 # 裂空使（UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 XUA2025PsionUpdate 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
 
-本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [Unearthed Arcana 2025 - The Psion.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20The%20Psion.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [Unearthed Arcana 2025 - The Psion.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20The%20Psion.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -160,7 +160,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.778 | +4.031 | +3.977 | +0.373 | +0.361 | +1.193 |
 | T2 | +19.789 | +8.636 | +8.741 | +0.628 | +2.148 | +2.697 |
-| T3 | +30.770 | +10.427 | +13.165 | +0.637 | +3.468 | +3.329 |
+| T3 | +30.669 | +10.356 | +13.165 | +0.637 | +3.382 | +3.329 |
 | T4 | +22.639 | +9.568 | +10.004 | +0.631 | +2.108 | +3.361 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -171,7 +171,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.871 | P0.8 | — | 3级迷踪步每日有一次免槽机会，一枚灵能骰可恢复。扭曲推移还须目标在念力驱使的豁免上失败，落点必须看得见、在本人30尺内且位于同一水平面。 五种冒险日对两队的计权贡献为 +3.977 个百分点，比同环境本职高 0.674。 |
 | Tier 2（5-10） | 49.521 | P28.1 | — | 6级在迷踪步的同一附赠动作中接一道动作施放的灵能使戏法，可在撤离威胁后继续干预。粉碎音波扩大并向中心牵引要另付一枚骰，成功豁免的目标可站在原位。 五种冒险日对两队的计权贡献为 +8.741 个百分点，比同环境本职高 0.568。 |
-| Tier 3（11-16） | 52.033 | P41.5 | — | 14级以魔法动作和四枚骰选取30尺内至多智力调整值个目标，逐个送往150尺内可见空位。营救与越障贡献突出；搬动不情愿的巨型或更小生物须过感知豁免。 受控题对两队的计权贡献为 +3.329 个百分点，比同环境本职高 0.940。 |
+| Tier 3（11-16） | 51.961 | P40.8 | — | 14级以魔法动作和四枚骰选取30尺内至多智力调整值个目标，逐个送往150尺内可见空位。营救与越障贡献突出；搬动不情愿的巨型或更小生物须过感知豁免。 受控题对两队的计权贡献为 +3.329 个百分点，比同环境本职高 0.940。 |
 | Tier 4（17-20） | 48.440 | P17.8 | — | 群体传送仍能在一个回合送达分散目标。面对跨位面或不可见目的地则须另谋路线；一级到十级积累的个人机动不会自然扩展到整支队伍。 受控题对两队的计权贡献为 +3.361 个百分点，比同环境本职高 0.543。 |
 
 ## 设计相关评分

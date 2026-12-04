@@ -1,6 +1,6 @@
 # Daemonologist（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 GrimHollowPG24 识别，第 102 页，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -178,7 +178,7 @@ Daemonologist 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +10.218 | +4.995 | +3.392 | +1.356 | +0.758 | +2.100 |
 | T2 | +21.685 | +10.572 | +9.686 | +1.206 | +1.640 | +3.596 |
-| T3 | +37.001 | +13.994 | +13.944 | +1.449 | +5.903 | +4.202 |
+| T3 | +37.033 | +14.062 | +13.944 | +1.449 | +5.953 | +4.202 |
 | T4 | +30.004 | +15.318 | +10.054 | +2.203 | +4.144 | +6.260 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -189,7 +189,7 @@ Daemonologist 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 41.771 | P39.3 | — | 3级可把指定派别法术免费入书，长休选定当天派系后不能准备对立派系的那部分。窃取秘法允许以法师等级满足魔契师等级条件，其他祈唤前置仍要具备。 独立岗位对两队的计权贡献为 +0.758 个百分点，比同环境本职高 0.435。 |
 | Tier 2（5-10） | 51.911 | P68.4 | — | 6级依派别取得对应抗性与语言互通，10级超凡容貌再提供飞行、魅力检定优势与派系法术的升环效果。 受控题对两队的计权贡献为 +3.596 个百分点，比同环境本职高 0.424。 |
-| Tier 3（11-16） | 55.945 | P73.0 | — | 14级永恒战争爆发在120尺内一处区域显化，目标须作魅力豁免。非盟友安全的区域要先确认队伍是否在其中，再评价伤害。 受控题对两队的计权贡献为 +4.202 个百分点，比同环境本职高 0.353。 |
+| Tier 3（11-16） | 55.973 | P73.8 | — | 14级永恒战争爆发在120尺内一处区域显化，目标须作魅力豁免。非盟友安全的区域要先确认队伍是否在其中，再评价伤害。 受控题对两队的计权贡献为 +4.202 个百分点，比同环境本职高 0.353。 |
 | Tier 4（17-20） | 56.303 | P50.0 | — | 有前置情报可在长休选合用派系；突遇另一类目标时，法师仍需依书中常规答案，不能把对立两表同时估作常备。 独立岗位对两队的计权贡献为 +4.144 个百分点，比同环境本职低 0.176。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Nornbound
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
-本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -148,7 +148,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.699 | +6.011 | +2.908 | +0.586 | +3.681 | +2.179 |
 | T2 | +21.800 | +9.041 | +7.456 | +1.030 | +3.266 | +3.668 |
-| T3 | +35.048 | +16.348 | +11.512 | +1.235 | +6.985 | +5.967 |
+| T3 | +35.014 | +16.330 | +11.512 | +1.235 | +6.959 | +5.967 |
 | T4 | +32.913 | +18.477 | +15.783 | +1.199 | +3.434 | +5.279 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.723 | P79.8 | — | 3级拨弦以附赠和引导，让30尺内盟友的攻击、豁免具有优势至自己下一回合结束。裁丝用反应花已记录的骰点干预60尺可见者的一次实际结果。 受控题对两队的计权贡献为 +2.179 个百分点，比同环境本职高 0.007。 |
 | Tier 2（5-10） | 51.027 | P51.6 | — | 6级交织命运以魔法动作和环位连接30尺内两名生物，主目标过体质豁免减半，另一人按实际力场伤害恢复，满血时改得临时生命。 受控题对两队的计权贡献为 +3.668 个百分点，比同环境本职高 0.157。 |
-| Tier 3（11-16） | 56.054 | P78.8 | — | 已知预掷小骰能精确补近门槛，大骰适合留给严重失败。一旦用来改变伤害或检定，这回合便没有第二份反应。 受控题对两队的计权贡献为 +5.967 个百分点，比同环境本职高 0.118。 |
+| Tier 3（11-16） | 56.040 | P78.0 | — | 已知预掷小骰能精确补近门槛，大骰适合留给严重失败。一旦用来改变伤害或检定，这回合便没有第二份反应。 受控题对两队的计权贡献为 +5.967 个百分点，比同环境本职高 0.118。 |
 | Tier 4（17-20） | 57.644 | P84.3 | — | 17级拨弦另令附近敌人作魅力豁免，失败后攻击与豁免劣势、回合末可重试；成功者24小时免疫该项效果。 五种冒险日对两队的计权贡献为 +15.783 个百分点，比同环境本职高 1.054。 |
 
 ## 设计相关评分

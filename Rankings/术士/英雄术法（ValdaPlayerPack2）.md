@@ -1,6 +1,6 @@
 # 英雄术法
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
-本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -152,7 +152,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +8.632 | +3.797 | +3.017 | +1.614 | +0.314 | +1.268 |
 | T2 | +23.138 | +9.242 | +9.638 | +1.432 | +1.703 | +3.417 |
-| T3 | +33.422 | +12.319 | +13.007 | +1.512 | +4.316 | +4.036 |
+| T3 | +33.649 | +12.485 | +13.007 | +1.512 | +4.512 | +4.036 |
 | T4 | +32.770 | +19.058 | +13.560 | +2.089 | +3.885 | +6.380 |
 
 ## 路线对照
@@ -163,7 +163,7 @@
 | --- | --- | --- |
 | T1 | 40.217 · P0.8 | 40.217 · P0.8 |
 | T2 | 51.987 · P69.8 | 51.987 · P69.8 |
-| T3 | 53.950 · P50.8 | 53.950 · P50.8 |
+| T3 | 54.116 · P54.0 | 54.116 · P54.0 |
 | T4 | 57.704 · P85.6 | 57.704 · P85.6 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -174,7 +174,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.217 | P0.8 | — | 3级英雄之魂可以在回合开始花一点取得临时生命；长期维持这份防护就要从超魔预算中扣除同样的点。 五种冒险日对两队的计权贡献为 +3.017 个百分点，比同环境本职低 0.636。 |
 | Tier 2（5-10） | 51.987 | P69.8 | — | 6级额外攻击允许以动作施放时间的术士戏法替一击，决定了哪一发术法可以真正进入两击序列。 受控题对两队的计权贡献为 +3.417 个百分点，比同环境本职高 0.709。 |
-| Tier 3（11-16） | 53.950 | P50.8 | — | 14级神秘战技以武器或徒手命中等实际触发支付术法点，盲目等效果另按各自条件处理。 独立岗位对两队的计权贡献为 +4.316 个百分点，比同环境本职高 1.599。 |
+| Tier 3（11-16） | 54.116 | P54.0 | — | 14级神秘战技以武器或徒手命中等实际触发支付术法点，盲目等效果另按各自条件处理。 独立岗位对两队的计权贡献为 +4.512 个百分点，比同环境本职高 1.619。 |
 | Tier 4（17-20） | 57.704 | P85.6 | — | 18级只在对自己施展加速术时，可改为免专注且解除原本结束时的失能与速度归零。施法位、施法动作和额外动作的使用限制仍然存在。 五种冒险日对两队的计权贡献为 +13.560 个百分点，比同环境本职高 0.660。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Wretched Bloodline Sorcery（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 GrimHollowPG24 识别，第 96 页，规则条目为 `/subclass/39`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -171,7 +171,7 @@ Wretched Bloodline Sorcery 是《Grim Hollow: Player's Guide - 2024》里的诅�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +7.873 | +3.633 | +2.882 | +1.606 | +0.155 | +1.109 |
 | T2 | +21.791 | +8.409 | +9.501 | +1.400 | +1.356 | +2.842 |
-| T3 | +30.987 | +11.246 | +13.076 | +1.536 | +2.940 | +3.564 |
+| T3 | +31.175 | +11.393 | +13.076 | +1.536 | +3.107 | +3.564 |
 | T4 | +32.548 | +17.873 | +13.288 | +2.095 | +3.580 | +6.248 |
 
 ### 两种环境
@@ -180,7 +180,7 @@ Wretched Bloodline Sorcery 是《Grim Hollow: Player's Guide - 2024》里的诅�
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | 39.701 · P0.8 | 标准 | 39.552 · P0.4 |
 | T2 | 设定加权 | 50.628 · P36.8 | 标准 | 50.333 · P33.9 |
-| T3 | 设定加权 | 52.470 · P43.1 | 标准 | 51.929 · P39.3 |
+| T3 | 设定加权 | 52.611 · P43.1 | 标准 | 52.076 · P41.5 |
 | T4 | 设定加权 | 57.499 · P82.4 | 标准 | 57.358 · P76.2 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -191,7 +191,7 @@ Wretched Bloodline Sorcery 是《Grim Hollow: Player's Guide - 2024》里的诅�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 39.701 | P0.8 | — | 3级不幸护符以附赠选30尺可见者，影响自己下回合开始前它的下一次D20；若敌人先作别的检定，优势窗口就被提前耗掉。 五种冒险日对两队的计权贡献为 +2.882 个百分点，比同环境本职低 0.771。 |
 | Tier 2（5-10） | 50.628 | P36.8 | — | 6级用三点术法点代替法术位施展降咒术，才扩大到60尺且免专注。一般用位版本按法术原规则，不能默认都免专注。 独立岗位对两队的计权贡献为 +1.356 个百分点，比同环境本职高 0.146。 |
-| Tier 3（11-16） | 52.470 | P43.1 | — | 14级恐怖面貌可维持十分钟，但用恐吓效果仍要反复付魔法动作、敌方还可豁免。施法和主动威慑需按轮排先后。 五种冒险日对两队的计权贡献为 +13.076 个百分点，比同环境本职高 0.655。 |
+| Tier 3（11-16） | 52.611 | P43.1 | — | 14级恐怖面貌可维持十分钟，但用恐吓效果仍要反复付魔法动作、敌方还可豁免。施法和主动威慑需按轮排先后。 五种冒险日对两队的计权贡献为 +13.076 个百分点，比同环境本职高 0.655。 |
 | Tier 4（17-20） | 57.499 | P82.4 | — | 18级复仇召唤由血缘选择决定能召什么仆从，并付术法点。部署能否存活、获得行动和出现在目标身旁，决定免专注给出的实际增量。 五种冒险日对两队的计权贡献为 +13.288 个百分点，比同环境本职高 0.388。 |
 
 ## 设计相关评分

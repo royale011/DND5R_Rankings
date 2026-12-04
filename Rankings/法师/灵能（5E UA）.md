@@ -1,6 +1,6 @@
 # 灵能（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAFighterRogueWizard 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter%2C%20Rogue%2C%20and%20Wizard.json)
 
-本篇核对的资料见 [Unearthed Arcana - Fighter, Rogue, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter%2C%20Rogue%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Fighter, Rogue, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter%2C%20Rogue%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 
@@ -175,7 +175,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +9.327 | +4.318 | +3.090 | +1.356 | +0.398 | +1.979 |
 | T2 | +20.906 | +10.129 | +9.670 | +1.213 | +1.248 | +3.387 |
-| T3 | +36.207 | +13.633 | +13.943 | +1.484 | +5.426 | +4.067 |
+| T3 | +36.226 | +13.688 | +13.943 | +1.484 | +5.463 | +4.067 |
 | T4 | +29.474 | +14.571 | +9.847 | +2.206 | +3.890 | +6.079 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -186,7 +186,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 40.896 | P7.7 | — | 3级的灵能法器与指定戏法给具体的施法便利；等级仍按兼容后的法师学派取得，不是1级就拥有灵能职业整套底盘。 五种冒险日对两队的计权贡献为 +3.090 个百分点，比同环境本职低 0.265。 |
 | Tier 2（5-10） | 51.149 | P54.8 | — | 6级思维形态让合格法术成分和个人防护改变，使用次数和持续时间有限。需要昂贵材料、非合格法术或已结束形态时仍走一般规则。 受控题对两队的计权贡献为 +3.387 个百分点，比同环境本职高 0.215。 |
-| Tier 3（11-16） | 55.598 | P67.7 | — | 10级提高特定灵能伤害或形态用法，14级进一步改善移动与形态。以身体穿越、隐蔽施法或耐受攻击时，要核各自触发。 受控题对两队的计权贡献为 +4.067 个百分点，比同环境本职高 0.218。 |
+| Tier 3（11-16） | 55.622 | P67.7 | — | 10级提高特定灵能伤害或形态用法，14级进一步改善移动与形态。以身体穿越、隐蔽施法或耐受攻击时，要核各自触发。 受控题对两队的计权贡献为 +4.067 个百分点，比同环境本职高 0.218。 |
 | Tier 4（17-20） | 55.799 | P46.2 | — | 高环法师仍可利用低可见度施法或提高安全，但高环选择来自法师法术书。独立灵能使后来的预见与恢复不属于这篇。 独立岗位对两队的计权贡献为 +3.890 个百分点，比同环境本职低 0.430。 |
 
 ## 设计相关评分

@@ -1,6 +1,6 @@
 # Astral Domain（24GriffonsSaddlebag1）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -92,7 +92,7 @@ Astral Domain 是位移、空间控制和触及法术支援牧师。它不像和
 | --- | --- | --- |
 | T1 | — | 侦察与情报 -2.82 pp |
 | T2 | 控场与战场分隔 +7.75 pp | 护送两项交付 -0.13 pp |
-| T3 | 控场与战场分隔 +19.95 pp | — |
+| T3 | 控场与战场分隔 +15.62 pp | — |
 | T4 | 控场与战场分隔 +17.11 pp | — |
 
 <!-- adventure_days:start -->
@@ -163,7 +163,7 @@ Astral Domain 是位移、空间控制和触及法术支援牧师。它不像和
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +12.251 | +5.716 | +2.685 | +0.668 | +3.479 | +2.152 |
 | T2 | +23.419 | +10.593 | +8.473 | +1.031 | +3.187 | +4.315 |
-| T3 | +39.569 | +17.360 | +13.235 | +1.235 | +7.489 | +6.505 |
+| T3 | +39.481 | +17.309 | +13.235 | +1.235 | +7.420 | +6.505 |
 | T4 | +32.647 | +17.829 | +14.965 | +1.199 | +3.524 | +5.550 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -174,7 +174,7 @@ Astral Domain 是位移、空间控制和触及法术支援牧师。它不像和
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 43.309 | P77.6 | — | 3级位面触及按感知次数扩展触碰法术。制造虚空花引导，失守敏捷豁免的生物被拉向中心；不能假设每个目标都聚到同一格。 五种冒险日对两队的计权贡献为 +2.685 个百分点，比同环境本职低 0.224。 |
 | Tier 2（5-10） | 53.005 | P81.1 | — | 6级以引导施展迷踪步时，可与30尺内自愿生物交换位置，两处空间都必须容得下相应体型。法术位正常施放的版本尚不能这样换人。 五种冒险日对两队的计权贡献为 +8.473 个百分点，比同环境本职高 1.056。 |
-| Tier 3（11-16） | 57.116 | P97.4 | — | 拖敌、远距触碰与换位给了三种不同的救援路线，每种各有目标与支付。一个伤员在障碍另一边时，应先核视线与落脚空间。 五种冒险日对两队的计权贡献为 +13.235 个百分点，比同环境本职高 1.727。 |
+| Tier 3（11-16） | 57.097 | P97.4 | — | 拖敌、远距触碰与换位给了三种不同的救援路线，每种各有目标与支付。一个伤员在障碍另一边时，应先核视线与落脚空间。 五种冒险日对两队的计权贡献为 +13.235 个百分点，比同环境本职高 1.727。 |
 | Tier 4（17-20） | 57.508 | P82.4 | — | 17级平时用位的迷踪步也能和自愿者对调，用引导则能尝试强行对调不愿者。敌方有豁免，安全撤回盟友相对可靠。 受控题对两队的计权贡献为 +5.550 个百分点，比同环境本职高 0.388。 |
 
 ## 设计相关评分

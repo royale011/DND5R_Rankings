@@ -1,6 +1,6 @@
 # The Unbroken Circle（24GriffonsSaddlebag1）
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
-本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 来源与版本
 
@@ -176,7 +176,7 @@ XPHB`橡棍术`本身已经在5/11/17级把伤害骰提高到d10/d12/2d6，因�
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +14.839 | +7.510 | +3.700 | +1.397 | +3.346 | +2.732 |
 | T2 | +21.847 | +10.174 | +9.030 | +1.206 | +2.407 | +3.369 |
-| T3 | +31.948 | +13.188 | +11.164 | +1.365 | +5.957 | +4.082 |
+| T3 | +31.909 | +13.184 | +11.164 | +1.365 | +5.936 | +4.082 |
 | T4 | +30.639 | +15.454 | +14.140 | +1.415 | +3.214 | +4.278 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -187,7 +187,7 @@ XPHB`橡棍术`本身已经在5/11/17级把伤害骰提高到d10/d12/2d6，因�
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 45.755 | P91.9 | — | 3级取得武器训练和强化橡棍术，荒野恢复可转变形资源给自己治疗；此时还没有多重武器攻击。 五种冒险日对两队的计权贡献为 +3.700 个百分点，比同环境本职低 0.306。 |
 | Tier 2（5-10） | 51.764 | P66.2 | — | 6级橡棍精通提升攻击动作，10级战斗德鲁伊才可在施放合格戏法后再用附赠出手。不能把任何环法都换成同样的一击。 独立岗位对两队的计权贡献为 +2.407 个百分点，比同环境本职低 0.591。 |
-| Tier 3（11-16） | 53.695 | P49.2 | — | 14级自然护甲改善每轮临时生命。靠近敌人守住一个位置时，防守、武器命中与下回合的施法彼此衔接。 五种冒险日对两队的计权贡献为 +11.164 个百分点，比同环境本职低 0.573。 |
+| Tier 3（11-16） | 53.677 | P49.2 | — | 14级自然护甲改善每轮临时生命。靠近敌人守住一个位置时，防守、武器命中与下回合的施法彼此衔接。 五种冒险日对两队的计权贡献为 +11.164 个百分点，比同环境本职低 0.573。 |
 | Tier 4（17-20） | 56.552 | P56.9 | — | 本人需要以主动作放高环法术时，武器贡献会减少；在省位的长战与能接触敌人的轮次中，感知武器才稳定。 五种冒险日对两队的计权贡献为 +14.140 个百分点，比同环境本职低 0.247。 |
 
 ## 设计相关评分

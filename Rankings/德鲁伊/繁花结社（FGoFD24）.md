@@ -1,6 +1,6 @@
 # 繁花结社
 
-<!-- strength_edition: v2.41.4-strength-90de897ca7fe0abc -->
+<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 FGoFD24 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
-本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-90de897ca7fe0abc/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -148,7 +148,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | +15.248 | +7.810 | +3.828 | +1.397 | +3.477 | +2.827 |
 | T2 | +23.415 | +10.934 | +9.504 | +1.205 | +3.000 | +3.466 |
-| T3 | +31.823 | +13.124 | +11.166 | +1.358 | +5.962 | +3.987 |
+| T3 | +31.784 | +13.120 | +11.166 | +1.358 | +5.941 | +3.987 |
 | T4 | +30.479 | +15.264 | +14.091 | +1.410 | +3.218 | +4.153 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | 46.151 | P91.9 | — | 3级加入的花龙形态按自己的名单开放，可以豁免普通荒野变形的相应CR与移动限制；其他龙没有因此加入。 五种冒险日对两队的计权贡献为 +3.828 个百分点，比同环境本职低 0.178。 |
 | Tier 2（5-10） | 53.216 | P82.1 | — | 6级可每日免槽对自己施展树肤术。8级新增花龙有各自数据，适合用其实际飞行、体型或生物动作核对任务。 受控题对两队的计权贡献为 +3.466 个百分点，比同环境本职高 0.052。 |
-| Tier 3（11-16） | 53.615 | P49.2 | — | 10级花圈要求短休、地面和15尺内受益者，14级完全绽放按原选花种取得对应效果。换兽形不等于换掉花种。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
+| Tier 3（11-16） | 53.597 | P47.7 | — | 10级花圈要求短休、地面和15尺内受益者，14级完全绽放按原选花种取得对应效果。换兽形不等于换掉花种。 五种冒险日对两队的计权贡献为 +11.166 个百分点，比同环境本职低 0.570。 |
 | Tier 4（17-20） | 56.443 | P50.8 | — | 有合适栖息生态与短休时，花圈与花龙可分别服务补给和探索；若敌方免疫所选花种的伤害，原来的高环自然法术仍负责解题。 五种冒险日对两队的计权贡献为 +14.091 个百分点，比同环境本职低 0.297。 |
 
 ## 设计相关评分
