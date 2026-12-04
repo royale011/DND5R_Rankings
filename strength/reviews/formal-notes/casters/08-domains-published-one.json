@@ -1,0 +1,333 @@
+[
+  {
+    "identity": "Cleric/Apocalypse Domain/CthulhuTorchlight",
+    "overview": "天启牧师能从120尺外点名一个敌人，让队友扩大重击范围，或暂时让所有攻击对它具有优势。两条路线各要本人一次附赠。",
+    "tiers": {
+      "1": "3级末日之歌花引导，让针对一名可见目标的攻击以19或20重击，持续十分钟。毁灭预兆的优势只持续到自己下一回合开始，并按感知次数管理。",
+      "2": "6级尘归尘以引导让对方下一次对本人法术的豁免具有劣势，持续至自己下回合结束。针对豁免和针对攻击检定不能混作同一增益。",
+      "3": "若同伴一轮作许多攻击，扩大重击范围更容易获利；若要让自己的一道关键控制通过，则改为压豁免。两用法要分配引导次数。",
+      "4": "17级当自己或120尺内盟友即将作死亡豁免，可耗位、无需动作恢复环级十倍HP。它对仍有死亡豁免机会的角色生效，直接死亡没有这个窗口。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否把扩大重击、短时造优和削弱一次豁免的持续期分别列在卡上，以免同一附赠同时给出三种效果？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Apocalypse Domain/CthulhuTorchlight",
+    "overview": "天启映射给法师远距标记，也把无需动作的濒死救援提前到14级。直到具体角色即将作死亡豁免，才有这条恢复机会。",
+    "tiers": {
+      "1": "3级用引导奥秘开末日之歌，120尺内一名对象的受击重击范围扩大。法术检定型攻击能利用它，迫使敌人豁免的法术没有攻击骰。",
+      "2": "6级获得短时全队攻击优势的毁灭预兆，10级才有针对本人法术的豁免劣势。两个附赠不能在同一回合同时铺好。",
+      "3": "14级已可耗位、无动作阻止一名将作死亡豁免者继续倒下，每环恢复10HP。分线时须仍在120尺内，立即死亡也无法挽救。",
+      "4": "高环法师可以保留低环位用来救醒，又把主动作继续留给场控。多名伤者在不同回合倒下时，逐个触发、逐位扣费。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "不同的标记对象、资源及到期时点有明文，死亡豁免前的恢复也不依赖额外反应。14级提前拥有救援后，法术位与人数仍是可核算的约束。"
+      }
+    },
+    "question": "应否在生命彼岸附上「直接死亡不会作死亡豁免」的反例，避免把无动作治疗误看成复活？"
+  },
+  {
+    "identity": "Cleric/Commerce Domain/FoEQuickstone",
+    "overview": "商业领域的神币有真实库存。长休后起始两枚，增加自身安全、扩展引导目标或治愈另一人，都要看交易前还剩几枚。",
+    "tiers": {
+      "1": "3级在敌方魔法效果的豁免掷出前选择花币或取币。钱能通神至少作用于一人，每多付一枚神币才能增加一个目标。",
+      "2": "6级附赠交易可以交出一枚币，从受赠目标的死灵伤害为另一人恢复；卖出时自己承受不可减免伤害换币并治疗对方。",
+      "3": "预知敌方魔法压力时，应在自保与多目标交涉间保留余额。靠损失自身生命维持货币循环，会给后续正面战斗留下缺口。",
+      "4": "17级公开市场可对30尺内至多六人分别买卖，伤害或治疗用同一次2d8。对每个对象的货币和实际生命变化仍要分别记账。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/12",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/17",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "公开市场同时买与卖时，若先写下每个目标的方向和交易前余额，是否能让这轮资金流更容易核对？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Commerce Domain/FoEQuickstone",
+    "overview": "商业映射先给法师花引导影响一个目标的能力，自己的神币经济到6级才真正启动。早期不应假设手中已有两枚领域货币。",
+    "tiers": {
+      "1": "3级钱能通神仍可选择一名对象，额外目标要求额外神币。没有其他合法持币来源时，就以一个目标核算。",
+      "2": "6级取得神圣财富后才有长休起始库存，10级才可附赠进行生命与神币交易，按智力替代相关领域属性。",
+      "3": "14级提前开启公开市场，每个买卖对象须在30尺内。共用一个2d8骰面并不会复制无成本治疗，库存与不可减免的自伤分别结算。",
+      "4": "要与近处多人交易时，法师自己也会暴露在战线内；留位施法、留币抵御敌方魔法和用血换币在长日中互相牵制。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/12",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/17",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "初阶引导给一个未持币法师留有合法的单目标入口，随后6级才补完整货币循环。多人同时交易需要较多桌面登记，但每个对象的付出与收益可以核清。"
+      }
+    },
+    "question": "是否应直接在3级映射旁注明初始尚无领域神币，防止按原牧师的同级库存提前购买额外目标？"
+  },
+  {
+    "identity": "Cleric/Community Domain/HumblewoodCampaignSetting",
+    "overview": "团队领域在事前分餐和临战集体值守之间分配引导神力。食物能带走、受益者能分头行动，制作和吃下却各要自己的时间。",
+    "tiers": {
+      "1": "3级休息炉灶让实际花生命骰的人可重掷其中一枚。精美宴席用十分钟制作，食物在八小时或一次休息结束时失效，食用须动作。",
+      "2": "6级社区守望给自己和30尺内看得到自己的若干队友，每人每轮可将d6用于技能、攻击或豁免一次，维持轮数受感知调整值限制。",
+      "3": "多岗位一轮各作一次检定时，守望同时覆盖多人。若队伍已经散开，先前分发的食物可以发挥，临时施加的守望不能跨图找到他们。",
+      "4": "17级守望再加一个d6并免疫恐惧，宴席食物数量翻倍，可移除诅咒或疾病。是否有十分钟预备、是否赶得上失效时点，决定高阶后勤价值。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "宴席和短休两者本来都能治疗，若连着使用，能否给一个时间表提示玩家哪些剩菜已到期？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting",
+    "overview": "团队法师能用学院以外的引导制作食物，并在后期用社区守望支援多人。它补足团体续航，前提是先留出备餐与用餐的时间。",
+    "tiers": {
+      "1": "3级先有精美宴席，用十分钟制作按智力数量分配的食物。每位食用者花自己的动作，食物不能在休息结束后无限保存。",
+      "2": "6级才取得炉灶的休息重掷，10级才有社区守望。队友须最初在30尺内并可看见法师，才能在随后数轮分用支援骰。",
+      "3": "14级提前强化守望和宴席；队伍若在出门前需要解除多项诅咒，额外食物可能比单轮伤害更值。",
+      "4": "终局法术可以处理陌生危机，守望负责让多人同时完成原本可能失手的工作。没有准备时间或合格受益者时，这两个来源不应相加。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "备餐的十分钟、食物的有效期与守望每轮次数都可记录。双重功能在不同任务时段兑现，14级提前得到的增强有明确的原能力支撑。"
+      }
+    },
+    "question": "能否以一次分队出门为例说明谁先领食物、谁留在施法者身旁，以及两条领域资源各在哪个时段生效？"
+  },
+  {
+    "identity": "Cleric/Dragon Domain/ValdaPlayerPack2",
+    "overview": "龙领域把元素适应、短距威压和回合外行动放在同一角色上。每日只选一种有色龙元素，不会同时得到全部元素的灵活性。",
+    "tiers": {
+      "1": "3级可把合格的死灵或光耀伤害改为所选元素，每回合一次的等级附伤另按感知次数支付。龙威以动作和引导迫使30尺内自选生物抗魅惑或恐惧。",
+      "2": "6级可用引导给本人施放免专注的龙息术或防护能量。同名法术再次施放或本人失能会提前结束，龙息喷吐仍须使用相应动作。",
+      "3": "把主要专注留给原来的战场控制时，这套免专注防护特别合适；若队伍不能从多次喷吐中受益，预先选择抗性更经济。",
+      "4": "17级可在别人的回合结束发动具名传奇动作，爪击、扫尾与振翅各有不同任务。三次总池可耗二环以上位回一，同一招到自己下回合开始前不能再用。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果给传奇动作做三张独立卡，能否同时显示「本招何时刷新」与「三次共享总池」，防止把每招误记为三次？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Dragon Domain/ValdaPlayerPack2",
+    "overview": "龙域法师的群体威压与元素转伤晚早不同。14级得到的是有限的回合外选择，并不会让法师在每名敌人行动后免费施法。",
+    "tiers": {
+      "1": "3级花引导奥秘用龙威选择魅惑或恐惧，受术人可作感知豁免并在回合末再试。这个动作占去了原可用于施法的主动作。",
+      "2": "6级取得长休所选元素的转伤与有限附伤；10级才可用引导给自己免专注施展龙息术或防护能量。",
+      "3": "14级提前开传奇化身，可在另一生物的回合后以特定选项移动、扫倒目标或出手。撕裂只容许指定的戏法或近战攻击。",
+      "4": "手里有高环法术并未放宽传奇动作的施法范围。敌群回合分散时，短程转位或让大型及以下敌人倒地，往往比硬追额外伤害更有用。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "14级映射的第一场实战，应如何示范撕裂只允许指定戏法，而不是让任意环法借用回合外行动？"
+  },
+  {
+    "identity": "Cleric/Eldritch Domain/GrimHollowPG24",
+    "overview": "异秘领域的异常效果先要命中一项合格施法条件、让目标豁免失败，再从效果表决定结果。不能把表里最理想的一项当成每次必得。",
+    "tiers": {
+      "1": "3级以魔法动作耗位施展指定生物的法术，可令其中一人过感知豁免后受异秘感染。末日预言另以引导作用于120尺内一个十五尺半径区域。",
+      "2": "6级异界平静给精神抗性、抵抗魅惑与恐惧的优势，并可阻止未经允许的读心。守密的谈判比单纯追求一次随机妨碍更容易兑现这份防守。",
+      "3": "高环施法仍能顺带尝试感染，但敌人可在各回合末重掷。预言是另一份主动作，不能跟同动作的高环施法一起结。",
+      "4": "17级敌人对末日预言感知豁免失败后可承受10d10心灵伤害，吃过这一段的个体十分钟内免疫同一效果。连续的引导不能对同一首领反复放大。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/62",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/67",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "异常效果先豁免再掷表。能否分别展示目标短暂受扰和真正错失关键行动两例，体现随机效果的实际跨度？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Eldritch Domain/GrimHollowPG24",
+    "overview": "异秘预言先给法师一套范围异常表，随正规环法附带的单体感染要到6级。引导与施法的时序并不能在同一主动作合并。",
+    "tiers": {
+      "1": "3级可在120尺内制造末日预言区域，先掷异常效果再由对象作感知豁免，结果会持续到后续成功豁免或期限届满。",
+      "2": "6级才可把异秘感染挂到合格的耗位法术目标；10级精神抗性、防心智干预与阻止读心改善本人守密。",
+      "3": "14级提前得到末世之歌，只有敌人对末日预言豁免失败才可附10d10心灵伤害，已经吃过的个体十分钟内免疫这段额外伤害。",
+      "4": "对新出现的敌群，预言仍能在一轮内压多名；对同一个高感知或有传奇抗力的首领，把主动作留给法师其他法术通常更可靠。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/62",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/67",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "额外伤害精确绑定预言失败及逐目标免疫时限。生涯中要区分感染表和预言表的触发，再跟踪回合末复判，玩法可执行但处理量可观。"
+      }
+    },
+    "question": "可否在末世之歌旁注明免疫的是那一段额外伤害，帮助区分同一目标后来仍须作的预言豁免？"
+  },
+  {
+    "identity": "Cleric/Festus Domain/GriffonsSaddlebag2",
+    "overview": "宴饮牧师能把引导先制成一瓶具体的治疗饮剂。谁持瓶、何时花附赠喝下，决定它能否把恢复职责分配给远处岗位。",
+    "tiers": {
+      "1": "3级造治疗饮以动作制作，饮者要花自己的附赠才回2d6加牧师等级。下一次短休或长休结束，没喝的瓶和饮剂消失。",
+      "2": "6级强健肠胃给毒素相关防护以及酸、毒素抗性，也能改变造粮术做出的食物和饮品。本人抗性不会自动覆盖全队。",
+      "3": "先制饮剂可以让队友独自用药，却不能在短休前囤积、休后再花一次恢复了的引导叠库存。",
+      "4": "17级活力盛宴要实际用十分钟进餐，提供临时生命、免魅惑与防魔法睡眠等八小时保护。能坐下来吃饭的出征日和遭遇突袭时差别很大。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "两种宴饮的有效期有不同起点，是否应按「成瓶、喝下、短休结束」与「吃满十分钟」分别标一次时钟？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Festus Domain/GriffonsSaddlebag2",
+    "overview": "宴饮法师可以把救援做成队友随身的一瓶饮剂；所需的重甲和武器训练不会随领域映射转入。这样得到的是一种事先分发的行动机会。",
+    "tiers": {
+      "1": "3级即可以引导造一瓶治疗饮，制作花动作，饮用花受益者的附赠。短休恢复引导时，上一瓶未饮之物亦会失效。",
+      "2": "6级才得领域非引导的工具或饮食收益，10级取得强健肠胃。酸和毒素抗性保护本人，队友须靠自己持有的饮剂或其他法术。",
+      "3": "14级可提前主持活力盛宴。十分钟用餐与长达八小时的防护很适合已知威胁的行动日，不能在敌人先手回合临时享用。",
+      "4": "法师高环位和餐后保护可以并存；如果受护者无法同行进餐，仍须改用法术书中真正可投送到对方的办法。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "制作和饮用分别由哪个角色行动、休息后怎样清理剩余饮剂均明确。后期聚餐的开场期限和覆盖范围能直接用出发前的时间核实。"
+      }
+    },
+    "question": "是否值得为携带治疗饮的队友加一句「已倒地者不能自行花附赠饮用」，把预发药品与远程救醒分清？"
+  },
+  {
+    "identity": "Cleric/Harvest Domain/CrookedMoon24",
+    "overview": "丰收牧师在短休补给、一次群体英雄激励和按季相应对豁免之间切换。不能把播种、生长和收割三种季相同时交给同一队伍。",
+    "tiers": {
+      "1": "3级丰收引导可给60尺内至多六人英雄激励，各受益者须完成长休才可再次从这项特性取得它。丰饶之角另要队友吃过并完成短休才能分配治疗骰。",
+      "2": "6级可用反应让30尺内可见者重掷一次失败豁免，能救哪两项属性由当前季相决定。先按预告威胁选相，实战中才能用对。",
+      "3": "多个分队经过不同威胁时，英雄激励可分给关键对象，反应救援仍只覆盖当时的范围和一种合适季相。",
+      "4": "17级永恒之轮强化丰收。播种给再生、生长给检定与豁免优势且需专注，收割给三类抗性；再次取得高阶收益须长休或耗七环以上位恢复。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/109",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/115",
+      "data/strength/corrections/harvest-20261204-v2/harvest-current-ready.json",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "当六人中已有英雄激励时，能否单列此轮的季相收益，避免把补不进去的激励也算成六份？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+    "overview": "丰收映射把法师变成可在战前分发英雄激励的支援者，但受益者自己的长休限制仍在。季相反应和短休食物来自后来不同的授予。",
+    "tiers": {
+      "1": "3级用引导奥秘开丰收，60尺内最多六名对象各按自己的原资源状态受益。再用引导不等于同一个人又能领取英雄激励。",
+      "2": "生长季能把 Summer Winds 写进法术书。三种季相等权时，5级起有三分之一的法师持有它，实际拿一个准备位换入的占全部角色的六分之一。6级再取得丰饶之角和野外技能，10级才有季相豁免重掷，还要留下原可用于护盾术的反应。",
+      "3": "14级提前进入永恒之轮，播种给再生，生长给一段优势，收割给抗性。需专注的季相会挤掉原有持续控制。换备 Summer Winds 的实测也有得失，两支队伍的本阶段平均交付都略低于保留原准备的方案。",
+      "4": "短休分治疗骰、高阶重开须七环以上法术位、每位受益者长休重置是三本不同的账。要保谁、持续多久，应在出发时确定。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/109",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/115",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "三种季相的收益、属性分组和持续条件都能对应回原文。跨职后还要同时追踪个人英雄激励领取与法师专注，设计的维护成本主要集中在高阶。"
+      }
+    },
+    "question": "是否可给每名角色留一个本次长休是否已领取丰收激励的标记，让法师刷新引导后仍能追溯？"
+  },
+  {
+    "identity": "Cleric/Hunt Domain/HelianasGuidetoMonsterHunting",
+    "overview": "狩猎牧师能够在不占动作的情况下用引导获得一类确切的怪物情报。猎物标记则专为武器命中附伤，一次只能追一名目标。",
+    "tiers": {
+      "1": "3级附赠标记90尺内可见猎物，每次武器命中有附伤；锐化本能在120尺内读出一种指定类别，如抗免弱点或熟练项。知道弱点和打中目标是两件不同的事。",
+      "2": "6级猎群指令以反应支援围猎。同伴打中标记者可触发加伤；标记者攻击同伴时，撤退还要对方用自己的反应移动。",
+      "3": "原牧师的标记附伤会在8级、14级成长，更看重武器命中次数和敌人持续存活。转火需重新付附赠与布置。",
+      "4": "17级狩猎仪式对可见、仍有标记的猎物施加追逐或回避，须感知豁免失败且能在回合末再试。调查到合适猎物远比无差别对敌使用稳定。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/49",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否可用同一怪物演示「先侦测抗性」与「再以反应令队友撤退」，标出两种实际信息和行动的成本？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Hunt Domain/HelianasGuidetoMonsterHunting",
+    "overview": "狩猎法师最早得到的是无动作情报，不是武器附伤。法师可以立即按探明的抗免或豁免熟练换法术，是这项映射最顺手的用法。",
+    "tiers": {
+      "1": "3级锐化本能以引导奥秘读取120尺内一名可见生物的一组信息，随后仍可施法。不能一次把所有类别都当作已知。",
+      "2": "6级才得猎物标记，武器命中可加伤；10级再得猎群指令，用反应支援命中或撤离。原牧师8级、14级的标记升级没有独立映射授予。",
+      "3": "14级提前面对已标记目标启动狩猎仪式，给追逐或回避条件。它要求特定猎物、距离与感知豁免，不能当广域定身。",
+      "4": "与懂得按弱点换伤害类型的队友同行时，侦测本能能持续节省试探。法师自己用纯豁免法术时，并不能同时拿武器标记附伤。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/49",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "引导侦察和猎物标记的获得顺序清楚；但原牧师标记在8与14级的单列提升不走法师授予槽，必须指明不继承这两个增长，才能正确估算围猎。"
+      }
+    },
+    "question": "应否在映射表列出未转入的标记升级，使法师能一眼看出哪些收益属于情报、哪些属于牧师专有成长？"
+  }
+]

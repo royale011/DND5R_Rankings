@@ -1,0 +1,38 @@
+{
+  "accepted_fixed_reference": "official-subclasses-equal-class-2026-12-04-v1",
+  "alternate_stage_rows": 120,
+  "board_cross_checks": {
+    "indexes": 38,
+    "score_reason_links": 4734,
+    "tier_tables": 244
+  },
+  "clean_compact_object_count": 41,
+  "compact_bytes": 95848127,
+  "complete": true,
+  "edition": "v2.41.4-strength-90de897ca7fe0abc",
+  "evaluation_scope": "Fresh Git export and six separate upstream checkouts. Both complete compute archives retain the immutable parent edition.",
+  "fresh_upstream_commits": {
+    "5etools-cn": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+    "5etools-homebrew": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+    "5etools-src": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "5etools-unearthed-arcana": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+    "DND2014_legacy": "3a119510202d495a37606880ec47526e3a367d01",
+    "DND5e_chm": "aa85d1685dd0c226007c5e84e96cb1364a21b29b"
+  },
+  "full_release": {
+    "current_coordinates": 5944320,
+    "expected_damage_cells": 69960,
+    "paid_damage_contributions": 1125390
+  },
+  "independent_scope_checklist_identical": true,
+  "main_stage_rows": 2252,
+  "numerical_manifest_sha256": "dfa98d27cfe9a7b2fda88f76e7d4711236f369c1112b533a15fdd461f03c85ee",
+  "original_progress_or_private_input_required_to_render": false,
+  "public_formal_reviews": 574,
+  "public_presentation_files_identical": 585,
+  "public_score_and_preview_files_identical": 20,
+  "public_tests": {
+    "damage": 308,
+    "vector_editorial_and_guides": 74
+  }
+}

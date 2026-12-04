@@ -1,0 +1,33 @@
+{
+  "status": "unverified",
+  "reference_only": true,
+  "records": [
+    {
+      "identity": "Druid/Circle of the Beast (UA)/UADruid",
+      "class": "Druid",
+      "name": "Circle of the Beast (UA)",
+      "alias": "猛兽结社",
+      "source": "UADruid",
+      "locator": "DND2014_legacy/其他/UA/职业/德鲁伊-猛兽结社.html",
+      "document_sha256": "36c1af352038cc3ec1bd9fd19dca245505a223a1ba0dc066ff7580ead630f387"
+    },
+    {
+      "identity": "Druid/Circle of the Stream (UA)/UADruid",
+      "class": "Druid",
+      "name": "Circle of the Stream (UA)",
+      "alias": "溪泉结社",
+      "source": "UADruid",
+      "locator": "DND2014_legacy/其他/UA/职业/德鲁伊-溪泉结社.html",
+      "document_sha256": "6cbaf60f004547a379a3462fac0434314089be431944c35b857dbf8d2ba57efe"
+    },
+    {
+      "identity": "Sorcerer/Royal Blood (UA)/UADND2014Legacy",
+      "class": "Sorcerer",
+      "name": "Royal Blood (UA)",
+      "alias": "王室之血",
+      "source": "UADND2014Legacy",
+      "locator": "DND2014_legacy/其他/UA/职业/术士-王室之血.html",
+      "document_sha256": "67dc1786c4e4a8c4242e9fedf1009e354703426b59c5786813b02f4147a5812b"
+    }
+  ]
+}

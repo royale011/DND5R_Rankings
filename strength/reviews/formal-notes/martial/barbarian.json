@@ -1,0 +1,657 @@
+[
+  {
+    "identity": "Barbarian/Path of Lament/XUA2026VillainousOptions2",
+    "overview": "哀嚎能绕过武器射程，以选择目标的范围效果清掉残部。恐惧打击则要另外过感知豁免，两者面对强体质、弱感知的敌人并非同一胜算。",
+    "tiers": {
+      "1": "3级开狂暴时即可哀嚎，以后要花附赠。30尺内所选生物逐个过体质，成功仍半伤。次数看体质调整值，另耗一用狂暴可补满。",
+      "2": "6级力量攻击命中可每回合一次试恐惧，战后还能仪式询问死者。10级哀嚎失败且剩余生命不超过野蛮人等级两倍，才直接降零。",
+      "3": "14级每日一次在开狂暴时化成不死者，免疫魅惑和恐惧，也不会获得新的力竭。恐惧打击的豁免失败后才吸取2d10黯蚀所造成的生命。",
+      "4": "高阶哀嚎的收割门槛继续随等级上升，对满血单体仍应先用武器。把哀嚎留到队友的范围伤害之后，可能同时收掉数名残敌。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclass/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/2",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/3",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/4",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/0"
+    ],
+    "question": "是否把哀嚎留给残血目标，还是用来开战？体质豁免和剩余生命阈值让两次选择有不同回报。"
+  },
+  {
+    "identity": "Barbarian/Path of Unlight/XUA2026UnderdarkOptions",
+    "overview": "无光者把照明、察觉和近身反伤集中在狂暴者周围。亮光既能清除视野问题，也会暴露前锋的位置。",
+    "tiers": {
+      "1": "3级狂暴时发出20尺明亮光，只有敌人以近战攻击命中自己才受狂暴伤害加值的光耀反伤。无须反应，也无法遥控远处的敌人受伤。",
+      "2": "6级获得察觉专精，狂暴时明亮光范围内还有盲视。10级可把感染作为凶蛮打击的一种效果，持续伤害从感染者回合开始计算。",
+      "3": "14级明亮光增至30尺，附赠可迫使范围内所选目标作体质豁免，失败目盲至自己下回合末。每日免费一次，再用要花狂暴次数。",
+      "4": "盲视能让前排继续瞄准近处藏匿者，范围目盲则能给多位队友留攻击窗口。进场前须考虑光圈能否罩住对手，也要考虑队伍是否打算潜行。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclass/2",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/1",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/2",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/3",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/4",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/5",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/6",
+      "strength/reviews/authored/06-barbarians-bards.json#/0"
+    ],
+    "question": "感染发出的光会不会把本想藏起来的目标暴露给同伴？应同时交代效果半径与观察者视线。"
+  },
+  {
+    "identity": "Barbarian/Path of Wild Magic/TCE",
+    "overview": "狂野魔法每次狂暴都给一个结果，能事前承诺给队友的则是魔力感知与魔能援助。越往后，随机结果才越接近可策划的战术。",
+    "tiers": {
+      "1": "3级狂暴时掷八项表，有时获得位移、有时影响近处敌人。魔力感知另花动作，探测60尺内未被全掩护挡住的魔法并辨认法术学派。",
+      "2": "6级用动作援助一人，可给十分钟攻击与属性检定加d3，或按d3恢复相应的已耗低环位。每个目标从回位选项获益有自己的长休上限。",
+      "3": "10级狂暴中受伤或豁免失败可花反应重掷涌动，立即替换原效果。14级每次掷两次择一，结果相同时还可自由选。骰前仍不保证会拿到传送。",
+      "4": "两场连续冒险时，提前给队友加骰或回位的价值通常比押中某一项涌动稳定。保留当前有利效果也会使受击后重掷的反应没有必要。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/15",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/43",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/44",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/45",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/46",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/47",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/48"
+    ],
+    "question": "若当前涌动已经适合站位，是否保留反应？重掷会替换原效果，不能按同时持有两种结果安排打法。"
+  },
+  {
+    "identity": "Barbarian/Path of the Battlerager/SCAG",
+    "overview": "战狂的刺甲需要真实穿在身上。它给贴身、擒抱和鲁莽攻击带来小而持续的回报，失去刺甲或接触不到敌人就会同时丢掉数项收益。",
+    "tiers": {
+      "1": "3级须穿刺甲并处于狂暴，才能用附赠对5尺内目标打一记1d4加力量。用攻击动作成功擒抱另有固定3穿刺。开狂暴当回合的附赠已经占用。",
+      "2": "6级狂暴中鲁莽攻击可反复取得体质调整值的临时生命，重复取得只补新值。10级附赠疾走帮人追上目标，当轮也会让出刺甲攻击。",
+      "3": "14级穿甲、狂暴且未失能时，5尺内近击命中者受固定3穿刺。对手攻击次数比单次伤害更影响回报，远射和豁免能力均会绕过。",
+      "4": "高阶仍靠刺甲补一击、用临时生命承担鲁莽的代价。敌人若拉开，附赠追击能恢复接敌，却没有远距保护同伴的手段。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/5",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/32",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/33",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/34",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/35",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/36",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/37"
+    ],
+    "question": "如果放宽旧版的矮人设定限制，是否仍要求专用刺甲？后者直接决定激活条件，前者关系到角色身份。"
+  },
+  {
+    "identity": "Barbarian/Path of the Beast/TCE",
+    "overview": "野兽道途每次狂暴才在爪、牙、尾之间作决定。爪补攻击，牙照顾半血生存，尾借反应防护，三种价值不能叠在同一次变形里。",
+    "tiers": {
+      "1": "3级选爪可在自己回合的攻击动作中多打一爪。选牙则要低于半血并实际命中才回血。近战压力过大时，尾巴能把反应留给防御。",
+      "2": "6级天然武器视作魔法，另在短休或长休后选攀爬、游泳或强化跳跃。10级狂暴中以天然武器命中可逼感知豁免，选择心灵附伤或让目标反应攻击另一人。",
+      "3": "14级发动狂暴时可带30尺内自愿同伴参加狩猎，自己按人数拿临时生命，同伴可用反应兑现额外伤害。远处分队和已经交出反应的盟友不能同时提供整套收益。",
+      "4": "面对首领与随从，天然武器命中后逼出的敌方反击可换一个目标。只有首领时应改取直接伤害。换成防护性的尾也意味着放弃爪的额外一击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/13",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/38",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/39",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/40",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/41",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/42"
+    ],
+    "question": "队伍在长休后需要横渡还是攀墙？把探索适应和每次狂暴的武器形态分开选择，能避免误以为变形会重置两份配置。"
+  },
+  {
+    "identity": "Barbarian/Path of the Belly Brewer/ObojimaTallGrass",
+    "overview": "腹酿者把自己的身体当成药锅。战斗、实用和奇趣调合随每次狂暴择一，真正能随手启用的药水则在升级时预选。",
+    "tiers": {
+      "1": "3级战斗调合可用附赠伸长手臂，当前回合增加5尺触及，首次命中加1d6。实用调合则能吞下可入口物件并花生命骰治疗自己。",
+      "2": "6级锁定一种自己本会饮用的普通药水，每长休一次附赠发动。10级长休另选一种状态，对抗该状态的豁免有优势，得先判断今天的威胁。",
+      "3": "14级再学一普通、一非普通药水，扩充原有选单。药水的实际文本和已选配方决定用途，不能遇到新障碍时临时翻完整物品表。",
+      "4": "长任务里可把调合留给追击或救急，短战则可能没有空闲附赠伸手。能否兑现非普通药水，要看这瓶是否平时就值得占掉珍贵的已知选择。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclass/6",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/0",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/1",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/2",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/3",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/4",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/1"
+    ],
+    "question": "是否采用原文许可的设定内药水清单？不同药水目录会直接决定同一个快捷酿造栏能解决哪些问题。"
+  },
+  {
+    "identity": "Barbarian/Path of the Berserker/XPHB",
+    "overview": "狂战士在已经准备鲁莽攻击时，取得一笔很容易兑现的首次命中伤害。代价仍是把自己暴露给敌方攻击，而不是额外准备一套连招。",
+    "tiers": {
+      "1": "3级狂暴中使用鲁莽攻击后，自己回合首次力量攻击命中追加等于狂暴加值枚d6。多次攻击只提高交付机会，不能让每击都拿这笔附伤。",
+      "2": "6级狂暴免疫魅惑与恐惧，开启时能结束已有状态。10级受5尺内生物造成伤害，可用反应对它作一次近战攻击。反击是另一回合的出手，狂怒附伤仍限自己回合。",
+      "3": "14级附赠对30尺内所选生物施压，感知失败恐惧，回合末可重试。每日首次之外可再花狂暴次数，值得在敌群仍能被恐惧影响时开。",
+      "4": "狂暴加值增长会提高狂怒骰组，武器次数增加有助稳住首次命中。对手用范围能力或拉开距离时，武器主轴依在，额外反击的出场却会锐减。T4同书全资源近距持续的目标生命占比为23.02%，无子职野蛮人是19.39%。这是整条路线的差，不能再把反击作为额外常数叠一次。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/18",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/84",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/85",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/86",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/87",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/88",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "若队伍不能替鲁莽攻击者分担来袭，是否仍该每轮买狂怒？首击的额外骰与敌方攻击优势理应同时进入判断。"
+  },
+  {
+    "identity": "Barbarian/Path of the Carrion Raven/GrimHollowPlayerPack",
+    "overview": "腐鸦把狂暴与萨迦战技接到同一次开战上。它在狂暴中获得的是维持战技专注的特许，法术专注仍遵守野蛮人的通常限制。",
+    "tiers": {
+      "1": "3级开狂暴所用附赠里可立即作一次武器攻击，另知三项战技、依点池施展。实际人物只会其中几项，召唤、移动和压制的收益须按当日选择拆开。",
+      "2": "6级能仪式与动物交谈并扩展训练，10级入狂暴时还能迫使10尺内可见的所选敌人作感知豁免，失败才恐惧。入场距离决定这次免费控制能罩住谁。",
+      "3": "14级武器攻击的某枚伤害骰掷满时，才可花一点战技点再掷一颗同类骰，每击至多一次。把最后一点用于增伤会挤掉已知的其他萨迦战技。",
+      "4": "高级有更多战技可选，开战时的额外武器击仍然可靠。需维持专注的萨迦效果会互相排斥。几种强路线都合法，也不能在一张战场上全开。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclass/5",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/0",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/3",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/4",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/7",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/8",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/25",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/26",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/28",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/30",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/31",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/33",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/34",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/35",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/37",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/38",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player Pack.json#/optionalfeature/41",
+      "strength/reviews/authored/20-maturity-000-019.json#/2"
+    ],
+    "question": "是否区分战技与法术的专注标签？这个例外只服务萨迦，标错会把角色变成能在狂暴中维持任意法术。"
+  },
+  {
+    "identity": "Barbarian/Path of the Demonshard/FoEQuickstone",
+    "overview": "恶魔碎片让敌人的伤害倒流回去。10级以后，波及点在野蛮人身边，敌人站在哪里和同伴站在哪里必须分别看。",
+    "tiers": {
+      "1": "3级狂暴受可见的60尺内生物所伤时每回合可反1d4。附近盟友受伤的反偿另用本人的反应。火焰或黯蚀可择一，远处的盟友不会触发。",
+      "2": "6级受心灵伤害或遭规定魅惑、恐惧豁免时，有反应就必须用它免费开狂暴。10级惩罚扩散到自己10尺内其他生物，友军挤在身边也会受伤。",
+      "3": "14级可对受惩罚的一人再付反应逼恐惧，受波及生物数量能降低其豁免结果。已用反应替队友反伤时，可用的后续反应并不会自动刷新。",
+      "4": "近身敌群能让反偿有效率，密集己方阵形则加重友伤。敌人伤害来源不可见或刻意分散时，应当回到普通贴身截击。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclass/4",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/3"
+    ],
+    "question": "是否有意保留10级对友军的波及？若能任意排除盟友，原本需要把碎片携带者独立放到哪条战线的决定会消失。"
+  },
+  {
+    "identity": "Barbarian/Path of the Depths/LoRDToB",
+    "overview": "深渊道途把目标拉向自己，又能在水遁中换边攻击。自游、自呼吸与自传送各有用途，不能把其中任何一项当作整队运输。",
+    "tiers": {
+      "1": "3级取得泳速与水下呼吸，狂暴期间可用附赠让15尺内一名可见生物作力量豁免，失败拉近至多10尺。海岸和狭路给这次位移最多意义。",
+      "2": "6级水遁是一个动作，传送至30尺内可见空位，并在前后打一击。不能再接完整额外攻击。10级深海显化按长休选择，真知与战斗肢体要提前取舍。",
+      "3": "14级水遁落点周围10尺的所有生物作力量豁免，失败受3d6力场并倒地，成功半伤。选择落在友军旁会改变这次范围打击是否值得。",
+      "4": "面对隔断、墙头和人群，移动加一击给出可靠的重新接敌路线。原地追求单体伤害时，放弃完整攻击动作的成本依然存在。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclass/0",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/0",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/1",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/2",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/3",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/4",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/5",
+      "strength/reviews/authored/06-barbarians-bards.json#/1"
+    ],
+    "question": "水遁无人可打时是否仍值得用？把落点的安全、视野与那一次可选攻击分别写清，能看见它的探索价值。"
+  },
+  {
+    "identity": "Barbarian/Path of the Elements/WoW",
+    "overview": "元素道途让野蛮人自己铺出冷、火、电的后续伤害窗口。队友在窗口内先打出所需类型，也能兑现这次铺垫。",
+    "tiers": {
+      "1": "3级开狂暴就可同时选一种30尺内的元素攻击。后续改选或再用占附赠。冰怒须命中，熔岩和闪电则看目标敏捷豁免，三种后续附伤各等不同属性。",
+      "2": "6级可用狂暴次数施展昼明、水上行走或风墙，适合解决照明、通过水面与路径封锁。10级狂暴获得冷、火、电抗性，能替前排承受对应区域伤害。",
+      "3": "14级元素过载让冰怒即使打空也减轻目标下一次伤害，熔岩可引燃目标和近邻。此时一次附赠能替自己或队友同时安排攻防。",
+      "4": "高级附伤取决于敌人是否还活着、队友能否接上元素，以及本轮是否还要用附赠。拆成单人站桩和队友轮转两种条件才能解释它的上限。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/22",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/74",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/75",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/76",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/77",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/78",
+      "strength/reviews/authored/06-barbarians-bards.json#/2"
+    ],
+    "question": "谁先消耗目标身上的下一次火、电或冷伤增益？在示例中交代队友先动的情况，可避免多人重复领取。"
+  },
+  {
+    "identity": "Barbarian/Path of the Experiment/CrookedMoon24",
+    "overview": "实验道途根据战场更换血清。它的优势来自预先挑在同一形态里能共存的效果，以及遭到突袭时能否在伤害生效前启动。",
+    "tiers": {
+      "1": "3级开狂暴选一份血清，途中花附赠更换。凶暴血清可无视困难地形并让近击兼用横扫，附近没有第二目标时这项横扫没有收益。炼金工具另可制治疗药水。",
+      "2": "6级血清再搭一种复合剂，选盲视就能处理近处不可见目标。10级受伤或面临指定状态可用反应先开狂暴，并解除包括触发项在内的对应状态。",
+      "3": "14级血清一次可取两项，狂暴中遭5尺内近击造成伤害还会反酸，每个生物每回合一次。必须近身承伤的回报与主动横扫分别检查。",
+      "4": "两种血清搭一份复合剂提供了临场适应，仍有附赠更换与反应先开的机会成本。想停在敌群中央打反伤，也要能承受敌方多人的第一轮。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclass/20",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/97",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/98",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/99",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/100",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/101",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/102",
+      "strength/reviews/authored/20-maturity-000-019.json#/4"
+    ],
+    "question": "是否把哪些效果来自血清、哪些来自复合剂分别列在人物卡上？高阶两份血清并未增加复合剂槽数。"
+  },
+  {
+    "identity": "Barbarian/Path of the Fractured/GrimHollowPG24",
+    "overview": "裂相者有两套互相排斥的身体状态。平静时能帮人、抗心灵。狂暴时擅长徒手、移位并承受大多数伤害。主动控血的收益须和失去另一套抗性一起算。",
+    "tiers": {
+      "1": "3级狂暴改变外貌，仅未见过这个变身过程的人难以认出本人。徒手可用1d8和力场伤害，并可推离或逼体质豁免倒地。平静时获得一项技能及工具或语言。",
+      "2": "6级平静时抗心灵，狂暴时抗除力场、心灵外的伤害。10级平静时能附赠撤离或协助，狂暴时徒手19–20重击，二者随当前状态切换。",
+      "3": "14级每日一次被打至零而未即死可保1生命、获半生命上限的临时生命，同时强制切换狂暴状态。救回一命后的抗性和下一轮打法都可能随之改变。",
+      "4": "面对连续不同属性的敌人，应保留换相后的安全出口。一次救命能提供很厚的缓冲，却不能保证自己会以想要的形态开始下一回合。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/23",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/30",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/34",
+      "strength/reviews/authored/20-maturity-000-019.json#/5"
+    ],
+    "question": "是否在保命特性旁附上两种切换结果？这影响的不只是临时生命，还包括抗性、重击与附赠协助。"
+  },
+  {
+    "identity": "Barbarian/Path of the Giant/BGG",
+    "overview": "巨人道途把力量武器真正带到远距，还能把触及内的人送往别处。舞台是否容得下增大的身体、落点是否有支撑，决定其优势是伤害还是营救。",
+    "tiers": {
+      "1": "3级狂暴可变大型并增加5尺触及，空间不足会妨碍增大。力量投掷的对应伤害规则按当版本职支付一次。巨人语和一个小戏法另有战外用途。",
+      "2": "6级选一件手持武器灌入元素，命中添1d6，获得投掷和回手。10级狂暴时附赠可投中型以下生物到30尺内可见空位，自愿盟友可直接接受，敌人可作力量豁免。",
+      "3": "14级体型可至超大型、触及增10尺、元素附伤升2d6，能移动的目标扩至大型。先把友军送到高台或把敌人移离掩体，常胜过再争一项自己的附赠攻击。",
+      "4": "广阔战场允许用同一把强化武器在手中与空中轮换，低顶狭道则限制体型优势。搬运仍为一个目标、限狂暴中的附赠动作。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/17",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/0",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/1",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/2",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/3",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/4",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/5"
+    ],
+    "question": "投掷盟友前是否先明确落点与支撑面？救援和让目标坠落共用一个规则接口，后果完全不同。"
+  },
+  {
+    "identity": "Barbarian/Path of the Glacier/24GriffonsSaddlebag1",
+    "overview": "冰川道途擅长把猎物留在眼前，再用储备的生命骰顶住下一轮。它最扎实的收益来自无甲、防护、减速三项同时满足。",
+    "tiers": {
+      "1": "3级无甲提高AC，狂暴中每个自己回合一次力量攻击命中可添1d6冷伤并减速10尺。面对冷免的对手，要求确实受到冷伤的减速也受影响。",
+      "2": "6级无甲开狂暴得到临时生命，后续附赠可再花生命骰补充。9级冻伤升2d6，10级的冬眠则要求连续休息，不能按战场动作直接取回储备。",
+      "3": "14级可用魔法动作践踏15尺内所选目标，敏捷失败倒地并受钝伤。16级单体冻伤升3d6，原地打一人时通常还要与整项攻击动作比较。",
+      "4": "高阶可继续把生命骰转为战中缓冲，有限储备仍要与正常休息治疗分配。队伍若能利用倒地追击，践踏的价值会大于它本人的范围伤害。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclass/8",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/6"
+    ],
+    "question": "何时值得花一枚生命骰补临时生命？在现有临时生命尚未耗尽时反复启动，并不能累加出厚盾。"
+  },
+  {
+    "identity": "Barbarian/Path of the Infernal/GriffonsSaddlebag2",
+    "overview": "炼狱道途用火爪把擒抱、威吓与受击反应串在一起。敌人能否受火伤、能否被抓住，会一起决定正面表现。",
+    "tiers": {
+      "1": "3级狂暴令一手或该手持武器燃火，自己回合首次以这把武器命中添1d6火焰。平时可学深渊语或炼狱语，与邪魔威吓、游说可加力量。",
+      "2": "6级得火焰抗性，狂暴中成功擒抱和被擒者的回合结束都可触发火爪伤害。10级可花两枚生命骰和动作施侦测思想，这项调查会减少可用治疗储备。",
+      "3": "14级狂暴中受60尺内可见生物所伤，可用反应复制三环炼狱叱喝，每次狂暴两次。留反应报复远敌就会放弃同轮的借机攻击。",
+      "4": "能抓住的猎物会反复吃火，抗火猎物则削弱擒抱和叱喝两条路径。10级以后威吓的力量加值适用面扩大，算战外威慑时仍须有可交涉对象。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclass/6",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/7"
+    ],
+    "question": "是否用例子说明侦测思想花掉的两枚生命骰？这项交易的代价常在下一段休整才显现。"
+  },
+  {
+    "identity": "Barbarian/Path of the Juggernaut/TalDoreiCampaignSettingReborn",
+    "overview": "无畏巨兽通过推走敌人决定谁能接战。它特别适合有近战同伴、可破坏工事或通道狭窄的任务。单独站桩时少了受益人。",
+    "tiers": {
+      "1": "3级狂暴近击可沿选择方向推5尺，超大型以上有力量豁免。自己不能被推着沿地面移动或被击倒。守门和冲开阵线可以用同一个命中完成。",
+      "2": "6级近战武器对构装添1d8、对物体建筑双倍。10级推距增至10尺，推到盟友5尺内可使其反应近击，自己另可用反应追跳并试图击倒。",
+      "3": "14级狂暴时速度无法被降低，并免疫恐惧、麻痹、倒地、震慑。特性明确许可在所列失控状态中以附赠开狂暴。这保证了被控时仍有脱困窗口。",
+      "4": "若友军已交反应，推人仍能移出掩护或让出通道，却没有额外队友伤害。拆城门的双倍伤害保留下来，可在没有可推动敌人的任务中独立交付。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclass/6",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/7",
+      "strength/reviews/authored/20-maturity-000-019.json#/8"
+    ],
+    "question": "一次推移后，谁的反应会被用掉？追跳和盟友追击各自付费，保留这个区别有助于衡量组队收益。"
+  },
+  {
+    "identity": "Barbarian/Path of the Lightning Vessel/SGEHPP",
+    "overview": "雷电载体能随狂暴一起跳入前线，再用锁链限制退路。起跳时选择落点与真正打中目标后的定身，分别服务开战和留敌。",
+    "tiers": {
+      "1": "3级抗闪电，已有该抗性者还能进一步减伤。电锁先用附赠缠武器、再要当回合命中。被缚者尝试移动超过规定距离时还可用运动检定挣脱。",
+      "2": "6级开启狂暴可一并跃向30尺内可见地面，落点附近生物作敏捷豁免。10级体质加到敏捷检定，狂暴期间每个自己回合还能免费使用一次电步。",
+      "3": "14级体质调整值加入载体伤害，电锁改在移动5尺时检查，失败还失去反应。冲击范围也扩大。可先封住反应，再让队友脱离。",
+      "4": "高阶在平地依旧能用电步调整，但跃击要有合法落点，电锁要先命中，站得分散的敌军也不会同时进入冲击范围。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclass/5",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/0",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/1",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/2",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/3",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/4",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/5",
+      "strength/reviews/authored/06-barbarians-bards.json#/3"
+    ],
+    "question": "跃击落点周围是否有同伴？先把受影响范围画出来，再决定用这次免费入场还是绕到侧翼。"
+  },
+  {
+    "identity": "Barbarian/Path of the Muscle Wizard/ValdaPlayerPack",
+    "overview": "肌肉法师的法术名描述的是武技。它强在用力量命中同时推人或封借机攻击，和真正施法者组队时也无须为这些拳招维持专注。",
+    "tiers": {
+      "1": "3级自己回合一次力量攻击命中可选一种“戏法”，例如推开大型以下目标，或封住本回合借机攻击。被质疑时可反应免费狂暴，限至下回合末且不可延长。",
+      "2": "6级各道“法术”在狂暴中使用，各自长休一次。所谓燃烧之手要对触及内生物实际作徒手攻击。10级才在狂暴时对法术和其他魔法效应豁免有优势。",
+      "3": "14级每次狂暴一次，可在攻击动作里替一击用优势打一拳，命中造成6d6加力量钝伤并击倒至多超大型目标。相较独占整个动作，余下攻击正好能追击。",
+      "4": "当主要危险要求豁免而不是AC时，抗魔的防守价值抬高。敌人超出触及或免疫倒地时，拳招的控制部分会落空。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclass/4",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/5",
+      "strength/reviews/authored/20-maturity-000-019.json#/9"
+    ],
+    "question": "保留引号内的法术名时，是否要在范例中点出哪些步骤需要攻击检定？它影响反制、成分与豁免等一整套互动。"
+  },
+  {
+    "identity": "Barbarian/Path of the Primal Spirit/GrimHollowPG24",
+    "overview": "原初之灵把一个持续随行的兽形伙伴放进队伍。守卫或突击、陆海空环境侧重都要实际选择，主人和伙伴也不能共享一份免费攻击。",
+    "tiers": {
+      "1": "3级伴兽能自行移动、用反应、通常闪避。另付附赠指挥，或牺牲攻击动作里一击让它出手。主人狂暴才让它抗物理伤害。",
+      "2": "6级动物友善与动物交谈可各自短休免费施放一次。10级可用动作进入伙伴或受自己动物友善影响的附近野兽，侦察时要安排本体的安全。",
+      "3": "14级附赠可切换伴兽形态，生命变为新形态的生命上限。短休一次，额外恢复要花狂暴。让濒危的守卫重新具备战力和临时改用飞行，都消耗这次机会。",
+      "4": "长线推进时，同一伙伴能承担侦察、挡路和打击，但只能在一个地点，也要能活到下一场。死亡不超过一小时时复活还要动作和一用狂暴。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/24",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/39",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/40",
+      "strength/reviews/authored/20-maturity-000-019.json#/10"
+    ],
+    "question": "改变形态既回血又改变移动方式，是否需要在遭遇前声明伙伴初始形态？这样才看得出这次变换真正换回了什么。"
+  },
+  {
+    "identity": "Barbarian/Path of the Spell Scorned/CthulhuTorchlight",
+    "overview": "蔑法者既能守着队友抵抗施法，也能追进半位面亲自看住敌人。两种职责不能同时覆盖原战场，关键是决定谁要留在队伍身边。",
+    "tiers": {
+      "1": "3级狂暴给予30尺内自己和盟友对法术豁免的加值。力量攻击每回合一次能加重打击，会施法、被召唤或有传奇动作的目标回报更高。研究超自然现象还可改用感知生存。",
+      "2": "6级能在狂暴中免位、免成分反制并在同一反应内移动和攻击，短休一次。10级可用反应替能听见呼喊的受伤者减伤，守护与打断会争同一个窗口。",
+      "3": "14级开狂暴或狂暴中的附赠可放逐至多三人，并有明确的狂暴专注许可。选择追过去会让对手在半位面保有行动，原场同伴随之失去身边的前排。",
+      "4": "面对一名必须隔离的强敌，隔开它本身就可能赢下任务。若首要目标是保护近旁盟友的豁免，留守又更有价值。每日放逐次数依力量，不应按每回合免费。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclass/8",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/6",
+      "strength/reviews/authored/20-maturity-000-019.json#/11"
+    ],
+    "question": "追进半位面之前，是否有办法向全队说明原场会失去什么？追逐与留守的取舍比单看放逐数量更能说明职责。"
+  },
+  {
+    "identity": "Barbarian/Path of the Spiritual Guardian/WoW",
+    "overview": "灵魂守护者可以在每次命中后决定让灵体干什么。战况允许时保同伴、堵退路，比把所有命中一律算作元素附伤更有意义。",
+    "tiers": {
+      "1": "3级狂暴中武器或徒手命中可择一，让目标对特定他人攻击劣势，叠用缓速专精，或添1d4冷、火、电伤害。本次选保护就要让出本次附伤。",
+      "2": "6级狂暴中30尺内另一名可见生物受伤，可反应减去等于狂暴加值枚d6。10级另能短休一次问卜或锐耳术／鹰眼术，适合先侦察再决定守谁。",
+      "3": "14级在攻击动作内用近战武器掷出18–20，可用同一武器多打一击，到下个自己回合开始前只触发一次。额外命中也重新提供保护或缓速的选择。",
+      "4": "大型敌人的一记重击更适合留反应减伤，多敌轮流逼近则可把武器命中分给不同威胁。敌人改用豁免效果时应重新判断引开敌意的价值。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/23",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/79",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/80",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/81",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/82",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/83",
+      "strength/reviews/authored/06-barbarians-bards.json#/4"
+    ],
+    "question": "当两名守护者同时在场，干扰特性明文排除谁？说明同型野蛮人的例外能防止把互保误算成敌人对所有目标都劣势。"
+  },
+  {
+    "identity": "Barbarian/Path of the Storm Herald/XGE",
+    "overview": "XGE版风暴先驱先在升级时选环境，再在战斗中反复启动10尺灵光。选冻原的支援者和选荒漠的近身清群者，应当当作不同的成长路线。",
+    "tiers": {
+      "1": "3级狂暴启动灵光，之后用附赠再次激发。荒漠烧到其他生物，海洋选一名可见目标过敏捷豁免，冻原则给所选生物临时生命。",
+      "2": "6级环境赋本人相应抗性与探索能力，10级才可让灵光内所选生物共享抗性。忘了同伴是否站在10尺内，会高估拥挤战线以外的保护。",
+      "3": "14级各自强化既选环境。荒漠与海洋可留反应报复或击倒，冻原则在激发灵光时尝试冻结移动。一张角色卡无法在这场临时换到另一套。",
+      "4": "海洋电伤增长、冻原临时生命增长各有目标条件，荒漠则必须计友伤。较大的队伍分散开来后，高阶抗性也只覆盖仍在灵光里的人。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/9",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/54",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/55",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/56",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/57",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/58",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/59",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/60",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/61",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/62",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/63",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/64",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/65",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/66",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/67"
+    ],
+    "question": "是否继续把三种环境锁到升级？它使战役情报直接影响构筑选择，也解释了三项灵光为何不能简单相加。"
+  },
+  {
+    "identity": "Barbarian/Path of the Storm Herald/XUA2025SubclassesUpdate",
+    "overview": "2025年UA版把三种风暴改成每次开狂暴时选择。冻原削弱敌人下一次伤害，荒漠又有一次让友军自动通过豁免的选择，和旧版的角色分工不同。",
+    "tiers": {
+      "1": "3级开狂暴即激发，之后可附赠再用。荒漠令灵光内生物作敏捷豁免，只可指定一名可见者自动成功。冻原则让一名目标力量失败后削减下次伤害。",
+      "2": "6级平时保留的是上一次狂暴所选环境的抗性与移动等收益，10级灵光再把该抗性分给近处所选者。战前需要渡水时，最后选过什么确实重要。",
+      "3": "14级海洋即使首个目标豁免成功也可跳到距它30尺内第二个目标。荒漠燃烧与冻原冷伤、减速则各要求实际豁免失败。",
+      "4": "高阶可按这场敌人的站位换风暴，不能在同一次狂暴中来回切。面对紧邻双目标时海洋有明确回报，身边多名友军时荒漠仍难豁免所有人。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclass/3",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/16",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/17",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/18",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/19",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/20",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/21",
+      "strength/reviews/authored/20-maturity-000-019.json#/12"
+    ],
+    "question": "是否把「上一次开狂暴」的场外环境标在人物卡上？这是这份UA在旅行阶段区别于XGE版的重要信息。"
+  },
+  {
+    "identity": "Barbarian/Path of the Titan/NorthlandsWorldbook",
+    "overview": "泰坦道途把可占据的空间直接写进攻击骰。地面能容纳巨体时，它能踩过小型敌人并强化武器。狭道则连进入该形态都成问题。",
+    "tiers": {
+      "1": "3级开狂暴且能长到大型时，武器或徒手的本体伤害多一颗骰，还提升负重。大剑由2d6变3d6，效果按武器实际骰型计算。",
+      "2": "6级经过比自己小的敌人占据的空间，可逼力量豁免，失败倒地并失去反应。10级的凶蛮打击能把推动距离翻倍，或把原本减速改为速度归零。",
+      "3": "14级空间容许时可变超大型，触及增5尺、本体伤害加两颗骰。位置不足则只能变大型或维持原体型。高级输出与控制都受场地尺寸约束。",
+      "4": "无需推人时仍有巨体武器收益。需要护送同伴穿过敌群时，移动中击倒并剥夺反应能省下大家的行动。两者都要求可通行的真实路径。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclass/3",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/4",
+      "strength/reviews/authored/06-barbarians-bards.json#/5"
+    ],
+    "question": "战斗地图的门和走廊是否容许巨大化？开打前约定占地，比击中以后才争论能否加骰更公平。"
+  },
+  {
+    "identity": "Barbarian/Path of the Wild Heart/XPHB",
+    "overview": "兽心的两份选择有不同的时间点。开狂暴可依据眼前敌人调换熊、鹰、狼，攀爬或游泳等长期适应则在长休结束时决定。",
+    "tiers": {
+      "1": "3级熊提供广泛抗性，例外为力场、黯蚀、心灵和光耀。鹰让疾走、撤离并入开狂暴的附赠。狼可为贴近自己的敌人提供友方攻击优势。动物交流另按仪式用。",
+      "2": "6级长休选黑暗视觉、攀速或泳速，10级与自然沟通可作仪式。队伍若提前知道洞穴或河流，能把选择对上任务。行军途中不会自动换成所需形态。",
+      "3": "14级开狂暴时可从三项中选一，包括无甲飞行、保护近处同伴，或近击令大型及以下目标倒地。飞到目标身边与让地面队友取得优势，需要盟友或另一个能力提供另一项效果，不能在这次狂暴里自选两项。",
+      "4": "队伍已能稳定造优时，狼的边际收益会降低，熊或鹰仍可为本人保命、调位。把每次狂暴的选择分开记录，才能反映兽心的广度。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/19",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/89",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/90",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/91",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/92",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/93",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/94",
+      "strength/reviews/authored/20-maturity-000-019.json#/13"
+    ],
+    "question": "队里已经有别的稳定优势来源时，会不会改选鹰或熊？允许每次开狂暴作决定正是这份新版的主要收益。"
+  },
+  {
+    "identity": "Barbarian/Path of the World Tree/XPHB",
+    "overview": "世界树能把敌人拉回身边，也能把整队带到新的落点。前者管敌方回合的行动，后者管友军的位置，不能只用本人的移动速度概括。",
+    "tiers": {
+      "1": "3级开狂暴得等于等级的临时生命。自己的回合开始，可给10尺内另一人狂暴加值枚d6临时生命。受益人换位置或已有更厚临时生命时要重新选。",
+      "2": "6级可在30尺内可见生物回合开始时花反应拉到自己身边，力量失败后还可令其本回合速度归零。10级自己回合用重型或两用武器增加触及并叠推或倒地。",
+      "3": "14级开狂暴和以后附赠都可自传60尺。每次狂暴一次可扩至150尺，并带身旁10尺内至多六名自愿者。救出整队、跨过断桥或抢占平台都是独立于输出的回报。",
+      "4": "高阶仍需看见合法目的地，伙伴也须在出发时集合。敌方回合把人拉近的反应与自己回合的群体传送付款不同，可以连续使用。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/20",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/95",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/96",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/97",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/98",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/99",
+      "strength/reviews/authored/20-maturity-000-019.json#/14"
+    ],
+    "question": "是否在保护对象分散时仍能带齐全队？出发前10尺与落点附近空位的要求决定一次传送能救几人。"
+  },
+  {
+    "identity": "Barbarian/Path of the Wrathful Dead/GrimHollowPG24",
+    "overview": "怒亡道途每天选择一种亡魂情绪，狂暴则让身体像幽影一样穿过战线。队伍最难替代的权限来自救回死者，而它以可累积的力竭付款。",
+    "tiers": {
+      "1": "3级长休在仇恨、嫉妒、恐惧间择一，可补下次命中、妨碍挣脱擒抱或在浴血时附赠脱离。狂暴另给穿越生物空间的机动，终点仍须空出。",
+      "2": "10级濒死豁免有优势，累积四次失败才死。亦可免材料施疗伤、回生或死者复活，分别获得1、2、3级力竭。要在之后几场继续承担检定时，这笔代价尤其重。",
+      "3": "14级随当天情绪增加效果。仇恨给狂暴武器与徒手19–20重击，嫉妒可在敌人回合开始时用反应试擒抱。无法在知道是否重击后改选情绪。",
+      "4": "复活绕过材料不等于能无限重复。每日免费后要再花两次狂暴恢复机会，高阶队伍若能分担复活责任，野蛮人也就少背一次重度力竭。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/25",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/42",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/45",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/46",
+      "strength/reviews/authored/20-maturity-000-019.json#/15"
+    ],
+    "question": "救活同伴的力竭由谁在随后承担？把事后几天的恢复写进角色代价，才能和准备钻石的施法者作公平比较。"
+  },
+  {
+    "identity": "Barbarian/Path of the Zealot/XPHB",
+    "overview": "狂热者把一笔稳定首击附伤与几种救命手段分开支付。它既能维持自己的输出，也能在同伴最需要的一轮扩大整队的成功机会。",
+    "tiers": {
+      "1": "3级狂暴期间自己回合首次武器或徒手命中加1d6加半等级，任选黯蚀或光耀。四枚d12自疗池则需附赠，长休恢复。",
+      "2": "6级每次狂暴一次，失败的豁免可加狂暴伤害加值重掷。10级附赠能给60尺内至多十名其他生物一轮攻击和豁免优势，适合众人即将集火或迎来范围法术时开。",
+      "3": "14级每日一次在开狂暴时取得一分钟神性形态，飞行悬浮并多三种抗性。30尺内有人将降零时，须花反应和一次狂暴把其生命改为自己的职业等级。",
+      "4": "17级自疗池扩到七枚d12，神性救援与再次恢复战吼仍争狂暴次数。多场战斗里，留住一个同伴的完整回合常比花尽资源换首轮极限更重要。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-barbarian.json#/subclass/21",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/100",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/101",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/102",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/103",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/104",
+      "5etools-src/data/class/class-barbarian.json#/subclassFeature/105",
+      "strength/reviews/authored/20-maturity-000-019.json#/16"
+    ],
+    "question": "当同伴即将倒地时，是否值得花掉原拟用于下一战的狂暴？这正是高阶救援和持续作战之间的选择。"
+  },
+  {
+    "identity": "Barbarian/Shadow Gnawer/BookOfEbonTides",
+    "overview": "噬影徒可以穿越战线，在敌人回合开始时用烟雾扰乱其第一击。烟不识友好阵营，自己落在哪里会直接决定保护与妨碍的比例。",
+    "tiers": {
+      "1": "3级狂暴产生10尺烟圈，除本人以外的生物在其中开始回合，下一次攻击劣势。让射手队友站在圈外，才不至于同时压低己方首击。",
+      "2": "6级可用动作传送到60尺内可见空位，前后可打一记近击。10级在微光或黑暗的狂暴中，附赠可取一次治疗及后续逐回合恢复，短休或长休回用。",
+      "3": "14级敌人进入烟雾或在其中开回合还要过体质豁免，失败目盲到下回合开始。不靠视觉的生物免疫这层致盲，低级烟圈的触发另算。",
+      "4": "守门时可以让敌人经过烟区，空旷场地则要主动传送进入阵形。为换位置牺牲完整攻击动作会压低纯打击回报。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclass/7",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/4",
+      "strength/reviews/authored/20-maturity-000-019.json#/17"
+    ],
+    "question": "若同伴也在烟里开回合，是否清楚哪一击受劣势？设定盟友免疫会改变阵形选择，不能视为纯措辞调整。"
+  }
+]

@@ -1,5 +1,7 @@
 # Apothecary（GuideDrakkenheim）总评
 
+此页是早期书稿的历史评测。该来源未进入本次数值发布，其旧档位不参与现行排序。可查[本版收录清单与分数](../../docs/work-notes/overall-percentiles/清单/README.md)。
+
 ## 目录
 
 - [队伍定位摘要](#队伍定位摘要)
@@ -8,6 +10,10 @@
 - [分项评分](#分项评分)
 - [综合评分](#综合评分)
 - [分阶段子职排行榜](#分阶段子职排行榜)
+  - [Tier 1（1-4）](#tier-11-4)
+  - [Tier 2（5-10）](#tier-25-10)
+  - [Tier 3（11-16）](#tier-311-16)
+  - [Tier 4（17-20）](#tier-417-20)
 - [设计相关评分](#设计相关评分)
 - [校准说明](#校准说明)
 
@@ -67,47 +73,47 @@ Apothecary 是《Sebastian Crowe's Guide to Drakkenheim》的智力施法新基�
 
 ### Tier 1（1-4）
 
-| 阶段 | 评级 | 子职 | 具体理由 |
-|---|---|---|---|
-| T1 | A+ | Alienist（GuideDrakkenheim） | 低级主要是Apothecary强底盘、始终准备心灵/力场扩表、心理学训练、3级Psychic Points和隐蔽非伤害施法；资源池还小，飞行与豁免改写尚未上线。 |
-| T1 | A+ | Chemist（GuideDrakkenheim） | Apothecary强底盘加始终准备爆破/毒气扩表、`Fire Bolt`入口和3级`Precise Application`友伤管理，让低级AoE投放明显舒服；但资源槽仍少，主要强度还没脱离基础职业。 |
-| T1 | A+ | Exorcist（GuideDrakkenheim） | Apothecary强底盘叠加重甲、宗教、牧师戏法、驱魔扩表和3级`Exorcism`，低级防线与状态处理很扎实；但`Negation`、治疗极效和高阶公式尚未上线。 |
-| T1 | A+ | Mutagenist（GuideDrakkenheim） | Apothecary强底盘加3级附赠动作变形，获得大型体型、大肉拳、5倍等级临时生命、AC/速度/回血随槽位提升；但低级槽位少，且变形期间不能施法或专注。 |
-| T1 | A+ | Pathogenist（GuideDrakkenheim） | Apothecary强底盘加始终准备疾病/死灵扩表、`Infect`、`Pernicious Pathogens`和初始`Mutant Strain`，低级减益质量很高；但疾病多吃体质豁免、专注和有限短休槽，尚未形成稳定连锁。 |
-| T1 | A+ | Reanimator（GuideDrakkenheim） | Apothecary强底盘加复生/死灵扩表、两个额外戏法和3级`Corpsewrought Creature`，低级即有额外身体、占位、吸伤和附赠动作攻击；但伙伴命令吃附赠动作，且复活战斗内较慢。 |
+| 阶段 | 评级 | scale_version | 子职 | 具体理由 |
+|---|---|---|---|---|
+| T1 | A+ | overall-v1.0 | Alienist（GuideDrakkenheim） | 低级主要是Apothecary强底盘、始终准备心灵/力场扩表、心理学训练、3级Psychic Points和隐蔽非伤害施法；资源池还小，飞行与豁免改写尚未上线。 |
+| T1 | A+ | overall-v1.0 | Chemist（GuideDrakkenheim） | Apothecary强底盘加始终准备爆破/毒气扩表、`Fire Bolt`入口和3级`Precise Application`友伤管理，让低级AoE投放明显舒服；但资源槽仍少，主要强度还没脱离基础职业。 |
+| T1 | A+ | overall-v1.0 | Exorcist（GuideDrakkenheim） | Apothecary强底盘叠加重甲、宗教、牧师戏法、驱魔扩表和3级`Exorcism`，低级防线与状态处理很扎实；但`Negation`、治疗极效和高阶公式尚未上线。 |
+| T1 | A+ | overall-v1.0 | Mutagenist（GuideDrakkenheim） | Apothecary强底盘加3级附赠动作变形，获得大型体型、大肉拳、5倍等级临时生命、AC/速度/回血随槽位提升；但低级槽位少，且变形期间不能施法或专注。 |
+| T1 | A+ | overall-v1.0 | Pathogenist（GuideDrakkenheim） | Apothecary强底盘加始终准备疾病/死灵扩表、`Infect`、`Pernicious Pathogens`和初始`Mutant Strain`，低级减益质量很高；但疾病多吃体质豁免、专注和有限短休槽，尚未形成稳定连锁。 |
+| T1 | A+ | overall-v1.0 | Reanimator（GuideDrakkenheim） | Apothecary强底盘加复生/死灵扩表、两个额外戏法和3级`Corpsewrought Creature`，低级即有额外身体、占位、吸伤和附赠动作攻击；但伙伴命令吃附赠动作，且复活战斗内较慢。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 评级 | 子职 | 具体理由 |
-|---|---|---|---|
-| T2 | S | Alienist（GuideDrakkenheim） | 6级短休点数换悬停飞行，3级反应减伤和无姿势/语言非伤害施法继续有效，10级又取得敌方智/感/魅豁免成功重骰取低、己方精神豁免补正和附赠动作传送，已明显高于普通S-施法子职。 |
-| T2 | S | Chemist（GuideDrakkenheim） | `Fireball`、`Stinking Cloud`、`Ice Storm`、`Wall of Fire`等扩表配合友伤管理、双目标伤害戏法、1小时抗性和10级`Bottled Spells`，让Chemist同时提升伤害、位置、专注归属和队友行动分配。 |
-| T2 | S | Exorcist（GuideDrakkenheim） | `Counterspell`、`Spirit Guardians`、`Banishment`、恐慌免疫/防附身防诅咒和10级`Negation`共同把Exorcist推入强保护施法者线；限制是关键否决消耗法术位、反应和敌方魅力豁免失败。 |
-| T2 | S | Pathogenist（GuideDrakkenheim） | 免疫穿透、疾病死亡传播、9级高价值菌株和10级短休一次无专注`Infect`让Pathogenist能同时铺疾病与维持普通控制，进入强控制子职线；但仍依赖疾病先命中。 |
-| T2 | S- | Mutagenist（GuideDrakkenheim） | 额外攻击、魔法大肉拳、命中花槽追加力场伤害和10级双形态濒死保险让Mutagenist成为很硬的前排施法者变体；限制是近战路线持续消耗短休槽，并和Apothecary控制/治疗法术争资源。 |
-| T2 | S- | Reanimator（GuideDrakkenheim） | 6级护卫反击、魔法猛击、一次`Animate Dead`、智力检定保底10、短休`Speak with Dead`和10级大型擒抱伙伴，让Reanimator同时有战斗实体与调查宽度；但控制仍要命中/擒抱成立。 |
+| 阶段 | 评级 | scale_version | 子职 | 具体理由 |
+|---|---|---|---|---|
+| T2 | S | overall-v1.0 | Alienist（GuideDrakkenheim） | 6级短休点数换悬停飞行，3级反应减伤和无姿势/语言非伤害施法继续有效，10级又取得敌方智/感/魅豁免成功重骰取低、己方精神豁免补正和附赠动作传送，已明显高于普通S-施法子职。 |
+| T2 | S | overall-v1.0 | Chemist（GuideDrakkenheim） | `Fireball`、`Stinking Cloud`、`Ice Storm`、`Wall of Fire`等扩表配合友伤管理、双目标伤害戏法、1小时抗性和10级`Bottled Spells`，让Chemist同时提升伤害、位置、专注归属和队友行动分配。 |
+| T2 | S | overall-v1.0 | Exorcist（GuideDrakkenheim） | `Counterspell`、`Spirit Guardians`、`Banishment`、恐慌免疫/防附身防诅咒和10级`Negation`共同把Exorcist推入强保护施法者线；限制是关键否决消耗法术位、反应和敌方魅力豁免失败。 |
+| T2 | S | overall-v1.0 | Pathogenist（GuideDrakkenheim） | 免疫穿透、疾病死亡传播、9级高价值菌株和10级短休一次无专注`Infect`让Pathogenist能同时铺疾病与维持普通控制，进入强控制子职线；但仍依赖疾病先命中。 |
+| T2 | S- | overall-v1.0 | Mutagenist（GuideDrakkenheim） | 额外攻击、魔法大肉拳、命中花槽追加力场伤害和10级双形态濒死保险让Mutagenist成为很硬的前排施法者变体；限制是近战路线持续消耗短休槽，并和Apothecary控制/治疗法术争资源。 |
+| T2 | S- | overall-v1.0 | Reanimator（GuideDrakkenheim） | 6级护卫反击、魔法猛击、一次`Animate Dead`、智力检定保底10、短休`Speak with Dead`和10级大型擒抱伙伴，让Reanimator同时有战斗实体与调查宽度；但控制仍要命中/擒抱成立。 |
 
 ### Tier 3（11-16）
 
-| 阶段 | 评级 | 子职 | 具体理由 |
-|---|---|---|---|
-| T3 | S+ | Alienist（GuideDrakkenheim） | `Prescribed Effects`叠加6-8环`Greater Formula`、短休5环槽和14级点数回收，让Alienist能持续提高关键控制命中率；30尺、可见、智/感/魅限定、点数和传奇抗力是限制，但仍足以进入S+。 |
-| T3 | S+ | Exorcist（GuideDrakkenheim） | 6-8环`Greater Formula`、短休5环槽、`Negation`动作否决和14级治疗极效+临时生命叠加，能同时处理队伍防线、救急治疗、反制与高阶解题；触发边界和槽位代价阻止它进入EX。 |
-| T3 | S+ | Pathogenist（GuideDrakkenheim） | 14级`Immunocompromised`让感染目标对你的Apothecary法术豁免劣势，再叠加6-8环`Greater Formula`、短休5环槽和15级失能/易伤菌株，形成高阶控制引擎；体质入口和传奇抗力阻止它进入EX。 |
-| T3 | S | Chemist（GuideDrakkenheim） | 6-8环`Greater Formula`、14级伤害类型转换和`Bottled Spells`继续保持高阶价值，尤其能把强DC扩表法术交给队友动作/位置释放；限制是缺少Alienist式豁免成功重骰，遇到传奇抗力或免疫仍要靠普通高阶法术解题。 |
-| T3 | S | Mutagenist（GuideDrakkenheim） | 高阶公式与14级基因组显著抬高上限，尤其小脑基因组能在变形中维持专注且不因受伤断专注；但18级前仍不能在变形中正常施法，队伍级控制可靠性低于Alienist/Exorcist。 |
-| T3 | S | Reanimator（GuideDrakkenheim） | 6-8环`Greater Formula`、短休5环槽与14级伙伴双击叠加，伙伴可更稳定触发擒抱并承担前线；强度进入S，但缺少Alienist/Pathogenist级豁免可靠性和Exorcist级动作否决。 |
+| 阶段 | 评级 | scale_version | 子职 | 具体理由 |
+|---|---|---|---|---|
+| T3 | S+ | overall-v1.0 | Alienist（GuideDrakkenheim） | `Prescribed Effects`叠加6-8环`Greater Formula`、短休5环槽和14级点数回收，让Alienist能持续提高关键控制命中率；30尺、可见、智/感/魅限定、点数和传奇抗力是限制，但仍足以进入S+。 |
+| T3 | S+ | overall-v1.0 | Exorcist（GuideDrakkenheim） | 6-8环`Greater Formula`、短休5环槽、`Negation`动作否决和14级治疗极效+临时生命叠加，能同时处理队伍防线、救急治疗、反制与高阶解题；触发边界和槽位代价阻止它进入EX。 |
+| T3 | S+ | overall-v1.0 | Pathogenist（GuideDrakkenheim） | 14级`Immunocompromised`让感染目标对你的Apothecary法术豁免劣势，再叠加6-8环`Greater Formula`、短休5环槽和15级失能/易伤菌株，形成高阶控制引擎；体质入口和传奇抗力阻止它进入EX。 |
+| T3 | S | overall-v1.0 | Chemist（GuideDrakkenheim） | 6-8环`Greater Formula`、14级伤害类型转换和`Bottled Spells`继续保持高阶价值，尤其能把强DC扩表法术交给队友动作/位置释放；限制是缺少Alienist式豁免成功重骰，遇到传奇抗力或免疫仍要靠普通高阶法术解题。 |
+| T3 | S | overall-v1.0 | Mutagenist（GuideDrakkenheim） | 高阶公式与14级基因组显著抬高上限，尤其小脑基因组能在变形中维持专注且不因受伤断专注；但18级前仍不能在变形中正常施法，队伍级控制可靠性低于Alienist/Exorcist。 |
+| T3 | S | overall-v1.0 | Reanimator（GuideDrakkenheim） | 6-8环`Greater Formula`、短休5环槽与14级伙伴双击叠加，伙伴可更稳定触发擒抱并承担前线；强度进入S，但缺少Alienist/Pathogenist级豁免可靠性和Exorcist级动作否决。 |
 
 ### Tier 4（17-20）
 
-| 阶段 | 评级 | 子职 | 具体理由 |
-|---|---|---|---|
-| T4 | S+ | Alienist（GuideDrakkenheim） | 9环公式、额外高阶公式、18级心灵抗性与魅惑/恐慌免疫、点数按法术环级回收，使它在终局保持高可靠控制/防御/续航；缺少`Wish`、法术书生态和无条件全局结果改写，因此不进EX。 |
-| T4 | S+ | Exorcist（GuideDrakkenheim） | 9环公式、额外高阶公式、`Mass Heal`/`True Resurrection`等终局资源与持续`Negation`防线并存，18级再强化驱魔伤害和净化临时生命；仍受反应、可见、盟友目标、魅力豁免和传奇抗力约束。 |
-| T4 | S+ | Mutagenist（GuideDrakkenheim） | `The New Flesh`让变形时可施法、失败豁免可花槽改为成功、附赠动作花槽大量回血，再叠加9环公式和Apothecary宽表，终局耐久与自保进入S+；仍以自身形态和槽位资源为核心，不是EX级全局规则所有权。 |
-| T4 | S+ | Pathogenist（GuideDrakkenheim） | 9环公式、额外高阶公式与18级`Rapid Evolution`双菌株叠加，使感染目标可同时承受失能、禁疗、易伤、去抗性或禁反应等压力；仍受疾病成立、免疫目标优势、解病检定和条件免疫约束。 |
-| T4 | S | Chemist（GuideDrakkenheim） | 9环公式、额外高阶公式和18级`Chemical Cataclysm`把合格伤害法术视为7环槽，终局爆破效率很高；但顶级遭遇更看重控制可靠性、反制和规则所有权，缺少`Wish`与无条件失败制造，所以保持S而非S+。 |
-| T4 | S | Reanimator（GuideDrakkenheim） | 9环公式、额外高阶公式与18级巨型10尺触及伙伴让站位、擒抱和伤害继续增长；终局仍主要是战术身体和Apothecary底盘，不是S+级规则改写或全队防线。 |
+| 阶段 | 评级 | scale_version | 子职 | 具体理由 |
+|---|---|---|---|---|
+| T4 | S+ | overall-v1.0 | Alienist（GuideDrakkenheim） | 9环公式、额外高阶公式、18级心灵抗性与魅惑/恐慌免疫、点数按法术环级回收，使它在终局保持高可靠控制/防御/续航；缺少`Wish`、法术书生态和无条件全局结果改写，因此不进EX。 |
+| T4 | S+ | overall-v1.0 | Exorcist（GuideDrakkenheim） | 9环公式、额外高阶公式、`Mass Heal`/`True Resurrection`等终局资源与持续`Negation`防线并存，18级再强化驱魔伤害和净化临时生命；仍受反应、可见、盟友目标、魅力豁免和传奇抗力约束。 |
+| T4 | S+ | overall-v1.0 | Mutagenist（GuideDrakkenheim） | `The New Flesh`让变形时可施法、失败豁免可花槽改为成功、附赠动作花槽大量回血，再叠加9环公式和Apothecary宽表，终局耐久与自保进入S+；仍以自身形态和槽位资源为核心，不是EX级全局规则所有权。 |
+| T4 | S+ | overall-v1.0 | Pathogenist（GuideDrakkenheim） | 9环公式、额外高阶公式与18级`Rapid Evolution`双菌株叠加，使感染目标可同时承受失能、禁疗、易伤、去抗性或禁反应等压力；仍受疾病成立、免疫目标优势、解病检定和条件免疫约束。 |
+| T4 | S | overall-v1.0 | Chemist（GuideDrakkenheim） | 9环公式、额外高阶公式和18级`Chemical Cataclysm`把合格伤害法术视为7环槽，终局爆破效率很高；但顶级遭遇更看重控制可靠性、反制和规则所有权，缺少`Wish`与无条件失败制造，所以保持S而非S+。 |
+| T4 | S | overall-v1.0 | Reanimator（GuideDrakkenheim） | 9环公式、额外高阶公式与18级巨型10尺触及伙伴让站位、擒抱和伤害继续增长；终局仍主要是战术身体和Apothecary底盘，不是S+级规则改写或全队防线。 |
 
 ## 设计相关评分
 

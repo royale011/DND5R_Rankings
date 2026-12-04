@@ -1,0 +1,60 @@
+{
+  "changed": {
+    "off": {
+      "day": 199,
+      "day_success": 106,
+      "field": 29
+    },
+    "on": {
+      "day": 200,
+      "day_success": 103,
+      "field": 28
+    }
+  },
+  "complete": true,
+  "controls_and_sources": "heliana control, printed six-level careers, paired field/day rerun, 2*512 independent draws",
+  "files": {
+    "L06.json.gz": "bd6b617114cec1e20c38d7ffb7a01f852e5b1ff5c20ab49da57d2d2ab4bde4b3",
+    "L07.json.gz": "d95da87f0a4ed43cf0e06c170e84a2a04e3bec0523f5f3a360880b53f2645304",
+    "L08.json.gz": "9140cb218d46be1280c77f933d63406f1fba0393a3e16e5aaa82a5ae82b450c6",
+    "L09.json.gz": "0071e5717b4a4a071ea7543dbcb988fcf51adb626f60ae993c255766d68120ed",
+    "L10.json.gz": "e4665d5404cb28957ec68e0fe635ee7ed577fee5061a905f68200daeba860f14",
+    "L11.json.gz": "18e0d35f5f52419d2981be6a9e12cefa157e5c03a56f04927f8be28822217538",
+    "L12.json.gz": "6b55d3c4ed3c9882a30322da0a074a2dc42c8fae1eed70c1f79c62c971312dbc",
+    "L13.json.gz": "e7e25e994537e8d582e9fa1738107f663f1fc4a5cfe753bad48aa9d75dc62ec2",
+    "L14.json.gz": "706f2908b51f9538eae2b47ef361626e759591e3ffcbb407d6412392568ed2f0",
+    "L15.json.gz": "45d589e126316c816ff5a80a02a8248cf45c69eaf42a0b639c6b8f06a0581345",
+    "L16.json.gz": "21d43b56ecf0cfdf0a1d4fdbbe9b6aca3fa991d049540a2f1930a7683c594d61",
+    "L17.json.gz": "28bbf404e8a808f6b4c4022b07733a2f00fc3174c0b2eafce8272d3593aebed3",
+    "L18.json.gz": "13c27b6205e88dcc5c029def425b5835c6443d27401362a6caf650dd11268ce9",
+    "L19.json.gz": "8b71955d07b3a2afa936f75d8fa6e19771c180494f45a53cba06f51c6e086359",
+    "L20.json.gz": "171b8fa53dcac697ee90db50b78889723b339776d3de910672318d1af5a6c9eb"
+  },
+  "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+  "levels": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "paid_controls": "The independent Python cards test specialization at its acquisition level with culinary_spells; the shared spell selection and all independent routes are unchanged. Only repeated SCC normalization at JS actor entry is changed.",
+  "parent": "v2.41.4-strength-b79e12fca8d74aa8",
+  "parent_functions": "57bd0bf3bfd3ce66a9a579a1a764f50afac35a2a0ea48f91c9c022aa2962144e",
+  "program": {
+    "cuisine_entry.mjs": "f275a14fe4f140dcbbb3ec68b2ea0ed59694b9da2dc55d8e72312daf8f01c657",
+    "cuisine_trial.py": "e755c170724d88fc11d3a88dd498310fe49236c58fc1057651cb3641ec685af7",
+    "heliana.py": "507c66e912afb2d2da20f6ef294626ab5b8817f7de028ed0787d2415c2670af0",
+    "replay.py": "9c17d70344edef222ef77efafe0e0b93fe05e1dd339bccbf335ddc804d28406d"
+  }
+}

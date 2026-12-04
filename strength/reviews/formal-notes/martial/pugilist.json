@@ -1,0 +1,158 @@
+[
+  {
+    "identity": "Pugilist/Dog and Hound/Pugilist2024",
+    "overview": "猎犬让拳斗士能在两个位置施压。值得花指令的时刻，是犬咬能绊住猎物，或犬的站位足以把主人最重的一拳变成优势。",
+    "tiers": {
+      "1": "3级猎犬能自行移动和使用反应，平时自行闪避。让它撕咬要用附赠动作或换掉攻击动作中的一击。一二连拳也可分给犬，攻击次数需要在两者之间分配。",
+      "2": "6级让贴在目标5尺内的犬花自己的反应，为主人的一次攻击造优，命中另加3d4。重拳把收益集中在这一击，本职近距爆发由此拉开。",
+      "3": "11级敌人以攻击伤到犬，主人才可用自己的反应移动半速并近击。犬的协攻和主人的护犬能分别发生，前提是主人也能赶到攻击者身边。",
+      "4": "17级犬挨打至浴血或浴血时再受伤，主人可用反应给它临时生命并在一分钟内免费指挥撕咬。长休一次，额外开启花3锐气。两场战斗要分别检查犬的存续。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/0",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/0",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/1",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/2",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/3",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/4",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/5"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "犬的独立移动、自己的反应与主人的指令从入门便分得清。后续依次奖励合围、护犬和解放附赠动作。高阶仍要满足犬挨打、双方在场的条件。"
+      }
+    },
+    "question": "是否保留犬浴血才可解链的时点？若改为主动开启，犬可以在完全安全时免费咬击，原本护犬与让犬冒险的取舍会消失。"
+  },
+  {
+    "identity": "Pugilist/Hand of Dread/Pugilist2024",
+    "overview": "怪肢最可靠的收益是挽回徒手落空。会施放几道体质法术让它有接敌、潜入的选择，取舍落实在实际学到的法术和契约恩赐上。",
+    "tiers": {
+      "1": "3级在自己采取攻击动作时即能变形一分钟，短休恢复。每回合首个徒手失手可重掷，徒手命中时伤害骰可掷两次择一。打满骰的那一击已经用尽择优空间。",
+      "2": "6级在契约恩赐中选择一种。随意易容可以反复改换身份，选迷踪步则能短休一次越过近处障碍。两条路线服务不同任务。",
+      "3": "11级怪肢巨化能延长到10尺触及，受近击后反打更容易够到。额外恢复巨化要接受力竭，下一场追击仍得付这笔代价。",
+      "4": "17级挖心要花魔法动作、6锐气和每日机会，对手敏捷成功仍受50穿刺，失败受100。周围敌人的恐惧还要求这一招确实收掉目标。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/1",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/6",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/7",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/8",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/9",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/10",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/11"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "怪肢的启动、徒手补救、触及与反应围绕同一次接敌成长。终局挖心独占主动作且另开日用池，选手必须在巨化连击和处决之间作决定。"
+      }
+    },
+    "question": "挖心的死亡与群体恐惧是否值得共用一道击杀门槛？面对高生命首领时，两项回报会集中到最后一次行动。"
+  },
+  {
+    "identity": "Pugilist/Piss and Vinegar/Pugilist2024",
+    "overview": "这名拳手隔着街道就能挑衅。评价既要记敌人把火力转向自己的代价，也要记队友趁敌人露出破绽所得的攻击机会。",
+    "tiers": {
+      "1": "3级附赠动作可挑衅60尺内能看见或听见自己的敌人。感知失败同时承受心灵伤害、攻击拳手以外目标时劣势。力量加到威吓检定，谈判时也有用。",
+      "2": "6级踩脚与下阴攻击接在造成伤害后，撒沙另用附赠动作。每回合限一种、每种短休一次。给全队造优和把速度降为零分别适合围攻与截逃。",
+      "3": "11级一次附赠能挑衅30尺内至多等于职业等级的目标，每名分别过感知。短休恢复，或花3锐气补次数。近处多敌才值得占掉当轮附赠连拳。",
+      "4": "17级偷袭拳在命中后把整击伤害骰掷三份。若此前已为重拳预付锐气，可在同一命中取得三倍满骰。击脑则使目标豁免劣势，适合替队友开法术窗口。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/2",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/12",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/13",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/14",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/15",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/16",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/17"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "挑衅先给出远距职责，脏招随后提供可取舍的停步、造优和剥夺防护。每种技巧单独短休恢复，收尾强化已有命中选择，也增加了回合内的次数记录。"
+      }
+    },
+    "question": "踩脚、下阴、撒沙各自短休一次是否仍易追踪？改成共池后，反复选取最有利的一招会压缩另外两招的出场。"
+  },
+  {
+    "identity": "Pugilist/Squared Circle/Pugilist2024",
+    "overview": "擂台手的强项是让一个能抓住的对手留在不该停留的位置。擒抱的持续时间与剩余自由手，往往比一次摔倒造成多少伤害更重要。",
+    "tiers": {
+      "1": "3级徒手命中并放弃专精效果时能兼取擒抱和推撞。在自己回合开始仍抓着的每一个目标才吃拳斗骰加力量，第一次摸到敌人尚未兑现这笔伤害。",
+      "2": "6级擒住人便有来自其他敌人的掩护。未被擒者对自己攻击失手后，还能付反应和1锐气让它重掷攻击打向肉盾。",
+      "3": "11级擒抱、推撞时视作大一号。拖走自身大小以下的目标不额外耗移动。把敌人带离祭坛、门口或脆弱队友，比留在原地多压一轮更能体现该段成长。",
+      "4": "17级在猎物回合结束仍擒住它，才可用反应逼体质豁免使其失能。收至零生命还要求浴血且先前已受本特性失能，敌人和同伴之间有完整的解围机会。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/3",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/18",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/19",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/20",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/21",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/22",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/23"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "擒住、压制、拖行和收服连续使用同一个战场状态，三级的技术到终局仍有用途。最后一招需要跨目标回合维持数个条件，完成度高而适用猎物有限。"
+      }
+    },
+    "question": "收服要求同一目标连续两次留在擒抱中。是否应把解围的时机直接写进示例，让玩家能预见为什么一次通过体质豁免会打断铺垫？"
+  },
+  {
+    "identity": "Pugilist/Street Saint/Pugilist2024",
+    "overview": "街角圣徒把能扛伤的拳手变成能把队友扶回来的前排。圣疗池同时支撑救援和收尾，队伍要决定何时值得把治疗点数打出去。",
+    "tiers": {
+      "1": "3级圣疗用附赠动作触碰目标，长休池为职业等级三倍。短休引导可开一分钟徒手光耀附伤，或给自己死灵抗性和豁免加骰，两者共用一次。",
+      "2": "6级发动浴血不屈时可补满圣疗池，每长休一次。先救人、之后真实跌入浴血再回收资源，能改变两场间的治疗余量。",
+      "3": "11级发动深掘潜力可令10尺内盟友获得钝、穿、挥砍抗性，十分钟、每日一次。本人失能会关停灵光，队伍拉开也会失去保护。",
+      "4": "17级每个自己回合一次，徒手或拳斗士武器命中可花最多职业等级的圣疗点作光耀平伤，对邪魔与不死翻倍。重击不翻这笔平值，耗掉的点数也不能再救人。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/4",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/24",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/25",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/26",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/27",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/28",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/29"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "S-",
+        "reason": "圣疗与浴血回充、深掘与同伴抗性都接上了本职已会发动的能力。终局把同一治疗池开放给收尾。近身队形与一次性回充让支援路线有清楚边界。"
+      }
+    },
+    "question": "是否保留神圣双手与圣疗共池？这迫使玩家在眼前处决与下一名倒地盟友之间估价，也让额外恢复整池特别关键。"
+  },
+  {
+    "identity": "Pugilist/Sweet Science/Pugilist2024",
+    "overview": "甜蜜科学适合靠连续徒手和反击赢交换。它的防反取决于能否把一次近击实伤减至零，控制收益又取决于队友是否愿意暂缓补刀。",
+    "tiers": {
+      "1": "3级徒手19–20可重击。挨近战攻击后用反应和1锐气减伤，减至零才有同反应回击。面对大额单击时要把收益先算在减伤上。",
+      "2": "6级可放弃重击手随击的擒抱或推撞，改为自己对该目标后续攻击造优至下回合开始。先手命中较早、同轮还留有连拳时最划算。",
+      "3": "11级交叉反击成功把伤害清零会退回1锐气。连续碰上小额攻击可节省长线消耗，一回合仍只有自己的那一个反应。",
+      "4": "17级命中后可花反应和1锐气升为重击，短休一次。重击还可逼体质失败而昏迷，后续伤害会唤醒。全队先处理别处或准备一记重击，价值各不相同。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclass/5",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/30",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/31",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/32",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/33",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/34",
+      "5etools-homebrew/class/Benjamin Huffman; The Pugilist - 2024.json#/subclassFeature/35"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "先有可检验的减伤门槛，再用命中造优、成功退款和主动制造重击推进原有拳法。昏迷与接续伤害的冲突要求同伴配合，终局依然保有清晰的出拳选择。"
+      }
+    },
+    "question": "昏迷目标受到任意伤害会苏醒。是否给队伍一个留手示例，说明什么时候停拳比继续追打更值得？"
+  }
+]

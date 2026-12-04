@@ -1,0 +1,274 @@
+[
+  {
+    "identity": "Druid/Circle of Blood/GrimHollowPG24",
+    "overview": "血月形态用荒野变形换来十分钟的速度、临时生命与进攻机会；高阶还能把附近真实发生的倒地事件变为队友的缓冲。",
+    "tiers": {
+      "1": "3级附赠开形态，取得三倍德鲁伊等级的临时生命。先开血月或先施放关键法术，比单算一次命中附伤更影响前两回合。",
+      "2": "6级看见60尺内生物降到零生命才可用反应取回一枚已花生命骰，并给一名队友临时生命。没有倒地事件便没有这份循环。",
+      "3": "10级血月获得三种物理抗性、附伤提高，14级才能把一次血赐扩大到多人。需要敌人先倒下，而且本人仍须保有反应。",
+      "4": "在长日里回收生命骰能让后续短休更值。敌人少、队伍分散或无人消耗过生命骰时，群体爆发式补给会显著收窄。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/80",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/85",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否把回血、取回生命骰和取得临时生命列为三个不同结果，避免把血赐当作能救起倒地者的治疗？"
+  },
+  {
+    "identity": "Druid/Circle of Dragons/GriffonsSaddlebag2",
+    "overview": "巨龙之姿按本书的专用数据成长，以一次荒野变形换大量临时生命。龙形能多打几击，不能因此把本轮普通法术动作也一并保留。",
+    "tiers": {
+      "1": "3级以附赠进入龙形，防护的核心是等同自己最大生命的临时生命。初期面对武器攻击能扛住一轮，临时生命不能叠加或复活倒地者。",
+      "2": "6级强化护甲、攻击和龙爪组合；10级起才可在形态内施展法术位不高于三环且无材料需求的德鲁伊法术。",
+      "3": "14级龙形能飞、体型与咬击触及成长，多个攻击适合持续给压力。需要四环以上的新法术时，仍要处理施法与保持形态间的条件。",
+      "4": "在已先放好专注法术的战斗里，耐久龙形继续有用。要执行高环战役任务时，龙形的吐息与爪击不能代替那道具体法术。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/19",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/24",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "给一个先施法再变龙、另一个在龙形内想用高环法术的例子，能否让玩家区分施法与维持既有专注？"
+  },
+  {
+    "identity": "Druid/Circle of Dreams/XGE",
+    "overview": "梦境德鲁伊能把附赠治疗送到远处，再用独立位移把人带离险境。其营地与梦行能力还要求队伍真的完成休息。",
+    "tiers": {
+      "1": "3级夏之王庭的芬馥按自己的治疗骰池支出，可在附赠中恢复一名可见生物并给临时生命，主动作仍可用来施法。",
+      "2": "6级月光阴影的炉心改善休息地点内的隐蔽与警戒。没有扎营或队员已离开区域时，不能照搬这层收益。",
+      "3": "10级隐匿通途可用附赠移走自己，送走另一人则要用动作。14级完成短休后再用托梦、探知或特殊传送法阵改变下一段行程。",
+      "4": "短休后的回返目的地受特性所定地点限制。预先选择宿营处的队伍能把它用作撤退路线，不能临时把它改成任意城市传送。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/35",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/39",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "隐匿通途的两种行动成本，是否应在角色卡上直接写成「本人附赠、他人动作」？"
+  },
+  {
+    "identity": "Druid/Circle of Entropy/GrimHollowPG24",
+    "overview": "熵灭结社能用荒野变形进入武器形态，面对浴血目标尤其擅长收割。休息时选择的灾变天赋与形态本身是两套条件。",
+    "tiers": {
+      "1": "3级附赠开启毁灭化身，获得额外攻击并对浴血目标占优。尚未浴血的敌人不能直接按优势命中估值。",
+      "2": "6级变换武器与徒手伤害类型，并改善力量、敏捷豁免。10级震地以主动作扩大体型、作用周边，与当轮攻击竞争。",
+      "3": "14级毁灭形态的攻击数继续增长，部分先前每长休的手段改为短休周转。重击扩大须先以指定的毁灭惩击影响目标。",
+      "4": "大型战场、建筑与持久目标给震地和武器三个用途。若需要的是新一轮高环控制，形态多击的回合就不能计入同一轮。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/86",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/91",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "休息时选定的灾变天赋能否附上标记，让临场估算不把数个互斥模式的最优效果同时采用？"
+  },
+  {
+    "identity": "Druid/Circle of Fenris/NorthlandsWorldbook",
+    "overview": "芬里斯结社将荒野变形分给两件非常不同的事：用主动作披狼形外衣，或保留次数以反应保护受攻击的同伴。",
+    "tiers": {
+      "1": "3级狼之披风消耗一次变形，用主动作启动十分钟。第一轮没有预部署时，咬击的回报要从后续接敌算起。",
+      "2": "6级狼首咬击对物体和结构造成双倍伤害并忽略其伤害阈值，夜视与速度也增长。破门毁障确有用途，对普通敌人不能套用拆建筑条文。",
+      "3": "10级30尺内有盟友被攻击时，可以反应加一次荒野变形使攻击者受力场伤害并倒地，无需命中或豁免；14级这段伤害增至6d8。",
+      "4": "每天一次，开披风时还可召芬里斯幼裔并无需动作指挥。部署的持续受披风、存活和位面位置限制，不能全天当作常驻队友。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "在需要拆障、守同伴和开形态的同一天，是否应给一个真实的荒野变形分配例？"
+  },
+  {
+    "identity": "Druid/Circle of Flowers/FGoFD24",
+    "overview": "花卉结社有两份长期选择：可变的指定花龙形体，以及人物选定花种对应的常备法术和终点。不同花种的能力不能任意拼在一张卡上。",
+    "tiers": {
+      "1": "3级加入的花龙形态按自己的名单开放，可以豁免普通荒野变形的相应CR与移动限制；其他龙没有因此加入。",
+      "2": "6级可每日免槽对自己施展树肤术。8级新增花龙有各自数据，适合用其实际飞行、体型或生物动作核对任务。",
+      "3": "10级花圈要求短休、地面和15尺内受益者，14级完全绽放按原选花种取得对应效果。换兽形不等于换掉花种。",
+      "4": "有合适栖息生态与短休时，花圈与花龙可分别服务补给和探索；若敌方免疫所选花种的伤害，原来的高环自然法术仍负责解题。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "把终点按花种逐列展示，是否能避免读者把一支花种的免疫和另一支的法术都算给同一人？"
+  },
+  {
+    "identity": "Druid/Circle of Mutation/GrimHollowPG24",
+    "overview": "变异结社以真实法术位向兽形购入变异点。每次增配挤占后续施法预算，不能把所有突变的最佳用法同时装进一次形态。",
+    "tiers": {
+      "1": "3级进入兽形时，或形态中另用附赠，才可耗位取得等于环级的变异点。离开形态或再得新点会结束原余额。",
+      "2": "6级付二环以上获得变异点时只回一个比原位低、且不高于五环的已用法术位。它改善消耗结构，不会原价循环。",
+      "3": "10级每次购买额外加入感知调整值的点数，14级顶级掠食者每回合一次为兽形命中补2d10力场伤害。选何种形体决定能否稳定命中。",
+      "4": "场景要求攀爬、承压或伤害时可把点买在不同方向；高环位若留给战役法术，其可购的变异也随之减少。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/92",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/97",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把「尚未花完的旧点何时消失」置于角色卡显眼位置，让重新投位前能看见真实损失？"
+  },
+  {
+    "identity": "Druid/Circle of Preservation/XUA2025ApocalypticSubclasses",
+    "overview": "保全结社的核心是一块可以逐轮移动的地面保护区。谁在自己的回合结束时仍留在其中，比名义上的最大受益人数重要。",
+    "tiers": {
+      "1": "3级附赠花荒野变形，在120尺内可见地面设十五尺立方。受益者回合结束可得临时生命或解除指定恐慌、中毒，移动区域另需附赠。",
+      "2": "6级区内盟友体质豁免加感知调整值，维持专注尤其受益。10级才能按感知次数免槽、免成分施展次等或高等复原，短时阵地保护与清除长期状态是两种岗位。",
+      "3": "持续移动的队形要每轮付附赠才能跟上。守住固定机关的阵地更容易重复获得保护，并把本人主动作留给其他控制法术。",
+      "4": "高阶区域扩大至三十尺立方，能用反应减半区内可见者实际所受的一击。若四人分线，范围和一轮一个反应仍限制覆盖。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/6",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "保护区移动时与敌人相交、友方在回合末留在其中，是两套触发。是否应分别给一个带格子的例子？"
+  },
+  {
+    "identity": "Druid/Circle of Shadows/BookOfEbonTides",
+    "overview": "暗影结社能把荒野变形换成烟影外壳，另有一只真正要命中才能施加干扰的幽影。两项部署不是同一份生命池。",
+    "tiers": {
+      "1": "3级附赠进入影灵形态，仍保留本人的属性与施法处境；暗处的潜入收益要看侦察者用什么感官。",
+      "2": "6级可从30尺内一名可见生物的影子叫出幽影。它被清除、落空或无法接敌时，对下一次攻击或豁免的干预便没有发生。",
+      "3": "10级形态中取得悬浮飞行及抵抗非魔法武器物理伤害，14级可制造随本人移动并允许指定生物看穿的黑暗。",
+      "4": "事先选对能看穿黑暗的同伴，才能一边保存视线一边限制敌方。盲视等特殊感官或对方改用范围效果时，收益会收窄。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/24",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/29",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "黑暗落下时，能否让玩家先登记谁可以看穿，再决定队友能否继续以敌人为法术目标？"
+  },
+  {
+    "identity": "Druid/Circle of Spores/TCE",
+    "overview": "塔莎版以主动作激活共生实体，在临时生命尚存时提高孢子与近战伤害。它有稳定的缓冲，兑现额外伤害则要求近身。",
+    "tiers": {
+      "1": "3级一次荒野变形给四倍德鲁伊等级临时生命。孢子环要用反应并经体质豁免，不能把每个擦身而过的生物都算成受伤。",
+      "2": "6级合格尸体在十尺内倒下，才可花反应将它变成只有1 HP的僵尸。它能占位，却很难靠原有生命穿过范围伤害。",
+      "3": "10级扩散孢子改变作用位置，同时原来的反应孢子暂不能用；14级对多种状态免疫，且在未失能时能避免被重击。",
+      "4": "临时生命和免疫有助守住专注。若敌人远程牵制或对死灵伤害不敏感，主动作宁可留给本职场控。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/13",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/19",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把共生恢复、反应孢子与扩散孢子互相排斥的轮次放在同一张时间线上？"
+  },
+  {
+    "identity": "Druid/Circle of Spores/XUA2026UnderdarkOptions2",
+    "overview": "新版UA把共生实体改成附赠启动，并让自己制造的不死生物在死亡时成为爆发点。它与塔莎版的扩散地块是两套不同路线。",
+    "tiers": {
+      "1": "3级附赠花荒野变形取得四倍等级临时生命，十尺孢子环还带心灵感应。进入特殊状态后，主动作仍可用于法术。",
+      "2": "6级十尺内小型或中型野兽或类人生物死亡，才可反应复起为1 HP的不死者；已在共生状态时还可把自己的临时生命转给它。",
+      "3": "10级自己制造的不死生物死亡，周围十尺内自选生物才过体质豁免承受孢子爆发。14级真菌躯体进一步保护本人免受多种常见状态。",
+      "4": "预留不死者接敌与死亡的位置，比单算2d8范围伤害更重要。没有合格部署的场景里，高阶自然法术和本人防卫继续承担主要作用。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/14",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应强调爆发要求「自己制造」的不死者，让一场充满敌方亡灵的战斗也不会错误触发连锁？"
+  },
+  {
+    "identity": "Druid/Circle of Symbiosis/SGEHPP",
+    "overview": "孽合结社以无甲、无盾为前提唤醒藤骨巨兽。早期的嫁接只能选一项，6级后的戏法替击才让近战形态与施法动作更紧密。",
+    "tiers": {
+      "1": "3级附赠花荒野变形进入巨兽。背负力等嫁接收益取决于实际选择，不能同时取得所有动物特征。",
+      "2": "6级攻击两次且可用一个戏法替一击。10级常驻树肤效果和形态内大型体型逐渐改善承压、触及与占位。",
+      "3": "14级荆棘之心给形态内的武器精通额外选择。轻击等精通仍受实际持械与攻击动作条件约束，不能每一道戏法都增加一次命中。",
+      "4": "大体型与密集近战适合守住出口，狭窄空间或远距分线不容易把全部攻击打出去；此时仍可按德鲁伊高环准备换任务。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/6",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/12",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "无盾进入巨兽和使用武器精通分别要什么手位，是否应在同一套示例装备中交代？"
+  },
+  {
+    "identity": "Druid/Circle of Twilight (UA)/UADruid",
+    "overview": "暮光德鲁伊把一池长休骰附在实际造成伤害的法术上，与暮光牧师的逐轮群体临时生命完全不同。击杀、特别是不死者死亡才会带来额外恢复。",
+    "tiers": {
+      "1": "3级丰收镰刀可在合格法术的伤害中投入额外死灵骰，投入有每次上限，不能把整日的骰同时当作几场爆发。",
+      "2": "6级短休或长休后的死者交谈可跨语言理解死者，调查价值来自有尸体与可问问题。10级另有与死亡门槛有关的防护。",
+      "3": "14级亡者之径可进入以太，适合侦察、穿越和撤离。起点、目标所在位面与返回仍按以太化原文处理。",
+      "4": "长日里公共法术位与额外骰彼此独立，但击杀回报需要真的由这次法术造成死亡。没有合格尸体时，情报路线也不能自动成功。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Druid.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Druid.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Druid.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否宜在死灵骰的击杀例中区分「造成大量伤害」与「这次法术实际杀死一个生物」？"
+  },
+  {
+    "identity": "Druid/Circle of Wicker/CrookedMoon24",
+    "overview": "柳条结社可以把区域支援放在一个有位置的偶像上，还能在中段造出针对一名敌人的灵魂人偶。持偶者、位置与可破坏性决定收益。",
+    "tiers": {
+      "1": "3级附赠花变形在30尺内空位造偶像，长休后的柳条符另有数量和持有人。站在一处的多个队友更容易利用同一光环。",
+      "2": "6级提高祭献的火伤与安抚治疗，仍要看偶像布置在哪里。10级灵魂人偶要以魔法动作再花一次变形，标记60尺内可见目标。",
+      "3": "人偶只有10 HP且弱火，维持最多一分钟；持偶者每回合首次伤害对目标可加2d10死灵。14级可在回合开始换偶像光环用途。",
+      "4": "需要保持防线又临时转火时，人偶的脆弱与变形预算都要算进来；提前设定可保住偶像的地点，才有持续收益。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/123",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/129",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否能用一场敌方摧毁人偶的例子判断，这项每回合额外伤害实际能维持几轮？"
+  },
+  {
+    "identity": "Druid/Circle of Wildfire/TCE",
+    "overview": "野火精魂是会受击、能独立站位的部署。它能反复带附近愿意的队友短距传送，既可救人，也能让团队退出危险区域。",
+    "tiers": {
+      "1": "3级用动作花荒野变形召唤，出现时十尺内生物受火焰威胁；其主动行动要用附赠指令，切勿把启动轮直接当完整攻击轮。",
+      "2": "6级精魂在场时能加强一次火伤或治疗，并可让符合射程的德鲁伊法术从精魂位置发出。精魂的视线并不等于施法者获得所有目标信息。",
+      "3": "10级在合格生物死去的格子留火，需有下一名生物进入才可用反应伤害或治疗。14级复燃可牺牲附近仍在场的精魂救起本人。",
+      "4": "火焰抗性会损害攻击而不会取消短距运人。反过来，在对方优先击杀精魂的遭遇里，所有依赖精魂存活的施法起点和救命路线一同消失。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/29",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/34",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否让角色卡同时显示精魂剩余生命与救命距离？这决定了该把它留在安全位置还是送到前线。"
+  },
+  {
+    "identity": "Druid/Circle of the Blighted/TalDoreiCampaignSettingReborn",
+    "overview": "枯败结社把伤害集中到一块受污染的地面或水域。敌人能走出区域，德鲁伊则要决定是否花反应在合格目标旁召出幼苗。",
+    "tiers": {
+      "1": "3级附赠在60尺内污染地面，敌人受困难地形影响；形变另有AC加值。造出区域并不等于敌人已在其中受到一次攻击。",
+      "2": "6级区域内的不死与构装以外生物受伤后，才能用反应在它附近召唤枯萎幼苗。10级区域扩大，合格召唤物得到抗性或死亡爆发等强化。",
+      "3": "14级提高区域附伤并增强本人的护甲和死灵抗性；留在污染区得到的益处会与追逐远敌发生冲突。",
+      "4": "敌群聚在通道时，地形、幼苗与持续法术可以串联；开放战场要分别给区域覆盖和部署存活估值。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/40",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "若队伍能推人回到枯败区，能否分别记录来源于地形的受限移动、与真正发生的附伤和幼苗反应？"
+  }
+]

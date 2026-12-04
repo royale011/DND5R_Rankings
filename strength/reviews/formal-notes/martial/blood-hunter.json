@@ -1,0 +1,299 @@
+[
+  {
+    "identity": "Blood Hunter/Order of the Ghostslayer/BH2022",
+    "overview": "灭灵圣约先解决血猎手遇见无血目标时能做什么。黎明刻印在不死战役里多一枚骰，额外一次血咒和跨越障碍的权限在其他冒险里依然成立。",
+    "tiers": {
+      "1": "3级血咒多一次，也可指定无血生物。黎明刻印提供光照、黯蚀抗性，对不死者命中再加一枚血术骰。三个回报各有自己的条件。",
+      "2": "7级以太行走在回合开始发动，可穿过生物和物体、接触以太位面。障碍视为困难地形，停在物体内或效果结束时被挤出都有代价。",
+      "3": "11级破裂烙印的伤害句写的是用已启刻印武器命中「一个生物」。额外血术骰并未再限烙印对象。封锁虚体穿行的下一句才专指被烙印者。15级驱魔血咒还可用附赠解除魅惑、恐惧或附身。",
+      "4": "18级被打至零而未即死时，可终止所有正开启的刻印留在1生命。它能保住眼前一回合，却会收走武器的刻印效果，继续输出需要重新开启。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/0",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/0",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/1",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/2",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/4",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/5",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/6",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/7",
+      "strength/reviews/authored/22-maturity-046-072.json#/0"
+    ],
+    "question": "破裂烙印的额外骰是否本应只限烙印目标？现有两句的对象范围不同，明确这一点会同时影响通用输出与反虚体定位。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Lycan/BH2022",
+    "overview": "兽化圣约用长达一小时的混合形态换近战稳定性，一旦受伤失控，最近的生物会首先挨打，站在队友身旁尤其危险。",
+    "tiers": {
+      "1": "3级附赠变形，短休一次。徒手可视作同一把武器上刻印，再以附赠多打一拳。首轮若还需变形或启印，这些附赠不能都用。听觉、嗅觉察觉在形态外也有效。",
+      "2": "7级速度、跳跃和混合形态徒手命中改善。兽皮对非魔法、非镀银武器攻击的物理伤害才有抗性，不能据此承担所有近距来袭。",
+      "3": "11级变形增至每次短休两次，半血以下且至少1生命时先再生，再检查嗜血。15级对嗜血豁免有优势，对自己的烙印目标攻击也有优势。",
+      "4": "18级可随时再次变形，犬牙式贴身战不再受短休次数卡住。狂嚎仍需主动作与血咒，敌人可作感知豁免。专注时嗜血自动失败的旧条件仍影响队形。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/1",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/10",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/7",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/8",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/9",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/11",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/12",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/13",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/14",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/10",
+      "strength/reviews/authored/22-maturity-046-072.json#/1"
+    ],
+    "question": "再生、半血门槛和嗜血的先后能否给一个具体回合？先恢复到半血以上和仍然低于半血，会给身边盟友完全不同的风险。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Mutant/BH2022",
+    "overview": "变异圣约的准备题是先决定喝哪一剂，再想清楚谁能替自己填补副作用。药剂只对调制者有用，不能把整个配方表算成队伍物资。",
+    "tiers": {
+      "1": "3级初知四方，每次短休或长休只调一剂。迅捷剂能同时抬高敏捷和上限，也会使感知豁免劣势。真正喝药需附赠，清除全部药效需动作。",
+      "2": "7级免疫毒素伤害与中毒，还可每日一次用附赠压制一剂的副作用一分钟。针对明确危险预先服药较强，未知任务仍受当次备药约束。",
+      "3": "11级公理烙印能终止被标记者身上的幻术和隐形，遇变形者再逼感知豁免，有机会还原并震慑。15级腐蚀血咒可先令中毒，强化伤害则随压咒及后续失败兑现。",
+      "4": "18级附赠可将一剂现有效果直接换成任一已知配方，次数依血术调整值长休恢复。它缩短临时改装的时间，仍要求身上先有一剂，换入时也接受新副作用。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/2",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/15",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/16",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/17",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/18",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/19",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/20",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/21",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/22",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/4",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/14",
+      "strength/reviews/authored/22-maturity-046-072.json#/2"
+    ],
+    "question": "是否愿意保留迅捷剂的感知豁免劣势？这笔负担会改变前排所需的外部保护，比单独上调敏捷更能区分构筑。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Archfey",
+    "overview": "至高妖精猎手的标记能让后续同伴看见猎物。第一下需要自己击中，开战前是否已经查明藏身处，常决定这项团队贡献能否成立。",
+    "tiers": {
+      "1": "3级开启刻印的武器实际造成伤害后，猎物发微光至自己下回合末，不能受益于掩护或隐形。完整实体障碍与无法瞄准的第一击仍要另外解决。",
+      "2": "7级朦胧术要花契约位，而且每日只可这样施放一次。想同时保留进攻时，也可用主动作施戏法再附赠武器一击，以后者尝试显形。",
+      "3": "11级只有自己的烙印目标对自己的魔契法术豁免劣势。15级每日一次的免位缓慢术补群体控制，目标群只有被烙印的那一名获得这层劣势。",
+      "4": "高阶仍可让妖精显形帮助队伍轮流追击。吞魂需要30尺内合格生物真实降至零并付反应，只有放大血咒才可每日一次回契约位。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/0"
+    ],
+    "question": "面对完全遮断的猎物，首次合法命中来自谁？提前说明显形的起点可防止把后续的取消掩护当成穿墙射击。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Celestial",
+    "overview": "天界契约给武器猎手一个远距扶人的选择。救援吃掉血咒和附赠动作，因此它在同一轮还能挥武器，却要放弃其他附赠连击。",
+    "tiers": {
+      "1": "3级在刻印开启时，可花一用血咒，以附赠治疗60尺内可见一人，治疗为一枚血术骰加血术调整值。远处同伴倒地时这比自身额外伤害更关键。",
+      "2": "7级次级复原术针对可解除的状态，需契约位且每日一次。若本轮用主动作施环术，秘法狂热所要求的主动作戏法并未发生。",
+      "3": "15级每日一次免位回生术，把阵亡后的挽救纳入队伍方案。死亡时限和被消耗的钻石照付。11级对敌方的烙印劣势不会加强这种救援。",
+      "4": "18级吞魂仍依赖合格生物倒下。反应给自己带来短暂全抗、可维持救援者存续，但不能把一次免位回生术或血咒治疗按每场刷新。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/1"
+    ],
+    "question": "当队友已倒地但自己本轮能追击时，是否保留救人的60尺射程？缩短它将迫使猎手多付移动，直接改变这个宗主的战术角色。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Fathomless",
+    "overview": "无底深渊契约靠减速追猎，水下呼吸只属于本人。敌人正在脱离、必须赶到的通道与水深，都比站桩互击更能体现它的优势。",
+    "tiers": {
+      "1": "3级可在水下呼吸，每回合第一次取用该效果时，已启刻印的武器造成伤害可令目标降速10尺，持续到自己下回合开始。它能拖慢逃敌，也能帮同伴拉开。",
+      "2": "7级每日一次可花契约位施造风术，适合封狭道或改变烟雾。法术需要专注。戏法后附赠攻击与开造风不是同一回合的双份动作。",
+      "3": "15级每日一次免位闪电束把猎手的攻击延伸为直线范围。11级烙印只让被标记者对自己的魔契法术豁免劣势，不会随直线传播给全队列。",
+      "4": "高阶面对分散敌人仍以逐个减速见长。吞魂给的短暂造优可提高随后刻印命中，前提是30尺内有符合类型的生物倒下。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/2"
+    ],
+    "question": "减速能否改变猎物在下回合到达的格子？若通道或距离没有任何意义，应该把这项增量留给追击场景。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Fiend",
+    "overview": "邪魔契约先改良火焰刻印的小骰，真正增加攻击形状的是后续两道法术。怕火和抗火的敌人会使同一选择出现明显落差。",
+    "tiers": {
+      "1": "3级只有烈焰刻印的额外伤害骰掷1或2时可重掷并择一。普通武器伤害骰、其他元素刻印均保留原值。",
+      "2": "7级每日一次花契约位放灼热射线，适合分射或集中。射线是法术攻击，不会附上要求刻印武器造成伤害的收益。",
+      "3": "15级一天一次免位火球补到远程范围。11级烙印能压低一个已烙印敌人对自己魔契法术的豁免，其他受波及者照常。",
+      "4": "高阶段短休后可再用常规契约位，宗主给的火球专次仍看长休。吞魂放大可回一枚已耗位，也须有合法倒地猎物、血咒、反应与自伤。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/3"
+    ],
+    "question": "火焰免疫场景中是否保留改用其他刻印的退路？退回普通武器循环和继续押灼热射线，承担的是不同风险。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Genie",
+    "overview": "巨灵宗主卖的是自己够得到敌人和地形的机会。飞行占附赠和血咒，若未预先启印，就要给这两个启动安排不同回合。",
+    "tiers": {
+      "1": "3级可用附赠和一用血咒取得30尺飞行，持续轮数为血术调整值、最低一轮。飞越沟壑或接近悬空目标时见效，不能据此把整队一起运走。",
+      "2": "7级幻影之力每日一次且耗契约位。要困住目标还需专注、豁免与可持续的幻象。单靠短程飞行并不会让幻象成为实物屏障。",
+      "3": "11级可用自身烙印压低目标对魔契法术的豁免。15级免位防护能量能替一个目标承受选定元素，但会占用本人的专注。",
+      "4": "18级吞魂后短期的全抗与防护能量有所重合，后者仍可交给盟友。飞行时要留意持续轮数和落脚点，隔轮不能照搬首轮的高位优势。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/4"
+    ],
+    "question": "把飞行留作入场还是撤离？保留有限轮数与血咒消耗，才能让这两个时点有不同意义。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Great Old One",
+    "overview": "旧日支配者把重击变成敌群短暂的恐惧，又让猎手能读出交涉对象的想法。战斗与侦讯各有入口，不需要把一次幸运重击当作必然开场。",
+    "tiers": {
+      "1": "3级发生重击时，目标及其10尺内自己选择的其他生物恐惧至自己下回合末。敌人聚拢与重击实际发生同样重要。",
+      "2": "7级侦测思想每日一次、要付契约位。这一份资源足以确认关键线索，却要与该次短休预算中的战斗法术竞争。",
+      "3": "15级免位加速术能强化本人或同伴，但需维持专注，结束要承受迟滞。11级的烙印豁免劣势对施给友军的加速没有加成。",
+      "4": "吞魂给短暂的攻击优势，有更多机会触发重击恐惧，但须先在30尺内看见合格生命被打倒这一局面成立。敌群散开或免疫恐惧时，情报与支援仍可独立使用。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/5"
+    ],
+    "question": "若把重击恐惧改成命中后付费发动，低阶的可靠性会怎样变化？现行触发保留了偶然性，也腾出了普通命中后的资源。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Hexblade",
+    "overview": "咒剑宗主围绕同一名受咒猎物积累优势。换目标时要重新估算血咒和命中机会，不能把一个熟练加值平摊给整轮全部攻击。",
+    "tiers": {
+      "1": "3级先成功用血咒指定目标，再在该咒有效时命中它，下一击才加熟练加值。诅咒期间未曾击中就不会兑现。",
+      "2": "7级名录中的烙印斩按同谱系使用闪耀斩。该项仍耗契约位且每日一次。以外显猎物帮后续友军接手时，付出的是这次斩击的附赠机会。",
+      "3": "15级免位闪现术提供不占专注的间歇离场。它能让猎手避开部分来袭，也可能使自己在敌方行动时无法作反应。",
+      "4": "高阶斩击、血咒及防守都倚赖真实的回合顺序。吞魂在30尺内合格目标倒下时要用反应，正处闪现彼侧时不能把它算入。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/6"
+    ],
+    "question": "血咒挂在一个即将倒下的目标时，会不会有机会先打出那一击？这比按已上咒目标的剩余攻击数重复计分更能体现咒剑。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Undead",
+    "overview": "这位猎手最有价值的防护是来得及用反应减半一次黯蚀伤害。宗主外貌给角色辨识度，具体能取出多少情报来自后来真正拿到的死者交谈。",
+    "tiers": {
+      "1": "3级受黯蚀伤害时可反应减半，已启刻印还会显出宗主的一部分外貌。面对其他伤害类型时，仍按原有血猎手防线承受。",
+      "2": "7级目盲术／耳聋术每日可用契约位施放一次，作用取决于敌人体质豁免与感官。无需专注的控制适合留出专注给其他选择。",
+      "3": "11级烙印使单个被标记者对本人的魔契法术豁免劣势。15级每日免位死者交谈使用尸体在生前所知资料，问不出它未曾知道的事。",
+      "4": "18级黯蚀减半与吞魂都要占本人的反应。后者须附近合格生物降至零。当眼前即将吃到大额黯蚀时，为未来触发留手是有代价的。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/7"
+    ],
+    "question": "是否希望外貌变化具有额外社交权限？若规则只描述相貌，旁观者的态度仍应留给实际人物关系与裁定。"
+  },
+  {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Undying",
+    "overview": "不朽宗主的续航建立在危险猎物真实倒下上。沉默与降咒能维持追捕，回血则随敌人数和本人是否完成终结一击起伏。",
+    "tiers": {
+      "1": "3级本人将有至少轻微威胁的敌对生物打至零，才回复一枚血术骰的生命。威胁程度由DM判断。打一个坚韧目标时，前几轮没有这份治疗。",
+      "2": "7级花契约位每日施展一次沉默术，能切断需要言语成分的施法。敌人可走出区域，所以堵住出口的同伴往往比额外一枪更重要。",
+      "3": "11级自己的烙印会压低目标对本人魔契法术的豁免，15级免位降咒术可借此压制单个关键敌人。实际施法环级仍决定持续与专注条件。",
+      "4": "18级吞魂在附近合格生物降至零时可花反应，回血却仍需自己的终结击。两者可在同一事件成立，须分别检查类型、距离和剩余血咒。"
+    },
+    "sources": [
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/23",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/24",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/26",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/27",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/28",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/29",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/30",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/31",
+      "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/optionalfeature/13",
+      "strength/reviews/authored/01-blood-patrons.json#/8"
+    ],
+    "question": "怎样在开战前判断敌人具备足够威胁？明确这一点能同时保住猎杀后的奖励和战斗外的资源边界。"
+  }
+]

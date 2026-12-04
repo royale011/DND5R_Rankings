@@ -1,0 +1,695 @@
+[
+  {
+    "identity": "Paladin/Oath of Castigation/CrookedMoon24",
+    "overview": "惩戒之誓既能困住多名敌人，也能审问活口。火枷的灼烧要再付附赠，与至圣斩及其他附赠争用。如实作证则得先让目标害怕。",
+    "tiers": {
+      "1": "三级魔法动作施火枷，最多按魅力选取，力量失败者速度降零，之后轮末能重试。煽动所带的禁止故意说谎随受伤终止，不适合边打边问。",
+      "2": "七级光环中友方可无视火焰和光耀抗性，还能把武器攻击改为火伤。面对原本无抗性的敌人，不能把这条换伤重复记为伤害提升。",
+      "3": "十五级本人或可见同伴受创可反应取得下一击优势。对浴血者造成火焰或光耀伤害，可获知其过去一天明知故犯、且是对本人说过的谎。",
+      "4": "二十级附赠开十分钟化身，火焰免疫与近战触及增加10尺改变本人守住通道的能力。看对方是否进入真实威胁区，比假算每轮借机更重要。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclass/16",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/143",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/144",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/145",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/146",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/147",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/148",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/149"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "调查、火枷、穿透抗性都与追究罪责相关，同时写清自证谎言的对象和时间。火焰兼容性依赖队友配法，但不会凭光环把免疫也穿掉。"
+      }
+    },
+    "question": "想从俘虏口中取得消息时，如何处理先造成伤害和维持煽动恐惧之间的直接冲突？"
+  },
+  {
+    "identity": "Paladin/Oath of Conquest/XGE",
+    "overview": "征服之誓先让敌人害怕本人，再用光环困住。敌人若不会恐惧，另一个引导选项仍能把关键攻击补准。两条路线没有必要同时押在一个目标上。",
+    "tiers": {
+      "1": "三级可用动作令30尺内所选敌人感知豁免，失败恐惧。引导打击则在看到攻击骰、尚不知命中时加10。两项共享引导。",
+      "2": "七级仅在光环内且已恐惧本人的生物速度归零，于其中开始回合再受心灵伤害。队友制造的、指向其他来源的恐惧不能替代这一条件。",
+      "3": "十五级别人攻击命中未失能的自己即反受魅力值心灵伤害，不占反应。敌人若改打盟友，须另靠站位和控制保护他们。",
+      "4": "十八级征服光环拓到30尺。二十级化身需整项动作启动，一分钟全抗、额外武器攻势与扩大重击范围。这一动作若不能预开，会压低首轮爆发。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/11",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/62",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/63",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/64",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/65",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/66",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/67",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/68",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/69",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/70"
+    ],
+    "question": "直面免疫恐惧的首领时，哪几次引导应该保留给命中修正，而放弃尝试光环封锁？"
+  },
+  {
+    "identity": "Paladin/Oath of Devotion/XPHB",
+    "overview": "奉献之誓把魅力加入一把近战武器的命中，并用站位保护同伴免遭操控。两者都很稳定，但不会同时提升双持的另一把武器。",
+    "tiers": {
+      "1": "三级攻击动作可顺手开启神圣武器，十分钟内该把武器获魅力命中加值、可换光耀。更换出去或停止携带该武器会失去效果。",
+      "2": "七级守护光环内的友方免疫魅惑，已魅惑者进入时状态受抑。把被控制的同伴接回阵形，常比试图硬拆敌方所有法术更有效。",
+      "3": "十五级实际施放至圣斩后，近旁盟友才得半身掩护直到本人下回合开始。以别的附伤替代至圣斩时，不应一并领取这层团队防护。",
+      "4": "二十级附赠开神圣灵光，敌人在光环内开始回合才受光耀伤害。本人对邪魔和不死施加的豁免有优势。它能守战线，追不到的目标不会持续受灼。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/18",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/103",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/104",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/105",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/106",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/107",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/108"
+    ],
+    "question": "在需要守住队友的那一轮，即使另一种附伤更高，是否应为了半身掩护优先至圣斩？"
+  },
+  {
+    "identity": "Paladin/Oath of Glory/XPHB",
+    "overview": "荣耀之誓能以自己的至圣斩扶稳多人，也能让队伍跑快。真正的优势在同一轮先行动、推进并抵挡关键命中，而非每名队友都得到全额临时生命。",
+    "tiers": {
+      "1": "三级鼓舞斩必须先实际施展至圣斩，另付引导，2d8加等级的临时生命池由所选对象分配。另一个引导给一小时运动与体操优势，更适合救援路线。",
+      "2": "七级本人速度增加10尺，盟友于光环内开始回合或本回合首次进入才获加速，持续到其下一回合结束。先把增益带出圈再冲刺是合法用法。",
+      "3": "十五级可用反应为10尺内已被命中者临时提高AC。只有真的改成失手，且攻击者在武器射程内，才可同一反应还击。",
+      "4": "二十级活传奇带来魅力检定优势、豁免失败后的反应重掷和校正攻击。反应仍只有一次，不能既救自己又在同轮为伙伴作荣耀防守。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/19",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/109",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/110",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/111",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/112",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/113",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/114",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/115"
+    ],
+    "question": "需要同时追赶和救人的关卡，荣耀光环该先接触谁，才能让他把加速带出圈而不拖慢其余人？"
+  },
+  {
+    "identity": "Paladin/Oath of Pestilence/GrimHollowPG24",
+    "overview": "瘟疫之誓两种引导的次序截然不同。虚弱发热先随命中施加，目标轮末才尝试摆脱。熵蚀感染先花动作开启，随后才让伤害放大。",
+    "tiers": {
+      "1": "三级发热令对象中毒，其间失能，因此对免疫中毒者不能直接关停行动。感染可去掉目标坏死抗性及免疫并让本人造成伤害时额外削血，要核存续。",
+      "2": "七级光环内一个生物将作D20检定时，可付自己的反应给劣势。适合押在全队最需要的豁免或攻击上，不能把范围内所有骰都降一次。",
+      "3": "十五级降至零而未立即死亡时可掷生命骰减去伤害，花掉的是以后休息的同一批骰。死亡爆裂会波及身边生物，不能按日常进攻估值。",
+      "4": "二十级化身免毒素伤害与中毒，抗坏死，且保护生命上限。敌人起始于光环才受到熵蚀，能否迫敌留下决定这一项后续伤害。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/19",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/139",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/140",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/141",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/142",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/143",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/144",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/145"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "两个引导给了清楚的先手差异。发热是否可用看中毒，感染却可单独改变坏死免疫。光环对所有D20过于宽，但一轮一反应仍留有对抗空间。"
+      }
+    },
+    "question": "有为首领保留的关键豁免时，本人应优先把反应用在那一骰，还是立刻削弱一次会击倒队友的攻击？"
+  },
+  {
+    "identity": "Paladin/Oath of Redemption/XGE",
+    "overview": "救赎之誓可以替邻人受伤，也可把暴行反馈给攻击者。二者都抢反应，前者还明写转移来的伤害不能减免，不能当作不付代价的团队全抗。",
+    "tiers": {
+      "1": "三级附赠引导给游说加5十分钟。惩戒暴行则在30尺内攻击者伤到别人后反应，感知成功仍受半伤。只有真实造成的那次伤害能拿来反击。",
+      "2": "七级距离10尺内可替生物吃下一次伤害，随伤害附加的状态不跟随转移。走入保护范围、自己有足够生命，是实际救下同伴的前提。",
+      "3": "十五级战中回合末低于半血且未失能才自疗，能抵消部分承伤压力。若替受的一击已经使自己倒地，不能立刻把这段回复补进来。",
+      "4": "二十级常驻和平化身。本人主动攻击、向某个目标施法或用例外以外的方式伤它，对该生物的减伤与反伤会失效到长休。可以对其他敌人分别保持。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/13",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/71",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/72",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/73",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/74",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/75",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/76",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/77",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/78",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/79"
+    ],
+    "question": "当前应亲自出手解除一个高威胁目标，还是保存针对它的化身防护，让队友完成压制？"
+  },
+  {
+    "identity": "Paladin/Oath of Revelry/ValdaPlayerPack",
+    "overview": "欢宴之誓的酒要本人先做、受益者再喝。与之相比，七级光环无须每位近战队友先花动作，队伍里有多少人能反复在近处出手就很关键。",
+    "tiers": {
+      "1": "三级引导以魔法动作造最高按魅力计的酒杯，饮者各花附赠，得一分钟豁免优势与临时生命。能事前备酒与首轮现场交接，成本显著不同。",
+      "2": "七级光环令近战武器或徒手攻击多1d4同类伤害。远程武器与离圈攻击不取这份增量，高频近战队友才会放大它的价值。",
+      "3": "十五级本人或可见可闻的30尺盟友作D20检定时可用反应给优势。即使仍失败，次数不扣，反应却已花掉。",
+      "4": "二十级化身把光环附伤升到1d8，每个本人回合开始还可给圈内一个盟友英雄激励。激励不会无限叠存，应当看谁先能花掉。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclass/3",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/19",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/20",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/21",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/22",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/23",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/24"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "低阶宴饮有实物与动作，高阶近战光环才成为持续团队输出，风格一致。失败返还次数、仍然花去反应的设计防止了无成本试骰。"
+      }
+    },
+    "question": "队中两名远程法师很少进光环时，还值得为团队近战附伤主动压前，还是以宴饮和反应支援为主？"
+  },
+  {
+    "identity": "Paladin/Oath of Slaughter/GrimHollowPG24",
+    "overview": "屠戮之誓的几个反应在同一轮相互排斥。可以补自己打空的一击，也可在别人刚跨过半血线时赶过去攻击，还可能想留给血魔法。",
+    "tiers": {
+      "1": "三级附赠和一份引导开狂乱，近战武器或徒手失手才可花反应再打。命中时无需也不能用这条强行追加。",
+      "2": "七级在光环内已经浴血的盟友，才获得魅力加武器或徒手伤害。另可反应压低浴血生物对血魔法的豁免，无相关法术便没有第二项收益。",
+      "3": "十五级有生物刚在光环内变成浴血，可反应移动半速并进行一次有优势的近击。攻击未必以刚浴血者为目标，但得有实际够到的敌人。",
+      "4": "二十级化身还会检查光环范围里由敌人导致的浴血等事件。比起拿已半血的人反复触发，守住敌我双方有机会跨越阈值的位置更有用。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/20",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/146",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/147",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/148",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/149",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/150",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/151"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "浴血阈值和多条反应很适合乱战，触发的目标、时点及消耗清楚。面对孤立目标或全队先手压倒时，多项光环收益会同时消失。"
+      }
+    },
+    "question": "敌人刚失手后还可能令队友进入浴血时，先花反应补攻是否会错过更有价值的援救路线？"
+  },
+  {
+    "identity": "Paladin/Oath of Treachery (UA)/UAPaladin",
+    "overview": "背信之誓在多人混战比单挑更容易成形。要看目标身边是否有它自己的盟友，不能用圣武士己方的人数虚构围攻条件。",
+    "tiers": {
+      "1": "三级幻象另占动作与专注，可改变施法位置。毒击花附赠将伤害押在下一次命中，若已经有攻击优势，毒骰改取满值。两种引导分开选。",
+      "2": "七级目标身边5尺有其盟友时，本人的近战攻击有优势。身旁敌人打空本人时可另用反应迫其改打邻近者。对孤立首领，两处都难兑现。",
+      "3": "十五级被命中之后才可反应隐形并传送60尺，持续至下回合末或更早做出攻击等行为。它能摆脱后续连击，不能抹掉首个已命中的攻击。",
+      "4": "二十级化身花整项动作，敌人本人回合伤到自己后还要感知失败，才可能由圣武士控制它下一个动作。魅惑免疫及不肯出手的敌人都能压低回报。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclass/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/16",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Paladin.json#/subclassFeature/17"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "毒击、叛变与隐形把背叛主题落实成可检查的相邻关系和支付。多个优势入口不叠加，而终阶夺行动的裁定负担相对较重。"
+      }
+    },
+    "question": "只剩孤立首领且队友正在维持更强的专注时，要用自己的幻象造优，还是保留引导直到自然优势出现？"
+  },
+  {
+    "identity": "Paladin/Oath of Valhalla/NorthlandsWorldbook",
+    "overview": "英灵殿之誓善于令队伍在同一个目标上集中火力。引导的临时支援与十五级本人击倒敌人后的全队振奋是两种不同的启动条件。",
+    "tiers": {
+      "1": "三级亲自施至圣斩后花引导，使所选同伴在短窗口对该目标攻击与相关豁免有优势，命中还加雷鸣。不能转用在另一敌人，也不替同伴本人掷攻击。",
+      "2": "七级光环内友方免疫雷鸣，忠诚坐骑可以选择改打雷鸣。敌方没有这类伤害时，防护的实际增量主要来自特定遭遇而非每场。",
+      "3": "十五级必须由本人近战把敌人降到零，才可让60尺内选中的盟友获得一分钟攻击与豁免优势。纯首领开场无杂兵，不能提前领取这项红利。",
+      "4": "二十级化身可飞60尺，对法术和其他魔法效果豁免有优势，还能压制在光环中制造或召唤不死的尝试。遇到亡灵不等于每一敌人都在召唤。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclass/2",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/30",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/35",
+      "strength/reviews/authored/09-paladins-rangers.json#/0"
+    ],
+    "question": "面前有一名快倒下的敌人时，队友是否应当延后补刀，让圣武士亲自触发整队的一分钟优势？"
+  },
+  {
+    "identity": "Paladin/Oath of Vengeance/XPHB",
+    "overview": "复仇之誓从低阶就能在攻击动作里指定目标，再把附赠留给猎人印记。双持因此较早有动机，但猎人印记的换目标与附赠攻击仍会相撞。",
+    "tiers": {
+      "1": "三级复仇誓言令本人对30尺可见目标有优势，目标降零可无动作转给另一名30尺目标。猎人印记的转移有自己的附赠费用，不能随誓言免费搬过去。",
+      "2": "七级借机命中可让敌人本回合速度归零，自己随同一反应无借机移动半速。若敌人传送或撤离未引发借机，没有这次追击。",
+      "3": "十五级誓言对象作攻击无论中或不中，只要本人近战够得到，就能以反应还击。它给双持或其他命中附伤多一次窗口，同时与借机共享反应。",
+      "4": "二十级可附赠化身获得60尺悬停飞行。十分钟的追踪能力让近战附伤更可能兑现，但若敌人先分散转火，印记和其他专注加成仍要逐一付代价。同书T4近距持续的全资源结果为25.61%，无子职圣武士为19.95%。这组数保留所有合法生涯，不能据此宣布每名复仇骑士都该双持。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/21",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/116",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/117",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/118",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/119",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/120",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/121",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "从猎人印记转向魂灵环绕时，丢失的远程标记能力能否由近战反击和更多命中次数补足？"
+  },
+  {
+    "identity": "Paladin/Oath of Zeal/GrimHollowPG24",
+    "overview": "狂热誓约把特定敌人标成异端，提高自己的重击机会，并在敌人开始回合时抢到一次贴身攻击。它另有清晰的审问和看破隐形用途。",
+    "tiers": {
+      "1": "三级附赠消耗引导指定30尺目标，一分钟内武器与徒手可19–20重击。目标开始回合时还得在近战触及内，才可用反应攻击。",
+      "2": "七级盟友在光环中免疫目盲，已目盲进圈则受抑。看见隐形生物是本人在光环中的额外能力，不能给每名队友发一份识破隐形。",
+      "3": "十五级可免槽施诚实之域，成功抵抗者在区域内可受心灵伤害，直至甘愿失败。禁止说谎不强令开口，离开区域或保持沉默仍是实际限制。",
+      "4": "二十级附赠开一分钟启示，目盲威胁检查贴到5尺内开始回合的敌人，并给体质豁免。对付远离己方的射手时，先接敌才有这条能力。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/21",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/152",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/153",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/154",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/155",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/156",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/157"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "异端印记、识破隐形与誓域各指向一个可定位对象。逼供可在战斗外影响剧情，仍受范围、是否作答及主持人判断约束。"
+      }
+    },
+    "question": "面对知情却宁愿沉默的人，诚实之域能核验哪些证词，又有哪些线索只能从别处取得？"
+  },
+  {
+    "identity": "Paladin/Oath of the Ancients/XPHB",
+    "overview": "先贤之誓保住了一片对坏死、心灵和光耀有抗性的阵地。2024版列的是这三种伤害，不能把旧版对法术伤害的宽泛描述带进来。",
+    "tiers": {
+      "1": "三级魔法动作令15尺内所选生物作力量豁免，失败束缚，轮末再豁免。若敌人正聚拢，比只求本轮多一击更可能改变战局。",
+      "2": "七级触发抗性看实际伤害类型，不问来源是法术还是怪物能力。火球之类纯火焰不会因在光环内就减半。",
+      "3": "十五级降至零且未立即死亡时，可改留1生命并回复三倍圣武士等级，长休一次。可承受一次失手，但不保护圈内其余人免于倒地。",
+      "4": "二十级附赠开一分钟化身，使光环内敌人对本人的法术与引导豁免劣势。保持目标在圈中，才能把三级束缚等原有能力同时加强。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/20",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/97",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/98",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/99",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/100",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/101",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/102"
+    ],
+    "question": "敌方已显示火焰与坏死两种主要攻击时，队伍是否值得聚在一起换坏死抗性，还是分散规避火焰范围？"
+  },
+  {
+    "identity": "Paladin/Oath of the Crown/SCAG",
+    "overview": "王冠誓约守的是己方周边。挑战限制敌人自愿离开，却不迫其只攻击本人。相邻友方真受伤，才轮到忠诚替伤。",
+    "tiers": {
+      "1": "三级附赠挑战令感知失败者不能自愿远离到30尺外。另一引导则是让听得见自己的、至多半血的同伴群疗。两条都要求实际位置。",
+      "2": "七级替伤仅及5尺内，花本人反应，转移来的伤害不可降低。替一人接住致命一击很值，分散站位则难以日常覆盖。",
+      "3": "十五级对避免麻痹或震慑的豁免有优势。它让自己不容易丢掉守护回合，不会把同样的状态免疫发给队友。",
+      "4": "二十级整项动作启动、一小时持续，盟友在30尺内的死亡豁免与感知豁免改善。本人抗性限非魔法武器钝穿挥砍，不能据此抵消替伤费用。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/9",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/35",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/36",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/37",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/38",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/39",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/40",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/41",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/42",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/43"
+    ],
+    "question": "护卫目标必须远离小队时，是保持5尺替伤，还是先挑战追兵、把战线留在他们之间？"
+  },
+  {
+    "identity": "Paladin/Oath of the Ebon Blade/WoW",
+    "overview": "黑锋之誓先把一枚符文刻在一把近战武器上，战中多数效果随这枚符文走。只有二十级化身的特定能力暂时打破这条限制。",
+    "tiers": {
+      "1": "三级一次只用一枚符文，长休可转刻，升级才可替换符文种类。实际施放符文打击后可再用引导选取对应的吸血、溅射或诅咒。",
+      "2": "七级光环对寒冷、坏死、心灵三类伤害提供抗性。它能同时护住邻近队友，但不会因手里选了冰霜符文就多出第四类抗性。",
+      "3": "十五级符文精通长休一次。血符文反应减免队友伤害要自己失去相应生命。冰霜则替一次攻击作30尺锥形。原先选定的符文决定实际可做哪件事。",
+      "4": "二十级化身期间，符文打击和符文精通可任选效果，花四环位才能另补精通一次。十分钟的灵活不等于三个高阶效果同一次动作全发。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-deathknight.json#/subclass/0",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/0",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/1",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/2",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/3",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/4",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/5",
+      "5etools-src/data/class/class-deathknight.json#/subclassFeature/6",
+      "strength/reviews/authored/09-paladins-rangers.json#/1"
+    ],
+    "question": "在频繁换目标的战役，常驻冰霜溅射与血符文支援应如何选，哪些情况留到化身窗口再处理？"
+  },
+  {
+    "identity": "Paladin/Oath of the Eldritch Hunt/SGEHPP",
+    "overview": "邪猎誓约对一名可见猎物可以不断接近，也能看出进入光环者的抗性。锁定成功、能看见落点、还有没有附赠动作，决定追击能否持续。",
+    "tiers": {
+      "1": "三级花附赠和引导标定60尺猎物，启动与后续附赠可传送至其身旁。猎物降零后可免费转标，但本轮已经花掉的附赠不会返还。",
+      "2": "七级光环内直接知道生物的免疫、抗性与易伤，自己在同范围有盲视。先贴身查明弱点再向队友传达，不能远隔场外查全怪物档案。",
+      "3": "十五级用狩猎传送后立刻打中所标猎物，每回合一次至圣斩可免附赠，法术位仍照付。转标本身不是传送，不能单凭转标免去费用。",
+      "4": "二十级可得隐形、免擒抱麻痹束缚，武器命中附1d8坏死并穿透该额外伤害的抗性免疫。对不易靠近的猎物，保持可见的传送路线仍重要。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclass/3",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/21",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/22",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/23",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/24",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/25",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/26",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/27",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/28",
+      "strength/reviews/authored/09-paladins-rangers.json#/2"
+    ],
+    "question": "已知目标逃跑会经过视线死角时，应提前走位保住猎标传送，还是把本轮附赠拿来出手？"
+  },
+  {
+    "identity": "Paladin/Oath of the Guardian/CthulhuTorchlight",
+    "overview": "守卫之誓可以把自己的AC借给别人，也能瞬移成为一次攻击的新目标。它的护卫能力围绕真实距离、原先命中和谁还有反应。",
+    "tiers": {
+      "1": "三级武器命中可放弃该武器精通来标记，使对手攻击别人劣势，远离本人移动也更费力。另可花反应与引导传送截击，必须有合法落点。",
+      "2": "七级附赠指定5尺内的伙伴，只要紧邻即可用圣武士AC。本人及受护者作借机攻击时可连打两次。没有引发借机仍然没有反应攻击。",
+      "3": "十五级自己标记的可见生物令盟友降零时，本人花反应保住其1生命。盟友还能另用自己的反应近击，要求打得到同一敌人。",
+      "4": "二十级一分钟内守护范围大幅扩大到100尺，空引导时可在自己回合补一次。这让原本难得的传送拦截可再次使用，反应总数仍有限。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclass/7",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/39",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/40",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/42",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/45"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "用精通换标记、用反应挡一击、用相邻换AC，三笔费用清楚。二十级放宽距离与引导仍须独立检验借机和拦截条件。"
+      }
+    },
+    "question": "保护远处法师需要传送离开原阵形时，谁会因此失去5尺内借用高AC的保护？"
+  },
+  {
+    "identity": "Paladin/Oath of the Harvest/HelianasGuidetoMonsterHunting",
+    "overview": "丰收之誓能以自己的生命换多人治疗，也能在长休间为小队备下一餐。治疗池、临时生命和有材料的食宴分属不同渠道，不能简单相加。",
+    "tiers": {
+      "1": "三级附赠分享生命时自己实际承受不可减免的坏死，最多四人各回一半。另一引导则让单一对象反复获得临时生命，新的护盾不与旧的叠加。",
+      "2": "七级特定法术、药水、魔法效果或食物治疗可加1d6，合法短休生命骰另逐枚加一。本书专注明确排除了圣疗，因此把圣疗拆成多次不生额外治疗。",
+      "3": "十五级宴席需一小时、价值25金币的稀有香料及25金币钻石尘，最多十人，食后八小时获多项防护。没有时间或物料便没有战前宴席。",
+      "4": "二十级一分钟内本人回合开始可给30尺内所选生物回复与临时生命。另可附赠施回生术，但免准备和免槽并未免除材料。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclass/7",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/57",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/58",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/59",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/60",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/61",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/62",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/63",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/64",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/65"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "自损换多人、持续保护单人、预备食宴三条路用途分明。光环特意说明圣疗例外，避免最容易出现的拆零治疗循环。"
+      }
+    },
+    "question": "预算只够一天一宴时，提前让全员受益是否比保留材料应对复生或后续远征更重要？"
+  },
+  {
+    "identity": "Paladin/Oath of the Hearth/24GriffonsSaddlebag1",
+    "overview": "炉火之誓鼓励守住同一把武器和同一队形。逐击火伤、抗寒抗火与施法时群体临时生命互相照应，三者又各有明确的兑现条件。",
+    "tiers": {
+      "1": "三级发动攻击动作即可用引导点燃一把近战武器，随后每次用这把命中附魅力火伤。双持另一手没有这笔加成，遇到火免尤其要保留普通伤害。",
+      "2": "七级队友在守护光环内同时抗寒和火，站在圈里的防护直接可靠。队伍分线或敌人主要造成其他类型伤害，就不应给同等增量。",
+      "3": "十五级以槽施一环以上圣武士法术，或由圣武士能力免槽施一环以上法术，可给圈内友方临时生命。戏法和无关来源的免槽施法不满足。",
+      "4": "二十级化身增加速度、移动穿过他人空间的能力，并在光环提供照明。它能帮助把保护送到被围队友身边，火焰仍要面对敌方实际抗性。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclass/7",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/39",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/40",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/42"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "点亮武器的动作融入主攻，增伤限那把武器，群体保护又要求进圈与真实施法。三处条件足以说明为何队伍站位和双持选择会改变强度。"
+      }
+    },
+    "question": "一名盟友不在光环中时，要先移动接应再花掉法术位，还是应当把该次施法留给眼前紧迫目标？"
+  },
+  {
+    "identity": "Paladin/Oath of the Holy/WoW",
+    "overview": "神圣誓约善于处理两名以上伤者。一人持信标，治疗另一人时产生返还。同一人独自受伤时，不能既充当原治疗目标又替自己复制一份。",
+    "tiers": {
+      "1": "三级魔法动作与引导给60尺盟友一分钟信标。本人以法术或圣疗治愈其他人时，信标者回复一半。有预警时可先放信标，临场则牺牲一次动作。",
+      "2": "七级光环中浴血者由自己的法术或圣疗治疗，多回1d6。它强调低于半血的实际伤者，不能拿对全队的理论人数乘出额外回复。",
+      "3": "十五级施放造成光耀伤害的法术，按该法术掷出的光耀伤害总数补圣疗池，最多回到正常容量。多目标共用的同一伤害掷骰不能按目标数重掷入池。",
+      "4": "二十级化身十分钟，浴血盟友在光环中开始自己回合才自动回血。神圣新星的群疗、信标与已有伤缺另行按实际对象结算，不能给满血者记治疗。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/25",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/91",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/92",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/93",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/94",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/95",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/96",
+      "strength/reviews/authored/09-paladins-rangers.json#/3"
+    ],
+    "question": "面对全体正在掉血的队伍，信标应落在预计伤得最重者，还是治疗施法最不容易覆盖的人？"
+  },
+  {
+    "identity": "Paladin/Oath of the Noble Genies/FRHoF",
+    "overview": "巨灵贵族的元素斩必须先实际施放至圣斩。早期更重视这次命中后的控制，十三级常备咒唤次等元素后，才有更强动机为持续多击调整配装。",
+    "tiers": {
+      "1": "三级引导选石缚、短距传送、双目标火伤或范围推倒。石缚要求先有至圣斩命中，但其后规则直接给擒抱与束缚，对手须按逃脱DC处理。",
+      "2": "七级每个自己回合开始可替光环从五种元素抗性中重选一种。敌方出手在自己选抗性之前时，不能看完伤害骰再回溯改选。",
+      "3": "十三级常备CME，行动启动且须专注。魂灵环绕的附赠启动能保住攻击动作，但距敌距离与持续回报不同。十五级元素反击另须先被攻击命中并花反应。",
+      "4": "二十级化身60尺悬停飞行，光环内本人或盟友D20检定失败可反应直接改为成功。这是独立的结果干预，不能在同一轮又记一次元素反击。T4近距范围的目标生命占比为12.06%，无子职圣武士为1.82%。这体现元素斩与法术等整套选择，不能把差额独归CME。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/22",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/80",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/81",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/82",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/83",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/84",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/85",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/86",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/87",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/88",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/89",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/90",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "多击构筑在十三级转型时，哪种战斗长度足以回收CME的首轮成本，并胜过保留至圣斩控制？"
+  },
+  {
+    "identity": "Paladin/Oath of the Open Sea/TalDoreiCampaignSettingReborn",
+    "overview": "沧海之誓的雾会随本人移动，近身者看得比远处者清楚。它既可能遮掉队友必要的视线，也能把整队接近敌方的过程藏起来。",
+    "tiers": {
+      "1": "三级海雾半径20尺，只有距本人5尺内的生物和本人将其视作轻度遮蔽，敌人靠得够近也可受益。另一引导每回合一次武器命中推10尺，碰撞才附伤。",
+      "2": "七级解放光环保护所选同伴免擒抱、束缚，并帮助水下作战。已有束缚者进入时要用5尺移动挣脱，魔法束缚的例外须保留。",
+      "3": "十五级对手移入或移出触及可用反应造成1d12并要求力量豁免，失败才倒地。它和借机攻击抢反应。只在圈内不动不会每轮挨这一下。",
+      "4": "十八级光环延至30尺。二十级花动作开一分钟海盗化身，攀爬和近身单挑明显得益。敌我挤在一起时，单挑优势的相邻条件往往失效。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclass/5",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/49",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/50",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/51",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/52",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/53",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/54",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/55",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/56",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/57",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/58"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "雾的视线差、解放光环和移入移出触发，构成可在甲板或地城同样验证的一套站位玩法。需要留意敌人也能贴近进雾视物。"
+      }
+    },
+    "question": "法师需要看见敌人、射手需要隐蔽时，圣武士应带着雾前移，还是把雾留在撤退路线？"
+  },
+  {
+    "identity": "Paladin/Oath of the River/ObojimaTallGrass",
+    "overview": "河流之誓以地形、推人和救治调整战线。跨过身边的困难地形和被本人打中后移动，是两个独立事件，并不要求地图上真的有河流。",
+    "tiers": {
+      "1": "三级可用动作向外推开选中的大型或更小生物，先过力量豁免。另可用附赠为30尺内数人各治2d6。近身拥挤和多人受伤分别有解。",
+      "2": "七级周边10尺成为他人的困难地形，可指定可见生物豁免影响。本人回合首个近战命中的大型或更小目标还可被移动。体型和新落点要另核。",
+      "3": "十五级本人作敏捷豁免时花反应减半相应伤害，另付法术位才可把这次保护扩给10尺内若干盟友，人数依实付环级。",
+      "4": "二十级附赠形态一分钟，泳速60尺、步速增加且所有豁免有优势。光环实际移动目标后才可附加2d8。不能搬动的巨物不会受到这笔额外伤害。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclass/3",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/32",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/33",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/34",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/35",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/36",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/37",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/38"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "从三级波浪到七级地形再到终阶移动附伤，强度来自同一条可核的位移规则。十五级按人数付法术位，避免群体闪避常驻。"
+      }
+    },
+    "question": "队友站在敌人的撤退线上时，应让他豁免困难地形来追击，还是把周围保持为封路区域？"
+  },
+  {
+    "identity": "Paladin/Oath of the Spelldrinker/GriffonsSaddlebag2",
+    "overview": "饮法者能在法术完成前直接阻断合乎环级的法术，还能迫使近身敌人失去专注。两个机制作用时点和距离都不同。",
+    "tiers": {
+      "1": "三级吸收魔法要在30尺内看见施法、付反应与引导，成功条件是法术未超当前上限，最高只到六环。另可使用引导令队友更易撤离。",
+      "2": "七级敌人以专注状态在光环内结束回合，才过体质豁免或失去专注。队友在圈内也免于魔法侦察感官，能护送密谈但不抹掉所有追踪方式。",
+      "3": "十五级专注圣武士法术时，不会仅因受伤而断专注。失能、改施另一项专注等规则仍适用，也不能泛化到所有外职取得的法术。",
+      "4": "十八级扰法光环扩大，二十级用动作启动一分钟抗法场，获得抗法术伤害和豁免优势。它还把真实消耗的法术位转成场内团队恢复，须留意先后时序。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclass/5",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/39",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/40",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/42",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/45",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/46"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "低环中断有明示环级阈值，中期迫专注豁免，高期保护本人专注，将施法博弈分在三个环节。面对非法术型魔法能力并非次次有反应。"
+      }
+    },
+    "question": "敌人同时拥有超出吸收阈值的法术与较低环专注时，引导和反应应该保住哪一个窗口？"
+  },
+  {
+    "identity": "Paladin/Oath of the Spellguard/XUA2026MysticSubclasses",
+    "overview": "护法誓约容易站在两个相反的位置。要护住结契者须留在其身边，要阻法又想贴到敌方施法者。哪边更值得去取决于危险来自何处。",
+    "tiers": {
+      "1": "三级魔法动作与引导先结一小时守护，受保护者要在本人触及内，才可反应为被命中者抬AC。可见敌人在触及内以可察觉成分施法，又能反应近击。",
+      "2": "七级光环内友方维持专注的体质豁免有优势，不包括普通体质豁免。与需要维持关键法术的队友并行，本身即能带来贡献。",
+      "3": "十五级护法打击实际命中后，才能在同一反应接反制。付槽反制若未能阻断施法，可保住该法术位，已经用出的反应不会恢复。",
+      "4": "二十级一分钟强化光环使结契者在圈内获得全抗，护卫不必再挤在同一格附近。能否抵达可打断的施法者、并支付反应，仍决定另一半作用。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclass/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/6",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/12"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "结契、保护专注和近身反制都有独立位置约束，较难同时吃满乃是该子职的实际抉择。反制与攻击合用单次反应，动作文字明确。"
+      }
+    },
+    "question": "敌方施法者退到队友够不到的角落时，应离开结契者追击，还是守住其关键专注？"
+  },
+  {
+    "identity": "Paladin/Oath of the Watchers/TCE",
+    "overview": "守望者最常见的贡献是帮队伍抢到真实先手。升阶后的放逐和针对异界生物的优势很鲜明，但低阶心智防护不要求真的遇见异怪。",
+    "tiers": {
+      "1": "三级引导使所选队友智力、感知、魅力豁免一分钟有优势，也能驱离列明的异界生物。驱离目标受伤即可能解除，要看队伍是否配合暂缓集火。",
+      "2": "七级掷先攻时在10尺内的所选成员直接加本人熟练，这一加值在第一轮之外不产生新回合。队伍分线潜入时只有附近同伴能取到。",
+      "3": "十五级本人或30尺内可见生物成功通过三种心智豁免时，可用反应反打迫其豁免的来源。失败不能触发，因此先保住豁免本身更重要。",
+      "4": "二十级附赠化身带120尺真实视觉，对列明异界敌人攻击有优势，命中伤害后另有放逐检定。不能用识破幻象的收益重复当作一项额外伤害。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/17",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/53",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/54",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/55",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/56",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/57",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/58",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/59",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/60",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/61"
+    ],
+    "question": "先攻光环值得队友集中到10尺内吗，还是冒险地图让分散侦察比集体先手更重要？"
+  },
+  {
+    "identity": "Paladin/Oathbreaker/DMG",
+    "overview": "DMG破誓者要在场上找到符合条件的不死者才可收编。仇恨光环还会帮助敌对邪魔与不死，带有可靠随从的队伍和误入亡灵包围的队伍体验不同。",
+    "tiers": {
+      "1": "三级引导控制一名30尺可见不死，须感知失败，挑战等级达到或超过本人等级就免疫。可持续24小时，同时只保有这一次控制。",
+      "2": "七级本人及10尺内所有邪魔、不死的近战武器伤害加魅力。原文不分敌友，己方弓手和敌方近战不会被自动归在同一侧。",
+      "3": "十五级抗性仅及非魔法武器的钝穿挥砍。普通爪击与带魔法性质的攻击要按来源处理，不能直接抄用新UA版的普遍三物抗。",
+      "4": "十八级光环变30尺，问题也更明显。二十级需动作开一分钟暗域，受本人恐惧的敌人起始于其中才吃心灵伤害。它不自动给所有敌人恐惧。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-paladin.json#/subclass/7",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/0",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/1",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/2",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/3",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/4",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/5",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/6",
+      "5etools-src/data/class/class-paladin.json#/subclassFeature/7"
+    ],
+    "question": "面对两支交错的亡灵队伍，光环扩大是否要求主动后撤，才能避免资助比己方更强的敌方近战？"
+  },
+  {
+    "identity": "Paladin/Oathbreaker/XUA2025SubclassesUpdate",
+    "overview": "重制UA破誓者自己召来骷髅或僵尸，光环只增强友方。因此无需先找到愿意或可控制的不死，却必须另记召物何时行动与何时消失。",
+    "tiers": {
+      "1": "三级附赠与引导召唤按魅力决定的数量，持续一分钟，紧接本人回合后才行动。未发口令就闪避。另一引导恐惧须先真正施展至圣斩。",
+      "2": "七级本人及圈中友方邪魔或不死的近战命中附魅力坏死，骷髅远射不能按此加伤。离圈、被击破或一分钟期满，部署份额都相应结束。",
+      "3": "十五级取得钝穿挥砍抗性，文字没有旧版的非魔法武器限制。把这一段写在新UA下，才不至于回填增强旧版破誓者。",
+      "4": "二十级附赠开十分钟魔法黑暗，光环内本人和盟友能看见。要把召物与近战队友留在阵地中，才能同时获得黑暗、命中附伤和恐惧支援。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclass/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/44",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/45",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/46",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/47",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/48",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/49",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Subclasses Update.json#/subclassFeature/50"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "引导召物的出手时点、默认行为清楚，光环也改为友方近击专用。早期须取舍召物与恐惧，后期让同队在黑暗作战，成长连贯。"
+      }
+    },
+    "question": "将骷髅留在安全远处射击，还是拉进光环近战取得附伤，要看它能存活几个真实回合？"
+  }
+]

@@ -1,0 +1,656 @@
+{
+  "complete": true,
+  "exclusions": 276,
+  "formal_windows": 200000,
+  "previous_diff_sha256": "e4269732da1347afe20d1741bcf22248b6ca64e3a914c6ce0629cf539ce9a018",
+  "printed_files": 37,
+  "printed_table_counts": {
+    "resource-index.sqlite3": {
+      "alias": [
+        43876,
+        43876,
+        0,
+        0
+      ],
+      "alias_evidence": [
+        12789,
+        12789,
+        0,
+        0
+      ],
+      "attestation": [
+        30129,
+        29853,
+        276,
+        0
+      ],
+      "budget": [
+        6667,
+        6667,
+        0,
+        0
+      ],
+      "career": [
+        597,
+        597,
+        0,
+        0
+      ],
+      "career_spell": [
+        104560,
+        104560,
+        0,
+        0
+      ],
+      "dependency": [
+        80937,
+        80937,
+        0,
+        0
+      ],
+      "feature_gate": [
+        17321,
+        17321,
+        0,
+        0
+      ],
+      "input_file": [
+        647,
+        522,
+        140,
+        15
+      ],
+      "publication": [
+        287,
+        287,
+        0,
+        0
+      ],
+      "rank_exclusion": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "resource": [
+        29851,
+        29851,
+        0,
+        0
+      ],
+      "selector": [
+        26403,
+        26403,
+        0,
+        0
+      ],
+      "shard": [
+        56,
+        56,
+        0,
+        0
+      ],
+      "shelf": [
+        747,
+        747,
+        0,
+        0
+      ],
+      "spell_owner": [
+        1634,
+        1634,
+        0,
+        0
+      ],
+      "spell_print": [
+        663,
+        663,
+        0,
+        0
+      ],
+      "unresolved_reference": [
+        640,
+        640,
+        0,
+        0
+      ]
+    },
+    "resource-interventions.sqlite3": {
+      "filter_grant": [
+        239,
+        239,
+        0,
+        0
+      ],
+      "observation": [
+        721,
+        721,
+        0,
+        0
+      ],
+      "option_pool": [
+        3152,
+        3152,
+        0,
+        0
+      ],
+      "option_rule": [
+        13214,
+        13214,
+        0,
+        0
+      ],
+      "role_budget": [
+        11700,
+        11700,
+        0,
+        0
+      ],
+      "stock": [
+        20,
+        20,
+        0,
+        0
+      ]
+    },
+    "resource-rules-abilityinput.sqlite3": {
+      "coordinate": [
+        17,
+        17,
+        0,
+        0
+      ],
+      "formula": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "resource-rules-action.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "resource-rules-background.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        44,
+        44,
+        0,
+        0
+      ]
+    },
+    "resource-rules-baseitem.sqlite3": {
+      "coordinate": [
+        1627,
+        1627,
+        0,
+        0
+      ],
+      "formula": [
+        520,
+        520,
+        0,
+        0
+      ]
+    },
+    "resource-rules-boon.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "resource-rules-careerrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-charoption.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        17,
+        17,
+        0,
+        0
+      ]
+    },
+    "resource-rules-class.sqlite3": {
+      "coordinate": [
+        7459,
+        7459,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-classfeature.sqlite3": {
+      "coordinate": [
+        2019,
+        2019,
+        0,
+        0
+      ],
+      "formula": [
+        181,
+        181,
+        0,
+        0
+      ]
+    },
+    "resource-rules-condition.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        18,
+        18,
+        0,
+        0
+      ]
+    },
+    "resource-rules-derivedrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    "resource-rules-feat.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        351,
+        351,
+        0,
+        0
+      ]
+    },
+    "resource-rules-item.sqlite3": {
+      "coordinate": [
+        4003,
+        4003,
+        0,
+        0
+      ],
+      "formula": [
+        3828,
+        3828,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemgroup.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        71,
+        71,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemmastery.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemproperty.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        7,
+        7,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemtype.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-language.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-magicvariant.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        6,
+        6,
+        0,
+        0
+      ]
+    },
+    "resource-rules-monster.sqlite3": {
+      "coordinate": [
+        52886,
+        52886,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-optionalfeature.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        393,
+        393,
+        0,
+        0
+      ]
+    },
+    "resource-rules-proficiencymode.sqlite3": {
+      "coordinate": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-psionic.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        20,
+        20,
+        0,
+        0
+      ]
+    },
+    "resource-rules-race.sqlite3": {
+      "coordinate": [
+        365,
+        365,
+        0,
+        0
+      ],
+      "formula": [
+        216,
+        216,
+        0,
+        0
+      ]
+    },
+    "resource-rules-reward.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "resource-rules-sense.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-skill.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-spell.sqlite3": {
+      "coordinate": [
+        7785,
+        7785,
+        0,
+        0
+      ],
+      "formula": [
+        2651,
+        2651,
+        0,
+        0
+      ]
+    },
+    "resource-rules-status.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subclass.sqlite3": {
+      "coordinate": [
+        2120,
+        2120,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subclassfeature.sqlite3": {
+      "coordinate": [
+        5872,
+        5872,
+        0,
+        0
+      ],
+      "formula": [
+        1569,
+        1569,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subrace.sqlite3": {
+      "coordinate": [
+        52,
+        52,
+        0,
+        0
+      ],
+      "formula": [
+        45,
+        45,
+        0,
+        0
+      ]
+    },
+    "resource-rules-variantrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        620,
+        620,
+        0,
+        0
+      ]
+    },
+    "resource-rules-vehicle.sqlite3": {
+      "coordinate": [
+        34,
+        34,
+        0,
+        0
+      ],
+      "formula": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "resource-rules-vehicleupgrade.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        18,
+        18,
+        0,
+        0
+      ]
+    }
+  },
+  "raw_menu_diff_sha256": "e4269732da1347afe20d1741bcf22248b6ca64e3a914c6ce0629cf539ce9a018",
+  "source_revision": {
+    "5etools-cn": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+    "5etools-homebrew": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+    "5etools-src": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "5etools-unearthed-arcana": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+    "DND2014_legacy": "3a119510202d495a37606880ec47526e3a367d01",
+    "DND5e_chm": "aa85d1685dd0c226007c5e84e96cb1364a21b29b"
+  }
+}

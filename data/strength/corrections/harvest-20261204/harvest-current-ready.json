@@ -1,0 +1,304 @@
+{
+  "changed": {
+    "alarm": 0,
+    "civil": 0,
+    "day": 145,
+    "field": 95,
+    "joint": 0,
+    "panel": 0,
+    "ward": 0
+  },
+  "changes_beyond_day_and_field": [],
+  "complete": true,
+  "dpr": "Already selects the Summer Winds preparation in one sixth of all eligible careers; no damage-ticket change.",
+  "earlier_levels": "No Growing spell acquisition through level 4; the original cards remain unchanged.",
+  "edition": "v2.41.4-strength-b79e12fca8d74aa8",
+  "files": {
+    "L05.control.gz": "aeea0c107121ca7a5dfe8ed806050dc6e4e17aaae1cb2e1b69655bf85fa71338",
+    "L05.json.gz": "9dd10248bde894937ffea50a294d1544b6f9565595bae5ff4d0a48cd234d2892",
+    "L06.control.gz": "0917adbe2a2497adc528087ca359a64bd636446f335aead0f612b7c7bef2033a",
+    "L06.json.gz": "836f7b9b7a364210d886de49e528219176ccfa8dc996f2bfe29a4bafa9a737a9",
+    "L07.control.gz": "333fe2a1605b4e7fd7408873261523a22d05fe7f18171ed5b524e42634fbca2b",
+    "L07.json.gz": "be6951ab57d16e6560f31560915795b3f7f0567a047167264693a2ae34862405",
+    "L08.control.gz": "a8850d1a561d0c3630114e024d1f38dce95dac85e911dd5586c915809348d26a",
+    "L08.json.gz": "be7e0befbfbabdca3edb7965a9a3b57259fdbd516b297b0fcf9f13f54907cd26",
+    "L09.control.gz": "70884229206ee56870ff19b2448dfa03f10e7293a3f4bdccba18cdbb1b059550",
+    "L09.json.gz": "435fefbd1112361e1b03ee4161e47ca3569e7fe3deccce162a0071647643888b",
+    "L10.control.gz": "416348cc37c34664981522d065ccd41f5f3e4bd43b38ad9c4bb792ace93db528",
+    "L10.json.gz": "5d5a28bffc3684976a0e24ffffa185dd265be7f0b90e87dc69dc92d49448f015",
+    "L11.control.gz": "e7e9100aa3323fef6373372730155f7c065771f23a7348fcaf3c26876f850f71",
+    "L11.json.gz": "513446ed0f2aaedcee7df05e8a043292b7f0c3589ff357ad8e9e960165016038",
+    "L12.control.gz": "ed0ab5f47b0a493d1056a76305236d28f77989937ee7de567db13ede2b22499b",
+    "L12.json.gz": "169444b9f32ae5d811cbe638741e43e322aa1ea1feef50f343b983cb2c1880e8",
+    "L13.control.gz": "de56807ff1f96d5a29ed38a62a9f59462ea12a237c5b62afae5903b231aa6cbb",
+    "L13.json.gz": "e79a11371ad04e535bd54970fca7aa8946006f1105e2132ebbc86459b36deb03",
+    "L14.control.gz": "eb20bc3bf320fbaef8dd67a2de32af76e151d4648eebd2c659fcf5e42e158f67",
+    "L14.json.gz": "f96c73cddb4fbb47b64b3687d911c47839aa5156464169234421fd9cb1aa3da6",
+    "L15.control.gz": "314e47147f52c458d9d1ea3803e00e5933bd15fe2ce77772360b36e5219a2a68",
+    "L15.json.gz": "04471599b77ca28d96c052823ac9c02a66f3307692fa8f64caef62ae9790433e",
+    "L16.control.gz": "60e48ba56a2c3dbf2ebfaf68b8a0a5bf77c843ed4f0c9bf6120dc31c6f30a154",
+    "L16.json.gz": "0b63769a30a463fdbd300af0b767f5539b0f5216c3398b88c5e484a9098f53e9",
+    "L17.control.gz": "c8f68878985aa36bfb7b081461d8310dab593791f6be361006fd8e0750330aa0",
+    "L17.json.gz": "763a7460b8adf415338495dc89b47a18b321ddb3f856446bf264856afdded6a5",
+    "L18.control.gz": "bb650620153f4504b3506a6d9c0e5213b0949d22eee3dda370756fb173434766",
+    "L18.json.gz": "4f53c11eb46ace5269443c50c745f66c5c647d5ce64899c2283ade292a737318",
+    "L19.control.gz": "d46a5ae849f83e21c233a741be018214d54b07849c498762268ab2a016415b98",
+    "L19.json.gz": "71b4f522d1879e4fe2c6948f9b7486b39613ed2b05bcdefec215e1b63143a6d8",
+    "L20.control.gz": "72892258b3c6bb4e3bc70694a0e1117043e18eca8daaf4f05e6a8fdf7131d863",
+    "L20.json.gz": "d488bc78a26cf0431d4f7cc3223a7d87a3f0eb98974752740b354afe4320be81"
+  },
+  "first_effective_level": 5,
+  "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+  "last": 20,
+  "levels": {
+    "5": {
+      "corrected_action_request": "2585545057802fa9a8fa8ac2932ce44185a804c2a95d93cdd5718112181871ba",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Burning Hands": 0.041666666666666664,
+          "Entangle": 0.125
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "fa76e1cab7c8444064e438a009c312377b58f879d4ed505ab0bb3969be380c77",
+      "release_body_sha": "d0af85a3d0316962bd8e2a76f705bd37f4b20ff8ab8f6b5acc19380083dfe967"
+    },
+    "6": {
+      "corrected_action_request": "7d42460990f41ddba3a873358713f7f78ddabfaf1d9872e30e3ad61cbc770dbd",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Entangle": 0.125,
+          "Find Familiar": 0.041666666666666664
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "7a025c70ad5d719626d274b3cb70067e6dcdda1f9e1dea4aa0bb20ae5342fcab",
+      "release_body_sha": "3656f5e830c9a6e2e9a1906fde54c5a917b781ec4242e10b709ffee758f1a367"
+    },
+    "7": {
+      "corrected_action_request": "0e367a11d68d3cc712173edbb01267c01c5c6dde431e600fe157faa661eeae29",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Entangle": 0.125,
+          "Find Familiar": 0.041666666666666664
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "393630e86428763fd2b9ff67c2fab8330f1ac7934aa2802e5ebc872bcc863dd9",
+      "release_body_sha": "091ddbe65a65bcb74d94d7ae93a2d78cfb273a68ea75eef15385b25e2ef8bcfd"
+    },
+    "8": {
+      "corrected_action_request": "2ebe43c15ecb4c260847bd64779aba49c6a0f3a804212bc81a480d30ff258ee3",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Entangle": 0.12499999999999999,
+          "Find Familiar": 0.041666666666666664
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "001554c4d2ce9c6b69c3a7642ef163811491ba03ea2d5174739e4b1ac4df24c2",
+      "release_body_sha": "519775205d754c334ba4f76a0a99095143f9246c1e92e7454c5784da5c3cf7dd"
+    },
+    "9": {
+      "corrected_action_request": "107a38fc6dc2cab9d1e058c005d0c8d24cf5433a04e36f9a3a3f8fc476767390",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Entangle": 0.12499999999999999,
+          "Mass Cure Wounds": 0.041666666666666664
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "3b72b4436a087167c7b2a8d10dfdd1d7d68f14156534b2b5575ddab4638ee4e6",
+      "release_body_sha": "b2a6e2ff3718cf1f9bce28f2ba31eec307c0801f150ce933a48c9f6dfad79705"
+    },
+    "10": {
+      "corrected_action_request": "932443e9cd1b17ca436990dbadea0b7e36b121211e55c74ba0554093ddbf1bfd",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Healing Word": 0.041666666666666664,
+          "Mass Cure Wounds": 0.12499999999999999
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "593f1da83f62e453aef18d63c417d47094790e821f040513a4fbdb2804fc4fff",
+      "release_body_sha": "f1a299b4af3d4cf301bcae8f66bf17823433f947aa6ffb9efe9ded177beae6fa"
+    },
+    "11": {
+      "corrected_action_request": "1f056c2dfa0358d721f4d7ae3120b8a8241bbaa3cf447d636ca169240ca95d74",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.12499999999999999,
+          "Healing Word": 0.041666666666666664
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "be61d227e4d18db5fbb6c83a6c4a85f895764eb7a013f9800b99ba105757a806",
+      "release_body_sha": "a1d704e6b0b3438e6f16080d5ba884797c788ac5d1d02066c62b710243a383f9"
+    },
+    "12": {
+      "corrected_action_request": "89bc45d54c370498b1f52274e672f2c6fca2e2a52dae49e3b06bce9e27e0e610",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666666
+        },
+        "prepared": 0.16666666666666666,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "d3ed791456ae9a17c8fee4352920dded0b6832e14ff82bb2236ed09ff22c1661",
+      "release_body_sha": "4af66fadfa134e24ce242d69340c6ced312f43a98b248702083800ebe32d605f"
+    },
+    "13": {
+      "corrected_action_request": "108462c7553c9b91f589e51c8ea4cb0bf25dacf8a4ffc38c58316afe1b11ecf3",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666666
+        },
+        "prepared": 0.16666666666666666,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "15c79fbadbbd5249f43d945afe1f8df450a8ff1267c32abd3038886324c4424d",
+      "release_body_sha": "3ab7861d84f83f8a3864d996d4d4610b738f1f3bad3ae7932a77ab199d36c4a0"
+    },
+    "14": {
+      "corrected_action_request": "e42fa27c0d3807ba2ad2afa4349095a94046c50fc3074a679a543c7e9b24509a",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666666
+        },
+        "prepared": 0.16666666666666666,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "1a5b5ff96d581b315b76b0ae24fcffac58d759eb540cb85459683f258aa254b1",
+      "release_body_sha": "29b3eda8fbd8d9e9f30cfe89282f90131edb4bc84b7f6a78587ce128c6f01230"
+    },
+    "15": {
+      "corrected_action_request": "adb2f03410917a2b608b4ff8f364190f86d7d9e8926c9848cf18c2cf4e645e20",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666666
+        },
+        "prepared": 0.16666666666666666,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "c7acb2861b0085ac93e73285a0abcb20e91e29825ab4eb53779340513c20456d",
+      "release_body_sha": "6483318cfc0a1f72a9857001472946840e146121c4641033c12885d041c18661"
+    },
+    "16": {
+      "corrected_action_request": "2d11b1008b0bc90f93bbf07ab4c49da4bdcd64fc6e62ca1db80383c614b1e822",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666669
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "bcfb917f9337ffb095133aea04584e78b5e6bb45e02ba0f208d257809b2bddad",
+      "release_body_sha": "0ebe7f5ed1d39955fd3e9242999d92d1055b2a857003058b2b761e9fa4f5b88f"
+    },
+    "17": {
+      "corrected_action_request": "f8d9447f1df188cbf9d0d158ffa8bcd4cabc9ad5431ca711df7df06faf79a638",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666669
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "986f456af92fbde0f1b1e7f062b3a2288fef7dc7ba64c2775cff7309be2ade19",
+      "release_body_sha": "3607ec85ff6d5a0cd94e899e15237acf2207d748b723fd54585733425597b85b"
+    },
+    "18": {
+      "corrected_action_request": "c663ad3410cba1c60bace07e85b6f4180e45cd355d4566f1441bfcabaee7ee5a",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666669
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "2f78a7decbd78351ab8344ae52c041c224c56795f44b3c05f89a8c105d6540c0",
+      "release_body_sha": "5e871cd2073651a7c719b45c3fe4fe0214e4306643c6c5c20efbaf0ab43fd948"
+    },
+    "19": {
+      "corrected_action_request": "43593d07ef9042759709563e6bf265e6c74f43ab046a07debd19298b38df4afb",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666669
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "5612a8181ffeb9d9a59631d04b92cfc8182042f49274404e187b3b9c6c0980f3",
+      "release_body_sha": "b5be42966f2e2b7a3ad665218f5fe1155afa0651e8a25f45aed8b385d2629751"
+    },
+    "20": {
+      "corrected_action_request": "bf4b6447d6f9b19898d3fe92abee6abbccec69074f1c161c7461eb9b2eab4bc8",
+      "input_preparations": {
+        "book": 0.33333333333333337,
+        "paid": {
+          "Cure Wounds": 0.16666666666666669
+        },
+        "prepared": 0.16666666666666669,
+        "stock": 0,
+        "window": 0
+      },
+      "old_action_request": "7d16bc861d04565d573f1db3e633ddf119aedc55f6d04bf79074ee22cf3c76f8",
+      "release_body_sha": "1b51fc0694dd02de9b60c53efc5afaaf8bd83ba203296a013f2dead9f0ea59fc"
+    }
+  },
+  "max_abs_independent_baseline_error": 0.0,
+  "programs": {
+    "cold_cards.py": "50c3a056b797a2b17a722969b5e374270534b4e523196e62490e1001ddcdfb2b",
+    "harvest_controls.py": "4b3c4aa9813cb200de816dc80e532a26419f3007f55fb44e50a07915fcb866ce",
+    "harvest_receipt.py": "deae837dd149eb9f6f3bea245ecb2ac1068262cafb9d2ca84597b084ce0ff601",
+    "harvest_trial.py": "4d80b18677f3a45041eea35a37539f3636ddfbcee04d739cfd20d0e4ce14194a"
+  },
+  "release_sha256": "a73736de48f550372dcdabbce7b312d7e708a6709b97476c431ea118ca256899",
+  "settings": "Printed local environment share 0 at all levels; standard and local projections use the same corrected term.",
+  "totals": {
+    "alarm": 384,
+    "civil": 96,
+    "day": 320,
+    "field": 1472,
+    "joint": 576,
+    "panel": 704,
+    "ward": 512
+  }
+}

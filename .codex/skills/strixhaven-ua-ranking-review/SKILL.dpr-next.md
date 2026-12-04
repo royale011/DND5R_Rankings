@@ -1,10 +1,6 @@
-<!--
-DPR NEXT BACKUP
+# DPR-next 历史快照
 
-This file preserves the experimental six-category DPR standards and calculation-tool workflow that were active before the current public review workflow returned to the legacy damage aspects.
-
-Maintenance rule: when the active SKILL.md changes for reasons unrelated to damage-aspect taxonomy or DPR calculation workflow, sync the same non-DPR change into this backup file. Future changes to six-category DPR aspects, DPR calculation tables, near-range burst anchors, and related tooling guidance should be made here first, not in the active SKILL.md, until the new DPR system is explicitly re-enabled.
--->
+2026-11-28 起，当前评审直接读取[正式技能](SKILL.md)与[现行 DPR 标准](../official-dnd-ranking-review/references/dpr-scale.md)。下文保存切换前的实验文本，供复盘。
 
 ---
 name: strixhaven-ua-ranking-review
@@ -21,7 +17,7 @@ Use this skill for the 5e-era UA `Mages of Strixhaven` subclasses:
 - `银毫魔法师 Mage of Silverquill`
 - `靡华魔法师 Mage of Witherbloom`
 
-This is a narrow companion skill. All source-verification, community-calibration, ranking-scale, README, changelog, and tooling rules are the same as `.codex/skills/official-dnd-ranking-review/SKILL.md`; read and follow that skill first. Do not use this skill for the published Strixhaven background/feat system unless the user specifically asks to compare it to the UA subclass system.
+This is a narrow companion skill. All source-verification, community-calibration, ranking-scale, README, record-policy, and tooling rules are the same as `.codex/skills/official-dnd-ranking-review/SKILL.md`; read and follow that skill first. Do not use this skill for the published Strixhaven background/feat system unless the user specifically asks to compare it to the UA subclass system.
 
 This includes the official skill's verified-terminology rule: rules-glossary terms, conditions, actions, and other official rules vocabulary do not need Strixhaven-specific definitions when their verified official meaning is sufficient.
 
@@ -29,7 +25,7 @@ The official skill's DPR calculation and `开放改进问题` requirements apply
 
 ## Review Input Boundary
 
-Follow the official skill's independent-review rule. A Strixhaven mapping review is based on the latest verified local UA source, the base-class mapping rules in this skill, the official ranking skill, and version-matched community discussion. Prompt context, older review files, and source-diff notes are only inspection aids unless a new criterion has first been recorded in the relevant skill / changelog.
+Follow the official skill's independent-review rule. A Strixhaven mapping review is based on the latest verified local UA source, the base-class mapping rules in this skill, the official ranking skill, and version-matched community discussion. Prompt context, older review files, and source-diff notes are only inspection aids unless a new criterion has first been recorded in the relevant skill or its directly linked standards reference.
 
 ## Local Source Rules
 

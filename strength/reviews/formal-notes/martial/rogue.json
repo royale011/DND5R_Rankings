@@ -1,0 +1,584 @@
+[
+  {
+    "identity": "Rogue/Arachnoid Stalker/ValdaPlayerPack",
+    "overview": "蛛形潜猎者能决定何时用毒素d8替换通常的偷袭骰，又能在墙面和天花板取得一般掩体给不出的位置。敌人的抗性和现场可附着的落点都重要。",
+    "tiers": {
+      "1": "三级偷袭可整组改用毒素d8，也可保留普通伤害。附赠蛛丝可把自己直线拉往30尺可见点，跌落时则能用反应拉回较短距离。",
+      "2": "九级可双手空闲沿墙、天花板移动。在天花板轻度遮蔽且能看见自己的敌人均在下方时才有特殊躲藏资格。单纯爬高不自动隐形。",
+      "3": "十三级豁免后受伤时，可花反应使用直觉闪避减半，适用面从攻击扩展到一些豁免危险。自己的反应仍只有一次。",
+      "4": "十七级必须真正用毒素偷袭造成该类伤害，再舍弃规定骰数尝试麻痹，目标有体质豁免。普通武器偷袭与免疫毒素的目标不提供相同入口。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclass/0",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/25",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/27",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/28",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/30"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "毒素骰与通常偷袭互为替代，爬墙和拉丝则从地图给偷袭创造位置。麻痹写明伤害来源、支付和豁免，能避免把转换骰的收益免费加两次。"
+      }
+    },
+    "question": "面对抗毒而高体质的首领，放弃麻痹改回普通偷袭，是否比维持整套毒线更有效？"
+  },
+  {
+    "identity": "Rogue/Arcane Trickster/XPHB",
+    "overview": "诡术师的法师之手能自己操作物件，九级后的魔法伏击又能改善豁免。隐蔽接近、手在何处、花哪个附赠动作，都是这个子职在分线任务中的真本事。",
+    "tiers": {
+      "1": "三级可附赠施放、隐形并操控法师之手，以其进行巧手。自己选的其余戏法和有限法术准备决定是否还兼有幻术、侦察或防御。",
+      "2": "九级本人在施法时须有隐形状态，才让目标在同一回合针对该法术的豁免劣势。之后各回合的重豁免不会一直受魔法伏击影响。",
+      "3": "十三级自己对一名目标使用诡诈打击的绊倒时，可将相同选择另用于法师之手5尺内另一人。双目标压制要预先把手放到对的位置。",
+      "4": "十七级法术以本人为目标或涵盖本人后，可反应迫施法者作智力豁免。阻断对自己的效果和窃得并施展该法术，要分别检查法术环级与本人能用的槽。同书T4远距范围实测12.69%，无子职游荡者为零。有法术进攻选择，与偷袭同回合能否再发动，仍是两道独立问题。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/18",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/78",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/79",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/80",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/81",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/82",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/83",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "潜入时应该先把附赠给隐形灵手开锁，还是用它躲藏，换下一道法术更可靠的首次豁免？"
+  },
+  {
+    "identity": "Rogue/Assassin/XPHB",
+    "overview": "刺客最强的场合是队伍允许其先行、能独自选择接触对象，并在战斗开始后抢先攻击。轮流守点的敌人和整队同时遭遇，不会给出相同机会。",
+    "tiers": {
+      "1": "三级有先攻优势，首轮对尚未行动者攻击有优势，首轮偷袭命中另加游荡者等级。2024版没有把任何一次惊袭直接定为重击。",
+      "2": "九级须花至少一小时研究对方言语或笔迹才可准确模仿。稳定瞄准不再把速度变零，则让已经暴露后的转位与精准攻击更能兼得。",
+      "3": "十三级诡诈打击里选毒后，目标每次相关豁免失败还会受2d6毒伤，忽略的是抗性。没有使用毒选项或目标免疫时不应领取。",
+      "4": "十七级战斗首轮偷袭命中，才迫目标体质豁免，失败该次攻击伤害翻倍。一次真正的高价值先手可决定胜负，持续缠斗不能沿用首轮加倍。T4近距爆发26.50%，无子职游荡者15.10%。这是此项的同条件优势，不代表长期会战每轮都能多打这十一点多百分点。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/19",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/84",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/85",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/86",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/87",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/88",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/89",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "让刺客先潜入时，单人首轮取得的战果，是否足以补偿队友隔一道门、来不及接手的风险？"
+  },
+  {
+    "identity": "Rogue/Blade of Radiance/SGEHPP",
+    "overview": "辉刃游荡者把一把合格近战武器变为灵巧圣刃，并有独立的神圣点。击杀真正满足类别与挑战等级的目标才补点，不能假定每次击倒均可续航。",
+    "tiers": {
+      "1": "三级短休把熟练的穿刺或挥砍近战武器祝圣，同时只能有一把。对列明异常、邪魔和不死有特效。野兽也可符合击杀回点，但不享有所有同一组武器例外。",
+      "2": "九级圣刃命中可花点施审判锁链，对方力量失败才受光耀并束缚。防守反击也花自己的反应与相关资源，应按真实出手机会取舍。",
+      "3": "十三级学两道牧师戏法，英雄气概、防护善恶与虔诚信盾可免槽，但该特性只以本人为目标。能灵活自保，不代表能天天替队友加全套防护。",
+      "4": "十七级持圣刃可用魔法动作施灵体卫士，圈内敌人就自己偷袭的盟友距离条件另按条文处理。专注、靠近敌人和再开需三点或长休仍然约束它。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclass/0",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/35",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/36",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/37",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/38",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/39",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/40",
+      "strength/reviews/authored/10-rogues-sorcerers.json#/0"
+    ],
+    "question": "一个场景需要守护无甲盟友时，自用防护法术能否通过本人挡在前方转为收益，还是该预留点数给真正的反击？"
+  },
+  {
+    "identity": "Rogue/Fortune Rogue/ObojimaTalesYatamon",
+    "overview": "幸运游荡者能用幸运检定替代某些行动。这类检定明禁其他效果修改。更高阶甚至能改一次效果的豁免DC，和简单给某个目标加减骰截然不同。",
+    "tiers": {
+      "1": "三级每日幸运骰按半职业等级向上取整，60尺内D20检定自然20可能回一枚。主持人可拒绝无后果的掷骰回收，不能以无关小游戏刷满。",
+      "2": "九级可在攻击时付幸运骰，改以幸运检定判定，命中且本回合尚未偷袭即可发动偷袭。不会因此多得一次已经花掉的回合偷袭。",
+      "3": "十三级每天先记两枚d20，见到生物制造的豁免效果时，必须在任何目标掷骰之前决定是否替换DC。同一道群体效果多个目标会共享所改DC。",
+      "4": "十七级多存一个结果。本人或60尺内盟友遭受至多100伤害时，可改用一个已记数字。过百的一击不适用，而花掉低骰后就少一次替换敌方DC的机会。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclass/1",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/15",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/16",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/17",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/18",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/19",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/20",
+      "strength/reviews/authored/10-rogues-sorcerers.json#/1"
+    ],
+    "question": "今天只掷得一个很低的预存骰，该留来救援可能受创的伙伴，还是用于压低眼前群体法术的DC？"
+  },
+  {
+    "identity": "Rogue/Grim Surgeon/GriffonsSaddlebag2",
+    "overview": "冷面外科医把偷袭与生物血液相连，治疗则有稳定伤者、短休疗伤两种节奏。在不死或构装密集的战斗，个人防护的触发明显减少。",
+    "tiers": {
+      "1": "三级医学专精和附赠稳定身旁昏迷者可用于救急。本人回合偷袭非不死、非构装才能得感知值临时生命，到自己下回合开始便结束。",
+      "2": "九级必须在短休开始就选身边一名自愿者，短休结束才按偷袭骰总数回血。无法完成休息时，不会提前取得手术结果。",
+      "3": "十三级临时生命提高，同时从输血受益时才可让被偷袭者减速、下一次攻击或属性检定劣势。对象未满足输血条件，这些后果也一并缺席。",
+      "4": "十七级偷袭野兽或类人后可迫体质豁免，失败进入相应支配效果，其他生物类别没有这条控制。先查世界中的合格目标，比按每日必有支配更可靠。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclass/4",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/54",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/55",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/56",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/57",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/58",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/59"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "低级输血、中级短休治疗和高阶支配都围绕同一生理前提，但每段的对象范围并不一致。保留类型区别，才能分清可靠的医疗与有条件的控制。"
+      }
+    },
+    "question": "不死和构装占了主要敌人时，短休医疗及现场稳定还能给队伍补到哪种实际缺口？"
+  },
+  {
+    "identity": "Rogue/Highway Rider/GrimHollowPG24",
+    "overview": "公路骑手在先攻结算时可以先行动一次，也可利用坐骑真实移动开启偷袭。对可见路线、坐骑体型及反应的要求很难在狭窄室内重现。",
+    "tiers": {
+      "1": "三级先攻没有劣势才可反应攻击、移动或选择相应动作。本人或受控坐骑移动至少20尺可免通常的偷袭优势要求，攻击本身仍不能有劣势。",
+      "2": "九级照护坐骑一分钟可给两倍游荡者等级的临时生命，并让受控坐骑以自身附赠疾走、撤离或闪避。坐骑的动作不从骑手偷袭次数里另生一轮。",
+      "3": "十三级有体质豁免熟练，对成功半伤的体质效果可成功免伤、失败半伤。它并不顺带免掉不造成这类伤害的疾病或控制。",
+      "4": "十七级将要降零且未立即死亡时，昏迷之前可立即用快手扳机。按该能力真实可选行动处理，不能按每天白送一整个额外回合。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/14",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/179",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/180",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/181",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/182",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/183",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/184",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/185"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "先攻反应既能动也能出手，骑行条件决定独行偷袭能否成立。坐骑养护补上中阶生存，但逼仄战场对角色的限制是真实的。"
+      }
+    },
+    "question": "首轮反应应该让坐骑把自己带到合法位置，还是当场打出一击并接受后续可能被困的风险？"
+  },
+  {
+    "identity": "Rogue/House Agent/XUA2026UnderdarkOptions",
+    "overview": "家族密探能以附赠影响态度，也可用家族徽记调用蜘蛛魔宠。它在能接近熟人、利用身份和提前侦察的任务中，比两军正面对阵更有辨识度。",
+    "tiers": {
+      "1": "三级附赠影响不保证对方同意。蛛形魔宠须仪式召来，赞助人只包第一次材料。徽记丢失或重召的情况不能当作无限免费的眼线。",
+      "2": "九级对自己友好或已魅惑且距5尺的对象有攻击优势，可舍四枚偷袭骰令合格目标短暂震慑。第一次背叛后，对方态度是否还友好需重新判断。",
+      "3": "十三级蜘蛛有120尺黑暗视觉及30尺真实视觉，又可在召唤或休息后取得临时生命。把它派进密室虽然有机会独立侦察，仍须实际出入途径。",
+      "4": "十七级可用五枚偷袭骰令目标感知豁免以尝试魅惑，受伤可重试。友好术的施用对象和敌对情形也获得特定例外。其他魅惑免疫没有一起消除。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclass/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/14",
+      "strength/reviews/authored/10-rogues-sorcerers.json#/2"
+    ],
+    "question": "家族威望并不足以使目标友好时，是否值得花法术造出一次背刺资格，并接受随后暴露身份？"
+  },
+  {
+    "identity": "Rogue/Inquisitive/XGE",
+    "overview": "察言观色的审问者不依赖同伴站在敌人身边即可争取偷袭。它得到的是检定下限、识破矛盾的线索与针对一人的攻击资格，并不天然看穿所有谎言。",
+    "tiers": {
+      "1": "三级识谎洞悉将低于8的骰面视作8。另可附赠找隐藏物或推理线索。对可见且未失能敌人成功以洞悉胜过欺瞒，才可无优势偷袭，原有劣势不会被抵销。",
+      "2": "九级同回合移动不超过半速，察觉或调查有优势。原地守望与缓步搜查常能享用，奔跑中追查线索则需另判。",
+      "3": "十三级动作可在30尺内感到幻象、变形者或骗感知的魔法存在，只要本人未盲未聋。它不揭示掩护下究竟是谁，也不能直接证明证词虚假。",
+      "4": "十七级洞悉战法对该目标有效时才多3d6偷袭。初次对抗检定与持续锁定仍在，无预警分线遭遇比队伍已有稳定优势时更受益。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/7",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/34",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/35",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/36",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/37",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/38",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/39",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/40"
+    ],
+    "question": "证实房间中“有感官欺骗”之后，应由队友带来哪一种独立证据，才能识别真身而不误判？"
+  },
+  {
+    "identity": "Rogue/Magic Stealer/XUA2026MysticSubclasses",
+    "overview": "窃魔者可以拆掉同伴身上的现存法术换回法术位，又能借别人在近处完成施法强化偷袭。前者确要牺牲仍有用的法术，后者则要预留反应。",
+    "tiers": {
+      "1": "三级触碰自愿者并终止其身上的一、二环法术，才让该生物恢复一枚已消耗的至多二环槽。30尺内刚有生物施一环以上法术时，可另以反应蓄能下一次偷袭。",
+      "2": "九级可减少偷袭骰妨碍受击者下一次施法，或令其下一次对抗法术的豁免劣势。施法被扰散时动作已花，法术位却可保留。并非两种代价都被抹掉。",
+      "3": "十三级抽魔改附赠并扩大可处理法术范围。转换仍须有一名自愿、身上正有可结束法术且确实缺少法术位的对象，不能净产出无限法术位。",
+      "4": "十七级发动偷袭蓄能时还能令施法对象体质豁免，失败才消去所施法术并震慑。要预留反应、看见且相距30尺内，没必要的低环施法常不值得抢先消耗。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclass/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/16",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/17",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/18",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/19",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/20",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/21",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Mystic Subclasses.json#/subclassFeature/22"
+    ],
+    "question": "现存法术还可能解决下一道障碍时，提前拆去换回的环位是否真能给队伍留下更多选择？"
+  },
+  {
+    "identity": "Rogue/Mastermind/XGE",
+    "overview": "谋士把帮助盟友攻击的距离拉到30尺，自己则能模仿口音、铸造身份凭证并躲开读心。它的强项是行动协作和渗透，未必表现为本人的伤害。",
+    "tiers": {
+      "1": "三级附赠可帮助，攻击对象能看或听见自己时可在30尺协助盟友命中。语言要先会，且听对方说话至少一分钟，才可准确模仿本地口音。",
+      "2": "九级非战斗观察或交谈至少一分钟，可比较目标两项心智能力或职业等级与自己的高低，不会直接拿到确切属性、秘密或履历。",
+      "3": "十三级遭受指向自己的攻击时，5尺内另一生物必须真为自己提供对该攻击的掩护，才可反应转交目标。身旁有普通同伴不等于已能借刀。",
+      "4": "十七级可拒绝读心，满足检定条件还能向读心者展示假想法。辨谎魔法可以被蒙蔽，不会同时抹掉目击者或物证。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/9",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/41",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/42",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/43",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/44",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/45",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/46"
+    ],
+    "question": "队伍已经能稳定给主攻手优势时，谋士的附赠应否转给侦察、换位或别的可受帮助的同伴？"
+  },
+  {
+    "identity": "Rogue/Misfortune Bringer/GrimHollowPG24",
+    "overview": "厄运使者先用邪眼固定一人，再把已选厄运和有限厄运点投在它身上。邪眼让独行时偷袭更稳，不会把自身劣势也翻过去。",
+    "tiers": {
+      "1": "三级附赠60尺可见目标，持续一分钟或至另指定目标。起初只学两种厄运，长休可换其中一种。不能每次命中临时翻完整菜单。",
+      "2": "九级在30尺可见生物正要以优势作D20检定时，可用反应取消优势并收回一点厄运，短休一次。没有原有优势可夺时，没有返还。",
+      "3": "十三级魔法动作、三点厄运可施降咒，和现成的短效厄运共用池。同时须照顾法术自己的接触、豁免与专注条件。",
+      "4": "十七级夺运提高到三次、长休恢复。一天究竟多拿几次要看真实短休数与敌人能否造成优势，不能将旧版短休一次再额外叠进来。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/17",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/186",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/187",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/188",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/189",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/190",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/191"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "先标记、再花厄运点、见到真实优势后反应回收的顺序清楚。晚阶改动恢复周期，使增长在多短休日并非无条件增加，值得明确。"
+      }
+    },
+    "question": "对手罕有优势、自己又需不断转火时，是以邪眼只保独行偷袭，还是投入厄运点做一次更长控制？"
+  },
+  {
+    "identity": "Rogue/Phantom/RHW",
+    "overview": "幽魂游荡者可向死者借来当前缺少的一项熟练，造成偷袭后还能波及另一人。新版的灵魂饰物另有问讯和保命用途，不应都计成额外补刀。",
+    "tiers": {
+      "1": "三级短休或长休可改借一种尚未熟练的技能或工具。亡者哀嚎须本人回合先造成偷袭伤害，再选第一目标30尺内另一可见生物，远离彼此时没有溅伤。",
+      "2": "九级有两枚起始饰物，能借与死者交谈追问其关联亡者，回答受死者已知范围限制。保护、追加哀嚎和问讯要分别核是否消耗同一枚。",
+      "3": "十三级附赠化成幽灵十分钟，得10尺悬停、受攻击劣势并可穿过障碍。长休后一次，再开可销毁饰物。穿墙不等于能给全队开门。",
+      "4": "十七级使用哀嚎可令第一、第二目标都受坏死伤害，仍要先有合法哀嚎。空饰物掷先攻回一，不能为了补库存而凭空制造战斗。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/23",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/65",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/66",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/67",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/68",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/69",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/70",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/71"
+    ],
+    "question": "最后一枚饰物应换第二次穿墙执行任务，还是留着在遭遇中改变哀嚎或保命的选择？"
+  },
+  {
+    "identity": "Rogue/Runetagger/24GriffonsSaddlebag1",
+    "overview": "符文涂鸦客的印记需要近战命中和符文点，也能被目标花动作擦掉。高阶的偷袭资格和额外伤害取决于目标是否确有自己的符文。",
+    "tiers": {
+      "1": "三级书写和绘画工具专精可用于真实工艺。魔法生成的创作用品离身会消失。近战武器或徒手命中后花点上符，持续至多一分钟。",
+      "2": "九级逃离擒抱、束缚更可靠，原需动作的脱困可改附赠。靠坚固表面付点原地隐形，只要离开画符位置就结束，不是自由移动的十分钟潜行。",
+      "3": "十三级先攻时若不足两点可回到两点。付符文点还能逐点抵消诡诈打击需要舍弃的偷袭骰。若马上要再给别人做标记，就有真实取舍。",
+      "4": "十七级对已标记或本击新增标记的目标，未有劣势可独立偷袭并加2d6。印记被擦掉后要再次正确支付，不能整场把所有目标视作带印。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclass/9",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/49",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/50",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/51",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/52",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/53",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/54"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "工具、原地藏匿和战斗标记都真由符文完成。高阶以点数抵扣偷袭骰，又保留了有限的资源选择。敌人花动作擦除提供明确反制。"
+      }
+    },
+    "question": "要在同一次偷袭中标记、施加诡诈效果且保持伤害时，有限符文点应优先支付哪一项？"
+  },
+  {
+    "identity": "Rogue/Sanguine Thief/GrimHollowPG24",
+    "overview": "血窃者有一套按偷袭骰数成长的血术骰，也能挪用自己的生命骰。两者都能支付能力，但借用生命骰会影响接下来短休能恢复多少。",
+    "tiers": {
+      "1": "三级以智力取得有限法师与血术法术。偷袭可限次补一枚血术骰。本人浴血时可改掷骰治疗，不能在同一次触发既回血又补骰。",
+      "2": "九级长休时最多拿两枚生命骰或血术骰打造相应数量匕首，可作法器并处理持刃施法的手势。检验重击能力要先确认用的是这些匕首。",
+      "3": "十三级用魔法动作并投三枚资源骰，以30尺震波伤害所选目标。只有被这项能力确实降至零的对象才能逐个返骰，不能从已经倒地者或纯命中收回。",
+      "4": "十七级被命中时反应花五枚资源骰使该击落空，传送30尺后可近击，命中再附5d8。没有合法目标就只得到防御与撤离，不会白送反伤。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/30",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/192",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/193",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/194",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/195",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/196",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/197",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/198"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "同一套有限骰供制造武器、区域伤害与逃生，支付和退款对象清楚。与生命骰交叉结算使冒险日成本较难直观判断，须保留两列库存。"
+      }
+    },
+    "question": "剩余生命骰很少而高危战尚未结束时，应牺牲五骰保一次性脱身，还是接受一击以保住长期回复？"
+  },
+  {
+    "identity": "Rogue/Scion of the Three/FRHoF",
+    "overview": "死亡三神眷裔能趁一个敌人负伤后瞬步抢攻。浴血检查发生在受伤以后，和只允许“首次越过半血线”的能力有真实差别。",
+    "tiers": {
+      "1": "三级30尺可见敌人受伤后仍活着且浴血，可用反应传到其5尺内合法空位再近击，按智力限次。每天择一神取得相应抗性与戏法。",
+      "2": "九级可舍偷袭骰进行恐惧打击，目标仍有豁免与后续重试。想留骰给击倒与想让敌人远离，是不同的伤害和控场选择。",
+      "3": "十三级用嗜血传送，选出发或到达处一端的10尺内对象受智力值伤害。类型按当日神祇且忽略抗性。两端不能重复结算。",
+      "4": "十七级短休只回一次已用嗜血，偷袭骰的1或2可当3。后者是提高稳定伤害，前者仍要等可见浴血目标真实受伤并预留反应。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/22",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/59",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/60",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/61",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/62",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/63",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/64"
+    ],
+    "question": "两个地点都有人时，嗜血带来的范围伤害应落在起点还是终点，何处才有尚未倒下的敌人？"
+  },
+  {
+    "identity": "Rogue/Scout/XGE",
+    "overview": "斥候游荡者在荒野技能、队伍首轮造优和不占自己回合的退位上都有实用能力。十七级才获得对第二名目标的额外偷袭，单体持续不能套用。",
+    "tiers": {
+      "1": "三级自然与生存有熟练及专精。敌人要在本人5尺内结束回合，才能反应退半速。它已经完成的攻击不会因此撤销。",
+      "2": "九级步速加10尺，原本已有攀爬或游泳速度才同步增加。改善的是自己探路与脱离的速度，不会让队友一起跨越急流。",
+      "3": "十三级先攻优势。首轮本人第一个命中的生物，直到自己下回合开始前，队友对它也有攻击优势。需要先命中并让主攻手在窗口中出手。",
+      "4": "十七级取攻击动作可附赠再打一击，尽管本回合已偷袭也可对另一名合格目标偷袭。只能触及同一头目时仍然只有一份偷袭。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/11",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/47",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/48",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/49",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/50",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/51",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/52"
+    ],
+    "question": "首轮是先标记高威胁头目供全队进攻，还是找低防的第二目标保证自己两份偷袭更早兑现？"
+  },
+  {
+    "identity": "Rogue/Shadow Stalker/CthulhuTorchlight",
+    "overview": "影猎者用一具可操控的影子侦察、操物并调整位置。高阶影子虽能按主人数据攻击，仍靠控制它的动作，不能当作从三级就多一名完整游荡者。",
+    "tiers": {
+      "1": "三级以魔法动作放出影子，之后可在魔法动作或灵巧动作的附赠中控制。可开未锁的门、搬动无人持有物，可用于侦察和互换的影点有限。",
+      "2": "九级直觉闪避可将一次攻击对自己伤害降到零，长休一次。已经为了别的事花掉反应，就没有这次完整抵消。",
+      "3": "十三级影子在5尺内，才可花附赠和四枚影点施任意门。运送同伴仍须满足法术条文及实际距离，不能把影子和全队当作额外乘员。",
+      "4": "十七级一天一次、附赠使影子实体化一小时，控制后才执行攻击、躲藏或利用。敌人贴近实体影子时主人可获攻击优势。影子降零消失后这份支援也结束。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclass/9",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/53",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/54",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/55",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/56",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/57",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/58"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "同一影子从非实体工具长成短时战斗分身，同时保留了操控和位置条件。正式评测应分别归属本人与影子的攻击，防止出手翻倍被无条件化。"
+      }
+    },
+    "question": "准备让影子在同一场里侦察又支援战斗时，应何时把它召回身边开门，何时让它留在敌方后侧？"
+  },
+  {
+    "identity": "Rogue/Sinner/CrookedMoon24",
+    "overview": "罪徒的结果表由两枚预先指定的偷袭骰决定。它能逐级挑选更好的结果，却从来不能在掷完一大把偷袭骰后才挑最顺手的两枚。",
+    "tiers": {
+      "1": "三级以仪式制一件诅咒武器，真实偷袭掷骰前指定两枚，其和决定厄咒效果。次数依魅力，掷出平常结果不是未发动。",
+      "2": "九级施厄咒后若没有英雄激励便取得一枚。原本已有则可消费它替代一次厄咒次数。必须选清先前是否持有，不能免费套出两枚激励。",
+      "3": "十三级可将指定骰掷两组择一，双骰同值附心灵伤害，合计2或12不耗该次厄咒。概率改善并未让任何一个指定结果每次必中。",
+      "4": "十七级能预支若干偷袭骰来补失手、失败豁免或抵挡一次已命中攻击，使用数量先定。骰在下次使用偷袭之后才回，下一次打击的代价不能遗漏。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclass/24",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/156",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/157",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/158",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/159",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/160",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/161"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "指定两骰、两组择一和付未来偷袭骰依序提高控制度，均可依原始骰序验证。不同效果分散在专项表和本职偷袭中，需留好支付记录。"
+      }
+    },
+    "question": "眼前的一次豁免失败会断掉后续行动时，预支几枚偷袭骰的保险最值，而不至于失去下一轮击杀能力？"
+  },
+  {
+    "identity": "Rogue/Soulknife/XPHB",
+    "overview": "魂刃游荡者把灵能骰用在已有熟练的失败检定、心灵交流和自己心刃的失手上。因为两种补救都只在改判成功时扣骰，它对分线任务尤其省资源。",
+    "tiers": {
+      "1": "三级熟练技能或工具检定失败才可加灵能骰，仍失败不消耗该骰。心语让本人同若干可见伙伴建立最远一里联络，离队侦察也能把消息送回来。",
+      "2": "九级心刃失手可加骰，真的改命中才付。传送则消耗一枚并按实掷值决定最远距离，还要附赠与可见空位。两种用法的失败成本不同。",
+      "3": "十三级用魔法动作隐形一小时，若造成伤害或迫使他人豁免会提前结束。首次日用后可付骰再开。不能凭持续时间把潜行和持续攻击算作同时强化。",
+      "4": "十七级心刃先造成偷袭，才能令对方感知豁免或震慑，一分钟内轮末可重试。只拿普通武器偷袭不会触发，重开还要按条文支付灵能骰。T4六项全资源DPR与无子职游荡者逐项一致。这次评测中，独行时的技能补救和心语支援更能解释两者的综合差。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/20",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/90",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/91",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/92",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/93",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/94",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/95",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/96",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/97",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/98",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/99",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "question": "分线调查已经靠心语保住沟通时，应该把灵能骰留给极难的熟练检定，还是保住一次能把偷袭救回的补击？"
+  },
+  {
+    "identity": "Rogue/Swashbuckler/WoW",
+    "overview": "WoW版游荡剑客能在双人决斗中自行满足偷袭，又把风度和鼓舞改为会消耗偷袭骰的选择。拥挤混战远不如一对一时稳定。",
+    "tiers": {
+      "1": "三级本人回合对某敌作近战攻击即能避免该敌本轮借机，不要求命中。孤身单挑的额外偷袭资格须5尺内只有目标，攻击也不能有劣势。",
+      "2": "九级可舍一枚偷袭骰迫敌感知豁免以挑衅，或舍三枚进行更广的敬畏。组队站位不合单挑时，仍须先有合法偷袭才可购买。",
+      "3": "十三级可舍两枚偷袭骰在30尺内鼓舞一人，其下一回合结束前的攻击或豁免可添d6。另一选择则强化自己AC。不能为相同的骰同时买两种利益。",
+      "4": "十七级偷袭后可在仍孤立决斗且5尺内时对同敌再打一击。文字没有许可再结算一次本回合已使用的偷袭，也没有免掉独斗站位。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/27",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/72",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/73",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/74",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/75",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/76",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/77",
+      "strength/reviews/authored/13-correct-printed-editions.json#/3"
+    ],
+    "question": "队友靠近能保障普通偷袭，却会破坏十七级单挑再击，怎样站位才能留下更重要的那一项？"
+  },
+  {
+    "identity": "Rogue/Thief/XPHB",
+    "overview": "盗贼能否把物品变成一个好回合，取决于包里真有什么。快手能缩短特定使用动作，并不会产生魔法物品、充能或原先没有的手。",
+    "tiers": {
+      "1": "三级附赠可开锁、拆陷阱、扒窃，或执行利用动作及启动要求魔法动作的物品。攀爬速度和以敏捷跳跃，使其在高处与分线任务更易取得位置。",
+      "2": "九级躲藏所得隐形期间，可舍一枚偷袭骰作隐秘攻击并在回合末回到相应掩护，从而不因这一击结束隐形。开阔无掩护场地无法照搬。",
+      "3": "十三级第四同调位只有实际有第四件合格物品才值分。耗充能偶有免耗，使用高环卷轴还须按智力检定。持有一张卷轴不表示施法必成。",
+      "4": "十七级每战首轮在普通先攻与先攻减10各有一个真实回合，可能各有一次偷袭与附赠。两回合间敌人能走位或先倒下，不能把首轮整包伤害冒称单回合峰值。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-rogue.json#/subclass/21",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/100",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/101",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/102",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/103",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/104",
+      "5etools-src/data/class/class-rogue.json#/subclassFeature/105"
+    ],
+    "question": "第四同调位缺货时，快手能实际改变行动顺序的是哪件现有物品，另一个附赠用途又舍弃了什么？"
+  },
+  {
+    "identity": "Rogue/Umbral Binder/BookOfEbonTides",
+    "overview": "缚影者的暗视和低光偷袭很适合暗城探索，但入夜本身不等于完成了缚影仪式。长休期间须在非魔法黑暗中冥想至少一小时。",
+    "tiers": {
+      "1": "三级120尺黑暗视觉常驻，仪式完成后才从缚影清单选择一种能力维持24小时。亮处或没有休息窗口时不能临场把清单全部装上。",
+      "2": "九级本人处于昏暗或黑暗、距敌30尺内且攻击无劣势，就能免通常优势要求偷袭。队友是否在旁无关，环境照明却是硬条件。",
+      "3": "十三级可附赠施黑暗术，长休三次。暗处另可用动作隐形，攻击、施法或进入明亮处会结束。黑暗术仍会妨碍需要视线的队友。",
+      "4": "十七级偷袭命中后可迫目标作敏捷豁免，失败束缚一分钟且轮末重试。短休恢复之前应留给确实需要困住、又不擅敏捷的目标。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclass/8",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/39",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/40",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/41"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "长休择一、明暗和距离限定逐步铺开潜入玩法。强光战场能靠黑暗术有限弥补，却不会平白得到穿透魔法黑暗的所有能力。"
+      }
+    },
+    "question": "知道行动地点会持续照亮时，应以宝贵的黑暗术人工造条件，还是先交给其他队友破坏照明？"
+  },
+  {
+    "identity": "Rogue/Waxwork Rogue/ObojimaTallGrass",
+    "overview": "蜡艺游荡者把行动预先封在制作好的烛附魔中。任务允许预置蜡烛时，它能给队伍留下定时工具。突发遭遇则更依赖已经选定的附魔与灯芯点。",
+    "tiers": {
+      "1": "三级学三种蜡附魔，另有舞光术与燃火术。每次获得新选项时能换掉一个旧选项，最初的三种不能在得知每个房间有何敌人后自由重选。",
+      "2": "九级本人回合偷袭造成伤害时，可至多花四灯芯点追加4d6火。与留下同一套点数制作后续工具相权，抗火目标很难靠多花点解决。",
+      "3": "十三级只有已掌握的对应附魔得到高级用法，光焰绽放的持续时间或附魔的延迟触发要按条目选择。例如能计划数轮或数分钟的延迟，并不是任意指定未知触发。",
+      "4": "十七级附赠点灵焰烛，一分钟随身持有才能获附魔少耗一点、免疫火焰和对灵体的防护。跌倒有熄灭风险，不能当成整天永久免疫。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclass/10",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/45",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/46",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/47",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/48",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/49",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/50"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "从预选附魔到高阶延迟，构筑有明确准备和触发时点。灯芯既购火伤又购非战工具，机制可复核，但提前布置的强弱大幅取决于任务结构。"
+      }
+    },
+    "question": "即将进入无法回头的区域时，最后几枚灯芯值得用于偷袭火伤，还是留下定时烛为撤退准备？"
+  },
+  {
+    "identity": "Rogue/Wild Card/LoRDToB",
+    "overview": "外卡游荡者的骰局、龙棋和纸牌是三种固定赌法。即使熟练多个游戏，也要随职业升级才能换赌法，不能看完骰子再挑最优入口。",
+    "tiers": {
+      "1": "三级有神导术，并从熟练的游戏中选一项赌法。出发前确定的赌具决定本次掌握的资源，不会因袋中多带一副牌就多一套能力。",
+      "2": "九级神导术可附赠用于30尺目标。另可附赠在本人周围引发10尺力场爆裂再传送，爆裂按每名生物敏捷豁免，贴着盟友时也会波及。",
+      "3": "十三级先攻已掷、第一人尚未行动时，可同一名可见生物互换次序。盟友须同意。能把强敌的先手交换走，比单纯给自己永久先攻优势有明确时机。",
+      "4": "十七级附赠虚化一分钟，一次补回所选赌法、速度倍增、全抗并能穿过生物或物件。长休一次，不能把三种赌法的恢复各计作一套新资源。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclass/2",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/14",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/15",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/16",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/17",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/18",
+      "5etools-homebrew/collection/D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json#/subclassFeature/19",
+      "strength/reviews/authored/10-rogues-sorcerers.json#/3"
+    ],
+    "question": "交换队列时，拿走强敌的早行动与把关键队友放到更适合的时点，哪一种更能改变第一轮？"
+  }
+]

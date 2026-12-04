@@ -1,0 +1,27 @@
+{
+  "book": "KibblesWarlordPlayerPack",
+  "digitalSource": 316,
+  "version": "5e, Kibbles' Compendium of Legends and Legacies",
+  "publishedUTC": "2026-12-01T16:02:14Z",
+  "authorVersion": "https://www.reddit.com/r/dndnext/comments/1ya7c7v/the_kibblestasty_warlord_arrives_on_dd_beyond/",
+  "digitalContents": "https://www.dndbeyond.com/forums/d-d-beyond-general/release-issues-support/246819-the-warlord-class-kibblestasty-issues-and-support",
+  "feats": [
+    {"name":"Helping Hand","id":2488737,"mirror":"KT-CLL","page":197,"listedBenefits":["Boosting Shoves","Get Down"]},
+    {"name":"Synchronized Combatant","id":2488738,"mirror":"KT-CLL","page":197,"listedBenefits":["Synchronized Movement"]},
+    {"name":"Tactical Combatant","id":2488739,"mirror":"KT-CLL","page":197,"listedBenefits":["Combat Help","Varied Tactics"]}
+  ],
+  "items": [
+    {"name":"Banner of Command","id":12218749,"rarity":"uncommon","type":"rod","attunement":"Warlord","effectText":"unverified"},
+    {"name":"Banner of Life","id":12218750,"rarity":"rare","type":"rod","attunement":"Warlord","effectText":"unverified"},
+    {"name":"Dauntless Standard","id":12218751,"rarity":"uncommon","type":"rod","attunement":"Warlord","publicTags":["Advantage: Saving Throws"],"effectText":"unverified"},
+    {"name":"Everlasting Banner","id":12218752,"rarity":"very rare","type":"rod","attunement":"Warlord","effectText":"unverified"}
+  ],
+  "spells": [
+    {"name":"Frighten","id":3436807,"rank":1,"school":"I","publicRange":60,"publicComponents":["V","S"],"save":"wis","concentration":true,"authorPDFPage":13,"olderPDFSchool":"N"},
+    {"name":"Manipulate Earth","id":3436808,"rank":0,"mirror":"KT-CLL","page":242}
+  ],
+  "monsters": [
+    {"name":"Militia Captain","id":6952729},
+    {"name":"Chieftain","source":"D&D Beyond release support topic"}
+  ]
+}

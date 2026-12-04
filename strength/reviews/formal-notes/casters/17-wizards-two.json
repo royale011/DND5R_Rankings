@@ -1,0 +1,386 @@
+[
+  {
+    "identity": "Wizard/Necromancer/AU",
+    "overview": "启封奥秘死灵师靠法术书与实际控制的不死生物周转。新版没有旧亡灵学派的生命上限免降条文，制造魔卫的上限代价仍然存在。",
+    "tiers": {
+      "1": "3级死灵法术书带来死灵抗性与不死魔宠等明确收益。换用另一种法术书能力，不能推导出对所有生命上限降低效果免疫。",
+      "2": "6级有活化死尸的常备与限次免槽，部署仍须有合格尸体并维持控制。10级本人因受伤刚好浴血且未到零HP，才可反应牺牲看得见的受控不死生物回血。",
+      "3": "14级持书才能给60尺内用死灵法术创造或召唤的不死者发临时生命，爆破不死者则按其实际剩余生命骰等条件结算。把同一随从牺牲后不能再算作下一轮持续行动。",
+      "4": "终局的尸体、控制预算、命令与部署存活限制亡灵规模。造魔卫等其他造物的费用要独立支付，不能用被替代的旧学派特性抹去。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/92",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/98",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把造魔卫的生命上限代价与可牺牲的不死部署分成两行，防止将旧版免降生命的能力带入新版？"
+  },
+  {
+    "identity": "Wizard/Occultist/CrookedMoon24",
+    "overview": "神秘学者以承担入侵风险为代价改动法术，并能把一次真实的探知观测转成队伍传送。风险骰、法术目标与观测视野决定它能走多远。",
+    "tiers": {
+      "1": "3级禁忌知识与入侵机制让特定法术获得额外效果，包括压低首次豁免的机会。即使初期风险可接受，也不能只保留随机表最有利结果。",
+      "2": "6级现实裂隙给一项受限魔契师法术的特殊施放路线，涉及免槽与免专注时须按该次支付读取。10级开始更能管理入侵结果，仍有真实代价。",
+      "3": "14级专门强化探知术；感应器真正建立后，法师可用魔法动作主动触发入侵，带走十尺内愿意的同伴，到达透过感应器实际看得见的空位。",
+      "4": "面对已知目标和可探知地点时，该机制能改变战役交通。反占卜、豁免、无可见空位与团队不在十尺内均可截断，不宜直接写作全世界任意点传送。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/182",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/187",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "探知、感应器选点和主动触发入侵形成完整链条，反制窗口仍可指出。骰形变化、随机副作用和免专注的指定法术需要同时追踪。"
+      }
+    },
+    "question": "若目标挡住了探知或没有可见空位，是否应在传送条目明确它既有的侦测与到达前提？"
+  },
+  {
+    "identity": "Wizard/Onomancy (UA)/UAClericDruidWizard",
+    "overview": "真名师把先前查明的身份转成施法优势。对方实际认可什么名字、能否成功取得真名，决定了整套言灵能否在关键人物身上启动。",
+    "tiers": {
+      "1": "3级有提取名字与命名施法，祝福、灾祸及针对已知真名的用法各有条件。核心敌人给了绰号，并不等于法师已有其真名。",
+      "2": "6级从可用言灵中实际选择并使用，部分选项能压目标的豁免或改变法术递送；10级才增加已知选择。不能把同一施法视为已用全部言灵。",
+      "3": "14级无情命名强化已知真名目标身上的法术属性。先在调查阶段投入资源，才能在战斗阶段用得上这次针对性。",
+      "4": "对有明确身份、可以反复相遇的剧情目标尤其强；对短命怪物或没有可取得真名的存在，法师需改用平常的控制。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric, Druid, and Wizard.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric, Druid, and Wizard.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric, Druid, and Wizard.json#/subclassFeature/24",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "取得名字后各言灵的条文较完整，但「真名」与个人自我认同高度相连，冒险环境如何提供或抵抗这项信息直接决定上限。"
+      }
+    },
+    "question": "若一个人合法改名、长期用别名或拒绝旧身份，战役如何事先说明什么算他的真名？"
+  },
+  {
+    "identity": "Wizard/Order of Scribes/TCE",
+    "overview": "书士的强项是把施法者身体、观察者和施法原点分开，其次才是伤害换型。书中必须真有相应环级与伤害类型的法术。",
+    "tiers": {
+      "1": "3级巫师羽笔加快抄写，觉醒法术书使自己的法术可按同环书页换伤害类型。没有那一页，不能仅凭魔法伤害表任选元素。",
+      "2": "6级显现心灵可以侦察，并在有限次数内作为施展法师法术的位置。10级卷轴制作改善提前准备，仍有时间、材料与真正使用者。",
+      "3": "14级与文合一可用特殊代价避免眼前的伤害，代价涉及书内若干环级的法术暂时无法施展。丢掉关键页会影响后续场景。",
+      "4": "高环范围与法术适配已有很高基础；远程施法原点仍要靠显现心灵存续。构筑若借拟像分别行动，应把拟像与本体的书页和动作分开。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/66",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/71",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果为避免一次巨伤而暂时失去关键仪式或控制法术，是否应把后一场的备选方案写在保命记录旁？"
+  },
+  {
+    "identity": "Wizard/Origami Mage/ObojimaTallGrass",
+    "overview": "折纸法师用可被移动和损坏的纸制构装递送效果、侦察与操作物件。纸制体已经放在哪，比分别列满其所有用法更重要。",
+    "tiers": {
+      "1": "3级折纸构装按熟练次数制备，不同样式可提供护甲、技能或防护；纸魔宠也是实际部署，不能同时在两间屋里观察。",
+      "2": "6级纸途可从100尺内合格折纸构装递送触碰法术，先要把纸送到合适位置。10级折纸仆役再扩大远程操作与察看的能力。",
+      "3": "14级构装被毁可恢复本人生命或低环位，按真实损失和规定上限选择。不能继续计算已经用于回收的那个构装的侦察或递送。",
+      "4": "关卡难以用法师本体触及时，纸构装可以省掉逼近成本；火焰、敌人留意道具或频繁换场，会削短其实际工作时间。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/65",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/72",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "折纸的形成、持有、位置、毁损与回收构成可查的生命周期。部署多了要看几个位置，但每一份效果都能指向一件具体物体。"
+      }
+    },
+    "question": "若同一纸构装既是触碰法术的递送点，又可以销毁回槽，这两种未来用途如何让玩家在当下作选择？"
+  },
+  {
+    "identity": "Wizard/Osteomancer/SGEHPP",
+    "overview": "骸骨巫觋能用自己的骨架防守，也能用有骨目标的身体做傀儡。关键目标若没有骨骼，其操纵路线就没有合法对象。",
+    "tiers": {
+      "1": "3级医学与求生受解剖专长帮助。脆骨甲需无甲无盾并花动作建立，是先期防线，不是挨上一击以后再自动获得。",
+      "2": "6级骨骼傀儡要求60尺内可见、具有骨骼的生物作力量豁免。10级骸骨精通可改本人骨相与外貌，情报、伪装及战斗要分开用。",
+      "3": "14级强化的骨骼操纵可在首次豁免失败后维持一分钟，选定的动作和控制终点均按原文。硬打高力量目标的可靠性不宜高估。",
+      "4": "面对有骨、可见的强敌，它能把控制收益集中到一个关键身体；面对泥怪、灵体或不明构造，须回到法师本职法术。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/41",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/46",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "遇到特殊构装或变形生物时，是否应先按现形确定有没有可操纵的骨架，再要求作力量豁免？"
+  },
+  {
+    "identity": "Wizard/Philosopher/CrookedMoon24",
+    "overview": "贤者以精粹换取材料、升环、制造和施法强化。取得与保留精粹都是真预算，高阶贤者之石不能视为永远满额的法术DC加值。",
+    "tiers": {
+      "1": "3级炼金知识与精粹改善抄写、施法材料与伤害适配，先要有能被转化的供给。能省多少钱取决于实际冒险经济。",
+      "2": "6级白化可提高有升环效果的施法表现；10级黄化将制造与造物等场景动作压缩。法术自身对象、尺寸与产品类别仍须合法。",
+      "3": "14级在休息结束时支付十份精粹造贤者之石，持石者施法可再花至多两份精粹提高本次DC。对关键控制很强，次数取决于石和余额。",
+      "4": "法师可以为一个关键窗口提高DC，也可能必须先支付材料或制造后勤。石头的耐久、补充来源与高环位应一起读，不是全天通用提高。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/188",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/193",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "精粹从收入到消耗的路线相连，贤者石也有实际物件数据。换材料、升环与改判围绕同一资源展开，供应丰富度和物件定价会显著改变使用频率。"
+      }
+    },
+    "question": "队伍只有最后两份精粹时，是否能用一例展示它在材料支付和提高法术DC之间只能选一？"
+  },
+  {
+    "identity": "Wizard/Plague Doctor/GrimHollowPG24",
+    "overview": "瘟疫医生把特定单体法术预先做成药剂，受益人及其使用动作随之改变。提前花费的法术、药剂存量和后来施放法术是三笔不同记录。",
+    "tiers": {
+      "1": "3级好药与药剂制作使法师获得实际治疗与分发途径。制成前须确认原法术是否属于可装入的一类，不能把整个法术书都交给队友。",
+      "2": "6级坏药补针对敌人的投送方式；10级受到死灵或毒素伤害后才按实际损失获得临时生命，并免疫中毒状态，不能提前用新临时生命抵消触发来伤。",
+      "3": "14级好药产生额外医治效果，选择要按真实病况和受益目标判断。已分给别人的药剂不能由法师在另一处再使用一次。",
+      "4": "有停机时间且下一场需要分队时，药剂外包最有吸引力。若必须当场临时换药、快速挽救多人，应分别核对制作、使用和淡出时间。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/246",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/251",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "按合法法术装瓶、由持瓶者付款与结算生命都有明文。多个角色带着不同药剂活动时，剩余资格和曾用法术位需要单独清点。"
+      }
+    },
+    "question": "已制药剂究竟由谁执行使用动作、法术若需要专注由谁持有，是否应按一种实际药品逐项示范？"
+  },
+  {
+    "identity": "Wizard/Psionics (UA)/UAFighterRogueWizard",
+    "overview": "这个旧UA是法师的灵能传统，不能取得独立灵能使职业的能量骰、学科或子职。法师通过灵能法器、特定法术和思维形态改善自己的施法。",
+    "tiers": {
+      "1": "3级的灵能法器与指定戏法给具体的施法便利；等级仍按兼容后的法师学派取得，不是1级就拥有灵能职业整套底盘。",
+      "2": "6级思维形态让合格法术成分和个人防护改变，使用次数和持续时间有限。需要昂贵材料、非合格法术或已结束形态时仍走一般规则。",
+      "3": "10级提高特定灵能伤害或形态用法，14级进一步改善移动与形态。以身体穿越、隐蔽施法或耐受攻击时，要核各自触发。",
+      "4": "高环法师仍可利用低可见度施法或提高安全，但高环选择来自法师法术书。独立灵能使后来的预见与恢复不属于这篇。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Fighter, Rogue, and Wizard.json#/subclassFeature/22",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "传统、法器和思维形态有明确先决条件，不会自然获得另一职业的能力。旧UA的施法成分例外与2024法术来源要逐项转接，环境不同会增加复核成本。"
+      }
+    },
+    "question": "是否应在人物表明确标注「法师学派」与「独立灵能使职业」的资源名称，让两代版本不会互相借用能力？"
+  },
+  {
+    "identity": "Wizard/Runecrafter (UA)/UA2022GiantOptions",
+    "overview": "符文雕刻师在既有的耗位施法上搭一项符文效果，也能用反应守住自己的豁免。它可以省下一次独立动作，但不能从一次施法无条件领到所有符文。",
+    "tiers": {
+      "1": "3级通晓符文提供语言工具，符文增幅在符合施法条件时选一种效果，包括支援与移动等方向，次数需登记。",
+      "2": "6级本人力量、敏捷或体质豁免失败时，可用反应并耗一次符文增幅改为成功；10级用奥术回想还能取回规则限定数量的符文增幅。",
+      "3": "14级以附赠标记60尺内一名可见生物，须先令其感知豁免失败。标记存续时，它对法师本人的法术豁免具有劣势，且无法用隐形藏匿；这才是高阶单体控场的突破口。",
+      "4": "出战前知道需要保人、机动还是控制时，符文能低成本配合高环施法；次数用尽后仍按普通法师的动作与豁免表现。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json#/subclassFeature/17",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "符文与施法动作绑定明确，进阶把防守、恢复与标记接上旧资源。逐次选择符文和记录对谁生效是主要桌面工作。"
+      }
+    },
+    "question": "给一个确实得花耗位法术才可附加符文的回合，是否会比列一排符文效果更能让新玩家理解其成本？"
+  },
+  {
+    "identity": "Wizard/Sangromancer/GrimHollowPG24",
+    "overview": "鬼魅幽谷血术师有独立d12血术骰，可代替生命骰支付血术法术。它暖起的是特定法术与长日资源，不是所有法师法术都通用的免费伤害。",
+    "tiers": {
+      "1": "3级先建立血术骰池与可学习的对应法术，须看自己是否实际把合适血术写入并准备。",
+      "2": "6级血力提高最大生命，耗位施展血术可回血。10级血债以一次伤害回合为入口，向其中一个目标额外投一枚生命骰或血术骰。",
+      "3": "14级一次短休可恢复合计半法师等级的已耗生命骰与血术骰，长休前只能这样用一次；先用了哪些资源才决定恢复价值。",
+      "4": "多场有短休且实际使用血术的日程收益较高。休息不足或准备全是其他学派法术时，d12储备不等于每轮都能兑现。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/252",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/257",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "两类骰能替代支付、不能重复花，短休的共同恢复有总量和长休频率。血术来源与普通法师施法分别登记，整套循环可复核。"
+      }
+    },
+    "question": "半等级的恢复额度应优先补生命骰还是血术骰，能否用真实长日剩余的短休与法术位来解释？"
+  },
+  {
+    "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+    "overview": "生体学派分为三条不同的增量：施展指定生体法术时恢复生命、长期身体改造，以及先花一小时制作的内分泌胶囊。选了某种胶囊不代表每场都有一枚。",
+    "tiers": {
+      "1": "按本项目在3级取得生体刺激，合格法术才能为本人或实际受影响生物恢复与法术等级相应的生命。普通奥术攻击不因学派而通用治疗。",
+      "2": "6级开始选择长期改造，10级法术分裂才可让合格的非自身射程、只指定另一生物的法师法术也影响本人；真实范围与次数均要满足。",
+      "3": "14级才可预制蛮力或迅捷胶囊，激活要附赠，一分钟后的力竭与短暂迟滞仍存在。五日实测在14–16级的首场约39.0%有可用库存，后续只有约3.7%。",
+      "4": "17–20级首场约17.1%、后续入场约48.4%有库存，但没有观察到「上一场已经耗掉、下一场又有机会」的分母；不能据此说每战都能重制。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/88",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/93",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "长期改造、临时制作与激活后的副作用都有时钟。多种形体、持有库存与宿主法术共用动作和专注，只有按真实角色与制作窗口追踪才能兑现。"
+      }
+    },
+    "question": "两场之间只有十几分钟时，怎样区分上一场没用的现成胶囊和必须重新制作的一枚？"
+  },
+  {
+    "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+    "overview": "发明学派的奥械护甲与随机施法能提供新的退路。手边没有准备答案时可冒险，不能把随机表内每一道法术当作可指定的准备项。",
+    "tiers": {
+      "1": "3级工具、防具与鲁莽施法给低阶法师生存与临场尝试。掷出了什么，才由那一道具体法术的射程、目标和动作产生结果。",
+      "2": "6级炼金施法可额外花位改造现有法术，10级奇想提高更换准备或随机选择的弹性。省了一项准备并不免去本次支付。",
+      "3": "14级掌控混乱改善鲁莽施法的上限与可控程度，仍按特性允许的实际骰表结果结算；不能把它当作法师版随意跨表。",
+      "4": "高阶法师已有不少可靠答案。只有新局面不匹配已准备的法术时，随机路线的机会价值才足以抵消失败与误配风险。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Three Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Three Subclasses.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Three Subclasses.json#/subclassFeature/19",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "护甲、消耗额外法术位和随机表都可以照原文执行。大量可能法术需要临时查表，而确定性与稳定替代物相差很大，实际桌面成本主要来自反复查阅。"
+      }
+    },
+    "question": "是否应并列一个随机得到可用答案和一个无法帮上忙的结果，避免把理论选择面误示为实际任意选择？"
+  },
+  {
+    "identity": "Wizard/Shadow Arcane Tradition/BookOfEbonTides",
+    "overview": "黯潮暗影法师在自己看得清的暗场里更安全，惟强光与阳光敏感会反向影响作业。改变照度比单纯提高一项伤害骰更能解释分差。",
+    "tiers": {
+      "1": "按兼容后的3级取得暗视与有限范围的魔法黑暗视觉。阳光敏感是同时到来的真实缺点，露天强光和地下侦察不可等同。",
+      "2": "6级夜之球可在受威胁时以反应建立暗场防守；10级在符合黑暗条件时改善开战隐蔽，遇到依赖其他感官的敌人则效果有限。",
+      "3": "14级第二层皮肤在微光或黑暗中提高AC及指定物理防护。敌人能照亮位置、绕过遮蔽或使用范围豁免时收益会变。",
+      "4": "在始终可管理灯光的战役，法师能较稳定保住本人和既有专注；移动到日光、无处藏身的战区，需要重新估算。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/54",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/59",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "强光代价和暗区利益给出清楚的环境取舍。反应造黑暗、自动隐藏时点与角色各自感官需要用同一地图确认。"
+      }
+    },
+    "question": "如果敌人进入暗区却不依赖视觉，夜之球与第二层皮肤仍各保留什么作用？"
+  },
+  {
+    "identity": "Wizard/Technomancy (UA)/UAModernMagic",
+    "overview": "科技魔法利用场景里真正存在的电子设备、线路和计算资源。本项目另看现代环境；这些设施不在场时，普通法师法术仍是角色原有的解题能力。",
+    "tiers": {
+      "1": "3级继承该UA的技术工具训练和相应储存法术书方式。没有现代设备或相应许可时，不能把这些物件当作免费通用装备。",
+      "2": "6级预存法术在编程时确定变量，使用者仍须触发指定设备。10级网络施法还要有合格的联网终端与可用感知，不能无视法术本身的目标和区域限制。",
+      "3": "14级链接设备可替本人维持指定专注，但设备有实际计算能力要求和使用限制，也会被夺走或损坏。此时才有条件腾出另一份本人专注。",
+      "4": "在城市网络里提前部署能显著改变施法位置和风险；秘境、断电区域和位面隔离任务应分别检查连通性与现存设备。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/19",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "预存、网络投送与设备维持专注都有明确的操作者和时间顺序。设备规格与世界观绑定很强，事前说明其可得性才能稳定裁定。"
+      }
+    },
+    "question": "是否应在现代冒险开始前给出哪些装置可承载法术、哪些装置足以维持专注，而把中断网络作为可以发生的场景条件？"
+  },
+  {
+    "identity": "Wizard/Transmuter/AU",
+    "overview": "新版变化师围绕一颗实际由生物持有的变化师之石，并能强化部分不进行攻击检定、也不迫使敌人豁免的变化法术。",
+    "tiers": {
+      "1": "3级长休造石并选一种受益，另一名持有者可得到对应效果；奇妙变形提供变身术的专门用法。石头不在本人手上时不能同时给双方好处。",
+      "2": "6级让合格耗位变化法术的有效环级提高一阶。10级造石时可选两种收益，另有变形术入口，给队友和改变本人形体分别判断。",
+      "3": "14级大师变化需本人携带石头，用魔法动作耗其储备选择特定成果。不能把几种大师用途都算作一颗石的一次使用。",
+      "4": "任务预先明确时，选择适当的抗性、供给或变化法术能让多人受益；临时换持有人、重新制造和高环位仍有各自动作或休息成本。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/99",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/106",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如何在一张物品卡上同时标出当前持有人、两个已选益处和是否已耗用大师储备？"
+  },
+  {
+    "identity": "Wizard/Wand Lore/GriffonsSaddlebag2",
+    "overview": "魔杖学利用核心魔杖的充能修正真实攻击、豁免和防守，6级以后还可提高合格单目标法术的DC。它不能给每次范围法术都加同样的DC。",
+    "tiers": {
+      "1": "3级先有核心魔杖，可为关键掷骰或一次反应AC消耗真实充能。充能何时取得决定首场可以投入多少。",
+      "2": "6级奥术电池把恢复与充能联系起来，并可向特定单体豁免法术买额外DC。10级制造次级魔杖把低环工具交给他人，仍要遵守物品使用者条件。",
+      "3": "14级显化充能拓宽反应减伤、力场反击及物品耗尽时的处理。需要反制的同一回合，另一个反应效果不能同时发生。",
+      "4": "高环单体法术若确是关键，提DC比低环补击更有意义。若队伍所需主要是大范围分隔或远程运输，魔杖不会自动给这些法术同样的强化。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/73",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/78",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "核心充能与派生魔杖、单体条件和结算阶段有明确限制。手中物品较多时必须分清各自余额与谁在同调，反复追踪成本较明显。"
+      }
+    },
+    "question": "当法师手里有数根杖时，能否明确只有哪一根的充能可以支付这一次提高DC？"
+  },
+  {
+    "identity": "Wizard/War Magic/XGE",
+    "overview": "战争法师的关键收益是让先攻、维持专注与一项已经失败的豁免更稳定。奥术偏斜有真正的后续施法限制，不能在任何失手后无代价使用。",
+    "tiers": {
+      "1": "3级战术机敏把智力加到先攻。奥术偏斜可在本人被命中或豁免失败后用反应补AC或豁免，随后到自己下回合结束只能施展戏法。",
+      "2": "6级能量激涌从实际反制或解除等来源获得；10级耐久魔法在专注时给AC与豁免加值。保留刚展开的控制常比再掷一次激涌伤害更重要。",
+      "3": "14级偏斜帷幕让发动奥术偏斜时可伤及合格附近目标，但不会免去偏斜后的戏法限制。当前反应和下一轮本要施放的法术要一并估值。",
+      "4": "已经稳固维持高环控制的法师，甘愿牺牲下一轮环法换取一次关键豁免成功；需要马上换控或救人的回合，决策可能正好相反。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/72",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/77",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "在本人豁免刚失败时，先列出下回合原定要施放的环法，是否更容易判断这次偏斜值得不值得？"
+  }
+]

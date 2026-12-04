@@ -1,0 +1,686 @@
+[
+  {
+    "identity": "Ranger/Beast Master/XPHB",
+    "overview": "驯兽师把一个伙伴带进场，同时要决定谁来花动作指挥。海陆空数据卡的移动、命中与特性各异，主人和野兽也分别承伤。",
+    "tiers": {
+      "1": "三级野兽可自行移动和反应，通常只闪避。本人可花附赠指挥，也可用攻击动作中的一击换野兽打击。新上印记或用双持占了附赠，并不妨碍后一选择。",
+      "2": "七级实际以附赠下令时，才能同时给野兽一个疾走、撤离、闪避或帮助的附赠。伙伴打击可换力场，指挥不能令超出移动范围的伙伴瞬间贴到敌人。",
+      "3": "十一级受令的野兽打击可打两次，命中本人猎人印记目标时，每回合第一次才额外附印记。如改用荆棘丛生，不能同时保留印记这笔收益。",
+      "4": "十五级法术共享要求自己施放以本人为目标的法术，伙伴在30尺内。野兽战死可按时间、触碰与法术位复原，不应在其缺席时仍计部署攻击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/16",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/75",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/76",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/77",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/78",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/79"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "把抽象伙伴改为三张可替换数据卡，攻击与附赠指挥两条明文路线缓和了印记竞争。复原费和共享距离为双实体的风险划了边界。"
+      }
+    },
+    "question": "伙伴够不到主目标时，本轮应付附赠让它疾走就位，还是先用武器攻击并维持印记？"
+  },
+  {
+    "identity": "Ranger/Beastborne/ValdaPlayerPack2",
+    "overview": "兽裔游侠的兽相会随主动交战逐步加深。即使有利于第一轮的高阶启动，也不应按战斗一开始总在最高兽相计算。",
+    "tiers": {
+      "1": "三级对敌造成伤害后才可用附赠提升一级兽相，起始为零。兽爪和攀爬速度则不需等叠层。先选猎人印记时要推迟本轮升相。",
+      "2": "七级掷先攻可掷d4直接起到对应兽相，减少临场累积。骰出一和四的开战体验不同，不能只记录最顺的那次。",
+      "3": "十一级能把施猎人印记合入升相的同一附赠，并强化屠戮附伤，早期最明显的动作冲突才算真正缓解。",
+      "4": "十五级每回合一次受伤可按体质与当前兽相减伤。持续施压可保高相，也更有机会抗住回击。长时间没有造成伤害要按印本检验退相。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclass/0",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/23",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/24",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/25",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/27",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/28",
+      "strength/reviews/authored/09-paladins-rangers.json#/4"
+    ],
+    "question": "值得追着一个易被打中的敌人维持兽相，还是该转去拦截更危险、但可能失手的另一目标？"
+  },
+  {
+    "identity": "Ranger/Big Game Hunter/PartneredDDDoD",
+    "overview": "大型猎手的强项跟猎物体型直接绑定。只在每天实际选的体型拿足附伤，对中小目标剩下的仍是射手技术，不是同样的猎巨奖励。",
+    "tiers": {
+      "1": "三级长休从大型、巨型、超巨型中选一种，面对选中体型附伤更高，另两类较低。捕捉弹药的每日数量受感知限制，不能靠无穷瞄准把对手一直困住。",
+      "2": "七级弹药配额加入敏捷，捕捉DC的熟练贡献加倍。特殊射击要在出攻击骰之前声明。想提高命中就要提前冒这笔次数风险。",
+      "3": "十一级可靠瞄准可在失手后重掷，每本人回合至多一次且另有每日限额。十五级在合格大型猎物上可实际获知生命，为终结技提供可用阈值。",
+      "4": "十五级每日一次终结一名60尺内未被遮蔽的大型以上目标。须满足台词或等效表达条件，至多100生命才直接死亡，否则固定转入10d10+30攻击伤害。高阶可继续利用追猎信息判断时机。T4远距爆发为15.76%，无子职游侠13.39%。能对指定体型作条件处决，并不意味着每场标准战斗都遇到可处决猎物。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclass/0",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/25",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/27",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/28",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/30",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/35",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "按三档体型预选、特殊射击声明与获知生命，足以支持一条狩猎决策链。终结技的固定生命线和表演前提很醒目，也使不同桌的适配差距很大。"
+      }
+    },
+    "question": "若只知道首领是巨型、尚不知道实际生命，先用特殊射击测血能否避免浪费唯一的终结机会？"
+  },
+  {
+    "identity": "Ranger/Bloodhound/FoEQuickstone",
+    "overview": "寻血猎犬的悬赏标记不等同于猎人印记。它可以用见过的人或对方长期持有之物锁定线索，沿同一位面的远距离预言追踪尤其突出。",
+    "tiers": {
+      "1": "三级休息结束可指定见过的生物或持有其原有物件作为悬赏，物件须曾归其持有至少24小时。对合格猎物每回合一次附伤，不必把两个标记重复计伤。",
+      "2": "七级猎物或印记对象结束回合离本人超过5尺且仍可见时，可反应朝它移动，不能任意侧移。甩开追踪者与摆脱视线是两道不同题。",
+      "3": "十一级攻击动作全指向同一目标才可多打一击，近战或远程命中还另带擒抱、倒地等相应效果。T3最突出的收益是持续专一目标，分散清杂会失去它。",
+      "4": "十五级可免槽自施真实视觉并突破针对悬赏目标的预言遮蔽。此前的同位面限制没有因此删除。敌人换位面仍需另找路。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclass/0",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/18",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/19",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/20",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/21",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/22",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/23",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/24"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "调查先锁定悬赏，战斗再从追击到单目标奖励，主题与触发相连。读者需区分悬赏对预言距离的例外和猎人印记本身的施法条件。"
+      }
+    },
+    "question": "对手进入异位面时，应该继续投入当前猎印，还是先用真正的传送门与线索重建追踪？"
+  },
+  {
+    "identity": "Ranger/Corrupted Ranger/ObojimaTallGrass",
+    "overview": "腐化游侠的印记来自自己受伤，命中会消耗。它不是自由储存的武器伤害骰，转守或转攻的选择只有很短的有效窗口。",
+    "tiers": {
+      "1": "三级受伤得标记、挨重击得两个，初期上限二，武器命中清空。另一显化可在力量或敏捷检定掷完、结果宣告前以10加游侠等级替换，不能救攻击或豁免。",
+      "2": "七级每回合一次把一枚标记换d4加武器命中，也能以反应减一次所受伤害。少挨一次打和攒足标记不是同一份免费收益。",
+      "3": "十一级从腐化症状中选一项，不会同时获得整张清单。十五级附赠觉醒只持续至自己下回合开始，增加AC、移动与攻击动作的击数。",
+      "4": "高阶保留每日第一次安全觉醒。同一长休前第二次，会在能力结束时付力竭和生命降到1等代价。不能把两次都视为常规、无风险的爆发。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclass/2",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/39",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/40",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/41",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/42",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/43",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/44",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/optionalfeature/10",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/optionalfeature/19",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/optionalfeature/23"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "短时标记有来源、上限及清空时点。第二次觉醒的重伤代价也可核。高点很依赖敌方攻击和队友能否救援，与普通射手的安全位置有冲突。"
+      }
+    },
+    "question": "关键检定已经用显化过关后，今天第二次觉醒是否真能结束战斗，值得承担下轮只剩1生命的风险？"
+  },
+  {
+    "identity": "Ranger/Demon Hunter/WoW",
+    "overview": "恶魔猎手同时使用灵魂碎片、猎人印记的专注与游侠本人的动作。它有近身范围、反制和侦测手段，但三者并不都靠同一种支付。",
+    "tiers": {
+      "1": "三级长休按感知得碎片，可用来施羽落或跳跃，也可在攻击动作里换一击作10尺灵魂顺劈。顺劈让范围内的生物各作敏捷豁免，身边的友方也会被波及。",
+      "2": "七级受自己猎人印记的敌人打别人有劣势。实际命中后每回合一次可扰乱下一次豁免或取额外伤害。切换成另一项专注会一并失去这条保护。",
+      "3": "十一级反制真实施法须消耗两枚碎片和反应。附赠投掷战刃则花一枚。强敌在场时早花哪一枚，会改变本场还留不留得下反制。",
+      "4": "十五级顺劈伤害升为2d12加感知，碎片空池掷先攻回一。补回的一枚够一次顺劈或机动，并不够立即施反制。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-demonhunter.json#/subclass/0",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/0",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/1",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/2",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/3",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/4",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/5",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/6",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/7",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/8",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/9",
+      "5etools-src/data/class/class-demonhunter.json#/subclassFeature/10",
+      "strength/reviews/authored/09-paladins-rangers.json#/5"
+    ],
+    "question": "只剩两枚碎片时，应把它们留给一次能够改变战局的反制，还是立即用顺劈救起自己？"
+  },
+  {
+    "identity": "Ranger/Drakewarden/FTD",
+    "overview": "龙兽守卫的伙伴从三级就有自己的反应，却要到十五级才能载主人飞。区分龙自己能飞和龙能载人飞，是判断各阶段机动的关键。",
+    "tiers": {
+      "1": "三级以动作召唤龙兽，选择元素类型，存活实体另有移动、生命与反应。用附赠指挥它打击时，会占据施猎人印记或其他附赠。",
+      "2": "七级龙兽变中型并长出双翼，主人可骑乘，但骑着时仍不能使用这份飞速。该元素抗性与伙伴存在相连，龙兽离场不可继续计。",
+      "3": "十一级用本人动作让自己或龙兽吐30尺锥息，选择伤害类型无需与龙兽本身元素一致。用龙作起点能改角度，不能凭此额外再留本人的攻击动作。",
+      "4": "十五级大型龙兽终于能载人飞，咬击增强。互相靠近时还可反应保护受伤一方。受攻击的是主人还是龙兽，必须分别记录生存与输出。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/15",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/0",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/1",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/2",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/3",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/4",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/5"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "召唤、混合反应、坐骑再到载人飞有清楚成长。吐息起点可选而动作归主人，明确防止把双实体误算成两次独立完整输出。"
+      }
+    },
+    "question": "在龙兽可飞而不能载人的等级，送它高空侦察值得暂时失去近处的元素反应支援吗？"
+  },
+  {
+    "identity": "Ranger/Fey Wanderer/XPHB",
+    "overview": "妖精漫游者可以是队伍的发言者，也能把别人的一次成功抗魅惑转成另一个敌人的压力。它的支援对象经常和最初触发者不同。",
+    "tiers": {
+      "1": "三级魅力检定额外加感知，武器心灵附伤则是同一目标每回合最多一次。分击不同目标有独特理由，不等于所有攻击都对同一头目附骰。",
+      "2": "七级本人或120尺内可见生物成功抗住或摆脱魅惑、恐惧，才用反应让另一个可见生物豁免。需要两个合格对象，不能在同一目标身上自我循环。",
+      "3": "十一级召唤妖精可免材料，每日一次免槽。选择免专注时只持续一分钟，能与猎人印记并行，但不同敌群间未必带得过去。",
+      "4": "十五级可多次免槽迷踪步，并能带5尺内一个自愿同伴一起移动。该能力真正改变的是两人安全到达目的地，不能让全部队友一齐传送。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/17",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/80",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/81",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/82",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/83",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/84",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/85",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/86"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "从异界魅力到转移心智控制、限时免专注召物和双人短传，每一层都有新用处。受益者、触发对象与持续各有明界。"
+      }
+    },
+    "question": "当队友的恐惧或魅惑已经成功控制首要目标时，要不要花反应去赌第二个敌人，而留下防御空窗？"
+  },
+  {
+    "identity": "Ranger/Field Researcher/FGoFD24",
+    "overview": "野外研究者在智力检定上借到感知，补上游侠常见的知识短板。它的额外攻击需要同一把武器、同一目标和已发生的命中。",
+    "tiers": {
+      "1": "三级可在武器命中后用附赠对同敌再打一击，初次失手不能触发。智力检定加感知则有助辨认痕迹和研究现场。",
+      "2": "七级必须与盟友相邻，并在其回合花本人的反应，才可让那名盟友的一次攻击或技能检定有优势。远隔两处的分工调查不能共享。",
+      "3": "十一级只把列明的野兽法术扩到植物或龙，原法术的其他条件照旧。以一环以上法术治疗植物或龙时另加熟练，不能推广到一般队友。",
+      "4": "十五级召唤龙的材料与一次日用法术位可免，另有符合本书条件的花龙或植物选项。实际专注和法术持续仍须按所选召物处理。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclass/1",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/7",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/8",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/9",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/12",
+      "strength/reviews/authored/09-paladins-rangers.json#/6"
+    ],
+    "question": "任务中的主要障碍是一头龙还是整片森林时，哪些研究法术的目标扩展真能替换原来的解法？"
+  },
+  {
+    "identity": "Ranger/Gloom Stalker/XPHB",
+    "overview": "2024幽域追猎者重在先手、黑暗可见性和有限次数的恐惧打击。旧版首轮无条件多打一击的描述不能移植。",
+    "tiers": {
+      "1": "三级首回合提速并有先攻收益。武器先命中，一回合一次、长休按感知计才可附2d6心灵。本人完全在黑暗中，只有靠黑暗视觉看见自己者才视本人为隐形。",
+      "2": "七级感知豁免熟练加强潜入后抵挡控制的把握。若原本已经熟练，才改选智力或魅力。并非三种豁免都加强。",
+      "3": "十一级恐惧打击升2d8且二选一。额外武器攻击必须打原目标5尺内的另一个目标。群体恐惧则要相关生物感知失败，均不等同单目标多攻。",
+      "4": "十五级可反应给一次对本人的攻击劣势，命中与否都能随后传送至30尺可见空位。规避后续集火是实在的，已经发生的伤害不会回溯。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/18",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/87",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/88",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/89",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/90",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/91",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/92",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/93"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "首轮出击、黑暗中的可见性与后续避袭写清不同观察者和时点。新版十一阶分开第二目标和恐惧，消除了误当旧版单体连打的依据。"
+      }
+    },
+    "question": "只有一头依赖盲视的敌人时，开战第一回合是否还值得尝试黑暗隐蔽，还是直接利用先手布阵？"
+  },
+  {
+    "identity": "Ranger/Green Reaper/GrimHollowPG24",
+    "overview": "青镰收割者的涂毒覆盖一把武器或一批弹药，同次准备可在一分钟内多次命中。抗性与免疫对低阶影响大，十一级才取得换伤害类型的出口。",
+    "tiers": {
+      "1": "三级附赠上毒，战斗中开印记与开毒占同一时点。命中毒伤后每回合一次还可花槽追加。起手的可用药量按感知、长休恢复。",
+      "2": "七级自己抗毒并较易摆脱中毒，还可以有限次免槽施防护毒素。保护同伴的实际需求与自己涂刀的攻击收益分开记录。",
+      "3": "十一级每击增至2d4，短休起可回次数，武器毒伤可改酸蚀或坏死。要等这个节点才有绕过多数毒免的常用选择。",
+      "4": "十五级可见60尺内生物将造成伤害时，可用反应先获等同该伤害的临时生命。一次反应挡一次真实来源，不应将它算成全轮不同攻击都免。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/12",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/158",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/159",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/160",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/161",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/162",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/163",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/164"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "多击上毒和同源消耗清晰，十一阶用换伤害类型解决旧有天敌，成长可见。高阶防守虽宽，仍有可见施害者与时点限制。"
+      }
+    },
+    "question": "一场可能重复补药的战斗，是把第一轮附赠留给猎人印记，还是先令随后的多次武器命中都有毒？"
+  },
+  {
+    "identity": "Ranger/Grim Harbinger/CrookedMoon24",
+    "overview": "厄兆先驱把幽犬系在一个指定猎物上，主人出手与犬的撕咬要各记各的。猎物一旦死亡犬也消失，不能把同一只犬免费沿用到下一群敌人。",
+    "tiers": {
+      "1": "三级附赠指定90尺可见生物时可一并指挥犬。随后通常用附赠或牺牲主人一击令它撕咬。本人命中厄兆者每回合一次加1d6坏死。",
+      "2": "七级犬的撕咬多1d6，主人与犬造成的坏死无视抗性。对免疫者并未开例外，且犬能不能靠近仍和主人的远射距离分开。",
+      "3": "十一级厄兆目标豁免成功时可用反应迫其劣势重掷。真正由此改成失败后，本次厄兆内不再用。挑队友最要紧的一次豁免往往胜过早用。",
+      "4": "十五级指定目标可再令其魅力豁免，失败后的易伤只适用于犬造成的伤害和主人的厄兆额外伤害。全队的普通武器攻击不会一起翻倍。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclass/11",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/150",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/151",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/152",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/153",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/154",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/155"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "特定猎物同时约束召犬、触发和终阶易伤，部署与主人关系紧密。轮次指挥和豁免改判的停用条件略复杂，但都能由事件直接判断。"
+      }
+    },
+    "question": "首要目标快倒下时，继续指挥即将消失的犬，还是借现有动作去控制下一名敌人？"
+  },
+  {
+    "identity": "Ranger/Hollow Warden/RHW",
+    "overview": "幽遂戍卫用宿敌次数换形态，并希望靠近对手维持光环。开形态与开猎人印记争附赠，且两项可能消耗同一份职业免费资源。",
+    "tiers": {
+      "1": "三级附赠消耗一次宿敌开启一分钟怪形，得到额外AC和近身威慑。不应把这次消耗再当成同场白送的一次猎人印记。",
+      "2": "七级体质豁免得感知加值。形态中浴血时命中敌人可每回合一次回复生命。站得远或维持满血，就不会同时拿到这笔治疗。",
+      "3": "十一级形态光环豁免失败者还会短期不能回血与反应，武器命中可叠加削弱或缓速精通。它给现有攻击附带功能，仍要此前已开形态。",
+      "4": "十五级命中恐惧敌人可按感知附伤，形态中被压到零还有一次保命。对恐惧免疫或不肯近身的目标，不能拿整套条件当常驻伤害。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/21",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/69",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/70",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/71",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/72",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/73",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/74"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "基础形态、浴血回血和恐惧联动有明确成长。启动同本职宿敌和附赠竞争，是有实际代价的取舍，也使前两阶很难两线俱全。"
+      }
+    },
+    "question": "面对空中、恐惧免疫的单敌，宁可保住宿敌次数打印记，能否比硬开形态更好承担本职？"
+  },
+  {
+    "identity": "Ranger/Horizon Walker/XGE",
+    "overview": "境界行者能找门、短时穿过障碍，再在数名敌人之间移动。它的单体附伤逐轮花附赠，多目标额外攻击则要求场上真有第三个人。",
+    "tiers": {
+      "1": "三级短休一次用动作搜一里内最近位面门的方向和距离。位面武士附赠指定30尺可见敌人，当轮下一次武器命中转力场并附1d8。不是检测门便可开启门。",
+      "2": "七级短休一次附赠以太化，到当前回合结束便终止。足以穿过特定障碍或撤离，不能让全队跟着在以太位面旅行。",
+      "3": "十一级攻击动作每击前可传送10尺，至少攻击两名不同目标才能再攻击第三人。在单挑时仍可改变站位，但绝没有第三击。",
+      "4": "十五级受到攻击伤害可用反应对该次攻击所有伤害获抗性。十七级新得的传送法阵能改变路线，还需真实的施法时间、材料与目的地信息。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/7",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/48",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/49",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/50",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/51",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/52",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/53",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/54"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "找门、短时越界和逐击传送围绕同一主题。附赠位面伤与印记的持续冲突，加上第三敌人的限制，使其常规攻击增量低于主题承诺。"
+      }
+    },
+    "question": "地图中三名敌人真的值得分火吗，还是只用逐击传送贴住一个关键目标便够了？"
+  },
+  {
+    "identity": "Ranger/Hunter/XPHB",
+    "overview": "猎人的几个选择可以在短休后预换。面对受伤的单敌和成群相邻的敌人，最优选择可能相反。获知敌人抗性也得先有自己的印记。",
+    "tiers": {
+      "1": "三级屠巨者每回合一次对缺血目标附1d8，破群者要有离原目标够近的第二人。尚且满血的首领与彼此分散的敌人各会卡住一种选择。",
+      "2": "七级能在摆脱兽群与多重攻击防御间预选，前者改善借机，后者在某人已命中后压低同回合余击。强单击与围攻不是同一种防守题。",
+      "3": "十一级本人对猎人印记目标造成伤害时，每回合一次把该法术的额外伤害分到30尺内另一名可见敌人。不是把整次武器或法术伤害复制。",
+      "4": "十五级受伤可反应抗住该类伤害至本回合末。同敌连续打同类型攻击很适用，另一名敌人下个回合发动时抗性已结束。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/19",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/94",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/95",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/96",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/97",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/98",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/99"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "短休可调整两组互斥选项，单体、群敌与重复攻击的条件都好判断。高阶溅伤依赖本职印记。专注选别处时必须接受相应损失。"
+      }
+    },
+    "question": "下一段路线看起来会遇单体巨兽，但情报没有确认时，是愿意花短休改屠巨，还是保留对群能力？"
+  },
+  {
+    "identity": "Ranger/Monster Slayer/XGE",
+    "overview": "猎魔游侠的猎物不等于猎人印记。自己花附赠选中的猎物能提供每回合附伤、防守与最终反击，一道法术印记不会自动替它上完。",
+    "tiers": {
+      "1": "三级动作扫描60尺内生物的伤害防护，目标被预言遮蔽时会显示似乎没有，而非明示探查失败。猎魔标的首次武器命中每回合附1d6。",
+      "2": "七级只有猎物迫使本人豁免，或本人尝试逃出它的擒抱时，才在掷骰上加1d6。普通敌人没有这条针对性防御。",
+      "3": "十一级看见60尺内生物施法或传送时，短休一次反应可令其感知豁免，失败才阻断。它和准备对付猎物的后续反应争用同一回合资源。",
+      "4": "十五级猎物迫本人豁免前可反应先打一击，实际命中则豁免自动成功，并照常造成攻击效果。若猎物已在射程或视线之外，不能凭标签跳过豁免。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/9",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/55",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/56",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/57",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/58",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/59",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/60",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/61"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "侦察、标记、抗压和反击把单个强敌逐层具体化。标记与侦察的动作不同，玩家必须付出启动成本，信息误判也有明文来源。"
+      }
+    },
+    "question": "遇到能同时遮蔽预言与传送的施法者时，什么证据足以相信扫描所得的“没有抗性”？"
+  },
+  {
+    "identity": "Ranger/Primeval Guardian (UA)/UARangerAndRogue",
+    "overview": "原初守护者可以用几乎不能移动的树形把一处阵地守牢。旧UA进入和退出形态的生命文本还有独立的恢复含义，不能只看纸面抗打。",
+    "tiers": {
+      "1": "三级附赠变大、触及增加、各速度压到5尺或更低，回合开始能得临时生命。站错位置后才变形，往往连目标都够不到。",
+      "2": "七级变形令当前生命和上限同增，退形时当前生命只在越过普通上限时下调。照字面可用重复变形在战斗间回血，是否允许这一循环须在评价中明说。",
+      "3": "十一级树形周围30尺为敌方困难地形。配合守门或护卫，能补偿自己移速不足。敌人远射或传送时则不能强迫它接近。",
+      "4": "十五级树形周围30尺内的低于半血盟友在其回合开始可回血，不作用于不死或构装。恢复到半血以上后就不再持续获益。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclass/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Ranger and Rogue.json#/subclassFeature/13"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B-",
+        "reason": "移动降至5尺换取守区能力，构思和对抗方式鲜明。反复进出形态使当前生命回补的七级文字缺少防重复条件，会大幅改变冒险日消耗。"
+      }
+    },
+    "question": "桌上打算保留七级反复变形的回血效果，还是将它限定为一次受限的生命缓冲？"
+  },
+  {
+    "identity": "Ranger/Primordial Archer/GrimHollowPG24",
+    "overview": "原初弓手把元素选择锁在实际使用的长弓或短弓上。它还能保护自己的游侠法术专注，但用什么箭和现在专注哪道法术仍是两次独立选择。",
+    "tiers": {
+      "1": "三级附赠活化一把长短弓一分钟，命中多1d6选定元素，并能在自己回合开始改类型。草药工具还可近身稳定或救起零生命同伴，须支付相应动作。",
+      "2": "七级一小时工作或长休结束持草药工具，给自己定一项元素抗性。知道敌人类型才便于选中，不能把五项抗性当同时拥有。",
+      "3": "十一级每回合一次，合格弓的远射先命中再花一环以上槽选择咒箭。弧射仍须对30尺内第二目标另掷一次攻击，首个命中不担保第二份伤害。",
+      "4": "十五级受伤不会打断本人所施游侠法术的专注。失能或改施其他专注照常终止。附赠改抗性并攻击邻敌也有自己的次数，不是轮轮免费。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/27",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/165",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/166",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/167",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/168",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/169",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/170",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/171"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "逐击元素、逐轮换型和短休前的抗性准备各有时点，高阶咒箭保留真实射击和法位。对弓与游侠法术来源的限定使跨职搭配有明界。"
+      }
+    },
+    "question": "高环位是用来提高一次咒箭，还是留给能稳住专注的墙或变形，更能处理这场危机？"
+  },
+  {
+    "identity": "Ranger/Rocborne/GriffonsSaddlebag2",
+    "overview": "巨鹏传人的风既能帮射失的一击改找旁人，也能在十分钟静心后暂借一种熟练。它的优势来自换角度和临时补缺，无需假设有巨鹏伙伴。",
+    "tiers": {
+      "1": "三级每本人回合选命中附伤或把失手一击导向原目标附近的另一名合法对象。静心只得一项此前缺少的技能或工具熟练，休息后会失去。",
+      "2": "七级步速增加、抗寒并适应高海拔及强风。开阔山地或飞桥比无风室内更能体现这些能力，但寒冷抗性不需要人在北方。",
+      "3": "十一级要先完成助跑起跳，再用附赠生翼。至下回合末或先落地时结束。低矮空间或没有助跑距离时，不能把这一段当常驻飞行。",
+      "4": "十五级受伤可反应取得对该次伤害的抗性，跌落时可直接免去，并令周围所选敌人豁免或被击倒。只有身旁真有敌人才额外产生控制。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclass/7",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/47",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/48",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/49",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/50",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/51",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/52",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/53"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "引导风让走位和第二目标有实际意义，静心借熟练也符合主题。高空适应、助跑起飞和跌落反制较依赖地图，在标准遭遇未必每阶都有新岗位。"
+      }
+    },
+    "question": "已经抵达高台时，该保留反应防跌落，还是先用来防一次更可能令自己失能的攻击？"
+  },
+  {
+    "identity": "Ranger/Swarmkeeper/TCE",
+    "overview": "集群牧者每回合命中后只能从直接附伤、推敌和移自己中选一项。荆棘丛生的地面若真能穿过，推敌才可能胜过直接伤害。",
+    "tiers": {
+      "1": "三级命中后可直接加1d6，或让敌人力量豁免失败后水平移动最多15尺。后者本身不造成这1d6。本人短移还可用来离开威胁或调整射角。",
+      "2": "七级附赠获得10尺悬停飞速，适合越过自己铺的地面。本人施荆棘丛生要占专注，和猎人印记互斥。由队友铺设则应记录团队支付。",
+      "3": "十一级直接附伤升1d8，推敌成功可再击倒，自移可得半身掩护。比较荆棘流时，要看可走足的距离、豁免概率和是否真有第三方拖行，不能只看理论路径。",
+      "4": "十五级受伤时可反应减伤并传送30尺，适合保住专注和重新找到推拉角度。次数按熟练长休恢复，不能为每次路过荆棘都另算一次移位。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/13",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/35",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/36",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/37",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/38",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/39",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/40"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "同一命中的三选一既有直接伤害底线，又保留地图与队友互动。强制位移受豁免及地面约束，升级则分别改善三个分支。"
+      }
+    },
+    "question": "敌人力量高、能利用的荆棘只有5尺时，应选直接附伤，还是以推离来救被贴住的队友？"
+  },
+  {
+    "identity": "Ranger/Torturer Conclave/SGEHPP",
+    "overview": "刑讯结社的印本给出洞悉与专用工具专精，以及以宿敌资源换取的虚构游戏技巧。工具熟练和影响一个对手的状态，都不能直接换成可信情报。",
+    "tiers": {
+      "1": "三级每项技巧各有两次长休额度，能再花一次宿敌补其中一项。处理交涉先确认目标知不知道答案、是否有提交证据的风险，不能把骰面当事实本身。",
+      "2": "七级本人免疫恐惧并抗心灵，有人违愿读心或心灵交流时须先通过特定豁免。这是防止他人窥探，不会因此读到对手的秘密。",
+      "3": "十一级要由具名技巧实际造成伤害，目标再感知豁免失败，才只对该生物隐形。其余目击者仍可看见，且目标有后续重试。",
+      "4": "十五级目标在规定窗口内曾未能通过技巧的豁免，又作智力、感知或魅力豁免，才可用反应减1d10。范围、免疫和先后时点都约束此支援。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclass/6",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/29",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/30",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/31",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/32",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/33",
+      "5etools-homebrew/collection/MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json#/subclassFeature/34",
+      "strength/reviews/authored/09-paladins-rangers.json#/7"
+    ],
+    "question": "在团队不采用该组织手段的战役，洞悉专精与防读心能承担哪些工作，而无需把逼供当成万能调查？"
+  },
+  {
+    "identity": "Ranger/Trail Warden/CthulhuTorchlight",
+    "overview": "巡路守卫每回合先掷协作骰，再给队友真正能花反应走的距离。它能让队伍更快集结、脱离和集火，但移动、攻击与反应的归属分别在不同人身上。",
+    "tiers": {
+      "1": "三级可让60尺内自愿且能看见自己的友方各用反应移动，最多五倍协作骰且不超本人速度。本人专精检定先成功，也能帮助同伴随后作同一检定。",
+      "2": "七级按协同战术获选的盟友可在首度受伤减伤，或配合反应移动躲藏等。已交反应移动的同伴，不能接着用同一个反应另作普通借机。",
+      "3": "十一级掷先攻时本人和30尺内能看到或听到的盟友，用同一枚协作骰提高先攻。一份骰面分给多人，而非每人挑自己最好的骰。",
+      "4": "十五级攻击动作全部针对同一敌人，才能将协作骰加到所选同伴对同目标的一次攻击与伤害。十七级协作骰升d10，多人能否在窗口里出手才决定上限。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclass/10",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/46",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/47",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/48",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/49",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/50",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/51",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/52"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "先发的统一骰面把移动、保护、先攻与集火串在一起。收益可追到具体同伴，反应成本让学习这套规则的付出换来实际战术选择。"
+      }
+    },
+    "question": "有两名队友必须留反应准备反制时，分给其他成员的免费位移能否独自完成队形调整？"
+  },
+  {
+    "identity": "Ranger/Trapper/HelianasGuidetoMonsterHunting",
+    "overview": "设陷者先用时间、工具和材料准备，再等生物真正触发。带着已制作的陷阱进场和临场拿到一小时制作不是同一件事。",
+    "tiers": {
+      "1": "三级实体陷阱每个制作需一小时和条目所列材料，攻击增幅则可在休息结束附于一把武器或一批弹药。两者各有触发，不能把武器命中视为地面陷阱也已启动。",
+      "2": "七级寻迹检定已有熟练便加倍。对陷阱主动触发导致的特定豁免伤害可成功免伤、失败半伤，陷阱攻击也较难命中。一般敌方法术并不自动适用。",
+      "3": "十一级部署时可用真实法术位把陷阱隐形，若为实体陷阱还可令规避的豁免劣势。另有一次免槽隐形术。藏住陷阱仍要敌人实际走进去。",
+      "4": "十五级长休后选择一种加在自身的预设效果，降零触发的选项在下次长休前不能重复触发。具备多张设计图不表示身上同时装有所有保险。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclass/12",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/66",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/67",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/68",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/69",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/70",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/71",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/72",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/73"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "材料、制作、部署和触发分得清楚，埋伏或据守时值得预先规划。在没有布置时间的追逐战里，子职大半篇幅会闲置，武器增幅提供有限保底。"
+      }
+    },
+    "question": "追击的敌人可能从两道门任选其一，是否值得为第一处陷阱再花法术位隐形，而不是准备第二处？"
+  },
+  {
+    "identity": "Ranger/Vermin Lord/GrimHollowPG24",
+    "overview": "虫群领主可以召出多个独立虫群，场上有几群取决于所花环位。它与集群牧者的无实体集群不同，要逐一记录每群的站位、生命与指挥。",
+    "tiers": {
+      "1": "三级魔法动作和法术位召一群或多群，持续一小时。通常只闪避，出击须指挥。另花一次群攻额度，可让各群攻击或一群打两次。",
+      "2": "七级免疫中毒、取得体质豁免熟练。主人亲自受益，不能据此给虫群也发一次状态免疫或专注保护。",
+      "3": "十一级使用群攻时每个实际参与的群额外攻击，对被群攻造成伤害者施加中毒至下次回合开始。缺席、被清掉或够不到的虫群均不产生那一击。",
+      "4": "十五级可见10尺内生物给本人伤害时，可用反应转给身边5尺内可见受控虫群。有独立生命实体才可承担，挪开群换取出手位置也可能让自己失去防护。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/35",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/172",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/173",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/174",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/175",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/176",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/177",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/178"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "按环级召集、限次统一指挥和挨打转移依次增长，数量与牺牲成本一一对应。较高环位给出的多实体需要记录位置，运行负担不小。"
+      }
+    },
+    "question": "范围伤害将至时，是把虫群分开保全输出，还是牺牲一群贴身守住游侠本人？"
+  },
+  {
+    "identity": "Ranger/Winter Trapper/24GriffonsSaddlebag1",
+    "overview": "冬日捕手的压制并不完全依赖雪地。每回合钉住一人和对倒地目标远射普遍有用，雪地潜行和站稳冰面则只在相应环境兑现。",
+    "tiers": {
+      "1": "三级武器或徒手命中可令一人多受1d6并减速10尺，每回合一次，不需先让其豁免。武器没有命中就不能直接改写目标速度。",
+      "2": "七级对倒地者超过5尺的攻击不会因其倒地本身劣势，这是与队友经常推倒敌人的好搭配。冰雪地形潜行与移动的好处单列。",
+      "3": "十一级钉击升1d8并封目标借机。附赠还可在自己脚下放一分钟魔陷，首个合格大型以下生物进入才作敏捷豁免。原地已有敌人不等于它刚进入。",
+      "4": "十五级5尺内可见敌人攻击失手后可反应使其失衡，并衔接条文允许的攻击或移位。大型以上与免疫倒地的对象须按不同条款判断。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclass/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/45",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/46",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/47",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/48"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "直接减速、友方击倒后远射、临时地面陷阱与受击反制形成完整位置游戏。多数能力在非雪地也能用，设定加权的部分容易识别。"
+      }
+    },
+    "question": "队友已能持续击倒敌人时，保住远射位置是否比主动贴脸等候反应失衡更可靠？"
+  },
+  {
+    "identity": "Ranger/Winter Walker/FRHoF",
+    "overview": "冬行客施展猎人印记时便能取得临时生命，猎物也无法撤离。高阶雪灵形态又系在该次印记上，因此选择别的专注有实际机会成本。",
+    "tiers": {
+      "1": "三级冷伤路线能无视寒冷抗性，不能无视免疫。武器每个目标每回合可附一次冷伤。临时生命随实际施印记取得，单纯转移原印记不是再施一次。",
+      "2": "七级一次长休魔法动作给看得到的若干队友各治1d10加游侠等级，且一小时内抗恐惧豁免有优势。人数按感知，队友不必正在雪地。",
+      "3": "十一级被攻击命中时，可反应迫攻击者作感知豁免，失败震慑到下回合末。实际命中才触发，不能把主动远射和对方反击都默认结算。",
+      "4": "十五级随施猎人印记可进入雪灵形态，免寒冷、可穿行障碍并有近身冷伤。印记终止形态也结束。重复开启除长休外要付四环或以上槽。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-ranger.json#/subclass/20",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/62",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/63",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/64",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/65",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/66",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/67",
+      "5etools-src/data/class/class-ranger.json#/subclassFeature/68"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "把生命保护、封撤离与终阶形态接到本职印记，主题和支付一致。低阶穿抗与高阶免疫区分清楚，换用其他专注会舍去哪些好处也可验证。"
+      }
+    },
+    "question": "若目标免疫寒冷且用传送而非撤离，维持雪灵守位与改用真正能限制它的专注法术，哪一个更值得？"
+  }
+]

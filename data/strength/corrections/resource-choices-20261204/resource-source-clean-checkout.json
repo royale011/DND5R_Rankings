@@ -1,0 +1,16 @@
+{
+  "clean_checkout": "Independent checkouts from the six locked parent commits. Each tree blob matched the actual working path.",
+  "complete": true,
+  "count": 1341,
+  "different": [],
+  "missing": [],
+  "pinned": {
+    "5etools-cn": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+    "5etools-homebrew": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+    "5etools-src": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "5etools-unearthed-arcana": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+    "DND2014_legacy": "3a119510202d495a37606880ec47526e3a367d01",
+    "DND5e_chm": "aa85d1685dd0c226007c5e84e96cb1364a21b29b"
+  },
+  "required_paths_sha256": "5a348cf067888d99c567633a3866da4f834d5383679294ab460d27f3d9708605"
+}

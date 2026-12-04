@@ -1,0 +1,365 @@
+[
+  {
+    "identity": "Barbarian/Path of Lament/XUA2026VillainousOptions2",
+    "refs": [
+      "r1/subclassFeature/XUA2026VillainousOptions2/Banshee%27s%20Wail/Barbarian%7CXPHB%7CLament%7CXUA2026VillainousOptions2%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptions2/Commune%20with%20the%20Dead/Barbarian%7CXPHB%7CLament%7CXUA2026VillainousOptions2%7C6",
+      "r1/subclassFeature/XUA2026VillainousOptions2/Horrifying%20Strike/Barbarian%7CXPHB%7CLament%7CXUA2026VillainousOptions2%7C6",
+      "r1/subclassFeature/XUA2026VillainousOptions2/Sorrow%20Form/Barbarian%7CXPHB%7CLament%7CXUA2026VillainousOptions2%7C14",
+      "line:61",
+      "line:59"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "哀嚎先提供范围手段，随后能问死者、将恐惧接入命中，最后以形态深化。遇免疫恐惧者时伤害与调查仍可独立工作。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Belly Brewer/ObojimaTallGrass",
+    "refs": [
+      "r1/subclassFeature/ObojimaTallGrass/Belly%20Concoction/Barbarian%7CPHB%7CBelly%20Brewer%7CObojimaTallGrass%7C3",
+      "r1/subclassFeature/ObojimaTallGrass/Side%20Effects/Barbarian%7CPHB%7CBelly%20Brewer%7CObojimaTallGrass%7C3",
+      "r1/subclassFeature/ObojimaTallGrass/Quick%20Brew/Barbarian%7CPHB%7CBelly%20Brewer%7CObojimaTallGrass%7C6",
+      "r1/subclassFeature/ObojimaTallGrass/Mighty%20Quick%20Brew/Barbarian%7CPHB%7CBelly%20Brewer%7CObojimaTallGrass%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "调合的三种状态有独立入口，后续延长效果并加强快酿；每日到底有哪批配方可选，会直接左右后半段的职责。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Carrion Raven/GrimHollowPlayerPack",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPlayerPack/Carrion%20Raven%20Maneuvers/Barbarian%7CPHB%7CCarrion%20Raven%7CGrimHollowPlayerPack%7C3",
+      "r1/subclassFeature/GrimHollowPlayerPack/Martial%20Maneuvers/Barbarian%7CPHB%7CCarrion%20Raven%7CGrimHollowPlayerPack%7C3",
+      "r1/subclassFeature/GrimHollowPlayerPack/Raven%27s%20Spirit/Barbarian%7CPHB%7CCarrion%20Raven%7CGrimHollowPlayerPack%7C6",
+      "r1/subclassFeature/GrimHollowPlayerPack/Violent%20Hunger/Barbarian%7CPHB%7CCarrion%20Raven%7CGrimHollowPlayerPack%7C14",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B",
+        "战技点把乌鸦的移动、伙伴与近战选项连在一起，但召唤、变形和狂暴特技都想占据早期主打法；选项之间需要重新安排分工。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Demonshard/FoEQuickstone",
+    "refs": [
+      "r1/subclassFeature/FoEQuickstone/Fiendish%20Punishment/Barbarian%7CXPHB%7CDemonshard%7CFoEQuickstone%7C3",
+      "r1/subclassFeature/FoEQuickstone/Overflowing%20Malice/Barbarian%7CXPHB%7CDemonshard%7CFoEQuickstone%7C10",
+      "r1/subclassFeature/FoEQuickstone/Aspect%20of%20Tyranny/Barbarian%7CXPHB%7CDemonshard%7CFoEQuickstone%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "惩罚受击延伸为溅射和恐慌，触发链可追踪；中后段须先遭相应伤害，扩散又能波及队友，保护前排的职责会和自身升级顶撞。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Experiment/CrookedMoon24",
+    "refs": [
+      "r1/subclassFeature/CrookedMoon24/Alchemical%20Experiments/Barbarian%7CXPHB%7CExperiment%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Volatile%20Serum/Barbarian%7CXPHB%7CExperiment%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Augmentation%20Compounds/Barbarian%7CXPHB%7CExperiment%7CCrookedMoon24%7C6",
+      "r1/subclassFeature/CrookedMoon24/Reactive%20Catalyst/Barbarian%7CXPHB%7CExperiment%7CCrookedMoon24%7C10",
+      "r1/subclassFeature/CrookedMoon24/Biochemical%20Admixture/Barbarian%7CXPHB%7CExperiment%7CCrookedMoon24%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "同一套血清先决定身体变化，中期可改配并用反应引出，末阶再让两种并行。复杂度主要集中在预选，启动后仍有明确主线。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Fractured/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Face%20of%20Rage/Barbarian%7CXPHB%7CFractured%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Mask%20of%20Civility/Barbarian%7CXPHB%7CFractured%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Brains%20and%20Brawn/Barbarian%7CXPHB%7CFractured%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Cunning%20and%20Brutal/Barbarian%7CXPHB%7CFractured%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Better%20Half/Barbarian%7CXPHB%7CFractured%7CGrimHollowPG24%7C14",
+      "line:64",
+      "line:62"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "平时的技能面与狂暴后的徒手面各自完整，但终阶救命会结束已经启动的狂暴，反而切断以徒手重击为重点的战斗段。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Glacier/24GriffonsSaddlebag1",
+    "refs": [
+      "r1/subclassFeature/24GriffonsSaddlebag1/Frostbite/Barbarian%7CXPHB%7CGlacier%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Cold%20Fortress/Barbarian%7CXPHB%7CGlacier%7C24GriffonsSaddlebag1%7C6",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Deep%20Sleep/Barbarian%7CXPHB%7CGlacier%7C24GriffonsSaddlebag1%7C10",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Avalanche%20Stomp/Barbarian%7CXPHB%7CGlacier%7C24GriffonsSaddlebag1%7C14",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "减速接冰堡守位从前两段便可运作；冬眠转去后勤，末阶践踏再以整项动作换近处控制，两项后续都很难深化已成型的守位循环。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Infernal/GriffonsSaddlebag2",
+    "refs": [
+      "r1/subclassFeature/GriffonsSaddlebag2/Hellfire%20Claw/Barbarian%7CPHB%7CInfernal%7CGriffonsSaddlebag2%7C3",
+      "r1/subclassFeature/GriffonsSaddlebag2/Infernal%20Warrior/Barbarian%7CPHB%7CInfernal%7CGriffonsSaddlebag2%7C6",
+      "r1/subclassFeature/GriffonsSaddlebag2/Planar%20Conspirator/Barbarian%7CPHB%7CInfernal%7CGriffonsSaddlebag2%7C10",
+      "r1/subclassFeature/GriffonsSaddlebag2/Incinerating%20Wrath/Barbarian%7CPHB%7CInfernal%7CGriffonsSaddlebag2%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "火爪、贴身灼烧与被攻击后的反击职责清楚；非战读心须另耗生命骰和专注，难以和狂暴段接续，且战斗支线高度共用火伤。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Juggernaut/TalDoreiCampaignSettingReborn",
+    "refs": [
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Thunderous%20Blows/Barbarian%7CPHB%7CJuggernaut%7CTalDoreiCampaignSettingReborn%7C3",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Demolishing%20Might/Barbarian%7CPHB%7CJuggernaut%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Resolute%20Stance/Barbarian%7CPHB%7CJuggernaut%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Hurricane%20Strike/Barbarian%7CPHB%7CJuggernaut%7CTalDoreiCampaignSettingReborn%7C10",
+      "line:95",
+      "line:93"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "推开敌人、撼动物体、定住自己和借盟友追击都在经营同一片空间。防御姿态牺牲进攻品质，攻城与守阵有可解释的取舍。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Muscle Wizard/ValdaPlayerPack",
+    "refs": [
+      "r1/subclassFeature/ValdaPlayerPack/%22Cantrips%22/Barbarian%7CXPHB%7CMuscle%20Wizard%7CValdaPlayerPack%7C3",
+      "r1/subclassFeature/ValdaPlayerPack/Unarguable%20Wizardry/Barbarian%7CXPHB%7CMuscle%20Wizard%7CValdaPlayerPack%7C3",
+      "r1/subclassFeature/ValdaPlayerPack/%22Spells%22/Barbarian%7CXPHB%7CMuscle%20Wizard%7CValdaPlayerPack%7C6",
+      "r1/subclassFeature/ValdaPlayerPack/I%20Cast%20Fist/Barbarian%7CXPHB%7CMuscle%20Wizard%7CValdaPlayerPack%7C14",
+      "line:93",
+      "line:91"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "每轮选伪戏法，中期另用有限的“法术”，终阶以挥拳收束；戏仿的名目都有动作对应，只是被外人质疑的社交接口较依赖桌况。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Primal Spirit/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Primal%20Companion/Barbarian%7CXPHB%7CPrimal%20Spirit%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Shared%20Rage/Barbarian%7CXPHB%7CPrimal%20Spirit%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Skinrider%27s%20Trance/Barbarian%7CXPHB%7CPrimal%20Spirit%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Shape%20of%20the%20Wild/Barbarian%7CXPHB%7CPrimal%20Spirit%7CGrimHollowPG24%7C14",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "指令与共享狂暴先让伙伴承担守卫或打手，附身和重塑再改写人兽分工。两份生命、命令时点与重塑后的状态需要分别交接。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Spell Scorned/CthulhuTorchlight",
+    "refs": [
+      "r1/subclassFeature/CthulhuTorchlight/Spell%20Hammer/Barbarian%7CXPHB%7CSpell%20Scorned%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Spell%20Shield/Barbarian%7CXPHB%7CSpell%20Scorned%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Sunder%20the%20Weave/Barbarian%7CXPHB%7CSpell%20Scorned%7CCthulhuTorchlight%7C6",
+      "r1/subclassFeature/CthulhuTorchlight/Bolstering%20Howl/Barbarian%7CXPHB%7CSpell%20Scorned%7CCthulhuTorchlight%7C10",
+      "r1/subclassFeature/CthulhuTorchlight/Dimensional%20Duel/Barbarian%7CXPHB%7CSpell%20Scorned%7CCthulhuTorchlight%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "反法保护、击破敌术和异界对决依次提升介入层级。反制和给队友抗性的救场都争同一反应，必须根据已发动的威胁择一。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Storm Herald/XUA2025SubclassesUpdate",
+    "refs": [
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Storm%20Aura/Barbarian%7CXPHB%7CStorm%20Herald%7CXUA2025SubclassesUpdate%7C3",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Storm%20Soul/Barbarian%7CXPHB%7CStorm%20Herald%7CXUA2025SubclassesUpdate%7C6",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Shielding%20Storm/Barbarian%7CXPHB%7CStorm%20Herald%7CXUA2025SubclassesUpdate%7C10",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Raging%20Storm/Barbarian%7CXPHB%7CStorm%20Herald%7CXUA2025SubclassesUpdate%7C14",
+      "line:63",
+      "line:61"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "选定风暴后，狂暴灵光、本人抗性、同伴防护与高阶环境效果沿同一选择成长。十尺圈与反复附赠会限制覆盖，却没有悬空的成长节点。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Wild Heart/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Rage%20of%20the%20Wilds/Barbarian%7CXPHB%7CWild%20Heart%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Aspect%20of%20the%20Wilds/Barbarian%7CXPHB%7CWild%20Heart%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Nature%20Speaker/Barbarian%7CXPHB%7CWild%20Heart%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Power%20of%20the%20Wilds/Barbarian%7CXPHB%7CWild%20Heart%7CXPHB%7C14",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "狂暴选动物力量，探索另选动物特征，末阶再扩充战场职责，三个选择面都能独立操作。部分高阶选项的体型和邻接门槛使分支不等宽。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the World Tree/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Vitality%20of%20the%20Tree/Barbarian%7CXPHB%7CWorld%20Tree%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Branches%20of%20the%20Tree/Barbarian%7CXPHB%7CWorld%20Tree%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Battering%20Roots/Barbarian%7CXPHB%7CWorld%20Tree%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Travel%20Along%20the%20Tree/Barbarian%7CXPHB%7CWorld%20Tree%7CXPHB%7C14",
+      "line:61",
+      "line:59"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S",
+        "先用临时生命保住近邻，再拉回敌人、扩展武器触及，最后沿树枝把整队移走。每个新距离接口都给前一阶段的守位新增用途。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Wrathful Dead/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Rage%20of%20the%20Dead/Barbarian%7CXPHB%7CWrathful%20Dead%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Dark%20Doom%20Revisited/Barbarian%7CXPHB%7CWrathful%20Dead%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Death%20Is%20but%20a%20Door/Barbarian%7CXPHB%7CWrathful%20Dead%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Powered%20by%20Pathos/Barbarian%7CXPHB%7CWrathful%20Dead%7CGrimHollowPG24%7C14",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "亡魂狂暴和死亡后的回归都有清楚职责，但中阶每次狂暴启动的持续效果缺少可靠结束点，末阶专用恐惧状态又须额外约定。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Path of the Zealot/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Divine%20Fury/Barbarian%7CXPHB%7CZealot%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Warrior%20of%20the%20Gods/Barbarian%7CXPHB%7CZealot%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Fanatical%20Focus/Barbarian%7CXPHB%7CZealot%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Zealous%20Presence/Barbarian%7CXPHB%7CZealot%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Rage%20of%20the%20Gods/Barbarian%7CXPHB%7CZealot%7CXPHB%7C14",
+      "line:63",
+      "line:61"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "神怒保证进攻，疗愈、豁免补救与终阶神性狂暴分别应对受伤、失控及倒下。队伍威仪只短暂介入，未改变其个人前锋主线。"
+      ]
+    ]
+  },
+  {
+    "identity": "Barbarian/Shadow Gnawer/BookOfEbonTides",
+    "refs": [
+      "r1/subclassFeature/BookOfEbonTides/Shadow%20Smoke/Barbarian%7CPHB%7CShadow%20Gnawer%7CBookOfEbonTides%7C3",
+      "r1/subclassFeature/BookOfEbonTides/Creeping%20Fog/Barbarian%7CPHB%7CShadow%20Gnawer%7CBookOfEbonTides%7C6",
+      "r1/subclassFeature/BookOfEbonTides/Consume%20Darkness/Barbarian%7CPHB%7CShadow%20Gnawer%7CBookOfEbonTides%7C10",
+      "r1/subclassFeature/BookOfEbonTides/Corrosive%20Haze/Barbarian%7CPHB%7CShadow%20Gnawer%7CBookOfEbonTides%7C14",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "先以暗烟建立位置优势，随后用雾移动、吞暗疗伤并升级烟霾。感知方式不同的敌人能绕开末段，传送仍以主动作支付，保留了独立用途。"
+      ]
+    ]
+  },
+  {
+    "identity": "Bard/College of Adventurers/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Party%20Planner/Bard%7CXPHB%7CAdventurers%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Talented%20Adventurer/Bard%7CXPHB%7CAdventurers%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Well-Rounded/Bard%7CXPHB%7CAdventurers%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Improvisational%20Talent/Bard%7CXPHB%7CAdventurers%7CGrimHollowPG24%7C14",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B",
+        "组织小队与借职业天赋有清楚骨架；把游吟职业接入不同法表、祈唤和超魔后，部分特征还按原职业等级结算，并非每个借来接口都完整。"
+      ]
+    ]
+  },
+  {
+    "identity": "Bard/College of Choreography/24GriffonsSaddlebag1",
+    "refs": [
+      "r1/subclassFeature/24GriffonsSaddlebag1/Fast%20Movement/Bard%7CXPHB%7CChoreography%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Inspirational%20Dance/Bard%7CXPHB%7CChoreography%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Entrancing%20Movement/Bard%7CXPHB%7CChoreography%7C24GriffonsSaddlebag1%7C6",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Endless%20Dance/Bard%7CXPHB%7CChoreography%7C24GriffonsSaddlebag1%7C14",
+      "line:89",
+      "line:87"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "舞蹈把发放激励与移动串起来，终阶进一步延展；中阶的反伤与魅惑各走独立路径，未完全融入“同伴响应舞步”的主线。"
+      ]
+    ]
+  }
+]

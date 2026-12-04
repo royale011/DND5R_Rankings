@@ -1,0 +1,253 @@
+{
+  "cases": [
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Artificer",
+      "independent_values": 516,
+      "input_receipt_sha256": "b9b6754124e38365b1d0531b5dabb8de20b5e5344d0b6a3137327d2d650848df",
+      "level": 3,
+      "max_abs_diff": 6.661338147750939e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "ba5e42b2a9f0662e3c76a33d82f56ff1d0c630b68e2a674712b0f58614e0ea79",
+      "selection": "all",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Artificer",
+      "independent_values": 426,
+      "input_receipt_sha256": "b3248b771cce377da10a3fad596c5059e65de2699de70c9fb1b626e033d326e8",
+      "level": 3,
+      "max_abs_diff": 8.881784197001252e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "2581784a4966483bd58e4fdd7bdccdb56235f90653d3942afad237dfd3e15202",
+      "selection": "controls",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "independent_values": 516,
+      "input_receipt_sha256": "ccd0c8846c89fe2db2871f26d7e6368e4f17d4e4a8d5c149da02c8acd18dbc5c",
+      "level": 5,
+      "max_abs_diff": 2.220446049250313e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "47f8d96516970ff8aa2d23c9a6094f7e63858d4868ad78ede5beff0d9d990352",
+      "selection": "all",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "independent_values": 426,
+      "input_receipt_sha256": "34e9f2b95be860001184a18d42ee3bdad4a6ba64e7c1cf63a740b91eb8db16c9",
+      "level": 5,
+      "max_abs_diff": 0.0,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "d6241d47c04d5eba3b4c793cdea0070e3c532433db58ae1a596fb183229d89ca",
+      "selection": "controls",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "independent_values": 516,
+      "input_receipt_sha256": "27a5b76487ff34a278cd0f9879cd73a2884042cd5a60137e507ff8b036884a62",
+      "level": 5,
+      "max_abs_diff": 0.0,
+      "mismatches": [],
+      "mode": "off",
+      "observations_sha256": "169fa9b9d8599e1ab9f5b0d34db77890025ad5fb326ef17ba8c006f5cd286634",
+      "selection": "all",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      "independent_values": 516,
+      "input_receipt_sha256": "ec60fed458b37e58ba645fabf74ed4f2a7725f0428491067c792df8f2e92e8c1",
+      "level": 9,
+      "max_abs_diff": 2.220446049250313e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "7517b2b85786844d8d97525ea0bcb844c66703b77f8a8af50c9544f5e03a7a88",
+      "selection": "all",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      "independent_values": 426,
+      "input_receipt_sha256": "856d8249dc57075e86b12a8bf50f1a02f3f9ed44c8aaa59f6166d7ac2403557c",
+      "level": 9,
+      "max_abs_diff": 0.0,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "f787183c5d31795dd24c8e0cb0d86e7f22e4ee2a990d746a3ed3d36087f36ef6",
+      "selection": "controls",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "standard",
+      "forbidden_reads": [],
+      "identity": "base:Warlord/KT-CLL",
+      "independent_values": 54,
+      "input_receipt_sha256": "8b2539fbbf58d6c0495ffd35461939facafe4af27bd52b595aaaaa72d84aaeb0",
+      "level": 10,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "19d65c50a3265a5ceab45c6cbd25fb47da1e1a4ccfcf91cc1ebf05f4659dd83a",
+      "selection": "day.5+field.8.0",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "middleEarth",
+      "forbidden_reads": [],
+      "identity": "Captain/Chieftain/TLotRR",
+      "independent_values": 54,
+      "input_receipt_sha256": "039c0f82b220e94d8663493d01102a89d43ad69b4c14038b4a6e17cef22674f8",
+      "level": 6,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "849af64ca7af3df8302b427ddd89f2d898ac4a4e1d9719b314bd64232b7dc641",
+      "selection": "day.5+field.7.0",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    },
+    {
+      "complete": true,
+      "environment": "hunt",
+      "forbidden_reads": [],
+      "identity": "Tamer/Splicer/HelianasGuidetoMonsterHunting",
+      "independent_values": 54,
+      "input_receipt_sha256": "04eae7575fe866ecb4aa14f07fa575cebdb67a2373e1b2d84c61c8317a53075d",
+      "level": 7,
+      "max_abs_diff": 0.0,
+      "mismatches": [],
+      "mode": "on",
+      "observations_sha256": "25d3fca9d36c67feedfe08c97cef30f3118d747dab88a8ade4f0c404259549ad",
+      "selection": "day.6+field.7.0",
+      "source_changes": "funded-spell-update-v2",
+      "source_snapshot": "v2.41.4-strength-b79e12fca8d74aa8"
+    }
+  ],
+  "code_recipe_sha256": "1fa1574f224c968bb3f74f246ae64c1647c86b6db9451b5e77dd4a5a0152ded1",
+  "complete": true,
+  "func_numeric_sha256": "e67ed5534d9224401746282a8d1c1ffee177602436bca7e86729811e88d91fa3",
+  "max_abs_diff": 8.881784197001252e-16,
+  "parent": "v2.41.4-strength-b79e12fca8d74aa8",
+  "raw_values": 3504,
+  "scope": "Independent selected source-only calculations; never extrapolate these into fresh runs for the complete class roster.",
+  "source_files": 1371,
+  "source_manifest_sha256": "d088bbcdaed604bab8319a19349789b22261a8414715f6bab35a79dc9442d6a0",
+  "source_programs": {
+    "ambuscade": {
+      "count": 52,
+      "signature": "8b3e779fe3e32836737f59e4c630105f6c833f694e69cfd84f10164b673ba45a"
+    },
+    "incoming": {
+      "count": 64,
+      "signature": "085358e4138142546da2222f70afaf33bfc9c6c63e7a995531edb0db663564db"
+    },
+    "mobility": {
+      "count": 62,
+      "signature": "5ff07e3289717679fc4b5d38ed1f5fa2ee4faa8b5784d106933c3c2322ba5f07"
+    },
+    "residual": {
+      "count": 61,
+      "signature": "3a40e5b334943c0c01d01974852743054dd9c311fec9b4a3a2b0295fc987c25c"
+    },
+    "specialist": {
+      "count": 56,
+      "signature": "688bdde49b812be54771b721570c1942d9fcf0b2ab06ec5f9cff2563ecc268ac"
+    },
+    "standard": {
+      "count": 51,
+      "signature": "b1b919f8d18710b963954ce93fb74dd97f8f07fbe1363d3754b7ee5353094e47"
+    },
+    "warlord316": {
+      "count": 52,
+      "signature": "3637ce75869ec46a8e7c89db3b3357923168b341d4d172d766c140d76f7cb133"
+    }
+  },
+  "term_comparisons": [
+    {
+      "count": 109,
+      "identity": "Artificer",
+      "level": 3,
+      "max_pp_error": 6.750155989720952e-14,
+      "physical_pp": 7.460218991970478,
+      "team": "mixed"
+    },
+    {
+      "count": 109,
+      "identity": "Artificer",
+      "level": 3,
+      "max_pp_error": 5.684341886080802e-14,
+      "physical_pp": 4.563599546440923,
+      "team": "bard"
+    },
+    {
+      "count": 109,
+      "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "level": 5,
+      "max_pp_error": 7.105427357601002e-15,
+      "physical_pp": 16.585221211912312,
+      "team": "mixed"
+    },
+    {
+      "count": 109,
+      "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "level": 5,
+      "max_pp_error": 1.7763568394002505e-14,
+      "physical_pp": 7.8873289163164255,
+      "team": "bard"
+    },
+    {
+      "count": 109,
+      "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      "level": 9,
+      "max_pp_error": 0.0,
+      "physical_pp": 25.69186909936853,
+      "team": "mixed"
+    },
+    {
+      "count": 109,
+      "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      "level": 9,
+      "max_pp_error": 1.6431300764452317e-14,
+      "physical_pp": 8.72361154283602,
+      "team": "bard"
+    }
+  ]
+}

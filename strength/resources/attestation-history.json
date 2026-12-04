@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "source_submodule": "5etools-homebrew",
+  "superseding_tree": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+  "records": [
+    {
+      "path": "5etools-homebrew/adventure/Ghostfire Gaming; Dungeons of Drakkenheim In Search of the Smuggler’s Secrets.json",
+      "file_sha256": "f21c9b63f31197b0de66015dae1fb7f8f3fc1f0dc4f9e4212fe849fa1c346499",
+      "git_revision": "0180bfeb942fd5bf616246aa1c74ce45e5c955d5",
+      "git_blob": "a9db718de1469d81e6a7e0fced80a7deedc41e97",
+      "superseding_path": "5etools-homebrew/adventure/Ghostfire Gaming; Dungeons of Drakkenheim In Search of the Smuggler's Secrets.json",
+      "superseding_blob": "6316b0cc19cbb383c86834cd8b5e25f2e3a18aa0",
+      "superseding_sha256": "f2bfbf43ed4fe8e816dfbf4eb0a9a1338e41647cf12f842db43e4d7a99977527",
+      "difference": "Publication metadata only. One old duplicate attestation; zero primary resource rows and zero translation aliases."
+    },
+    {
+      "path": "5etools-homebrew/collection/Darrington Press; Tal’Dorei Campaign Setting Reborn.json",
+      "file_sha256": "058f58ea3d0f6728757033c003c9c7ce83dab74615795d4dd676af9598f9fd57",
+      "git_revision": "4b54cfe100a31433a3d8f2420cf1b9518cc78517",
+      "git_blob": "9fb7b1c034ffc72784eae722e74bb5434e975784",
+      "superseding_path": "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "superseding_blob": "5584d8a4ce6e705bc8dac86b1bb6656e2cbf65ef",
+      "superseding_sha256": "09262d2c235e6a804ef1aa96d56753abee3b2a88bd8f9fad9b10235fe042363a",
+      "difference": "Publication metadata and isNamedCreature for Percival de Rolo, Taryon Darrington and Vex'ahlia. 275 duplicate attestations; no primary resource or translation aliases."
+    }
+  ]
+}

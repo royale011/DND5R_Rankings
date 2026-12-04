@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -13,6 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHECKLIST = ROOT / "official-review-checklist.md"
 EXTERNAL_HOMEBREW_CHECKLIST = ROOT / "homebrews" / "Rankings External" / "external-homebrew-review-checklist.md"
+CHECKLIST_SCALE_VERSIONS = {"unreviewed", "overall-v1.0", "overall-v2.0"}
+CHECKBOX_VALUES = {"- [ ]", "- [x]"}
 
 
 @dataclass(frozen=True)
@@ -22,6 +25,7 @@ class Row:
     name_cn: str
     source: str
     note: str = ""
+    scale_version: str = "unreviewed"
 
 
 @dataclass(frozen=True)
@@ -30,6 +34,7 @@ class BuildRow:
     file_name: str
     chassis: str
     note: str = ""
+    scale_version: str = "unreviewed"
 
 
 @dataclass(frozen=True)
@@ -50,6 +55,10 @@ MANUAL_SOURCE_DATES = {
     "EFA": "2025-12-09",
     "FRHoF": "2025-11-11",
     "RHW": "2026-06-16",
+    "AU": "2026-09-15",
+    "WoW": "2026-11-17",
+    # Project label for the verified D&D Beyond 5.5e edition, not old BHMagus.
+    "魔战士2024": "2026-09-29",
     # Common first-party 5e books used by the current checklist.
     "PHB": "2014-08-19",
     "DMG": "2014-12-09",
@@ -82,6 +91,9 @@ SOURCE_CATEGORY_OVERRIDES = {
     "XMM": "official",
     "FRHoF": "official",
     "RHW": "official",
+    "AU": "official",
+    "WoW": "official",
+    "DnDBeyondDrops": "official",
     "PHB": "official",
     "DMG": "official",
     "MM": "official",
@@ -99,12 +111,12 @@ SOURCE_CATEGORY_OVERRIDES = {
 
 
 ARTIFICER_EFA_ROWS = [
-    Row("- [x]", "Artificer", "奇械师", "EFA"),
-    Row("- [x]", "Artificer - Alchemist", "奇械师 - 炼金师", "EFA"),
-    Row("- [x]", "Artificer - Armorer", "奇械师 - 装甲师", "EFA"),
-    Row("- [x]", "Artificer - Artillerist", "奇械师 - 魔炮师", "EFA"),
-    Row("- [x]", "Artificer - Battle Smith", "奇械师 - 战地匠师", "EFA"),
-    Row("- [x]", "Artificer - Cartographer", "奇械师 - 制图师", "EFA"),
+    Row("- [ ]", "Artificer", "奇械师", "EFA"),
+    Row("- [ ]", "Artificer - Alchemist", "奇械师 - 炼金师", "EFA"),
+    Row("- [ ]", "Artificer - Armorer", "奇械师 - 装甲师", "EFA"),
+    Row("- [ ]", "Artificer - Artillerist", "奇械师 - 魔炮师", "EFA"),
+    Row("- [ ]", "Artificer - Battle Smith", "奇械师 - 战地匠师", "EFA"),
+    Row("- [ ]", "Artificer - Cartographer", "奇械师 - 制图师", "EFA"),
 ]
 
 
@@ -114,6 +126,14 @@ WIZARD_PHB2014_ROWS = [
     Row("- [ ]", "Wizard - School of Necromancy", "法师 - 死灵学派", "PHB"),
     Row("- [ ]", "Wizard - School of Transmutation", "法师 - 变化学派", "PHB"),
 ]
+
+# Names verified by the PHB entries' reprintedAs links in the current EN data.
+WIZARD_PUBLISHED_SUCCESSORS = {
+    "Wizard - School of Conjuration": "Wizard - Conjurer",
+    "Wizard - School of Enchantment": "Wizard - Enchanter",
+    "Wizard - School of Necromancy": "Wizard - Necromancer",
+    "Wizard - School of Transmutation": "Wizard - Transmuter",
+}
 
 
 CN_ONLY_EXTERNAL_ROWS = [
@@ -195,6 +215,15 @@ OFFICIAL_PUBLISHED_BASE_CLASSES = {
     "Wizard",
 }
 
+# Explicit published-partner scope, separate from raw creator-homebrew discovery.
+# Current identity/version: DDB product DBDO17220 and DND5e_chm/第三方/魔战士.
+VERIFIED_PARTNER_BASE_CLASSES = {
+    ("Magus","魔战士2024"),("Magus","Magus2024"),("Illrigger","IllriggerRevised"),("Blood Hunter","BH2022"),
+    ("Pugilist","Pugilist2024"),("Kindred","BoundByBlood"),("Gunslinger","ValdaGunslinger"),("Gunslinger","ValdaPlayerPack2"),
+    ("Apothecary","GuideDrakkenheim"),("Monster Hunter","GrimHollowPG24"),("Tamer","HelianasGuidetoMonsterHunting"),
+    ("Warlord","KT-CLL"),("Warlord","ktwe"),*((n,"TLotRR") for n in ("Captain","Champion","Messenger","Scholar","Treasure Hunter","Warden")),
+}
+
 
 DISCOVER_EXTERNAL_HOMEBREW_DIRS = [
     ROOT / "5etools-homebrew" / "class",
@@ -212,6 +241,9 @@ ARTIFICER_REMOVE_SOURCES = {
 
 
 UA_TO_OFFICIAL_ALIASES = {
+    "barbarian - path of the ancestral guardian": "barbarian - path of the spiritual guardian",
+    "monk - way of the drunken master": "monk - warrior of mystic brews",
+    "monk - warrior of intoxication": "monk - warrior of mystic brews",
     "barbarian - path of the wild soul": "barbarian - path of wild magic",
     "cleric - love domain": "cleric - peace domain",
     "cleric - unity domain": "cleric - peace domain",
@@ -325,9 +357,12 @@ def load_source_dates() -> dict[str, str]:
 def parse_build_rows(text: str) -> list[BuildRow]:
     rows: list[BuildRow] = []
     in_table = False
+    header: list[str] = []
     for line in text.splitlines():
-        if line.startswith("| Checkbox | Build file |"):
+        cells = [cell.strip() for cell in line.strip("|").split("|")] if line.startswith("|") else []
+        if cells and cells[0] == "Checkbox" and "Build file" in cells:
             in_table = True
+            header = cells
             continue
         if not in_table:
             continue
@@ -335,19 +370,43 @@ def parse_build_rows(text: str) -> list[BuildRow]:
             continue
         if not line.startswith("|"):
             break
-        cells = [cell.strip() for cell in line.strip("|").split("|")]
-        if len(cells) < 4:
+        if not cells or cells[0] == "---":
             continue
-        rows.append(BuildRow(cells[0], cells[1], cells[2], cells[3]))
+        if len(cells) != len(header):
+            raise ValueError(
+                f"malformed build checklist row: found {len(cells)} cells, expected {len(header)}"
+            )
+        values = dict(zip(header, cells))
+        checked = values.get("Checkbox", "")
+        scale_version = validate_checklist_state(
+            checked,
+            values.get("Scale version", ""),
+            "Scale version" in header,
+            f"build {values.get('Build file', '')}",
+        )
+        rows.append(
+            BuildRow(
+                checked,
+                values.get("Build file", ""),
+                values.get("Primary chassis", ""),
+                values.get("备注", ""),
+                scale_version,
+            )
+        )
     return rows
 
 
 def parse_rows(text: str) -> list[Row]:
     rows: list[Row] = []
     in_table = False
+    header: list[str] = []
     for line in text.splitlines():
-        if line.startswith("| Checkbox | Class / Subclass name"):
+        cells = [cell.strip() for cell in line.strip("|").split("|")] if line.startswith("|") else []
+        if cells and cells[0] == "Checkbox" and any(
+            cell.startswith("Class / Subclass name") for cell in cells
+        ):
             in_table = True
+            header = cells
             continue
         if not in_table:
             continue
@@ -359,13 +418,85 @@ def parse_rows(text: str) -> list[Row]:
             break
         if not line.startswith("|"):
             continue
-        cells = [cell.strip() for cell in line.strip("|").split("|")]
         if cells and cells[0] == "---":
             continue
-        if len(cells) < 4:
-            continue
-        rows.append(Row(cells[0], cells[1], cells[2], cells[3], cells[5] if len(cells) > 5 else ""))
+        if len(cells) != len(header):
+            raise ValueError(
+                f"malformed review checklist row: found {len(cells)} cells, expected {len(header)}"
+            )
+        values = dict(zip(header, cells))
+        checked = values.get("Checkbox", "")
+        name_key = next(
+            cell for cell in header if cell.startswith("Class / Subclass name")
+        )
+        scale_version = validate_checklist_state(
+            checked,
+            values.get("Scale version", ""),
+            "Scale version" in header,
+            f"review {values.get(name_key, '')}",
+        )
+        note = values.get("备注", "")
+        release_date = values.get("Resource release date", "")
+        if release_date.startswith("已评审"):
+            note = f"{note}；{release_date}" if note else release_date
+        rows.append(
+            Row(
+                checked,
+                values.get(name_key, ""),
+                values.get("CN name counterpart", ""),
+                values.get("Resource abbr. name", ""),
+                note,
+                scale_version,
+            )
+        )
     return rows
+
+
+def validate_checklist_state(
+    checked: str,
+    raw_scale_version: str,
+    has_scale_version_column: bool,
+    context: str,
+) -> str:
+    """Validate the checkbox/version pair without silently inventing new-format state."""
+
+    if checked not in CHECKBOX_VALUES:
+        raise ValueError(f"{context} has noncanonical checkbox {checked!r}")
+    if has_scale_version_column:
+        scale_version = raw_scale_version.strip()
+        if not scale_version:
+            raise ValueError(f"{context} has an empty Scale version cell")
+    else:
+        # A legacy table had no version column. This is the only allowed inference.
+        scale_version = "overall-v1.0" if checked == "- [x]" else "unreviewed"
+
+    if scale_version not in CHECKLIST_SCALE_VERSIONS:
+        raise ValueError(f"{context} has unknown Scale version {scale_version!r}")
+    if checked == "- [x]" and scale_version == "unreviewed":
+        raise ValueError(f"{context} is checked but still marked unreviewed")
+    if checked == "- [ ]" and scale_version != "unreviewed":
+        raise ValueError(
+            f"{context} is unchecked but marked {scale_version!r}"
+        )
+    return scale_version
+
+
+def remember_unique_row(
+    seen: dict[tuple[str, str], Row], row: Row, context: str
+) -> bool:
+    """Record a checklist row; reject state/content conflicts for the same key."""
+
+    key = (row.name_en, row.source)
+    existing = seen.get(key)
+    if existing is None:
+        seen[key] = row
+        return True
+    if existing != row:
+        raise ValueError(
+            f"conflicting duplicate {context} rows for "
+            f"{row.name_en} [{row.source}]: {existing!r} != {row!r}"
+        )
+    return False
 
 
 def discovered_external_note(existing_note: str = "") -> str:
@@ -388,7 +519,7 @@ def is_private_external_homebrew_row(row: Row) -> bool:
 
 
 def is_theurgy_for_private_external_row(row: Row, private_sources: set[str]) -> bool:
-    prefix = "UAWarlockAndWizard + "
+    prefix = "UAWizardRevisited + "
     return (
         row.name_en.startswith("Wizard - Theurgy - ")
         and row.source.startswith(prefix)
@@ -408,7 +539,7 @@ def external_overlap_canonical_name(row: Row) -> str:
     name = re.sub(r"\s+\((?:Balanced|Tweaked|Revised|Revised Spell-less|Variant|Variant Magic)\)", "", name)
     name = re.sub(r" - (?:Alternate|Revised)\s+", " - ", name)
     name = re.sub(r", Tweaked$", "", name)
-    return canonical_name(Row(row.checked, name, row.name_cn, row.source, row.note))
+    return canonical_name(Row(row.checked, name, row.name_cn, row.source, row.note, row.scale_version))
 
 
 def external_overlap_class_name(row: Row) -> str:
@@ -421,7 +552,7 @@ def external_overlap_class_name(row: Row) -> str:
     class_name = re.sub(r"\s+Reworks?$", "", class_name)
     class_name = re.sub(r"\s+Reworked$", "", class_name)
     class_name = re.sub(r"\s+\((?:Balanced|Tweaked|Revised|Revised Spell-less|Variant|Variant Magic)\)", "", class_name)
-    return canonical_name(Row(row.checked, class_name, row.name_cn, row.source, row.note))
+    return canonical_name(Row(row.checked, class_name, row.name_cn, row.source, row.note, row.scale_version))
 
 
 def is_external_rewrite_chassis(row: Row) -> bool:
@@ -575,7 +706,20 @@ def discover_external_homebrew_rows(existing_rows: list[Row]) -> list[Row]:
 
     existing_by_name_source = {(row.name_en, row.source): row for row in existing_rows}
     existing_canonical_names = {canonical_name(row) for row in existing_rows}
-    existing_class_names = {canonical_name(Row(row.checked, row.name_en, row.name_cn, row.source, row.note)) for row in existing_rows if " - " not in row.name_en}
+    existing_class_names = {
+        canonical_name(
+            Row(
+                row.checked,
+                row.name_en,
+                row.name_cn,
+                row.source,
+                row.note,
+                row.scale_version,
+            )
+        )
+        for row in existing_rows
+        if " - " not in row.name_en
+    }
     candidates: list[ExternalCandidate] = []
     for row in existing_rows:
         publisher = SOURCE_PUBLISHER_HINTS.get(row.source)
@@ -687,7 +831,7 @@ def category_for_source(source: str) -> str:
 
 def source_era(source: str) -> str:
     pieces = source_pieces(source)
-    if any(piece.startswith("XUA") or piece in {"XPHB", "XDMG", "XMM", "EFA", "FRHoF", "RHW"} for piece in pieces):
+    if any(piece.startswith("XUA") or piece in {"XPHB", "XDMG", "XMM", "EFA", "FRHoF", "RHW", "AU", "WoW", "DnDBeyondDrops", "FGoFD24", "魔战士2024"} for piece in pieces):
         return "2024"
     return "2014"
 
@@ -725,6 +869,9 @@ def normalize_name(name: str) -> str:
 
 def canonical_name(row: Row) -> str:
     normalized = normalize_name(row.name_en)
+    normalized = {
+        old.lower(): new.lower() for old, new in WIZARD_PUBLISHED_SUCCESSORS.items()
+    }.get(normalized, normalized)
     if normalized.startswith("wizard - theurgy - "):
         domain = normalized.removeprefix("wizard - theurgy - ")
         mapped_domain = UA_TO_OFFICIAL_ALIASES.get(f"cleric - {domain}")
@@ -744,6 +891,8 @@ def is_artificer_legacy_duplicate(row: Row) -> bool:
 
 
 def row_date(row: Row, dates: dict[str, str]) -> str:
+    if row.source=="DnDBeyondDrops" and row.name_en=="Fighter - Sorrow Knight":
+        return "2026-10-01"
     return date_for_source(row.source, dates)
 
 
@@ -753,15 +902,17 @@ def normalize_forced_english_name(row: Row) -> Row:
     note = "未定位到DND5e_chm/5etools-cn可靠译名；CN名暂回退为英文名"
     if row.note and row.note != note:
         note = f"{row.note}；{note}"
-    return Row(row.checked, row.name_en, row.name_en, row.source, note)
+    return Row(row.checked, row.name_en, row.name_en, row.source, note, row.scale_version)
 
 
 def is_nonofficial_base_class_row(row: Row) -> bool:
     if category_for_source(row.source) != "partner":
         return False
+    parent_class = row.name_en.split(" - ", 1)[0]
+    if (parent_class, row.source) in VERIFIED_PARTNER_BASE_CLASSES:
+        return False
     if " - " not in row.name_en:
         return True
-    parent_class = row.name_en.split(" - ", 1)[0]
     return parent_class not in OFFICIAL_PUBLISHED_BASE_CLASSES
 
 
@@ -772,7 +923,7 @@ def theurgy_row_for_cleric(row: Row) -> Row:
         domain_cn = domain_cn.removeprefix("牧师 - ")
     elif domain_cn.startswith("Cleric - "):
         domain_cn = domain_cn.removeprefix("Cleric - ")
-    source = f"UAWarlockAndWizard + {row.source}"
+    source = f"UAWizardRevisited + {row.source}"
     note = "由牧师领域清单自动补入神圣奇术映射；待独立重评"
     return Row("- [ ]", f"Wizard - Theurgy - {domain_en}", f"法师 - 神圣奇术 - {domain_cn}", source, note)
 
@@ -797,10 +948,13 @@ def add_missing_theurgy_rows(rows: list[Row]) -> tuple[list[Row], list[str]]:
 def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], list[str]]:
     audit: list[str] = []
     cleaned: list[Row] = []
-    seen: set[tuple[str, str]] = set()
+    seen: dict[tuple[str, str], Row] = {}
 
     for row in rows:
         row = normalize_forced_english_name(row)
+        if (row.name_en,row.source) in {('Wizard - Bladesinging','TCE'),('Fighter - Purple Dragon Knight (Banneret)','SCAG')}:
+            audit.append(f"retired by FRHoF: {row.name_en} [{row.source}]")
+            continue
         if is_nonofficial_base_class_row(row):
             audit.append(f"removed non-official-base partner/third-party row: {row.name_en} [{row.source}]")
             continue
@@ -820,11 +974,9 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
             audit.append(f"removed Artificer non-EFA duplicate: {row.name_en} [{row.source}]")
             continue
 
-        key = (row.name_en, row.source)
-        if key in seen:
+        if not remember_unique_row(seen, row, "review"):
             audit.append(f"removed exact duplicate: {row.name_en} [{row.source}]")
             continue
-        seen.add(key)
         cleaned.append(row)
 
     by_key = {(row.name_en, row.source): row for row in cleaned}
@@ -833,10 +985,15 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
         if existing is None:
             audit.append(f"added latest EFA Artificer row: {row.name_en}")
             by_key[(row.name_en, row.source)] = row
-        elif existing.checked != row.checked:
-            audit.append(f"rechecked completed EFA Artificer row: {row.name_en}")
-            by_key[(row.name_en, row.source)] = Row(row.checked, existing.name_en, existing.name_cn, existing.source, existing.note)
     for row in WIZARD_PHB2014_ROWS:
+        successor = WIZARD_PUBLISHED_SUCCESSORS[row.name_en]
+        if any(
+            candidate.name_en == successor
+            and is_official(candidate)
+            and source_era(candidate.source) == "2024"
+            for candidate in by_key.values()
+        ):
+            continue
         if (row.name_en, row.source) not in by_key:
             audit.append(f"added unreplaced PHB2014 Wizard row: {row.name_en}")
         by_key.setdefault((row.name_en, row.source), row)
@@ -853,6 +1010,17 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
 
     next_rows: list[Row] = []
     for row in cleaned:
+        # Each separately published domain keeps its own Theurgy review state.
+        if row.name_en.startswith("Wizard - Theurgy - "):
+            domain_sources = source_pieces(row.source)[1:]
+            domain_name = row.name_en.replace("Wizard - Theurgy - ", "Cleric - ", 1)
+            if (
+                len(domain_sources) == 1
+                and category_for_source(domain_sources[0]) == "partner"
+                and (domain_name, domain_sources[0]) in by_key
+            ):
+                next_rows.append(row)
+                continue
         if not is_ua(row):
             next_rows.append(row)
             continue
@@ -892,7 +1060,11 @@ def cleanup_rows(rows: list[Row], dates: dict[str, str]) -> tuple[list[Row], lis
             continue
         final_rows.append(row)
 
-    artificer_rows = [row for row in ARTIFICER_EFA_ROWS]
+    final_by_key = {(row.name_en, row.source): row for row in final_rows}
+    artificer_rows = [
+        final_by_key.get((template.name_en, template.source), template)
+        for template in ARTIFICER_EFA_ROWS
+    ]
     remainder = [
         row
         for row in final_rows
@@ -927,11 +1099,11 @@ def render_build_rows(build_rows: list[BuildRow]) -> list[str]:
     lines = [
         "## Existing Build Review Checklist",
         "",
-        "| Checkbox | Build file | Primary chassis | 备注 |",
-        "|---|---|---|---|",
+        "| Checkbox | Scale version | Build file | Primary chassis | 备注 |",
+        "|---|---|---|---|---|",
     ]
     for row in build_rows:
-        lines.append(f"| {row.checked} | {row.file_name} | {row.chassis} | {row.note} |")
+        lines.append(f"| {row.checked} | {row.scale_version} | {row.file_name} | {row.chassis} | {row.note} |")
     lines.append("")
     return lines
 
@@ -946,13 +1118,15 @@ def render(rows: list[Row], build_rows: list[BuildRow], dates: dict[str, str]) -
         "# Official / UA / Partner / Third-Party Review Checklist",
         "",
         "> Generated from local 5etools JSON resources for the next full review pass. 规则：同世代优先最新官方；2014 官方 + 2024 UA 并列；无官方时取最新 UA；第三方/合作方纳入项目资源集。",
-        "> External creator-homebrew rows discovered from raw `5etools-homebrew` class/subclass files are intentionally excluded from this public official checklist. They are written to `homebrews/Rankings External/external-homebrew-review-checklist.md` and should be reviewed with the homebrew workflow in a gitignored location.",
-        "> `5etools-homebrew` 的 adventure/book/collection 内嵌职业/子职暂不整库纳入清单；这些文件噪声很高，除非项目后续打开具体资源批次，否则只作为按资源检索时的候选来源。",
+        "> 公开范围按正式来源及合作发行身份核验。中英文 5etools 的个人投稿退出本轮排名。自家作品在私有体系独立评审。",
+        "> 出版身份由实际出版物决定。已核发行包中嵌入的基础职业和子职纳入公开清单。Drops 按第一方收录，数字分卷与关联包依现行书目规则记录。",
         "> Explicitly excluded: `Rune Scribe | 符文抄录者`, because it is a 3.5e-style prestige class and cannot be reviewed on the normal 5e/5.5e class/subclass progression.",
         "> Redundant same-name or same-lineage entries are cleaned by the project version rules: latest official for same-era official/UA conflicts, separate 2014-official + 2024-UA rows where required, and 2024/5.5e partner or third-party versions over 2014/5e predecessors only when they are from the same author / publisher and use the same or a clearly similar name.",
-        "> External homebrew base classes and subclasses under external base classes are omitted from this broad checklist, even if present in 5etools. Review them only through explicit, resource-scoped tasks.",
+        "> 公开清单收录已核的合作方基础职业和子职。社区作者的自制条目另存私有清单，新增出版物可用出版社原文和项目中文来源补入。",
+        "> Verified published partner base classes are retained separately from raw creator-homebrew. `魔战士2024` is the project label for the DDB 5.5e edition, available in CHM and the English `Magus2024` data. Its listed date is the DDB edition's release date.",
         "> CN-only 5etools raw class/subclass resources are added only when explicitly verified, because the local CN mirror does not currently store those raw files under `homebrew/` or `prerelease/`.",
         "> Release dates are resolved from 5etools `_meta.sources[].dateReleased` first; UA dates additionally fall back to `5etools-unearthed-arcana\\_generated\\index-sources.json` + `index-timestamps.json`, then narrow manual metadata when local files are incomplete. Partner / third-party `未知` dates are intentionally not resolved by generated timestamps in this pass.",
+        "> Scale version is mandatory review state: unchecked rows use `unreviewed`; a completed legacy row is `overall-v1.0`; every newly completed or deliberately recalibrated row must be `overall-v2.0` and its review file must carry the matching marker and every published Tier-row value.",
         "",
         f"- Total rows: {len(rows) + len(build_rows)}",
         f"- Build rows: {len(build_rows)}",
@@ -965,12 +1139,12 @@ def render(rows: list[Row], build_rows: list[BuildRow], dates: dict[str, str]) -
     ]
     lines.extend(render_build_rows(build_rows))
     lines.extend([
-        "| Checkbox | Class / Subclass name (EN) | CN name counterpart | Resource abbr. name | Resource release date | 备注 |",
-        "|---|---|---|---|---|---|",
+        "| Checkbox | Scale version | Class / Subclass name (EN) | CN name counterpart | Resource abbr. name | Resource release date | 备注 |",
+        "|---|---|---|---|---|---|---|",
     ])
     for row in rows:
         lines.append(
-            f"| {row.checked} | {row.name_en} | {row.name_cn} | {row.source} | {date_for_source(row.source, dates)} | {row.note} |"
+            f"| {row.checked} | {row.scale_version} | {row.name_en} | {row.name_cn} | {row.source} | {row_date(row, dates)} | {row.note} |"
         )
     lines.append("")
     return "\n".join(lines)
@@ -984,57 +1158,93 @@ def render_external_homebrew(rows: list[Row], dates: dict[str, str]) -> str:
         "> This checklist is generated from raw external `5etools-homebrew` class/subclass files and explicitly verified CN-only raw sources. It is kept under `homebrews/Rankings External/`, which is gitignored, so these reviews do not appear as public root official / UA / partner / third-party rankings.",
         "> Treat every row here with the `homebrew-dnd-ranking-review` workflow. Do not write its reviews under root `Rankings` unless the user explicitly promotes a specific source into the public published-resource scope.",
         "> Current generator scope intentionally remains narrow: dedicated external `class/` and `subclass/` directory entries that pass the existing discovery filters, plus explicitly verified CN-only external rows. Adventure/book/collection embedded options are not bulk-imported.",
+        "> Scale version is mandatory review state: unchecked rows use `unreviewed`; a completed legacy row is `overall-v1.0`; every newly completed or deliberately recalibrated row must be `overall-v2.0` and match its review file.",
         "",
         f"- Total rows: {len(rows)}",
         "",
-        "| Checkbox | Class / Subclass name (EN) | CN name counterpart | Resource abbr. name | Resource release date | 备注 |",
-        "|---|---|---|---|---|---|",
+        "| Checkbox | Scale version | Class / Subclass name (EN) | CN name counterpart | Resource abbr. name | Resource release date | 备注 |",
+        "|---|---|---|---|---|---|---|",
     ]
     for row in rows:
         lines.append(
-            f"| {row.checked} | {row.name_en} | {row.name_cn} | {row.source} | {date_for_source(row.source, dates)} | {row.note} |"
+            f"| {row.checked} | {row.scale_version} | {row.name_en} | {row.name_cn} | {row.source} | {date_for_source(row.source, dates)} | {row.note} |"
         )
     lines.append("")
     return "\n".join(lines)
 
 
+def merge_existing_external_state(rows: list[Row], existing_rows: list[Row]) -> list[Row]:
+    """Keep review state and verified labels for rows still present upstream."""
+
+    existing_by_key: dict[tuple[str, str], Row] = {}
+    for row in existing_rows:
+        remember_unique_row(existing_by_key, row, "external checklist")
+    merged: list[Row] = []
+    for row in rows:
+        existing = existing_by_key.get((row.name_en, row.source))
+        if existing is None:
+            merged.append(row)
+            continue
+        merged.append(
+            Row(
+                existing.checked,
+                row.name_en,
+                existing.name_cn or row.name_cn,
+                row.source,
+                existing.note or row.note,
+                existing.scale_version,
+            )
+        )
+    return merged
+
+
 def main() -> None:
+    if (ROOT/'data/strength/formal-publication.json').is_file() and '--discover' not in sys.argv[1:]:
+        sys.path.insert(0,str(ROOT))
+        from strength.reviews.publication import write_checklist
+        print('verified current review rows:',write_checklist())
+        return
     text = CHECKLIST.read_text(encoding="utf-8")
     build_rows = parse_build_rows(text)
     parsed_rows = parse_rows(text)
+    from dataclasses import replace
+    parsed_rows = [replace(r,source=r.source.replace("UAWarlockAndWizard + ","UAWizardRevisited + ",1))
+                   if r.name_en.startswith("Wizard - Theurgy - ") and r.source.startswith("UAWarlockAndWizard + ") else r for r in parsed_rows]
+    parsed_rows = [replace(r,source="ObojimaOathOfDelivery") if (r.name_en,r.source)==("Paladin - Oath of Delivery","ObojimaTalesYatamon")
+                   else r for r in parsed_rows]
+    parsed_rows = [replace(r,source="KT-CLL",checked="- [ ]",scale_version="unreviewed",note="作者新版印本；合作方八流派名单已核")
+                   if r.source=="ktw" and r.name_en.split(" - ")[0]=="Warlord" else r for r in parsed_rows]
     private_existing_rows = [row for row in parsed_rows if is_private_external_homebrew_row(row)]
     rows = [row for row in parsed_rows if not is_private_external_homebrew_row(row)]
-    external_seed_rows = rows + private_existing_rows
-    for row in CN_ONLY_EXTERNAL_ROWS:
-        if not any(existing.name_en == row.name_en and existing.source == row.source for existing in external_seed_rows):
-            external_seed_rows.append(row)
-            private_existing_rows.append(row)
-    external_rows = discover_external_homebrew_rows(external_seed_rows)
-    cn_external_rows = discover_cn_raw_homebrew_rows(external_seed_rows + external_rows)
-    external_rows.extend(cn_external_rows)
+    if __package__:
+        from .published_players import player_rows
+    else:
+        from published_players import player_rows
+    current={(r.name_en,r.source):r for r in rows}
+    for name,cn,source,_ in player_rows():
+        if (name,source) not in current:
+            rows.append(Row("- [ ]",name,cn,source,"已核出版源，数值覆盖见全资源核算"))
+            current[name,source]=rows[-1]
+        else:
+            old = current[name,source]
+            english_option = name.split(" - ")[-1]
+            fallback = old.name_cn.split(" - ")[-1] == english_option or "\ufffd" in old.name_cn
+            translated_name = cn if fallback else old.name_cn
+            note = old.note
+            if translated_name == cn and cn.split(" - ")[-1] != english_option:
+                note = note.replace("未定位DND5e_chm/5etools-cn可靠中文译名，CN子职名暂用英文。", "中文译名已按 5etools-cn 出版索引核对。")
+            if (translated_name,note) != (old.name_cn,old.note):
+                updated = replace(old,name_cn=translated_name,note=note)
+                rows[rows.index(old)] = current[name,source] = updated
     dates = load_source_dates()
-    private_by_key = {(row.name_en, row.source): row for row in private_existing_rows}
-    for row in external_rows:
-        private_by_key[(row.name_en, row.source)] = row
-    private_rows = list(private_by_key.values())
-    private_sources = {row.source for row in private_rows}
+    private_sources = {row.source for row in (*private_existing_rows, *CN_ONLY_EXTERNAL_ROWS)}
     rows = [row for row in rows if not is_theurgy_for_private_external_row(row, private_sources)]
     rows, audit = cleanup_rows(rows, dates)
     rows, theurgy_audit = add_missing_theurgy_rows(rows)
     audit.extend(theurgy_audit)
     CHECKLIST.write_text(render(rows, build_rows, dates), encoding="utf-8", newline="\n")
-    EXTERNAL_HOMEBREW_CHECKLIST.parent.mkdir(parents=True, exist_ok=True)
-    EXTERNAL_HOMEBREW_CHECKLIST.write_text(render_external_homebrew(private_rows, dates), encoding="utf-8", newline="\n")
     print(f"wrote {CHECKLIST.relative_to(ROOT)} with {len(rows) + len(build_rows)} rows")
-    print(f"wrote {EXTERNAL_HOMEBREW_CHECKLIST.relative_to(ROOT)} with {len(private_rows)} rows")
     print(f"build rows: {len(build_rows)}")
-    print(f"private external homebrew rows: {len(private_rows)}")
-    if CN_RAW_WARNINGS:
-        print("CN raw warnings:")
-        for warning in CN_RAW_WARNINGS[:20]:
-            print(f"- {warning}")
-        if len(CN_RAW_WARNINGS) > 20:
-            print(f"- ... {len(CN_RAW_WARNINGS) - 20} more")
     print(f"removed/added audit entries: {len(audit)}")
     for entry in audit[:80]:
         print(f"- {entry}")

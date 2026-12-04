@@ -1,0 +1,320 @@
+[
+  {
+    "identity": "Cleric/Arcana Domain/AU",
+    "overview": "启封奥秘版奥秘牧师在施法过程中改造一道法术。同一份引导神力能保护实际目标，也能在看见成功豁免时尝试把结果压回去。",
+    "tiers": {
+      "1": "3级强韧施法给一道法术的一个目标2d8加牧师等级的临时生命；顽强施法在目标首次成功的豁免上减d6。二者随施法使用，一次付款只改一项。",
+      "2": "5级常备反制与解除，6级耗位治疗或移除状态后，可在同一个动作、附赠或反应中免槽接解除魔法。短休恢复或再用引导补充，使本阶反制与解除实测高于本职约35个百分点。",
+      "3": "保护一个法术目标不要求它先受伤，但临时生命救不醒倒地者。顽强施法可在真正重要的豁免上用；能看见成功，并不表示知道敌人刚好超出DC几点。",
+      "4": "17级分别取得一道六、七、八、九环法师法术并常备。传送、范围爆发和高环解题的变化来自实际所选法术；同一环的其他选项要等牧师升级时换选。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/142",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/149",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "顽强施法发动时，施法者能知道对方通过了豁免，但桌面未必公开数值。是否应在能力例中明确透露到哪一步，才能稳妥决定是否花引导？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Arcana Domain/AU",
+    "overview": "奥秘映射的独特之处是3级就可在法师自己的法术上选两种改造。神圣奥能、强韧施法、顽强施法共用引导奥秘，先把DC抬高与随后扣骰不会白得两次。",
+    "tiers": {
+      "1": "3级已能在施法时给一个目标临时生命，或对可见目标首次成功的豁免减d6。两种改造都随引导奥秘取得，早于6级的非引导专业训练。",
+      "2": "6级取得奥秘学徒的技能和戏法，10级才有治疗后连用解除魔法的接口。先把适合的治疗或解状态法术加入书并准备，才能在同一次行动里完成两件事。",
+      "3": "14级提前读到魔法宗师。法师本来就能学这些法术，额外可得的选择与准备才是增量；八、九环效果仍要等相应法术位开放才能纳入当阶实战。",
+      "4": "17级以后高环位到齐，常备高环法术能腾出日常准备。神圣奥能与扣骰仍须先后排好，遇到传奇抗力，改变豁免掷值本身并不会消耗掉所有抗力。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/142",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/149",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "14级移入魔法宗师后，高于现有施法能力的法术如何登记、何时才能用位施放，是否应在映射表中直接列出？"
+  },
+  {
+    "identity": "Cleric/Discipline Domain/WoW",
+    "overview": "戒律的赎罪祝福只会落在真正得到环法治疗的人身上，维持至自己下一回合结束。队员站得多密、是否真的缺血，决定后续一次伤害术能顺手救回多少生命。",
+    "tiers": {
+      "1": "神圣箭以附赠动作花引导神力，须命中才有60尺内的治疗。它是领域攻击，不能当作一次耗位伤害法术来反复触发赎罪。",
+      "2": "6级光明屏障另用附赠和引导，只给当时仍受祝福的生物临时生命；由这份临时生命存续才有全伤害抗性。神圣新星可以在30尺内同时铺多人，但每个伤者仍按实际治疗计算。",
+      "3": "守集中岗位时，第一轮治疗、第二轮伤害并保护队友能组成完整循环。队友分线、满血或错过祝福时点，都可能让同一套法术位失去额外收益。",
+      "4": "17级终极忏悔允许先传送，再以一个法术位给同一附赠增加多支神圣箭，每支独立命中。救人、分火或点杀可按当场目标分配，同一回合的耗位限制仍成立。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/195",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/200",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "群体治疗同时留下多份赎罪祝福时，能否用一个共享的「牧师下一回合结束」标记，再逐人记屏障剩余临时生命？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Discipline Domain/WoW",
+    "overview": "戒律法师先得到神圣箭，赎罪与屏障的时间要晚得多。它可以把预定的攻击法术接到治疗之后，却要自己先解决可准备治疗和目标位置。",
+    "tiers": {
+      "1": "3级神圣箭花引导奥秘与附赠，法师仍可用主动作施法。附带治疗先要命中，神圣箭和给下一法术加命中或DC的神圣奥能共享次数。",
+      "2": "赎罪到6级才上身；用环法真实治疗的目标短时受祝福，随后耗位伤害术能回补。10级的光明屏障还要另留附赠及引导，申领抗性时须仍保有那份临时生命。",
+      "3": "14级提前获得终极忏悔，可以传送后花位追加神圣箭，伤害与治疗都逐箭结算。它提供的爆发不要求另一道主动作伤害术也在同轮再耗位。",
+      "4": "高环法位可换更多箭，也可保留给法师原有场控。密集队形为神圣新星与屏障创造机会，分散或没有缺血者时则按法师正常准备与攻击处理。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/195",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/200",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "法师的耗位伤害、神圣箭与赎罪祝福应如何放在一张回合表上？一例先铺祝福再用环法触发的示范能避免把每支箭都当新法术。"
+  },
+  {
+    "identity": "Cleric/Grave Domain/RHW",
+    "overview": "新版坟墓领域可以先让一名敌人的攻击和豁免陷入劣势，再决定是否提前结束诅咒换取附伤。守住这个窗口有时比立刻结算伤害更划算。",
+    "tiers": {
+      "1": "3级往墓之途以附赠和引导诅咒30尺内可见者。重归生命对零生命目标把治疗骰取满；稳定术改为附赠，稳定本身不会使目标起身。",
+      "2": "6级可用反应将一次对本人的命中、或对60尺内可见浴血者的命中伤害减半，并取消由重击触发的效果。自己的反应和按感知恢复的次数仍要分别保留。",
+      "3": "死亡之引对已受伤目标每回合一次附加死灵伤害，11级升至d6。应否结束往墓之途，取决于后续队友更看重加伤还是先让敌人豁免吃劣。",
+      "4": "17级可花引导给合格单体死灵法术或领域法术再添一个射程内目标；昂贵或消耗的材料要按每个目标备齐。敌人死亡带来的治疗另看距离及恢复条件。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/181",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/186",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否可用连续两名队友的回合示范，往墓之途何时该留住豁免劣势、何时更值得结束诅咒取得附伤？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Grave Domain/RHW",
+    "overview": "往墓之途让法师有一条直接为下一次豁免法术制造劣势的附赠动作。把诅咒留给全队的控制，还是提前转成一次附伤，体现了这个领域的实际选择。",
+    "tiers": {
+      "1": "3级花引导奥秘诅咒30尺内一名可见目标，无需先让它豁免失败。要用神圣奥能强化另一道法术，也得从同一池付款。",
+      "2": "6级取得死亡之引及零生命治疗取满，先须有合法治疗来源；10级才可用反应减半本人或合格浴血队友所受的一次攻击伤害。",
+      "3": "14级映射来司命神使，法师可给合格单体死灵法术增添第二个目标。复活或其他带昂贵材料的法术仍须备足两份，不能把一套材料重复支付。",
+      "4": "占用附赠的诅咒不需抢主动作，却仍要接近30尺。高阶能否安全到位、队友会不会提前兑现附伤，比把所有高环法术都假定为劣势豁免更重要。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/181",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/186",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "诅咒明确由使用者选择何时结束，材料责任也逐目标列出。把牧师的治疗骰与法师实有的恢复法术对应后，早期与14级双目标路线均可逐次核账。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Knowledge Domain/FRHoF",
+    "overview": "费伦新版知识牧师把知识技能专精与可重复的预言术施法分开。前者稳住常规调查，后者在侦测、鉴定或观察现场时直接改变能取得的信息。",
+    "tiers": {
+      "1": "3级取得一种工匠工具和两项指定知识技能的熟练、专精。心灵魔法以魔法动作花引导，能免位免材料施展领域表上已经准备的预言法术。",
+      "2": "6级有60尺多目标心灵感应并获得智力豁免熟练。预先备好的窥视或通晓语言与队内无声沟通能在分线调查中接上，距离仍须满足。",
+      "3": "秘法眼、通晓传奇与探知可从领域常备中调度；目标和法术自身限制仍存在。专精可在预言没有给出答案时承担查证。",
+      "4": "17级附赠启动一小时的全部D20检定优势，长休使用或耗六环以上法术位恢复。优势改善真实检定，不能替代材料之外的目标条件或补齐不存在的线索。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/152",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/157",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "心灵魔法以已准备的领域预言为限。单列免材料带来的实际差别，能否更清楚地区别这种即时施展和本来就可用的仪式？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Knowledge Domain/FRHoF",
+    "overview": "知识映射把部分已经入书、已经准备的预言法术接到引导奥秘。法师本来就能仪式施法，因此能否省下动作时间、法术位或昂贵材料，才是实际差别。",
+    "tiers": {
+      "1": "3级心灵魔法只认知识领域表的已准备预言法术。法师不能凭这一项在遇到谜题时临时取出任何预言法术。",
+      "2": "6级得到工具训练与两项知识专精，10级才有60尺多人心灵感应。法师原有智力豁免熟练，按新版无拘心智可改选自己尚未熟练的一项豁免。",
+      "3": "14级提前取得一小时的D20检定优势，用附赠启动。它把难检定和先攻的下限一起抬高，但不能制造不存在的证据。",
+      "4": "长日的第二次神圣先见需要六环以上法术位。预言法术、知识专精和优势分别服务于不同问题，不能在同一次已有优势的检定上叠掷更多d20。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/152",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/157",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "预言白名单、已准备条件和原有豁免熟练的替代选项都能直接核查。提前取得的先见有明确持续时间与刷新法术位，几乎无需再设计裁定。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Life Domain/XPHB",
+    "overview": "生命领域最可靠的工作是把已经受伤的人恢复到能够继续行动。按位附加、按等级分配的治疗池与治疗骰取满，各自有不同的触发时点。",
+    "tiers": {
+      "1": "生命门徒限定用法术位施放，在施法当回合为实际受疗者多回环级加2。维持生命按牧师等级五倍分配，只能治疗30尺内浴血者至半血。",
+      "2": "6级以耗位法术治疗别人时也能回复自己。给队友刷缺口和自疗是同次施法的两个结果，满血目标不会领取虚构的额外治疗。",
+      "3": "高环群疗给多人恢复，生命门徒在施法回合让每名实际伤者获利。提前消耗治疗槽可能使下一场缺少强控，长冒险日尤其明显。",
+      "4": "17级神恩医者把法术或引导中用于恢复HP的骰取最大。固定数值的治疗池没有骰可提高，已经恢复的生命亦不因骰面变大而重复计算。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/211",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/216",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "维持生命的半血上限是否值得放在治疗池数字旁边？多人同时浴血时，分配顺序比纸面的总池量更影响结果。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Life Domain/XPHB",
+    "overview": "生命法师在3级就能分配一个以法师等级计的救援池。后续治疗增幅要等法术真正写入、准备并施放，重甲训练也不会随奥术侍僧取得。",
+    "tiers": {
+      "1": "3级维持生命是魔法动作，30尺内浴血者每人最多回至半血。一次分配可救起多名伤员，与神圣奥能共享休息次数。",
+      "2": "6级生命门徒才为耗位治疗的当回合加量；10级受祝福的治疗者把治疗他人接上自疗。法师准备栏若没有合适的恢复法术，这两个接口便没有输入。",
+      "3": "14级提前让合法法术或引导治疗骰取满。把一次有骰群疗拿来救人有实值，维持生命的固定额度和临时生命都没有可被最大化的治疗骰。",
+      "4": "高环位到齐后，法师可以把治疗、控制与反制分配给不同轮。多名队友同时缺血时，生命映射补足法师平常较难担当的职责。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/211",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/216",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "维持生命的半血上限、生命门徒的施法当回合和高阶治疗骰都有可检查的边界。跨职时必须重新确认治疗来源，不能从领域主题推出全牧师表每日常备。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Light Domain/XPHB",
+    "overview": "光明牧师的两条防线分别是一圈不伤友军的黎明曙光，以及让敌方攻击在掷骰前吃劣势的反应。它们各付各的资源。",
+    "tiers": {
+      "1": "3级黎明曙光清除身边30尺的魔法黑暗，并让自选生物体质豁免减半。守御之光要求自己看见攻击者且相距30尺内。",
+      "2": "5级常备火球术补远区清场。6级守御之光改按短休恢复，还可给被攻击者临时生命，既可保护自己也可给另一名队友。",
+      "3": "火墙、秘法眼和探知分别处理区域、勘察和远程情报。施放时同样要在法术位、主动作与专注之间作选择。",
+      "4": "17级光冕以魔法动作启动一分钟，使明亮范围内敌人对曙光或造成火焰、光耀伤害的法术作豁免时陷入劣势。只有后续能接上合格法术的轮次才有回报。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/217",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/222",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "光冕花一整个动作启动。面对只剩一轮的短战与能提前接触敌群的守点战，是否应给出何时值得开启的对照？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Light Domain/XPHB",
+    "overview": "光明映射给法师一个较早的近身清暗手段，并在14级把法师表中许多火焰法术接到光冕。享受豁免劣势要先花动作并保持敌人在明亮范围。",
+    "tiers": {
+      "1": "3级引导奥秘可以改用黎明曙光，30尺内自选目标并清魔法黑暗。此回合已用主动作，不能同时把一发常规火球也算进去。",
+      "2": "6级获得守御之光，10级再把它变为短休恢复并附临时生命。留反应给它可能错过护盾术或法术反制，应按所保护的人选择。",
+      "3": "14级便可开光冕，法师有足够的火焰、光耀豁免法术接续。攻击检定型灼热射线不会因光冕直接获得敌方豁免劣势。",
+      "4": "高环区域法术能扩大光冕的回报，但明亮范围外目标、不作豁免的法术以及已被阻断的施法都不能兑现这次设置。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/217",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/222",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "曙光、守御反应与光冕各自指定目标、距离、时机和恢复。早得光冕与法师法表之间的增幅真实，但首轮动作与后续豁免类型给出清楚边界。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Trickery Domain/XPHB",
+    "overview": "诡术分身可以改变施法起点，6级后还可换位。它没有独立动作，隔墙是否能选中对象仍从施法者自己的感官判断。",
+    "tiers": {
+      "1": "诡术祝福可一天内保护一名目标的隐匿检定；附赠召现分身花引导，幻象本身不占格、无需专注，能为持续法术保留专注位。",
+      "2": "6级每当用附赠创造或移动分身即可交换位置，行动无踪、隐形与任意门另外解决全队通过。受控机动的完成率比本职高约46个百分点。",
+      "3": "分身让治疗或控制从另一处发出，但目标合法性与视线仍须成立。此轮若忙于治疗真言或其他附赠，便要推迟换位。",
+      "4": "17级队友也能对分身五尺内的敌人取得攻击优势，幻影结束时另有一次按等级的治疗。先选落点，比单纯维持一个看起来逼真的分身更有价值。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/223",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/228",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "分身可以作施法起点但不能代替本人感官。给一个隔角施法的平面图，是否足以减少施法者与幻象谁能看见目标的争议？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Trickery Domain/XPHB",
+    "overview": "法师3级就能用附赠召出无须专注的视觉分身，再从它的位置施法。这个起点可以把原本危险的施法角度交给幻象，感知目标的仍是本人。",
+    "tiers": {
+      "1": "分身花一份引导奥秘，最初位置须在30尺内可见空位。它不能自己看见、自己施法或堵住通道。",
+      "2": "6级才获得给自己或同伴的隐匿祝福，10级才取得随创造或移动分身交换位置。把这三种能力拆开，才能判断低阶法师能否亲自离开威胁。",
+      "3": "14级精通分身提前给全队一个针对五尺内敌人的优势点，结束时还能给附近一人恢复生命。敌人若走出这五尺，就须再用附赠调整分身。",
+      "4": "战役法术仍要写入准备，分身移动也有上限。守住窄道、掩护一名同伴或从安全处施法最能兑现；跨地图撤离仍用真正的传送。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/223",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/228",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "幻象不占位、使用本人的感官及移动需附赠都已明示。换位和共享优势按不同等级出现，施法起点的改变不会再生一份动作或视线。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/War Domain/XPHB",
+    "overview": "战争祭司的额外一击有独立次数，发动不要求先做攻击动作。这使战争牧师能在用主动作处理战场后继续攻击。",
+    "tiers": {
+      "1": "3级附赠可作武器或徒手攻击，按感知次数、短休恢复。导引打击只在原本失手后补+10，替别人补还要用反应。",
+      "2": "6级以引导神力免槽施放的虔诚护盾或灵体武器免专注。10级本职的神圣干预可用主动作完成圣居等合格法术，此时战争祭司仍能付一次附赠攻击。",
+      "3": "灵体武器与战争祭司都需要附赠，不能同轮各取得一击。保留主要专注给灵体卫士或控场时，免专注版本才显示与普通施法不同的作用。",
+      "4": "17级战争化身给钝击、穿刺、挥砍抗性。守在前线兑现附赠攻击的机会增加，导引打击继续适合补救队友本来会落空的重击或惩击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/229",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/233",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "战争祭司允许主动作施法后附赠攻击。是否应把这一例与灵体武器已经占用附赠动作的反例并列，保留其与旧版的区别？"
+  },
+  {
+    "identity": "Wizard/Theurgy/War Domain/XPHB",
+    "overview": "战争映射早期先取得导引打击，6级才有独立的附赠武器攻击。这个法师没有随领域获得战甲，也没有牧师本职的神圣干预。",
+    "tiers": {
+      "1": "3级可以给自己失手的攻击补+10，帮30尺内另一名生物时加付反应。它和神圣奥能分别在失手后、下一法术前生效，争用同一份引导。",
+      "2": "6级战争祭司以智力决定次数，让用主动作施法的一轮仍能攻击；10级战争神恩才把免专注虔诚护盾、灵体武器引入角色卡。",
+      "3": "14级提前取得三种物理伤害抗性，提高法师近身维持阵地的机会。发动灵体武器与战争祭司仍抢附赠，必须选择真正采用的那一个。",
+      "4": "面对敌方高命中压迫时，抗性保住施法者的行动；需要法术反制时则不宜为了队友一记普通失手先花反应。最终回报取决于本轮能保住什么。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/229",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/233",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "两种命中补救、不同来源的附赠攻击和免专注施法各有清楚接口。映射明确排除武器护甲熟练并将次数改用智力，能阻止提前得到整套牧师武装。"
+      }
+    }
+  }
+]

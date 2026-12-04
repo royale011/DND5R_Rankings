@@ -1,0 +1,125 @@
+{
+  "compressed_bytes": 95848127,
+  "current": "v2.41.4-strength-90de897ca7fe0abc",
+  "objects": [
+    "0d62aeb1ca0a681fce27ec05a53abcff413250710d4ebbcf0a0700e61c37648c",
+    "167b5a72104feb4ca0ca7c2d9738e2fe38ce1e2635e9a4853e37a04528207467",
+    "173f6c9d4ebebaa97c0e42e221f77169fa78975f5c0ff9903a3ea3d76f22010f",
+    "19b4ec869afc6c18858a18c7aeeee61cc35d4e07aeeb2e353d149b78bb75b281",
+    "1ef74f83bd25a002dd5cb1feccf56aa77905e1e34a0e5761c3126d5ee5ae5c46",
+    "20889422f95179f4df03e47a5d59218c26c5fbd3503df210eaf36d6292ba70e0",
+    "23c351852b4fa4ef5f085b5b38ba9d12a30e1e84f03fc1bd7648a02faaf2ac7b",
+    "283b51b04fe70b800e006e3fb3b2820c98c79800d19312300f42bb7c318aa2b4",
+    "28c311cf21f1f3237529f7db6f0213c4a75908e81b9f4fb46cc125440c27d2ee",
+    "2e6786a5a656c9698946317ee9b2f8f25ef2ce8d703176c15e2a980c937597f5",
+    "3b014b1729ee5676352e39eadaec5a9fa74b9d7350754c26b0be95d0c649ac9b",
+    "3b389571a662680354230b671342e4ead2065fb966f6ac78412b51f697fe6457",
+    "4a71edc4285fc4a9dbcc6372d35a729c6c3c82d749c54f5b53d5ab75333beda0",
+    "50fe1522d33e149984302df6ecc0499e13d0427c293d7581e2cf0ae4e33bfe4e",
+    "5e7e6c5d77aa858abb290cbf4d09cb79bdd72fc7050fc47cf3689bc1a30a3973",
+    "68ea63d568c47f605f5ea834dd8681e080f50162040f02c459b28cf5af364b87",
+    "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7",
+    "732c0408062aa1e70f7ba5a20f1fbb31bc548c57b30cb0f29dd14bf5e2239d1d",
+    "736f1cefb3cb80c255c59edc3afd39c04f8d8d9739a89bd1a6138475198e2fe3",
+    "76b2eb553be0d973f17d247a0ab9ab25184e5308f93af663be193397d444bff4",
+    "7d274a98cb3383c6bcefe34e5f26baaced012e90e94eb5db5c1abdde39bb6b22",
+    "83cd7414022af044f9dd04a32fa664ad756f195a38758f6909ea4c0137374620",
+    "8404d269907843e3e71707a44afd8661399e51cf2735f6c4944e4abf1d1624c9",
+    "8b7e88995a04edb9e5a34664de27047a2d7580e3480623a360f375c50d47cc1d",
+    "9b331a4f880d2383633a54b1260c0815659d0ff298905215208cad7706470d48",
+    "9c04d7e0b26391e2dc796bfe1a1e0106a20d8525c797dfce8e907efe4ce41f25",
+    "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "a8b83764a52425380032ebbba678e82ddd75c354a09276e565098773a56fd187",
+    "bad3b7609e0f662cf3064a811a54b14c1785504430b7b1a40daf16be8f630c1c",
+    "bd66a9634e528dc80d123a59d83002a5971bcb7d077968823d47f6c59049a349",
+    "bf6b4ad9f96f440fb96af08af0c5f4824122770b918932e5bc2624663f3a7ea5",
+    "c0c90c4cb6443a5ef97d294c6e1d46372e9875ceb2c2df7ff0ae3a80e9053de1",
+    "c440dbe87bbc0101f33f3ba830eac3c24ae02998a8056e150e4c83030064af56",
+    "ca79edfdeeb1dfe3eed806ff64213ac37dcd84a459b00f48a405a971541f7feb",
+    "cc4cb78fa3df85a3a852d785c0191a91d0393cae1fba7da6a4e331983b49a4b0",
+    "e10c3c3e8a59ac9b6d8e2c3fb7976e6bfc2b783ebcf5d55a919b4bf665bc6d39",
+    "ec2546cbc9af347b002e427fde67c1c2108f42634e3c1114961e7ebcc3858b9b",
+    "ec9812c87dbc770df09d7ffec2cc9478bb83689b7558be027fb11c6aa552b2bf",
+    "eec44f5007cc27bb4c77415b56c89aa17eb531d85fea61e4881319f0fe867fad",
+    "fbbd86753e50be8a3a00ba7c771ae12ca17e8c3f06fd4766bac96f0280901768",
+    "ff4a853286c635919d85cd36f8104706a64fffcbc7ee05f6169f8636ee31238b"
+  ],
+  "releases": {
+    "core-parents-732c0408062aa1e7": {
+      "files": [
+        "13个基础职业.csv",
+        "baseline.sqlite3",
+        "core-ready.json",
+        "public-scope.csv",
+        "score-basis.sqlite3"
+      ],
+      "release_sha256": "c065f5866fda10759bd6375ea9043aa4661fa34d7b8eb63e7e4b8601d386ba74"
+    },
+    "migration-2026-12-01": {
+      "files": [
+        "baseline-reconstruction.json",
+        "baseline.sqlite3",
+        "explanations.sqlite3",
+        "history.sqlite3",
+        "public-scope-ready.json",
+        "public-scope.csv",
+        "score-basis.sqlite3"
+      ],
+      "release_sha256": "4691c0051d7c410dc9657ca92e0a730a7e7ae0a84a4d6625400e896502923720"
+    },
+    "named-builds-5e7e6c5d77aa858a": {
+      "files": [
+        "build-roster.sqlite3",
+        "build-score-basis.sqlite3",
+        "build-score-ready.json"
+      ],
+      "release_sha256": "c55ca17de3f632c42ddd6055f43f5ff8234e9870c32044f9d389b61003ed679d"
+    },
+    "v2.41.4-strength-90de897ca7fe0abc": {
+      "files": [
+        "baseline.sqlite3",
+        "build-roster.sqlite3",
+        "build-score-basis.sqlite3",
+        "build-score-ready.json",
+        "damage-class-ready.json",
+        "damage-class-tiers.sqlite3",
+        "damage-manifest.json",
+        "damage-tiers.sqlite3",
+        "design-edits.sqlite3",
+        "explanations.sqlite3",
+        "function-builds.sqlite3",
+        "function-class-facets.json",
+        "function-class-facets.sqlite3",
+        "public-scope.csv",
+        "resource-index.sqlite3",
+        "resource-manifest.json",
+        "review-index.sqlite3",
+        "score-basis.sqlite3",
+        "score-update.json"
+      ],
+      "release_sha256": "dfa98d27cfe9a7b2fda88f76e7d4711236f369c1112b533a15fdd461f03c85ee"
+    },
+    "v2.41.4-strength-b79e12fca8d74aa8": {
+      "files": [
+        "baseline.sqlite3",
+        "build-roster.sqlite3",
+        "build-score-basis.sqlite3",
+        "build-score-ready.json",
+        "damage-manifest.json",
+        "damage-tiers.sqlite3",
+        "design-edits.sqlite3",
+        "explanations.sqlite3",
+        "function-builds.sqlite3",
+        "function-class-facets.json",
+        "function-class-facets.sqlite3",
+        "public-scope.csv",
+        "resource-index.sqlite3",
+        "resource-manifest.json",
+        "review-index.sqlite3",
+        "score-basis.sqlite3",
+        "score-update.json"
+      ],
+      "release_sha256": "a73736de48f550372dcdabbce7b312d7e708a6709b97476c431ea118ca256899"
+    }
+  }
+}

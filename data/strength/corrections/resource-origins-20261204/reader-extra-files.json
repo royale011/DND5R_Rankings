@@ -1,0 +1,15 @@
+{
+  "extra_verifiers": {
+    "strength/resources/cold_inventory.py": "c78ec4875d29b84c272d4b44e46f6fd9226e433247e8e4a3e97523ddcc35c449",
+    "strength/resources/evidence.py": "a9028f3ef892ece28446476ec2a97e808215e111d96992dbcd4664f44060f241",
+    "strength/resources/rule_diff.py": "1c02b3b8a920c4f511b95978506fead3f8575a0b6cad3fe0bf4b56c73eb97fed",
+    "strength/resources/scope_checks.py": "9d18caf1014d3e740e47465bca46b330d5fb5a5c8eb871744a80520fbb303f59"
+  },
+  "previous_resource_correction_unchanged": true,
+  "public_evidence_query": {
+    "strength/resources/attestation-history.json": "21a4ac06202188b619087c686db2c3bed829ebf92326f7684aaefc3696d29608",
+    "strength/resources/source_attestations.py": "d59d913884bbb0ff58da6afdd9e9ac0d48c3cd0d979f7b0b281346a22f0b3b2e"
+  },
+  "source_build_manifest": "data/strength/corrections/resource-choices-20261204/resource-required-git-files.json.gz",
+  "source_build_manifest_sha256": "fdc5560dda609bbb657ea71b3ed300d49456f68d3932a34748ecba737a53e31b"
+}

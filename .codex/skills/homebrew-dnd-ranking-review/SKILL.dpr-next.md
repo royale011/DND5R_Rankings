@@ -1,14 +1,10 @@
-<!--
-DPR NEXT BACKUP
+# DPR-next 历史快照
 
-This file preserves the experimental six-category DPR standards and calculation-tool workflow that were active before the current public review workflow returned to the legacy damage aspects.
-
-Maintenance rule: DPR-next remains worth maintaining as a calibration candidate and difficult-damage audit tool, but it is not ready to replace the active review standard. When the active SKILL.md changes for reasons unrelated to damage-aspect taxonomy or DPR calculation workflow, sync the same non-DPR change into this backup file. Future changes to six-category DPR aspects, DPR calculation tables, near-range burst anchors, and related tooling guidance should continue to be made here first, not in the active SKILL.md, until the new DPR system is explicitly re-enabled for active reviews.
--->
+2026-11-28 起，当前评审直接读取[正式技能](SKILL.md)与[现行 DPR 标准](../official-dnd-ranking-review/references/dpr-scale.md)。下文保存切换前的实验文本，供复盘。
 
 ---
 name: homebrew-dnd-ranking-review
-description: Use for D&D 5.5e/2024/5R homebrew ranking and review work in this project. Enforces homebrews/Rankings/changelog.md criteria, source archiving via 原文, Archive-on-change workflow, out-of-boundary balance accounting, personal-intent review sections, and shared official-ranking calibration from the official-dnd-ranking-review skill.
+description: Use for D&D 5.5e/2024/5R homebrew ranking and review work in this project. Enforces homebrew skill criteria, source archiving via 原文, Archive-on-change workflow, out-of-boundary balance accounting, personal-intent review sections, and shared official-ranking calibration from the official-dnd-ranking-review skill.
 ---
 
 # Homebrew D&D Ranking Review
@@ -23,7 +19,7 @@ Use `homebrews\Rankings External` for private reviews of external creator-homebr
 
 This skill intentionally delegates shared D&D 5.5e/2024 ranking standards to:
 
-`C:\Users\royal\Documents\DND\5R\.codex\skills\official-dnd-ranking-review\SKILL.md`
+`.codex\skills\official-dnd-ranking-review\SKILL.md`
 
 A skill can point to another skill file by path and instruct the agent to read it. This is not automatic implicit loading: when using this homebrew skill, explicitly open the official skill file and apply only the shared standards listed below. Ignore official-only output rules, class README leaderboard rules, root `Rankings` workflow, official filename/marker rules, and official/UA/partner scope discovery unless the homebrew task explicitly needs them for comparison.
 
@@ -47,9 +43,9 @@ The following content used to be duplicated in this homebrew skill. Do not resta
 - Class-specific 2024 spell-preparation mechanics, including prepared-spell count, when preparation choices are made, long-rest replacement limits, level-up replacement limits, always-prepared spells, spellbook preparation, and the distinction between expanding a preparation menu and actually preparing every spell on that menu: official `Build the actual rules context before scoring`.
 - Official compatibility assumptions used as calibration baselines, including third-party 5e-era class patches and narrow class-specific feat assumptions, must be read from the official skill rather than redefined here. Do not generalize those assumptions to unrelated homebrews unless the homebrew review explicitly compares to that published option.
 - Tooling hygiene for shared maintenance scripts: official `## Tooling Hygiene`. Homebrew work may use the same tracked maintenance scripts when relevant, especially `tools\update_readme_toc.py` and `tools\audit_design_scores.py`, but one-off homebrew rewrite / calibration / generation helpers must stay local and ignored unless promoted into reusable infrastructure.
-- Rank order and rank definitions: official `Use the same scoring system`. This includes the current allowance for `B+` as the only lower-mid power subrank. Design-only subranks such as `B-`, `C+`, `C-`, `D+`, `D-`, and `E+` may be used only under the official design-score rule when the reason truly needs that precision; do not use those design-only subranks for power/function/overall rankings.
+- Rank order and rank definitions: before assigning any power, function, balance, or overall rank, read the official skill's `references\ranking-scale.md` completely and follow `ranking-scale.json`. Complete-character overall uses `S++ > S+ > S > S- > A+ > A > A- > B+ > B > C > D > E > E- > F`; DPR/function aspects use the same order without `S++`. `EX` is retired as an ordered rank, and break-risk labels remain separate. Do not add any other power/function/overall subrank. Design-only subranks still follow the official design-score rule.
 - Full-caster / near-full-caster compression, non-full-caster, half-caster, gish, skill-first, weapon mastery, magic item assumptions, and within-tier timing standards: official `Use the same scoring system`.
-- Design-score separation, design-expression drift checks, latest-online-lore verification for setting-bound concepts, shared 2024 assumptions, and blunt Simplified Chinese output style: official `Apply design-score separation`, `Account for shared 2024 assumptions`, and `Output Style`. Use the official skill's current lore-bound-source workflow when a homebrew adapts or compares against setting-bound published content.
+- Design-score separation and the current five item-specific grade anchors: explicitly read [设计评分细则 v2.1](../official-dnd-ranking-review/references/design-rubric-v2.md) before assigning design grades. Apply its `design-rubric-v2.1` marker and legacy/unrated handling; keep the `design-v1.0` grade alphabet. Design-expression drift checks, setting-bound lore verification, shared 2024 assumptions and Simplified Chinese output remain delegated to official `Apply design-score separation`, `Account for shared 2024 assumptions` and `Output Style`.
 
 Homebrew reviews still use these shared standards exactly. The homebrew-specific sections below only add source archiving, personal intent, output location, and improvement-advice rules.
 
@@ -63,7 +59,7 @@ Out-of-boundary or overpowered content is included in balance ranking. Do not si
 
 If a homebrew uses a design pattern that already exists in official 2024 rules but the official rule itself leaves a relevant wording boundary unresolved, do not demand that the homebrew solve that official ambiguity as a mandatory wording fix. Examples include `祈愿术` duplicating spells and `进阶神圣干预` choosing `祈愿术`. In this situation, the review should state that the official RAW is itself open-ended or table-ruling-sensitive. The absence of extra regulator wording in the homebrew is not, by itself, a `必须修改` item and should not by itself lower `设计质量` or `能力设计质量`; apply design penalties only for ambiguity, abuse paths, or resource loops introduced beyond the comparable official pattern.
 
-Treat long-history open-ended spells and rules patterns as normal D&D design. `祈愿术 Wish` is not abnormal merely because it is broad, DM-adjudicated, or historically open-ended; similar multi-edition spells/features should be judged from their actual current wording and normal ecosystem role, not from LLM-style fear of unboundedness. Spell duplication through `祈愿术` is normally resolved by the spell's own text plus tabletop DM adjudication. For homebrew that simply grants or references `祈愿术`, do not require a subclass-specific sidebar that tries to settle every `Wish` duplication question; such a sidebar can be worse design if it looks like it overwrites official `Wish` globally or creates a private `Wish` variant just for the subclass. A homebrew may be criticized when it changes the historical/official bargain: waiving the spell's normal stress, shifting the cost to a proxy, bypassing the loss chance, shortening cooldowns, creating repeatable cost-free loops, compressing action economy beyond the spell's own verified rule, or adding a class/subclass synergy that makes the old spell do something meaningfully new. Do not require extra regulator text solely to make an already-proven open-ended official spell look safer.
+Treat long-history open-ended spells and rules patterns as normal D&D design. `祈愿术 Wish` is not abnormal merely because it is broad or historically open-ended; judge its actual current wording and ecosystem role. Separate listed/duplication routes, which execute under printed rules without discretionary outcome adjudication, from requests beyond those routes, whose outcomes are DM-adjudicated. Never discount a listed or duplication route that already changes encounter, resource, or campaign ownership by assuming the DM will restrain it. For homebrew that grants or references `祈愿术`, do not require a subclass-specific sidebar that overwrites official `Wish` or creates a private variant. Criticize changes to the official bargain—waived stress, proxy costs, bypassed loss chance, shorter cooldowns, repeatable free loops, extra action compression, or new synergy—while leaving the official open request mode to its own text.
 
 Do not automatically transfer `祈愿术`'s historical-design tolerance to a separate homebrew feature that grants arbitrary spellcasting, such as "cast any spell of 5th level or lower." A non-Wish arbitrary spell pool is its own rules object. Audit its spell-list boundary or lack of one, maximum spell level, action timing, no-slot wording, material/component waiver, concentration, target/range/duration inheritance, excluded triggers such as smite-like follow-up spells, public lookup burden, and whether a fixed spell list or narrower class-list restriction would improve public readability. This audit is not an automatic design penalty; a feature can remain `强但可接受` when its level, cooldown, resource gate, state-ending cost, and inherited spell limits are real.
 
@@ -83,9 +79,9 @@ Also use the official skill's RAI / table-adjudication-room distinction. A visib
 
 When a review has suggestions for fixing that comparable official RAW problem, put them in a standalone `## 官方RAW修复建议` section rather than inside `详细评价`, `横向对照与不确定点`, or `修改建议`. This section is for official-rule repair options and their table impact, not for required homebrew changes.
 
-For power, functionality, and balance ranks related to that official ambiguity, do not default to a conservative-RAI / permissive-RAW split when official references exist. First perform horizontal calibration: identify which official classes, subclasses, spells, features, builds, or spell-list owners already have the same or similar boundary-crossing resource; record their level, resource frequency, action cost, spell-list / preparation economy, current rank in root `Rankings`, and the exact role that resource plays in that rank. Then score the homebrew feature by comparing its timing, chassis, resource chain, synergy, cooldown, scope, and table burden against those official baselines. If the official baseline is `S` and the homebrew has narrower access, later timing, or harsher cost, do not call it `S+` merely because it crosses its own class boundary; if the homebrew adds stronger synergy than the official owner, state the exact rank increase and why. Use `EX` only for power/function/balance scores that exceed the whole official/UA/partner/third-party ecosystem ceiling; use `S+` for decisive increment above ordinary `S` that is not ecosystem-breaking.
+For power, functionality, and balance ranks related to that official ambiguity, do not default to a conservative-RAI / permissive-RAW split when official references exist. First perform horizontal calibration: identify which official classes, subclasses, spells, features, builds, or spell-list owners already have the same or similar boundary-crossing resource; record their level, resource frequency, action cost, spell-list / preparation economy, current rank in root `Rankings`, and the exact role that resource plays in that rank. Then score the homebrew feature by comparing its timing, chassis, resource chain, synergy, cooldown, scope, and table burden against those official baselines. If the official baseline is `S` and the homebrew has narrower access, later timing, or harsher cost, do not call it `S+` merely because it crosses its own class boundary; if the homebrew adds stronger synergy than the official owner, state the exact rank increase and why. `S+` is ceiling entry for one stable residual; overall-only `S++` requires the multi-axis apex test. Either may remain empty. Audit any material boundary-crossing route separately as `[破界：遭遇]`, `[破界：资源]`, or `[破界：战役]`; the label does not replace or automatically determine the complete-character rank.
 
-Example: for `迷思卓诺之誓` level-20 `理想宣言`, compare the `祈愿术` access against Wizard as a Tier 4 `S` full-caster package with spellbook / ritual / high-level arcane breadth, Cleric as a Tier 4 `S` class whose `进阶神圣干预` can choose `祈愿术`, and reviewed Wizard multiclass builds that still sit at Tier 4 `S` rather than `S+` when they gain ninth-level spells late. The Paladin feature should receive real credit as a full-caster-boundary, `S`-level endpoint for the roles `祈愿术` actually covers, but it should not inherit Wizard's spellbook economy or Cleric's full divine toolkit; decide the exact feature and overall Tier 4 rank from the feature's actual level-20-only, Heroic-Inspiration-gated, song-ending, cooldown-limited access.
+When a homebrew gains a famous high-tier endpoint outside its normal class boundary, compare the actual access level, frequency, setup, lock-in, cooldown, and surrounding chassis against every published owner. Credit the problems that endpoint can really solve, but do not inherit another owner's spellbook, preparation economy, rituals, recovery, or broader toolkit. Decide the complete-character rank from the route's real Tier coverage and costs, then audit any boundary-changing execution separately for a break-risk label.
 
 Discuss RAI / RAW effects on power, functionality, or balance ranking only when no usable official reference or reviewed analogue exists. In that case, explain which reading is being scored, why that reading is the most defensible for the project, and how the alternate reading would change the rank.
 
@@ -94,7 +90,7 @@ Every homebrew review must be completed as an individual evaluation of the lates
 - this skill and the delegated shared standards from the official skill;
 - verified official / UA / partner / third-party calibration files and version-matched community discussion.
 
-Do not let the user prompt, current conversation, our conversation, previous assistant wording, older review text, archived review files, archived source versions, source-diff direction, blind-review comments, GPT review files, author notes, personal notes, task notes, or change-comparison narrative determine public-facing power ranks, function ranks, balance ranks, overall ranks, public-oriented design scores, `详细评价`, `分项评分`, or `综合评分`. Those materials may tell you what to inspect, but the conclusion must be rebuilt from the latest formal text and the standards. If the user provides a new rule, criterion, or factual assumption that should affect ranking, first record it in the relevant skill or changelog, then evaluate from that rule. If the prompt provides a preferred result, treat it only as a hypothesis to verify.
+Do not let the user prompt, current conversation, our conversation, previous assistant wording, older review text, archived review files, archived source versions, source-diff direction, blind-review comments, GPT review files, author notes, personal notes, task notes, or change-comparison narrative determine public-facing power ranks, function ranks, balance ranks, overall ranks, public-oriented design scores, `详细评价`, `分项评分`, or `综合评分`. Those materials may tell you what to inspect, but the conclusion must be rebuilt from the latest formal text and the standards. If the user provides a lasting rule, criterion, or factual assumption that should affect future reviews, first update the relevant skill or its directly linked standards reference, then evaluate from that rule. Keep task-specific assumptions in the affected review without making them repository-wide standards. If the prompt provides a preferred result, treat it only as a hypothesis to verify.
 
 For both power and design rankings, "out of context" means any note-only material or content-unrelated outside material is excluded from scoring. Do not use author history, intended changes, abandoned versions, archived versions, archived reviews, blind-review pressure, unrelated community comments, personal therapy/context, private conversation, or non-published side documents to raise or lower ranks. Do not give credit because the current version fixed an archived version's problem, and do not penalize because an older version had that problem; score only the current formal text. Only use outside material when it directly verifies or calibrates the current formal content: official / UA / partner / third-party source text, same-version rules references, verified errata/FAQ/Sage Advice, version-matched community rules discussion about the same mechanics, and existing project calibration files.
 
@@ -123,19 +119,19 @@ When the user asks for a new review of an existing homebrew file, rebuild the ac
    - Keep root `Rankings` as calibration/reference only, not as a homebrew output target.
    - `homebrews\Rankings\README.md` is deprecated. Do not create or update it.
    - Do not create 神圣奇术 / Theurgy mappings for homebrew Cleric domains unless the user explicitly asks for that mapping. If explicitly requested, put the mapped review files under `homebrews\Rankings\法师\神圣奇术`, but do not create `homebrews\Rankings\法师\神圣奇术\README.md`; homebrew Theurgy mappings remain ordinary standalone subclass review files, not a class-like Theurgy hub.
-   - Every active homebrew review Markdown file, including standalone subclass files, must include an up-to-date `## 目录` near the top and maintain it when headings change. Skip `homebrews\Rankings\changelog.md` and files under `Archive`.
+   - Every active homebrew review Markdown file, including standalone subclass files, must include an up-to-date `## 目录` near the top and maintain it when headings change. Skip frozen history and files under `Archive`.
    - If a future user explicitly asks to create any homebrew `README.md`, include the same up-to-date `## 目录` near the top and maintain it when headings change. Do not create homebrew README files by default.
 
 2. Read standards in this order.
    - Read this homebrew skill.
    - Read the official skill file named in `## Skill Dependency`, applying only the delegated shared standards listed above.
-   - Read `homebrews\Rankings\changelog.md` for homebrew-specific history.
-   - Use root `Rankings\changelog.md` and existing root `Rankings` files as official / UA / partner / third-party calibration baselines.
+   - Read the shared [记忆与工作记录](../official-dnd-ranking-review/references/review-records.md); its record policy also applies to private and external homebrew work.
+   - Use current shared standards and verified root `Rankings` files for official / UA / partner / third-party calibration. Read memory or frozen private history only when tracing a prior decision.
 
 3. Read the source homebrew file.
    - Use the current file in `homebrews`.
    - Archive the Chinese source text in `原文`; if both English and Chinese are present, use Chinese only unless the user asks otherwise.
-   - Preserve author notes such as `附注`, `Note`, `设计意图`, `设计目标`, `个人意图`, or similar. These notes are part of `原文`.
+   - Preserve author notes such as `附注`, `Note`, `设计意图`, `设计目标`, `个人意图`, or similar. These notes are part of `原文`, except private note details that the user or source explicitly asks not to preserve in the review; retain only that exclusion boundary, without reproducing those details. This exception does not remove ordinary author notes.
    - For the ordinary public-release review, treat author notes as out-of-scope evidence. Do not use note contents to justify `详细评价`, balance/function ranks, `综合评分`, or ordinary public-facing design ranks. Those sections evaluate only the playable rules text, public-facing theme text, and mechanics outside the note section.
    - Default assumption: anything under an author-note / notes section is not part of the homebrew's formal published text and would be removed before publication, unless the source or user explicitly says a specific note is meant to remain in the published text. This includes `附注`, `Note`, `设计意图`, `设计目标`, `个人意图`, task lists, blind-review prompts, implementation comments, and similar meta text.
    - Exception for explicitly non-public material: if the source note, user task, or prompt clearly says the material is not public-facing / not player-available / only a private NPC, boss, setting, archive, or experiment, then the note defines the review mode instead of being ignored. In that case, do not force a public-player ecosystem review, do not generate public strength ranks, `分项评分`, `综合评分`, or public-release modification demands unless the user explicitly asks for them. Write the review as a private/design/completeness review, following the stated task boundary and using normal rules analysis only where it helps explain coherence, executability, or table handling. This exception is narrow: ordinary design notes, author preferences, blind-review tasks, or desired outcomes still do not control public rankings for material that is otherwise being reviewed as a public homebrew.
@@ -158,7 +154,7 @@ When the user asks for a new review of an existing homebrew file, rebuild the ac
    - Use the official skill’s shared rules-context and scoring standards.
    - Strictly compare homebrew balance/functionality against official first-party, UA, partner, and third-party published options already reviewed in root `Rankings`, not merely against its own base class or other homebrews.
    - Do not discount a homebrew because it is homebrew, and do not inflate it because it is only strong inside its own class.
-   - Give `EX` only when it stands at the best-of-the-best, ecosystem-breaking ceiling across that full comparison pool. Give `S+` when it clearly beats ordinary `S` through real feature increment but does not reach `EX`.
+   - Give `S+` only when one stable ceiling residual remains after costs, coverage, replaceability, and the saturated-party test. Give overall-only `S++` only when at least two mutually independent `S+`-level residuals, or equivalent multi-axis ownership, remain in both fixed party shells. Record a verified encounter-, resource-, or campaign-boundary route with the separate break-risk label; never turn that route into an ordered `EX` rank.
    - Design scores should punish bad boundaries, unclear rules, broken action economy, resource loops, bounded accuracy breaks, and DM-dependent ambiguity, even when the feature is powerful.
    - Do not treat overlap with official subclasses as inherently invalid. Flag overlap only when the homebrew outperforms the official subclass in that official subclass’s main role or makes that niche mostly obsolete.
    - For homebrew Paladin Sacred Oaths, do not mechanically require the 7th-level feature to be an Aura. Not every official Paladin subclass uses a level-7 aura pattern. The correct question is whether the 7th-level feature opens a meaningful new subclass dimension: team protection, battlefield role, target access, action-economy change, anti-caster value, noncombat identity, or a clearer oath/theme expression. If the subclass also lacks Oath Spells, has an unreliable Channel Divinity, or already spent earlier budget on a narrow combat module, then a 7th-level feature that only increases the same dice/resources/numbers should be criticized as narrow functional growth rather than as "missing an aura."
@@ -176,14 +172,19 @@ When the user asks for a new review of an existing homebrew file, rebuild the ac
 `综合评分` must use this vertical table:
 
 ```markdown
+<!-- scale_version: overall-v2.0 -->
 ## 综合评分
-| 阶段 | 综合强度 | 具体理由 |
-|---|---|---|
-| Tier 1（1-4） | A | 具体说明为什么此阶段给这个综合强度。 |
-| Tier 2（5-10） | B | 具体说明此阶段队伍定位、功能面、资源和横向比较。 |
-| Tier 3（11-16） | C | 具体说明高等级变化。 |
-| Tier 4（17-20） | C | 具体说明终局表现。 |
+| 阶段 | 综合强度 | scale_version | 具体理由 |
+|---|---|---|---|
+| Tier 1（1-4） | A | overall-v2.0 | 具体说明为什么此阶段给这个综合强度。 |
+| Tier 2（5-10） | B | overall-v2.0 | 具体说明此阶段队伍定位、功能面、资源和横向比较。 |
+| Tier 3（11-16） | C | overall-v2.0 | 具体说明高等级变化。 |
+| Tier 4（17-20） | C | overall-v2.0 | 具体说明终局表现。 |
 ```
+
+New or deliberately recalibrated reviews must use the immediately adjacent marker and `overall-v2.0` in every published Tier row. A normal progression has all four rows; a formally capped progression must put `<!-- published_tier_count: N -->` immediately before the scale marker and use exactly that contiguous Tier prefix. Historical unmarked tables remain `overall-v1.0`; migrate them one by one from current source text and never mechanically translate an old rank.
+
+When the review has a row in `homebrews\Rankings External\external-homebrew-review-checklist.md`, close it only after the file validates and set both the checkbox and `Scale version` to `overall-v2.0`. Leave unopened rows `unreviewed`; preserve closed historical rows as `overall-v1.0` until independently migrated.
 
 `具体理由` must explain whether the score comes mainly from the base class, from the homebrew increment, or from their interaction. A strong base class cannot erase a weak homebrew increment, and a strong homebrew increment can raise a weaker chassis only when it solves real tier problems.
 
@@ -209,10 +210,10 @@ When the user asks for a new review of an existing homebrew file, rebuild the ac
    - For personal-intent advice, judge whether the text achieves the stated author purpose without pretending that personal intent changes normal balance ranks.
    - Homebrew reviews may also include `## 开放改进问题` when the issue is better framed as a design question than a direct fix. Use the same independent-improvement logic as the official skill, but keep formal public-purpose judgment separate from notes, prompts, blind reviews, and private author discussion. If the open question comes from note-derived material, place it in the personal/notes-related section rather than using it to justify public ranking.
 
-8. Update records.
-   - Prepend concise changes to `homebrews\Rankings\changelog.md` when a new evaluation, archive, standard change, or calibration occurs.
-   - Keep `homebrews\Rankings\changelog.md` in reverse chronological order: newest entries at the beginning.
-   - Record when `homebrews\Rankings\README.md` is removed or intentionally not maintained under the current workflow.
+8. Finish the artifacts.
+   - Update the affected review, required source archive, and any applicable existing checklist; maintain useful private task documentation under the shared record policy, then report the result and validation. A duplicate operation log or memory entry is unnecessary.
+   - Put lasting standards changes in the relevant skill or directly linked standard and synchronize non-DPR changes into the DPR-next backup.
+   - Keep private source/history under `homebrews`; the deprecated homebrew README remains unmaintained.
 
 ## Practical Search Pattern
 
@@ -232,7 +233,7 @@ Open the matched local source before writing. Search results are not enough when
 - Treating a homebrew’s out-of-boundary feature as if it were already nerfed.
 - Forgetting to archive a previous ranking after source text changes.
 - Forgetting `原文`, or archiving English when the Chinese source is present.
-- Calling a subclass `S+` merely because it exceeds its own class boundary, or calling it `EX` when it is only a strong `S+` increment rather than ecosystem-breaking.
+- Calling a subclass `S+` merely because it exceeds its own class boundary, or treating a break-risk route as an ordered rank instead of separately disclosing its scope, repeatability, dependency, and counterplay.
 - Giving high design scores just because a feature is powerful.
 - Maintaining improvement advice only in `homebrews\Rankings\README.md` instead of each review file.
 - Treating personal design intent as if it changed normal balance ranks, rather than adding `设计相关评分 - 个人期望`.

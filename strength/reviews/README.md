@@ -1,0 +1,31 @@
+# 正式评测与作者记录
+
+每个公开身份有当版规则定位、逐阶独立判断和一份正式文稿。[根榜](../../Rankings/README.md)链接到这些文稿。[全收录数值表](../../docs/work-notes/overall-percentiles/清单/README.md)便于比较同阶读数。
+
+## 目录
+
+- [输入和归因](#输入和归因)
+- [生成与验收](#生成与验收)
+
+## 输入和归因
+
+1. `public-scope.csv` 和独立构筑表决定实际出版身份、职业底盘及等级上限。`review-index.sqlite3` 保存原稿 SHA、标题、逐节文字和原有设计判断；可追到段落或构筑逐级来源。十五份具名构筑的原始成长约定在[构筑输入](../../data/strength/inputs/build-manuscripts/)。
+2. [formal-notes](formal-notes/) 按作品保存当版规则出处、四阶段具体理由、已有原稿需要修订之处、设计判断和开放问题。读过一个身份的源文才能填写该身份的记录。正式文稿的人类可读判断来自这里。
+3. `strength.formal_measures` 从同一发布读取六项 DPR、受控功能和队伍实测，计算子职相对于同环境底盘的增量。本人、部署、队友和条件突破分别归因。原始实测及固定参照决定综合分和官方同阶 P。仅有文稿疑问时不会改写数值。
+4. 根榜、职业榜和单篇共用同一行的数值与具体理由。新增或变更数值前须更新实测、来源和校验。已由作者直接修改的文稿会被写入保护拦住，应复核并保留其编辑。
+
+## 生成与验收
+
+整版数值和逐篇判断已签收后，可运行 `python -m strength.reviews.refresh` 一次同步正文、分数表、目录、总榜、归档清单及逐行验收。下列命令用于单独运行各环节。
+
+```powershell
+python -m strength render-reviews --subject 'Fighter/Echo Knight/EGW' --out review-preview
+python -m strength render-reviews
+python tools/rebuild_class_leaderboards_from_reviews.py
+python tools/update_root_summary.py
+python -m strength.reviews.publication --record --checklist --boards
+```
+
+最后一条核对每篇的真实身份、出版阶段、分数、固定参照、五项设计、各阶理由、目录、正文链接和文件指纹。查看[公开验收清单](../../data/strength/formal-publication.json)。私人作者记录、原文和验收单独留在 Git 忽略目录。
+
+`python -m strength.reviews.index <未发布目录>` 用于索引原稿，`strength.reviews.queue` 用于挑出仍需作者判断的条目。它们不会替代逐篇设计评审，也不会覆盖已封存的证据。

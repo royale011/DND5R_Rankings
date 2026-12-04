@@ -1,0 +1,264 @@
+[
+  {
+    "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+    "overview": "衡鉴诗人需要先找到能容纳古灵的雕像。资源兑现后，伙伴和通晓语言、死者交谈把诗人的调查能力扩到了没有活口的现场。",
+    "tiers": {
+      "1": "3级在短休或长休结束时，十尺内须有中型独立雕像。伙伴能自行移动和反应，指挥攻击或援助却与诗人激励共用附赠动作。",
+      "2": "6级在绑定时随灵体接受一套历史教诲。贤者负责知识，战士允许施放戏法的同一动作附带一击；换灵必须重新完成休息和绑定。",
+      "3": "吟游诗人10级没有学院特性槽。14级可在战争回响与历史奇想之间挑一项；要让队友命中的伤害取得易伤，还要留反应并令目标感知豁免失败。",
+      "4": "若14级选了历史奇想，可在抗性、豁免补骰和机动间轮换，同一种收益不能连续两轮选。若走战争回响，终局仍是配合队友打击的路线，两套终点分开理解。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应在诗人学院条文边注直接写出14级的二选一？这个职业少一个学院槽，回响和历史奇想不能同一角色同时当作常规终点。"
+  },
+  {
+    "identity": "Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+    "overview": "衡鉴魔契师的古灵与契约法术位都看重短休。雕像让休息带来的收益多一层，缺少合格雕像时，学院扩表仍能补齐调查和群体压制。",
+    "tiers": {
+      "1": "开锁术、物件定位术可绕过一些检定。古灵的附赠指挥会挤占魔咒等开场附赠，3级取得学院后才有这项取舍。",
+      "2": "6级战士教诲能在以主动作施放魔能爆之后附武器一击，仍须有合适武器及射程；贤者教诲的四项知识检定优势适合问讯和勘察日。",
+      "3": "10级已有战争回响，触发他人命中后可让敌人对其中一种伤害易伤至其下回合结束。14级再得历史奇想，切换抗性与免借机移动时仍要按回合排序。",
+      "4": "用契约位触碰修复雕像会占动作，每环实际恢复10 HP。高环战斗里保留重伤雕像要与下一发法术竞争，能否反复短休决定部署可持续多久。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "雕像的体型、恢复和指挥时点足够明确。短休同时重置契约位并允许换灵，开场选灵、逐回合选择历史奇想、再择机放回响，各有独立记账。"
+      }
+    },
+    "question": "短休带来契约位，但未必带来新的合格雕像。是否应在设置中说明什么时候能搬运旧雕像、什么时候需要重新寻找载体？"
+  },
+  {
+    "identity": "Wizard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+    "overview": "衡鉴法师能免费把学院法术抄进法术书，行动当天仍须准备。贤者灵与奥秘、历史等检定契合，战士灵能让施放戏法后多打一击，二者须在休息结束时先选。",
+    "tiers": {
+      "1": "3级才可绑定雕像并得到第一批学院法术；远离营地临时遇到一尊雕像，并不能马上召出作战伙伴。",
+      "2": "5级的死者交谈和灵体卫士扩展可备菜单，6级教诲增加绑定收益。亲自维持灵体卫士会让法师靠近敌人，也占去原本能交给控制法术的专注。",
+      "3": "10级留反应触发战争回响，14级才叠加历史奇想。回响的感知豁免和伤害类型必须与即将落下的攻击匹配，才能放大队友一轮的集火。",
+      "4": "优先准备高环解题或控制时，雕像仍可移动、反应和挡位；用附赠指令与触碰修理所挣到的另一份行动，要看雕像是否熬过同一场战斗。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "职业特性槽与学院四次授予正好吻合。法术入书、当日准备和换灵是三个不同操作，保持一次绑定后桌面执行稳定；换灵和高阶逐轮模式较费追踪。"
+      }
+    },
+    "question": "法师把学院法术免费抄进书仍须准备。选择贤者灵的调查日，哪些准备更适合留给学院表以外的任务？"
+  },
+  {
+    "identity": "Druid/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+    "overview": "粹丽德鲁伊可以在保持专注时借附赠疾走改站位，尤其适合脱离前排后继续控场。它提供的是有限次数的个人机动，无法顺带把同伴一起送走。",
+    "tiers": {
+      "1": "3级雷光疾行可以穿过生物空间并避免借机攻击，冰水扫击则可能在离开目标身旁时将其击倒。每次疾走选一项，每长休次数等于熟练加值。",
+      "2": "6级每日选择冰、火、电一种抗性；用法术位造成同型伤害才会暂时庇护身边五尺内的同伴。10级聚焦表现才给一次额外附伤及对应的护持或减速。",
+      "3": "14级获得敏捷豁免熟练，骰面9及以下视作10。身处范围伤害时可靠性上升，仍要分别处理专注的体质豁免和同伴各自的防护。",
+      "4": "面对混合元素和分散队伍时，五尺抗性圈很难全程覆盖；能保住施法位置和敏捷豁免下限，比期待反复触发一圈火伤更可信。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "偏好媒介的防护圈只有五尺。把队伍分散的例子写入条文，是否比扩大光环更能保留靠近同伴表演的学院特色？"
+  },
+  {
+    "identity": "Sorcerer/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+    "overview": "粹丽术士能在一次爆发施法前后自己换位，但元素表演与瞬发施法都吃附赠动作。把疾走和防御姿态错开，才能保留一整轮的施法。",
+    "tiers": {
+      "1": "3级可在有限次疾走中选穿人脱离、冰面击倒或近身火焰。术士施法属性能提高火焰效果，靠近目标的风险也由本人承受。",
+      "2": "6级偏好媒介先给本人单类抗性，靠一记消耗法术位的同型法术才把抗性扩到身边队友；术士10级没有学院授予槽。",
+      "3": "14级须在聚焦表现与完美体魄中选择。前者按每回合一次给元素命中后的附效，后者直接提高敏捷豁免下限，无法把两项一并算在14级。",
+      "4": "18级的术法特性槽可再取得此前留下的合法项。要让高环施法和元素防护共同有用，仍须选对长休时的伤害类型，并让同伴留在短暂的光环内。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "元素选择与法术条件写得明确；十级门槛移到术士14级后，玩家须在两个不同职责间选取，到18级才补足，成长节奏出现一段可见的等待。"
+      }
+    },
+    "question": "术士10级没有学院槽，14级面对两种不同的终点。能否在角色表显示下一次可补选的等级，避免把速度和防御成长提前？"
+  },
+  {
+    "identity": "Wizard/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+    "overview": "粹丽法师把附赠动作用作防御性移动。雷光疾行适合保住已有专注，火旋与冰扫则要求自己经过敌方身旁，属于不同的站位承诺。",
+    "tiers": {
+      "1": "3级启动疾走时才选效果，熟练加值次用尽后回到正常移动。两项技能熟练可以补运动或特技，不能凭一次疾走替全队跨障。",
+      "2": "准备法术时可配合6级当天选定的元素。用同型环法后，五尺内同伴可暂享同样抗性；10级的闪电聚焦要在目标敏捷豁免失败后才会封住反应。",
+      "3": "14级完美体魄提高敏捷豁免的最低骰面，降低站在火线维持施法的风险。强行近身触发附效，仍须另付过线和脱离的成本。",
+      "4": "面对高伤害范围效果，防御骰的下限比逐回合1d6更能改变本人处境。魔法反制、远距转移与调查仍取决于所备法术。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "熟练次数限制疾走，偏好元素在长休后确定，豁免下限无须另开姿态。五尺队友抗性从施法到下回合结束，对站位与计时的要求明确。"
+      }
+    },
+    "question": "保留敏捷豁免下限，并明确它不覆盖维持专注的体质豁免。是否需要一个两道豁免先后发生的法术范例？"
+  },
+  {
+    "identity": "Sorcerer/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven",
+    "overview": "量析术士能把补骰附在本来就要施放的环法上。只要法术以至少一个生物为目标，就可在该目标或其30尺内另一生物上改写一次后续检定结果。",
+    "tiers": {
+      "1": "3级增补函数可给一次攻击或豁免加d6。削减函数先让目标作感知豁免，仅影响其下一次攻击；往空处放无生物目标的法术不触发。",
+      "2": "6级用反应把进入30尺或在其中开始回合的生物送到可见空位，队友可自愿在魅力豁免上失败。这与同回合想留给护盾术的反应冲突。",
+      "3": "术士14级在虚无方程与量子穿隧中先取一项。方程先造成伤害，再过体质豁免，随后才压低武器伤害及力量、敏捷豁免；穿隧则让本人越过实体障碍。",
+      "4": "18级可从剩余合法选项补足另一项。穿隧每穿行五尺承受1d10力场伤害，路径越厚代价越大，重要目标也可能用豁免挡下方程。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "概率函数的施法、目标和加骰时点可以核对，短距传送另费反应。两项晚段特性在术士14级争同一授予槽，须明列先选什么，防止把两个玩法同时提前。"
+      }
+    },
+    "question": "在算概率函数时，是否有必要用一个以生物为目标的环法和一个没有生物目标的法术说明触发分界？"
+  },
+  {
+    "identity": "Wizard/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven",
+    "overview": "量析法师把法术书的准备能力与短程移位结合起来。概率函数可以随一次原定环法免费介入，速度迁移则专门争用反应，二者能承担的职责不同。",
+    "tiers": {
+      "1": "3级学院法术写入法术书后仍须准备。以生物为目标施放环法后，把d6留给即将承受豁免的同伴，往往比再削弱一次攻击更划算。",
+      "2": "6级速度迁移可以挪走自愿同伴，也可以让敌人过魅力豁免。10级虚无方程能削弱武器攻势，需要先命中或以法术造成伤害，再突破体质豁免。",
+      "3": "14级获得钝击、穿刺和挥砍抗性，并能像穿过困难地形一样穿行物体。侦察者可以跨薄墙，但每五尺1d10力场伤害与退出位置都须实算。",
+      "4": "高环法师已有越障和撤离法术。穿隧在不便施法、墙体较薄的现场省下一次施法；30尺内反应搬运则能在敌人实际行动前改变站位。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "方程作用到何时、穿物时怎样受伤和回弹都有正文依据。常态物理抗性无需记次数；位移反应和方程各自耗熟练次数，玩家能按实际遭遇独立管理。"
+      }
+    },
+    "question": "量子穿隧按每五尺收费。是否应给出穿薄墙与穿厚墙两条路线，帮助玩家判断应该自己穿越还是改用法术？"
+  },
+  {
+    "identity": "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+    "overview": "银毫诗人的学院反应与出版法术银光锐语有两套规则。学院版会被魅惑免疫挡住，只有敌人的成功确实被迫改成失败，才授予另一可见生物重掷，并触发再次使用的限制。",
+    "tiers": {
+      "1": "3级取得技能熟练与学院反应。诗人原本擅长的交涉只有在这两项熟练补到实际空缺时才再得益；一次反应也只能看住一个已成功的掷骰。",
+      "2": "6级墨影可每天一次免槽施放黑暗术，并让自己看穿、在生物开始回合时造成心灵伤害。用法术位另施的普通黑暗术没有这两个附加效果。",
+      "3": "诗人14级在雄辩灌注与力量真言中择一。改伤害类型并附带恐惧或魅惑，更适合已有多目标伤害的回合；制造易伤须先以学院反应真正扭转结果。",
+      "4": "若选力量真言，也可用反应替受击者取得该次伤害抗性，自己承受相应心灵伤害。队伍分散、目标免疫或反应已交给反制时，两级高阶按钮不会叠出额外收益。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "当学院银光与出版同名法术并存，是否应把魅惑免疫和「确实改败才触发」印在学院卡首行，以方便当场判断？"
+  },
+  {
+    "identity": "Warlock/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+    "overview": "银毫魔契师要在反应、契约位与集火时机之间取舍。学院的银光锐语首次成功扭转对手后才受休息或再付法术位限制，跟出版同名法术须分别记账。",
+    "tiers": {
+      "1": "3级习得一道学院戏法及两项限定技能。对魅惑免疫的对象，学院反应无法要求重掷；即便对象可受影响，也要真的改成失败才有后续收益。",
+      "2": "6级的一次免槽墨影适合能绕开友军视线问题的小范围阵地。10级雄辩灌注按熟练次数将伤害法术转心灵或光耀，并给受伤者相应的情绪状态。",
+      "3": "14级力量真言给学院反应成功后再附指定伤害易伤，也能用独立反应分担同伴来伤。魔契师可自己维持魔能爆输出，触发和保护仍争当轮反应。",
+      "4": "在同伴都能赶在易伤期结束前出手时，高阶组合才放大总产出。面对免疫或单独行动，魔契位可留给原来的控制法术。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "学院反应给出成功、重掷、失败和下次使用的依次判定，可分清真正付费的节点；再引入真言的易伤与替伤后，单次反应牵涉多个角色，记录成本明显。"
+      }
+    },
+    "question": "首轮纠错、易伤与替伤都可能用到反应。能否用一组实际轮次安排说明，何时该让出自己的防御来保护关键队友？"
+  },
+  {
+    "identity": "Wizard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+    "overview": "银毫法师最难的决定是一次反应该保护谁。学院能力可干预60尺内可见的攻击、属性检定或豁免成功，同时会与护盾术、法术反制争夺同一反应。",
+    "tiers": {
+      "1": "3级当敌人重掷仍成功时，不给队友学院重掷。面对能被魅惑且一次成功足以改变局面的目标，这项反应才值得留到其行动。",
+      "2": "6级免费墨影与普通黑暗术的能见性不同；用位施放只给原法术效果。10级后可把一次伤害法术改为光耀或心灵，再按灌注条文施加对应状态。",
+      "3": "14级要用致命绝望制造易伤，前提是学院银光确实使目标转为失败。若轮到难以救回的同伴受伤，则可选择以自身生命换取他的抗性。",
+      "4": "守在后排仍能用60尺反应保护关键回合。队伍已有别人在同一成功事件上重掷、或法师必须留反制时，重复的反应入口带来的席位净增有限。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "两种获得黑暗术的渠道和银毫反应的恢复条件均可实算；力量真言把一次成功改判接上另一段易伤，转写到卡上时须清楚区分学院特性与同名法术。"
+      }
+    },
+    "question": "银毫易伤要求哪一次重掷真的使对方失败？把它与普通银光锐语分成两张资源卡，是否能减少高级法师最常见的误用？"
+  },
+  {
+    "identity": "Druid/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven",
+    "overview": "靡华德鲁伊把一次长休前的制备转换成队友可以携带的药剂。执勤时谁带药、谁花动作服用，比治疗骰的面数更能决定另一边能不能及时救醒。",
+    "tiers": {
+      "1": "3级汲取精华用附赠动作选一分钟模式。生长能用生命骰自疗，凋零则可转死灵伤害并无视该类抗性；死灵免疫仍是实在的限制。",
+      "2": "6级结束长休后用草药工具和容器按熟练加值分装，药剂保效24小时。迅捷药可在实际用动作时恢复2d6并解除一种列明状态，包括震慑。",
+      "3": "10级每回合一次给一个法术目标补熟练加值的死灵伤害或治疗。14级凋零漩涡才可把一名合格受伤目标的半数伤害转给30尺内另一位可见生物。",
+      "4": "多伤员时应先选好可用药瓶与高环疗法。漩涡要消耗法术位、真的给合格目标造成死灵伤害，还要有可见受疗者；对不死与构装不能这样汲取。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "药瓶能交别人携带，但要花动作使用。是否应把分队携药的好处和临场喂药的代价一并示范？"
+  },
+  {
+    "identity": "Warlock/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven",
+    "overview": "靡华把恢复、复活及药剂带进契约施法者的日程。契约位本来就少，把瓶子先交给分队能省去施法现场的一次主要动作。",
+    "tiers": {
+      "1": "3级可以借汲取精华在附赠动作中花生命骰回自己的血，或走转死灵并穿抗的路线。稳定濒死者与真正回复生命仍要分开处理。",
+      "2": "6级长休配出的药瓶可由同伴携带，但饮用或喂药仍需动作。受控救援题比无子职魔契师高约26个百分点，集中配发药物的玩法在这里有实值。",
+      "3": "10级药伤或治疗的熟练附值每回合只给一名法术目标。14级凋零漩涡允许同一发已花位的死灵法术边伤敌边救援，疗量按一名目标的实际损失计算。",
+      "4": "对不死或构装敌人，漩涡无从汲取生命。长休药剂、短休契约位和熟练次数分别限制一天中能承担多少次后援。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json",
+      ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "制备需要哪些工具、药能保存多久、谁饮用及哪种状态可解除均已列出。漩涡再以实际伤害限制治疗，只须为不同恢复周期及药瓶所处分队留记录。"
+      }
+    },
+    "question": "凋零漩涡以一名实际受伤者为基准。是否应演示多目标范围法术中只选一名吸取对象，并给出队友实际收到的治疗量？"
+  }
+]

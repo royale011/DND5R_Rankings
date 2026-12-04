@@ -1,0 +1,234 @@
+[
+  {
+    "identity": "Bard/College of Adventurers/GrimHollowPG24",
+    "overview": "冒险学院把队友手里的激励骰变成一项额外许可。持骰者可用自己的附赠动作协助，诗人则从职业天赋中预选少数短板补上。",
+    "tiers": {
+      "1": "3级若选法师天赋，两道额外法术能提前保护自己或控制走廊。选了这一组，就还没有战士的防御或术士的超魔。",
+      "2": "6级天赋选择增加，也获得工匠工具、技能和语言熟练。侦察日与战斗日需要的配置可能不同，原定选择不能到现场再换。",
+      "3": "14级才可在长休结束替换一个已知天赋。提前接到任务的诗人能改选合适能力，临时遭遇仍用昨夜的配置。",
+      "4": "本职的魔法奥秘已经覆盖多种强法术。此时额外价值常是省出准备余位，或让保留激励的队友做一次协助，取决于对方能否腾出附赠动作。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/47",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/51",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Choreography/24GriffonsSaddlebag1",
+    "overview": "编舞学院要看场上是谁的回合。被激励者可把临时生命、撤位或闪避用于应对来袭；14级才可换成反应攻击。",
+    "tiers": {
+      "1": "速度提高10尺，有助于保持支援距离。把激励用于鼓励队友走出威胁区时，对方要留着反应才能立即移动。",
+      "2": "6级敌人在借机攻击或诗人闪避期间命中他，才会承受心灵伤害。无言施展魅惑人类另有用途，前提是对象类型合适。",
+      "3": "14级队友可放弃原本那份临时生命，以反应作一次武器或徒手攻击；诗人自己在用附赠消耗激励时还可一并闪避。",
+      "4": "带高单击收益的伙伴，紧急反击更划算；若队友要留反应施放护盾术或减伤，改给防护和移动更合适。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Creation/TCE",
+    "overview": "创造学院的造物是一件有尺寸、时限和放置位置的实物。封门、搭桥和临时工具往往比把它折算成伤害更有说服力。",
+    "tiers": {
+      "1": "3级造物仍受价值上限约束。潜能微尘随队友把激励用在属性检定、攻击或豁免上，分别产生不同后果，不能自由指定成任一种。",
+      "2": "6级活化物件能移动、挡位，主动出手通常要附赠指挥；指挥时可一并给激励。这样一轮可兼顾施法和伙伴，但不能再拿同一附赠做第三件事。",
+      "3": "14级一次可造多件，只有一件能取最高尺寸，其余为小型或微型。这时取消金币上限，哪些材料能用、物件能放在哪里成为主要约束。",
+      "4": "当任务真的缺少昂贵器材，高阶造物可以绕开采购和运送时间。成品仍会消失，长期基建和当场临时解题要分开估价。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/10",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/14",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "14级取消价值上限后，昂贵耗材可能比武器用途重要得多。是否需要列一个材料能用却不能永久留存的例子，而仍给现场造物留下创造空间？"
+  },
+  {
+    "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+    "overview": "烹饪学院的战斗定位取决于6级选择的专长方向。慢食、快餐和糕点师各有独立收益，回到同一张角色卡上只能保留一种。",
+    "tiers": {
+      "1": "休息制成的小点同一批只选一种口味。给谁带走、何时吃下和是否需要反应，决定了临时生命、防护或武器附酸伤哪一项能落实。",
+      "2": "慢食换护甲、盾与临时生命，快餐取得额外攻击，糕点师才选两道跨表法术。已从塑能专家取得火球术的糕点师，在6级可把名额给反制。侦察路线本来为银光锐语付出的普通准备位，与这两项额外已知分开；两项授予带进场后，本阶段混编队和固定诗人队的交付都有小幅提高。",
+      "3": "14级队友使用激励或点心时，主厨可以让他利用合格的反应攻击或移位。守住一个岗位时，能否让真正能行动的队友拿到点心比多备一道法术更关键。",
+      "4": "高环法术多了，开场口味和6级方向仍锁在本场配置里。糕点师回收法术位、快餐多打一击、慢食站稳前排分别比较，不能给单一诗人累加三份。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/33",
+      "data/strength/corrections/cuisine-20261204/cuisine-current-ready.json",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Dance/XPHB",
+    "overview": "舞蹈学院把消耗激励的动作接上一记徒手打击，也能在掷先攻时把同一枚激励用在多人身上。开战前是否靠近队友，决定哪一项更值。",
+    "tiers": {
+      "1": "3级无甲防御和徒手伤害让被贴身的诗人有还手能力。只在消耗激励时附送一击，单独发起普通攻击并不会免费获得额外攻击。",
+      "2": "6级协同舞步用一次激励为30尺内能看到或听到你的队友共加一骰先攻。鼓舞之移则帮自己和同伴离开危险位置，两者要分配同一池次数。",
+      "3": "14级引导闪避把敏捷豁免减伤扩展给近身盟友，贴在必须守住的岗位旁才有这种保护。队伍分散时，先攻和个人机动更容易覆盖。",
+      "4": "在要求队友抢到敌人之前行动的遭遇，掷先攻前站好位置仍有价值。若高环法术已经占去主要动作，徒手一击只是付出激励时可兑现的近身收益。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/56",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/64",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "协同舞步的30尺能见或能听条件应保留。是否可用一个分散队形例子示范，为什么同一枚激励不会让每位远端盟友都得到先攻加值？"
+  },
+  {
+    "identity": "Bard/College of Drama/CthulhuTorchlight",
+    "overview": "戏剧学院的强处在于把原本属于队友的关键行动安排得更可靠。自己失败后替别人补偿豁免，与把激励骰直接取最大值，是两个不同的触发时机。",
+    "tiers": {
+      "1": "3级能利用易容术和模仿建立身份。悲剧英雄要求本人先对同一个效果豁免失败，救下队友时自己仍承受原来后果。",
+      "2": "6级舞台指导让能看见诗人的受激励者在关键时刻取激励骰最大值；每日次数有限，值得优先留给一次确实能因此成功的检定。",
+      "3": "14级谢幕绝唱把额外动作交给两个其他生物。安排一人封住撤退口、另一人带走伤员，能得到远高于诗人自己补一次伤害的成果。",
+      "4": "谢幕靠长休恢复，且需要两名可用的队员。独自潜入时，伪装和模仿比这个终局按钮更可靠；满编遭遇则应按同伴实际拥有的动作来估价。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/7",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/12",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Eloquence/TCE",
+    "overview": "雄辩学院分别处理交涉中的低骰与战斗中的一次敌方豁免。前者只覆盖游说和欺瞒，后者要付出附赠动作和一枚激励。",
+    "tiers": {
+      "1": "3级巧舌如簧给两项社交技能建立最低骰面，常规交涉更稳。扰神之词可在下一次关键豁免前使用，不会跳过目标的传奇抗力。",
+      "2": "6级队友用激励仍然失败时可保留该骰，能把有限资源留到后续真正有机会通过的检定。受控交涉的完成率比本职高约17个百分点。",
+      "3": "14级传染激励要求先有队友因激励成功，再用诗人的反应给另一名队友新骰。若预留反制，连续传递的次数就会下降。",
+      "4": "面对多轮谈判，最低骰面始终可用；面对关键施法，最好把扰神之词用在仍可能过豁免、且本次失败足以改变战局的目标上。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/15",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/20",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "扰神之词是否需要更直观地标出「下一次豁免」？在多人战斗中，队友提前触发这道豁免，恰是改写成功率所付的一项协调成本。"
+  },
+  {
+    "identity": "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+    "overview": "血肉编织学院把伪装、治疗与针线武器串在一起。最强的控场须先让针落到正确位置，使用现行灵体武器时还要留出专注。",
+    "tiers": {
+      "1": "3级面容改造适合潜入。缝合师的针提供每日施法与激励用法，稳定倒地者和恢复真正生命是两种不同成果。",
+      "2": "缠线先支付动作与激励，目标力量豁免失败才受束缚。休整时的换肤能把先攻、感知或水下适应交给队员，出发前就要决定给谁。",
+      "3": "针刺能在命中后迫使目标作体质豁免，成功麻痹时才值得全队集中攻击。14级的魂缝移位还要求已经缝好合适对象。",
+      "4": "分线时可以利用魂缝赶去救人，但丝线离身超过100尺会断；强行互换另需对抗。维持攻势、控制和接应必须围绕同一批预先连接的对象安排。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/40",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Fools/GrimHollowPG24",
+    "overview": "愚者利用别人已经掷出的失败和跌至零生命的时机。它擅长扩大打开的缺口，不能凭侮辱把敌人的第一次成功豁免直接作废。",
+    "tiers": {
+      "1": "残酷戏谑要在30尺内看到失败，再交反应与激励。对方可能进一步受到心灵伤害与下一次检定劣势，低阶控制因此有切实增量。",
+      "2": "6级看到60尺内有生物降至零生命或被直接杀死，可用反应取回一枚激励，再针对能听懂你的对象尝试击倒并定身。遇到单个强敌时触发较晚。",
+      "3": "14级浴血时可用反应补回激励并获得一分钟全伤害抗性。自身受压才有这条集中恢复线，先交掉反应的轮次必须另想办法自保。",
+      "4": "终局仍能借队伍连续击倒敌人周转激励；若只有一个耐打、不会应答的首领，预先准备的控制法术和留住一次反应更重要。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/52",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/56",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Glamour/XPHB",
+    "overview": "魅心学院能让数名同伴同时改位置。收益落在实际有反应、愿意移动的人身上；魅惑和恐惧则另看敌方豁免与免疫。",
+    "tiers": {
+      "1": "灵感织衣用附赠和激励分发临时生命并让队友反应移动。惑心魔法须先用法术位施展惑控或幻术，再对一名可见生物作感知豁免。",
+      "2": "6级威仪作锦维持专注后能反复以附赠施放命令术，已被本人魅惑的生物自动失败。开此形态时也放弃另一道持续控制法术。",
+      "3": "14级不破威仪为成为攻击目标的本人提供额外保护。在必须守住施法者的任务里有实效，需要撤走多人时仍优先考虑灵感织衣。",
+      "4": "免疫相应状态的目标收窄了命令连锁。能让队友避开范围爆发、重排阵线的移动部分不依赖敌人同意，在终局仍可单独兑现。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/65",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/69",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "队员已经用掉反应时，临时生命和立即移动还能分别兑现什么？保留这一区别有助于让灵感织衣继续奖励提前布阵。"
+  },
+  {
+    "identity": "Bard/College of Lore/XPHB",
+    "overview": "逸闻学院的决定点在6级。先取得两道常备的跨表法术，会把队伍缺的法术反制、恢复或区域伤害提前数级，不能把整张他职法表算作每天可选。",
+    "tiers": {
+      "1": "三项技能熟练扩大值守范围。语出惊人消耗反应和激励，可削低伤害骰、成功的攻击或属性检定，敌方豁免不在其中。",
+      "2": "魔法探秘让牧师、德鲁伊或法师法表的两道可选法术始终准备，本阶段魔法反制与解除完成率比普通诗人高约22个百分点。",
+      "3": "10级起其他诗人也能跨表，早期选法的时间优势收窄。14级超凡技艺在本人关键检定或攻击失手时提供另一条激励补救途径。",
+      "4": "高环法术与两个额外常备位可以同时保留里外兼顾的配置。已选跨表法术随升级才替换，临时得到情报仍须核对角色卡现有菜单。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/70",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/74",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "保留两道跨表法术的选择压力。若要帮助初次选择的玩家，最有用的范例会是缺反制的队伍还是缺恢复的队伍，各自要放弃哪一项？"
+  },
+  {
+    "identity": "Bard/College of Masks/ObojimaTallGrass",
+    "overview": "胧忆岛的面具是预先收藏并分别佩戴的道具。狐狸或海胆面解决的是当场防护与束缚，老者面提供侦测，哪张真正带在身上直接限制答案。",
+    "tiers": {
+      "1": "3级只能从两张面具中选用效果。拟形换影另给不用专注的伪装，换一张脸并不会替角色取得对应身份所需的语言或记忆。",
+      "2": "千面之演要有一分钟演出时间。7级多一张面具并开放更高选项，事先获知潜入路线比开场后才想到换装更有价值。",
+      "3": "11级后可选择带来飞行的鹰身女妖面，14级才能将持有面具的益处短暂交给队友。这时能帮助另一人越障，而非只有诗人本人飞过去。",
+      "4": "终局收藏更宽，但送面、配装和借用时限依然有效。在需要同时穿墙、飞行和防护的任务里，应逐人说明谁此刻戴着哪张。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/6",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/11",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "借出一张面具时，是否应把「谁戴着它、什么时候归还」直接写在道具卡上？这样可以保留角色扮演，又避免两个角色同时领取同一张面具的整套收益。"
+  },
+  {
+    "identity": "Bard/College of Masks/ValdaPlayerPack2",
+    "overview": "瓦尔达的假面学院用人格面具切换少数职责。其6级关键提升是把原本不用魅力的特定D20检定改用魅力，两版同名学院要分别判断。",
+    "tiers": {
+      "1": "3级先选三张人格面具，用附赠动作更换当前佩戴的一张，长休能替换一个已知选项。开局时只能使用自己实际戴上的那组能力。",
+      "2": "6级每回合至多改一项D20检定为魅力，次数取魅力调整值并按长休恢复。用它过关键豁免或弥补不擅长的属性检定，取决于当天的剩余次数。",
+      "3": "14级准许同时佩戴两张，先前互斥的具体组合由此成立；牌库里剩余面具的能力仍要到更换之后才生效。",
+      "4": "在谈判与战斗交替的长日，预先留下一张防御面具可减少换装开销。真正稀缺的是同回合能发挥的两张面具及有限属性替换次数。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/8",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "魅力替换已有限次。是否宜在面具范例中特意安排一轮必须在换面和其他附赠间选择的遭遇，让14级双戴的提升更容易体会？"
+  },
+  {
+    "identity": "Bard/College of Mercantile/GriffonsSaddlebag2",
+    "overview": "交易学院把金币同时当武器、情报来源和高阶消耗品预算。硬币可以一直投，赌博激励与保留物资却都带有明确的失败分支。",
+    "tiers": {
+      "1": "魔法硬币给出60尺远程攻击。硬币翻面的好结果能把激励推到上限，坏结果也有代价，不能以赌赢代替一枚普通激励的稳定收益。",
+      "2": "6级可借金钱打听经过和推动交涉，商贸与城市活动更常触发。离开货币流通环境，队伍更多依赖诗人的常规施法和技能。",
+      "3": "14级使用价值不超过500金币的合格材料、药水或卷轴时，有一半机会不消耗。这个上限决定了哪些补给能进入持续冒险的预算。",
+      "4": "为营地分批准备常用消耗品比追求无限复制昂贵卷轴可靠。若没有购买、制作或补充机会，高阶资源优势只作用在已经取得的库存上。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  }
+]

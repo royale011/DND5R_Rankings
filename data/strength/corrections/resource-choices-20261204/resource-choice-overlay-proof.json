@@ -1,0 +1,1089 @@
+{
+  "base_resource_manifest": "bd66a9634e528dc80d123a59d83002a5971bcb7d077968823d47f6c59049a349",
+  "changed_function_windows": {
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Archfey": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Celestial": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Fathomless": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Fiend": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Genie": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Great Old One": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Hexblade": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Undead": {
+      "unchanged_in_final_function": 16
+    },
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Undying": {
+      "unchanged_in_final_function": 16
+    },
+    "Magus/Arcane Order/Magus2024": {
+      "unchanged_in_final_function": 288
+    },
+    "Magus/Heaven's Guard/Magus2024": {
+      "unchanged_in_final_function": 32
+    },
+    "Magus/Knights Stygian/Magus2024": {
+      "unchanged_in_final_function": 32
+    },
+    "Magus/Shadow Court/Magus2024": {
+      "unchanged_in_final_function": 48
+    },
+    "Magus/Sidereal Cabal/Magus2024": {
+      "unchanged_in_final_function": 32
+    },
+    "Magus/Sylvan Circle/Magus2024": {
+      "unchanged_in_final_function": 32
+    },
+    "Monster Hunter/Occultist Guild/GrimHollowPG24": {
+      "unchanged_in_final_function": 176
+    },
+    "Psion/Metamorph/XUA2025PsionUpdate": {
+      "unchanged_in_final_function": 32
+    },
+    "Psion/Psykinetic/XUA2025PsionUpdate": {
+      "unchanged_in_final_function": 32
+    },
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": {
+      "different_in_final_function": 256
+    },
+    "base:Magus/Magus2024": {
+      "unchanged_in_final_function": 32
+    },
+    "base:Psion/XUA2025PsionUpdate": {
+      "unchanged_in_final_function": 16
+    }
+  },
+  "changed_subjects": 21,
+  "changed_windows": 1152,
+  "cold_source_manifest": "5b667c77abbbb7ab074937854af7a18f14c6d1863db84d26f87cf8fa26c69f29",
+  "cold_source_receipt": "355a97790962f9fb96e415db98ea68fdb3ef336c2d5aa58abeda3e03f476a901",
+  "complete": true,
+  "from_release": "a73736de48f550372dcdabbce7b312d7e708a6709b97476c431ea118ca256899",
+  "impacted": [
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      3
+    ],
+    [
+      "Magus/Heaven's Guard/Magus2024",
+      "same",
+      3
+    ],
+    [
+      "Psion/Psykinetic/XUA2025PsionUpdate",
+      "same",
+      3
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      4
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      5
+    ],
+    [
+      "Psion/Metamorph/XUA2025PsionUpdate",
+      "same",
+      5
+    ],
+    [
+      "Psion/Psykinetic/XUA2025PsionUpdate",
+      "same",
+      5
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      5
+    ],
+    [
+      "base:Psion/XUA2025PsionUpdate",
+      "same",
+      5
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      6
+    ],
+    [
+      "Psion/Metamorph/XUA2025PsionUpdate",
+      "same",
+      6
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      6
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      7
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      7
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      8
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      8
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Heaven's Guard/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Knights Stygian/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Shadow Court/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Sidereal Cabal/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Sylvan Circle/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      9
+    ],
+    [
+      "base:Magus/Magus2024",
+      "same",
+      9
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      10
+    ],
+    [
+      "Magus/Shadow Court/Magus2024",
+      "same",
+      10
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      10
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      10
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      11
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      11
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      11
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      12
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      12
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      12
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Archfey",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Celestial",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Fathomless",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Fiend",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Genie",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Great Old One",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Hexblade",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Undead",
+      "same",
+      13
+    ],
+    [
+      "Blood Hunter/Order of the Profane Soul/BH2022/The Undying",
+      "same",
+      13
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Magus/Knights Stygian/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Magus/Shadow Court/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Magus/Sidereal Cabal/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Magus/Sylvan Circle/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      13
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      13
+    ],
+    [
+      "base:Magus/Magus2024",
+      "same",
+      13
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      14
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      14
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      14
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      15
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      15
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      15
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      16
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      16
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      16
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      17
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      17
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      17
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      18
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      18
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      18
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      19
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      19
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      19
+    ],
+    [
+      "Magus/Arcane Order/Magus2024",
+      "same",
+      20
+    ],
+    [
+      "Monster Hunter/Occultist Guild/GrimHollowPG24",
+      "same",
+      20
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      "same",
+      20
+    ]
+  ],
+  "overlay_bytes": 12099584,
+  "overlay_sha256": "e4452b9baea184afe512652a8182a1b8a2b05e7bfe0fe564e2f132fa91bca60a",
+  "physical_change": "signed combat and function source comparisons are separate from searchable resource selections",
+  "resource_shard_checks": {
+    "resource-index.sqlite3": {
+      "alias": [
+        43876,
+        43876,
+        0,
+        0
+      ],
+      "alias_evidence": [
+        12789,
+        12789,
+        0,
+        0
+      ],
+      "attestation": [
+        30129,
+        30129,
+        0,
+        0
+      ],
+      "budget": [
+        6667,
+        6667,
+        0,
+        0
+      ],
+      "career": [
+        597,
+        597,
+        0,
+        0
+      ],
+      "career_spell": [
+        104560,
+        104560,
+        0,
+        0
+      ],
+      "dependency": [
+        80937,
+        80937,
+        0,
+        0
+      ],
+      "feature_gate": [
+        17321,
+        17321,
+        0,
+        0
+      ],
+      "input_file": [
+        647,
+        521,
+        137,
+        11
+      ],
+      "publication": [
+        287,
+        287,
+        0,
+        0
+      ],
+      "rank_exclusion": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "resource": [
+        29851,
+        29851,
+        0,
+        0
+      ],
+      "selector": [
+        26403,
+        26403,
+        0,
+        0
+      ],
+      "shard": [
+        56,
+        56,
+        0,
+        0
+      ],
+      "shelf": [
+        747,
+        747,
+        0,
+        0
+      ],
+      "spell_owner": [
+        1634,
+        1634,
+        0,
+        0
+      ],
+      "spell_print": [
+        663,
+        663,
+        0,
+        0
+      ],
+      "unresolved_reference": [
+        640,
+        640,
+        0,
+        0
+      ]
+    },
+    "resource-interventions.sqlite3": {
+      "filter_grant": [
+        239,
+        239,
+        0,
+        0
+      ],
+      "observation": [
+        721,
+        721,
+        0,
+        0
+      ],
+      "option_pool": [
+        3152,
+        3152,
+        0,
+        0
+      ],
+      "option_rule": [
+        13214,
+        13214,
+        0,
+        0
+      ],
+      "role_budget": [
+        11700,
+        11700,
+        0,
+        0
+      ],
+      "stock": [
+        20,
+        20,
+        0,
+        0
+      ]
+    },
+    "resource-rules-abilityinput.sqlite3": {
+      "coordinate": [
+        17,
+        17,
+        0,
+        0
+      ],
+      "formula": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "resource-rules-action.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "resource-rules-background.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        44,
+        44,
+        0,
+        0
+      ]
+    },
+    "resource-rules-baseitem.sqlite3": {
+      "coordinate": [
+        1627,
+        1627,
+        0,
+        0
+      ],
+      "formula": [
+        520,
+        520,
+        0,
+        0
+      ]
+    },
+    "resource-rules-boon.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "resource-rules-careerrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-charoption.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        17,
+        17,
+        0,
+        0
+      ]
+    },
+    "resource-rules-class.sqlite3": {
+      "coordinate": [
+        7459,
+        7459,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-classfeature.sqlite3": {
+      "coordinate": [
+        2019,
+        2019,
+        0,
+        0
+      ],
+      "formula": [
+        181,
+        181,
+        0,
+        0
+      ]
+    },
+    "resource-rules-condition.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        18,
+        18,
+        0,
+        0
+      ]
+    },
+    "resource-rules-derivedrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    "resource-rules-feat.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        351,
+        351,
+        0,
+        0
+      ]
+    },
+    "resource-rules-item.sqlite3": {
+      "coordinate": [
+        4003,
+        4003,
+        0,
+        0
+      ],
+      "formula": [
+        3828,
+        3828,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemgroup.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        71,
+        71,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemmastery.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemproperty.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        7,
+        7,
+        0,
+        0
+      ]
+    },
+    "resource-rules-itemtype.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-language.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-magicvariant.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        6,
+        6,
+        0,
+        0
+      ]
+    },
+    "resource-rules-monster.sqlite3": {
+      "coordinate": [
+        52886,
+        52886,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-optionalfeature.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        393,
+        393,
+        0,
+        0
+      ]
+    },
+    "resource-rules-proficiencymode.sqlite3": {
+      "coordinate": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-psionic.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        20,
+        20,
+        0,
+        0
+      ]
+    },
+    "resource-rules-race.sqlite3": {
+      "coordinate": [
+        365,
+        365,
+        0,
+        0
+      ],
+      "formula": [
+        216,
+        216,
+        0,
+        0
+      ]
+    },
+    "resource-rules-reward.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        32,
+        32,
+        0,
+        0
+      ]
+    },
+    "resource-rules-sense.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-skill.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-spell.sqlite3": {
+      "coordinate": [
+        7785,
+        7785,
+        0,
+        0
+      ],
+      "formula": [
+        2651,
+        2651,
+        0,
+        0
+      ]
+    },
+    "resource-rules-status.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subclass.sqlite3": {
+      "coordinate": [
+        2120,
+        2120,
+        0,
+        0
+      ],
+      "formula": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subclassfeature.sqlite3": {
+      "coordinate": [
+        5872,
+        5872,
+        0,
+        0
+      ],
+      "formula": [
+        1569,
+        1569,
+        0,
+        0
+      ]
+    },
+    "resource-rules-subrace.sqlite3": {
+      "coordinate": [
+        52,
+        52,
+        0,
+        0
+      ],
+      "formula": [
+        45,
+        45,
+        0,
+        0
+      ]
+    },
+    "resource-rules-variantrule.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        620,
+        620,
+        0,
+        0
+      ]
+    },
+    "resource-rules-vehicle.sqlite3": {
+      "coordinate": [
+        34,
+        34,
+        0,
+        0
+      ],
+      "formula": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "resource-rules-vehicleupgrade.sqlite3": {
+      "coordinate": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": [
+        18,
+        18,
+        0,
+        0
+      ]
+    }
+  },
+  "tables": {
+    "incidence": 12016,
+    "profile": 1932,
+    "replacement": 72,
+    "source_file": 1459,
+    "state_member": 303494,
+    "state_set": 1923
+  },
+  "view_validation": "Every admitted identity, variant, paid/ordinary preparation, 20 levels, all 4 x 4 positions",
+  "whole_window_count": 200000
+}

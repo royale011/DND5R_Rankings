@@ -1,0 +1,352 @@
+[
+  {
+    "identity": "Warlock/The Fathomless/TCE",
+    "overview": "深海意志的触手既可用附赠攻击减速，又能在中阶用反应保护附近队友。它是一处有位置的部署，不会随意同时覆盖两个远端。",
+    "tiers": {
+      "1": "3级花附赠造触手并攻击，命中才减速；海洋馈赠另给水下行动能力。在陆地保持距离时，触手站位比本人近身重要。",
+      "2": "6级守卫缠绕在触手附近替受伤者减伤，10级擒握触手给艾伐黑触手专用施法与保护。免费施展并不解放它占用的专注。",
+      "3": "14级海渊传送可以把同伴带往一英里内符合条件的水体。内陆无水的建筑物和陌生水域不能按任意门估价。",
+      "4": "当队伍能反复把敌人推回触手或黑触手区域，持续压制很有价值；若路线只有干燥远端，仍得依靠契约法术与祈唤。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/20",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/26",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "触手的攻击、反应保护和水体传送各有明确起点与范围。两处名称相似的触手并非同一项部署，按各自持续时间记录即可。"
+      }
+    },
+    "question": "触手旁有两名受伤者时，是否应留一个反应只能保护一人的例子？"
+  },
+  {
+    "identity": "Warlock/The First Vampire Patron/GrimHollowPG24",
+    "overview": "始祖吸血鬼用真实的近身吸取接在攻击或魔法动作之后。10级甚至能回补契约位，但必须是这记吸取亲自令敌人降为零。",
+    "tiers": {
+      "1": "3级以附赠作改变伤害的徒手打击，要求本轮先做攻击或魔法动作并有可触及对象。黑暗视觉改善夜行，不能把远处魔能爆直接变为吸血。",
+      "2": "6级可自施限定蝙蝠、鼠或狼的变形术；其潜入与移动价值要按所选生物数据。10级回位另须击倒、反应以及长休次数。",
+      "3": "14级永夜可在短暂形态中持续回复，要求仍有至少1 HP并避开条文所列光照。它能维持站场，不能让本人从零HP无条件起身。",
+      "4": "一场有弱小敌人的长战容易安排吸取回位，对孤立强敌则相对困难。前者获得真实的契约位以后才可为后续施法加分。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/227",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/233",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "主动作、附赠咬击、本人击倒与额外反应层层相连，能清楚判定何时回位。形态名单及日照限制让潜入和自疗各自有边界。"
+      }
+    },
+    "question": "队友将敌人打到极低HP后，最后一击由谁完成，能否直接列在回位示例里？"
+  },
+  {
+    "identity": "Warlock/The Genie/TCE",
+    "overview": "巨灵器皿可以藏物、让本人暂避，也能在10级后让同伴真正完成快速短休。给团队的增量要看受益者已花掉哪些短休资源。",
+    "tiers": {
+      "1": "3级按所选巨灵元素取得每回合一次的额外伤害，器皿的进入、离开与被毁另有规则。早期还不能把全队带进去休整。",
+      "2": "6级元素赐福令本人获得对应抗性和有限次免专注飞行。10级器皿庇护所可带同伴，实际待满十分钟才完成短休。",
+      "3": "14级有限祈愿可取得合格的六环及以下、一动作法术的效果，随后要等1d4次长休恢复。它是偶尔解决陌生问题的机会。",
+      "4": "巨灵扩表中的祈愿术须依角色的九环秘法选择取得；一项是每日高环选择，另一项是独立且较慢恢复的有限祈愿，不能互当刷新。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/27",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/33",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "器皿空间、休整时间、飞行和有限祈愿依次增加职责，各自有独立次数。选择九环秘法还占永久取位，规则足以明确区分两种愿望来源。"
+      }
+    },
+    "question": "队友进入器皿前能否先记录已花的短休资源，实际区分「成行休息」和「这一休息恢复了什么」？"
+  },
+  {
+    "identity": "Warlock/The Hexblade/XGE",
+    "overview": "正式XGE咒剑以诅咒和武装存活为主。2024刃之魔契本来就能解决部分魅力武器问题，咒剑真正独有的增量需与新本职拆开。",
+    "tiers": {
+      "1": "3级武器护甲训练、咒剑诅咒和可选护盾术使前线较稳。护盾术若实际选入还要用契约位，不能只因在扩表便随时免费使用。",
+      "2": "6级咒缚幽灵需要合格的人形死者；10级巫咒盔甲在被自己诅咒的目标命中时才有使其落空的机会。",
+      "3": "14级巫咒大师允许原目标死亡后转移诅咒。由新本职祈唤取得的多击是构筑投入，不宜误归6级或14级的正式子职。",
+      "4": "高阶面对同一标记目标仍有攻防收益；敌人互相分散、缺少可用尸体时，幽灵与诅咒的连续性都要重算。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/45",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/50",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "诅咒、单一幽灵与高阶跳转各有清楚对象。新版刃契与旧训练重叠后，差别主要在穿甲、诅咒和防身；可由同条件本职对照核实。"
+      }
+    },
+    "question": "如果人物已经有刃之魔契，应否在实战示例中只给咒剑计入额外的防御与诅咒，而把共享的魅力攻击列为底盘？"
+  },
+  {
+    "identity": "Warlock/The Lantern/ObojimaTallGrass",
+    "overview": "灯笼宗主用照明和准确的反应支援关键豁免，后来还可借真正存在的光源远察。遮蔽、光源和本人位置都会影响能帮到谁。",
+    "tiers": {
+      "1": "3级启明灵光有时限，保护合格者的豁免要用反应。揭示之光能处理潜藏目标，但不能让全队对任何隐形对象自动命中。",
+      "2": "6级灯笼可承担灵体武器或从光源观察的用途；10级光芒爆发再要求合格范围和体质豁免，不能把所有用途同轮叠在同一灯上。",
+      "3": "14级扩大光照与支援机会。出手前仍要确认队友是否在有效区内，以及本人没有把反应用于另一项魔法。",
+      "4": "导航和光源侦察在远行更有意义，对免盲敌人则更多依赖稳定的豁免援助。它并不因此获得术士或法师的高环法术表。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/57",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/64",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "同一件灯具贯穿照明、救援与侦测，主题明确。涉及光源、照度、不同距离及持有者的位置时，地图与独立反应标记很有帮助。"
+      }
+    },
+    "question": "若灯笼被拿去远处侦察，哪几项近身保护还能覆盖本人身旁的队友？"
+  },
+  {
+    "identity": "Warlock/The Many/GriffonsSaddlebag2",
+    "overview": "众首宗主把自己的头颅当作有限资源，能为生存、感知或反应做不同支出。多头并不是默认给每轮无限反应。",
+    "tiers": {
+      "1": "3级额外头颅支持威吓、察觉防备与濒死补救。扩展法术只是候选，未选择的法术不会因为多头就被准备。",
+      "2": "6级可花头颅换取临时生命、额外反应或针对某些精神状态的补救；10级群体思维再提高智力与感知方向的表现。",
+      "3": "14级众首狂啸可取回头颅，并对一组目标施加智力豁免的失能威胁。先前是否已有耗费、敌人是否成功豁免，都影响这次动作。",
+      "4": "终局多头能提高个人容错，团队任务仍取决于实际可用的反应或目标状态。用光了头颅便不能继续把同一份资源用于每次触发。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/66",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/72",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "把头颅数量定义为可支出的实体资源，使增反应有边界。反复消耗、回补及多个精神状态需跟踪，最大的复杂度在连续轮而非初次选项。"
+      }
+    },
+    "question": "是否应把「拥有几个头」与「本轮可用几个合法反应」分别标注，避免把数量误当无限次数？"
+  },
+  {
+    "identity": "Warlock/The Parasite/HelianasGuidetoMonsterHunting",
+    "overview": "赫利安娜的寄生宗主能显现专用武器与盾，还能分出独立黏液魔宠。武器用自己的攻击条文，不能直接追加一般武器没有获准的属性伤害。",
+    "tiers": {
+      "1": "3级附赠显形的寄生武器给长触及路线，寄生盾需要空手。临时改变持械后，仍要检查施法和其他武器所需的手。",
+      "2": "6级分出寄生魔宠要一分钟，液化身体另给潜入与脱离。扩表的加速术、灵体卫士只在真正选入时才可使用。",
+      "3": "10级转移寄生体涉及队友实际接收与承伤；14级强化寄生形态和武器。黏液和护盾所承担的防线要与本体区分。",
+      "4": "高阶多段寄生武器针对实际够到的目标。不能同时把魔宠在远端执行的事和已作为近身防护的同一实体算成两次部署。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/80",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/87",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "寄生武器、空手盾与独立黏液提供新玩法，条文也明确独立个体。多段武器、转移宿主与手部状态同时存在时，归属与次数的追踪较重。"
+      }
+    },
+    "question": "是否可以让一张战斗图同时标出本体手中显形的武器和已经从身体分出的黏液，防止把同一资源重复使用？"
+  },
+  {
+    "identity": "Warlock/The Parasite Patron/GrimHollowPG24",
+    "overview": "鬼魅幽谷的寄生宗主每天改造宿主，另可在看到对方施法后尝试虹吸。它的核心不是赫利安娜版的独立黏液武器。",
+    "tiers": {
+      "1": "3级肉体样本以有限次附赠选择若干身体收益，直到长休；法术虹吸要求看见60尺内生物真实施法，再用反应要求魅力豁免。",
+      "2": "6级共生哨卫改善先攻并抵抗魅惑、恐慌。10级可免费支配人类且伤害不能打断对该法术的专注，仍须合格的人形目标。",
+      "3": "14级宿主死亡后可以幼虫形态延续，保留指定资料却不能施法。逃离并重新建立宿主与在原地继续施展高环法术是不同结果。",
+      "4": "有敌方施法者和可支配目标时，虹吸与操纵很有用途。死亡后的幼虫路线改善长期存续，却无法立刻恢复一个满状态施法席。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/234",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/239",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "每日身体选择、施法后反应和死亡后的幼虫各有时点，指定保留哪些数据亦有明文。宿主重生与幼虫行动涉及两个阶段，实际状态记录较多。"
+      }
+    },
+    "question": "幼虫脱离尸体到重新可施法之间，能否明确哪个回合仍不能提供普通魔契师的团队支持？"
+  },
+  {
+    "identity": "Warlock/The Predator/HumblewoodTales",
+    "overview": "猎食者提供贴身咬击、爪击和吸取生命的捕食路线。攻击序列、附赠与实际接触都要成立，远端魔能爆不会自动带出这组近战。",
+    "tiers": {
+      "1": "3级先以兽性形态建立五尺攻击和机动选项。近身形体对短距敌人有用，对隔墙或高空目标则仍需另用本职攻击。",
+      "2": "6级以后咬后爪击与耗用资源的吸血爆发提高追猎效率，10级区域恐惧、短暂束缚再给控制。多个附赠选项不能在同轮全开。",
+      "3": "14级受威胁时可用反应变化或反击，改善前线生存；恐慌及束缚的目标仍要符合规则，不能按每次咬击必定控制。",
+      "4": "敌方能被持续咬住时，个人续航和伤害有实际增量。若任务逼迫全队分线支援，宗主能额外提供的主要仍是自己的移动与捕食。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/12",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "命中顺序、近身姿态与濒危反应形成连贯狩猎循环。附赠竞争较多，需要先选本轮是追及、潜伏还是进攻。"
+      }
+    },
+    "question": "若目标被队友推离五尺，咬后的后续爪击如何处理？一条中断序列的例子会更有解释力。"
+  },
+  {
+    "identity": "Warlock/The Raven Queen (UA)/UAWarlockAndWizard",
+    "overview": "鸦后让哨卫渡鸦充当独立观察点，魔契师能从侦察得到信息，再决定是否以渡鸦形态撤离。它首先提升的是警戒与个人生存。",
+    "tiers": {
+      "1": "3级起渡鸦的地点、感官与存活决定能否察觉埋伏；未派去观察的另一间房不会凭空被看见。",
+      "2": "6级可以与渡鸦结合以适合潜入的方式移动，10级鸦后之盾再增强对恐慌、死灵等压力的防御。",
+      "3": "14级女王之右手让魔契师每天有一次死亡一指。它增加一次具体处决机会，仍要真实施法、处理目标的体质豁免与伤害。",
+      "4": "终局渡鸦仍能作为可信哨卫，额外死灵法术也可补日程；这些收益并没有扩大所有高环秘法的可换选择。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json#/subclassFeature/6",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "早期侦察、合身移动和晚期死亡法术都有清楚交付。把渡鸦独立位置、合身期间的行动限制及每日额外法术分别记录便于执行。"
+      }
+    },
+    "question": "如果渡鸦先被发现或击倒，主人还保有哪些警戒与撤离方法？"
+  },
+  {
+    "identity": "Warlock/The Seeker (UA)/UATheFaithful",
+    "overview": "探求者将个人短暂离场与高阶集体短休结合。能否从探索中省下一小时，取决于队伍有没有获得完成仪式的几分钟安全时间。",
+    "tiers": {
+      "1": "3级护身极光给一个短暂的抗伤窗口，使用后按休息恢复。额外可选的探索法术需要真正写入人物选择。",
+      "2": "6级星界避难让本人离开现场并安排符合条件的自我法术，10级远行者补环境耐受。外界队友没有随这一私人避难自动施法。",
+      "3": "14级星界隔离可在五分钟仪式后使队伍取得短休收益，每日次数有限。把动作如潮、契约位等实际已用资源恢复，才产生日程增量。",
+      "4": "有安全中场与多名短休职业时强势；不准停五分钟的追逐或队员资源全部在手时，短休压缩的回报明显变小。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - The Faithful.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - The Faithful.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - The Faithful.json#/subclassFeature/4",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "个人施法与全队短休有不同入口和时长，受益人数、仪式与恢复限制让效果可复算。它确能改变战役节奏，仍要对照真实的休整窗口。"
+      }
+    },
+    "question": "在只能停一分钟的撤离现场，是否应明确星界隔离不具备完成条件？"
+  },
+  {
+    "identity": "Warlock/The Undying/SCAG",
+    "overview": "不朽者的多项能力需要亡灵、死亡豁免或自己受到实际伤害才发挥。其稳定岗位是守住本人并在特定战役中降低被亡灵追击的风险。",
+    "tiers": {
+      "1": "3级历经死亡提供与亡灵互动的限定防护和稳定濒死能力。敌方生物不是亡灵时，正面攻击仍以普通魔契师为主。",
+      "2": "6级本人成功死亡豁免或稳定他人等特定事件，可提供有限自疗；10级身体机能的改变主要帮助旅行与生存。",
+      "3": "14级永恒生命用附赠自疗并可重接断肢，短休或长休恢复。它是给自己的补给，无法替代全队一次及时治疗。",
+      "4": "充斥亡灵或长期缺乏补给的环境更能体现宗主。普通多目标作战与高环解题仍主要考察已有契约法术及固定秘法。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/15",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/19",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "反亡灵、濒危触发与附赠自疗的对象清楚。低中阶相当多收益只在特定偶发事件出现，特性之间相互促进有限。"
+      }
+    },
+    "question": "若一个冒险日没有亡灵、也没有人作死亡豁免，哪些不朽者收益还值得单独计入？"
+  },
+  {
+    "identity": "Warlock/Trickster/NorthlandsWorldbook",
+    "overview": "北地诡术宗主能把来袭的目标与另一名生物调换，另有一套针对幻术识别的可靠能力。置换人和同尺寸物品需要不同条件。",
+    "tiers": {
+      "1": "3级情境交换由来袭攻击触发，附近有符合条件的替代目标才可用。未经同意的对象可以作感知豁免，不能指定远端任意生物挡刀。",
+      "2": "6级可交换至30尺的对象，也可保留近距并使对方更难抗拒；10级研究幻象时能自动通过相应调查，仍须真实采取研究动作。",
+      "3": "14级混乱使者要求敌方能看见并听见宣告，再过智力豁免。相信宣告与真正改写地图或创造物品是不同后果。",
+      "4": "面对会追踪施法者、但周边有合适替身的威胁，换位很强；分散战线与高智力敌人则更考验契约法术本身。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/49",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "混乱使者让目标相信环境发生变化，是否应给一个只改变其判断、没有改变真实物理环境的例子？"
+  },
+  {
+    "identity": "Warlock/Undead Patron/RHW",
+    "overview": "新版死灵宗主在战栗形态中取得耐久、恐惧及伤害转换，随后才有更高的抗性、飞行与穿物。它与SCAG不朽者不是同一套能力。",
+    "tiers": {
+      "1": "3级战栗形态按实际次数启动，提供临时生命与合格命中后的恐惧压力。目标免恐时，临时生命仍可保护本人。",
+      "2": "6级坟冢之触给死灵伤害适应及规定的转伤、附骰；10级死疽躯壳再在濒危时提供保命，形态持续与否会改变免疫。",
+      "3": "14级超凡战栗增强形态的抗伤、移动和特定咒法、死灵施法。穿过障碍时需核对终点与形态时限，不能把所有法术都视为无成分。",
+      "4": "高阶秘法能与形态分轮协同。需要团队长程传送与治疗时，终点的主要附加值仍是本人安全递送法术，而不是额外取得整套团队法表。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/60",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/65",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "新书把条文集中到同一形态与指定法术类型，哪些防御只在形态中有效可以核查。高阶多个免疫和成分例外仍应在角色卡分别标明。"
+      }
+    },
+    "question": "如果在施法之前形态已经结束，哪些免成分、抗性与附伤必须同时撤下？"
+  },
+  {
+    "identity": "Warlock/Vestige Patron/AU",
+    "overview": "启封奥秘的契灵宗主有一个与自己同回合行动的具名伙伴，并从生命、光明、诡术或战争领域择一张领域法术表。部署和施法扩表不能当成四套同时拥有。",
+    "tiers": {
+      "1": "3级伙伴可自主移动与反应，主动出手通常要本人附赠指挥，或在攻击动作里放弃一次攻击。形态和领域选择从人物成型时固定。",
+      "2": "6级短休、长休或使用玄秘狡计能补回伙伴的神力。本人要在伙伴30尺内才分享相应抗性，分线侦察会牺牲这层防护。",
+      "3": "10级伙伴将降至零HP时，可以反应加契约位使其恢复并转移至合格空位；14级的更强体现又与所选类型有关。",
+      "4": "长日援助取决于真实短休和伙伴能否在场。敌人攻击部署会给宗主造成可见的反应、契约位和重新站位成本，因此应把伙伴与本体产出分别登记。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/51",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/56",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果宗主用最后一个契约位保住伙伴，是否应把牺牲的后续施法与保住的领域神力同时列出？"
+  },
+  {
+    "identity": "Warlock/Coven Patron/ObojimaTalesYatamon",
+    "overview": "胧忆岛的巫团以所属组织决定联结方式与14级终点。选择哪一团，决定了将来能借用的法术、防守与分担代价。",
+    "tiers": {
+      "1": "3级共通知识提供与巫团有关的才能和常备法术。它不能把所有组织的专长任意混成一个人物。",
+      "2": "6级附赠建立联结，不同巫团要求敌对或自愿对象；10级遭敌人一次造成至少10点伤害时才可反应获治疗并选择AC、隐形或飞行等短期防护。",
+      "3": "14级群体之声按组织每日一次，有的能免槽施放合格的六环及以下塑能术，有的则取得专门防守。只有实际所属分支可得。",
+      "4": "用六环塑能解题时须核具体职业表与施法时间；选择其他巫团的角色继续保有自己的联结和护持，而不会临时改拿这套法术。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/21",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from Yatamon.json#/subclassFeature/26",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "把不同巫团各自的6级搭档与14级能力配成独立示例，能否避免读者把五团的最佳部分看成同一人物？"
+  }
+]

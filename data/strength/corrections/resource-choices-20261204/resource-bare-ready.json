@@ -1,0 +1,21 @@
+{
+  "by_purpose": {
+    "authored choice or source qualification": 6,
+    "previous verified event evidence": 3,
+    "source": 120
+  },
+  "complete": true,
+  "files": {
+    "resource-bare-source-trace.json.gz": "84cac7ee96e9ef03bb55eca69c3c828b9575febe81d0826a283fd7945cca16ce",
+    "resource-required-git-files.json.gz": "fdc5560dda609bbb657ea71b3ed300d49456f68d3932a34748ecba737a53e31b"
+  },
+  "project_files": 129,
+  "scope_counts": {
+    "historical": 33,
+    "included": 559,
+    "unverified": 3
+  },
+  "seconds": 486.62621170000057,
+  "shards": 57,
+  "upstream_files": 1341
+}

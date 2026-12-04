@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "active_dpr_scale_version": "dpr-v2.3",
+  "dpr_scale_reference": "dpr-scale.md",
+  "active_overall_scale_version": "overall-v2.0",
+  "legacy_default_overall_scale_version": "overall-v1.0",
+  "review_marker": "<!-- scale_version: {version} -->",
+  "published_tier_count_marker": "<!-- published_tier_count: {count} -->",
+  "percentile_table": {"reference": "official-subclasses-equal-class-2026-12-04-v1", "header": ["阶段", "综合分", "官方同阶 P", "参照外读数", "具体理由"]},
+  "overall_table_headers": [
+    [
+      "阶段",
+      "综合强度",
+      "scale_version",
+      "具体理由"
+    ],
+    [
+      "阶段",
+      "综合强度",
+      "scale_version",
+      "归因",
+      "具体理由"
+    ]
+  ],
+  "legacy_overall_table_headers": [
+    [
+      "阶段",
+      "综合强度",
+      "具体理由"
+    ],
+    [
+      "阶段",
+      "综合强度",
+      "归因",
+      "具体理由"
+    ]
+  ],
+  "dual_environment": {"weights_by_tier": [4, 6, 6, 4], "environment_shares": [0, 0.25, 0.5, 0.75], "day": 0.5, "shared": 0.23, "damage": 0.05, "field": 0.22, "compare": "complete_character_post_gate", "tie": "standard", "scope": "whole_career"},
+  "orders": {
+    "overall-v2.0": [
+      "S++",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "overall-v1.0": [
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "functional-v1.0": [
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v1.0": [
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.0": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.1": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.2": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.3": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "design-v1.0": [
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D+",
+      "D",
+      "D-",
+      "E+",
+      "E",
+      "F"
+    ]
+  },
+  "legacy_sentinels": {
+    "overall-v1.0": [
+      "EX"
+    ]
+  },
+  "break_risk_labels": [
+    "破界：遭遇",
+    "破界：资源",
+    "破界：战役"
+  ],
+  "active_design_rubric_version": "design-rubric-v2.1",
+  "legacy_default_design_rubric_version": "design-rubric-v1.0",
+  "design_review_marker": "<!-- design_rubric_version: {version} -->",
+  "design_rubric_versions": [
+    "design-rubric-v1.0",
+    "design-rubric-v2.0",
+    "design-rubric-v2.1"
+  ],
+  "design_rubric_reference": "design-rubric-v2.md",
+  "design_unrated_status": "暂不评级"
+}

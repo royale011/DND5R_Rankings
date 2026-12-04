@@ -1,0 +1,467 @@
+[
+  {
+    "identity": "Fighter/Nightwatcher/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Ever%20Vigilant/Fighter%7CXPHB%7CNightwatcher%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Size%20Up/Fighter%7CXPHB%7CNightwatcher%7CGrimHollowPG24%7C7",
+      "r1/subclassFeature/GrimHollowPG24/Night%20Stalker/Fighter%7CXPHB%7CNightwatcher%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Ready%20for%20Action/Fighter%7CXPHB%7CNightwatcher%7CGrimHollowPG24%7C15",
+      "r1/subclassFeature/GrimHollowPG24/Beat%20Down/Fighter%7CXPHB%7CNightwatcher%7CGrimHollowPG24%7C18",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "先攻防备、估量对手与黑暗追踪都适合值夜人；读招须同时留下附赠与反应，高阶失手追击又加一层条件。光天化日仍有预警功能。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Scofflaw/HumblewoodCampaignSetting",
+    "refs": [
+      "r1/subclassFeature/HumblewoodCampaignSetting/Brutal%20Brawler/Fighter%7CPHB%7CScofflaw%7CHumblewoodCampaignSetting%7C3",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Intimidating%20Banter/Fighter%7CPHB%7CScofflaw%7CHumblewoodCampaignSetting%7C3",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Misdirection/Fighter%7CPHB%7CScofflaw%7CHumblewoodCampaignSetting%7C7",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Blindside/Fighter%7CPHB%7CScofflaw%7CHumblewoodCampaignSetting%7C10",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Two%20For%20Flinching/Fighter%7CPHB%7CScofflaw%7CHumblewoodCampaignSetting%7C18",
+      "line:60",
+      "line:58"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "临时武器与嘲弄先建立近身打法，误导、趁隙与追加攻击强化同一位置。可利用的物件、目标能否理解及邻接者缺一时，中段容易割裂。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Scout (UA)/UAKitsOfOld",
+    "refs": [
+      "r1/subclassFeature/UAKitsOfOld/Combat%20Superiority/Fighter%7CPHB%7CScout%20%28UA%29%7CUAKitsOfOld%7C3",
+      "r1/subclassFeature/UAKitsOfOld/Natural%20Explorer/Fighter%7CPHB%7CScout%20%28UA%29%7CUAKitsOfOld%7C3",
+      "r1/subclassFeature/UAKitsOfOld/Improved%20Combat%20Superiority/Fighter%7CPHB%7CScout%20%28UA%29%7CUAKitsOfOld%7C10",
+      "r1/subclassFeature/UAKitsOfOld/Relentless/Fighter%7CPHB%7CScout%20%28UA%29%7CUAKitsOfOld%7C15",
+      "line:55",
+      "line:53"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "优越骰同时管理命中、轻中甲防护与技能补救，之后增加骰量和恢复。自然探索者依另一套地形条件，高阶没有把侦察所得直接转为行动。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Sharpshooter (UA)/UAFighter",
+    "refs": [
+      "r1/subclassFeature/UAFighter/Steady%20Aim/Fighter%7CPHB%7CSharpshooter%20%28UA%29%7CUAFighter%7C3",
+      "r1/subclassFeature/UAFighter/Close-Quarters%20Shooting/Fighter%7CPHB%7CSharpshooter%20%28UA%29%7CUAFighter%7C10",
+      "r1/subclassFeature/UAFighter/Rapid%20Strike/Fighter%7CPHB%7CSharpshooter%20%28UA%29%7CUAFighter%7C15",
+      "r1/subclassFeature/UAFighter/Snap%20Shot/Fighter%7CPHB%7CSharpshooter%20%28UA%29%7CUAFighter%7C18",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "低阶瞄准和近距离射击消除不同射手困境，末段快速射击却与起手瞄准争同一附赠；首轮额外攻击与动作如潮亦需确认计量窗口。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Steel Hawk/GriffonsSaddlebag2",
+    "refs": [
+      "r1/subclassFeature/GriffonsSaddlebag2/Launch/Fighter%7CPHB%7CSteel%20Hawk%7CGriffonsSaddlebag2%7C3",
+      "r1/subclassFeature/GriffonsSaddlebag2/Nimble%20Lancer/Fighter%7CPHB%7CSteel%20Hawk%7CGriffonsSaddlebag2%7C3",
+      "r1/subclassFeature/GriffonsSaddlebag2/Eagle%20Eye/Fighter%7CPHB%7CSteel%20Hawk%7CGriffonsSaddlebag2%7C10",
+      "r1/subclassFeature/GriffonsSaddlebag2/Improved%20Launch/Fighter%7CPHB%7CSteel%20Hawk%7CGriffonsSaddlebag2%7C18",
+      "line:54",
+      "line:52"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "跃击把接敌、长枪运用和后来反飞行串在一次进场上。后续数项都要落地、命中且敌人豁免失败，地图不合时几个节点一同缩水。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/The Spirit-Fused/ObojimaTallGrass",
+    "refs": [
+      "r1/subclassFeature/ObojimaTallGrass/Channel%20Essence/Fighter%7CPHB%7CSpirit-Fused%7CObojimaTallGrass%7C3",
+      "r1/subclassFeature/ObojimaTallGrass/Object%20Channeling/Fighter%7CPHB%7CSpirit-Fused%7CObojimaTallGrass%7C3",
+      "r1/subclassFeature/ObojimaTallGrass/Improved%20Object%20Channeling/Fighter%7CPHB%7CSpirit-Fused%7CObojimaTallGrass%7C7",
+      "r1/subclassFeature/ObojimaTallGrass/Spirit%20Battery/Fighter%7CPHB%7CSpirit-Fused%7CObojimaTallGrass%7C7",
+      "r1/subclassFeature/ObojimaTallGrass/Backup%20Battery/Fighter%7CPHB%7CSpirit-Fused%7CObojimaTallGrass%7C15",
+      "line:58",
+      "line:56"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "物件引灵用精华骰供给攻防，后期充能与备用电池都加强这个入口。机器类别与可受影响的物件依场景，需先确定哪些东西真的在手边。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/Deadeye/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Eagle%20Eye%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CDeadeye%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Sharpshooter%27s%20Stance/Gunslinger%7CValdaGunslinger%7CDeadeye%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Concealed%20Position/Gunslinger%7CValdaGunslinger%7CDeadeye%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Reposition/Gunslinger%7CValdaGunslinger%7CDeadeye%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/Focused%20Shot/Gunslinger%7CValdaGunslinger%7CDeadeye%7CValdaGunslinger%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "卧姿控距、藏位、重定位置与集中的重击形成完整的狙击轮替；末阶强击付出整项攻击动作，保住多击与确保单击之间的选择。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/High Roller/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Liar%27s%20Dice%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CHigh%20Roller%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Risky%20Business/Gunslinger%7CValdaGunslinger%7CHigh%20Roller%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Risk%20Taker/Gunslinger%7CValdaGunslinger%7CHigh%20Roller%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/Double%20or%20Nothing/Gunslinger%7CValdaGunslinger%7CHigh%20Roller%7CValdaGunslinger%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "风险骰回补与防护能维持长期豪赌，谎言骰和孤注一掷又引入DM的猜测。后一机制改变同一骰池的实际价格，跨桌时需要重新校准其职责。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/Secret Agent/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Operative%20Training/Gunslinger%7CValdaGunslinger%7CSecret%20Agent%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Parting%20Shot%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CSecret%20Agent%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Fieldcraft/Gunslinger%7CValdaGunslinger%7CSecret%20Agent%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Exit%20Strategy/Gunslinger%7CValdaGunslinger%7CSecret%20Agent%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/License%20to%20Kill/Gunslinger%7CValdaGunslinger%7CSecret%20Agent%7CValdaGunslinger%7C14",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "特工训练负责进入现场，临别射击、野外技术与撤离预案管理退出风险，末阶才强化决定性命中。调查和战斗各有出口，限赌骰仍是共同约束。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/Spellslinger/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Spellcasting/Gunslinger%7CValdaGunslinger%7CSpellslinger%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Spellshot/Gunslinger%7CValdaGunslinger%7CSpellslinger%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Counter-Mage/Gunslinger%7CValdaGunslinger%7CSpellslinger%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/Magic%20Bullet%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CSpellslinger%7CValdaGunslinger%7C14",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "稀薄的三分之一施法先提供法术资源，中期法术射击与反法接入射手轮次，末阶赌骰才开魔弹。少量已知术如何分配始终有代价。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/Trick Shot/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Creative%20Trajectory/Gunslinger%7CValdaGunslinger%7CTrick%20Shot%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Ricochet%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CTrick%20Shot%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Fancy%20Gunplay/Gunslinger%7CValdaGunslinger%7CTrick%20Shot%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Deft%20Deflection%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CTrick%20Shot%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/Pinball%20Shot/Gunslinger%7CValdaGunslinger%7CTrick%20Shot%7CValdaGunslinger%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "先给失手与障碍第二条弹道，再解决装填，随后能拦弹护友和在多个目标间反射。每段都回答了射击现场的不同问题，仍由赌骰、反应和位置约束。"
+      ]
+    ]
+  },
+  {
+    "identity": "Gunslinger/White Hat/ValdaGunslinger",
+    "refs": [
+      "r1/subclassFeature/ValdaGunslinger/Lay%20Down%20the%20Law%20%5BManeuver%5D/Gunslinger%7CValdaGunslinger%7CWhite%20Hat%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Steely-Eyed%20Aura/Gunslinger%7CValdaGunslinger%7CWhite%20Hat%7CValdaGunslinger%7C3",
+      "r1/subclassFeature/ValdaGunslinger/Reach%20for%20the%20Skies/Gunslinger%7CValdaGunslinger%7CWhite%20Hat%7CValdaGunslinger%7C6",
+      "r1/subclassFeature/ValdaGunslinger/Long%20Arm%20of%20the%20Law/Gunslinger%7CValdaGunslinger%7CWhite%20Hat%7CValdaGunslinger%7C10",
+      "r1/subclassFeature/ValdaGunslinger/Gold%20Star%20Hero/Gunslinger%7CValdaGunslinger%7CWhite%20Hat%7CValdaGunslinger%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "号令、定身、追罚和终阶执法者升级都沿风险骰、反应及目标行动展开。队友继续输出会提前解除部分威慑，控制和集火需作选择。"
+      ]
+    ]
+  },
+  {
+    "identity": "Illrigger/Architect of Ruin/IllriggerRevised",
+    "refs": [
+      "r1/subclassFeature/IllriggerRevised/Enervating%20Spell/Illrigger%7CIllriggerRevised%7CArchitect%20of%20Ruin%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Invoke%20Hell/Illrigger%7CIllriggerRevised%7CArchitect%20of%20Ruin%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Spellblade/Illrigger%7CIllriggerRevised%7CArchitect%20of%20Ruin%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Spellcasting/Illrigger%7CIllriggerRevised%7CArchitect%20of%20Ruin%7CIllriggerRevised%7C3",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "先以有限法术与缄印建立目标，再把武器、反制和资源交换接进同一体系。慢升环及已知数使单卡无法同时承担所有法术用途。"
+      ]
+    ]
+  },
+  {
+    "identity": "Illrigger/Hellspeaker/IllriggerRevised",
+    "refs": [
+      "r1/subclassFeature/IllriggerRevised/Charm%20Enemy/Illrigger%7CIllriggerRevised%7CHellspeaker%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Turncoat/Illrigger%7CIllriggerRevised%7CHellspeaker%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Moloch%27s%20Interdiction/Illrigger%7CIllriggerRevised%7CHellspeaker%7CIllriggerRevised%7C7",
+      "r1/subclassFeature/IllriggerRevised/Let%27s%20Make%20a%20Deal/Illrigger%7CIllriggerRevised%7CHellspeaker%7CIllriggerRevised%7C11",
+      "r1/subclassFeature/IllriggerRevised/Quid%20Pro%20Quo/Illrigger%7CIllriggerRevised%7CHellspeaker%7CIllriggerRevised%7C15",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "狱言、魅惑、使敌变节和交易召来外援形成从谈判到支配的增长。盟友或敌人是否愿意、能否魅惑以及被换入者的数据，分别决定后段能否兑现。"
+      ]
+    ]
+  },
+  {
+    "identity": "Illrigger/Painkiller/IllriggerRevised",
+    "refs": [
+      "r1/subclassFeature/IllriggerRevised/Devastator/Illrigger%7CIllriggerRevised%7CPainkiller%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Grand%20Strategist/Illrigger%7CIllriggerRevised%7CPainkiller%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Punishment/Illrigger%7CIllriggerRevised%7CPainkiller%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/You%20Die%20on%20My%20Command%21/Illrigger%7CIllriggerRevised%7CPainkiller%7CIllriggerRevised%7C11",
+      "r1/subclassFeature/IllriggerRevised/Deathstrike/Illrigger%7CIllriggerRevised%7CPainkiller%7CIllriggerRevised%7C15",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "重甲前锋用本人攻击招来同伴反应，随后可调阵、惩罚或令听令者不倒。近邻、可听见与不同生物各自的反应把群体压缩限制在真实阵形里。"
+      ]
+    ]
+  },
+  {
+    "identity": "Illrigger/Sanguine Knight/IllriggerRevised",
+    "refs": [
+      "r1/subclassFeature/IllriggerRevised/Embolden%20Allies/Illrigger%7CIllriggerRevised%7CSanguine%20Knight%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Exsanguinate/Illrigger%7CIllriggerRevised%7CSanguine%20Knight%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Vitalize/Illrigger%7CIllriggerRevised%7CSanguine%20Knight%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Bloodstroke/Illrigger%7CIllriggerRevised%7CSanguine%20Knight%7CIllriggerRevised%7C11",
+      "r1/subclassFeature/IllriggerRevised/Haemal%20Exchange/Illrigger%7CIllriggerRevised%7CSanguine%20Knight%7CIllriggerRevised%7C15",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "焚印的伤害可延伸为盟友临时生命，活化、血击和生命交易继续使用同一条血力来源。救人或转状态有自己的目标和支付，不能一击兼取所有回报。"
+      ]
+    ]
+  },
+  {
+    "identity": "Illrigger/Shadowmaster/IllriggerRevised",
+    "refs": [
+      "r1/subclassFeature/IllriggerRevised/Marked%20for%20Death/Illrigger%7CIllriggerRevised%7CShadowmaster%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/No%20Escape/Illrigger%7CIllriggerRevised%7CShadowmaster%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Strike%20from%20the%20Dark/Illrigger%7CIllriggerRevised%7CShadowmaster%7CIllriggerRevised%7C3",
+      "r1/subclassFeature/IllriggerRevised/Belial%27s%20Interdiction/Illrigger%7CIllriggerRevised%7CShadowmaster%7CIllriggerRevised%7C7",
+      "r1/subclassFeature/IllriggerRevised/Doomed%20to%20the%20Shadows/Illrigger%7CIllriggerRevised%7CShadowmaster%7CIllriggerRevised%7C15",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "标记和取得优势先建立暗袭窗口，机动与生存守住接触，后段才让黑暗和失明拓宽窗口。队友可能同样失去视线，须实际择位。"
+      ]
+    ]
+  },
+  {
+    "identity": "Messenger/Counsellor/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Bonus%20Proficiencies/Messenger%7CTLotRR%7CCounsellor%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Words%20of%20Guard%20and%20Guiding/Messenger%7CTLotRR%7CCounsellor%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/A%20Dangerous%20Gift/Messenger%7CTLotRR%7CCounsellor%7CTLotRR%7C7",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "指引以可听懂的言语在交涉及战斗帮助他人，额外礼遇在议会中兑现。受中土十级封顶限制，两段能独立工作，但议会规则不会自动出现在普通遭遇。"
+      ]
+    ]
+  },
+  {
+    "identity": "Messenger/Herald/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Fighting%20Style/Messenger%7CTLotRR%7CHerald%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Herald/Messenger%7CTLotRR%7CHerald%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Extra%20Attack/Messenger%7CTLotRR%7CHerald%7CTLotRR%7C7",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "武器与护具训练、战斗风格先支持使者走上前线，之后额外攻击明确增加同一职责。已发表的十级内成长简短却闭合，不需要虚设高阶模块。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Sheep Dragon Shepherd/ObojimaTallGrass",
+    "refs": [
+      "r1/subclassFeature/ObojimaTallGrass/Herding%20Sheep/Monk%7CPHB%7CSheep%20Dragon%20Shepherd%7CObojimaTallGrass%7C3",
+      "r1/subclassFeature/ObojimaTallGrass/Intercepting%20Maneuver/Monk%7CPHB%7CSheep%20Dragon%20Shepherd%7CObojimaTallGrass%7C6",
+      "r1/subclassFeature/ObojimaTallGrass/Wind%20Shot/Monk%7CPHB%7CSheep%20Dragon%20Shepherd%7CObojimaTallGrass%7C6",
+      "r1/subclassFeature/ObojimaTallGrass/Take%20to%20the%20Skies/Monk%7CPHB%7CSheep%20Dragon%20Shepherd%7CObojimaTallGrass%7C11",
+      "r1/subclassFeature/ObojimaTallGrass/Guide%20to%20the%20Herd/Monk%7CPHB%7CSheep%20Dragon%20Shepherd%7CObojimaTallGrass%7C17",
+      "line:62",
+      "line:60"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "赶牧移动令同伴脱险，截击和御风补上保护距离，后期群体引导再扩大受益者。多处消耗功力、附赠或反应，真正能兑现的是当轮所选的一途。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Tattooed Warrior/XUA2025ArcaneUpdates",
+    "refs": [
+      "r1/subclassFeature/XUA2025ArcaneUpdates/Beast%20Tattoos/Monk%7CXPHB%7CTattooed%20Warrior%7CXUA2025ArcaneUpdates%7C3",
+      "r1/subclassFeature/XUA2025ArcaneUpdates/Magic%20Tattoos/Monk%7CXPHB%7CTattooed%20Warrior%7CXUA2025ArcaneUpdates%7C3",
+      "r1/subclassFeature/XUA2025ArcaneUpdates/Celestial%20Tattoo/Monk%7CXPHB%7CTattooed%20Warrior%7CXUA2025ArcaneUpdates%7C6",
+      "r1/subclassFeature/XUA2025ArcaneUpdates/Nature%20Tattoo/Monk%7CXPHB%7CTattooed%20Warrior%7CXUA2025ArcaneUpdates%7C11",
+      "r1/subclassFeature/XUA2025ArcaneUpdates/Monster%20Tattoo/Monk%7CXPHB%7CTattooed%20Warrior%7CXUA2025ArcaneUpdates%7C17",
+      "line:62",
+      "line:60"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "按休息更换同类纹身让配置可迭代，野兽、天界、自然与怪物纹身按级增加。若干中阶选择只是独立的小工具，较少深化先前的武僧出手。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Warrior of Cosmic Balance/CthulhuTorchlight",
+    "refs": [
+      "r1/subclassFeature/CthulhuTorchlight/Guardian%20of%20the%20Way%20Technique/Monk%7CXPHB%7CCosmic%20Balance%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Seeker/Monk%7CXPHB%7CCosmic%20Balance%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Warden%20of%20Harmony/Monk%7CXPHB%7CCosmic%20Balance%7CCthulhuTorchlight%7C6",
+      "r1/subclassFeature/CthulhuTorchlight/Cosmic%20Restoration/Monk%7CXPHB%7CCosmic%20Balance%7CCthulhuTorchlight%7C11",
+      "r1/subclassFeature/CthulhuTorchlight/Ward%20the%20Profane/Monk%7CXPHB%7CCosmic%20Balance%7CCthulhuTorchlight%7C17",
+      "line:63",
+      "line:61"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "侦知异界威胁、阻止越界、净化再放逐，各段服务同一处置次序。封传送和解除效果是否有合法目标高度依敌人，早期侦查仍可独立使用。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Warrior of Mercy/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Hand%20of%20Harm/Monk%7CXPHB%7CMercy%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Hand%20of%20Healing/Monk%7CXPHB%7CMercy%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Physician%27s%20Touch/Monk%7CXPHB%7CMercy%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Flurry%20of%20Healing%20and%20Harm/Monk%7CXPHB%7CMercy%7CXPHB%7C11",
+      "r1/subclassFeature/XPHB/Hand%20of%20Ultimate%20Mercy/Monk%7CXPHB%7CMercy%7CXPHB%7C17",
+      "line:83",
+      "line:81"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S",
+        "疗愈与伤害都能嵌入徒手回合，再由医者之触处理状态，疾风一次兑现不同选择，终阶扩到复起。现有功力限制保留了救人与进攻的真实交换。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Warrior of Pride/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Assertive%20Attacker/Monk%7CXPHB%7CPride%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Bruised%20Ego/Monk%7CXPHB%7CPride%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Irrational%20Retaliation/Monk%7CXPHB%7CPride%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Redoubled%20Efforts/Monk%7CXPHB%7CPride%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Egotistical/Monk%7CXPHB%7CPride%7CGrimHollowPG24%7C17",
+      "line:61",
+      "line:59"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "受伤强化、浴血攻击与自尊反扑形成冒险循环，但零生命还能行动的阶段要与死亡豁免并管，也会鼓励特意维持危险血线。部分中阶重击回报接不上这个节奏。"
+      ]
+    ]
+  },
+  {
+    "identity": "Monk/Warrior of Regret/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Shade%20of%20Regret/Monk%7CXPHB%7CRegret%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/The%20Road%20Not%20Traveled/Monk%7CXPHB%7CRegret%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Aid%20Not%20Given/Monk%7CXPHB%7CRegret%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Crushing%20Guilt/Monk%7CXPHB%7CRegret%7CGrimHollowPG24%7C11",
+      "r1/subclassFeature/GrimHollowPG24/Relive%20the%20Past/Monk%7CXPHB%7CRegret%7CGrimHollowPG24%7C17",
+      "line:63",
+      "line:61"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "C+",
+        "影身、换位和后期控制可连成可靠骨架；错失援助的治疗却未规定使用预算和对象边界，会直接决定冒险间能否无限恢复，需先补好这一核心接口。"
+      ]
+    ]
+  }
+]

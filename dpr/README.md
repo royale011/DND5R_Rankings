@@ -1,136 +1,29 @@
-# DPR Toolkit
+# DPR 伤害核算
 
-## 目录
+本目录保存 D&D 5R 的目标模型、行动规则、数值求解器及分档标准。当前榜单使用[正式伤害重建入口](../strength/damage/README.md)。读数先看未舍入的目标生命占比，字母档位只是它在对应阶段和量尺上的显示。
 
-- [Purpose](#purpose)
-- [Range And Burst Standards](#range-and-burst-standards)
-- [Current Engine](#current-engine)
-- [Reference Data](#reference-data)
-- [Calibration Matrix](#calibration-matrix)
-- [CLI Usage](#cli-usage)
-- [Pilot Samples](#pilot-samples)
+## 读最终数值
 
-## Purpose
+- [当前数值版本](../data/strength/current.json)指定已签收的正式版本。[分数表目录](../data/strength/score-tables/)按该版本组织四阶职业、子职和六项DPR。印本是否在当前范围内，由正式资源清单和同书权限决定。
+- [六项DPR量尺](resource_matrix/rank_bands.py)定义近距与远程的持续、爆发和范围伤害分项。持续看指定的连续攻击窗口，爆发按一个实际回合，范围看同一组目标的总有效削血。过杀、部署和对相同主动作的替代攻击均应单独处理。
+- 当前模型分别保留日常本人、本人追加、队友、装备与部署的机会。额外回合、反应、同一本体的附赠动作、法术位和专注都有各自的时间预算。某套极限配置出现于候选清单，不等于它自动取得常规分支的权重。
+- [算法文件与来源说明](../strength/damage/README.md)列出逐级读取、重算和现行书目。旧紫龙骑士与TCE剑咏者按替代关系退出当前名单。原始规则仍可用于考证旧版。
 
-This directory contains reusable DPR calculation helpers for the ranking project. It is not a replacement for review judgment: the output is a math checkpoint that must still be interpreted with source verification, action economy, concentration, target access, resource recovery, and table assumptions.
+## 复现一栏
 
-## Range And Burst Standards
+在仓库根目录运行以下命令。`work/resources` 是用[正式资源层](../strength/resources/README.md)准备好的同版来源目录。没有历史投骰、局域网服务、特定GPU或旧Markdown清单时，本机CPU也可独立完成。
 
-- `近距` means the meaningful damage routine requires 15 feet or less.
-- Finer range bands should still be recorded: `touch`, `5`, `10`, `15`, `30`, `60+`, `120+`.
-- Burst routines should be labeled as `cold_start`, `prebuffed`, or `setup_amortized`.
-- Resource recovery should be labeled as `long_rest`, `short_rest`, `encounter_low_cost`, or `sustained`.
-- All-hit ceiling and expected damage are both useful. Use expected damage for ranking decisions first, then discuss all-hit ceiling, setup, resource cost, and repeatability.
-
-## Current Engine
-
-The calculator supports explicit benchmark routines. It does not infer class features automatically; the routine definition must already encode the legal attack, spell, resource, setup, and target assumptions.
-
-Current primitives:
-
-- attack bonus vs AC
-- normal / advantage / disadvantage
-- crit chance, expanded crit ranges, and doubled dice
-- condition branches where any hit becomes a critical hit, such as attacking a Paralyzed target from within 5 feet
-- repeated weapon or spell attack events
-- sequential `Vex` attack chains where each hit can grant Advantage to the next attack
-- saving throw damage, including half-on-save and no-damage-on-save
-- direct damage that is conditional on another successful routine step
-- limited hit-pool riders, such as Battle Master dice spent only after successful hits
-- dice-floor modeling for Great Weapon Fighting
-- crit-only flat damage, such as Vorpal Sword's +30 damage when decapitation cannot apply
-- AoE target counts
-- per-hit riders such as `咒唤微元素群`, `魂灵环绕`, `神恩`, `猎人印记`, and `脆弱诅咒`
-- multi-action samples such as `动作如潮`
-- reference-CR percentage and tentative rank-pressure mapping
-
-It intentionally does not automate every D&D rule. Add new primitives only when a review batch needs them.
-
-## Reference Data
-
-The calculator uses structured reference tables in `dpr/core/reference.py`, derived from the local `loot/dpr-ranking-reference.md` draft:
-
-- PC level to reference CR for burst, sustained, close AoE, and ranged AoE.
-- CR median HP, average HP, median AC, and median save bonuses.
-- DPR percentage thresholds for tentative rank pressure.
-
-The markdown draft remains the human-facing calibration note. The calculator reads the structured table so report generation is stable and not dependent on markdown parsing.
-
-## Calibration Matrix
-
-The calibration matrix keeps three assumption layers separate:
-
-- `default`: ordinary optimized play without specific rare/very rare/legendary magic item dependency.
-- `item_ceiling`: table-sensitive item branches such as `幻影师护臂`; these can show ceiling pressure but do not change the default rank.
-- `condition_ceiling`: external state branches such as a Paralyzed target; these demonstrate kill ceiling and abuse potential, not ordinary DPR.
-
-EX is not a fixed `% HP` threshold. In the matrix, EX requires horizontal dominance over same-level and same-category peers. The current dominance gate is at least S by threshold and at least `1.5x` the next comparable row. Vex remains supported by the calculator, but Vex-derived rows are excluded from this calibration pass unless a later review explicitly asks for stable Vex assumptions.
-
-## CLI Usage
-
-Generate the current benchmark report:
-
-```powershell
-python -m dpr.cli report --out loot/dpr-calculated-benchmarks.md
+```sh
+python -m strength.damage.rebuild run --shared work/resources --output work/fighter --identity Fighter --levels 1 --lanes close_burst
+python -m strength.damage.rebuild verify --output work/fighter --edition <运行收据中的edition>
 ```
 
-Print all current benchmark rows:
+要重算所有已准入职业和对照，移除身份、等级及栏位筛选。具名构筑使用独立的 `named` 命令，按原稿职业进度及实际选择建卡。只调整构筑权重时，可直接复用合格的原配置。修改目标AC、初始状态或施法规则时，再检查相应人物、实际等级、完整候选与共同动作成本。[空目录与原档对照](../docs/work-notes/damage-source-rebuild/README.md)给出实测范围和结果。
 
-```powershell
-python -m dpr.cli benchmark
-```
+## 使用底层规则
 
-Filter by level:
+- [基准与目标](resource_matrix/model.py)根据 XMM 对应挑战等级样本生成二十级乘六栏的生命、AC、豁免与目标数。具名首领另用该怪物资料。通用百分比过线后仍需有实战任务、条件、支付与反制证据，才能标示EX。
+- [行动选择](resource_matrix/engine.py)在固定角色和资源窗口中选择可执行的整套行动。[物理采样](resource_matrix/simulate.mjs)在同一随机流中处理命中、豁免、伤害、生物存续与归属。不可把共享同一命中或同一法术位的备选路线各算一遍再相加。
+- [底层计算模块](core/)可单独用于规则实验。只做某一项战斗实验时，应明确它的目标、攻击距离、准备时间、参与者和遇敌条件。简化的单项实验不会直接代替正式的六栏结果。
 
-```powershell
-python -m dpr.cli benchmark --levels 13-20 --category close_burst
-```
-
-Calculate one routine by id:
-
-```powershell
-python -m dpr.cli routine wizard-20-cme9-plus-scorching-ray8 --level 20
-```
-
-Use `--format json` on `routine` or `benchmark` for machine-readable output.
-
-Generate the default/item/condition calibration matrix:
-
-```powershell
-python -m dpr.cli matrix
-```
-
-This writes tracked calibration files under `loot/`:
-
-- `loot/dpr-calibration-matrix.md`
-- `loot/dpr-calibration-matrix.json`
-
-## Pilot Samples
-
-Run:
-
-```powershell
-python -m dpr.examples.baselines
-```
-
-The current samples cover:
-
-- 20级法师：9环 `咒唤微元素群` + 8环 `灼热射线`
-- 勇气学院吟游诗人16 / 魔契师2 / 战士2：8环 `咒唤微元素群` with 7环 `灼热射线`, `魔能爆`, and `动作如潮`
-- 20级奥法骑士：长柄武器 / `巨武器大师` / `魂灵环绕` / `动作如潮`
-
-The newer CLI benchmarks are broader and should be preferred for ranking calibration.
-
-Current benchmark notes:
-
-- `勇气学院16 / 魔契师2 / 战士2` includes no-`幻影师护臂` Battle Magic variants for longbow and shortbow.
-- It also includes an explicitly item-dependent `幻影师护臂` extreme branch with Spell Sniper, Dual Wielder, two scimitars, and Nick.
-- The same extreme branch has a separate Paralyzed-target variant; it is condition-dependent and should not be treated as the ordinary DPR line.
-- CME-bound weapon/ray/beam routines are categorized as `close_burst` or `close_sustained` when the added damage requires the target to be within 15 feet.
-- Champion Fighter weapon attacks use expanded critical range in the relevant benchmark rows.
-- The current Fighter polearm rows use Great Weapon Fighting, Great Weapon Master, Polearm Master, and Graze. Great Weapon Master is modeled as applying to each qualifying Attack-action hit, not to Polearm Master bonus-action hits.
-- Great Weapon Fighting uses the broad benchmark reading: eligible attack damage dice showing 1 or 2 count as 3. Rows that apply this to riders such as CME, Spirit Shroud, Divine Favor, Radiant Strikes, Booming Blade, or Searing Smite mark that assumption as table-sensitive.
-- Graze miss damage is modeled as ability modifier only and never triggers hit riders such as CME, smite damage, Great Weapon Master, Vorpal Sword, Radiant Strikes, Frenzy, or Battle Master dice.
-- Ordinary Eldritch Knight uses PHB 2024 True Strike for War Magic replacement. The item-ceiling Eldritch Knight row uses Booming Blade only for the non-PHB extreme branch, and excludes Booming Blade's movement damage.
-- Vorpal Sword item-ceiling rows model +30 damage as crit-only flat damage when the target cannot be beheaded.
-- Vex chains are stateful: if one attack misses, the next attack does not gain Vex Advantage from that missed attack.
+旧的校准快照、逐配置压缩表和单次运行记录，若仍保留在本机，可按 `docs/work-notes/dpr-class-matrix/` 和 `docs/work-notes/published-coverage/` 的历史工作记录追溯。当前读取和冷建均不要求先取得旧版大文件。

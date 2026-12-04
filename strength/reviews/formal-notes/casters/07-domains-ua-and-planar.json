@@ -1,0 +1,332 @@
+[
+  {
+    "identity": "Cleric/City Domain (UA)/UAModernMagic",
+    "overview": "城市牧师在有公用设施、街区人脉和公共交通的环境里有明确岗位。现代设定是本轮采用的生涯环境，远离城市则须逐项重新检查。",
+    "tiers": {
+      "1": "3级城市之心能为城内的一次指定魅力检定提供熟练与优势。城市之灵以动作用引导干预30尺内设施，实际可供利用的设施由地点决定。",
+      "2": "6级街区守望在都市环境把洞悉与察觉的熟练加值翻倍。查访与发现异样都有机会受益，野外生存并没有相同收益。",
+      "3": "高阶常备法术提供跨区联络和控制，但一次城市之灵仍只作用于身边30尺。建筑物里存在一台设备不足以让整座城市都服从。",
+      "4": "17级快速通勤从合适的公共交通站点去同城另一站，短休或长休恢复。选择任务起点和终点远比把它视为任意目的地传送重要。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/21",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/7",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应在场景发生前画出可用设施、30尺边界和可通勤站点，让城市能力的强弱来自探索而不是事后裁定？"
+  },
+  {
+    "identity": "Wizard/Theurgy/City Domain (UA)/UAModernMagic",
+    "overview": "城市法师借引导奥秘在街区内控制局面。没有当地设施、站点或都市人脉的远征，不能照搬现代场景里的控制与情报收益。",
+    "tiers": {
+      "1": "3级城市之灵已经可作用于近处公用设施和合格敌人；城内的交涉优势与开关戏法属于非引导收益，要到6级才移入。",
+      "2": "6级补城市之心等训练；10级在都市中的察觉与洞悉才有双倍熟练。法师本身的情报法术仍须写入并准备。",
+      "3": "14级提前用快速通勤，从实际站点到同城另一站。能帮助城市救援调度，但不可从荒野起程，也不可指定另一座城市。",
+      "4": "位面旅行或跨国行动常已离开原交通网；在新城市先确认站点与附近设施，再决定要花引导还是施展法师传送。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/7",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "区域半径、都市限定与站点类型给出了可用边界。哪种装置属于公用设施仍交给世界设定，地图准备程度直接决定能否稳定运行。"
+      }
+    },
+    "question": "跨城任务中能否预先说明哪些环节还使用当地站点和公用设施，以便同一份人物卡在两个环境得到可比的结果？"
+  },
+  {
+    "identity": "Cleric/Fate Domain (UA)/UA2022WondersOfTheMultiverse",
+    "overview": "命运领域能预先追踪一名对象，也能花反应改变他人的攻击或属性检定。开命运丝线需要专注，不能无代价罩住整场战斗。",
+    "tiers": {
+      "1": "3级缚命先触碰生物或物件，同位面感知方向；目标若不愿意可以豁免。耗位法术对已绑定目标伤害或治疗时，每回合一次额外d6。",
+      "2": "6级洞见打击以附赠预选30尺内对象，可让自己的一次攻击加d6，或让其对自己一道法术的下一次豁免减d6；须在原文窗口内兑现。",
+      "3": "用丝线维持一轮一反应的优势或劣势，适合队友连续作攻击或属性检定。若主要任务改为维持另一道强控，应改用不争专注的洞见打击。",
+      "4": "17级免费预见术的持续时间缩短为一分钟，长休一次。可保一场关键遭遇，无法像正常高环预见术那样覆盖整段冒险日。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Wonders of the Multiverse.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/16",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Wonders of the Multiverse.json#/subclassFeature/7",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "一分钟的免费预见术应如何安排到出手窗口？给出无法提前确定开战时刻的例子，会比按常规八小时估值更清楚。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Fate Domain (UA)/UA2022WondersOfTheMultiverse",
+    "overview": "命运法师的两条掷骰路线在不同等级开放。早期维持命运丝线要专注，后来用洞见打击扣目标豁免骰才不与主要专注法术直接竞争。",
+    "tiers": {
+      "1": "3级以附赠开丝线，只能用反应改变可见的其他生物的攻击或属性检定，豁免不在这条引导的范围内。",
+      "2": "6级得到绑定追踪与预兆，10级才有洞见打击。选择给目标下一次对自己法术的豁免减d6时，还要和预先加DC的神圣奥能分配附赠。",
+      "3": "14级可免槽为一人施展一分钟预见术，提前级数有实义。它保一个关键窗口，不是让全队整天具有优势。",
+      "4": "进入真正九环阶段后，正常用位的预见术有不同持续时间；特性免费的一分钟值得留给一场已确定的关键行动。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Wonders of the Multiverse.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Wonders of the Multiverse.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Wonders of the Multiverse.json#/subclassFeature/7",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "丝线、短期绑定和提前预见分别用专注、触碰或长休次数约束。写明哪一项影响攻击和检定、哪一项影响自己法术的豁免，就能执行。"
+      }
+    },
+    "question": "人物卡是否应把命运丝线与洞见打击分列，注明前者不能操纵豁免、后者仅影响指定目标对自己的下一道法术？"
+  },
+  {
+    "identity": "Cleric/Freedom Domain/XUA2026UnderdarkOptions2",
+    "overview": "自由领域以一次主动作解除多个盟友身上的具体状态。脱困和立即离开原地分两步结算，只有后一步要付队友反应。",
+    "tiers": {
+      "1": "3级30尺内盟友可各自解除恐慌、擒抱、麻痹或束缚中的一种，再以反应移动且不引发借机攻击。无甲恩典的AC需要敏捷与感知共同支撑。",
+      "2": "6级本人不受困难地形妨碍并获得敏捷豁免熟练，9级引导的解除清单才扩大到魅惑和石化。",
+      "3": "已经被石化的队友进入解除范围很有价值，但同人身上多种状态仍要选一。队伍散得太开时，一次引导不能覆盖全场。",
+      "4": "17级附赠开十分钟30尺光环，提高盟友速度、免除困难地形并给敏捷检定优势。它改善到位与通过障碍的能力，不能自动变成敏捷豁免优势。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/6",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否用一个仍有反应的麻痹盟友和一个已经用掉反应的盟友示范，什么时候只能解除状态、什么时候还能立即移动？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Freedom Domain/XUA2026UnderdarkOptions2",
+    "overview": "自由映射给法师群体解除状态的强项，可以在维持既有专注时救下近处多人。真正脱离险地还须每个人有自己的反应。",
+    "tiers": {
+      "1": "3级引导奥秘即可解除初版四种状态之一。原文引导在职业9级才扩大清单，依项目用法师等级读取这个增长。",
+      "2": "6级无甲恩典才移入，按智力替关键属性；10级获得困难地形行走与敏捷豁免训练。盾的穿用资格仍须单独具备。",
+      "3": "14级提前得到自由化身，附赠开启十分钟光环。队员首次进入或在其中开始回合可提速，不能把单人提速写成一键群体传送。",
+      "4": "困住多人的敌方效果能被一动作拆开，法师也可保留专注控制其他敌人；超过30尺或需要解除清单以外状态时，要改施别的法术。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/6",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否可以为9级扩大清单设独立等级提示，而不把它误放在奥术祭司的10级非引导授予上？"
+  },
+  {
+    "identity": "Cleric/Pestilence Domain/XUA2026VillainousOptions",
+    "overview": "疫病领域要让敌人在五尺瘟疫区域里开始回合并过体质豁免。把效果交给愿意贴身的盟友，往往比让牧师亲自追逐每个目标更实在。",
+    "tiers": {
+      "1": "3级可在自己或触碰的自愿生物身上开一分钟疫区，失败给一级力竭，累计受感知调整值上限约束。死灵、毒素互换与穿抗只覆盖明示职业来源。",
+      "2": "6级60尺内有敌人降到零生命，才有反应引爆的机会；该敌人已有力竭时，扩散半径才能由十尺增至二十尺。",
+      "3": "分散的敌人和高体质豁免都会压低力竭积累。保住承载疫区的前排位置、让更多目标按时进入触发窗口，才决定实际控场。",
+      "4": "17级虫群形态给物理抗性、若干状态免疫与攀爬，可穿入敌人位置。虫咬对同一生物每回合只生效一次，不能靠原地来回反复收账。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "疫区的力竭上限和虫群的每回合一次应否分别做标记？它们处理的是不同的移动、回合与目标。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Pestilence Domain/XUA2026VillainousOptions",
+    "overview": "疫病法师可以让一名愿意的前排携带引导区域，自己在后排施法。把诅咒交给盟友并不会把法师的全部法术都转成穿抗伤害。",
+    "tiers": {
+      "1": "3级先获得五尺疫区，须敌人在区内开始回合并且体质豁免失败；法师等级与智力按映射使用，不会因为推入区域就立即叠一层。",
+      "2": "6级才获得来源限定的死灵、毒素适应和转伤；10级才有敌人倒下后的反应爆发。此反应与护盾术、法术反制争同一机会。",
+      "3": "14级提前取得虫群形态，能沿墙顶移动并进入敌人位置，对合格敌人每回合一次造成伤害。施法者仍须考虑近身后能否保持其余效果。",
+      "4": "范围法术可以配合已形成的敌群，但遭遇缺乏持续贴身、力竭与阵亡触发时，原有远程法术通常更可靠。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "宿主、触发的回合起点、力竭上限和数量有限的反应各有明文。跨职后须再区分哪些法师法术和特性可以转伤，高阶有两个不同的逐目标时点。"
+      }
+    },
+    "question": "若虫群与疫区同时占据同一敌人位置，可否用一条时间线列出进入、开始及结束回合三种判定？"
+  },
+  {
+    "identity": "Cleric/Protection Domain (UA)/UAClericDivineDomains",
+    "overview": "守护领域侧重贴身保护与转移抗性。给盟友的光耀防护会在挨打后反击，不会把触发那一击本身的伤害直接减掉。",
+    "tiers": {
+      "1": "3级守护之盾在相邻盟友被攻击时用反应施加劣势，需要同时看见攻击者与受击者。光耀防护要先花动作及引导，只作用于下一次命中。",
+      "2": "6级用耗位法术治疗别人也能回自己少量生命。安全距离外支援仍要走正式治疗法术，贴身反应不能遥控另一条战线。",
+      "3": "被保护对象会移动，因此应优先跟随必须维持施法或操作装置的人。若敌方改用豁免范围伤害，针对攻击检定的防护就不触发。",
+      "4": "17级在五类伤害中选两种抗性，可在休息后改选，亦可用动作触碰转给别人。转让期间本人放弃那些抗性，队伍不因此获得两份相同保护。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric Divine Domains.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/19",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric Divine Domains.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "光耀防护以敌人受到的反伤阻吓攻击。是否需要提供一次敌人仍打倒盟友、反伤后来才结算的例子？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Protection Domain (UA)/UAClericDivineDomains",
+    "overview": "守护映射给法师一种预先给盟友布设的反击，以及后来可借给守位者的抗性。它们与法师自己的反应防御作用在人身和时点上都不同。",
+    "tiers": {
+      "1": "3级获得光耀防护，先花主动作与引导，30尺内一名可见盟友随后首次被命中时反伤攻击者。不能把反伤读成免除那一击。",
+      "2": "6级才可用守护之盾保护五尺内另一人，10级耗位治疗别人时才附带自疗。守护反应与护盾术当轮二选一。",
+      "3": "14级提前选两项抗性，并可用动作触碰一次转交。让前排持有时本人失去这部分防御，重新安排站位才有价值。",
+      "4": "休息时按将遇到的威胁重新选型很强。无法预知伤害类型，或同一轮有多个分散受击目标时，有限反应与转交次数制约覆盖。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric Divine Domains.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric Divine Domains.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Cleric Divine Domains.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "阻吓、攻击劣势和转交抗性都说明了所有者与时序。6级贴身反应却会把无重甲法师拉近危险区，这项训练只有选对岗位才有实际回报。"
+      }
+    },
+    "question": "能否在抗性转交的举例中明确双方当下各自保有什么防护，防止把暂借看成复制？"
+  },
+  {
+    "identity": "Cleric/Astral Domain/24GriffonsSaddlebag1",
+    "overview": "星界领域将触碰治疗延长至30尺，也能用附赠在远处制造一个向内拖拽的短促区域。两项职责分别解决够不到同伴和敌群太分散的问题。",
+    "tiers": {
+      "1": "3级位面触及按感知次数扩展触碰法术。制造虚空花引导，失守敏捷豁免的生物被拉向中心；不能假设每个目标都聚到同一格。",
+      "2": "6级以引导施展迷踪步时，可与30尺内自愿生物交换位置，两处空间都必须容得下相应体型。法术位正常施放的版本尚不能这样换人。",
+      "3": "拖敌、远距触碰与换位给了三种不同的救援路线，每种各有目标与支付。一个伤员在障碍另一边时，应先核视线与落脚空间。",
+      "4": "17级平时用位的迷踪步也能和自愿者对调，用引导则能尝试强行对调不愿者。敌方有豁免，安全撤回盟友相对可靠。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/16",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应在迷踪步的施法说明旁画出自愿与不愿目标要付哪种资源？这项分界直到17级才改变。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Astral Domain/24GriffonsSaddlebag1",
+    "overview": "星界法师在3级已经能用附赠把敌群往一个空点拉，随后主动作可留给法师控制；真正替换另一个人的位置则要到更晚。",
+    "tiers": {
+      "1": "制造虚空要求看见60尺内的中心并付引导奥秘。敌人过敏捷豁免决定是否被拉动，不能按理想聚怪图预先算满一道区域法术。",
+      "2": "6级扩展触碰法术到30尺，按智力次数使用。10级才能用引导施放迷踪步并与自愿者交换，普通迷踪步仍先服务于自己。",
+      "3": "14级提前取得强制换位的可能，普通用位施法也可交换愿意的同伴。狭小落点、敌方豁免及附赠竞争会降低危险换位的可靠性。",
+      "4": "当队伍只缺一名近战队员到位，换位节省整轮赶路；需长程集体运送时，处理方式仍是法师的其他传送法术。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/16",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "两个空间都要合适、施法来源影响能否强制、敌人可豁免，边界足够具体。初段拉拽与中后段换位按不同动作资源结算。"
+      }
+    },
+    "question": "能否保留17级原特性对意愿和付款的区分，并在神圣奇术角色卡上明列它改在14级取得？"
+  },
+  {
+    "identity": "Cleric/Blood Domain/TalDoreiCampaignSettingReborn",
+    "overview": "血领域牧师既能凭血样寻人，也能以自身生命换回法术位。直接强制控制和附加伤害都须尊重对象是否有血。",
+    "tiers": {
+      "1": "3级血契需要专注，观察血样或可见目标后还能花动作探知方向、距离等情报。放血专注只给即时环级伤害法术对有血目标附死灵伤害。",
+      "2": "6级血傀儡可操纵合格生物或有血尸体；血色回忆则用动作恢复不高于五环的选定法术位，每恢复一环承受1d8不能减免的伤害。",
+      "3": "以血换槽适合安全阶段补低中环工具，恶性连战中本人剩余生命也是硬成本。没有血样、无血对手或必须同时专注主控时，调查与伤害会分道。",
+      "4": "17级腐血灵光压低区域内有血敌人的恢复，并按进入或回合开始造成伤害；血傀儡的体型上限扩大到超大型。构装等无血目标仍不能照收。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/15",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/25",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否需要在回槽示例中列出恢复几环即损失几颗d8生命，便于把日间补给和下一场潜在受击放到同一张卡上？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Blood Domain/TalDoreiCampaignSettingReborn",
+    "overview": "血领域为法师增加一条凭样本追踪的途径，也让10级以生命换回低中环位。代价来自法师自己的生命池，不能用抗性替付。",
+    "tiers": {
+      "1": "3级血契可绑定看得见的生物或有血样的对象；域外的远程调查仍受条文的信息与专注限制。此时还没有给即时伤害法术的附伤。",
+      "2": "6级放血效果随奥术侍僧取得，要求目标真有血。10级才有血傀儡和血色回忆，每回收一环位耗1d8不可减免伤害，没有六环以上回槽。",
+      "3": "14级提前获得腐血灵光与超大型血傀儡。维持危险近距灵光有机会伤害多个合格对象，自己是否能承受同场反击须一起判断。",
+      "4": "终局法师可以将血样情报与传送侦察衔接；若敌人是无血生物，法术书其他手段便承担主要任务，不能把同一套增量泛化。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/15",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/25",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "血样、目标有血和固定的生命代价给出可审条件。陌生物种、灵体或特殊构装是否有可用血液需先由设定说明，直接影响多个按钮。"
+      }
+    },
+    "question": "是否应预先列举本战役哪些生物能提供合格血样？这样既保留调查价值，也避免在结算附伤时临时改写生物性质。"
+  },
+  {
+    "identity": "Cleric/Moon Domain/TalDoreiCampaignSettingReborn",
+    "overview": "月亮领域能维持两份专注，但两项都必须出自本领域名单。承受伤害后会以劣势作一次维持豁免，失败两项一起失去。",
+    "tiers": {
+      "1": "3级满月祝福可选长距离追踪用的速度与嗅觉帮助，或给同伴在他人贴住目标时的攻击优势；一个对象只领取选定的祝福。",
+      "2": "6级双月心智消耗引导，允许在维持一道领域法术时再施展另一道领域专注法术。一般牧师强控不能随意加入这对组合。",
+      "3": "两道持续效果确有机会同时解决两个岗位，但一次失败便同时失去。替施法者保命、守住视线与准备名单，比仅比较法术纸面强度更重要。",
+      "4": "17级厄兆月蚀可选让生物在60尺内豁免吃劣势，并可配光耀伤害限制移动与治疗。月蚀本身占专注，专为双月心智视作领域法术。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/32",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应在双月心智旁列一个合法组合和一个法术来源不合的反例，保留「一次失败同时失去两项」的风险？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Moon Domain/TalDoreiCampaignSettingReborn",
+    "overview": "月亮法师也能取得双专注，但额外槽位只接月亮领域名单。扩张自己的整张法术书，并不会放宽这个白名单。",
+    "tiers": {
+      "1": "3级满月祝福用引导奥秘帮助一名自愿生物，可给追踪便利，或在队友贴敌时给攻击优势。它与神圣奥能共用次数。",
+      "2": "6级取得非引导的早期领域能力，10级才有双月心智。要实际维持两项，先取得并准备两道领域法术，法师的其他持续法术不能自动计入。",
+      "3": "14级厄兆月蚀提前到手，可作双月心智中的一项。让敌人豁免劣势再接合格领域效果很强；维持两项时体质豁免劣势且一败皆失。",
+      "4": "领域以外的九环控制依旧按正常专注处理。能事先保护施法者、在月蚀范围中连续施加合格效果的队伍，才最能兑现这个映射。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/32",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "明确的领域法术名单与月蚀例外使双专注可核验。双来源同时失效且起动要经过多轮，对桌上记录与队伍防护都提出额外要求。"
+      }
+    },
+    "question": "把双专注名单限在领域内是否已经足以维持取舍？先用实际入书的两项测试，避免按全部法师控制法术评价。"
+  }
+]

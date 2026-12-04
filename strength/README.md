@@ -1,0 +1,76 @@
+# 强度评测的数值库
+
+角色在第几级能选一个法术、今天是否准备了它、用什么动作施放，以及同一队伍在目标任务上多交付了多少，分别有自己的记录。技能熟练、AC、伤害骰和席位净增有不同的单位，只有某道题定义的最终交付才进入该题的分数。设计分沿用独立的人工设计评审。
+
+## 目录
+
+- [读取结果](#读取结果)
+- [调整规则或团风](#调整规则或团风)
+- [重加权、重放和全新计算各需要什么](#重加权重放和全新计算各需要什么)
+- [构建与验证](#构建与验证)
+
+## 读取结果
+
+正式评测的综合表现采用三位小数综合分和一位小数的官方同阶 P。四阶使用已冻结的 143 个官方子职参照。用未舍入分数查百分位；超出参照时显示与边界的分差和固定公开名单中的位置。[公开全量预览](../docs/work-notes/overall-percentiles/清单/README.md) · [映射规则和单分查询](../docs/work-notes/2026-12-04-overall-percentiles.md)
+
+运行 `py -3.12 docs/work-notes/overall-percentiles/list_scores.py` 可从当前公开数值发布重新生成预览。参考分布独立版本化，补测某项或增添一个候选时仍可查同一参照。
+
+当前数值发布由 [current.json](../data/strength/current.json) 指定。559 个公开职业与子职共有 2,192 个已出版阶段。查询[正式评测与分阶榜](../Rankings/README.md)或[本职与四阶明细](../docs/work-notes/overall-percentiles/清单/README.md)，可定位具体作品的分数与官方同阶百分位。提前结束的出版范围单列。具名构筑另存逐级固定路线。
+
+```powershell
+py -3.12 -m strength rank --bands none --out results.md
+py -3.12 -m strength review --subject 'Fighter/Echo Knight/EGW' --out echo-knight.md
+py -3.12 -m strength rank --format json --out scores.json
+```
+
+默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。`--bands current` 按现行展示档线分段，`--bands none` 直接显示连续分。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
+
+`--edition migration-2026-12-01` 可独立查阅重算前的公开数值。这个版本封存了 4,888 个环境分的复现结果，适合复核调权所产生的差异。正式更新另有发布指针。
+
+`python -m strength scores` 按当前数值发布导出 CSV。本职总表按英文名排列，四张子职表各按所属 Tier 的未舍入综合分降序排列。阶段明细包括两种队伍、两套环境、关联书架、连续分和按现行档线显示的分段。只出版到十级的角色只进入 T1、T2 子职表。私有作品运行 `python -m strength private scores`，现行稿与历史稿分别保存。
+
+从全体职业的已签数值库运行 `python -m strength scores --facets` 可另存六项 DPR 及十一项受控能力的分数和现行档。伤害表保留普通档、整阶 EX 和条件见证数。功能表一并列本人、普通替补和固定诗人的完成率，区分零增量、无法交付和对照已满。
+
+公开榜按每个出版版本的来源清单过滤。`--historical` 可查本次迁移见证的原有全样本。自家作品用 `python -m strength private rank` 和 `python -m strength private scores`，数据、原文和详细稿均在忽略的私有目录中。公共发布与私有发布各有自己的来源、权限和清单。
+
+## 调整规则或团风
+
+`--scenario` 接受 UTF-8 JSON。`policy.groups` 的 `days`、`damage`、`field`、`control` 是占全评的绝对份额，默认依次为 0.50、0.10、0.22、0.18。只改一项时，其余保留原值。`policy.terms` 和 `policy.tiers` 可以改具体任务或阶段。两支实测队伍的混合份额须合计为 1。
+
+```json
+{"policy":{"groups":{"days":0.55,"damage":0.05}},"resources":[],"scenes":[]}
+```
+
+对已经测完且各自独立的整日，可以直接调整其出现频率。下例把 T4 第一天的机会调成其他每一天的两倍，再按该阶段的冒险日总权重折算。
+
+```json
+{"scenes":[{"op":"mix","id":"adventure-days","parameters":{"shares":{"T4":[2,1,1,1,1]}}}]}
+```
+
+改变同一天内的事件顺序、休息或资源，则提交完整的 `resources` 与 `scenes` 变更。每条资源操作使用精确到出版版次的资源 ID。针对新增选项可提供 `definition`，针对既有选项的房规可提供 `parameters`。一次调用中的变更共同作用于同一份菜单、费用和空间条件。计划给出能直接复用的观察、需要重放的角色和场次，以及新规则是否还缺可执行的判定。
+
+```powershell
+py -3.12 -m strength plan --scenario table.json --out affected.json
+py -3.12 -m strength apply --scenario table.json --out changed.sqlite3
+py -3.12 -m strength rank --scenario table.json --variant changed.sqlite3 --out table-ranks.md
+```
+
+## 重加权、重放和全新计算各需要什么
+
+| 变化 | 复用内容 | 实际重算 |
+| --- | --- | --- |
+| 改队伍比例、关掉一项任务、调整独立冒险日频率 | 已签逐级分项、两队成绩、固定官方参照 | 数值投影、环境选择、同阶排序与 P |
+| Ban 资源、房规改变已知机制、改休息或事件顺序 | 合法书架、已有付费卡、未受影响的动作与实测 | 重查直接持有者及潜在替代者，同一资源竞争链合并重放，再重算受影响阶段 |
+| 新来源、底盘、机制或尚未测过的场景 | 经核准的既有身份、源程序、兼容分片及冻结参照 | 先解释新机制的合法选项与代价，再补新输入和受影响对照。只有新规则文字时不能自动猜出新效果 |
+
+运行 `python -m strength.source_update 旧资源目录 新资源目录 --out changes.json` 可区分来源指纹、规则、资格、机会和书架变更。加 `--access` 可查两版实际持有者及合法竞争者。必须解释的条目会留在计划中。只有受影响的规则都有可执行说明时才导出场景。仅做最终排序时，Git 中的[分发清单](../data/strength/review-distribution.json)已包括所需分片；重新选择行动需完整本机库或重新生成对应动作。
+
+## 构建与验证
+
+1. [资源域](resources/README.md)可在空目录按原出版规则、准入清单和人工选项约定生成合法人物卡。实际选择与属性、AC、伤害等派生量分别记录。
+2. [伤害域](damage/README.md)处理实际人物行动、配置与备选。按身份、书架、等级和六项之一恢复或重新计算，保留本人、队友和部署归因。具名构筑从[原始成长约定](../data/strength/inputs/build-manuscripts/)取材。
+3. [功能域](function/README.md)记录同一人物和替补队友对各项任务、场景及跨场资源的实际结果。评定门槛与两种队伍、两套环境的观察一起保留。
+4. 在已有领域观测上运行 `python -m strength.compile_vectors --domain-data <领域目录> --out <空目录>`，可以从逐级各题重新编成综合向量，无需读取先前的综合分。加 `--compare-edition <版本>` 会逐格比对已有发布。正式增量发行保留原清单、原数据块和全部未变的路径，仅引入经过复核的替换文件。
+5. [成文与验收](reviews/README.md)从同一版的分项、总分和独立设计判断生成正式稿、职业榜和总榜。用于跨版比较的首次官方同阶分布保持冻结。
+
+完整库的内容寻址清单同时标出每块未压缩内容的 SHA-256。两台计算机可以使用不同压缩率；只要解压内容和逐文件摘要相同，便可使用相同的行动记录。历史过程日志和远程机器配置不是常规调权的输入。跨库版本、缺少联动来源或资源资格不明时，报告未完成的依赖，不补零。

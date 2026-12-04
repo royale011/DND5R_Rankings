@@ -1,0 +1,415 @@
+{
+  "XMM_v2_41_3_to_v2_41_4": {
+    "compared": 120,
+    "new_hash": "ef415653314e7affb4aa378774cabaebc215bba877f7febde5e70a025e82138e",
+    "old_hash": "ef415653314e7affb4aa378774cabaebc215bba877f7febde5e70a025e82138e",
+    "physical_cells": [],
+    "sample_count_changes": [],
+    "unchanged_numeric_cells": 120
+  },
+  "algorithm": "27e6a81d477bbc7ffae97e287fd755982ddf4a23ab48614328b30f0782813d60",
+  "all_real_raw_float_fields_equal": 120,
+  "cold": {
+    "counts": {
+      "actual_new_dice_jobs": 3012,
+      "already_signed_cells": 0,
+      "measured_fixed": 32,
+      "reused_dice_jobs": 0,
+      "signed_cells": 12
+    },
+    "edition": "0824faeca3f8c72cf078db39453a27bf9e7169a2b8b380c24e2aacae9b0df8e8",
+    "planned_cells": 12,
+    "seconds": 17.412
+  },
+  "complete": true,
+  "default_source_sha": "32762d32759a39d46bb22a2f37b5b315475bcf63927001c024fa8cb9c21b8fbb",
+  "edition_guard": {
+    "all_different": true
+  },
+  "full_acceptance_sha256": "9372e00081bd68a0047829db539096f57de8ef7849834eaaab419d59fee45193",
+  "harder_target": {
+    "counts": {
+      "actual_new_dice_jobs": 318,
+      "already_signed_cells": 0,
+      "measured_fixed": 3,
+      "reused_dice_jobs": 0,
+      "signed_cells": 1
+    },
+    "edition": "1be1136e20b2942fd33253d0401c73db4bd0d4f99b8df653bd55d9b9c7f4515e",
+    "from": [
+      37.11431274414063,
+      37.11431274414063,
+      37.11431274414063,
+      37.11431274414063,
+      0.0,
+      0.0,
+      37.625554146291336,
+      0.0,
+      37.36597750442895,
+      38.12071776876858
+    ],
+    "planned_cells": 1,
+    "seconds": 7.178,
+    "to": [
+      15.949726280799279,
+      15.949726280799279,
+      15.949726280799279,
+      15.949726280799279,
+      0.0,
+      0.0,
+      16.21966946669158,
+      0.0,
+      16.083298246307184,
+      16.487315360620084
+    ]
+  },
+  "independent_published_base_fields_equal": 40,
+  "named": {
+    "career_variants": 16,
+    "full_example": {
+      "cold": {
+        "close_aoe": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "ed4581e4c882a98512a966e40d5a58275c2888999d25c24db67f59a1d49e249f",
+          "74ca8a3660a991e2eecb98a9e64ef5b02538b551b6fd7d02559d1f93709dc7cb",
+          "d143421ec1ef178ad20c73abb4967c7c90cf64f4a8ab32159abcc06f00344312"
+        ],
+        "close_burst": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "ca799558256251255672405aadc38b7137d49c632d1f6fdfb2c32fd332af5ad5",
+          "bd3584d5cabd164178d35e68c96aa6822878410178bc507db70609810ca14967",
+          "684ebf707e6dcc642bf3565f135361cb8daaba3781bdf645b61bee5aa60d382a"
+        ],
+        "close_sustained": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "7d5fa6bbc3e4372b721b5e76bdf5744fd7e49bbfe7364e5965aefbce99800f3e",
+          "150a3cdacf2282001f4e8e14bfb1f43844dc0f00cd994f50d80c1aa28076c404",
+          "72e94b53c691b7bdb5f57dde5334665fc7055c86464a7827c46d4d4721f57c8c"
+        ],
+        "ranged_aoe": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "5d982a318894bf75bd5d445bd9d49f83042b5bd05917dda52debef1bf3d2913f",
+          "63c8665d114736dca518bd9b9967ca9c369923e54425d3a3cb86b5c7e90c9344",
+          "801ed481dce131f39733e9ea0d58ba465e89f3c502e31460871ac1694db86055"
+        ],
+        "ranged_burst": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "811bc4a222fb2fffe687330834d38ff323e536518bddee5fc68202bdedfd4ccb",
+          "eb65b73502aa8378b705673b03e705a27b0a82dca46da9da0a18757f68d34891",
+          "8df736b07004babf0fae67c6b15e2691385f5462560012f33d9857eb09636ffb"
+        ],
+        "ranged_sustained": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "309554fa3e3388f48356ba94004f46f7605830fdf9af8cc7cd1358a33d6716a8",
+          "54219008d4028298ceb49b4c5fb535382ee30df8492499df20c8fa0ea6387c48",
+          "8caac19652c17c1749e1a320bcb1ff2082a7144862e76fe64ff11c7d5d0eb545"
+        ]
+      },
+      "exact": true,
+      "identity": "build:制图师奇械师 ／ 盗贼：Dora 探险支援",
+      "level": 1,
+      "original_release": {
+        "close_aoe": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "ed4581e4c882a98512a966e40d5a58275c2888999d25c24db67f59a1d49e249f",
+          "74ca8a3660a991e2eecb98a9e64ef5b02538b551b6fd7d02559d1f93709dc7cb",
+          "d143421ec1ef178ad20c73abb4967c7c90cf64f4a8ab32159abcc06f00344312"
+        ],
+        "close_burst": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "ca799558256251255672405aadc38b7137d49c632d1f6fdfb2c32fd332af5ad5",
+          "bd3584d5cabd164178d35e68c96aa6822878410178bc507db70609810ca14967",
+          "684ebf707e6dcc642bf3565f135361cb8daaba3781bdf645b61bee5aa60d382a"
+        ],
+        "close_sustained": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "7d5fa6bbc3e4372b721b5e76bdf5744fd7e49bbfe7364e5965aefbce99800f3e",
+          "150a3cdacf2282001f4e8e14bfb1f43844dc0f00cd994f50d80c1aa28076c404",
+          "72e94b53c691b7bdb5f57dde5334665fc7055c86464a7827c46d4d4721f57c8c"
+        ],
+        "ranged_aoe": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "5d982a318894bf75bd5d445bd9d49f83042b5bd05917dda52debef1bf3d2913f",
+          "63c8665d114736dca518bd9b9967ca9c369923e54425d3a3cb86b5c7e90c9344",
+          "801ed481dce131f39733e9ea0d58ba465e89f3c502e31460871ac1694db86055"
+        ],
+        "ranged_burst": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "811bc4a222fb2fffe687330834d38ff323e536518bddee5fc68202bdedfd4ccb",
+          "eb65b73502aa8378b705673b03e705a27b0a82dca46da9da0a18757f68d34891",
+          "8df736b07004babf0fae67c6b15e2691385f5462560012f33d9857eb09636ffb"
+        ],
+        "ranged_sustained": [
+          "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+          "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+          "309554fa3e3388f48356ba94004f46f7605830fdf9af8cc7cd1358a33d6716a8",
+          "54219008d4028298ceb49b4c5fb535382ee30df8492499df20c8fa0ea6387c48",
+          "8caac19652c17c1749e1a320bcb1ff2082a7144862e76fe64ff11c7d5d0eb545"
+        ]
+      },
+      "variant": "default"
+    },
+    "levels": 320,
+    "manuscripts": 15,
+    "sha256": "790464f10809f54d69190cd11eaae84f95ef8b34ae56e2f67d61743413b6124e"
+  },
+  "original_menu_reuse": {
+    "counts": {
+      "already_signed_cells": 0,
+      "reused_exact_fixed": 32,
+      "reused_original_release_fixed": 32,
+      "signed_cells": 12
+    },
+    "edition": "0824faeca3f8c72cf078db39453a27bf9e7169a2b8b380c24e2aacae9b0df8e8",
+    "original_source_forms": {
+      "current_joint_action_graphs": 12,
+      "preserved_predecessor_recipes": 20
+    },
+    "planned_cells": 12,
+    "seconds": 8.326
+  },
+  "property_labels": [
+    "日常可归因%",
+    "本人追加可归因%",
+    "日常有效%",
+    "本人追加有效%",
+    "日常部署可归因%",
+    "本人追加部署可归因%",
+    "全资源常态%",
+    "其中部署%",
+    "稀缺配发%",
+    "丰富配发%"
+  ],
+  "public_checkout_default_catalog": {
+    "eligible_native_subclasses": 138,
+    "had_markdown_checklist": false,
+    "needed_predecessor_dice": false
+  },
+  "published_checks": {
+    "complete_legacy_and_new_suite": 307,
+    "prior_tests": 303,
+    "source_and_eligibility_tests": 4
+  },
+  "pure_weight": {
+    "counts": {
+      "already_signed_cells": 0,
+      "reused_exact_fixed": 1,
+      "reused_original_release_fixed": 1,
+      "signed_cells": 1
+    },
+    "edition": "b4cae68e67e5231c25981fead04d6c20215ccf21059736401b79f413c4cba135",
+    "planned_cells": 1,
+    "seconds": 5.838,
+    "values": [
+      37.686861478365394,
+      37.686861478365394,
+      37.686861478365394,
+      37.686861478365394,
+      0.0,
+      0.0,
+      38.20033977309953,
+      0.0,
+      37.939596288889966,
+      38.697741742768244
+    ]
+  },
+  "scope": {
+    "character_shelves_with_comparisons": 595,
+    "eligible_cells": 69960,
+    "public": 559,
+    "whole_population_did_not_roll_again": true
+  },
+  "source_action": {
+    "counts": {
+      "actual_new_dice_jobs": 284,
+      "already_signed_cells": 0,
+      "measured_fixed": 3,
+      "reused_dice_jobs": 0,
+      "signed_cells": 1
+    },
+    "edition": "ffaa404a3428b2397fb9ad105a33a73fa2f8ddb1d12e434d4d627cbd9b611afe",
+    "planned_cells": 1,
+    "role": "one registered paid action; not part of official rules",
+    "seconds": 4.178,
+    "synthetic": true,
+    "values": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      0.0,
+      0.0,
+      100.00000000000001,
+      0.0,
+      100.0,
+      100.0
+    ]
+  },
+  "source_archived": {
+    "edition": "90e023c69b551595102cbbc7b5bc1f3759af469a0dd1a8d63f28056b0411b024",
+    "file": "damage-preserved-candidates.json.gz",
+    "parent_release": "v2.41.4-strength-b79e12fca8d74aa8",
+    "rows": 32,
+    "sha256": "064b2b246b5303cf755bd5efdc0c9200e234eefd8d3df5ccc15e6257a78c93d7",
+    "unavailable": []
+  },
+  "source_generations": {
+    "registered_scope": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "resource_index": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+    "resource_manifest": "bd66a9634e528dc80d123a59d83002a5971bcb7d077968823d47f6c59049a349",
+    "trees": {
+      "5etools-cn": {
+        "commit": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+        "working_changes": {}
+      },
+      "5etools-homebrew": {
+        "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+        "working_changes": {
+          "adventure/Ghostfire Gaming; Dungeons of Drakkenheim In Search of the Smuggler’s Secrets.json": "f21c9b63f31197b0de66015dae1fb7f8f3fc1f0dc4f9e4212fe849fa1c346499",
+          "collection/Darrington Press; Tal’Dorei Campaign Setting Reborn.json": "058f58ea3d0f6728757033c003c9c7ce83dab74615795d4dd676af9598f9fd57",
+          "creature/Frog God Games; Rappan Athuk 2018.json": "28aa084b4377a960b89c7bfad79d0141822289665acd54aadef45db26a2edd16",
+          "creature/LaserLlama; Compendium of Beasts - Dinosaurs.json": "f0a6fc5d61b7ca8dc5ca737fb070e2c4f1fe0a55af7c610c8495e69a41d78f2e"
+        }
+      },
+      "5etools-src": {
+        "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+        "working_changes": {}
+      },
+      "5etools-unearthed-arcana": {
+        "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+        "working_changes": {}
+      },
+      "DND2014_legacy": {
+        "commit": "3a119510202d495a37606880ec47526e3a367d01",
+        "working_changes": {}
+      },
+      "DND5e_chm": {
+        "commit": "aa85d1685dd0c226007c5e84e96cb1364a21b29b",
+        "working_changes": {
+          "第三方/探秘艾伯伦/第六章/马林提.htm": "63d35cb92f3e10d266af1b631c6305d46be1bf8280809566e536060c19fc36fd",
+          "第三方/瓦尔达的秘密尖塔/专长.htm": "0ab881daecaa06f555edbbcdb2d3afd395c4fadf3f2062db3ff6addaa6f13c1f",
+          "第三方/瓦尔达的秘密尖塔/子职/圣武士-狂欢之誓.htm": "931c61735fda5168169e6a451805c336cd191c405a8f856d1ed66a0e56cc927d",
+          "第三方/瓦尔达的秘密尖塔/子职/战士-地城探索家.htm": "aede1207a8771c5598ef69f78cbe879926fd0126139df66ce85e5223437ceada",
+          "第三方/瓦尔达的秘密尖塔/子职/武僧-街霸武者.htm": "a3b390c4554a5e540844b90aa18bb841fe195891f6b962b2d7609d08f7add535",
+          "第三方/瓦尔达的秘密尖塔/子职/游荡者-蛛网追猎者.htm": "ed87138ebd6f915b97ae4853b74b5248c4d820b165735d745149318c2a825322",
+          "第三方/瓦尔达的秘密尖塔/子职/野蛮人-肌肉法师道途.htm": "e3270249e5e3d665e384704db571cd47f91f5155336240a0db3e86c54f272800",
+          "第三方/瓦尔达的秘密尖塔/子职/魔契师-未来于你.htm": "4b09cea22a66988fb69702e97c23b16e670c548cd8f88dfdeb81ab73939c2b1c",
+          "第三方/瓦尔达的秘密尖塔/法术.htm": "c8af9b49138c82158c380e6871ab736d59a2497e03030ad407894d325ac724ec",
+          "第三方/瓦尔达的秘密尖塔/玩家包.htm": "a7e84880c35cfec70b0c63face598a46cfea435a96518898e371661201238cb1",
+          "第三方/瓦尔达的秘密尖塔/种族/匠偶.htm": "b1377c1e46707f647f4336d116893f2d6f30ff0c9dfaaa802ab64aba5843383a",
+          "第三方/瓦尔达的秘密尖塔/种族/曼德拉.htm": "a09507731e2de7f2b67a36dbf18e6599230ad9ae81c004b01783dafb077a586c",
+          "第三方/瓦尔达的秘密尖塔/魔法物品.htm": "e4fb0084d30fb84a7606aae9cd36702971238c1527238d461097ab714c35b2a9",
+          "艾伯伦：从终末战争中崛起/第二章/科瓦雷诸国.htm": "1a4f0e7f3dfa62d0cb150a704ffdf61802831a336000a9c2b0fb660d4bd34a56",
+          "荒洲探险家指南/荒洲宝藏/宝藏.html": "aa3ef072bbbe7b9c3c8795ca9666639c91e881434f69f1db1f2309c023400693"
+        }
+      }
+    }
+  },
+  "source_only_release_checkout": {
+    "class_shelf_menu_validation": {
+      "all_six_input_menus_constructed": true,
+      "funded_shelves": 595,
+      "ordered_first_profile_and_candidate_counts_sha256": "32d47b8f1967f65a4c571aeb4586c2a0d72011931597768a5699132559010f45",
+      "rolls_requested": 0,
+      "seconds": 38.04813539999304,
+      "subject_shelf_levels": 644
+    },
+    "default_official_concrete_subclass_count": 138,
+    "program_count": 323,
+    "small_inputs": 37,
+    "without_previous_tmp_or_scores": true
+  },
+  "sources": {
+    "registered_scope": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "resource_index": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+    "resource_manifest": "bd66a9634e528dc80d123a59d83002a5971bcb7d077968823d47f6c59049a349",
+    "trees": {
+      "5etools-cn": {
+        "commit": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+        "working_changes": {}
+      },
+      "5etools-homebrew": {
+        "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+        "working_changes": {
+          "adventure/Ghostfire Gaming; Dungeons of Drakkenheim In Search of the Smuggler’s Secrets.json": "f21c9b63f31197b0de66015dae1fb7f8f3fc1f0dc4f9e4212fe849fa1c346499",
+          "collection/Darrington Press; Tal’Dorei Campaign Setting Reborn.json": "058f58ea3d0f6728757033c003c9c7ce83dab74615795d4dd676af9598f9fd57",
+          "creature/Frog God Games; Rappan Athuk 2018.json": "28aa084b4377a960b89c7bfad79d0141822289665acd54aadef45db26a2edd16",
+          "creature/LaserLlama; Compendium of Beasts - Dinosaurs.json": "f0a6fc5d61b7ca8dc5ca737fb070e2c4f1fe0a55af7c610c8495e69a41d78f2e"
+        }
+      },
+      "5etools-src": {
+        "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+        "working_changes": {}
+      },
+      "5etools-unearthed-arcana": {
+        "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+        "working_changes": {}
+      },
+      "DND2014_legacy": {
+        "commit": "3a119510202d495a37606880ec47526e3a367d01",
+        "working_changes": {}
+      },
+      "DND5e_chm": {
+        "commit": "aa85d1685dd0c226007c5e84e96cb1364a21b29b",
+        "working_changes": {
+          "第三方/探秘艾伯伦/第六章/马林提.htm": "63d35cb92f3e10d266af1b631c6305d46be1bf8280809566e536060c19fc36fd",
+          "第三方/瓦尔达的秘密尖塔/专长.htm": "0ab881daecaa06f555edbbcdb2d3afd395c4fadf3f2062db3ff6addaa6f13c1f",
+          "第三方/瓦尔达的秘密尖塔/子职/圣武士-狂欢之誓.htm": "931c61735fda5168169e6a451805c336cd191c405a8f856d1ed66a0e56cc927d",
+          "第三方/瓦尔达的秘密尖塔/子职/战士-地城探索家.htm": "aede1207a8771c5598ef69f78cbe879926fd0126139df66ce85e5223437ceada",
+          "第三方/瓦尔达的秘密尖塔/子职/武僧-街霸武者.htm": "a3b390c4554a5e540844b90aa18bb841fe195891f6b962b2d7609d08f7add535",
+          "第三方/瓦尔达的秘密尖塔/子职/游荡者-蛛网追猎者.htm": "ed87138ebd6f915b97ae4853b74b5248c4d820b165735d745149318c2a825322",
+          "第三方/瓦尔达的秘密尖塔/子职/野蛮人-肌肉法师道途.htm": "e3270249e5e3d665e384704db571cd47f91f5155336240a0db3e86c54f272800",
+          "第三方/瓦尔达的秘密尖塔/子职/魔契师-未来于你.htm": "4b09cea22a66988fb69702e97c23b16e670c548cd8f88dfdeb81ab73939c2b1c",
+          "第三方/瓦尔达的秘密尖塔/法术.htm": "c8af9b49138c82158c380e6871ab736d59a2497e03030ad407894d325ac724ec",
+          "第三方/瓦尔达的秘密尖塔/玩家包.htm": "a7e84880c35cfec70b0c63face598a46cfea435a96518898e371661201238cb1",
+          "第三方/瓦尔达的秘密尖塔/种族/匠偶.htm": "b1377c1e46707f647f4336d116893f2d6f30ff0c9dfaaa802ab64aba5843383a",
+          "第三方/瓦尔达的秘密尖塔/种族/曼德拉.htm": "a09507731e2de7f2b67a36dbf18e6599230ad9ae81c004b01783dafb077a586c",
+          "第三方/瓦尔达的秘密尖塔/魔法物品.htm": "e4fb0084d30fb84a7606aae9cd36702971238c1527238d461097ab714c35b2a9",
+          "艾伯伦：从终末战争中崛起/第二章/科瓦雷诸国.htm": "1a4f0e7f3dfa62d0cb150a704ffdf61802831a336000a9c2b0fb660d4bd34a56",
+          "荒洲探险家指南/荒洲宝藏/宝藏.html": "aa3ef072bbbe7b9c3c8795ca9666639c91e881434f69f1db1f2309c023400693"
+        }
+      }
+    }
+  },
+  "sparse_reader": {
+    "cells": 1,
+    "edition": "1be1136e20b2942fd33253d0401c73db4bd0d4f99b8df653bd55d9b9c7f4515e",
+    "fixed": 3,
+    "numerical_receipts": "9ea9353a7193061d73accd27095822910858ad1a3725953618561da2da822d6f",
+    "ratio": 16.21966946669158,
+    "traced_candidates": 22
+  },
+  "wall_seconds": 59.359,
+  "warlord_level_17": {
+    "banners": [
+      "command",
+      "dauntless",
+      "everlasting",
+      "life"
+    ],
+    "cells": 1,
+    "equipment_states": 26,
+    "fixed": 4
+  },
+  "warlord_level_5": {
+    "banners": [
+      "command",
+      "dauntless"
+    ],
+    "cells": 2,
+    "equipment_states": 24,
+    "fixed": 8
+  },
+  "with_current_numeric_closure": "98c030c00e744ba2e441d36d7473a31d25b89ee96a8456742d263f7049436f50"
+}

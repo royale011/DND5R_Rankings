@@ -1,0 +1,490 @@
+[
+  {
+    "identity": "Cleric/Light Domain/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Radiance%20of%20the%20Dawn/Cleric%7CXPHB%7CLight%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Warding%20Flare/Cleric%7CXPHB%7CLight%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Improved%20Warding%20Flare/Cleric%7CXPHB%7CLight%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Corona%20of%20Light/Cleric%7CXPHB%7CLight%7CXPHB%7C17",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "守御闪光先保护一个被攻击者，后续增加恢复与临时生命；晨曦引导和光冕负责迫使敌人离开暗处。攻防作用不同，仍围绕同一阵地。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Mind Domain/ExploringEberron24",
+    "refs": [
+      "r1/subclassFeature/ExploringEberron24/Psychic%20Feedback/Cleric%7CXPHB%7CMind%7CExploringEberron24%7C3",
+      "r1/subclassFeature/ExploringEberron24/Psychic%20Force/Cleric%7CXPHB%7CMind%7CExploringEberron24%7C3",
+      "r1/subclassFeature/ExploringEberron24/Gestalt%20Anchor/Cleric%7CXPHB%7CMind%7CExploringEberron24%7C6",
+      "r1/subclassFeature/ExploringEberron24/Bend%20Reality/Cleric%7CXPHB%7CMind%7CExploringEberron24%7C17",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "心灵反馈处理看得见的成功豁免，心智锚则保护团队，高阶弯折现实另有救援职责。单一豁免类型限制攻势，同时做两种反应也有代价。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Moon Domain/TalDoreiCampaignSettingReborn",
+    "refs": [
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Channel%20Divinity%3A%20Blessing%20of%20the%20Full%20Moon/Cleric%7CPHB%7CMoon%7CTalDoreiCampaignSettingReborn%7C2",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Clarity%20of%20Catha/Cleric%7CPHB%7CMoon%7CTalDoreiCampaignSettingReborn%7C1",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Channel%20Divinity%3A%20Mind%20of%20Two%20Moons/Cleric%7CPHB%7CMoon%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Eclipse%20of%20Ill%20Omen/Cleric%7CPHB%7CMoon%7CTalDoreiCampaignSettingReborn%7C17",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "满月祝福与双月同心各有支付，后者允许两项限定专注却让一次失败同时失去两项。月蚀的敌方压制另起高阶窗口，不常和前段一起运行。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Nature Domain/PHB",
+    "refs": [
+      "r1/subclassFeature/PHB/Acolyte%20of%20Nature/Cleric%7CPHB%7CNature%7CPHB%7C1",
+      "r1/subclassFeature/PHB/Channel%20Divinity%3A%20Charm%20Animals%20and%20Plants/Cleric%7CPHB%7CNature%7CPHB%7C2",
+      "r1/subclassFeature/PHB/Dampen%20Elements/Cleric%7CPHB%7CNature%7CPHB%7C6",
+      "r1/subclassFeature/PHB/Master%20of%20Nature/Cleric%7CPHB%7CNature%7CPHB%7C17",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "魅惑动植物后在终阶取得更深控制，前提和成长都明确；缺少这些目标时只有元素减伤仍常用，旧护甲收益又与新底盘部分重合。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Night Domain/HumblewoodCampaignSetting",
+    "refs": [
+      "r1/subclassFeature/HumblewoodCampaignSetting/Channel%20Divinity%3A%20Invocation%20of%20Night/Cleric%7CPHB%7CNight%7CHumblewoodCampaignSetting%7C2",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Eye%20of%20Twilight/Cleric%7CPHB%7CNight%7CHumblewoodCampaignSetting%7C1",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Ward%20of%20Shadows/Cleric%7CPHB%7CNight%7CHumblewoodCampaignSetting%7C1",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Improved%20Ward/Cleric%7CPHB%7CNight%7CHumblewoodCampaignSetting%7C6",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Creature%20of%20the%20Night/Cleric%7CPHB%7CNight%7CHumblewoodCampaignSetting%7C17",
+      "line:83",
+      "line:81"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "借黑夜限制敌方视野，再以影护和高阶夜行深化阵地，机制能互相联动。光源、特殊感官和盟友的视线会同时决定几项收益。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Order Domain/TCE",
+    "refs": [
+      "r1/subclassFeature/TCE/Channel%20Divinity%3A%20Order%27s%20Demand/Cleric%7CPHB%7COrder%7CTCE%7C2",
+      "r1/subclassFeature/TCE/Voice%20of%20Authority/Cleric%7CPHB%7COrder%7CTCE%7C1",
+      "r1/subclassFeature/TCE/Embodiment%20of%20the%20Law/Cleric%7CPHB%7COrder%7CTCE%7C6",
+      "r1/subclassFeature/TCE/Order%27s%20Wrath/Cleric%7CPHB%7COrder%7CTCE%7C17",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "施法帮助队友即赋予一次用反应攻击的机会，中期压缩部分施法，高阶再用武器打击铺队友伤害。末段只承接特定受祝击分支。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Pestilence Domain/XUA2026VillainousOptions",
+    "refs": [
+      "r1/subclassFeature/XUA2026VillainousOptions/Blight%20Weaver/Cleric%7CXPHB%7CPestilence%7CXUA2026VillainousOptions%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptions/Plague%20Blessing/Cleric%7CXPHB%7CPestilence%7CXUA2026VillainousOptions%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptions/Virulent%20Burst/Cleric%7CXPHB%7CPestilence%7CXUA2026VillainousOptions%7C6",
+      "r1/subclassFeature/XUA2026VillainousOptions/Vermin%20Form/Cleric%7CXPHB%7CPestilence%7CXUA2026VillainousOptions%7C17",
+      "line:74",
+      "line:72"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "传播和敌人在邻近范围停留构成重复施压，死亡又能触发爆发，终阶虫形另保生存。没有可击杀单位或无法定住目标时，中段连锁会断。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Protection Domain (UA)/UAClericDivineDomains",
+    "refs": [
+      "r1/subclassFeature/UAClericDivineDomains/Channel%20Divinity%3A%20Radiant%20Defense/Cleric%7CPHB%7CProtection%20%28UA%29%7CUAClericDivineDomains%7C2",
+      "r1/subclassFeature/UAClericDivineDomains/Shield%20of%20the%20Faithful/Cleric%7CPHB%7CProtection%20%28UA%29%7CUAClericDivineDomains%7C1",
+      "r1/subclassFeature/UAClericDivineDomains/Blessed%20Healer/Cleric%7CPHB%7CProtection%20%28UA%29%7CUAClericDivineDomains%7C6",
+      "r1/subclassFeature/UAClericDivineDomains/Indomitable%20Defense/Cleric%7CPHB%7CProtection%20%28UA%29%7CUAClericDivineDomains%7C17",
+      "line:52",
+      "line:50"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "邻接护卫和辉耀反伤都在队友受袭时工作，但一项真正预防、一项等对手先出手，两者并不总能互补；旧重甲在新底盘重复。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Purification Domain/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Cleanse%20with%20Fire/Cleric%7CXPHB%7CPurification%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Unclean%20Brand/Cleric%7CXPHB%7CPurification%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Ward%20Against%20Corruption/Cleric%7CXPHB%7CPurification%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Sear%20Imperfections/Cleric%7CXPHB%7CPurification%7CGrimHollowPG24%7C17",
+      "line:72",
+      "line:70"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "污秽烙印先指定敌人，再由净化火与近战兑现，腐化防护另给守位。烙印所需的命中、火伤和实际抗免交互使整条进攻较难换目标。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Shadow Domain/BookOfEbonTides",
+    "refs": [
+      "r1/subclassFeature/BookOfEbonTides/Channel%20Divinity%3A%20Shadow%20Grasp/Cleric%7CPHB%7CShadow%7CBookOfEbonTides%7C2",
+      "r1/subclassFeature/BookOfEbonTides/Cover%20of%20Night/Cleric%7CPHB%7CShadow%7CBookOfEbonTides%7C1",
+      "r1/subclassFeature/BookOfEbonTides/Lengthen%20Shadow/Cleric%7CPHB%7CShadow%7CBookOfEbonTides%7C1",
+      "r1/subclassFeature/BookOfEbonTides/Fade%20to%20Black/Cleric%7CPHB%7CShadow%7CBookOfEbonTides%7C6",
+      "r1/subclassFeature/BookOfEbonTides/Army%20of%20Shadow/Cleric%7CPHB%7CShadow%7CBookOfEbonTides%7C17",
+      "line:72",
+      "line:70"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "夜幕藏匿与延长触及补充施法位置，影握控制和化暗撤离各有期限。终阶扩至群体之时仍要保住队友视线和原本暗影环境。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Solidarity Domain (PSA)/PSA",
+    "refs": [
+      "r1/subclassFeature/PSA/Channel%20Divinity%3A%20Preserve%20Life/Cleric%7CPHB%7CSolidarity%20%28PSA%29%7CPSA%7C2",
+      "r1/subclassFeature/PSA/Solidarity%27s%20Action/Cleric%7CPHB%7CSolidarity%20%28PSA%29%7CPSA%7C1",
+      "r1/subclassFeature/PSA/Oketra%27s%20Blessing/Cleric%7CPHB%7CSolidarity%20%28PSA%29%7CPSA%7C6",
+      "r1/subclassFeature/PSA/Supreme%20Healing/Cleric%7CPHB%7CSolidarity%20%28PSA%29%7CPSA%7C17",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "引导把生命给队友，欧柯塔祝福再保关键命中，终阶稳定治疗。早期守望相助在普通回合中回报有限，未能同等支撑后续队伍操作。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Strength Domain (PSA)/PSA",
+    "refs": [
+      "r1/subclassFeature/PSA/Acolyte%20of%20Strength/Cleric%7CPHB%7CStrength%20%28PSA%29%7CPSA%7C1",
+      "r1/subclassFeature/PSA/Channel%20Divinity%3A%20Feat%20of%20Strength/Cleric%7CPHB%7CStrength%20%28PSA%29%7CPSA%7C2",
+      "r1/subclassFeature/PSA/Rhonas%27s%20Blessing/Cleric%7CPHB%7CStrength%20%28PSA%29%7CPSA%7C6",
+      "r1/subclassFeature/PSA/Avatar%20of%20Battle/Cleric%7CPHB%7CStrength%20%28PSA%29%7CPSA%7C17",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "力量壮举从本人伸到同伴的力量掷骰，前后承接明确；终阶却转为防御特定物理伤害，面对不同敌人常无助于先前的力量支援。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Tempest Domain/PHB",
+    "refs": [
+      "r1/subclassFeature/PHB/Channel%20Divinity%3A%20Destructive%20Wrath/Cleric%7CPHB%7CTempest%7CPHB%7C2",
+      "r1/subclassFeature/PHB/Wrath%20of%20the%20Storm/Cleric%7CPHB%7CTempest%7CPHB%7C1",
+      "r1/subclassFeature/PHB/Thunderbolt%20Strike/Cleric%7CPHB%7CTempest%7CPHB%7C6",
+      "r1/subclassFeature/PHB/Stormborn/Cleric%7CPHB%7CTempest%7CPHB%7C17",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "毁灭之怒放大合格雷电，雷霆击退改变站位，风暴降生再给自己高空位置。武器护甲支线在新牧师上较重复，核心施法仍整全。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Trickery Domain/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Blessing%20of%20the%20Trickster/Cleric%7CXPHB%7CTrickery%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Trickery%20Domain/Cleric%7CXPHB%7CTrickery%7CXPHB%7C3",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "新版幻身改善了部署，随后换位和从幻身处施法都让同一件布置持续有用。潜行祝福服务战前，不必让整个子职都等敌人受骗才启动。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/War Domain/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Guided%20Strike/Cleric%7CXPHB%7CWar%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/War%20Priest/Cleric%7CXPHB%7CWar%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/War%20God%27s%20Blessing/Cleric%7CXPHB%7CWar%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Avatar%20of%20Battle/Cleric%7CXPHB%7CWar%7CXPHB%7C17",
+      "line:76",
+      "line:74"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "战争祭司的附赠攻击保住主施法动作，导引打击与战神祝福分别扶持命中与持续防护，高阶抗伤让前排站得住。后段主动选择稍少。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Zeal Domain (PSA)/PSA",
+    "refs": [
+      "r1/subclassFeature/PSA/Channel%20Divinity%3A%20Consuming%20Fervor/Cleric%7CPHB%7CZeal%20%28PSA%29%7CPSA%7C2",
+      "r1/subclassFeature/PSA/Priest%20of%20Zeal/Cleric%7CPHB%7CZeal%20%28PSA%29%7CPSA%7C1",
+      "r1/subclassFeature/PSA/Resounding%20Strike/Cleric%7CPHB%7CZeal%20%28PSA%29%7CPSA%7C6",
+      "r1/subclassFeature/PSA/Blaze%20of%20Glory/Cleric%7CPHB%7CZeal%20%28PSA%29%7CPSA%7C17",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "先以引导最大化合格火雷伤害，再用雷击推动敌人，进攻线完整。终阶须自己岌岌可危才兑现，与常规维持前排的职责颇不相同。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/ Circle of the Primeval (UA)/UA2022GiantOptions",
+    "refs": [
+      "r1/subclassFeature/UA2022GiantOptions/Primeval%20Companion/Druid%7CPHB%7CPrimeval%20%28UA%29%7CUA2022GiantOptions%7C2",
+      "r1/subclassFeature/UA2022GiantOptions/Prehistoric%20Conduit/Druid%7CPHB%7CPrimeval%20%28UA%29%7CUA2022GiantOptions%7C6",
+      "r1/subclassFeature/UA2022GiantOptions/Titanic%20Bond/Druid%7CPHB%7CPrimeval%20%28UA%29%7CUA2022GiantOptions%7C10",
+      "r1/subclassFeature/UA2022GiantOptions/Scourge%20of%20the%20Ancients/Druid%7CPHB%7CPrimeval%20%28UA%29%7CUA2022GiantOptions%7C14",
+      "line:86",
+      "line:84"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "原初伙伴随主人长大并成为施法导体，后续扩大体型、承伤和封锁范围。给伙伴命令与付费强化争用自身资源，巨型数据并不能绕过场地。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Blood/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Rite%20of%20the%20Blood%20Moon/Druid%7CXPHB%7CBlood%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Blood%20Boon/Druid%7CXPHB%7CBlood%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Blood%20Lust/Druid%7CXPHB%7CBlood%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Exsanguinate/Druid%7CXPHB%7CBlood%7CGrimHollowPG24%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "血月先建立以生命骰施法的代价，血佑与嗜血再提供回报。补给仰赖归属正确的击杀，面对单体时循环与清理杂兵差异明显。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Dragons/GriffonsSaddlebag2",
+    "refs": [
+      "r1/subclassFeature/GriffonsSaddlebag2/Dragon%20Shape/Druid%7CPHB%7CDragons%7CGriffonsSaddlebag2%7C2",
+      "r1/subclassFeature/GriffonsSaddlebag2/Improved%20Dragon%20Shape/Druid%7CPHB%7CDragons%7CGriffonsSaddlebag2%7C6",
+      "r1/subclassFeature/GriffonsSaddlebag2/Draconic%20Magic/Druid%7CPHB%7CDragons%7CGriffonsSaddlebag2%7C10",
+      "r1/subclassFeature/GriffonsSaddlebag2/Heart%20of%20a%20Dragon/Druid%7CPHB%7CDragons%7CGriffonsSaddlebag2%7C14",
+      "line:78",
+      "line:76"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "龙形先确立防护和近战，再开放强化与形态内施法，主线可运行。标志性吐息和厚临时生命、多击之间的回报差距，使形态常收敛到贴身武斗。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Dreams/XGE",
+    "refs": [
+      "r1/subclassFeature/XGE/Balm%20of%20the%20Summer%20Court/Druid%7CPHB%7CDreams%7CXGE%7C2",
+      "r1/subclassFeature/XGE/Hearth%20of%20Moonlight%20and%20Shadow/Druid%7CPHB%7CDreams%7CXGE%7C6",
+      "r1/subclassFeature/XGE/Hidden%20Paths/Druid%7CPHB%7CDreams%7CXGE%7C10",
+      "r1/subclassFeature/XGE/Walker%20in%20Dreams/Druid%7CPHB%7CDreams%7CXGE%7C14",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "夏庭治疗供短时救援，月下庇所负责休整，隐匿通途与行梦者处理实际旅行。它们各自有明确工作，未形成一条需要每战同时兑现的连锁。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Entropy/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Catastrophic%20Power/Druid%7CXPHB%7CEntropy%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Ruin%20Incarnate/Druid%7CXPHB%7CEntropy%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Many%20Roads%20to%20Ruin/Druid%7CXPHB%7CEntropy%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Shake%20the%20Earth/Druid%7CXPHB%7CEntropy%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Entropy%27s%20Apex/Druid%7CXPHB%7CEntropy%7CGrimHollowPG24%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "毁灭化身将普通德鲁伊转换为武器前锋，之后强化打击与地面灾变，终阶多击收束。低级多攻与后续斩击表述叠加，使形态如何与普通施法轮替略显生硬。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Mutation/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Circle%20Forms/Druid%7CXPHB%7CMutation%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Mutate%20Shape/Druid%7CXPHB%7CMutation%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Endless%20Evolution/Druid%7CXPHB%7CMutation%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Apex%20Predator/Druid%7CXPHB%7CMutation%7CGrimHollowPG24%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "先定义兽形可购的突变，再扩展可长期保持和组合的选项，核心筹划完整。重复购买、进化点与返还法术位同时可动，导致换形后须重新核对账目。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Preservation/XUA2025ApocalypticSubclasses",
+    "refs": [
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Preserved%20Land/Druid%7CXPHB%7CPreservation%7CXUA2025ApocalypticSubclasses%7C3",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Improved%20Preservation/Druid%7CXPHB%7CPreservation%7CXUA2025ApocalypticSubclasses%7C6",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Facilitated%20Restoration/Druid%7CXPHB%7CPreservation%7CXUA2025ApocalypticSubclasses%7C10",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Sacrosanct%20Land/Druid%7CXPHB%7CPreservation%7CXUA2025ApocalypticSubclasses%7C14",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "保护土地以可移动区域承载，随后增加豁免支持、反应保护与终阶强化。区域内效果多，但离开范围就失去相应权利，没有分散成多套独立资源。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Shadows/BookOfEbonTides",
+    "refs": [
+      "r1/subclassFeature/BookOfEbonTides/Umbral%20Form/Druid%7CPHB%7CShadows%7CBookOfEbonTides%7C2",
+      "r1/subclassFeature/BookOfEbonTides/Dark%20Servant/Druid%7CPHB%7CShadows%7CBookOfEbonTides%7C6",
+      "r1/subclassFeature/BookOfEbonTides/Shadow%20Mass/Druid%7CPHB%7CShadows%7CBookOfEbonTides%7C10",
+      "r1/subclassFeature/BookOfEbonTides/Darkness%20Falls/Druid%7CPHB%7CShadows%7CBookOfEbonTides%7C14",
+      "line:76",
+      "line:74"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "影形负责渗透，暗仆和影团负责施压，末阶能移动黑暗而把早先的遮蔽带进交战。目标特殊感官和队友视线限制场景，不破坏有效环境内的连接。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Spores/TCE",
+    "refs": [
+      "r1/subclassFeature/TCE/Halo%20of%20Spores/Druid%7CPHB%7CSpores%7CTCE%7C2",
+      "r1/subclassFeature/TCE/Symbiotic%20Entity/Druid%7CPHB%7CSpores%7CTCE%7C2",
+      "r1/subclassFeature/TCE/Fungal%20Infestation/Druid%7CPHB%7CSpores%7CTCE%7C6",
+      "r1/subclassFeature/TCE/Spreading%20Spores/Druid%7CPHB%7CSpores%7CTCE%7C10",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "TCE版共生体把防护、近战附伤和孢环绑在同一启动上；寄尸与孢环又争反应。德鲁伊放弃整项施法动作启动，未获多击弥补近战段。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Twilight (UA)/UADruid",
+    "refs": [
+      "r1/subclassFeature/UADruid/Harvest%27s%20Scythe/Druid%7CPHB%7CTwilight%20%28UA%29%7CUADruid%7C2",
+      "r1/subclassFeature/UADruid/Speech%20Beyond%20the%20Grave/Druid%7CPHB%7CTwilight%20%28UA%29%7CUADruid%7C6",
+      "r1/subclassFeature/UADruid/Watcher%20at%20the%20Threshold/Druid%7CPHB%7CTwilight%20%28UA%29%7CUADruid%7C10",
+      "r1/subclassFeature/UADruid/Paths%20of%20the%20Dead/Druid%7CPHB%7CTwilight%20%28UA%29%7CUADruid%7C14",
+      "line:57",
+      "line:55"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "收割之镰用同一生命能量包处理伤害与符合条件的击杀治疗，后段问亡、守阈和以太旅行则另有职责。任务需要不同时，后两层不直接深化原有镰池。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of Wicker/CrookedMoon24",
+    "refs": [
+      "r1/subclassFeature/CrookedMoon24/Bewitched%20Effigy/Druid%7CXPHB%7CWicker%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Wicker%20Token/Druid%7CXPHB%7CWicker%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Wicker%20Rising/Druid%7CXPHB%7CWicker%7CCrookedMoon24%7C6",
+      "r1/subclassFeature/CrookedMoon24/Soulbound%20Poppet/Druid%7CXPHB%7CWicker%7CCrookedMoon24%7C10",
+      "r1/subclassFeature/CrookedMoon24/Wicker%20Zenith/Druid%7CXPHB%7CWicker%7CCrookedMoon24%7C14",
+      "line:78",
+      "line:76"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "塑像确定位置与巫术模式，符咒延伸接触法术，魂缚娃娃与末阶再扩展同一部署。物件能被破坏、转移需实际行动，使多用途保持可互动。"
+      ]
+    ]
+  }
+]

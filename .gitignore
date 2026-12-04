@@ -20,8 +20,28 @@ __pycache__/
 # One-off rewrite/calibration/generation helpers should stay local.
 /tools/*.py
 !/tools/audit_design_scores.py
+!/tools/ranking_scale.py
 !/tools/rebuild_class_leaderboards_from_reviews.py
 !/tools/rebuild_official_review_checklist.py
+!/tools/published_players.py
 !/tools/update_readme_toc.py
 !/tools/update_root_summary.py
 !/tools/README.md
+
+# Reproducible local dice caches and per-subclass calculation checkpoints.
+/tmp/dpr-elements-*/
+/tmp/elemental-independent-*/
+/tmp/elemental-ceiling-current/
+/tmp/official-subclass-trial-parts/
+/tmp/overall-score-trial/
+/tmp/tier-adventure-days/
+/tmp/published-coverage/
+/tmp/strength-vectors/
+/tmp/resource-refresh-*/
+/data/strength/local/
+
+# Local working copies, queue state and duplicate replay material are never publication inputs.
+/tmp/
+/named-source/
+/review-preview/
+/docs/work-notes/published-coverage/legacy-dpr-pause-*.json

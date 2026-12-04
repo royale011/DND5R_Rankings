@@ -1,0 +1,344 @@
+[
+  {
+    "identity": "Wizard/Abjurer/XPHB",
+    "overview": "防护师的奥术结界有自己的生命池。在伤害先被结界吃完时，法师没有受到那次伤害，维持专注与仅靠提高AC有不同结果。",
+    "tiers": {
+      "1": "3级用合格防护法术建立结界，之后按实际充能补池。先前扫光的结界不能在后续每场按满额减伤。",
+      "2": "6级用反应投射结界保护队友；10级破法者改善法术反制与解除。若反应已经用来代承伤，当轮就不能再以反应反制施法。",
+      "3": "14级本人对法术豁免有优势并抗法术造成的伤害。先由结界处理、再判断真正落到本人身上的伤害，才能正确估算专注与生存。",
+      "4": "高阶主要增量是保住本来值钱的高环施法回合并替关键队友挡伤；它不把敌人的普通武器或所有怪物魔法能力一概当作法术。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/126",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/131",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "若结界刚好吸收了整次法术伤害，是否需要一次明确示例来判断本人到底要不要作专注豁免？"
+  },
+  {
+    "identity": "Wizard/Artificer (UA)/UAEberron",
+    "overview": "埃伯伦旧UA奇械师是法师传统，用法术位和奥术回想制造短期物品。它不是另一份完整奇械师职业，也不能从后来的仿制魔法物品名单直接取物。",
+    "tiers": {
+      "1": "3级花十分钟与法术位制造药剂，相应环位在药剂饮用或失效前受锁；另可把短休奥术回想本来能恢复的额度花在已知法术卷轴。",
+      "2": "6级十分钟将环位注入一件普通武器、护甲、盾或箭矢，新件会替换旧件。10级才增加可同时持有的注入物与药剂卷轴。",
+      "3": "14级大师可花一周制造规定表中的一件物品，此后须休整一个月才能再造。作为长期后勤有价值，当日突发需求无法即做即交。",
+      "4": "队伍补给不足时，愿意锁住法术位让同伴持物能换来实际装备。富裕、没有制造工时或要保留法师环位的环境，增量会缩小。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Eberron.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Eberron.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Eberron.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "若长休发生时药仍未喝，在物品和被锁环位旁是否应保留同一个标记？"
+  },
+  {
+    "identity": "Wizard/Bibliomancy/CthulhuTorchlight",
+    "overview": "司书可以预先编辑一道法术、点名一名合作者，后期还能把两道法术编织成一发。关键是前一晚写下的具体页，而不是临场任意改写。",
+    "tiers": {
+      "1": "3级编辑特定法术可改变它的豁免入口与DC等效果，须对照所选编辑及一次实际准备。预知敌人弱项时更容易获利。",
+      "2": "6级词语控制扩展语言用途，10级定制法术须选一本中带言语、需要专注的合格法术，准备时点名愿意的其他生物；该人是唯一目标才可免专注。",
+      "3": "14级词语大师可选两道一至五环、均有言语且都是一动作的法术，合计不超过六环，合并为一次施放。准备格、法术组合和总环级都有限制。",
+      "4": "若能预知合作者和需要的效果，无专注定制与一次释放两种效果会明显改变队伍行动；临时换人或多目标施放会失去对应条件。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/72",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/77",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "点名对象与合计环级给强力改造设了边界。多个法术绑定后，目标、持续时间和原始法术各自的后继要求仍要逐条结算。"
+      }
+    },
+    "question": "如果预先点名的盟友没有参加此次任务，是否应示范普通施法仍怎样进行、哪一段专注豁免随之消失？"
+  },
+  {
+    "identity": "Wizard/Bladesinger/FRHoF",
+    "overview": "费伦新版剑咏者能用剑歌保护本人的站位、AC与专注，6级后把戏法放进攻击动作。这里评价FRHoF版，其施法后附赠攻击须等到14级。",
+    "tiers": {
+      "1": "3级开启剑歌后，接近敌人的风险下降；仍需满足剑歌对装备、手部和状态的条件。1、2级的普通法师不享有它。",
+      "2": "6级额外攻击可以用符合条件的戏法替掉一击；10级防御之歌用反应与法术位减伤，花同一反应便不能再反制。",
+      "3": "14级胜利之歌允许一道施法时间为动作的法术后，用附赠作一次武器攻击。它改善施法轮的进攻，不等于施展任何环法后再获完整攻击动作。",
+      "4": "高阶法师可先安排专注，再由剑歌承压；要实现近距多次命中，仍须真实接敌、命中并保持前置法术。兼职业的其他攻击次数不归单职业剑咏。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/109",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/114",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把「攻击动作中的戏法」与「动作法术后的附赠一击」拆成两个完整回合，防止新版剑咏的招式被重复计算？"
+  },
+  {
+    "identity": "Wizard/Blood Magic/TalDoreiCampaignSettingReborn",
+    "overview": "血魔法师可让生命承担部分施法成本，给集火目标刻上出血印记；这会把日常法术经济问题转化为真实的生命与防守压力。",
+    "tiers": {
+      "1": "3级血之引导和血色爆发分别处理施法材料或伤害重掷，应按合格法术与实际自伤支付。法师低级生命有限，不能把省下的金币一律当作免费。",
+      "2": "6级共苦之缚让受伤者有一次反伤威慑；10级法术造成伤害后可标记合格目标，使后续每次攻击命中附1d6死灵。敌人每回合末的体质豁免会结束它。",
+      "3": "14级浓血使本人从法术或魔法效果受治疗时多回熟练加值，并在专注时抗非魔法攻击造成的物理伤害；不死与构装不能作出血印记对象。",
+      "4": "有队伍积极分担治疗时可用更多生命换资源。没有补给或连续挨击时，自伤和输出之后维持施法的能力要在同一天结算。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/69",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/75",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "付生命、仅一个被标记者与专注时抗性都有具体限制。高环昂贵材料、来伤与恢复连续发生时须登记真实净生命，判定较重。"
+      }
+    },
+    "question": "一场没有治疗者支援的长日，血之引导省下的材料值不值得那笔自伤，应如何按剩余战斗判断？"
+  },
+  {
+    "identity": "Wizard/Chronurgy Magic/EGW",
+    "overview": "时间法师可以抢先手、在看到结果后要求重掷，也能把一次已施展的法术交给另一名生物。它改变的是谁抓住这个回合、由谁承担后续专注。",
+    "tiers": {
+      "1": "3级时间感知把智力加到先攻，时序变换用反应令60尺内一次合格掷骰重来，新结果必须使用；长休次数有限，早期不能直接指定成败。",
+      "2": "6级瞬时静止用动作压制单体，目标可抗拒。10级奥法暂滞花四环或以下法术位制成一小时有效的法珠，接收者用自己的动作释放。",
+      "3": "14级收束未来可用反应决定一次攻击、属性检定或豁免恰好成功或失败，每次增加一级力竭，原文只允许长休解除这种力竭。拟像或免疫体质属于另有来源、各自须验证的情景。",
+      "4": "法珠让合作者承担释放与专注，可能保留法师自己的控制；易碎法珠、一小时期限、部署生存和收束未来的力竭均应保留。真正跨越限制时按具名组合另列。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/0",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "当法珠由使魔或拟像释放时，应记录谁施法、谁专注、谁花动作；哪些组合的低成本重复仍可由对手打断？"
+  },
+  {
+    "identity": "Wizard/Conjurer/AU",
+    "overview": "启封奥秘版咒法师的短距传送是附赠动作，既能交换愿意的同伴，又能保护真正由咒法术召出的生物。它不令所有召唤或区域灵体都获得两套行动。",
+    "tiers": {
+      "1": "3级良性移位可到30尺内可见空位，或与其中愿意、中型及以下的生物交换位置；按智力次数与长休管理。",
+      "2": "6级距离增至60尺，可花三环以上位恢复一次。耗位咒法召出或创造生物时给两倍法师等级临时生命；规定抗性仅在该临时生命仍存时有效。",
+      "3": "10级受伤不能打断对咒法的专注。14级分裂召唤只认法术描述内有精魂数据块的耗位咒法，选择生成两只时双方生命上限、当前值按原文分割。",
+      "4": "两只灵体可部署在不同位置，敌方范围伤害也可同时威胁它们；无实体的咒唤区域不因此获得第二个生物或第二份攻击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/78",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/84",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否可并列一个带数据块的召唤精魂与一道仅有区域的咒法，说明哪一项能用分裂召唤？"
+  },
+  {
+    "identity": "Wizard/Daemonologist/GrimHollowPG24",
+    "overview": "恶魔学者每天选一方力量，并从祈唤中取得实际满足前置的一项。先决定和天界还是邪魔往来，才能知道当日到底多了哪些法术。",
+    "tiers": {
+      "1": "3级可把指定派别法术免费入书，长休选定当天派系后不能准备对立派系的那部分。窃取秘法允许以法师等级满足魔契师等级条件，其他祈唤前置仍要具备。",
+      "2": "6级依派别取得对应抗性与语言互通，10级超凡容貌再提供飞行、魅力检定优势与派系法术的升环效果。",
+      "3": "14级永恒战争爆发在120尺内一处区域显化，目标须作魅力豁免。非盟友安全的区域要先确认队伍是否在其中，再评价伤害。",
+      "4": "有前置情报可在长休选合用派系；突遇另一类目标时，法师仍需依书中常规答案，不能把对立两表同时估作常备。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/240",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/245",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "每日派别选择明确限制法术、抗性和成长，祈唤替代的仅是职业等级要求。将其他契约前置逐项保存能避免跨职无代价取顶端能力。"
+      }
+    },
+    "question": "如果想选的祈唤同时要求魔契师等级与一项契约恩赐，是否需要一个例子说明这两个前置如何分别检查？"
+  },
+  {
+    "identity": "Wizard/Diviner/XPHB",
+    "overview": "预言师在长休后看到预兆骰，之后在掷骰前用一个真实已记录的结果替换。它最可靠的是安排一次已知能过线的事件，而非事后把任意失败改为成功。",
+    "tiers": {
+      "1": "3级获得两枚预兆骰，低骰适合敌方豁免，高骰适合盟友关键检定；每个值真正用掉后，不能用于同日第二个事件。",
+      "2": "6级耗二环或更高法术位施展预言法术，可恢复较低且不高于五环的已耗位。10级第三只眼另有不同侦察模式。",
+      "3": "14级高级预兆每日多一枚骰，增加预先计划的机会，但仍须在原掷骰之前宣告，范围与可见性也要成立。",
+      "4": "高环控制让低预兆骰更值钱，传奇抗力仍可在合法时另行挽回。提前查清目标弱项再分配骰子，比默认每日都有天然1可靠。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/132",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/137",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果当天三枚预兆都是中等值，能否用一个足够低DC的己方任务说明它们仍有用途？"
+  },
+  {
+    "identity": "Wizard/Enchanter/AU",
+    "overview": "启封奥秘的惑控师给一项社交技能实打实的智力加值，并用催眠存在近距离封住单体。它不能凭一眼凝视无视魅惑免疫或继续让受伤目标失能。",
+    "tiers": {
+      "1": "3级选一项指定社交技能熟练并加智力。催眠存在要花魔法动作，对方须能看见或听见，维持距离不超过十尺，受伤会提前结束。",
+      "2": "6级分裂惑控只认本来可以通过升环额外选人的耗位惑控术，按条文提高有效环级；10级本能魅惑还要本人留反应并有合格替代目标。",
+      "3": "14级能改变受自己惑控法术影响者的记忆，删去的时长不能超过法术持续期。一次遭遇中实际施展、对方合格与持续时间都不可省。",
+      "4": "需要长期渗透时，社交技能与短时记忆遮蔽可互补；对魅惑免疫目标或无可替换攻击对象的单挑，原有高环法术更重要。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/85",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/91",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "可否以一道可升环增人的惑控术和一道仅按环级增伤的惑控术，示范分裂惑控为什么不能通用？"
+  },
+  {
+    "identity": "Wizard/Evoker/XPHB",
+    "overview": "塑能师把法术伤害送到正确目标，并允许在队友近旁留出安全区。14级超限的效果限定在施放回合，后续回合伤害不能一律取满。",
+    "tiers": {
+      "1": "3级强力戏法对合格的豁免成功或攻击失手仍可打出部分伤害。它改善无位回合的下限，不能把所有戏法都变成自动命中。",
+      "2": "6级法术塑形让选定的合格同伴在相应塑能法术中安全，10级强化塑能给一次伤害骰加智力。多人区域与多次不同掷骰须分别识别。",
+      "3": "14级以一至五环法术位施展伤害法师法术可在此轮取满，长休后首次无反噬。再用则按环级承受真实、不可抗免的死灵伤害。",
+      "4": "持续区域能在以后轮继续伤害，但超限只提高施放轮的结算。是否值得再冒反噬，要看关键敌人是否能在这轮被清除。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/138",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/143",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把施放轮与下一轮的持续区域分别列一行，避免把超限施法的最大骰延长整场？"
+  },
+  {
+    "identity": "Wizard/Graviturgy Magic/EGW",
+    "overview": "重力法师能移动熟悉的目标与改变局部重量，但需要同时算主动作、专注和地图。主动作去调整重量时不能再施放平常那一道控制法术。",
+    "tiers": {
+      "1": "3级调整密度可改变合格目标的重量、速度或跳跃等表现，需要动作与专注。它能解决搬运与特定攀越，目标本来就不可移动时价值有限。",
+      "2": "6级重力井在合格施法目标上挪动五尺，移出近战、送进区域或拉离机关比单纯说推了多少更重要。10级暴力牵引另要留反应。",
+      "3": "14级事件视界把控制集中在本人周边，须用动作、专注并承受前线威胁。它和强力引力场法术不能因同属重力主题就共享专注。",
+      "4": "高阶重力法术在大地图可改变队形与接敌，队友推拉、既有区域和真实视线决定收益。重力学派的择法口径与获准的秘迹法术应分别注明。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/6",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果五尺重力井把敌人推离本方战士而非送回区域，这次位移到底帮助哪一个岗位？"
+  },
+  {
+    "identity": "Wizard/Illusionist/XPHB",
+    "overview": "新版幻术师有两类不同的实值：无言幻术、指定召唤与幻影自救有明确规则，借幻象误导守卫则取决于对方的感官、查验和战役对幻术的裁定。",
+    "tiers": {
+      "1": "3级调整幻术的成分与射程并改善次级幻影，便于不暴露口头施法地布置声像。目标是否会相信，不能仅由法术射程决定。",
+      "2": "6级幻影生物给合格召唤法术的可用入口，10级幻形替身在本人被攻击时提供明确的应急防守。对幻术不合作的环境里，这些仍可独立估值。",
+      "3": "14级亦真亦幻能用一项成功施展的合格幻术，让其中一件非魔法、无生命的物体短暂成为现实；不能让该物体造成伤害或以其他方式伤人。",
+      "4": "桥、屏障和掩体能真正解决无伤害的地形问题。敌方是否会被骗、能否绕过实体以及法师必须在场多久，应分别说明。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-wizard.json",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/144",
+      "5etools-src/data/class/class-wizard.json#/subclassFeature/149",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "一座能承重的临时桥和一把想靠现实化伤人的刀，能否作为边界例，保留创意同时给DM可复用的裁定？"
+  },
+  {
+    "identity": "Wizard/Imaskarcanist/XUA2026UnderdarkOptions",
+    "overview": "伊玛斯卡奥术师将特定元素转为无光能量，并用自己的生命骰为同伴提供支援。它确能补法师的治疗空缺，前提是骰池和实际目标仍在。",
+    "tiers": {
+      "1": "3级取得无光伤害调整与附赠强化，可把本人资源投入另一名生物。要比较这次支援和给自己留生命骰休息的机会。",
+      "2": "6级附赠选30尺内可见者，消耗一至两枚生命骰回复实际生命，花两枚时还能选择解除一项规定状态。10级深层秘闻再补同调或遗物相关用途。",
+      "3": "14级本人的法术先造成光耀伤害后才可用反应施咒，目标过体质豁免；失败后虽更易被攻击，自己也会获得力量与近战方面的优势。",
+      "4": "已被诅咒的敌人可能通过真实的近战命中再获豁免，零HP爆发也有位置条件。它在集火场景会放大收益，并非一键无反制的处决。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否用一个被诅咒后仍能近战命中的敌人，说明这套强减益为什么会给对面留下实际选择？"
+  },
+  {
+    "identity": "Wizard/Leyline Magic/HumblewoodTales",
+    "overview": "地脉法师按地貌决定常备与强化。与所在环境匹配时，强化攻击、DC、专注或持续时间的选项才有对应对象。",
+    "tiers": {
+      "1": "按本项目在3级取得地脉秘术与自然调谐，不能把原书的旧2级门槛提前算给1、2级法师。先声明选定的地貌与吻合的法术。",
+      "2": "6级生物节律与10级自然干扰加强调度和反制，但高环干扰有实际使用限制。没有正确地貌与合格法术时，继续依普通法师准备。",
+      "3": "14级才可主动编织一片地脉，减少依赖DM事先给出正确地形的情况。范围、施法时间及高环触发仍然有限。",
+      "4": "据点或熟悉地貌能重复开发一组法术，流动作战则需评估何时值得主动改造。地图范围不等于所有队员得到永久学派强化。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/19",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "地貌与法术选单可事先列出，14级还给主动造地脉的补偿。核对当前环境、所选法术和一项具体强化的工作频繁，需要场景资料配合。"
+      }
+    },
+    "question": "若整次战役很少出现所选地貌，是否应在玩家选法前说明，而不等施法时临时改变环境？"
+  },
+  {
+    "identity": "Wizard/Lore Mastery (UA)/UAWarlockAndWizard",
+    "overview": "学识掌控可以改动伤害类型、豁免属性、法术射程或难度。真正值得关注的是原本针对一项强豁免的控制，能否在合法窗口改打弱项。",
+    "tiers": {
+      "1": "3级法术秘辛可替换指定伤害类型，改豁免的特性另按休息次数使用。法师要先知道敌人哪一项较弱，再决定值得把机会投给哪道法术。",
+      "2": "6级炼金施法用另一枚真实法术位换取条文规定的伤害、射程或DC变化。两枚位服务于一次行动，不能把新增效果视为无代价。",
+      "3": "10级可临场调整已准备法术，14级魔法大师能用附赠暂时调用任一职业表上一道有可用环位的法术，本回合内须按正常施法规则和费用施放。",
+      "4": "高环改豁免和当场跨表确有突破常规模型的机会，仍需逐次核法术特定限制、目标、材料及一轮行动。没有自动获得所有职业的每日准备。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Warlock and Wizard.json#/subclassFeature/17",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "核心付价与单次施法清楚，但改写豁免会把原先的目标弱点和持续重复豁免连在一起，跨表又扩大许多原文组合，需要较多逐术裁定。"
+      }
+    },
+    "question": "改掉首次豁免属性后，后续由原法术要求的重复豁免是否也变？可否按代表性法术给出明确口径？"
+  },
+  {
+    "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+    "overview": "飞弹魔法使能回收攻击、防护及控制机会，因为同一串有限飞弹可以改作不同用途。打中几个目标、每名还留几枚实际击中，是其真正的核心。",
+    "tiers": {
+      "1": "3级免费把魔法飞弹加入法术书并额外增加飞弹，一环免槽用法仍按智力次数，短休只回一次。护盾术依然能挡住这道法术。",
+      "2": "6级万能飞弹需丢弃相应数量换附效，受影响者还须留至少一枚实际命中的飞弹。10级环绕飞弹转作防护，留下多少枚决定当前的护甲收益。",
+      "3": "14级巨型飞弹能让每一枚符合本次强化的飞弹加智力，限次或另耗六环以上位恢复。不能把每日一次或重充的价钱扩成每一轮常态。",
+      "4": "原书及关联书的施法选择各有机会成本，飞弹分散后擅长补掉低血量目标，集中时要对护盾、力场防护和同一次伤害结算负责。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/39",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否明确展示六枚飞弹中留一枚命中、其余换一次高阶附效的分配，以免把六枚都作为伤害再算控制？"
+  },
+  {
+    "identity": "Wizard/Materializer/24GriffonsSaddlebag1",
+    "overview": "具现师把一块可定位的实体当成桥、掩体或待引爆的工程物，并能暂时强化一件真实装备。对场地与队伍现有装备的依赖十分具体。",
+    "tiers": {
+      "1": "3级微小具现可以放置立方体，并用附赠引爆造成力场压力；用来支撑队友或封路的同一块不能又当作仍然存在的掩体。",
+      "2": "6级物质强化可给一件武器或护甲等临时重点，10级去物质化再处理较远物件。先核材质、尺寸与是否有真实对象。",
+      "3": "14级再物质化能重建符合条件的物体，配合工程、武器与临时地形选择。它不会重建任意消失的生物或无条件撤销一次死亡。",
+      "4": "高阶团队已有好装备时，按常态叠加临时强化的机会会减少；提前研究构造、移除机关或修复物件仍可能省下整段任务。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/69",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/74",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "创造、去除和重建材料形成完整操作序列，物体尺寸与用途给出明确约束。承重或是否属于同一个物件仍需要地图与主持人判断。"
+      }
+    },
+    "question": "能否用一座桥的单块构件作例，分别核算临时支撑、引爆与真正修复的后果？"
+  }
+]

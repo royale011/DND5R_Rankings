@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from .model import DprCategory
 
 
+# EX is a legacy raw-pressure sentinel used only inside DPR threshold math.
+# The historical single-routine matrix caps its rank at S+. Active review bands live in dpr.resource_matrix.scoring.
 RANK_ORDER = ("EX", "S+", "S", "S-", "A+", "A", "A-", "B+", "B", "C", "D", "E", "E-", "F")
 
 

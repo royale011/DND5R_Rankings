@@ -1,0 +1,1885 @@
+{
+ "as_of": "2026-12-04",
+ "audited_pages": 49,
+ "audited_refs": 654,
+ "distinct_original_targets": 211,
+ "edited_pages": 48,
+ "git_files": [
+  "docs/work-notes/2026-11-28-ranged-area-boundaries.csv",
+  "docs/work-notes/base-class-trial/artificer-bodies.csv",
+  "docs/work-notes/base-class-trial/artificer-witnesses.csv",
+  "docs/work-notes/base-class-trial/t2-countercharm.csv",
+  "docs/work-notes/dpr-class-matrix/named-targets.csv",
+  "docs/work-notes/dpr-class-matrix/official/area-assumptions.csv",
+  "docs/work-notes/dpr-class-matrix/official/tarrasque-melee.csv",
+  "docs/work-notes/dpr-class-matrix/retarget.csv",
+  "docs/work-notes/functional-pilot/complete/witnesses.csv",
+  "docs/work-notes/functional-pilot/control-holdouts.csv",
+  "docs/work-notes/functional-pilot/conversion.csv",
+  "docs/work-notes/functional-pilot/counterexamples.csv",
+  "docs/work-notes/functional-pilot/interactions.md",
+  "docs/work-notes/functional-pilot/resources.csv",
+  "docs/work-notes/functional-pilot/rule-index.csv",
+  "docs/work-notes/official-subclass-trial/elemental-clock.csv",
+  "docs/work-notes/official-subclass-trial/elemental-paid-helper.csv",
+  "docs/work-notes/published-coverage/extension-damage-formula-budget.csv",
+  "docs/work-notes/published-coverage/extension-damage-warlord-help.csv",
+  "docs/work-notes/published-coverage/parity-residual-rule-controls.csv",
+  "docs/work-notes/published-coverage/warlord-versions.csv",
+  "docs/work-notes/resource-refresh-20261202/four-banners.csv"
+ ],
+ "navigational_files": [
+  "docs/work-notes/damage-source-rebuild/historical-materials.md",
+  "docs/work-notes/damage-source-rebuild/public-references.json"
+ ],
+ "older_local_file_paths_are_relative_to": "repository root",
+ "public_evidence": [
+  {
+   "bytes": 1359,
+   "historical_purpose": "用于讨论当期远程范围S档边界的独立种子复核。表内阈值属初案。",
+   "path": "docs/work-notes/2026-11-28-ranged-area-boundaries.csv",
+   "sha256": "251b4a3b28876c7b49e203ed4eefbb3f62b71375ad1ba1a0f2e8cd0a0af4370b"
+  },
+  {
+   "bytes": 488,
+   "historical_purpose": "元素宝石与召唤器具的人数、同时持有及本人行动预算。",
+   "path": "docs/work-notes/base-class-trial/artificer-bodies.csv",
+   "sha256": "b3621a4b92964f893b41d2b132a1316ff1faf1d4d8549e2d3cf29865ccc9f6d6"
+  },
+  {
+   "bytes": 2355,
+   "historical_purpose": "奇械师十三个具名任务的成功份额及支付，含移动、充能与部署。",
+   "path": "docs/work-notes/base-class-trial/artificer-witnesses.csv",
+   "sha256": "642551e83f25ee8cfb6bf557af5afaa821a914a3880b000dae6a1263a6da80b3"
+  },
+  {
+   "bytes": 5376,
+   "historical_purpose": "反魅惑修正规则前后的T2双队对照。",
+   "path": "docs/work-notes/base-class-trial/t2-countercharm.csv",
+   "sha256": "65264e61ca35a3f53cc4ae16f57999024bb125dc16d3c2cf6946f9bca80942bf"
+  },
+  {
+   "bytes": 3356,
+   "historical_purpose": "十组具名目标与实战击倒概率，注明准备和归属条件。",
+   "path": "docs/work-notes/dpr-class-matrix/named-targets.csv",
+   "sha256": "972854d57c52b9b991b8a3e5d43c774835d870520f3ad95b66bb34094e0f347c"
+  },
+  {
+   "bytes": 2119,
+   "historical_purpose": "闪电之环与荆棘丛生等范围条件，逐项列出持有人与几何分母。",
+   "path": "docs/work-notes/dpr-class-matrix/official/area-assumptions.csv",
+   "sha256": "2f5ed8e543c29a9311f354242c42dd0cffb78eaaca97df0073a50e65ab2ff607"
+  },
+  {
+   "bytes": 42923,
+   "historical_purpose": "泰拉斯奎近战复核，分列本体、拟像、CME环级与动作费用。",
+   "path": "docs/work-notes/dpr-class-matrix/official/tarrasque-melee.csv",
+   "sha256": "05719d3d98c4987b6c182556cec8125ff9a9c4ccbfa066dd1cab13e9c46bea90"
+  },
+  {
+   "bytes": 968,
+   "historical_purpose": "首要目标倒下后的转火对照，保留需重付附赠的情形。",
+   "path": "docs/work-notes/dpr-class-matrix/retarget.csv",
+   "sha256": "c52e7dadd6611aed59997d648e9bb9b19dc3de956ba75755c612d9f3b1bb9489"
+  },
+  {
+   "bytes": 9502,
+   "historical_purpose": "按队伍、时机与人物拆分的单机制开关见证。",
+   "path": "docs/work-notes/functional-pilot/complete/witnesses.csv",
+   "sha256": "1d3152dfdc505a34e3aecdfccee3f1f4fe67e007cf7aa1cdf746f0f176406a02"
+  },
+  {
+   "bytes": 628,
+   "historical_purpose": "控场试评留出题中的具名条件、分母和差值。",
+   "path": "docs/work-notes/functional-pilot/control-holdouts.csv",
+   "sha256": "1e51c459ad00b77d9a5010b67f0014fe7aa0f6b0e7bea89e0b9ecdebe1a0098e"
+  },
+  {
+   "bytes": 2322,
+   "historical_purpose": "破界专题逐轮资源转换的具体算例。",
+   "path": "docs/work-notes/functional-pilot/conversion.csv",
+   "sha256": "99fded5cb692ee33a5ee1b4d72e44e4a7a7bc410d0369133550e3f1967762e47"
+  },
+  {
+   "bytes": 943,
+   "historical_purpose": "改变一项具体条件后，八个任务原路线为何失效或须换路。",
+   "path": "docs/work-notes/functional-pilot/counterexamples.csv",
+   "sha256": "ca025f2a2ca18c87ca9c7e3130cc035a1074fee82e6210cacd58f2cd49001c68"
+  },
+  {
+   "bytes": 20144,
+   "historical_purpose": "源文专题，区分取得、付款、结果与对方反制，保留圣盾术、收束未来等有条件实例。",
+   "path": "docs/work-notes/functional-pilot/interactions.md",
+   "sha256": "0a9776d82251ebe237caa63c92a42d1134a516800a46172b393b73a61f918f2c"
+  },
+  {
+   "bytes": 2111,
+   "historical_purpose": "破界专题的对象、作用量与分母。",
+   "path": "docs/work-notes/functional-pilot/resources.csv",
+   "sha256": "ff17ee4aa3ee548af46be0e2f2a293a4a3ae018bfa640efd47c2aa99222e64a3"
+  },
+  {
+   "bytes": 25522,
+   "historical_purpose": "破界专题直接引用的印本规则身份与指纹。",
+   "path": "docs/work-notes/functional-pilot/rule-index.csv",
+   "sha256": "a807f169fe760cec2e8051e6319b99f180c8201cda54711477b23536bf0d3766"
+  },
+  {
+   "bytes": 1698,
+   "historical_purpose": "预部署及跨战的一小时时限分母。",
+   "path": "docs/work-notes/official-subclass-trial/elemental-clock.csv",
+   "sha256": "dc8f8486e9d9839926c9fb1a2d57d0a4e37c7bc92374f39e733e0a8cb30c6b00"
+  },
+  {
+   "bytes": 445,
+   "historical_purpose": "元素部署中有无真实额外付款人的小型对照。",
+   "path": "docs/work-notes/official-subclass-trial/elemental-paid-helper.csv",
+   "sha256": "40156a64d87345f27f0216f2bc60c663f74ee31c4f2b87e25864de07af638096"
+  },
+  {
+   "bytes": 3564,
+   "historical_purpose": "早期扩展案例中高环配方的日用次数读法对照，表里的历史身份不因此进入现行名单。",
+   "path": "docs/work-notes/published-coverage/extension-damage-formula-budget.csv",
+   "sha256": "6f1a0b878e80946bc1f60af32d46fc01a4d62b2955e0889d4dae55f8a0afdde7"
+  },
+  {
+   "bytes": 3072,
+   "historical_purpose": "军阀授攻和帮助的同动作成本对照。",
+   "path": "docs/work-notes/published-coverage/extension-damage-warlord-help.csv",
+   "sha256": "ed8f8ea0d20a487a0c602af3414b96c7a3bde30eab43aa8b19de8d01fd6391d7"
+  },
+  {
+   "bytes": 2157,
+   "historical_purpose": "后续版本的41项原文边界输入与期望值对照。",
+   "path": "docs/work-notes/published-coverage/parity-residual-rule-controls.csv",
+   "sha256": "9bee7c6ecdab61ba07527a139b3dfccfc4821640a7f93f5b7111c05dfc8a1b18"
+  },
+  {
+   "bytes": 10477,
+   "historical_purpose": "军阀印本逐特性、页码、版本指纹与实战判据。",
+   "path": "docs/work-notes/published-coverage/warlord-versions.csv",
+   "sha256": "c2c8837c2c2eeb6014bd4678e2f7b0ce020c6178faba21210457e029565db0a2"
+  },
+  {
+   "bytes": 1303,
+   "historical_purpose": "当时各个来源库对四面军旗标题的检索结果。旗帜作用仍以原文为准。",
+   "path": "docs/work-notes/resource-refresh-20261202/four-banners.csv",
+   "sha256": "a81b0edc127c881ddbc5bdab47d4e663a6401b063a8167801f94b5acc433440f"
+  }
+ ],
+ "redirected_refs": 611,
+ "references_to_public_evidence": 43,
+ "scan_receipts": [
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-f38caa252973",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/2026-11-28-dpr-recalibration-deltas.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-697b5151018b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/2026-11-28-dpr-v21-ceiling-check.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-03efb692e2e4",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/2026-11-28-paladin-path-sensitivity.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "occurrences": 2,
+   "status": "included",
+   "target": "docs/work-notes/2026-11-28-ranged-area-boundaries.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-8b68cda97175",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/2026-11-28-spike-growth-samples.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-43cafe7e7d55",
+   "occurrences": 4,
+   "status": "retained-local",
+   "target": "docs/work-notes/2026-11-28-weapon-style-samples.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "occurrences": 2,
+   "status": "included",
+   "target": "docs/work-notes/base-class-trial/artificer-bodies.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-b436b6e08a4a",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/artificer-charges.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-5c240df43820",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/artificer-elemental-damage.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-db1719a472f2",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/artificer-loadouts.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-5c48da79037b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/artificer-plans.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "occurrences": 6,
+   "status": "included",
+   "target": "docs/work-notes/base-class-trial/artificer-witnesses.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-b1e784b2423e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/base-scores.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-8ab39116ef2a",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/base-sensitivity.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-ac03b8518a37",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/career-cards.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-966b33884159",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/day-decisions.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-82b207e1c9f9",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/extreme-items.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-da7e5f8abe83",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/gear-loadouts.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-dbe766df54c6",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/gear-search.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-e76e16f088bf",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/gear-witnesses.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-56f3f274d438",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/index.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-16ccb2cbee04",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/items-screen.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-933ae79231d5",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/loot.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-9532184dfe97",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/official-distribution.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-aecfeb49adde",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/overall-candidates.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-0627b41e2293",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/probes.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-841230b64921",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/protocol.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-15dba904a593",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/resources.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-4ffae19491d0",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/seat-days.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-a6bdcc98e48b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/sheets/Artificer.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "id": "archive-8c2013b96b5e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/base-class-trial/t2-bridge.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "基础职业试评与装备",
+   "occurrences": 2,
+   "status": "included",
+   "target": "docs/work-notes/base-class-trial/t2-countercharm.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-2cd9b0f06c6b",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/action-cost.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-d6e440ae37b5",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/burst-windows.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-8fddd9df341d",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/high-three-rounds.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-bef10c5ab48f",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/knight-actions.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-d9cf8e040fab",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/level-scenarios.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-bdd800b70f35",
+   "occurrences": 5,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/levels.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-37800e82777d",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/melee-peaks.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "occurrences": 4,
+   "status": "included",
+   "target": "docs/work-notes/dpr-class-matrix/named-targets.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/dpr-class-matrix/official/area-assumptions.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-c2340ada0361",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/base-comparison.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-97693c462f22",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/class-ceilings.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-3005ab76cdcd",
+   "occurrences": 19,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/deployment-profiles.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-b1409a439ae4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/deployment-update.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-a3281c87c909",
+   "occurrences": 142,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/levels.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-74d29cc02da1",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/paladin-career-deltas.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-133a5a48a3af",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/party-tiers.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-27a31daf76cc",
+   "occurrences": 154,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/profiles.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-6261f29d13ae",
+   "occurrences": 23,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/ranks.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-80c26537199d",
+   "occurrences": 6,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/sources.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-937a8ee8410a",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/tarrasque-20-routes.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-defc7dd09fd4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/tarrasque-20.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "occurrences": 3,
+   "status": "included",
+   "target": "docs/work-notes/dpr-class-matrix/official/tarrasque-melee.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方DPR固定配置与具名目标",
+   "id": "archive-072c2a5b4e55",
+   "occurrences": 13,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/official/tiers.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "occurrences": 3,
+   "status": "included",
+   "target": "docs/work-notes/dpr-class-matrix/retarget.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-985c34b66fa1",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tier-rank-preview/bands.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-0a381d0a4b45",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tier-rank-preview/levels.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-38b814cc2f0f",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tier-rank-preview/ranks.md"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-d99379014a98",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tier-rank-preview/subclasses.md"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-d0643538695e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tier-rank-preview/tiers.csv"
+  },
+  {
+   "current": "dpr/README.md",
+   "group": "DPR早期校准与分档试读",
+   "id": "archive-905edb8ad627",
+   "occurrences": 5,
+   "status": "retained-local",
+   "target": "docs/work-notes/dpr-class-matrix/tiers.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-1ada59e91382",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/bands.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-09e9c35e9bb3",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete-protocol.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-69918ae86809",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/Cleric.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-0fe1e7a8df73",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/Paladin.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-16613d041a08",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/Rogue.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-9a75a3fb71ed",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/Wizard.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-443295c2f695",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/condition-weights.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-1259330b1abe",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/development-days.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-bec86c320914",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/development-functional-levels.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-adc1b0fb0eb6",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/development-raw.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-72d558161cdd",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/development-review.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-2b49e042ffb7",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/development-teams.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-4dcf2981d187",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/holdout-days.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-59a4dbaaab4c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/holdout-raw.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-a384d102c9f4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/holdout-teams.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-a991844a35b7",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/paired-conditions.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-ac8c7dfa9d39",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/two-encounters.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-541b2087e361",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/weighted-aspects.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-8974c914005c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/complete/weighted-display.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "occurrences": 2,
+   "status": "included",
+   "target": "docs/work-notes/functional-pilot/complete/witnesses.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/functional-pilot/control-holdouts.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-70fcf2f5ec15",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/control-levels.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-b6b53759a160",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/control-paired-levels.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-dd4e3f80316c",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/control-paired-tiers.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-e71d70f48476",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/control-recon-tasks.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-33419434628c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/control-tiers.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/functional-pilot/counterexamples.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-cc922d82d1c1",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/holdout.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "occurrences": 6,
+   "status": "included",
+   "target": "docs/work-notes/functional-pilot/interactions.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-b806d133a0a9",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/probes.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-e27e8cd81107",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-fixed-t2.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-05c17945e6cd",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-joint.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-ec09bd962224",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-levels.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-302c15b60ef3",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-loadouts.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-b255c9ab3323",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-stress.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-5fb71e83eac4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/recon-tiers.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "occurrences": 3,
+   "status": "included",
+   "target": "docs/work-notes/functional-pilot/rule-index.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-3d36991c01c8",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-bands.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-1383a42c4982",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-cases.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-47d9f71de9f9",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-control.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-6a52a8904435",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-days.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-4fb2efa68552",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-levels.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-add58ab9ada1",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-summary.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-9bd10f6bfb76",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/seat-tasks.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-46506f69bf52",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/tasks.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "功能、控场与分项试题",
+   "id": "archive-e231f558bef7",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/functional-pilot/tier-controls.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-c97ff0044925",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-adoption-boundaries.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-f1ccfe68bf7d",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-ceiling-levels.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-601e0ab45a6d",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-changes.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/official-subclass-trial/elemental-clock.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-2dcf0385087d",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-costs.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-d26421dc226b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-level-sensitivity.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/official-subclass-trial/elemental-paid-helper.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-bfcd9784561e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/elemental-sensitivity.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-be166e59f04e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/features.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-60f8d62a49bd",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/functional-distribution.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-f0053668db65",
+   "occurrences": 4,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/index.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-2da98eb96304",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/named-cases.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-75d031c5bba5",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/protocol.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-dd42b4d109ea",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/reviews/armorer-efa.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-71df3b08e02b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/seat-scenarios.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-5a5802dfc53a",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/sources.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-ffdbe1fc9ccc",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/spells.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-f0126e3c2a56",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/tiers.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "官方子职差量与元素部署",
+   "id": "archive-5c066e77ed5e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/official-subclass-trial/weighted-overall-preview.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-22ef1184cac3",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/bands.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-9d6abd0fa880",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/cleric-guard-ablation.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-54170ba07e99",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/components.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-547afbb96e10",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/holdout.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-e4f5be44b792",
+   "occurrences": 3,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/index.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-5a2839355610",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/protector-correction.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-727ad3658915",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/protocol.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-c130c62c7fd0",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/psi-correction.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-0683c7373b62",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/residual-levels.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-31d6b3ff6881",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/scores.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-0639967c54e9",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/sensitivity.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-4b3386cacc77",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/sources.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "阶段综合分与替补对照",
+   "id": "archive-1071678a9dbc",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/overall-score-trial/ward-levels.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-518d30ae969a",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/ambuscade-turn.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-a0582671d16e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/barbs-early-inheritance-witnesses.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-5cd294070b2e",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/barbs-results.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-2b18e42b662b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/changes.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-a2531dfd09dc",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/components.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-439c5b6fddf4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/damage-levels.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-e517a01f208e",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/dpr-findings.md"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-4f61dfa7b090",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/dpr-levels.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-c6b906459d9a",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/dpr-runtime.md"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-800828d26da7",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/extension-damage-ambuscade-opening.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-3382152f3205",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/extension-damage-barbs-seats.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-8dff620e04f7",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-fixed-cards.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/published-coverage/extension-damage-formula-budget.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-97d99128faf8",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/extension-damage-kernel-controls.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-fdb213ff506c",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-levels.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-6fb0a9e53bfe",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/extension-damage-named-tests.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-a5ba8a24f19a",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-opportunities.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-192473929d20",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-opportunity-parts.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-9f870374f238",
+   "occurrences": 1,
+   "other_locations": [
+    {
+     "path": "tmp/published-coverage/parity/results/extension-damage-personal-controls.csv.gz",
+     "sha256": "c3cf6122e9115e157f44be08b799e62705a6ffbd212c37e6dce6e05013f003fc"
+    }
+   ],
+   "status": "old-path-absent-other-copy",
+   "target": "docs/work-notes/published-coverage/extension-damage-personal-controls.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-69a19101eb0f",
+   "occurrences": 1,
+   "other_locations": [
+    {
+     "path": "docs/work-notes/published-coverage/overall-score-preview/inputs/extension-damage-personal-run.json",
+     "sha256": "c1ee071171c4a601b8e91bb1c2f7a81a1fbc89db5a6e5562448b884f85417645"
+    },
+    {
+     "path": "tmp/published-coverage/parity/results/extension-damage-personal-run.json",
+     "sha256": "c1ee071171c4a601b8e91bb1c2f7a81a1fbc89db5a6e5562448b884f85417645"
+    },
+    {
+     "path": "tmp/published-coverage/parity/personal-score-preview/inputs/extension-damage-personal-run.json",
+     "sha256": "c1ee071171c4a601b8e91bb1c2f7a81a1fbc89db5a6e5562448b884f85417645"
+    }
+   ],
+   "status": "old-path-absent-other-copy",
+   "target": "docs/work-notes/published-coverage/extension-damage-personal-run.json"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-a665e766e466",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-profiles.csv.gz"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-7a5c16d58ed8",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-run.json"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-ea74c8b525d6",
+   "occurrences": 1,
+   "other_locations": [],
+   "status": "old-path-absent",
+   "target": "docs/work-notes/published-coverage/extension-damage-tiers.csv"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/published-coverage/extension-damage-warlord-help.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-f7d6b92dcd79",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/field-tiers.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-7d426e25d701",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/index.md"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-065a89b522cc",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/measured-damage.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-d11cfe07c9fa",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/measured-days.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-282b83046279",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/measurement-fixtures.zip"
+  },
+  {
+   "current": "strength/damage/README.md",
+   "group": "出版资源伤害明细",
+   "id": "archive-5c92cd0fa773",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/official-barbs-dpr-method.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-49f16883d72b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/official-functional.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-5121c9c654f4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/official-totals.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-755b5c3dbd7c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/overall-score-preview/personal-score-run.json"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-ccd568ad3101",
+   "occurrences": 4,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/overall-score-preview/ranks.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-e4de16dc3f21",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/overall-score-preview/scores.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-76828f5e1a7c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-all-chassis-cards.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-d1ac49595607",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-comparison-functional-terms.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-074b42818265",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-incoming-bloodstroke-changes.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-1923e1b94452",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-incoming-printed-attacks.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-33aca283e939",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-joint-skills.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-d2ac70857881",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-peer-method.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-41e21fade84a",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-residual-bloodstroke-witness.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-5c11e6e69f61",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-residual-inputs.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/published-coverage/parity-residual-rule-controls.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-7cdd89a64535",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-residual-source-dispositions.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-86ce08d7a9b2",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/parity-source-features.csv.gz"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-b52fe03ceea4",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/ranks.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-6520ea91a8fb",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/release-2026-12-01-predecessor.zip"
+  },
+  {
+   "current": "data/strength/README.md",
+   "group": "当时的运算进度",
+   "id": "archive-6f3aee886baa",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/remote_dice/2026-12-03-0800-progress.json"
+  },
+  {
+   "current": "data/strength/README.md",
+   "group": "当时的运算进度",
+   "id": "archive-27dd7bddd9f3",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/remote_dice/2026-12-03-1700-fixed-work.json"
+  },
+  {
+   "current": "data/strength/README.md",
+   "group": "当时的运算进度",
+   "id": "archive-f7a9728f5d71",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/remote_dice/flow-physical16-production.json"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-c0023bcff44c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/repeatability.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-11804d66c677",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/scores.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-8729da4cfe61",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/specialist-action-evidence.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-8ddf5a41925c",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-chassis-dice.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-4a6a5bff004b",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-controls.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-cd0c870dfdf0",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-effects.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-360c8dd9a9fa",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-fields.md"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-038849912b76",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-levels.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-cc088fd99ee2",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-roster.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "id": "archive-fd741fbad990",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/published-coverage/warlord-sensitivity.csv"
+  },
+  {
+   "current": "data/strength/score-tables/README.md",
+   "group": "整队对照与出版资源",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/published-coverage/warlord-versions.csv"
+  },
+  {
+   "current": "strength/resources/README.md",
+   "group": "出版版本与资源勘误",
+   "id": "archive-4fb69929f508",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/resource-refresh-20261202/field-diff.csv.gz"
+  },
+  {
+   "current": "strength/resources/README.md",
+   "group": "出版版本与资源勘误",
+   "occurrences": 1,
+   "status": "included",
+   "target": "docs/work-notes/resource-refresh-20261202/four-banners.csv"
+  },
+  {
+   "current": "strength/resources/README.md",
+   "group": "出版版本与资源勘误",
+   "id": "archive-fedcc5497c23",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/resource-refresh-20261202/object-diff.csv.gz"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-e2150e893e90",
+   "occurrences": 7,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/checks.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-b158003731a0",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/field-trial/design.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-cc1aaa312a8c",
+   "occurrences": 2,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/field-trial/index.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-3ddee5218bf0",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/field-trial/tasks.md"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-b6859fb1c16d",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/old-day-leaveout.csv"
+  },
+  {
+   "current": "strength/README.md",
+   "group": "分阶冒险日与场景权重",
+   "id": "archive-83e73916a049",
+   "occurrences": 1,
+   "status": "retained-local",
+   "target": "docs/work-notes/tier-adventure-days/trial/index.md"
+  }
+ ],
+ "schema": "historical-public-references/1",
+ "target_statuses": {
+  "included": 20,
+  "old-path-absent": 7,
+  "old-path-absent-other-copy": 2,
+  "retained-local": 182
+ },
+ "validation": {
+  "all_public_evidence_sha256_checked": true,
+  "historical_links_left_out_of_simulated_package": 0,
+  "official_articles_changed": 0,
+  "original_pages_recovered_byte_for_byte_after_reversing_navigation_changes": 49,
+  "redirects_with_matching_anchors": 611,
+  "unique_anchor_count": 191
+ },
+ "work_log": "Original Markdown bytes were backed up locally before navigation edits; no outcome, route or score was recomputed."
+}

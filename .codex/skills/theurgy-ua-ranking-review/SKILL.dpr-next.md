@@ -1,10 +1,6 @@
-<!--
-DPR NEXT BACKUP
+# DPR-next 历史快照
 
-This file preserves the experimental six-category DPR standards and calculation-tool workflow that were active before the current public review workflow returned to the legacy damage aspects.
-
-Maintenance rule: when the active SKILL.md changes for reasons unrelated to damage-aspect taxonomy or DPR calculation workflow, sync the same non-DPR change into this backup file. Future changes to six-category DPR aspects, DPR calculation tables, near-range burst anchors, and related tooling guidance should be made here first, not in the active SKILL.md, until the new DPR system is explicitly re-enabled.
--->
+2026-11-28 起，当前评审直接读取[正式技能](SKILL.md)与[现行 DPR 标准](../official-dnd-ranking-review/references/dpr-scale.md)。下文保存切换前的实验文本，供复盘。
 
 ---
 name: theurgy-ua-ranking-review
@@ -15,7 +11,7 @@ description: Use when reviewing or ranking the 5e-era UA Wizard subclass 神圣�
 
 Use this skill for `神圣奇术 Theurgy`, the 5e-era UA Wizard subclass that maps onto Cleric domains.
 
-This is a narrow companion skill. All source-verification, community-calibration, ranking-scale, README, changelog, and tooling rules are the same as `.codex/skills/official-dnd-ranking-review/SKILL.md`; read and follow that skill first.
+This is a narrow companion skill. All source-verification, community-calibration, ranking-scale, README, record-policy, and tooling rules are the same as `.codex/skills/official-dnd-ranking-review/SKILL.md`; read and follow that skill first.
 
 This includes the official skill's verified-terminology rule: rules-glossary terms, conditions, actions, and other official rules vocabulary do not need Theurgy-specific definitions when their verified official meaning is sufficient.
 
@@ -25,7 +21,7 @@ Follow the official skill's translation and abbreviation rules. Use verified Chi
 
 ## Review Input Boundary
 
-Follow the official skill's independent-review rule. A `神圣奇术` review is based on the latest effective project source, the mapped Cleric-domain source, the mapping rules in this skill, the official ranking skill, and version-matched community discussion. Prompt context, older review files, and source-diff notes are only inspection aids unless a new criterion has first been recorded in the relevant skill / changelog.
+Follow the official skill's independent-review rule. A `神圣奇术` review is based on the latest effective project source, the mapped Cleric-domain source, the mapping rules in this skill, the official ranking skill, and version-matched community discussion. Prompt context, older review files, and source-diff notes are only inspection aids unless a new criterion has first been recorded in the relevant skill or its directly linked standards reference.
 
 ## Effective Source
 

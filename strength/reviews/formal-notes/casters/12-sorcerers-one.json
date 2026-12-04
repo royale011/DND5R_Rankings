@@ -1,0 +1,358 @@
+[
+  {
+    "identity": "Sorcerer/Aberrant Sorcery/XPHB",
+    "overview": "畸变术法让一组心智法术始终准备，并能在中阶改用术法点施展。隐蔽的关键来自具体的灵能施法方式，不能扩张到所有术士法术。",
+    "tiers": {
+      "1": "3级先得固定灵能法术与心灵交流，能在不出声交谈的情况下协调队伍；早期还不能凭子职消除所有施法成分。",
+      "2": "6级以术法点施展合格灵能法术时省去对应成分，进一步降低被察觉或反制的机会。使用常规位与使用术法点是两种不同的支付。",
+      "3": "14级血肉显现能买到作业所需的感知或移动适应，具体选项花术法点，与超魔争资源。心灵防御另在针对魅惑、恐慌等威胁时发挥。",
+      "4": "18级扭曲内爆将本人传送与原位置的范围威胁接到一起。是否需要改变站位、目标是否能被拉动，比把它当纯伤害大招更重要。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-sorcerer.json",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/79",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/85",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "固定法术来源、替代支付和成分例外对得上，灵能交流也有明确的对象与时限。高阶外形适应按项付点，便于只购买场景需要的一项。"
+      }
+    },
+    "question": "可否并列一次用法术位和一次用术法点的灵能施法，说明敌人在哪种情况下还有可观察的施法过程？"
+  },
+  {
+    "identity": "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+    "overview": "先祖术法的强项是拆法与保住关键专注。免槽反制依赖先天术法窗口，14级稳固施法者则只防伤害打断自己的术士法术。",
+    "tiers": {
+      "1": "3级先取得知识、社交表现和先祖扩表。命令与灵体武器各占自己的施法或持续资源，尚未得到强化反制。",
+      "2": "6级常备反制与解除；在先天术法中用各自免槽机会时，前者使敌人相应体质豁免劣势，后者给解除检定优势。每种免费用法都有长休限制。",
+      "3": "14级伤害本身不能打断对术士法术的专注。失能、主动改专注以及其他终止条件仍会结束它，防线的作用范围十分具体。",
+      "4": "18级先祖护持进一步对抗敌方魔法，需查是否已启动能力及是否还有失败补救。稳定维持一场高环控制的收益，通常比再加一发伤害显著。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json#/subclassFeature/23",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json#/subclassFeature/30",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "强化反制与解除按法术各记一次，稳固施法明确限定伤害和术士法术。需额外注意哪些防护与先天术法联动，哪些是独立持续收益。"
+      }
+    },
+    "question": "能否举例区分维持专注时受到伤害和直接失能，让稳固施法者的边界更直观？"
+  },
+  {
+    "identity": "Sorcerer/Apocalypse Sorcery/GrimHollowPG24",
+    "overview": "天启术士先在卷轴和超魔上投入准备，后以自己的生命、力竭或生命上限换取异常施法。一张已经制好的卷轴与现场才有制作意愿相距甚远。",
+    "tiers": {
+      "1": "3级制作卷轴省钱、省工时，还可把超魔效果写入。原料、书写时间和实际会使用卷轴的人都要存在。",
+      "2": "6级可制作一张自己能施放且至多五环的免费卷轴，先天术法窗口又可改变合格动作卷轴的使用时机。每日制作量与当轮附赠仍要分别核。",
+      "3": "14级禁忌魔法可在免昂贵材料、防伤害断专注、指定攻击法术自动命中重击中择一，分别付不可减伤害、力竭或生命上限。",
+      "4": "18级终末将近带来近身群体恐慌与阻复活等作用；用术法点补回时，仍会挤占超魔和其他资源。对一场关键战异常强的交易未必适合整个长日。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/199",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/205",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "卷轴、可用环级与三种禁忌代价都有文本依据。提前制作、由他人使用和当前术法点可能分属几个角色与几天，需明确保存与付款记录。"
+      }
+    },
+    "question": "若把一张含超魔的卷轴转给队友，应如何记录先前制作时的代价及当前实际施放者？"
+  },
+  {
+    "identity": "Sorcerer/Clockwork Sorcery/XPHB",
+    "overview": "时械术法擅长消去关键掷骰的优势或劣势，并用预先支付的术法点缓存减伤。它能让关键工作更稳定，不能把所有普通掷骰变成优势。",
+    "tiers": {
+      "1": "3级归复平衡须留反应，移除一项原有优势或劣势。时械常备法术同时缓解准备压力，在敌人尚未施展任何特殊效果时也有用途。",
+      "2": "6级律令之壁用术法点生成一池d8，受护者实际受伤才选择扣骰。把资源给最可能承受集中火力的人，优于假设每枚骰都能救回一轮行动。",
+      "3": "14级序列意识给本人特定D20检定设下限，并压住针对本人的攻击优势。本人稳定拆法与保命，队友仍须用自己的防护。",
+      "4": "18级时械矩阵可在一个区域分配恢复、解除合格法术并修复物件。一次行动究竟完成几项任务，要看区域内有什么真实损伤与正在持续的法术。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-sorcerer.json",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/86",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/91",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "取消优势、有限减伤骰和有目标的矩阵各自指明作用对象，读者容易沿一次行动结算。提前支付的护盾骰也给后续场景留下可核的余额。"
+      }
+    },
+    "question": "归复平衡会不会取消同伴本已占有的优势？给一例不值得出反应的情况，比增加次数更能说明这个选择。"
+  },
+  {
+    "identity": "Sorcerer/Crimson Sorcery/CrookedMoon24",
+    "overview": "猩红术士以血井作为可耗尽也可重新充满的储备。一次造成至少10点死灵伤害才重新获得这项资源，不能把零散伤害跨轮拼凑。",
+    "tiers": {
+      "1": "3级对一个目标造成伤害或恢复生命时，花血井加1d8。长休或单次合格死灵伤害才能重新使用。",
+      "2": "6级可花血井化作血池进行移动与潜入，或在完成短休时花它减一级已有力竭。防御、探索与补给共吃这一份库存。",
+      "3": "14级活力虹吸花附赠和生命骰，可恢复血井，或消耗已有血井令本回合下一项超魔免点。两种路线要从不同的起始资源状态比较。",
+      "4": "18级血宴为近距多人干预提供终点。面对死灵抗性、免疫或没有合格受伤者的场景，血井回流不能按每轮免费计算。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/162",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/168",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "单次10点、血井是否已空、生命骰及本回合超魔的四个条件都明确。恢复与消耗在同一附赠中只能走选定一条，高阶收益容易核对。"
+      }
+    },
+    "question": "能否给一个分别造成6点和7点死灵伤害的反例，明确维持血井要求单次达到阈值？"
+  },
+  {
+    "identity": "Sorcerer/Defiled Sorcery/XUA2025ApocalypticSubclasses",
+    "overview": "亵渎术士以自己的生命骰给耗位伤害法术加力。掷骰、抵挡后续伤害与靠近敌方的先天术法光环，要分开计算。",
+    "tiers": {
+      "1": "3级每回合一次，在真正用位的法术掷伤害时才可投入尚未耗用的生命骰。短休治疗因此少了一部分储备。",
+      "2": "6级腐化施法者在启动先天术法时取得额外保护，并拓展亵渎施法。给伤害付过的生命骰不能再当作后来休息的治疗。",
+      "3": "14级凋零光环随先天术法在15尺内展开；需把术士放在能覆盖敌人的位置。对高风险贴身场景，先看能否维持行动。",
+      "4": "18级改良亵渎带来中毒、力竭免疫并加强资源运用。它不会返还已经用掉的法术位，比较多场冒险仍须登记生命骰与术法点。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/20",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/25",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "伤害增强指向真实耗位和未耗生命骰，发动节奏清楚；高阶同时跟踪临时防护、生命骰和15尺内效果，反复维护相对繁重。"
+      }
+    },
+    "question": "冒险日只剩少量生命骰时，是否应特意保留一个选择不强化法术的例子，让自我消耗有实际分量？"
+  },
+  {
+    "identity": "Sorcerer/Demonic Sorcery/XUA2026VillainousOptionsUpdate",
+    "overview": "恶魔术法用先天术法在指定位置撕开裂隙，再由实际支出的术法点触发深渊领域。先选位置、后支付，是两段不同的战术。",
+    "tiers": {
+      "1": "3级启动先天术法时可在30尺内可见处制造十尺半径裂隙。对手不肯留在裂隙附近时，开场位置尤其关键。",
+      "2": "6级自己回合里以魔法动作或附赠实际花费至少一点术法点，才可调用深渊层面效果。效果可围绕自己或填入裂隙，依条文分别过豁免。",
+      "3": "14级裂隙半径扩大到30尺，增加覆盖面积与站位要求。对陌生敌人仍应按选定层面的方向、状态及豁免计算。",
+      "4": "18级深渊爆发须主动作，体质豁免失败才会失能至自己下回合开始，非邪魔另受8d6力场伤害；重用花七点术法点或等长休。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json#/subclassFeature/20",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "裂隙与深渊领域有清楚的范围和付点入口，不同层面的结果各有判定。高阶同时管理远处裂隙、本人区域、先天术法与敌方次数，需要地图帮助。"
+      }
+    },
+    "question": "如果裂隙已经远离敌群，能否列出把本次深渊效果改为以自己为中心时的目标与风险？"
+  },
+  {
+    "identity": "Sorcerer/Desert Soul/GriffonsSaddlebag2",
+    "overview": "沙漠之魂借自己回合的环法引出沙暴，沙地、炎热与能见度使其特别适合特定旅行环境。环境优势不能自动延伸为所有地城的控制。",
+    "tiers": {
+      "1": "3级不受沙地困难地形妨碍并耐热；沙暴要求施法及真实位置，不能把单纯在沙漠行走当成持续伤害。",
+      "2": "6级增加镜影术。以两点术法点施放时，十尺内击碎幻象的生物才承受火伤；常规法术位版本照原法术处理。",
+      "3": "14级在沙暴实际推开生物后，或直接把沙暴放在空位时，可花两点术法点传到沙暴处并隐形至本回合结束。它能安全撤位，却不持续保护到下一个回合。",
+      "4": "18级以附赠和五点术法点进入流沙形态，可钻一寸缝隙、穿过生物并无视困难地形。当可见攻击者命中本人，还可用反应抗此回合所有伤害；没有反应时不会自动得到全抗。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/60",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/65",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "沙地条件、强韧炎热和镜影反伤对象很具体。沙暴要与施法、位置和高阶变化一起记，地图给不给相应空间会显著改变实际体验。"
+      }
+    },
+    "question": "火焰反伤只来自以术法点施放的镜影，是否应把这项来源限制标在幻象计数旁？"
+  },
+  {
+    "identity": "Sorcerer/Divine Soul/XGE",
+    "overview": "神圣之魂能把牧师法术选为术士法术，重要的是实际选了哪几道。治疗、灵魂类救援和神术支援都会占用术士本来就有限的已知或准备选择。",
+    "tiers": {
+      "1": "3级兼容入口给出神术魔法与受眷灵魂。失败的攻击或豁免可用有限补骰救回，常备的额外神术不能代表整张牧师表已经到手。",
+      "2": "6级强化治疗可花术法点重掷合格治疗骰。是否已选择高频用得上的神术，以及队伍是否真的缺血，比法表长度更重要。",
+      "3": "14级异界羽翼能独立解决本人飞行，节省专注；它和术士已经学到的治疗、控制法术可以共同发挥，但仍受施法动作限制。",
+      "4": "18级受伤严重时可用附赠回补部分自身生命。资源终点兼顾本人续航与高阶神术，但不能在同一轮随意改备整张神术表。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-sorcerer.json",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/37",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/42",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "把牧师法术列为可选并明确仍计作术士法术，给超魔协同以清楚依据。选法成本与长休次数给广度设下真实边界。"
+      }
+    },
+    "question": "介绍神圣之魂时，是否应同时列出选入治愈法术后被挤出的一个术士选择，体现法表与成卡的差别？"
+  },
+  {
+    "identity": "Sorcerer/Draconic Sorcery/XPHB",
+    "overview": "龙族术法给术士持续的生命、无甲防护和一类元素亲和。18级的龙伙伴能与原有专注并存，但采用免专注施法时只持续一分钟。",
+    "tiers": {
+      "1": "3级鳞甲公式与额外生命是常在的自身防护，也取得固定龙族法术。它们提高术士承受攻击的机会，不替同伴挡下范围伤害。",
+      "2": "6级选择一种龙族元素，取得抗性并把魅力加到合格法术的一次伤害骰上；选择伤害类型时要同时估计环境和已备法术。",
+      "3": "14级附赠展开龙翼，获得一段有时限的飞行。它让射程与视线更易安排，但不把施法主动作也复制给一名伙伴。",
+      "4": "18级可免材料施展召唤巨龙并每日免槽一次。每次施放可选择缩短为一分钟以免专注，这时才可同时维持另一道高环控制。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-sorcerer.json",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/92",
+      "5etools-src/data/class/class-sorcerer.json#/subclassFeature/97",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "常态防护、一次伤害骰与后期龙伴各有清楚接口。免专注对价为一分钟时限，巨龙也有独立实体和存活条件，强势组合仍能逐轮核算。"
+      }
+    },
+    "question": "是否应把标准持续时间与免专注一分钟分开记，让提前布置龙伴和战斗内双效果成为不同方案？"
+  },
+  {
+    "identity": "Sorcerer/Faerzress Sorcery/XUA2026UnderdarkOptions2",
+    "overview": "地脉辐射术士可以亲手建立一片魔法环境，并对其中若干不利效果有自己的豁免。一天准备的辐射区与当场直接削弱一个敌人是不同用途。",
+    "tiers": {
+      "1": "3级以魔法动作和三点术法点，在120尺内造至多四十尺立方的辐射区，维持24小时。永久化要求连续365天对同一区域施作。",
+      "2": "6级取得闪电抗性、改善黑暗视觉，并加强在辐射环境中的适应。异地临时遭遇不会自动拥有昨天布置的区域。",
+      "3": "14级有一名生物先对自己的法术豁免失败，才可花一点让它一分钟内不能传送或施展预言法术，并对预言豁免吃劣势；另有真实的传送术入口。",
+      "4": "18级纯辐射形态随先天术法发动。守固定地点与追击一名想传送脱逃的目标各有用途，永久据点不能拿来评估临时旅行。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Underdark Options 2.json#/subclassFeature/24",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否可让玩家在地图上先标辐射区与出口，再判断哪一次传送受限，保留这项环境玩法的实际可读性？"
+  },
+  {
+    "identity": "Sorcerer/Frost Sorcery/24GriffonsSaddlebag1",
+    "overview": "寒霜术法通过冰面和寒冷法术控制移动。若目标本来就站不进冰区、或伤害无法落实，不能按全天持续减速估值。",
+    "tiers": {
+      "1": "3级可用附赠造冰并改善生命，扩表还有迷踪步等脱离工具。冰面位置与绕行路径决定低阶收益。",
+      "2": "6级寒冷之心提供防护并可付术法点给合格寒冷法术附加减速，配合缓慢术或雪雨暴时要分清不同的目标与专注。",
+      "3": "14级骤冻带来反应造冰与冰面机动；此时反应也是护盾术或法术反制要用的资源，不能同轮都保留。",
+      "4": "18级获得寒冷免疫、火焰抗性与冰墙术的指定施放方式。阵地分隔的实效取决于墙板位置，而不是寒冷免疫本身。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/55",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/61",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "造冰、附加减速与后期冰墙在同一地形主题内有不同付款和作用对象。对不同体型、抗性与多块冰面的上桌记录仍需留心。"
+      }
+    },
+    "question": "遇到免疫寒冷的敌人时，能否将仍有作用的实际冰面、墙体与需要伤害的附效分别说明？"
+  },
+  {
+    "identity": "Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer",
+    "overview": "巨人之魂的印记先锁定巨人分支，后续触发都围绕那组法术成长。霜、云、石等选法不是同一名术士随时切换的工具。",
+    "tiers": {
+      "1": "3级取得额外生命与一条印记法术路线，所选分支决定初期的位移、伤害或防守答案。",
+      "2": "6级古奥斯托里亚之魂只在施展合格印记法术时给出该分支收益；原本需要维持的专注和施法位仍然存在。",
+      "3": "14级巨化改善体型、耐久、触及等前线条件，高环施法仍占自己的主要动作，个人变大不能自动替团队输送。",
+      "4": "18级万父祝福改善体质与巨化的上限，适合承压的场景。若敌人始终在远处，分支法术会比巨化后的接触收益更常发挥。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Giant Soul Sorcerer.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Giant Soul Sorcerer.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Giant Soul Sorcerer.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "巨人分支和对应印记法术形成完整的成长链。多个分支的法术、尺寸与触发分散在不同条目，角色卡需先固定好自己的那一组。"
+      }
+    },
+    "question": "能否用一个巨人分支贯穿到18级，而不把不同分支各自最强的部分拼成同一角色？"
+  },
+  {
+    "identity": "Sorcerer/Haunted Sorcery/GrimHollowPG24",
+    "overview": "闹鬼术士将幽灵魔宠放到不同位置，借它施法与干扰敌人。部署可被摧毁，必须在场才能给本人第二个施法起点。",
+    "tiers": {
+      "1": "3级第六感与幻影伙伴改善先攻、探察和侦测；幽灵有自己的位置，不能因为术士看见目标就认定两者都在射程内。",
+      "2": "6级增强伙伴生命，合格法术能从它的空间发出；指挥吸取生命还要附赠，并应在自己真实采取指定施法动作后结算。",
+      "3": "14级幻影附身给新的控制机会，先过魅力豁免并处理目标资格和结束条件。高价值敌人往往也是最难成功的对象。",
+      "4": "18级化身死亡在濒危时给临时生命、抗性和飞行等防护。它有真正的危急前提，平常不能用这份救命保险承担每回合的前排职责。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/206",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/213",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "主人、魔宠施法原点、附身目标与濒危者的归属都可区分。移动魔宠和处理附身去留要求持续记录两个生物的位置和行动。"
+      }
+    },
+    "question": "一次伙伴先被驱散或击倒的遭遇，能否展示哪些施法与指挥机会会随部署立即消失？"
+  },
+  {
+    "identity": "Sorcerer/Heroic Sorcery/ValdaPlayerPack2",
+    "overview": "英雄术法用术法点与武器训练撑起一套近战施法路线，6级后可在攻击动作内接一道术士戏法。它仍须在该轮武器攻势与完整环法之间选择。",
+    "tiers": {
+      "1": "3级英雄之魂可以在回合开始花一点取得临时生命；长期维持这份防护就要从超魔预算中扣除同样的点。",
+      "2": "6级额外攻击允许以动作施放时间的术士戏法替一击，决定了哪一发术法可以真正进入两击序列。",
+      "3": "14级神秘战技以武器或徒手命中等实际触发支付术法点，盲目等效果另按各自条件处理。",
+      "4": "18级只在对自己施展加速术时，可改为免专注且解除原本结束时的失能与速度归零。施法位、施法动作和额外动作的使用限制仍然存在。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/34",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "英雄加速的额外动作仍受加速术用途限制。给出一个合法的一击与一个不合法的完整额外攻击动作，是否更易理解？"
+  },
+  {
+    "identity": "Sorcerer/Hungering Dark/CthulhuTorchlight",
+    "overview": "饥欲之暗术士能让自己看穿亲自制造的黑暗，随后才把这份视野借给队友。真正的优势来自敌我视野不对称，而不只是区域变暗。",
+    "tiers": {
+      "1": "3级黑暗视觉与始终准备的暗影视觉法术为本人提供潜入与遮蔽；此时队友看不见，反而可能失去需要看见目标的支援。",
+      "2": "6级可按魅力选择同伴看穿自造黑暗，整队遮蔽开始能运作。反复移动、专注与不同生物的特殊感官仍会改变收益。",
+      "3": "14级纯然黑暗能阻挡通常黑暗视觉和盲视，但真实视觉与不要求看见特定目标的效果仍需单独处理。",
+      "4": "18级黑暗合一提高本人在自己回合的隐蔽与传送。离开有效区域或被解除时，别把先前的遮蔽持续算到后续每轮。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/59",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/64",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "谁创造黑暗、哪些生物能看穿及何种感官例外，分别给了明确的层级。到高阶要同时记录自己回合与他人回合的可见性，桌面负担较大。"
+      }
+    },
+    "question": "当敌人使用真实视觉、无目标范围效果或驱散时，能否分别演示剩下哪部分黑暗防护仍有效？"
+  }
+]

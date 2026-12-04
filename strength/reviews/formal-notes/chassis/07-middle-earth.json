@@ -1,0 +1,182 @@
+[
+  {
+    "identity": "Captain/Chieftain/TLotRR",
+    "overview": "挑战把领袖固定在某个近战对手身边。本人取得优势与敌人攻击其他对象时变得不利是两项不同判定，不能被一次观察失败混为一谈。",
+    "tiers": {
+      "1": "三级以附赠动作挑战十尺内可见敌人。本人对它的近战攻击有优势，敌人是否真的受制而较难袭击别人，要过印本规定的洞悉检定并维持条件。",
+      "2": "七级追敌使撤离也可能引发自己的借机攻击，借机命中后才把速度降至零。单个反应很适合守一处通道，无法锁住所有离开的敌人。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/1"
+    ],
+    "question": "需在挑战例中说明攻击别的目标或友军介入会怎样影响威慑部分，并保留本人攻击优势的独立条件。"
+  },
+  {
+    "identity": "Captain/Thane/TLotRR",
+    "overview": "领主以亮刃给自己创造命中机会，命中后再给下一位攻击同一目标的队友让出优势。谁先动、队友是否会转火，直接决定团队增量。",
+    "tiers": {
+      "1": "三级用附赠动作灌注手持近战武器，魅力改善这把武器的命中。下一击的优势属于别人，且须赶在本人下回合前。",
+      "2": "七级疲劳减轻覆盖本人及十尺内友军，按少一级力竭承受效果，原有力竭等级仍在。与队伍共同赶路之后尤其可见价值。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/11"
+    ],
+    "question": "持刃、命中和后继攻击者宜在同一示例中标出；疲劳光环的边界则应独立写清。"
+  },
+  {
+    "identity": "Champion/Sharp-Shooter/TLotRR",
+    "overview": "神射手在命中把握与一次更重的箭伤之间选择。战前察觉和真正能保持射线的环境，影响这条远程路线能够兑现多少。",
+    "tiers": {
+      "1": "三级强射须在攻击前掷武器伤害骰并从命中中扣除，命中后才加两枚武器骰，每回合只有一次额外伤害。察觉训练也可在开战前交付。",
+      "2": "七级真射花掉攻击动作中的一击，令本回合下一次实际命中的远程攻击成为重击。没有后续命中便不能记作保证削血。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/8"
+    ],
+    "question": "应把高护甲、射线受阻及最后一击失手也放进真射实例，完整呈现放弃原攻击的代价。"
+  },
+  {
+    "identity": "Champion/Slayer/TLotRR",
+    "overview": "杀戮者愿意用自己承受更多攻击的风险来换近战优势，并用额外生命维持前排。与远程路线相比较，它需要敌人愿意停在触及内。",
+    "tiers": {
+      "1": "三级战斗狂怒在本回合首次攻击时决定是否鲁莽，新生命上限提高的是承伤余裕。本回合的优势不能脱离返给敌人的机会来读。",
+      "2": "七级百战老练改善先攻、力量检定与力量豁免并预防突袭，但失明、失聪或失能会妨碍获益。额外攻击使开局抢近身更有价值。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/9"
+    ],
+    "question": "应保存警觉的感官前置。这样失明与普通暗处遭遇便不会被当成毫无区别的先手。"
+  },
+  {
+    "identity": "Messenger/Counsellor/TLotRR",
+    "overview": "顾问能在传讯外承担谈判和战斗中的临时指挥。远距离帮助须盟友听见并理解，议会重掷则有原设定的交涉阶段。",
+    "tiers": {
+      "1": "三级取得所选社交熟练并能附赠作魅力检定或稳定伤者；用帮助指引攻击时，目标可在三十尺内。",
+      "2": "七级谜语与洞悉优势帮助识人，议会互动阶段另有一次失败检定可重掷。把这一机会放进每次市集聊天会高估通用成绩。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/2"
+    ],
+    "question": "应在普通谈判与正式议会各给一个示例，让主持人能判断何时启用专属重掷。"
+  },
+  {
+    "identity": "Messenger/Herald/TLotRR",
+    "overview": "传令官把轻装奔走的信使改成可以先到战线并持械作战的角色。它自己站得住，不代表已经给队友也争到一次攻击。",
+    "tiers": {
+      "1": "三级中甲、盾和军用武器训练增加防御与打击方式，魅力还可提高本人先攻。选择战斗风格要与所用武器一致。",
+      "2": "七级额外攻击为单回合提供第二次命中机会，偷袭依旧按其次数限制。把同一信使派去送信或留在战区，得分来源会不同。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/5"
+    ],
+    "question": "区分先到战线、自己多打一击和真正提高全队行动三件事，能保持传令官与 Captain 的定位差异。"
+  },
+  {
+    "identity": "Scholar/Healing/TLotRR",
+    "overview": "医者把学识骰、医术检定和短休中的生命骰串成恢复链。其增加的专用诗句次数受医术用途限制，繁忙战斗中不能都用去给攻击加骰。",
+    "tiers": {
+      "1": "三级医术、治疗之手的额外恢复以及医术专用学识骰均看感知与对应检定，临场救治和休息治疗需要不同窗口。",
+      "2": "七级在短休中可以为一名生物降低一级力竭，次数随感知并在长休恢复。没有休息时间或疲劳目标时，这个强项自然闲置。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/4"
+    ],
+    "question": "宜把额外得到的医术专骰单独记数，让治疗角色可以发挥专长，同时保住通用学识骰的真实预算。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "医术、短休生命骰与清除疲劳都围绕让队伍继续旅程展开。专用次数的用途十分具体，只需注意同名诗句资源的分账。"
+      }
+    }
+  },
+  {
+    "identity": "Scholar/Lore/TLotRR",
+    "overview": "学识大师让同伴重掷自己授予的学识骰，随后可把非医术技能检定提升为原书定义的魔法成功。两者的适用检定不同。",
+    "tiers": {
+      "1": "三级补充古老学识与书写工具，并让使用所授学识骰者重掷取其一。此能力改善骰值，无须由本人亲自完成那项检定。",
+      "2": "七级命令之言要求学识骰已经用于一项合资格且非医术的技能检定，次数按智力并在长休恢复。原书魔法成功需结合题面裁定。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/7"
+    ],
+    "question": "保留“魔法成功”在中土技能体系的定义，并说明迁移到一般奇幻冒险时具体交付什么线索。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "先改善已有学识骰，再于合格技能任务兑现特殊成功，成长清楚。最后的成功类别依赖原书技能语境，是跨设定使用的主要接口。"
+      }
+    }
+  },
+  {
+    "identity": "Treasure Hunter/Burglar/TLotRR",
+    "overview": "窃贼在需要同轮接近、开锁或操作物件时能省下一项主动作。攀爬、跳跃和低速潜行丰富了潜入路线。",
+    "tiers": {
+      "1": "三级巧手允许用灵巧动作做相应巧手检定或使用物品。普通使用物品与由物品规定的魔法动作须分别核对。",
+      "2": "七级当回合移动不超过半速，才能为巧手与隐匿取得优势；选择赶路速度便放弃这份精细操作。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/0"
+    ],
+    "question": "给出一件可用普通动作操作的机关和一件另有魔法启动条件的物品，可减少巧手适用面的误读。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "巧手、攀爬和半速潜行形成连续的潜入流程，操作地点和移动步数能直接核验。与特殊物品启动的边界还需查物品本身。"
+      }
+    }
+  },
+  {
+    "identity": "Treasure Hunter/Spy/TLotRR",
+    "overview": "间谍先花行动识破目标，再借洞察、察觉和弱点完成潜入或单体攻击。寻找弱点也会占用原本用来隐藏的附赠动作。",
+    "tiers": {
+      "1": "三级可把智力加入洞悉和察觉，附赠搜索与识破弱点需择时。弱点对抗还要看得见三十尺内的目标并通过检定。",
+      "2": "七级锐眼在不超过半速移动的回合改善调查与察觉，对搜查位置和找线索有益；高速追逐中无法无条件套用。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/10"
+    ],
+    "question": "应把发现目标、识破弱点和随后的武器命中分开，避免一次成功的调查直接算成完整伤害。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "同一名间谍先观察再利用弱点，低速锐眼完善侦察。数项能力争用同一附赠窗口，提示具体任务优先顺序会更好。"
+      }
+    }
+  },
+  {
+    "identity": "Warden/Forayer/TLotRR",
+    "overview": "奇袭者围绕先于敌人行动的一轮展开攻势，并用守护地域的隐匿训练制造机会。自己的先攻优势不等于整队都突袭成功。",
+    "tiers": {
+      "1": "三级感知加先攻，对尚未行动者的攻击有优势；合格武器与偷袭次数仍要满足原规则。守护领地中的隐匿另有专长。",
+      "2": "七级附赠隐藏有利于下一次接近或选位，必须有可隐藏的条件。在已行动的敌人面前，首轮优势不会自动延续。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/3"
+    ],
+    "question": "应分别检查先攻顺序、隐藏和偷袭的武器要求，以保留奇袭者真正擅长的一段窗口。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A+",
+        "reason": "领地侦察、抢先手和偷袭为同一次伏击服务，后期附赠隐藏提供新的脱离与接近手段。敌人已经行动时的回落清晰可见。"
+      }
+    }
+  },
+  {
+    "identity": "Warden/Hunter/TLotRR",
+    "overview": "猎手把调查熟悉敌类与选定的猎杀手段放在一起。猎物特性和防御战术都是选择项，要按实际选的一条评判其覆盖面。",
+    "tiers": {
+      "1": "三级狩猎熟练在特定跟踪中强化。猎物特性可偏向强敌或其他局面，一场中不能临时合并全部选项。",
+      "2": "七级防御战术另选其一。若选多重攻击防御，须先经同一对手攻击才提高对其后续出手的防护，无法保护所有队友或阻止第一击。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Free League; The Lord of the Rings Roleplaying.json#/subclass/6"
+    ],
+    "question": "清单上宜同时记实际猎物专长和防御专长，尤其在不同怪物类型与围攻场景之间比较时。",
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "追踪、针对猎物的攻击和针对特定压力的防御各有职责，十级内形成完整循环。选项交叉配搭的价值仍须看原冒险的敌群。"
+      }
+    }
+  }
+]

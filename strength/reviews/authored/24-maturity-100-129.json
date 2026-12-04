@@ -1,0 +1,560 @@
+[
+  {
+    "identity": "Druid/Circle of Wildfire/TCE",
+    "refs": [
+      "r1/subclassFeature/TCE/Summon%20Wildfire%20Spirit/Druid%7CPHB%7CWildfire%7CTCE%7C2",
+      "r1/subclassFeature/TCE/Enhanced%20Bond/Druid%7CPHB%7CWildfire%7CTCE%7C6",
+      "r1/subclassFeature/TCE/Cauterizing%20Flames/Druid%7CPHB%7CWildfire%7CTCE%7C10",
+      "r1/subclassFeature/TCE/Blazing%20Revival/Druid%7CPHB%7CWildfire%7CTCE%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S",
+        "野火精魂先解决位移与协作，继而成为施法来源、治疗火焰链接和倒下时可牺牲的实体。同一伙伴的行动、距离与存活同时约束所有成长。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Blighted/TalDoreiCampaignSettingReborn",
+    "refs": [
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Defile%20Ground/Druid%7CPHB%7CBlighted%7CTalDoreiCampaignSettingReborn%7C2",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Call%20of%20the%20Shadowseeds/Druid%7CPHB%7CBlighted%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Defile%20Ground%20%2810th%20Level%29/Druid%7CPHB%7CBlighted%7CTalDoreiCampaignSettingReborn%7C10",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Foul%20Conjuration/Druid%7CPHB%7CBlighted%7CTalDoreiCampaignSettingReborn%7C10",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Incarnation%20of%20Corruption/Druid%7CPHB%7CBlighted%7CTalDoreiCampaignSettingReborn%7C14",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "腐地先规定阵地，幼苗与受污染召物在阵地上出生并死亡爆发，后期本体也承担腐化。多单位须追踪，但每个模块均有明确出入口。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Forged/ExploringEberron24",
+    "refs": [
+      "r1/subclassFeature/ExploringEberron24/Skin%20of%20Steel/Druid%7CXPHB%7CForged%7CExploringEberron24%7C3",
+      "r1/subclassFeature/ExploringEberron24/Elementally%20Imbued/Druid%7CXPHB%7CForged%7CExploringEberron24%7C6",
+      "r1/subclassFeature/ExploringEberron24/Adamantine%20Hide/Druid%7CXPHB%7CForged%7CExploringEberron24%7C10",
+      "r1/subclassFeature/ExploringEberron24/Construction%20Perfection/Druid%7CXPHB%7CForged%7CExploringEberron24%7C14",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "钢皮先让兽形站稳，元素注能让命中有战术后果，精金与完构再保护这个形态。个人前锋职责很完整，六级多状态并存略重。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Hive/HelianasGuidetoMonsterHunting",
+    "refs": [
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Swarm%20Shape/Druid%7CPHB%7CHive%7CHelianasGuidetoMonsterHunting%7C2",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Symbiotic%20Biosphere/Druid%7CPHB%7CHive%7CHelianasGuidetoMonsterHunting%7C2",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Protect%20the%20Monarch/Druid%7CPHB%7CHive%7CHelianasGuidetoMonsterHunting%7C6",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Swarmsense/Druid%7CPHB%7CHive%7CHelianasGuidetoMonsterHunting%7C14",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "蜂群形态、护蜂王与末阶群感都能表现一个集群单位；实桌须先确定该集群数据块如何接入新版荒野形态，否则防护与位移的主体会不够清楚。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Land/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Circle%20of%20the%20Land%20Spells/Druid%7CXPHB%7CLand%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Land%27s%20Aid/Druid%7CXPHB%7CLand%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Natural%20Recovery/Druid%7CXPHB%7CLand%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Nature%27s%20Ward/Druid%7CXPHB%7CLand%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Nature%27s%20Sanctuary/Druid%7CXPHB%7CLand%7CXPHB%7C14",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "长休选地貌同时决定法表与防护，大地之援让变形次数可直接援友，恢复与末阶庇护又服务长日。选地貌有实际放弃的法术包。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Moon/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Circle%20Forms/Druid%7CXPHB%7CMoon%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Improved%20Circle%20Forms/Druid%7CXPHB%7CMoon%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Moonlight%20Step/Druid%7CXPHB%7CMoon%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Lunar%20Form/Druid%7CXPHB%7CMoon%7CXPHB%7C14",
+      "line:63",
+      "line:61"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "兽形的AC与临时生命先定承伤基础，中阶补专注和机动，再允许专属法术在形态内使用。终局高环主动作仍会与兽形常规攻击竞争。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+    "refs": [
+      "r1/subclassFeature/CrookedMoon24/Bough%20and%20Branch/Druid%7CXPHB%7COld%20Ways%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Wood%20Wose/Druid%7CXPHB%7COld%20Ways%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Oak%20and%20Thorn/Druid%7CXPHB%7COld%20Ways%7CCrookedMoon24%7C6",
+      "r1/subclassFeature/CrookedMoon24/Ancient%20Protector/Druid%7CXPHB%7COld%20Ways%7CCrookedMoon24%7C14",
+      "line:76",
+      "line:74"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "橡棍与木盾开局解决持握和成分，木灵化身继承这套前排装备，荆棘回击和古林保护在其上升级。选择近身自然意味着放弃部分后排施法窗口。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Petal/ObojimaTallGrass",
+    "refs": [
+      "r1/subclassFeature/ObojimaTallGrass/Petal%20Dance/Druid%7CPHB%7CPetal%7CObojimaTallGrass%7C2",
+      "r1/subclassFeature/ObojimaTallGrass/Petal%20Beast%20Mimicry/Druid%7CPHB%7CPetal%7CObojimaTallGrass%7C6",
+      "r1/subclassFeature/ObojimaTallGrass/Spirit%20of%20Obojima/Druid%7CPHB%7CPetal%7CObojimaTallGrass%7C10",
+      "r1/subclassFeature/ObojimaTallGrass/Winds%20of%20Revival/Druid%7CPHB%7CPetal%7CObojimaTallGrass%7C14",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "花瓣云、兽灵模仿、花墙与复苏风暴各解一个场景。花墙不可物理穿越的例外影响几何与通行，跨地图仍需划清边界。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Sea/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Wrath%20of%20the%20Sea/Druid%7CXPHB%7CSea%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Aquatic%20Affinity/Druid%7CXPHB%7CSea%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Stormborn/Druid%7CXPHB%7CSea%7CXPHB%7C10",
+      "r1/subclassFeature/XPHB/Oceanic%20Gift/Druid%7CXPHB%7CSea%7CXPHB%7C14",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S",
+        "荒野形态次数启动的海怒光环贯穿推离、游泳、飞行和抗性，终阶甚至能交给盟友携带。更改半径或移除附赠成本都会改写谁能安全站在前线。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Shepherd/XGE",
+    "refs": [
+      "r1/subclassFeature/XGE/Spirit%20Totem/Druid%7CPHB%7CShepherd%7CXGE%7C2",
+      "r1/subclassFeature/XGE/Mighty%20Summoner/Druid%7CPHB%7CShepherd%7CXGE%7C6",
+      "r1/subclassFeature/XGE/Guardian%20Spirit/Druid%7CPHB%7CShepherd%7CXGE%7C10",
+      "r1/subclassFeature/XGE/Faithful%20Summons/Druid%7CPHB%7CShepherd%7CXGE%7C14",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "三种图腾本身有完整的团队用途，后半成长却以旧召唤物的生命骰、数量和护持为前提。某些新版召唤模板无法直接承接，这个问题会跨过多个节点。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Stars/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Archer/Druid%7CXPHB%7CStars%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Chalice/Druid%7CXPHB%7CStars%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Dragon/Druid%7CXPHB%7CStars%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Starry%20Form/Druid%7CXPHB%7CStars%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Twinkling%20Constellations/Druid%7CXPHB%7CStars%7CXPHB%7C10",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S",
+        "星图提供施法入口，三种星座分别管攻击、恢复和稳定检定，十级才允许在每回合切换。单一荒野形态池能明确决定本轮承担哪种队伍工作。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Symbiote/CthulhuTorchlight",
+    "refs": [
+      "r1/subclassFeature/CthulhuTorchlight/Primal%20Symbiote/Druid%7CXPHB%7CSymbiote%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Symbiotic%20Reflexes/Druid%7CXPHB%7CSymbiote%7CCthulhuTorchlight%7C6",
+      "r1/subclassFeature/CthulhuTorchlight/Survival%20Instinct/Druid%7CXPHB%7CSymbiote%7CCthulhuTorchlight%7C10",
+      "r1/subclassFeature/CthulhuTorchlight/Surge%20of%20Sustenance/Druid%7CXPHB%7CSymbiote%7CCthulhuTorchlight%7C14",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "共生形态同时承担生存与专注维持，后续强化反射并回补资源。失能时的生存本能与末阶短休压缩是具体连接点，需要明确实际触发与休息完成。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Titan/XUA2026VillainousOptionsUpdate",
+    "refs": [
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Titan%20Form/Druid%7CXPHB%7CTitan%7CXUA2026VillainousOptionsUpdate%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Dire%20Impact/Druid%7CXPHB%7CTitan%7CXUA2026VillainousOptionsUpdate%7C6",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Primal%20Havoc/Druid%7CXPHB%7CTitan%7CXUA2026VillainousOptionsUpdate%7C10",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Monstrous%20Appetite/Druid%7CXPHB%7CTitan%7CXUA2026VillainousOptionsUpdate%7C14",
+      "line:61",
+      "line:59"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "固定巨兽模板确定身体与防线，再以体型、擒抱和吞咽逐步打开高阶动作。取得阶段明确，法术位、专注、吞下的目标与临时生命仍需并列维护。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Unbroken/24GriffonsSaddlebag1",
+    "refs": [
+      "r1/subclassFeature/24GriffonsSaddlebag1/Improved%20Shillelagh/Druid%7CXPHB%7CUnbroken%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Wild%20Recovery/Druid%7CXPHB%7CUnbroken%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Shillelagh%20Mastery/Druid%7CXPHB%7CUnbroken%7C24GriffonsSaddlebag1%7C6",
+      "r1/subclassFeature/24GriffonsSaddlebag1/War%20Druid/Druid%7CXPHB%7CUnbroken%7C24GriffonsSaddlebag1%7C10",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Nature%20Armor/Druid%7CXPHB%7CUnbroken%7C24GriffonsSaddlebag1%7C14",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "改良橡棍先形成近战循环，恢复、武斗智慧和自然甲保持站场。旧版橡棍的骰阶与新版戏法自身成长重叠，部分升级不再提供原拟的增量。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Circle of the Warden/HumblewoodTales",
+    "refs": [
+      "r1/subclassFeature/HumblewoodTales/Heartbeat%20of%20the%20Land/Druid%7CPHB%7CWarden%7CHumblewoodTales%7C2",
+      "r1/subclassFeature/HumblewoodTales/Reclamation/Druid%7CPHB%7CWarden%7CHumblewoodTales%7C2",
+      "r1/subclassFeature/HumblewoodTales/Sympathetic%20Shield/Druid%7CPHB%7CWarden%7CHumblewoodTales%7C6",
+      "r1/subclassFeature/HumblewoodTales/Bond%20of%20Shelter/Druid%7CPHB%7CWarden%7CHumblewoodTales%7C14",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "土地心跳先察觉威胁，回收与共感盾把本人生命换成队友防护，末阶以固定庇护所扩展受益者。固定位置使覆盖成为真实代价。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+    "refs": [
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Kinetic%20Artistry/Generic%7CGeneric%7CPrismari%20%28UA%29%7CUA2021MagesOfStrixhaven%7C1",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Favored%20Medium/Generic%7CGeneric%7CPrismari%20%28UA%29%7CUA2021MagesOfStrixhaven%7C6",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Focused%20Expression/Generic%7CGeneric%7CPrismari%20%28UA%29%7CUA2021MagesOfStrixhaven%7C10",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Impeccable%20Physicality/Generic%7CGeneric%7CPrismari%20%28UA%29%7CUA2021MagesOfStrixhaven%7C14",
+      "line:84",
+      "line:82"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "德鲁伊3／6／10／14都能按门槛学到学院节点，元素移动、防御媒体与最终身体技巧没有缺槽。小灵光和限定伤害类型决定其与本职施法能否联动。"
+      ]
+    ]
+  },
+  {
+    "identity": "Druid/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven",
+    "refs": [
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Essence%20Tap/Generic%7CGeneric%7CWitherbloom%20%28UA%29%7CUA2021MagesOfStrixhaven%7C1",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Witherbloom%20Brew/Generic%7CGeneric%7CWitherbloom%20%28UA%29%7CUA2021MagesOfStrixhaven%7C6",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Witherbloom%20Adept/Generic%7CGeneric%7CWitherbloom%20%28UA%29%7CUA2021MagesOfStrixhaven%7C10",
+      "r1/subclassFeature/UA2021MagesOfStrixhaven/Withering%20Vortex/Generic%7CGeneric%7CWitherbloom%20%28UA%29%7CUA2021MagesOfStrixhaven%7C14",
+      "line:86",
+      "line:84"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "德鲁伊能完整经历吸取精粹、合剂、专精与凋零涡流，治疗与黯蚀来源丰富。合剂的动作、生命骰与目标顺序仍须分别处理。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Barrow Guard/CrookedMoon24",
+    "refs": [
+      "r1/subclassFeature/CrookedMoon24/Death%20Knight/Fighter%7CXPHB%7CBarrow%20Guard%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Siphoning%20Souls/Fighter%7CXPHB%7CBarrow%20Guard%7CCrookedMoon24%7C7",
+      "r1/subclassFeature/CrookedMoon24/Tomb%20Castellan/Fighter%7CXPHB%7CBarrow%20Guard%7CCrookedMoon24%7C10",
+      "r1/subclassFeature/CrookedMoon24/Grave%20Lord/Fighter%7CXPHB%7CBarrow%20Guard%7CCrookedMoon24%7C15",
+      "r1/subclassFeature/CrookedMoon24/Might%20of%20the%20Necropolis/Fighter%7CXPHB%7CBarrow%20Guard%7CCrookedMoon24%7C18",
+      "line:56",
+      "line:54"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "亡魂骰支持召骑、保护和幽灵控制，后段在同一体系上增加跨墙和压制。坐骑体型、反应竞争与慢速回骰共同限制可同时维持的职责。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Blade Breaker/GrimHollowPlayerPack",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPlayerPack/Blade%20Breaker%20Maneuvers/Fighter%7CPHB%7CBlade%20Breaker%7CGrimHollowPlayerPack%7C3",
+      "r1/subclassFeature/GrimHollowPlayerPack/Martial%20Maneuvers/Fighter%7CPHB%7CBlade%20Breaker%7CGrimHollowPlayerPack%7C3",
+      "r1/subclassFeature/GrimHollowPlayerPack/Stance%20of%20the%20Blade%20Breaker/Fighter%7CPHB%7CBlade%20Breaker%7CGrimHollowPlayerPack%7C3",
+      "r1/subclassFeature/GrimHollowPlayerPack/Breaker%20of%20Minds/Fighter%7CPHB%7CBlade%20Breaker%7CGrimHollowPlayerPack%7C10",
+      "r1/subclassFeature/GrimHollowPlayerPack/Adrenaline%20Rush/Fighter%7CPHB%7CBlade%20Breaker%7CGrimHollowPlayerPack%7C15",
+      "line:62",
+      "line:60"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "断刃姿态连接防御与战技点，中后段以新选项扩充；装备损坏、阻止复活与回气转换各有独立接口，远超同一防线所需，跨版本时需重新接合。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Brawler/XUA2023PlayersHandbookP7",
+    "refs": [
+      "r1/subclassFeature/XUA2023PlayersHandbookP7/Improvised%20Expert/Fighter%7CXUA2023PlayersHandbookP7%7CBrawler%7CXUA2023PlayersHandbookP7%7C3",
+      "r1/subclassFeature/XUA2023PlayersHandbookP7/Unarmed%20Expert/Fighter%7CXUA2023PlayersHandbookP7%7CBrawler%7CXUA2023PlayersHandbookP7%7C3",
+      "r1/subclassFeature/XUA2023PlayersHandbookP7/Grappling%20Expert/Fighter%7CXUA2023PlayersHandbookP7%7CBrawler%7CXUA2023PlayersHandbookP7%7C7",
+      "r1/subclassFeature/XUA2023PlayersHandbookP7/Improvised%20Specialist/Fighter%7CXUA2023PlayersHandbookP7%7CBrawler%7CXUA2023PlayersHandbookP7%7C15",
+      "r1/subclassFeature/XUA2023PlayersHandbookP7/Unarmed%20Specialist/Fighter%7CXUA2023PlayersHandbookP7%7CBrawler%7CXUA2023PlayersHandbookP7%7C18",
+      "line:57",
+      "line:55"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "徒手和临时武器在擒抱后各有兑现途径，后段专门增强两线。早期临时武器要靠现场物件及其裁定，较晚方有稳定的专精支撑。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Brute (UA)/UAThreeSubclasses",
+    "refs": [
+      "r1/subclassFeature/UAThreeSubclasses/Brute%20Force/Fighter%7CPHB%7CBrute%20%28UA%29%7CUAThreeSubclasses%7C3",
+      "r1/subclassFeature/UAThreeSubclasses/Brutish%20Durability/Fighter%7CPHB%7CBrute%20%28UA%29%7CUAThreeSubclasses%7C7",
+      "r1/subclassFeature/UAThreeSubclasses/Devastating%20Critical/Fighter%7CPHB%7CBrute%20%28UA%29%7CUAThreeSubclasses%7C15",
+      "r1/subclassFeature/UAThreeSubclasses/Survivor/Fighter%7CPHB%7CBrute%20%28UA%29%7CUAThreeSubclasses%7C18",
+      "line:55",
+      "line:53"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "每击蛮力、豁免耐久与重伤恢复三个常驻模块均能直接执行；高阶主要放大与维持本人，不会产生新的协作或目标选择。简单不妨碍结构完整。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Bulwark Warrior/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Protective%20Taunt/Fighter%7CXPHB%7CBulwark%20Warrior%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Weather%20the%20Storm/Fighter%7CXPHB%7CBulwark%20Warrior%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Threatening%20Presence/Fighter%7CXPHB%7CBulwark%20Warrior%7CGrimHollowPG24%7C7",
+      "r1/subclassFeature/GrimHollowPG24/Aggressive%20Defense/Fighter%7CXPHB%7CBulwark%20Warrior%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Halt%20the%20Assault/Fighter%7CXPHB%7CBulwark%20Warrior%7CGrimHollowPG24%7C18",
+      "line:56",
+      "line:54"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "先以挑衅保护近邻，再用风暴承伤与截停攻击维持阵地。群体威胁的持续时间未明，直接影响何时还需要重开保护。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Cavalier/XUA2025SubclassesUpdate",
+    "refs": [
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Born%20to%20the%20Saddle/Fighter%7CXPHB%7CCavalier%7CXUA2025SubclassesUpdate%7C3",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Unwavering%20Mark/Fighter%7CXPHB%7CCavalier%7CXUA2025SubclassesUpdate%7C3",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Warding%20Maneuver/Fighter%7CXPHB%7CCavalier%7CXUA2025SubclassesUpdate%7C7",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Hold%20the%20Line/Fighter%7CXPHB%7CCavalier%7CXUA2025SubclassesUpdate%7C10",
+      "r1/subclassFeature/XUA2025SubclassesUpdate/Vigilant%20Defender/Fighter%7CXPHB%7CCavalier%7CXUA2025SubclassesUpdate%7C18",
+      "line:56",
+      "line:54"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "标记敌人、以反应护卫、在其离阵时停速，最后扩充机会攻击，骑乘或步战都能执行核心。狭窄近战阵地是换取稳定防线的条件。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Couatl Herald/24GriffonsSaddlebag1",
+    "refs": [
+      "r1/subclassFeature/24GriffonsSaddlebag1/Agent%20of%20Mercy/Fighter%7CXPHB%7CCouatl%20Herald%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/One%20of%20the%20People/Fighter%7CXPHB%7CCouatl%20Herald%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Peacebringer/Fighter%7CXPHB%7CCouatl%20Herald%7C24GriffonsSaddlebag1%7C7",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Paragon/Fighter%7CXPHB%7CCouatl%20Herald%7C24GriffonsSaddlebag1%7C15",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Heraldic%20Enforcer/Fighter%7CXPHB%7CCouatl%20Herald%7C24GriffonsSaddlebag1%7C18",
+      "line:54",
+      "line:52"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "怜悯骰从调停、临时生命逐步扩展到指挥同伴，多个职责共用一池。反应攻击较晚才出现，早期停战与中段护持较难接成同场循环。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Dungeoneer/ValdaPlayerPack",
+    "refs": [
+      "r1/subclassFeature/ValdaPlayerPack/Heroic%20Superstition/Fighter%7CXPHB%7CDungeoneer%7CValdaPlayerPack%7C3",
+      "r1/subclassFeature/ValdaPlayerPack/Kick%20in%20the%20Door/Fighter%7CXPHB%7CDungeoneer%7CValdaPlayerPack%7C3",
+      "r1/subclassFeature/ValdaPlayerPack/Dungeon%20Precautions/Fighter%7CXPHB%7CDungeoneer%7CValdaPlayerPack%7C7",
+      "r1/subclassFeature/ValdaPlayerPack/Monster%20Kill/Fighter%7CXPHB%7CDungeoneer%7CValdaPlayerPack%7C10",
+      "r1/subclassFeature/ValdaPlayerPack/Avoidance/Fighter%7CXPHB%7CDungeoneer%7CValdaPlayerPack%7C15",
+      "line:60",
+      "line:58"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "入地城前准备、开门、遇怪与避险都有对应节点，英雄激励为多环节提供共同回报。是否提供可发现的秘门或怪物线索会左右它能否完整运作。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Gladiator/XUA2025ApocalypticSubclasses",
+    "refs": [
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Brutality/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C3",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Combat%20Theatrics/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C3",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Flourish%20Parry/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C7",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Bolder%20Brutalities/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C10",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Brutal%20Resurgence/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C15",
+      "r1/subclassFeature/XUA2025ApocalypticSubclasses/Mutilate/Fighter%7CXPHB%7CGladiator%7CXUA2025ApocalypticSubclasses%7C18",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "残酷技从普通武器命中接入，中期扩充效果，反应招架和后期回补让攻防都能继续。末阶的伤势消退要看是否真正得到治疗。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Hell Knight/XUA2026VillainousOptionsUpdate",
+    "refs": [
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Hell-Forged%20Weapon/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Infernal%20Wound/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C3",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Advanced%20Wounds/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C7",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Infernal%20Equipment/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C7",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Hellfire%20Surge/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C10",
+      "r1/subclassFeature/XUA2026VillainousOptionsUpdate/Infernal%20Bargain/Fighter%7CXPHB%7CHell%20Knight%7CXUA2026VillainousOptionsUpdate%7C18",
+      "line:61",
+      "line:59"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "地狱兵器建立创伤，进阶伤口与动作如潮继续强化，抗性互动有针对性修正。后段多次增加同一伤口骰，新的战术分工偏少。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Hero/CthulhuTorchlight",
+    "refs": [
+      "r1/subclassFeature/CthulhuTorchlight/Bolstering%20Presence/Fighter%7CXPHB%7CHero%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Heroic%20Effort/Fighter%7CXPHB%7CHero%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Lead%20by%20Example/Fighter%7CXPHB%7CHero%7CCthulhuTorchlight%7C7",
+      "r1/subclassFeature/CthulhuTorchlight/Inspiring%20Presence/Fighter%7CXPHB%7CHero%7CCthulhuTorchlight%7C10",
+      "r1/subclassFeature/CthulhuTorchlight/Mighty%20Effort/Fighter%7CXPHB%7CHero%7CCthulhuTorchlight%7C18",
+      "line:56",
+      "line:54"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "英勇奋发把移动、治疗或攻击接到受鼓舞者，再以榜样和防线支撑多人。能力变强要真有盟友在场且留有反应，无法机械地计满所有分支。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Living Crucible/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Compound%20Creator/Fighter%7CXPHB%7CLiving%20Crucible%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Living%20Cauldron/Fighter%7CXPHB%7CLiving%20Crucible%7CGrimHollowPG24%7C7",
+      "r1/subclassFeature/GrimHollowPG24/Rapid%20Consumption/Fighter%7CXPHB%7CLiving%20Crucible%7CGrimHollowPG24%7C10",
+      "r1/subclassFeature/GrimHollowPG24/Toxin%20Transmutation/Fighter%7CXPHB%7CLiving%20Crucible%7CGrimHollowPG24%7C15",
+      "r1/subclassFeature/GrimHollowPG24/Living%20Catalyst/Fighter%7CXPHB%7CLiving%20Crucible%7CGrimHollowPG24%7C18",
+      "line:56",
+      "line:54"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "配制、有限安全饮用、快速服用和高阶催化先后解决材料、过量与启动问题。强效化合剂共享库存，无法把整个药单同时拿来护身。"
+      ]
+    ]
+  },
+  {
+    "identity": "Fighter/Monster Hunter (UA)/UAGothicHeroes",
+    "refs": [
+      "r1/subclassFeature/UAGothicHeroes/Combat%20Superiority/Fighter%7CPHB%7CMonster%20Hunter%20%28UA%29%7CUAGothicHeroes%7C3",
+      "r1/subclassFeature/UAGothicHeroes/Hunter%27s%20Mysticism/Fighter%7CPHB%7CMonster%20Hunter%20%28UA%29%7CUAGothicHeroes%7C3",
+      "r1/subclassFeature/UAGothicHeroes/Monster%20Slayer/Fighter%7CPHB%7CMonster%20Hunter%20%28UA%29%7CUAGothicHeroes%7C7",
+      "r1/subclassFeature/UAGothicHeroes/Improved%20Combat%20Superiority/Fighter%7CPHB%7CMonster%20Hunter%20%28UA%29%7CUAGothicHeroes%7C10",
+      "r1/subclassFeature/UAGothicHeroes/Relentless/Fighter%7CPHB%7CMonster%20Hunter%20%28UA%29%7CUAGothicHeroes%7C15",
+      "line:59",
+      "line:57"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "优越骰同时支持调查、关键豁免和干扰专注，高阶回复保证可重复。真正对怪物最大化的部分只认特定类型，反魔职责又未继续长成驱散或追猎。"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1761 @@
+{
+  "affected_score_coordinates": [
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      2,
+      "setting"
+    ],
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      2,
+      "standard"
+    ],
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      3,
+      "setting"
+    ],
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      3,
+      "standard"
+    ],
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      4,
+      "setting"
+    ],
+    [
+      "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+      4,
+      "standard"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      2,
+      "setting"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      2,
+      "standard"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      3,
+      "setting"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      3,
+      "standard"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      4,
+      "setting"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      4,
+      "standard"
+    ]
+  ],
+  "candidate_stages": {
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting": [
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": 0.0,
+          "mixed": 0.0
+        },
+        "tier": 1
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": 0.060696072048610716,
+          "mixed": 0.1615261501736125
+        },
+        "tier": 2
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": 0.041408962673611306,
+          "mixed": 0.021538628472222616
+        },
+        "tier": 3
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": -0.00018310546875,
+          "mixed": 0.019570556640625014
+        },
+        "tier": 4
+      }
+    ],
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": [
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": 0.0,
+          "mixed": 0.0
+        },
+        "tier": 1
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": -0.005344871238426752,
+          "mixed": -0.041088867187498934
+        },
+        "tier": 2
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": -0.06275795516653708,
+          "mixed": -0.08982566550925715
+        },
+        "tier": 3
+      },
+      {
+        "cap_by_environment": {
+          "setting": 55.0,
+          "standard": 55.0
+        },
+        "delta_pp": {
+          "bard": -0.07935426613136443,
+          "mixed": -0.14365480324073676
+        },
+        "tier": 4
+      }
+    ]
+  },
+  "complete": true,
+  "functions_sha256": "e67ed5534d9224401746282a8d1c1ffee177602436bca7e86729811e88d91fa3",
+  "identities": [
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24"
+  ],
+  "increments_from_parent": {
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting": [
+      {
+        "before_pp": 20.648149617851203,
+        "current_pp": 20.808305867851207,
+        "delta_pp": 0.16015625000000355,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 6,
+        "modules": {
+          "五日": 0.15771484375000178,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00244140625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 6.6557996553966685,
+        "current_pp": 6.812537936646667,
+        "delta_pp": 0.15673828124999822,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 6,
+        "modules": {
+          "五日": 0.15429687499999822,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00244140625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 21.926326398813814,
+        "current_pp": 22.165909732147146,
+        "delta_pp": 0.23958333333333215,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 7,
+        "modules": {
+          "五日": 0.23763020833333215,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001953125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.012545298719562,
+        "current_pp": 9.097017954969562,
+        "delta_pp": 0.08447265625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 7,
+        "modules": {
+          "五日": 0.08251953125,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001953125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 23.454593542067503,
+        "current_pp": 23.753258906650835,
+        "delta_pp": 0.29866536458333215,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 8,
+        "modules": {
+          "五日": 0.2976888020833339,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0009765625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 8.64670988288736,
+        "current_pp": 8.731833580804025,
+        "delta_pp": 0.08512369791666607,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 8,
+        "modules": {
+          "五日": 0.08414713541666696,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0009765625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 25.348192892567994,
+        "current_pp": 25.43640903840133,
+        "delta_pp": 0.0882161458333357,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 9,
+        "modules": {
+          "五日": 0.0857747395833357,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00244140625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 8.82847981710095,
+        "current_pp": 8.82750325460095,
+        "delta_pp": -0.0009765625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 9,
+        "modules": {
+          "五日": -0.003417968749999556,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00244140625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 25.345869850182268,
+        "current_pp": 25.52840565747394,
+        "delta_pp": 0.1825358072916714,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 10,
+        "modules": {
+          "五日": 0.17985026041666785,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.123433111359379,
+        "current_pp": 9.162251470734379,
+        "delta_pp": 0.038818359375,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 10,
+        "modules": {
+          "五日": 0.036132812499999556,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 34.86646061010601,
+        "current_pp": 34.89006087052268,
+        "delta_pp": 0.023600260416671404,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 11,
+        "modules": {
+          "五日": 0.01627604166666785,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00732421875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 11.606538390908488,
+        "current_pp": 11.675386047158488,
+        "delta_pp": 0.06884765625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 11,
+        "modules": {
+          "五日": 0.0615234375,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00732421875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 34.550275916678565,
+        "current_pp": 34.55955326042857,
+        "delta_pp": 0.009277343750007105,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 12,
+        "modules": {
+          "五日": 0.004882812500003553,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00439453125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 11.920359116003304,
+        "current_pp": 11.974883855586638,
+        "delta_pp": 0.054524739583333925,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 12,
+        "modules": {
+          "五日": 0.050130208333333925,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00439453125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.98630122329549,
+        "current_pp": 36.02145747329549,
+        "delta_pp": 0.03515625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 13,
+        "modules": {
+          "五日": 0.0341796875,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0009765625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 12.320944333525038,
+        "current_pp": 12.362448239775038,
+        "delta_pp": 0.04150390625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 13,
+        "modules": {
+          "五日": 0.04052734375,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0009765625,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 37.90149930974769,
+        "current_pp": 37.891896445164356,
+        "delta_pp": -0.009602864583335702,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 14,
+        "modules": {
+          "五日": -0.010091145833332149,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00048828125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.27322735332383,
+        "current_pp": 13.309929827282163,
+        "delta_pp": 0.036702473958333925,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 14,
+        "modules": {
+          "五日": 0.036214192708333925,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.00048828125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 37.93978521298333,
+        "current_pp": 37.975104223399995,
+        "delta_pp": 0.0353190104166643,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 15,
+        "modules": {
+          "五日": 0.0353190104166643,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.49037240225714,
+        "current_pp": 13.519994798090472,
+        "delta_pp": 0.02962239583333215,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 15,
+        "modules": {
+          "五日": 0.029622395833333037,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 37.78715599332772,
+        "current_pp": 37.82263776416105,
+        "delta_pp": 0.035481770833328596,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 16,
+        "modules": {
+          "五日": 0.03548177083333215,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.803229734504438,
+        "current_pp": 13.820482338671106,
+        "delta_pp": 0.01725260416666785,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 16,
+        "modules": {
+          "五日": 0.017252604166666963,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 32.919577112544744,
+        "current_pp": 32.930075159419744,
+        "delta_pp": 0.010498046875,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 17,
+        "modules": {
+          "五日": 0.0087890625,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001708984375,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 18.170661988375727,
+        "current_pp": 18.176765504000727,
+        "delta_pp": 0.006103515625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 17,
+        "modules": {
+          "五日": 0.00439453125,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001708984375,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 32.09054859710947,
+        "current_pp": 32.10592945648447,
+        "delta_pp": 0.015380859375,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 18,
+        "modules": {
+          "五日": 0.013427734374996447,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001953125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 15.643041486571038,
+        "current_pp": 15.640600080321038,
+        "delta_pp": -0.00244140625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 18,
+        "modules": {
+          "五日": -0.00439453125,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.001953125,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 32.57489545991975,
+        "current_pp": 32.58661420991975,
+        "delta_pp": 0.01171875,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 19,
+        "modules": {
+          "五日": 0.009033203125,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 21.654471518311745,
+        "current_pp": 21.677664877686745,
+        "delta_pp": 0.023193359375,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 19,
+        "modules": {
+          "五日": 0.020507812499996447,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.92878514271185,
+        "current_pp": 35.96946971302435,
+        "delta_pp": 0.04068457031250006,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 20,
+        "modules": {
+          "五日": 0.03799902343750006,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 16.22345585650849,
+        "current_pp": 16.19586796588349,
+        "delta_pp": -0.027587890625,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+        "level": 20,
+        "modules": {
+          "五日": -0.0302734375,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.002685546875,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      }
+    ],
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": [
+      {
+        "before_pp": 16.724941535263145,
+        "current_pp": 16.712124152450645,
+        "delta_pp": -0.0128173828125,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 5,
+        "modules": {
+          "五日": -0.05582682291666785,
+          "五轮守闸": 0.0029296875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.04007975260416674,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 8.300449949031194,
+        "current_pp": 8.286634302329805,
+        "delta_pp": -0.013815646701388573,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 5,
+        "modules": {
+          "五日": -0.03548177083333304,
+          "五轮守闸": 0.00146484375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.020201280381944575,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 17.285783411871353,
+        "current_pp": 17.262324210482465,
+        "delta_pp": -0.023459201388888573,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 6,
+        "modules": {
+          "五日": -0.06722005208333215,
+          "五轮守闸": 0.00439453125,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.039366319444444575,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 6.849279093269941,
+        "current_pp": 6.856204548999106,
+        "delta_pp": 0.006925455729164476,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 6,
+        "modules": {
+          "五日": -0.015136718750001776,
+          "五轮守闸": 0.002197265625,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.019864908854166696,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 18.50759940472204,
+        "current_pp": 18.46706934829843,
+        "delta_pp": -0.040530056423609295,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 7,
+        "modules": {
+          "五日": -0.08593749999999822,
+          "五轮守闸": 0.00341796875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.04198947482638915,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.029164170004602,
+        "current_pp": 9.051079860108768,
+        "delta_pp": 0.02191569010416572,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 7,
+        "modules": {
+          "五日": -0.0009765625000017764,
+          "五轮守闸": 0.001708984375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.02118326822916683,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 19.723514416138887,
+        "current_pp": 19.649789372736112,
+        "delta_pp": -0.0737250434027743,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 8,
+        "modules": {
+          "五日": -0.12027994791666607,
+          "五轮守闸": 0.006591796875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.039963107638889106,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.101185828218975,
+        "current_pp": 9.089423675441198,
+        "delta_pp": -0.011762152777777146,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 8,
+        "modules": {
+          "五日": -0.035319010416665186,
+          "五轮守闸": 0.00341796875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.02013888888888893,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 21.06431942794038,
+        "current_pp": 21.042390174468157,
+        "delta_pp": -0.021929253472222854,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 9,
+        "modules": {
+          "五日": -0.014160156250001776,
+          "五轮守闸": -0.00146484375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": -0.00630425347222241,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.346934953272953,
+        "current_pp": 9.33963243591184,
+        "delta_pp": -0.007302517361113203,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 9,
+        "modules": {
+          "五日": -0.003417968750000888,
+          "五轮守闸": -0.000732421875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": -0.003152126736110983,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 21.91937309240595,
+        "current_pp": 21.845300826780953,
+        "delta_pp": -0.07407226562499858,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 10,
+        "modules": {
+          "五日": -0.020182291666666075,
+          "五轮守闸": -0.0400390625,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": -0.013850911458333393,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 9.430318063946157,
+        "current_pp": 9.402288007522545,
+        "delta_pp": -0.028030056423611782,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 10,
+        "modules": {
+          "五日": 0.002929687499999112,
+          "五轮守闸": -0.02001953125,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": -0.010940212673611116,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 34.25922468720609,
+        "current_pp": 34.19518750549313,
+        "delta_pp": -0.06403718171296191,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 11,
+        "modules": {
+          "五日": -0.005859375,
+          "五轮守闸": -0.07080078125,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.012622974537036757,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 12.063050135699646,
+        "current_pp": 11.968222601459685,
+        "delta_pp": -0.09482753423996115,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 11,
+        "modules": {
+          "五日": -0.08048502604165897,
+          "五轮守闸": -0.029541015625,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.015198507426697372,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 33.99091034651491,
+        "current_pp": 33.87901105301568,
+        "delta_pp": -0.11189929349922778,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 12,
+        "modules": {
+          "五日": -0.1451009114583357,
+          "五轮守闸": 0.009765625,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.023435992959104812,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 12.628761789381574,
+        "current_pp": 12.60418345942401,
+        "delta_pp": -0.024578329957563483,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 12,
+        "modules": {
+          "五日": -0.05240885416666785,
+          "五轮守闸": 0.009765625,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.018064899209105034,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.034106234682184,
+        "current_pp": 34.95573407997539,
+        "delta_pp": -0.07837215470679126,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 13,
+        "modules": {
+          "五日": -0.1114908854166643,
+          "五轮守闸": 0.0078125,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.02530623070987703,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.198964037530645,
+        "current_pp": 13.163397872407192,
+        "delta_pp": -0.035566165123453786,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 13,
+        "modules": {
+          "五日": -0.061604817708329485,
+          "五轮守闸": 0.007568359375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.018470293209876587,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.687380582114486,
+        "current_pp": 35.62114312069474,
+        "delta_pp": -0.06623746141974607,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 14,
+        "modules": {
+          "五日": -0.09700520833332504,
+          "五轮守闸": 0.00537109375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.025396653163580307,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.81059969941878,
+        "current_pp": 13.74749537601986,
+        "delta_pp": -0.06310432339892103,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 14,
+        "modules": {
+          "五日": -0.0869140625,
+          "五轮守闸": 0.005126953125,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.018682785976080307,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.54104366940577,
+        "current_pp": 35.47524324984558,
+        "delta_pp": -0.06580041956018334,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 15,
+        "modules": {
+          "五日": -0.0997721354166643,
+          "五轮守闸": 0.0068359375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0271357783564814,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.864578521318943,
+        "current_pp": 13.774526799675424,
+        "delta_pp": -0.09005172164351904,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 15,
+        "modules": {
+          "五日": -0.11694335937500089,
+          "五轮守闸": 0.0068359375,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.0200557002314814,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 35.46376825558641,
+        "current_pp": 35.311160773429776,
+        "delta_pp": -0.15260748215663256,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 16,
+        "modules": {
+          "五日": -0.1881510416666643,
+          "五轮守闸": 0.0029296875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.03261387201003085,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 14.043465073591259,
+        "current_pp": 13.975045416955455,
+        "delta_pp": -0.06841965663580396,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 16,
+        "modules": {
+          "五日": -0.0938313802083357,
+          "五轮守闸": 0.0029296875,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.022482036072530853,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 28.324450133225955,
+        "current_pp": 28.34015108808707,
+        "delta_pp": 0.01570095486111356,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 17,
+        "modules": {
+          "五日": 0.0,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.015700954861111338,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 14.968974274067476,
+        "current_pp": 14.92034417424109,
+        "delta_pp": -0.04863009982638644,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 17,
+        "modules": {
+          "五日": -0.061523437499998224,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.012893337673611116,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 31.921859135004468,
+        "current_pp": 31.829938489749843,
+        "delta_pp": -0.09192064525462484,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 18,
+        "modules": {
+          "五日": -0.1064804687499965,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.014559823495370328,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 13.57660461517355,
+        "current_pp": 13.584781626168922,
+        "delta_pp": 0.008177010995371603,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 18,
+        "modules": {
+          "五日": -0.003941406249999169,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.012118417245370328,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 31.351932968300353,
+        "current_pp": 30.96344193820776,
+        "delta_pp": -0.38849103009259167,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 19,
+        "modules": {
+          "五日": -0.40087890624999645,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.01238787615740744,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 18.13208499789508,
+        "current_pp": 17.85357931936499,
+        "delta_pp": -0.27850567853009167,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 19,
+        "modules": {
+          "五日": -0.28955078125,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.01104510271990744,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      },
+      {
+        "before_pp": 29.973020179127815,
+        "current_pp": 29.86311168665097,
+        "delta_pp": -0.10990849247684409,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 20,
+        "modules": {
+          "五日": -0.1220703124999929,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.012161820023148362,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "mixed"
+      },
+      {
+        "before_pp": 11.106865730768554,
+        "current_pp": 11.108407433604203,
+        "delta_pp": 0.001541702835648806,
+        "environments": [
+          "standard",
+          "setting"
+        ],
+        "identity": "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+        "level": 20,
+        "modules": {
+          "五日": -0.00927734375,
+          "五轮守闸": 0.0,
+          "交涉": 0.0,
+          "先攻与豁免": 0.0,
+          "其余战斗": 0.01081904658564814,
+          "情报": 0.0,
+          "战役": 0.0,
+          "探索": 0.0,
+          "补给": 0.0
+        },
+        "setting_share": 0.0,
+        "team": "bard"
+      }
+    ]
+  },
+  "parameters_and_physical_seats": {
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting": {
+      "changed": {
+        "off": {
+          "day": 199,
+          "day_success": 106,
+          "field": 29
+        },
+        "on": {
+          "day": 200,
+          "day_success": 103,
+          "field": 28
+        }
+      },
+      "entry_windows_and_regimes": 480,
+      "independent_control_file_sha256": {
+        "10": "0fbd8e25ff59742ad53062125287c6e40060aa61f0737c2203832b8db849d9ab",
+        "11": "c532d1d64381f747a247dd131f2103091230fad9424a6505da16e88e666d2ecd",
+        "12": "73b681ae0ff9f68e093b7623239233dfd2fc5bc3d7d472181c648874724e16d2",
+        "13": "c3197316c3a106f253272946f3910bd94a95ace8f78f848a8b3f0264e079d539",
+        "14": "afe89231821119a35f7fd6fe4697cc95f62f07a2c2e7e913c6e48fb7972de7d1",
+        "15": "24d92eac824698587b1a4ea6a84f5e93825441cab2b1ef06d6def46f8b9b4350",
+        "16": "4895a56819c1c1f815da9000bfd1129beb62497e1393e4260009bae13477b1e9",
+        "17": "3e2a9b11284d4f358fcbdbcf86712692dbdbb56715af09d79447627b41a18884",
+        "18": "9707ab144778549c77ec5bafe379e1cf0ba78b9190d17abfce20443f457f79df",
+        "19": "366b0447e425919bfaeeb0123527a319c59da56face14a19242e6360f3660124",
+        "20": "6bfebfa39bd4f719e6b034887af9c2376dbec58faa8d4b872999e8664b7292f2",
+        "6": "df3d112fd02d5db0d5e7d71696f25715101a966bf554a587f8a6fe2c2c0c799c",
+        "7": "823e5cd06df0528a9196b3484cb5317e33815869e369b2a4540c4faa8fda6e03",
+        "8": "589abc06866fb2a8159c42b1a378272d9675c55c9b590b1a07e34e9c193491d3",
+        "9": "514b07c9eb2695d43347817160968d6642f22c55171934af1241f8f3581b4a80"
+      }
+    },
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": {
+      "controlled_count": 704,
+      "entry_windows_and_regimes": 512,
+      "on": [
+        166,
+        134,
+        88
+      ],
+      "paid_profile_rows": 1728
+    }
+  },
+  "parent": "v2.41.4-strength-b79e12fca8d74aa8",
+  "parent_manifest": "a73736de48f550372dcdabbce7b312d7e708a6709b97476c431ea118ca256899",
+  "proofs": {
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting": "9faa5f4a53f7ded6d1a64c27bb0c8eb42dce8b72cc95e131af35ee8278bc3f52",
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": "de7e23f17d56d9f3e5255fdd2618ce5c8af1f6700b5477f2aaab2aa7de998976"
+  },
+  "qualified_caps_changed": [],
+  "replacements": {
+    "function-13-base-gates.json": {
+      "after": "365a56239e82c564885e77cefbf3a00fca880dfd7f74fbd36dd0bc73d852b131",
+      "before": "c616efe15bc1c92a7bb05db9d6e17a3c2a29f716054ac611b6411f512b660f6e",
+      "bytes": 2415
+    },
+    "function-class-facets.json": {
+      "after": "ff4a853286c635919d85cd36f8104706a64fffcbc7ee05f6169f8636ee31238b",
+      "before": "0d62aeb1ca0a681fce27ec05a53abcff413250710d4ebbcf0a0700e61c37648c",
+      "bytes": 995
+    },
+    "function-counterfactual.json": {
+      "after": "345e4233f6d2e98f524774acc6cc8ecb47d77aae7bdceca7956f115cdc4b8350",
+      "before": "967678d8b4ce3ea7d522f2322890786dcd1f952a1949b0208787d0886412f322",
+      "bytes": 2113
+    },
+    "function-current-verification.json": {
+      "after": "7959a1716e2e10e2d934d8d280e8d40bc144a9f3304f141f2c4de39869993729",
+      "before": "4844f9af649ad71fd6588ea6c83b1cf479e07fc1aa4731dafdd5025bdf42cee1",
+      "bytes": 752571
+    },
+    "function-current.sqlite3": {
+      "after": "e67ed5534d9224401746282a8d1c1ffee177602436bca7e86729811e88d91fa3",
+      "before": "57bd0bf3bfd3ce66a9a579a1a764f50afac35a2a0ea48f91c9c022aa2962144e",
+      "bytes": 11284480
+    },
+    "function-damage-gates-migration.json": {
+      "after": "cdbfb2f6aa6c2a1c322519b34819e179b55efd3fc3fd8fd8886847b108e5f7f5",
+      "before": "9dc1a7763d834038780b1203ef832d280bf42240e58ca4270ffa569d0e3564a5",
+      "bytes": 1448
+    },
+    "function-damage-gates.json": {
+      "after": "b8fbc081b7a331d825e80aa2945dcad96472db711e40cceccfd8db7425ed7a39",
+      "before": "3245151d81b4b798a936bdc57d58914f0519592693cb32990fcdc8cd91bf8abf",
+      "bytes": 2486
+    },
+    "function-damage-gates.sqlite3": {
+      "after": "01da195bf1c9f1a727d516516b70b2cdc2956da2d90421a618749957e9233970",
+      "before": "fcbbd363d75a2c49334bf34c4f4fe9d1f6f5296eae25c4975ac59857b69fb541",
+      "bytes": 5881856
+    },
+    "function-manifest.json": {
+      "after": "978c8bb0f4ffafc201424b279da53feb7adf01c61cd3a0ca795f585d39d9c750",
+      "before": "7affbbeaefa93556877b28e08fbf093b7c3f78767209c72f86fbdcb2dab1483c",
+      "bytes": 8564
+    },
+    "function.sqlite3": {
+      "after": "26acd2b60264ae9e280ca778ebc64db7690e4df2dec2b9b80fa08d704ef2e431",
+      "before": "598689994474687e3d9d8d4373d7aa8d9ebf24a9c693b9f59531958ab1da7dff",
+      "bytes": 1728512
+    }
+  }
+}

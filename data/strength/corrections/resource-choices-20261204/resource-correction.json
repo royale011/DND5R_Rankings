@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "parent": "v2.41.4-strength-b79e12fca8d74aa8",
+  "parent_manifest": "a73736de48f550372dcdabbce7b312d7e708a6709b97476c431ea118ca256899",
+  "replacements": {
+    "resource-choice-overlay-proof.json": {
+      "after": "1e75a24b8b6f199986b8a7a56a7b7afa1724dd0fa5e8162eee67178a3de5c430",
+      "before": null
+    },
+    "resource-choice-overlay.sqlite3": {
+      "after": "e4452b9baea184afe512652a8182a1b8a2b05e7bfe0fe564e2f132fa91bca60a",
+      "before": null
+    },
+    "resource-manifest.json": {
+      "after": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7",
+      "before": "bd66a9634e528dc80d123a59d83002a5971bcb7d077968823d47f6c59049a349"
+    }
+  }
+}

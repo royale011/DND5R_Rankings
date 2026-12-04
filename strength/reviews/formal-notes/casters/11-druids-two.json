@@ -1,0 +1,274 @@
+[
+  {
+    "identity": "Druid/Circle of the City/ValdaPlayerPack2",
+    "overview": "瓦尔达城市结社的关键用途是用荒野变形施展与石材、墙体有关的指定法术。适用性取决于阻路的材料；身处野外也可能遇到石壁。",
+    "tiers": {
+      "1": "3级可以花变形使用融身入石、穿墙术或塑石术，连原本尚无对应环位的人物也能开辟合法通路。墙的深度与材质仍按法术原文。",
+      "2": "6级可以变为活化物体，大小上限先到大型，10级才到超大型；墙体扭转另能在可见生物受到攻击伤害时以反应竖起一块石墙。",
+      "3": "14级物体形态有固定AC和对较小单次伤害的有限阈值，防许多轻击与承受一次重击结果不同。",
+      "4": "石材堡垒、密闭机关和巷战容易发挥无槽开路与插墙；需要跨位面抵达或处理其他材料时，应转回真正合用的德鲁伊法术。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json#/subclassFeature/22",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "能否在3级特性旁列一道合格石墙和一道不合格屏障，体现早得穿墙术仍有什么实体限制？"
+  },
+  {
+    "identity": "Druid/Circle of the Forged/ExploringEberron24",
+    "overview": "锻造结社保留兽形玩法，给它更高护甲与构装式防御。元素灌注仍要求命中及真实费位，不能把耐久的形态当成无须支付的状态打击。",
+    "tiers": {
+      "1": "3级钢铁皮肤提高可用形态的CR与护甲表现，低级能更稳地占住前线；变形动作与荒野变形次数仍是成本。",
+      "2": "6级能改变形态攻击伤害类型，并在符合条件时用位追加效果。先决定是否值得为这一次命中耗掉之后可能要施法的位。",
+      "3": "10级精金兽皮的物理防护和受击时的反应变形提高自保，14级构装完善再提供状态防御。自身防护不会自动覆盖邻近同伴。",
+      "4": "高阶法术需要换回适合施法的状态时，即使本人兽形安全，也不一定值得继续扑咬。长时间承压比一轮抢攻更能表现锻造路线。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/28",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/33",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "反应变形究竟赶在触发伤害哪一步，是否值得以一记本来会使德鲁伊倒地的攻击示范？"
+  },
+  {
+    "identity": "Druid/Circle of the Hive/HelianasGuidetoMonsterHunting",
+    "overview": "蜂巢结社有两种移动：自己进入集群形态，以及治疗队友后让他反应移动。后者能救出合作目标，前者主要改变德鲁伊本人的路线。",
+    "tiers": {
+      "1": "3级集群形态和固定结社法术扩大对狭窄空间、蛛网区域的处理面。单靠反伤不能让德鲁伊成为稳定的低级伤害主力。",
+      "2": "6级护卫蜂后以反应减轻本人受伤，短休后才能再充分利用。飞行术和催眠图纹改善位移与控场，两道法术不能同时占同一专注。",
+      "3": "10级蜜肾上腺素用附赠治疗同伴，给他用反应无借机离开的位置机会；14级再获盲视等蜂群感知，适合侦察与反伏击。",
+      "4": "对抗看不见的近身威胁时，短距特殊感知很强；远端侦察仍要选真正够得到的路线。守卫、治疗、移动各自有反应或目标前提。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/50",
+      "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/subclassFeature/56",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否需要一个已用掉反应的伤员例子，说明蜜肾上腺素仍可治疗却不能立刻送他撤离？"
+  },
+  {
+    "identity": "Druid/Circle of the Land/XPHB",
+    "overview": "大地结社让德鲁伊按日选择地貌法术，再通过恢复能力调配多场遭遇的环位。强项是已知任务前的改备与长日续航。",
+    "tiers": {
+      "1": "3级地貌决定这一天额外常备哪些法术。大地之援另取荒野变形，能用一处小范围同时伤敌和照顾一名伤者。",
+      "2": "6级自然恢复可让合格结社法术免费施放，又可在短休恢复受总环级限制的法术位。耗过哪些位、有没有机会短休都会改变实际回报。",
+      "3": "10级自然之护依地貌给一种抗性并防中毒；14级自然庇护才把掩护和抗性安排在一片可供队员守住的区域。",
+      "4": "阵地战有条件让多人留在庇护内，分线旅行则更看重地貌法术与预先安排的环位。免费施法和回位须按各自恢复周期计。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/53",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/58",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "地貌选择与线路预告怎样配合最有意思？保留日初选定的约束，可以让错误预判也有真实代价。"
+  },
+  {
+    "identity": "Druid/Circle of the Moon/XPHB",
+    "overview": "月亮结社让德鲁伊能在实际的兽形生命与护甲上维持施法计划，并给一套有限的形态内法术。不能把所有兽形都当成第二个独立施法者。",
+    "tiers": {
+      "1": "3级月亮形态有自己的CR、护甲和三倍等级临时生命，结社法术可在形态中施放。想打或想救人，仍须选择同一个主动作。",
+      "2": "6级在兽形中把感知补到体质豁免，让前线维持专注更可靠。10级月光飞步再以附赠解决接近、脱离或攻击角度。",
+      "3": "14级月耀形态可将位移选择扩及一名同伴，并在规定命中时追加光耀伤害。它承载的是一个具体队友，并非整队传送。",
+      "4": "终局可以靠兽形、飞步和既有持续法术随队推进，高环处理任务时仍要按兽形施法许可及专注结算。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/59",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/64",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "可否用一次先施放控制、随后飞步变位的轮次示例，明确哪些效果需要本人下一轮继续维持？"
+  },
+  {
+    "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+    "overview": "旧途结社围绕木盾、橡棍和贴身守护形成前排角色。敌人若绕过德鲁伊直接打队友，会受到不同于直接攻击德鲁伊本人的约束。",
+    "tiers": {
+      "1": "3级林野形态给近战防守与特定豁免支持；要发挥保护盟友的部分，须让敌人进入条文要求的接触距离。",
+      "2": "6级橡木与棘刺带来额外攻击及每回合附伤，10级深林长者进一步取得倒地、反伤或临时生命等强化。",
+      "3": "14级远古守护者的更大体型、触及与物理防护有助封路，反应攻击要在真正触发时才能兑现。",
+      "4": "敌人从高处或远端发动豁免效果时，守住身边通道的价值会缩小；高环自然法术仍由本人另用动作。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/116",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/122",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把近距区域和一次反应的覆盖画出来，让玩家有机会选择守住哪一个同伴？"
+  },
+  {
+    "identity": "Druid/Circle of the Petal/ObojimaTallGrass",
+    "overview": "落英结社从个人花瓣防护发展成场地分隔。花墙可以决定谁能通行，真正改变的往往是敌我在下一回合分别能到哪里。",
+    "tiers": {
+      "1": "3级花瓣舞给护甲、防护反应与附赠进攻选择。花瓣用来挡下眼前伤害时，就要重新考虑剩下的攻防机会。",
+      "2": "6级落英化兽叫出能飞行悬浮的兽灵，结束时的妖火效果依赖站位和对方反应。它有实际寿命，不能当常驻空中单位。",
+      "3": "10级花墙可按合适角度分隔战场，且不与普通专注直接争用。14级复苏之风可在倒下时半血站起并推离近处敌人。",
+      "4": "花墙有固定规模和使用频率，分割一个拥挤场面尤其有用；过大的空间或已被围在不同侧的同伴，不能凭同一面墙全部保护。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/12",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/16",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "可否用一面斜放的花墙示范哪些生物有通行许可，以及它是否真的切断了敌人通往后排的路线？"
+  },
+  {
+    "identity": "Druid/ Circle of the Primeval (UA)/UA2022GiantOptions",
+    "overview": "原初德鲁伊召出一名实际存在的伙伴。法术可从它那里发出，受击也可由它分担；这两项都依赖它没有先被敌人清掉。",
+    "tiers": {
+      "1": "3级需用动作和荒野变形召唤，伙伴能站位、闪避并用自己的反应分伤。主动攻击通常另要德鲁伊花附赠指挥。",
+      "2": "6级非自身射程法术可改从伙伴位置发出，10级伙伴成为大型并可选攀爬或游泳。近身传法与自行涉险因此有了区别。",
+      "3": "14级指挥伙伴的同一附赠可以花一枚环位强化它。目标存活时间太短时，高环位未必能回收这项投资。",
+      "4": "若伙伴有安全的前置位置，德鲁伊可在后方维持专注；若敌人先切掉部署，则施法原点与分伤机会一同失去。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json#/subclassFeature/6",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2022 - Giant Options.json#/subclassFeature/11",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "若要展示伙伴的价值，是否应在同一遭遇分别记录由它分担的伤害和通过它才够得到的施法目标？"
+  },
+  {
+    "identity": "Druid/Circle of the Sea/XPHB",
+    "overview": "海洋结社让德鲁伊带着以自身为中心的海洋之怒接敌。附赠启动与推离是近距阵地工具，不能按一发远程范围法术评价。",
+    "tiers": {
+      "1": "3级花荒野变形开海洋之怒，近处目标的体质豁免决定寒冷伤害及推离。把敌人推开后，下一轮是否还在范围内要重看。",
+      "2": "6级水生亲和扩大波动半径并改善水下活动；10级海中风暴在海洋之怒启用时给出飞行和指定元素抗性。",
+      "3": "14级可把海洋之怒交给60尺内一名自愿者，其以德鲁伊的DC和感知值使用。要本人和同伴同时拥有区域，须付两次荒野变形；哪一侧真正接敌决定第二次值不值得。",
+      "4": "高阶守点仍取决于谁携带区域、敌人站在哪里，以及哪一位角色要用附赠。水域与开阔战场能提供不同的推离路径。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/65",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/70",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "当海洋恩赐改由队友携带时，能否把谁启动、谁需要在近处、谁可移动这三项分开标示？"
+  },
+  {
+    "identity": "Druid/Circle of the Shepherd/XGE",
+    "overview": "牧者的灵体图腾是队伍支援，强化召唤则要求实际出现野兽或精类生物。新版咒唤兽群的区域效果没有一群可逐只加生命的野兽。",
+    "tiers": {
+      "1": "3级三种图腾按场面选择，熊灵临时生命、鹰灵协助命中与独角兽灵联动治疗不能同时计入。",
+      "2": "6级强力召唤者只作用于法术召唤或创造的合格生物，依生命骰计算的部分要有对应数据。每一种新版召唤都须看实际数据块。",
+      "3": "10级精魂守卫要求合格召唤物在图腾区内结束回合才恢复生命。治疗本人的范围或纯法术区域不会因此自动提高。",
+      "4": "14级忠诚牧畜点名旧式咒唤兽群和四只CR受限的野兽；采用新版法术时须明确保留何种具名调用。没有相应裁定时，不能按四套免费行动计分。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/40",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/45",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应为忠诚牧畜明确保留指定的旧野兽调用，或另写与新版咒唤兽群相容的效果？"
+  },
+  {
+    "identity": "Druid/Circle of the Stars/XPHB",
+    "overview": "星辰德鲁伊能在弓手、圣杯与巨龙三种形态中预选本场最需要的岗位；10级之前没有每回合自由轮换的权利。",
+    "tiers": {
+      "1": "3级弓手给附赠攻击，圣杯依实际治疗施法扩增，巨龙座帮助指定属性检定及维持专注。星图另提供光导箭，实际使用次数独立。",
+      "2": "6级宇宙预兆由长休骰决定这一天能加还是减，发动仍花反应。不能同时把它当成压低敌方豁免与提高同伴豁免的双向保险。",
+      "3": "10级可在回合开始换星座，巨龙飞行、圣杯恢复和弓手火力才真正能随现场变化；14级星耀形态另得三种物理抗性。",
+      "4": "保持高环专注往往让巨龙座更值得优先；同队多人受伤时才换圣杯。作为同一时点的一种形态，三座收益不能全加在一轮。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-druid.json",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/71",
+      "5etools-src/data/class/class-druid.json#/subclassFeature/79",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果战前不知道会不会有集中爆发，弓手与巨龙该在哪个回合切换，才能保留这个职业选择的实际意义？"
+  },
+  {
+    "identity": "Druid/Circle of the Symbiote/CthulhuTorchlight",
+    "overview": "克苏鲁共生结社保护施法者自身，并在高阶把短休资源收益送给一名真实队友。它不提供另一份独立专注。",
+    "tiers": {
+      "1": "3级共生转变提高护甲与临时生命，维持专注的体质豁免也更可靠。先后挨两击时，应按每次真正保留的临时生命结算。",
+      "2": "6级可在共生转变中为自己施展加速术；即使免槽免成分，专注与加速结束时的后果仍要处理。",
+      "3": "10级在失能期间能做指定移动或防护动作，不能据此继续任意施法。14级藉变形让自己或触碰者取得短休收益，尤其能支援短休职业。",
+      "4": "一次完整短休能换回什么取决于受益者已经用掉的资源。给一位已满额度的队友，不会因为目标是武职就自动产生显著增量。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/19",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/24",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "要体现共生短休的真实分量，是否应列出一名已用动作如潮的战士与一名资源尚满的同伴作对照？"
+  },
+  {
+    "identity": "Druid/Circle of the Titan/XUA2026VillainousOptionsUpdate",
+    "overview": "新版测试稿以泰坦形态的体型、十尺触及和选定的动物类型建立前线。能飞、能游和能攀不是每个形态同时具备。",
+    "tiers": {
+      "1": "3级以变形换大型泰坦及临时生命，粗壮、虫形等选项改变移动或战术。此时一次撕裂不能提前按中阶多击。",
+      "2": "5级撕裂次数增长，6级灾变冲击加入元素与推倒等效果；每种附带状态仍受对应命中、体型或豁免限制。",
+      "3": "10级原初浩劫依选型强化，14级怪物之胃才可尝试吞噬。安定擒抱、花附赠、目标豁免与持续专注都影响能否锁住它。",
+      "4": "持续吞下同一敌人的行动代价与维持高级控制法术竞争。它最适合本能能困住的单一目标，不能对每个体型和所有敌群同时生效。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana 2026 - Villainous Options Update.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否需要一条从接近、命中、擒抱一直到吞下的时间线，避免把几次不同判定合成一次必中？"
+  },
+  {
+    "identity": "Druid/Circle of the Unbroken/24GriffonsSaddlebag1",
+    "overview": "不屈结社把橡棍术扩展到更多近战武器，给满施法者一条可持续的感知武器路线。若被迫远离目标，这条路线不会提高远程施法成功率。",
+    "tiers": {
+      "1": "3级取得武器训练和强化橡棍术，荒野恢复可转变形资源给自己治疗；此时还没有多重武器攻击。",
+      "2": "6级橡棍精通提升攻击动作，10级战斗德鲁伊才可在施放合格戏法后再用附赠出手。不能把任何环法都换成同样的一击。",
+      "3": "14级自然护甲改善每轮临时生命。靠近敌人守住一个位置时，防守、武器命中与下回合的施法彼此衔接。",
+      "4": "本人需要以主动作放高环法术时，武器贡献会减少；在省位的长战与能接触敌人的轮次中，感知武器才稳定。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/23",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应并列「攻击动作两击」和「戏法后附赠一击」的动作栏，以免将两种回合合成三击？"
+  },
+  {
+    "identity": "Druid/Circle of the Warden/HumblewoodTales",
+    "overview": "守望结社把自然与洞察专精、伤害转移和不可移动的庇护结合起来。地形探查与保护一处据点是两个可分别检验的职责。",
+    "tiers": {
+      "1": "3级感知周边环境威胁并取得专长，回收能力只是把部分元素伤害转由别人承受，不能把被转出的伤害凭空抵消。",
+      "2": "6级同情护盾要用动作与荒野变形，给特定对象临时生命、提高护甲。已持有更高临时生命的对象所得较少。",
+      "3": "10级平静光环加强附近法术治疗并帮助通过植物地形，14级庇护柱建立固定防区，可阻断部分进入与位面干扰。",
+      "4": "要坚持驻守或预先选营，防区才有足够接敌机会。若任务要求队伍不断移动，应换按法术位与实际距离结算的保护。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Tales.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "阵地被绕过时能否搬动或重放庇护柱？明确不可移动与使用频率，比按全程随身防护估值更有用。"
+  },
+  {
+    "identity": "Druid/Circle of Cycles/PartneredDDDoD",
+    "overview": "演化结社以专用演化法术、兽形祖先特征与预见闪避为轴线。时间本身是长期解题成本，不能把一天冬眠或十分钟引导演化塞进一个战斗回合。",
+    "tiers": {
+      "1": "3级自适应兽形按条文选特征，预见给本人敏捷豁免优势，也可用反应提醒能听懂自己的队友。",
+      "2": "6级演化退化获得30尺使用方式；深度冬眠至少24小时。10级本人对可半伤的敏捷豁免有更强保护，另得宇宙演化选项。",
+      "3": "14级须为引导演化维持足十分钟，才可把改变保持到再次受术或目标长休。遇到马上换场、需要另一道专注的任务，收益会受限。",
+      "4": "17级预见未来花动作为自己建立一小时战斗优势，失能或目盲会影响效用。它保护的是实际能看见并行动的本人，不会让整队共同预知。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "十分钟专注后维持到目标长休的演化，是否应给一个愿意与一个不愿意的目标例，说明状态怎样结束？"
+  }
+]

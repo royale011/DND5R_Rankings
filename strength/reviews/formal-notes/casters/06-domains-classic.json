@@ -1,0 +1,439 @@
+[
+  {
+    "identity": "Cleric/Ambition Domain (PSA)/PSA",
+    "overview": "阿芒凯的野心领域沿用旧式分身。它提供施法起点和近身夹击机会，使用动作并占专注，和新版诡术领域的附赠分身有实质区别。",
+    "tiers": {
+      "1": "3级可创建一个可见空位的分身，自己仍须看见所施法术要求的目标。守御之光只在30尺内可见者攻击本人时花反应。",
+      "2": "6级暗影斗篷以动作和引导隐形到下回合末，出手攻击或施法就提前结束。逃离包围有用，不能边维持隐形边持续轰击。",
+      "3": "部署分身时无法同时专注灵体卫士，因此通常要在近距压制和安全的第二施法起点之间选择。",
+      "4": "17级可造出至多四个分身，附赠能同时移动多个。它们仍分享本人的施法动作、感官与专注，没有四份独立攻击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/62",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/8",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "旧式分身的动作与专注是主要成本，是否应在转入新版战斗规则时一并列明，避免与新版诡术的同名能力混用？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+    "overview": "野心法师用引导奥秘改变施法起点，代价是交出原本可以维持蛛网或其他控制的专注。多个幻象能覆盖的地点远多于本人能同时施法的地点。",
+    "tiers": {
+      "1": "3级可用动作维持旧式分身，或用附赠神圣奥能加强下一法术。碰到必须当轮控场的目标时，这两种引导用途差别很大。",
+      "2": "6级才有保护本人的守御之光，10级才学会以引导短暂隐形。斗篷要用动作，施法会结束它，适合留给撤离。",
+      "3": "14级提前获得最多四个分身，附赠可同移动。选择其中一个起点足以改变触碰与近距法术的使用位置，但施法者须维持同一专注。",
+      "4": "四处布置影像利于守多个门口或误导搜寻者。对付需要高环专注控制的首领时，整段维持影像会有较大机会成本。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/62",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/68",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "PSA分身的专注和启动动作必须按该版保留，才不会误套新版诡术。四个起点的视线和移动可在地图上执行，增加了高阶轮次的记录量。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Death Domain/DMG",
+    "overview": "死亡领域的伤害依靠贴身命中、死灵法术和相邻的第二目标。受死灵抗性的敌人仍可处理；死灵免疫与分散队形则让不同环节各自失效。",
+    "tiers": {
+      "1": "3级收割者让原本只找一个生物的死灵戏法同时击中彼此五尺内的两个合格目标。死亡之触只在近战攻击命中后花引导，加5加两倍职业等级的死灵伤害。",
+      "2": "6级牧师法术与引导造成的死灵伤害无视抗性。这能把原来折半的伤害恢复，同时保留一次引导给真正命中的近战。",
+      "3": "戏法阵位和牧师选择的高环法术仍决定能否同时威胁两人。对单一首领，死亡之触的实际命中与安全接敌优先于双目标设想。",
+      "4": "17级可扩展合格的一至五环单体死灵法术，仍要两目标相邻；消耗材料须按目标支付。站在同一施法距离并不等于互在五尺内。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/0",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "收割者要求两个目标彼此五尺内。是否应给一个源于地图站位的临界例，让一次合格双目标与普通区域伤害更易区分？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Death Domain/DMG",
+    "overview": "死亡映射让法师把部分近战法术攻击接上固定死灵附伤，14级又能把合格低中环死灵术用于第二个相邻对象。站位要求贯穿整条路线。",
+    "tiers": {
+      "1": "3级死亡之触只在近战攻击实际命中后付引导，伤害按法师等级计。贴近敌人的安全不能从牧师原文的武器训练借来。",
+      "2": "6级获得收割者，10级才使合格法师法术与引导的死灵伤害穿抗。目标免疫死灵时仍须换手段。",
+      "3": "14级提前用进阶收割者复制一至五环的单体死灵法术。两名生物须彼此五尺内并在射程中，消耗材料翻倍，无法把高环单目标法术也照搬。",
+      "4": "高阶法师有多种攻击距离与法术学派。死亡映射在狭窄地形、两名相邻伤员或合格敌人身上兑现；对孤立远处目标，常规法师行动更合适。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/0",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/7",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "死亡之触与双目标法术分别由命中和邻近生物触发，穿抗也指定来源。最易误读的是跨职后的法术身份及两套材料，写清以后无需额外裁定。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Forge Domain/XGE",
+    "overview": "锻造牧师能把一件当前正要使用的普通装备变成魔法装备，亦能用金属解决补给。回报取决于队伍缺的到底是一把好武器、护甲还是具体工具。",
+    "tiers": {
+      "1": "3级锻炉祝福每日选一件非魔法护甲或武器给+1。工匠祝福需一小时、足值金属且成品有价格上限，现有材料必须实付。",
+      "2": "6级获得火焰抗性，穿重甲时再得1点AC。长休的+1可交给其他队员，但不能用在本已是魔法物品的武器上继续提高。",
+      "3": "随着队伍获得魔法装备，早期加值较难继续改善首选武器。把一小时的制造用于缺件、钥匙或少量关键工具，反而能保持独特价值。",
+      "4": "17级火焰免疫有明确适用面；穿重甲时还抗非魔法攻击造成的三种物理伤害。魔法攻击及其余元素要另算。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/126",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/23",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "工匠祝福以等价金属换成所需物品。是否值得把时间充足却缺原料的问题写进范例，让这项制作保留后勤价值而不变成免费采购？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Forge Domain/XGE",
+    "overview": "锻造法师可以制造金属器件、强化一件普通装备，却不会随奥术侍僧取得重甲熟练。能否穿重甲是这个映射高阶防御的一条真实分界。",
+    "tiers": {
+      "1": "3级可用工匠祝福把足值金属制成符合上限的物品。仪式占一小时，不能在刚掷先攻时补造缺少的装备。",
+      "2": "6级可在长休后给普通武器或护甲施加+1，适合支援仍没魔法武器的同伴。10级火焰抗性生效，额外AC另需本人穿重甲。",
+      "3": "14级提前获得火焰免疫。非魔法钝击、穿刺和挥砍抗性仍绑重甲，法师必须先用其他真正付出代价的来源解决穿甲施法。",
+      "4": "对火焰威胁可以预先排定站位；随着队伍装备完善，日常附魔的边际下降。法师书内的制造与传送也会与领域工具争同一段战前时间。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/126",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/133",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "制造规则明列时间、金属与等价投入。护甲熟练排除后，后续能力仍引用重甲，跨职者要额外建成这条装备路线，才能获得完整终点。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Nature Domain/PHB",
+    "overview": "自然领域的范围控制很挑生物类别；其防护反应反而适用于更多遭遇。评价要把野兽、植物生物的出现率与元素伤害类型分开。",
+    "tiers": {
+      "1": "3级学一道德鲁伊戏法及自然类技能。魅惑野兽与植物要让30尺内能看见牧师的合格生物过感知豁免，普通植物不是生物单位。",
+      "2": "6级以反应给自己或30尺内一人抵抗这一次酸、冷、火、电或雷鸣伤害，可留给已知的大伤害包。",
+      "3": "高环施法并未放宽引导的生物类别。护送与守点时，按一次反应保护最危险的一人常比等待特定怪物更稳。",
+      "4": "17级可用附赠命令仍被该引导魅惑的动物或植物。它们先须在场并受术，不能按无条件随从预算加入每一日。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/31",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/4",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是在没有野兽或植物生物时给额外通用按钮，还是保留领域对生态的依赖？现有元素防护已为另一类遭遇提供可靠任务。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Nature Domain/PHB",
+    "overview": "自然映射给法师的稳定战斗增量是一次对人的元素防护。魅惑和终局命令均指定野兽、植物生物，不能靠施法者本来擅长控场来绕过。",
+    "tiers": {
+      "1": "3级引导奥秘可魅惑能看见自己的附近合格生物；若敌人类型不符，仍可把引导分配给下一道法术的神圣奥能。",
+      "2": "6级才取得德鲁伊戏法与指定技能，不取得重甲；10级取得抵抗一次元素伤害的反应，并与护盾术和法术反制共享反应时机。",
+      "3": "14级提前得到自然支配，但仅能命令仍受原引导魅惑的生物。先成功魅惑，再花附赠下令，是两次不同付款。",
+      "4": "元素爆发密集的任务仍看得到保护队友的价值。在城内调查或以异怪为主的冒险，命令动物几乎没有发挥对象。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/31",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/38",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "跨职保留了目标类型和反应范围，高阶命令也清楚指向自己的原始魅惑。缺少合格生物时整段成长会空置，属于场景条件而非命令可无限扩展。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Order Domain/TCE",
+    "overview": "秩序领域让一名队友从本来就要接受的环法里再获得一击。收益最高的是有强单击、仍有反应且能够够到敌人的队员。",
+    "tiers": {
+      "1": "3级权威之声要求耗位法术以盟友为目标，才可让其中一人用反应攻击。秩序之需另花引导，能以魅惑与弃械处理近处群体。",
+      "2": "6级法律化身可将合格的动作惑控法术改成附赠施放，按感知次数管理。腾出的主动作可另作他事，一回合耗位仍须遵守共同规则。",
+      "3": "持续支援需要队友保留反应。游荡者若在自己的回合之外命中，有机会利用偷袭；已把反应用在生存上的队友不能再领同一击。",
+      "4": "17级秩序之怒依赖以神圣打击给目标造成伤害后，再由同伴命中。采用不同职业打击选项的卡，必须先确认满足这个具名触发。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/101",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/13",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "有没有必要在权威之声的范例里列出队友已用反应的情况？这能清楚显示一次合法指定盟友的法术，何时仍带不出额外攻击。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Order Domain/TCE",
+    "overview": "秩序法师能用原已准备的盟友目标法术带出队友反应攻击，但权威之声到6级才移入。领域终点还会遇到一个法师未得到的前置能力。",
+    "tiers": {
+      "1": "3级先有引导奥秘的秩序之需，主动作处理30尺内的敌人。权威之声和快速惑控都尚未授予。",
+      "2": "6级起用耗位法术指定盟友，可让一人花反应攻击。10级法律化身再允许有限次把动作惑控法术改成附赠，按智力决定次数。",
+      "3": "14级的秩序之怒要求以神圣打击造成伤害。映射没有发放牧师8级神圣打击，仅凭这位法师本身不能启动该连锁。",
+      "4": "由队友承担高价值反应攻击仍能改善行动分配。对象必须确实是法术目标，施法位和队友反应均有限，后继条件断开的终点也不会额外提高输出。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/101",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/108",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "C+",
+        "reason": "权威之声、快速惑控与智力次数可完整移植，14级条文却点名映射未授予的神圣打击。要让这个终点运作，需另定触发规则。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Peace Domain/TCE",
+    "overview": "和平牧师能预先让数名队友建立联结，再用自己的专注维持其他法术。加骰、转移伤害和治疗都要按被联结者的具体站位分别判断。",
+    "tiers": {
+      "1": "3级和睦联结让保持规定距离的成员每回合至多一次加d4；和睦香膏则以动作移动并沿途治疗。前者利于预备，后者要有实际移动路线。",
+      "2": "6级保护联结让另一名连结者花反应传送并承受原伤害。它重新分配损失，健康者有余量、且尚有反应时才真正救得下队友。",
+      "3": "联结不占专注，可和祝福等不同效果同场存在；已经交了反应去替伤的同伴，仍要放弃该轮其他反应支援。",
+      "4": "17级联结半径扩大，替他人承伤时得到抗性，分散队形因此更容易互保。看不见的高墙、不可用反应和没有余血的替身仍有实质影响。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/109",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/116",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Wizard/Theurgy/Peace Domain/TCE",
+    "overview": "和平法师前半段先走移动治疗，后半段才开放团队联结。14级提前取得扩距与替伤抗性，使持续互保比单轮附伤更具特色。",
+    "tiers": {
+      "1": "3级和睦香膏以引导奥秘换一次移动治疗，途经几名队友要看路线。此时还没有联结的d4，不能与祝福预先叠上。",
+      "2": "6级才获得和睦联结，10级保护联结让另一名连结者用反应接下伤害。法师可维持自己的专注法术，两种来源要分别结算。",
+      "3": "14级把联结有效距离扩大至60尺，并让替伤者对承受的伤害有抗性。高风险岗位可由其他人接应，原受击者也因没有吃这击而更容易保住专注。",
+      "4": "长日中，应先得到足够准备时间并选对联结成员。即使都进了网络，同一人每轮仍只得一份反应，无法同时接住整队的所有伤害。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/109",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/116",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Cleric/Solidarity Domain (PSA)/PSA",
+    "overview": "团结牧师能以近距集体治疗稳住阵线，也能用反应保住友军的一次关键攻击。它的低级附赠攻击有明确的协助动作前提。",
+    "tiers": {
+      "1": "3级先用协助动作帮助盟友攻击，才可用附赠打一击。引导维持生命分配有限治疗池，最多补到半血；原版还排除不死与构装。",
+      "2": "6级欧柯塔祝福可在30尺内队友掷出攻击后、判定命中前，花反应和引导加10。它要求在结果宣布前决定，不能等DM说失手才补。",
+      "3": "多名队友受重创时，治疗池有较高的实际利用率；只有一名输出者且当轮命中已经稳妥时，应把引导留给后场。",
+      "4": "17级法术治疗骰取最大值，原版文字没有替引导中的固定或骰式治疗普遍取满。协助、替友保命中和群疗之间仍要配动作。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/70",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/9",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "欧柯塔祝福要在公布命中前决定。若桌上默认公开AC，是否需提前约定怎么报骰，才能保留这项支援的实际判断？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Solidarity Domain (PSA)/PSA",
+    "overview": "团结映射先给法师固定额的救援，再补协助与武器的动作组合。它能保住队友关键命中，法师自己是否值得近身出手是另一件事。",
+    "tiers": {
+      "1": "3级维持生命按法师等级五倍分给30尺内合格伤者，不能超过半血；PSA原文的生物类型排除仍适用。",
+      "2": "6级必须先协助一名盟友攻击才可附赠攻击，10级才有30尺友军攻击+10。后者占本人反应和引导，须在DM宣布结果前决定。",
+      "3": "14级提前将用法术回复HP的骰取最大。法师需要实际可备的治疗法术与伤者；维持生命是固定池，不会随这项能力再提高。",
+      "4": "终局同伴的一次高价值命中常比法师自己补一击更重要。若本回合要留法术反制，祝福的反应也不能提前计入。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/70",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/77",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "PSA引导的半血上限、非合格类型与判定结果公布前的资助窗口都明确。协助动作后的近战支线依赖武器与位置，跨职者需要另外准备。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Strength Domain (PSA)/PSA",
+    "overview": "力量领域专门救力量攻击、属性检定和豁免。一道门、一次擒抱赛力与一项魅力交涉使用的资源完全不同。",
+    "tiers": {
+      "1": "3级见到自己力量掷骰后、得知结果前，能用引导加10。另选的德鲁伊戏法与技能可补野外职能，不能把加值用到任何属性。",
+      "2": "6级罗纳斯祝福可给30尺内另一生物的力量掷骰同样加10，每次另付反应与引导。要提前知道这次任务确实使用力量。",
+      "3": "遇到攀拉、负载和力量豁免密集的现场，队伍可以把一次关键失败风险压低。改用敏捷或法术攻击的队友无法分享该+10。",
+      "4": "17级战斗化身抵抗非魔法攻击造成的三种物理伤害。它使前线受击更稳，但面对法术与魔法武器时要换防守手段。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/78",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/10",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "给力量检定与力量攻击都加10是本领域的特色。加入一段救援搬运例，是否能让玩家看到它在伤害以外的用途？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Strength Domain (PSA)/PSA",
+    "overview": "力量映射的强项是让队中真正使用力量的人完成工作。法师用智力施法这一事实不会把所有攻击自动变成力量掷骰。",
+    "tiers": {
+      "1": "3级力量壮举只改自己使用力量的攻击、检定或豁免。一般法术攻击没有这个入口，因此早期多用神圣奥能或保住偶发的力量检定。",
+      "2": "6级得德鲁伊戏法、指定技能；10级才可用反应让30尺内别人一次力量掷骰加10。目标、属性和宣布结果前的选择都要成立。",
+      "3": "14级提前获得非魔法攻击物理抗性，适合本人守着专注承受一般武器打击。领域不会自动授予重甲训练。",
+      "4": "强壮队友负责搬运与破障时，这项法师反应很有价值；若全队远处施法，无法把高额加值推到那些智力、感知或敏捷掷骰上。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/78",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/85",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "+10的属性限制和宣告顺序直接决定使用资格。前半程要求法师自己作力量掷骰，直到10级才把强项交给伙伴，机械可用但有明显的成长间隔。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Tempest Domain/PHB",
+    "overview": "风暴牧师能在雷鸣或闪电伤害掷骰时把骰面取满。选择哪道法术、能影响多少目标，决定一次引导的价值。",
+    "tiers": {
+      "1": "3级毁灭之怒强化一次合格伤害掷骰；风暴之怒另需五尺内可见敌人实际命中自己，花反应才能反击。",
+      "2": "6级闪电打到大型或更小的生物时可以向外推十尺，雷鸣伤害虽可取满却不自动取得这次推行。两条规则在狭道上用途不同。",
+      "3": "多目标共用一组伤害骰时，取满能提高整片区域的伤害；豁免成功、抗性与免疫仍照常处理，不能按最大骰直接删除目标。",
+      "4": "17级在非地下、非室内环境取得等于步行速度的飞行。露天战场能改善起点，深层地城仍需依靠法术或其他位移。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/39",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/5",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否值得并列一处雷鸣取满却不能推人、以及一次闪电推离的例子？两种伤害的差别正决定遭遇中的站位玩法。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Tempest Domain/PHB",
+    "overview": "风暴法师用引导奥秘为已准备的闪电、雷鸣法术取满伤害骰。法师表提供待选骰式，二者结合后，先判断敌群与元素抗性才值得花引导。",
+    "tiers": {
+      "1": "3级已经能取满合格伤害骰，豁免仍须正常过。它与先给下一法术加DC的神圣奥能竞争同一份引导。",
+      "2": "6级得到风暴反击，但敌人须在五尺内命中本人；10级的推离只由闪电伤害触发，目标上限大型。法师无需为了反击刻意放弃距离。",
+      "3": "14级提前获露天飞行，可把区域法术摆在更安全的角度。室内和地下没有这项常驻飞行，法师书的机动法术仍有位置。",
+      "4": "高阶雷电法术、同一伤害掷骰下的多个目标和短休恢复共同决定峰值出现频率。单体抗性或免疫，仍会显著降低这一份引导的产出。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/39",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/46",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "雷鸣与闪电共用取满，但只有后者推人；飞行的环境限制也清楚。法师表放大了骰式选择，没有绕过目标豁免或引导次数。"
+      }
+    }
+  },
+  {
+    "identity": "Cleric/Twilight Domain/TCE",
+    "overview": "暮光圣域能在一分钟内重复照顾站在30尺内的队员。临时生命每次取较高现存值，另一种用途是结束一次符合条件的魅惑或恐慌。",
+    "tiers": {
+      "1": "3级启动圣域花一个动作和引导，不占专注。夜视分享与警惕祝福给一名触碰者的下一场先攻优势，是战前可分别安排的益处。",
+      "2": "6级在微光或黑暗中用附赠获得飞行，改变携带圣域的位置。队友要在自己的回合结束时处在范围内，提前跑出便领不到这次补给。",
+      "3": "连续多轮受压的集中岗位会反复吃到临时生命，而一次大伤害或多人分散会穿过、避开这道防线。圣域不能用临时生命救起零HP队友。",
+      "4": "17级圣域内再有半身掩护。对攻击及敏捷豁免有用，仍须维持站位；围绕一个共同岗位的护送战比四处分线更容易体现优势。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/117",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/125",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Wizard/Theurgy/Twilight Domain/TCE",
+    "overview": "暮光法师在3级就能把无专注圣域叠在自己的持续法术上，14级又提前获得半身掩护。这个组合改变的首先是全队能否持续行动。",
+    "tiers": {
+      "1": "启动圣域占主动作，附近生物在自己的回合结束获得一次临时生命或解除恐惧、魅惑；不能当作开场时全队同时恢复HP。",
+      "2": "6级才得到黑暗视觉和警惕祝福，10级才有微光、黑暗中的飞行。先布置圣域再携它移动，有利于护送多个接近的岗位。",
+      "3": "14级给罩内盟友半身掩护；法师可以同时维持另一道专注法术。这项组合在反复受击时有分量，失能、拆散队形或一次越过临时生命的大伤害仍能互动。",
+      "4": "18级以后引导奥秘次数增长，但每次圣域都要本人行动。守集中据点可反复获益，走出罩外的独行成员不会自动分享防护。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/117",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/125",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Cleric/Zeal Domain (PSA)/PSA",
+    "overview": "狂热领域能把火焰或雷鸣的伤害骰取满。旧版狂热祭司的附赠攻击要求先采取攻击动作，施放环法的回合通常只能选择伤害引导这条路。",
+    "tiers": {
+      "1": "3级耗用引导给符合元素的伤害取满，范围法术尤其受益；狂热祭司另按感知次数出手，必须保留附赠。",
+      "2": "6级雷鸣伤害能把大型或更小目标推出十尺，火焰可取满却不推人。战场边缘与狭窄通道让这种差别格外明显。",
+      "3": "遇到火焰抗性、免疫或高豁免目标时，要换代价更合适的法术。多目标共享的一掷通常更值得付引导。",
+      "4": "17级辉耀烈焰要求被自己看见的攻击者降至零生命，才可用反应进行最后行动。它是有危险前提的反击，不是每轮都有的持续输出。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/86",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Class Feature Variants.json#/subclassFeature/11",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应特别标记狂热祭司的攻击动作前提？它容易与新版战争祭司混读，从而使一轮火球术多出一记原文没有的附赠打击。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Zeal Domain (PSA)/PSA",
+    "overview": "狂热法师之所以值得单看，是法师表从很早就提供适合取满的火焰或雷鸣伤害骰。牧师的武器路线和倒地反击并不会一并变成安全的远程输出。",
+    "tiers": {
+      "1": "3级引导奥秘即可最大化符合元素的伤害掷骰。选择大范围法术能让同一掷骰作用于更多目标，仍保留各目标的豁免与抗性。",
+      "2": "6级才有狂热祭司，要求先用攻击动作；10级才可用雷鸣伤害推开大型或更小生物。施放火球时不能因此附带一次武器攻击。",
+      "3": "14级提前获得辉耀烈焰，但须遭可见攻击者击落至零HP并保留反应。主动站在危险位置只为争取一次反击，会危及法师正在维持的效果。",
+      "4": "高环法术能继续放大一次元素掷骰，是否值得引导仍看敌方抗性、聚集程度与短休机会。法师的其他高阶控制保留为应对不同对手的选择。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/86",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/93",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "取满伤害的起点与雷鸣推行分得清楚，跨表带来的高峰也能按次数核算。后段特性却依赖法师在前线被击倒，与前段远程施法的通常站位互相牵制。"
+      }
+    }
+  }
+]

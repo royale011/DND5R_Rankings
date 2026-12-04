@@ -1,0 +1,666 @@
+[
+  {
+    "identity": "Monk/Sheep Dragon Shepherd/ObojimaTallGrass",
+    "overview": "绵龙牧者能移动伙伴，并不需要场上真的有一只绵龙。谁需要离开贴身威胁、谁愿意消费反应，决定了支援的实得。",
+    "tiers": {
+      "1": "三级花附赠与功力可引导60尺内可见的自愿生物，移动不触发借机。把同伴拉离围攻比把这段距离记为武僧自己的移速更有意义。",
+      "2": "六级可在10尺内替盟友反应减伤，也能把徒手打击换为60尺风弹。两者各救一个不同问题，远远打风弹时通常照顾不到前卫。",
+      "3": "十一级疾风步让本人获得到回合末的飞行，把高度差纳入护送路线。跨过一道障碍之后，下回合并不能继续停在空中。",
+      "4": "十七级用坚强防御取得闪避后再付一点功力，30尺内能看或听见的友方各用反应才同获闪避。已交反应的法师不会额外受益。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclass/7",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/26",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/27",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/28",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/29",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/30",
+      "5etools-homebrew/collection/1985 Games; Obojima - Tales from the Tall Grass.json#/subclassFeature/31",
+      "strength/reviews/authored/25-maturity-130-154.json#/19"
+    ],
+    "question": "承受火力的队友究竟需要被拉出威胁圈，还是愿意留在原地交反应闪避？"
+  },
+  {
+    "identity": "Monk/Tattooed Warrior/XUA2025ArcaneUpdates",
+    "overview": "纹身武者的灵活来自长休后改选同一组的一枚纹身。冒险前若知道要潜入还是抗灾，这项改选就能换成切实可用的能力。",
+    "tiers": {
+      "1": "三级选两枚野兽纹身。蝙蝠的10尺盲视能解决近身视觉障碍，陆龟则让花功力的防御更稳，同时选了什么必须在进场前定好。",
+      "2": "六级彗星在搜索时付功力补感知检定，日蚀则补躲藏的隐匿检定。单个天象纹身不能在一次行动前自由切换。",
+      "3": "十一级自然纹身可在海暴与火山所涵盖的一组伤害中择抗性，具体选择还可按该纹身的休息条件调整。事先不知道敌人攻击类型时价值会下降。",
+      "4": "十七级眼魔给付费飞行，巨魔在浴血而有至少1生命时提供再生，移位兽另有镜影选择。当场只有身上的那枚怪物纹身可用。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclass/4",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/12",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/subclassFeature/16",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/4",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/7",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/16",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/6",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/15",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/12",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/18",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/3",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/5",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Updates.json#/optionalfeature/17",
+      "strength/reviews/authored/25-maturity-130-154.json#/20"
+    ],
+    "question": "若连续两天的任务完全不同，唯一一次长休改纹身该给侦察工具还是高阶怪物纹身？"
+  },
+  {
+    "identity": "Monk/Warrior of Cosmic Balance/CthulhuTorchlight",
+    "overview": "天衡武者能让逃跑的传送者留在原地，也能从愿意的生物身上解除一组法术。对异界威胁有精准答案，一般战斗仍须先找到合格触发。",
+    "tiers": {
+      "1": "三级疾风连击的徒手命中并造成伤害后，每回合一次可禁止目标短暂传送或跨位面。侦测魔法与通晓语言另提供现场辨认线索的途径。",
+      "2": "六级看到60尺内有生物尝试传送时，可用反应并花一点功力阻止。守住逃脱出口比早一轮盲打更有价值，也需保住自己的反应。",
+      "3": "十一级附赠触及自愿者可终止自己选中的受术，或去掉一项列出的异常。再次使用需支付四点功力，不能将净化和当轮连击都记上。",
+      "4": "十七级每回合一次徒手命中后可花三点功力施放放逐术，目标仍可依该法术规则抵抗，维持专注也会占用本人。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclass/11",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/37",
+      "strength/reviews/authored/25-maturity-130-154.json#/21"
+    ],
+    "question": "对有传送逃生和持续强化的敌人，保住反应断路与先替同伴净化，哪一步更能挽救局势？"
+  },
+  {
+    "identity": "Monk/Warrior of Mercy/XPHB",
+    "overview": "命流武者能在同一个附赠动作里救人或打人。它的效率来自把一拳改成触及治疗，伤害、救援和解除状态都要考虑当时站位。",
+    "tiers": {
+      "1": "三级徒手命中造成伤害后可每回合花一点功力附坏死。治疗通常是魔法动作，但可在疾风连击换掉一拳，省去另付治疗的功力。",
+      "2": "六级伤害之手还可令目标中毒，治疗之手可顺便解除列明的一项状态。敌人免疫中毒时，那段附伤仍要按实际抗性另算。",
+      "3": "十一级强化连击中每一拳都可换治疗，打中的一拳也能免付一次伤害之手。强化的使用次数按感知调整值长休恢复，不能把每日峰值摊成每场常态。",
+      "4": "十七级可用魔法动作触及过去24小时内死亡者并花五功力使其复生，另受长休使用限制。能赶到遗体旁的救援任务与普通战斗治疗是两道不同题。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/20",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/83",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/84",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/85",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/86",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/87",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/88",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/89",
+      "strength/reviews/authored/25-maturity-130-154.json#/22"
+    ],
+    "question": "一轮既能治疗两名队友又能压制一名威胁时，哪一拳改成救人会真正保住下一个队友回合？"
+  },
+  {
+    "identity": "Monk/Warrior of Mystic Brews/WoW",
+    "overview": "酒仙武者有少见的防御后出拳和队伍饮品。前者要本人花功力，后者要在休息时拿着酿酒工具制作，两个来源应分开看。",
+    "tiers": {
+      "1": "三级在坚强防御上花功力才获得当回合加速和紧接的一记徒手。防守时仍能出手，不表示免费使用附赠时也能拿到同样收益。",
+      "2": "六级近战敌人失手后可花反应与功力让攻击击中身旁另一目标。无第二目标不能这样回敬。长短休酿造所选一款，花功力可把效益延至八小时。",
+      "3": "十一级蓝色闪电允许特定反应额外出拳，醉汉好运能提供激励。只有实际喝下的一款起效，施法或借机用掉的反应不满足前者条件。",
+      "4": "十七级坚强防御后可移动，沿途对每名邻近对手至多出拳一次，命中再尝试击倒。同一瓶可带两种不同饮效，无法反复绕着首领打一串。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/27",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/66",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/67",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/68",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/69",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/70",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/71",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/72",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/73",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/74",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/75",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/76",
+      "strength/reviews/authored/07-druids-monks-hunter.json#/6"
+    ],
+    "question": "阵形中没有第二名近身敌人时，预备一杯强化反应的饮品还有没有胜过团队用饮的价值？"
+  },
+  {
+    "identity": "Monk/Warrior of Pride/GrimHollowPG24",
+    "overview": "骄傲武者希望自己带伤参战，却不希望真的倒下。临时生命能给这个危险区间加一道缓冲，同一池护盾不会随每一次花功力相加。",
+    "tiers": {
+      "1": "三级浴血时徒手和武僧武器附加感知伤害。花功力能得临时生命，浴血时提高。未到半血前，只算后者的通常额度。",
+      "2": "六级遭受伤害后可付反应与一点功力，对伤害来源的攻击有优势直到自己下回合末。被其他人击中不会令整个敌队都成为优势目标。",
+      "3": "十一级降至零但未立即死亡时，可花功力保持清醒。每个零生命回合仍要花一点并作死亡豁免，且不能施法或专注，连续受击仍会死亡。",
+      "4": "十七级只要当前生命低于上限即视作浴血，先前被低血线卡住的附伤和临时生命更常兑现。治疗到满与留一点缺口因此有实际取舍。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/36",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/125",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/126",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/127",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/128",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/129",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/130",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/131",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/132",
+      "strength/reviews/authored/25-maturity-130-154.json#/23"
+    ],
+    "question": "在敌人有连续大额攻击时，应该主动维持浴血，还是接受足量治疗以保住下一轮行动？"
+  },
+  {
+    "identity": "Monk/Warrior of Regret/GrimHollowPG24",
+    "overview": "悔恨武者的影子给行动另一个起点。短时传送、从影子身边救人和远处震波都围绕同一处落点，不会多出一套独立武僧回合。",
+    "tiers": {
+      "1": "三级本人回合付一点功力造10尺内影子，无须动作。冲刺时要放弃该次移动，才能把本人或60尺内的同伴移到影子所在位置。",
+      "2": "六级附赠帮助或触及治疗可从影子处完成，条文未另收治疗次数。战斗中仍会占用连击的附赠，战场外则值得单独评其恢复效率。",
+      "3": "十一级三点功力可自本人或影子发出20尺震波，选择目标。感知失败才倒地，成功只受半伤。能否提前把影子放进敌阵比半径本身更关键。",
+      "4": "十七级影子改为十分钟，疾风连击后它可再打一记徒手，也能从影击传递震慑拳。之前部署的影子若尚在，首回合才省得重建。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/37",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/133",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/134",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/135",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/136",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/137",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/138",
+      "strength/reviews/authored/25-maturity-130-154.json#/24"
+    ],
+    "question": "能否在下一场之前保留一个安全落点，使全队救援收益超出把影子单纯放在敌人身边？"
+  },
+  {
+    "identity": "Monk/Warrior of Shadow/XPHB",
+    "overview": "暗影武者能看穿自己制造的黑暗，队友未必能。把黑暗摆在撤退口、走廊拐角或孤立的敌人身上，与直接盖住整支队伍效果差别很大。",
+    "tiers": {
+      "1": "三级一点功力施黑暗术，本人能在其中看见，自己的每回合开始可移动该暗区。黑暗仍需专注，也会打断依赖看见目标的盟友法术。",
+      "2": "六级附赠可在两个昏暗或黑暗的可见落点之间传送60尺，接着的第一记近击有优势。想先传送就不能同回合再用附赠连击。",
+      "3": "十一级花一点功力即可免去起终点光照限制，并在同一附赠中落地出一拳。白昼遭遇不再需要先用动作和专注造黑暗。",
+      "4": "十七级完全在昏暗或黑暗时花魔法动作和三功力开暗影斗篷，一旦在明亮处结束回合就终止。守住光照条件才有持续潜行和免费连击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/21",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/95",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/96",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/97",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/98",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/99",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/100",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/101",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/102"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "三级制造可靠暗区，六级利用暗区，十一级给亮处的有价出路。十七级重回暗光限制，给行动与照明留出双方均能利用的条件。"
+      }
+    },
+    "question": "小队需要持续看见敌方法师时，黑暗术盖在目标身上还是留作侧翼和撤退通道？"
+  },
+  {
+    "identity": "Monk/Warrior of Venom/XUA2026VillainousOptions2",
+    "overview": "毒素武者的两种毒不能混看。武器上预涂的减速只需实际造成武器伤害，触碰致毒和高阶气息则会遇到体质豁免。",
+    "tiers": {
+      "1": "三级在回合开始为一把手持武僧武器付一点功力上毒，首次造成伤害即耗去。减速毒同时封反应并限制动作与附赠，另一选项只加伤。",
+      "2": "六级触碰毒素要花魔法动作与一点功力，定身类后续效果依赖中毒持续。能把毒素伤害转换为酸蚀，不能靠换伤害种类让免疫中毒者陷入中毒。",
+      "3": "十一级本人免疫毒素伤害，被近战攻击命中时可反伤。浴血后换用武艺骰。若远程敌人始终不上前，不能把这些反伤算成自己每回合的常态。",
+      "4": "十七级花两点功力在攻击动作中用一次攻击换30尺单目标气息，目标作体质豁免。面对强体质的首领，要比较三级不经豁免的减速分支。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclass/2",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/6",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/10",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/11",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/12"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "一次涂毒只用在一次有效命中，材料和动作容易追踪。后期又引入受毒触发及专用豁免，和低级免豁免的替代路线要逐次比较。"
+      }
+    },
+    "question": "能换酸蚀但仍无法施加中毒时，哪些目标还值得投入高阶手段，哪些直接用减速毒即可？"
+  },
+  {
+    "identity": "Monk/Warrior of the Celestial/24GriffonsSaddlebag1",
+    "overview": "天界武者能跨语言传递意思、感受愿望，并提供有限医疗。获得可核实的情绪与索取主持人才决定透露的生命值，是两种情报可信度。",
+    "tiers": {
+      "1": "三级对30尺可见且至少懂一种语言的生物作单向心灵交流。触及或徒手命中再花功力，能察觉情绪与明显愿望，不能据此读取整个计划。",
+      "2": "六级花魔法动作接触浴血对象，每点功力治疗5，最多回到生命上限一半。适合扶起倒地或重伤者，不能替代全队休整。",
+      "3": "十一级托梦术与探知术各有免槽的日用机会，托梦的使者只能是本人。实战附光耀伤害还要求本来有优势且命中，次数依感知计。",
+      "4": "十七级稳定疗愈改为附赠，目标范围放宽到30尺，所得行动自由比提高治疗数字更重要。仍限浴血者且不能借治疗越过半血线。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclass/10",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/36"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "同一条近身医疗在终阶明确放宽了距离与动作，保留半血上限。中段加入的探知解决的是此前心灵交流无法跨过的距离问题。"
+      }
+    },
+    "question": "探知所得消息需要立刻通知远端盟友时，今日已用掉托梦会留下什么传讯缺口？"
+  },
+  {
+    "identity": "Monk/Warrior of the Elements/XPHB",
+    "overview": "四象武者把武艺攻击延伸到普通近战覆盖不到的位置。主动推拉、飞行和选伤害类型来自同一项持续十分钟的调和，消失时一同失去。",
+    "tiers": {
+      "1": "三级回合开始一点功力开调和，徒手触及增加10尺，并可换元素伤害、尝试推拉。推拉能否带来额外价值，须地图或队友已经有可利用的危险区。",
+      "2": "六级两点功力和一个魔法动作，可在120尺内以20尺半径爆发。普通攻击与连击不应和这一整项动作无条件相加，范围内也要顾及友方。",
+      "3": "十一级调和期间有等同速度的飞行和游泳速度，本人可直接跨越地形或贴近空中对手。没有写能带全队同行，不能给团队同样路径。",
+      "4": "十七级调和中的元素抗性可随自己回合调整，疾风步另有破坏性移动。选择有危险的路线冲过敌阵时，抗性和位移才能同时发挥。T4远距范围为7.29%，无子职武僧在该栏为零。它尤其适合用作够不到多个目标时的备选。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/22",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/77",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/78",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/79",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/80",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/81",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/82",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "三级先让触及与推拉形成基本打法，十一级把走位扩到空中水中。独立范围爆发另收动作和功力，使其不会免费叠在多击上。"
+      }
+    },
+    "question": "队伍已有牵引或危险地形时，维持长触及的安全距离与冲进敌阵触发高阶移动伤害如何取舍？"
+  },
+  {
+    "identity": "Monk/Warrior of the Leaden Crown/GrimHollowPG24",
+    "overview": "铅冠武者可以用武艺做两种控制。每回合一次的推拉能立刻解围，连续命中积累的压力点则只适合愿意持续专打一人的战斗。",
+    "tiers": {
+      "1": "三级无声无手势的隐形法师之手可操作远处物品。本人回合徒手触及增5尺，换心灵伤害还要求该拳属于攻击动作。",
+      "2": "六级本人回合的徒手或武僧武器命中，每回合一次可令目标作力量豁免，失败推开或拉近10尺。多个武器攻击不能无限推人。",
+      "3": "十一级徒手命中累积压力点，改打另一人会清掉前一人的点数。花附赠与一点功力清算，力量豁免失败才同时取得全伤与束缚。",
+      "4": "十七级可用五点功力施力场墙、怪物定身等。力场墙可对抗强豁免敌人，却仍占魔法动作和专注，不能和此前的贴身压制同时当作免费首发。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/38",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/119",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/120",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/121",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/122",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/123",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/124"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "推拉即时见效，压力点要求持续锁定，二者给转火不同成本。高阶法术扩展控场半径，但需要交代和短休功力的兑换关系。"
+      }
+    },
+    "question": "目标很可能在下一轮离开时，应当提早清算压力点，还是接受转火全失的风险再攒一轮？"
+  },
+  {
+    "identity": "Monk/Warrior of the Living Weapon/ExploringEberron24",
+    "overview": "活体兵器要分清进入武相时能重选的形态，和六级获得后固定的一条显化打击。把后者也视作每日全选，会夸大这派的广度。",
+    "tiers": {
+      "1": "三级回合开始付一点功力进武相，持续十分钟。徒手可在钝击、穿刺、挥砍间选择。锻心击打物体会重击，破门表现不能直接套到活敌身上。",
+      "2": "六级固定的锻心显化能每回合一次在徒手命中追加武艺骰，梦魇显化则另花动作与功力冲击附近敌人。事后见到站位再切换不符合取得规则。",
+      "3": "十一级自我复原增盲、聋、被擒抱，短休可去一层力竭，长休可去尽。远征和持续追逐比只测一次首轮输出更能看到这项修复。",
+      "4": "十七级进入武相时额外付三点，得到连击徒手优势、回合开始回血与AC加二。先付得起进场费，且形态不中断，后数轮才有复合收益。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclass/5",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/39"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "武相按场改变、显化长期固定、完美形态再付额外成本，三种选择的时点清楚。六级两条路线的强点不同，均能保留自己的用途。"
+      }
+    },
+    "question": "一场会先破障再接敌的任务，哪一类短时武相真正值得开，是否要把完美形态留在第二段？"
+  },
+  {
+    "identity": "Monk/Warrior of the Mystic Arts/AU",
+    "overview": "秘法武者用少量固定术士法术补上武技。特别之处在于能把戏法装入攻击动作，终阶又可把一二环法术装入疾风连击。",
+    "tiers": {
+      "1": "三级只掌握少量术士戏法与低环法术，防身和范围工具会占同一份已知、已准备的资源。不能按完整术士法表现场挑答案。",
+      "2": "六级用一记徒手换一个动作型术士戏法。法术位可无动作转功力，反向恢复已用法术位则只在短休结束或使用无缺代谢时，且要满足环级门槛。",
+      "3": "十一级使用震慑拳后，无论目标此次成功或失败，它对自己的法术豁免都劣势到本人下回合开始。要选当轮能接上的法术才能吃到窗口。",
+      "4": "十七级疾风连击可用两拳换一道一、二环动作型术士法术，整次施展包含在同一附赠。这样保留主动作，但仍须实际掌握法术并支付应付法术位。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/24",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/60",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/61",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/62",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/63",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/64",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/65",
+      "strength/reviews/authored/07-druids-monks-hunter.json#/7"
+    ],
+    "question": "对高体质目标，震慑几乎注定失败时，单为打开后续法术豁免劣势而消费功力值不值？"
+  },
+  {
+    "identity": "Monk/Warrior of the Open Hand/XPHB",
+    "overview": "散打武者每记疾风连击命中都能处理一个位置问题。阻止借机、推开与击倒各有适用对象，常常可以同一回合先压住一人，再掩护另一名队友撤离。",
+    "tiers": {
+      "1": "三级制敌只随疾风连击授予的攻击触发。阻止借机攻击无需豁免，推开15尺与击倒分别对抗不同豁免，也不会封住敌方施法反应。",
+      "2": "六级附赠可按武艺骰与感知自疗，日用次数依感知。只有自己受伤且比本轮连击更需治疗时，才应把这一项算作回合收益。",
+      "3": "十一级用了疾风步之外的附赠后可立即接疾风步，解决先连击还是先赶路的冲突。其他需付功力的加强效果仍得照付。",
+      "4": "十七级徒手命中付四点埋下震劲，之后可用动作或攻击动作中的一击引爆。同位面作体质豁免结算10d12力场，成功半伤，同时只能留一个目标。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/23",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/90",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/91",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/92",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/93",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/94"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "三个即时制敌选项在同一触发点选择，后续移动与延迟伤害又分别补上脱身、追击的不同间隙。震劲有单目标和引爆费用两道明界。"
+      }
+    },
+    "question": "目标可能迅速逃离现场时，是立刻放弃一击引爆震劲，还是留作同位面的追索筹码？"
+  },
+  {
+    "identity": "Monk/Warrior of the Pestilent Haze/CrookedMoon24",
+    "overview": "疫障武者的连击本身就有坏死附伤，另有能被豁免终止的瘟疫诅咒。对抗性、中毒免疫和诅咒成败的处理随等级分别变化。",
+    "tiers": {
+      "1": "三级疾风连击每次命中可加武艺骰坏死。放弃该附伤可免功力尝试诅咒。诅咒有体质豁免与轮末重试，命中后的诅咒附伤每回合只一次。",
+      "2": "六级坏死与毒素伤害无视相应抗性，尚不能穿透免疫。两点功力的瘴气由本人向外20尺并可筛选目标，适合混战中的盟友。",
+      "3": "十一级针对疫律的体质豁免有劣势，花功力疾风步还可沿途传播。把队形和经过顺序安排好，才可能从单体感染发展成多目标施压。",
+      "4": "十七级疫律可忽略中毒状态免疫，对已受诅咒者造成坏死伤害还可再加武艺骰。此例外没有取消怪物对坏死伤害本身的免疫。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclass/28",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/136",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/137",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/138",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/139",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/140",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/141",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/142"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "连击的即时伤害可兑换感染尝试，再逐级给抗性与状态免疫各自明确出口。诅咒、伤害抗性、伤害免疫须分别记录，但有条文可循。"
+      }
+    },
+    "question": "敌人下一回合很可能倒下时，舍去哪一击的当场附伤来播种瘟疫才可能回本？"
+  },
+  {
+    "identity": "Monk/Warrior of the Street/ValdaPlayerPack",
+    "overview": "街霸武者先打中一拳才能付功力开连段，越打越准。连段是当回合的命中资源，留到下一轮并不会继续从最高加值起手。",
+    "tiers": {
+      "1": "三级本回合连续命中使命中加值逐步升至+6，落空或受伤会重置。徒手击打物体必重击这一条适合破坏障碍，与针对敌人的连段分开算。",
+      "2": "六级攻击动作里可花一点用一次攻击换60尺力场冲击，目标作敏捷豁免。在够不到对手或AC很高时，这给行动带来了另一个兑现途径。",
+      "3": "十一级空中冲刺无须动作、花一点，飞行持续到下回合结束，但近战优势只给本回合下一击。用于越过屏障的回合未必能用到那次优势。",
+      "4": "十七级徒手命中后可触发击倒绝招，增加力场伤害。结算后目标至多100生命才昏迷十分钟。短休恢复或另花五点，不是对任何首领直接退场。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclass/5",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/14",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/15",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/18"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "首击命中开启连段，终结技又有明确的伤后生命门槛，玩家能据局面决定何时投资。受伤或失手重置的细节值得保留。"
+      }
+    },
+    "question": "要把一名强敌压到100生命线，应该先用队友的可靠伤害，再让街霸出拳，还是先赌连段？"
+  },
+  {
+    "identity": "Monk/Way of Tranquility (UA)/UAMonk",
+    "overview": "净土宗一边有很大的治疗池，一边以不激化冲突为条件维护庇护。外交、救治以及发现他人倒下后的复仇各在不同窗口，不能包成同一次出手。",
+    "tiers": {
+      "1": "三级每日治疗池是武僧等级十倍，可触碰治疗。连击中换一拳也能治疗。长效自身庇护受庇护术本身的行动限制，主动进攻会有代价。",
+      "2": "六级以善意平息激动情绪时魅力检定有优势。采用欺骗或威吓的交涉不适用。能否在动手前取得谈判机会，决定了它在调查战役里的实际表现。",
+      "3": "十一级驱散战意要求触及，对方只要缺少任何生命就自动成功豁免。开战后先补一拳再劝和行不通，抓住未受伤对象更有效。",
+      "4": "十七级亲眼见一名生物把另一名生物降至零，可花反应让对施暴者的伤害掷骰获得等级加值到下回合末。致倒事件和使用次数都必需。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclass/1",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/5",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/6",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/7",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/9",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Monk.json#/subclassFeature/10"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B",
+        "reason": "治疗池有明确限额，劝止暴力的触发与角色主题吻合。十一级要求目标毫发无伤，与队伍的常规交战步骤难相容，常要事先协商。"
+      }
+    },
+    "question": "知道交涉一旦造成任何伤害就会失效时，队伍是否愿意留给净土宗第一个动作？"
+  },
+  {
+    "identity": "Monk/Way of the Aether/GriffonsSaddlebag2",
+    "overview": "虚灵宗的幽灵攻击是30尺触及的近战法术攻击，走感知。这个攻击类型既能隔危险地形压人，又不能随手拿走所有普通武器的加成。",
+    "tiers": {
+      "1": "三级可用灵体攻击替代徒手，并以附赠施展和操控无声无手势的法师之手。隔沟打人、够远处物件，两项需求得到不同的解法。",
+      "2": "六级能拒绝幽魂附身，花功力察觉隐形或保存遗体。连击命中不死者时还可令其豁免，超过该级挑战等级上限自动成功，绝非必杀高阶亡灵。",
+      "3": "十一级有短时隐形和穿过部分物质等手段，隐形会受到攻击等行为打断。穿薄墙取得新路线时，先确认另一侧与回返位置。",
+      "4": "十七级有60尺真实视觉和心灵感应。每日一次的以太化只持续一分钟。这足够侦察一道障碍，不会给整个小队无限通行权限。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclass/11",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 2.json#/subclassFeature/38"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "灵体拳从起步就写明攻击类型与距离，驱散低阶亡灵另有明确上限。晚期视觉和短时以太化补足侦察，同时让物理障碍仍具分量。"
+      }
+    },
+    "question": "同一处封闭房间，真实视觉、灵手、短时以太化各能确认什么，又有什么必须本人进入才能解决？"
+  },
+  {
+    "identity": "Monk/Way of the Ascendant Dragon/FTD",
+    "overview": "神龙宗改善武僧面对多个敌人和不同抗性时的选择。有意保留了吐息替一击、飞行只到当前回合末等限制，使之很依赖距离与站位。",
+    "tiers": {
+      "1": "三级可在攻击动作里用一次攻击换锥形或线形吐息，按站位与元素类型选择。碰上单个敌人时，值得比较这一击与原本的武艺伤害。",
+      "2": "六级疾风步时可展开龙翼，飞行至本回合末，次数按熟练长休恢复。它可解决高度和障碍，不能一直停在空中与射手对射。",
+      "3": "十一级附赠展开10尺龙威光环，一分钟内选恐惧或庇护方向。队友若分散到半径外，自己脚边的抗性不能算到全团。",
+      "4": "十七级吐息可再付一点扩成60尺锥形或90尺线形。远处敌人站成线或成群时有意义，通道中有盟友则须重新核实际覆盖。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/19",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/0",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/1",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/2",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/3",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/4",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/5"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "吐息、飞行与光环分别覆盖敌方队形、高低差和己方站位，成长彼此可辨。多数增益受频率或半径限制，不能凭龙主题预设长期飞行。"
+      }
+    },
+    "question": "当自己能用短时飞行调整发射位置时，是否能多罩住一个敌人而不让盟友进入吐息？"
+  },
+  {
+    "identity": "Monk/Way of the Astral Self/TCE",
+    "overview": "星我宗先用功力换较远的感知拳，再决定是否要显面和肉身。每层有启动条件，进场前十分钟的消息会改变这名武僧的首轮表现。",
+    "tiers": {
+      "1": "三级附赠和一点功力显出灵臂，可用感知攻击或参与规则允许的力量检定，且有较长触及。显臂时的近身爆发只结算一次。",
+      "2": "六级显面可单独发动，或同次显臂再付一点，把特殊感官及言语用途带入。只开了灵臂的角色不自动拥有显面的感知手段。",
+      "3": "十一级灵臂和面部均已显现时，可无动作再显星我肉身，才获得其减伤及增伤。若战斗猝发，前两笔功力和附赠的支付不能忽略。",
+      "4": "十七级附赠一次付五点显出觉醒全身，十分钟内AC加二。用额外攻击时，全部由灵臂攻击才能从两击改为三击。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/17",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/27",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/28",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/29",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/30",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/31",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/32"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "部件的前置与持时写得清楚，允许只为这次任务购买手臂或整套觉醒。十一级收益要求同时有面与臂，前期投入常在短战中来不及摊销。"
+      }
+    },
+    "question": "一场很可能两轮结束的战斗，有没有足够理由放弃第一轮连击并直接启动完整星我？"
+  },
+  {
+    "identity": "Monk/Way of the Cobalt Soul/TalDoreiCampaignSettingReborn",
+    "overview": "钴魂宗先用拳证实敌人真实的抗性与免疫，再决定自己和队友如何出力。知识、审问和反击各有门槛，不能在初见时白得怪物全档。",
+    "tiers": {
+      "1": "三级疾风连击命中才能解析目标的抗性、易伤与免疫。该敌人随后打空，且仍在触及内，才可用反应还击。",
+      "2": "六级审问先要徒手命中、花一点功力并让目标魅力豁免失败。无法蓄意说谎不表示必须回答。知识熟练或专精及新语言更适合常规访查。",
+      "3": "十一级已用反应后可花一点功力再反应，每回合至多一次且同一触发只准一项。连续多个不同袭击，才会兑现额外反应的价值。",
+      "4": "十七级命中花三点指定伤害类型，普通目标得易伤直至首次受该伤害的回合结束。抗性目标只压制抗性，免疫目标无效，同目标24小时不能再施。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclass/8",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/42",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/45",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/46",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/47",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/48"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "解析先于选择目标弱点，终阶对普通、抗性、免疫三类结果均明载。额外反应须按回合和独立触发记录，略增操作负担。"
+      }
+    },
+    "question": "揭出目标有抗性后，是压掉它替主攻手开路，还是选择队伍在同一回合能集中兑现的另一种伤害？"
+  },
+  {
+    "identity": "Monk/Way of the Kensei/XGE",
+    "overview": "剑圣的远射、以徒手换近防、给武器加值各用不同条件。要评估某件魔法武器，先查它是否原本就给命中与伤害加值。",
+    "tiers": {
+      "1": "三级选定一种近战和一种远程剑圣武器。近格挡要求本人攻击动作里实际出一记徒手并持近战剑圣武器。远射则花附赠给本轮每次命中加1d4。",
+      "2": "六级剑圣武器突破普通非魔法武器限制，命中后可付一点功力追加武艺骰，每回合一次。有合格魔法武器时，前一项的边际价值会下降。",
+      "3": "十一级附赠最多花三点，令一把剑圣武器命中和伤害增至多+3、维持一分钟。其本身已有魔法命中伤害加值便不生效，不会叠成+6。",
+      "4": "十七级本人回合用武僧武器失手，可每回合重掷一次。对高防敌人或重视命中后特效的武器有益，并未给这个重掷第二次专注或额外行动。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/11",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/48",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/49",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/50",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/51",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/52",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/53",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/54"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "武器、徒手和远射选项有实际不同的行动成本，终阶重掷也容易检验。磨刃的既有装备排除让强度特别依赖同阶段配发，评测须交代。"
+      }
+    },
+    "question": "若队伍只分到一件带特殊命中效果但没有数值加值的武器，剑圣是否应比普通+1武器更优先拿它？"
+  },
+  {
+    "identity": "Monk/Way of the Long Death/SCAG",
+    "overview": "永亡宗的强项是花功力把自己留在1生命。范围恐惧无法筛除同伴，击倒带来的临时生命又要求本人贴身完成，两项都很吃站位。",
+    "tiers": {
+      "1": "三级亲自让5尺内一名生物降到零，才获得感知调整值加武僧等级的临时生命。帮队友补了一击但最后由别人击倒，得不到这层缓冲。",
+      "2": "六级动作恐惧覆盖30尺内所有看得到自己的生物，盟友也会豁免。可先行突入敌阵换士气崩溃，小队被围时则可能波及己方。",
+      "3": "十一级被压到零可无动作花一点变为1生命，每次都需实付。连续承伤时强于一次性救命，功力清空后这条保险随即消失。",
+      "4": "十七级用动作贴身、花一点至十点功力，逐点换2d10坏死，体质成功半伤。梭哈的代价是本场后续缺少保命点，不适用于每个首领。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/7",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/22",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/23",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/24",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/25",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/26"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "贴身击倒、无差别恐惧和零血保命分别对应三种可验证局面。终阶爆发同保命抢一种资源，风险和收益清楚，队伍站位却较难兼顾。"
+      }
+    },
+    "question": "战斗尚有几轮且敌人能回击时，长死之触应保留多少功力保障自己下一次不倒？"
+  },
+  {
+    "identity": "Monk/Way of the Prophet/BookOfEbonTides",
+    "overview": "先知宗以感知参与魅力技能，使武僧能亲自交涉。后续救命与言语震慑很强，却各有共用日限或反应限制。",
+    "tiers": {
+      "1": "三级获得表演与游说熟练，魅力技能检定可改用感知。命令、魅惑、暗示另须投入功力，还受目标、语言或法术本身的约束。",
+      "2": "六级徒手命中后一回合一次，可付一功力加相当熟练值的阵营对应伤害。在难以开口的敌人面前尚有用，却要和施展社交法术争同一池。",
+      "3": "十一级自己降至零可回复武僧等级的生命，或用动作触碰死亡未超十分钟者复生，两者共用每日一次。先自救后便没有当日第二次复活。",
+      "4": "十七级面对某生物本回合首次试图攻击自己，可用反应作表演或游说，比的是其感知属性值。能阻止它对自己攻击，场上有其他目标则可能转火。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclass/9",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/30",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/35"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "低阶社交检定改用感知让人物属性一致，中阶把个人与队伍救命并入一个日限，形成明确取舍。终阶独有的检定阈值要在桌上单独说明。"
+      }
+    },
+    "question": "若阻止攻击会让敌人改打更脆弱的同伴，先知该在什么时候主动放过这次自保机会？"
+  },
+  {
+    "identity": "Monk/Way of the Sun Soul/XGE",
+    "overview": "日魂宗把敏捷用于30尺光耀远程法术攻击。它能让武僧在够不到敌人时仍出力，但不能把光弹当作触发所有徒手与武器命中条款的通行证。",
+    "tiers": {
+      "1": "三级攻击动作可发光弹，用的是远程法术攻击，追加光弹另有功力与附赠动作条件。30尺以内可越过不少近战危险区，仍比长弓短。",
+      "2": "六级先采取攻击动作，才能花两点功力以附赠放燃烧之手。主动作仍可出手，不过需要让小锥形覆盖到多个真正的敌人，才值这笔费用。",
+      "3": "十一级可向150尺内投一枚20尺半径日爆。体质豁免成功即无伤，总掩护且不透光者不必豁免。加点提高骰数也没有成功半伤。",
+      "4": "十七级自身发光，近战攻击真正命中本人才能以反应给攻击者光耀反伤。需要隐蔽则要先熄光，仍不能用这条反应对付远程敌人。T4近距范围为5.42%，无子职武僧为零。这说明子职补上了真空，也没有把它变成擅长持续清场的施法者。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-monk.json#/subclass/13",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/55",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/56",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/57",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/58",
+      "5etools-src/data/class/class-monk.json#/subclassFeature/59",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/分项/六项DPR.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B-",
+        "reason": "光弹给了清楚的远程入口，吐焰也保留攻击动作。日爆的强体质无伤和终阶被动挨打反应难以互相支撑，四阶成长较分散。"
+      }
+    },
+    "question": "面对高体质而不擅长防远射的目标，是否应放弃加功力的日爆，改用多发光弹？"
+  }
+]

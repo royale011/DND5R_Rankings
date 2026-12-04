@@ -1,0 +1,387 @@
+[
+  {
+    "identity": "Warlock/Archfey Patron/XPHB",
+    "overview": "至高妖精把迷踪步变成进出威胁区的日常手段。随传送给同伴防护、牵制敌人，还是单纯撤走本人，取决于落点与所选附效。",
+    "tiers": {
+      "1": "3级有按魅力计次的免费迷踪步，临时生命与嘲弄效果作用于规定距离内的生物，不能用同一落点无条件兼得。",
+      "2": "6级受到伤害时可用反应施展迷踪步，并新增隐形或心灵伤害选项。10级防御针对魅惑及特定受伤情况，续用还会动用契约位。",
+      "3": "14级施展合格幻术或惑控法术时可把传送并入同一行动，省下原本的附赠，眼前没有可见空位时仍不能瞬移。",
+      "4": "高阶魔契师可在施法后保住安全位置，尤其适合维持有价值的专注。它运送的是自己，团队长途位移要依靠其他资源。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/72",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/77",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "常态、受伤反应与随施法三种传送都指向同一熟悉法术，位置与动作改变清楚。选用何种附效使每次传送仍有实质选择。"
+      }
+    },
+    "question": "能否在一次受伤反应传送后标出剩余反应，说明为什么这轮无法再接另一项防御？"
+  },
+  {
+    "identity": "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1",
+    "overview": "星界狮鹫宗主用口袋空间处置物件，并给出有限的必中飞弹与受伤脱离。物件能否取走取决于实际尺寸、持有状态和施展距离。",
+    "tiers": {
+      "1": "3级星界飞弹给免槽攻击机会，异次元空间提供储藏。收起钥匙和收起整个大型障碍显然是不同规模的任务。",
+      "2": "6级位面逃脱在受伤时花反应减轻来伤并短暂离场；10级获得力场抗性和近距真实视觉，调查隐形目标须进入视域。",
+      "3": "14级口袋巧手令夺取或暂存关键物品更可行。成功处理对手机关的零件时很强，不等于可以直接移除一名敌方战斗员。",
+      "4": "异位保命能保护本人，真实视觉可留给近处侦查。需要保护数名同伴或击破远端目标时，仍由契约法术与魔能爆承担。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/62",
+      "5etools-homebrew/collection/Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json#/subclassFeature/68",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "储藏、逃脱与高阶取物沿同一个空间主题成长。不同阶的尺寸与物品归属要求需要查清，尤其不能把口袋空间直接当成不受抵抗的放逐。"
+      }
+    },
+    "question": "若物品正由敌人携带，是否应与地面无人看守的小物分成两个示例？"
+  },
+  {
+    "identity": "Warlock/Celestial Patron/XPHB",
+    "overview": "天界宗主能用不耗法术位的附赠治疗救起远处同伴，保留珍贵契约位处理其他法术。这条独立资源使队伍可以把后援交给魔契师。",
+    "tiers": {
+      "1": "3级治愈之光从实际d6池取骰，给一名合格可见目标恢复；每次可投骰数和整日骰池都有限。",
+      "2": "6级光耀之魂给合格法术的一次伤害加值，反复照亮或多次命中不等于多次附加。10级天界韧性才给更多同伴休整后的临时生命。",
+      "3": "14级灼光复仇在符合濒死窗口时能产生恢复与周围威胁。先看是谁降至零生命、能否触发，再估计是否挽回了整轮。",
+      "4": "高阶玄奥秘法沿用本职，真正独有的是保留契约位的救援与恢复常备。满血或已持较高临时生命的队友不会凭空获得更多实际治疗。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/78",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/83",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "治愈骰、契约位与休息临时生命分属不同资源，能清楚分配给当日任务。灼光复仇的后置触发也防止把救命保险当常驻攻势。"
+      }
+    },
+    "question": "一名尚能用反应的重伤者和一名已经倒地的同伴，分别适合用治愈之光还是保留灼光复仇？"
+  },
+  {
+    "identity": "Warlock/Exalted Assembly of the Feline Court/CthulhuTorchlight",
+    "overview": "猫庭宗主借猫形做长时潜入，用强近身干扰和后期求生来填补暴露的风险。猫形中能施展的法术有自己的名单。",
+    "tiers": {
+      "1": "3级的微小体型适合进入普通人过不去的地方，也会影响操纵物件与正面战斗。变猫并不等于全部契约法术都可照常使用。",
+      "2": "6级附赠干扰要求合格猫形、近距目标与感知豁免，10级九命提高本人失守后的生存。队友不会因为旁边有一只猫就自动得相同防线。",
+      "3": "14级召唤廷臣以本人受伤为反应入口，造成力场伤害并影响目标状态。先挨打、距离合适且保有反应才有这一轮。",
+      "4": "需要隐蔽情报和可靠撤出的战役能发挥猫形。强队友已经接走所有威胁时，受伤反击与九命可能整日没有使用机会。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/65",
+      "5etools-homebrew/collection/Chaosium Inc.; Cthulhu by Torchlight.json#/subclassFeature/71",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "变形、限定施法、受伤与濒死四种窗口分得开。猫形互动、剩余保命资源及多名廷臣的表述给桌面增加了额外记录。"
+      }
+    },
+    "question": "能否给出一项猫形中明确可施展和一项必须还原才能施展的本职法术？"
+  },
+  {
+    "identity": "Warlock/Fiend Patron/XPHB",
+    "overview": "邪魔宗主把敌人倒下变作自己的临时生命，并给本来缺乏远程范围的配置补上常备火系法术。受益人始终要按触发原文确定。",
+    "tiers": {
+      "1": "3级黑暗赐福依靠真实降至零生命的敌人和位置条件。单一高生命首领面前，很可能到战斗结束才有临时生命。",
+      "2": "火球术补远程清场，6级黑暗强运保关键属性检定或豁免，10级邪魔体魄可随休息调整抗性，涉及三种不同资源。",
+      "3": "14级直坠噩梦在合格命中后短暂移除目标并造成相应心灵伤害。是否付契约位再用，要和当天剩余的控场法术比较。",
+      "4": "遇上火焰免疫时可转回魔能爆或其他伤害，临时生命仍能靠合法击倒取得。高阶单体移除窗口与普通范围爆发各有对应目标。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/84",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/89",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "回流防线、休息调抗及高阶再付契约位都给出清楚条件。强运的掷骰时点和黑暗赐福的击倒归属需要分别记录，但通常易判。"
+      }
+    },
+    "question": "同伴击倒远处敌人和在宗主身边击倒敌人，这两种场景该有何不同？"
+  },
+  {
+    "identity": "Warlock/Fungus/FGoFD24",
+    "overview": "菌类宗主先用法术真正伤害敌人，才能把它纳入孢菌网络。网络本身需要专注，不能与原本的关键控制法术无成本同时维持。",
+    "tiers": {
+      "1": "3级连入的生物和一分钟时限决定传导对象。首次只伤到单个敌人时，不能按全场所有目标已经联网估值。",
+      "2": "6级用魔法动作种下可供侦查的蘑菇，先布置过的道路才能获益。10级死灵抗性与十五尺盲视则直接改善本人近距感知。",
+      "3": "14级本人真实造成死灵伤害时获得2d6临时生命。它可以替掉较低旧值，不能把多次触发的临时生命简单相加。",
+      "4": "在能提前种蘑菇、敌人集中又适合联网时，侦察与多目标持续获益；遇到单独敌人或专注必须另用时，网络路线明显收窄。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Hit Point Press; The Field Guide to Floral Dragons.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "一个目标刚被加入网络时，能否示范它在本次和下一次法术伤害中分别能触发什么？"
+  },
+  {
+    "identity": "Warlock/Future You Patron/ValdaPlayerPack",
+    "overview": "未来的自己能带来预告，但DM秘密掷出的信息并非每次都准确。它最适合在一次值得干预的结果和保护自己免受重击之间做取舍。",
+    "tiers": {
+      "1": "3级每次短休或长休后由DM秘密掷骰，给出的数字受另一个d4影响。玩家不能把真实隐藏骰值当作始终已知的先攻信息。",
+      "2": "6级在可见生物命中本人后可用反应给单次攻击+10 AC，次数有限。10级先攻优势及首轮全伤害抗性更适合抢先布置或承受突袭。",
+      "3": "14级祖父悖论用主动作针对60尺内能看见或听见自己的目标，智力豁免决定心灵伤害与震慑结果。对弱智力目标更具威胁。",
+      "4": "高阶魔契师保命仍受每轮反应限制；首轮过后全抗结束，一场漫长围攻不能按第一轮的防线评估。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Mage Hand Press; Valda's Spire of Secrets - Player Pack.json#/subclassFeature/36",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "DM暗骰与玩家得到的信息明确分开，单击+10 AC也有可核的目标。但秘密信息须由主持人持续保管，且应事先明确何时可用。"
+      }
+    },
+    "question": "玩家只知道被告知的数字时，如何安排一次要不要相信它的决策，才能体现未来预告的风险？"
+  },
+  {
+    "identity": "Warlock/Ghost in the Machine (UA)/UAModernMagic",
+    "overview": "机魂宗主把设备、实体线路与本人的位置联系起来。现代环境中能处理设施与移动问题，标准环境缺少相应对象时不能凭空造出同一条途径。",
+    "tiers": {
+      "1": "3级获得相关工具熟练，信息过载花动作作用于30尺内的合格计算设备。被持有的设备还须满足条文的抵抗条件。",
+      "2": "6级线路行走须有接触得到且真正连通的有线系统，10级个人加密改善抗探知、读心等防御。地城内没有合格网络时，不能照搬现代城市的移动。",
+      "3": "14级科技病毒先对类人生物作近战法术攻击才有后续效果，不能以远处装备为中介任意传递。",
+      "4": "机构密集、有实体设施与通信网络的任务让宗主很有辨识度。跨位面或古代遗迹要按实际时代与技术条件评价。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/8",
+      "5etools-unearthed-arcana/collection/Unearthed Arcana - Modern Magic.json#/subclassFeature/13",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "原文对设备、距离、有线连接与防探知分别给出界限。认定什么是合格设施仍依赖战役设定，必须先给出环境事实才能复现。"
+      }
+    },
+    "question": "是否应为一次现代任务预先标出哪些地点有可用的实体线路，避免在魔契师使用能力时才临时决定？"
+  },
+  {
+    "identity": "Warlock/Great Fool Patron/CrookedMoon24",
+    "overview": "大愚者在看见敌人已受伤或已豁免失败时，可以用反应补恶言相加。先有合格事件，才有附带戏法与下一次攻击的干扰。",
+    "tiers": {
+      "1": "3级致命笑话限60尺可见目标并按魅力次数使用，不能无触发地在每个敌人的回合各施放一次。",
+      "2": "6级弄臣把戏用主动作要求魅力豁免，按选定的诅咒产生不同结果；10级嘲讽交锋又与其他反应争时机。",
+      "3": "14级鬼魅小丑可用一项魔法动作作规定次数的近战法术攻击。本轮若忙于高环施法，不能同步计算整组命中。",
+      "4": "面对反复受击的敌人，致命笑话有较多触发机会。看不见目标、对方并未失败或需要保留反应时，魔契师继续走常规施法。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/169",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/174",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "不同笑话的触发与动作有具体规定。受伤、豁免失败和本人反伤可能挤在同一轮，需要明确只余一次反应。"
+      }
+    },
+    "question": "能否以同一轮中两名不同目标先后受伤为例，说明宗主为什么必须择一嘲弄？"
+  },
+  {
+    "identity": "Warlock/Great Old One Patron/XPHB",
+    "overview": "旧日支配者将心灵交流、隐蔽施法与脆弱诅咒结合，能让个人控制更难被常规观察和防御。敌方一次低豁免并不使所有法术永久不可抵抗。",
+    "tiers": {
+      "1": "3级觉醒心灵提供定向交流，灵能法术能按原文改变特定惑控、幻术或心灵伤害。法术来源与所需成分仍要逐项核。",
+      "2": "6级建立觉醒心灵联系时可迫使目标作感知豁免，失败后它攻击本人劣势、本人攻击它有优势；10级骇异恶咒才让脆弱诅咒所选属性的豁免吃劣，仍须维持诅咒专注。",
+      "3": "14级创造奴仆允许异怪召唤术走缩短持续时间的免专注路线，从而保留原专注；部署实际站位和被消灭都会改变持续收益。",
+      "4": "玄奥秘法不随契约位一起短休恢复。终局应把本职高环选择、短休契约位以及已有心灵联系分开，才看得出哪项压制来自宗主。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-warlock.json",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/90",
+      "5etools-src/data/class/class-warlock.json#/subclassFeature/97",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "觉醒心灵、诅咒与召唤各自说明对象，免专注也以持续期换取。多个同一施法者的持续效果相扣，需要在人物卡上明确谁被绑定。"
+      }
+    },
+    "question": "先解除脆弱诅咒、再击杀召来的异怪，这两种对手行动分别会拆掉哪一部分增幅？"
+  },
+  {
+    "identity": "Warlock/Hexblade Patron/XUA2025ArcaneSubclasses",
+    "overview": "测试版咒剑把诅咒、施法后的武器攻击与下一次豁免压力连在一起。它和XGE正式咒剑有不同的6级功能，须分开评价。",
+    "tiers": {
+      "1": "3级咒剑诅咒、护盾术与专注保险支持近身施法。首轮能否既标记又完成主要行动，要按实际触发时点和附赠预算展开。",
+      "2": "6级施法后可以争取附赠武器攻击，命中才打开后续合格的豁免劣势。用环法、打中并让敌人受控是不同判定。",
+      "3": "10级以诅咒保护自己，14级精通诅咒进一步改善重击、范围或周转。若敌人提前死亡或无法接敌，就要重算下一目标的设置成本。",
+      "4": "对同一强敌连续行动时，诅咒、武器与控制能互相支持；需要长程调查、多目标分散作战时，通常仍靠魔契师底盘。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json#/subclassFeature/31",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Arcane Subclasses.json#/subclassFeature/37",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "专注、武器命中与后续豁免形成独特循环，条件均可找出。不同目标与附赠要连续跟踪，不宜拿旧版幽魂召唤或固定重击区间替代。"
+      }
+    },
+    "question": "可否用一次附赠攻击落空的回合示范，哪些原本设想的控制增幅便不会发生？"
+  },
+  {
+    "identity": "Warlock/Horned King Patron/CrookedMoon24",
+    "overview": "角之王让巫印持有者承担一部分施法，另以咒怨和王冠压制关键对象。结成巫会和交给他人使用的法术，在战前与战中分别付费。",
+    "tiers": {
+      "1": "3级巫印要事先设给合格对象，咒怨按选择影响下一次攻击、恢复或心智检定等窗口。不能把同一付出换成多项效果。",
+      "2": "6级怨毒诅咒能使用指定的60尺免专注降咒路线；敌方成功豁免时与普通法术有不同返还或咒怨结算。10级王冠另占自己的启动和维持窗口。",
+      "3": "14级用一小时仪式与至多六名愿意者建立巫会。成员真的在场并持有反应时，才可把诅咒与集体支援连起来。",
+      "4": "长休仪式、短休接应、王冠范围与合格目标都能形成强协作。被迫分线或临时换队伍，会使预设的巫会人数缩水。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/175",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/181",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "巫印和巫会把施法与反应交给明确的成员，高阶协同有充分文本。成员、诅咒种类、远近及当前王冠状态需多方共同登记。"
+      }
+    },
+    "question": "巫印持有者施法时，是否应让其亲自标上施法动作、目标与专注，避免把旧主人的资源再计一遍？"
+  },
+  {
+    "identity": "Warlock/Mother of Sorrows/BookOfEbonTides",
+    "overview": "悲伤之母擅长让毒素伤害穿过通常抗性或免疫，但「能造成毒素伤害」与「能施加中毒状态」仍是分开的判断。",
+    "tiers": {
+      "1": "3级毒魂与毒印给合格法术增加对标记目标的伤害，每个法术按准许次数触发；多段法术不能随意多次登记。",
+      "2": "6级受伤后可以反应尝试让来源中毒，10级自身获得毒素和疾病防护。若对手免于中毒状态，该项反应的可靠性会下降。",
+      "3": "14级悲恸之触在命中后迫使目标作感知豁免，可能造成长时中毒及麻痹等压制。命中和目标条件都不能省略。",
+      "4": "适合对一个有合格生理与豁免弱点的敌人集中施压，不能依靠单体中毒作为全队的常驻防线。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/48",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/53",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "穿免伤与中毒状态使用不同文本，确认这一点后多数行动可判。攻击、状态和命中后的多步效果较密集，需要分别留续效标记。"
+      }
+    },
+    "question": "是否应举一只可受毒素伤害、却免疫中毒状态的生物，把两种「免疫」区分清楚？"
+  },
+  {
+    "identity": "Warlock/Primordial Patron/XUA2026VillainousOptions2",
+    "overview": "原初宗主先建元素节点，再让自己与敌人的位置围绕节点发挥。走出区域后保留的常态抗性，与留在节点内才能享受的强化要分清。",
+    "tiers": {
+      "1": "3级以魔法动作在60尺内可见空位设五尺半径节点，不能把布设回合也当完整输出回合。",
+      "2": "6级节点内本人的AC加入魅力，并可利用节点移位；10级常态取得对应元素抗性，在节点里才提升为免疫。",
+      "3": "14级节点增大、持续时间延长。身在节点内花契约法术位可产生新的拉拽机会，敌人留不留在有效区仍是条件。",
+      "4": "异界盟友的高阶召请有自己的时限与冷却，元素愿意提供什么帮助也不是一条固定伤害。守定点比不断转移的遭遇更能利用节点。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/13",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2026 - Villainous Options 2.json#/subclassFeature/18",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "节点半径、自己是否在内及支出的契约位均能地图核算。高阶召请另有较长冷却与协商成分，把这部分与稳定节点防御分开后结构清楚。"
+      }
+    },
+    "question": "当任务目标移出节点时，宗主是追击还是留在免疫区？两种真实取舍比固定满覆盖更能体现玩法。"
+  },
+  {
+    "identity": "Warlock/Sorcerer-King Patron/XUA2025ApocalypticSubclasses",
+    "overview": "巫王的命令压制在敌人已经因自己恐慌后最稳定。低级的威吓专精、快速命令与高阶自动失败并非同时开放。",
+    "tiers": {
+      "1": "3级取得威吓专精和合格附赠命令术，仍需目标能受该法术影响并按其条文处理豁免。",
+      "2": "6级真正消耗契约法术位施法时才产生鼓舞或威慑的领域效应；10级报复斥责可在本人被命中后迫使敌方重掷，另需反应。",
+      "3": "14级命令术可多选一人，因自己而恐慌的生物自动失败。先让对方合法恐慌才能进入这条可靠链，免疫恐慌仍是实际应对。",
+      "4": "多个敌人已被巫王亲自吓住时，压制可以持续发挥；对没有这个前提的首领，保持反应和换用其他法术更稳。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/26",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana 2025 - Apocalyptic Subclasses.json#/subclassFeature/31",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "短程威吓、契约位触发及终点命令互相指向清楚，恐慌的施加者尤其重要。其强度集中于特定目标，裁定无需改写通用命令术。"
+      }
+    },
+    "question": "若目标是被队友而非巫王吓住，何时还能抵抗命令？可否把这点列进14级范例？"
+  },
+  {
+    "identity": "Warlock/Stone Sovereign Patron/FoEQuickstone",
+    "overview": "岩主宗主能向实在的石材问话，也能在符合条件的石化目标上建立元素仆从。它在石城、矿井与地表营地能解决的问题颇不相同。",
+    "tiers": {
+      "1": "3级以石语探听一处前一日的事，另在自己将生物降为零时可将其石化并取临时生命。没有见证现场的石头就没有这份情报。",
+      "2": "6级受伤可反应进入石化防守，期间仍感知周遭并免疫三类物理伤害。10级自己的融身入石可带身边至多五个愿意者，每人须接触容得下身体的石材。",
+      "3": "14级触碰已石化生物可将它变成受控元素灵，按六环召唤元素等效处理，是否真的找到或制造石化对象十分重要。",
+      "4": "把队伍藏进各自容得下的石材可改善休整与规避侦查；没有石面的高空或异位面场景不能照收这些收益。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/31",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/37",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "问石、化石、入石和役使石像组成连贯主题，目标与空间明确。被变成仆从的石化对象、其原身份及所处位置需保留记录。"
+      }
+    },
+    "question": "若同一面石墙只能容得下部分队员，是否应按实际空间逐人登记融身，而非按可选人数直接算满？"
+  },
+  {
+    "identity": "Warlock/The Coven/GrimHollowPG24",
+    "overview": "鬼魅幽谷的巫会通过鬼婆之眼、幻术与短时制药介入调查和补给。眼能成为法器，也会把观察权交给宗主，携带者须知道这项代价。",
+    "tiers": {
+      "1": "3级得到具名鬼婆之眼及相应法术选择。它是需要保管的实物，有人能经其观察，遗失或损坏都会改变实际能力。",
+      "2": "6级鬼婆诡术给幻术与欺瞒入口，10级鬼婆面容用魔法动作开启一分钟威胁形态。要控制人形对象时，先确认目标类型和免疫。",
+      "3": "14级花法术位把普通容器暂变鬼婆锅，在有限时间内取三种普通、两种非普通或一种稀有药水中的一套，药效保质期同样有限。",
+      "4": "已知下一项任务时，临时药品可交给真正需要的成员；若必须立即开战，取药与饮用的动作、契约位不应当作零成本装备。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/221",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/226",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "魔眼、变锅所需普通容器及稀有度换算都给出可执行对象。短时批次和接收者的动作分属不同人，需要清楚记录。"
+      }
+    },
+    "question": "是否应给一次已取药却没有时间使用的实战例，体现制备时限为何会影响稀有药水的实际价值？"
+  }
+]

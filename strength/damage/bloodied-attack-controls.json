@@ -1,0 +1,59 @@
+[
+  {
+    "source": "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7",
+    "supplemental": "0fa9914ba6cf4624cfa4d930513b546f6fcb6d09700627797a9d7604181010bb",
+    "cases": [
+      [
+        0,
+        256,
+        "6b291bfd9641a6d0e95858c6229eaf63979d01cabd45cfe1eb74a7d5cd464cdc"
+      ],
+      [
+        0,
+        8192,
+        "64464a144e9334ffe9cefb363733bab3d47b1a39b39d13c941f9746d47209377"
+      ],
+      [
+        9,
+        256,
+        "f927eb8517ce90a967264ca207b6526614876ec97d537a13f8c0907dcd29d6ac"
+      ],
+      [
+        9,
+        8192,
+        "81a19f2d1d56a087bf72f35cf5da0dae7d6717c1751ea34b553a1917c561ee61"
+      ],
+      [
+        10,
+        256,
+        "e7b8efb7e356d9a1a941815922acb6d3b792e5f201ecaa17d22376b9d17a2463"
+      ],
+      [
+        10,
+        8192,
+        "f2d34fb54606f778758209ff9187d183648d35971a236cd913adac060294e161"
+      ],
+      [
+        12,
+        256,
+        "36b703268fe316b366ecd97e6d5813e95da701fb69c94e4ffe28f3c4d86a9312"
+      ],
+      [
+        12,
+        8192,
+        "5bfe5bee962eec8666c55bbb3e5e2ff0e3dc4db80002396b1b179be67fadcb51"
+      ],
+      [
+        20,
+        256,
+        "16ba9970ea1f1fe655abcce7183a0bd843842baf9c650110865eaf6fb8548424"
+      ],
+      [
+        20,
+        8192,
+        "e01bb030936501280083560be799f1caf9d6f0caa8ca2383d8afd7047be2bdff"
+      ]
+    ],
+    "counted_attack_equals_two_individual_attacks": true
+  }
+]

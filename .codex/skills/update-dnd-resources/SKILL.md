@@ -1,68 +1,14 @@
 ---
 name: update-dnd-resources
-description: Update this DND 5R project's resource submodules and review checklists. Use when asked to update all submodules, update 5etools resources, refresh official-review-checklist.md, scan new official / UA / partner / third-party classes or subclasses, or refresh external homebrew review checklist data.
+description: 更新 DND 5R 的五个现行资源子模块，核对官方、UA、合作方与合格独立出版物的变更，重建公开评测清单。
 ---
 
-# Update DND Resources
+# 更新规则资源
 
-## Overview
+先保存父库和子模块的实际 HEAD、未提交改动及公开清单已有状态。更新 `DND5e_chm`、`5etools-src`、`5etools-cn`、`5etools-homebrew`、`5etools-unearthed-arcana`。`5etools-cn` 跟踪 `.gitmodules` 中标明的 `main`，`DND2014_legacy` 沿用冻结归档。保留用户已有的文件。
 
-Use this skill for the recurring resource refresh workflow in `C:\Users\royal\OneDrive\Documents\DND\5R`. It updates all current resource submodules except `DND2014_legacy`, rebuilds the official and external homebrew review checklists, and reports exactly what changed.
+若有运行中的数值版本在读取工作树，先核对实际依赖与源指纹。在独立工作树比较新旧数据，或在已提交边界保存版本，再切换主路径。核对类、子职、法术、物品、生物、模组、索引与翻译的实际对象。将影响取得条件、行动、目标或计分的改动交由[向量模型的增量重算](../official-dnd-ranking-review/references/strength-vectors.md)。
 
-## Workflow
+公开范围依具体出版身份而定。核实合作方及授权书目，合格出版物可以使用镜像中的本地正文。同名个人稿和其他版本单独辨认。公开之外的个人投稿不作批量检索和评测，日常更新不生成外部作者排名或清单。自家私设在独立的私有范围内评审。
 
-1. Capture the starting state.
-   - Run `git status --short`.
-   - Run `git submodule status`.
-   - Note existing dirty files and do not revert unrelated changes.
-
-2. Update only these submodules:
-   - `DND5e_chm`
-   - `5etools-src`
-   - `5etools-cn`
-   - `5etools-homebrew`
-   - `5etools-unearthed-arcana`
-
-3. Never update `DND2014_legacy` in this workflow.
-   - If it appears modified before the task, report it as pre-existing.
-   - If it changes accidentally, stop and ask before fixing.
-
-4. Inspect changed content.
-   - Use `git diff --submodule=log` after updating.
-   - For changed 5etools resources, inspect relevant `data/`, `class/`, `subclass/`, `_generated/`, and search index changes.
-   - For `DND5e_chm`, inspect changed filenames and directories enough to identify new official translations or source additions.
-
-5. Rebuild checklists.
-   - Run `python tools\rebuild_official_review_checklist.py`.
-   - `official-review-checklist.md` receives official / UA / partner / third-party base classes and subclasses.
-   - `homebrews\Rankings External\external-homebrew-review-checklist.md` receives raw creator-homebrew class/subclass rows from 5etools EN homebrew and verified CN raw homebrew sources.
-   - Do not move raw creator-homebrew rows into root official rankings unless the user explicitly promotes a specific source.
-
-6. Validate output.
-   - Confirm both checklist headers' row counts match generated script output.
-   - Confirm existing checkbox states are preserved.
-   - Confirm `DND2014_legacy` did not update.
-   - Run skill validation when this skill itself was edited.
-
-7. Report concisely.
-   - List submodules that changed with old and new short commits.
-   - Summarize newly added official / UA / partner / third-party checklist rows.
-   - Summarize newly added external homebrew checklist rows.
-   - Mention any inaccessible CN raw index, network limitation, or deliberately skipped broad collection/adventure/book embedded scan.
-   - End with `git status --short`.
-
-## Commands
-
-Use non-interactive commands. Recommended update command:
-
-```powershell
-git submodule update --remote DND5e_chm 5etools-src 5etools-cn 5etools-homebrew 5etools-unearthed-arcana
-```
-
-Recommended rebuild command:
-
-```powershell
-python tools\rebuild_official_review_checklist.py
-```
-
-If network access is blocked, rerun the same network command with approval instead of changing the workflow.
+使用 `git submodule update --remote DND5e_chm 5etools-src 5etools-cn 5etools-homebrew 5etools-unearthed-arcana` 更新现行模块，先用 `python tools/rebuild_official_review_checklist.py --discover` 检查新来源，再按实际重新准入、按需重算，并用 `python -m strength.reviews.publication --record --checklist` 生成当版已核准清单。复核公开清单的唯一条目数、已有勾选与量尺、真实新增和替代项。汇报更新前后提交、明确的规则或翻译差异、核算范围及验证记录。

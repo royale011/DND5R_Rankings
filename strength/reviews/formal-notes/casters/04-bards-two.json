@@ -1,0 +1,235 @@
+[
+  {
+    "identity": "Bard/College of Requiems/GrimHollowPG24",
+    "overview": "安魂学院在队伍能携带受控亡灵时才真正放大激励。一枚骰可以救下倒地的同伴，也能补到武器命中，预先交给谁很重要。",
+    "tiers": {
+      "1": "3级补死灵戏法和激励的新用途，给单人伤害或倒地保险；两种成果来自同一份激励。",
+      "2": "6级常备活化死尸，再给受控亡灵分发额外激励。要有遗体、维持控制的法术位和指挥机会，随从数量不会凭空增加。",
+      "3": "14级可将原本只选择一个生物的死灵法术扩到射程内第二个目标。以激励恢复该能力无需另花动作，双目标法术仍要实际施放。",
+      "4": "若敌方类型、法术射程或场面只允许打一个目标，双杀路线无法获利。队伍准许携带亡灵时，部署和荣誉归属也要与诗人本人分清。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/57",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/61",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Satire (UA)/UAKitsOfOld",
+    "overview": "讽喻学院让诗人担任一名能自行穿越障碍、脱离警卫的渗透者。它把位移给了本人，读心取得的信息才可带回给其他队员。",
+    "tiers": {
+      "1": "3级翻滚用一个附赠动作同时取得疾走、撤离和攀爬等便利。盗贼工具与额外技能熟练让真正到达机关面前有后续价值。",
+      "2": "6级愚者洞察可按魅力次数免费施展侦测思想。想摸清表面想法与继续深入探查仍要遵守法术各自的条件。",
+      "3": "14级本人失手、检定或豁免失败时可花激励补救。若补成，DM会记下骰值，在后来一次机会使其付出代价。",
+      "4": "终局最可靠的是不耗法术位的个人机动。愚人好运适合一次要紧失败，队友的失败和整队撤离仍需另寻办法。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Kits of Old.json",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Kits of Old.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Kits of Old.json#/subclassFeature/4",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "愚人好运留下的反噬数值由DM何时收取，会明显改变其价值。是否应明示一次合适的兑现机会，同时保留先救下当前检定的戏剧效果？"
+  },
+  {
+    "identity": "Bard/College of Shadow/BookOfEbonTides",
+    "overview": "暗影学院用自己的阴影给队友遮蔽，并借发出激励的时点挪动位置。需要拉开视线的战斗，比无处隐蔽的公开交涉更能发挥它。",
+    "tiers": {
+      "1": "花激励展开身边的舞影可提供半身掩护，受益者要在区域内。视觉型敌人与使用特殊感官的敌人，对同一片暗影的反应并不相同。",
+      "2": "6级影步把给出激励的机会接上短距传送。能跨过障碍的实际落点仍受视野与距离限制，不能把一名友方也自动带走。",
+      "3": "14级施法时可用反应发动夜曲，对60尺内既看到又听到施法的目标施加恐慌；对方魅力豁免成功会挡下，之后还可重复豁免。",
+      "4": "在高压近战中开夜曲会交出本轮反应，遇到恐慌免疫的威胁时应优先保留掩护与移位。跨区调查仍由准备好的诗人法术承担。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/9",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Spirits/RHW",
+    "overview": "新版精魂学院让诗人先通灵、再把选出的灵体效果交出去。预先获得合适结果与战斗中临时花两种动作准备，产出相差很大。",
+    "tiers": {
+      "1": "3级可在60尺施展神导术。彼岸之魂同时受激励次数、表中结果与实际释放目标限制，不能把整张表当成随时可用的招式。",
+      "2": "6级常备灵体卫士并有每日一次的免槽施放，修改光环可给邻近盟友半身掩护。这个护卫岗靠站位与专注维持。",
+      "3": "14级可在灵表上掷两次择一，两个结果相同才可任选。把紧贴队友的环法防守与灵表应急分开，能解释哪些救场可以事先准备。",
+      "4": "高环法术与每日卫士竞争专注。精魂仍能用一次加骰改善合格伤害或治疗，面临必须立即交付的任务则要核查手上的实际灵体效果。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/51",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/55",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "预先通灵和眼前才抽到一个结果是否应各给一例？高阶两掷择一提高可预期性，但只在双骰相同才开放整张表。"
+  },
+  {
+    "identity": "Bard/College of Swords/XGE",
+    "overview": "剑舞学院把激励投资在自己命中的那一击上，回报可取护甲、推位或邻近伤害。主要分歧是这枚骰当下更该给诗人还是留给队友。",
+    "tiers": {
+      "1": "中甲、战斗风格和武器法器降低前线门槛。3级守御剑舞需要攻击命中才提升AC，不能在敌人先手时预支防线。",
+      "2": "6级额外攻击给一次攻击动作两击。XGE剑舞没有用戏法替换一击的条文，因此发动关键环法这回合通常放弃整套剑舞。",
+      "3": "14级剑舞大师允许用d6代替耗用激励，遇到连续近战时能每回合保留一层经济实惠的防御。",
+      "4": "在终局战场需要维持高环专注时，安全打一轮剑舞的价值仍在；只要任务要求本轮亲自施法，就不能把两击的持续伤害同时计入。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/32",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/40",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "如果保留剑舞大师的免费d6，是否更应强调它对多人长日中激励供给的影响，而不是再加一段武器伤害？"
+  },
+  {
+    "identity": "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+    "overview": "悲剧学院最具辨识度的是改写对手所用的豁免属性。它能奖励已查明的弱点；目标若本来就擅长魅力豁免，换绳索反会放过敌人。",
+    "tiers": {
+      "1": "3级悲伤命运花一枚激励把一次豁免改成魅力，失败才附加心灵伤害。依赖自然1的悲中取韵不能算成预定资源。",
+      "2": "6级厄运临头可为一个眼前的好结果预约后续不利，盛极而衰则要等对方真的重击。前者适合可承担后果的局面，后者难指定时点。",
+      "3": "14级悲情光环把强化集中给一名队友，并有到期跌至零生命的重代价。发动前要知道谁能在结束时接应。",
+      "4": "高阶敌人可用传奇抗力挽救一次失败。与其对所有首领照常改豁免，应先辨明目标弱项与队友下一次能否利用这个窗口。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/8",
+      "5etools-homebrew/collection/Darrington Press; Tal'Dorei Campaign Setting Reborn.json#/subclassFeature/13",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "悲情光环到期归零的后果，是否值得明确给出一次队友接应的例子？这样更容易区分自愿承担风险与把残局交给治疗者。"
+  },
+  {
+    "identity": "Bard/College of Valor/XPHB",
+    "overview": "勇气学院的转折是6级可以用一道动作戏法替换额外攻击中的一击。纯学院的贡献来自这条动作接口和战斗激励；兼两级魔契师、两级战士的炮台有自己的升级表。",
+    "tiers": {
+      "1": "3级取得武器、护甲与盾的训练。战斗激励由受益者在合格命中或遭受攻击时使用，给了谁便决定它能保护哪个位置。",
+      "2": "6级让武器攻击与戏法同一动作结算。需要先施放的持续伤害法术仍要预留启动回合与专注，不能按已启动的峰值代表每次遭遇。",
+      "3": "14级战斗魔法让施放符合条件的动作法术后以附赠攻击。自己维持多次命中附伤时回报很高，和分发激励、脱离或指挥部署的附赠仍会相冲。",
+      "4": "终局的近距多次命中可以放大咒唤微元素。单职业没有兼战士取得的动作如潮，也没有自动获得魔能祈唤；应按本人的命中次数与目标实际存活时间估值。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/75",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/79",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "应保留6级用戏法替一击的特色；若要说明兼职业组合，能否分别展示没有动作如潮的纯勇气诗人和确实支付战士等级的回合？"
+  },
+  {
+    "identity": "Bard/College of Wands/FoEQuickstone",
+    "overview": "魔杖学院把已经命中的诗人戏法或敌人对其失败的豁免，转成花激励购买的额外伤害。同伴的支援与枪手自身附伤要分别定价。",
+    "tiers": {
+      "1": "3级一条术士戏法选入诗人路线；诗人戏法攻击命中或目标豁免失败，才可耗一枚激励附伤。先前的交谈条件属于另一个威慑能力，突袭时未必满足。",
+      "2": "6级能在攻击敌人后兼顾队友下一次豁免，前提是该回合确实走进攻与激励路线，不能在另一次附赠支援后追认。",
+      "3": "10级戏法附伤成长，14级能乘激励再触发敌方恐惧或帮助友方撤位。单项增益能否在同一轮落地，要逐个核对触发对象。",
+      "4": "15级的高额附伤每轮只进一次。对恐惧免疫者，魔杖仍可输出，但不能把同一发射击的伤害与无条件控场一起估值。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Keith Baker; Frontiers of Eberron Quickstone.json#/subclassFeature/11",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of Whispers/XGE",
+    "overview": "低语学院的武器爆发与身份渗透是不同工作。武器命中后可以花激励追加心灵伤害，扮成已死者则要求特定对象和死亡时机。",
+    "tiers": {
+      "1": "3级惊骇之语要单独交谈满一分钟；正面对峙时更常用的是武器命中后才支付的心灵之刃。",
+      "2": "6级亲眼见到合格类人生物死亡，才能用反应取得其影子。形貌和有限记忆给了渗透素材，高度私密的秘密仍需查证。",
+      "3": "14级阴暗学识借目标以为你知晓其秘密来施压。能否听懂、魅惑及受术人会接受的要求，决定这次谈判可推进多远。",
+      "4": "在有身份链和后续接触的战役里，伪装能持续获利。面对没有秘密可用或免疫魅惑的敌人，仍主要靠高环法术与命中后一次附伤。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/41",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/45",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "伪装获得的记忆有多深，决定了潜入是解谜还是直接读取答案。是否可给一条死者日常知识与保密内容的分界示例？"
+  },
+  {
+    "identity": "Bard/College of Whistles/CrookedMoon24",
+    "overview": "灵哨学院的鬼火式随从与返乡路线，给队伍提供临时防护和跨地点接应。标记设在哪里、乘客站在铁轨哪一侧，是两个不同的空间问题。",
+    "tiers": {
+      "1": "3级助人祟魂随激励附到伙伴身上，可提供不同战斗收益。使用会结束祟魂的反应时，不宜再把它当作后续轮的持续防护。",
+      "2": "6级可预先建立归返地点，幽轨急行又能沿120尺线转移队伍并处理线上的敌人。入口、站位和补充使用次数都应在出发时记下。",
+      "3": "14级终点站先以动作迫使目标作魅力豁免，再由后续心灵伤害利用易伤；没有后续攻击或目标已脱离时，第一轮投入会打折。",
+      "4": "在歪曲之月的长途、回营和分线任务中，标记回程往往比一次爆发更有用。对付传奇敌人则要为首次豁免与剩余传奇抗力留出余地。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/103",
+      "5etools-homebrew/collection/Avantris; Crooked Moon.json#/subclassFeature/108",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of the Dirge Singer/ExploringEberron24",
+    "overview": "挽歌学院让一个激励动作照顾两个队友。它最适合两位伙伴都能立刻运用一枚骰、又愿意保留反应的队伍。",
+    "tiers": {
+      "1": "3级广域激励扩大受益人数，历史知识与指引术使诗人还能在两场交战之间主持调查。把同一枚激励同时重复发给同一人不会多得一次。",
+      "2": "6级命令之声可把持有激励者的反应换成攻击并将骰子用于伤害。两名弓手都在射程内时值钱，一人忙于举盾反制时只能兑现另一席。",
+      "3": "14级战歌以附赠维持，支援同伴的属性检定与豁免而不占专注。它和需要每轮发送指令的打法争附赠，但能与诗人的主动作法术共存。",
+      "4": "多名队友连续抗豁免时，战歌的每轮维护比让一人补击更划算；只需解决一个伤害窗口时又可换回指挥攻击。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ]
+  },
+  {
+    "identity": "Bard/College of the Moon/FRHoF",
+    "overview": "皓月学院能把发激励、自身短距传送和暂时隐形放在一个附赠动作中。它通常能救下站错位置的诗人，14级后才把同样的移动机会给受激励者。",
+    "tiers": {
+      "1": "3级明月激励让本人传送至30尺内可见空位。攻击、造成伤害或施法会提前结束隐形，适合安排在出手之后撤离。",
+      "2": "6级月光祝福每日可修改一次月华之光。敌人对该法术豁免失败，才有另一名60尺内可见生物回复2d4生命；仍需专注与合适区域。",
+      "3": "14级受激励队友可用反应立刻传送；另一条月华疗愈路线可掷d6代替花费激励。前者解决站位，后者在有治疗法术时保存资源。",
+      "4": "分散队形和可见落点决定能否及时带走另一个人。需要远途运送时，仍须由真正具有相应距离与乘客名额的法术来完成。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-bard.json",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/46",
+      "5etools-src/data/class/class-bard.json#/subclassFeature/50",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "14级的队友传送要自己付反应。是否可示范同一轮中立即撤出与留下准备反击各有什么代价？"
+  },
+  {
+    "identity": "Bard/College of the Road/HumblewoodCampaignSetting",
+    "overview": "旅路学院的力量来自少数长期选定的旅人技巧。它可把外职的治疗、防护或武器手艺留在诗人身上，但不会在路上自动获得每种技巧。",
+    "tiers": {
+      "1": "3级有额外熟练与两个旅人技巧。先选择会在本团反复用到的用途，才能让有限激励在技能与战斗之间周转。",
+      "2": "6级强化技巧并确定一个偏好技巧。愿意把专注交给召唤的构筑与留专注控场的构筑，使用的是不同人物选择。",
+      "3": "14级第二个偏好技巧及进阶用法能补另一个队伍缺口。若两条路线都要用动作或激励，应先算场景里实际能执行的那一条。",
+      "4": "终局诗人本来就可跨表。预先取得的招式仍能省准备位或提供额外防护，若已被本职常备答案完整覆盖，边际收益会收窄。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/8",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "旅人技巧中哪些能在同一张低阶人物卡共用？把一个真实二选配置写成范例，是否比展示所有技巧的最高回报更能说明玩法？"
+  },
+  {
+    "identity": "Bard/Skald/NorthlandsWorldbook",
+    "overview": "北地歌者用恶言相加先撬动精神豁免，队友再选合适的法术跟上。战歌则要求一分钟完整吟诵，是能提前布置的另一类工作。",
+    "tiers": {
+      "1": "3级恶言相加须先让目标豁免失败，才能让其下一次感知、智力或魅力豁免陷入劣势。战场吟诗也可在特定挑衅交涉中用表演承担沟通。",
+      "2": "6级言语符文以附赠和激励开一种效果，可选压低敌人对自己的攻击、改善下一次魅力检定或豁免，或向自己和邻近队友分发临时生命。",
+      "3": "14级战斗长歌需吟诵一分钟，对60尺内能听见的其他生物生效一小时。队伍预知毒素或恐慌遭遇时有时间把这份防护带进战斗。",
+      "4": "长歌无法在危急开场立即铺好，诗人自己也不在受益人之列。能完整预演的一场远征与猝遇战，应给出不同的评价。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/9",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "保留战歌需要一分钟吟诵的条件。若剧本有时准许事前演唱、有时让队伍措手不及，哪一类遭遇最能体现这项差别？"
+  }
+]

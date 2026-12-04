@@ -1,0 +1,35 @@
+"""Regenerate all public manuscript, index and score views of an already verified numerical edition."""
+import json
+import subprocess
+import sys
+
+from .. import aspect_tables,review_distribution,score_tables
+from ..boards import published_boards
+from ..formal_measures import FILES
+from ..public_reviews import render
+from ..release import SCORE_FILES,hydrate
+from ..storage import PUBLIC,ROOT,current_release,write_json
+from . import board_checks,publication
+
+
+def refresh():
+    edition=current_release(PUBLIC).name
+    folder=hydrate(PUBLIC,(*SCORE_FILES,*FILES,'damage-class-ready.json','damage-class-tiers.sqlite3'),version=edition)
+    if not json.loads((folder/'release.json').read_bytes())['verification']['complete']:raise ValueError('Unverified numerical release')
+    destination=PUBLIC/'score-tables'/edition
+    score_tables.public(folder,destination);aspect_tables.export(folder,destination/'分项')
+    subprocess.run([sys.executable,'-X','utf8',str(ROOT/'docs/work-notes/overall-percentiles/list_scores.py')],check=True,cwd=ROOT)
+    written=render(folder)
+    for group in ('classes','root'):published_boards(group,folder=folder)
+    report,boards=publication.verify()
+    if not report['complete']:raise ValueError(('public manuscript verification',report['errors'],report['missing_links']))
+    report['boards']=board_checks.verify(boards)
+    report['checklist_rows']=publication.write_checklist(report,boards)
+    if report['checklist_rows']!=report['roster']:raise ValueError('Review checklist count')
+    write_json(PUBLIC/'formal-publication.json',report)
+    portable=review_distribution.select();review_distribution.score_guide()
+    return {'edition':edition,'public_reviews':len(written['completed']),'rewritten':written['written'],'tiers':report['stage_scores'],
+            'alternate_stages':report['alternate_shelf_stages'],'boards':report['boards'],'distribution':portable}
+
+
+if __name__=='__main__':print(json.dumps(refresh(),ensure_ascii=False))

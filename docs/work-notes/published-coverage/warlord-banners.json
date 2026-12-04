@@ -1,0 +1,59 @@
+{
+  "source": "KibblesWarlordPlayerPack",
+  "digitalSource": 316,
+  "verifiedOn": "2026-12-02",
+  "evidence": "用户提供数字物品页的规则正文，名称、物品编号及链接另由 D&D Beyond 玩家包目录核对。",
+  "kind": "rod (banner)",
+  "attunement": "Warlord",
+  "requiresHeldInHand": true,
+  "items": [
+    {
+      "id": 12218749,
+      "name": "Banner of Command",
+      "url": "https://www.dndbeyond.com/magic-items/12218749-banner-of-command",
+      "rarity": "uncommon",
+      "abilitySource": "Warlord",
+      "activationTypes": ["action", "bonus action", "reaction"],
+      "rangeStrictlyGreaterThanFt": 5,
+      "rangeMultiplier": 2,
+      "examples": ["Rallying Mark", "Helpful Word"]
+    },
+    {
+      "id": 12218750,
+      "name": "Banner of Life",
+      "url": "https://www.dndbeyond.com/magic-items/12218750-banner-of-life",
+      "rarity": "rare",
+      "activation": "bonus action",
+      "chargeMaximum": 4,
+      "chargesPerUse": 1,
+      "rechargeAt": "dawn",
+      "rechargeDice": "1d4",
+      "leadershipDiceMinimum": 1,
+      "leadershipDiceMaximum": "subject to the user's per-turn maximum",
+      "target": "one creature",
+      "rangeFt": 60,
+      "healingBase": 10,
+      "healingRollsPerLeadershipDieSpent": 1
+    },
+    {
+      "id": 12218751,
+      "name": "Dauntless Standard",
+      "url": "https://www.dndbeyond.com/magic-items/12218751-dauntless-standard",
+      "rarity": "uncommon",
+      "inactiveBearerConditions": ["Frightened", "Incapacitated"],
+      "targets": "bearer and all allied creatures within the radius",
+      "radiusFt": 30,
+      "advantageOnSavesAgainst": "Frightened"
+    },
+    {
+      "id": 12218752,
+      "name": "Everlasting Banner",
+      "url": "https://www.dndbeyond.com/magic-items/12218752-everlasting-banner",
+      "rarity": "very rare",
+      "trigger": "start of the bearer's turn",
+      "requiredLeadershipDiceAtTrigger": 0,
+      "leadershipDiceGained": "1d4",
+      "rechecksAtEachTurnStart": true
+    }
+  ]
+}

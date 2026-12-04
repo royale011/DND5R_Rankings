@@ -1,48 +1,52 @@
 from pathlib import Path
-import re
+
+from ranking_scale import (
+    OverallReview,
+    TIER_LABELS,
+    display_overall_rank,
+    overall_rank_sort_key,
+    parse_overall_review,
+    require_single_overall_version,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 RANKINGS = ROOT / "Rankings"
 
-TIER_LABELS = ["Tier 1（1-4）", "Tier 2（5-10）", "Tier 3（11-16）", "Tier 4（17-20）"]
 TIER_SHORT = ["T1", "T2", "T3", "T4"]
-RANK_ORDER = ["EX", "S+", "S", "S-", "A+", "A", "A-", "B+", "B", "C", "D", "E", "E-", "F"]
 SUMMARY_FILE = "README.md"
+LEADERBOARD_HEADINGS = (
+    "## 分阶段子职排行榜",
+    "## UA/合作方/第三方子职分阶段排行榜",
+)
 
 
 def write_utf8_lf(path: Path, text: str) -> None:
     path.write_bytes((text.rstrip() + "\n").encode("utf-8"))
-NON_FIRST_PARTY_BASE_CLASSES = {"Apothecary", "Captain", "Champion", "Messenger", "Monster Hunter", "灵能使", "秘术师", "血猎手", "邪狱使", "铳士", "拳斗士"}
+NON_FIRST_PARTY_BASE_CLASSES = {
+    "Apothecary",
+    "Captain",
+    "Champion",
+    "Messenger",
+    "Monster Hunter",
+    "Scholar",
+    "Tamer",
+    "Treasure Hunter",
+    "Warden",
+    "灵能使",
+    "秘术师",
+    "血猎手",
+    "邪狱使",
+    "铳士",
+    "拳斗士",
+}
 
 
-def split_row(line: str) -> list[str]:
-    line = line.strip()
-    if not (line.startswith("|") and line.endswith("|")):
-        return []
-    return [part.strip() for part in line.strip("|").split("|")]
+def leaderboard_block_start(text: str) -> int:
+    """Return the first generated leaderboard heading, regardless of old ordering."""
 
-
-def extract_overall(path: Path) -> list[tuple[str, str]]:
-    text = path.read_text(encoding="utf-8")
-    marker = "## 综合评分"
-    if marker not in text:
-        raise ValueError(f"{path} missing {marker}")
-    section = text.split(marker, 1)[1]
-    next_heading = re.search(r"\n## ", section)
-    if next_heading:
-        section = section[:next_heading.start()]
-    rows: list[tuple[str, str]] = []
-    for line in section.splitlines():
-        parts = split_row(line)
-        if len(parts) < 3:
-            continue
-        if parts[0] in ("阶段", "---") or parts[0].startswith("---"):
-            continue
-        if parts[0] in TIER_LABELS:
-            rows.append((parts[1], parts[2]))
-    if len(rows) != 4:
-        raise ValueError(f"{path} has {len(rows)} 综合评分 rows, expected 4")
-    return rows
+    starts = [text.find(heading) for heading in LEADERBOARD_HEADINGS]
+    present = [start for start in starts if start >= 0]
+    return min(present) if present else -1
 
 
 def display_name_for_path(class_dir: Path, path: Path) -> str:
@@ -59,7 +63,12 @@ def is_non_first_party(stem: str) -> bool:
     return True
 
 
-def render_leaderboard(title: str, entries: dict[str, list[tuple[str, str]]]) -> str:
+def render_leaderboard(title: str, entries: dict[str, OverallReview]) -> str:
+    version = require_single_overall_version(
+        (review.version for review in entries.values()), title
+    )
+    if version is None:
+        raise ValueError(f"{title} has no versioned reviews")
     out = [
         f"## {title}",
     ]
@@ -68,16 +77,23 @@ def render_leaderboard(title: str, entries: dict[str, list[tuple[str, str]]]) ->
             "",
             f"### {tier}",
             "",
-            "| 阶段 | 评级 | 子职 | 具体理由 |",
-            "|---|---|---|---|",
+            "| 阶段 | 评级 | scale_version | 子职 | 具体理由 |",
+            "|---|---|---|---|---|",
         ])
         tier_entries: list[tuple[str, str, str]] = []
-        for name, rows in entries.items():
-            rank, reason = rows[idx]
-            tier_entries.append((rank, name, reason))
-        tier_entries.sort(key=lambda item: (RANK_ORDER.index(item[0]), item[1]))
+        for name, review in entries.items():
+            row = review.row_for_tier(tier)
+            if row is None:
+                continue
+            tier_entries.append((row.rank, name, row.reason))
+        tier_entries.sort(
+            key=lambda item: (overall_rank_sort_key(version, item[0]), item[1])
+        )
         for rank, name, reason in tier_entries:
-            out.append(f"| {TIER_SHORT[idx]} | {rank} | {name} | {reason} |")
+            shown = display_overall_rank(version, rank)
+            out.append(
+                f"| {TIER_SHORT[idx]} | {shown} | {version} | {name} | {reason} |"
+            )
     return "\n".join(out).rstrip()
 
 
@@ -91,14 +107,12 @@ def class_dirs() -> list[str]:
     return names
 
 
-def rebuild_class(class_name: str) -> None:
+def collect_class_entries(
+    class_name: str,
+) -> tuple[dict[str, OverallReview], dict[str, OverallReview]]:
     class_dir = RANKINGS / class_name
-    summary = class_dir / SUMMARY_FILE
-    if not summary.exists():
-        raise FileNotFoundError(summary)
-
-    official: dict[str, list[tuple[str, str]]] = {}
-    non_first: dict[str, list[tuple[str, str]]] = {}
+    official: dict[str, OverallReview] = {}
+    non_first: dict[str, OverallReview] = {}
 
     paths = list(class_dir.glob("*.md"))
     if class_name == "法师" and (class_dir / "神圣奇术").exists():
@@ -111,27 +125,41 @@ def rebuild_class(class_name: str) -> None:
             continue
         stem = display_name_for_path(class_dir, path)
         non_first_party = is_non_first_party(stem)
-        try:
-            rows = extract_overall(path)
-        except ValueError:
-            if non_first_party:
-                # Some older partner/third-party files may only have the legacy
-                # horizontal summary until that source group is revisited.
-                # Official first-party files remain strict.
-                continue
-            raise
+        review = parse_overall_review(path)
         if non_first_party:
-            non_first[stem] = rows
+            non_first[stem] = review
         egw_exception = (
             (class_name == "战士" and stem == "回音骑士（EGW）")
             or (class_name == "法师" and stem in {"时间魔法（EGW）", "重力魔法（EGW）"})
         )
         if not non_first_party or egw_exception or class_name in NON_FIRST_PARTY_BASE_CLASSES:
-            official[stem] = rows
+            official[stem] = review
+
+    require_single_overall_version(
+        (review.version for review in official.values()),
+        f"{class_name}/分阶段子职排行榜",
+    )
+    require_single_overall_version(
+        (review.version for review in non_first.values()),
+        f"{class_name}/UA合作方第三方排行榜",
+    )
+    return official, non_first
+
+
+def rebuild_class(
+    class_name: str,
+    entries: tuple[dict[str, OverallReview], dict[str, OverallReview]] | None = None,
+) -> None:
+    class_dir = RANKINGS / class_name
+    summary = class_dir / SUMMARY_FILE
+    if not summary.exists():
+        raise FileNotFoundError(summary)
+
+    official, non_first = entries or collect_class_entries(class_name)
 
     if not official and not non_first:
         text = summary.read_text(encoding="utf-8")
-        start = text.find("## 分阶段子职排行榜")
+        start = leaderboard_block_start(text)
         if start >= 0:
             search_from = start
             design = text.find("## 设计相关评分", search_from)
@@ -141,13 +169,17 @@ def rebuild_class(class_name: str) -> None:
                 write_utf8_lf(summary, text[:start].rstrip() + "\n\n" + text[design:])
         return
 
-    replacement = render_leaderboard("分阶段子职排行榜", official)
+    sections: list[str] = []
+    if official:
+        sections.append(render_leaderboard("分阶段子职排行榜", official))
     if non_first and class_name not in NON_FIRST_PARTY_BASE_CLASSES:
-        replacement += "\n\n" + render_leaderboard("UA/合作方/第三方子职分阶段排行榜", non_first)
-    replacement += "\n\n"
+        sections.append(
+            render_leaderboard("UA/合作方/第三方子职分阶段排行榜", non_first)
+        )
+    replacement = "\n\n".join(sections) + "\n\n"
 
     text = summary.read_text(encoding="utf-8")
-    start = text.find("## 分阶段子职排行榜")
+    start = leaderboard_block_start(text)
     search_from = start if start >= 0 else 0
     design = text.find("## 设计相关评分", search_from)
     if design < 0 and start >= 0:
@@ -161,31 +193,53 @@ def rebuild_class(class_name: str) -> None:
         write_utf8_lf(summary, text[:start] + replacement + text[design:])
 
 
-def rebuild_theurgy_hub() -> None:
+def collect_theurgy_entries(
+) -> tuple[dict[str, OverallReview], dict[str, OverallReview]]:
+    hub_dir = RANKINGS / "法师" / "神圣奇术"
+    official: dict[str, OverallReview] = {}
+    non_first: dict[str, OverallReview] = {}
+
+    for path in sorted(hub_dir.glob("*.md"), key=lambda p: p.name):
+        if path.name == SUMMARY_FILE:
+            continue
+        review = parse_overall_review(path)
+        if is_non_first_party(path.stem):
+            non_first[path.stem] = review
+        else:
+            official[path.stem] = review
+
+    require_single_overall_version(
+        (review.version for review in official.values()),
+        "神圣奇术/分阶段子职排行榜",
+    )
+    require_single_overall_version(
+        (review.version for review in non_first.values()),
+        "神圣奇术/UA合作方第三方排行榜",
+    )
+    return official, non_first
+
+
+def rebuild_theurgy_hub(
+    entries: tuple[dict[str, OverallReview], dict[str, OverallReview]] | None = None,
+) -> None:
     hub_dir = RANKINGS / "法师" / "神圣奇术"
     summary = hub_dir / SUMMARY_FILE
     if not summary.exists():
         return
 
-    official: dict[str, list[tuple[str, str]]] = {}
-    non_first: dict[str, list[tuple[str, str]]] = {}
+    official, non_first = entries or collect_theurgy_entries()
 
-    for path in sorted(hub_dir.glob("*.md"), key=lambda p: p.name):
-        if path.name == SUMMARY_FILE:
-            continue
-        rows = extract_overall(path)
-        if is_non_first_party(path.stem):
-            non_first[path.stem] = rows
-        else:
-            official[path.stem] = rows
-
-    replacement = render_leaderboard("分阶段子职排行榜", official)
+    sections: list[str] = []
+    if official:
+        sections.append(render_leaderboard("分阶段子职排行榜", official))
     if non_first:
-        replacement += "\n\n" + render_leaderboard("UA/合作方/第三方子职分阶段排行榜", non_first)
-    replacement += "\n\n"
+        sections.append(
+            render_leaderboard("UA/合作方/第三方子职分阶段排行榜", non_first)
+        )
+    replacement = "\n\n".join(sections) + "\n\n"
 
     text = summary.read_text(encoding="utf-8")
-    start = text.find("## 分阶段子职排行榜")
+    start = leaderboard_block_start(text)
     search_from = start if start >= 0 else 0
     if start >= 0:
         design = text.find("## 设计相关评分", search_from)
@@ -203,9 +257,19 @@ def rebuild_theurgy_hub() -> None:
 
 
 def main() -> None:
-    for class_name in class_dirs():
-        rebuild_class(class_name)
-    rebuild_theurgy_hub()
+    if (ROOT / 'data/strength/current.json').is_file():
+        import sys
+        sys.path.insert(0, str(ROOT))
+        from strength.boards import published_boards
+        published_boards('classes', root=ROOT)
+        return
+    names = class_dirs()
+    # Parse and version-check every output pool before the first write.
+    class_plans = {name: collect_class_entries(name) for name in names}
+    theurgy_plan = collect_theurgy_entries()
+    for class_name in names:
+        rebuild_class(class_name, class_plans[class_name])
+    rebuild_theurgy_hub(theurgy_plan)
 
 
 if __name__ == "__main__":

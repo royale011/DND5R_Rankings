@@ -1,0 +1,139 @@
+[
+  {
+    "identity": "Illrigger/Architect of Ruin/IllriggerRevised",
+    "overview": "筑灭师最重要的选择是把一枚缄印用在哪里。一枚印可以留给武器命中、给本职法术打开易伤，或在知道对手要施法时保作反制。",
+    "tiers": {
+      "1": "3级有自己的魅力法术。发动法剑可以在一个动作内近击并施一道一动作本职法术。削弱法术则额外耗印，令一个受伤目标对本次本职环法术易伤。这两种引狱选项共用次数。",
+      "2": "7级每个自己回合可在额外攻击中换入一个本职戏法。同级契约恩赐让实际焚印的每枚伤害加魅力。遇到需要保留法术位的第二场，这两条路都还能用。",
+      "3": "11级烧掉受禁目标身上两印，让它对本职法术的豁免劣势。13级破法要本人看见60尺内的受禁施法者并花反应。为反制而烧的印放弃普通焚印伤害。",
+      "4": "18级自己或30尺内盟友成功抵抗敌方魔法会打开立即施印窗口。19级才有四环位。15级取得的位、印互换各长休一次，不能把强敌反复施法直接写成无限续航。"
+    },
+    "sources": [
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/0",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/0",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/1",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/2",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/3",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/4",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/5",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/6",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/7",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/8",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/9",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/2",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/15",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/32",
+      "strength/reviews/authored/25-maturity-130-154.json#/12"
+    ],
+    "question": "三种焚印回报中，是否应在范例里标明何时先留印反制？面对施法者时，这会改变首轮把印全部用于易伤的判断。"
+  },
+  {
+    "identity": "Illrigger/Hellspeaker/IllriggerRevised",
+    "overview": "狱言家先想办法让目标听懂自己，再决定靠语言、结印还是焚印改变立场。谈判能否进行、战场上有几个合法目标，比纸面魅力数值更重要。",
+    "tiers": {
+      "1": "3级用歧舌取得的语言影响能听懂的生物可得魅力检定优势。附赠结印魅惑限类人生物，同伴伤害会结束效果。蜜刃则能让对受禁者的一次武器攻击造优、命中转重击。",
+      "2": "7级可耗一印把单次魅力检定上至9的骰面改作10。倒戈要用自己的动作，敌人还要听见、豁免失败并付反应，独敌没有第二个对手可供互斗。",
+      "3": "11级可提前向愿意且听得到的盟友许下一次攻击或豁免的助力，成功有临时生命、失败会拖累下次掷骰。15级等价交换先需放逐成功，才会换来魔鬼盟友。",
+      "4": "18级仍处受禁状态的生物作感知和魅力豁免劣势，使此前的放逐、魅惑链更可靠。免疫魅惑、成功后的24小时免疫或目标离场，各会截断不同环节。"
+    },
+    "sources": [
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/1",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/10",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/11",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/12",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/13",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/14",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/15",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/16",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/17",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/18",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/19",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/20",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/26",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/29",
+      "strength/reviews/authored/25-maturity-130-154.json#/13"
+    ],
+    "question": "等价交换在关键目标已经通过放逐豁免后，还要不要继续在它身上施印？把24小时免疫写在同一处会让队友更易决定转火。"
+  },
+  {
+    "identity": "Illrigger/Painkiller/IllriggerRevised",
+    "overview": "恐惧屠戮者能把多名友军的反应集中到自己的回合。整队收益取决于队友是否有好的一击、是否看得到目标，以及交出反应后还剩何种防线。",
+    "tiers": {
+      "1": "3级毁灭使徒用动作先打一击，再令30尺内至多熟练加值名可见自愿者各用反应攻击或施放一动作伤害戏法，短休一次。每一击归实际出手的人。",
+      "2": "7级能在可见生物进入自己5尺时用反应结印，使其过感知豁免，失败推远15尺或倒地。若本回合已经反伤，敌人就能穿过这个拦截点。",
+      "3": "11级可用反应把未被直接杀死的倒地盟友留在1生命。15级又能对受禁目标的一次近战武器命中用反应焚印转重击，这会放弃同轮救人的机会。",
+      "4": "18级对身上仍有印的敌人扩大到18–20重击。先烧光全部印再打剩余攻击就丢失资格，连续集火与立刻兑现附伤值得分开安排。"
+    },
+    "sources": [
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/2",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/20",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/21",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/22",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/23",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/24",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/25",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/26",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/27",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/28",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/7",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/11",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/35",
+      "strength/reviews/authored/25-maturity-130-154.json#/14"
+    ],
+    "question": "让队友出手前是否应由每个受令者分别决定保留反应？同一轮里有人靠借机攻击、有人靠护盾术，放弃的代价差别很大。"
+  },
+  {
+    "identity": "Illrigger/Sanguine Knight/IllriggerRevised",
+    "overview": "猩红骑士让本来就要烧掉的缄印顺带护住同伴，因此能在压制敌人的同一回合维持前线。敌人类型和队友已有的临时生命都会改变回报。",
+    "tiers": {
+      "1": "3级对非构装、非不死者焚印，可把等同印伤的临时生命给30尺内一名可见盟友。血之感知还能隔有限厚度的障碍定位有血生物，调查并不只靠输出。",
+      "2": "7级可花动作与一印解除受害者的一项指定状态，再令另一生物作体质豁免尝试转嫁。即使第二目标免疫，原受害者仍获救。",
+      "3": "11级须盟友仍持该次特殊临时生命且遭近击命中，才会反伤职业等级。15级另可在受禁者攻击或豁免时付反应焚印扣一个d8，再把加骰机会交给友军。",
+      "4": "18级受禁者伤到盟友时会自行承受熟练加值的黯蚀。保持印、让盟友撑住和马上焚印供血形成取舍。构装或不死对手仍限制最初的供盾路线。"
+    },
+    "sources": [
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/3",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/29",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/30",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/31",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/32",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/33",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/34",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/35",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/36",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/37",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/4",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/14",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/27",
+      "strength/reviews/authored/25-maturity-130-154.json#/15"
+    ],
+    "question": "是否在临时生命记录上标明来源？换成另一份临时生命后，11级受击反伤条件也会随之改变。"
+  },
+  {
+    "identity": "Illrigger/Shadowmaster/IllriggerRevised",
+    "overview": "影宗把标记、位置和一次有优势的近战命中连起来。黑暗提高伤害并掩护进出，仍须先让武器够到目标。",
+    "tiers": {
+      "1": "3级自己回合对受禁者的首攻有优势。有优势的近战武器命中才能每回合一次加熟练枚d4，目标处于微光或黑暗还多一枚。标记前后攻击顺序会改变回报。",
+      "2": "7级以附赠动作耗一印隐形十分钟，攻击或施法即结束。它能送人进门、重占埋伏位，也会与同轮结印、转印争用附赠动作。",
+      "3": "11级提高速度、躲藏有优势且敏捷半伤类豁免得到闪避。15级暗袭改d8，暗处额外2d8。用反应焚印致盲会让出该印的直接伤害。",
+      "4": "18级受禁者周围10尺自行生出黑暗，可给高阶暗袭准备光照条件。黑暗视觉能看透、魔法或灵能光能照亮重叠区域，队伍应先看谁能利用它。"
+    },
+    "sources": [
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/4",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/38",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/39",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/40",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/41",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/42",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/43",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/44",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/45",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/46",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/9",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/16",
+      "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/optionalfeature/38",
+      "strength/reviews/authored/25-maturity-130-154.json#/16"
+    ],
+    "question": "暗袭转致盲时，是否应把需要的近战命中、已有优势、仍有缄印和空闲反应放在同一范例中？这四项直接决定队友能否接续。"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "identity": "Cleric/Inquisition Domain/GrimHollowPG24",
+    "overview": "审判领域在对面施放法术时特别强。法术盾保护的是对法术的豁免和伤害，猎巫打击则在真正打中、尤其打中专注者时才有回报。",
+    "tiers": {
+      "1": "3级附赠花引导，给30尺内一人1d10加牧师等级的临时生命。这份生命仍在才有对抗法术的优势与抗性，其他来源的临时生命不能代替。",
+      "2": "6级驳斥施法者须看见60尺内生物以魔法动作施法，反应迫使体质豁免来结算力场伤害。受罚的法术仍会照常发生。",
+      "3": "14级猎巫打击对正在专注的敌人掷更多骰；只有确实因此令其失去专注才能回收临时生命。目标是否有正在维持的法术很关键。",
+      "4": "17级法术盾可以覆盖感知调整值个目标。多人抗同一道敌方环法时收益突出，但普通武器、非施法的怪物能力仍应按它们本身处理。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/68",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/73",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "当法术盾的临时生命耗尽，是否应用独立标记同时移除豁免优势与抗性？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Inquisition Domain/GrimHollowPG24",
+    "overview": "审判法师先取得护盾，再得到反击施法者的机会。它能保护专注中的后排，碰到不用法术的对手则有较少额外触发。",
+    "tiers": {
+      "1": "3级以附赠和引导奥秘给一人法术盾；标记临时生命仍存在时，受保护者才取得对法术的防御。",
+      "2": "6级获得猎巫打击，需武器或徒手命中。10级才能以反应驳斥魔法动作施法，和法术反制争同一个反应；惩罚伤害不会自动取消对方施法。",
+      "3": "14级提前得到多人法术盾，以智力决定目标数。普通物理攻击造成的生命损失也会耗掉这份临时生命，削短保护。",
+      "4": "护送多名队员穿越敌方施法区时可一轮铺开防护；面对远射或无法看见的法师，要保留其他应对。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/68",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/73",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "护盾的来源、余额、类型和终止条件写得完整。高级反击与法师既有反制都要反应，两个清楚而不能同时支付的选择便于检验。"
+      }
+    },
+    "question": "是否应在驳斥的说明旁注明它不打断触发施法，与法术反制的选择时点有何差异？"
+  },
+  {
+    "identity": "Cleric/Keeper Domain/BookOfEbonTides",
+    "overview": "监管领域能一次给多个同伴短时护持并让他们立刻打出武器攻击。队友自身尚有反应、有武器且有合格目标，才会把一个牧师动作换成数次攻击。",
+    "tiers": {
+      "1": "3级神圣主动需要60尺内能够互相看见的目标，得到临时生命者可用反应攻击。天选守护另在攻击公布前使敌方攻击吃劣势。",
+      "2": "6级在自己或30尺内可见盟友陷入魅惑、恐慌、麻痹或震慑时可用反应移除，次数按感知、长休恢复。一次救回队友的整轮通常比普通补击更重要。",
+      "3": "8级后的武器绊击需要命中并过力量豁免，14级再减速。远后排不愿花主动作攻击时，这条控制没有额外交付。",
+      "4": "17级可让60尺内一名非直接死亡、即将倒地的可见盟友保持清醒并恢复半数最大生命。本人不能处于失能状态，救援窗口不需等目标先掷死亡豁免。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/16",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "神圣主动发动前，是否应逐个确认队友还有反应和射程，以免把人数上限直接视为攻击次数？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Keeper Domain/BookOfEbonTides",
+    "overview": "监管法师可牺牲一个主动作，换取多位队友各打一次武器攻击。若其他人正拿着工具或为保命留反应，这笔交换并不划算。",
+    "tiers": {
+      "1": "3级神圣主动可给60尺内互相看见的队员临时生命及即时反应攻击，人数以智力计。无法对不可见的分线伙伴发出这一指令。",
+      "2": "6级取得防别人受击的反应，10级才可即时解除近处队友的四种重控制状态。两个反应与法师本职反制互相竞争。",
+      "3": "14级提前让一名60尺内、并非被立即杀死的可见同伴在零生命时保持清醒并恢复半血。牧师8级单列的武器绊击没有通过映射取得。",
+      "4": "对失能法师、突然死亡或超过60尺的角色，终点不能兜底。保住自己的行动以及与关键队友的视线，才是可靠的持续岗位。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/16",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "多人各付一次反应、近处解除状态和远处防倒地分别有明文。8级武器成长没有映射槽，但主要指挥与救援链仍能独立成立。"
+      }
+    },
+    "question": "应否给「倒地但非直接死亡」留一例，区分这一能力与返生类法术？"
+  },
+  {
+    "identity": "Cleric/Mind Domain/ExploringEberron24",
+    "overview": "心灵牧师可以在看到一次成功的感知豁免后，让它重掷取低。触发不要求是牧师自己施法，距离、本人反应和引导次数却缺一不可。",
+    "tiers": {
+      "1": "3级心灵反馈仅限30尺内可见目标的感知豁免。心灵之力可把牧师法术的光耀改为心灵，心灵法术对一个目标的附伤明确使用魅力调整值。",
+      "2": "6级十尺心灵锚给本人及盟友智力、感知、魅力豁免+2，本人失能便不生效，同类光环不能叠加。队伍密集时比单人加骰更稳定。",
+      "3": "要令敌方重掷取低，必须在其成功后仍保有反应；如果队伍主要攻击体质或敏捷豁免，这份引导没有合格入口。",
+      "4": "17级可将30尺内可见盟友失败的豁免骰面替为20，短休或长休恢复。普通豁免仍按20加修正对DC结算，并无自然20自动通过的通例。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/22",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/27",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "弯曲现实写的是把骰面改为20。是否应演示即便改成20仍低于高DC的例子，以免误作结果自动成功？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Mind Domain/ExploringEberron24",
+    "overview": "心灵法师能干预其他人迫使敌方作的感知豁免。法师拿到的优势在于把这次干预留给队伍最关键的一道效果，同时保住自己原有的施法动作。",
+    "tiers": {
+      "1": "3级心灵反馈要看见30尺内的目标先成功，再花反应与引导奥秘使其重掷取低。它与神圣奥能作用的时机不同。",
+      "2": "6级才获得光耀转心灵；额外伤害原文点名魅力，不是从感知转智力的条款。10级心灵锚才给邻近队友三项精神豁免+2。",
+      "3": "14级提前获得为盟友把失败豁免骰面改成20的手段。须有可见目标和射程，DC较高时仍可能没有过线。",
+      "4": "守一支集中队伍时可同时提供被动加值与关键结果补救。追逐远处敌人时，靠近到反馈距离会使站位与自保成为实在成本。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/22",
+      "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json#/subclassFeature/27",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "明确限制原掷类型、重掷取低与另一路替换骰面，功能彼此分得开。原文点名的魅力须保留，法师的智力并不能接管所有加值。"
+      }
+    },
+    "question": "是否应将「低骰重掷」和「固定改为20」写在两张不同的资源卡，分别注明影响敌人还是盟友？"
+  },
+  {
+    "identity": "Cleric/Night Domain/HumblewoodCampaignSetting",
+    "overview": "夜之领域能在黑暗中提供视觉、削弱攻击，并把近处敌人暂时致盲。它依靠照明、掩护和目标感官，和暮光领域逐轮供临时生命的职责不同。",
+    "tiers": {
+      "1": "3级夜之祷言以动作与引导熄灭30尺内近处光源，并让合格敌人作体质豁免抵抗致盲；敌人在自己回合末可重试。影障反应最初只护本人。",
+      "2": "6级影障才可保别人。8级梦幕引用旧睡眠术的生命值骰池；采用2024版睡眠术时没有对应骰池，不能给它套上同样的额外生命点数。",
+      "3": "黑暗视觉和视域的提高能服务于夜巡与辨路。造成盲目对特殊感官、掩护或本身免盲的敌人效果不同，不能按所有目标同时失效。",
+      "4": "17级可开深夜光环，内外层的遮蔽、恐惧与致盲不同；九环光明或同等级效果能消除它。友军仍要处理自己的视线。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/22",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "旧梦幕引用的睡眠生命值骰池，在采用新版睡眠术时是否需要另写适配？目前应清楚列为缺失接口。"
+  },
+  {
+    "identity": "Wizard/Theurgy/Night Domain/HumblewoodCampaignSetting",
+    "overview": "夜之法师把黑暗当作阻断视线的地形，效用取决于同伴也能否看穿。法师没有牧师8级梦幕这项独立特性。",
+    "tiers": {
+      "1": "3级夜之祷言可熄光并迫使近处合格敌人抵抗致盲。避开掩护、使施法者和队友的位置有意义，比只考虑半径重要。",
+      "2": "6级才有个人影障与夜视，10级改良影障能护别人；需要看见30尺内攻击者，免盲对象不能用这种方式误导。",
+      "3": "14级提前取得深夜光环，有机会同时妨碍多人视线与行动。但黑暗若也阻断了法师选取目标，必须先确定本人和同伴使用何种感官。",
+      "4": "终局可用高环法术调动战场，夜幕主要保留在狭道、撤离和能从黑暗中攻击的队形。若没有优势感官，不应默认敌我差异相等。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Hit Point Press; Humblewood Campaign Setting.json#/subclassFeature/22",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "核心光源、遮蔽与对方感官在原文有相当详细的覆盖。跨版的睡眠骰池不随映射获得；跨职实战还需登记各人的真实视野，裁定稍重。"
+      }
+    },
+    "question": "夜幕会不会同时挡掉这位法师自己的后续法术？应否用一个只有一方看穿、两方都看穿的对照图说明？"
+  },
+  {
+    "identity": "Cleric/Nornbound/NorthlandsWorldbook",
+    "overview": "命运编织者把长休预掷的两个d6留到事件结果已经揭晓时再加减。它与近距全队的短时攻防优势互不等价。",
+    "tiers": {
+      "1": "3级拨弦以附赠和引导，让30尺内盟友的攻击、豁免具有优势至自己下一回合结束。裁丝用反应花已记录的骰点干预60尺可见者的一次实际结果。",
+      "2": "6级交织命运以魔法动作和环位连接30尺内两名生物，主目标过体质豁免减半，另一人按实际力场伤害恢复，满血时改得临时生命。",
+      "3": "已知预掷小骰能精确补近门槛，大骰适合留给严重失败。一旦用来改变伤害或检定，这回合便没有第二份反应。",
+      "4": "17级拨弦另令附近敌人作魅力豁免，失败后攻击与豁免劣势、回合末可重试；成功者24小时免疫该项效果。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "记录的骰值在结果公布后才能花。是否可用一份接近DC的成功和一次伤害骰说明，怎样选用最小的足够数值？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Nornbound/NorthlandsWorldbook",
+    "overview": "命运编织映射让法师先给近处队友短时攻防优势，6级才取得预掷骰。两件事均能改写结果，不能按牧师原版把它们一起提早发放。",
+    "tiers": {
+      "1": "3级拨弦用附赠和引导奥秘，给30尺盟友短时攻击、豁免优势；神圣奥能也要附赠，须选择这一轮帮助本人施法还是帮助队友。",
+      "2": "6级学会裁丝，10级交织两个生物的命运。后者实际用位，恢复量以上一名对象真正受到的力场伤害为准。",
+      "3": "14级提前取得敌方部分的命运编织，让30尺内未过魅力豁免者的攻击、豁免暂时劣势。敌人成功一次后的24小时免疫仍有效。",
+      "4": "预掷骰可以在结果已经明朗时精确使用，作用距离与本人反应束缚着它；分散在各地的盟友依旧需要法师原有的远程解题。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Kobold Press; Northlands Worldbook.json#/subclassFeature/15",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否应把队友自动获得的短时优势与敌人需先过魅力豁免的减益分列，避免把拨弦当成全场无人能抗？"
+  },
+  {
+    "identity": "Cleric/Purification Domain/GrimHollowPG24",
+    "overview": "净化牧师先用一次合格近战武器或徒手命中换取烙印，并放弃该击原本伤害。烙印对自己的法术豁免与自己的火焰伤害生效。",
+    "tiers": {
+      "1": "3级不洁烙印须先打中，才花引导维持一分钟。本人造成的火伤可让目标易伤，即使它原本抗火或免火；同伴并不因此免费穿免。",
+      "2": "6级守护腐化保障对疾病、改变形态效果的豁免；以动作触碰把防护送给自愿者时，对方承受一笔不能用抗性或免疫消掉的火焰代价。",
+      "3": "法术需自己施放才能让已标记者在豁免上劣势。跨多个敌人或没能安全贴身时，应把单体上限与通常场面分开。",
+      "4": "17级可对自愿者免槽、免材料施展次等或高等复原，结算后受益者仍按法术环级受不可减免火伤；生命不足时尤其不能只算资源节省。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/74",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/79",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "原文允许本人火焰改写目标免疫。是否应在标记旁明确「仅限本人」和放弃正常命中伤害，让显著优势保留真实启动成本？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Purification Domain/GrimHollowPG24",
+    "overview": "净化法师可把一名已被自己近战命中的敌人变成法术与火伤的突破口。它有很高的条件上限，却要求一名法师先站到实际接触距离。",
+    "tiers": {
+      "1": "3级不洁烙印须用近战武器或徒手命中，以引导奥秘替代原伤害。不能用远程法术攻击标记，也不能把给自己火伤的易伤借给队友。",
+      "2": "6级才承接领域初阶非引导收益，10级守护腐化可转给愿意承受火伤的目标。接近、命中、再施法的流程仍占分开的机会。",
+      "3": "14级法师提前可为自愿者免槽免材料复原，受益者依照法术等级承受不可减免火伤。专注和生命吃紧的伤员要先评估后果。",
+      "4": "面对一名能长时间留在场上的标记者，多轮火焰法术可回收首轮成本；敌人提前撤离或法师无法接近时，按普通施法路线估值。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/74",
+      "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/79",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "B+",
+        "reason": "烙印的触发与易伤来源限定清楚，复原的伤害也指定受益者承担。接敌和挨火的实际代价都很集中，使它既可操作又可能造成显著的单目标上限。"
+      }
+    },
+    "question": "是否应专门列一名原本免火敌人与另一名队友施展火球的例子，明确原有免疫对谁才被改写？"
+  },
+  {
+    "identity": "Cleric/Shadow Domain/BookOfEbonTides",
+    "overview": "黯潮之书的暗影领域通过自己的影子传递触碰法术，也能钉住敌人的影子。它的核心是控制位置，和魔兽版的形态、汲血属于不同来源。",
+    "tiers": {
+      "1": "3级影之抓取让30尺内一名可见目标作力量豁免，失败受束缚、成功仍受擒抱到自己下回合末。延长阴影可向15尺内可见者传递触碰法术。",
+      "2": "6级微光或黑暗中能以附赠隐形，攻击或施法便提前结束。10级触碰法术由影子传递时可及30尺。",
+      "3": "靠抓取把敌人困在己方持续区域里，比仅评附伤更能解释领域价值。若需要自己附赠隐匿或隐形，另一个附赠用途只能让开。",
+      "4": "17级可把一次影之抓取扩到熟练加值数量的目标。逐人结算力量豁免；即使有成功者，短暂的擒抱仍能改变队伍进退。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/23",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "抓取成功豁免仍造成擒抱，是否应给出敌人分别能否移动、是否仍处于束缚的两个并列结果？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Shadow Domain/BookOfEbonTides",
+    "overview": "黯潮暗影法师把敌人钉在原地，并能借自己的影子传递触碰法术。这里的合格机制来自黯潮之书，与魔兽暗影领域须分开评。",
+    "tiers": {
+      "1": "3级以主动作和引导奥秘抓取30尺内可见者，力量豁免决定束缚或擒抱。场地不产生自然阴影也能发动。",
+      "2": "6级取得隐匿与影子触碰，10级再学会在微光或黑暗中附赠隐形。若动作法术要求看见目标，影子不会替本人取得视线。",
+      "3": "14级提前取得群影军团，一次引导可控制多个实际目标，各自结算豁免。没有专注费用时，可把这批对象留给既有墙或伤害区域。",
+      "4": "目标分散到30尺以外或法师失去视线时，群控不再覆盖全场。长距离的撤退与布控，仍取决于已准备的法师法术。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Kobold Press; Book of Ebon Tides.json#/subclassFeature/23",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "单目标成功、失败与持续时间都有完整规则，终点仅增加目标数。要区分有光照前提的隐形与不需要自然阴影的抓取，其他接口能直接落图。"
+      }
+    },
+    "question": "能否把不需要实际阴影的抓取与必须在微光、黑暗才能启动的隐形写成两个明显分开的条件？"
+  },
+  {
+    "identity": "Cleric/Shadow Domain/WoW",
+    "overview": "魔兽暗影牧师的治疗来自实际造成的死灵伤害及暗影形态的伤害骰。消散可以保命和移位，却同时让本人整段失去动作、附赠和反应。",
+    "tiers": {
+      "1": "3级附赠与引导开启暗影形态，耗位造成心灵或死灵伤害时给一道伤害骰附d6。吞噬疫病另在看见30尺内生物豁免失败后结算，并按实际损失自疗。",
+      "2": "6级受攻击命中后可用反应消散，连触发的那一击也抗，自带40尺飞行。到下回合结束前不能行动；保住生命可能以失去下一轮施法为代价。",
+      "3": "多次命中的法术不能把暗影形态同一道伤害骰的d6任意复制。转入消散前应先判断，队伍眼下是否仍需要本人反制或救援。",
+      "4": "17级吸血鬼之拥在暗影形态真的掷出附伤d6时，才可为30尺内一人恢复相同点数。它随进攻发生，不能在没有合格法术的轮次当成固定群疗。"
+    },
+    "sources": [
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/201",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/206",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "消散同时提高生存和取消下一轮行动。能否把两者放在同一个实战例中，而不单凭全伤害抗性评价这个反应？"
+  },
+  {
+    "identity": "Wizard/Theurgy/Shadow Domain/WoW",
+    "overview": "魔兽暗影法师先有暗影形态，吞噬疫病与消散分别在后续授予。持续输出、自疗和紧急逃生并非一开始就都可选。",
+    "tiers": {
+      "1": "3级以附赠和引导奥秘开形态，用真正消耗法术位、造成心灵或死灵伤害的法术取得加骰。普通戏法不满足耗位条件。",
+      "2": "6级可利用可见目标豁免失败发动吞噬疫病，10级才有命中后的消散。消散期间即使保住生命，也不能再施法或用反应。",
+      "3": "14级提前取得吸血鬼之拥，可在形态的附伤骰实际掷出时把同一骰值给30尺内一名伤者。无法把每个受范围伤害的敌人都算成一份回血。",
+      "4": "高环心灵攻击可以让法师兼顾一位队友；环境要求保留反制或自保术时，是否进入消散要把整个下回合的损失算进去。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/subclass/Unearthed Arcana - Wizard Revisited.json",
+      "Rankings/法师/神圣奇术/README.md",
+      "5etools-src/data/class/class-cleric.json",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/201",
+      "5etools-src/data/class/class-cleric.json#/subclassFeature/206",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "question": "是否值得在吸血鬼之拥旁标出它复制的是一个附伤骰值，以避免多目标高环法术将同一次恢复重复登记？"
+  }
+]

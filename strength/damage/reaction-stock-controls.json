@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "kernels": {
+    "caa303dfb63e0873df54780efe31bb222962357d0f93424965773a56a9fe8408": {
+      "cases": [
+        {
+          "path": "caa303dfb63e-2048.json",
+          "fixture_sha256": "3d126ab194b9ea77fefb54e60b0a5ecfd60287bdb594ecf498c4dbdaaed2f12d",
+          "context": {
+            "identity": "Cleric",
+            "shelf": "same",
+            "profile": "evocation|scc=unpaid",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "official"
+          },
+          "samples": 2048,
+          "seed": 7189384,
+          "raw_misses": 24,
+          "raw_call": 24,
+          "eligible_events": 8,
+          "unique_canonical_inputs": 4,
+          "canonical_dice": 4,
+          "total_cold_dice": 20,
+          "total_dice_after_loading_confirmed_canonical_keys": 16,
+          "ordered_result_sha256": "8a3dcdf17bcb7ffb182c7c759d777cfe361b01b418b2ef4f578f0451476cd322"
+        },
+        {
+          "path": "caa303dfb63e-256.json",
+          "fixture_sha256": "144881d64203ec5ac453bc186b2abc8def2fcceb05f7593af61ff28cbb83412e",
+          "context": {
+            "identity": "Cleric",
+            "shelf": "same",
+            "profile": "evocation|scc=unpaid",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "official"
+          },
+          "samples": 256,
+          "seed": 7313621,
+          "raw_misses": 231,
+          "raw_call": 231,
+          "eligible_events": 727,
+          "unique_canonical_inputs": 73,
+          "canonical_dice": 73,
+          "total_cold_dice": 111,
+          "total_dice_after_loading_confirmed_canonical_keys": 38,
+          "ordered_result_sha256": "c769195d1edf8ea79a0965eebbb32d88c1f14d1b9ba5462e305ab31de618ba6d"
+        },
+        {
+          "path": "caa303dfb63e-8192.json",
+          "fixture_sha256": "129a875eea1883be88581a6a498a2a367f964a2a27440f5bbeb8de668171c092",
+          "context": {
+            "identity": "Cleric",
+            "shelf": "same",
+            "profile": "evocation|scc=unpaid",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "official"
+          },
+          "samples": 8192,
+          "seed": 7189384,
+          "raw_misses": 228,
+          "raw_call": 228,
+          "eligible_events": 724,
+          "unique_canonical_inputs": 73,
+          "canonical_dice": 73,
+          "total_cold_dice": 111,
+          "total_dice_after_loading_confirmed_canonical_keys": 38,
+          "ordered_result_sha256": "3da8fc64729b6c8dd1a18e2e6ace9fb68d9382219df43bce4f2ec6ba50d0795b"
+        }
+      ],
+      "raw": 483,
+      "cold": 242,
+      "warm": 92,
+      "admitted": true
+    },
+    "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7": {
+      "cases": [
+        {
+          "path": "34149ac4a076-2048.json",
+          "fixture_sha256": "a087dc281dd53742521f3ace3cf9c68bef7756dd99bfa32a779205c7fb8de895",
+          "context": {
+            "identity": "Cleric/Ambition Domain (PSA)/PSA",
+            "shelf": "same",
+            "profile": "conjuration||标准|0|False|f508731c561c44",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "published-branch"
+          },
+          "samples": 2048,
+          "seed": 7189384,
+          "raw_misses": 24,
+          "raw_call": 24,
+          "eligible_events": 8,
+          "unique_canonical_inputs": 4,
+          "canonical_dice": 4,
+          "total_cold_dice": 20,
+          "total_dice_after_loading_confirmed_canonical_keys": 16,
+          "ordered_result_sha256": "a1302488453f1c2cf37c87dc8c7152f3d22d1d3b602aec61fec95430cd53b83f"
+        },
+        {
+          "path": "34149ac4a076-256.json",
+          "fixture_sha256": "8e953ca732cec91af648ebcfae7abed9989b9791949dd27bf5d7f36df70f493c",
+          "context": {
+            "identity": "Cleric/Ambition Domain (PSA)/PSA",
+            "shelf": "same",
+            "profile": "conjuration||标准|0|False|f508731c561c44",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "published-branch"
+          },
+          "samples": 256,
+          "seed": 7313621,
+          "raw_misses": 233,
+          "raw_call": 233,
+          "eligible_events": 730,
+          "unique_canonical_inputs": 75,
+          "canonical_dice": 75,
+          "total_cold_dice": 112,
+          "total_dice_after_loading_confirmed_canonical_keys": 37,
+          "ordered_result_sha256": "f4e0b22c6084c321cf51dd689992bb0da1b61141816bf6e7031f2a3793dc95b2"
+        },
+        {
+          "path": "34149ac4a076-8192.json",
+          "fixture_sha256": "54e9855060426b86694412ab3d421c7c3796debc34ad63f832234092093769b9",
+          "context": {
+            "identity": "Cleric/Ambition Domain (PSA)/PSA",
+            "shelf": "same",
+            "profile": "conjuration||标准|0|False|f508731c561c44",
+            "level": 18,
+            "class": "Cleric",
+            "prepared": false,
+            "paid": "",
+            "lane": "close_aoe",
+            "source": "published-branch"
+          },
+          "samples": 8192,
+          "seed": 7189384,
+          "raw_misses": 233,
+          "raw_call": 233,
+          "eligible_events": 730,
+          "unique_canonical_inputs": 75,
+          "canonical_dice": 75,
+          "total_cold_dice": 112,
+          "total_dice_after_loading_confirmed_canonical_keys": 37,
+          "ordered_result_sha256": "79e8c25c158084bd5b33e5d36b7880afbcf929b1d4e61a7f00b1b560c73d4a95"
+        }
+      ],
+      "raw": 490,
+      "cold": 244,
+      "warm": 90,
+      "admitted": true
+    }
+  },
+  "certified_transform": {
+    "normalization_sha256": "d40590cdd535ea082e629f839567873c2999ba592bccd49e34af5480c91c9506",
+    "programs": {
+      "caa303dfb63e0873df54780efe31bb222962357d0f93424965773a56a9fe8408": [
+        {
+          "samples": 256,
+          "cases": 160,
+          "raw_sha256": "46168e8fc6cf09fbc82d4cd09fd112ebbff3627501b1f7b18559e414fac9ae31",
+          "normalized_sha256": "46168e8fc6cf09fbc82d4cd09fd112ebbff3627501b1f7b18559e414fac9ae31"
+        },
+        {
+          "samples": 8192,
+          "cases": 160,
+          "raw_sha256": "a201ddb88bb048ae38c87d8557b393e47625dd48b7f4669f07ce61b001f1c198",
+          "normalized_sha256": "a201ddb88bb048ae38c87d8557b393e47625dd48b7f4669f07ce61b001f1c198"
+        }
+      ],
+      "34149ac4a07638b85660e989a5885fff94dd4671633f749212c3bd91107594b7": [
+        {
+          "samples": 256,
+          "cases": 160,
+          "raw_sha256": "46168e8fc6cf09fbc82d4cd09fd112ebbff3627501b1f7b18559e414fac9ae31",
+          "normalized_sha256": "46168e8fc6cf09fbc82d4cd09fd112ebbff3627501b1f7b18559e414fac9ae31"
+        },
+        {
+          "samples": 8192,
+          "cases": 160,
+          "raw_sha256": "a201ddb88bb048ae38c87d8557b393e47625dd48b7f4669f07ce61b001f1c198",
+          "normalized_sha256": "a201ddb88bb048ae38c87d8557b393e47625dd48b7f4669f07ce61b001f1c198"
+        }
+      ]
+    },
+    "original_routes": [
+      {
+        "identity": "base:Psion/XUA2025PsionUpdate",
+        "level": 5,
+        "prepared": false,
+        "funded_card": "0bb135851c10f8711facefb98c22b91a4cee2d73ac2aa1f71335908250b07dbc",
+        "samples": [
+          256,
+          2048,
+          8192
+        ],
+        "source_sha256": "2d309e9a2f0e34976789371eb97cd97d9fc819e10c9ba1ff30242d6fe60d50fe"
+      },
+      {
+        "identity": "Sorcerer",
+        "level": 6,
+        "prepared": true,
+        "funded_card": "3e58e91097ec3acf01322edd32a8f512eff9686c94aa8ebbba35b13f85cf82f0",
+        "samples": [
+          256,
+          2048,
+          8192
+        ],
+        "source_sha256": "3c82e3b1b905b3167ff3f68b288e97e10cf88251b4235b017ad87c699449f9c0"
+      },
+      {
+        "identity": "Tamer/Splicer/HelianasGuidetoMonsterHunting",
+        "level": 4,
+        "prepared": false,
+        "funded_card": "89582c97d72fe89a2647355ee9aedc1fa103a44597729b80479ccdd07c605aa1",
+        "samples": [
+          256,
+          8192
+        ],
+        "source_sha256": "85ecfcce320ca3a133cd05ea1c95774333d0d780a1060bb0063b0ff9e984772b"
+      },
+      {
+        "identity": "Fighter/Echo Knight/EGW",
+        "level": 6,
+        "prepared": false,
+        "funded_card": "084ed1020c38f8e4d41b88c52340b3b5e20427b40ac2c2cd5e175b7ff74ae013",
+        "samples": [
+          256,
+          2048,
+          8192
+        ],
+        "source_sha256": "5b04065d856c8b767ef1b9412bba1b57f92827049a9fee0ae8f5af3298781241"
+      }
+    ]
+  }
+}

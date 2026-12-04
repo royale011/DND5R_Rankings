@@ -1,0 +1,140 @@
+[
+  {
+    "identity": "Kindred/Brujah/BoundByBlood",
+    "overview": "布鲁赫既能冲进去打，也能把人群的情绪扭向同一边。一旦心兽影响的D20检定失败，压住失控要付等于熟练加值的血点。",
+    "tiers": {
+      "1": "3级花1血点开一分钟战斗狂热，自身回合第一次近战武器或徒手攻击造优。附赠动作可改疾走或回避。得先接近猎物，才能同时兑现速度和首击。",
+      "2": "6级能付血点施展恐惧术，平时威吓有优势。9级可花3血点给自己加速，结束时免去通常的失能与速度归零。仍须维持法术。",
+      "3": "11级以附赠和2血点给徒手每次命中添2d8黯蚀，当回合没有向敌人作攻击检定便会提前结束。15级的恐惧可免专注、迫使目标劣势，才真正容得下另一项专注。",
+      "4": "18级力量提高4，近战武器或徒手命中再加两颗该攻击的伤害骰。远处或隔着障碍的目标仍要求先接敌，长线供血还要与压制心兽留同一份储备。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/0",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/0",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/1",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/2",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/3",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/4",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/5",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/6",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/7",
+      "strength/reviews/authored/04-kindred.json#/1"
+    ],
+    "question": "是否保留高熟练时更贵的失控抑制？如果改成恒定消耗，高阶连续使用身体强化与情绪法术的资源压力也会一并减轻。"
+  },
+  {
+    "identity": "Kindred/Gangrel/BoundByBlood",
+    "overview": "冈格罗能从动物、地表和夜色中获取线索。兽形擅长把本人送进狭小或危险区域，伙伴能否跟上决定了渗透对整队的价值。",
+    "tiers": {
+      "1": "3级有240尺黑暗视觉，附赠花1血点长爪一分钟，可用敏捷作2d6挥砍徒手。心兽留下的外形又会给欺瞒与游说带来劣势，直到长休。",
+      "2": "6级能与30尺内对视的野兽心灵交流。9级用1血点融入泥土、沙或黏土并取得60尺震颤感知。另一项反应减伤对火焰和光耀无效。",
+      "3": "11级依付2或4血点从列出的兽形中选择，装备融合，形态肢体决定能否操作物件。15级每日一次的支配野兽可免专注，遇不到合适动物时仍可用自己的变形探路。",
+      "4": "18级可付2血点将原反应减伤翻倍一分钟，或让自身气化免专注。潜过封闭入口和在火焰中硬扛是两种截然不同的考题，后者仍会穿过这套减伤。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/1",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/10",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/8",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/9",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/11",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/12",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/13",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/14",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/15",
+      "strength/reviews/authored/04-kindred.json#/2"
+    ],
+    "question": "能否在兽形范例里指出哪些任务需要手和说话能力？侦察、送物和替全队开门的可行性因此不同。"
+  },
+  {
+    "identity": "Kindred/Lasombra/BoundByBlood",
+    "overview": "勒森魃的黑暗同时改变敌我视线。本人能看穿，不代表同伴还能选取目标。黑暗是否值得铺，要看队伍准备从哪一侧作战。",
+    "tiers": {
+      "1": "3级有120尺穿透魔法黑暗的视力、隐匿优势和附赠躲藏。D20检定掷出1还会拖累一分钟内下一次D20检定，潜入时必须考虑后续动作。",
+      "2": "6级可用1血点造黑暗、2点布黑触手，两种区域都要支付施法与专注。9级可另用魔法动作在15尺内催眠一人，受伤或被人摇醒就会结束。",
+      "3": "11级附赠花血点临时提高力量，适合取位和近身搏斗。15级可用反应惩罚30尺内失败的检定或豁免，或10尺内打空的攻击，一次反应须在两者间选。",
+      "4": "18级花主动作与5血点成形一分钟，获得临时生命、AC加值、延伸徒手触及及冷伤。移入黯淡或黑暗地点的迷踪步仍另外付血，开场当轮也得让出攻击。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/2",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/16",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/17",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/18",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/19",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/20",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/21",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/22",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/23",
+      "strength/reviews/authored/04-kindred.json#/3"
+    ],
+    "question": "队友不能看穿黑暗时，是否应示范把区域放在敌援路线？这能说明同一施法何时保护队伍、何时妨碍队伍。"
+  },
+  {
+    "identity": "Kindred/Nosferatu/BoundByBlood",
+    "overview": "诺斯费拉图走过有人看守的门不易，进去以后仍要设法保住身份。伪装、隐形和掩藏证物各解决不同环节。",
+    "tiers": {
+      "1": "3级可随意易容，隐形则按熟练次数、短休或长休恢复。让非不死者看见真容会使魅力互动劣势，因此接触、维持伪装和必要时退出都要安排。",
+      "2": "6级从怪物天赋中选两项，盲视、攀爬与爪、护皮及动物法术竞争名额。9级另可付附赠与3血点让近战武器或徒手每次命中添1d10力场。",
+      "3": "11级可以触物、付3血点把它从视线与记忆中隐去，也可在施展隐形时另付血点多带同伴。15级只选一项高级天赋，飞行和高等隐形须按各自配法评估。",
+      "4": "18级自己可按熟练次数施展高等隐形，短休恢复。另可用动作和3血点召来成群蝠虫或鼠一小时。前者让潜入与交战衔接，后者要有空间和准备时间。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/3",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/24",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/25",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/26",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/27",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/28",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/29",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/30",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/31",
+      "strength/reviews/authored/04-kindred.json#/4"
+    ],
+    "question": "藏物连带改变记忆时，桌上是否应事先明确调查如何恢复线索？当局者仍应能判断解除诅咒或高等复原何时值得使用。"
+  },
+  {
+    "identity": "Kindred/Toreador/BoundByBlood",
+    "overview": "托瑞朵最出色的决策往往是一句问得足够具体的问题。其优势与专精可以提高调查成功率，诅咒却检查骰面，判定成功仍可能让本人动弹不得。",
+    "tiers": {
+      "1": "3级调查、察觉有优势，另选两项技能及一种工具，已熟练的所选技能可获专精。调查或察觉的D20面值至多9会受束缚，之后逐回合以感知豁免摆脱。",
+      "2": "6级花动作和2血点看灵光，一分钟内最多问两道可判定的是非题。能否回答由DM决定，获答须真实。9级的额外动作限一击、移动类动作或使用物件。",
+      "3": "11级再选三项既有熟练取得专精，触物可问等于熟练加值的问题。15级的特殊庇护术可在攻击、施法后维持，使已找到线索的调查者更有机会安全撤离。",
+      "4": "18级四项杰作只选两项。不可察觉的远观传感器、长时心灵通讯和远距群体暗示分别服务侦察、协作与操控，不能把四套权限同时写进同一人物。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/4",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/32",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/33",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/34",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/35",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/36",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/37",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/38",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/39",
+      "strength/reviews/authored/04-kindred.json#/5"
+    ],
+    "question": "若艺术家的束缚惩罚只在检定失败时出现，会怎样改变专精的价值？现行骰面触发让高手也可能停在现场，是值得明示的代价。"
+  },
+  {
+    "identity": "Kindred/Ventrue/BoundByBlood",
+    "overview": "梵卓把服从和供血放在同一张谈判桌上。能命令陌生人、也能引来见过的目标，但真正让一个强者留下效劳仍要谈条件。",
+    "tiers": {
+      "1": "3级命令术与暗示术共用按熟练次数的短休额度，并得感知豁免优势。血源必须预选具体特征，向其他对象进食会把进食骰减半。",
+      "2": "6级增厚生命上限，抗魅惑、恐惧、震慑失败时可重掷。9级催眠图纹针对智力至少4者令其豁免劣势。智力至多3者自动成功，遭遇构成能直接翻转表现。",
+      "3": "11级已有群体暗示，15级能付更多血点换较长的法术版本。受伤时可用反应支付2点减半或4点归零，明确排除火焰与光耀。同一反应也可能留给饮血盟友。",
+      "4": "18级近身来袭者须通过感知豁免或改选目标，成功者免疫此灵光24小时。召唤要先触碰过对方、同位面且目标豁免失败。到场后提供服务依然需要交涉。"
+    },
+    "sources": [
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclass/5",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/40",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/41",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/42",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/43",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/44",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/45",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/46",
+      "5etools-homebrew/collection/Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json#/subclassFeature/47",
+      "strength/reviews/authored/04-kindred.json#/6"
+    ],
+    "question": "是否让饮血保护与自己的伤害减免继续争用反应？这项冲突迫使统治者在臣从者和自身安危之间表态。"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "admitted": 559,
+  "calibration": "2a6463dfea0862c8cfbb7bf705774d8561a399d9f0ac81ba3a10458a87300236",
+  "complete": true,
+  "coverage": {
+    "level_team_environments": 46080,
+    "numeric_layouts": 4,
+    "subject_tiers": 2308
+  },
+  "gate_sha256": "01da195bf1c9f1a727d516516b70b2cdc2956da2d90421a618749957e9233970",
+  "independent_comparison": {
+    "level_coordinates": 5944320,
+    "maximum_difference_pp": 0.0,
+    "stages": 2308,
+    "team_endpoints": 9232
+  },
+  "kind": "score-compilation-from-domain-terms",
+  "matrix_sha256": "5362b4941a8712516df1fcbfbd635ed1f748df5f42993c9d88fe1e7d76491a36",
+  "prior_scores_used": false,
+  "shelves": 588
+}

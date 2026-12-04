@@ -1,0 +1,103 @@
+[
+  {
+    "identity": "Psion/Metamorph/XUA2025PsionUpdate",
+    "overview": "蜕变者在控制法术之间多出一轮值得打的武器攻击。骨刃需要有清醒队友贴住目标，肉槌则能为接下来的力量或体质豁免制造劣势；选哪只手，要看下一位队友准备做什么。",
+    "tiers": {
+      "1": "3级才出现智力武器。附赠动作加一枚灵能骰能换一分钟触及与临时生命，在10尺外施展原本须触碰、耗用动作的法术也有救人的价值。",
+      "2": "6级能以灵能使戏法替换两击中的一击。想兼得护甲等级加值还要在启动形态时多用一枚骰，随后强化治疗也逐次付款，适合真正会挨打或会治疗的场次。",
+      "3": "14级扭命武器在命中后有两种结算。平时免费掷骰附死灵伤害，有多名伤员时才花一骰，同时恢复自身30尺内选定生物的生命；到自己下回合开始才可再用。",
+      "4": "贴近队友能把同一次命中转为群体救援，分散站位则保留个人附伤。相对本职，终局受控救援的完成率仍高约30个百分点，主动作在攻击与高环法术之间的取舍贯穿全阶。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/0",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/13",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "伸展、形态防御和命中后群疗都指明行动、费用及持续时间，肉槌制造的豁免窗口有清楚的终点。高阶同时维护十分钟形态、一个形态分支及每回合一次的武器受益，会产生可辨认的桌面追踪负担。"
+      }
+    },
+    "question": "是否应在扭命武器的说明里把免费附伤和耗骰群疗并排列成两个选项？它们共用一次命中的选择和下一回合才恢复的频率，最容易被多次攻击误读。"
+  },
+  {
+    "identity": "Psion/Psi Warper/XUA2025PsionUpdate",
+    "overview": "裂空使的代表能力是把行动迟缓的同伴送到能立即工作的地方。本人传送、移动一个目标及搬运一整队各有自己的动作、目的地和资源上限。",
+    "tiers": {
+      "1": "3级迷踪步每日有一次免槽机会，一枚灵能骰可恢复。扭曲推移还须目标在念力驱使的豁免上失败，落点必须看得见、在本人30尺内且位于同一水平面。",
+      "2": "6级在迷踪步的同一附赠动作中接一道动作施放的灵能使戏法，可在撤离威胁后继续干预。粉碎音波扩大并向中心牵引要另付一枚骰，成功豁免的目标可站在原位。",
+      "3": "14级以魔法动作和四枚骰选取30尺内至多智力调整值个目标，逐个送往150尺内可见空位。营救与越障贡献突出；搬动不情愿的巨型或更小生物须过感知豁免。",
+      "4": "群体传送仍能在一个回合送达分散目标。面对跨位面或不可见目的地则须另谋路线；一级到十级积累的个人机动不会自然扩展到整支队伍。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - The Psion.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - The Psion.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "水平位移、互换与群体传送给了三种不同的几何条件。十级反应明确要求愿意、未失能的替身，十四级也指定目标体型和抗拒豁免，移动前后谁继续行动容易在图上核验。"
+      }
+    },
+    "question": "保留群体传送对不情愿者的感知豁免。能否在图例中同时画出30尺选人区与150尺落点区，让救人和搬走敌人时都能立即判断？"
+  },
+  {
+    "identity": "Psion/Psykinetic/XUA2025PsionUpdate",
+    "overview": "念动使善于在关键敌人与队伍之间保持距离。初期的推移能低成本重复，后来获得悬浮、力场墙和一条有独立付款条件的免专注心灵遥控路线。",
+    "tiers": {
+      "1": "3级可以用d4代替念力驱使的灵能骰支出。目标豁免失败后，移除其借机攻击、帮它加速或补力场伤害三选一；战斗目标决定这一推该给敌人还是队友。",
+      "2": "6级单骰开启十分钟悬浮飞行。回弹力场只有护盾术确实让触发攻击失手才开放，另花一枚骰，敌人的敏捷豁免还会改变反弹伤害和临时生命。9级领域扩表给出力场墙。",
+      "3": "14级花四枚骰无槽施放心灵遥控，才可将这次施法改为一分钟免专注并对超巨型目标生效。此时原有控制法术可以继续维持，后续操纵仍须留出心灵遥控要求的动作。",
+      "4": "同一场遭遇中，力场墙隔开一组敌人，再驱动另一件超巨型物体，能让两项控制同时生效。多场连战时，取决于四骰预算是否尚在，以及第二项操纵值得占去几个后续回合。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/14",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/21",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A",
+        "reason": "升阶能力把特殊持续时间、目标体型与四骰支付放在同一条施法路线。护盾术的反弹也有明确的命中转失手条件；玩家要看清灵能骰的「掷而不耗」与真实支出在何处切换。"
+      }
+    },
+    "omit_sections": [
+      "详细评价"
+    ],
+    "sections": [
+      {
+        "title": "护盾反击与免专注遥控",
+        "body": "毁灭迷狂在自己的回合开始支付一枚骰，提供20尺飞行与悬浮；其法术附伤只加在消耗法术位的灵能使法术的一次伤害骰上。回弹力场要先花反应施放护盾术并使原本命中的一击落空，临时生命按随后实际造成的力场伤害计算。\n\n14级用四枚灵能骰代替法术位施放心灵遥控，只有这次免槽施放可以选择一分钟免专注、目标扩大至超巨型的版本。普通法术位施放仍按心灵遥控原文维持专注。"
+      }
+    ],
+    "question": "升阶心灵遥控是否宜把两道选择写在同一句？先花四骰免槽，才可再选择一分钟免专注；目前这处已会让读者误以为正常用位也能免专注。"
+  },
+  {
+    "identity": "Psion/Telepath/XUA2025PsionUpdate",
+    "overview": "传心师经常要在两次可以改变结果的机会间保留反应。早期干扰敌方命中，十级后还能救回己方失手和失败检定，两个方向都要满足可见性与心灵感应距离。",
+    "tiers": {
+      "1": "侦测思想可花一枚骰免成分、免专注。深入读取时，只有目标感知豁免失败，才同时隐去自己正在探查的事实；低阶情报的实际收益依赖现场有没有合适对象。",
+      "2": "6级用一枚骰在回合开始进入十分钟精神防御，随后三种精神豁免的加骰不再逐次耗费。5级常备法术反制和缓慢术，也使保留反应与维持专注有了切实的机会成本。",
+      "3": "心灵援助只有成功救回检定或攻击才扣骰，却会占用这次反应。14级花四骰施放的强化困惑术可以指定回合行为，并指定区内一个可见生物自动成功；其他同伴仍须考虑落点。",
+      "4": "范围内的多名目标若已受困惑术影响，选择其回合行为仍能保护队伍。首轮感知豁免、专注以及四骰支出共同限制覆盖率，反应纠错则在重复检定和交涉中继续起作用。"
+    },
+    "sources": [
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/22",
+      "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json#/subclassFeature/29",
+      "data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv"
+    ],
+    "design": {
+      "结构成熟度": {
+        "grade": "A-",
+        "reason": "攻守两种反应都用实际改写结果来判断是否扣骰，失败代价和观察距离写得清楚。困惑术须逐目标追踪受术、回合行为与唯一获豁免的友方，在多人交战时确实增加记录。"
+      }
+    },
+    "question": "干扰命中和救回失手都可能免掉骰耗，反应却已经付出。角色卡是否应把「反应已用」与「骰已消耗」各留一个勾选处？"
+  }
+]

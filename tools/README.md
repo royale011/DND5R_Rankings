@@ -1,20 +1,29 @@
-# Ranking Maintenance Tools
+# 评测维护工具
+
+[正式榜单](../Rankings/README.md)与单篇采用同一版数值、同一套官方同阶百分位。下列命令均从仓库根目录运行。
 
 ## 目录
 
-- [Tracked Scripts](#tracked-scripts)
-- [Scratch Scripts](#scratch-scripts)
+- [当前评测和榜单](#当前评测和榜单)
+- [来源和版式](#来源和版式)
 
-## Tracked Scripts
+## 当前评测和榜单
 
-- `rebuild_class_leaderboards_from_reviews.py`: rebuilds class README subclass leaderboards from file-level `综合评分` tables.
-- `rebuild_official_review_checklist.py`: rebuilds `official-review-checklist.md` with resource release dates and current same-lineage version cleanup.
-- `update_root_summary.py`: rebuilds root `Rankings/README.md` summary tables from current review files.
-- `update_readme_toc.py`: maintains `## 目录` sections for active README and review Markdown files.
-- `audit_design_scores.py`: audits design-score tables and repeated design-score reason patterns.
+整版数值和逐篇判断已签收后，可运行 `python -m strength.reviews.refresh` 一次同步正文、分数表、目录、总榜、归档清单及逐行验收。下列命令用于单独运行各环节。
 
-Damage math lives in `../dpr`, not in this maintenance-script directory. Use `python -m dpr.examples.baselines` for the current pilot DPR samples.
+| 任务 | 命令与用途 |
+| --- | --- |
+| 生成正文 | `python -m strength render-reviews`。从已发布数值与逐篇作者记录生成。有当前文件的手工改动时先复核。 |
+| 各职业的分阶榜 | `python tools/rebuild_class_leaderboards_from_reviews.py`。已发布的职业采用相同的未舍入数值和逐阶理由。 |
+| 总榜和分支入口 | `python tools/update_root_summary.py`。生成总榜、神圣奇术领域和渎魂圣约导航。 |
+| 验收和清单 | `python -m strength.reviews.publication --record --checklist --boards`。逐篇核对后生成公开验收结果及本地维护清单。 |
+| 全收录数表 | `python -m strength scores --facets`、`python docs/work-notes/overall-percentiles/list_scores.py`。各 Tier 用自己的参照，封顶的出版物不补算高阶。 |
 
-## Scratch Scripts
+## 来源和版式
 
-Do not commit one-off `rewrite_*`, `calibrate_*`, `generate_*`, or source-migration helper scripts. Those scripts are useful while doing a specific batch rewrite, but they should remain local scratch files unless they become stable reusable infrastructure.
+- `rebuild_official_review_checklist.py` 在当前发布中读取正式验收的项目。使用 `--discover` 检查来源新增项，复核正式版、兼容旧版、UA 与同名异书之后再纳入。
+- `ranking_scale.py` 分辨已知综合表格式，核对百分位、阶段及版本标记。旧字母档资料保留原语义。
+- `audit_design_scores.py` 独立核对五个设计项目及其理由。跨作品比较可加 `--require-single-rubric`。私人意图或旧稿不进入公开总榜。
+- `update_readme_toc.py` 维护活动文稿目录。正式文件的目录在渲染过程中同步生成，改动后重新验证其指纹。
+
+[计算入口和定制](../strength/README.md) · [DPR 模型](../dpr/README.md) · [资料更新规则](../.codex/skills/update-dnd-resources/SKILL.md)。一次性重写脚本不属于可发布的维护工具。

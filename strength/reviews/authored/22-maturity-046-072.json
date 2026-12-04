@@ -1,0 +1,466 @@
+[
+  {
+    "identity": "Blood Hunter/Order of the Ghostslayer/BH2022",
+    "refs": [
+      "r1/subclassFeature/BH2022/Curse%20Specialist/Blood%20Hunter%7CBH2022%7CGhostslayer%7CBH2022%7C3",
+      "r1/subclassFeature/BH2022/Rite%20of%20the%20Dawn/Blood%20Hunter%7CBH2022%7CGhostslayer%7CBH2022%7C3",
+      "r1/subclassFeature/BH2022/Aether%20Walk/Blood%20Hunter%7CBH2022%7CGhostslayer%7CBH2022%7C7",
+      "r1/subclassFeature/BH2022/Brand%20of%20Sundering/Blood%20Hunter%7CBH2022%7CGhostslayer%7CBH2022%7C11",
+      "r1/subclassFeature/BH2022/Blood%20Curse%20of%20the%20Exorcist/Blood%20Hunter%7CBH2022%7CGhostslayer%7CBH2022%7C15",
+      "line:69",
+      "line:67"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "黎明仪式、全目标血咒和以太穿行先让猎手接触原本难以干预的敌人，烙印与驱魔再深化职责。敌人不是亡灵时仍保留血咒入口。"
+      ]
+    ]
+  },
+  {
+    "identity": "Blood Hunter/Order of the Lycan/BH2022",
+    "refs": [
+      "r1/subclassFeature/BH2022/Hybrid%20Transformation/Blood%20Hunter%7CBH2022%7CLycan%7CBH2022%7C3",
+      "r1/subclassFeature/BH2022/Stalker%27s%20Prowess/Blood%20Hunter%7CBH2022%7CLycan%7CBH2022%7C7",
+      "r1/subclassFeature/BH2022/Advanced%20Transformation/Blood%20Hunter%7CBH2022%7CLycan%7CBH2022%7C11",
+      "r1/subclassFeature/BH2022/Brand%20of%20the%20Voracious/Blood%20Hunter%7CBH2022%7CLycan%7CBH2022%7C15",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "混种形态将徒手仪式、再生和烙印优势接到同一具身体。半血嗜血会改变目标和专注，队友位置是真实的作战代价。"
+      ]
+    ]
+  },
+  {
+    "identity": "Blood Hunter/Order of the Mutant/BH2022",
+    "refs": [
+      "r1/subclassFeature/BH2022/Formulas/Blood%20Hunter%7CBH2022%7CMutant%7CBH2022%7C3",
+      "r1/subclassFeature/BH2022/Mutagencraft/Blood%20Hunter%7CBH2022%7CMutant%7CBH2022%7C3",
+      "r1/subclassFeature/BH2022/Strange%20Metabolism/Blood%20Hunter%7CBH2022%7CMutant%7CBH2022%7C7",
+      "r1/subclassFeature/BH2022/Exalted%20Mutation/Blood%20Hunter%7CBH2022%7CMutant%7CBH2022%7C18",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "从学习配方到预制突变剂、处理副作用，再到末阶调整，准备链完整。多项并用时有害豁免与易伤可能同时出现，需要为具体场景重排配置。"
+      ]
+    ]
+  },
+  {
+    "identity": "Captain/Chieftain/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Challenge/Captain%7CTLotRR%7CChieftain%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Pursuer%20of%20Foes/Captain%7CTLotRR%7CChieftain%7CTLotRR%7C7",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "挑战先锁定对手，随后追惩其脱离，已发表阶段有明确闭环。但盟友集火会破坏部分挑战庇护，首领保护队伍和大家打同一目标有持续摩擦。"
+      ]
+    ]
+  },
+  {
+    "identity": "Captain/Thane/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Bright%20Blade/Captain%7CTLotRR%7CThane%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Tireless%20Leader/Captain%7CTLotRR%7CThane%7CTLotRR%7C7",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "以明刃给近战与队友制造窗口，不倦领袖则维系长途作战；在中土已发表的等级以内，旗手职责不依赖未经出版的后续节点。"
+      ]
+    ]
+  },
+  {
+    "identity": "Champion/Sharp-Shooter/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Mighty%20Shot/Champion%7CTLotRR%7CSharp-Shooter%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/True%20Shot/Champion%7CTLotRR%7CSharp-Shooter%7CTLotRR%7C7",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "真射以放弃攻击换一次可靠机会，强射另在命中与伤害间下注。多击提供真实可牺牲的资源，两种下注叠加时价值需要重新衡量。"
+      ]
+    ]
+  },
+  {
+    "identity": "Champion/Slayer/TLotRR",
+    "refs": [
+      "r1/subclassFeature/TLotRR/Battle-Fury/Champion%7CTLotRR%7CSlayer%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/Sterner%20Than%20Steel/Champion%7CTLotRR%7CSlayer%7CTLotRR%7C3",
+      "r1/subclassFeature/TLotRR/War-Hardened/Champion%7CTLotRR%7CSlayer%7CTLotRR%7C7",
+      "line:65",
+      "line:63"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "战狂一次开启就供应进攻与物理抗性，随后钢铁意志补生存。倒是其暴露代价也被同次获得的抗性抵消一部分，攻防取舍偏向同一个按钮。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Ambition Domain (PSA)/PSA",
+    "refs": [
+      "r1/subclassFeature/PSA/Channel%20Divinity%3A%20Invoke%20Duplicity/Cleric%7CPHB%7CAmbition%20%28PSA%29%7CPSA%7C2",
+      "r1/subclassFeature/PSA/Warding%20Flare/Cleric%7CPHB%7CAmbition%20%28PSA%29%7CPSA%7C1",
+      "r1/subclassFeature/PSA/Channel%20Divinity%3A%20Cloak%20of%20Shadows/Cleric%7CPHB%7CAmbition%20%28PSA%29%7CPSA%7C6",
+      "r1/subclassFeature/PSA/Improved%20Duplicity/Cleric%7CPHB%7CAmbition%20%28PSA%29%7CPSA%7C17",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B",
+        "闪光防护和以幻身投射施法各能工作，多重分身也有成长；旧分身专注、主动作及幽影斗篷让几条防护路线彼此争位。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Apocalypse Domain/CthulhuTorchlight",
+    "refs": [
+      "r1/subclassFeature/CthulhuTorchlight/Doom%20Song/Cleric%7CXPHB%7CApocalypse%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/Visions%20of%20Annihilation/Cleric%7CXPHB%7CApocalypse%7CCthulhuTorchlight%7C3",
+      "r1/subclassFeature/CthulhuTorchlight/All%20Will%20Be%20Dust/Cleric%7CXPHB%7CApocalypse%7CCthulhuTorchlight%7C6",
+      "r1/subclassFeature/CthulhuTorchlight/Life%20Beyond%20Death/Cleric%7CXPHB%7CApocalypse%7CCthulhuTorchlight%7C17",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "末日预见先锁定将受审判的目标，后续劣势、重击与临死救回有明晰时机。目标价值和队友出手先后决定哪些模块能接续。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Astral Domain/24GriffonsSaddlebag1",
+    "refs": [
+      "r1/subclassFeature/24GriffonsSaddlebag1/Create%20Void/Cleric%7CXPHB%7CAstral%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Planar%20Reach/Cleric%7CXPHB%7CAstral%7C24GriffonsSaddlebag1%7C3",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Spatial%20Exchange/Cleric%7CXPHB%7CAstral%7C24GriffonsSaddlebag1%7C6",
+      "r1/subclassFeature/24GriffonsSaddlebag1/Supreme%20Switching/Cleric%7CXPHB%7CAstral%7C24GriffonsSaddlebag1%7C17",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "制造虚空、延长施法触及、交换位置及末阶交换后压缩动作，让“谁站在何处”逐步成为团队资源。引导与施法资格仍要各自支付。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Blood Domain/TalDoreiCampaignSettingReborn",
+    "refs": [
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Bloodletting%20Focus/Cleric%7CPHB%7CBlood%7CTalDoreiCampaignSettingReborn%7C1",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Channel%20Divinity%3A%20Crimson%20Bond/Cleric%7CPHB%7CBlood%7CTalDoreiCampaignSettingReborn%7C2",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Channel%20Divinity%3A%20Blood%20Puppet/Cleric%7CPHB%7CBlood%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Sanguine%20Recall/Cleric%7CPHB%7CBlood%7CTalDoreiCampaignSettingReborn%7C6",
+      "r1/subclassFeature/TalDoreiCampaignSettingReborn/Vascular%20Corruption%20Aura/Cleric%7CPHB%7CBlood%7CTalDoreiCampaignSettingReborn%7C17",
+      "line:68",
+      "line:66"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "以血结追踪、以傀儡操纵、再用自伤回补法术位，职责可辨。尸体与有血生物、专注与重复豁免形成多组不等价的入口，非血肉敌人时较难连贯。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/City Domain (UA)/UAModernMagic",
+    "refs": [
+      "r1/subclassFeature/UAModernMagic/Channel%20Divinity%3A%20Spirits%20of%20the%20City/Cleric%7CPHB%7CCity%20%28UA%29%7CUAModernMagic%7C2",
+      "r1/subclassFeature/UAModernMagic/Heart%20of%20the%20City/Cleric%7CPHB%7CCity%20%28UA%29%7CUAModernMagic%7C1",
+      "r1/subclassFeature/UAModernMagic/Block%20Watch/Cleric%7CPHB%7CCity%20%28UA%29%7CUAModernMagic%7C6",
+      "r1/subclassFeature/UAModernMagic/Express%20Transit/Cleric%7CPHB%7CCity%20%28UA%29%7CUAModernMagic%7C17",
+      "line:52",
+      "line:50"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "借城市灵、街区守望与极速运输逐步扩大城市神职的影响范围。交通或现代设施缺席会使整个高阶环节断开，适用范围必须与世界设定一起公布。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Commerce Domain/FoEQuickstone",
+    "refs": [
+      "r1/subclassFeature/FoEQuickstone/Divine%20Wealth/Cleric%7CXPHB%7CCommerce%7CFoEQuickstone%7C3",
+      "r1/subclassFeature/FoEQuickstone/Money%20Spinner/Cleric%7CXPHB%7CCommerce%7CFoEQuickstone%7C3",
+      "r1/subclassFeature/FoEQuickstone/Divine%20Bargain/Cleric%7CXPHB%7CCommerce%7CFoEQuickstone%7C6",
+      "r1/subclassFeature/FoEQuickstone/Open%20Market/Cleric%7CXPHB%7CCommerce%7CFoEQuickstone%7C17",
+      "line:77",
+      "line:75"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "神圣硬币先当媒介再成为可以讨价还价的生命交易，高阶才扩成市场。非自愿交易与同一次效果牵涉多名买卖方时，结算比单币复杂。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Community Domain/HumblewoodCampaignSetting",
+    "refs": [
+      "r1/subclassFeature/HumblewoodCampaignSetting/Blessing%20of%20the%20Hearth/Cleric%7CPHB%7CCommunity%7CHumblewoodCampaignSetting%7C1",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Channel%20Divinity%3A%20Magnificent%20Feast/Cleric%7CPHB%7CCommunity%7CHumblewoodCampaignSetting%7C2",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Channel%20Divinity%3A%20Community%20Watch/Cleric%7CPHB%7CCommunity%7CHumblewoodCampaignSetting%7C6",
+      "r1/subclassFeature/HumblewoodCampaignSetting/Paragon%20of%20the%20People/Cleric%7CPHB%7CCommunity%7CHumblewoodCampaignSetting%7C17",
+      "line:81",
+      "line:79"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "B+",
+        "炉火与盛宴能完成团体后勤，高阶再赋予居民庇护；社区守望缺明确发动动作，在正面交战中会直接左右这个主要支援是否可插入。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Death Domain/DMG",
+    "refs": [
+      "r1/subclassFeature/DMG/Channel%20Divinity%3A%20Touch%20of%20Death/Cleric%7CPHB%7CDeath%7CDMG%7C2",
+      "r1/subclassFeature/DMG/Reaper/Cleric%7CPHB%7CDeath%7CDMG%7C1",
+      "r1/subclassFeature/DMG/Inescapable%20Destruction/Cleric%7CPHB%7CDeath%7CDMG%7C6",
+      "r1/subclassFeature/DMG/Improved%20Reaper/Cleric%7CPHB%7CDeath%7CDMG%7C17",
+      "line:71",
+      "line:69"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "低阶收割者处理相邻目标，死亡之触处理单敌，抗性穿透与高阶双目标死灵术分别深化原有路径。敌人站位和术的目标资格是明确的取舍。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Eldritch Domain/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Eldritch%20Contagion/Cleric%7CXPHB%7CEldritch%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Prophecy%20of%20Doom/Cleric%7CXPHB%7CEldritch%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Otherworldly%20Calm/Cleric%7CXPHB%7CEldritch%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Sing%20the%20Song%20that%20Ends%20the%20World/Cleric%7CXPHB%7CEldritch%7CGrimHollowPG24%7C17",
+      "line:74",
+      "line:72"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "以耗位施法携带异界传染，预言与高阶终歌再提供主动控制；传染随机结果难预先对接，末段的大范围决胜也另走一条支付线。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Fate Domain (UA)/UA2022WondersOfTheMultiverse",
+    "refs": [
+      "r1/subclassFeature/UA2022WondersOfTheMultiverse/Channel%20Divinity%3A%20Strands%20of%20Fate/Cleric%7CPHB%7CFate%20%28UA%29%7CUA2022WondersOfTheMultiverse%7C2",
+      "r1/subclassFeature/UA2022WondersOfTheMultiverse/Omens%20and%20Portents/Cleric%7CPHB%7CFate%20%28UA%29%7CUA2022WondersOfTheMultiverse%7C1",
+      "r1/subclassFeature/UA2022WondersOfTheMultiverse/Ties%20That%20Bind/Cleric%7CPHB%7CFate%20%28UA%29%7CUA2022WondersOfTheMultiverse%7C1",
+      "r1/subclassFeature/UA2022WondersOfTheMultiverse/Visions%20of%20the%20Future/Cleric%7CPHB%7CFate%20%28UA%29%7CUA2022WondersOfTheMultiverse%7C17",
+      "line:54",
+      "line:52"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "牵线、改判结果与未来视都有确定的介入时点，预见与援护相互呼应。专注、反应及所连对象限制同时兑现，很多普通回合仍让位给本职施法。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Festus Domain/GriffonsSaddlebag2",
+    "refs": [
+      "r1/subclassFeature/GriffonsSaddlebag2/Channel%20Divinity%3A%20Create%20Healing%20Draft/Cleric%7CPHB%7CFestus%7CGriffonsSaddlebag2%7C2",
+      "r1/subclassFeature/GriffonsSaddlebag2/Table-Turner/Cleric%7CPHB%7CFestus%7CGriffonsSaddlebag2%7C1",
+      "r1/subclassFeature/GriffonsSaddlebag2/Strong%20Stomach/Cleric%7CPHB%7CFestus%7CGriffonsSaddlebag2%7C6",
+      "r1/subclassFeature/GriffonsSaddlebag2/Invigorating%20Feast/Cleric%7CPHB%7CFestus%7CGriffonsSaddlebag2%7C17",
+      "line:70",
+      "line:68"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "先以引导制饮供给恢复，强胃保护宴席的参与者，高阶盛餐再转为队伍支持。处理毒物的分支要看实际环境，不妨碍基本补给线。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Forge Domain/XGE",
+    "refs": [
+      "r1/subclassFeature/XGE/Blessing%20of%20the%20Forge/Cleric%7CPHB%7CForge%7CXGE%7C1",
+      "r1/subclassFeature/XGE/Channel%20Divinity%3A%20Artisan%27s%20Blessing/Cleric%7CPHB%7CForge%7CXGE%7C2",
+      "r1/subclassFeature/XGE/Soul%20of%20the%20Forge/Cleric%7CPHB%7CForge%7CXGE%7C6",
+      "r1/subclassFeature/XGE/Saint%20of%20Forge%20and%20Fire/Cleric%7CPHB%7CForge%7CXGE%7C17",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "锻造祝福每天选一件现实装备，工匠引导另供制造，火与甲的防御逐级强化。商贸物资影响能造什么，属于使用锻造的固有成本。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Grave Domain/RHW",
+    "refs": [
+      "r1/subclassFeature/RHW/Circle%20of%20Mortality/Cleric%7CXPHB%7CGrave%7CRHW%7C3",
+      "r1/subclassFeature/RHW/Path%20to%20the%20Grave/Cleric%7CXPHB%7CGrave%7CRHW%7C3",
+      "r1/subclassFeature/RHW/Sentinel%20at%20Death%27s%20Door/Cleric%7CXPHB%7CGrave%7CRHW%7C6",
+      "r1/subclassFeature/RHW/Divine%20Reaper/Cleric%7CXPHB%7CGrave%7CRHW%7C17",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "新版往墓之途以诅咒准备关键失败，哨卫介入浴血目标遭击，末阶再延展合格死灵法术。每道法术能否合法增加目标仍须逐条筛选。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Harvest Domain/CrookedMoon24",
+    "refs": [
+      "r1/subclassFeature/CrookedMoon24/Bountiful%20Harvest/Cleric%7CXPHB%7CHarvest%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Cornucopia/Cleric%7CXPHB%7CHarvest%7CCrookedMoon24%7C3",
+      "r1/subclassFeature/CrookedMoon24/Blessing%20of%20the%20Seasons/Cleric%7CXPHB%7CHarvest%7CCrookedMoon24%7C6",
+      "r1/subclassFeature/CrookedMoon24/Eternal%20Wheel/Cleric%7CXPHB%7CHarvest%7CCrookedMoon24%7C17",
+      "line:72",
+      "line:70"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "播种、成长与收割先决定当前阶段，再读取相应法术、援护和终阶效果。玩家可以经营相位，单独较强的成长相位会减弱轮换诱因。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Hunt Domain/HelianasGuidetoMonsterHunting",
+    "refs": [
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Channel%20Divinity%3A%20Honed%20Instincts/Cleric%7CPHB%7CHunt%7CHelianasGuidetoMonsterHunting%7C2",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Mark%20Prey/Cleric%7CPHB%7CHunt%7CHelianasGuidetoMonsterHunting%7C1",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Pack%20Hunter/Cleric%7CPHB%7CHunt%7CHelianasGuidetoMonsterHunting%7C6",
+      "r1/subclassFeature/HelianasGuidetoMonsterHunting/Rite%20of%20the%20Hunt/Cleric%7CPHB%7CHunt%7CHelianasGuidetoMonsterHunting%7C17",
+      "line:76",
+      "line:74"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A-",
+        "标记、读猎物、号召围攻与追猎仪式都围绕同一目标。队友响应和本人武器命中各有前提，在缺多击的牧师身上武器一段相对难接。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Inquisition Domain/GrimHollowPG24",
+    "refs": [
+      "r1/subclassFeature/GrimHollowPG24/Spell%20Shield/Cleric%7CXPHB%7CInquisition%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Witch%20Hunter%27s%20Strike/Cleric%7CXPHB%7CInquisition%7CGrimHollowPG24%7C3",
+      "r1/subclassFeature/GrimHollowPG24/Rebuke%20Invoker/Cleric%7CXPHB%7CInquisition%7CGrimHollowPG24%7C6",
+      "r1/subclassFeature/GrimHollowPG24/Supernal%20Safeguard/Cleric%7CXPHB%7CInquisition%7CGrimHollowPG24%7C17",
+      "line:72",
+      "line:70"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "护盾以特定来源临时生命维持，反专注与惩戒施法从不同侧面保护队伍。普通伤害先击破护盾或没有敌法师时，核心防线会提早退场。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Keeper Domain/BookOfEbonTides",
+    "refs": [
+      "r1/subclassFeature/BookOfEbonTides/Blessed%20Chosen/Cleric%7CPHB%7CKeeper%7CBookOfEbonTides%7C1",
+      "r1/subclassFeature/BookOfEbonTides/Channel%20Divinity%3A%20Divine%20Initiative/Cleric%7CPHB%7CKeeper%7CBookOfEbonTides%7C2",
+      "r1/subclassFeature/BookOfEbonTides/Fighting%20Pit/Cleric%7CPHB%7CKeeper%7CBookOfEbonTides%7C6",
+      "r1/subclassFeature/BookOfEbonTides/Hobbling%20Strike/Cleric%7CPHB%7CKeeper%7CBookOfEbonTides%7C8",
+      "r1/subclassFeature/BookOfEbonTides/Duty%20Over%20Death/Cleric%7CPHB%7CKeeper%7CBookOfEbonTides%7C17",
+      "line:72",
+      "line:70"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A",
+        "选好守护对象，再调整先攻、限制敌人和于危急时接手援护，指挥线连续。多个后续都要看队友攻击时点或自己的反应，不会整包同时生效。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Knowledge Domain/FRHoF",
+    "refs": [
+      "r1/subclassFeature/FRHoF/Blessings%20of%20Knowledge/Cleric%7CXPHB%7CKnowledge%7CFRHoF%7C3",
+      "r1/subclassFeature/FRHoF/Mind%20Magic/Cleric%7CXPHB%7CKnowledge%7CFRHoF%7C3",
+      "r1/subclassFeature/FRHoF/Unfettered%20Mind/Cleric%7CXPHB%7CKnowledge%7CFRHoF%7C6",
+      "r1/subclassFeature/FRHoF/Divine%20Foreknowledge/Cleric%7CXPHB%7CKnowledge%7CFRHoF%7C17",
+      "line:73",
+      "line:71"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "A+",
+        "知识祝福给调查基础，心灵魔法与解放心智扩大沟通途径，终阶预见直接保护专家。没有线索可查时仍有施法入口，情报产出由冒险决定。"
+      ]
+    ]
+  },
+  {
+    "identity": "Cleric/Life Domain/XPHB",
+    "refs": [
+      "r1/subclassFeature/XPHB/Disciple%20of%20Life/Cleric%7CXPHB%7CLife%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Preserve%20Life/Cleric%7CXPHB%7CLife%7CXPHB%7C3",
+      "r1/subclassFeature/XPHB/Blessed%20Healer/Cleric%7CXPHB%7CLife%7CXPHB%7C6",
+      "r1/subclassFeature/XPHB/Supreme%20Healing/Cleric%7CXPHB%7CLife%7CXPHB%7C17",
+      "line:67",
+      "line:65"
+    ],
+    "axes": [
+      [
+        "结构成熟度",
+        "S-",
+        "强化合格治疗、集中扶起浴血者、自己随治疗受益、最后稳定治疗骰，覆盖了同一职责的四个阶段。引导与法术各有支付，简单即能闭合。"
+      ]
+    ]
+  }
+]

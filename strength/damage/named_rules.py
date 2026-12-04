@@ -1,0 +1,72 @@
+"""Source-led choices for fifteen named manuscripts. The first four do not specify a full point buy."""
+from __future__ import annotations
+
+# Printed starting scores after the background, in PHB order. A representative
+# legal 27-point completion for four loose manuscripts is identified on every card.
+# "Unspecified" subclass slots contribute only the features explicitly shared by every choice.
+# Feat levels below are total character levels, not levels in the main class.
+def plan(scores,changes,near,far,subclasses,*,source_fixes=True,assumptions=(),prose=(),start_saves=(),feats=(),known=(),spell_ranges=()):
+    return dict(scores=scores,changes=changes,near=near,far=far,subclasses=subclasses,source_fixes=source_fixes,
+                assumptions=assumptions,prose=prose,start_saves=start_saves,feats=feats,known=known,spell_ranges=spell_ranges)
+
+
+PLANS={
+"Dora 探险支援":plan([8,14,16,17,10,8],{4:{"int":1},8:{"int":2}},"Dagger","Light Crossbow",
+     {"Artificer":"Cartographer","Rogue":"Thief"},source_fixes=False,start_saves=("con","int"),
+     assumptions=("Unspecified 27-point array completed with INT 15, CON 15, DEX 14, WIS 10 before +2 INT/+1 CON; no origin, species or unprinted feat benefit.",
+                  "Level 4 and 8 ASIs reach INT 18/20. Replicate Magic Item, an actual +1 object and the daily choice of one stored spell are distinct."),
+     known=("Cure Wounds","Grease","Web","Haste","Dispel Magic","Fire Bolt","Guidance"),
+     spell_ranges=((60,76),)),
+"Pistolero 中程炮手":plan([8,14,16,8,10,17],{6:{"cha":1},10:{"cha":2}},"Dagger","Pistol",
+     {"Warlock":None,"Bard":"College of Valor"},source_fixes=False,start_saves=("wis","cha"),
+     assumptions=("Open 27-point role allocation, +2 CHA/+1 CON; CHA 18/20 at Bard 4/8. No origin, species, mastery, fighting style or unprinted feat benefit.",
+                  "Ordinary pistol uses DEX and a free loading hand; a separately acquired magical pistol can be bonded on the blade career. The manuscript excludes CME."),
+     known=("Eldritch Blast","Hex","Dissonant Whispers","Healing Word","Detect Magic","Shatter","Hypnotic Pattern","Dispel Magic","Dimension Door","Synaptic Static","Mass Suggestion","Teleport","Wish"),
+     spell_ranges=((65,90),)),
+"咒唤微元素炮台":plan([8,14,16,8,10,17],{6:{"cha":1},10:{"cha":2}},"Rapier","Light Crossbow",
+     {"Bard":"College of Valor","Warlock":None},source_fixes=False,start_saves=("wis","cha"),
+     assumptions=("The source locks investments in CME, Scorching Ray and its three invocations. Use 27-point DEX14/CON16/CHA17 and CHA 18/20 by Bard 4/8; no extra origin benefit.",
+                  "Optional Spell Sniper is not free. A pact weapon and the three specific invocations are separate from an ally's buff or an enchanted item."),
+     known=("Eldritch Blast","True Strike","Hex","Dissonant Whispers","Healing Word","Shatter","Dispel Magic","Hypnotic Pattern","Dimension Door","Synaptic Static","Conjure Minor Elementals","Scorching Ray","Wish"),
+     spell_ranges=((59,81),)),
+"光环辅助施法者":plan([15,8,15,8,10,17],{4:{"cha":1},10:{"cha":2}},"Longsword","Javelin",
+     {"Paladin":None,"Bard":None},source_fixes=False,start_saves=("wis","cha"),
+     assumptions=("The manuscript expressly leaves the oath and college open. Do not grant a specific oath or college's actions or spell list.",
+                  "Source requires STR13 and favours STR15 plus CHA20. Use STR15/CON14/WIS10/CHA15 before +1 CON/+2 CHA and ASIs at Paladin 4/Bard 4."),
+     known=("Bless","Cure Wounds","Divine Smite","Find Steed","Aid","Healing Word","Dissonant Whispers","Dispel Magic","Hypnotic Pattern","Dimension Door","Greater Restoration","Mass Suggestion","Teleport"),spell_ranges=((55,83),)),
+"魅力武器前排":plan([15,8,15,8,10,17],{5:{"cha":1},10:{"cha":2},14:{"str":1},18:{"con":1}},"Greatsword","Javelin",
+     {"Paladin":None,"Warlock":None},start_saves=("wis","cha"),feats=((1,"Skilled"),(5,"War Caster"),(10,"Ability Score Improvement"),(14,"Great Weapon Master"),(18,"Resilient: constitution")),
+     known=("Eldritch Blast","Hex","Divine Favor","Divine Smite","Searing Smite","Bless","Find Steed","Spirit Shroud","Armor of Agathys"),
+     spell_ranges=((64,100),)),
+"The Celestial Generalist（跨版本通才）":plan([14,8,16,8,10,17],{5:{"str":1},9:{"cha":1},13:{"cha":2},17:{"con":1},20:{"con":1}},"Greatsword","Javelin",
+     {"Paladin":None,"Warlock":"Celestial Patron"},start_saves=("wis","cha"),feats=((1,"Musician"),(1,"Magic Initiate (Wizard)"),(5,"Great Weapon Master"),(9,"War Caster"),(13,"Ability Score Improvement"),(17,"Resilient: constitution"),(20,"Boon of Fortitude")),
+     known=("Divine Favor","Searing Smite","True Strike","Create Bonfire","Minor Illusion","Prestidigitation","Shield","Blade Ward","Booming Blade","Summon Fiend","Crown of Stars","Maddening Darkness","Foresight"),spell_ranges=((85,99),)),
+"塔拉什克侦探":plan([8,14,14,17,13,8],{5:{"int":1},9:{"int":2},13:{"wis":1},17:{"wis":1},20:{"wis":1}},"Dagger","Light Crossbow",
+     {"Artificer":None,"Wizard":"Diviner"},start_saves=("con","int"),feats=((1,"Mark of Finding"),(1,"Skilled"),(5,"Potent Dragonmark"),(9,"Ability Score Improvement"),(13,"Observant"),(17,"Resilient: wisdom"),(20,"Boon of Fate")),
+     known=("Shield","Detect Magic","Find Familiar","Magic Missile","Feather Fall","Ray of Frost"),spell_ranges=((111,151),)),
+"护甲法师":plan([8,14,16,17,10,8],{5:{"int":1},9:{"int":2},13:{"wis":1},17:{"con":2},20:{"wis":1}},"Rapier","Dagger",
+     {"Fighter":None,"Wizard":None},start_saves=("str","con"),feats=((1,"Alert"),(1,"Tough"),(5,"War Caster"),(9,"Ability Score Improvement"),(13,"Resilient: wisdom"),(17,"Ability Score Improvement"),(20,"Boon of Spell Recall")),
+     known=("Shield","Find Familiar","Magic Missile","Detect Magic","Fire Bolt","Ray of Frost"),spell_ranges=((132,158),)),
+"魔法装备武器平台":plan([9,14,14,17,13,8],{4:{"int":1},10:{"int":2},14:{"dex":1},18:{"wis":1}},"Rapier","Hand Crossbow",
+     {"Artificer":"Battle Smith","Fighter":None},start_saves=("con","int"),feats=((1,"Crafter"),(1,"Tough"),(4,"War Caster"),(10,"Ability Score Improvement"),(14,"Sharpshooter"),(18,"Resilient: wisdom")),
+     known=("Cure Wounds","Shield","Mending"),spell_ranges=((132,144),(165,191))),
+"远程武器专家":plan([13,17,14,9,14,8],{4:{"str":1},9:{"dex":1},11:{"dex":2},15:{"wis":1},17:{"con":2},19:{"wis":1}},"Shortsword","Longbow",
+     {"Fighter":"Battle Master","Ranger":"Hunter"},start_saves=("str","con"),feats=((1,"Magic Initiate (Druid)"),(1,"Alert"),(4,"Great Weapon Master"),(9,"Sharpshooter"),(11,"Ability Score Improvement"),(15,"War Caster"),(17,"Ability Score Improvement"),(19,"Boon of Combat Prowess")),
+     known=("Hunter's Mark","Cure Wounds","Goodberry"),spell_ranges=((159,178),)),
+"形态防御游击":plan([8,13,16,10,17,10],{6:{"wis":1},10:{"wis":2},14:{"con":1},18:{"con":1}},"Quarterstaff","Dart",
+     {"Druid":"Circle of the Moon","Monk":None},start_saves=("int","wis"),feats=((1,"Tough"),(1,"Alert"),(6,"War Caster"),(10,"Ability Score Improvement"),(14,"Resilient: constitution"),(18,"Speedy")),
+     known=("Fount of Moonlight","Conjure Minor Elementals","Moonbeam","Starry Wisp","Thorn Whip","Healing Word","Conjure Woodland Beings"),
+     spell_ranges=((128,156),)),
+"Sorlock 爆发炮台":plan([8,14,16,8,10,17],{6:{"cha":1},10:{"cha":2},14:{"wis":1},18:{"con":2}},"Dagger","Light Crossbow",
+     {"Sorcerer":None,"Warlock":None},start_saves=("con","cha"),feats=((1,"Skilled"),(1,"Alert"),(6,"Spell Sniper"),(10,"Ability Score Improvement"),(14,"Resilient: wisdom"),(18,"Ability Score Improvement")),
+     known=("Eldritch Blast","Hex","Shield","Fire Bolt","Magic Missile","Scorching Ray","Fireball","Hypnotic Pattern","Counterspell","Dispel Magic","Dimension Door","Synaptic Static","Chain Lightning","Wish"),spell_ranges=((110,148),)),
+"高速多段攻击猎手":plan([8,17,15,8,16,8],{4:{"dex":1,"wis":1},9:{"dex":2},13:{"wis":1},17:{"wis":2},20:{"con":1}},"Shortsword","Dagger",
+     {"Monk":None,"Ranger":None},start_saves=("str","dex"),feats=((1,"Lucky"),(1,"Tough"),(4,"Ability Score Improvement"),(9,"Ability Score Improvement"),(13,"War Caster"),(17,"Ability Score Improvement"),(20,"Boon of Combat Prowess")),
+     known=("Hunter's Mark","Cure Wounds","Goodberry"),spell_ranges=((59,70),)),
+"神术装甲法师":plan([8,14,14,17,13,9],{5:{"int":1},9:{"int":2},13:{"con":1},17:{"con":1},20:{"wis":1}},"Dagger","Dagger",
+     {"Cleric":None,"Wizard":None},start_saves=("wis","cha"),feats=((1,"Alert"),(1,"Tough"),(5,"War Caster"),(9,"Ability Score Improvement"),(13,"Resilient: constitution"),(17,"Speedy"),(20,"Boon of Spell Recall")),
+     known=("Guidance","Resistance","Spare the Dying","Thaumaturgy","Bless","Healing Word","Cure Wounds","Sanctuary","Detect Magic","Feather Fall","Grease","Magic Missile","Find Familiar","Shield","Ray of Frost"),spell_ranges=((122,145),)),
+"技能控制混合":plan([8,16,14,17,10,8],{4:{"int":1},8:{"int":2},13:{"dex":2},17:{"wis":1}},"Rapier","Shortbow",
+     {"Rogue":"Arcane Trickster","Wizard":"Illusionist"},start_saves=("dex","int"),feats=((1,"Skilled"),(1,"Alert"),(4,"War Caster"),(8,"Ability Score Improvement"),(13,"Ability Score Improvement"),(17,"Resilient: wisdom")),
+     known=("True Strike","Mage Hand","Shield","Disguise Self","Tasha's Hideous Laughter","Invisibility","Web","Mirror Image","Detect Magic","Find Familiar","Feather Fall","Grease","Mage Armor","Silent Image"),spell_ranges=((170,195),)),
+}

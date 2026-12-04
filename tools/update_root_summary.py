@@ -1,12 +1,20 @@
 from pathlib import Path
 import re
 
+from ranking_scale import (
+    OverallReview,
+    TIER_LABELS,
+    display_overall_rank,
+    overall_rank_sort_key,
+    parse_overall_review,
+    require_single_overall_version,
+)
 from update_readme_toc import add_or_update_toc
 
-ROOT = Path("Rankings")
-TIERS = ["Tier 1（1-4）", "Tier 2（5-10）", "Tier 3（11-16）", "Tier 4（17-20）"]
+ROOT = Path(__file__).resolve().parents[1] / "Rankings"
+TIERS = list(TIER_LABELS)
 TIER_SHORT = {"Tier 1（1-4）": "T1", "Tier 2（5-10）": "T2", "Tier 3（11-16）": "T3", "Tier 4（17-20）": "T4"}
-RANKS = ["EX", "S+", "S", "S-", "A+", "A", "A-", "B+", "B", "C", "D", "E", "E-", "F"]
+TIER_INDEX = {tier: index for index, tier in enumerate(TIERS)}
 SUMMARY_FILE = "README.md"
 
 
@@ -14,22 +22,8 @@ def read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
 
-def extract_overall(path: Path):
-    text = read(path)
-    m = re.search(r"## 综合评分\s*(.*?)(?=\n## |\Z)", text, re.S)
-    if not m:
-        return None
-    section = m.group(1)
-    rows = {}
-    for line in section.splitlines():
-        if not line.startswith("| Tier "):
-            continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) >= 3 and cells[0] in TIERS:
-            rows[cells[0]] = (cells[1], cells[2])
-    if len(rows) != 4:
-        return None
-    return rows
+def extract_overall(path: Path) -> OverallReview:
+    return parse_overall_review(path)
 
 
 def short_reason(reason: str, limit: int = 96) -> str:
@@ -76,8 +70,7 @@ def class_scores():
     rows = []
     for d in class_dirs():
         scores = extract_overall(d / SUMMARY_FILE)
-        if scores:
-            rows.append((d.name, scores))
+        rows.append((d.name, scores))
     return rows
 
 
@@ -94,8 +87,6 @@ def subclass_entries():
             if p.parent.name == "神圣奇术" and p.name == SUMMARY_FILE:
                 continue
             scores = extract_overall(p)
-            if not scores:
-                continue
             sub = display_subclass_name(d, p)
             theurgy_mapping = is_theurgy_mapping(d, p)
             marked_nonfirst = is_marked_nonfirst_party(sub)
@@ -124,24 +115,43 @@ def build_entries():
         return entries
     for p in sorted(build_dir.glob("*.md"), key=lambda x: x.name):
         scores = extract_overall(p)
-        if scores:
-            entries.append({
-                "class_name": "构筑",
-                "item_name": p.stem,
-                "scores": scores,
-                "kind": "build",
-            })
+        entries.append({
+            "class_name": "构筑",
+            "item_name": p.stem,
+            "scores": scores,
+            "kind": "build",
+        })
     return entries
 
 
 def rank_table(title, first_col, rows):
-    out = [f"## {title}", f"| {first_col} | Tier 1（1-4） | Tier 2（5-10） | Tier 3（11-16） | Tier 4（17-20） |", "|---|---|---|---|---|"]
+    version = require_single_overall_version(
+        (scores.version for _, scores in rows), title
+    )
+    if version is None:
+        raise ValueError(f"{title} has no versioned reviews")
+    out = [
+        f"## {title}",
+        f"| {first_col} | scale_version | Tier 1（1-4） | Tier 2（5-10） | Tier 3（11-16） | Tier 4（17-20） |",
+        "|---|---|---|---|---|---|",
+    ]
     for name, scores in rows:
-        out.append("| " + " | ".join([name] + [scores[t][0] for t in TIERS]) + " |")
+        ranks = []
+        for tier in TIERS:
+            row = scores.row_for_tier(tier)
+            ranks.append(
+                display_overall_rank(version, row.rank) if row is not None else "-"
+            )
+        out.append("| " + " | ".join([name, version] + ranks) + " |")
     return "\n".join(out)
 
 
 def leaderboard(title, entries):
+    version = require_single_overall_version(
+        (entry["scores"].version for entry in entries), title
+    )
+    if version is None:
+        raise ValueError(f"{title} has no versioned reviews")
     out = [
         f"## {title}",
     ]
@@ -150,20 +160,38 @@ def leaderboard(title, entries):
             "",
             f"### {tier}",
             "",
-            "| 阶段 | 评级 | 职业 | 子职 | 具体理由 |",
-            "|---|---|---|---|---|",
+            "| 阶段 | 评级 | scale_version | 职业 | 子职 | 具体理由 |",
+            "|---|---|---|---|---|---|",
         ])
         rows = []
         for e in entries:
-            rank, reason = e["scores"][tier]
+            row = e["scores"].row_for_tier(tier)
+            if row is None:
+                continue
+            rank, reason = row.rank, row.reason
             rows.append((tier, rank, e["class_name"], e["item_name"], short_reason(reason)))
-        rows.sort(key=lambda row: (RANKS.index(row[1]), row[2], row[3]))
+        rows.sort(
+            key=lambda row: (
+                overall_rank_sort_key(version, row[1]),
+                row[2],
+                row[3],
+            )
+        )
         for tier, rank, class_name, item_name, reason in rows:
-            out.append(f"| {TIER_SHORT[tier]} | {rank} | {class_name} | {item_name} | {reason} |")
+            shown = display_overall_rank(version, rank)
+            out.append(
+                f"| {TIER_SHORT[tier]} | {shown} | {version} | {class_name} | {item_name} | {reason} |"
+            )
     return "\n".join(out).rstrip()
 
 
 def main():
+    if (ROOT.parent / 'data/strength/current.json').is_file():
+        import sys
+        sys.path.insert(0, str(ROOT.parent))
+        from strength.boards import published_boards
+        published_boards('root', root=ROOT.parent)
+        return
     classes = class_scores()
     builds = [(e["item_name"], e["scores"]) for e in build_entries()]
     official_subclasses, nonfirst_subclasses = subclass_entries()
@@ -203,7 +231,7 @@ def main():
     doc.append("")
     (ROOT / SUMMARY_FILE).write_bytes(add_or_update_toc("\n".join(doc).rstrip() + "\n").encode("utf-8"))
 
-    # Standards updates are recorded manually in Rankings/changelog.md.
+    # Lasting standards belong in the relevant skill or its linked references.
     # This script only regenerates Rankings/README.md from file-level 综合评分 tables.
 
 

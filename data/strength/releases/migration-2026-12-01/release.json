@@ -1,0 +1,70 @@
+{
+  "files": {
+    "baseline-reconstruction.json": {
+      "bytes": 171,
+      "objects": [
+        "9c04d7e0b26391e2dc796bfe1a1e0106a20d8525c797dfce8e907efe4ce41f25"
+      ],
+      "sha256": "9c04d7e0b26391e2dc796bfe1a1e0106a20d8525c797dfce8e907efe4ce41f25"
+    },
+    "baseline.sqlite3": {
+      "bytes": 2801664,
+      "objects": [
+        "50fe1522d33e149984302df6ecc0499e13d0427c293d7581e2cf0ae4e33bfe4e"
+      ],
+      "sha256": "50fe1522d33e149984302df6ecc0499e13d0427c293d7581e2cf0ae4e33bfe4e"
+    },
+    "explanations.sqlite3": {
+      "bytes": 12288,
+      "objects": [
+        "19b4ec869afc6c18858a18c7aeeee61cc35d4e07aeeb2e353d149b78bb75b281"
+      ],
+      "sha256": "19b4ec869afc6c18858a18c7aeeee61cc35d4e07aeeb2e353d149b78bb75b281"
+    },
+    "history.sqlite3": {
+      "bytes": 3751936,
+      "objects": [
+        "8b7e88995a04edb9e5a34664de27047a2d7580e3480623a360f375c50d47cc1d"
+      ],
+      "sha256": "8b7e88995a04edb9e5a34664de27047a2d7580e3480623a360f375c50d47cc1d"
+    },
+    "public-scope-ready.json": {
+      "bytes": 827,
+      "objects": [
+        "c0c90c4cb6443a5ef97d294c6e1d46372e9875ceb2c2df7ff0ae3a80e9053de1"
+      ],
+      "sha256": "c0c90c4cb6443a5ef97d294c6e1d46372e9875ceb2c2df7ff0ae3a80e9053de1"
+    },
+    "public-scope.csv": {
+      "bytes": 271412,
+      "objects": [
+        "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37"
+      ],
+      "sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37"
+    },
+    "score-basis.sqlite3": {
+      "bytes": 65454080,
+      "objects": [
+        "e10c3c3e8a59ac9b6d8e2c3fb7976e6bfc2b783ebcf5d55a919b4bf665bc6d39",
+        "7d274a98cb3383c6bcefe34e5f26baaced012e90e94eb5db5c1abdde39bb6b22"
+      ],
+      "sha256": "4e026ef26ba07bc65b731d5ea791036436156e486a4eaa5dce46c2c55eb9764e"
+    }
+  },
+  "schema": 1,
+  "verification": {
+    "complete": true,
+    "coverage": {
+      "all_tiers": 2444,
+      "paired_environments": 4888,
+      "primary_tiers": 2324,
+      "subjects": 622
+    },
+    "kind": "historical-migration",
+    "reconstruction": {
+      "explained_changed_tiers": 0,
+      "unchanged_environment_scores": 4888
+    }
+  },
+  "version": "migration-2026-12-01"
+}
