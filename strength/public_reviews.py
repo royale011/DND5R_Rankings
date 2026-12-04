@@ -73,7 +73,7 @@ def _related(bank,stages,results):
     return lines
 
 
-def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,comments,boards):
+def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,comments,boards,days):
     from .formal_assessments import evidence_links,prepare
     from .editorial import scored_overall
     from .formal_measures import contributions,field_section,numerical_reason
@@ -99,7 +99,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
         dest.append('## '+s.title+'\n\n'+s.body)
     blocks.extend(authored)
     blocks.extend([facets.damage_block(subject,stages,parent),facets.function_block(subject,stages,parent),
-                   field_section(bank,stage_rows,parent),contributions(stage_rows)])
+                   field_section(bank,stage_rows,parent),days.render(stage_rows,parent,doc['path']),contributions(stage_rows)])
     related=_related(bank,stage_rows,results)
     if related:blocks.append('## 路线对照\n\n'+'\n'.join(related))
     if subject.kind=='build':
@@ -124,6 +124,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
 def render(folder,*,output=None,subjects=None,bands='current',collect_errors=False):
     from .formal_assessments import notes as load_notes
     from .formal_measures import Facets
+    from .reviews.adventure_days import DayTables
     from .boards import Boards
     from . import build_careers
     from .resources import Catalog
@@ -153,12 +154,14 @@ def render(folder,*,output=None,subjects=None,bands='current',collect_errors=Fal
         comments=stack.enter_context(closing(read_only(folder/'explanations.sqlite3')))
         boards=Boards(folder,matrix,results,grades(bands),build_data=(bank_build,builds),assessments=editorial)
         descriptions={}
-        for b,_ in banks:
+        day_tables={}
+        for b,rs in banks:
             with closing(read_only(b.path)) as db:descriptions[b]=dict(db.execute('SELECT term_id,label FROM term_description'))
+            day_tables[b]=DayTables(b,rs,rules,descriptions[b])
         for key in sorted(wanted):
             try:
                 subject,b,stage_results=roster[key];doc=boards.docs[key];note=editorial[key]
-                rel,text=_draft(b,stage_results,subject,doc,ed,additions,note,facets,rules,descriptions[b],epoch,comments,boards)
+                rel,text=_draft(b,stage_results,subject,doc,ed,additions,note,facets,rules,descriptions[b],epoch,comments,boards,day_tables[b])
                 # The public Git manuscripts use LF, including embedded paragraphs from earlier Windows drafts.
                 text=text.replace('\r\n','\n')
                 path=(output/rel).resolve()

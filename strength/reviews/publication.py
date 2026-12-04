@@ -39,6 +39,7 @@ def links(path,text):
 
 
 def verify(*,write=False):
+    from . import day_checks
     from ..boards import Boards
     from ..report import grades
     from tools.update_readme_toc import add_or_update_toc
@@ -49,6 +50,9 @@ def verify(*,write=False):
     boards=Boards(folder,main,main_scores,grades('current'),build_data=(build,build_scores),assessments=authors)
     registry=json.loads((PUBLIC/'formal-review-files.json').read_bytes())
     expected=set(boards.all_results);passed=[];errors={};broken={};phasetotal=0;alternates=0
+    cards=day_checks.card_names()
+    day_values={bank:day_checks.read_levels(bank,results,expected) for bank,results in ((main,main_scores),(build,build_scores))}
+    checked_days=Counter()
     from ..formal_measures import percent_position
     from ..report import table
     other={}
@@ -77,15 +81,16 @@ def verify(*,write=False):
                     cells=[f'T{r.tier}',percent_position(r.tier,r.primary),percent_position(r.tier,measured[peer.key,r.tier].primary)]
                     if table(('tier','main','alternate'),[cells])[-1] not in body:raise ValueError(('missing alternate book or named progression',peer.key,r.tier))
                     alternates+=1
+            daily=day_checks.check_tables(body,stages,other.get(k,()),day_values[boards.source[k][0]],cards)
             if record['overview'] not in body or '## 分项理由' not in body or '开放改进问题' not in body:
                 raise ValueError('missing individual judgement or measured contributions')
             if add_or_update_toc(body)!=body:raise ValueError('table of contents is stale')
             if missing:=links(path,body):broken[k]=missing
-            passed.append(k);phasetotal+=len(stages)
+            passed.append(k);phasetotal+=len(stages);checked_days.update(daily)
         except (OSError,KeyError,ValueError) as e:errors[k]=str(e)
     report={'complete':not errors and not broken and len(passed)==len(expected),'edition':edition,'reference':REFERENCE_ID,
             'roster':len(expected),'individually_verified':len(passed),'stage_scores':phasetotal,'alternate_shelf_stages':alternates,'errors':errors,'missing_links':broken,
-            'roles':dict(Counter(boards.all_results[k].kind for k in passed)),
+            'roles':dict(Counter(boards.all_results[k].kind for k in passed)),'adventure_days':dict(checked_days),
             'verified_files':{k:boards.named[k].as_posix() for k in passed}}
     if write:
         where=PUBLIC/'formal-publication.json' if report['complete'] else ROOT/'tmp/strength-vectors/formal-review-current/publication-pending.json'
