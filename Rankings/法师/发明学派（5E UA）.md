@@ -1,6 +1,6 @@
 # 发明学派（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 ## 目录
 
@@ -26,7 +26,7 @@
 
 印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
 
-本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-602518e4ec911ddb/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 

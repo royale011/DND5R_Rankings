@@ -1,6 +1,6 @@
 # Renegade
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 ## 目录
 
@@ -23,7 +23,7 @@
 
 印本按 LoRDToB 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
-本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-602518e4ec911ddb/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
 
 ## 职业定位、增量与代价
 

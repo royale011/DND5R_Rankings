@@ -1,6 +1,6 @@
 # 具名构筑的四阶段评测
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 [返回职业与子职总榜](../README.md) · [构筑四阶综合分速查](../README.md#构筑综合强度表)
 

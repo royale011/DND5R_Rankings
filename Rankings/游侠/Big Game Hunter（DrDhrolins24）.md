@@ -1,6 +1,6 @@
 # Big Game Hunter（DrDhrolins24）
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 PartneredDDDoD 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
-本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
+本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（12 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-602518e4ec911ddb/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv)。
 
 ## 队伍定位摘要
 

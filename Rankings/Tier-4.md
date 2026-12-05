@@ -1,6 +1,6 @@
 # Tier 4（17-20） 子职完整排行
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 [返回总榜](README.md) · [T1](Tier-1.md) · [T2](Tier-2.md) · [T3](Tier-3.md) · **T4** · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T4-子职.md) · [具名构筑另表](构筑/README.md)
 

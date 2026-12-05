@@ -1,6 +1,6 @@
 # 吞噬者公会（Devourer Guild）
 
-<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
+<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
 ## 目录
 

@@ -6,6 +6,15 @@ import sys
 from .core import *
 
 
+def civil_independent(margins, family_gaps):
+    """Two eligible civil tasks and a separate 5 pp controlled family witness.
+
+    Callers mask civil outcomes below 65%. The four ordinary family probes
+    retain their raw margins. The later field corroboration is a third test.
+    """
+    return sorted(margins)[-2]+1e-9>=25 and max(family_gaps)+1e-9>=5
+
+
 def functional(store,name,lv,environment="standard",mode=0,day_weights=None):
     co=store._cohort(name,lv);cls=store.names[name]["class_name"];region,pr=store._region(name,lv)
     en=region if environment=="setting" and pr else environment if environment not in ("standard","setting") else "standard"
@@ -64,17 +73,19 @@ def functional(store,name,lv,environment="standard",mode=0,day_weights=None):
     if mode==1 and c.get("mode")!=1:cells=controlled_panel(store,co,name,lv,cells,rc["panel"],fc["panel"])[0]
     for i,axis in which:
         lab=AXES[axis];cut=25 if i>=12 else 20;minimum=.65 if i>=12 else 0.
-        past=[]
+        past=[];family_gaps=[]
         for j in range(4):
             x=cells[axis][j]
-            past.append(gap(x,{k:q[2]["panel"][axis][j] for k,q in peers.items()},ordinary_peer[2]["panel"][axis][j],
-                            bard_peer[2]["panel"][axis][j]) if x>=minimum else 0.)
+            margin=gap(x,{k:q[2]["panel"][axis][j] for k,q in peers.items()},ordinary_peer[2]["panel"][axis][j],
+                       bard_peer[2]["panel"][axis][j])
+            family_gaps.append(margin)
+            past.append(margin if x>=minimum else 0.)
         v=[field(i,j,0,minimum) for j in (0,1)]
         labels[lab]=audit(lab,min(v),max(v),cut,5,sorted(past)[-2]>=cut,available if i<12 else True)
         if i in (13,16):
             title="抄签与口令" if i==13 else "连续签收"
             vals=[independent("civil",j) if c["civil"][j]>=.65 else 0. for j in (range(2) if i==13 else range(2,6))]
-            labels[title]=audit(title,0.,max(v),25,5,sorted(vals)[-2]>=25)
+            labels[title]=audit(title,0.,max(v),25,5,civil_independent(vals,family_gaps))
     dual=[]
     for di,tags in scenarios.items():
         if "双岗" not in tags or mass[di]<=0:continue

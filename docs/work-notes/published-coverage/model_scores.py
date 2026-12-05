@@ -14,6 +14,7 @@ from missions import duties,ref_damage,WEIGHTS,CASES,EXPEND,guard_margin
 from panels import AXES
 from calibrate import project
 from dpr.resource_matrix.model import LANES,CN,TIER_LEVELS,tier
+from strength.function.gates import civil_independent
 GROUPS=('五日','伤害','五轮守闸','先攻与豁免','其余战斗','情报','交涉','探索','补给','战役')
 FTG={**{i:'五轮守闸' for i in range(3)},**{i:'先攻与豁免' for i in (3,4,5)},**{i:'其余战斗' for i in range(6,12)},
      12:'情报',13:'交涉',14:'探索',15:'补给',16:'战役'}
@@ -216,12 +217,16 @@ def perlevel(k,lv,legacy,days,field,harm,usages,scene='standard',bridge_file=Non
             rows=[z[k,d,n] for z in days];shells.append(100*mean(r['gain'] for r in rows))
             for j,row in enumerate(rows):offsets[j][n]+=.1*(100*row['gain']-shells[-1])
         add(parts,'五日',shells,.1);daycells.append(shells)
+    family_gaps={}
     for axis in range(11):
         name=AXES[axis];candidates=[]
+        family_gaps[axis]=[]
         for j,wt in enumerate(CASES):
             x=o['panel'][axis][j];add(parts,AXG[axis],pair(x,ref['panel'][axis][j],bard['panel'][axis][j]),wt*WEIGHTS[name]/2)
             vs={q:r['panel'][axis][j] for q,r in fixed.items()}
-            candidates.append(compare_peers(x,vs,s.cls) if axis<6 or x>=.65 else 0)
+            gap=compare_peers(x,vs,s.cls)
+            family_gaps[axis].append(gap)
+            candidates.append(gap if axis<6 or x>=.65 else 0)
         functional.append(sum(p*x for p,x in zip(CASES,o['panel'][axis])))
         if axis in (2,3) and sorted(candidates)[-2]>=20 or axis>=6 and sorted(candidates)[-2]>=25:old.add(name)
     parts['伤害']=common_damage(k,lv,t,harm);harms=[]
@@ -261,10 +266,10 @@ def perlevel(k,lv,legacy,days,field,harm,usages,scene='standard',bridge_file=Non
     for i in range(6):
         group,w=('交涉',.005/2) if i<2 else ('战役',.005/4)
         add(parts,group,pair(o['civil'][i],ref['civil'][i],bard['civil'][i]),w)
-    for label,indices in (('抄签与口令',range(2)),('连续签收',range(2,6))):
+    for label,indices,axis in (('抄签与口令',range(2),7),('连续签收',range(2,6),10)):
         independent=[compare_peers(o['civil'][i],{q:r['civil'][i] for q,r in fixed.items()},s.cls)
                      if o['civil'][i]>=.65 else 0 for i in indices]
-        if sorted(independent)[-2]>=25:old.add(label)
+        if civil_independent(independent,family_gaps[axis]):old.add(label)
     joint=[[],[]]
     for i in range(12):
         if not isinstance(o['joint'][i],list):continue
