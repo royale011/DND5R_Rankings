@@ -312,7 +312,7 @@ XPHB力竭每级令所有d20检定-2、速度-5尺，6级死亡；每次长休�
 | T4 | +34.673 | +18.208 | +10.588 | +2.230 | +6.164 | +7.459 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

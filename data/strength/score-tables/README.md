@@ -15,10 +15,12 @@
 - [T3 的所有子职](v2.41.4-strength-602518e4ec911ddb/T3-子职.csv)
 - [T4 的所有子职](v2.41.4-strength-602518e4ec911ddb/T4-子职.csv)
 - [两种环境、书架、队伍与连续分](v2.41.4-strength-602518e4ec911ddb/全部阶段与环境.csv)
-- [各阶段的兼容档位分布](v2.41.4-strength-602518e4ec911ddb/现行分段分布.csv)
+- [各阶段的数值分布（每 5 分统计人数）](v2.41.4-strength-602518e4ec911ddb/现行分段分布.csv)
 - [六项 DPR 的削血比例、显示档和条件见证](v2.41.4-strength-602518e4ec911ddb/分项/六项DPR.csv)
 - [十一项受控功能的实值及对照](v2.41.4-strength-602518e4ec911ddb/分项/十一项受控能力.csv)
 - [收录范围和等级上限](v2.41.4-strength-602518e4ec911ddb/收录范围.csv)
+
+[两批复算与名次波动](../../../docs/work-notes/score-interpretation.md)列出冒险日和现场岗位的两批结果。
 
 ## 复现
 

@@ -157,7 +157,7 @@ Runetagger是近战标记、短休减益和涂鸦潜入路线。它没有把游�
 | T4 | +19.042 | +12.198 | +8.535 | +0.722 | +3.183 | +3.180 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

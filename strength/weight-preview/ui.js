@@ -38,6 +38,12 @@
          p0===p1?p1:p0+" → "+p1,preview[i].env?"设定加权":"标准"].forEach((v,col)=>{
           const cell=document.createElement("td");cell.textContent=v;
           if(col===1){cell.className="name";cell.title=s[0]+" · "+s[5];}
+          if(col===2){
+            const range=document.createElement("small");
+            range.className="muted";
+            range.textContent=s[7][ti];
+            cell.append(document.createElement("br"),range);
+          }
           if(col===3)cell.className="num";tr.append(cell);
         });
         body.append(tr);

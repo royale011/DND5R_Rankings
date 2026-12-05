@@ -122,7 +122,7 @@
 | T4 | +21.027 | +12.578 | +14.565 | +0.638 | +0.676 | +0.924 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

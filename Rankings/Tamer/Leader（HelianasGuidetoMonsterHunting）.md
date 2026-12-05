@@ -157,7 +157,7 @@ Leader 的强点非常直接：它把 Tamer 已经很强的怪物动作变成更
 | T4 | 设定加权 | 48.239 · P17.8 | 标准 | 48.354 · P17.8 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

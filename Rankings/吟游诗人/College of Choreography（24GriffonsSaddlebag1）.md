@@ -186,7 +186,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | T4 | +37.680 | +20.134 | +15.177 | +2.086 | +4.789 | +6.856 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

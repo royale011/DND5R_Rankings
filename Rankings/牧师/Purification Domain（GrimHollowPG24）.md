@@ -171,7 +171,7 @@ Purification Domain是火焰净化、单体烙印压豁免和疾病/变形防护
 | T4 | +31.518 | +17.475 | +14.776 | +1.212 | +3.346 | +5.162 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

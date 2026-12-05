@@ -44,7 +44,7 @@ class DisplayBands:
 
     @classmethod
     def existing(cls, path: Path | None = None) -> 'DisplayBands':
-        path = path or ROOT / '.codex/skills/official-dnd-ranking-review/references/ranking-scale.json'
+        path = path or ROOT / 'tools/legacy_rank_formats.json'
         config = json.loads(path.read_text('utf-8-sig'))
         return cls(tuple(reversed(config['orders'][config['active_overall_scale_version']])))
 

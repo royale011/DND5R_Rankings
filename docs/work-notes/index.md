@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [同阶分数与两批复算范围](score-interpretation.md)说明四组权重、跨阶参照、资格压缩和相邻名次波动，附可从公开数据重建的结果。
+
 - [2 级武僧的连续签收为什么是零票](function-route-audit/civil.md)追溯受控题佐证、现场复核与继承票数，附可从 Git 直接重建的两版对照。
 
 - [换人以后，这一轮能多做什么？](function-route-audit/results.md)按统一的站位、动作和资源重算正式评测，列出远程武器专家取得运动、圣武士分配圣疗等结果。此前的[全职业解法排查](function-route-audit/README.md)保留四种技能的隔离试算和未采用的路线。

@@ -153,7 +153,7 @@ XUA2025版风暴先驱是对XGE风暴先驱的直接重做。它保留沙漠、�
 | T4 | +18.900 | +9.741 | +10.485 | +0.550 | +1.631 | +1.654 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

@@ -167,7 +167,7 @@ Mind Domain是心灵控制、关键豁免压制和心智防线牧师。它不像
 | T4 | +32.388 | +18.097 | +15.104 | +1.199 | +3.777 | +5.162 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

@@ -184,7 +184,7 @@ Wretched Bloodline Sorcery 是《Grim Hollow: Player's Guide - 2024》里的诅�
 | T4 | 设定加权 | 57.480 · P81.2 | 标准 | 57.337 · P74.7 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

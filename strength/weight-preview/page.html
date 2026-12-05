@@ -30,12 +30,12 @@ button,select,input[type=search]{font:inherit;background:var(--paper);color:var(
         <label>收录范围 <select id="family"><option value="">全部来源</option><option>官方</option><option value="@XPHB">出自 2024 玩家手册</option><option>UA</option><option>合作方与出版第三方</option></select></label>
         <label>查找 <input type="search" id="query" placeholder="名称、英文名或出版代号"></label>
       </div>
-      <p class="fine muted">收录范围只筛选显示的角色。禁用某本书、限制物品或改变遭遇需要重新检查人物和替补的可选行动。</p>
+      <p class="fine muted">默认分下方列出两批复算范围。只更换冒险日和现场数据，固定其余分项、资格与环境。范围不随调权变化，也不代表置信区间。</p>
       <div class="row"><span aria-live="polite" id="status"></span><button id="prev" type="button">上一页</button><button id="next" type="button">下一页</button></div>
-      <div class="roll"><table><thead><tr><th scope="col">次序</th><th class="name" scope="col">角色</th><th scope="col">默认分</th><th scope="col">定制分</th><th scope="col">官方同阶 P<br><small>默认 → 定制</small></th><th scope="col">主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
+      <div class="roll"><table><thead><tr><th scope="col">次序</th><th class="name" scope="col">角色</th><th scope="col">默认分<br><small>两批复算范围</small></th><th scope="col">定制分</th><th scope="col">官方同阶 P<br><small>默认 → 定制</small></th><th scope="col">主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
     </section>
     <details><summary>这些分数可以怎样使用？</summary>
-      <p>本页收录公开本职、子职及具名构筑的主路线，按各自出版的实际等级计算。官方同阶 P 查项目冻结的同阶官方子职分布，筛选名单不会改变参照。定制权重适用于整条生涯，依各阶段实际覆盖等级在标准与设定加权环境中选一次。超出固定参照的分数仍然可以不同。</p>
+      <p>权重决定每组交付怎样计分，每个角色实际获得的贡献占比随表现而变。禁用书目、限制装备或改变遭遇需要重查可选行动。本页收录公开本职、子职及具名构筑的主路线，按各自出版的实际等级计算。官方同阶 P 查项目冻结的同阶官方子职分布，筛选名单不会改变参照。定制权重适用于整条生涯，依各阶段实际覆盖等级在标准与设定加权环境中选一次。超出固定参照的分数仍然可以不同。</p>
       <p>页面保留已签收的任务资格和门槛，支持四组偏好和队伍比例的重算。想单独调整某道任务、比较另一条书目路线或试一个新模组，请用仓库的数值工具。生成正式结论时保留人物书目、规则与场景依据。</p>
       <small id="version"></small>
     </details>

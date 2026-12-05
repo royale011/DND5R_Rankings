@@ -186,7 +186,7 @@ Tier 3获得`魔法奥秘`和14级`愚人的好运`。`愚人的好运`很好，
 | T4 | +37.655 | +20.106 | +15.161 | +2.086 | +4.771 | +6.862 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

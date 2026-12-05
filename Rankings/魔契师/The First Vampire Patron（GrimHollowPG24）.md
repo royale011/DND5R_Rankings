@@ -194,7 +194,7 @@ The First Vampire Patron是一个偏个人战斗、生存、吸血和黑夜变�
 | T4 | 设定加权 | 56.325 · P50.8 | 标准 | 56.089 · P48.5 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

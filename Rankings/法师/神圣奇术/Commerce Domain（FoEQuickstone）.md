@@ -180,7 +180,7 @@ Commerce Domain神圣奇术是交易、信息、仪式工具和短距社交/遮�
 | T4 | +28.377 | +14.011 | +9.032 | +2.203 | +4.131 | +5.828 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

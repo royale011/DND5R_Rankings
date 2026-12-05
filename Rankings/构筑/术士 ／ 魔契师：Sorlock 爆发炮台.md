@@ -321,7 +321,7 @@ Sorlock 用强力魔能爆提供无需术士环位的攻击回合，再决定何
 | T4 | +25.302 | +13.290 | +12.493 | +0.970 | +1.069 | +4.764 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

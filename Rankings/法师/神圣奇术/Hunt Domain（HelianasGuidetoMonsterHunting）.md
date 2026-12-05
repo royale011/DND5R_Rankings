@@ -180,7 +180,7 @@ Hunt Domain神圣奇术是追踪、信息侦察、单目标标记和救援反应
 | T4 | +28.628 | +14.118 | +9.048 | +2.206 | +4.192 | +5.927 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

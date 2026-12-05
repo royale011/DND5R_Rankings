@@ -6,7 +6,7 @@ from pathlib import Path
 from strength.percentiles import approved
 from strength.review_facets import controlled_label,gap
 from strength.reviews.design_guide import BEGIN,END,sync
-from strength.scale import Calibration,DisplayBands
+from strength.scale import Calibration
 from strength.storage import ROOT,PUBLIC
 from tools.update_readme_toc import add_or_update_toc
 
@@ -61,7 +61,8 @@ class ReaderGuideTests(unittest.TestCase):
         _,number=model.project(pp,float(row['资格上限起点']))
         self.assertAlmostEqual(number,float(row['未舍入综合分']),places=10)
         self.assertIn(f"P{approved()[1][2].position(number)[0]:.1f}",text)
-        self.assertEqual(row['现行档位'],DisplayBands.existing().label(number))
+        self.assertNotIn('现行档位',row)
+        self.assertEqual(row['官方同阶 P'],f"P{approved()[1][2].position(number)[0]:.1f}")
         damage=next(r for r in fighter_rows(p/'分项/六项DPR.csv') if r['分项']=='近距单体持续')
         self.assertIn(f"{float(damage['全资源加权有效削血%']):.3f}%",text)
         functional=next(r for r in fighter_rows(p/'分项/十一项受控能力.csv') if r['分项']=='侦察与情报')

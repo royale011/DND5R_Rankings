@@ -149,7 +149,7 @@ Tier 3-4继续放大这个矛盾。11级三次攻击、16级每击1d8、15级重
 | T4 | +23.189 | +11.900 | +11.060 | +1.137 | +2.537 | +2.810 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

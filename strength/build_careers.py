@@ -127,7 +127,7 @@ def first_multiclass(folder):
 
 
 def tables(folder,output,*,policy=None):
-    from .scale import DisplayBands
+    from .percentiles import displayed_position, REFERENCE_ID
     from .score_tables import csv_bytes
     from .storage import atomic_bytes,write_json
     bank,stages=load(folder,policy)
@@ -135,34 +135,33 @@ def tables(folder,output,*,policy=None):
     if (not proof['complete'] or proof['matrix_sha256']!=checksum(bank.path) or
             proof['roster_sha256']!=checksum(bank.roster_path)):
         raise ValueError('The printed progression and its measurements need a consistent edition')
-    bands=DisplayBands.existing()
     with closing(read_only(bank.roster_path)) as db:
         cards={r['subject']:(r['identity'],r['variant']) for r in db.execute('SELECT * FROM build_variant')}
         progress={r['subject']:json.loads(r['class_levels']) for r in db.execute('SELECT * FROM progression WHERE level=20')}
     origins={(r['identity'],r['variant']):r for r in proof['character_sources']}
     rows=[];detail=[]
     fields=['具名构筑','固定路线','20级组成','初始属性依据','身份']
-    for t in range(1,5):fields.extend([f'T{t}现行档位',f'T{t}综合分'])
+    for t in range(1,5):fields.extend([f'T{t}综合分',f'T{t}官方同阶 P'])
     for s in sorted(bank.by_key.values(),key=lambda s:(s.identity_key,s.shelf!='same',s.key)):
         identity,variant=cards[s.id]
         name='原稿主线' if variant=='default' else '战士2级爆发变体' if variant=='Fighter2_turret' else variant
         line=[s.zh,name,' / '.join(f'{cls} {lv}' for cls,lv in progress[s.id].items()),
               '原稿' if origins[identity,variant]['printed_complete_start'] else '按原稿要求补足27点购点',identity]
         for t in range(1,5):
-            r=stages[s.key,t];label=bands.label(r.primary.displayed_score)
-            line.extend([label,f'{r.primary.displayed_score:.3f}'])
+            r=stages[s.key,t]
+            line.extend([f'{r.primary.displayed_score:.3f}',displayed_position(t,r.primary.continuous)])
             for name,endpoint in (('采用',r.primary),('对照',r.alternate)):
-                detail.append([s.zh,identity,variant,t,name,endpoint.environment,bands.label(endpoint.displayed_score),
-                               f'{endpoint.displayed_score:.3f}',repr(endpoint.continuous),*map(repr,endpoint.party_pp),
+                detail.append([s.zh,identity,variant,t,name,endpoint.environment,f'{endpoint.displayed_score:.3f}',
+                               displayed_position(t,endpoint.continuous),repr(endpoint.continuous),*map(repr,endpoint.party_pp),
                                *(repr(endpoint.contributions[g]) for g in ('days','damage','field','control'))])
         rows.append(line)
     output.mkdir(parents=True,exist_ok=True)
     atomic_bytes(output/'具名构筑.csv',csv_bytes(fields,rows))
-    atomic_bytes(output/'具名阶段明细.csv',csv_bytes(['具名构筑','身份','固定路线','Tier','主副版本','环境','现行档位','综合分','未舍入综合分',
+    atomic_bytes(output/'具名阶段明细.csv',csv_bytes(['具名构筑','身份','固定路线','Tier','主副版本','环境','综合分','官方同阶 P','未舍入综合分',
                                                 '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail))
     from dataclasses import asdict
     from .policy import Policy
-    result={'source':proof,'display_scale':'overall-v2.0','policy':asdict(policy or Policy()),
+    result={'source':proof,'display_scale':'score-percentile-v1','percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
             'files':{n:checksum(output/n) for n in ('具名构筑.csv','具名阶段明细.csv')}}
     write_json(output/'build-scores-manifest.json',result)
     return result

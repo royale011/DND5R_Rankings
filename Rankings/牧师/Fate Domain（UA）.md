@@ -165,7 +165,7 @@ Fate Domain（UA）把牧师推向“命运修正”和“关键目标标记”�
 | T4 | +32.455 | +18.193 | +15.411 | +1.199 | +3.493 | +5.220 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

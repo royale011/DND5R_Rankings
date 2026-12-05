@@ -13,7 +13,6 @@ import sqlite3
 from .editorial import Section,assemble,managed,overall,split_document
 from .private_archive import TRIAL
 from .report import GROUP_LABELS,table
-from .scale import DisplayBands
 from .storage import PRIVATE,ROOT,atomic_bytes,checksum,new_database,read_only,write_json
 
 
@@ -96,6 +95,7 @@ def render_archived(folder=PRIVATE,*,output=None,mode='current'):
     _,_,active=selected(folder)
     if active!='private-vectors-v1':
         raise ValueError('此详细稿的分项与评语归档属于 private-vectors-v1。当前发布的数值表使用 private scores。')
+    from .editorial import scored_overall
     books=capture(folder);bands=grades(mode);epoch='private-vectors-v1'
     current={(r['key'],r['tier']):r for r in numeric(folder,Scenario.from_dict({}),original=True)}
     prior_file=folder/'rendered-files.json'
@@ -131,11 +131,10 @@ def render_archived(folder=PRIVATE,*,output=None,mode='current'):
                 lead=max(parts,key=parts.get);delta=.5*(r['mixed_pp']+r['bard_pp']-r['base_mixed_pp']-r['base_bard_pp'])
                 reason=f"两队席位净增分别为 {r['mixed_pp']:.3f} 和 {r['bard_pp']:.3f} pp，较同阶本职平均 {delta:+.3f} pp。{GROUP_LABELS[lead]}贡献 {parts[lead]:+.3f} pp。"
                 score=current[k,t]['score']
-                label=f'{score:.3f}' if bands is None else f'{bands.label(score)}（{score:.3f}）'
-                rows.append((t,label,reason))
+                rows.append((t,score,current[k,t]['continuous'],reason))
                 details.append((f'T{t}',*(f'{parts[g]:+.3f}' for g in GROUP_LABELS)))
             expl=['## 分项理由','','两种队伍各占一半。每栏为该组任务计入总评的席位净增百分点。','',*table(('阶段',*GROUP_LABELS.values()),details)]
-            generated=['\n'.join(intro),'\n'.join(aspects),'\n'.join(expl),overall(rows,epoch)]
+            generated=['\n'.join(intro),'\n'.join(aspects),'\n'.join(expl),scored_overall(rows,epoch)]
             text=assemble(doc['title'],doc['preamble'],sections,epoch,generated)
             if bands:parse_overall_review_text(text,path)
             old_design={s.title:s.body for s in sections if '设计' in s.title}

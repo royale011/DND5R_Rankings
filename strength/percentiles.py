@@ -7,6 +7,7 @@ from dataclasses import dataclass
 import hashlib
 import json
 import math
+from functools import lru_cache
 from statistics import NormalDist
 
 from .storage import PUBLIC
@@ -105,3 +106,17 @@ def approved():
             hashlib.sha256(encoded).hexdigest() != REFERENCE_DIGEST):
         raise ValueError('The installed percentile reference must be the accepted edition')
     return document, {tier: TierReference.read(document,tier) for tier in range(1,5)}
+
+
+@lru_cache(maxsize=1)
+def _official():
+    return approved()[1]
+
+
+def official_position(tier, continuous):
+    """Query the frozen per-tier reference before rounding the score."""
+    return _official()[tier].position(continuous)[0]
+
+
+def displayed_position(tier, continuous):
+    return f'P{official_position(tier,continuous):.1f}'

@@ -127,7 +127,7 @@ Herald 的限制也很清楚。它没有Champion的三打、Surge of Vigour或�
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- published_tier_count: 2 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

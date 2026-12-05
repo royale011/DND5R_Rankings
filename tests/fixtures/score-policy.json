@@ -1,0 +1,300 @@
+{
+  "cases": [
+    {
+      "expected": [
+        {
+          "cap": 60.0,
+          "contributions": {
+            "control": 3.3661282680379374,
+            "damage": 0.5475922779029964,
+            "days": 9.161110772026952,
+            "field": 4.002502766361944
+          },
+          "environment": "standard",
+          "net_pp": 17.07733408432983,
+          "official_p": 81.12426035502959,
+          "party_pp": [
+            23.485107086471587,
+            10.669561082188077
+          ],
+          "score": 53.0942759761943,
+          "straight": 53.0942759761943,
+          "subject": "Artificer",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 0.6677003663330079,
+            "damage": 0.9012216730603237,
+            "days": 4.411849975585946,
+            "field": 1.432827631632487
+          },
+          "environment": "standard",
+          "net_pp": 7.4135996466117655,
+          "official_p": 32.802582033351264,
+          "party_pp": [
+            9.170587874381733,
+            5.656611418841798
+          ],
+          "score": 41.555726437007706,
+          "straight": 41.555726437007706,
+          "subject": "Barbarian",
+          "tier": 1
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 1.6167649883625959,
+            "damage": 0.5501000597996671,
+            "days": 10.485426177978564,
+            "field": 1.6305736117892795
+          },
+          "environment": "standard",
+          "net_pp": 14.282864837930106,
+          "official_p": 0.0,
+          "party_pp": [
+            18.850134532599988,
+            9.715595143260224
+          ],
+          "score": 46.12993816587482,
+          "straight": 46.12993816587482,
+          "subject": "Barbarian",
+          "tier": 4
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 2.5278691886575437,
+            "damage": 1.0108825440877491,
+            "days": 8.898543039957795,
+            "field": 2.3002564960055882
+          },
+          "environment": "standard",
+          "net_pp": 14.737551268708676,
+          "official_p": 33.904428904428904,
+          "party_pp": [
+            18.817746443601926,
+            10.657356093815427
+          ],
+          "score": 50.175832970535254,
+          "straight": 50.175832970535254,
+          "subject": "Fighter",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 4.190868707347938,
+            "damage": 0.7027470363515544,
+            "days": 15.558372619629043,
+            "field": 4.089189868503146
+          },
+          "environment": "standard",
+          "net_pp": 24.54117823183168,
+          "official_p": 71.04536489151874,
+          "party_pp": [
+            30.60304467565612,
+            18.47931178800724
+          ],
+          "score": 57.26684112472011,
+          "straight": 59.146925276138525,
+          "subject": "Artificer",
+          "tier": 4
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 4.901537843786048,
+            "damage": 1.5101771738336573,
+            "days": 15.310213901378418,
+            "field": 7.218562608883705
+          },
+          "environment": "setting",
+          "net_pp": 28.94049152788183,
+          "official_p": 97.43589743589743,
+          "party_pp": [
+            42.50811717124138,
+            15.372865884522275
+          ],
+          "score": 57.24380863922515,
+          "straight": 59.07048775922864,
+          "subject": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+          "tier": 3
+        }
+      ],
+      "policy": {}
+    },
+    {
+      "expected": [
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 2.757880902054463,
+            "damage": 2.2027588710400456,
+            "days": 8.416741265191078,
+            "field": 2.397461937091969
+          },
+          "environment": "standard",
+          "net_pp": 15.774842975377554,
+          "official_p": 63.85691231845078,
+          "party_pp": [
+            17.580960745950243,
+            10.35648966365949
+          ],
+          "score": 51.46966105831538,
+          "straight": 51.46966105831538,
+          "subject": "Fighter",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 4.768460373991421,
+            "damage": 1.6397430848202936,
+            "days": 13.837686816406347,
+            "field": 4.686671016834399
+          },
+          "environment": "standard",
+          "net_pp": 24.932561292052462,
+          "official_p": 78.54536489151874,
+          "party_pp": [
+            27.732871839847494,
+            16.53162964866736
+          ],
+          "score": 57.4075961973866,
+          "straight": 59.64355937713003,
+          "subject": "Artificer",
+          "tier": 4
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 5.589200232862701,
+            "damage": 3.517641134443007,
+            "days": 16.056295479668407,
+            "field": 8.305914199891895
+          },
+          "environment": "setting",
+          "net_pp": 33.469051046866014,
+          "official_p": 98.71794871794872,
+          "party_pp": [
+            39.549476172292216,
+            15.227775670587391
+          ],
+          "score": 58.06063059327702,
+          "straight": 62.890788064066314,
+          "subject": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+          "tier": 3
+        }
+      ],
+      "policy": {
+        "groups": {
+          "damage": 0.2,
+          "days": 0.4
+        },
+        "teams": {
+          "bard": 0.25,
+          "mixed": 0.75
+        }
+      }
+    },
+    {
+      "expected": [
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 2.5278691886575437,
+            "damage": 1.0108825440877491,
+            "days": 8.071207046508917,
+            "field": 2.3002564960055882
+          },
+          "environment": "standard",
+          "net_pp": 13.910215275259798,
+          "official_p": 25.58275058275058,
+          "party_pp": [
+            17.414108875446004,
+            10.406321675073594
+          ],
+          "score": 49.14388550631308,
+          "straight": 49.14388550631308,
+          "subject": "Fighter",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 2.4198141750552975,
+            "damage": 0.8305847007466975,
+            "days": 9.29228905571825,
+            "field": 2.20237092477304
+          },
+          "environment": "standard",
+          "net_pp": 14.745058856293287,
+          "official_p": 33.904428904428904,
+          "party_pp": [
+            18.97700693719546,
+            10.513110775391114
+          ],
+          "score": 50.18519728688521,
+          "straight": 50.18519728688521,
+          "subject": "Rogue",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 2.4533576997731634,
+            "damage": 0.8741343396835963,
+            "days": 7.233847724066916,
+            "field": 2.422412957085509
+          },
+          "environment": "standard",
+          "net_pp": 12.983752720609186,
+          "official_p": 15.326340326340326,
+          "party_pp": [
+            18.495869992559534,
+            7.471635448658837
+          ],
+          "score": 47.98829613084906,
+          "straight": 47.98829613084906,
+          "subject": "Paladin",
+          "tier": 2
+        },
+        {
+          "cap": 55.0,
+          "contributions": {
+            "control": 1.74860189402517,
+            "damage": 0.8096964250979566,
+            "days": 4.388503074645956,
+            "field": 2.522413571675619
+          },
+          "environment": "standard",
+          "net_pp": 9.469214965444701,
+          "official_p": 82.34265734265735,
+          "party_pp": [
+            11.498748699612573,
+            7.439681231276829
+          ],
+          "score": 43.85092607426153,
+          "straight": 43.85092607426153,
+          "subject": "Fighter",
+          "tier": 1
+        }
+      ],
+      "policy": {
+        "tiers": {
+          "T2": {
+            "terms": {
+              "day.5": 0.15,
+              "day.6": 0.05
+            }
+          }
+        }
+      }
+    }
+  ],
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "manifest": "0d7dd23a1ebe27342d7dfe22ec04bb4325fcd3d2c2be302f37a50dd9fcf7db11",
+  "reference": "official-subclasses-equal-class-2026-12-04-v1"
+}

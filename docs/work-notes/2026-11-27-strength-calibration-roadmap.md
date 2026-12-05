@@ -45,7 +45,7 @@
 
 - 用项目的评分解析器逐份读取了《玩家手册》十二个主职业与奇械师的总评。13 份按文件格式均属 `overall-v1.0`。T4 有 6 个 S+、2 个 S、4 个 A+、1 个 A。这是后续对照用的快照，无法单凭分布判断模型检索深度的影响。[评分解析器](../../tools/ranking_scale.py)
 - 现行 `overall-v2.0` 用完整队伍席位定综合分，分项封顶 S+，综合最高 S++，破界另记。此待办筹备下一版的加权综合和 EX。设计五轴有独立量尺，私设的强弱和创作意图都可以各自得到评价。[现行强度量尺](../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.md) · [设计评分细则](../../.codex/skills/official-dnd-ranking-review/references/design-rubric-v2.md)
-- 11 月 27 日试点采用当时备份的 **近距／远程 × 持续／爆发／AoE**。近距指主要伤害手段需要进入 15 尺内，另记实际距离。单体持续包含启动轮和约定的资源周期。单体爆发写明首轮、预启动关键轮、含启动的平均值。AoE 保留近距和远程两格，注明目标数、能覆盖几轮和每目标有效伤害。现有矩阵有 212 条路线记录，含物品与外部状态变体。T4 有 17、20 级样本，缺 18、19 级。[DPR-next 历史快照](../../.codex/skills/official-dnd-ranking-review/SKILL.dpr-next.md) · [计算矩阵](../../loot/dpr-calibration-matrix.json)
+- 11 月 27 日试点采用当时备份的 **近距／远程 × 持续／爆发／AoE**。近距指主要伤害手段需要进入 15 尺内，另记实际距离。单体持续包含启动轮和约定的资源周期。单体爆发写明首轮、预启动关键轮、含启动的平均值。AoE 保留近距和远程两格，注明目标数、能覆盖几轮和每目标有效伤害。现有矩阵有 212 条路线记录，含物品与外部状态变体。T4 有 17、20 级样本，缺 18、19 级。[DPR-next 历史快照](https://github.com/royale011/DND5R_Rankings/blob/9afd7eefc52d476a7c98638e2988d731b2d7a1d4/.codex/skills/official-dnd-ranking-review/SKILL.dpr-next.md) · [计算矩阵](../../loot/dpr-calibration-matrix.json)
 
 ### 第一个校准格已有两条可复算的路线
 

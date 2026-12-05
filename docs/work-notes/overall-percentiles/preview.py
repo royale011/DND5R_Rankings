@@ -68,7 +68,7 @@ def build(output):
     results = {name:bank.evaluate(separate_day_mix(Scenario.from_dict(case)).policy) if case else base for name,case in scenarios.items()}
     report = {'source':MANIFEST,'classes':dict(sorted(Counter(classes.values()).items())), 'scenarios':scenarios,'tiers':{}}
     with (output/'全收录百分位试读.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        writer=csv.writer(f);writer.writerow(['阶段','身份','名称','本职','类型','原综合分（未舍入）','现行档','官方同阶P','全收录逐身份等权P','官方逐子职等权P','官方同阶z','官方同阶偏差值','伤害转给冒险日后综合分','映射原标准P','该偏好内重新标定P','T4冒险日频率调整后综合分','映射原标准P（日频率）','该日频率内重新标定P'])
+        writer=csv.writer(f);writer.writerow(['阶段','身份','名称','本职','类型','原综合分（未舍入）','官方同阶P','全收录逐身份等权P','官方逐子职等权P','官方同阶z','官方同阶偏差值','伤害转给冒险日后综合分','映射原标准P','该偏好内重新标定P','T4冒险日频率调整后综合分','映射原标准P（日频率）','该日频率内重新标定P'])
         for t in range(1,5):
             all_scores = {k:float(r['未舍入综合分']) for (k,tier),r in rows.items() if t==tier}
             refs = {name:Reference.make({k:data[k,t].primary.continuous for k in classes},weights) for name,data in results.items()}
@@ -97,7 +97,7 @@ def build(output):
                     variants[name]=[v,official.percentile(v),refs[name].percentile(v)]
                 if k in ('Fighter','Wizard','Rogue','Cleric','Wizard/Chronurgy Magic/EGW','Artificer/Artillerist/EFA','Cleric/Hunt Domain/HelianasGuidetoMonsterHunting'):
                     stage['examples'][k]=variants
-                writer.writerow([t,k,s.zh,s.class_name,s.kind,repr(x),rows[k,t]['现行档位'],m['P'],all_ref.percentile(x),flat.percentile(x),m['z'],m['hensachi'],*variants['伤害转给冒险日'],*variants['T4第一种冒险日频率加倍']])
+                writer.writerow([t,k,s.zh,s.class_name,s.kind,repr(x),m['P'],all_ref.percentile(x),flat.percentile(x),m['z'],m['hensachi'],*variants['伤害转给冒险日'],*variants['T4第一种冒险日频率加倍']])
     write_json(output/'checks.json',report)
 
 

@@ -16,7 +16,7 @@ from ..scope import public_keys
 from ..scoring import Scores
 from ..storage import PUBLIC,ROOT,atomic_bytes,checksum,read_only,write_json
 from tools.audit_design_scores import ACTIVE_DESIGN_RUBRIC_VERSION,parse_design_review_text
-from tools.ranking_scale import ACTIVE_OVERALL_VERSION,parse_overall_review_text
+from tools.ranking_scale import SCORE_VERSION,parse_overall_review_text
 from tools.rebuild_official_review_checklist import REVIEW_SUCCESSIONS
 
 
@@ -73,6 +73,8 @@ def verify(*,write=False):
             if ambiguous:=verify_prose(body,identity=k):
                 prose_followups[k]=[{'section':f.section,'text':f.text} for f in ambiguous]
             review=parse_overall_review_text(body,path);design=parse_design_review_text(body,path)
+            if review.version!=SCORE_VERSION or review.percentile_reference!=REFERENCE_ID or any(r.rank is not None for r in review.rows):
+                raise ValueError("Current reviews require score and official percentile only")
             if design.version!=ACTIVE_DESIGN_RUBRIC_VERSION or len(design.axis_rows)!=5:raise ValueError('five design axes')
             stages=[boards.stages[k,t] for t in range(1,5) if (k,t) in boards.stages]
             if len(review.rows)!=len(stages) or len(stages)!=len(record['tiers']):raise ValueError('printed tiers')
@@ -114,13 +116,13 @@ def write_checklist(report=None,boards=None):
     for k,s in boards.all_results.items():
         target=boards.named[k];book=s.source;link=f'[{target.name}]({target.as_posix().replace(" ","%20")})'
         note=f'{link}。已核当版源文、分项、综合分与官方同阶 P。'
-        if s.kind=='build':builds.append(BuildRow('- [x]',target.name,s.zh,note,ACTIVE_OVERALL_VERSION));continue
+        if s.kind=='build':builds.append(BuildRow('- [x]',target.name,s.zh,note,SCORE_VERSION));continue
         en=s.en if s.kind=='base' else s.class_name+' - '+s.en
         if k.startswith('Wizard/Theurgy/'):
             en='Wizard - Theurgy - '+s.en.split('—')[-1].strip();book=s.source+' + '+k.rsplit('/',1)[1]
         if k.startswith('Blood Hunter/Order of the Profane Soul/') or '/Order of the Profane Soul/' in k:
             en+=' - '+k.rsplit('/',1)[1]
-        entries.append(Row('- [x]',en,s.zh,book,note,ACTIVE_OVERALL_VERSION))
+        entries.append(Row('- [x]',en,s.zh,book,note,SCORE_VERSION))
     if len({(r.name_en,r.source) for r in entries})!=len(entries):raise ValueError('ambiguous checklist publication rows')
     text=render(sort_rows(entries,dates),sorted(builds,key=lambda b:b.file_name),dates)
     atomic_bytes(path,text.encode('utf8'))

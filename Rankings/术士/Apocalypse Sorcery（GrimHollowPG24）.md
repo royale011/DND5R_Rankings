@@ -170,7 +170,7 @@ Apocalypse Sorcery 是《Grim Hollow: Player's Guide - 2024》里的XPHB术士�
 | T4 | +31.303 | +18.158 | +12.914 | +2.089 | +3.479 | +6.248 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

@@ -93,13 +93,13 @@ def scored_position(tier, displayed, continuous):
 
 def scored_overall(rows,epoch):
     from .percentiles import REFERENCE_ID
-    from tools.ranking_scale import ACTIVE_OVERALL_VERSION,MANIFEST,TIER_LABELS
+    from tools.ranking_scale import SCORE_VERSION,MANIFEST,TIER_LABELS
     rows=list(rows)
     if not rows or [t for t,_,_,_ in rows]!=list(range(1,len(rows)+1)) or len(rows)>4:
         raise ValueError('Expected the contiguous published tiers for this review')
     lines=[f'<!-- percentile_reference: {REFERENCE_ID} -->']
     if len(rows)<4:lines.append(f'<!-- published_tier_count: {len(rows)} -->')
-    lines.extend([f'<!-- scale_version: {ACTIVE_OVERALL_VERSION} -->','## 综合评分',''])
+    lines.extend([f'<!-- scale_version: {SCORE_VERSION} -->','## 综合评分',''])
     lines.extend(table(MANIFEST['percentile_table']['header'],
                        ((TIER_LABELS[t-1],*scored_position(t,displayed,continuous),why)
                         for t,displayed,continuous,why in rows)))

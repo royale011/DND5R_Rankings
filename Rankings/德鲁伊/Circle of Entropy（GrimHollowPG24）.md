@@ -172,7 +172,7 @@ Circle of Entropy把德鲁伊推向毁灭化身、武器攻击和法术位转伤
 | T4 | +30.684 | +15.494 | +14.091 | +1.410 | +3.468 | +4.120 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

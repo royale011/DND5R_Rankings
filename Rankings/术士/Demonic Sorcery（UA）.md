@@ -166,7 +166,7 @@ Demonic Sorcery 是深渊灵光与混乱控制术士。本地尚未定位到可�
 | T4 | +31.347 | +18.202 | +12.914 | +2.089 | +3.479 | +6.292 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

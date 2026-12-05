@@ -14,4 +14,4 @@
 - Homebrew 的 `原文`、源文变化时的 `Archive`、每份评审的修改建议、公开/个人意图边界、私有目录和官方汇总一致性要求继续保留。
 - 项目工作文档入口为 `docs/work-notes/index.md` 与私有 `homebrews/.work-notes/index.md`；其中 `history` 保存旧日志原文与日期/任务索引。追查历史时先按主题或日期定位相关条目，不要求整份读取；旧记录中未记载的操作或理由不靠猜测补全，缺失信息要说明。
 
-当前评审依据生效的 `SKILL.md` 及其直接引用的量尺。六项 DPR 的可达性、密度与误差校准档线已按 `dpr-v2.3` 定稿。此前的 `SKILL.dpr-next.md` 留作历史快照。[正式 DPR 标准](dpr-scale.md)
+当前评审依据生效的 `SKILL.md` 及其直接引用的量尺。六项 DPR 的可达性、密度与误差校准档线已按 `dpr-v2.3` 定稿。[正式 DPR 标准](dpr-scale.md)

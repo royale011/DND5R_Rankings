@@ -186,7 +186,7 @@ Tier 3的判断取决于14级选择。若选10+的`辩力注法`，当你施放�
 | T4 | +37.693 | +20.132 | +15.164 | +2.121 | +4.772 | +6.856 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

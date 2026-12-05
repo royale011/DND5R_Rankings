@@ -220,7 +220,7 @@ Dora是队伍的先攻协调者、探索官、物品执行位、机动救援者�
 | T4 | +25.841 | +15.595 | +13.867 | +0.119 | +4.025 | +2.707 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

@@ -159,7 +159,7 @@ Oath of Slaughter 是围绕血线、反应攻击和近战屠戮展开的进攻�
 | T4 | +26.070 | +14.028 | +14.524 | +0.754 | +2.015 | +2.756 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

@@ -154,7 +154,7 @@ Warrior of the Celestial把武僧改成带有心灵沟通、洞察、有限治�
 | T4 | +23.290 | +13.364 | +12.476 | +0.567 | +2.271 | +3.013 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

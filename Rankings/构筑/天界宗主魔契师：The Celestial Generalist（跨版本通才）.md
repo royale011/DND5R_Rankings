@@ -311,7 +311,7 @@ The Celestial Generalist是一条真正完成度很高的2024跨版本通才路�
 | T4 | +27.427 | +17.015 | +16.669 | +0.565 | +1.372 | +3.615 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

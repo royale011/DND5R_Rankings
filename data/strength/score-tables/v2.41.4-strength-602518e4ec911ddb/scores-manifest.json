@@ -1,104 +1,19 @@
 {
   "base_classes": 35,
   "detailed_environment_rows": 4616,
-  "display_bands": [
-    {
-      "from_inclusive": 0.0,
-      "label": "F",
-      "to": 5.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 5.0,
-      "label": "E-",
-      "to": 10.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 10.0,
-      "label": "E",
-      "to": 15.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 15.0,
-      "label": "D",
-      "to": 20.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 20.0,
-      "label": "C",
-      "to": 25.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 25.0,
-      "label": "B",
-      "to": 30.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 30.0,
-      "label": "B+",
-      "to": 35.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 35.0,
-      "label": "A-",
-      "to": 40.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 40.0,
-      "label": "A",
-      "to": 45.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 45.0,
-      "label": "A+",
-      "to": 50.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 50.0,
-      "label": "S-",
-      "to": 55.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 55.0,
-      "label": "S",
-      "to": 60.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 60.0,
-      "label": "S+",
-      "to": 65.0,
-      "upper_inclusive": false
-    },
-    {
-      "from_inclusive": 65.0,
-      "label": "S++",
-      "to": 70.0,
-      "upper_inclusive": true
-    }
-  ],
   "edition": "v2.41.4-strength-602518e4ec911ddb",
   "files": {
-    "T1-子职.csv": "60a6db8c01f68afee28ac9a74d5b92925b1938307c6174163de56ac8faf0d20a",
-    "T2-子职.csv": "e6c04c4b8819d7d3ecf53e9b6c50a492bd83cf9ba25a7635775888909ba5e9cb",
-    "T3-子职.csv": "2a1b72e871052f9161d4e45fecc1cfb04c529494122487398031f1614484c9e1",
-    "T4-子职.csv": "9b3db5603e5c04a1b649158711950c427f65b2cd6c3a7a7caedb497a6358b8ce",
-    "全部阶段与环境.csv": "67bfcadb1fdadc4f0f35cc9c15527a1d5901e3ef01a815d4e9fb8543a96652cf",
+    "T1-子职.csv": "21da94e4c1d1455fdc676ce7ddaa4d545b0289ed4c97bd26c543791a5e1c2e06",
+    "T2-子职.csv": "7fd228ef566d22794d93524b1e32fedda5b68084527334bbe7aa1715892fdf05",
+    "T3-子职.csv": "960cf8f3459b27ca8b9033a6d8cd76eb2e76400358a8dcdfaf5da02f0b1949b9",
+    "T4-子职.csv": "7ec7d7904cedf2667ce097068dc98c5b64f4382250656f61287bf4ef5e715bf1",
+    "全部阶段与环境.csv": "01b4afa9855c2e519f746b5b131806f41894d9ebc83104a720b616e0b91e65e8",
     "收录范围.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
-    "本职.csv": "7b0c8f7660ff03b45a1a29c943ace8b687b9c6dff8a34fa310f542425b9ec390",
-    "现行分段分布.csv": "4782b0cfb169e3d1ffe0347237cec5b7b1b704857d9a4e77a5fb2524585ecceb"
+    "本职.csv": "b8a5712d03fd67dd533dcc51c121cde4ade6e334d0a8250d5541459700cfa6c8",
+    "现行分段分布.csv": "be83842b142dc14449c05ca62ed03025a31ea1d8328b21b608e4bbf2b557fc9b"
   },
-  "overall_scale": "overall-v2.0",
+  "overall_scale": "score-percentile-v1",
+  "percentile_reference": "official-subclasses-equal-class-2026-12-04-v1",
   "published_primary_stages": 2192,
   "scope_sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
   "score_basis_sha256": "deac6dfbbb5df3383e63fa59598854c7ebaf3c40338bec82ae171b0d7a83b2c8",

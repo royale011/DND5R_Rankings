@@ -135,7 +135,7 @@ Warrior of Pride 是高风险自我强化武僧。它把受伤、傲慢和复仇
 | T4 | +21.505 | +11.898 | +12.206 | +0.521 | +1.819 | +2.155 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

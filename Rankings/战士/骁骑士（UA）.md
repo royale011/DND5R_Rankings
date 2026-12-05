@@ -146,7 +146,7 @@ Tier 2 中，5级 `额外攻击`让骁骑士可以给多个近战目标施压。
 | T4 | +21.173 | +10.711 | +9.807 | +0.787 | +2.537 | +2.810 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

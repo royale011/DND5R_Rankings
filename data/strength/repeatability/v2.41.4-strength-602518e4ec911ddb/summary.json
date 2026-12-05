@@ -1,0 +1,44 @@
+{
+  "by_tier": {
+    "1": {
+      "adjacent": 523,
+      "intersecting_ranges": 485,
+      "maximum_spread": 0.35011720427878856,
+      "median_spread": 0.0767713624799704,
+      "p90_spread": 0.14865503095634125,
+      "reversed_pairs": 222,
+      "subclasses": 524
+    },
+    "2": {
+      "adjacent": 523,
+      "intersecting_ranges": 458,
+      "maximum_spread": 0.3575710663823344,
+      "median_spread": 0.0732406382125248,
+      "p90_spread": 0.19371062580397336,
+      "reversed_pairs": 254,
+      "subclasses": 524
+    },
+    "3": {
+      "adjacent": 508,
+      "intersecting_ranges": 353,
+      "maximum_spread": 0.27557327327355097,
+      "median_spread": 0.02518942070900465,
+      "p90_spread": 0.07114240211700462,
+      "reversed_pairs": 194,
+      "subclasses": 509
+    },
+    "4": {
+      "adjacent": 508,
+      "intersecting_ranges": 412,
+      "maximum_spread": 0.6788978491220803,
+      "median_spread": 0.03716117173711808,
+      "p90_spread": 0.16076185236629215,
+      "reversed_pairs": 220,
+      "subclasses": 509
+    }
+  },
+  "data_sha256": "cb8e3720390b0a48a1dd8c9c4f63b35e74e97a5c36fad3df2191205ad0caa1d0",
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "scope": "Two held-out day and field batches with fixed control, damage, primary environment and gate. Not a confidence interval.",
+  "stages": 2372
+}

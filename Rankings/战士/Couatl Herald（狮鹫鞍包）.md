@@ -154,7 +154,7 @@ Couatl Herald 把战士改成非致命压制、社交调停和后期小队激励
 | T4 | +25.237 | +13.922 | +12.782 | +0.786 | +2.780 | +3.231 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

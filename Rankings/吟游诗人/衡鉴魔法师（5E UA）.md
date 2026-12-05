@@ -196,7 +196,7 @@ Tier 3主要由吟游诗人10级`魔法奥秘`、高阶法术和14级学院槽�
 | T4 | 设定加权 | 58.398 · P97.3 | 标准 | 58.341 · P94.6 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

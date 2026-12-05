@@ -8,30 +8,13 @@
 
 用户指定只评设计的作品跳过本轮强度评定。需要保留的旧强度表逐字保留，在表外注明未应用现行标准，另行审查主题、规则可执行性、作者目标与改进建议。公开榜、提交内容和公开工作记录都保持私有作品的边界。
 
-6. Write the review.
-   - Output in Simplified Chinese.
-   - Include `原文`.
-   - Include team/rules position, feature-level `详细评价`, per-tier `分项评分`, vertical `综合评分`, a five-row ordinary `设计相关评分` table (`设计质量`, `主题`, `能力设计质量`, `主题与能力关联度`, `结构成熟度`), official baseline comparison / uncertainty notes, the official six-aspect DPR baseline or the affected subclass deltas, and `修改建议`.
-   - If the review identifies an official RAW ambiguity and has suggestions on how to fix that official wording, include `## 官方RAW修复建议` as its own section and include it in the TOC.
-   - If the source has personal design-purpose sections, include `设计相关评分 - 个人期望` after normal design scoring.
-   - Keep note-derived content out of `详细评价`, `分项评分`, `综合评分`, and the ordinary `设计相关评分` table. The normal design table may discuss public text, mechanics, clarity, theme expression, and ecosystem health; the personal table may discuss whether the notes' stated goals are achieved.
-   - If the source is an explicit adaptation, include adaptation discussion in `详细评价`, `横向对照与不确定点`, or a dedicated `改编基准` section.
-   - Do not repeat generic scoring boilerplate. Explain actual features, actions, resources, saves, concentration, interactions, official comparisons, and Tier curve.
+### 评审正文
 
-`综合评分` must use this vertical table:
+- 用简体中文列出原文、规则和队伍定位、逐特性详细评价、分阶分项、综合表、五项设计评分、横向对照与不确定点、DPR 基线或子职差量及修改建议。写清动作、资源、豁免、专注、连动和实际成长时点。
+- 正文和普通设计评分只按可公开文本、规则和实际表现判断。附注中的个人目标另列「设计相关评分 - 个人期望」，排在普通设计表之后。明确改编的作品须说明改编基准。
+- 发现官方原文歧义并有修订建议时，另设「官方 RAW 修复建议」并列入目录。
 
-```markdown
-<!-- scale_version: overall-v2.0 -->
-## 综合评分
-| 阶段 | 综合强度 | scale_version | 具体理由 |
-|---|---|---|---|
-| Tier 1（1-4） | A | overall-v2.0 | 具体说明为什么此阶段给这个综合强度。 |
-| Tier 2（5-10） | B | overall-v2.0 | 具体说明此阶段队伍定位、功能面、资源和横向比较。 |
-| Tier 3（11-16） | C | overall-v2.0 | 具体说明高等级变化。 |
-| Tier 4（17-20） | C | overall-v2.0 | 具体说明终局表现。 |
-```
-
-New or deliberately recalibrated reviews must use the immediately adjacent marker and `overall-v2.0` in every published Tier row. A normal progression has all four rows; a formally capped progression must put `<!-- published_tier_count: N -->` immediately before the scale marker and use exactly that contiguous Tier prefix. Historical unmarked tables remain `overall-v1.0`; migrate them one by one from current source text and never mechanically translate an old rank.
+综合评分使用[现行表格与版本](../../official-dnd-ranking-review/references/review-output.md)。按实际出版等级逐阶报告综合分、官方同阶 P、参照外读数与具体理由。历史稿保留原标记，不能按字母反推数值。
 
 私有评测定稿时核对来源、独立版本、测量及设计理由。外部作者榜与外部清单已退出当前流程。
 
@@ -39,7 +22,7 @@ New or deliberately recalibrated reviews must use the immediately adjacent marke
 
 ## 公开发布与个人意图建议
 
-7. Write improvement advice in the review file.
+### 分开写两类建议
    - Do not rely on a central `homebrews\Rankings\README.md` for improvement advice.
    - Every review file should include `## 修改建议`.
    - If the homebrew has personal design-purpose sections, split advice into:
@@ -63,7 +46,7 @@ New or deliberately recalibrated reviews must use the immediately adjacent marke
 
 ## 收尾与检索
 
-8. Finish the artifacts.
+### 验证与交付
    - Update the affected review, required source archive, and any applicable existing checklist; maintain useful private task documentation under the shared record policy, then report the result and validation. A duplicate operation log or memory entry is unnecessary.
    - 将长期改动写入生效的 skill 或其直接引用的规范。共享 DPR 规则维护在官方 DPR 规范。
    - Keep private source/history under `homebrews`; the deprecated homebrew README remains unmaintained.

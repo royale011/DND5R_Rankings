@@ -175,7 +175,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | T4 | +29.911 | +14.888 | +13.400 | +1.410 | +3.545 | +4.044 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

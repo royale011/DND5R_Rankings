@@ -10,7 +10,8 @@ from .basis import unpack
 from .contracts import tier
 from .edits import separate_day_mix
 from .report import table
-from .scale import Calibration,DisplayBands
+from .scale import Calibration
+from .percentiles import displayed_position
 from .storage import read_only
 
 
@@ -49,9 +50,8 @@ def numeric(folder,scenario,*,original=False):
 
 
 def evaluate(folder,scenario,*,mode='current'):
-    bands=DisplayBands.existing() if mode=='current' else None
     rows=numeric(folder,scenario);by={(r['key'],r['tier']):r for r in rows}
-    def label(r):return (bands.label(r['score'])+'（'+f"{r['score']:.3f}"+'）') if bands else f"{r['score']:.3f}"
+    def label(r):return f"{r['score']:.3f} · {displayed_position(r['tier'],r['continuous'])}" if mode=='current' else f"{r['score']:.3f}"
     text=['# 自家作品的私有评测','']
     for scope,title in (('现行','现行作品'),('历史','历史稿对照')):
         keys=sorted({r['key'] for r in rows if r['scope']==scope},key=lambda k:(by[k,1]['class_name'],by[k,1]['label']))

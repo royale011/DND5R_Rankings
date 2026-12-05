@@ -178,7 +178,7 @@ Fate Domain（UA）神圣奇术是“关键命运拨盘”法师：它不是持�
 | T4 | +28.443 | +14.021 | +9.071 | +2.203 | +4.131 | +5.828 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

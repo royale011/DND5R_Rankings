@@ -157,7 +157,7 @@ Infuser 是 Tamer 的元素灌注路线。3级 `Infuse` 在长休后为每只伙
 | T4 | 设定加权 | 49.248 · P28.5 | 标准 | 49.007 · P27.1 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

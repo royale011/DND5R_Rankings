@@ -147,7 +147,7 @@ Warrior of Regret 是影子分身、忏悔支援和强续航武僧。它用1点�
 | T4 | +21.878 | +12.088 | +12.024 | +0.521 | +2.294 | +2.144 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

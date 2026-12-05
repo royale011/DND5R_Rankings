@@ -167,7 +167,7 @@ Bloodhound是专注“盯住一个猎物直到结束”的追缉游侠。它用`
 | T4 | +22.968 | +10.950 | +10.317 | +0.777 | +2.804 | +3.061 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

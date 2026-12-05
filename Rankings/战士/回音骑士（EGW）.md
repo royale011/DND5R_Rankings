@@ -278,7 +278,7 @@ EGW只称回音为“你的一幅魔法、半透明、灰色影像”，给出AC
 | T4 | +22.933 | +12.204 | +11.282 | +0.883 | +2.537 | +2.867 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

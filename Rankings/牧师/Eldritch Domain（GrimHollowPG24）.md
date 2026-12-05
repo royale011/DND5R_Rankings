@@ -171,7 +171,7 @@ Eldritch Domain是异界心智污染、随机减益和短休群控爆发牧师�
 | T4 | +31.735 | +17.503 | +14.776 | +1.199 | +3.477 | +5.167 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

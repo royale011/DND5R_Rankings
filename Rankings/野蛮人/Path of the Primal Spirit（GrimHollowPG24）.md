@@ -154,7 +154,7 @@ Path of the Primal Spirit是一个伙伴型野蛮人。3级`Primal Companion`召
 | T4 | +18.850 | +9.716 | +10.485 | +0.550 | +1.631 | +1.617 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

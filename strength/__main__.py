@@ -203,8 +203,9 @@ def main(argv=None):
                 if not a.related and r.subject.shelf!='same':continue
                 row=asdict(r)
                 if bands:
-                    row['primary']['band']=bands.label(r.primary.displayed_score)
-                    row['alternate']['band']=bands.label(r.alternate.displayed_score)
+                    from .percentiles import official_position
+                    for side in ('primary','alternate'):
+                        row[side]['official_percentile']=official_position(r.tier,row[side]['continuous'])
                 records.append(row)
             text=json.dumps(records,ensure_ascii=False,indent=2,allow_nan=False)+'\n'
         else:text=rankings(scores,mode=a.bands,show_related=a.related)

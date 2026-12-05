@@ -19,12 +19,12 @@
 当前数值发布由 [current.json](../data/strength/current.json) 指定。559 个公开职业与子职共有 2,192 个已出版阶段。查询[正式评测与分阶榜](../Rankings/README.md)或[本职与四阶明细](../docs/work-notes/overall-percentiles/清单/README.md)，可定位具体作品的分数与官方同阶百分位。提前结束的出版范围单列。具名构筑另存逐级固定路线。
 
 ```powershell
-py -3.12 -m strength rank --bands none --out results.md
+py -3.12 -m strength rank --out results.md
 py -3.12 -m strength review --subject 'Fighter/Echo Knight/EGW' --out echo-knight.md
 py -3.12 -m strength rank --format json --out scores.json
 ```
 
-默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。`--bands current` 按现行展示档线分段，`--bands none` 直接显示连续分。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
+默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。默认展示综合分和固定官方同阶 P，`--bands none` 可只看分数。字母仅用于功能、DPR、设计等独立分项。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
 
 `--edition migration-2026-12-01` 可独立查阅重算前的公开数值。这个版本封存了 4,888 个环境分的复现结果，适合复核调权所产生的差异。正式更新另有发布指针。
 

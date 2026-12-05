@@ -54,7 +54,8 @@ def seat(x,b,h,team):
     return 50*(busy+free)
 
 
-def sampled_seat(x,b,h,team):
+def sampled_seat_batches(x,b,h,team):
+    """Choose the free operator on the other batch; settle on the held-out one."""
     out=[]
     for j in (0,1):
         other=1-j
@@ -64,7 +65,11 @@ def sampled_seat(x,b,h,team):
         else:
             free=(x[j] if x[other]>h[other] else h[j])-(b[j] if b[other]>h[other] else h[j])
         out.append(50*(busy+free))
-    return sum(out)/2
+    return tuple(out)
+
+
+def sampled_seat(x,b,h,team):
+    return sum(sampled_seat_batches(x,b,h,team))/2
 
 
 def writes(db,sql,items,size=4000):

@@ -167,7 +167,7 @@ Oath of the Hearth 是火焰、家园和团队庇护型圣武士。它用 `Burni
 | T4 | +26.635 | +15.278 | +15.096 | +0.773 | +2.355 | +2.732 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

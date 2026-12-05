@@ -38,6 +38,16 @@ def _validate_manifest(data: object) -> dict:
             "ranking-scale manifest has a noncanonical "
             "published_tier_count_marker"
         )
+    if data.get("active_score_format") != "score-percentile-v1":
+        raise ValueError("Expected the current numerical score and official percentile format")
+    policy = data.get("score_policy", {})
+    env = data.get("dual_environment", {})
+    if (policy.get("group_weights") != {"days": .50, "damage": .10, "field": .22, "control": .18}
+            or [env.get(k) for k in ("day", "damage", "field", "shared")] != [.50,.10,.22,.18]
+            or policy.get("teams") != {"mixed": .5, "bard": .5}
+            or policy.get("qualification_compression") is not True
+            or policy.get("compare_within_tier") is not True):
+        raise ValueError("Inconsistent default scoring policy")
     expected_current_headers = [
         ["阶段", "综合强度", "scale_version", "具体理由"],
         ["阶段", "综合强度", "scale_version", "归因", "具体理由"],
@@ -184,12 +194,18 @@ def _validate_manifest(data: object) -> dict:
 
 
 def load_manifest() -> dict:
-    return _validate_manifest(
-        json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    )
+    current = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    historical = json.loads(Path(__file__).with_name("legacy_rank_formats.json").read_text("utf-8"))
+    previous = historical.pop("orders")
+    if current.keys() & historical.keys() or current["orders"].keys() & previous.keys():
+        raise ValueError("Current scoring and legacy formats must have distinct definitions")
+    current["orders"].update(previous)
+    return _validate_manifest({**current, **historical})
 
 
 MANIFEST = load_manifest()
+SCORE_VERSION = MANIFEST["active_score_format"]
+# Compatibility API used only by historical letter-review readers and fixtures.
 ACTIVE_OVERALL_VERSION: str = MANIFEST["active_overall_scale_version"]
 LEGACY_DEFAULT_OVERALL_VERSION: str = MANIFEST[
     "legacy_default_overall_scale_version"
@@ -215,7 +231,7 @@ class MissingOverallSection(ValueError):
 @dataclass(frozen=True)
 class OverallRow:
     tier: str
-    rank: str
+    rank: str | None
     reason: str
     score: float | None = None
     percentile: float | None = None
@@ -246,7 +262,7 @@ def explicit_overall_scale_version(
         return None
     match = matches[0]
     version = match.group(1)
-    if version not in OVERALL_ORDERS:
+    if version != SCORE_VERSION and version not in OVERALL_ORDERS:
         raise ValueError(f"unknown overall scale version {version!r}{where}")
     canonical = MANIFEST["review_marker"].format(version=version)
     if match.group(0) != canonical:
@@ -389,13 +405,13 @@ def parse_overall_review_text(
     by_percentile = header == percentile_format.get('header')
     ref_markers = re.findall(r'^<!-- percentile_reference: ([A-Za-z0-9._-]+) -->\r?$',text,re.M)
     if by_percentile:
-        if (explicit_version != ACTIVE_OVERALL_VERSION or ref_markers != [percentile_format['reference']] or
+        if (explicit_version not in (SCORE_VERSION, ACTIVE_OVERALL_VERSION) or ref_markers != [percentile_format['reference']] or
                 not re.search(r'^<!-- strength_edition: [A-Za-z0-9._-]+ -->\r?$',text,re.M)):
             raise ValueError(f"An official percentile table needs the numerical edition and accepted reference{where}")
         insertion=count_matches[0].start() if count_matches else scale_matches[0].start()
         if not adjacent(text[:insertion],f'<!-- percentile_reference: {ref_markers[0]} -->'):
             raise ValueError(f"Misplaced official percentile reference{where}")
-    elif ref_markers:
+    elif ref_markers or explicit_version == SCORE_VERSION:
         raise ValueError(f"Percentile reference on an unrelated overall table{where}")
     if not by_percentile and header not in expected_headers:
         raise ValueError(
@@ -516,8 +532,7 @@ def parse_overall_review_text(
         decorated = re.fullmatch(r"([A-Z]+[+-]*)（(\d{1,2}\.\d{3})）", rank)
         if by_percentile:
             score=float(rank)
-            ascending=tuple(reversed(OVERALL_ORDERS[version]))
-            rank=ascending[min(len(ascending)-1,int(score//5))]
+            rank=None
         elif decorated:
             if version != ACTIVE_OVERALL_VERSION or not re.search(r"<!-- strength_edition: [A-Za-z0-9._-]+ -->", text):
                 raise ValueError(f"a numeric rating needs its source edition{where}")
@@ -526,7 +541,8 @@ def parse_overall_review_text(
             ascending = tuple(reversed(OVERALL_ORDERS[version]))
             if not 0 <= score <= 70 or ascending[min(len(ascending)-1,int(score//5))] != rank:
                 raise ValueError(f"display rating disagrees with its score for {tier}{where}")
-        validate_overall_rank(version, rank, path)
+        if not by_percentile:
+            validate_overall_rank(version, rank, path)
         pct,boundary=positions.get(tier,(None,None))
         rows.append(OverallRow(tier=tier, rank=rank, reason=reason, score=score,percentile=pct,boundary=boundary))
     return OverallReview(version=version, rows=tuple(rows),percentile_reference=ref_markers[0] if ref_markers else None)

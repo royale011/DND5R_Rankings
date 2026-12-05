@@ -137,7 +137,7 @@
 | T4 | 设定加权 | 40.431 · P0.0（低于下沿 5.786 分，公开 P4.3） | 标准 | 40.536 · P0.0（低于下沿 5.681 分，公开 P4.5） |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

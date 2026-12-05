@@ -159,7 +159,7 @@ Oath of Pestilence 是以疾病、腐败、毒素与死灵衰败为主题的高�
 | T4 | +25.992 | +14.621 | +14.754 | +0.731 | +2.015 | +2.807 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

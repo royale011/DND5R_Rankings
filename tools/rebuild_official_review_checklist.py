@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHECKLIST = ROOT / "official-review-checklist.md"
 EXTERNAL_HOMEBREW_CHECKLIST = ROOT / "homebrews" / "Rankings External" / "external-homebrew-review-checklist.md"
-CHECKLIST_SCALE_VERSIONS = {"unreviewed", "overall-v1.0", "overall-v2.0"}
+CHECKLIST_SCALE_VERSIONS = {"unreviewed", "overall-v1.0", "overall-v2.0", "score-percentile-v1"}
 CHECKBOX_VALUES = {"- [ ]", "- [x]"}
 
 
@@ -1167,7 +1167,7 @@ def render(rows: list[Row], build_rows: list[BuildRow], dates: dict[str, str]) -
         "> Verified published partner base classes are retained separately from raw creator-homebrew. `魔战士2024` is the project label for the DDB 5.5e edition, available in CHM and the English `Magus2024` data. Its listed date is the DDB edition's release date.",
         "> CN-only 5etools raw class/subclass resources are added only when explicitly verified, because the local CN mirror does not currently store those raw files under `homebrew/` or `prerelease/`.",
         "> Release dates are resolved from 5etools `_meta.sources[].dateReleased` first; UA dates additionally fall back to `5etools-unearthed-arcana\\_generated\\index-sources.json` + `index-timestamps.json`, then narrow manual metadata when local files are incomplete. Partner / third-party `未知` dates are intentionally not resolved by generated timestamps in this pass.",
-        "> Scale version is mandatory review state: unchecked rows use `unreviewed`; a completed legacy row is `overall-v1.0`; every newly completed or deliberately recalibrated row must be `overall-v2.0` and its review file must carry the matching marker and every published Tier-row value.",
+        "> 未评项目记作 `unreviewed`。现行评测使用 `score-percentile-v1`，逐阶核对综合分、官方同阶 P 和依据。历史标记只用于读取旧稿。",
         "",
         f"- Total rows: {len(rows) + len(build_rows)}",
         f"- Build rows: {len(build_rows)}",
@@ -1199,7 +1199,7 @@ def render_external_homebrew(rows: list[Row], dates: dict[str, str]) -> str:
         "> This checklist is generated from raw external `5etools-homebrew` class/subclass files and explicitly verified CN-only raw sources. It is kept under `homebrews/Rankings External/`, which is gitignored, so these reviews do not appear as public root official / UA / partner / third-party rankings.",
         "> Treat every row here with the `homebrew-dnd-ranking-review` workflow. Do not write its reviews under root `Rankings` unless the user explicitly promotes a specific source into the public published-resource scope.",
         "> Current generator scope intentionally remains narrow: dedicated external `class/` and `subclass/` directory entries that pass the existing discovery filters, plus explicitly verified CN-only external rows. Adventure/book/collection embedded options are not bulk-imported.",
-        "> Scale version is mandatory review state: unchecked rows use `unreviewed`; a completed legacy row is `overall-v1.0`; every newly completed or deliberately recalibrated row must be `overall-v2.0` and match its review file.",
+        "> 未评项目记作 `unreviewed`。现行评测使用 `score-percentile-v1`，逐阶核对综合分、官方同阶 P 和依据。历史标记只用于读取旧稿。",
         "",
         f"- Total rows: {len(rows)}",
         "",

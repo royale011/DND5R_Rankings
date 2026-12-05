@@ -180,7 +180,7 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 | T4 | +28.487 | +14.134 | +9.093 | +2.203 | +4.187 | +5.827 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

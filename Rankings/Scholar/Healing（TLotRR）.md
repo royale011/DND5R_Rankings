@@ -107,7 +107,7 @@ Healing 是低魔/旅程/短休环境中的优秀Scholar路线。它在T1-T2的�
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- published_tier_count: 2 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

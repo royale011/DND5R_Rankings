@@ -175,7 +175,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | T4 | +32.751 | +18.042 | +14.871 | +1.209 | +3.727 | +5.590 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
-<!-- scale_version: overall-v2.0 -->
+<!-- scale_version: score-percentile-v1 -->
 ## 综合评分
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |

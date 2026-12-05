@@ -1,0 +1,148 @@
+{
+  "active_overall_scale_version": "overall-v2.0",
+  "legacy_default_overall_scale_version": "overall-v1.0",
+  "overall_table_headers": [
+    [
+      "阶段",
+      "综合强度",
+      "scale_version",
+      "具体理由"
+    ],
+    [
+      "阶段",
+      "综合强度",
+      "scale_version",
+      "归因",
+      "具体理由"
+    ]
+  ],
+  "legacy_overall_table_headers": [
+    [
+      "阶段",
+      "综合强度",
+      "具体理由"
+    ],
+    [
+      "阶段",
+      "综合强度",
+      "归因",
+      "具体理由"
+    ]
+  ],
+  "legacy_sentinels": {
+    "overall-v1.0": [
+      "EX"
+    ]
+  },
+  "legacy_default_design_rubric_version": "design-rubric-v1.0",
+  "design_rubric_versions": [
+    "design-rubric-v1.0",
+    "design-rubric-v2.0",
+    "design-rubric-v2.1"
+  ],
+  "orders": {
+    "overall-v2.0": [
+      "S++",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "overall-v1.0": [
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v1.0": [
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "C",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.0": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.1": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ],
+    "dpr-v2.2": [
+      "EX",
+      "S+",
+      "S",
+      "S-",
+      "A+",
+      "A",
+      "A-",
+      "B+",
+      "B",
+      "B-",
+      "C+",
+      "C",
+      "C-",
+      "D",
+      "E",
+      "E-",
+      "F"
+    ]
+  }
+}

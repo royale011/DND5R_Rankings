@@ -120,6 +120,8 @@ def verify(boards,root=ROOT):
                 if rows:sections+=1
                 for cells,k in zip(rows,wanted,strict=True):
                     endpoint=boards.stages[k,t].primary;dest,reason=standalone[k,t]
+                    if cells[2]!=boards.ranges.get((k,t),"未测"):
+                        raise ValueError(("incorrect paired score range",path,k,t))
                     if cells[1]!=percent_position(t,endpoint) or _destination(cells[-2],path)!=dest or cells[-1]!=reason:
                         raise ValueError(('score, rank order, link, or reason differs from the individual review',path,title,k,t))
                     total+=1

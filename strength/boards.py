@@ -38,6 +38,8 @@ def training_description(variants,class_names):
 
 class Boards:
     def __init__(self, folder, matrix, results, bands, *, build_data=None,assessments=None):
+        from .repeatability import ranges
+        self.ranges = ranges(folder)
         self.folder = folder
         self.bands = bands
         if assessments is None:
@@ -123,8 +125,8 @@ class Boards:
 
     def tier_entries(self, rows, current, *, include_class=False, item='子职'):
         from .formal_measures import percent_position
-        headers=['阶段','综合分 · 官方同阶 P',*(['职业'] if include_class else []),item,'具体理由']
-        return table(headers,([f'T{r.tier}',percent_position(r.tier,r.primary),
+        headers=['阶段','综合分 · 官方同阶 P','两批复算范围',*(['职业'] if include_class else []),item,'具体理由']
+        return table(headers,([f'T{r.tier}',percent_position(r.tier,r.primary), self.ranges.get((r.subject.key,r.tier),'未测'),
                                *([self.named[r.subject.key].parts[1]] if include_class else []),
                                self.link(r.subject.key,current),self.reason(r)] for r in rows))
 
@@ -152,7 +154,7 @@ class Boards:
         stages=' · '.join(f'**T{x}**' if x==t else f'[T{x}](Tier-{x}.md)' for x in range(1,5))
         parts=[f'# {TIER_LABELS[t-1]} 子职完整排行','',f'<!-- strength_edition: {epoch} -->','',
                '[返回总榜](README.md) · '+stages+f' · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T{t}-子职.md) · [具名构筑另表](构筑/README.md)','',
-               '两张表都按本阶的未舍入综合分排列。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
+               '两张表都按本阶的未舍入综合分排列。两批范围只反映冒险日和现场岗位的复算波动，固定其他分项与资格。[怎样读相邻名次](../docs/work-notes/score-interpretation.md)。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
                '展开单篇可见该阶段实际覆盖的等级、依据与限制。']
         for title,keys in zip(TIER_SECTIONS,self.subclass_groups(),strict=True):
             rows=self.ordered(keys,t)
@@ -227,8 +229,8 @@ class Boards:
         current = Path('Rankings/README.md')
         lines = ['# 职业、子职与构筑的四阶段总评', '', f'<!-- strength_edition: {epoch} -->', '',
                  '每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。'
-                 '各阶依未舍入综合分排序，先列三位小数综合分，再列官方同阶百分位。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
-                 f'[如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/{REFERENCE_ID}.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)']
+                 '只在同一阶段比较。各阶依未舍入综合分排序，先列三位小数综合分，再列官方同阶百分位。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
+                 f'[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/{REFERENCE_ID}.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)']
         def summary(title, keys, heading):
             if not keys:
                 return

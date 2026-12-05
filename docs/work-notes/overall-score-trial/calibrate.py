@@ -6,7 +6,7 @@ from missions import OLD,WARD,INIT,SAVE,CRITICAL,CIVIL,guard_margin
 from dpr.resource_matrix.model import TIER_LEVELS
 import json
 
-MANIFEST=ROOT/".codex/skills/official-dnd-ranking-review/references/ranking-scale.json"
+MANIFEST=ROOT/"tools/legacy_rank_formats.json"
 spec=json.loads(MANIFEST.read_text("utf-8-sig"))
 GRADES=tuple(reversed(spec["orders"][spec["active_overall_scale_version"]]))
 INDEX={g:i for i,g in enumerate(GRADES)}
