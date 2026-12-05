@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Hunt Domain（HelianasGuidetoMonsterHunting）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,10 +103,10 @@ Hunt Domain神圣奇术是追踪、信息侦察、单目标标记和救援反应
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
+| T1 | 自身生存与持续行动 +2.22 pp | 战术机动与投送 -15.62 pp |
 | T2 | 护持不中断 +0.06 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +30.44 pp | 控场与战场分隔 -23.09 pp |
-| T4 | 队友防护、救援与恢复 +10.60 pp | 魔法反制与解除 -30.10 pp |
+| T3 | 队友防护、救援与恢复 +30.26 pp | 魔法反制与解除 -36.75 pp |
+| T4 | 队友防护、救援与恢复 +11.22 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
 
@@ -174,10 +174,10 @@ Hunt Domain神圣奇术是追踪、信息侦察、单目标标记和救援反应
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.507 | +3.791 | +3.156 | +1.356 | +0.322 | +1.815 |
-| T2 | +20.064 | +9.225 | +9.877 | +1.224 | +0.833 | +2.710 |
-| T3 | +36.879 | +14.516 | +13.652 | +1.466 | +6.840 | +3.740 |
-| T4 | +28.644 | +14.125 | +9.048 | +2.206 | +4.203 | +5.927 |
+| T1 | +9.553 | +3.837 | +3.156 | +1.356 | +0.368 | +1.815 |
+| T2 | +20.251 | +9.384 | +9.877 | +1.224 | +1.006 | +2.710 |
+| T3 | +37.186 | +14.794 | +13.652 | +1.466 | +7.133 | +3.740 |
+| T4 | +28.628 | +14.118 | +9.048 | +2.206 | +4.192 | +5.927 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -185,10 +185,10 @@ Hunt Domain神圣奇术是追踪、信息侦察、单目标标记和救援反应
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.702 | P6.9 | — | 3级锐化本能以引导奥秘读取120尺内一名可见生物的一组信息，随后仍可施法。不能一次把所有类别都当作已知。 五种冒险日对两队的计权贡献为 +3.156 个百分点，比同环境本职低 0.199。 |
-| Tier 2（5-10） | 50.060 | P32.5 | — | 6级才得猎物标记，武器命中可加伤；10级再得猎群指令，用反应支援命中或撤离。原牧师8级、14级的标记升级没有独立映射授予。 受控题对两队的计权贡献为 +2.710 个百分点，比同环境本职低 0.461。 |
-| Tier 3（11-16） | 56.054 | P78.8 | — | 14级提前面对已标记目标启动狩猎仪式，给追逐或回避条件。它要求特定猎物、距离与感知豁免，不能当广域定身。 独立岗位对两队的计权贡献为 +6.840 个百分点，比同环境本职高 1.197。 |
-| Tier 4（17-20） | 55.137 | P45.5 | — | 与懂得按弱点换伤害类型的队友同行时，侦测本能能持续节省试探。法师自己用纯豁免法术时，并不能同时拿武器标记附伤。 五种冒险日对两队的计权贡献为 +9.048 个百分点，比同环境本职低 0.978。 |
+| Tier 1（1-4） | 40.753 | P6.9 | — | 3级锐化本能以引导奥秘读取120尺内一名可见生物的一组信息，随后仍可施法。不能一次把所有类别都当作已知。 五种冒险日对两队的计权贡献为 +3.156 个百分点，比同环境本职低 0.199。 |
+| Tier 2（5-10） | 50.276 | P33.9 | — | 6级才得猎物标记，武器命中可加伤；10级再得猎群指令，用反应支援命中或撤离。原牧师8级、14级的标记升级没有独立映射授予。 独立岗位对两队的计权贡献为 +1.006 个百分点，比同环境本职低 0.554。 |
+| Tier 3（11-16） | 56.201 | P82.6 | — | 14级提前面对已标记目标启动狩猎仪式，给追逐或回避条件。它要求特定猎物、距离与感知豁免，不能当广域定身。 独立岗位对两队的计权贡献为 +7.133 个百分点，比同环境本职高 1.104。 |
+| Tier 4（17-20） | 55.124 | P45.5 | — | 与懂得按弱点换伤害类型的队友同行时，侦测本能能持续节省试探。法师自己用纯豁免法术时，并不能同时拿武器标记附伤。 五种冒险日对两队的计权贡献为 +9.048 个百分点，比同环境本职低 0.978。 |
 
 ## 设计相关评分
 

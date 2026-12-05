@@ -106,6 +106,9 @@ def materialize(store,label):
     if getattr(store, 'scene_revision', False) or hasattr(store, 'workspace'):
         from .scene_revision import install
         files=install(files)
+    if getattr(store, 'route_revision', False) or hasattr(store, 'workspace'):
+        from .route_revision import install
+        files=install(files)
     file_hash={k:hashlib.sha256(v.encode()).hexdigest() for k,v in files.items()}
     version=hashlib.sha256(packed(sorted(file_hash.items())).encode()).hexdigest()
     cache=Path(getattr(store,"runtime_cache",ROOT/"tmp/strength-vectors/runtime"))/version

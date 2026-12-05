@@ -32,6 +32,8 @@ class FunctionStore:
         self.meta=connection(self.root/"function.sqlite3")
         from .scene_revision import VERSION
         self.scene_revision=bool(self.meta.execute("SELECT 1 FROM evidence WHERE name=?", (VERSION,)).fetchone())
+        from .route_revision import VERSION as ROUTES
+        self.route_revision=bool(self.meta.execute("SELECT 1 FROM evidence WHERE name=?", (ROUTES,)).fetchone())
         if all((self.root/f"function-l{lv:02}.sqlite3").is_file() for lv in range(1,21)):
             from .partition import union
             self.shards={t:union(self.root,t) for t in range(1,5)}

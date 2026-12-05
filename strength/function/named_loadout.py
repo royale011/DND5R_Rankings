@@ -6,7 +6,7 @@ SKILLS=("Athletics","Stealth","Tools","Investigation","Arcana","Perception","Sur
 SK_ABIL=("str","dex","dex","int","int","wis","wis","wis","cha","cha","cha","int","wis")
 
 
-def literary(card):
+def literary(card, *, ranger_skill="Athletics"):
     n=card["id"].split("：")[-1];l=card["level"];levels=card["levels"];pb=card["proficiency"]
     dex=card["modifiers"]["dex"];wis=card["modifiers"]["wis"]
     get=lambda k:levels.get(k,0)
@@ -28,7 +28,14 @@ def literary(card):
         know.update(("Stealth","Survival","Perception","Acrobatics","Investigation"));tools=["Cartographer's Tools"]
         if get("Fighter")>=3:know.add("History");tools.append("Woodcarver's Tools")
         if get("Ranger")>=2:expert.add("Perception")
-        if get("Ranger"):notes.append("The manuscript does not assign the extra printed multiclass Ranger skill; recorded as open.")
+        if get("Ranger"):
+            if ranger_skill is None:
+                notes.append("The manuscript does not assign the extra printed multiclass Ranger skill; recorded as open.")
+            else:
+                if ranger_skill not in ("Athletics", "Insight", "Nature", "Animal Handling"):
+                    raise ValueError("Expected an untrained Ranger skill from the 2024 multiclass list")
+                know.add(ranger_skill)
+                notes.append("Ranger 1 multiclass skill: "+ranger_skill+". Human Skillful grants Investigation; Versatile grants Alert.")
     elif n=="形态防御游击":
         know.update(("Animal Handling","Nature","Perception","Survival","Athletics"));tools=["Herbalism Kit","Carpenter's Tools"]
     elif n=="Sorlock 爆发炮台":

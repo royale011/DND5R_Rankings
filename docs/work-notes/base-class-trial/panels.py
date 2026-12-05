@@ -150,8 +150,16 @@ def social_panel(c):
     p=skill(c,"Persuasion","cha",dc+3)
     suggest=route(c,("Suggestion","Mass Suggestion"))
     immediate=R(p.p+(1-p.p)*(1-check(c.dc+int(c.cls=="Sorcerer"),ENEMY[c.t-1])),"谈判失败后可给无害暗示") if suggest else p
-    oral=skill(c,"Persuasion","cha",dc,allowed=False) if c.access("Tongues") else R(0,"不能双向互答")
-    form=oral
+    import combat
+    # The interlocutor is willing, has a language and is within 30 ft.
+    # The announced long-rest window discloses the language's name.
+    understood=combat.ROUTE_RULES and (
+        c.cls=="Illrigger" and c.window==WINDOWS[-1]
+        or c.cls=="Psion" and "XUA2025PsionUpdate" in getattr(c,"key","")
+        or c.cls=="Rogue" and c.lv>=3 and getattr(getattr(c,"spec",None),"short","")=="Soulknife"
+    )
+    form=skill(c,"Persuasion","cha",dc,allowed=False) if c.access("Tongues") else R(0,"不能双向互答")
+    oral=skill(c,"Persuasion","cha",dc,allowed=False) if understood else form
     if c.access("Comprehend Languages",ritual=c.ready):
         form=best(form,R(check(dc,2),"译读后由原代理人签署"))
     return a,b,avg(court,immediate),avg(oral,form)

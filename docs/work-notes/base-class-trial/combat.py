@@ -2,6 +2,10 @@
 from mechanics import *
 from control import passes_resistance
 
+# The historical, six-skill comparison and its legacy panels are replayed
+# separately from the current route rules by strength.function.route_controls.
+ROUTE_RULES = True
+
 
 def route(c,names,*,scarce=True):
     return next(((n,m) for n in names if (m:=c.access(n,scarce=scarce))),None)
@@ -55,6 +59,10 @@ def fast_distance(c,resource=True):
     if c.cls=="Paladin" and c.lv>=5:choices.append((120,"骑乘已召来的坐骑疾走"))
     if c.cls=="Druid" and c.lv>=2 and resource:choices.append((80 if c.lv>=8 else 60,"附赠荒野变形，保留动作"))
     if c.cls=="Monk" and c.lv>=2 or c.cls=="Rogue" and c.lv>=2:choices.append((2*s,"附赠疾走"))
+    if ROUTE_RULES and c.cls=="Treasure Hunter" and c.lv>=2:
+        choices.append((2*s,"战斗轮内用 Cunning Action 附赠疾走"))
+    if ROUTE_RULES and c.cls=="Champion" and resource:
+        choices.append((2*s,"本次 Surge of Vigour 用于疾走，休息前不能再用"))
     if resource and c.cls=="Fighter" and c.lv>=2:
         choices.append((2*s+(s//2 if c.lv>=5 else 0),"如潮疾走与战术转移"))
     if resource and c.cls=="Barbarian" and c.lv>=7:choices.append((s+s//2,"狂暴时直觉猛扑"))
@@ -71,6 +79,8 @@ def fast_distance(c,resource=True):
 
 
 def transfer(c,distance,remote=False,liquid=False,group=False):
+    if ROUTE_RULES and c.cls=="Monk" and c.lv>=10 and not remote and not group and distance<=2*c.speed:
+        return R(1,"疾步如风付一点功力，带五尺内自愿的大型或更小邻伴疾走")
     if hasattr(c,"carry_option") and (option:=c.carry_option(distance,remote,liquid,group)):return option
     if c.access("Teleport") and (not remote):return R(1,"已知无误落点的传送术")
     if not remote and not group and c.access("Dimension Door") and distance<=500:return R(1,"任意门携邻伴")
@@ -96,6 +106,7 @@ def mobil(c):
     copies=3 if paid else (1 if c.cls=="Fighter" and c.lv<17 else min(3,sum(c.slots[1:])) if c.slots else 2 if c.cls=="Barbarian" and c.lv>=7 else 1)
     if c.cls=="Fighter" and c.lv>=17:copies=2
     if c.cls=="Druid" and c.lv>=2:copies=max(copies,2)
+    if ROUTE_RULES and c.cls=="Champion":copies=1
     def repeated(target):
         if repeat>=target:return ONE
         if dist<target:return Z

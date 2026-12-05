@@ -96,6 +96,7 @@ def scores(stage,root,parent,receipt):
     linked={k:q[k] for k in ('damage_edition','damage_db_sha256','function_current_sha256','gate_db_sha256')}
     note={**old_receipt,'complete':True,'prior':parent,'prior_matrix_sha256':checksum(original),
           'matrix_sha256':checksum(stage/'score-basis.sqlite3'),'function_sha256':linked['function_current_sha256'],
+          'functional_stage_view_sha256':checksum(stage/'function-class-facets.sqlite3'),
           'qualification':linked,'domains':{'function':details},'gate_changes':sum(x['previous_cap']!=x['current_cap'] for x in changes),
           'changed_environment_scores':changes,'all_compared_environments':2*len(values),
           'whole_career_environment_switches':sorted(switches),'changed_domain_receipt_sha256':checksum(Path(receipt))}

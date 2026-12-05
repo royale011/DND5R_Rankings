@@ -1,6 +1,6 @@
 # 保护领域（5E UA）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UAClericDivineDomains 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json)
 
-本篇核对的资料见 [Unearthed Arcana - Cleric Divine Domains.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Cleric Divine Domains.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -159,10 +159,10 @@
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +12.766 | +6.080 | +2.908 | +0.584 | +3.705 | +2.226 |
-| T2 | +22.137 | +9.273 | +7.897 | +1.043 | +3.203 | +3.561 |
-| T3 | +36.332 | +16.580 | +12.205 | +1.258 | +7.132 | +5.862 |
-| T4 | +31.768 | +17.551 | +14.801 | +1.215 | +3.468 | +5.176 |
+| T1 | +12.731 | +6.055 | +2.908 | +0.584 | +3.675 | +2.226 |
+| T2 | +22.106 | +9.245 | +7.897 | +1.043 | +3.173 | +3.561 |
+| T3 | +36.401 | +16.607 | +12.205 | +1.258 | +7.180 | +5.862 |
+| T4 | +31.763 | +17.551 | +14.801 | +1.215 | +3.465 | +5.176 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -170,10 +170,10 @@
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 43.799 | P81.3 | — | 3级守护之盾在相邻盟友被攻击时用反应施加劣势，需要同时看见攻击者与受击者。光耀防护要先花动作及引导，只作用于下一次命中。 受控题对两队的计权贡献为 +2.226 个百分点，比同环境本职高 0.053。 |
-| Tier 2（5-10） | 51.382 | P60.8 | — | 6级用耗位法术治疗别人也能回自己少量生命。安全距离外支援仍要走正式治疗法术，贴身反应不能遥控另一条战线。 五种冒险日对两队的计权贡献为 +7.897 个百分点，比同环境本职高 0.480。 |
-| Tier 3（11-16） | 56.416 | P86.9 | — | 被保护对象会移动，因此应优先跟随必须维持施法或操作装置的人。若敌方改用豁免范围伤害，针对攻击检定的防护就不触发。 五种冒险日对两队的计权贡献为 +12.205 个百分点，比同环境本职高 0.696。 |
-| Tier 4（17-20） | 57.311 | P73.5 | — | 17级在五类伤害中选两种抗性，可在休息后改选，亦可用动作触碰转给别人。转让期间本人放弃那些抗性，队伍不因此获得两份相同保护。 独立岗位对两队的计权贡献为 +3.468 个百分点，比同环境本职高 0.172。 |
+| Tier 1（1-4） | 43.766 | P80.2 | — | 3级守护之盾在相邻盟友被攻击时用反应施加劣势，需要同时看见攻击者与受击者。光耀防护要先花动作及引导，只作用于下一次命中。 受控题对两队的计权贡献为 +2.226 个百分点，比同环境本职高 0.053。 |
+| Tier 2（5-10） | 51.346 | P60.8 | — | 6级用耗位法术治疗别人也能回自己少量生命。安全距离外支援仍要走正式治疗法术，贴身反应不能遥控另一条战线。 五种冒险日对两队的计权贡献为 +7.897 个百分点，比同环境本职高 0.480。 |
+| Tier 3（11-16） | 56.436 | P86.9 | — | 被保护对象会移动，因此应优先跟随必须维持施法或操作装置的人。若敌方改用豁免范围伤害，针对攻击检定的防护就不触发。 五种冒险日对两队的计权贡献为 +12.205 个百分点，比同环境本职高 0.696。 |
+| Tier 4（17-20） | 57.310 | P73.5 | — | 17级在五类伤害中选两种抗性，可在休息后改选，亦可用动作触碰转给别人。转让期间本人放弃那些抗性，队伍不因此获得两份相同保护。 独立岗位对两队的计权贡献为 +3.465 个百分点，比同环境本职高 0.172。 |
 
 ## 设计相关评分
 

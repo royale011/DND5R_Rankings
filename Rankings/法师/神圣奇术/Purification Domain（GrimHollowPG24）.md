@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Purification Domain（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,10 +103,10 @@ Purification Domain神圣奇术是火焰净化、单体标记压豁免和疾病/
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
-| T2 | 护送两项交付 +0.21 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +47.99 pp | 控场与战场分隔 -19.99 pp |
-| T4 | 队友防护、救援与恢复 +10.39 pp | 魔法反制与解除 -30.10 pp |
+| T1 | 自身生存与持续行动 +2.22 pp | 战术机动与投送 -25.00 pp |
+| T2 | 护送两项交付 +0.21 pp | 战术机动与投送 -50.00 pp |
+| T3 | 队友防护、救援与恢复 +47.69 pp | 战术机动与投送 -50.00 pp |
+| T4 | 队友防护、救援与恢复 +11.43 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
 
@@ -174,10 +174,10 @@ Purification Domain神圣奇术是火焰净化、单体标记压豁免和疾病/
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.464 | +3.795 | +3.205 | +1.356 | +0.320 | +1.750 |
-| T2 | +19.472 | +8.859 | +9.671 | +1.230 | +0.845 | +2.419 |
-| T3 | +36.990 | +14.268 | +13.754 | +1.471 | +7.196 | +3.209 |
-| T4 | +28.547 | +14.079 | +9.123 | +2.209 | +4.141 | +5.841 |
+| T1 | +9.463 | +3.794 | +3.205 | +1.356 | +0.319 | +1.750 |
+| T2 | +19.534 | +8.892 | +9.671 | +1.230 | +0.893 | +2.419 |
+| T3 | +37.046 | +14.296 | +13.754 | +1.471 | +7.238 | +3.209 |
+| T4 | +28.534 | +14.074 | +9.123 | +2.209 | +4.132 | +5.841 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -185,10 +185,10 @@ Purification Domain神圣奇术是火焰净化、单体标记压豁免和疾病/
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.680 | P6.9 | — | 3级不洁烙印须用近战武器或徒手命中，以引导奥秘替代原伤害。不能用远程法术攻击标记，也不能把给自己火伤的易伤借给队友。 受控题对两队的计权贡献为 +1.750 个百分点，比同环境本职低 0.169。 |
-| Tier 2（5-10） | 49.462 | P28.1 | — | 6级才承接领域初阶非引导收益，10级守护腐化可转给愿意承受火伤的目标。接近、命中、再施法的流程仍占分开的机会。 受控题对两队的计权贡献为 +2.419 个百分点，比同环境本职低 0.752。 |
-| Tier 3（11-16） | 56.017 | P77.2 | — | 14级法师提前可为自愿者免槽免材料复原，受益者依照法术等级承受不可减免火伤。专注和生命吃紧的伤员要先评估后果。 独立岗位对两队的计权贡献为 +7.196 个百分点，比同环境本职高 1.553。 |
-| Tier 4（17-20） | 55.051 | P45.5 | — | 面对一名能长时间留在场上的标记者，多轮火焰法术可回收首轮成本；敌人提前撤离或法师无法接近时，按普通施法路线估值。 五种冒险日对两队的计权贡献为 +9.123 个百分点，比同环境本职低 0.903。 |
+| Tier 1（1-4） | 40.679 | P6.9 | — | 3级不洁烙印须用近战武器或徒手命中，以引导奥秘替代原伤害。不能用远程法术攻击标记，也不能把给自己火伤的易伤借给队友。 受控题对两队的计权贡献为 +1.750 个百分点，比同环境本职低 0.169。 |
+| Tier 2（5-10） | 49.522 | P28.1 | — | 6级才承接领域初阶非引导收益，10级守护腐化可转给愿意承受火伤的目标。接近、命中、再施法的流程仍占分开的机会。 受控题对两队的计权贡献为 +2.419 个百分点，比同环境本职低 0.752。 |
+| Tier 3（11-16） | 56.040 | P78.0 | — | 14级法师提前可为自愿者免槽免材料复原，受益者依照法术等级承受不可减免火伤。专注和生命吃紧的伤员要先评估后果。 独立岗位对两队的计权贡献为 +7.238 个百分点，比同环境本职高 1.209。 |
+| Tier 4（17-20） | 55.039 | P45.5 | — | 面对一名能长时间留在场上的标记者，多轮火焰法术可回收首轮成本；敌人提前撤离或法师无法接近时，按普通施法路线估值。 五种冒险日对两队的计权贡献为 +9.123 个百分点，比同环境本职低 0.903。 |
 
 ## 设计相关评分
 

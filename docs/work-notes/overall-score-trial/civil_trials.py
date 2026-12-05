@@ -73,6 +73,9 @@ def transport_signature(c):
     spells=("Teleport","Transport via Plants","Word of Recall","Dimension Door","Misty Step","Rescue","Longstrider","Expeditious Retreat","Haste","Wish")
     access=tuple(c.base_access(n) for n in spells)
     unlimited=c.cls in ("Rogue","Monk") and c.lv>=2
+    import combat
+    if combat.ROUTE_RULES:
+        unlimited |= c.cls in ("Treasure Hunter","Expert Sidekick") and c.lv>=2 or c.cls=="Ranger (Revised)" and c.lv>=8
     natural=c.speed*(5 if unlimited else 3)
     helm="helm" in c.gear
     replicate=helm and "helm" in native_items(c.cls,c.lv,c.variant)
@@ -111,6 +114,11 @@ def relay(params,route):
             # A bonus teleport replaces one bonus Dash on routes already using it.
             added_cost=speed if dash or boost==5*speed else 0
             if local and leg>=required:choices.append(rest())
+            # Both printed Middle-earth stages have a single long corridor.
+            # Spend the sole short-rest burst there and keep one action to sign.
+            if local and cls=="Champion" and n<=3 and i==1 and leg<required<=leg+speed:
+                import combat
+                if combat.ROUTE_RULES:choices.append(rest())
             if local:
                 # Normal movement can accompany a bonus teleport; a main spell leaves
                 # a second action for the stamp. Haste lasts at most ten turns.

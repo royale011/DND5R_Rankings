@@ -1,6 +1,6 @@
 # 神圣奇术 · Nornbound
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Kobold Press; Northlands Worldbook.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 职业定位、增量与代价
 
@@ -86,10 +86,10 @@
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
-| T2 | 护送两项交付 +0.21 pp | 控场与战场分隔 -26.04 pp |
-| T3 | 队友防护、救援与恢复 +38.32 pp | 控场与战场分隔 -22.23 pp |
-| T4 | 队友防护、救援与恢复 +10.60 pp | 魔法反制与解除 -9.54 pp |
+| T1 | 自身生存与持续行动 +2.22 pp | 战术机动与投送 -25.00 pp |
+| T2 | 护送两项交付 +0.21 pp | 战术机动与投送 -50.00 pp |
+| T3 | 队友防护、救援与恢复 +38.09 pp | 战术机动与投送 -50.00 pp |
+| T4 | 队友防护、救援与恢复 +11.22 pp | 魔法反制与解除 -9.54 pp |
 
 <!-- adventure_days:start -->
 
@@ -157,10 +157,10 @@
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.481 | +3.794 | +3.200 | +1.356 | +0.320 | +1.763 |
-| T2 | +19.463 | +8.793 | +9.647 | +1.206 | +0.923 | +2.351 |
-| T3 | +36.943 | +14.460 | +13.683 | +1.449 | +6.924 | +3.645 |
-| T4 | +28.576 | +14.126 | +9.023 | +2.203 | +4.239 | +5.886 |
+| T1 | +9.481 | +3.793 | +3.200 | +1.356 | +0.319 | +1.763 |
+| T2 | +19.525 | +8.827 | +9.647 | +1.206 | +0.971 | +2.351 |
+| T3 | +36.999 | +14.488 | +13.683 | +1.449 | +6.966 | +3.645 |
+| T4 | +28.560 | +14.119 | +9.023 | +2.203 | +4.227 | +5.886 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -168,10 +168,10 @@
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.689 | P6.9 | — | 3级拨弦用附赠和引导奥秘，给30尺盟友短时攻击、豁免优势；神圣奥能也要附赠，须选择这一轮帮助本人施法还是帮助队友。 受控题对两队的计权贡献为 +1.763 个百分点，比同环境本职低 0.156。 |
-| Tier 2（5-10） | 49.415 | P28.1 | — | 6级学会裁丝，10级交织两个生物的命运。后者实际用位，恢复量以上一名对象真正受到的力场伤害为准。 受控题对两队的计权贡献为 +2.351 个百分点，比同环境本职低 0.820。 |
-| Tier 3（11-16） | 56.055 | P78.8 | — | 14级提前取得敌方部分的命运编织，让30尺内未过魅力豁免者的攻击、豁免暂时劣势。敌人成功一次后的24小时免疫仍有效。 独立岗位对两队的计权贡献为 +6.924 个百分点，比同环境本职高 1.280。 |
-| Tier 4（17-20） | 55.097 | P45.5 | — | 预掷骰可以在结果已经明朗时精确使用，作用距离与本人反应束缚着它；分散在各地的盟友依旧需要法师原有的远程解题。 五种冒险日对两队的计权贡献为 +9.023 个百分点，比同环境本职低 1.003。 |
+| Tier 1（1-4） | 40.688 | P6.9 | — | 3级拨弦用附赠和引导奥秘，给30尺盟友短时攻击、豁免优势；神圣奥能也要附赠，须选择这一轮帮助本人施法还是帮助队友。 受控题对两队的计权贡献为 +1.763 个百分点，比同环境本职低 0.156。 |
+| Tier 2（5-10） | 49.475 | P28.1 | — | 6级学会裁丝，10级交织两个生物的命运。后者实际用位，恢复量以上一名对象真正受到的力场伤害为准。 受控题对两队的计权贡献为 +2.351 个百分点，比同环境本职低 0.820。 |
+| Tier 3（11-16） | 56.078 | P78.8 | — | 14级提前取得敌方部分的命运编织，让30尺内未过魅力豁免者的攻击、豁免暂时劣势。敌人成功一次后的24小时免疫仍有效。 独立岗位对两队的计权贡献为 +6.966 个百分点，比同环境本职高 0.937。 |
+| Tier 4（17-20） | 55.083 | P45.5 | — | 预掷骰可以在结果已经明朗时精确使用，作用距离与本人反应束缚着它；分散在各地的盟友依旧需要法师原有的远程解题。 五种冒险日对两队的计权贡献为 +9.023 个百分点，比同环境本职低 1.003。 |
 
 ## 设计相关评分
 

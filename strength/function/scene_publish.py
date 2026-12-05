@@ -61,9 +61,9 @@ def checked(raw):
 def update_named(db, record):
     lv, _, name, _, variant = record["task"]
     key = name, variant, lv
-    payload = db.execute("select scene from build where identity=? and variant=? and level=?", key).fetchone()[
-        0
-    ]
+    payload = db.execute(
+        "select scene from build where identity=? and variant=? and level=?", key
+    ).fetchone()[0]
     data = json.loads(gzip.decompress(payload))
     index = {tuple(row[:-1]): row[-1]["candidate"] for row in data["absolute"]}
     for j, (job, prior, before, after, _, policy, cost) in enumerate(record["rows"]):
@@ -239,14 +239,16 @@ def install(stage, raw):
     return report
 
 
-def qualifications(stage):
+def qualifications(stage, *, base=BASE, predicates=PREDICATES, start=11, source=SOURCE, version=VERSION):
     """Re-evaluate the predicates that read the changed actions, including runner-up seats."""
     from .core import tier
     from strength.scope import public_keys
     from strength.scoring import Scores
 
-    active = public_keys(BASE)
-    ids = {k: s for k, s in Scores(BASE).by_key.items() if s.identity_key in active and s.level_limit >= 11}
+    active = public_keys(base)
+    ids = {
+        k: s for k, s in Scores(base).by_key.items() if s.identity_key in active and s.level_limit >= start
+    }
     counts = Counter()
     changes = []
     proof = []
@@ -274,23 +276,23 @@ def qualifications(stage):
         geo = {q["predicate"]: q for q in functional(f, key, lv, local, mode=2)} if share else std
         return std, geo, share
 
-    with FunctionStore(BASE) as before, FunctionStore(stage) as after:
-        for lv in range(11, 21):
+    with FunctionStore(base) as before, FunctionStore(stage) as after:
+        for lv in range(start, 21):
             t = tier(lv)
-            lab = PREDICATES[t]
+            lab = predicates[t]
             for k, s in ids.items():
                 if lv > s.level_limit:
                     continue
                 left, right = level(before, k, lv), level(after, k, lv)
                 for pred in lab:
                     b = right[0][pred]
-                    proof.append((k, lv, pred, b))
+                    proof.append((k, lv, pred, left[0][pred], b))
                     for env in ("standard", "setting"):
 
                         def ok(row):
                             p = row[2] if env == "setting" else 0.0
                             c, d = row[0][pred], row[1][pred]
-                            if t == 4:
+                            if pred == "第二个独立岗位":
                                 return c["passed"] and (not p or d["passed"])
                             return decide(c, d, p)
 
@@ -309,9 +311,16 @@ def qualifications(stage):
         full = edit("function-damage-gates.sqlite3")
         core = edit("function-13-base-gates.sqlite3")
         cur = edit("function-current.sqlite3")
-        shards = {lv: edit(f"function-l{lv:02}.sqlite3") for lv in range(11, 21)}
-        with FunctionStore(BASE) as f:
-            for k, lv, pred, b in proof:
+        shards = {lv: edit(f"function-l{lv:02}.sqlite3") for lv in range(start, 21)}
+        with FunctionStore(base) as f:
+            for k, lv, pred, prior, b in proof:
+                # Preserve the signed level witness when none of its inputs
+                # moved. Old cohorts can disagree on the independent check.
+                if all(
+                    prior[field] == b[field]
+                    for field in ("direct", "bridge", "prereq", "passed", "independent")
+                ):
+                    continue
                 cur.execute(
                     "update gate_level set record=? where who=? and lv=? and predicate=?",
                     (packed(b), k, lv, pred),
@@ -320,9 +329,21 @@ def qualifications(stage):
                 actor = f.names[k]["id"]
                 shards[lv].execute(
                     "update gate set direct=?,bridge=?,prereq=?,passed=?,source=? where cohort=? and actor=? and lv=? and env=0 and predicate=?",
-                    (b["direct"], b["bridge"], int(b["prereq"]), int(b["passed"]), SOURCE, co, actor, lv, pred),
+                    (
+                        b["direct"],
+                        b["bridge"],
+                        int(b["prereq"]),
+                        int(b["passed"]),
+                        source,
+                        co,
+                        actor,
+                        lv,
+                        pred,
+                    ),
                 )
-        for k, t, env, cap, record in full.execute("select * from gate_tier where tier>=3").fetchall():
+        for k, t, env, cap, record in full.execute(
+            "select * from gate_tier where tier>=?", (tier(start),)
+        ).fetchall():
             if k not in ids:
                 continue
             data = json.loads(record)
@@ -331,7 +352,7 @@ def qualifications(stage):
             actual = parent or k
             zone = "standard" if parent else env
             changed = False
-            for pred in PREDICATES[t]:
+            for pred in predicates[t]:
                 n0 = counts[actual, t, zone, pred, "old"]
                 n1 = counts[actual, t, zone, pred, "new"]
                 if n0 != votes.get(pred, 0):
@@ -350,7 +371,7 @@ def qualifications(stage):
             nlv = sum(tier(l) == t for l in range(1, ids[k].level_limit + 1))
             winners = {key for key, n in votes.items() if n > nlv / 2}
             newcap = award(winners)
-            data.update(after_votes=votes, after=sorted(winners), scene_revision=VERSION)
+            data.update(after_votes=votes, after=sorted(winners), scene_revision=version)
             for dest in (full, core):
                 dest.execute(
                     "update gate_tier set cap_start_score=?,record=? where who=? and tier=? and environment=?",
@@ -375,20 +396,34 @@ def qualifications(stage):
     }
 
 
-def finalize(stage, proof, raw=RAW, *, physical=None):
+def finalize(
+    stage,
+    proof,
+    raw=RAW,
+    *,
+    physical=None,
+    base=BASE,
+    mf=MF,
+    receipt_file=RECEIPT,
+    version=VERSION,
+    shards=SHARDS,
+    all_tiers=False,
+):
     from strength.scope import public_keys
     from strength.scoring import Scores
     from strength import build_careers
     from . import named_gates
 
-    report = load(stage / RECEIPT)
+    report = load(stage / receipt_file)
     report["qualification"] = proof
     if report["source"] != sha(raw):
         raise ValueError("scene confirmations changed")
-    write_json(stage / RECEIPT, report)
+    write_json(stage / receipt_file, report)
     current_hash = sha(stage / "function-current.sqlite3")
-    rec = load(BASE / "function-current-verification.json")
-    rec.update(sha256=current_hash, scene_revision=report)
+    rec = load(base / "function-current-verification.json")
+    key = "route_revision" if all_tiers else "scene_revision"
+    rec.update(sha256=current_hash)
+    rec[key] = report
     rec["evidence_hashes"][raw.relative_to(ROOT).as_posix()] = sha(raw)
     write_json(stage / "function-current-verification.json", rec)
     verify_sha = sha(stage / "function-current-verification.json")
@@ -397,19 +432,19 @@ def finalize(stage, proof, raw=RAW, *, physical=None):
         "function-damage-gates.json",
         "function-damage-gates-migration.json",
     ):
-        note = load(BASE / name)
+        note = load(base / name)
         note.update(
             function_current_sha256=current_hash,
             function_verification_sha256=verify_sha,
-            scene_revision=sha(stage / RECEIPT),
+            **{key: sha(stage / receipt_file)},
         )
         if "gate_db_sha256" in note:
             note["gate_db_sha256"] = sha(stage / name.replace(".json", ".sqlite3"))
         write_json(stage / name, note)
-    scc = load(BASE / "function-counterfactual.json")
+    scc = load(base / "function-counterfactual.json")
     scc["current_budget_overlay"]["root_function_sha256"] = current_hash
-    scc["scene_revision"] = {
-        "version": VERSION,
+    scc[key] = {
+        "version": version,
         "measured": "standard rules with actual setting weights",
         "off": "previous controlled edition, replay required for revised scenes",
     }
@@ -417,28 +452,46 @@ def finalize(stage, proof, raw=RAW, *, physical=None):
     print("rebuilding named qualifications", flush=True)
     physical = physical or stage
     for name in ("damage-build-results.sqlite3", "damage-build-cards.sqlite3"):
-        if sha(physical / name) != load(MF)["files"][name]["sha256"]:
+        if sha(physical / name) != load(mf)["files"][name]["sha256"]:
             raise ValueError(("Named damage input belongs to another edition", name))
     named_gates.build(stage, physical)
     print("projecting named portfolios", flush=True)
     build_careers.build(stage, build_dir=physical)
-    manifest = load(BASE / "function-manifest.json")
+    manifest = load(base / "function-manifest.json")
     manifest["current_verification"] = verify_sha
-    manifest["evidence_files"][RECEIPT] = sha(stage / RECEIPT)
+    manifest["evidence_files"][receipt_file] = sha(stage / receipt_file)
     for group in ["files", "evidence_files"]:
         for name in list(manifest[group]):
             manifest[group][name] = sha(stage / name)
     write_json(stage / "function-manifest.json", manifest)
-    facets = load(BASE / "function-class-facets.json")
-    facets["sources"].update(
-        function_manifest_sha256=sha(stage / "function-manifest.json"), current_function_sha256=current_hash
-    )
-    facets["unchanged_controlled_panels_for_scene_revision"] = sha(stage / RECEIPT)
-    write_json(stage / "function-class-facets.json", facets)
-    bank = Scores(BASE)
-    active = public_keys(BASE)
+    if all_tiers:
+        from strength.aspect_tables import functional_view
+
+        functional_view(stage)
+        manifest["files"]["function-class-facets.sqlite3"] = sha(stage / "function-class-facets.sqlite3")
+        write_json(stage / "function-manifest.json", manifest)
+        facets = load(stage / "function-class-facets.json")
+        facets["sources"]["function_manifest_sha256"] = sha(stage / "function-manifest.json")
+        write_json(stage / "function-class-facets.json", facets)
+    else:
+        facets = load(base / "function-class-facets.json")
+        facets["sources"].update(
+            function_manifest_sha256=sha(stage / "function-manifest.json"),
+            current_function_sha256=current_hash,
+        )
+        facets["unchanged_controlled_panels_for_scene_revision"] = sha(stage / receipt_file)
+        write_json(stage / "function-class-facets.json", facets)
+    bank = Scores(base)
+    active = public_keys(base)
     targets = []
     for k, s in bank.by_key.items():
+        if all_tiers and s.identity_key in active:
+            from .core import tier
+
+            targets.extend(
+                (k, t, env) for t in range(1, tier(s.level_limit) + 1) for env in ("standard", "setting")
+            )
+            continue
         if s.identity_key not in active or s.level_limit < 11:
             continue
         for t in (3, 4):
@@ -450,13 +503,14 @@ def finalize(stage, proof, raw=RAW, *, physical=None):
                 continue
             targets.extend((k, t, env) for env in ("standard", "setting"))
     revised = {}
-    parent = load(MF)["files"]
+    parent = load(mf)["files"]
     for name in (
         *META,
-        *SHARDS,
-        RECEIPT,
+        *shards,
+        receipt_file,
         "function-build-gates.sqlite3",
         "function-class-facets.json",
+        "function-class-facets.sqlite3",
         "function-manifest.json",
         "build-score-ready.json",
         "build-score-basis.sqlite3",

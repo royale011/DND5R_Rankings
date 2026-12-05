@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Eldritch Domain（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,10 +103,10 @@ Eldritch Domain神圣奇术是“高DC法师控制 + 异界随机减益 + 短休
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
-| T2 | 侦察与情报 +10.78 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +30.78 pp | 控场与战场分隔 -21.67 pp |
-| T4 | 队友防护、救援与恢复 +10.58 pp | 魔法反制与解除 -30.10 pp |
+| T1 | 自身生存与持续行动 +2.22 pp | 战术机动与投送 -25.00 pp |
+| T2 | 侦察与情报 +10.78 pp | 战术机动与投送 -50.00 pp |
+| T3 | 队友防护、救援与恢复 +30.60 pp | 战术机动与投送 -50.00 pp |
+| T4 | 队友防护、救援与恢复 +11.25 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
 
@@ -174,10 +174,10 @@ Eldritch Domain神圣奇术是“高DC法师控制 + 异界随机减益 + 短休
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.532 | +3.865 | +3.205 | +1.356 | +0.320 | +1.819 |
-| T2 | +19.762 | +9.128 | +9.671 | +1.206 | +1.073 | +2.495 |
-| T3 | +37.244 | +14.211 | +14.328 | +1.449 | +6.634 | +3.317 |
-| T4 | +28.329 | +13.972 | +8.992 | +2.203 | +4.142 | +5.813 |
+| T1 | +9.531 | +3.864 | +3.205 | +1.356 | +0.319 | +1.819 |
+| T2 | +19.824 | +9.162 | +9.671 | +1.206 | +1.121 | +2.495 |
+| T3 | +37.301 | +14.239 | +14.328 | +1.449 | +6.676 | +3.317 |
+| T4 | +28.313 | +13.966 | +8.992 | +2.203 | +4.131 | +5.813 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -185,10 +185,10 @@ Eldritch Domain神圣奇术是“高DC法师控制 + 异界随机减益 + 短休
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.757 | P6.9 | — | 3级可在120尺内制造末日预言区域，先掷异常效果再由对象作感知豁免，结果会持续到后续成功豁免或期限届满。 五种冒险日对两队的计权贡献为 +3.205 个百分点，比同环境本职低 0.151。 |
-| Tier 2（5-10） | 49.811 | P30.4 | — | 6级才可把异秘感染挂到合格的耗位法术目标；10级精神抗性、防心智干预与阻止读心改善本人守密。 受控题对两队的计权贡献为 +2.495 个百分点，比同环境本职低 0.677。 |
-| Tier 3（11-16） | 56.069 | P78.8 | — | 14级提前得到末世之歌，只有敌人对末日预言豁免失败才可附10d10心灵伤害，已经吃过的个体十分钟内免疫这段额外伤害。 独立岗位对两队的计权贡献为 +6.634 个百分点，比同环境本职高 0.990。 |
-| Tier 4（17-20） | 54.844 | P42.9 | — | 对新出现的敌群，预言仍能在一轮内压多名；对同一个高感知或有传奇抗力的首领，把主动作留给法师其他法术通常更可靠。 五种冒险日对两队的计权贡献为 +8.992 个百分点，比同环境本职低 1.034。 |
+| Tier 1（1-4） | 40.756 | P6.9 | — | 3级可在120尺内制造末日预言区域，先掷异常效果再由对象作感知豁免，结果会持续到后续成功豁免或期限届满。 五种冒险日对两队的计权贡献为 +3.205 个百分点，比同环境本职低 0.151。 |
+| Tier 2（5-10） | 49.871 | P31.2 | — | 6级才可把异秘感染挂到合格的耗位法术目标；10级精神抗性、防心智干预与阻止读心改善本人守密。 受控题对两队的计权贡献为 +2.495 个百分点，比同环境本职低 0.677。 |
+| Tier 3（11-16） | 56.091 | P78.8 | — | 14级提前得到末世之歌，只有敌人对末日预言豁免失败才可附10d10心灵伤害，已经吃过的个体十分钟内免疫这段额外伤害。 独立岗位对两队的计权贡献为 +6.676 个百分点，比同环境本职高 0.647。 |
+| Tier 4（17-20） | 54.830 | P42.9 | — | 对新出现的敌群，预言仍能在一轮内压多名；对同一个高感知或有传奇抗力的首领，把主动作留给法师其他法术通常更可靠。 五种冒险日对两队的计权贡献为 +8.992 个百分点，比同环境本职低 1.034。 |
 
 ## 设计相关评分
 

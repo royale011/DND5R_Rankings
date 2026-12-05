@@ -1,0 +1,327 @@
+{
+  "files": {
+    "build-roster.sqlite3": {
+      "bytes": 86016,
+      "objects": [
+        "8404d269907843e3e71707a44afd8661399e51cf2735f6c4944e4abf1d1624c9"
+      ],
+      "sha256": "8404d269907843e3e71707a44afd8661399e51cf2735f6c4944e4abf1d1624c9"
+    },
+    "build-score-basis.sqlite3": {
+      "bytes": 9175040,
+      "objects": [
+        "c095a8f73be7abf80ff9e7efb72a66046a76952abfe55d1114a21724b6136b47"
+      ],
+      "sha256": "c095a8f73be7abf80ff9e7efb72a66046a76952abfe55d1114a21724b6136b47"
+    },
+    "build-score-ready.json": {
+      "bytes": 11115,
+      "objects": [
+        "87faa1a147fb6b2dad18d7c1b38724e7dbf63c4a3080ef38c46dca7626d97f61"
+      ],
+      "sha256": "87faa1a147fb6b2dad18d7c1b38724e7dbf63c4a3080ef38c46dca7626d97f61"
+    }
+  },
+  "schema": 1,
+  "verification": {
+    "careers": 16,
+    "character_sources": [
+      {
+        "assumptions": [
+          "Unspecified 27-point array completed with INT 15, CON 15, DEX 14, WIS 10 before +2 INT/+1 CON; no origin, species or unprinted feat benefit.",
+          "Level 4 and 8 ASIs reach INT 18/20. Replicate Magic Item, an actual +1 object and the daily choice of one stored spell are distinct."
+        ],
+        "card_proof": "0816825e584fefd060cf91436449c5ac6db6d63f9e5b862963c84d5890748256",
+        "identity": "build:制图师奇械师 ／ 盗贼：Dora 探险支援",
+        "initial_scores": {
+          "cha": 8,
+          "con": 16,
+          "dex": 14,
+          "int": 17,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": false,
+        "source_path": "Rankings/构筑/制图师奇械师 ／ 盗贼：Dora 探险支援.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [
+          "Open 27-point role allocation, +2 CHA/+1 CON; CHA 18/20 at Bard 4/8. No origin, species, mastery, fighting style or unprinted feat benefit.",
+          "Ordinary pistol uses DEX and a free loading hand; a separately acquired magical pistol can be bonded on the blade career. The manuscript excludes CME."
+        ],
+        "card_proof": "f68a3dc3ea429f029857982e3084f1af7801400d4b91135b68f2b691bc3f2a94",
+        "identity": "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手",
+        "initial_scores": {
+          "cha": 17,
+          "con": 16,
+          "dex": 14,
+          "int": 8,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": false,
+        "source_path": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [
+          "The source locks investments in CME, Scorching Ray and its three invocations. Use 27-point DEX14/CON16/CHA17 and CHA 18/20 by Bard 4/8; no extra origin benefit.",
+          "Optional Spell Sniper is not free. A pact weapon and the three specific invocations are separate from an ally's buff or an enchanted item."
+        ],
+        "card_proof": "91485b494b1fb136d5559ed1d3ad473f216967016b62b21771275a276cb4e50a",
+        "identity": "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+        "initial_scores": {
+          "cha": 17,
+          "con": 16,
+          "dex": 14,
+          "int": 8,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": false,
+        "source_path": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：咒唤微元素炮台.md",
+        "variant": "Fighter2_turret"
+      },
+      {
+        "assumptions": [
+          "The source locks investments in CME, Scorching Ray and its three invocations. Use 27-point DEX14/CON16/CHA17 and CHA 18/20 by Bard 4/8; no extra origin benefit.",
+          "Optional Spell Sniper is not free. A pact weapon and the three specific invocations are separate from an ally's buff or an enchanted item."
+        ],
+        "card_proof": "a46e96ac10ce4e1f5351f7778f50d26957be64bcafec0a48929889304f9dac84",
+        "identity": "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+        "initial_scores": {
+          "cha": 17,
+          "con": 16,
+          "dex": 14,
+          "int": 8,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": false,
+        "source_path": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：咒唤微元素炮台.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [
+          "The manuscript expressly leaves the oath and college open. Do not grant a specific oath or college's actions or spell list.",
+          "Source requires STR13 and favours STR15 plus CHA20. Use STR15/CON14/WIS10/CHA15 before +1 CON/+2 CHA and ASIs at Paladin 4/Bard 4."
+        ],
+        "card_proof": "999d6553659f9ec18b0a2c90e7d6e52661abc0467a5650112528beec18fe4416",
+        "identity": "build:圣武士 ／ 吟游诗人：光环辅助施法者",
+        "initial_scores": {
+          "cha": 17,
+          "con": 15,
+          "dex": 8,
+          "int": 8,
+          "str": 15,
+          "wis": 10
+        },
+        "printed_complete_start": false,
+        "source_path": "Rankings/构筑/圣武士 ／ 吟游诗人：光环辅助施法者.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "57d5238271002316347271a01ce5196d6db5706e8c54be3b6b6e7b9d5c44e59f",
+        "identity": "build:圣武士 ／ 魔契师：魅力武器前排",
+        "initial_scores": {
+          "cha": 17,
+          "con": 15,
+          "dex": 8,
+          "int": 8,
+          "str": 15,
+          "wis": 10
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/圣武士 ／ 魔契师：魅力武器前排.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "6970a555ec011382740b3ef6935c7f4afcd4d3307eca6e104771f22d22af8ad3",
+        "identity": "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）",
+        "initial_scores": {
+          "cha": 17,
+          "con": 16,
+          "dex": 8,
+          "int": 8,
+          "str": 14,
+          "wis": 10
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/天界宗主魔契师：The Celestial Generalist（跨版本通才）.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "87fb58f68d5e3d6b0f9dd2e87f57263175ef7533e3e97774ce6e9868fb2d407c",
+        "identity": "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探",
+        "initial_scores": {
+          "cha": 8,
+          "con": 14,
+          "dex": 14,
+          "int": 17,
+          "str": 8,
+          "wis": 13
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/奇械师 1 ／ 预言师法师 X：塔拉什克侦探.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "b16f6c2cea46eae42c18d9b7891a7e9d113819fec19ff4cbffcafdd1a6457511",
+        "identity": "build:战士 1 ／ 法师 X：护甲法师",
+        "initial_scores": {
+          "cha": 8,
+          "con": 16,
+          "dex": 14,
+          "int": 17,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/战士 1 ／ 法师 X：护甲法师.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "30f037200822ffdd6b71fb38f815b7cacb78ba30583bc737af94fc5c560db026",
+        "identity": "build:战士 ／ 奇械师：魔法装备武器平台",
+        "initial_scores": {
+          "cha": 8,
+          "con": 14,
+          "dex": 14,
+          "int": 17,
+          "str": 9,
+          "wis": 13
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/战士 ／ 奇械师：魔法装备武器平台.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "7b45fed7698c3adfd6d8062dec943f571481cfe81f8c654b15dbf04e1fd86b41",
+        "identity": "build:战士 ／ 游侠：远程武器专家",
+        "initial_scores": {
+          "cha": 8,
+          "con": 14,
+          "dex": 17,
+          "int": 9,
+          "str": 13,
+          "wis": 14
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/战士 ／ 游侠：远程武器专家.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "95664e6ec302611b16f295d622ab573a7c61413fb85e9c07de6e3050adcc14e8",
+        "identity": "build:月亮德鲁伊 ／ 武僧：形态防御游击",
+        "initial_scores": {
+          "cha": 10,
+          "con": 16,
+          "dex": 13,
+          "int": 10,
+          "str": 8,
+          "wis": 17
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/月亮德鲁伊 ／ 武僧：形态防御游击.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "4c0ed294a105c8a0b28c708997af4a48c3ba0e014bf7c18f506ff25114965a0b",
+        "identity": "build:术士 ／ 魔契师：Sorlock 爆发炮台",
+        "initial_scores": {
+          "cha": 17,
+          "con": 16,
+          "dex": 14,
+          "int": 8,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/术士 ／ 魔契师：Sorlock 爆发炮台.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "2df7ed67496a4c06df16e492470311cf0e79c813a6af58f35c115c709a4d9e3c",
+        "identity": "build:武僧 ／ 游侠：高速多段攻击猎手",
+        "initial_scores": {
+          "cha": 8,
+          "con": 15,
+          "dex": 17,
+          "int": 8,
+          "str": 8,
+          "wis": 16
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/武僧 ／ 游侠：高速多段攻击猎手.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "cdb48d1cd755fca2b87a6d9f6f5373a4ce24b7816d36e8751b4400ef5dc9b96a",
+        "identity": "build:牧师 1 ／ 法师 X：神术装甲法师",
+        "initial_scores": {
+          "cha": 9,
+          "con": 14,
+          "dex": 14,
+          "int": 17,
+          "str": 8,
+          "wis": 13
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/牧师 1 ／ 法师 X：神术装甲法师.md",
+        "variant": "default"
+      },
+      {
+        "assumptions": [],
+        "card_proof": "b2c648a01c8ecd066a711b26e8bd121ca1de1d4543bf843747bd63554e940dd4",
+        "identity": "build:诡术师游荡者 ／ 法师：技能控制混合",
+        "initial_scores": {
+          "cha": 8,
+          "con": 14,
+          "dex": 16,
+          "int": 17,
+          "str": 8,
+          "wis": 10
+        },
+        "printed_complete_start": true,
+        "source_path": "Rankings/构筑/诡术师游荡者 ／ 法师：技能控制混合.md",
+        "variant": "default"
+      }
+    ],
+    "complete": true,
+    "damage_edition": "90e023c69b551595102cbbc7b5bc1f3759af469a0dd1a8d63f28056b0411b024",
+    "kind": "independent-named-builds",
+    "level_team_environments": 1280,
+    "manuscripts": 15,
+    "matrix_sha256": "c095a8f73be7abf80ff9e7efb72a66046a76952abfe55d1114a21724b6136b47",
+    "numeric_layouts": 4,
+    "parent_evidence": {
+      "base_fixed_input_signature": "a4611c65ce7a85c5b99234d81bf508fe8fe605de33dc3907f0f5505e014a66d8",
+      "base_fixed_sha256": "c9877c173a681549627f6d1614444514623e445d40033ec06bed6894c3d0d18e",
+      "base_funded_coordinates": 9408,
+      "base_input_receipt_sha256": "3e50b97b7a1b29b6715bef37d0d965e80cc272beb0589abf71c51c669ae2ca75",
+      "base_personal_coordinates": 1560,
+      "base_personal_sha256": "fc344712da84a868f175f50ef992323bb2ea24450cf124fe864ab1c2d568aafe"
+    },
+    "physical_and_functional_inputs": {
+      "damage-build-cards.sqlite3": "4319a3801e837e57c6075f9405099272df9650a17adabb1f8ca229a326b64309",
+      "damage-build-results.sqlite3": "76813a166f4d02020ccf1677965dd65d65378194be02b91491cafae5e0d02a2b",
+      "function-build-gates.sqlite3": "31620d6ee41b8291add6d5a2e1410b434135c74ec507a80cffa1790450b5aa86",
+      "function-builds.sqlite3": "a28ae3eb6e2bc0caabbbdd2c18b98a7a635ee1e628b485cd419e73ee0b76fa10"
+    },
+    "roster_sha256": "8404d269907843e3e71707a44afd8661399e51cf2735f6c4944e4abf1d1624c9",
+    "scores": 64,
+    "subject_tiers": 64
+  },
+  "version": "named-builds-c095a8f73be7abf8"
+}

@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Mind Domain（ExploringEberron24）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -103,10 +103,10 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 控场与战场分隔 +11.04 pp | 战役级解题 -5.70 pp |
-| T2 | 侦察与情报 +9.03 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +38.56 pp | 魔法反制与解除 -18.35 pp |
-| T4 | 队友防护、救援与恢复 +10.60 pp | 魔法反制与解除 -30.10 pp |
+| T1 | 控场与战场分隔 +11.04 pp | 战术机动与投送 -25.00 pp |
+| T2 | 侦察与情报 +9.03 pp | 战术机动与投送 -50.00 pp |
+| T3 | 队友防护、救援与恢复 +38.33 pp | 战术机动与投送 -50.00 pp |
+| T4 | 队友防护、救援与恢复 +11.22 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
 
@@ -174,10 +174,10 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.639 | +3.890 | +3.148 | +1.356 | +0.415 | +1.846 |
-| T2 | +20.601 | +9.413 | +9.944 | +1.206 | +1.285 | +2.571 |
-| T3 | +37.150 | +14.130 | +14.050 | +1.449 | +6.926 | +3.216 |
-| T4 | +28.503 | +14.140 | +9.093 | +2.203 | +4.199 | +5.827 |
+| T1 | +9.638 | +3.890 | +3.148 | +1.356 | +0.414 | +1.846 |
+| T2 | +20.663 | +9.447 | +9.944 | +1.206 | +1.333 | +2.571 |
+| T3 | +37.207 | +14.158 | +14.050 | +1.449 | +6.968 | +3.216 |
+| T4 | +28.487 | +14.134 | +9.093 | +2.203 | +4.187 | +5.827 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -185,10 +185,10 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.831 | P6.9 | — | 3级心灵反馈要看见30尺内的目标先成功，再花反应与引导奥秘使其重掷取低。它与神圣奥能作用的时机不同。 五种冒险日对两队的计权贡献为 +3.148 个百分点，比同环境本职低 0.207。 |
-| Tier 2（5-10） | 50.512 | P36.8 | — | 6级才获得光耀转心灵；额外伤害原文点名魅力，不是从感知转智力的条款。10级心灵锚才给邻近队友三项精神豁免+2。 受控题对两队的计权贡献为 +2.571 个百分点，比同环境本职低 0.600。 |
-| Tier 3（11-16） | 56.023 | P77.2 | — | 14级提前获得为盟友把失败豁免骰面改成20的手段。须有可见目标和射程，DC较高时仍可能没有过线。 独立岗位对两队的计权贡献为 +6.926 个百分点，比同环境本职高 1.282。 |
-| Tier 4（17-20） | 55.061 | P45.5 | — | 守一支集中队伍时可同时提供被动加值与关键结果补救。追逐远处敌人时，靠近到反馈距离会使站位与自保成为实在成本。 五种冒险日对两队的计权贡献为 +9.093 个百分点，比同环境本职低 0.933。 |
+| Tier 1（1-4） | 40.830 | P6.9 | — | 3级心灵反馈要看见30尺内的目标先成功，再花反应与引导奥秘使其重掷取低。它与神圣奥能作用的时机不同。 五种冒险日对两队的计权贡献为 +3.148 个百分点，比同环境本职低 0.207。 |
+| Tier 2（5-10） | 50.572 | P36.8 | — | 6级才获得光耀转心灵；额外伤害原文点名魅力，不是从感知转智力的条款。10级心灵锚才给邻近队友三项精神豁免+2。 受控题对两队的计权贡献为 +2.571 个百分点，比同环境本职低 0.600。 |
+| Tier 3（11-16） | 56.046 | P78.0 | — | 14级提前获得为盟友把失败豁免骰面改成20的手段。须有可见目标和射程，DC较高时仍可能没有过线。 独立岗位对两队的计权贡献为 +6.968 个百分点，比同环境本职高 0.939。 |
+| Tier 4（17-20） | 55.047 | P45.5 | — | 守一支集中队伍时可同时提供被动加值与关键结果补救。追逐远处敌人时，靠近到反馈距离会使站位与自保成为实在成本。 五种冒险日对两队的计权贡献为 +9.093 个百分点，比同环境本职低 0.933。 |
 
 ## 设计相关评分
 

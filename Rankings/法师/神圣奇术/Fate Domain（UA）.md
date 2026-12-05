@@ -1,6 +1,6 @@
 # 神圣奇术（5E UA） - Fate Domain（UA）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -25,7 +25,7 @@
 
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
-本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2022 - Wonders of the Multiverse.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2022 - Wonders of the Multiverse.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -101,10 +101,10 @@ Fate Domain（UA）神圣奇术是“关键命运拨盘”法师：它不是持�
 
 | 阶段 | 上升最多的岗位 | 下降最多的岗位 |
 | --- | --- | --- |
-| T1 | 自身生存与持续行动 +2.22 pp | 战役级解题 -5.70 pp |
-| T2 | 护持不中断 +0.22 pp | 魔法反制与解除 -40.77 pp |
-| T3 | 队友防护、救援与恢复 +38.65 pp | 控场与战场分隔 -21.87 pp |
-| T4 | 队友防护、救援与恢复 +10.57 pp | 魔法反制与解除 -30.10 pp |
+| T1 | 自身生存与持续行动 +2.22 pp | 战术机动与投送 -25.00 pp |
+| T2 | 护持不中断 +0.22 pp | 战术机动与投送 -50.00 pp |
+| T3 | 队友防护、救援与恢复 +38.42 pp | 战术机动与投送 -50.00 pp |
+| T4 | 队友防护、救援与恢复 +11.29 pp | 魔法反制与解除 -30.10 pp |
 
 <!-- adventure_days:start -->
 
@@ -172,10 +172,10 @@ Fate Domain（UA）神圣奇术是“关键命运拨盘”法师：它不是持�
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +9.579 | +3.951 | +3.318 | +1.356 | +0.320 | +1.772 |
-| T2 | +19.737 | +9.034 | +9.675 | +1.206 | +0.809 | +2.695 |
-| T3 | +37.340 | +14.629 | +13.815 | +1.449 | +6.968 | +3.752 |
-| T4 | +28.459 | +14.027 | +9.071 | +2.203 | +4.142 | +5.828 |
+| T1 | +9.578 | +3.950 | +3.318 | +1.356 | +0.319 | +1.772 |
+| T2 | +19.799 | +9.068 | +9.675 | +1.206 | +0.857 | +2.695 |
+| T3 | +37.397 | +14.657 | +13.815 | +1.449 | +7.010 | +3.752 |
+| T4 | +28.443 | +14.021 | +9.071 | +2.203 | +4.131 | +5.828 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -183,10 +183,10 @@ Fate Domain（UA）神圣奇术是“关键命运拨盘”法师：它不是持�
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 40.832 | P6.9 | — | 3级以附赠开丝线，只能用反应改变可见的其他生物的攻击或属性检定，豁免不在这条引导的范围内。 受控题对两队的计权贡献为 +1.772 个百分点，比同环境本职低 0.147。 |
-| Tier 2（5-10） | 49.737 | P28.9 | — | 6级得到绑定追踪与预兆，10级才有洞见打击。选择给目标下一次对自己法术的豁免减d6时，还要和预先加DC的神圣奥能分配附赠。 受控题对两队的计权贡献为 +2.695 个百分点，比同环境本职低 0.476。 |
-| Tier 3（11-16） | 56.199 | P82.6 | — | 14级可免槽为一人施展一分钟预见术，提前级数有实义。它保一个关键窗口，不是让全队整天具有优势。 独立岗位对两队的计权贡献为 +6.968 个百分点，比同环境本职高 1.325。 |
-| Tier 4（17-20） | 54.962 | P44.9 | — | 进入真正九环阶段后，正常用位的预见术有不同持续时间；特性免费的一分钟值得留给一场已确定的关键行动。 五种冒险日对两队的计权贡献为 +9.071 个百分点，比同环境本职低 0.955。 |
+| Tier 1（1-4） | 40.831 | P6.9 | — | 3级以附赠开丝线，只能用反应改变可见的其他生物的攻击或属性检定，豁免不在这条引导的范围内。 受控题对两队的计权贡献为 +1.772 个百分点，比同环境本职低 0.147。 |
+| Tier 2（5-10） | 49.797 | P30.4 | — | 6级得到绑定追踪与预兆，10级才有洞见打击。选择给目标下一次对自己法术的豁免减d6时，还要和预先加DC的神圣奥能分配附赠。 独立岗位对两队的计权贡献为 +0.857 个百分点，比同环境本职低 0.703。 |
+| Tier 3（11-16） | 56.219 | P83.0 | — | 14级可免槽为一人施展一分钟预见术，提前级数有实义。它保一个关键窗口，不是让全队整天具有优势。 独立岗位对两队的计权贡献为 +7.010 个百分点，比同环境本职高 0.982。 |
+| Tier 4（17-20） | 54.948 | P44.9 | — | 进入真正九环阶段后，正常用位的预见术有不同持续时间；特性免费的一分钟值得留给一场已确定的关键行动。 五种冒险日对两队的计权贡献为 +9.071 个百分点，比同环境本职低 0.955。 |
 
 ## 设计相关评分
 

@@ -1,6 +1,6 @@
 # Fate Domain（UA）
 
-<!-- strength_edition: v2.41.4-strength-7d59715616171aff -->
+<!-- strength_edition: v2.41.4-strength-1cd4d8982c1a292c -->
 
 ## 目录
 
@@ -24,7 +24,7 @@
 
 印本按 UA2022WondersOfTheMultiverse 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json)
 
-本篇核对的资料见 [Unearthed Arcana 2022 - Wonders of the Multiverse.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-7d59715616171aff/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Unearthed Arcana 2022 - Wonders of the Multiverse.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1cd4d8982c1a292c/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位调整
 
@@ -159,10 +159,10 @@ Fate Domain（UA）把牧师推向“命运修正”和“关键目标标记”�
 
 | 阶段 | 混合队 | 诗人队 | 五种冒险日 | 个人伤害 | 独立岗位 | 受控题 |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 | +13.601 | +6.545 | +3.621 | +0.580 | +3.681 | +2.190 |
-| T2 | +22.564 | +9.497 | +7.795 | +1.031 | +3.312 | +3.892 |
-| T3 | +36.310 | +16.854 | +12.248 | +1.235 | +7.194 | +5.904 |
-| T4 | +32.460 | +18.193 | +15.411 | +1.199 | +3.496 | +5.220 |
+| T1 | +13.566 | +6.520 | +3.621 | +0.580 | +3.652 | +2.190 |
+| T2 | +22.533 | +9.469 | +7.795 | +1.031 | +3.283 | +3.892 |
+| T3 | +36.408 | +16.911 | +12.248 | +1.235 | +7.272 | +5.904 |
+| T4 | +32.455 | +18.193 | +15.411 | +1.199 | +3.493 | +5.220 |
 
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-04-v1 -->
 <!-- scale_version: overall-v2.0 -->
@@ -170,9 +170,9 @@ Fate Domain（UA）把牧师推向“命运修正”和“关键目标标记”�
 
 | 阶段 | 综合分 | 官方同阶 P | 参照外读数 | 具体理由 |
 | --- | --- | --- | --- | --- |
-| Tier 1（1-4） | 44.525 | P87.3 | — | 3级缚命先触碰生物或物件，同位面感知方向；目标若不愿意可以豁免。耗位法术对已绑定目标伤害或治疗时，每回合一次额外d6。 五种冒险日对两队的计权贡献为 +3.621 个百分点，比同环境本职高 0.713。 |
-| Tier 2（5-10） | 51.789 | P66.2 | — | 6级洞见打击以附赠预选30尺内对象，可让自己的一次攻击加d6，或让其对自己一道法术的下一次豁免减d6；须在原文窗口内兑现。 受控题对两队的计权贡献为 +3.892 个百分点，比同环境本职高 0.381。 |
-| Tier 3（11-16） | 56.469 | P86.9 | — | 用丝线维持一轮一反应的优势或劣势，适合队友连续作攻击或属性检定。若主要任务改为维持另一道强控，应改用不争专注的洞见打击。 五种冒险日对两队的计权贡献为 +12.248 个百分点，比同环境本职高 0.740。 |
+| Tier 1（1-4） | 44.492 | P86.9 | — | 3级缚命先触碰生物或物件，同位面感知方向；目标若不愿意可以豁免。耗位法术对已绑定目标伤害或治疗时，每回合一次额外d6。 五种冒险日对两队的计权贡献为 +3.621 个百分点，比同环境本职高 0.713。 |
+| Tier 2（5-10） | 51.752 | P66.2 | — | 6级洞见打击以附赠预选30尺内对象，可让自己的一次攻击加d6，或让其对自己一道法术的下一次豁免减d6；须在原文窗口内兑现。 受控题对两队的计权贡献为 +3.892 个百分点，比同环境本职高 0.381。 |
+| Tier 3（11-16） | 56.502 | P87.3 | — | 用丝线维持一轮一反应的优势或劣势，适合队友连续作攻击或属性检定。若主要任务改为维持另一道强控，应改用不争专注的洞见打击。 五种冒险日对两队的计权贡献为 +12.248 个百分点，比同环境本职高 0.740。 |
 | Tier 4（17-20） | 57.535 | P82.4 | — | 17级免费预见术的持续时间缩短为一分钟，长休一次。可保一场关键遭遇，无法像正常高环预见术那样覆盖整段冒险日。 五种冒险日对两队的计权贡献为 +15.411 个百分点，比同环境本职高 0.683。 |
 
 ## 设计相关评分
