@@ -142,3 +142,18 @@ class ReproductionTest(unittest.TestCase):
             self.assertEqual(before, normalized(f))
             f.write_text("<!-- strength_edition: reproduced-abcd -->\n14.739\n", "utf8")
             self.assertNotEqual(before, normalized(f))
+
+    def test_grade_only_changes_keep_exact_source_jobs_reusable(self):
+        from strength.reproduction.compat import DISPLAY_ONLY, matching_inputs, matching_dependency
+        from strength.storage import ROOT, checksum
+
+        previous = {"code": {k: v[0] for k, v in DISPLAY_ONLY.items()}, "survey": "same"}
+        live = {"code": {k: checksum(ROOT / k) for k in DISPLAY_ONLY}, "survey": "same"}
+        self.assertTrue(matching_inputs(previous, live))
+        self.assertFalse(matching_inputs(previous, {**live, "survey": "different"}))
+        self.assertFalse(matching_inputs(previous, {**live, "code": {}}))
+        for name, (old, new) in DISPLAY_ONLY.items():
+            self.assertTrue(matching_dependency(name, old, new))
+            self.assertFalse(matching_dependency("another.py", old, new))
+            self.assertFalse(matching_dependency(name, old, "unreviewed"))
+            self.assertFalse(matching_dependency(name, new, old))

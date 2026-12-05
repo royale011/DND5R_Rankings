@@ -16,6 +16,7 @@ from pathlib import Path
 import subprocess
 import sys
 from .storage import ROOT, PUBLIC, checksum, write_json, read_only
+from .reproduction.compat import matching_dependency, matching_inputs
 from .damage.rebuild_inputs import RULE_ROOTS, authored_files, selected_controls
 from .damage.named_cards import PERSONAL_ARCHIVE
 from .damage.store import LANES
@@ -71,7 +72,7 @@ def require_shared(folder, commits):
     ):
         raise ValueError("Expected a source-only resource catalog at the pinned revisions")
     for rel, h in audit["input_sha256s"].items():
-        if checksum(ROOT / rel) != h:
+        if not matching_dependency(rel, h, checksum(ROOT / rel)):
             raise ValueError(("Resource dependency changed", rel))
     for name, h in audit["output_files"].items():
         if checksum(folder / name) != h:
@@ -140,8 +141,12 @@ def plan(work, shared, workers, trial):
         named_function=len(cards),
     )
     path = work / "source-plan.json"
-    if path.exists() and read(path) != result:
-        raise ValueError("Different source selection. Use a separate output directory.")
+    if path.exists():
+        saved = read(path)
+        if (not matching_inputs(saved["inputs"], source)
+                or {**saved, "inputs": source} != result):
+            raise ValueError("Different source selection. Use a separate output directory.")
+        return saved
     write_json(path, result)
     return result
 
@@ -318,7 +323,7 @@ def main():
             parser.error("Use the matching trial/full selection")
         commits = check_sources()
         require_shared(shared, commits)
-        if config["inputs"] != inputs(shared, commits):
+        if not matching_inputs(config["inputs"], inputs(shared, commits)):
             raise ValueError("Changed source inputs")
     else:
         config = plan(work, shared, a.workers, a.trial)

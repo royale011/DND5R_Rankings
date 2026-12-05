@@ -121,7 +121,8 @@ def collect(work, resources, out, workers):
         raise ValueError("A sample cannot establish the full comparison population")
     pins = check_sources()
     require_shared(resources, pins)
-    if inputs(resources, pins) != config["inputs"]:
+    from .compat import matching_inputs
+    if not matching_inputs(config["inputs"], inputs(resources, pins)):
         raise ValueError("Different source revision")
     check = verify(work, config)
     from .compat import BEFORE, SCHEDULER
