@@ -102,6 +102,62 @@ class WeightPreviewTests(unittest.TestCase):
         if model["release"]=="v2.41.4-strength-602518e4ec911ddb":
             self.assertEqual([round(result[0],3),round(result[1],1),*result[2:]],[52.166,100,"S+",53.5,0])
 
+    @unittest.skipUnless(shutil.which('node'), 'Offline JavaScript')
+    def test_shared_slots_and_combat_filter_preserve_active_weights(self):
+        model=dataset(minimum_folder())
+        js="""const E=require(process.argv[1]), d=JSON.parse(require("fs").readFileSync(0,"utf8"));
+        const assert=require("node:assert/strict"), original=JSON.stringify(d.items);
+        const defaultWeights=[50,10,22,18];
+        const check=state=>{
+          assert.equal(state.weights[0],0);
+          assert.equal(E.sum(state.weights),100);
+          assert.ok(state.weights.every(x=>Number.isInteger(x)&&x>=0));
+          for(const groups of state.fine){
+            assert.deepEqual(groups,state.fine[0]);
+            for(const x of groups)assert.ok(Math.abs(E.sum(x)-1)<1e-12);
+            assert.ok(groups[2].slice(12).every(x=>x===0));
+            assert.ok(groups[3].every((x,i)=>i<6||(i>=11&&i<=14)||x===0));
+          }
+        };
+        for(let t=0;t<4;t++){
+          const bare=E.preset(d,"default",t);
+          assert.ok(bare.fine.flat().every(x=>x===null));
+          for(const name of ["single","combat","damage"]){
+            const trial=E.preset(d,name,t);
+            assert.ok(trial.fine.every(level=>JSON.stringify(level)===JSON.stringify(trial.fine[0])));
+          }
+          const base=E.combatOnly(d,t,defaultWeights,null);
+          check(base);
+          assert.deepEqual(base.weights,[0,33,40,27]);
+          assert.deepEqual(base.fine[0][1],d.items[t][1].defaults);
+          assert.deepEqual(E.combatOnly(d,t,base.weights,base.fine[t]),base);
+          const fixed=E.preset(d,"combat",t);
+          check(fixed);assert.deepEqual(fixed.weights,[0,40,40,20]);
+          const items=E.itemDefaults(d,t);
+          items[0]=[.4,.1,.2,0,.3];
+          items[1]=[0,.5,0,.5,0,0];
+          items[2]=items[2].map((_,i)=>i===2?.2:i===5?.3:i===12?.5:0);
+          items[3]=items[3].map((_,i)=>i===11?.25:i===16?.75:0);
+          const snapshot=JSON.stringify(items);
+          const filtered=E.combatOnly(d,t,[10,10,40,40],items);
+          check(filtered);assert.deepEqual(filtered.weights,[0,25,50,25]);
+          assert.deepEqual(filtered.fine[t].slice(0,2),items.slice(0,2));
+          assert.equal(filtered.fine[t][2][2],.4);assert.equal(filtered.fine[t][2][5],.6);
+          assert.equal(filtered.fine[t][3][11],1);
+          assert.equal(JSON.stringify(items),snapshot);
+          items[2]=items[2].map((_,i)=>Number(i===12));
+          items[3]=items[3].map((_,i)=>Number(i===16));
+          const onlyDamage=E.combatOnly(d,t,[0,20,40,40],items);
+          check(onlyDamage);assert.deepEqual(onlyDamage.weights,[0,100,0,0]);
+          for(const w of [[100,0,0,0],[0,0,30,70]]){
+            const fallback=E.combatOnly(d,t,w,items);
+            check(fallback);assert.ok(fallback.fallback);assert.deepEqual(fallback.weights,base.weights);
+            assert.deepEqual(fallback.fine[t][0],items[0]);
+          }
+        }
+        assert.equal(JSON.stringify(d.items),original);"""
+        subprocess.run(['node','-e',js,str(ASSETS/'engine.js')],input=compact(model),check=True)
+
     @unittest.skipUnless(shutil.which('node'), 'Node.js is needed to check slider redistribution')
     def test_slider_preserves_selected_whole_percent_and_total(self):
         js="""const E=require(process.argv[1]), a=[50,10,22,18];

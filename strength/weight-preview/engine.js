@@ -143,20 +143,62 @@
     const kept=filter(items);
     return normalize(sum(kept)>0?kept:filter(original));
   }
-  function preset(model,name) {
-    const fine=model.items.map(()=>[null,null,null,null]);
-    const opts={fine,weights:model.defaults.map(x=>Math.round(x*100))};
-    if(name==="damage"||name==="single") opts.weights=[0,100,0,0];
-    else if(name==="combat") opts.weights=[0,40,40,20];
-    else if(name!=="default") throw Error('Unknown preset');
-    model.items.forEach((level,t)=>{
-      if(name==="single") fine[t][1]=exclude(level[1].defaults,[4,5],level[1].defaults);
-      if(name==="combat") {
-        fine[t][2]=normalize(level[2].defaults.map((x,i)=>i<=11?x:0));
-        fine[t][3]=normalize(level[3].defaults.map((x,i)=>i<6||(i>=11&&i<=14)?x:0));
-      }
+  // The UI edits one set of ordered slots. Keep the underlying projector
+  // capable of evaluating tier-specific policies and native signed defaults.
+  function itemDefaults(model,t) {
+    return model.items[t].map(g=>g.defaults.slice());
+  }
+  function allTiers(model,items) {
+    return model.items.map(level=>level.map(({defaults},g)=>{
+      if(items==null)return null;
+      if(items[g].length!==defaults.length)throw Error("Incompatible tier slots");
+      return items[g].slice();
+    }));
+  }
+  function combatSlots(group,values) {
+    // The six damage lanes, first 12 field jobs, six combat axes, gate,
+    // initiative and two saves. Whole days and civil duties are indivisible.
+    return values.map((x,i)=>
+      group===1||(group===2&&i<12)||(group===3&&(i<6||(i>=11&&i<=14)))?x:0);
+  }
+  function wholeShares(values,total) {
+    const ideal=normalize(values).map(x=>x*total);
+    const result=ideal.map(Math.floor);
+    const order=ideal.map((x,i)=>[x-result[i],i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
+    const rest=total-sum(result);
+    for(let j=0;j<rest;j++)result[order[j][1]]++;
+    return result;
+  }
+  function combatOnly(model,t,weights,items) {
+    const defaults=itemDefaults(model,t), current=items||defaults;
+    function keep(source,mix) {
+      const kept=source.map((v,g)=>combatSlots(g,v));
+      const mass=kept.map((v,g)=>sum(v)*mix[g]);
+      return {kept,mass};
+    }
+    let chosen=keep(current,weights);
+    const fallback=sum(chosen.mass)===0;
+    if(fallback)chosen=keep(defaults,model.defaults);
+    const groups=chosen.kept.map((v,g)=>{
+      if(!g)return current[0].slice(); // 0% overall; preserve A–E for later.
+      if(sum(v)===0)return normalize(combatSlots(g,defaults[g]));
+      if(!fallback&&v.every((x,i)=>x===current[g][i]))return current[g].slice();
+      return normalize(v);
     });
-    return opts;
+    return {weights:wholeShares(chosen.mass,100),fine:allTiers(model,groups),fallback};
+  }
+  function preset(model,name,t=0) {
+    let weights=model.defaults.map(x=>Math.round(x*100));
+    if(name==="default")return {fine:allTiers(model,null),weights};
+    const items=itemDefaults(model,t);
+    if(name==="damage"||name==="single"){
+      weights=[0,100,0,0];
+      if(name==="single")items[1]=exclude(items[1],[4,5],items[1]);
+    }else if(name==="combat"){
+      weights=[0,40,40,20];
+      for(const g of [2,3])items[g]=normalize(combatSlots(g,items[g]));
+    }else throw Error('Unknown preset');
+    return {fine:allTiers(model,items),weights};
   }
   function project(model,weights,mixed,fine=null) {
     if (weights.length!==4 || weights.some(w=>!Number.isFinite(w)||w<0) || Math.abs(sum(weights)-1)>1e-9 ||
@@ -208,10 +250,8 @@
     if (!Number.isInteger(value)||value<0||value>100||!Number.isInteger(index)||index<0||index>3) throw Error('Invalid slider');
     const out=[0,0,0,0], others=[0,1,2,3].filter(i=>i!==index);out[index]=value;
     const src=others.some(i=>previous[i]>0)?previous:defaults;
-    const denom=sum(others.map(i=>src[i])), ideal=others.map(i=>src[i]*(100-value)/denom);
-    for (let j=0;j<others.length;j++) out[others[j]]=Math.floor(ideal[j]);
-    const order=others.map((i,j)=>[ideal[j]-out[i],i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
-    const rest=100-sum(out);for(let j=0;j<rest;j++)out[order[j][1]]++;
+    const rest=wholeShares(others.map(i=>src[i]),100-value);
+    others.forEach((i,j)=>out[i]=rest[j]);
     return out;
   }
   function fixed(value,digits) {
@@ -224,6 +264,6 @@
     return (value<0?'-':'')+v.toFixed(digits);
   }
   function shown(row) {return fixed(row.val,3);}
-  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset};
+  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

@@ -120,7 +120,15 @@ class SchemeETest(unittest.TestCase):
           cases[3].fine[t][g]=E.adjust(E.adjust(base,idx,1,base),idx,0,base);
         }
         cases[3].weights=[15,21,33,31];
-        const out=cases.map(({weights,fine},i)=>{const team=[100,50,23,0][i];
+        const current=E.itemDefaults(d,1);
+        current[0]=[.41,.03,.36,0,.2];
+        current[1]=E.exclude(current[1],[4,5],current[1]);
+        current[2]=E.adjust(current[2],11,.4,current[2]);
+        current[3]=E.adjust(current[3],12,.24,current[3]);
+        cases.push({weights:[50,10,22,18],fine:E.allTiers(d,current)},
+                   E.combatOnly(d,1,[24,31,22,23],current),
+                   E.combatOnly(d,2,[50,10,22,18],null));
+        const out=cases.map(({weights,fine},i)=>{const team=[100,50,23,0,50,37,50][i];
           const y=E.project(d,weights.map(x=>x/100),team/100,fine);
           return [weights,fine,team,y.map(r=>[r.env,r.rows.map(z=>[z.net,z.val,z.p,z.band])])];
         });process.stdout.write(JSON.stringify(out));"""

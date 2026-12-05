@@ -35,7 +35,7 @@ td:not(.name){white-space:nowrap}th small,td small{font-size:.79rem;font-weight:
 tr:hover td{background:var(--bg)}.panel details p,footer p{margin-top:8px}.fine{font-size:.83rem}
 #version{display:block;overflow-wrap:anywhere;margin:12px 0}footer{padding:6px}#message{font-weight:600}[hidden]{display:none!important}
 @media(max-width:805px){.sliders,#items{grid-template-columns:repeat(2,minmax(0,1fr))}.roll td.name,.roll th.name{position:sticky;left:0;max-width:13em;background:var(--paper);box-shadow:2px 0 var(--rule)}.roll th.name{background:var(--tint)}}
-@media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
+@media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#presets #reset{grid-column:1/-1}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
 td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td details[open]{white-space:normal;min-width:14em}td details div{margin-top:3px}
 @media(max-width:540px){
  #bandbox{padding:8px 5px}
@@ -61,15 +61,15 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <section class="panel">
 <div class="row"><h2>四组任务的权重</h2><small>各组自动分摊余量，合计 100%</small></div>
 <div class="row" id="presets">
-<button id="reset">恢复项目默认</button><button id="damage">只看个人伤害</button><button id="single">只看单体伤害</button><button id="combat">战斗侧重示例</button>
+<button id="reset">恢复项目默认</button><button id="damage">只看个人伤害</button><button id="single">只看单体伤害</button><button id="combat">战斗侧重示例</button><button id="onlycombat">仅战斗相关</button>
 </div>
 <p id="explain" class="fine" role="status"></p>
 <div class="sliders" id="weights"></div>
 <div id="personal" class="row"><strong>队伍比例</strong><input type="range" min="0" max="100" step="1" value="50" id="party" aria-label="混合队权重"><output for="party" id="mixout"></output></div>
 <details id="finebox"><summary>细调组内子项 <span id="finecount"></span></summary>
-<p class="fine">大项和队伍比例作用于整段生涯。这里的子项只改当前阶段，切换阶段会保留设置。每组内合计 100%，旁边同时列出折合总评的权重。</p>
+<p class="fine">调权后，四阶共用大项、队伍和组内配比。五个冒险日按 A–E 对应，例如 1B 的比例会沿用到 2B、3B、4B。每组内合计 100%，旁边列出折合总评的权重。</p>
 <div class="row" id="itemnav"></div>
-<div class="row"><strong id="finehead"></strong><button id="noarea">去掉本阶范围伤害</button><button id="resetgroup">恢复本组默认</button></div>
+<div class="row"><strong id="finehead"></strong><button id="noarea">去掉范围伤害</button><button id="resetgroup">按本阶默认重设本组</button></div>
 <div class="sliders" id="items"></div><p id="itemhint" class="fine"></p>
 </details>
 </section>
@@ -91,8 +91,9 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。默认 EX 下限依次为 48.5、58.5、61、67.5。净增是换人后多完成的任务百分点。分数触顶或触底时可比较净增。</p>
 <p>调权时先为每个角色重选整段生涯的环境，再按 13 个本职等权、职内等分计算定制 P。最高同分组和更高分均为 P100，其他同分取半。定制判档按复算精度取九位小数，避免两种求和顺序把同分拆开。默认成绩仍按原始精度查档。各阶的 P 门槛不随权重改变。本职、构筑和扩展角色共用这套参照。</p>
 <p>定制权重没有独立的两批观测。试算 EX 取全体同书子职最高分，若第一领先第二至少 1 分则取第二名分数。加 1 分后向上取至 0.5 的倍数，超过 70 则空缺。恢复默认会还原正式参照和 EX 线。默认复核的固定档和同批档按 A → B 显示。</p>
+<p>“仅战斗相关”从当前配比中保留六类伤害、现场前十二项，以及受控题的六项战斗能力、五轮守闸、先攻和两项豁免。整日包含多类任务，整体归零。保留项按原总评份额分配，大项取整到 1%。若全部为零，采用项目默认的战斗部分。“战斗侧重示例”直接按 40%、40%、20% 重设。</p>
 <p>个人伤害分为六类，每类合并常规与追加资源视角、对应的本阶伤害窗口。范围伤害使用原有目标与站位。单独降低它的权重只改变机会比例，不会模拟新的敌人分布、友伤或装备配置。</p>
-<p>微调不会重选法术、改写骰值或重跑遭遇。两套环境按整段生涯的实测等级加权后统一选择。未出版的阶段留空。子项按未舍入份额计算，显示值可能有舍入差。切换示例会重设四阶任务配比，保留当前队伍比例。</p>
+<p>微调不会重选法术、改写骰值或重跑遭遇。两套环境按整段生涯的实测等级加权后统一选择。未出版的阶段留空。子项按未舍入份额计算，显示值可能有舍入差。首次调整或选用示例后，当前配比按位置应用到四阶。重设本组沿用当前阶的默认比例。恢复项目默认会还原各阶原本的配比和两队各半。示例保留当前队伍比例。</p>
 </details><small id="version"></small></footer></section></main>
 <script id="model" type="application/octet-stream">@@DATA@@</script>
 <script>@@ENGINE@@</script>

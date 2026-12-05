@@ -13,7 +13,11 @@
     let weights=defaults.slice(),mixed=50,page=0,timer=0;
     const inputs=[], outputs=[], limit=40;
     const standard=E.project(data,data.defaults,.5);let preview=standard;
-    let fine=E.preset(data,"default").fine, group=1, active="default";
+    let shared=null,group=1,active="default",fallback=false;
+    function editItems(){
+      if(!shared)shared=E.itemDefaults(data,level());
+      return shared;
+    }
     const pct=x=>Number((100*x).toFixed(2))+"%";
     const level=()=>Number(el("tier").value);
     const descriptions={
@@ -21,22 +25,25 @@
       damage:"全阶只比较六类个人伤害。拖动队伍比例至混合队 100%，可观察普通替补对照。",
       single:"全阶个人伤害 100%，近距与远程范围均为零，保留四类单体任务的相对比例。",
       combat:"全阶示例采用个人伤害 40%、现场岗位 40%、受控题 20%。保留护持、先攻、豁免、生存、控场、反制、支援、机动等。排除整日任务、非战斗五项与公务，仍沿用原题条件。",
-      custom:"当前为自定义配比。上方示例会重设任务权重，恢复项目默认同时重置队伍和全部子项。"
+      onlycombat:"已移除整日、非战斗五项和限时公务。伤害、战斗岗位与受控题按保留下来的总评份额重新分配，队伍比例不变。",
+      custom:"四阶共用当前配比。切换阶段只更换题目和成绩，组内各项按顺序对应。"
     };
     const fineInputs=[],fineValues=[],buttons=[];
     function describe(){
-      put("explain",descriptions[active]);
-      for(const key of ["reset","damage","single","combat"])
+      put("explain",active==="onlycombat"&&fallback
+        ?"原配比没有战斗权重，已改用项目默认的战斗部分。队伍比例和五个冒险日的组内配比不变。"
+        :descriptions[active]);
+      for(const key of ["reset","damage","single","combat","onlycombat"])
         el(key).setAttribute("aria-pressed",String((key==="reset"?"default":key)===active));
     }
     function put(id,value){el(id).textContent=value}
     function refreshItems(){
-      const t=level(),cfg=data.items[t][group],values=fine[t][group]||cfg.defaults;
-      const changed=fine.flat().filter(Boolean).length;
-      put("finecount","T"+(t+1)+" · "+(changed?"已改 "+changed+" 组":"默认配比"));
+      const t=level(),cfg=data.items[t][group],values=shared?.[group]||cfg.defaults;
+      const changed=g=>shared&&shared[g].some((v,i)=>Math.abs(v-data.items[t][g].defaults[i])>1e-14);
+      put("finecount","T"+(t+1)+" · "+(shared?"四阶共用":"各阶默认"));
       put("finehead","T"+(t+1)+" "+titles[group]+" · 占总评 "+weights[group]+"%");
       el("noarea").hidden=group!==1;
-      buttons.forEach((button,i)=>{button.setAttribute("aria-pressed",String(i===group));button.textContent=titles[i]+(fine[t][i]?" · 已改":"")});
+      buttons.forEach((button,i)=>{button.setAttribute("aria-pressed",String(i===group));button.textContent=titles[i]+(changed(i)?" · 已改":"")});
       values.forEach((x,i)=>{
         fineInputs[i].value=Math.round(x*1000);
         fineValues[i].textContent=pct(x)+" ／ 总评 "+pct(x*weights[group]/100);
@@ -55,8 +62,8 @@
         input.type="range";input.min=0;input.max=1000;input.step=1;
         input.setAttribute("aria-label",name+"组内权重");
         input.oninput=()=>{
-          const old=fine[t][group]||cfg.defaults;
-          fine[t][group]=E.adjust(old,i,Number(input.value)/1000,cfg.defaults);
+          const items=editItems();
+          items[group]=E.adjust(items[group],i,Number(input.value)/1000,cfg.defaults);
           active="custom";recompute();
         };
         wrap.append(top,input);container.append(wrap);fineInputs.push(input);fineValues.push(output);
@@ -64,10 +71,11 @@
       refreshItems();
     }
     function choose(name){
-      const state=E.preset(data,name);active=name;
-      weights=state.weights;fine=state.fine;
+      const state=name==="onlycombat"?E.combatOnly(data,level(),weights,shared):E.preset(data,name,level());
+      active=name;fallback=Boolean(state.fallback);
+      weights=state.weights;shared=name==="default"?null:state.fine[level()];
       if(name==="default")mixed=50;
-      group=(name==="combat"?2:1);
+      group=(name==="combat"||name==="onlycombat"?2:1);
       makeItems();recompute();
     }
     titles.forEach((name,i)=>{
@@ -76,11 +84,11 @@
     });
     el("noarea").onclick=()=>{
       const t=level(), d=data.items[t][1].defaults;
-      fine[t][1]=E.exclude(fine[t][1]||d,[4,5],d);
+      const items=editItems();items[1]=E.exclude(items[1],[4,5],d);
       active="custom";recompute();
     };
-    el("resetgroup").onclick=()=>{fine[level()][group]=null;active="custom";recompute()};
-    ["damage","single","combat"].forEach(key=>el(key).onclick=()=>choose(key));
+    el("resetgroup").onclick=()=>{editItems()[group]=data.items[level()][group].defaults.slice();active="custom";recompute()};
+    ["damage","single","combat","onlycombat"].forEach(key=>el(key).onclick=()=>choose(key));
     function drawBands(t) {
       const {standard:official,scale,ex,ranges,counts}=preview.references[t];
       const ps=E.cuts(data,t).map(x=>Number.isInteger(x*2)?String(x):Math.floor(x)+"⅓");
@@ -165,17 +173,17 @@
       el("party").setAttribute("aria-valuetext",el("mixout").textContent);
       describe();refreshItems();
       if(timer)cancelAnimationFrame(timer);
-      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,fine);page=0;draw();});
+      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,E.allTiers(data,shared));page=0;draw();});
     }
     titles.forEach((title,i)=>{
       const wrap=document.createElement("label"), cap=document.createElement("span");
       cap.className="lab";cap.append(title);const value=document.createElement("output");cap.append(value);
       const input=document.createElement("input");input.type="range";input.min=0;input.max=100;input.step=1;
       input.setAttribute("aria-label",title+"权重");input.addEventListener("input",()=>{
-        active="custom";weights=E.shares(weights,i,Number(input.value),defaults);recompute();});
+        editItems();active="custom";weights=E.shares(weights,i,Number(input.value),defaults);recompute();});
       wrap.append(cap,input);el("weights").append(wrap);inputs.push(input);outputs.push(value);
     });
-    el("party").oninput=()=>{mixed=Number(el("party").value);recompute();};
+    el("party").oninput=()=>{editItems();mixed=Number(el("party").value);recompute();};
     el("reset").onclick=()=>choose("default");
     ["tier","family","kind","batchfilter","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();page=0;draw();});});
     el("prev").onclick=()=>{page--;draw();};el("next").onclick=()=>{page++;draw();};
