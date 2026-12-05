@@ -3,7 +3,7 @@ import json
 import unittest
 from pathlib import Path
 
-from strength.percentiles import approved
+from strength.percentiles import REFERENCE_ID, approved
 from strength.review_facets import controlled_label,gap
 from strength.reviews.design_guide import BEGIN,END,sync
 from strength.scale import Calibration
@@ -35,12 +35,25 @@ class ReaderGuideTests(unittest.TestCase):
         for name,key in [('游荡者','Rogue'),('圣武士','Paladin')]:
             r=next(r for r in rows if r['Tier']=='2' and r['身份']==key)
             pp=approved()[1][2].position(float(r['未舍入综合分']))[0]
-            self.assertIn(f"{r['综合分']} · P{pp:.1f}",section)
+            from strength.bands import band
+            grade=band(2,float(r['未舍入综合分']))
+            self.assertEqual(grade,r['综合档位'])
+            self.assertIn(f"**{grade} · {r['综合分']} · P{pp:.1f}**",section)
             parts=[name,*[f"{float(r[col]):+.3f}" for col in ('冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp')]]
             self.assertIn('| '+' | '.join(parts)+' |',section)
             vs=[next(t.raw_seat_pp for t in bank.level_terms(key,lv,'standard',team) if t.term_id=='day.5')
                 for lv in range(5,11) for team in ('mixed','bard')]
             self.assertIn(f'{sum(vs)/len(vs):+.2f}',section)
+
+    def test_current_readme_references_match_the_published_scale(self):
+        import re
+
+        self.assertEqual(json.loads((PUBLIC/'formal-publication.json').read_bytes())['reference'],REFERENCE_ID)
+        for page in (ROOT/'README.md', ROOT/'Rankings/README.md', PUBLIC/'README.md'):
+            links=re.findall(r'\]\(([^)]+/official-subclasses-equal-class-[^)]+\.json)\)',page.read_text('utf8'))
+            self.assertTrue(links,page)
+            for link in links:
+                self.assertEqual((page.parent/link).resolve(),PUBLIC/'percentiles'/f'{REFERENCE_ID}.json',page)
 
     def test_homepage_carries_the_approved_five_design_tables_and_valid_toc(self):
         sync(check=True)

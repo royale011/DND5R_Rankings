@@ -10,6 +10,7 @@ import json
 import os
 
 from .bands import display, order_key
+from .band_sections import navigation, sections, split_bands
 from .policy import Policy
 from .release import SCORE_FILES, hydrate
 from .report import CORE, grades, shown, stage_reason, table, task_contributions
@@ -25,7 +26,7 @@ EXPANDED = 'UA/合作方/第三方子职分阶段排行榜'
 FIRST_PARTY = {'wotc_official', 'wotc_official_digital'}
 BUILD_BOARD = '构筑分阶段排行'
 TIER_SECTIONS = ('官方子职', '扩展子职')
-PREVIEW_SIZE = 5
+TIER_PREFIXES = ('official', 'expanded')
 
 
 def training_description(variants,class_names):
@@ -147,7 +148,8 @@ class Boards:
             rows = self.ordered(keys,t)
             if not rows:
                 continue
-            out.extend(['', '### ' + title, '', *self.tier_entries(rows,current,item=item)])
+            groups = split_bands(rows, self.grade)
+            out.extend(['', '### ' + title, '', *sections(groups, lambda group: self.tier_entries(group,current,item=item))])
         return '\n'.join(out)
 
     def subclass_groups(self):
@@ -162,11 +164,13 @@ class Boards:
         stages=' · '.join(f'**T{x}**' if x==t else f'[T{x}](Tier-{x}.md)' for x in range(1,5))
         parts=[f'# {TIER_LABELS[t-1]} 子职完整排行','',f'<!-- strength_edition: {epoch} -->','',
                '[返回总榜](README.md) · '+stages+f' · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T{t}-子职.md) · [具名构筑另表](构筑/README.md)','',
-               '两张表先按本阶综合档位排列，同档按未舍入分细排。每项只列一个正式档位。点开单篇的“两批复核”可看 A、B 两批的分数和相对位置。单篇另列不可替代性与场景敏感性。[怎样读相邻名次](../docs/work-notes/score-interpretation.md)。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
+               '两张表分十二档，档名旁是人数。点击有成员的档位可跳到该组。组内按未舍入综合分排列，细小分差不代表稳定的先后。点开单篇的“两批复核”可看 A、B 两批的分数和相对位置。单篇另列不可替代性与场景敏感性。[怎样读相邻名次](../docs/work-notes/score-interpretation.md)。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
                '展开单篇可见该阶段实际覆盖的等级、依据与限制。']
-        for title,keys in zip(TIER_SECTIONS,self.subclass_groups(),strict=True):
+        for title,prefix,keys in zip(TIER_SECTIONS,TIER_PREFIXES,self.subclass_groups(),strict=True):
             rows=self.ordered(keys,t)
-            parts+=['','## '+title,'',f'本阶有 {len(rows)} 项。','',*self.tier_entries(rows,current,include_class=True)]
+            groups=split_bands(rows,self.grade)
+            parts+=['','## '+title,'',f'本阶有 {len(rows)} 项。','',
+                    *sections(groups,lambda group:self.tier_entries(group,current,include_class=True),prefix=prefix)]
         return add_or_update_toc('\n'.join(parts).rstrip()+'\n')
 
     def build_hub(self,epoch,*,repository=ROOT):
@@ -237,8 +241,8 @@ class Boards:
         current = Path('Rankings/README.md')
         lines = ['# 职业、子职与构筑的四阶段总评', '', f'<!-- strength_edition: {epoch} -->', '',
                  '每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。'
-                 '只在同一阶段比较。各阶先按综合档位排列，同档按未舍入分细排。各格保留综合分和官方同阶 P。各阶只列一个主档。D 表示低于官方下沿，D+ 从官方下沿开始。单篇“两批复核”分别列出固定档和相对位置的变化。综合 EX 使用各阶独立分数线。单篇列不可替代性、微调范围与关键冒险日，证据不另加减分。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
-                 f'[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/{REFERENCE_ID}.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)']
+                 '只在同一阶段比较。各阶榜单按十二档分组。组内用未舍入分排列，阅读时优先比较档位和具体解法。各格保留综合分和官方同阶 P。各阶只列一个主档。D 表示低于官方下沿，D+ 从官方下沿开始。单篇“两批复核”分别列出固定档和相对位置的变化。综合 EX 使用各阶独立分数线。单篇列不可替代性、微调范围与关键冒险日，证据不另加减分。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
+                 f'[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段跨来源分档](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/{REFERENCE_ID}.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)']
         def summary(title, keys, heading):
             if not keys:
                 return
@@ -253,18 +257,19 @@ class Boards:
         summary('扩展职业与协力者', [s.key for s in sorted(expansion, key=lambda s: (s.en, s.key))], '职业')
         builds = sorted(k for k, s in self.all_results.items() if s.kind == 'build')
         summary('构筑综合强度表', builds, '构筑')
-        lines+=['','[具名构筑的收录范围、成长原稿和各阶独立排名](构筑/README.md)。固定起源与逐级选择会影响成绩。']
-        for title,section,keys in zip((MAIN,EXPANDED),TIER_SECTIONS,self.subclass_groups(),strict=True):
+        lines+=['','[具名构筑的收录范围、成长原稿和各阶分档](构筑/README.md)。固定起源与逐级选择会影响成绩。']
+        for title,section,prefix,keys in zip((MAIN,EXPANDED),TIER_SECTIONS,TIER_PREFIXES,self.subclass_groups(),strict=True):
             lines+=['','## '+title,'',
                     ('官方表含正式子职和 EGW 的三个既定对照。' if section==TIER_SECTIONS[0] else
                      '扩展表含 UA、合作方、独立出版第三方和 EGW 对照。神圣奇术领域按法师、跨职子职按实际职业列出。')+
-                    f'每阶预览排在前 {PREVIEW_SIZE} 的条目，末位并列同分者一并显示。全表保留每篇的同阶理由。']
+                    '各阶段列出十二档人数，预览最高非空档的全部成员。点选其他档位可直接查看成员和同阶理由。']
             for t,label in enumerate(TIER_LABELS,1):
                 rows=self.ordered(keys,t)
                 if not rows:continue
-                threshold=rows[min(PREVIEW_SIZE,len(rows))-1].primary.continuous
-                top=[r for r in rows if r.primary.continuous>=threshold]
+                groups=split_bands(rows,self.grade)
+                mark,top=next((mark,items) for mark,items in groups.items() if items)
                 lines+=['','### '+label,'',f'[查看 T{t} {section}全表，共 {len(rows)} 项](Tier-{t}.md#{section})','',
+                        navigation(groups,prefix,f'Tier-{t}.md'),'',f'#### {mark} 档（{len(top)} 项）','',
                         *table(('阶段','综合档位','综合分 · 官方同阶 P','职业','子职'),
                                ((f'T{t}',self.grade(r),percent_position(t,r.primary,include_band=False),self.named[r.subject.key].parts[1],self.link(r.subject.key,current)) for r in top))]
         from tools.audit_design_scores import parse_design_review_text

@@ -6,6 +6,7 @@
 
 - [输入和归因](#输入和归因)
 - [生成与验收](#生成与验收)
+- [版本差异审计](#版本差异审计)
 - [持续集成](#持续集成)
 
 ## 输入和归因
@@ -38,12 +39,35 @@ python -m strength.reviews.publication --record --checklist --boards
 
 `python -m strength.reviews.index <未发布目录>` 用于索引原稿，`strength.reviews.queue` 用于挑出仍需作者判断的条目。它们不会替代逐篇设计评审，也不会覆盖已封存的证据。
 
+## 版本差异审计
+
+每次发布先核对[版本差异工具](version_diff.py)的摘要。下面三条命令分别检查尚未提交的生成结果、最近一次提交和两个指定历史版本。只需这两个版本的公开文件和 Git 历史，使用 Python 3.12，无须展开底层模拟库。
+
+```sh
+python -m strength.reviews.version_diff HEAD WORKTREE --json tmp/review-diff.json
+python -m strength.reviews.version_diff HEAD^ HEAD
+python -m strength.reviews.version_diff 7c1f7935 6927a278 --json tmp/bands-diff.json
+```
+
+两个版本都应有完整的公开评测验收单、带档位的综合表、全精度双环境清单、两批记录和作者记录。只读公开目录。先核对每篇主线的分数、P 和主档是否与清单逐格一致。缺输入、重复记录、缺少对照行、文稿与分数表不符时停止并报告错误。若 Git 是浅检出，先获取所需的历史提交。
+
+| 查看什么 | 依据 |
+|---|---|
+| 综合分、主档、百分位、环境 | 按身份、路线、Tier、采用或对照分别匹配。未舍入分与三位显示分分开核验。百分位项包含官方 P、公开 P 和有符号越界距离。 |
+| 覆盖、分项与两批 | 区分新增或移除的身份、路线和阶段。关联书架和具名变体归回同一身份。两批分数、贡献和见证与两批复核分类分别比较。 |
+| 评语、设计、来源 | 对照逐身份作者记录与正式文稿。JSON 保留变动字段、新旧理由和正文行差异。其余未识别的正文改动单列待核。 |
+| 仅展示或排版 | 已排除上述变化后，单列目录、版本标记、已核数值的展示及嵌入式分榜变动。总榜、分支、跨来源清单和调权页另列文件路径。 |
+
+同一身份可以同时发生多类变化，不能把各列相加当成改稿总数。只有展示类与其余类别互斥。文稿分类不替代逐篇验收，特别是榜单成员、来源链接和自动生成表格仍须独立验证。新增、移除也要与本次准入变化核对。
+
+工作流在推送时比较推送前后的提交，拉取请求比较目标分支基准与待验合并结果，手动运行默认比较上一提交。验收成功后在任务摘要查看分类计数；下载 `review-diff` 中的 `review-diff.json` 查看完整明细。无前一份验收单时会提示缺少基准，不将其算作零变化。
+
 ## 持续集成
 
 [公开评测验收工作流](../../.github/workflows/ci.yml)在向 `main` 推送、打开或更新拉取请求、手动运行时启动。Python 3.12 先运行 `python -m unittest discover -s tests -p 'test_*.py'`。工作流先确认 Node.js 可执行，使浏览器计分和 Python 的等值性测试实际运行。
 
 随后运行 `python -m strength.reviews.publication --boards`，从仓内精简数值块核对单篇、分榜、逐日表和来源。规则原文的网页链接固定到已签发行所用的 Git 提交。CI 只取实际引用的子模块提交及文件树，按路径核对，省去完整原文工作树与逐轮推演档案的下载。成文时，作者记录的 `sources` 可以用 `data/strength/score-tables/@current/` 指代本次数值发行的成绩表。需要引用某次旧实测或冻结的 P 参照时，仍写具体版本的路径。
 
-最后运行 `python -m strength.weight_preview --check`，核对随仓发布的页面、系数和计分脚本。工作流只有读取仓库内容的权限，不写验收单、不提交，也不部署 Pages。
+再运行 `python -m strength.weight_preview --check`，核对随仓发布的页面、系数和计分脚本。通过后再生成版本差异摘要与明细。工作流只有读取仓库内容的权限，不写验收单、不提交，也不部署 Pages。
 
 同一仓库的 `main` 最新提交验收通过后，独立的 [Pages 发布流程](../../.github/workflows/pages.yml)只取该提交的 `docs/weight-preview/index.html`，发布为[调权预览站点](https://royale011.github.io/DND5R_Rankings/)首页。提交到拉取请求不会触发部署。部署不使用个人令牌，也不上传评测目录、数据库或本机归档。

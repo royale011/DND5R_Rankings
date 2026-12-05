@@ -57,9 +57,13 @@ def rankings(results, *, mode='current',show_related=False,paired=None):
         ordered=sorted((r for r in visible if r.tier==t and r.subject.kind=='subclass'),
                        key=lambda r:(-r.primary.continuous,-r.primary.net_pp,r.subject.key))
         lines+=['',f'## T{t} 子职','']
-        lines+=table(('子职','本职','出版来源','综合分','主环境','混合队净增 pp','诗人队净增 pp'),
-                     ((display_name(r.subject),r.subject.class_name,r.subject.source,shown(r.primary,bands,r.tier,paired.get((r.subject.key,r.tier))),
-                       ENV_LABELS[r.primary.environment],f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in ordered))
+        from .band_sections import sections,split_bands
+        from .bands import band
+        def render(group):
+            return table(('子职','本职','出版来源','综合分','主环境','混合队净增 pp','诗人队净增 pp'),
+                         ((display_name(r.subject),r.subject.class_name,r.subject.source,shown(r.primary,bands,r.tier,paired.get((r.subject.key,r.tier))),
+                           ENV_LABELS[r.primary.environment],f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in group))
+        lines+=sections(split_bands(ordered,lambda r:band(r.tier,r.primary.continuous)),render) if bands else render(ordered)
     if show_related:
         secondary={r.subject.key:r.subject for r in results.values() if r.subject.shelf!='same'}
         lines+=['','## 关联出版物配法','']

@@ -200,17 +200,21 @@ def career_table(entries,*,base=False,extra=False):
 
 
 def tier_page(tier, entries, *, mixed=False):
+    from strength.band_sections import sections, split_bands
+
     stage=sorted((r for r in entries if r.tier==tier),key=lambda r:(-r.score,r.who.key))
     title=f'T{tier} '+('公开子职与现行私设' if mixed else '公开子职')
     lines=[f'# {title}','','[返回总览](README.md)','',
-           f'共 {len(stage)} 个子职，按综合档位、档内未舍入分降序排列。精确同分共享名次。公开 P 使用固定公开收录名单。','']
-    body=[];previous=None;place=0
-    for i,r in enumerate(stage,1):
-        if r.score!=previous:place=i;previous=r.score
-        who=r.who
-        name='**'+who.name+'**' if mixed and who.family=='私设' else who.name
-        body.append([place,name,who.parent,who.source_group,who.book or '—',r.environment,r.grade,r.display,f'P{r.official:.1f}',r.boundary() or '—'])
-    return lines+as_table(('名次','子职','本职','来源组','出版物','环境','综合档位','综合分','官方同阶 P','参照外读数'),body)
+           f'共 {len(stage)} 个子职。按十二档分组，点击档名可跳转。组内按未舍入分排列，精确同分不分先后。公开 P 使用固定公开收录名单。','']
+
+    def render(group):
+        body=[]
+        for r in group:
+            who=r.who
+            name='**'+who.name+'**' if mixed and who.family=='私设' else who.name
+            body.append([name,who.parent,who.source_group,who.book or '—',r.environment,r.grade,r.display,f'P{r.official:.1f}',r.boundary() or '—'])
+        return as_table(('子职','本职','来源组','出版物','环境','综合档位','综合分','官方同阶 P','参照外读数'),body)
+    return lines+sections(split_bands(stage,lambda r:r.grade),render,prefix=f't{tier}')
 
 
 def write_md(path, lines):

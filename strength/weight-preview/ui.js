@@ -10,8 +10,8 @@
     for(const category of data.batchPolicy.categories)el("batchfilter").add(new Option(category,category));
     const titles=["冒险日","个人伤害","现场岗位","受控题"];
     const classes=new Map(data.subjects.filter(s=>s[3]==="base").map(s=>[s[2],s[1].replace(/总评$/,"")]));
-    let weights=defaults.slice(),mixed=50,page=0,timer=0;
-    const inputs=[], outputs=[], limit=40;
+    let weights=defaults.slice(),mixed=50,timer=0;
+    const inputs=[], outputs=[];
     const standard=E.project(data,data.defaults,.5);let preview=standard;
     let shared=null,group=1,active="default",fallback=false;
     function editItems(){
@@ -99,8 +99,6 @@
       put("scaleinfo","T"+(t+1)+" · "+kind+"　官方子职 "+fmt(scale[0][0])+"–"+fmt(scale[0].at(-1))+
           " 分　"+(official?"EX 下限 ":"试算 EX 下限 ")+ex+" 分"+(ex>70?"（本阶无 EX）":""));
       put("scalehead",official?"默认分数段":"定制分数段");
-      put("phead",official?"官方同阶 P":"默认 P → 定制 P");
-      put("pline",official?"固定参照":"同一官方名单");
       const body=document.createDocumentFragment();
       for(let i=ranges.length-1;i>=0;i--){
         const r=ranges[i],lo=r.start,hi=r.end;
@@ -116,56 +114,87 @@
       }
       el("bandrows").replaceChildren(body);
     }
+    const marks=data.bands.ascending.slice().reverse();
+    let selected="";
+    const bandButtons=["",...marks].map(mark=>{
+      const button=document.createElement("button");
+      button.type="button";button.dataset.band=mark;
+      const title=document.createElement("span"), count=document.createElement("span");
+      title.textContent=mark||"全部";button.append(title,count);
+      button.onclick=()=>{selected=mark;draw()};
+      el("bandnav").append(button);
+      return {button,count,mark};
+    });
+    function member(i,ti,rec) {
+      const s=data.subjects[i],tr=document.createElement("tr");
+      const lo=[1,5,11,17][ti],hi=lo+s[6][ti][0]-1, partial=hi<[4,10,16,20][ti];
+      const span=partial?"（仅 "+lo+(hi===lo?"":"–"+hi)+" 级）":"";
+      const name=s[1]+(s[3]==="subclass"?" · "+(classes.get(s[2])||s[2]):"")+span;
+      const reading=r=>r.band+" · "+E.shown(r)+" · P"+E.fixed(r.p,1);
+      const cells=[name,reading(standard[i].rows[ti]),reading(rec),
+        (rec.net>0?"+":"")+E.fixed(rec.net,3),preview[i].env?"设定加权":"标准"];
+      cells.forEach((v,col)=>{
+        const cell=tr.insertCell();
+        cell.className=["name","default-score","num","gain","env"][col];
+        cell.textContent=v;
+        if(col===0)cell.title=s[0]+" · "+s[5];
+        if(col!==1)return;
+        const block=document.createElement("details"),cap=document.createElement("summary");
+        cap.textContent="两批复核";block.append(cap);
+        block.ontoggle=()=>{
+          if(!block.open||block.childElementCount>1)return;
+          const pair=s[8][ti],review=E.compareBatches(data,ti,pair);
+          const note=document.createElement("div");
+          note.textContent=review.category+" · "+s[7][ti];block.append(note);
+          if(!pair)return;
+          const fixed=document.createElement("div"),relative=document.createElement("div");
+          fixed.textContent="固定 "+pair.map((x,j)=>E.fixed(x,3)+" "+review.fixed[j]).join(" → ");
+          relative.textContent="同批 "+review.positions.map((x,j)=>"P"+E.fixed(x,1)+" "+review.relative[j]).join(" → ");
+          block.append(fixed,relative);
+        };
+        cell.append(block);
+      });
+      return tr;
+    }
     function draw(){
-      const ti=Number(el("tier").value), kind=el("kind").value, family=el("family").value;
+      const ti=level(),kind=el("kind").value,family=el("family").value;
       drawBands(ti);
       el("family").disabled=kind==="build";
-      const search=el("query").value.trim().toLowerCase(), list=[];
+      const search=el("query").value.trim().toLowerCase(), filter=el("batchfilter").value;
+      const groups=new Map(marks.map(g=>[g,[]]));
+      let total=0;
       data.subjects.forEach((s,i)=>{
         const rec=preview[i].rows[ti];
         if(!rec||s[3]!==kind||(kind!=="build"&&family&&(family==="@XPHB"?s[5]!=="XPHB":s[4]!==family)))return;
         if(search&&![...s.slice(0,6),classes.get(s[2])||""].join(" ").toLowerCase().includes(search))return;
-        const filter=el("batchfilter").value;
         if(filter&&filter!==E.compareBatches(data,ti,s[8][ti]).category)return;
-        list.push({i,rec});
+        groups.get(rec.band).push({i,rec});total++;
       });
-      list.sort((a,b)=>b.rec.val-a.rec.val||b.rec.net-a.rec.net||a.i-b.i);
-      const pages=Math.max(1,Math.ceil(list.length/limit));
-      page=Math.max(0,Math.min(page,pages-1));
-      el("prev").disabled=page===0;el("next").disabled=page+1>=pages;
-      el("status").textContent=list.length?"共 "+list.length+" 项 · 第 "+(page+1)+" / "+pages+" 页":"没有符合条件的角色";
-      const body=document.createDocumentFragment();
-      list.slice(page*limit,(page+1)*limit).forEach(({i,rec},j)=>{
-        const s=data.subjects[i],tr=document.createElement("tr");
-        const lo=[1,5,11,17][ti],hi=lo+s[6][ti][0]-1, partial=hi<[4,10,16,20][ti];
-        const span=partial?"（仅 "+lo+(hi===lo?"":"–"+hi)+" 级）":"";
-        const shownName=s[1]+(s[3]==="subclass"?" · "+(classes.get(s[2])||s[2]):"")+span;
-        const p0="P"+E.fixed(standard[i].rows[ti].p,1), p1="P"+E.fixed(rec.p,1);
-        const original=standard[i].rows[ti];
-        const defaultBand=E.grade(data,ti,original.val,s[8][ti]);
-        [page*limit+j+1,shownName,defaultBand+" · "+E.shown(original,data.scales[ti]),rec.band+" · "+E.shown(rec,data.scales[ti]),
-         preview.references[ti].standard?p0:p0+" → "+p1,(rec.net>0?"+":"")+E.fixed(rec.net,3),preview[i].env?"设定加权":"标准"].forEach((v,col)=>{
-          const cell=document.createElement("td");cell.textContent=v;
-          if(col===1){cell.className="name";cell.title=s[0]+" · "+s[5];}
-          if(col===2){
-            const block=document.createElement("details"), cap=document.createElement("summary");
-            const pair=s[8][ti],review=E.compareBatches(data,ti,pair);
-            cap.textContent="两批复核";
-            block.append(cap);
-            if(pair){
-              const fixed=document.createElement("div"),relative=document.createElement("div");
-              fixed.textContent="固定 "+pair.map((x,index)=>E.fixed(x,3)+" "+review.fixed[index]).join(" → ");
-              relative.textContent="同批 "+review.positions.map((x,index)=>"P"+E.fixed(x,1)+" "+review.relative[index]).join(" → ");
-              const note=document.createElement("div");note.textContent=review.category+" · "+s[7][ti];
-              block.append(note,fixed,relative);
-            }
-            cell.append(block);
-          }
-          if(col===3)cell.className="num";tr.append(cell);
-        });
-        body.append(tr);
-      });
-      el("results").replaceChildren(body);
+      if(selected&&!groups.get(selected).length)selected="";
+      for(const {button,count,mark} of bandButtons){
+        const n=mark?groups.get(mark).length:total;
+        count.textContent=n;
+        button.disabled=Boolean(mark)&&!n;
+        button.setAttribute("aria-pressed",String(selected===mark));
+        button.setAttribute("aria-label",(mark?mark+" 档":"全部档位")+"，"+n+" 项");
+      }
+      const source=preview.references[ti].standard?"默认":"定制";
+      const shown=selected?groups.get(selected).length:total;
+      put("status",total?"按"+source+"档位分组 · "+(selected?selected+" 档 "+shown+" 项，共 "+total+" 项":"共 "+total+" 项"):"没有符合条件的角色");
+      const table=el("results"),fragment=document.createDocumentFragment();
+      for(const [mark,group] of groups){
+        if(!group.length||(selected&&selected!==mark))continue;
+        group.sort((a,b)=>b.rec.val-a.rec.val||b.rec.net-a.rec.net||a.i-b.i);
+        const body=document.createElement("tbody"),header=document.createElement("th");
+        body.dataset.band=mark;
+        header.colSpan=5;header.scope="rowgroup";
+        header.textContent=mark+" 档　"+group.length+" 项";
+        body.insertRow().append(header);
+        for(const {i,rec} of group)body.append(member(i,ti,rec));
+        fragment.append(body);
+      }
+      table.replaceChildren(table.tHead,fragment);
+      table.hidden=!total;
     }
     function recompute(){
       weights.forEach((w,i)=>{inputs[i].value=w;outputs[i].textContent=w+"%";inputs[i].setAttribute("aria-valuetext",w+"%");});
@@ -173,7 +202,7 @@
       el("party").setAttribute("aria-valuetext",el("mixout").textContent);
       describe();refreshItems();
       if(timer)cancelAnimationFrame(timer);
-      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,E.allTiers(data,shared));page=0;draw();});
+      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,E.allTiers(data,shared));draw();});
     }
     titles.forEach((title,i)=>{
       const wrap=document.createElement("label"), cap=document.createElement("span");
@@ -185,8 +214,7 @@
     });
     el("party").oninput=()=>{editItems();mixed=Number(el("party").value);recompute();};
     el("reset").onclick=()=>choose("default");
-    ["tier","family","kind","batchfilter","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();page=0;draw();});});
-    el("prev").onclick=()=>{page--;draw();};el("next").onclick=()=>{page++;draw();};
+    ["tier","family","kind","batchfilter","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();draw();});});
     el("version").textContent="综合档位 "+data.scoreFormat+" · 数值版本 "+data.release+" · 官方参照 "+data.reference;
     el("message").hidden=true;el("app").hidden=false;makeItems();recompute();
   } catch(e) {

@@ -6,19 +6,55 @@ from urllib.parse import unquote
 import json
 import re
 
-from ..boards import BUILD_BOARD,EXPANDED,FIRST_PARTY,MAIN,PREVIEW_SIZE,TIER_SECTIONS,training_description
+from ..boards import BUILD_BOARD,EXPANDED,FIRST_PARTY,MAIN,TIER_PREFIXES,TIER_SECTIONS,training_description
 from ..formal_measures import percent_position
+from ..bands import ORDER
+from ..band_sections import anchor, navigation, split_bands
 from ..storage import ROOT,read_only
 from tools.ranking_scale import parse_overall_review_text
 
 
 def _tables(path):
-    title=None;result=defaultdict(list)
+    """Collect rows in physical order. A grade heading must cover exactly its own rows."""
+    title = section = stage = None
+    first = False
+    result = defaultdict(list)
+    ranked = {MAIN, EXPANDED, BUILD_BOARD, *TIER_SECTIONS, "分支的四阶段排序"}
+    seen = defaultdict(list)
+    remaining = 0
     for line in path.read_text('utf8').splitlines():
-        if line.startswith('## '):title=line[3:].strip()
-        if line.startswith('| T') and title:
-            cells=[x.strip() for x in line.strip().strip('|').split('|')]
-            if re.fullmatch(r'T[1-4]',cells[0]):result[title,int(cells[0][1])].append(cells)
+        if line.startswith(('## ', '### ', '#### ')):
+            if remaining:
+                raise ValueError(("incomplete band section", path, title, section))
+            section = None
+            if line.startswith('## '):
+                title = line[3:].strip()
+            if title in ranked and line.startswith('#### '):
+                match = re.fullmatch(r"#### (\S+) 档（([1-9]\d*) 项）", line)
+                if not match or match[1] not in ORDER:
+                    raise ValueError(("invalid band heading", path, line))
+                section, remaining = match[1], int(match[2])
+                first = True
+        if title not in ranked or not line.startswith('| T'):
+            continue
+        cells = [x.strip() for x in line.strip().strip('|').split('|')]
+        if not re.fullmatch(r'T[1-4]',cells[0]):
+            continue
+        t = int(cells[0][1])
+        if not remaining or section != cells[1]:
+            raise ValueError(("misplaced or ungrouped row", path, title, cells[:2]))
+        if first:
+            prior = seen[title,t]
+            if prior and ORDER.index(prior[-1]) <= ORDER.index(section):
+                raise ValueError(("repeated or unordered band", path, title, t))
+            prior.append(section)
+            first, stage = False, t
+        if stage != t:
+            raise ValueError(("mixed tiers", path, title))
+        result[title,t].append(cells)
+        remaining -= 1
+    if remaining:
+        raise ValueError(("incomplete final band", path))
     return result
 
 
@@ -90,11 +126,17 @@ def verify(boards,root=ROOT):
         if add_or_update_toc(stage_text)!=stage_text or f'](../docs/work-notes/overall-percentiles/清单/T{t}-子职.md)' not in stage_text:
             raise ValueError(('missing cross-source link or outdated tier navigation',page))
         jobs.append((page,parts,(t,)))
-        for (anchor,keys),label in zip(parts,(MAIN,EXPANDED),strict=True):
-            if f'](Tier-{t}.md#{anchor})' not in main_text:
-                raise ValueError(('unreachable tier board',page,anchor))
-            full=order(keys,t);threshold=boards.stages[full[min(PREVIEW_SIZE,len(full))-1],t].primary.continuous if full else 0.
-            wanted=[k for k in full if boards.stages[k,t].primary.continuous>=threshold]
+        for (title,keys),label,prefix in zip(parts,(MAIN,EXPANDED),TIER_PREFIXES,strict=True):
+            if f'](Tier-{t}.md#{title})' not in main_text:
+                raise ValueError(('unreachable tier board',page,title))
+            groups=split_bands(order(keys,t),lambda k:boards.grade(boards.stages[k,t]))
+            wanted=next((members for members in groups.values() if members),[])
+            if navigation(groups,prefix) not in stage_text or navigation(groups,prefix,page.name) not in main_text:
+                raise ValueError(("incorrect grade counts or links",page,title))
+            for mark,members in groups.items():
+                tag=f'<a name="{anchor(prefix,mark)}"></a>'
+                if stage_text.count(tag)!=bool(members) or (members and f'{tag}\n\n#### {mark} 档（{len(members)} 项）' not in stage_text):
+                    raise ValueError(("wrong grade anchor",page,mark))
             rows=preview_rows.get((label,t),[])
             if len(rows)!=len(wanted):raise ValueError(('portal previews omit or mix entries',label,t))
             for cells,k in zip(rows,wanted,strict=True):

@@ -2,7 +2,9 @@
 
 ## 当前评测
 
-- [方案 E 的两批跨档与小档线试算](band-sensitivity/README.md)区分公式、参照版本与分界选择的影响。后续采用[十二档与定制分界](score-interpretation.md#综合档位与临界)，[两批复核](score-interpretation.md#固定档与同批相对位置)单列。[离线调线页](band-sensitivity/explore.html)保留决策前的对照。
+- [十二档分节与自动差异审计](band-sensitivity/README.md#十二档分节与自动差异审计)记录读榜方式和版本验证。[命令与 CI 报告](../../strength/reviews/README.md#版本差异审计)可逐身份核对改变了什么。
+
+- [方案 E 的两批跨档与小档线试算](band-sensitivity/README.md)区分公式、参照版本与分界选择的影响。后续采用[十二档与定制分界](score-interpretation.md#综合档位与临界)，[两批复核](score-interpretation.md#固定档与同批相对位置)单列。[发布后复查](band-sensitivity/README.md#十二档发布后的复查)比较同档区间串联与共同交集两种分组。[离线调线页](band-sensitivity/explore.html)保留决策前的对照。
 
 - [方案 E 与组内调权](linear-scoring.md)记录综合分改为线性换算、官方参照与 EX 重标、不可替代性独立成文及网页子项调权。
 
@@ -29,7 +31,7 @@
 - [正式评测与验收](2026-12-04-formal-reviews.md)记录收录范围、原始数值和百分位的核对、源文修正及发布边界。
 - [资源冷建与已付选择](2026-12-04-资源冷建与已付选择.md)列出干净检出所需资料、实际入场准备、最小索引补片和两项历史出处。
 - [全收录成绩与分阶排序](overall-percentiles/清单/README.md)列出35个本职和524个子职，具名构筑、关联书架及另一种环境另列。正文请从[正式评测总榜](../../Rankings/README.md)进入。
-- [固定官方同阶参照](2026-12-04-overall-percentiles.md)说明四阶如何取143个官方子职作为比较对象，以及边界外读数、同分和舍入的处理。
+- [现行官方同阶参照](score-interpretation.md#综合档位与临界)说明 143 个官方子职的权重、最高同分组与越界处理。[初版参照](2026-12-04-overall-percentiles.md)保留历史读数。
 - [如何重建和调整计算](../../strength/README.md)分别说明已有任务调权、资源变化、场景重放和新增规则。[DPR 冷建验收](damage-source-rebuild/README.md)提供真实动作与费用的逐值对照。[功能冷建验收](function-source-rebuild/README.md)记录从空目录还原的冒险日、岗位、独立受控题及对应队友。
 
 ## 为什么采用这些标准

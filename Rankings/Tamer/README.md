@@ -279,6 +279,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 1（1-4）
 
+#### D 档（4 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
@@ -287,6 +289,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
 
 ### Tier 2（5-10）
+
+#### D 档（4 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
@@ -297,6 +301,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 3（11-16）
 
+#### D+ 档（4 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T3 | D+ | 45.339 · P4.9 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
@@ -306,17 +312,31 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 4（17-20）
 
+#### C 档（1 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T4 | C | 49.248 · P25.7 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
+
+#### C- 档（2 项）
+
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
 | T4 | C- | 48.357 · P15.7 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
 | T4 | C- | 48.239 · P15.0 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
+
+#### D+ 档（1 项）
+
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
 | T4 | D+ | 47.590 · P6.3 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
 
 ## UA/合作方/第三方子职分阶段排行榜
 
 ### Tier 1（1-4）
 
+#### D 档（4 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
@@ -325,6 +345,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
 
 ### Tier 2（5-10）
+
+#### D 档（4 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
@@ -335,6 +357,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 3（11-16）
 
+#### D+ 档（4 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T3 | D+ | 45.339 · P4.9 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
@@ -344,11 +368,23 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 4（17-20）
 
+#### C 档（1 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
 | --- | --- | --- | --- | --- |
 | T4 | C | 49.248 · P25.7 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
+
+#### C- 档（2 项）
+
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
 | T4 | C- | 48.357 · P15.7 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
 | T4 | C- | 48.239 · P15.0 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
+
+#### D+ 档（1 项）
+
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
 | T4 | D+ | 47.590 · P6.3 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
 
 <!-- strength_leaderboards:end -->

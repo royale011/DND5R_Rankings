@@ -2,9 +2,9 @@
 
 <!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
 
-每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。只在同一阶段比较。各阶先按综合档位排列，同档按未舍入分细排。各格保留综合分和官方同阶 P。各阶只列一个主档。D 表示低于官方下沿，D+ 从官方下沿开始。单篇“两批复核”分别列出固定档和相对位置的变化。综合 EX 使用各阶独立分数线。单篇列不可替代性、微调范围与关键冒险日，证据不另加减分。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。
+每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。只在同一阶段比较。各阶榜单按十二档分组。组内用未舍入分排列，阅读时优先比较档位和具体解法。各格保留综合分和官方同阶 P。各阶只列一个主档。D 表示低于官方下沿，D+ 从官方下沿开始。单篇“两批复核”分别列出固定档和相对位置的变化。综合 EX 使用各阶独立分数线。单篇列不可替代性、微调范围与关键冒险日，证据不另加减分。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。
 
-[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/official-subclasses-equal-class-2026-12-05-linear-v3.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)
+[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段跨来源分档](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/official-subclasses-equal-class-2026-12-05-linear-v3.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)
 
 ## 目录
 
@@ -88,15 +88,19 @@
 | [牧师 1 ／ 法师 X：神术装甲法师](%E6%9E%84%E7%AD%91/%E7%89%A7%E5%B8%88%201%20%EF%BC%8F%20%E6%B3%95%E5%B8%88%20X%EF%BC%9A%E7%A5%9E%E6%9C%AF%E8%A3%85%E7%94%B2%E6%B3%95%E5%B8%88.md) | S · 44.140 · P83.6 | B+ · 51.327 · P52.0 | B+ · 54.445 · P55.6 | B · 55.761 · P45.5 |
 | [诡术师游荡者 ／ 法师：技能控制混合](%E6%9E%84%E7%AD%91/%E8%AF%A1%E6%9C%AF%E5%B8%88%E6%B8%B8%E8%8D%A1%E8%80%85%20%EF%BC%8F%20%E6%B3%95%E5%B8%88%EF%BC%9A%E6%8A%80%E8%83%BD%E6%8E%A7%E5%88%B6%E6%B7%B7%E5%90%88.md) | D+ · 40.144 · P0.8 | D+ · 46.893 · P7.7 | B · 53.088 · P43.1 | C · 49.471 · P27.8 |
 
-[具名构筑的收录范围、成长原稿和各阶独立排名](构筑/README.md)。固定起源与逐级选择会影响成绩。
+[具名构筑的收录范围、成长原稿和各阶分档](构筑/README.md)。固定起源与逐级选择会影响成绩。
 
 ## 分阶段子职排行榜
 
-官方表含正式子职和 EGW 的三个既定对照。每阶预览排在前 5 的条目，末位并列同分者一并显示。全表保留每篇的同阶理由。
+官方表含正式子职和 EGW 的三个既定对照。各阶段列出十二档人数，预览最高非空档的全部成员。点选其他档位可直接查看成员和同阶理由。
 
 ### Tier 1（1-4）
 
 [查看 T1 官方子职全表，共 143 项](Tier-1.md#官方子职)
+
+EX 0　·　[S+ 7](Tier-1.md#official-s-plus)　·　[S 26](Tier-1.md#official-s)　·　[A+ 10](Tier-1.md#official-a-plus)　·　[A 18](Tier-1.md#official-a)　·　[B+ 12](Tier-1.md#official-b-plus)　·　[B 16](Tier-1.md#official-b)　·　[C+ 12](Tier-1.md#official-c-plus)　·　[C 13](Tier-1.md#official-c)　·　[C- 20](Tier-1.md#official-c-minus)　·　[D+ 9](Tier-1.md#official-d-plus)　·　D 0
+
+#### S+ 档（7 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -105,10 +109,16 @@
 | T1 | S+ | 46.970 · P97.6 | 德鲁伊 | [大地结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E5%A4%A7%E5%9C%B0%E7%BB%93%E7%A4%BE.md) |
 | T1 | S+ | 46.848 · P96.6 | 德鲁伊 | [梦境结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E6%A2%A6%E5%A2%83%E7%BB%93%E7%A4%BE.md) |
 | T1 | S+ | 46.845 · P95.7 | 德鲁伊 | [牧人结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E7%89%A7%E4%BA%BA%E7%BB%93%E7%A4%BE.md) |
+| T1 | S+ | 46.767 · P94.7 | 德鲁伊 | [孢子结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E5%AD%A2%E5%AD%90%E7%BB%93%E7%A4%BE.md) |
+| T1 | S+ | 46.716 · P93.8 | 德鲁伊 | [野火结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E9%87%8E%E7%81%AB%E7%BB%93%E7%A4%BE.md) |
 
 ### Tier 2（5-10）
 
 [查看 T2 官方子职全表，共 143 项](Tier-2.md#官方子职)
+
+EX 0　·　[S+ 7](Tier-2.md#official-s-plus)　·　[S 15](Tier-2.md#official-s)　·　[A+ 10](Tier-2.md#official-a-plus)　·　[A 22](Tier-2.md#official-a)　·　[B+ 15](Tier-2.md#official-b-plus)　·　[B 17](Tier-2.md#official-b)　·　[C+ 14](Tier-2.md#official-c-plus)　·　[C 14](Tier-2.md#official-c)　·　[C- 15](Tier-2.md#official-c-minus)　·　[D+ 14](Tier-2.md#official-d-plus)　·　D 0
+
+#### S+ 档（7 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -117,10 +127,16 @@
 | T2 | S+ | 55.056 · P97.1 | 奇械师 | [战地匠师](%E5%A5%87%E6%A2%B0%E5%B8%88/%E6%88%98%E5%9C%B0%E5%8C%A0%E5%B8%88.md) |
 | T2 | S+ | 54.927 · P96.0 | 德鲁伊 | [星辰结社](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E6%98%9F%E8%BE%B0%E7%BB%93%E7%A4%BE.md) |
 | T2 | S+ | 54.829 · P95.1 | 魔契师 | [邪魔宗主](%E9%AD%94%E5%A5%91%E5%B8%88/%E9%82%AA%E9%AD%94%E5%AE%97%E4%B8%BB.md) |
+| T2 | S+ | 54.749 · P94.4 | 法师 | [预言师](%E6%B3%95%E5%B8%88/%E9%A2%84%E8%A8%80%E5%B8%88.md) |
+| T2 | S+ | 54.260 · P93.5 | 奇械师 | [装甲师](%E5%A5%87%E6%A2%B0%E5%B8%88/%E8%A3%85%E7%94%B2%E5%B8%88.md) |
 
 ### Tier 3（11-16）
 
 [查看 T3 官方子职全表，共 143 项](Tier-3.md#官方子职)
+
+EX 0　·　[S+ 8](Tier-3.md#official-s-plus)　·　[S 21](Tier-3.md#official-s)　·　[A+ 14](Tier-3.md#official-a-plus)　·　[A 17](Tier-3.md#official-a)　·　[B+ 12](Tier-3.md#official-b-plus)　·　[B 13](Tier-3.md#official-b)　·　[C+ 15](Tier-3.md#official-c-plus)　·　[C 14](Tier-3.md#official-c)　·　[C- 15](Tier-3.md#official-c-minus)　·　[D+ 14](Tier-3.md#official-d-plus)　·　D 0
+
+#### S+ 档（8 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -129,38 +145,46 @@
 | T3 | S+ | 58.574 · P97.1 | 法师 | [预言师](%E6%B3%95%E5%B8%88/%E9%A2%84%E8%A8%80%E5%B8%88.md) |
 | T3 | S+ | 58.526 · P96.7 | 牧师 | [诡术领域](%E7%89%A7%E5%B8%88/%E8%AF%A1%E6%9C%AF%E9%A2%86%E5%9F%9F.md) |
 | T3 | S+ | 58.372 · P95.8 | 奇械师 | [装甲师](%E5%A5%87%E6%A2%B0%E5%B8%88/%E8%A3%85%E7%94%B2%E5%B8%88.md) |
+| T3 | S+ | 58.250 · P94.9 | 法师 | [时间魔法（EGW）](%E6%B3%95%E5%B8%88/%E6%97%B6%E9%97%B4%E9%AD%94%E6%B3%95%EF%BC%88EGW%EF%BC%89.md) |
+| T3 | S+ | 58.178 · P94.4 | 牧师 | [知识领域](%E7%89%A7%E5%B8%88/%E7%9F%A5%E8%AF%86%E9%A2%86%E5%9F%9F.md) |
+| T3 | S+ | 58.157 · P93.6 | 奇械师 | [掘坟人](%E5%A5%87%E6%A2%B0%E5%B8%88/%E6%8E%98%E5%9D%9F%E4%BA%BA.md) |
 
 ### Tier 4（17-20）
 
 [查看 T4 官方子职全表，共 143 项](Tier-4.md#官方子职)
 
+[EX 1](Tier-4.md#official-ex)　·　[S+ 9](Tier-4.md#official-s-plus)　·　[S 16](Tier-4.md#official-s)　·　[A+ 10](Tier-4.md#official-a-plus)　·　[A 22](Tier-4.md#official-a)　·　[B+ 14](Tier-4.md#official-b-plus)　·　[B 15](Tier-4.md#official-b)　·　[C+ 14](Tier-4.md#official-c-plus)　·　[C 14](Tier-4.md#official-c)　·　[C- 14](Tier-4.md#official-c-minus)　·　[D+ 14](Tier-4.md#official-d-plus)　·　D 0
+
+#### EX 档（1 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
 | T4 | EX | 67.828 · P100.0 | 吟游诗人 | [逸闻学院](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E9%80%B8%E9%97%BB%E5%AD%A6%E9%99%A2.md) |
-| T4 | S+ | 65.989 · P99.0 | 牧师 | [奥秘领域（启封奥秘）](%E7%89%A7%E5%B8%88/%E5%A5%A5%E7%A7%98%E9%A2%86%E5%9F%9F%EF%BC%88%E5%90%AF%E5%B0%81%E5%A5%A5%E7%A7%98%EF%BC%89.md) |
-| T4 | S+ | 65.410 · P98.7 | 牧师 | [Discipline Domain](%E7%89%A7%E5%B8%88/Discipline%20Domain.md) |
-| T4 | S+ | 65.199 · P98.1 | 吟游诗人 | [舞蹈学院](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E8%88%9E%E8%B9%88%E5%AD%A6%E9%99%A2.md) |
-| T4 | S+ | 65.067 · P97.3 | 吟游诗人 | [皓月学院](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E7%9A%93%E6%9C%88%E5%AD%A6%E9%99%A2.md) |
 
 ## UA/合作方/第三方子职分阶段排行榜
 
-扩展表含 UA、合作方、独立出版第三方和 EGW 对照。神圣奇术领域按法师、跨职子职按实际职业列出。每阶预览排在前 5 的条目，末位并列同分者一并显示。全表保留每篇的同阶理由。
+扩展表含 UA、合作方、独立出版第三方和 EGW 对照。神圣奇术领域按法师、跨职子职按实际职业列出。各阶段列出十二档人数，预览最高非空档的全部成员。点选其他档位可直接查看成员和同阶理由。
 
 ### Tier 1（1-4）
 
 [查看 T1 扩展子职全表，共 384 项](Tier-1.md#扩展子职)
 
+EX 0　·　[S+ 2](Tier-1.md#expanded-s-plus)　·　[S 65](Tier-1.md#expanded-s)　·　[A+ 21](Tier-1.md#expanded-a-plus)　·　[A 14](Tier-1.md#expanded-a)　·　[B+ 6](Tier-1.md#expanded-b-plus)　·　[B 39](Tier-1.md#expanded-b)　·　[C+ 11](Tier-1.md#expanded-c-plus)　·　[C 33](Tier-1.md#expanded-c)　·　[C- 41](Tier-1.md#expanded-c-minus)　·　[D+ 76](Tier-1.md#expanded-d-plus)　·　[D 76](Tier-1.md#expanded-d)
+
+#### S+ 档（2 项）
+
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
 | T1 | S+ | 47.078 · P98.1 | 德鲁伊 | [城市结社（ValdaPlayerPack2）](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E5%9F%8E%E5%B8%82%E7%BB%93%E7%A4%BE%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
 | T1 | S+ | 46.729 · P94.2 | 德鲁伊 | [共生结社（克苏鲁）](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E5%85%B1%E7%94%9F%E7%BB%93%E7%A4%BE%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md) |
-| T1 | S | 46.474 · P92.3 | 德鲁伊 | [孽合结社（SGEHPP）](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E5%AD%BD%E5%90%88%E7%BB%93%E7%A4%BE%EF%BC%88SGEHPP%EF%BC%89.md) |
-| T1 | S | 46.413 · P92.3 | 德鲁伊 | [Circle of Fenris（NorthlandsWorldbook）](%E5%BE%B7%E9%B2%81%E4%BC%8A/Circle%20of%20Fenris%EF%BC%88NorthlandsWorldbook%EF%BC%89.md) |
-| T1 | S | 46.411 · P92.3 | 德鲁伊 | [粹丽魔法师（5E UA）](%E5%BE%B7%E9%B2%81%E4%BC%8A/%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
 
 ### Tier 2（5-10）
 
 [查看 T2 扩展子职全表，共 384 项](Tier-2.md#扩展子职)
+
+EX 0　·　[S+ 7](Tier-2.md#expanded-s-plus)　·　[S 28](Tier-2.md#expanded-s)　·　[A+ 8](Tier-2.md#expanded-a-plus)　·　[A 40](Tier-2.md#expanded-a)　·　[B+ 18](Tier-2.md#expanded-b-plus)　·　[B 27](Tier-2.md#expanded-b)　·　[C+ 75](Tier-2.md#expanded-c-plus)　·　[C 30](Tier-2.md#expanded-c)　·　[C- 46](Tier-2.md#expanded-c-minus)　·　[D+ 39](Tier-2.md#expanded-d-plus)　·　[D 66](Tier-2.md#expanded-d)
+
+#### S+ 档（7 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -169,10 +193,16 @@
 | T2 | S+ | 55.448 · P99.0 | 牧师 | [自由领域（XUA2026UnderdarkOptions2）](%E7%89%A7%E5%B8%88/%E8%87%AA%E7%94%B1%E9%A2%86%E5%9F%9F%EF%BC%88XUA2026UnderdarkOptions2%EF%BC%89.md) |
 | T2 | S+ | 54.788 · P94.7 | 德鲁伊 | [Circle of the Hive（HelianasGuidetoMonsterHunting）](%E5%BE%B7%E9%B2%81%E4%BC%8A/Circle%20of%20the%20Hive%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
 | T2 | S+ | 54.722 · P94.2 | 吟游诗人 | [衡鉴魔法师（5E UA）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E8%A1%A1%E9%89%B4%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| T2 | S+ | 54.661 · P94.2 | 法师 | [科技魔法（5E UA）](%E6%B3%95%E5%B8%88/%E7%A7%91%E6%8A%80%E9%AD%94%E6%B3%95%EF%BC%885E%20UA%EF%BC%89.md) |
+| T2 | S+ | 54.444 · P94.2 | 德鲁伊 | [Circle of Cycles（PartneredDDDoD）](%E5%BE%B7%E9%B2%81%E4%BC%8A/Circle%20of%20Cycles%EF%BC%88PartneredDDDoD%EF%BC%89.md) |
 
 ### Tier 3（11-16）
 
 [查看 T3 扩展子职全表，共 369 项](Tier-3.md#扩展子职)
+
+EX 0　·　[S+ 6](Tier-3.md#expanded-s-plus)　·　[S 26](Tier-3.md#expanded-s)　·　[A+ 40](Tier-3.md#expanded-a-plus)　·　[A 59](Tier-3.md#expanded-a)　·　[B+ 18](Tier-3.md#expanded-b-plus)　·　[B 65](Tier-3.md#expanded-b)　·　[C+ 16](Tier-3.md#expanded-c-plus)　·　[C 38](Tier-3.md#expanded-c)　·　[C- 29](Tier-3.md#expanded-c-minus)　·　[D+ 44](Tier-3.md#expanded-d-plus)　·　[D 28](Tier-3.md#expanded-d)
+
+#### S+ 档（6 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -181,10 +211,15 @@
 | T3 | S+ | 58.792 · P98.7 | 牧师 | [城市领域（5E UA）](%E7%89%A7%E5%B8%88/%E5%9F%8E%E5%B8%82%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md) |
 | T3 | S+ | 58.769 · P98.7 | 吟游诗人 | [假面学院（ValdaPlayerPack2）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E5%81%87%E9%9D%A2%E5%AD%A6%E9%99%A2%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
 | T3 | S+ | 58.732 · P97.4 | 牧师 | [自由领域（XUA2026UnderdarkOptions2）](%E7%89%A7%E5%B8%88/%E8%87%AA%E7%94%B1%E9%A2%86%E5%9F%9F%EF%BC%88XUA2026UnderdarkOptions2%EF%BC%89.md) |
+| T3 | S+ | 58.250 · P94.9 | 法师 | [时间魔法（EGW）](%E6%B3%95%E5%B8%88/%E6%97%B6%E9%97%B4%E9%AD%94%E6%B3%95%EF%BC%88EGW%EF%BC%89.md) |
 
 ### Tier 4（17-20）
 
 [查看 T4 扩展子职全表，共 369 项](Tier-4.md#扩展子职)
+
+EX 0　·　[S+ 6](Tier-4.md#expanded-s-plus)　·　[S 34](Tier-4.md#expanded-s)　·　[A+ 5](Tier-4.md#expanded-a-plus)　·　[A 37](Tier-4.md#expanded-a)　·　[B+ 56](Tier-4.md#expanded-b-plus)　·　[B 64](Tier-4.md#expanded-b)　·　[C+ 23](Tier-4.md#expanded-c-plus)　·　[C 24](Tier-4.md#expanded-c)　·　[C- 31](Tier-4.md#expanded-c-minus)　·　[D+ 38](Tier-4.md#expanded-d-plus)　·　[D 51](Tier-4.md#expanded-d)
+
+#### S+ 档（6 项）
 
 | 阶段 | 综合档位 | 综合分 · 官方同阶 P | 职业 | 子职 |
 | --- | --- | --- | --- | --- |
@@ -193,6 +228,7 @@
 | T4 | S+ | 64.694 · P95.4 | 吟游诗人 | [银毫魔法师（5E UA）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E9%93%B6%E6%AF%AB%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
 | T4 | S+ | 64.687 · P95.4 | 吟游诗人 | [College of Choreography（24GriffonsSaddlebag1）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/College%20of%20Choreography%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
 | T4 | S+ | 64.653 · P95.4 | 吟游诗人 | [讽喻学院（5E UA）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E8%AE%BD%E5%96%BB%E5%AD%A6%E9%99%A2%EF%BC%885E%20UA%EF%BC%89.md) |
+| T4 | S+ | 64.643 · P95.4 | 吟游诗人 | [交易学院（狮鹫鞍包）](%E5%90%9F%E6%B8%B8%E8%AF%97%E4%BA%BA/%E4%BA%A4%E6%98%93%E5%AD%A6%E9%99%A2%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md) |
 
 ## 职业设计横向比较
 

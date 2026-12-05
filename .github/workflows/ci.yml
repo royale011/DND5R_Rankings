@@ -21,10 +21,10 @@ jobs:
       PYTHONUTF8: "1"
       GIT_TERMINAL_PROMPT: "0"
     steps:
-      - name: 只取当前提交
+      - name: 取当前提交和父提交
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
-          fetch-depth: 1
+          fetch-depth: 2
           persist-credentials: false
           submodules: false
       - name: 准备 Python 3.12
@@ -48,3 +48,28 @@ jobs:
         run: |
           python -m strength.weight_preview --check
           git diff --exit-code --ignore-submodules=all HEAD --
+      - name: 对比公开评测版本
+        id: review_diff
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -eo pipefail
+          if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then
+            BASE=$(git rev-parse --verify HEAD^ 2>/dev/null || true)
+          fi
+          if [[ -n "$BASE" ]] && ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            git fetch --no-tags --no-recurse-submodules --depth=1 origin "$BASE"
+          fi
+          if [[ -z "$BASE" ]] || ! git cat-file -e "$BASE:data/strength/formal-publication.json" 2>/dev/null; then
+            echo '没有可比较的上一版公开评测，未生成差异报告。' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python -m strength.reviews.version_diff "$BASE" HEAD --json "$RUNNER_TEMP/review-diff.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - name: 保存逐身份差异明细
+        if: steps.review_diff.outputs.ready == 'true'
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: review-diff
+          path: ${{ runner.temp }}/review-diff.json
+          if-no-files-found: error

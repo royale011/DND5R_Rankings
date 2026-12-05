@@ -27,7 +27,6 @@ button:hover:enabled,button[aria-pressed=true]{color:var(--active);background:va
 #bandbox table{min-width:0;max-width:740px;margin:8px auto;background:var(--paper)}
 #bandbox th,#bandbox td{font-size:.86rem;text-align:center;white-space:nowrap}
 #bandbox summary{cursor:pointer;font-size:.92rem}
-#pager{margin:10px 0}#status{flex:1;font-size:.87rem;min-width:130px}
 .roll{overflow:auto}table{border-collapse:separate;border-spacing:0;width:100%;min-width:735px}
 th,td{padding:.58em .65em;border-bottom:1px solid var(--rule);text-align:right;font-size:.91rem}
 th{background:var(--tint);font-weight:600;white-space:nowrap}td.name,th.name{text-align:left;overflow-wrap:anywhere;min-width:9em}
@@ -50,6 +49,42 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
  #bandbox td:last-child{grid-column:3}
  #bandbox td:last-child::after{content:" 人"}
  #bandbox td:nth-child(3){grid-column:2;color:var(--muted)}
+}
+#bandnav{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px}
+#bandnav button{padding:5px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-variant-numeric:tabular-nums}
+#bandnav button span:first-child{font-weight:650}
+#bandnav button span:last-child{font-size:.83rem}
+#bandnav button:disabled{opacity:.55}
+#bandnav button[aria-pressed=true]{opacity:1}
+#status{margin:10px 0 6px;font-size:.9rem}
+#results{min-width:0}
+#results th[scope=rowgroup]{padding:.55em .8em;text-align:left;background:var(--active);color:var(--accent);border-top:2px solid var(--accent)}
+#results .num,#results .default-score{font-variant-numeric:tabular-nums;vertical-align:top}
+#results .name{font-weight:550}
+#results summary{cursor:pointer}
+@media(max-width:940px){#bandnav{grid-template-columns:repeat(7,minmax(0,1fr))}#bandnav button:first-child{grid-row:span 2;justify-content:center}}
+@media(max-width:805px){
+ #results,#results tbody{display:block}
+ #results thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ #results tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:12px 6px;border-bottom:1px solid var(--rule)}
+ #results tbody tr:first-child{display:block;padding:0}
+ #results th[scope=rowgroup]{display:block}
+ #results tbody td{display:block;white-space:normal;text-align:left;min-width:0;max-width:none;position:static;padding:0;border:0;box-shadow:none;background:transparent}
+ #results .env{grid-area:1/2;color:var(--muted)}
+ #results .num,#results .default-score,#results .gain{grid-column:1/-1}
+ #results .num{grid-row:2}
+ #results .gain{grid-row:3;font-size:.84rem}
+ #results .default-score{grid-row:4;color:var(--muted)}
+ #results .num:before{content:"定制　"}
+ #results .gain:before{content:"定制净增　"}
+ #results .gain:after{content:" 个百分点"}
+ #results .default-score:before{content:"默认　"}
+ #results td details[open]{min-width:0}
+}
+@media(max-width:540px){
+ #bandnav{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #bandnav button:first-child{grid-row:auto;grid-column:1/-1;flex-direction:row;gap:8px}
+ #bandnav button{min-height:44px}
 }
 </style>
 <main>
@@ -84,8 +119,10 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <div class="roll"><table aria-label="本阶档位与分数范围"><thead><tr><th>档位</th><th id="scalehead">分数段</th><th>同阶 P</th><th><span class="population">官方子职</span>人数</th></tr></thead><tbody id="bandrows"></tbody></table></div>
 <p class="fine">先检查 EX，再按未舍入 P 查档。方括号含端点，圆括号不含。分数段端点取近似值，不能用显示分反推。多个角色同分时，P 可能跳过某些档位。人数为整份官方参照名单，D 专门列出低于其最低分的角色。</p>
 </details>
-<div class="row" id="pager"><span aria-live="polite" id="status"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
-<div class="roll"><table><thead><tr><th>次序</th><th class="name">角色</th><th>默认档位与分数</th><th>定制档位与分数</th><th><span id="phead">官方同阶 P</span><br><small id="pline">固定参照</small></th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="fine" id="bandhint">选择档位查看整组。人数随筛选条件变化。组内按未舍入分排列，微小分差不代表稳定的先后。</p>
+<div id="bandnav" role="group" aria-label="按综合档位筛选" aria-describedby="bandhint"></div>
+<p id="status" aria-live="polite"></p>
+<table id="results" aria-label="同阶分档榜"><thead><tr><th class="name">角色</th><th>默认档位 · 分数 · 官方 P</th><th>定制档位 · 分数 · 定制 P</th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead></table>
 </section>
 <footer><details><summary>怎样读这些试算？</summary>
 <p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。默认 EX 下限依次为 48.5、58.5、61、67.5。净增是换人后多完成的任务百分点。分数触顶或触底时可比较净增。</p>

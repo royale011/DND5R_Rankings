@@ -52,13 +52,19 @@ class PublishedBoardNavigationTests(unittest.TestCase):
             self.assertEqual([r[-1] for r in sections['官方子职',2]],
                              [s+' choice' for s in ('regular-a','regular-b','regular-c','regular-d','tie-a','tie-b','guest')])
 
-    def test_short_preview_keeps_ties_and_old_tier_anchors(self):
+    def test_preview_keeps_entire_highest_occupied_band_and_old_tier_anchors(self):
         with TemporaryDirectory() as work:
             p=Path(work)/'README.md';text=self.boards.root('edition',repository=p.parent);p.write_text(text,'utf8')
             sections=_tables(p)
-            self.assertEqual(len(sections[MAIN,1]),5)   # The capped option is still present.
-            self.assertEqual(len(sections[MAIN,2]),6)   # Both fifth-place candidates survive.
-            self.assertEqual(len(sections[EXPANDED,2]),2)
+            for title,keys in zip((MAIN,EXPANDED),self.boards.subclass_groups(),strict=True):
+                for t in range(1,5):
+                    ordered=self.boards.ordered(keys,t)
+                    mark=self.boards.grade(ordered[0])
+                    self.assertEqual(len(sections[title,t]),sum(self.boards.grade(r)==mark for r in ordered))
+                    self.assertTrue(all(c[1]==mark for c in sections[title,t]))
+            self.assertEqual(len(sections[MAIN,2]),7)
+            self.assertIn('Tier-2.md#official-d',text)
+            self.assertIn('Tier-2.md#expanded-d',text)
             self.assertNotIn('[build]',text.partition('\n## '+MAIN+'\n')[2])
             for anchor in ('#tier-11-4','#tier-417-20','#tier-11-4-1','#tier-417-20-1'):
                 self.assertIn(']('+anchor+')',text)

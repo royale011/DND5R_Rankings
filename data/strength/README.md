@@ -2,7 +2,7 @@
 
 [当前分数与分项](score-tables/README.md) · [正式榜单与单篇](../../Rankings/README.md) · [计算、调权和更新](../../strength/README.md)
 
-`current.json` 指向当前发布；每一版的 `release.json` 列出文件长度、SHA-256 和构成文件的数据块。一项修正产生一个新版本，旧清单及其行动证据可继续查。四阶的[官方参照](percentiles/official-subclasses-equal-class-2026-12-04-v1.json)单独冻结。
+`current.json` 指向当前发布。每一版的 `release.json` 列出文件长度、SHA-256 和构成文件的数据块。旧清单及其行动证据可继续查。四阶的[官方参照](percentiles/official-subclasses-equal-class-2026-12-05-linear-v3.json)单独冻结。核对现行版本时，以[逐篇验收清单](formal-publication.json)中的 `reference` 为准。
 
 - [精简分发清单](review-distribution.json)列出随 Git 公开的对象，可以恢复同版正式评测、排行榜、数值调权和来源索引。Markdown 仅用于阅读，综合向量可按实测的逐级分项重新编译。
 - [逐篇验收清单](formal-publication.json)列出所有纳入的文稿及其身份。早期版本和具名构筑独立保留；[固定构筑输入](inputs/build-manuscripts/)保存原始的逐级选择。

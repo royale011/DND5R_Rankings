@@ -66,12 +66,12 @@ def public(folder, output):
         eligible=[all_results[key,t] for key,s in visible.items() if s.kind=='subclass' and t in intervals[key]]
         order=sorted(eligible,key=order_key)
         ordered_tiers[f'T{t}']=len(order)
-        headers=['顺序','本职','中文名','英文名','身份','出版来源','收录类型','截止等级','采用环境',
-                 '综合档位','综合分','官方同阶 P','未舍入综合分','混合队席位净增pp','诗人队席位净增pp','另一环境综合档位','另一环境综合分','另一环境官方同阶 P',*EXTRA_FIELDS]
+        headers=['综合档位','本职','中文名','英文名','身份','出版来源','收录类型','截止等级','采用环境',
+                 '综合分','官方同阶 P','未舍入综合分','混合队席位净增pp','诗人队席位净增pp','另一环境综合档位','另一环境综合分','另一环境官方同阶 P',*EXTRA_FIELDS]
         data=[]
-        for i,r in enumerate(order,1):
+        for r in order:
             s=r.subject;primary=r.primary;alt=r.alternate
-            data.append([i,s.class_name,s.zh,s.en,s.key,s.source,s.category,s.level_limit,ENV_LABELS[primary.environment],display(r,paired),
+            data.append([display(r,paired),s.class_name,s.zh,s.en,s.key,s.source,s.category,s.level_limit,ENV_LABELS[primary.environment],
                          f'{primary.displayed_score:.3f}',displayed_position(t,primary.continuous),repr(primary.continuous),
                          *map(repr,primary.party_pp),band(t,alt.continuous),f'{alt.displayed_score:.3f}',displayed_position(t,alt.continuous),*columns(paired.get((s.key,t)))])
         papers[f'T{t}-子职.csv']=csv_bytes(headers,data)
