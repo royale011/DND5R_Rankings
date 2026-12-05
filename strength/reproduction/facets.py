@@ -1,17 +1,19 @@
 """Regenerate printable summaries and conditional evidence from individual measurements."""
 
+import gzip
+import math
 from collections import defaultdict
 from contextlib import closing
-import gzip, math
 from statistics import fmean
+
 from ..contracts import LEVELS
-from ..damage.store import CN, LANES, digest, packed as compress
-from ..damage.witnesses import OLD_PATH, number
+from ..damage.store import CN, LANES, digest
+from ..damage.store import packed as compress
+from ..damage.witnesses import number
 from ..function.core import packed
 from ..review_facets import controlled_stages
 from ..scope import public_keys
-from ..storage import checksum, csv_rows, read_only, write_json, new_database
-from .archive import AUTHORED
+from ..storage import checksum, new_database, read_only, write_json
 from .observations import alias, read
 
 SCHEMA = """CREATE TABLE tier(identity TEXT,shelf TEXT,variant TEXT,tier INTEGER,lane TEXT,named INTEGER,
@@ -20,33 +22,33 @@ SCHEMA = """CREATE TABLE tier(identity TEXT,shelf TEXT,variant TEXT,tier INTEGER
  PRIMARY KEY(identity,shelf,variant,tier,lane)) WITHOUT ROWID;"""
 
 
-def conditional(folder):
+def conditional(folder, work):
     table = defaultdict(list)
-    for f in (OLD_PATH, AUTHORED / "dpr-sorrow-conditional-ex.csv"):
-        stamp = checksum(f)
-        for i, r in enumerate(csv_rows(f), 2):
-            if r["分项"] not in CN or r["判定"].strip() != "条件EX":
-                continue
-            lane = CN[r["分项"]]
-            p = number(r["单场或单回合成功率"])
-            both = number(r["两战均成功率"])
-            observed = both if lane.endswith("sustained") and both is not None else p
-            if observed is None or observed < 0.5:
-                continue
-            who = r["身份"]
-            if who == "EldritchKnight":
-                who = "Fighter/Eldritch Knight/XPHB"
-            table[who, None, int(r["Tier"]), lane].append(
-                dict(
-                    id=digest((stamp, i, r)),
-                    level=int(r["等级"]) if r["等级"].isdigit() else None,
-                    success=p,
-                    both_success=both,
-                    enemy=r["目标"],
-                    route=r["资源／路线"],
-                    task=r["任务"],
-                )
+    from .challenges import challenge_rows
+
+    for r in challenge_rows(work):
+        if r["分项"] not in CN or r["判定"].strip() != "条件EX":
+            continue
+        lane = CN[r["分项"]]
+        p = number(r["单场或单回合成功率"])
+        both = number(r["两战均成功率"])
+        observed = both if lane.endswith("sustained") and both is not None else p
+        if observed is None or observed < 0.5:
+            continue
+        who = r["身份"]
+        if who == "EldritchKnight":
+            who = "Fighter/Eldritch Knight/XPHB"
+        table[who, None, int(r["Tier"]), lane].append(
+            dict(
+                id=digest(r),
+                level=int(r["等级"]) if str(r["等级"]).isdigit() else None,
+                success=p,
+                both_success=both,
+                enemy=r["目标"],
+                route=r["资源／路线"],
+                task=r["任务"],
             )
+        )
     for items in table.values():
         items.sort(key=lambda x: x["id"])
     for k, shelf, lv, lane, q in read(folder / "witnesses.gz"):
@@ -58,7 +60,7 @@ def conditional(folder):
 def write_tiers(out, m):
     from dpr.resource_matrix.rank_bands import grade
 
-    ex = conditional(m.raw)
+    ex = conditional(m.raw, out / "named-challenges")
     subjects = [(k, s, False) for k, s, lv, *_ in m.plan["shelves"] if lv == 1]
     with closing(read_only(out / "build-roster.sqlite3")) as b:
         named = [(k, s, True) for k, s in b.execute("select identity,variant from build_variant")]

@@ -16,7 +16,7 @@ from .reproduction.facets import write_tiers, write_functions
 from .reproduction.fresh import collect
 from .reproduction.observations import read, verify_bundle
 from .reproduction.reader import Measurements
-from .reproduction.site import create_tree
+from .reproduction.site import create_tree, git
 
 CHECKPOINT = PUBLIC / "inputs/physical-v1"
 
@@ -30,7 +30,16 @@ def compile_work(raw, resources, stage):
         proof["dpr_rows"] = write_tiers(stage, reader)
         proof["function_rows"] = write_functions(stage, reader)
     proof["measurements"] = checksum(raw / "observations.json")
-    proof["authored"] = checksum(AUTHORED / "text.json.gz")
+    proof["commit"] = git(ROOT, "rev-parse", "HEAD")
+    proof["authored"] = {
+        p.relative_to(AUTHORED).as_posix(): checksum(p)
+        for p in sorted(AUTHORED.rglob("*"))
+        if p.is_file() and p.name != "registry.json.gz"
+    }
+    proof["inputs"] = {
+        name: checksum(resources / name) for name in ("resource-manifest.json", "public-scope.csv")
+    }
+    proof["outputs"] = {p.name: checksum(p) for p in sorted(stage.iterdir()) if p.is_file()}
     proof["resource_index"] = checksum(resources / "resource-index.sqlite3")
     write_json(stage / "matrices.json", proof)
     return proof
@@ -40,7 +49,9 @@ def render(stage, raw, destination):
     proof = read(stage / "matrices.json")
     if (
         proof["measurements"] != checksum(raw / "observations.json")
-        or proof["authored"] != checksum(AUTHORED / "text.json.gz")
+        or proof["commit"] != git(ROOT, "rev-parse", "HEAD")
+        or any(checksum(AUTHORED / name) != h for name, h in proof["authored"].items())
+        or any(checksum(stage / name) != h for name, h in proof["outputs"].items())
         or proof["resource_index"] != checksum(stage / "resource-index.sqlite3")
     ):
         raise ValueError("Changed inputs or wrong publication stage")
@@ -72,14 +83,20 @@ def run(args):
     os.environ["DND5R_SOURCE_ONLY_ROSTER"] = "1"
     work = args.work.resolve()
     if (
-        work == ROOT
+        work in (ROOT, ROOT.parent)
+        or work.is_relative_to((ROOT / "Rankings").resolve())
         or work.is_relative_to(PUBLIC.resolve())
         or work.is_relative_to((ROOT / "homebrews").resolve())
     ):
         raise ValueError("Use an isolated public working directory")
     site = work / "site"
     if args.action == "verify":
+        if args.jobs or args.resources or args.checkpoint:
+            raise ValueError("verify takes a completed publication workspace")
         return verify(site, args.compare)
+    private = (ROOT / "homebrews").resolve()
+    if any(x is not None and x.resolve().is_relative_to(private) for x in (args.jobs, args.resources)):
+        raise ValueError("Use public source jobs and resources")
     if site.exists():
         raise FileExistsError("Publication already exists; verify it or choose a new workspace")
     if args.workers < 1:
@@ -100,7 +117,13 @@ def run(args):
     meta = verify_bundle(raw)
     stage = work / "compiled"
     signature = checksum(raw / "observations.json")
-    if not (stage / "matrices.json").exists():
+    if (stage / "matrices.json").exists():
+        proof = read(stage / "matrices.json")
+        if proof["resource_index"] != checksum(resources / "resource-index.sqlite3") or any(
+            checksum(resources / name) != h for name, h in proof["inputs"].items()
+        ):
+            raise ValueError("Different resources for the completed stage")
+    else:
         if stage.exists() and any(stage.iterdir()):
             raise ValueError("Incomplete stage; keep it for diagnosis and choose another destination")
         compile_work(raw, resources, stage)

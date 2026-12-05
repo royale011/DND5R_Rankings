@@ -42,6 +42,7 @@ def create_tree(dest):
         "/data/strength/inputs/",
         "!/data/strength/inputs/physical-v1/",
         "!/docs/work-notes/from-observations/expected.json",
+        "!/docs/work-notes/dpr-class-matrix/official/deployment-ex.csv",
         "/data/strength/corrections/",
         "/data/strength/percentiles/",
     )
@@ -111,10 +112,9 @@ def install(stage, raw):
             "damage-class-tiers.sqlite3",
         }
     )
-    for key, name in [
-        ("score-basis.sqlite3", "baseline.sqlite3"),
-        ("build-score-basis.sqlite3", "build-roster.sqlite3"),
-    ]:
+    if info["commit"] != proof["commit"] or signature != proof["measurements"]:
+        raise ValueError("Publication inputs changed after compilation")
+    for key in ("score-basis.sqlite3", "build-score-basis.sqlite3"):
         if proof[key]["matrix_sha256"] != checksum(stage / key):
             raise ValueError(("Changed matrix", key))
     if (PUBLIC / "current.json").exists():

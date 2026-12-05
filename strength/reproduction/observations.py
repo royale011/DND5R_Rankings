@@ -92,9 +92,17 @@ def raw_scene(data, lv, seat):
         m = seats[seat]["mean"]
         what, i, b, h, team, rep = coord
         if what == "day":
-            d[i, int(team == "bard"), rep] = [m[x] for x in (0, 3, 4, 5)]
+            ix = i, int(team == "bard"), rep
+            if ix in d or team not in ("mixed", "bard"):
+                raise ValueError(("Duplicate or unknown day coordinate", coord))
+            d[ix] = [m[x] for x in (0, 3, 4, 5)]
+        elif what == "field":
+            ix = i, b, int(h), rep
+            if ix in f:
+                raise ValueError(("Duplicate field coordinate", coord))
+            f[ix] = m[0]
         else:
-            f[i, b, int(h), rep] = m[0]
+            raise ValueError(("Unknown measurement", what))
     return [[d[x] for x in days(lv)] if d else [], [[f[*x, 0], f[*x, 1]] for x in FIELDS] if f else [], []]
 
 
