@@ -42,6 +42,9 @@ def model_sources():
 def validate_plan(work):
     root=Path(work);plan=json.loads((root/'function-rebuild-plan.json').read_bytes())
     checkout=model_sources()
+    if plan['model_basis']!=keyid(checkout):
+        from strength.reproduction.compat import legacy_model
+        checkout=legacy_model(checkout)
     if plan['model_basis']!=keyid(checkout) or sha(root/'function-source-basis.json')!=plan['model_manifest_sha256']:
         raise ValueError('the current source or scoring policy changed; generate the new plan in a separate directory and compare the affected original inputs')
     return plan
@@ -94,8 +97,8 @@ def prepare(shared,output,*,identity=None,levels=None):
                     # its matched parent plus the large-sample official parent.
                     # These are two distinct lotteries even for an identical key.
                     for parent,prefix in ((comparison,'publisher-'),(cls,'')):
-                        for kind in ('all','controls'):
-                            units.add((parent,lv,'standard',prefix+kind))
+                        for job_kind in ('all','controls'):
+                            units.add((parent,lv,'standard',prefix+job_kind))
         if requested-{s[0] for s in pools}:raise ValueError(('unknown/out-of-scope or no requested levels',sorted(requested-{s[0] for s in pools})))
         regional=regional_comparators(pools,not requested and not levels)
     shsrc=[shared/'public-scope.csv',shared/'resource-index.sqlite3']
