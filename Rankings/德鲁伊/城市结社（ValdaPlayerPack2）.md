@@ -164,8 +164,8 @@
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | S+ · 47.078 · P98.1 | 标准 | S+ · 46.767 · P95.2 |
 | T2 | 设定加权 | S+ · 56.296 · P99.0 | 标准 | S+ · 55.315 · P99.0 |
-| T3 | 设定加权 | A · 55.348 · P66.7 | 标准 | A- · 54.731 · P62.3 |
-| T4 | 设定加权 | A · 59.474 · P71.3 | 标准 | A- · 58.934 · P64.6 |
+| T3 | 设定加权 | A · 55.348 · P66.7 | 标准 | A · 54.731 · P62.3 |
+| T4 | 设定加权 | A · 59.474 · P71.3 | 标准 | A · 58.934 · P64.6 |
 
 ## 路线对照
 
@@ -202,7 +202,8 @@
 | T3 | 55.317 A → 55.378 A | P66.7 A → P66.7 A | 两者稳定 |
 | T4 | 59.522 A → 59.426 A | P72.1 A → P70.3 A | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分
 

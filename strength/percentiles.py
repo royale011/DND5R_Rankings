@@ -12,9 +12,9 @@ from statistics import NormalDist
 
 from .storage import PUBLIC
 
-REFERENCE_ID = 'official-subclasses-equal-class-2026-12-05-linear-v2'
+REFERENCE_ID = 'official-subclasses-equal-class-2026-12-05-linear-v3'
 REFERENCE_FILE = PUBLIC/'percentiles'/f'{REFERENCE_ID}.json'
-REFERENCE_DIGEST = 'e443c13cb0a5942b5d715afabc48a2b87fa5ba8355e6efdd1b64878137a83bb9'
+REFERENCE_DIGEST = 'aa2c755e74f476bd9dbebe062d40a0c549ea7bbb0efad85f2a46803a061e3c6d'
 NORMAL = NormalDist()
 
 
@@ -24,9 +24,10 @@ class Reference:
     cumulative: list[int]
     mean: float
     sd: float
+    highest_is_100: bool = False
 
     @classmethod
-    def make(cls, values, weights):
+    def make(cls, values, weights, *, highest_is_100=False):
         if values.keys() != weights.keys() or not values:
             raise ValueError('A weight is required for every reference observation')
         mass = Counter()
@@ -41,11 +42,13 @@ class Reference:
         total = cumulative[-1]
         mean = math.fsum(x * mass[x] for x in xs) / total
         sd = math.sqrt(math.fsum(mass[x] * (x - mean) ** 2 for x in xs) / total)
-        return cls(xs, cumulative, mean, sd)
+        return cls(xs, cumulative, mean, sd, highest_is_100)
 
     def percentile(self, score):
         if not math.isfinite(score):
             raise ValueError('An observed finite score is required')
+        if self.highest_is_100 and score >= self.scores[-1]:
+            return 100.0
         left, right = bisect_left(self.scores, score), bisect_right(self.scores, score)
         return 50 * (self.cumulative[left] + self.cumulative[right]) / self.cumulative[-1]
 
@@ -69,7 +72,8 @@ def class_weights(classes):
 def read_reference(document, tier):
     cases = document['official_subclasses']
     values = {r['identity']:r['scores'][tier-1] for r in cases}
-    return Reference.make(values, class_weights({r['identity']:r['class'] for r in cases}))
+    return Reference.make(values, class_weights({r['identity']:r['class'] for r in cases}),
+                          highest_is_100=document.get("endpoint")=="highest-tie-100")
 
 
 @dataclass
@@ -83,7 +87,8 @@ class TierReference:
             raise ValueError(f'Unrecognized tier {tier}')
         entries = document['published_score_counts'][str(tier)]
         return cls(read_reference(document, tier),
-                   Reference.make({x:x for x,n in entries}, {x:n for x,n in entries}))
+                   Reference.make({x:x for x,n in entries}, {x:n for x,n in entries},
+                                  highest_is_100=document.get("endpoint")=="highest-tie-100"))
 
     def position(self, score):
         if not math.isfinite(score) or not 0 <= score <= 70:

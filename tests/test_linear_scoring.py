@@ -1,17 +1,17 @@
 """Independent checks of the linear projection, sensitivity, and hierarchical sliders."""
 
 import json, math, shutil, subprocess, unittest
-from strength.bands import EX, band
+from strength.bands import EX, band_at
 from strength.contracts import GROUP_WEIGHTS, ENVIRONMENTS
 from strength.formal_measures import minimum_folder
 from strength.independent import witness, sensitivity, votes_by_stage
 from strength.linear_reference import rebuild
-from strength.percentiles import approved, official_position
+from strength.percentiles import approved
 from strength.policy import Policy
 from strength.repeatability import banks
 from strength.scoring import Replayed
 from strength.weight_items import Subitems
-from strength.weight_preview import ASSETS, compact, dataset
+from strength.weight_preview import position_score, projected_reference, ASSETS, compact, dataset
 from strength.storage import ROOT
 from tools.ranking_scale import parse_overall_review_text
 
@@ -39,6 +39,40 @@ class SchemeETest(unittest.TestCase):
                 self.assertEqual(r.primary.environment, default[k].primary.environment)
                 self.assertEqual(r.primary.continuous, default[k].primary.continuous)
                 self.assertEqual(r.alternate.continuous, default[k].alternate.continuous)
+
+    def test_public_roster_and_tied_maximum(self):
+        from strength.percentiles import Reference, TierReference
+        from strength.storage import PUBLIC
+        from strength.repeatability import paired_references
+        from strength.editorial import scored_position
+
+        current, tiers = approved()
+        prior = json.loads((PUBLIC / "percentiles/official-subclasses-equal-class-2026-12-05-linear-v2.json").read_bytes())
+        self.assertEqual(current["official_subclasses"],prior["official_subclasses"])
+        self.assertEqual(current["published_score_counts"],prior["published_score_counts"])
+        model = dataset(self.folder)
+        ids = {model["subjects"][i][0] for i, _ in model["cohort"]}
+        self.assertEqual(ids, {r["identity"] for r in current["official_subclasses"]})
+        self.assertEqual(len(ids), 143)
+        self.assertTrue(all(model["subjects"][i][3:5]==["subclass","官方"] for i,_ in model["cohort"]))
+        batches = paired_references(self.folder)
+        for t, tier in tiers.items():
+            maximum = tier.official.scores[-1]
+            self.assertEqual(tier.position(maximum)[0],100)
+            self.assertEqual(tier.position(maximum)[2],0)
+            self.assertEqual(scored_position(t,round(maximum,3),maximum)[2],"—")
+            self.assertIn("高于上沿",scored_position(t,round(maximum+0.1,3),maximum+0.1)[2])
+            self.assertLess(TierReference.read(prior,t).position(maximum)[0],100)
+            for r in (tier.official, *batches[t]):
+                self.assertEqual(r.percentile(r.scores[-1]),100)
+                self.assertLess(r.percentile(math.nextafter(r.scores[-1],0)),100)
+                self.assertGreater(r.percentile(r.scores[0]),0)
+                self.assertEqual(r.percentile(math.nextafter(r.scores[0],0)),0)
+        r=Reference.make({"a":1,"b":2,"c":2},{"a":1,"b":2,"c":1},highest_is_100=True)
+        self.assertEqual([r.percentile(v) for v in (0,1,1.5,2,3)],[0,12.5,25,100,100])
+        # A score outside the roster can be queried without entering it.
+        self.assertEqual(r.scores,[1,2])
+        self.assertEqual(r.cumulative,[0,1,4])
 
     def test_evidence_and_key_day_from_raw_team_margins(self):
         b = self.sources[0]
@@ -115,6 +149,9 @@ class SchemeETest(unittest.TestCase):
                 teams=(team / 100, (100 - team) / 100),
             )
             results = {key: r for b in self.sources for key, r in b.evaluate(policy).items()}
+            visible={s[0] for s in data["subjects"]}
+            public={k:r for k,r in results.items() if k[0] in visible}
+            refs={t:projected_reference(public,t) for t in range(1,5)}
             for s, (env, stages) in zip(data["subjects"], actual, strict=True):
                 for t, (net, v, p, grade) in enumerate(stages, 1):
                     e = results[s[0], t].primary
@@ -122,9 +159,9 @@ class SchemeETest(unittest.TestCase):
                     self.assertAlmostEqual(net, e.net_pp, places=10)
                     self.assertAlmostEqual(v, e.continuous, places=10)
                     self.assertAlmostEqual(
-                        p, official_position(t, e.continuous), places=10, msg=(i, s[0], t, v, e.continuous)
+                        p, refs[t][0].percentile(position_score(e.continuous)), places=10, msg=(i, s[0], t, v, e.continuous)
                     )
-                    self.assertEqual(grade, band(t, e.continuous))
+                    self.assertEqual(grade, band_at(t, position_score(e.continuous), p, ex=refs[t][1]))
 
     def test_six_lanes_include_all_common_and_regional_coordinates(self):
         b = self.sources[0]

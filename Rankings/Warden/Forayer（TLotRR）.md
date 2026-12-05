@@ -137,7 +137,8 @@ Forayer 把Warden从守土猎手推向“先手伏击射手/潜行巡林者”�
 | T1 | 38.297 D → 38.423 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 42.256 D → 42.131 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

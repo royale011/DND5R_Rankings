@@ -51,7 +51,7 @@ def references(pairs):
             z = pairs.get((k, t))
             if z is None or len(z) != 2 or not all(isfinite(x) and 0 <= x <= 70 for x in z):
                 raise ValueError(("Missing or invalid official batch pair", k, t))
-        result[t] = tuple(Reference.make({k: pairs[k, t][j] for k in members}, weights) for j in (0, 1))
+        result[t] = tuple(Reference.make({k: pairs[k, t][j] for k in members}, weights, highest_is_100=True) for j in (0, 1))
     return result
 
 

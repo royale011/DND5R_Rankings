@@ -59,7 +59,7 @@ python -B -X utf8 -m strength.reproduce verify ../5r-check --compare
 
 ## 复建版的显示标准
 
-`score-percentile-v3` 复用已签逐级观测，按方案 E 重新生成线性分、相应同阶 P、两批范围与双重复核标记，按[机器定义](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查档。用 A、B 各自的 143 个官方子职读数重建同批参照。逐篇核对两批方向、未舍入比较、独立见证和敏感性。对照指纹只在完整生成后读取。数值源版保持不变，`expected.json` 以新计分结果和页面为准。线性版官方参照可另用 `python -m strength.linear_reference --check` 验证。
+`score-percentile-v3` 复用已签逐级观测，按方案 E 重新生成线性分、相应同阶 P、两批范围、`tier-bands-v1` 十二档与独立复核表，按[机器定义](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查档。用 A、B 各自的 143 个官方子职读数重建同批参照。逐篇核对两批方向、未舍入比较、独立见证和敏感性。对照指纹只在完整生成后读取。数值源版保持不变，`expected.json` 以新计分结果和页面为准。线性版官方参照可另用 `python -m strength.linear_reference --check` 验证。
 
 ## 观测复建的原验收范围（方案 E 之前）
 

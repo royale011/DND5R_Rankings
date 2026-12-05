@@ -205,7 +205,8 @@ XPHB`橡棍术`本身已经在5/11/17级把伤害骰提高到d10/d12/2d6，因�
 | T3 | 53.966 B → 54.036 B | P49.2 B → P49.2 B | 两者稳定 |
 | T4 | 57.659 B+ → 57.486 B+ | P56.9 B+ → P56.3 B+ | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分
 

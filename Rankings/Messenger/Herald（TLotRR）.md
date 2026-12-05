@@ -147,7 +147,8 @@ Herald 的限制也很清楚。它没有Champion的三打、Surge of Vigour或�
 | T1 | 37.552 D → 37.717 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 42.524 D → 42.464 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

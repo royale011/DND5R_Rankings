@@ -5,13 +5,12 @@ import subprocess
 import unittest
 
 from strength.build_careers import load
-from strength.bands import band,label
+from strength.bands import band_at,label
 from strength.repeatability import reviews as pairs
 from strength.formal_measures import minimum_folder
-from strength.percentiles import approved
 from strength.policy import Policy
 from strength.scoring import Scores
-from strength.weight_preview import ASSETS, compact, dataset, sync
+from strength.weight_preview import position_score, projected_reference, ASSETS, compact, dataset, sync
 
 
 class WeightPreviewTests(unittest.TestCase):
@@ -21,7 +20,7 @@ class WeightPreviewTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which('node'), 'Node.js is needed for the browser / Python comparison')
     def test_all_displayed_scores_and_reference_ties_follow_python(self):
         from strength.contracts import GROUP_WEIGHTS
-        folder=minimum_folder();model=dataset(folder);ref=approved()[1]
+        folder=minimum_folder();model=dataset(folder)
         cases=[([50,10,22,18],50),([0,100,0,0],100),([100,0,0,0],0),
                ([0,0,0,100],75),([8,7,46,39],61),([27,25,24,24],35)]
         js="""const E=require(process.argv[1]), fs=require('fs'), [d,cs]=JSON.parse(fs.readFileSync(0,'utf8'));
@@ -36,10 +35,16 @@ class WeightPreviewTests(unittest.TestCase):
             policy=Policy.from_dict({'groups':dict(zip(GROUP_WEIGHTS,[v/100 for v in weights],strict=True)),
                                      'teams':{'mixed':team/100,'bard':(100-team)/100}})
             results={k:r for b in banks for k,r in b.evaluate(policy).items()}
+            visible={s[0] for s in model['subjects']}
+            public={k:r for k,r in results.items() if k[0] in visible}
+            refs={t:projected_reference(public,t,standard=(weights,team)==cases[0]) for t in range(1,5)}
             for s,(env,rows) in zip(model['subjects'],values,strict=True):
                 for t,(v,net,p,display,ptext,grade,marked,review) in enumerate(rows,1):
                     e=results[s[0],t].primary
-                    self.assertEqual(grade,band(t,e.continuous))
+                    scale,ex=refs[t]
+                    x=position_score(e.continuous,standard=(weights,team)==cases[0])
+                    pp=scale.percentile(x)
+                    self.assertEqual(grade,band_at(t,x,pp,ex=ex))
                     if weights==cases[0][0] and team==50:
                         pair=paired[s[0],t]
                         self.assertEqual(marked,label(t,e.continuous,pair))
@@ -50,8 +55,52 @@ class WeightPreviewTests(unittest.TestCase):
                     self.assertEqual(env,int(e.environment=='setting'),(s[0],t,weights,team))
                     self.assertAlmostEqual(v,e.continuous,places=12)
                     self.assertAlmostEqual(net,e.net_pp,places=12)
-                    pp=ref[t].position(e.continuous)[0]
                     self.assertEqual((p,display,ptext),(pp,f'{e.displayed_score:.3f}',f'{pp:.1f}'),(s[0],t,weights,team))
+
+    @unittest.skipUnless(shutil.which('node'), 'Offline JavaScript')
+    def test_dynamic_boundaries_ties_clipping_and_custom_example(self):
+        model=dataset(minimum_folder())
+        js="""const E=require(process.argv[1]), d=JSON.parse(require('fs').readFileSync(0,'utf8'));
+        const assert=require('node:assert/strict');
+        const norm=a=>a.map(x=>x/E.sum(a));
+        const fine=d.items.map(()=>[null,null,null,null]);
+        fine[0][1]=norm([20.13,19.5,30.2,30.18,0,0]);
+        fine[0][2]=norm([4,4,4,2,1,1,2,2,1,1,1,1,0,0,0,0,0]);
+        fine[0][3]=norm([2,1,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0]);
+        const y=E.project(d,[0,.5,.25,.25],.5,fine);
+        const official=d.cohort.map(([i])=>y[i].rows[0]);
+        assert.equal(official.length,143);
+        assert.ok(official.every(r=>r.p>0&&r.p<=100));
+        assert.equal(official.filter(r=>r.p===100).length,1);
+        const best=official.sort((a,b)=>b.val-a.val)[0];
+        function verify(scale,t,ex,xs) {
+          const ranges=E.intervals(d,t,scale,ex);
+          assert.equal(ranges.length,12);
+          const inside=(x,r)=>!r.empty&&(x>r.start.x||(x===r.start.x&&r.start.included))&&
+                                          (x<r.end.x||(x===r.end.x&&r.end.included));
+          for(const x of xs.filter(x=>x>=0&&x<=70)){
+            const matches=ranges.filter(r=>inside(x,r)).map(r=>r.name);
+            assert.deepEqual(matches,[E.band(d,t,x,E.percentile(scale,x),ex)]);
+          }
+        }
+        for(const result of [y,E.project(d,d.defaults,.5),E.project(d,[0,1,0,0],1)]){
+          result.references.forEach(({scale,ex,counts,standard},t)=>{
+            assert.equal(Object.values(counts).reduce((a,b)=>a+b,0),143);
+            if(standard)assert.deepEqual(E.distribution(d,result,t),d.official[t]);
+            verify(scale,t,ex,[0,70,ex,...scale[0].flatMap(x=>[x-1e-9,x,x+1e-9]),...result.flatMap(r=>r.rows[t]?[r.rows[t].positionScore]:[])]);
+          });
+        }
+        for(const score of [0,45,70])verify([[score],[0,1]],0,71,[0,score,score-.1,score+.1,70]);
+        verify([[15,55],[0,1,99]],0,45,[0,15,16,44,45,55,70]);
+        const changed=E.project(d,d.defaults,.5,fine);
+        assert.ok(!changed.references[0].standard);
+        const reset=E.project(d,d.defaults,.5);
+        assert.ok(reset.references.every(r=>r.standard));
+        console.log(JSON.stringify([best.val,best.p,best.band,y.references[0].ex,official.filter(r=>r.band==='EX').length]));"""
+        result=json.loads(subprocess.run(['node','-e',js,str(ASSETS/'engine.js')],input=compact(model),
+                                         capture_output=True,check=True).stdout)
+        if model["release"]=="v2.41.4-strength-602518e4ec911ddb":
+            self.assertEqual([round(result[0],3),round(result[1],1),*result[2:]],[52.166,100,"S+",53.5,0])
 
     @unittest.skipUnless(shutil.which('node'), 'Node.js is needed to check slider redistribution')
     def test_slider_preserves_selected_whole_percent_and_total(self):

@@ -15,7 +15,7 @@ from .percentiles import REFERENCE_ID, displayed_position
 from .scope import public_keys
 from .batch_review import EXTRA_FIELDS, VERSION as REVIEW_VERSION, POLICY as REVIEW_POLICY, columns, counts as review_counts
 from .bands import ORDER, band, display, label, order_key
-from tools.ranking_scale import SCORE_VERSION
+from tools.ranking_scale import BAND_VERSION,SCORE_VERSION
 from .scoring import Scores
 from .storage import atomic_bytes, checksum, write_json
 
@@ -112,7 +112,7 @@ def public(folder, output):
     return _write(Path(output),papers,{'subjects':len(visible),'base_classes':len(base),'subclasses':len(visible)-len(base),
                                       'published_primary_stages':sum(map(len,intervals.values())),'tier_subclasses':ordered_tiers,
                                       'detailed_environment_rows':len(detail),'score_basis_sha256':checksum(matrix.path),
-                                      'scope_sha256':checksum(folder/'public-scope.csv'),'overall_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,
+                                      'scope_sha256':checksum(folder/'public-scope.csv'),'overall_scale':SCORE_VERSION,'band_policy':BAND_VERSION,'batch_review':REVIEW_VERSION,
                                       'percentile_reference':REFERENCE_ID,
                                       'edition':json.loads((folder/'release.json').read_text('utf8'))['version'] if (folder/'release.json').exists() else 'staging'})
 
@@ -147,7 +147,7 @@ def private(folder,output):
                                              repr(r['continuous']),repr(r['net_pp']),*map(repr,r['teams']),*extra(r)) for r in ordered))
     pointer=folder/'private-current.json'
     updates=json.loads(pointer.read_bytes()).get('source_revisions',{}) if pointer.is_file() else {}
-    return _write(private_path(output),papers,{'edition':edition,'overall_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,'published_primary_stages':len(values),'source_revisions':updates,
+    return _write(private_path(output),papers,{'edition':edition,'overall_scale':SCORE_VERSION,'band_policy':BAND_VERSION,'batch_review':REVIEW_VERSION,'published_primary_stages':len(values),'source_revisions':updates,
                                                'comparison_source':('同一私有试验的准备卡、替补与同职对照；判据证据单列' if edition=='private-vectors-v1'
                                                                     else '当前本职锚点与同条件配对增量；不可替代性证据单列'),
                                                'paired_confirmation_sha256':checksum(folder/'private-repeatability.json') if paired else None,

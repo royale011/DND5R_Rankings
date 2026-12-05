@@ -11,7 +11,7 @@ from .report import table
 
 NUMERIC_HEADINGS={'分项评分','分项理由','分阶段综合','四阶综合','综合评分','数值依据','实测分差','同队任务','两队与两种环境'}
 TABLE_OF_CONTENTS={'目录','分阶段子职排行榜','UA/合作方/第三方子职分阶段排行榜'}
-MARKER=re.compile(r'^<!--\s*(?:scale_version|published_tier_count|strength_edition|percentile_reference):[^\n]*-->\s*$',re.M)
+MARKER=re.compile(r'^<!--\s*(?:scale_version|published_tier_count|strength_edition|overall_bands|percentile_reference):[^\n]*-->\s*$',re.M)
 OLD_RATING=re.compile(r'(?<![A-Za-z])(?:EX|S\+\+|[SABCDE][+−-]?|F)(?![A-Za-z])')
 OLD_SCALE_WORDS=re.compile(r'综合强度|旧版评分|强度评级|新定档|定档|分项评分|强度档|维持.{0,6}档|(?:评级|综合评分).{0,8}(?:为|是)|(?:Tier|T)\s*[1-4]')
 
@@ -94,11 +94,11 @@ def scored_position(tier, displayed, continuous):
 def scored_overall(rows,epoch,*,pairs=None):
     from .bands import label
     from .percentiles import REFERENCE_ID
-    from tools.ranking_scale import SCORE_VERSION,MANIFEST,TIER_LABELS
+    from tools.ranking_scale import SCORE_VERSION,MANIFEST,TIER_LABELS,BAND_MARKER
     rows=list(rows)
     if not rows or [t for t,_,_,_ in rows]!=list(range(1,len(rows)+1)) or len(rows)>4:
         raise ValueError('Expected the contiguous published tiers for this review')
-    lines=[f'<!-- percentile_reference: {REFERENCE_ID} -->']
+    lines=[BAND_MARKER,f'<!-- percentile_reference: {REFERENCE_ID} -->']
     if len(rows)<4:lines.append(f'<!-- published_tier_count: {len(rows)} -->')
     lines.extend([f'<!-- scale_version: {SCORE_VERSION} -->','## 综合评分',''])
     lines.extend(table(MANIFEST['percentile_table']['header'],

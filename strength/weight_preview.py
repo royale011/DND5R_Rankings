@@ -14,7 +14,7 @@ from .weight_items import Subitems
 from .bands import POLICY
 from tools.ranking_scale import SCORE_VERSION
 from .formal_measures import minimum_folder
-from .percentiles import REFERENCE_ID, approved
+from .percentiles import REFERENCE_ID, approved, class_weights
 from .scope import public_keys
 from .scoring import Scores
 from .storage import PUBLIC, ROOT, atomic_bytes, read_only
@@ -34,7 +34,7 @@ def dataset(folder):
     references=paired_references(folder)
     paired = ranges(folder)
     observations=pairs(folder)
-    refs=approved()[1]; eligible=public_keys(folder)
+    roster,refs=approved(); eligible=public_keys(folder)
     with (folder/'public-scope.csv').open(encoding='utf-8-sig',newline='') as f:
         sources={r['identity']:r for r in csv.DictReader(f) if r['status']=='included'}
     with read_only(folder/'review-index.sqlite3') as d:
@@ -64,10 +64,41 @@ def dataset(folder):
                              [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)],
                              [observations.get((s.key,t)) for t in range(1,len(stages)+1)],fine])
     if {s[0] for s in subjects if s[3]!='build'}!=eligible:raise ValueError('Explorer omits eligible identities')
-    return dict(batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
+    members={row["identity"]:row["class"] for row in roster["official_subclasses"]}
+    weights=class_weights(members)
+    cohort=[[i,weights[s[0]]] for i,s in enumerate(subjects) if s[0] in members]
+    if len(cohort)!=143 or len(set(members.values()))!=13 or any(
+            subjects[i][3]!='subclass' or subjects[i][4]!='官方' or len(subjects[i][6])!=4 for i,_ in cohort):
+        raise ValueError("Incomplete dynamic reference roster")
+    return dict(cohort=cohort,batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
                 release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)
+
+
+def position_score(value, *, standard=False):
+    """Custom percentiles use replay precision, never the three-digit score display."""
+    return value if standard else float(f"{value:.9f}")
+
+
+def projected_reference(results, tier, *, standard=False):
+    """Return the same-mix public reference and the EX threshold before any UI filter."""
+    import math
+    from .bands import EX
+    from .percentiles import Reference
+    document, scales = approved()
+    if standard:
+        return scales[tier].official, EX[tier - 1]
+    roster = {row["identity"]: row["class"] for row in document["official_subclasses"]}
+    by_key = {k:position_score(r.primary.continuous) for (k,t),r in results.items()
+              if t == tier and r.subject.shelf == "same" and r.subject.kind == "subclass" and k in roster}
+    scale = Reference.make(by_key, class_weights(roster), highest_is_100=True)
+    # Pass the complete visible public roster as results. Official members alone
+    # define P. All published same-book subclasses participate in the EX rule.
+    scores = sorted((position_score(r.primary.continuous) for (_,t),r in results.items()
+                     if t == tier and r.subject.kind == "subclass" and r.subject.shelf == "same"),reverse=True)
+    edge = scores[1] if scores[0] - scores[1] >= 1 else scores[0]
+    return scale, math.ceil(2 * (edge + 1)) / 2
 
 
 def compact(data):

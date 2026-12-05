@@ -297,6 +297,7 @@ def publish(folder, *, check=False):
         edition=folder.name,
         stages=len(rows),
         batch_review=VERSION,
+        band_policy=POLICY["version"],
         review_categories=counts(reviewed.values()),
         frozen_ex=POLICY["ex_from"],
         data_sha256=checksum(file),

@@ -218,8 +218,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- | --- |
 | T1 | 设定加权 | D · 38.996 · P0.0（低于下沿 0.695 分，公开 P14.8） | 标准 | D · 38.908 · P0.0（低于下沿 0.782 分，公开 P14.3） |
 | T2 | 设定加权 | D · 42.268 · P0.0（低于下沿 2.994 分，公开 P6.4） | 标准 | D · 42.115 · P0.0（低于下沿 3.146 分，公开 P5.9） |
-| T3 | 设定加权 | D · 44.570 · P3.5 | 标准 | D · 44.489 · P3.5 |
-| T4 | 设定加权 | D · 47.451 · P6.3 | 标准 | D · 47.590 · P6.3 |
+| T3 | 设定加权 | D+ · 44.570 · P3.5 | 标准 | D+ · 44.489 · P3.5 |
+| T4 | 设定加权 | D+ · 47.451 · P6.3 | 标准 | D+ · 47.590 · P6.3 |
 
 ## 不可替代性与场景敏感性
 
@@ -242,10 +242,11 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- |
 | T1 | 38.906 D → 39.086 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 42.318 D → 42.217 D | P0.0 D → P0.0 D | 两者稳定 |
-| T3 | 44.533 D → 44.606 D | P3.5 D → P4.2 D | 两者稳定 |
-| T4 | 47.699 D → 47.203 D | P7.0 D → P4.2 D | 两者稳定 |
+| T3 | 44.533 D+ → 44.606 D+ | P3.5 D+ → P4.2 D+ | 两者稳定 |
+| T4 | 47.699 D+ → 47.203 D+ | P7.0 D+ → P4.2 D+ | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分
 
@@ -253,8 +254,8 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | --- | --- | --- | --- | --- | --- |
 | Tier 1（1-4） | D | 38.996 | P0.0 | 低于下沿 0.695 分，公开 P14.8 | 初始伙伴有体型、挑战等级与类型门槛；收服后按伙伴规则重建。2级后的施法、鼓动和心灵羁绊也要支付本人的行动。 菌洞里的出气口计入 +0.954 个百分点，两队平均席位净增 +5.121 个百分点。 |
 | Tier 2（5-10） | D | 42.268 | P0.0 | 低于下沿 2.994 分，公开 P6.4 | 5级增加伙伴战斗选项，7级扩大家族。已结契的多种伙伴提供换人余地，同一回合的命令不能按所有候选轮流兑现。 让失控城镇停机计入 +1.323 个百分点，两队平均席位净增 +8.397 个百分点。 |
-| Tier 3（11-16） | D | 44.570 | P3.5 | — | 13级交替部署及随后扩充的家族改善应对范围；受到反制或伙伴倒下的场次会减少原卡的持续交付。 两支盟军和一份作战计划计入 +1.641 个百分点，两队平均席位净增 +11.751 个百分点。 |
-| Tier 4（17-20） | D | 47.451 | P6.3 | — | 19级可保有更多羁绊，20级群体召唤持续一分钟，后续向多只伙伴统一发令仍需本人的动作。把所有动作算作各自免费将高估终局。 破除钢铁法师的魔像工坊计入 +4.444 个百分点，两队平均席位净增 +15.324 个百分点。 |
+| Tier 3（11-16） | D+ | 44.570 | P3.5 | — | 13级交替部署及随后扩充的家族改善应对范围；受到反制或伙伴倒下的场次会减少原卡的持续交付。 两支盟军和一份作战计划计入 +1.641 个百分点，两队平均席位净增 +11.751 个百分点。 |
+| Tier 4（17-20） | D+ | 47.451 | P6.3 | — | 19级可保有更多羁绊，20级群体召唤持续一分钟，后续向多只伙伴统一发令仍需本人的动作。把所有动作算作各自免费将高估终局。 破除钢铁法师的魔像工坊计入 +4.444 个百分点，两队平均席位净增 +15.324 个百分点。 |
 
 ## 设计相关评分
 
@@ -278,76 +279,76 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | 38.978–39.158 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
-| T1 | D | 39.027 · P0.0（低于下沿 0.663 分，公开 P15.7） | 38.937–39.117 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级激励伙伴需要本人动作，效果只持续到下回合开始。把本轮放掉的亲自出手扣除后，才是实际增量。 个人伤害对两队的计权贡献为 +0.119 个百分点，比同环境本职高 0.032。 |
-| T1 | D | 39.016 · P0.0（低于下沿 0.675 分，公开 P15.3） | 38.926–39.106 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级元素灌注围绕当次选中的伙伴与属性。承担效果的伙伴须实际在场，机会成本是未采用的其他属性。 个人伤害对两队的计权贡献为 +0.109 个百分点，比同环境本职高 0.021。 |
-| T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | 38.922–39.103 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
+| T1 | D | 39.027 · P0.0（低于下沿 0.663 分，公开 P15.7） | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级激励伙伴需要本人动作，效果只持续到下回合开始。把本轮放掉的亲自出手扣除后，才是实际增量。 个人伤害对两队的计权贡献为 +0.119 个百分点，比同环境本职高 0.032。 |
+| T1 | D | 39.016 · P0.0（低于下沿 0.675 分，公开 P15.3） | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级元素灌注围绕当次选中的伙伴与属性。承担效果的伙伴须实际在场，机会成本是未采用的其他属性。 个人伤害对两队的计权贡献为 +0.109 个百分点，比同环境本职高 0.021。 |
+| T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T2 | D | 42.874 · P0.0（低于下沿 2.387 分，公开 P8.1） | 42.695–43.053 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级模块升级在长休开始选定，十级战场收集还需伙伴击败合格目标。未获胜或没有换装窗口时，旧配置继续生效。 五种冒险日对两队的计权贡献为 +4.642 个百分点，比同环境本职高 0.337。 |
-| T2 | D | 42.559 · P0.0（低于下沿 2.702 分，公开 P7.8） | 42.497–42.621 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级伙伴突进搭在已使用的动作或附赠命令上。十级领袖坚韧还需看得见攻击者并留出反应，才能保护受击伙伴。 五种冒险日对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.109。 |
-| T2 | D | 42.408 · P0.0（低于下沿 2.853 分，公开 P7.1） | 42.357–42.459 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级取得指定操纵死尸路线，十级萎缩以主动作在规定距离内转移生命。伙伴失去的生命会影响它下一步能否交付。 个人伤害对两队的计权贡献为 +0.244 个百分点，比同环境本职高 0.135。 |
-| T2 | D | 42.374 · P0.0（低于下沿 2.887 分，公开 P6.9） | 42.323–42.426 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级元素释放给伙伴一次专门的攻击选项；十级对已灌注类型的抗性及本人的反应保全该伙伴，不能保护全队。 受控题对两队的计权贡献为 +1.783 个百分点，比同环境本职高 0.054。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T2 | D | 42.874 · P0.0（低于下沿 2.387 分，公开 P8.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级模块升级在长休开始选定，十级战场收集还需伙伴击败合格目标。未获胜或没有换装窗口时，旧配置继续生效。 五种冒险日对两队的计权贡献为 +4.642 个百分点，比同环境本职高 0.337。 |
+| T2 | D | 42.559 · P0.0（低于下沿 2.702 分，公开 P7.8） | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级伙伴突进搭在已使用的动作或附赠命令上。十级领袖坚韧还需看得见攻击者并留出反应，才能保护受击伙伴。 五种冒险日对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.109。 |
+| T2 | D | 42.408 · P0.0（低于下沿 2.853 分，公开 P7.1） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级取得指定操纵死尸路线，十级萎缩以主动作在规定距离内转移生命。伙伴失去的生命会影响它下一步能否交付。 个人伤害对两队的计权贡献为 +0.244 个百分点，比同环境本职高 0.135。 |
+| T2 | D | 42.374 · P0.0（低于下沿 2.887 分，公开 P6.9） | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级元素释放给伙伴一次专门的攻击选项；十级对已灌注类型的抗性及本人的反应保全该伙伴，不能保护全队。 受控题对两队的计权贡献为 +1.783 个百分点，比同环境本职高 0.054。 |
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T3 | D | 45.339 · P4.9 | 45.297–45.381 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
-| T3 | D | 45.307 · P4.2 | 45.286–45.328 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
-| T3 | D | 44.847 · P4.2 | 44.809–44.884 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
-| T3 | D | 44.737 · P4.2 | 44.701–44.774 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T3 | D+ | 45.339 · P4.9 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
+| T3 | D+ | 45.307 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
+| T3 | D+ | 44.847 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
+| T3 | D+ | 44.737 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T4 | C | 49.248 · P25.7 | 48.994–49.502 | 固定 C → C · 同批 C → C | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
-| T4 | D | 48.357 · P15.7 | 48.092–48.621 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
-| T4 | D | 48.239 · P15.0 | 47.900–48.578 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
-| T4 | D | 47.590 · P6.3 | 47.338–47.841 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T4 | C | 49.248 · P25.7 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
+| T4 | C- | 48.357 · P15.7 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
+| T4 | C- | 48.239 · P15.0 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
+| T4 | D+ | 47.590 · P6.3 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
 
 ## UA/合作方/第三方子职分阶段排行榜
 
 ### Tier 1（1-4）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | 38.978–39.158 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
-| T1 | D | 39.027 · P0.0（低于下沿 0.663 分，公开 P15.7） | 38.937–39.117 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级激励伙伴需要本人动作，效果只持续到下回合开始。把本轮放掉的亲自出手扣除后，才是实际增量。 个人伤害对两队的计权贡献为 +0.119 个百分点，比同环境本职高 0.032。 |
-| T1 | D | 39.016 · P0.0（低于下沿 0.675 分，公开 P15.3） | 38.926–39.106 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级元素灌注围绕当次选中的伙伴与属性。承担效果的伙伴须实际在场，机会成本是未采用的其他属性。 个人伤害对两队的计权贡献为 +0.109 个百分点，比同环境本职高 0.021。 |
-| T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | 38.922–39.103 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T1 | D | 39.068 · P0.0（低于下沿 0.623 分，公开 P16.0） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 个人伤害对两队的计权贡献为 +0.158 个百分点，比同环境本职高 0.071。 |
+| T1 | D | 39.027 · P0.0（低于下沿 0.663 分，公开 P15.7） | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级激励伙伴需要本人动作，效果只持续到下回合开始。把本轮放掉的亲自出手扣除后，才是实际增量。 个人伤害对两队的计权贡献为 +0.119 个百分点，比同环境本职高 0.032。 |
+| T1 | D | 39.016 · P0.0（低于下沿 0.675 分，公开 P15.3） | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级元素灌注围绕当次选中的伙伴与属性。承担效果的伙伴须实际在场，机会成本是未采用的其他属性。 个人伤害对两队的计权贡献为 +0.109 个百分点，比同环境本职高 0.021。 |
+| T1 | D | 39.013 · P0.0（低于下沿 0.678 分，公开 P15.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 个人伤害对两队的计权贡献为 +0.106 个百分点，比同环境本职高 0.018。 |
 
 ### Tier 2（5-10）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T2 | D | 42.874 · P0.0（低于下沿 2.387 分，公开 P8.1） | 42.695–43.053 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级模块升级在长休开始选定，十级战场收集还需伙伴击败合格目标。未获胜或没有换装窗口时，旧配置继续生效。 五种冒险日对两队的计权贡献为 +4.642 个百分点，比同环境本职高 0.337。 |
-| T2 | D | 42.559 · P0.0（低于下沿 2.702 分，公开 P7.8） | 42.497–42.621 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级伙伴突进搭在已使用的动作或附赠命令上。十级领袖坚韧还需看得见攻击者并留出反应，才能保护受击伙伴。 五种冒险日对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.109。 |
-| T2 | D | 42.408 · P0.0（低于下沿 2.853 分，公开 P7.1） | 42.357–42.459 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级取得指定操纵死尸路线，十级萎缩以主动作在规定距离内转移生命。伙伴失去的生命会影响它下一步能否交付。 个人伤害对两队的计权贡献为 +0.244 个百分点，比同环境本职高 0.135。 |
-| T2 | D | 42.374 · P0.0（低于下沿 2.887 分，公开 P6.9） | 42.323–42.426 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级元素释放给伙伴一次专门的攻击选项；十级对已灌注类型的抗性及本人的反应保全该伙伴，不能保护全队。 受控题对两队的计权贡献为 +1.783 个百分点，比同环境本职高 0.054。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T2 | D | 42.874 · P0.0（低于下沿 2.387 分，公开 P8.1） | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级模块升级在长休开始选定，十级战场收集还需伙伴击败合格目标。未获胜或没有换装窗口时，旧配置继续生效。 五种冒险日对两队的计权贡献为 +4.642 个百分点，比同环境本职高 0.337。 |
+| T2 | D | 42.559 · P0.0（低于下沿 2.702 分，公开 P7.8） | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级伙伴突进搭在已使用的动作或附赠命令上。十级领袖坚韧还需看得见攻击者并留出反应，才能保护受击伙伴。 五种冒险日对两队的计权贡献为 +4.414 个百分点，比同环境本职高 0.109。 |
+| T2 | D | 42.408 · P0.0（低于下沿 2.853 分，公开 P7.1） | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级取得指定操纵死尸路线，十级萎缩以主动作在规定距离内转移生命。伙伴失去的生命会影响它下一步能否交付。 个人伤害对两队的计权贡献为 +0.244 个百分点，比同环境本职高 0.135。 |
+| T2 | D | 42.374 · P0.0（低于下沿 2.887 分，公开 P6.9） | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 七级元素释放给伙伴一次专门的攻击选项；十级对已灌注类型的抗性及本人的反应保全该伙伴，不能保护全队。 受控题对两队的计权贡献为 +1.783 个百分点，比同环境本职高 0.054。 |
 
 ### Tier 3（11-16）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T3 | D | 45.339 · P4.9 | 45.297–45.381 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
-| T3 | D | 45.307 · P4.2 | 45.286–45.328 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
-| T3 | D | 44.847 · P4.2 | 44.809–44.884 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
-| T3 | D | 44.737 · P4.2 | 44.701–44.774 | 固定 D → D · 同批 D → D | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T3 | D+ | 45.339 · P4.9 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 五种冒险日对两队的计权贡献为 +6.341 个百分点，比同环境本职高 0.772。 |
+| T3 | D+ | 45.307 · P4.2 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 受控题对两队的计权贡献为 +2.596 个百分点，比同环境本职高 0.432。 |
+| T3 | D+ | 44.847 · P4.2 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 受控题对两队的计权贡献为 +2.341 个百分点，比同环境本职高 0.176。 |
+| T3 | D+ | 44.737 · P4.2 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十四级不稳定融合以主动作再灌注第二属性，持续一分钟。开场投入须和直接命令伙伴或施法比较。 受控题对两队的计权贡献为 +2.327 个百分点，比同环境本职高 0.163。 |
 
 ### Tier 4（17-20）
 
-| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 两批复算范围 | 两批复核（A → B） | 子职 | 具体理由 |
-| --- | --- | --- | --- | --- | --- | --- |
-| T4 | C | 49.248 · P25.7 | 48.994–49.502 | 固定 C → C · 同批 C → C | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
-| T4 | D | 48.357 · P15.7 | 48.092–48.621 | 固定 D → D · 同批 D → D | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
-| T4 | D | 48.239 · P15.0 | 47.900–48.578 | 固定 D → D · 同批 D → D | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
-| T4 | D | 47.590 · P6.3 | 47.338–47.841 | 固定 D → D · 同批 D → D | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
+| 阶段 | 综合档位 | 综合分 · 官方同阶 P | 子职 | 具体理由 |
+| --- | --- | --- | --- | --- |
+| T4 | C | 49.248 · P25.7 | [Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级伙伴休息间可多用一次释放，同一回合不能连续用两次。对长战与两场间隔的价值不同。 五种冒险日对两队的计权贡献为 +11.742 个百分点，比同环境本职高 0.646。 |
+| T4 | C- | 48.357 · P15.7 | [Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 五种冒险日对两队的计权贡献为 +11.693 个百分点，比同环境本职高 0.597。 |
+| T4 | C- | 48.239 · P15.0 | [Leader（HelianasGuidetoMonsterHunting）](Leader%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 五种冒险日对两队的计权贡献为 +11.324 个百分点，比同环境本职高 0.228。 |
+| T4 | D+ | 47.590 · P6.3 | [Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 个人伤害对两队的计权贡献为 +0.276 个百分点，比同环境本职高 0.085。 |
 
 <!-- strength_leaderboards:end -->

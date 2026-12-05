@@ -90,7 +90,7 @@ class CurrentScorePolicy(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             parse_overall_review_text(text.replace(SCORE_VERSION, "score-percentile-v1"))
-        legacy = text.replace("阶段 | 综合档位 | 综合分 |", "阶段 | 综合分 |", 1)
+        legacy = text.replace("<!-- overall_bands: tier-bands-v1 -->\n","").replace("阶段 | 综合档位 | 综合分 |", "阶段 | 综合分 |", 1)
         start = legacy.index("## 综合评分\n")
         block = legacy[start:].split("\n## ", 1)[0]
         old = block.replace("| --- | --- | --- | --- | --- | --- |", "| --- | --- | --- | --- | --- |")
@@ -114,21 +114,25 @@ class CurrentScorePolicy(unittest.TestCase):
     def test_band_boundaries_and_independent_ex(self):
         from unittest.mock import patch
 
-        for i, cut in enumerate(CUTS):
-            with patch("strength.bands.official_position", return_value=math.nextafter(cut, 0.0)):
-                self.assertEqual(band(1, 40), ORDER[i])
-            with patch("strength.bands.official_position", return_value=cut):
-                self.assertEqual(band(1, 40), ORDER[i + 1])
+        from strength.bands import band_at
+        for t,edges in enumerate(CUTS,1):
+            self.assertEqual(band_at(t,40,0), "D")
+            self.assertEqual(band_at(t,40,math.nextafter(0,1)), "D+")
+            for i,cut in enumerate(edges):
+                with patch("strength.bands.official_position",return_value=math.nextafter(cut,0)):
+                    self.assertEqual(band(t,40),ORDER[i+1])
+                with patch("strength.bands.official_position",return_value=cut):
+                    self.assertEqual(band(t,40),ORDER[i+2])
         for t, cut in enumerate(EX, 1):
             self.assertEqual(band(t, cut), "EX")
             self.assertEqual(band(t, math.nextafter(cut, 0)), "S+")
             self.assertEqual(label(t, cut, provisional=True), "EX（待复核）")
-            self.assertEqual(label(t, cut, (cut - 0.01, cut + 0.01)), "EX（临界 S+）")
-        self.assertEqual(band(4, 58.912), "A-")
-        self.assertEqual(band(4, 61.188), "S-")
+            self.assertEqual(label(t, cut, (cut - 0.01, cut + 0.01)), "EX")
+        self.assertEqual(band(4, 58.912), "A")
+        self.assertEqual(band(4, 61.188), "S")
         self.assertEqual(label(2, 51.317923, (51.292346, 51.3435)), "B+")
-        self.assertEqual(label(2, 51.859349, (51.883231,51.835467)), "A-（临界 A）")
-        self.assertEqual(label(2, 51.313921, (51.388324, 51.239518)), "B+（临界 B）")
+        self.assertEqual(label(2, 51.859349, (51.883231,51.835467)), "A")
+        self.assertEqual(label(2, 51.313921, (51.388324, 51.239518)), "B+")
         with self.assertRaises(ValueError):
             label(2, 51.31, (51.4, 51.5))
 
@@ -138,8 +142,8 @@ class CurrentScorePolicy(unittest.TestCase):
             self.skipTest("This test records only the frozen calibration cohort")
         stats = list(summary["by_tier"].values())
         self.assertEqual([r["calibration_ex"] for r in stats], list(EX))
-        self.assertEqual([r["batch_band_changes"] for r in stats], [108, 70, 25, 36])
-        self.assertEqual([r["across_bands"] for r in stats], [218, 75, 25, 13])
+        self.assertEqual([r["batch_band_changes"] for r in stats], [77, 55, 27, 34])
+        self.assertEqual([r["across_bands"] for r in stats], [142, 75, 21, 34])
         self.assertEqual(sum(r["all_reversals"] for r in stats), 4564)
 
     def test_reject_inconsistent_main_grade_and_wrong_version(self):

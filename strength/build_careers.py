@@ -127,7 +127,7 @@ def first_multiclass(folder):
 
 
 def tables(folder,output,*,policy=None,paired=None):
-    from tools.ranking_scale import SCORE_VERSION
+    from tools.ranking_scale import BAND_VERSION,SCORE_VERSION
     from .bands import band,display
     from .batch_review import EXTRA_FIELDS,columns,VERSION as REVIEW_VERSION
     if paired is None:
@@ -167,7 +167,7 @@ def tables(folder,output,*,policy=None,paired=None):
                                                 '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp',*EXTRA_FIELDS],detail))
     from dataclasses import asdict
     from .policy import Policy
-    result={'source':proof,'display_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
+    result={'source':proof,'display_scale':SCORE_VERSION,'band_policy':BAND_VERSION,'batch_review':REVIEW_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
             'files':{n:checksum(output/n) for n in ('具名构筑.csv','具名阶段明细.csv')}}
     write_json(output/'build-scores-manifest.json',result)
     return result

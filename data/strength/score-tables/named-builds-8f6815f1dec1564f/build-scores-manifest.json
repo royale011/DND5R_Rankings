@@ -1,11 +1,12 @@
 {
+  "band_policy": "tier-bands-v1",
   "batch_review": "paired-position-v1",
   "display_scale": "score-percentile-v3",
   "files": {
-    "具名构筑.csv": "c90db3a0c5f82cb42386b4095b63f492b62a412c13d5afb1321585c05c2ccb1e",
-    "具名阶段明细.csv": "86cf3aa17ad883714ab2beacdcf034b951dd746d2ac6dc68468a7b4fdf83299d"
+    "具名构筑.csv": "532f133d3bca1c8c50153e5884425dd9078c4888fb80f277535fbe5c99038c7f",
+    "具名阶段明细.csv": "c23ae1adf6116bddaa056ba47d803508f2c262a70a787b53083a138693e2c2a5"
   },
-  "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v2",
+  "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
   "policy": {
     "groups": {},
     "teams": [

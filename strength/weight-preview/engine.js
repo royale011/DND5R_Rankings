@@ -27,6 +27,7 @@
   }
   function percentile(scale,x) {
     const [vals,mass]=scale;
+    if(x>=vals.at(-1))return 100;
     let a=0,b=vals.length;
     while(a<b){const c=(a+b)>>1;if(vals[c]<x)a=c+1;else b=c;}
     return 50*(mass[a]+mass[a+(vals[a]===x?1:0)])/mass[mass.length-1];
@@ -36,10 +37,83 @@
     const straight=step*(index+slope*(net-center));
     return Math.min(maximum,Math.max(0,straight));
   }
-  function band(model,t,val,p=percentile(model.official[t],val)) {
-    const {ascending,ex_from,percentile_cut_numerators,percentile_cut_denominator}=model.bands;
-    if(val>=ex_from[t])return "EX";
-    return ascending[percentile_cut_numerators.filter(v=>p>=v/percentile_cut_denominator).length];
+  function cuts(model,t) {
+    return model.bands.percentile_cut_numerators[t].map(n=>n/model.bands.percentile_cut_denominator);
+  }
+  function band(model,t,val,p=percentile(model.official[t],val),ex=model.bands.ex_from[t]) {
+    if(val>=ex)return "EX";
+    if(p===0)return model.bands.below_reference;
+    return model.bands.ascending[1+cuts(model,t).filter(v=>p>=v).length];
+  }
+
+  // The official roster and integer class masses are frozen. Reprice the entire
+  // cohort before filtering; ties share the midpoint of their combined mass.
+  function distribution(model,results,t) {
+    const weights=new Map();
+    for(const [i,w] of model.cohort){
+      const x=results[i].rows[t].positionScore;
+      if(!Number.isFinite(x)||!Number.isSafeInteger(w)||w<=0)throw Error("Invalid reference");
+      weights.set(x,(weights.get(x)||0)+w);
+    }
+    const scores=[...weights.keys()].sort((a,b)=>a-b), mass=[0];
+    for(const x of scores)mass.push(mass.at(-1)+weights.get(x));
+    return [scores,mass];
+  }
+
+  // A custom mix has no independent batch pair. Use point scores for the
+  // same-subclass upper envelope, never the filtered rows or named builds.
+  function customEX(model,results,t) {
+    let top=-Infinity,next=-Infinity;
+    results.forEach(({rows},i)=>{
+      if(model.subjects[i][3]!=="subclass"||!rows[t])return;
+      const v=rows[t].positionScore;
+      if(v>top){next=top;top=v;}else if(v>next)next=v;
+    });
+    if(!Number.isFinite(next))throw Error("Missing tier cohort");
+    return Math.ceil(2*((top-next>=1?next:top)+1))/2;
+  }
+
+  // A percentile jump may place its boundary *at* or just *after* an observed
+  // score. Never interpolate between tied values or invent an occupied band.
+  function intervals(model,t,scale,ex) {
+    const [scores,mass]=scale,maximum=model.scales[t][4],last=mass.at(-1);
+    const start=[{x:0,included:true},{x:scores[0],included:true}];
+    for(const p of cuts(model,t)){
+      const i=mass.findIndex(w=>100*w/last>=p)-1;
+      const x=scores[i];
+      start.push({x,included:percentile(scale,x)>=p});
+    }
+    start.push({x:ex,included:true});
+    return model.bands.ascending.map((name,i)=>{
+      const a=start[i],b=start[i+1];
+      let end=b&&b.x<=maximum?{x:b.x,included:!b.included}:{x:maximum,included:true};
+      if(name!=="EX"&&ex<=end.x)end={x:ex,included:false};
+      const empty=a.x>end.x||(a.x===end.x&&!(a.included&&end.included));
+      return {name,start:a,end,empty};
+    });
+  }
+  function classify(model,results,t,standard) {
+    // Python expands individual terms, the browser sums subitems. Resolve
+    // arithmetic noise at the public 9-decimal replay precision for custom P.
+    for(const {rows} of results){
+      const rec=rows[t];
+      if(rec)rec.positionScore=standard?rec.val:Number(fixed(rec.val,9));
+    }
+    const scale=standard?model.official[t]:distribution(model,results,t);
+    const ex=standard?model.bands.ex_from[t]:customEX(model,results,t);
+    const ranges=intervals(model,t,scale,ex);
+    const counts=Object.fromEntries(ranges.map(r=>[r.name,0]));
+    for(const [i] of model.cohort){
+      const x=results[i].rows[t].positionScore;
+      counts[band(model,t,x,percentile(scale,x),ex)]++;
+    }
+    for(const {rows} of results){
+      const rec=rows[t];
+      if(!rec)continue;
+      rec.p=percentile(scale,rec.positionScore);
+      rec.band=band(model,t,rec.positionScore,rec.p,ex);
+    }
+    return {standard,scale,ex,ranges,counts};
   }
   function compareBatches(model,t,pair) {
     if(!pair)return {category:"未复核"};
@@ -50,8 +124,7 @@
     return {fixed,positions,relative,code,category:model.batchPolicy.categories[code]};
   }
   function grade(model,t,val,pair) {
-    const main=band(model,t,val),review=compareBatches(model,t,pair);
-    return review.code?main+"（"+review.category+"）":main;
+    return band(model,t,val);
   }
   function normalize(values) {
     if (!values.length || values.some(x=>!Number.isFinite(x)||x<0)) throw Error('Invalid shares');
@@ -102,7 +175,7 @@
     });
     const bard=(100-Math.round(mixed*100))/100;
     if(Math.abs(mixed*100-Math.round(mixed*100))>1e-9) throw Error('Expected whole percent party weights');
-    return model.subjects.map(s=>{
+    const results=model.subjects.map(s=>{
       const career=s[6].map(([n,...envs],t)=>envs.map((sides,e)=>{
         const party=sides.map((vals,j)=>sum(vals.map((x,g)=>{
           if(!ratios[g])return 0;
@@ -112,14 +185,24 @@
         })));
         const net=sum([mixed*party[0],bard*party[1]]);
         const val=score(net,model.scales[t]);
-        const p=percentile(model.official[t],val);
-        return {val,net,p,band:band(model,t,val,p)};
+        return {val,net};
       }));
       const levels=sum(s[6].map(a=>a[0]));
       const mean=e=>sum(career.map((v,t)=>v[e].val*s[6][t][0]))/levels;
       const env=Number(mean(1)>mean(0)+1e-10);
       return {id:s[0],env,rows:career.map(v=>v[env])};
     });
+    // Changing a different tier may change the whole-career environment.
+    // An unaffected tier keeps its frozen EX and the official vintage.
+    const defaults=weights.every((w,i)=>w===model.defaults[i])&&mixed===.5;
+    const changing=scales.some(level=>level.some(Boolean));
+    const base=defaults&&changing?project(model,model.defaults,.5):null;
+    results.references=scales.map((level,t)=>{
+      const unchanged=defaults&&(!changing||(!level.some(Boolean)&&results.every((r,i)=>
+        r.rows[t]?.val===base[i].rows[t]?.val)));
+      return classify(model,results,t,unchanged);
+    });
+    return results;
   }
   function shares(previous,index,value,defaults) {
     if (!Number.isInteger(value)||value<0||value>100||!Number.isInteger(index)||index<0||index>3) throw Error('Invalid slider');
@@ -141,6 +224,6 @@
     return (value<0?'-':'')+v.toFixed(digits);
   }
   function shown(row) {return fixed(row.val,3);}
-  const api={sum,percentile,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset};
+  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

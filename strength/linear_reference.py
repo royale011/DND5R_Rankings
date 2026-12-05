@@ -9,7 +9,7 @@ from .scope import public_keys
 from .runtime import data_folder
 
 PREVIOUS = PUBLIC / "percentiles/official-subclasses-equal-class-2026-12-04-v1.json"
-REFERENCE_ID = "official-subclasses-equal-class-2026-12-05-linear-v2"
+REFERENCE_ID = "official-subclasses-equal-class-2026-12-05-linear-v3"
 EDITION = "v2.41.4-strength-602518e4ec911ddb"
 
 
@@ -26,6 +26,19 @@ def rebuild():
     root = data_folder(version=EDITION)
     eligible = public_keys(root)
     records = Scores(root).evaluate()
+    # Keep the query population (including private comparisons) strictly outside
+    # the calibration. Verify each frozen member against public source authority.
+    import csv
+    with (root / "public-scope.csv").open(encoding="utf-8-sig", newline="") as stream:
+        official = {row["identity"] for row in csv.DictReader(stream)
+                    if row["status"] == "included" and row["authority"] in
+                    {"wotc_official", "wotc_official_digital"}}
+    roster = {row["identity"]:row["class"] for row in previous["official_subclasses"]}
+    eligible_official = {k:r.subject.class_name for (k,t),r in records.items()
+                         if t==1 and k in official and r.subject.kind=="subclass" and r.subject.shelf=="same"}
+    if roster != eligible_official:
+        raise ValueError("The official-only reference differs from public source authority")
+
 
     def lookup(k, t):
         r = records[k, t]
@@ -58,7 +71,8 @@ def rebuild():
         manifest_sha256=checksum(root / "release.json"),
         score_format="score-percentile-v3",
         class_weight=previous["class_weight"],
-        ties=previous["ties"],
+        ties='highest score and above receive P100, otherwise strictly lower weight plus half tied weight',
+        endpoint="highest-tie-100",
         score_field="primary.continuous",
         shelf="same",
         roster_reference=previous["reference_id"],

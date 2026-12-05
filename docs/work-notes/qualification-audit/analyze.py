@@ -25,7 +25,15 @@ from replay import (
 )
 from strength.policy import Policy
 from strength.percentiles import approved, Reference, class_weights
-from strength.bands import EX, band, ORDER, CUTS
+# Keep the original pre-linear lookup fixed when today's display policy changes.
+from tools.ranking_scale import ARCHIVED_BANDS as ORDER, ARCHIVED_CUTS as CUTS, ARCHIVE_REF
+from strength.percentiles import TierReference
+ARCHIVE = read(PUBLIC / "percentiles" / (ARCHIVE_REF + ".json"))
+EX = (48.5,57.5,59.,60.)
+OLD_REFS = {t: TierReference.read(ARCHIVE,t).official for t in range(1,5)}
+
+def band(t, x):
+    return "EX" if x>=EX[t-1] else ORDER[bisect_right(CUTS, OLD_REFS[t].percentile(x))]
 
 MODELS = ["现行", "减半", "最多扣一分", "整体同压", "资格另列"]
 SCEN = [(-1, 10)] + CHANGES

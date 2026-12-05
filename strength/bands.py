@@ -10,20 +10,26 @@ from .percentiles import REFERENCE_ID, official_position
 
 POLICY = MANIFEST["overall_bands"]
 ORDER = tuple(POLICY["ascending"])
-CUTS = tuple(n / POLICY["percentile_cut_denominator"] for n in POLICY["percentile_cut_numerators"])
+CUTS = tuple(
+    tuple(n / POLICY["percentile_cut_denominator"] for n in row)
+    for row in POLICY["percentile_cut_numerators"]
+)
 EX = tuple(POLICY["ex_from"])
 if MANIFEST["percentile_table"]["reference"] != REFERENCE_ID:
     raise ValueError("Mismatched official reference for overall bands")
 
 
-def band_at(tier: int, score: float, percentile: float) -> str:
+def band_at(tier: int, score: float, percentile: float, *, ex=None) -> str:
     if not isfinite(percentile) or not 0 <= percentile <= 100:
         raise ValueError("Invalid position")
     if tier not in (1, 2, 3, 4) or not isfinite(score) or not 0 <= score <= 70:
         raise ValueError(("Invalid tier or continuous score", tier, score))
-    if score >= EX[tier - 1]:
+    if score >= (EX[tier - 1] if ex is None else ex):
         return "EX"
-    return ORDER[bisect_right(CUTS, percentile)]
+    # All official members have positive mass. P=0 means strictly below the minimum.
+    if percentile == 0:
+        return POLICY["below_reference"]
+    return ORDER[1 + bisect_right(CUTS[tier - 1], percentile)]
 
 
 def band(tier: int, score: float) -> str:
@@ -37,7 +43,7 @@ def label(tier, score, pair=None, *, provisional=False):
     main = band(tier, score)
     if pair is None:
         return main + "（待复核）" if provisional and main == "EX" else main
-    from .batch_review import Review, STABLE
+    from .batch_review import Review
 
     measured = isinstance(pair, Review)
     if measured and pair.tier != tier:
@@ -45,13 +51,8 @@ def label(tier, score, pair=None, *, provisional=False):
     a, b = pair.scores if measured else pair
     if not min(a, b) - 1e-8 <= score <= max(a, b) + 1e-8:
         raise ValueError("The two observations do not bracket this score")
-    if measured:
-        return main if pair.category == STABLE else f"{main}（{pair.category}）"
-    low, high = band(tier, min(a, b)), band(tier, max(a, b))
-    if low == high:
-        return main
-    adjacent = "／".join(x for x in (low, high) if x != main)
-    return f"{main}（临界 {adjacent}）"
+    # The signed table and the ranking always carry a single unqualified grade.
+    return main
 
 
 def order_key(result):

@@ -23,6 +23,10 @@ button:hover:enabled,button[aria-pressed=true]{color:var(--active);background:va
 #resetgroup{margin-left:auto}#finecount{font-weight:400;color:var(--muted);margin-left:8px}
 #tiers{background:var(--tint);padding:8px 12px;border-radius:8px}#tiers select{margin-left:5px}
 #filters{gap:12px;margin-bottom:10px}#filters input{flex:1;min-width:160px}
+#bandbox{margin:11px 0;padding:9px 12px;border-radius:8px;background:var(--tint)}
+#bandbox table{min-width:0;max-width:740px;margin:8px auto;background:var(--paper)}
+#bandbox th,#bandbox td{font-size:.86rem;text-align:center;white-space:nowrap}
+#bandbox summary{cursor:pointer;font-size:.92rem}
 #pager{margin:10px 0}#status{flex:1;font-size:.87rem;min-width:130px}
 .roll{overflow:auto}table{border-collapse:separate;border-spacing:0;width:100%;min-width:735px}
 th,td{padding:.58em .65em;border-bottom:1px solid var(--rule);text-align:right;font-size:.91rem}
@@ -33,6 +37,20 @@ tr:hover td{background:var(--bg)}.panel details p,footer p{margin-top:8px}.fine{
 @media(max-width:805px){.sliders,#items{grid-template-columns:repeat(2,minmax(0,1fr))}.roll td.name,.roll th.name{position:sticky;left:0;max-width:13em;background:var(--paper);box-shadow:2px 0 var(--rule)}.roll th.name{background:var(--tint)}}
 @media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
 td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td details[open]{white-space:normal;min-width:14em}td details div{margin-top:3px}
+@media(max-width:540px){
+ #bandbox{padding:8px 5px}
+ #bandbox td,#bandbox th{font-size:.8rem;padding:.6em .22em}
+ #bandbox .population{display:none}
+}
+@media(max-width:370px){
+ #bandbox thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #bandbox tr{display:grid;grid-template-columns:2.5em 1fr 3.4em;align-items:center;border-bottom:1px solid var(--rule);padding:5px 0}
+ #bandbox td{border:0;padding:2px;white-space:normal}
+ #bandbox td:first-child,#bandbox td:last-child{grid-row:1/3}
+ #bandbox td:last-child{grid-column:3}
+ #bandbox td:last-child::after{content:" 人"}
+ #bandbox td:nth-child(3){grid-column:2;color:var(--muted)}
+}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -61,12 +79,18 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <label>收录范围 <select id="family"><option value="">全部来源</option><option>官方</option><option value="@XPHB">出自 2024 玩家手册</option><option>UA</option><option>合作方与出版第三方</option></select></label>
 <label>默认复核 <select id="batchfilter"><option value="">全部情况</option></select></label>
 <input id="query" type="search" placeholder="名称、职业或出版代号" aria-label="查找角色"></div>
-<p class="fine">调权改变已测任务的份额。净增表示换人后多完成的百分点。档位和 P 查线性版固定参照，筛选只改变可见名单。展开默认分下的两批复核可查看 A → B。固定档用正式参照，同批档用各批的 143 个官方子职。临界标记只对应默认分，不随调权或筛选改变。</p>
+<p class="fine">默认分查正式参照。定制分与按相同权重重算的 143 个官方子职比较。筛选和搜索只改变可见名单。展开默认分下的复核可看两批观测。</p>
+<details id="bandbox"><summary><span id="scaleinfo"></span> · 查看分界</summary>
+<div class="roll"><table aria-label="本阶档位与分数范围"><thead><tr><th>档位</th><th id="scalehead">分数段</th><th>同阶 P</th><th><span class="population">官方子职</span>人数</th></tr></thead><tbody id="bandrows"></tbody></table></div>
+<p class="fine">先检查 EX，再按未舍入 P 查档。方括号含端点，圆括号不含。分数段端点取近似值，不能用显示分反推。多个角色同分时，P 可能跳过某些档位。人数为整份官方参照名单，D 专门列出低于其最低分的角色。</p>
+</details>
 <div class="row" id="pager"><span aria-live="polite" id="status"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
-<div class="roll"><table><thead><tr><th>次序</th><th class="name">角色</th><th>默认档位与分数<br><small>两批复核 · A → B</small></th><th>定制档位与分数</th><th>官方同阶 P<br><small>默认 → 定制</small></th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
+<div class="roll"><table><thead><tr><th>次序</th><th class="name">角色</th><th>默认档位与分数</th><th>定制档位与分数</th><th><span id="phead">官方同阶 P</span><br><small id="pline">固定参照</small></th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
 </section>
 <footer><details><summary>怎样读这些试算？</summary>
-<p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。常规档按固定官方 P 分档，综合 EX 直接看各阶未舍入分数，T1 至 T4 分别从 48.5、58.5、61、67.5 起。极端权重可能让很多分数触顶或触底，可再比较净增。</p>
+<p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。默认 EX 下限依次为 48.5、58.5、61、67.5。净增是换人后多完成的任务百分点。分数触顶或触底时可比较净增。</p>
+<p>调权时先为每个角色重选整段生涯的环境，再按 13 个本职等权、职内等分计算定制 P。最高同分组和更高分均为 P100，其他同分取半。定制判档按复算精度取九位小数，避免两种求和顺序把同分拆开。默认成绩仍按原始精度查档。各阶的 P 门槛不随权重改变。本职、构筑和扩展角色共用这套参照。</p>
+<p>定制权重没有独立的两批观测。试算 EX 取全体同书子职最高分，若第一领先第二至少 1 分则取第二名分数。加 1 分后向上取至 0.5 的倍数，超过 70 则空缺。恢复默认会还原正式参照和 EX 线。默认复核的固定档和同批档按 A → B 显示。</p>
 <p>个人伤害分为六类，每类合并常规与追加资源视角、对应的本阶伤害窗口。范围伤害使用原有目标与站位。单独降低它的权重只改变机会比例，不会模拟新的敌人分布、友伤或装备配置。</p>
 <p>微调不会重选法术、改写骰值或重跑遭遇。两套环境按整段生涯的实测等级加权后统一选择。未出版的阶段留空。子项按未舍入份额计算，显示值可能有舍入差。切换示例会重设四阶任务配比，保留当前队伍比例。</p>
 </details><small id="version"></small></footer></section></main>

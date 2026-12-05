@@ -132,7 +132,8 @@ Thane 是《The Lord of the Rings Roleplaying》中 Captain 的 Title 子职。�
 | T1 | 37.057 D → 37.133 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 43.058 D → 42.882 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

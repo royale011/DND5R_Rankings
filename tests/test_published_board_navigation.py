@@ -45,8 +45,9 @@ class PublishedBoardNavigationTests(unittest.TestCase):
             p=Path(work)/'Tier-2.md';p.write_text(b.stage_page('edition',2),'utf8')
             sections=_tables(p)
             self.assertEqual(set(sections),{('官方子职',2),('扩展子职',2)})
-            self.assertEqual(sections['官方子职',2][0][3],'43.950–44.050')
-            self.assertEqual(sections['官方子职',2][1][3],'未测')
+            self.assertTrue(all(len(r)==6 for r in sections['官方子职',2]))
+            self.assertNotIn('43.950–44.050',p.read_text('utf8'))
+            self.assertNotIn('（临界',p.read_text('utf8'))
             self.assertEqual([r[-1] for r in sections['扩展子职',2]],['ua choice','guest choice'])
             self.assertEqual([r[-1] for r in sections['官方子职',2]],
                              [s+' choice' for s in ('regular-a','regular-b','regular-c','regular-d','tie-a','tie-b','guest')])

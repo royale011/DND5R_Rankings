@@ -162,7 +162,7 @@ class VectorContractTests(unittest.TestCase):
         self.assertEqual(parse_overall_review_text(text.replace('-->\n## 综合评分','-->\n\n## 综合评分')),published)
         for bad in (text.replace('P100.0','P101.0',1),text.replace('高于上沿','低于下沿'),
                     text.replace('-->\n## 综合评分','-->\n另一份正文\n## 综合评分'),
-                    text.replace('official-subclasses-equal-class-2026-12-05-linear-v2','unknown')):
+                    text.replace('official-subclasses-equal-class-2026-12-05-linear-v3','unknown')):
             with self.assertRaises(ValueError):parse_overall_review_text(bad)
 
     def test_private_menu_follows_the_published_source_and_its_level_gates(self):

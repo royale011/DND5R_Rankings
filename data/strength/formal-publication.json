@@ -7,12 +7,13 @@
     "stages": 2252
   },
   "alternate_shelf_stages": 120,
+  "band_policy": "tier-bands-v1",
   "batch_review": {
     "counts": {
-      "两者稳定": 1979,
-      "仅固定临界": 161,
-      "仅相对临界": 20,
-      "双重临界": 92
+      "两者稳定": 2006,
+      "仅固定临界": 135,
+      "仅相对临界": 40,
+      "双重临界": 71
     },
     "version": "paired-position-v1"
   },
@@ -5779,7 +5780,7 @@
     "reviews_with_current_score_tables": 279,
     "reviews_with_pinned_sources": 559
   },
-  "reference": "official-subclasses-equal-class-2026-12-05-linear-v2",
+  "reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
   "roles": {
     "base": 35,
     "build": 15,

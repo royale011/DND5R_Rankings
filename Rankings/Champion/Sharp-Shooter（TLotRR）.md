@@ -151,7 +151,8 @@ Sharp-Shooter 是《The Lord of the Rings Roleplaying》中 Champion 的 Way 子
 | T1 | 37.737 D → 37.874 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 38.445 D → 38.224 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v2 -->
+<!-- overall_bands: tier-bands-v1 -->
+<!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

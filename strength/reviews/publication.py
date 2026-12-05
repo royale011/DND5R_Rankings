@@ -16,7 +16,7 @@ from ..scope import public_keys
 from ..scoring import Scores
 from ..storage import PUBLIC,ROOT,atomic_bytes,checksum,read_only,write_json
 from tools.audit_design_scores import ACTIVE_DESIGN_RUBRIC_VERSION,parse_design_review_text
-from tools.ranking_scale import SCORE_VERSION,parse_overall_review_text
+from tools.ranking_scale import BAND_MARKER,BAND_VERSION,SCORE_VERSION,parse_overall_review_text
 from tools.rebuild_official_review_checklist import REVIEW_SUCCESSIONS
 
 
@@ -78,7 +78,7 @@ def verify(*,write=False):
             if ambiguous:=verify_prose(body,identity=k):
                 prose_followups[k]=[{'section':f.section,'text':f.text} for f in ambiguous]
             review=parse_overall_review_text(body,path);design=parse_design_review_text(body,path)
-            if review.version!=SCORE_VERSION or review.percentile_reference!=REFERENCE_ID or any(r.rank is None for r in review.rows):
+            if body.count(BAND_MARKER)!=1 or review.version!=SCORE_VERSION or review.percentile_reference!=REFERENCE_ID or any(r.rank is None for r in review.rows):
                 raise ValueError("Current reviews require band, score and official percentile")
             if design.version!=ACTIVE_DESIGN_RUBRIC_VERSION or len(design.axis_rows)!=5:raise ValueError('five design axes')
             stages=[boards.stages[k,t] for t in range(1,5) if (k,t) in boards.stages]
@@ -114,6 +114,7 @@ def verify(*,write=False):
             'verified_files':{k:boards.named[k].as_posix() for k in passed}}
     report['publication_links']=dict(checked_sources)
     report['score_format']=SCORE_VERSION
+    report['band_policy']=BAND_VERSION
     report['batch_review']=dict(version=REVIEW_VERSION,counts=counts(boards.pairs[k]for k in boards.stages))
     report['independent_and_sensitivity_stages']=phasetotal
     report['prose_for_review']=prose_followups
