@@ -221,7 +221,7 @@ Valda 铳士依靠风险资源、扩展重击与远程压制。重要的比较�
 | T3 | 43.865 D → 43.975 D+ | P0.0 D → P0.7 D+ | 双重临界 |
 | T4 | 36.759 D → 36.881 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -199,7 +199,7 @@ Pestilence Domain是偏进攻控制的牧师领域：它不提供和平/暮光�
 | T3 | 56.268 A+ → 56.241 A+ | P74.7 A+ → P72.8 A+ | 两者稳定 |
 | T4 | 59.123 A → 58.890 A | P65.0 A → P63.4 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

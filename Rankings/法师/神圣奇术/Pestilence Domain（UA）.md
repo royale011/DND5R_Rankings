@@ -212,7 +212,7 @@ Pestilence Domain神圣奇术不是前排瘟疫牧师，而是后排控制法师
 | T3 | 55.831 A → 55.818 A | P66.7 A → P66.7 A | 两者稳定 |
 | T4 | 55.092 B → 54.904 B | P42.9 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

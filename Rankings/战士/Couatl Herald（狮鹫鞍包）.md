@@ -179,7 +179,7 @@ Couatl Herald 把战士改成非致命压制、社交调停和后期小队激励
 | T3 | 49.980 C → 49.828 C | P25.8 C → P25.8 C | 两者稳定 |
 | T4 | 52.655 C+ → 53.047 C+ | P36.2 C+ → P36.2 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -194,7 +194,7 @@ Sanguine Thief 是血魔法版诡术游荡者：它获得智力施法的三分�
 | T3 | 54.794 A → 54.599 B+ | P62.3 A → P59.6 B+ | 双重临界 |
 | T4 | 49.034 C → 49.162 C | P22.2 C → P23.6 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

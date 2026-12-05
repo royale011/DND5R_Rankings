@@ -267,7 +267,7 @@ Pistolero是中程常态输出者、魅力脸面、技能中枢和副控制/副�
 | T3 | 53.615 B → 53.501 B | P43.1 B → P43.1 B | 两者稳定 |
 | T4 | 59.050 A → 59.462 A | P65.0 A → P71.9 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

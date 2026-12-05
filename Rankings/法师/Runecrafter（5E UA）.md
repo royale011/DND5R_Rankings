@@ -202,7 +202,7 @@ Runecrafter是巨人选项UA中的符文法师，核心不是新增法术表，�
 | T3 | 56.055 A → 56.012 A | P67.7 A → P67.7 A | 两者稳定 |
 | T4 | 56.776 B+ → 56.728 B+ | P50.0 B+ → P50.0 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

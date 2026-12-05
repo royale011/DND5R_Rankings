@@ -195,7 +195,7 @@ Tier 3 的11级`根须防御`让形态内30尺敌对地面变为困难地形，�
 | T3 | 47.585 C- → 47.603 C- | P16.1 C- → P16.1 C- | 两者稳定 |
 | T4 | 47.873 D+ → 47.852 D+ | P7.7 D+ → P7.7 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

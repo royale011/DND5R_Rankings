@@ -192,7 +192,7 @@ Big Game Hunter是专门猎杀大型猎物的远程游侠。它把子职强度�
 | T3 | 47.831 C- → 47.853 C- | P18.9 C- → P18.9 C- | 两者稳定 |
 | T4 | 47.717 D+ → 47.797 D+ | P7.0 D+ → P7.0 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

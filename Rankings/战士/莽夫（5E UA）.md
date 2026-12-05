@@ -174,7 +174,7 @@ Tier 3-4继续放大这个矛盾。11级三次攻击、16级每击1d8、15级重
 | T3 | 51.153 C+ → 51.216 C+ | P35.8 C+ → P35.8 C+ | 两者稳定 |
 | T4 | 50.065 C → 50.473 C+ | P29.9 C → P32.7 C+ | 双重临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

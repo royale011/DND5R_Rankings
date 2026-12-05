@@ -213,7 +213,7 @@ The Parasite是Heliana体系里的寄生共生近战/防御宗主。它不是Gri
 | T3 | 53.614 B → 53.637 B | P43.1 B → P43.1 B | 两者稳定 |
 | T4 | 56.522 B → 56.479 B | P49.2 B → P49.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

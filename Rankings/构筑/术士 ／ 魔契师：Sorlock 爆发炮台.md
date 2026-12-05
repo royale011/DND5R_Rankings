@@ -346,7 +346,7 @@ Sorlock 用强力魔能爆提供无需术士环位的攻击回合，再决定何
 | T3 | 47.091 C- → 47.081 C- | P14.0 C- → P14.0 C- | 两者稳定 |
 | T4 | 52.402 C+ → 52.580 C+ | P34.8 C+ → P36.2 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -182,7 +182,7 @@ Infuser 是 Tamer 的元素灌注路线。3级 `Infuse` 在长休后为每只伙
 | T3 | 44.701 D+ → 44.774 D+ | P4.2 D+ → P4.2 D+ | 两者稳定 |
 | T4 | 49.502 C → 48.994 C | P28.5 C → P21.5 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

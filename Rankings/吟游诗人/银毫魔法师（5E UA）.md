@@ -211,7 +211,7 @@ Tier 3的判断取决于14级选择。若选10+的`辩力注法`，当你施放�
 | T3 | 56.446 A+ → 56.440 A+ | P79.0 A+ → P79.0 A+ | 两者稳定 |
 | T4 | 64.794 S+ → 64.593 S+ | P95.4 S+ → P95.4 S+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

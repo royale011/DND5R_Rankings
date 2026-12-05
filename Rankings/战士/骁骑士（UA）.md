@@ -171,7 +171,7 @@ Tier 2 中，5级 `额外攻击`让骁骑士可以给多个近战目标施压。
 | T3 | 48.395 C → 48.356 C | P21.6 C → P20.3 C | 两者稳定 |
 | T4 | 48.262 C- → 48.208 C- | P15.0 C- → P15.0 C- | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

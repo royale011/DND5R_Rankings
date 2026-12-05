@@ -202,7 +202,7 @@ College of Cuisine是把吟游诗人的激励、短休节奏和队伍协作包�
 | T3 | 56.762 S → 56.715 S | P83.0 S → P83.0 S | 两者稳定 |
 | T4 | 63.252 S → 62.914 S | P90.3 S → P90.3 S | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

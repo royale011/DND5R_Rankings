@@ -195,7 +195,7 @@ Circle of the Forged把德鲁伊推向“战争锻造兽形”路线：它提高
 | T3 | 53.968 B → 54.029 B | P49.2 B → P49.2 B | 两者稳定 |
 | T4 | 57.618 B+ → 57.480 B+ | P56.9 B+ → P56.3 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

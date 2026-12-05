@@ -174,7 +174,7 @@ Path of the Glacier是一个“移动冰堡”式野蛮人：用低级额外AC�
 | T3 | 43.935 D → 43.881 D | P0.0 D → P0.0 D | 两者稳定 |
 | T4 | 46.121 D → 46.123 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

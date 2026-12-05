@@ -122,7 +122,7 @@ Burglar 没有直接提高偷袭骰、命中、AC或豁免；它把Treasure Hunt
 | T1 | 36.879 D → 37.046 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 41.115 D → 40.812 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->

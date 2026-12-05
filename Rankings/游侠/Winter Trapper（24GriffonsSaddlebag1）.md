@@ -191,7 +191,7 @@ Winter Trapper是控制型武器游侠。它用一次/回合免费附伤、速�
 | T3 | 47.746 C- → 47.751 C- | P18.2 C- → P18.2 C- | 两者稳定 |
 | T4 | 47.868 D+ → 47.969 D+ | P7.7 D+ → P9.1 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

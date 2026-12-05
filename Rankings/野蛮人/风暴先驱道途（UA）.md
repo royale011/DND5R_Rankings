@@ -178,7 +178,7 @@ XUA2025版风暴先驱是对XGE风暴先驱的直接重做。它保留沙漠、�
 | T3 | 43.977 D+ → 43.925 D | P0.0 D → P0.0 D | 仅固定临界 |
 | T4 | 46.182 D+ → 46.173 D+ | P0.7 D+ → P0.7 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

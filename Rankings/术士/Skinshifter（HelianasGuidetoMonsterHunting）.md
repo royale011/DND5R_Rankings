@@ -199,7 +199,7 @@ Skinshifter 是《Heliana's Guide To Monster Hunting》里的生物塑形/肉体
 | T3 | 52.320 C+ → 52.319 C+ | P39.2 C+ → P39.2 C+ | 两者稳定 |
 | T4 | 58.280 A → 58.126 A | P62.6 A → P59.7 B+ | 仅相对临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

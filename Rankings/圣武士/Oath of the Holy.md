@@ -172,7 +172,7 @@
 | T3 | 50.420 C → 50.427 C | P29.5 C → P29.5 C | 两者稳定 |
 | T4 | 54.591 B → 54.534 B | P41.9 B → P41.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

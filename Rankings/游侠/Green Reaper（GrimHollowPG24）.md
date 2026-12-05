@@ -192,7 +192,7 @@ Green Reaper是《Grim Hollow Player's Guide 2024》的毒素刺客游侠。它�
 | T3 | 47.422 C- → 47.440 C- | P15.4 C- → P15.4 C- | 两者稳定 |
 | T4 | 47.727 D+ → 47.706 D+ | P7.0 D+ → P7.0 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

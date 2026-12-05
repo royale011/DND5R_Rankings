@@ -55,13 +55,14 @@ class BatchPositionTests(unittest.TestCase):
             for (k, t), v in self.checked.items()
             if k in bank.by_key and bank.by_key[k].shelf == "same" and bank.by_key[k].kind == "subclass"
         ]
-        self.assertEqual(counts(group), {STABLE: 1835, FIXED: 128, RELATIVE: 38, BOTH: 65})
+        self.assertEqual(counts(group), {STABLE: 1838, FIXED: 127, RELATIVE: 36, BOTH: 65})
         mount = self.checked["Artificer", 2]
         self.assertEqual((mount.fixed, mount.relative, mount.category), (("S", "A+"), ("A+", "S"), BOTH))
         self.assertEqual(self.checked["Artificer/Battle Smith/EFA", 1].category, FIXED)
-        self.assertEqual(self.checked["Barbarian/Path of Wild Magic/TCE", 1].category, RELATIVE)
+        self.assertEqual(self.checked["Barbarian/Path of Wild Magic/TCE", 1].category, STABLE)
+        self.assertEqual(self.checked["Barbarian/Path of the Spell Scorned/CthulhuTorchlight", 1].category, RELATIVE)
         self.assertEqual(self.checked["Wizard/Chronurgy Magic/EGW", 1].category, STABLE)
-        self.assertEqual(counts(self.checked.values()), {STABLE: 2113, FIXED: 139, RELATIVE: 41, BOTH: 79})
+        self.assertEqual(counts(self.checked.values()), {STABLE: 2116, FIXED: 138, RELATIVE: 39, BOTH: 79})
 
     def test_only_reference_members_affect_the_distribution(self):
         original = references(self.raw)

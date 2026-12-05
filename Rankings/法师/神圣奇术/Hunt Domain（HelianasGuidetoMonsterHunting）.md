@@ -205,7 +205,7 @@ Hunt Domain神圣奇术是追踪、信息侦察、单目标标记和救援反应
 | T3 | 56.586 S → 56.576 S | P82.2 S → P82.2 S | 两者稳定 |
 | T4 | 55.237 B → 55.016 B | P44.2 B → P42.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

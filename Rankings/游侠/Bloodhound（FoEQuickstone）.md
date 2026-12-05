@@ -192,7 +192,7 @@ Bloodhound是专注“盯住一个猎物直到结束”的追缉游侠。它用`
 | T3 | 52.042 C+ → 51.982 C+ | P37.1 C+ → P36.4 C+ | 两者稳定 |
 | T4 | 49.549 C → 49.503 C | P28.5 C → P28.5 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

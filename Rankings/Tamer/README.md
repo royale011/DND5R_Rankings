@@ -245,7 +245,7 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 | T3 | 44.533 D+ → 44.606 D+ | P3.5 D+ → P4.2 D+ | 两者稳定 |
 | T4 | 47.699 D+ → 47.203 D+ | P7.0 D+ → P4.2 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

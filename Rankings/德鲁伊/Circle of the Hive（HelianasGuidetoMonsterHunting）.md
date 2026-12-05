@@ -200,7 +200,7 @@ Circle of the Hive是“节肢动物共生体”路线：它不把德鲁伊改�
 | T3 | 55.184 A → 55.155 A | P66.7 A → P66.7 A | 两者稳定 |
 | T4 | 56.427 B → 56.432 B | P48.5 B → P49.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

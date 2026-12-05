@@ -211,7 +211,7 @@ Tier 3获得`魔法奥秘`和14级`愚人的好运`。`愚人的好运`很好，
 | T3 | 56.438 A+ → 56.435 A+ | P79.0 A+ → P79.0 A+ | 两者稳定 |
 | T4 | 64.747 S+ → 64.559 S+ | P95.4 S+ → P95.4 S+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

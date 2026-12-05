@@ -192,7 +192,7 @@ Commerce Domain是交易、信息、社交控制和魔法豁免保险牧师。�
 | T3 | 56.268 A+ → 56.241 A+ | P74.7 A+ → P72.8 A+ | 两者稳定 |
 | T4 | 59.129 A → 58.895 A | P65.0 A → P63.4 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

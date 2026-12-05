@@ -185,7 +185,7 @@
 | T3 | 52.069 C+ → 51.946 C+ | P37.1 C+ → P36.4 C+ | 两者稳定 |
 | T4 | 48.731 C- → 48.830 C | P19.9 C- → P20.7 C | 双重临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -168,7 +168,7 @@ Misfortune菜单的强度差距很大，但有几项非常尖锐。`Curse of the
 | T3 | 53.568 B → 53.586 B | P43.1 B → P43.1 B | 两者稳定 |
 | T4 | 47.828 D+ → 47.736 D+ | P7.0 D+ → P7.0 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

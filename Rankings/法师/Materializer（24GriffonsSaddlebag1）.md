@@ -212,7 +212,7 @@ Materializer 是《The Griffon's Saddlebag, Book 1 - 2024》给XPHB法师的造�
 | T3 | 56.352 A+ → 56.310 A+ | P77.2 A+ → P77.2 A+ | 两者稳定 |
 | T4 | 56.987 B+ → 56.931 B+ | P50.8 B+ → P50.8 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

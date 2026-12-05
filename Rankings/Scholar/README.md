@@ -188,7 +188,7 @@ Scholar 按第三方新基础职业口径评分，不因非WotC来源自动降�
 | T1 | 36.729 D → 36.747 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 43.270 D → 43.212 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->

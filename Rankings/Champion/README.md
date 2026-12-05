@@ -188,7 +188,7 @@ Champion 按第三方新基础职业口径评分，不因非WotC来源自动降�
 | T1 | 38.415 D → 38.460 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 41.590 D → 41.303 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->

@@ -79,7 +79,7 @@ T2 战士的四组贡献分别为 **8.899、1.011、2.300、2.528** 个百分点
 | A | P60 | P60 | P60 | P60 |
 | B+ | P51.5 | P50 | P50 | P50 |
 | B | P40 | P39 | P40 | P40 |
-| C+ | P31.5 | P30 | P30 | P30 |
+| C+ | P33.5 | P30 | P30 | P30 |
 | C | P21.5 | P20 | P20 | P20 |
 | C- | P8 | P10 | P10 | P10 |
 | D+ | P > 0 | P > 0 | P > 0 | P > 0 |
@@ -89,7 +89,7 @@ S 位于官方参照前两成左右，A 高于中段，B 围绕中位，C 和 D 
 
 **怎样看临界？** 单篇“两批复核”分别检查两批分数按固定参照是否换档，以及按各批官方子职的相对位置是否换档。两项都稳定、仅固定临界、仅相对临界、双重临界分别列示。例见[战地匠师 T1](Rankings/奇械师/战地匠师.md#两批复核)和[奇械师 T2](Rankings/奇械师/README.md#两批复核)。复核不改变主档或排序。相邻角色可能在两批中互换次序，不能把千分位差异当成稳定优势。[详细统计](docs/work-notes/score-interpretation.md) · [各档人数](data/strength/score-tables/README.md)
 
-[四阶独立复核](data/strength/repeatability/v2.41.4-strength-602518e4ec911ddb/holdout-v1/README.md)固定[机动题勘误](docs/work-notes/independent-confirmation.md#惧恶之手的单独勘误)前的参照、分界与环境，用新种子重测冒险日和现场岗位。可逐项对照 A、B、C、D 四批分数，查看换档与反转情况。在 2,066 个子职阶段中，原 A/B 有 193 项跨档，新 C/D 有 238 项跨档。取每组的两批均分再比较，95 项换档。[哪些分界变化较大](docs/work-notes/independent-confirmation.md#新样本给出的结论)
+[四阶独立复核](data/strength/repeatability/v2.41.4-strength-602518e4ec911ddb/holdout-v1/README.md)固定[机动题勘误](docs/work-notes/independent-confirmation.md#惧恶之手的单独勘误)前的参照、分界与环境，用新种子重测冒险日和现场岗位。可逐项对照 A、B、C、D 四批分数，查看换档与反转情况。在原档线下，2,066 个子职阶段的 A/B、C/D 分别有 193、238 项跨档，两组均分有 95 项换档。仅将 [T1 的 C+ 下限改为 P33.5](docs/work-notes/band-sensitivity/README.md#t1-低分段修订)后，同批数据对应为 192、233 和 92 项。[哪些分界变化较大](docs/work-notes/independent-confirmation.md#新样本给出的结论)
 
 ### 现场岗位和受控题各测什么
 

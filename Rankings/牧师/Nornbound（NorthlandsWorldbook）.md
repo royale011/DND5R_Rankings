@@ -177,7 +177,7 @@
 | T3 | 56.392 A+ → 56.365 A+ | P78.4 A+ → P78.4 A+ | 两者稳定 |
 | T4 | 60.743 S → 60.472 S | P85.3 S → P84.0 S | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

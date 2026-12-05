@@ -205,7 +205,7 @@ Mind Domain神圣奇术是心灵控制、豁免修正和队伍心智防线法师
 | T3 | 56.306 A+ → 56.338 A+ | P76.4 A+ → P78.0 A+ | 两者稳定 |
 | T4 | 55.162 B → 54.932 B | P44.2 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

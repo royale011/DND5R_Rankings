@@ -164,7 +164,7 @@
 | T3 | 46.349 D+ → 46.313 D+ | P9.1 D+ → P9.1 D+ | 两者稳定 |
 | T4 | 45.350 D → 45.504 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

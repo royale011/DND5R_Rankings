@@ -272,7 +272,7 @@ D&D Beyond的[上线问题帖](https://www.dndbeyond.com/forums/d-d-beyond-gener
 | T3 | 56.253 A+ → 56.151 A | P73.5 A+ → P68.9 A | 双重临界 |
 | T4 | 58.879 A → 59.006 A | P63.0 A → P65.7 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -191,7 +191,7 @@ Primordial Patron是元素节点宗主。它把魔契师变成围绕一个可移
 | T3 | 54.342 B+ → 54.412 B+ | P53.1 B+ → P54.8 B+ | 两者稳定 |
 | T4 | 56.459 B → 56.477 B | P49.2 B → P49.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

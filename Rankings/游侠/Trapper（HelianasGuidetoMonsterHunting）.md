@@ -208,7 +208,7 @@ Trapper是《Heliana's Guide to Monster Hunting》的陷阱专家游侠。它一
 | T3 | 47.358 C- → 47.376 C- | P14.7 C- → P14.7 C- | 两者稳定 |
 | T4 | 47.630 D+ → 47.609 D+ | P6.3 D+ → P6.3 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

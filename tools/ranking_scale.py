@@ -39,10 +39,10 @@ def _validate_manifest(data: object) -> dict:
             "published_tier_count_marker"
         )
     if data.get("overall_bands") != {
-        "version":"tier-bands-v1", "below_reference":"D",
+        "version":"tier-bands-v1.1", "below_reference":"D",
         "ascending":"D D+ C- C C+ B B+ A A+ S S+ EX".split(),
         "percentile_cut_numerators":[
-            [48,129,189,240,309,360,440,477,560],
+            [48,129,201,240,309,360,440,477,560],
             [60,120,180,234,300,360,440,480,560],
             [60,120,180,240,300,360,435,480,560],
             [60,120,180,240,300,360,440,480,560],
@@ -51,7 +51,7 @@ def _validate_manifest(data: object) -> dict:
         "ex_from":[48.5,58.5,61.0,67.5],
         "frozen_from":"v2.41.4-strength-602518e4ec911ddb",
     }:
-        raise ValueError("Unexpected tier-bands-v1 boundaries")
+        raise ValueError("Unexpected tier-bands-v1.1 boundaries")
     if data.get("active_score_format") != "score-percentile-v3":
         raise ValueError("Expected the current numerical score and official percentile format")
     review = data.get("batch_review")
@@ -229,6 +229,14 @@ MANIFEST = load_manifest()
 SCORE_VERSION = MANIFEST["active_score_format"]
 BAND_VERSION = MANIFEST["overall_bands"]["version"]
 BAND_MARKER = f"<!-- overall_bands: {BAND_VERSION} -->"
+# The first twelve-band release and its four-batch audit retain the original T1 C+ line.
+V1_BAND_MARKER = "<!-- overall_bands: tier-bands-v1 -->"
+V1_CUTS = (
+    (8,21.5,31.5,40,51.5,60,220/3,79.5,280/3),
+    (10,20,30,39,50,60,220/3,80,280/3),
+    (10,20,30,40,50,60,72.5,80,280/3),
+    (10,20,30,40,50,60,220/3,80,280/3),
+)
 ARCHIVED_BANDS = "D C B B+ A- A A+ S- S S+ EX".split()
 ARCHIVED_CUTS = [20,40,50,60,200/3,220/3,80,260/3,280/3]
 PREVIOUS_SCORE_VERSION = "score-percentile-v1"
@@ -365,7 +373,7 @@ def parse_overall_review_text(
     explicit_version = explicit_overall_scale_version(text, path)
     scale_matches = list(SCALE_MARKER_RE.finditer(text))
     formal_ref = MANIFEST['percentile_table']['reference'] if explicit_version==SCORE_VERSION else ARCHIVE_REF
-    if explicit_version==SCORE_VERSION and BAND_MARKER not in text:
+    if explicit_version==SCORE_VERSION and BAND_MARKER not in text and V1_BAND_MARKER not in text:
         formal_ref=LINEAR_ARCHIVE_REF
     percent_manuscript = bool(formal_ref and f'<!-- percentile_reference: {formal_ref} -->' in text)
     def adjacent(prefix, marker):
@@ -445,8 +453,8 @@ def parse_overall_review_text(
     band_labels = {}
     markers = re.findall(r"^<!-- overall_bands: .*?-->(?=\r?$)", text, re.M)
     current_bands = bool(markers)
-    if current_bands and (markers != [BAND_MARKER] or not with_bands or explicit_version != SCORE_VERSION
-                          or not re.search(re.escape(BAND_MARKER)+r"\r?\n<!-- percentile_reference:",text)):
+    if current_bands and (markers not in ([BAND_MARKER], [V1_BAND_MARKER]) or not with_bands or explicit_version != SCORE_VERSION
+                          or not re.search(re.escape(markers[0])+r"\r?\n<!-- percentile_reference:",text)):
         raise ValueError(f"Invalid tier band policy marker{where}")
     ref_markers = re.findall(r'^<!-- percentile_reference: ([A-Za-z0-9._-]+) -->\r?$',text,re.M)
     if by_percentile:
@@ -524,7 +532,9 @@ def parse_overall_review_text(
                 else:
                     if current_bands:
                         numerators=rules["percentile_cut_numerators"][TIER_LABELS.index(tier)]
-                        edges=[0.,0.,*(n/rules["percentile_cut_denominator"] for n in numerators),100.]
+                        cuts = (V1_CUTS[TIER_LABELS.index(tier)] if markers == [V1_BAND_MARKER]
+                                else tuple(n/rules["percentile_cut_denominator"] for n in numerators))
+                        edges=[0.,0.,*cuts,100.]
                         if (main=="D") != (pct==0):
                             raise ValueError(f"Only a score below the official range can be D for {tier}{where}")
                     else:

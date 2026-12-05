@@ -205,7 +205,7 @@ Sangromancer 是《Grim Hollow - Player's Guide - 2024》中的XPHB接口法师�
 | T3 | 56.110 A → 56.074 A | P67.7 A → P67.7 A | 两者稳定 |
 | T4 | 56.881 B+ → 56.804 B+ | P50.8 B+ → P50.8 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

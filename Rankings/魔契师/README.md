@@ -217,7 +217,7 @@ T2的施法价值来自“每次短休都以当前最高环施放”：`法术�
 | T3 | 54.002 B → 53.972 B | P49.2 B → P49.2 B | 两者稳定 |
 | T4 | 56.340 B → 56.297 B | P46.9 B → P46.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

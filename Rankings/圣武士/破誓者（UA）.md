@@ -187,7 +187,7 @@ UA破誓者把DMG14的“找现成亡灵并控制”改成短时召唤亡灵，�
 | T3 | 50.132 C → 50.138 C | P25.8 C → P25.8 C | 两者稳定 |
 | T4 | 53.765 C+ → 53.759 C+ | P38.4 C+ → P38.4 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

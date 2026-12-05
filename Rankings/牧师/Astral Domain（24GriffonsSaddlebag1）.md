@@ -192,7 +192,7 @@ Astral Domain 是位移、空间控制和触及法术支援牧师。它不像和
 | T3 | 58.894 S+ → 58.831 S+ | P98.7 S+ → P98.7 S+ | 两者稳定 |
 | T4 | 60.311 S → 60.072 S | P82.5 S → P79.9 A+ | 仅相对临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

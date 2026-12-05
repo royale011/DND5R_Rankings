@@ -200,7 +200,7 @@ Hunt Domain是追踪、标记猎物、读取怪物情报和反应式围猎支援
 | T3 | 57.491 S → 57.489 S | P88.8 S → P88.8 S | 两者稳定 |
 | T4 | 60.321 S → 60.143 S | P82.5 S → P81.2 S | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -137,7 +137,7 @@ Counsellor 是《The Lord of the Rings Roleplaying》中 Messenger 的 Path 子�
 | T1 | 37.557 D → 37.719 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 41.123 D → 40.914 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->

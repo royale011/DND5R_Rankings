@@ -182,7 +182,7 @@ Necromancer 是 Tamer 的亡灵与生命转移路线。3级 `Life Hack` 让伙�
 | T3 | 44.809 D+ → 44.884 D+ | P4.2 D+ → P4.2 D+ | 两者稳定 |
 | T4 | 47.841 D+ → 47.338 D+ | P7.7 D+ → P5.6 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

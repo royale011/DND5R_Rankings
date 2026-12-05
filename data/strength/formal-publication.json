@@ -7,12 +7,12 @@
     "stages": 2252
   },
   "alternate_shelf_stages": 120,
-  "band_policy": "tier-bands-v1",
+  "band_policy": "tier-bands-v1.1",
   "batch_review": {
     "counts": {
-      "两者稳定": 2006,
-      "仅固定临界": 135,
-      "仅相对临界": 40,
+      "两者稳定": 2009,
+      "仅固定临界": 134,
+      "仅相对临界": 38,
       "双重临界": 71
     },
     "version": "paired-position-v1"

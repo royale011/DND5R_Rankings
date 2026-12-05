@@ -195,7 +195,7 @@
 | T3 | 54.006 B → 54.067 B | P49.2 B → P49.2 B | 两者稳定 |
 | T4 | 57.752 B+ → 57.958 B+ | P57.8 B+ → P58.8 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

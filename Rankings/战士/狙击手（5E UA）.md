@@ -184,7 +184,7 @@ UA狙击手把附赠动作、可见射程和指定目标绑在一起。多攻和
 | T3 | 49.915 C → 49.896 C | P25.8 C → P25.8 C | 两者稳定 |
 | T4 | 49.415 C → 49.559 C | P27.1 C → P28.5 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

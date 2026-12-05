@@ -191,7 +191,7 @@ Demonic Sorcery 是深渊灵光与混乱控制术士。本地尚未定位到可�
 | T3 | 52.562 B → 52.554 B | P42.3 B → P42.3 B | 两者稳定 |
 | T4 | 59.492 A → 59.395 A | P71.3 A → P70.3 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

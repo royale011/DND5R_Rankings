@@ -178,7 +178,7 @@ Path of the Fractured是一个“文明面具/暴怒真身”双人格野蛮人�
 | T3 | 44.462 D+ → 44.468 D+ | P3.5 D+ → P3.5 D+ | 两者稳定 |
 | T4 | 46.307 D+ → 46.307 D+ | P3.5 D+ → P3.5 D+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

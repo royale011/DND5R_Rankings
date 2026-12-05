@@ -303,7 +303,7 @@ EGW只称回音为“你的一幅魔法、半透明、灰色影像”，给出AC
 | T3 | 48.675 C → 48.636 C | P22.7 C → P22.0 C | 两者稳定 |
 | T4 | 50.335 C+ → 50.264 C+ | P31.0 C+ → P31.0 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

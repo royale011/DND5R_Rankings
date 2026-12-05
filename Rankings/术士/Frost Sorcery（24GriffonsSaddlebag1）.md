@@ -193,7 +193,7 @@ Frost Sorcery 是寒冰控场型术士。它用始终准备法术补足术士法
 | T3 | 52.391 B → 52.384 B | P40.8 B → P40.8 B | 两者稳定 |
 | T4 | 59.423 A → 59.341 A | P69.2 A → P70.3 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

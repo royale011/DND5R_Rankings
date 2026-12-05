@@ -205,7 +205,7 @@ School of Biomancy 是《Heliana's Guide To Monster Hunting》中的PHB接口法
 | T3 | 56.244 A+ → 56.246 A+ | P72.8 A+ → P73.5 A+ | 两者稳定 |
 | T4 | 56.156 B → 56.163 B | P46.3 B → P46.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

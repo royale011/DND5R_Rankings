@@ -192,7 +192,7 @@ Mind Domain是心灵控制、关键豁免压制和心智防线牧师。它不像
 | T3 | 57.786 S → 57.720 S | P90.5 S → P90.5 S | 两者稳定 |
 | T4 | 60.171 S → 59.902 A+ | P80.8 S → P79.1 A+ | 双重临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

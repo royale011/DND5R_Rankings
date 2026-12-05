@@ -167,7 +167,7 @@ Warrior of Venom 是毒素/酸蚀控制型武僧。它的强点是3级武器毒�
 | T3 | 46.293 D+ → 46.277 D+ | P7.0 D+ → P7.0 D+ | 两者稳定 |
 | T4 | 49.176 C → 49.142 C | P22.9 C → P22.9 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

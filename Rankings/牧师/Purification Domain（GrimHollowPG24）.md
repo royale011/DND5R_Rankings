@@ -196,7 +196,7 @@ Purification Domain是火焰净化、单体烙印压豁免和疾病/变形防护
 | T3 | 56.678 S → 56.670 S | P83.0 S → P82.2 S | 两者稳定 |
 | T4 | 59.200 A → 58.981 A | P66.5 A → P65.3 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

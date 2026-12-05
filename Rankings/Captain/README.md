@@ -183,7 +183,7 @@ Captain 是《The Lord of the Rings Roleplaying》的10级武职领袖型新基�
 | T1 | 36.835 D → 36.975 D | P0.0 D → P0.0 D | 两者稳定 |
 | T2 | 42.021 D → 41.849 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- published_tier_count: 2 -->
 <!-- scale_version: score-percentile-v3 -->

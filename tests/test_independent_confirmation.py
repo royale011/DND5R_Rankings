@@ -85,6 +85,21 @@ class InfluenceTests(unittest.TestCase):
 
 
 class ConfirmationTests(unittest.TestCase):
+    def test_t1_c_plus_reclassification_preserves_the_signed_holdout(self):
+        from strength.bands import band
+
+        with (holdout_report.OUT / holdout_report.TABLE).open(encoding="utf-8-sig") as file:
+            rows = list(csv.DictReader(file))
+        self.assertEqual(len(rows), 2066)
+        for classify, wanted in ((holdout_report.archived_band, (193, 238, 95)), (band, (192, 233, 92))):
+            totals = []
+            for left, right in (("A 分", "B 分"), ("C 分", "D 分"), ("正式未舍入分", "CD 均分")):
+                totals.append(sum(
+                    classify(int(r["Tier"]), float(r[left])) != classify(int(r["Tier"]), float(r[right]))
+                    for r in rows
+                ))
+            self.assertEqual(tuple(totals), wanted)
+
     def test_precommitment(self):
         self.assertEqual(len(holdout.roster()), 2066)
         fresh = {sd for v in holdout.SEEDS.values() for sd in v}

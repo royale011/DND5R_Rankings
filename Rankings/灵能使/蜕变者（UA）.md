@@ -186,12 +186,12 @@
 
 | 阶段 | 固定档线 · 分数与档位 | 同批参照 · P 与档位 | 复核结论 |
 | --- | --- | --- | --- |
-| T1 | 41.567 C → 41.610 C+ | P30.7 C → P30.6 C | 仅固定临界 |
+| T1 | 41.567 C → 41.610 C | P30.7 C → P30.6 C | 两者稳定 |
 | T2 | 50.923 C+ → 50.898 C+ | P37.6 C+ → P37.6 C+ | 两者稳定 |
 | T3 | 54.558 B+ → 54.479 B+ | P59.6 B+ → P57.1 B+ | 两者稳定 |
 | T4 | 53.236 C+ → 53.334 C+ | P37.7 C+ → P37.7 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

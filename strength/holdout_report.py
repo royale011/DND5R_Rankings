@@ -17,8 +17,9 @@ from itertools import combinations, pairwise
 from pathlib import Path
 from statistics import median
 
-from .bands import EX, band
-from .batch_review import counts, evaluate, references
+from tools.ranking_scale import V1_CUTS
+
+from .batch_review import Review, counts, references
 from .contracts import LEVELS
 from .function.core import FIELD_W, packed, sampled_seat_batches, tier
 from .holdout import (
@@ -47,6 +48,28 @@ ARCHIVE = "absolute.json.gz"
 TABLE = "四批复核.csv"
 CURVES = ROOT / "docs/work-notes/tier-adventure-days/field-trial/conversion.csv"
 REFERENCE = "official-subclasses-equal-class-2026-12-05-linear-v3"
+
+
+# Never apply later policy decisions to the observations used to evaluate v1.
+EX = (48.5, 58.5, 61.0, 67.5)
+V1_ORDER = ("D+", "C-", "C", "C+", "B", "B+", "A", "A+", "S", "S+")
+
+
+def archived_band(t, score, p=None):
+    from bisect import bisect_right
+
+    if score >= EX[t - 1]:
+        return "EX"
+    if p is None:
+        p = official_position(t, score)
+    return "D" if p == 0 else V1_ORDER[bisect_right(V1_CUTS[t - 1], p)]
+
+
+def archived_review(t, pair, refs):
+    fixed = tuple(archived_band(t, x) for x in pair)
+    positions = tuple(ref.percentile(x) for ref, x in zip(refs[t], pair, strict=True))
+    relative = tuple(archived_band(t, x, p) for x, p in zip(pair, positions, strict=True))
+    return Review(t, tuple(pair), fixed, positions, relative)
 
 
 def contributions(x, ordinary, bard, team):
@@ -282,8 +305,8 @@ def diagnostics(stages):
             return fn(t, p[0]) != fn(t, p[1])
 
         for s in items:
-            s["batch"] = {m: evaluate(t, s[m], scales[m]) for m in pairs}
-            if s["batch"]["ab"].category != s["row"]["两批复核"] or s["row"]["综合档位"] != band(
+            s["batch"] = {m: archived_review(t, s[m], scales[m]) for m in pairs}
+            if s["batch"]["ab"].category != s["row"]["两批复核"] or s["row"]["综合档位"] != archived_band(
                 t, s["score"]
             ):
                 raise ValueError(("A/B category mismatch", s["row"]["身份"], t))
@@ -291,11 +314,11 @@ def diagnostics(stages):
         for m in ("ab", "cd"):
             inverted = [(i, j) for i, j in combinations(range(n), 2) if flip(items[i][m], items[j][m])]
             meta[m] = dict(
-                fixed=sum(changed(band, z[m]) for z in items),
+                fixed=sum(changed(archived_band, z[m]) for z in items),
                 fixed_transitions=dict(
                     sorted(
                         Counter(
-                            "/".join(sorted(z["batch"][m].fixed)) for z in items if changed(band, z[m])
+                            "/".join(sorted(z["batch"][m].fixed)) for z in items if changed(archived_band, z[m])
                         ).items()
                     )
                 ),
@@ -339,8 +362,8 @@ def diagnostics(stages):
             check = math.fsum(cd) / 2
             gap = check - score
             diff.append(gap)
-            hit = changed(band, ab)
-            later = changed(band, cd)
+            hit = changed(archived_band, ab)
+            later = changed(archived_band, cd)
             switches[
                 ("两次都跨" if hit else "仅新批跨") if later else ("仅旧批跨" if hit else "两次都未跨")
             ] += 1
@@ -357,8 +380,8 @@ def diagnostics(stages):
                     *map(repr, observation),
                     repr(check),
                     repr(gap),
-                    band(t, check),
-                    *[band(t, x) for x in observation],
+                    archived_band(t, check),
+                    *[archived_band(t, x) for x in observation],
                     *[s["batch"][m].category for m in ("ab", "cd")],
                     *[repr(x) for m in ("ab", "cd") for x in s["batch"][m].positions],
                     *[g for m in ("ab", "cd") for g in s["batch"][m].relative],
@@ -375,7 +398,7 @@ def diagnostics(stages):
             mean_abs_gap=dispersion(abs(x) for x in diff),
             rms_gap=math.sqrt(math.fsum(x * x for x in diff) / n),
             mean_flips=sum(flip(a, b) for a, b in pairwise(means)),
-            mean_grade_changes=sum(changed(band, p) for p in means),
+            mean_grade_changes=sum(changed(archived_band, p) for p in means),
             mean_grade_changes_previous=sum(changed(grade_before, p) for p in means),
             full_width=dispersion(max((*s["ab"], *s["cd"])) - min((*s["ab"], *s["cd"])) for s in items),
         )

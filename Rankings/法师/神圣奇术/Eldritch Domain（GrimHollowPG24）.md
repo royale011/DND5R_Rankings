@@ -205,7 +205,7 @@ Eldritch Domain神圣奇术是“高DC法师控制 + 异界随机减益 + 短休
 | T3 | 56.396 A+ → 56.395 A+ | P78.4 A+ → P78.4 A+ | 两者稳定 |
 | T4 | 54.942 B → 54.718 B | P42.2 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

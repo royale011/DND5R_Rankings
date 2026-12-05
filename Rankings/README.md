@@ -98,7 +98,7 @@
 
 [查看 T1 官方子职全表，共 143 项](Tier-1.md#官方子职)
 
-EX 0　·　[S+ 7](Tier-1.md#official-s-plus)　·　[S 26](Tier-1.md#official-s)　·　[A+ 10](Tier-1.md#official-a-plus)　·　[A 18](Tier-1.md#official-a)　·　[B+ 12](Tier-1.md#official-b-plus)　·　[B 16](Tier-1.md#official-b)　·　[C+ 12](Tier-1.md#official-c-plus)　·　[C 13](Tier-1.md#official-c)　·　[C- 20](Tier-1.md#official-c-minus)　·　[D+ 9](Tier-1.md#official-d-plus)　·　D 0
+EX 0　·　[S+ 7](Tier-1.md#official-s-plus)　·　[S 26](Tier-1.md#official-s)　·　[A+ 10](Tier-1.md#official-a-plus)　·　[A 18](Tier-1.md#official-a)　·　[B+ 12](Tier-1.md#official-b-plus)　·　[B 16](Tier-1.md#official-b)　·　[C+ 9](Tier-1.md#official-c-plus)　·　[C 16](Tier-1.md#official-c)　·　[C- 20](Tier-1.md#official-c-minus)　·　[D+ 9](Tier-1.md#official-d-plus)　·　D 0
 
 #### S+ 档（7 项）
 

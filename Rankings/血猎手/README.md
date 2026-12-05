@@ -222,7 +222,7 @@ BH2022的基础结构为d10生命骰、敏捷/智力豁免、轻甲/中甲/盾�
 | T3 | 43.716 D → 43.821 D | P0.0 D → P0.0 D | 两者稳定 |
 | T4 | 40.255 D → 40.202 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -211,7 +211,7 @@ Tier 2因为5级`激励之源`明显上升。激励短休恢复后，`Inspiratio
 | T3 | 56.635 S → 56.636 S | P82.2 S → P82.2 S | 两者稳定 |
 | T4 | 64.775 S+ → 64.599 S+ | P95.4 S+ → P95.4 S+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

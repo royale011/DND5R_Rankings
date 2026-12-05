@@ -214,7 +214,7 @@ T3的关键是13级禁令恩惠池。`迪斯的猛攻（Dis's Onslaught）` 让�
 | T3 | 45.575 D+ → 45.522 D+ | P4.9 D+ → P4.9 D+ | 两者稳定 |
 | T4 | 42.242 D → 42.549 D | P0.0 D → P0.0 D | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

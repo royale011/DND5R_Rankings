@@ -221,7 +221,7 @@ Tier 3主要由吟游诗人10级`魔法奥秘`、高阶法术和14级学院槽�
 | T3 | 59.046 S+ → 59.095 S+ | P98.7 S+ → P98.7 S+ | 两者稳定 |
 | T4 | 65.823 S+ → 65.388 S+ | P98.8 S+ → P98.8 S+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

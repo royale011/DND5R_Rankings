@@ -193,7 +193,7 @@ Nemesis Sorcery 是《Frontiers of Eberron: Quickstone》里的决斗型/魔杖�
 | T3 | 52.463 B → 52.456 B | P41.5 B → P41.5 B | 两者稳定 |
 | T4 | 59.529 A → 59.530 A | P72.1 A → P73.6 A+ | 仅相对临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

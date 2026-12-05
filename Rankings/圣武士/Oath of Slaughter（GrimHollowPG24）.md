@@ -184,7 +184,7 @@ Oath of Slaughter 是围绕血线、反应攻击和近战屠戮展开的进攻�
 | T3 | 49.340 C → 49.389 C | P25.1 C → P25.1 C | 两者稳定 |
 | T4 | 53.505 C+ → 53.388 C+ | P37.7 C+ → P37.7 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -190,7 +190,7 @@ Fate Domain（UA）把牧师推向“命运修正”和“关键目标标记”�
 | T3 | 57.185 S → 57.107 S | P87.5 S → P87.1 S | 两者稳定 |
 | T4 | 60.250 S → 60.031 S | P82.5 S → P79.9 A+ | 仅相对临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

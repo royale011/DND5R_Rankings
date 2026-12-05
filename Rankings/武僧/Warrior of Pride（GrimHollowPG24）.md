@@ -160,7 +160,7 @@ Warrior of Pride 是高风险自我强化武僧。它把受伤、傲慢和复仇
 | T3 | 46.321 D+ → 46.304 D+ | P9.1 D+ → P8.4 D+ | 两者稳定 |
 | T4 | 49.216 C → 49.182 C | P23.6 C → P23.6 C | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

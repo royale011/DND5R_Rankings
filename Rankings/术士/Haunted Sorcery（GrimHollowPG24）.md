@@ -193,7 +193,7 @@ Haunted Sorcery 是《Grim Hollow: Player's Guide - 2024》里的幽魂伙伴型
 | T3 | 54.486 B+ → 54.349 B+ | P56.3 B+ → P53.8 B+ | 两者稳定 |
 | T4 | 60.385 S → 60.288 S | P83.2 S → P81.2 S | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

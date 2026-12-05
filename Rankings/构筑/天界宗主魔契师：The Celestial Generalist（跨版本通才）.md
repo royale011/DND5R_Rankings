@@ -336,7 +336,7 @@ The Celestial Generalist是一条真正完成度很高的2024跨版本通才路�
 | T3 | 51.207 C+ → 51.186 C+ | P35.8 C+ → P35.8 C+ | 两者稳定 |
 | T4 | 56.191 B → 56.216 B | P46.9 B → P46.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

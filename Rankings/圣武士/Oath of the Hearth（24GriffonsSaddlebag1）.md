@@ -192,7 +192,7 @@ Oath of the Hearth 是火焰、家园和团队庇护型圣武士。它用 `Burni
 | T3 | 51.219 C+ → 51.061 C+ | P35.8 C+ → P35.1 C+ | 两者稳定 |
 | T4 | 54.626 B → 54.570 B | P42.2 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

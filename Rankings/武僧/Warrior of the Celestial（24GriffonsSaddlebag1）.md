@@ -179,7 +179,7 @@ Warrior of the Celestial把武僧改成带有心灵沟通、洞察、有限治�
 | T3 | 47.525 C- → 47.549 C- | P16.1 C- → P16.1 C- | 两者稳定 |
 | T4 | 51.308 C+ → 51.215 C+ | P33.4 C+ → P33.4 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

@@ -205,7 +205,7 @@ Purification Domain神圣奇术是火焰净化、单体标记压豁免和疾病/
 | T3 | 56.294 A+ → 56.331 A+ | P75.5 A+ → P77.6 A+ | 两者稳定 |
 | T4 | 55.133 B → 54.945 B | P43.6 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

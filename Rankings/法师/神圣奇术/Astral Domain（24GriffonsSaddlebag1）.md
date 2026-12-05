@@ -203,7 +203,7 @@ Astral Domain 神圣奇术是空间控制、位移救援和跨表支援法师。
 | T3 | 55.680 A → 55.720 A | P66.7 A → P66.7 A | 两者稳定 |
 | T4 | 52.563 C+ → 52.370 C+ | P36.2 C+ → P34.8 C+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

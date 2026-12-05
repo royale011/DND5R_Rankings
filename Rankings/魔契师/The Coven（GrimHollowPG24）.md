@@ -207,7 +207,7 @@ The Coven是一个鬼婆/女巫结社主题的控制、诅咒、调查和一次�
 | T3 | 54.257 B+ → 54.235 B+ | P53.1 B+ → P53.1 B+ | 两者稳定 |
 | T4 | 56.355 B → 56.337 B | P46.9 B → P46.9 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

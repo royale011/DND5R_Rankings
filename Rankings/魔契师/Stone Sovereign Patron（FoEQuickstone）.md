@@ -203,7 +203,7 @@ Stone Sovereign Patron 是石化、防御反应、地形法术、休整潜藏和
 | T3 | 55.023 A → 54.999 A | P64.8 A → P64.8 A | 两者稳定 |
 | T4 | 56.745 B+ → 56.683 B+ | P50.0 B+ → P50.0 B+ | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

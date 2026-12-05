@@ -1,23 +1,23 @@
 {
-  "band_policy": "tier-bands-v1",
+  "band_policy": "tier-bands-v1.1",
   "batch_review": "paired-position-v1",
   "by_tier": {
     "1": {
-      "across_bands": 142,
+      "across_bands": 144,
       "adjacent": 523,
       "all_reversals": 1739,
-      "batch_band_changes": 77,
+      "batch_band_changes": 76,
       "calibration_ex": 48.5,
       "intersecting_ranges": 485,
       "maximum_spread": 0.35011720427878856,
       "median_spread": 0.0767713624799704,
       "p90_spread": 0.14865503095634125,
-      "relative_band_changes": 45,
+      "relative_band_changes": 43,
       "reversed_pairs": 222,
       "review_categories": {
-        "两者稳定": 423,
-        "仅固定临界": 56,
-        "仅相对临界": 24,
+        "两者稳定": 426,
+        "仅固定临界": 55,
+        "仅相对临界": 22,
         "双重临界": 21
       },
       "subclasses": 524
@@ -92,9 +92,9 @@
     67.5
   ],
   "review_categories": {
-    "两者稳定": 2113,
-    "仅固定临界": 139,
-    "仅相对临界": 41,
+    "两者稳定": 2116,
+    "仅固定临界": 138,
+    "仅相对临界": 39,
     "双重临界": 79
   },
   "scope": "Two held-out day and field batches with fixed control, damage, primary environment; witnesses reported separately. Not a confidence interval.",

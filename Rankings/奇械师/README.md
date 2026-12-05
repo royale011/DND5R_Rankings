@@ -288,7 +288,7 @@ EFA奇械师是资源工程师与团队支援核心，而不是共享底盘自�
 | T3 | 57.182 S → 57.118 S | P87.5 S → P87.5 S | 两者稳定 |
 | T4 | 59.084 A → 59.210 A | P65.0 A → P68.4 A | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

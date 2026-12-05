@@ -198,7 +198,7 @@ Oath of the Harvest 是少见的“后勤、滋养、救援和战前宴席”型
 | T3 | 50.607 C+ → 50.617 C+ | P33.1 C+ → P33.8 C+ | 两者稳定 |
 | T4 | 54.616 B → 54.587 B | P42.2 B → P42.2 B | 两者稳定 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

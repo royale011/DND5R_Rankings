@@ -182,7 +182,7 @@ Leader 的强点非常直接：它把 Tamer 已经很强的怪物动作变成更
 | T3 | 45.286 D+ → 45.328 D+ | P4.2 D+ → P4.9 D+ | 两者稳定 |
 | T4 | 48.578 C- → 47.900 D+ | P19.2 C- → P7.7 D+ | 双重临界 |
 
-<!-- overall_bands: tier-bands-v1 -->
+<!-- overall_bands: tier-bands-v1.1 -->
 <!-- percentile_reference: official-subclasses-equal-class-2026-12-05-linear-v3 -->
 <!-- scale_version: score-percentile-v3 -->
 ## 综合评分

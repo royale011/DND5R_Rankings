@@ -17,7 +17,7 @@ from strength.policy import Policy
 from strength.release import hydrate
 from strength.scoring import Scores
 from strength.storage import PUBLIC, ROOT, checksum
-from tools.ranking_scale import SCORE_VERSION, parse_overall_review_text
+from tools.ranking_scale import BAND_MARKER, SCORE_VERSION, V1_CUTS, parse_overall_review_text
 
 
 class CurrentScorePolicy(unittest.TestCase):
@@ -90,7 +90,7 @@ class CurrentScorePolicy(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             parse_overall_review_text(text.replace(SCORE_VERSION, "score-percentile-v1"))
-        legacy = text.replace("<!-- overall_bands: tier-bands-v1 -->\n","").replace("阶段 | 综合档位 | 综合分 |", "阶段 | 综合分 |", 1)
+        legacy = text.replace(BAND_MARKER + "\n","").replace("阶段 | 综合档位 | 综合分 |", "阶段 | 综合分 |", 1)
         start = legacy.index("## 综合评分\n")
         block = legacy[start:].split("\n## ", 1)[0]
         old = block.replace("| --- | --- | --- | --- | --- | --- |", "| --- | --- | --- | --- | --- |")
@@ -110,6 +110,30 @@ class CurrentScorePolicy(unittest.TestCase):
                 if any("综合分" in c for c in header):
                     self.assertTrue(any("综合档位" in c for c in header), file.name)
                     self.assertTrue(any("官方同阶 P" in c for c in header), file.name)
+
+    def test_only_first_tier_c_plus_changed_from_the_four_batch_audit(self):
+        from strength.bands import band_at
+        from strength.holdout_report import archived_band
+        from tools.ranking_scale import V1_BAND_MARKER
+
+        self.assertEqual(
+            [(t, ORDER[j + 2], a, b)
+             for t, (old, new) in enumerate(zip(V1_CUTS, CUTS, strict=True), 1)
+             for j, (a, b) in enumerate(zip(old, new, strict=True)) if a != b],
+            [(1, "C+", 31.5, 33.5)],
+        )
+        self.assertEqual(band_at(1, 41.6, 31.5), "C")
+        self.assertEqual(band_at(1, 41.6, math.nextafter(33.5, 0)), "C")
+        self.assertEqual(band_at(1, 41.6, 33.5), "C+")
+        self.assertEqual(archived_band(1, 41.6, 31.5), "C+")
+        # The v1 label is still valid for the original release, only with its own marker.
+        doc = scored_overall([(1, 41.614148175621764, 41.614148175621764, "分界复核")], "signed")
+        header = "<!-- strength_edition: signed -->\n"
+        self.assertIn("| C | 41.614 | P33.1 |", doc)
+        old = doc.replace("| C | 41.614 |", "| C+ | 41.614 |")
+        self.assertEqual(parse_overall_review_text(header + old.replace(BAND_MARKER, V1_BAND_MARKER)).rows[0].band_label, "C+")
+        with self.assertRaises(ValueError):
+            parse_overall_review_text(header + old)
 
     def test_band_boundaries_and_independent_ex(self):
         from unittest.mock import patch
@@ -142,8 +166,8 @@ class CurrentScorePolicy(unittest.TestCase):
             self.skipTest("This test records only the frozen calibration cohort")
         stats = list(summary["by_tier"].values())
         self.assertEqual([r["calibration_ex"] for r in stats], list(EX))
-        self.assertEqual([r["batch_band_changes"] for r in stats], [77, 55, 27, 34])
-        self.assertEqual([r["across_bands"] for r in stats], [142, 75, 21, 34])
+        self.assertEqual([r["batch_band_changes"] for r in stats], [76, 55, 27, 34])
+        self.assertEqual([r["across_bands"] for r in stats], [144, 75, 21, 34])
         self.assertEqual(sum(r["all_reversals"] for r in stats), 4564 if summary["edition"] == "v2.41.4-strength-602518e4ec911ddb" else 4565)
 
     def test_reject_inconsistent_main_grade_and_wrong_version(self):
