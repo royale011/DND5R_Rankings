@@ -34,7 +34,7 @@ python -B -X utf8 -m strength.source_build verify ../5r-full --resources ../5r-t
 | `named-damage/`、`named-functions/` | 从原稿推导的逐级卡、具名六项伤害、场景与受控题 |
 | `source-verified.json` | 本次工作量、校验结果及样例标记。只有验收完成才写入 |
 
-本流程的交付是本轮实际运行的底层观测。它不会将一轮新测量自动宣布为正式版，也不负责复原旧 SQLite 页布局、跨机作业编号或每一次中断。旧版成绩、百分位和正式评测的复建另见[数值库说明](../../../strength/README.md)。生产新的正式发布仍要做完整的跨域计分、资格和发布验收。不能把这些新工作目录直接当成历史签收库交给 `compile_vectors`。
+本流程的交付是本轮实际运行的底层观测。它不会将一轮新测量自动宣布为正式版，也不负责复原旧 SQLite 页布局、跨机作业编号或每一次中断。已有完整任务时，按[从逐级观测重建正式评测和榜单](../from-observations/README.md)使用 `strength.reproduce run` 的 `--jobs` 入口。它接收这里生成的任务目录，补算地区资格对照，重新计分并生成独立的评测与榜单。旧入口 `compile_vectors` 仍只接收原有格式的完整域库。
 
 ## 查到并补上的依赖
 

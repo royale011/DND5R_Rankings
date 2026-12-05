@@ -10,6 +10,7 @@
 - [重加权、重放和全新计算各需要什么](#重加权重放和全新计算各需要什么)
 - [构建与验证](#构建与验证)
   - [从零生成底层模拟](#从零生成底层模拟)
+  - [重建正式评测和榜单](#重建正式评测和榜单)
   - [核对已发布的结果](#核对已发布的结果)
 
 ## 读取结果
@@ -93,6 +94,18 @@ python -B -X utf8 -m strength.source_build plan ../5r-full --resources ../5r-tri
 ```
 
 [从零复算记录](../docs/work-notes/source-rebuild/README.md)说明每层输入、实测覆盖和历史记录的边界。新目录产出逐项行动、任务与确认结果，不会覆盖正式发布。只需已有成绩或更换权重的读者不用执行这些大规模任务。
+
+### 重建正式评测和榜单
+
+[完整复现指南](../docs/work-notes/from-observations/README.md)列出每一步的输入、产物和验证范围。初始化上面的规则子模块后，选择以下一种起点即可。第一条会启动全量模拟，第二条需要已经跑完并验收的全量目录，第三条从随 Git 提供的逐级观测开始。
+
+```sh
+python -B -X utf8 -m strength.reproduce run ../5r-rebuilt --workers 4 --compare
+python -B -X utf8 -m strength.reproduce run ../5r-from-jobs --jobs ../5r-full --resources ../5r-trial/resources --workers 4 --compare
+python -B -X utf8 -m strength.reproduce run ../5r-check --checkpoint --compare
+```
+
+打开对应工作目录下的 `site/Rankings/README.md` 查看结果。以第三条为例，`python -B -X utf8 -m strength.reproduce verify ../5r-check --compare` 可再次验收。生成和比较分开进行。原检出的正式版和私设目录保持不变。
 
 ### 核对已发布的结果
 

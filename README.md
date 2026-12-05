@@ -315,7 +315,9 @@ T2 战士的四组贡献分别为 **8.899、1.011、2.300、2.528** 个百分点
 
 想调整四组任务的比重，或改变混合队与固定诗人的比例，可以直接[在线打开调权预览](https://royale011.github.io/DND5R_Rankings/)。也可以[下载同一份 HTML](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)，保存后用近期浏览器离线打开。本职、子职和具名构筑各有独立榜单。拖动滑块可对照默认分、定制分和固定官方同阶 P。[页内使用的数据及验算方法](strength/README.md#离线调权预览)
 
-**想从规则和构筑原稿重新跑模拟？** 见[从零重建的步骤](strength/README.md#从零生成底层模拟)和[实际验证范围](docs/work-notes/source-rebuild/README.md)。初始化六个规则子模块后，用 `python -B -X utf8 -m strength.source_build run ../5r-trial --trial` 启动样例。它会先建立完整资源目录，再实算武僧和远程武器专家。只看榜、改权重或重新生成评测时，直接使用下方命令。
+**想在本机重建正式评测和榜单？** [完整复现指南](docs/work-notes/from-observations/README.md)提供三种起点。初始化规则子模块后，运行 `python -B -X utf8 -m strength.reproduce run ../5r-check --checkpoint --compare` 即可从逐级观测重算并核对正式版。去掉 `--checkpoint` 并改用新目录，就会从原书和构筑原稿开始全量模拟。结果写入独立工作目录。
+
+**想先试跑底层模拟？** 见[从零重建的步骤](strength/README.md#从零生成底层模拟)和[实际验证范围](docs/work-notes/source-rebuild/README.md)。初始化六个规则子模块后，用 `python -B -X utf8 -m strength.source_build run ../5r-trial --trial` 启动样例。它会先建立完整资源目录，再实算武僧和远程武器专家。只看榜、改权重或重新生成评测时，直接使用下方命令。
 
 首次检出使用随父库封存的资料版本。
 
