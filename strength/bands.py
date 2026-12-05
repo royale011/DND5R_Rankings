@@ -16,12 +16,20 @@ if MANIFEST["percentile_table"]["reference"] != REFERENCE_ID:
     raise ValueError("Mismatched official reference for overall bands")
 
 
-def band(tier: int, score: float) -> str:
+def band_at(tier: int, score: float, percentile: float) -> str:
+    if not isfinite(percentile) or not 0 <= percentile <= 100:
+        raise ValueError("Invalid position")
     if tier not in (1, 2, 3, 4) or not isfinite(score) or not 0 <= score <= 70:
         raise ValueError(("Invalid tier or continuous score", tier, score))
     if score >= EX[tier - 1]:
         return "EX"
-    return ORDER[bisect_right(CUTS, official_position(tier, score))]
+    return ORDER[bisect_right(CUTS, percentile)]
+
+
+def band(tier: int, score: float) -> str:
+    if tier not in (1, 2, 3, 4):
+        raise ValueError("Invalid tier")
+    return band_at(tier, score, official_position(tier, score))
 
 
 def label(tier, score, pair=None, *, provisional=False):
@@ -29,9 +37,16 @@ def label(tier, score, pair=None, *, provisional=False):
     main = band(tier, score)
     if pair is None:
         return main + "（待复核）" if provisional and main == "EX" else main
-    a, b = pair
+    from .batch_review import Review, STABLE
+
+    measured = isinstance(pair, Review)
+    if measured and pair.tier != tier:
+        raise ValueError("Wrong batch tier")
+    a, b = pair.scores if measured else pair
     if not min(a, b) - 1e-8 <= score <= max(a, b) + 1e-8:
         raise ValueError("The two observations do not bracket this score")
+    if measured:
+        return main if pair.category == STABLE else f"{main}（{pair.category}）"
     low, high = band(tier, min(a, b)), band(tier, max(a, b))
     if low == high:
         return main

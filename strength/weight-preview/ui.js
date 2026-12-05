@@ -7,6 +7,7 @@
     const stream=new Blob([binary]).stream().pipeThrough(new DecompressionStream("gzip"));
     const data=JSON.parse(await new Response(stream).text());
     const defaults=data.defaults.map(v=>Math.round(v*100));
+    for(const category of data.batchPolicy.categories)el("batchfilter").add(new Option(category,category));
     const titles=["冒险日","个人伤害","现场岗位","受控题"];
     const classes=new Map(data.subjects.filter(s=>s[3]==="base").map(s=>[s[2],s[1].replace(/总评$/,"")]));
     let weights=defaults.slice(),mixed=50,page=0,timer=0;
@@ -88,6 +89,8 @@
         const rec=preview[i].rows[ti];
         if(!rec||s[3]!==kind||(kind!=="build"&&family&&(family==="@XPHB"?s[5]!=="XPHB":s[4]!==family)))return;
         if(search&&![...s.slice(0,6),classes.get(s[2])||""].join(" ").toLowerCase().includes(search))return;
+        const filter=el("batchfilter").value;
+        if(filter&&filter!==E.compareBatches(data,ti,s[8][ti]).category)return;
         list.push({i,rec});
       });
       list.sort((a,b)=>b.rec.val-a.rec.val||b.rec.net-a.rec.net||a.i-b.i);
@@ -109,10 +112,17 @@
           const cell=document.createElement("td");cell.textContent=v;
           if(col===1){cell.className="name";cell.title=s[0]+" · "+s[5];}
           if(col===2){
-            const range=document.createElement("small");
-            range.className="muted";
-            range.textContent=s[7][ti];
-            cell.append(document.createElement("br"),range);
+            const block=document.createElement("details"), cap=document.createElement("summary");
+            const pair=s[8][ti],review=E.compareBatches(data,ti,pair);
+            cap.textContent=(review.code?"":review.category+" · ")+s[7][ti];
+            block.append(cap);
+            if(pair){
+              const fixed=document.createElement("div"),relative=document.createElement("div");
+              fixed.textContent="固定 "+pair.map((x,index)=>E.fixed(x,3)+" "+review.fixed[index]).join(" → ");
+              relative.textContent="同批 "+review.positions.map((x,index)=>"P"+E.fixed(x,1)+" "+review.relative[index]).join(" → ");
+              block.append(fixed,relative);
+            }
+            cell.append(block);
           }
           if(col===3)cell.className="num";tr.append(cell);
         });
@@ -138,7 +148,7 @@
     });
     el("party").oninput=()=>{mixed=Number(el("party").value);recompute();};
     el("reset").onclick=()=>choose("default");
-    ["tier","family","kind","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();page=0;draw();});});
+    ["tier","family","kind","batchfilter","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();page=0;draw();});});
     el("prev").onclick=()=>{page--;draw();};el("next").onclick=()=>{page++;draw();};
     el("version").textContent="综合档位 "+data.scoreFormat+" · 数值版本 "+data.release+" · 官方参照 "+data.reference;
     el("message").hidden=true;el("app").hidden=false;makeItems();recompute();

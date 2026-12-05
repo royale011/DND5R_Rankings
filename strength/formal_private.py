@@ -152,6 +152,7 @@ def render(folder=PRIVATE,*,output=None,mode='current'):
     from .changes import Scenario
     from .private_scenarios import numeric
     from .editorial import scored_overall
+    from .private_repeatability import reviews as private_pairs
     from tools.update_readme_toc import add_or_update_toc
     from tools.ranking_scale import parse_overall_review_text
     from math import isclose
@@ -167,6 +168,7 @@ def render(folder=PRIVATE,*,output=None,mode='current'):
     packet=json.loads(datafile.read_bytes())
     if packet['edition']!=epoch:raise ValueError('Reviews and numerical data belong to different editions.')
     active={(r['key'],r['tier']):r for r in numeric(folder,Scenario.from_dict({}))}
+    paired=private_pairs(folder)
     docs=packet['documents']
     if {k for k,doc in docs.items() if doc['mode']=='scored'}!={k for k,t in active}:
         raise ValueError('Missing or extraneous scored manuscripts.')
@@ -187,7 +189,17 @@ def render(folder=PRIVATE,*,output=None,mode='current'):
                     raise ValueError(('Mismatched private score source',k,t))
                 rows.append((t,z['score'],z['continuous'],stage['reason']))
             if len(rows)!=4 or text.count('@@OVERALL@@')!=1:raise ValueError(('Malformed private scored review',k))
-            text=text.replace('@@OVERALL@@',scored_overall(rows,epoch))
+            checks={t:pair for (key,t),pair in paired.items() if key==k}
+            # Replace a previous generated A/B table only when every signed
+            # number and grade is preserved by the new comparison section.
+            if len(checks)==4:
+                from .bands import band
+                old_table="\n".join(["| 阶段 | 第一批 | 第二批 | 合并档位 |","|---|---:|---:|---|",*[
+                    f"| T{t} | {checks[t].scores[0]:.3f} | {checks[t].scores[1]:.3f} | {band(t,continuous)} |"
+                    for t,_,continuous,_ in rows]])
+                if text.count(old_table)==1 and "### 两批观测" in text:
+                    text=text.replace(old_table+"\n\n","",1)
+            text=text.replace('@@OVERALL@@',scored_overall(rows,epoch,pairs=checks))
             if f'<!-- strength_edition: {epoch} -->' not in text:raise ValueError(('Missing numerical edition',k))
         elif '@@OVERALL@@' in text:raise ValueError('Design-only material may not have a new numeric summary.')
         payload=add_or_update_toc(text).rstrip().encode('utf8')+b'\n'

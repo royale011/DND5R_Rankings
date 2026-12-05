@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [方案 E 的两批跨档与小档线试算](band-sensitivity/README.md)区分公式、参照版本与分界选择的影响。保留正式档线，采用[固定档与同批相对位置双重复核](score-interpretation.md#固定档与同批相对位置)。[离线调线页](band-sensitivity/explore.html)保留决策前的对照。
+
 - [方案 E 与组内调权](linear-scoring.md)记录综合分改为线性换算、官方参照与 EX 重标、不可替代性独立成文及网页子项调权。
 
 - [改制前的资格压缩与冒险日试算](qualification-audit/README.md)记录五种方案的比较。附[历史离线查询页](qualification-audit/explore.html)，其中“现行”指改制前的基准。

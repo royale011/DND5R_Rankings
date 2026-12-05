@@ -41,11 +41,17 @@
     if(val>=ex_from[t])return "EX";
     return ascending[percentile_cut_numerators.filter(v=>p>=v/percentile_cut_denominator).length];
   }
+  function compareBatches(model,t,pair) {
+    if(!pair)return {category:"未复核"};
+    const fixed=pair.map(x=>band(model,t,x));
+    const positions=pair.map((x,i)=>percentile(model.batchReferences[t][i],x));
+    const relative=pair.map((x,i)=>band(model,t,x,positions[i]));
+    const code=Number(fixed[0]!==fixed[1])+2*Number(relative[0]!==relative[1]);
+    return {fixed,positions,relative,code,category:model.batchPolicy.categories[code]};
+  }
   function grade(model,t,val,pair) {
-    const main=band(model,t,val);
-    if(!pair)return main;
-    const [lo,hi]=[...pair].sort((a,b)=>a-b).map(x=>band(model,t,x));
-    return lo===hi?main:main+"（临界 "+[lo,hi].filter(x=>x!==main).join("／")+"）";
+    const main=band(model,t,val),review=compareBatches(model,t,pair);
+    return review.code?main+"（"+review.category+"）":main;
   }
   function normalize(values) {
     if (!values.length || values.some(x=>!Number.isFinite(x)||x<0)) throw Error('Invalid shares');
@@ -135,6 +141,6 @@
     return (value<0?'-':'')+v.toFixed(digits);
   }
   function shown(row) {return fixed(row.val,3);}
-  const api={sum,percentile,score,project,shares,fixed,shown,band,grade,adjust,exclude,preset};
+  const api={sum,percentile,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

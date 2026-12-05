@@ -1,4 +1,5 @@
 {
+  "batch_review": "paired-position-v1",
   "by_tier": {
     "1": {
       "across_bands": 218,
@@ -10,7 +11,14 @@
       "maximum_spread": 0.35011720427878856,
       "median_spread": 0.0767713624799704,
       "p90_spread": 0.14865503095634125,
+      "relative_band_changes": 43,
       "reversed_pairs": 222,
+      "review_categories": {
+        "两者稳定": 410,
+        "仅固定临界": 71,
+        "仅相对临界": 6,
+        "双重临界": 37
+      },
       "subclasses": 524
     },
     "2": {
@@ -23,7 +31,14 @@
       "maximum_spread": 0.3575710663823344,
       "median_spread": 0.0732406382125248,
       "p90_spread": 0.19371062580397336,
+      "relative_band_changes": 27,
       "reversed_pairs": 254,
+      "review_categories": {
+        "两者稳定": 448,
+        "仅固定临界": 49,
+        "仅相对临界": 6,
+        "双重临界": 21
+      },
       "subclasses": 524
     },
     "3": {
@@ -36,7 +51,14 @@
       "maximum_spread": 0.27557327327355097,
       "median_spread": 0.02966555170823426,
       "p90_spread": 0.07724998298563435,
+      "relative_band_changes": 16,
       "reversed_pairs": 193,
+      "review_categories": {
+        "两者稳定": 482,
+        "仅固定临界": 11,
+        "仅相对临界": 2,
+        "双重临界": 14
+      },
       "subclasses": 509
     },
     "4": {
@@ -49,7 +71,14 @@
       "maximum_spread": 0.6788978491220803,
       "median_spread": 0.07356606903895369,
       "p90_spread": 0.22401245548585536,
+      "relative_band_changes": 18,
       "reversed_pairs": 221,
+      "review_categories": {
+        "两者稳定": 468,
+        "仅固定临界": 23,
+        "仅相对临界": 5,
+        "双重临界": 13
+      },
       "subclasses": 509
     }
   },
@@ -61,6 +90,12 @@
     61.0,
     67.5
   ],
+  "review_categories": {
+    "两者稳定": 2093,
+    "仅固定临界": 163,
+    "仅相对临界": 20,
+    "双重临界": 96
+  },
   "scope": "Two held-out day and field batches with fixed control, damage, primary environment; witnesses reported separately. Not a confidence interval.",
   "stages": 2372
 }

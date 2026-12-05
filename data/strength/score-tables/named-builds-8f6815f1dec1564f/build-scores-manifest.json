@@ -1,8 +1,9 @@
 {
+  "batch_review": "paired-position-v1",
   "display_scale": "score-percentile-v3",
   "files": {
-    "具名构筑.csv": "8dcbe615a477eeb76b4824aafb16d8316136ca92a96aef49ebb5177f75f82a99",
-    "具名阶段明细.csv": "b284bb91ee0be7a14bb4688952bfa03163766b81e83ac501b1cc95094e8523b1"
+    "具名构筑.csv": "c90db3a0c5f82cb42386b4095b63f492b62a412c13d5afb1321585c05c2ccb1e",
+    "具名阶段明细.csv": "86cf3aa17ad883714ab2beacdcf034b951dd746d2ac6dc68468a7b4fdf83299d"
   },
   "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v2",
   "policy": {

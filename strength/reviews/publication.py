@@ -57,6 +57,7 @@ def verify(*,write=False):
     cards=day_checks.card_names()
     day_values={bank:day_checks.read_levels(bank,results,expected) for bank,results in ((main,main_scores),(build,build_scores))}
     from ..independent import inputs, votes_by_stage, profile_section, TITLE
+    from ..batch_review import section as review_section, TITLE as REVIEW_TITLE, VERSION as REVIEW_VERSION, counts
     witness_data={m:votes_by_stage(m) for m in day_values}
     checked_days=Counter();source_check=PublicationLinks.from_release(folder);checked_sources=Counter();prose_followups={}
     from ..formal_measures import percent_position
@@ -97,6 +98,9 @@ def verify(*,write=False):
                       day_values[m][k,r.tier,r.primary.environment].average) for r in stages)
             if body.count(TITLE)!=1 or evidence not in body:
                 raise ValueError("Mismatch in independent witnesses or day sensitivity against level records")
+            review_block=review_section({r.tier:boards.pairs[k,r.tier]for r in stages})
+            if body.count(REVIEW_TITLE)!=1 or review_block not in body:
+                raise ValueError("Missing or incorrect fixed and same-batch comparison")
             daily=day_checks.check_tables(body,stages,other.get(k,()),day_values[boards.source[k][0]],cards)
             if record['overview'] not in body or '## 分项理由' not in body or '开放改进问题' not in body:
                 raise ValueError('missing individual judgement or measured contributions')
@@ -110,6 +114,7 @@ def verify(*,write=False):
             'verified_files':{k:boards.named[k].as_posix() for k in passed}}
     report['publication_links']=dict(checked_sources)
     report['score_format']=SCORE_VERSION
+    report['batch_review']=dict(version=REVIEW_VERSION,counts=counts(boards.pairs[k]for k in boards.stages))
     report['independent_and_sensitivity_stages']=phasetotal
     report['prose_for_review']=prose_followups
     if write:
@@ -126,7 +131,7 @@ def write_checklist(report=None,boards=None):
     entries=[];builds=[]
     for k,s in boards.all_results.items():
         target=boards.named[k];book=s.source;link=f'[{target.name}]({target.as_posix().replace(" ","%20")})'
-        note=f'{link}。已核当版源文、分项、不可替代性、场景敏感性、综合档位、临界标记、综合分与官方同阶 P。'
+        note=f'{link}。已核当版源文、分项、不可替代性、场景敏感性、综合档位、固定及同批复核、综合分与官方同阶 P。'
         if s.kind=='build':builds.append(BuildRow('- [x]',target.name,s.zh,note,SCORE_VERSION));continue
         en=s.en if s.kind=='base' else s.class_name+' - '+s.en
         if k.startswith('Wizard/Theurgy/'):

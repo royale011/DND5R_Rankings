@@ -7,6 +7,15 @@
     "stages": 2252
   },
   "alternate_shelf_stages": 120,
+  "batch_review": {
+    "counts": {
+      "两者稳定": 1979,
+      "仅固定临界": 161,
+      "仅相对临界": 20,
+      "双重临界": 92
+    },
+    "version": "paired-position-v1"
+  },
   "boards": {
     "build_progressions": 16,
     "indexes": 43,
@@ -22,7 +31,5748 @@
   "independent_and_sensitivity_stages": 2252,
   "individually_verified": 574,
   "missing_links": {},
-  "prose_for_review": {},
+  "prose_for_review": {
+    "Artificer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Alchemist/EFA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Armorer/EFA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Artillerist/EFA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Battle Smith/EFA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Cartographer/EFA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Forge Adept/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Maverick/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Artificer/Reanimator/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of Lament/XUA2026VillainousOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of Unlight/XUA2026UnderdarkOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of Wild Magic/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Battlerager/SCAG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Beast/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Belly Brewer/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Berserker/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Carrion Raven/GrimHollowPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Demonshard/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Depths/LoRDToB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Elements/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Experiment/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Fractured/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Giant/BGG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Glacier/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Infernal/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Juggernaut/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Lightning Vessel/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Muscle Wizard/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Primal Spirit/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Spell Scorned/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Spiritual Guardian/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Storm Herald/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Storm Herald/XUA2025SubclassesUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Titan/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Wild Heart/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the World Tree/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Wrathful Dead/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Path of the Zealot/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Barbarian/Shadow Gnawer/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Adventurers/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Choreography/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Creation/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Cuisine/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Dance/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Drama/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Eloquence/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Fools/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Glamour/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Lore/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Masks/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Masks/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Mercantile/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Requiems/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Satire (UA)/UAKitsOfOld": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Shadow/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Spirits/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Swords/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Tragedy/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Valor/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Wands/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Whispers/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of Whistles/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of the Dirge Singer/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of the Moon/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/College of the Road/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Bard/Skald/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Ghostslayer/BH2022": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Lycan/BH2022": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Mutant/BH2022": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Archfey": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Celestial": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Fathomless": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Fiend": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Genie": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Great Old One": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Hexblade": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Undead": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Blood Hunter/Order of the Profane Soul/BH2022/The Undying": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Captain/Chieftain/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Captain/Thane/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Champion/Sharp-Shooter/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Champion/Slayer/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Ambition Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Apocalypse Domain/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Arcana Domain/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Astral Domain/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Blood Domain/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/City Domain (UA)/UAModernMagic": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Commerce Domain/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Community Domain/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Death Domain/DMG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Discipline Domain/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Dragon Domain/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Eldritch Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Fate Domain (UA)/UA2022WondersOfTheMultiverse": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Festus Domain/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Forge Domain/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Freedom Domain/XUA2026UnderdarkOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Grave Domain/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Harvest Domain/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Hunt Domain/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Inquisition Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Keeper Domain/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Knowledge Domain/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Life Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Light Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Mind Domain/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Moon Domain/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Nature Domain/PHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Night Domain/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Nornbound/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Order Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Peace Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Pestilence Domain/XUA2026VillainousOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Protection Domain (UA)/UAClericDivineDomains": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Purification Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Shadow Domain/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Shadow Domain/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Solidarity Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Strength Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Tempest Domain/PHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Trickery Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Twilight Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/War Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Cleric/Zeal Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/ Circle of the Primeval (UA)/UA2022GiantOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Blood/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Cycles/PartneredDDDoD": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Dragons/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Dreams/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Entropy/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Fenris/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Flowers/FGoFD24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Mutation/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Preservation/XUA2025ApocalypticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Shadows/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Spores/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Spores/XUA2026UnderdarkOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Symbiosis/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Twilight (UA)/UADruid": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Wicker/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of Wildfire/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Blighted/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the City/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Forged/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Hive/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Land/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Moon/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Old Ways/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Petal/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Sea/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Shepherd/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Stars/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Symbiote/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Titan/XUA2026VillainousOptionsUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Unbroken/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Circle of the Warden/HumblewoodTales": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Mage of Prismari (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Druid/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Arcane Archer/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Banneret/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Barrow Guard/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Battle Master/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Blade Breaker/GrimHollowPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Blood Hound/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Bonesmith/PartneredDDDoD": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Brawler/XUA2023PlayersHandbookP7": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Brute (UA)/UAThreeSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Bulwark Warrior/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Cavalier/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Cavalier/XUA2025SubclassesUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Champion/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Couatl Herald/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Dungeoneer/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Echo Knight/EGW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Eldritch Knight/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Gladiator/XUA2025ApocalypticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Gunslinger/MercerGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Hell Knight/XUA2026VillainousOptionsUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Hero/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Living Crucible/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Monster Hunter (UA)/UAGothicHeroes": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Neko Duelist/ObojimaTalesYatamon": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Nightwatcher/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Psi Warrior/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Renegade/LoRDToB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Rune Knight/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Samurai/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Scofflaw/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Scout (UA)/UAKitsOfOld": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Sharpshooter (UA)/UAFighter": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Sorrow Knight/DnDBeyondDrops": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Steel Hawk/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/The Spirit-Fused/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Fighter/Viking/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/Deadeye/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/High Roller/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/Pistolero/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/Secret Agent/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/Spellslinger/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/Trick Shot/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Gunslinger/White Hat/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Illrigger/Architect of Ruin/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Illrigger/Hellspeaker/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Illrigger/Painkiller/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Illrigger/Sanguine Knight/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Illrigger/Shadowmaster/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Brujah/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Gangrel/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Lasombra/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Nosferatu/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Toreador/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Kindred/Ventrue/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Arcane Order/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Heaven's Guard/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Knights Stygian/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Shadow Court/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Sidereal Cabal/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Magus/Sylvan Circle/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Messenger/Counsellor/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Messenger/Herald/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Sheep Dragon Shepherd/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Tattooed Warrior/XUA2025ArcaneUpdates": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Cosmic Balance/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Mercy/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Mystic Brews/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Pride/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Regret/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Shadow/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of Venom/XUA2026VillainousOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Celestial/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Elements/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Leaden Crown/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Living Weapon/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Mystic Arts/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Open Hand/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Pestilent Haze/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Warrior of the Street/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of Tranquility (UA)/UAMonk": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Aether/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Ascendant Dragon/FTD": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Astral Self/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Cobalt Soul/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Kensei/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Long Death/SCAG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Prophet/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monk/Way of the Sun Soul/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monster Hunter/Carver Guild/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monster Hunter/Devourer Guild/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monster Hunter/Occultist Guild/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Monster Hunter/Trapper Guild/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Avatar/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Awakened/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Immortal/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Nomad/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Soul Knife/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Mystic/Order of the Wu Jen/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Castigation/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Conquest/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Devotion/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Glory/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Pestilence/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Redemption/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Revelry/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Slaughter/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Treachery (UA)/UAPaladin": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Valhalla/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Vengeance/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of Zeal/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Ancients/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Crown/SCAG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Ebon Blade/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Eldritch Hunt/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Guardian/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Harvest/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Hearth/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Holy/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Noble Genies/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Open Sea/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the River/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Spelldrinker/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Spellguard/XUA2026MysticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oath of the Watchers/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oathbreaker/DMG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Paladin/Oathbreaker/XUA2025SubclassesUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Psion/Metamorph/XUA2025PsionUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Psion/Psi Warper/XUA2025PsionUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Psion/Psykinetic/XUA2025PsionUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Psion/Telepath/XUA2025PsionUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Dog and Hound/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Hand of Dread/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Piss and Vinegar/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Squared Circle/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Street Saint/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Pugilist/Sweet Science/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger (Ambuscade)/Guardian/UARanger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger (Ambuscade)/Seeker/UARanger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger (Ambuscade)/Stalker/UARanger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger (Revised)/Beast Conclave/UATheRangerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger (Revised)/Hunter Conclave/UATheRangerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Beast Master/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Beastborne/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Big Game Hunter/PartneredDDDoD": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Bloodhound/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Corrupted Ranger/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Demon Hunter/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Drakewarden/FTD": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Fey Wanderer/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Field Researcher/FGoFD24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Gloom Stalker/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Green Reaper/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Grim Harbinger/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Hollow Warden/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Horizon Walker/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Hunter/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Monster Slayer/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Primeval Guardian (UA)/UARangerAndRogue": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Primordial Archer/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Rocborne/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Swarmkeeper/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Torturer Conclave/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Trail Warden/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Trapper/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Vermin Lord/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Winter Trapper/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Ranger/Winter Walker/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Arachnoid Stalker/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Arcane Trickster/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Assassin/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Blade of Radiance/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Fortune Rogue/ObojimaTalesYatamon": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Grim Surgeon/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Highway Rider/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/House Agent/XUA2026UnderdarkOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Inquisitive/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Magic Stealer/XUA2026MysticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Mastermind/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Misfortune Bringer/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Phantom/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Runetagger/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Sanguine Thief/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Scion of the Three/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Scout/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Shadow Stalker/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Sinner/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Soulknife/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Swashbuckler/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Thief/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Umbral Binder/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Waxwork Rogue/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Rogue/Wild Card/LoRDToB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Scholar/Healing/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Scholar/Lore/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Aberrant Sorcery/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Apocalypse Sorcery/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Clockwork Sorcery/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Crimson Sorcery/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Defiled Sorcery/XUA2025ApocalypticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Demonic Sorcery/XUA2026VillainousOptionsUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Desert Soul/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Divine Soul/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Draconic Sorcery/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Faerzress Sorcery/XUA2026UnderdarkOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Frost Sorcery/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Haunted Sorcery/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Heroic Sorcery/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Hungering Dark/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Light Weaver Sorcerous Origin/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Lunar Sorcery/DSotDQ": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Mage of Prismari (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Nemesis Sorcery/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Oni Bloodline/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Phoenix Sorcery (UA)/UASorcerer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Pyromancer (PSK)/PSK": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Runechild/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Sea Sorcery (UA)/UASorcerer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Shadow Sorcery/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Skinshifter/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Spellfire Sorcery/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Spirit Caller/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Stone Sorcery (UA)/UASorcerer": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Storm Sorcery/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Wild Magic Sorcery/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Tamer/Infuser/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Tamer/Leader/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Tamer/Necromancer/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Tamer/Splicer/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Treasure Hunter/Burglar/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Treasure Hunter/Spy/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warden/Forayer/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warden/Hunter/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Archfey Patron/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Astral Griffon Patron/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Celestial Patron/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Coven Patron/ObojimaTalesYatamon": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Exalted Assembly of the Feline Court/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Fiend Patron/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Fungus/FGoFD24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Future You Patron/ValdaPlayerPack": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Ghost in the Machine (UA)/UAModernMagic": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Great Fool Patron/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Great Old One Patron/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Hexblade Patron/XUA2025ArcaneSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Horned King Patron/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Mother of Sorrows/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Primordial Patron/XUA2026VillainousOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Sorcerer-King Patron/XUA2025ApocalypticSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Stone Sovereign Patron/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Coven/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Fathomless/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The First Vampire Patron/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Genie/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Hexblade/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Lantern/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Many/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Parasite Patron/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Parasite/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Predator/HumblewoodTales": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Raven Queen (UA)/UAWarlockAndWizard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Seeker (UA)/UATheFaithful": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/The Undying/SCAG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Trickster/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Undead Patron/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlock/Vestige Patron/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Chieftain's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Commander's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Dancer's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Dreadlord's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Noble's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Packleader's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Paragon's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Warlord/Tactician's Presence/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Abjurer/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Artificer (UA)/UAEberron": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Bibliomancy/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Bladesinger/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Blood Magic/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Chronurgy Magic/EGW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Conjurer/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Daemonologist/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Diviner/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Enchanter/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Evoker/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Graviturgy Magic/EGW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Illusionist/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Imaskarcanist/XUA2026UnderdarkOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Leyline Magic/HumblewoodTales": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Lore Mastery (UA)/UAWarlockAndWizard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Mage of Prismari (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Magic Missile Mage/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Materializer/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Necromancer/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Occultist/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Onomancy (UA)/UAClericDruidWizard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Order of Scribes/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Origami Mage/ObojimaTallGrass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Osteomancer/SGEHPP": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Philosopher/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Plague Doctor/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Psionics (UA)/UAFighterRogueWizard": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Runecrafter (UA)/UA2022GiantOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Sangromancer/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/School of Invention (UA)/UAThreeSubclasses": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Shadow Arcane Tradition/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Technomancy (UA)/UAModernMagic": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Ambition Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Apocalypse Domain/CthulhuTorchlight": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Arcana Domain/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Astral Domain/24GriffonsSaddlebag1": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Blood Domain/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/City Domain (UA)/UAModernMagic": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Commerce Domain/FoEQuickstone": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Death Domain/DMG": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Discipline Domain/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Dragon Domain/ValdaPlayerPack2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Eldritch Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Fate Domain (UA)/UA2022WondersOfTheMultiverse": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Festus Domain/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Forge Domain/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Freedom Domain/XUA2026UnderdarkOptions2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Grave Domain/RHW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Harvest Domain/CrookedMoon24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Hunt Domain/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Inquisition Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Keeper Domain/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Knowledge Domain/FRHoF": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Life Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Light Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Mind Domain/ExploringEberron24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Moon Domain/TalDoreiCampaignSettingReborn": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Nature Domain/PHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Night Domain/HumblewoodCampaignSetting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Nornbound/NorthlandsWorldbook": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Order Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Peace Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Pestilence Domain/XUA2026VillainousOptions": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Protection Domain (UA)/UAClericDivineDomains": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Purification Domain/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Shadow Domain/BookOfEbonTides": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Shadow Domain/WoW": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Solidarity Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Strength Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Tempest Domain/PHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Trickery Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Twilight Domain/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/War Domain/XPHB": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Theurgy/Zeal Domain (PSA)/PSA": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Transmuter/AU": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/Wand Lore/GriffonsSaddlebag2": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "Wizard/War Magic/XGE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Blood Hunter/BH2022": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Captain/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Champion/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Expert Sidekick/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Gunslinger/ValdaGunslinger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Illrigger/IllriggerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Kindred/BoundByBlood": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Magus/Magus2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Messenger/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Monster Hunter/GrimHollowPG24": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Mystic/UATheMysticClass": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Psion/XUA2025PsionUpdate": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Pugilist/Pugilist2024": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Ranger (Ambuscade)/UARanger": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Ranger (Revised)/UATheRangerRevised": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Scholar/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Spellcaster Sidekick/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Tamer/HelianasGuidetoMonsterHunting": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Treasure Hunter/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Warden/TLotRR": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Warlord/KT-CLL": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "base:Warrior Sidekick/TCE": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:制图师奇械师 ／ 盗贼：Dora 探险支援": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:圣武士 ／ 吟游诗人：光环辅助施法者": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:圣武士 ／ 魔契师：魅力武器前排": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:战士 1 ／ 法师 X：护甲法师": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:战士 ／ 奇械师：魔法装备武器平台": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:战士 ／ 游侠：远程武器专家": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:月亮德鲁伊 ／ 武僧：形态防御游击": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:术士 ／ 魔契师：Sorlock 爆发炮台": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:武僧 ／ 游侠：高速多段攻击猎手": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:牧师 1 ／ 法师 X：神术装甲法师": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ],
+    "build:诡术师游荡者 ／ 法师：技能控制混合": [
+      {
+        "section": "两批复核",
+        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
+      },
+      {
+        "section": "两批复核",
+        "text": "EX 始终按同一分数线判定"
+      }
+    ]
+  },
   "publication_links": {
     "current_score_table_links": 279,
     "pinned_source_links": 1531,

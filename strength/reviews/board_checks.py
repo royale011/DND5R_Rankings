@@ -120,6 +120,8 @@ def verify(boards,root=ROOT):
                 if rows:sections+=1
                 for cells,k in zip(rows,wanted,strict=True):
                     endpoint=boards.stages[k,t].primary;dest,reason=standalone[k,t]
+                    if cells[4]!=boards.comparison(boards.stages[k,t]):
+                        raise ValueError(("incorrect batch positions",path,k,t))
                     if cells[3]!=boards.ranges.get((k,t),"未测"):
                         raise ValueError(("incorrect paired score range",path,k,t))
                     if cells[1]!=boards.grade(boards.stages[k,t]) or cells[2]!=percent_position(t,endpoint,include_band=False) or _destination(cells[-2],path)!=dest or cells[-1]!=reason:

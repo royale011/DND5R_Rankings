@@ -108,6 +108,10 @@ def review(store,results,subject_key,*,policy=None,mode='current',destination=No
     lines=['# '+display_name(subject),'',f'{subject.source} 收录于本次评测的第 1–{subject.level_limit} 级。本报告按整段生涯采用{ENV_LABELS[stages[0].primary.environment]}环境。','']
     lines+=table(('阶段','综合分','另一环境','混合队净增 pp','诗人队净增 pp'),
                  ((f'T{r.tier}',shown(r.primary,bands,r.tier,paired.get((r.subject.key,r.tier))),shown(r.alternate,bands,r.tier),f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in stages))
+    if bands and paired:
+        from .batch_review import section
+        checks={r.tier:paired[subject_key,r.tier] for r in stages if (subject_key,r.tier) in paired}
+        if checks:lines+=["",section(checks)]
     for n in notes:
         links=[]
         for ref in json.loads(n['evidence_json']):

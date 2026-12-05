@@ -32,6 +32,7 @@ tr:hover td{background:var(--bg)}.panel details p,footer p{margin-top:8px}.fine{
 #version{display:block;overflow-wrap:anywhere;margin:12px 0}footer{padding:6px}#message{font-weight:600}[hidden]{display:none!important}
 @media(max-width:805px){.sliders,#items{grid-template-columns:repeat(2,minmax(0,1fr))}.roll td.name,.roll th.name{position:sticky;left:0;max-width:13em;background:var(--paper);box-shadow:2px 0 var(--rule)}.roll th.name{background:var(--tint)}}
 @media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
+td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td details[open]{white-space:normal;min-width:14em}td details div{margin-top:3px}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -58,10 +59,11 @@ tr:hover td{background:var(--bg)}.panel details p,footer p{margin-top:8px}.fine{
 <div class="row" id="filters"><h2>同阶比较</h2>
 <label>榜单 <select id="kind"><option value="subclass">子职</option><option value="base">本职</option><option value="build">具名构筑</option></select></label>
 <label>收录范围 <select id="family"><option value="">全部来源</option><option>官方</option><option value="@XPHB">出自 2024 玩家手册</option><option>UA</option><option>合作方与出版第三方</option></select></label>
+<label>默认复核 <select id="batchfilter"><option value="">全部情况</option></select></label>
 <input id="query" type="search" placeholder="名称、职业或出版代号" aria-label="查找角色"></div>
-<p class="fine">调权改变已测任务的份额。净增表示换人后多完成的百分点。档位和 P 查线性版固定参照，筛选只改变可见名单。两批复算范围和临界只随默认分展示。</p>
+<p class="fine">调权改变已测任务的份额。净增表示换人后多完成的百分点。档位和 P 查线性版固定参照，筛选只改变可见名单。展开默认分下的两批复核可查看 A → B。固定档用正式参照，同批档用各批的 143 个官方子职。临界标记只对应默认分，不随调权或筛选改变。</p>
 <div class="row" id="pager"><span aria-live="polite" id="status"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
-<div class="roll"><table><thead><tr><th>次序</th><th class="name">角色</th><th>默认档位与分数<br><small>两批复算范围</small></th><th>定制档位与分数</th><th>官方同阶 P<br><small>默认 → 定制</small></th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
+<div class="roll"><table><thead><tr><th>次序</th><th class="name">角色</th><th>默认档位与分数<br><small>两批复核 · A → B</small></th><th>定制档位与分数</th><th>官方同阶 P<br><small>默认 → 定制</small></th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead><tbody id="results"></tbody></table></div>
 </section>
 <footer><details><summary>怎样读这些试算？</summary>
 <p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。常规档按固定官方 P 分档，综合 EX 直接看各阶未舍入分数，T1 至 T4 分别从 48.5、58.5、61、67.5 起。极端权重可能让很多分数触顶或触底，可再比较净增。</p>

@@ -6,7 +6,7 @@ import unittest
 
 from strength.build_careers import load
 from strength.bands import band,label
-from strength.repeatability import pairs
+from strength.repeatability import reviews as pairs
 from strength.formal_measures import minimum_folder
 from strength.percentiles import approved
 from strength.policy import Policy
@@ -26,7 +26,7 @@ class WeightPreviewTests(unittest.TestCase):
                ([0,0,0,100],75),([8,7,46,39],61),([27,25,24,24],35)]
         js="""const E=require(process.argv[1]), fs=require('fs'), [d,cs]=JSON.parse(fs.readFileSync(0,'utf8'));
           const out=cs.map(([w,p])=>E.project(d,w.map(x=>x/100),p/100).map(x=>[x.env,
-            x.rows.map((r,t)=>[r.val,r.net,r.p,E.shown(r,d.scales[t]),E.fixed(r.p,1),r.band,E.grade(d,t,r.val,d.subjects.find(s=>s[0]===x.id)[8][t])])]));
+            x.rows.map((r,t)=>[r.val,r.net,r.p,E.shown(r,d.scales[t]),E.fixed(r.p,1),r.band,E.grade(d,t,r.val,d.subjects.find(s=>s[0]===x.id)[8][t]),E.compareBatches(d,t,d.subjects.find(s=>s[0]===x.id)[8][t])])]));
           process.stdout.write(JSON.stringify(out));"""
         data=json.loads(subprocess.run(['node','-e',js,str(ASSETS/'engine.js')],input=compact([model,cases]),
                                        capture_output=True,check=True).stdout)
@@ -37,11 +37,16 @@ class WeightPreviewTests(unittest.TestCase):
                                      'teams':{'mixed':team/100,'bard':(100-team)/100}})
             results={k:r for b in banks for k,r in b.evaluate(policy).items()}
             for s,(env,rows) in zip(model['subjects'],values,strict=True):
-                for t,(v,net,p,display,ptext,grade,marked) in enumerate(rows,1):
+                for t,(v,net,p,display,ptext,grade,marked,review) in enumerate(rows,1):
                     e=results[s[0],t].primary
                     self.assertEqual(grade,band(t,e.continuous))
                     if weights==cases[0][0] and team==50:
-                        self.assertEqual(marked,label(t,e.continuous,paired[s[0],t]))
+                        pair=paired[s[0],t]
+                        self.assertEqual(marked,label(t,e.continuous,pair))
+                        self.assertEqual(review["category"],pair.category)
+                        self.assertEqual(tuple(review["fixed"]),pair.fixed)
+                        self.assertEqual(tuple(review["relative"]),pair.relative)
+                        self.assertEqual(tuple(review["positions"]),pair.positions)
                     self.assertEqual(env,int(e.environment=='setting'),(s[0],t,weights,team))
                     self.assertAlmostEqual(v,e.continuous,places=12)
                     self.assertAlmostEqual(net,e.net_pp,places=12)

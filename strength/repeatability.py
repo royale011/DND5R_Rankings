@@ -171,6 +171,19 @@ def pairs(folder):
     return {(r.subject.key,r.tier):tuple(pair) for r,pair,_ in estimate(folder)}
 
 
+@lru_cache(maxsize=2)
+def paired_references(folder):
+    from .batch_review import references
+    return references(pairs(folder))
+
+
+@lru_cache(maxsize=2)
+def reviews(folder):
+    from .batch_review import assess
+    raw=pairs(folder)
+    return assess(raw,paired_references(folder)) if raw else {}
+
+
 def ranges(folder):
     """Only show paired evidence belonging to this exact default edition."""
     if not (path(folder) / "batches.json.gz").exists():
@@ -181,6 +194,7 @@ def ranges(folder):
 def publish(folder, *, check=False):
     from .score_tables import csv_bytes
     from .bands import band, label, calibration, POLICY
+    from .batch_review import VERSION,counts,columns,EXTRA_FIELDS
     from .independent import votes_by_stage, witness
     evidence={x:votes_by_stage(b) for x,b in enumerate(banks(folder))}
     from itertools import combinations
@@ -191,6 +205,7 @@ def publish(folder, *, check=False):
         if check:
             raise FileNotFoundError(file)
         return None
+    reviewed=reviews(folder)
     rows = []
     by_tier = {t: [] for t in range(1, 5)}
     for r, pair, parts in estimate(folder):
@@ -216,7 +231,8 @@ def publish(folder, *, check=False):
                 repr(e.contributions["damage"]),
                 repr(e.contributions["control"]),
                 witness(evidence[int(s.kind=="build")][s.id,r.tier,e.environment],r.levels),
-                label(r.tier,e.continuous,pair),*(band(r.tier,x) for x in pair),
+                label(r.tier,e.continuous,reviewed[s.key,r.tier]),*(band(r.tier,x) for x in pair),
+                *columns(reviewed[s.key,r.tier]),
             ]
         )
         if s.shelf == "same" and s.kind == "subclass":
@@ -237,6 +253,8 @@ def publish(folder, *, check=False):
             calibration_ex=calibration(order),
             all_reversals=len(inverted),
             across_bands=sum(indices[i]!=indices[j] for i,j in inverted),
+            review_categories=counts(reviewed[r.subject.key,t] for r,_ in order),
+            relative_band_changes=sum(len(set(reviewed[r.subject.key,t].relative))==2 for r,_ in order),
             batch_band_changes=sum(band(t,a)!=band(t,b) for _,(a,b) in order),
             subclasses=len(order),
             adjacent=len(neighbors),
@@ -269,7 +287,7 @@ def publish(folder, *, check=False):
             "固定伤害贡献pp",
             "固定受控题贡献pp",
             "不可替代性证据",
-            "综合档位","A 批档位","B 批档位",
+            "综合档位","A 批档位","B 批档位",*EXTRA_FIELDS,
         ],
         rows,
     )
@@ -278,6 +296,8 @@ def publish(folder, *, check=False):
     report = dict(
         edition=folder.name,
         stages=len(rows),
+        batch_review=VERSION,
+        review_categories=counts(reviewed.values()),
         frozen_ex=POLICY["ex_from"],
         data_sha256=checksum(file),
         by_tier=stats,

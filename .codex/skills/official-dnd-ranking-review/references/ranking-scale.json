@@ -1,6 +1,12 @@
 {
   "schema_version": 1,
   "active_score_format": "score-percentile-v3",
+  "batch_review": {
+    "version": "paired-position-v1",
+    "categories": ["两者稳定", "仅固定临界", "仅相对临界", "双重临界"],
+    "cohort": "official-subclasses-equal-class-2026-12-05-linear-v2",
+    "score_effect": false
+  },
   "overall_bands": {
     "ascending": ["D", "C", "B", "B+", "A-", "A", "A+", "S-", "S", "S+", "EX"],
     "percentile_cut_numerators": [60, 120, 150, 180, 200, 220, 240, 260, 280],

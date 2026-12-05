@@ -20,7 +20,7 @@ def refresh():
     edition=current_release(PUBLIC).name
     folder=hydrate(PUBLIC,(*SCORE_FILES,*FILES,'damage-class-ready.json','damage-class-tiers.sqlite3'),version=edition)
     if not json.loads((folder/'release.json').read_bytes())['verification']['complete']:raise ValueError('Unverified numerical release')
-    from ..repeatability import publish as repeatability, pairs
+    from ..repeatability import publish as repeatability, reviews as pairs
     repeatability(folder)
     destination=PUBLIC/'score-tables'/edition
     score_tables.public(folder,destination);aspect_tables.export(folder,destination/'分项')

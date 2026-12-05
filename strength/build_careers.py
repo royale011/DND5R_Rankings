@@ -129,8 +129,9 @@ def first_multiclass(folder):
 def tables(folder,output,*,policy=None,paired=None):
     from tools.ranking_scale import SCORE_VERSION
     from .bands import band,display
+    from .batch_review import EXTRA_FIELDS,columns,VERSION as REVIEW_VERSION
     if paired is None:
-        from .repeatability import pairs
+        from .repeatability import reviews as pairs
         paired=pairs(folder) if policy is None else {}
     from .percentiles import displayed_position, REFERENCE_ID
     from .score_tables import csv_bytes
@@ -158,15 +159,15 @@ def tables(folder,output,*,policy=None,paired=None):
             for name,endpoint in (('采用',r.primary),('对照',r.alternate)):
                 detail.append([s.zh,identity,variant,t,name,endpoint.environment,display(r,paired) if name=='采用' else band(t,endpoint.continuous),f'{endpoint.displayed_score:.3f}',
                                displayed_position(t,endpoint.continuous),repr(endpoint.continuous),*map(repr,endpoint.party_pp),
-                               *(repr(endpoint.contributions[g]) for g in ('days','damage','field','control'))])
+                               *(repr(endpoint.contributions[g]) for g in ('days','damage','field','control')),*columns(paired.get((s.key,t)) if name=='采用' else None)])
         rows.append(line)
     output.mkdir(parents=True,exist_ok=True)
     atomic_bytes(output/'具名构筑.csv',csv_bytes(fields,rows))
     atomic_bytes(output/'具名阶段明细.csv',csv_bytes(['具名构筑','身份','固定路线','Tier','主副版本','环境','综合档位','综合分','官方同阶 P','未舍入综合分',
-                                                '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail))
+                                                '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp',*EXTRA_FIELDS],detail))
     from dataclasses import asdict
     from .policy import Policy
-    result={'source':proof,'display_scale':SCORE_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
+    result={'source':proof,'display_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
             'files':{n:checksum(output/n) for n in ('具名构筑.csv','具名阶段明细.csv')}}
     write_json(output/'build-scores-manifest.json',result)
     return result

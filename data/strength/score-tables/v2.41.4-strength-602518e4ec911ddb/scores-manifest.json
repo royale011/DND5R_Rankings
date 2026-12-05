@@ -1,17 +1,18 @@
 {
   "base_classes": 35,
+  "batch_review": "paired-position-v1",
   "detailed_environment_rows": 4616,
   "edition": "v2.41.4-strength-602518e4ec911ddb",
   "files": {
-    "T1-子职.csv": "d584d1f84b1b30c1cef8b2b7b9c2053773614898a4dd21621a949c49f00e8e8b",
-    "T2-子职.csv": "8fb8b3cd37bdea641e86b105c308425e67729b78413bfebdd4ede93894f431f4",
-    "T3-子职.csv": "1cb211320dd869403f1f819862607ca9ec8b199da0ddd9ada85df465d5f0f701",
-    "T4-子职.csv": "90b429cb2aa352480d7220fb658dfd202415865433a34fe73c3f37ac0beaf521",
-    "全部阶段与环境.csv": "647f6aa91290f47b33e32b1874ada1b49e7618cb171c54a67dccaa52363b09ef",
+    "T1-子职.csv": "1d1a730d59acdcac6b11c6fa031f9f56aa32fde0bfba585d5472afffa33e7dd8",
+    "T2-子职.csv": "8e2e8127b56d66ace33901dd1af8e04710e9a20de82dea9826991480cd77d504",
+    "T3-子职.csv": "09bfadf9fec2507ed316f1e95f2a0f7dde7b4f2018da685030e121935864d940",
+    "T4-子职.csv": "39d0c86a290a76464bdfb9d7fd4d3b0d9de61a34fec38bf2fad7a94cf743fbe8",
+    "全部阶段与环境.csv": "7463397baa6a90fcc426a4add3a9c03d8687b39cfa6380da269cb74a6b2b71a0",
     "收录范围.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
-    "本职.csv": "a1e22e20d69fab7f8fbfb0b570a17c239a01f3487778a2559c77f0d7a07c2dc0",
+    "本职.csv": "a6e56b838299e10b184e7e97fd9131e4b2dcce1f489af0db24e9e5d206478f27",
     "现行分段分布.csv": "533dfb985aec9bfe1149acbd9c01fc289507745d1a98bf8a41b3a6610454c7cf",
-    "综合档位分布.csv": "c50ba4f40f15c6b7a91c243f550a1f7770b26109bf91c4c1ae91d05a6d8a7d6a"
+    "综合档位分布.csv": "c2470483b8dbd5567a8073a2d7802daec00dde21036c550b3dd11b25745c6a4f"
   },
   "overall_scale": "score-percentile-v3",
   "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v2",

@@ -48,6 +48,11 @@ def _validate_manifest(data: object) -> dict:
         raise ValueError("Unexpected score-percentile-v3 boundaries")
     if data.get("active_score_format") != "score-percentile-v3":
         raise ValueError("Expected the current numerical score and official percentile format")
+    review = data.get("batch_review")
+    if review != {"version":"paired-position-v1",
+                  "categories":["两者稳定","仅固定临界","仅相对临界","双重临界"],
+                  "cohort":data.get("percentile_table",{}).get("reference"),"score_effect":False}:
+        raise ValueError("Invalid same-batch review definition")
     policy = data.get("score_policy", {})
     env = data.get("dual_environment", {})
     if (policy.get("order") != ["band_desc","continuous_desc","net_pp_desc","key_asc"]
@@ -506,7 +511,8 @@ def parse_overall_review_text(
                 if "（" in tag:
                     other=suffix.removeprefix("临界 ").removesuffix("）").split("／")
                     pending=main=="EX" and suffix=="待复核）" and "<!-- strength_edition: private-" in text
-                    if not pending and (suffix != "临界 "+"／".join(other)+"）" or len(other)>2 or
+                    annotated=(explicit_version==SCORE_VERSION and suffix in {x+"）" for x in MANIFEST["batch_review"]["categories"][1:]})
+                    if not (pending or annotated) and (suffix != "临界 "+"／".join(other)+"）" or len(other)>2 or
                           any(x not in allowed or x==main for x in other) or len(set(other))!=len(other)):
                         raise ValueError(f"Invalid transition for {tier}{where}")
                 band_labels[tier]=(main,tag[len(main):])

@@ -29,7 +29,9 @@ def dataset(folder):
     release=json.loads((folder/'release.json').read_bytes())
     if not release['verification']['complete']:raise ValueError('Unverified public score release')
     classes=Scores(folder); builds,_=build_careers.load(folder)
-    from .repeatability import ranges,pairs
+    from .repeatability import ranges,pairs,paired_references
+    from .batch_review import POLICY as review_policy
+    references=paired_references(folder)
     paired = ranges(folder)
     observations=pairs(folder)
     refs=approved()[1]; eligible=public_keys(folder)
@@ -62,7 +64,8 @@ def dataset(folder):
                              [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)],
                              [observations.get((s.key,t)) for t in range(1,len(stages)+1)],fine])
     if {s[0] for s in subjects if s[3]!='build'}!=eligible:raise ValueError('Explorer omits eligible identities')
-    return dict(release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
+    return dict(batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
+                release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)
 

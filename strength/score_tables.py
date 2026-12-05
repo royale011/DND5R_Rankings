@@ -13,6 +13,7 @@ from .contracts import LEVELS
 from .report import CORE, ENV_LABELS
 from .percentiles import REFERENCE_ID, displayed_position
 from .scope import public_keys
+from .batch_review import EXTRA_FIELDS, VERSION as REVIEW_VERSION, POLICY as REVIEW_POLICY, columns, counts as review_counts
 from .bands import ORDER, band, display, label, order_key
 from tools.ranking_scale import SCORE_VERSION
 from .scoring import Scores
@@ -29,7 +30,7 @@ def csv_bytes(header, rows):
 
 def public(folder, output):
     """Emit the primary shelf once per printed career. Secondary settings and shelves remain inspectable."""
-    from .repeatability import pairs
+    from .repeatability import reviews as pairs
     paired=pairs(folder)
     matrix=Scores(folder)
     all_results=matrix.evaluate()
@@ -66,13 +67,13 @@ def public(folder, output):
         order=sorted(eligible,key=order_key)
         ordered_tiers[f'T{t}']=len(order)
         headers=['顺序','本职','中文名','英文名','身份','出版来源','收录类型','截止等级','采用环境',
-                 '综合档位','综合分','官方同阶 P','未舍入综合分','混合队席位净增pp','诗人队席位净增pp','另一环境综合档位','另一环境综合分','另一环境官方同阶 P']
+                 '综合档位','综合分','官方同阶 P','未舍入综合分','混合队席位净增pp','诗人队席位净增pp','另一环境综合档位','另一环境综合分','另一环境官方同阶 P',*EXTRA_FIELDS]
         data=[]
         for i,r in enumerate(order,1):
             s=r.subject;primary=r.primary;alt=r.alternate
             data.append([i,s.class_name,s.zh,s.en,s.key,s.source,s.category,s.level_limit,ENV_LABELS[primary.environment],display(r,paired),
                          f'{primary.displayed_score:.3f}',displayed_position(t,primary.continuous),repr(primary.continuous),
-                         *map(repr,primary.party_pp),band(t,alt.continuous),f'{alt.displayed_score:.3f}',displayed_position(t,alt.continuous)])
+                         *map(repr,primary.party_pp),band(t,alt.continuous),f'{alt.displayed_score:.3f}',displayed_position(t,alt.continuous),*columns(paired.get((s.key,t)))])
         papers[f'T{t}-子职.csv']=csv_bytes(headers,data)
     counts=[]
     for t in range(1,5):
@@ -89,8 +90,9 @@ def public(folder, output):
         for mark in reversed(ORDER):
             group=[all_results[k,t] for k in visible if t in intervals[k] and band(t,all_results[k,t].primary.continuous)==mark]
             bases=sum(r.subject.kind=='base' for r in group)
-            distribution.append((t,mark,bases,len(group)-bases,len(group),sum('临界' in display(r,paired) for r in group)))
-    papers['综合档位分布.csv']=csv_bytes(('Tier','综合档位','本职数','子职数','合计','其中两批跨档'),distribution)
+            matched=[paired[r.subject.key,t] for r in group if (r.subject.key,t) in paired]
+            distribution.append((t,mark,bases,len(group)-bases,len(group),*review_counts(matched).values(),len(group)-len(matched)))
+    papers['综合档位分布.csv']=csv_bytes(('Tier','综合档位','本职数','子职数','合计',*REVIEW_POLICY['categories'],'未复核'),distribution)
     detail=[]
     from .independent import votes_by_stage, witness
     evidence=votes_by_stage(matrix)
@@ -103,14 +105,14 @@ def public(folder, output):
             detail.append([s.identity_key,s.key,s.kind,s.source,docs[s.identity_key].get('authority',''),s.shelf,
                            t,r.levels,order,ENV_LABELS[end.environment],display(r,paired) if order=="采用" else band(t,end.continuous),f'{end.displayed_score:.3f}',displayed_position(t,end.continuous),
                            repr(end.continuous),repr(end.straight),witness(evidence[s.id,t,end.environment],r.levels),repr(end.net_pp),*map(repr,end.party_pp),
-                           *(repr(end.contributions[k]) for k in ('days','damage','field','control'))])
+                           *(repr(end.contributions[k]) for k in ('days','damage','field','control')),*columns(paired.get((s.key,t)) if order=='采用' else None)])
     papers['全部阶段与环境.csv']=csv_bytes(
         ['身份','书目版本身份','类型','来源','准入依据','书目','Tier','阶段实测等级数','主副版本','环境','综合档位','综合分','官方同阶 P','未舍入综合分',
-         '线性换算分','不可替代性证据','两队净增pp','混合队pp','诗人队pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail)
+         '线性换算分','不可替代性证据','两队净增pp','混合队pp','诗人队pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp',*EXTRA_FIELDS],detail)
     return _write(Path(output),papers,{'subjects':len(visible),'base_classes':len(base),'subclasses':len(visible)-len(base),
                                       'published_primary_stages':sum(map(len,intervals.values())),'tier_subclasses':ordered_tiers,
                                       'detailed_environment_rows':len(detail),'score_basis_sha256':checksum(matrix.path),
-                                      'scope_sha256':checksum(folder/'public-scope.csv'),'overall_scale':SCORE_VERSION,
+                                      'scope_sha256':checksum(folder/'public-scope.csv'),'overall_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,
                                       'percentile_reference':REFERENCE_ID,
                                       'edition':json.loads((folder/'release.json').read_text('utf8'))['version'] if (folder/'release.json').exists() else 'staging'})
 
@@ -120,28 +122,35 @@ def private(folder,output):
     from .formal_private import private_path
     from .private_scenarios import numeric
     from .private_edition import selected
+    from .private_repeatability import reviews as private_pairs
     folder=private_path(folder)
     active,_,edition=selected(folder)
     values=numeric(folder,Scenario.from_dict({}))
+    paired=private_pairs(folder)
     bins=defaultdict(list)
     for v in values:bins[v['scope']].append(v)
     papers={}
-    headers=['作品','本职','稿本身份','Tier','综合档位','综合分','官方同阶 P','未舍入综合分','两队净增pp','混合队pp','诗人队pp']
+    headers=['作品','本职','稿本身份','Tier','综合档位','综合分','官方同阶 P','未舍入综合分','两队净增pp','混合队pp','诗人队pp','A 批重算分','B 批重算分','A 批档位','B 批档位',*EXTRA_FIELDS]
     naming=folder/'export-names.json'
     filenames=json.loads(naming.read_bytes()) if naming.is_file() else {'现行':'现行作品.csv','历史':'历史稿.csv'}
     if set(filenames)!={'现行','历史'} or len(set(filenames.values()))!=2:
         raise ValueError('The private report needs one distinct file name for each manuscript cohort')
+    def extra(r):
+        review=paired.get((r['key'],r['tier']))
+        if not review:return ('','','','',*columns(None))
+        return (*review.scores,*review.fixed,*columns(review))
     for scope,filename in filenames.items():
         if '/' in filename or '\\' in filename or Path(filename).name!=filename or not filename.endswith('.csv'):
             raise ValueError('Invalid private report filename')
         ordered=sorted(bins[scope],key=lambda r:(r['tier'],-r['continuous'],r['key']))
-        papers[filename]=csv_bytes(headers,((r['label'],r['class_name'],r['key'],r['tier'],label(r['tier'],r['continuous'],provisional=True),f"{r['score']:.3f}",displayed_position(r['tier'],r['continuous']),
-                                             repr(r['continuous']),repr(r['net_pp']),*map(repr,r['teams'])) for r in ordered))
+        papers[filename]=csv_bytes(headers,((r['label'],r['class_name'],r['key'],r['tier'],label(r['tier'],r['continuous'],paired.get((r['key'],r['tier'])),provisional=True),f"{r['score']:.3f}",displayed_position(r['tier'],r['continuous']),
+                                             repr(r['continuous']),repr(r['net_pp']),*map(repr,r['teams']),*extra(r)) for r in ordered))
     pointer=folder/'private-current.json'
     updates=json.loads(pointer.read_bytes()).get('source_revisions',{}) if pointer.is_file() else {}
-    return _write(private_path(output),papers,{'edition':edition,'overall_scale':SCORE_VERSION,'published_primary_stages':len(values),'source_revisions':updates,
-                                               'comparison_source':('同一私有试验的准备卡、替补、同职对照与资格' if edition=='private-vectors-v1'
-                                                                    else '当前本职锚点、同一私有队伍的配对增量和当版资格'),
+    return _write(private_path(output),papers,{'edition':edition,'overall_scale':SCORE_VERSION,'batch_review':REVIEW_VERSION,'published_primary_stages':len(values),'source_revisions':updates,
+                                               'comparison_source':('同一私有试验的准备卡、替补与同职对照；判据证据单列' if edition=='private-vectors-v1'
+                                                                    else '当前本职锚点与同条件配对增量；不可替代性证据单列'),
+                                               'paired_confirmation_sha256':checksum(folder/'private-repeatability.json') if paired else None,
                                                'percentile_reference':REFERENCE_ID,
                                                'score_basis_sha256':checksum(active)})
 

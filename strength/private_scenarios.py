@@ -43,16 +43,22 @@ def numeric(folder,scenario,*,original=False):
             caps={(r['subject'],r['tier']):r['cap_start_score'] for r in limits.execute('SELECT subject,tier,cap_start_score FROM stage')}
         for r in db.execute('SELECT s.*,p.label,p.scope,p.class_name FROM stage s JOIN subject p ON p.key=s.subject ORDER BY s.subject,s.tier'):
             k,t=r['subject'],r['tier'];pair=tuple(math.fsum(v)/len(v) for v in totals[k,t]);net=math.fsum(w*v for w,v in zip(policy.teams,pair,strict=True))
-            curve=curves[t];cap=cap_updates.get((k,t),caps[k,t]);raw,continuous=curve.project(net,cap)
+            curve=curves[t];cap=cap_updates.get((k,t),caps[k,t])
+            project=getattr(curve,'archived_project',curve.project) if original else curve.project
+            presentation=getattr(curve,'archived_presentation',curve.presentation_value) if original else curve.presentation_value
+            raw,continuous=project(net,cap)
             results.append({'key':k,'tier':t,'label':r['label'],'scope':r['scope'],'class_name':r['class_name'],
-                            'teams':pair,'net_pp':net,'straight':raw,'continuous':continuous,'score':curve.presentation_value(continuous,cap)})
+                            'teams':pair,'net_pp':net,'straight':raw,'continuous':continuous,'score':presentation(continuous,cap)})
     return results
 
 
 def evaluate(folder,scenario,*,mode='current'):
     rows=numeric(folder,scenario);by={(r['key'],r['tier']):r for r in rows}
     from .bands import label as band_label
-    def label(r):return f"{band_label(r['tier'],r['continuous'],provisional=True)} · {r['score']:.3f} · {displayed_position(r['tier'],r['continuous'])}" if mode=='current' else f"{r['score']:.3f}"
+    from .private_repeatability import reviews as private_pairs
+    from .changes import Scenario
+    paired=private_pairs(folder) if scenario==Scenario.from_dict({}) else {}
+    def label(r):return f"{band_label(r['tier'],r['continuous'],paired.get((r['key'],r['tier'])),provisional=True)} · {r['score']:.3f} · {displayed_position(r['tier'],r['continuous'])}" if mode=='current' else f"{r['score']:.3f}"
     text=['# 自家作品的私有评测','']
     for scope,title in (('现行','现行作品'),('历史','历史稿对照')):
         keys=sorted({r['key'] for r in rows if r['scope']==scope},key=lambda k:(by[k,1]['class_name'],by[k,1]['label']))

@@ -195,7 +195,7 @@ def main(argv=None):
     scores=select(scores,folder,historical=a.historical)
     paired={}
     if a.bands=='current' and not (a.scenario or a.variant or joint):
-        from .repeatability import pairs
+        from .repeatability import reviews as pairs
         paired=pairs(folder)
     if a.command=='rank':
         if a.format=='json':
@@ -215,6 +215,7 @@ def main(argv=None):
                         row[side]['overall_band']=band(r.tier,x)
                         pair=paired.get((r.subject.key,r.tier)) if side=='primary' else None
                         row[side]['band_label']=label(r.tier,x,pair)
+                        if pair is not None:row[side]['batch_review']={**asdict(pair),'category':pair.category}
                 records.append(row)
             text=json.dumps(records,ensure_ascii=False,indent=2,allow_nan=False)+'\n'
         else:text=rankings(scores,mode=a.bands,show_related=a.related,paired=paired)

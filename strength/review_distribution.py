@@ -12,13 +12,13 @@ def score_guide(root=PUBLIC):
     if not (directory/'scores-manifest.json').exists() or not (directory/'分项/facets-manifest.json').exists():
         raise ValueError('Export the new edition and all facet tables before linking them')
     entries=[('本职总表','本职.csv'),*[(f'T{t} 的所有子职',f'T{t}-子职.csv') for t in range(1,5)],
-             ('两种环境、书架、队伍与连续分','全部阶段与环境.csv'),('正式综合档位与两批跨档人数','综合档位分布.csv'),('分数直方图（每 5 分统计人数，与综合档位分开）','现行分段分布.csv'),('六项 DPR 的削血比例、显示档和条件见证','分项/六项DPR.csv'),
+             ('两种环境、书架、队伍与连续分','全部阶段与环境.csv'),('正式综合档位与四种两批复核人数','综合档位分布.csv'),('分数直方图（每 5 分统计人数，与综合档位分开）','现行分段分布.csv'),('六项 DPR 的削血比例、显示档和条件见证','分项/六项DPR.csv'),
              ('十一项受控功能的实值及对照','分项/十一项受控能力.csv'),('收录范围和等级上限','收录范围.csv')]
     body=['# 当前公开分数和分项','','当前数值版本为 `'+version+'`。公开读者可查[所有同阶百分位](../../../docs/work-notes/overall-percentiles/清单/README.md)，或从[正式榜单](../../../Rankings/README.md)定位到每个分数的逐篇解释。','','## 分数与条件','']
     for title,name in entries:
         if not (directory/name).is_file():raise ValueError(('missing numerical output',name))
         body.append(f'- [{title}]({version}/{name})')
-    body+=['','[两批复算与名次波动](../../../docs/work-notes/score-interpretation.md)列出冒险日和现场岗位的两批结果。','', '## 复现','','[综合表的文件校验]('+version+'/scores-manifest.json)和[分项文件校验]('+version+'/分项/facets-manifest.json)分别标出输入与输出。设计判断留在各篇，未进入综合数值。']
+    body+=['','[两批复算与名次波动](../../../docs/work-notes/score-interpretation.md)列出两批得分、固定档、同批 P 与同批档，均不改变主档。','', '## 复现','','[综合表的文件校验]('+version+'/scores-manifest.json)和[分项文件校验]('+version+'/分项/facets-manifest.json)分别标出输入与输出。设计判断留在各篇，未进入综合数值。']
     atomic_bytes(directory.parent/'README.md',add_or_update_toc('\n'.join(body)+'\n').encode())
 
 

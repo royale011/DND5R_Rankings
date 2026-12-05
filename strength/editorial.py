@@ -104,6 +104,10 @@ def scored_overall(rows,epoch,*,pairs=None):
     lines.extend(table(MANIFEST['percentile_table']['header'],
                        ((TIER_LABELS[t-1],label(t,continuous,(pairs or {}).get(t),provisional=epoch.startswith("private-")),*scored_position(t,displayed,continuous),why)
                         for t,displayed,continuous,why in rows)))
+    if pairs:
+        from .batch_review import Review,section
+        checks={t:v for t,v in pairs.items() if isinstance(v,Review)}
+        if checks:lines=[section(checks),"",*lines]
     return '\n'.join(lines)
 
 

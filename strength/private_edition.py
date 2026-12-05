@@ -85,7 +85,9 @@ def update(folder, public, measurements=None):
         raise ValueError('The current parent bank is required to update a private edition')
     matrix=Scores(public)
     parent_sha=checksum(matrix.path)
-    inputs=parent_sha+witness['sha256']+checksum(folder/'private-basis.sqlite3')
+    from tools.ranking_scale import SCORE_VERSION
+    from .percentiles import REFERENCE_ID,REFERENCE_FILE
+    inputs=SCORE_VERSION+'\0'+REFERENCE_ID+'\0'+parent_sha+witness['sha256']+checksum(folder/'private-basis.sqlite3')
     if choice_plan is not None:inputs+=checksum(plan_file)
     fingerprint=hashlib.sha256(inputs.encode()).hexdigest()[:20]
     edition='private-'+fingerprint
@@ -147,7 +149,9 @@ def update(folder, public, measurements=None):
                     result=projected[parents[cls].key,t]
                     endpoint=result.primary if result.primary.environment=='standard' else result.alternate
                     db.execute('INSERT INTO parent_stage VALUES(?,?,?,?)',(cls,t,endpoint.cap_start,endpoint.displayed_score))
-    receipt={'edition':edition,'public_parent_edition':publication['version'],'parent_basis_sha256':parent_sha,
+    receipt={'edition':edition,'score_format':SCORE_VERSION,'percentile_reference':REFERENCE_ID,
+             'percentile_reference_sha256':checksum(REFERENCE_FILE),
+             'public_parent_edition':publication['version'],'parent_basis_sha256':parent_sha,
              'paired_changes_sha256':witness['sha256'],'contrast_file':measured.relative_to(home).as_posix(),
              'basis':output.name,'basis_sha256':checksum(output),
              'limits':limits.name,'limits_sha256':checksum(limits),'private_level_teams':basis_count,
