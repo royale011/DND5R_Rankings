@@ -109,7 +109,7 @@ def audit(root=ROOT):
             "public_primary_sources":list(RULE_ROOTS),
             "upstream_shared":["public-scope.csv","resource-index.sqlite3"],
             "additional_for_changed_resource":["resource-interventions.sqlite3 (when present in source catalog)","resource facets requested by Catalog.get"],
-            "additional_for_manuscript":["review-index.sqlite3 and original build manuscripts, or signed damage-build-cards.sqlite3"],
+            "additional_for_manuscript":["data/strength/inputs/build-manuscripts/sources.json and its attested texts", "rule shards of the new resource catalog"],
             "optional_reuse":["exact full action menus and decision receipts of the signed release","new output's full joint physical job cache"],
             "not_inputs":["old work queues, host allocations, worker checkpoints, predecessor score tables, all project tmp contents"]}
 

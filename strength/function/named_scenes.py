@@ -43,7 +43,9 @@ def request(store,key,variant,lv,n):
     req.update(profiles=profiles,vectorArcana=False)
     req["families"]["candidate"]=[[[[[ix],1.]] for _ in range(4)] for _ in range(4)]
     req["identities"]["candidate"]=key+("|"+variant if variant!="default" else "")
-    _,fields,_=store._data(1,REF,lv,"standard",0)
+    # Enumerate the actual tasks without consulting a previously measured replacement.
+    from .cold import coordinates
+    fields={(i,b,int(locked)) for kind,i,b,locked,_,_ in coordinates(lv) if kind=="field"}
     jobs=[];labels=[]
     for di in range(first,first+5):
         for sh,team in enumerate(("mixed","bard")):

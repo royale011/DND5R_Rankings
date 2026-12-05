@@ -18,7 +18,7 @@ from strength.storage import atomic_bytes
 from strength.damage.named_cards import card as manuscript
 
 
-def measure(stage,key,variant,lv):
+def measure(stage,key,variant,lv,*,output=None):
     sys.path.insert(0,str(PUB));import legacy_checks as deck
     from actor import Subject,active_rules, SUBS
     from cards import SPELL
@@ -32,7 +32,7 @@ def measure(stage,key,variant,lv):
     from joint_trials import finish
     source=manuscript(stage,key,lv,variant);q=inputs(source);levels=source["levels"]
     shas=hashlib.sha256(packed([source,q,sha(Path(__file__))]).encode()).hexdigest()
-    path=addr(key,variant,lv).with_suffix(".controlled.gz")
+    path=Path(output) if output is not None else addr(key,variant,lv).with_suffix(".controlled.gz")
     if path.is_file() and json.loads(gzip.decompress(path.read_bytes())).get("inputs")==shas:return
     free=set(q["free"]);arc=set(q["arcanum"]);legacy_sub={}
     for cls,name in q["subclass"].items():

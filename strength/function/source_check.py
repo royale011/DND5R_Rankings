@@ -7,7 +7,7 @@ from pathlib import Path
 from .core import ROOT,REF,FIXED,packed,sha,tier
 from strength.storage import atomic_bytes,write_json
 
-def worker(work,identity,lv,mode,kinds,env):
+def worker(work,identity,lv,mode,kinds,env,*,publisher=False):
     folder=Path(work).resolve();folder.mkdir(parents=True,exist_ok=True)
     if list(folder.iterdir()):raise ValueError(('cold run requires a genuinely empty worker directory',folder))
     captures=set();forbidden=[];stage=ROOT/'data/strength';temp=ROOT/'tmp';active=True
@@ -29,21 +29,23 @@ def worker(work,identity,lv,mode,kinds,env):
     try:
         if kinds=='controls':
             from .cold_control import measure
-            data=measure(folder,identity,lv,scc=mode)
+            data=measure(folder,identity,lv,scc=mode,publisher_seat=publisher)
         else:
             from .cold import measure,coordinates
             q=list(coordinates(lv))
             if kinds!='all':
                 criteria=[s.split('.') for s in kinds.split('+')]
                 q=[r for r in q if any(r[0]==s[0] and int(s[1])==r[1] and (len(s)<3 or int(s[2])==r[2]) for s in criteria)]
-            data=measure(folder,identity,lv,environment=env,changes={} if mode=='on' else {'disabled':['Silvery Barbs']},selection=q)
+            from .cold_context import Cold
+            with Cold(folder,publisher=publisher) as context:
+                data=measure(folder,identity,lv,environment=env,changes={} if mode=='on' else {'disabled':['Silvery Barbs']},selection=q,context=context)
     finally:active=False
     if forbidden:raise ValueError(('forbidden cache read',forbidden))
     out=folder/'observed.json.gz';atomic_bytes(out,gzip.compress(packed(data).encode(),mtime=0))
     # The list records the exact author/code or original print fields accessed;
     # clipped search is not presented as a hash of an entire publisher corpus.
     inputs={n:sha(ROOT/n) for n in sorted(captures)}
-    note={'complete':True,'identity':identity,'level':lv,'environment':env,'mode':mode,'selection':kinds,'forbidden_reads':forbidden,'sample_file':out.name,
+    note={'complete':True,'identity':identity,'level':lv,'environment':env,'mode':mode,'selection':kinds,'publisher_seat':publisher,'forbidden_reads':forbidden,'sample_file':out.name,
           'observations_sha256':sha(out),'opened_inputs':inputs,'clock':'exclusive clean worker, no access to the sealed observer','source_count':len(inputs)}
     write_json(folder/'reads.json',note)
     return note
@@ -67,7 +69,7 @@ def compare(old,work,*,overlay=None):
         if overlay:
             f.current.close();f.current=connection(Path(overlay)/'function-current.sqlite3');f.harvest_current=True
             f.paid_grants_current=bool(f.current.execute("SELECT 1 FROM sqlite_master WHERE name='grant_revision'").fetchone())
-        co=f._cohort(key,lv);area=rec['environment']
+        co=1 if rec.get('publisher_seat') else f._cohort(key,lv);area=rec['environment']
         paired=None
         if 'observations' in data and mode==1 and f.shared_current_budget(key,lv):
             from .variant import joint
@@ -107,9 +109,10 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);s=p.add_subparsers(dest='op',required=True)
     w=s.add_parser('measure');w.add_argument('work',type=Path);w.add_argument('identity');w.add_argument('level',type=int);w.add_argument('selection');w.add_argument('--mode',choices=('on','off'),default='on');w.add_argument('--environment',default='standard')
     v=s.add_parser('compare');v.add_argument('expected',type=Path);v.add_argument('work',type=Path);v.add_argument('--overlay',type=Path)
+    w.add_argument('--publisher-seat',action='store_true')
     a=p.parse_args()
     if a.op=='measure':
-        r=worker(a.work,a.identity,a.level,a.mode,a.selection,a.environment);print(json.dumps({k:v for k,v in r.items() if k!='opened_inputs'},ensure_ascii=False))
+        r=worker(a.work,a.identity,a.level,a.mode,a.selection,a.environment,publisher=a.publisher_seat);print(json.dumps({k:v for k,v in r.items() if k!='opened_inputs'},ensure_ascii=False))
     else:
         r=compare(a.expected,a.work,overlay=a.overlay);print(json.dumps({k:v for k,v in r.items() if k!='mismatches'},ensure_ascii=False))
         if not r['complete']:raise SystemExit(1)

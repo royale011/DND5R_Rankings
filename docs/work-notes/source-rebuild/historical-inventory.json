@@ -1,0 +1,214 @@
+{
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "manifest_sha256": "0d7dd23a1ebe27342d7dfe22ec04bb4325fcd3d2c2be302f37a50dd9fcf7db11",
+  "scope": "仅历史执行记录，生成模拟无须读取。原件留在计算主机。",
+  "accounting": {
+    "entire": {
+      "files": 554,
+      "bytes": 129887870226,
+      "compressed": 52829493985,
+      "not_public": 52755525015
+    },
+    "host_history": {
+      "files": 26,
+      "bytes": 5233334,
+      "compressed": 1763490,
+      "not_public": 1763490
+    },
+    "editorial": {
+      "files": 4,
+      "bytes": 19701760,
+      "compressed": 4447817,
+      "not_public": 0
+    },
+    "three_prior_examples": {
+      "bytes": 20811,
+      "gzip": 3736,
+      "tracked": true
+    }
+  },
+  "records": [
+    {
+      "file": "damage-compute-handoffs.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 430800,
+      "compressed_bytes": 35182,
+      "sha256": "9ce9ee2d4d0042d79ad0c2577598b06b9702493ccf4d54a51142d75e6824efb4"
+    },
+    {
+      "file": "damage-cross-host-controls.json",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 7183,
+      "compressed_bytes": 1813,
+      "sha256": "795e13a40554cf4f3bb9095bebb4a4c2232b7ecf23a9676922f59b0735c34d0f"
+    },
+    {
+      "file": "damage-cross-host-returns.json",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 1142989,
+      "compressed_bytes": 261448,
+      "sha256": "cf647a2148395f80bb5219b7936ac53df89ce5531a6f2cb129f5af478608e850"
+    },
+    {
+      "file": "damage-dual-host-resume.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 15353,
+      "compressed_bytes": 7800,
+      "sha256": "a65d14c2ba166c42e37e9163f106e08beaa7b99e7168ae36f3f7aab828e1f088"
+    },
+    {
+      "file": "damage-flow-alias-controls.json",
+      "purpose": "在指定主机和当版输入上进行的独立复核",
+      "bytes": 11810,
+      "compressed_bytes": 2268,
+      "sha256": "f43525b333f4712fa3ec00c3d79f298aa65279758aab424075c691d166d820fe"
+    },
+    {
+      "file": "damage-flow-checkpoint-handoff.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 271961,
+      "compressed_bytes": 26061,
+      "sha256": "cbac5635ae20bc219a20ede8f8f38146343f09751373250c2152cadecbc1d645"
+    },
+    {
+      "file": "damage-flow-dispatch.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 473,
+      "compressed_bytes": 270,
+      "sha256": "daf16e59d600cd3435d44dd6e3f5a4d8a85db7378bd4baea7545c510c5ce19c5"
+    },
+    {
+      "file": "damage-flow-save-cache-controls.json",
+      "purpose": "当时的缓存导入、复用边界和抽查记录",
+      "bytes": 12774,
+      "compressed_bytes": 3317,
+      "sha256": "ef87ce07c0ee364c4ea28f595481c6026191e260d5155d7f524eefe7087d8fd8"
+    },
+    {
+      "file": "damage-hosts.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 1539,
+      "compressed_bytes": 540,
+      "sha256": "f5fbfe92be2be9435bfe5e5d7b2b01078a7dde9b88192d25d4ff0cf8c99f34e2"
+    },
+    {
+      "file": "damage-pc-classes-sources.json",
+      "purpose": "具名构筑或职业分片原有的主机来源及签收批次",
+      "bytes": 6740,
+      "compressed_bytes": 2278,
+      "sha256": "12425df229eeccc8b5384aa3ebbbe59d1829f4d579c44bb5f6b99f71b4f0d3e6"
+    },
+    {
+      "file": "damage-pc-named-sources.json",
+      "purpose": "具名构筑或职业分片原有的主机来源及签收批次",
+      "bytes": 543,
+      "compressed_bytes": 307,
+      "sha256": "0efd0363e15322278050c0fa5e7b53508baf821fdb902af8837c29bef91ad9df"
+    },
+    {
+      "file": "damage-peer-physics-flow.sqlite3",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 442368,
+      "compressed_bytes": 327679,
+      "sha256": "e34a79718c634b9b58db39f61e2a044f84269ebb00cf32591f63b5b776d60382"
+    },
+    {
+      "file": "damage-peer-physics-pc-resumed.sqlite3",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 143360,
+      "compressed_bytes": 98507,
+      "sha256": "886932a40e3d47784204150b11d32c81bc724c2ef7d571f0aaf74e5e2c6f05e3"
+    },
+    {
+      "file": "damage-peer-physics-pc.sqlite3",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 139264,
+      "compressed_bytes": 92282,
+      "sha256": "08f42c5466b9f6bcbf2055a3f51311a01c27258adc54cf22222fdc9b38b12e34"
+    },
+    {
+      "file": "damage-prior-cache-hot-overlap.json",
+      "purpose": "当时的缓存导入、复用边界和抽查记录",
+      "bytes": 2115,
+      "compressed_bytes": 340,
+      "sha256": "b8a33ba92fdc2d2d18bb03a30d78eec94039b0b4e416f6bf2d57fa8f55498b4b"
+    },
+    {
+      "file": "damage-prior-cache-ingress-class-deltas.json",
+      "purpose": "当时的缓存导入、复用边界和抽查记录",
+      "bytes": 6540,
+      "compressed_bytes": 1674,
+      "sha256": "88df1d72d18bf212600e68048dd8189b39be002346e0c3cc997dbd7aa5adf534"
+    },
+    {
+      "file": "damage-prior-cache-ingress-hot.json",
+      "purpose": "当时的缓存导入、复用边界和抽查记录",
+      "bytes": 1857,
+      "compressed_bytes": 676,
+      "sha256": "5ac199c1e510dbfe63a07f530f9040a0aecdfe2e5ba24bfb37014679c4019ece"
+    },
+    {
+      "file": "damage-prior-cache-ingress-rest.json",
+      "purpose": "当时的缓存导入、复用边界和抽查记录",
+      "bytes": 15689,
+      "compressed_bytes": 3781,
+      "sha256": "9b97034167cce34a799d032b135f8d3543a6c6008072361782785a33ca6becc5"
+    },
+    {
+      "file": "damage-resumed-compute-handoffs-20261204T0025.json",
+      "purpose": "当时的任务分配、接管与断点记录",
+      "bytes": 582375,
+      "compressed_bytes": 49698,
+      "sha256": "bff86e4c620628b623f6594351dc01a5e8423bd6bcffd71df1e18649bed9e16f"
+    },
+    {
+      "file": "damage-resumed-pc-sources.json",
+      "purpose": "具名构筑或职业分片原有的主机来源及签收批次",
+      "bytes": 12467,
+      "compressed_bytes": 6338,
+      "sha256": "e65dfee071e1c78b8086406cd4b6ede3081003c816c7e0bc3dc4acbea8f81ead"
+    },
+    {
+      "file": "damage-resumed-source-controls.json",
+      "purpose": "在指定主机和当版输入上进行的独立复核",
+      "bytes": 660,
+      "compressed_bytes": 426,
+      "sha256": "1be7b5933e326985ccbcbabe5839a3b99499dcb28bef1eee397c1c1796bb464f"
+    },
+    {
+      "file": "damage-sqlite-writer-recovery.json",
+      "purpose": "当时的写入恢复经过及复核",
+      "bytes": 37133,
+      "compressed_bytes": 11553,
+      "sha256": "4bc4f6ed0b73f06cb04baf0a09fbf05e19f4db50f26f21db39bcfe096e500da1"
+    },
+    {
+      "file": "damage-transfer-sources.sqlite3",
+      "purpose": "跨机传输来源、回传记录和当时的交叉校验",
+      "bytes": 1941504,
+      "compressed_bytes": 826818,
+      "sha256": "15ccad291dbb6df7a5fc8b908ab00e4ed2ec59c9d318955861b5c2da97b86989"
+    },
+    {
+      "file": "editorial-work-paused.json",
+      "purpose": "当时的成文进度与暂停范围",
+      "bytes": 464,
+      "compressed_bytes": 306,
+      "sha256": "b07fecf3a707855031d283a7576177374a5d938decaa5acf207ebb53cce748da"
+    },
+    {
+      "file": "resource-flow-validation.json",
+      "purpose": "在指定主机和当版输入上进行的独立复核",
+      "bytes": 2422,
+      "compressed_bytes": 1163,
+      "sha256": "1e407595faeac296bb119f9cf9c460034ea9b736b805e205243c18969d8fb4ff"
+    },
+    {
+      "file": "score-compute-benchmark.json",
+      "purpose": "运行当时的设备性能、初始化和计时",
+      "bytes": 2951,
+      "compressed_bytes": 965,
+      "sha256": "a0d128f6ae2f565d8c7fd00e9057941bbfd20a5a505292d981560bb2b9fa62ed"
+    }
+  ]
+}

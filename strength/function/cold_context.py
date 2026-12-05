@@ -20,7 +20,8 @@ def split(who):
 
 class Cold:
     """All mutable products, e.g. generated worlds and training, belong to caller-owned work."""
-    def __init__(self,work):
+    def __init__(self,work,*,publisher=False):
+        self.publisher=publisher
         os.environ.setdefault('DND5R_SOURCE_ONLY_ROSTER','1')
         self.workspace=Path(work).resolve();self.workspace.mkdir(parents=True,exist_ok=True)
         self.runtime_cache=self.workspace/'programs';self.current=True;self.harvest_current=True;self.paid_grants_current=True
@@ -47,6 +48,7 @@ class Cold:
     def _cohort(self,who,lv):
         md=self.names[who];tier(lv)
         if lv>md['cap']:raise ValueError(('beyond printed level cap',who,lv,md['cap']))
+        if self.publisher and who in CORE:return 1
         _,v=split(who);return 0 if md['official'] else 2 if v=='related' else 3 if v=='selective' else 1
     def _region(self,who,lv):
         from settings import fraction,families

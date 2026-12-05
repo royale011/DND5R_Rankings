@@ -1,5 +1,5 @@
 {
- "count": 323,
+ "count": 326,
  "git_files": [
   "docs/work-notes/base-class-trial/cards.py",
   "docs/work-notes/base-class-trial/combat.py",
@@ -318,15 +318,18 @@
   "strength/resources/catalog.py",
   "strength/resources/schema.py",
   "strength/resources/sources.py",
+  "strength/resources/upstream.py",
   "strength/resources/verify.py",
   "strength/reviews/__init__.py",
+  "strength/reviews/builds.py",
+  "strength/reviews/index.py",
   "strength/reviews/original.py",
   "strength/scope.py",
   "strength/storage.py",
   "tools/rebuild_official_review_checklist.py"
  ],
  "group_counts": {
-  "conditional_or_public_cli_python": 36,
+  "conditional_or_public_cli_python": 39,
   "eagerly_imported_small_reader_helpers": 4,
   "numeric_programs": 6,
   "runtime_observed_python": 234,
@@ -369,6 +372,9 @@
    "strength/damage/source_checks.py",
    "strength/damage/uncertainty.py",
    "strength/release.py",
+   "strength/resources/upstream.py",
+   "strength/reviews/builds.py",
+   "strength/reviews/index.py",
    "strength/scope.py"
   ],
   "eagerly_imported_small_reader_helpers": [
@@ -844,7 +850,9 @@
   "strength/damage/printed_choices.py",
   "strength/damage/published.py",
   "strength/damage/scenes.py",
-  "strength/damage/weights.py"
+  "strength/damage/weights.py",
+  "strength/reviews/builds.py",
+  "strength/reviews/index.py"
  ],
  "schema": "dpr-git-programs/1",
  "selection": "Source-only portable CPU solver, printed decision rules and stable CLI. An optional optimized implementation may fall back to the identical ordinary solver. No release SQLite, old result, host preset, process state or binary cache is needed."

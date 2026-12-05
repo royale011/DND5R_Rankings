@@ -45,12 +45,8 @@ def publish_rules(w):
             "party_delivery_share",packed({"combat":row["combat_delivery"],"civil":row["civil_delivery"],"clock":row["clock"]})))
     # Each case points to its own executable/operator and remains distinct even
     # when another class achieves the same terminal probability.
-    prompts={}
-    protocol=NOTES/"base-class-trial/protocol.md";w.evidence(protocol)
-    for line in protocol.read_text("utf8").splitlines():
-        parts=[v.strip() for v in line.strip("|").split("|")] if line.startswith("|") else []
-        if len(parts)==5 and parts[0] in AXES:prompts[parts[0]]=parts[1:]
-    if set(prompts)!=set(AXES):raise ValueError("the independent task propositions are incomplete")
+    w.evidence(CONTROL_TASKS)
+    prompts=controlled_prompts()
     for i,axis in enumerate(AXES):
         for j in range(4):
             for t in range(1,5):

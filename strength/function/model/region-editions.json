@@ -1,0 +1,1376 @@
+{
+ "residual": {
+  "published-coverage/companions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     46,
+     47,
+     []
+    ]
+   ],
+   "source": "9baec96c438ff7cd0e48dc89824d878010eea80c845cbae471133af87ffb8774",
+   "target": "c77bf907f74ef640941d86335ffbdd58fdb86097dd182b5a8529eef370b95a2d"
+  },
+  "published-coverage/official_feat_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     25,
+     26,
+     [
+      "  const total=dice.die(20)+modifier;\n"
+     ]
+    ]
+   ],
+   "source": "53215b7425839a4b70a2543d0b4e577f75ff33e605ff8ff6cfebcc025f80ab03",
+   "target": "1507457c7ed55cad2aa90c1dd374d7e8f5d49e9f8193a721b7979dbd1983f86f"
+  },
+  "published-coverage/parity_blood.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     219,
+     220,
+     [
+      "   const first=day.rd[i].die(20),face=a.p.level>=15?Math.max(first,day.rd[i].die(20)):first;\n"
+     ]
+    ]
+   ],
+   "source": "a9b1746a717f4a6c39471b77a92c559c855d1ea4d1eb41ef348e72bff8ac3540",
+   "target": "8d4eae03540898226431dc49af3d66eb979b60b32cccd28f72b8207a38659ee2"
+  },
+  "published-coverage/parity_kindred.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     9,
+     10,
+     [
+      " return has(a,'Daywalker')&&d.die(20)+a.p.save[2]>=12;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     [
+      "   if(day.r.die(20)+mod<dc){st.hungryHold=prey.target;if(prey.target.m)prey.target.parityGrappler=a;}\n"
+     ]
+    ]
+   ],
+   "source": "36344aee92d73bcee506d93d3b05720b5a7f369845107be8d866d7b8cc23b2fb",
+   "target": "dcc9af1a7f01301565748316b0592e4c2d4a890d61441b0e18f677e0c97d3acb"
+  },
+  "published-coverage/source_actions_delta.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     186,
+     187,
+     [
+      "    return d.die(20)+e.m.save[4]>=dc;\n"
+     ]
+    ]
+   ],
+   "source": "5e3b5e25d1d16d7a48d21ce46d70c5af865a9b155320215e8ca12575fec81df0",
+   "target": "28d526e442c5e2fde9f55290ac3908b0ea639b6d971ebd3e7ce028bcddcc16fd"
+  },
+  "published-coverage/source_actions_delta2.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     38,
+     40,
+     [
+      "    let passed=face+e.m.save[4]>=c.owner.p.dc;\n",
+      "    if(!passed&&e.lr&&has(c.owner,'Death Hex')&&e.hp>60){e.lr--;passed=true;}\n"
+     ]
+    ]
+   ],
+   "source": "d8582309a81741f19e0a47ddf376733a8442140e929ad246604fb18558d7b49c",
+   "target": "4f54453d35da393807977e03b37fe44acfec81c85981b8c08077d90ea8ba11e7"
+  },
+  "published-coverage/source_actions_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     85,
+     87,
+     [
+      "  let result=face+e.m.save[j]>=dc;\n",
+      "  if(!result&&e.lr&&worth>=e.hp*.35){e.lr--;result=true;}\n"
+     ]
+    ]
+   ],
+   "source": "700dfba9188cb34bde7ae5e7f683a294da16db26b4e08a54aa2904736e7a7223",
+   "target": "006a974a8c252767690531568e6579d4f58517152de59cb9eff10d9bc8dc3851"
+  },
+  "published-coverage/tamer_commands.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     16,
+     18,
+     [
+      "  if(d.die(20)+(foe.m.save?.[2]??0)>=dc)return 0;\n",
+      "  if(foe.lr>0){foe.lr--;return 0;}\n"
+     ]
+    ]
+   ],
+   "source": "af9580abc2a35710c634f296885bcf8d05afaaadd0e864f41b963110d918d23b",
+   "target": "d42c3afe5789dc8621558e67e7463ab9a203368a94e87823846b9a96922be1df"
+  },
+  "published-coverage/typed_actions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     241,
+     242,
+     [
+      "      if(area){const amt=d.sum(cost===7?10:8,8);for(const f of foes.slice(0,3)){const pass=d.test(p.dc,f.m.save[3]);helpers.damage(f,pass?Math.floor(amt/2):amt,'psychic');}}\n"
+     ]
+    ]
+   ],
+   "source": "02dcf6b628aa90969c0407d781ca074f2e8645ffdf2bda996917352ea7eb8117",
+   "target": "5f0af42d2c3487c4c9ff3336b7e4a24be6c6e4a2f70735360ffc173580c2b44e"
+  },
+  "published-coverage/warlord_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     199,
+     200,
+     [
+      "    const test=d.die(20)+(p.mod?.Investigation??p.stat[3]),opposed=day.r.die(20)+(e.m.deception??e.m.save[5]);\n",
+      "    if(test>opposed){marks(e).tactical={owner:a,expires:ownTurn(a)+1,damage:has(a,'Tactical Strike'),first:true};markTarget(a,e,reach);}\n"
+     ]
+    ]
+   ],
+   "source": "f0da8988c415787aba7eb3c155da734b0a353797905f82416be4be2a6f8aec24",
+   "target": "d96021de3a8aedd274df135cf13a84e75612a2c1b1cd7f4dc478ece303cf9904"
+  },
+  "runner.mjs": {
+   "edits": [
+    [
+     123,
+     123,
+     [
+      " day.residualPositions=partyPosition;day.specialistPositions=partyPosition;\n",
+      " day.withSpecialistCredit=(i,body,fn)=>{const previous=active,last=forceBody;active=i;forceBody=body;\n",
+      "   try{return fn();}finally{active=previous;forceBody=last;}};\n"
+     ]
+    ]
+   ],
+   "source": "6c8de067d8e53a0fc6a0ca3078f1112cbca0f7d8a85ab28f5f553030c919342e",
+   "target": "4a68fe40eaa7ce4ba9e7ddbcf4cd9107369caba5f657e876cd9611b73c11cd2e"
+  },
+  "tier-adventure-days/field-trial/jobs.mjs": {
+   "edits": [
+    [
+     95,
+     96,
+     [
+      "      const e={kind:'attack',face:b,ids:solo,success:true,hostile:true,critical:b===20,urgent:d.sccUrgent,\n"
+     ]
+    ]
+   ],
+   "source": "9920a8af6f5abeb2bc05646cb7c7f334fec5512af765551ffe5b008e15f2d7a3",
+   "target": "f1a376964a7e48e9c2e4ccc6e3822be154fa7d91f51a02615f00229cb33fc012"
+  },
+  "tier-adventure-days/trial/barbs.mjs": {
+   "edits": [
+    [
+     0,
+     2,
+     []
+    ],
+    [
+     75,
+     76,
+     [
+      "    if(q.target===e.target||q.target?.dead||q.visible===false||q.distance>60||!q.nextTest||pending(day,q.target))continue;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     []
+    ],
+    [
+     118,
+     121,
+     []
+    ],
+    [
+     155,
+     156,
+     []
+    ],
+    [
+     169,
+     170,
+     [
+      "  const final=f+bonus>=dc&&day.canBarb?sccSuccess(day,{kind:'save',face:f,success:true,hostile:true,ids:[0],distance:day.sccFieldDistance,\n"
+     ]
+    ]
+   ],
+   "source": "47fb8c2665ecc1b2dc1478cf9c17331494eb728510b9b129124df3196b2b93c7",
+   "target": "a85236c29b5f9f3c9e863f89de56c28f41e07bdd983175a892f0896a66e4d5cd"
+  },
+  "tier-adventure-days/trial/combat.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     67,
+     68,
+     [
+      "  if(e.parityScream&&(attribute===0||attribute===1))return false;\n"
+     ]
+    ],
+    [
+     93,
+     94,
+     [
+      "      turnOwner:day.sccTurn??owner,test:face=>face+e.m.save[attribute]>=dc});\n"
+     ]
+    ],
+    [
+     504,
+     505,
+     [
+      "    const h=kind==='attack'?attackRoll(d,p.prime+p.pb+blessed,e.m.ac,0,20,a):Number(!simpleEnemySave(day,e,p.dc,statIndex[kind],i));\n"
+     ]
+    ],
+    [
+     736,
+     737,
+     [
+      "    const ok=simpleEnemySave(day,foe,p.dc,4,i,true);\n"
+     ]
+    ]
+   ],
+   "source": "abc141b991ca62d0846b7790397f9caf9caf11e0691d91bdb576b982f40a1393",
+   "target": "ec6dec7f3b832023d21c11a1b4314f45aee2fad03b45a01c551415649230d153"
+  },
+  "tier-adventure-days/trial/high.mjs": {
+   "edits": [
+    [
+     0,
+     3,
+     []
+    ],
+    [
+     40,
+     43,
+     []
+    ],
+    [
+     80,
+     81,
+     [
+      "          const face=day.r.die(20);if(face===20||face!==1&&face+15>=target.m.ac)\n"
+     ]
+    ],
+    [
+     105,
+     108,
+     [
+      "          if(!simpleEnemySave(day,e,a.p.dc,2,-1,false,{urgent:true})){if(e.lr){e.lr--;usedLegendary(day,e);}else canceled=true;}break;\n"
+     ]
+    ],
+    [
+     109,
+     110,
+     [
+      "        if(!canceled){const dam=day.r.sum(10,8),dealt=day.r.test(20,8)?Math.floor(dam/2):dam;\n"
+     ]
+    ],
+    [
+     173,
+     174,
+     [
+      "    d.tick();\n"
+     ]
+    ],
+    [
+     175,
+     176,
+     []
+    ],
+    [
+     177,
+     178,
+     [
+      "      if(b.hp>0){offense(d,i,[b],true,{round:r,urgent:r>=4,ally:false,present:body});bodyGone=b.hp<=0;}\n"
+     ]
+    ],
+    [
+     180,
+     181,
+     []
+    ],
+    [
+     189,
+     190,
+     [
+      "        else{offense(d,i,[pillar],true,{round:r,urgent:r>=4,ally:false,present:front});broken=pillar.hp<=0;}\n"
+     ]
+    ],
+    [
+     194,
+     195,
+     [
+      "      }else if(ordinary)offense(d,i,[golem],true,{round:r,urgent:r>=4,present:front});\n"
+     ]
+    ]
+   ],
+   "source": "e34c8141fa27e652d66e79bb5b96019c31700711c793fd910772131c4b1e05c0",
+   "target": "3783d6aee0a8b867a7154c1617605f9a8e872180e0e461e3b6873e90ed4c841b"
+  },
+  "tier-adventure-days/trial/roll.mjs": {
+   "edits": [
+    [
+     32,
+     43,
+     []
+    ],
+    [
+     44,
+     49,
+     [
+      "const folder=path.join(cache,args.run||'central');\n"
+     ]
+    ],
+    [
+     69,
+     79,
+     [
+      " const data=read('level-'+lv+'.json.gz');bindShelves(data,w);const pp=prepareProfiles(data.profiles,w);for(const p of pp)readyCombat(p);\n",
+      " const keyset=args.keys?args.keys.split('|'):Object.keys(data.families);\n"
+     ]
+    ],
+    [
+     131,
+     132,
+     []
+    ],
+    [
+     133,
+     134,
+     [
+      "       if(same!==key){results.push({...saved.get(same),key,inherit:same});continue;}\n"
+     ]
+    ],
+    [
+     136,
+     137,
+     [
+      "         const file=path.join(cache,args.policies,'level-'+lv+'.json.gz');\n"
+     ]
+    ],
+    [
+     147,
+     148,
+     []
+    ],
+    [
+     155,
+     156,
+     [
+      "       const means=sums.map(x=>x/n);\n"
+     ]
+    ],
+    [
+     159,
+     160,
+     [
+      "         blocks:Array.from(bins,x=>x/(n/8))};\n"
+     ]
+    ]
+   ],
+   "source": "4d11b48a36cd966833fd60e026a1541bab0ebcf1c35bf2e1d2cc2993576d6fb2",
+   "target": "67daf430c77fb256a19ade05b667e7fee4bc8be3eba6e7312fd1d4f463f793d3"
+  },
+  "tier-adventure-days/trial/scenes.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     210,
+     211,
+     [
+      "    d.tick();const alive=mages.filter(x=>x.hp>0);if(alive.length<5)break;\n"
+     ]
+    ],
+    [
+     216,
+     218,
+     [
+      "      if(d.policy===0&&i===0&&turn===0&&control(d,i,local,{choke:false}))continue;\n",
+      "      offense(d,i,local,false,{round:turn+1,urgent:true});\n"
+     ]
+    ]
+   ],
+   "source": "15749b85fd9dcca31609a0e60039b01e943f114026c63b4e46708f296f2fab06",
+   "target": "0eeefced95b3dd96937afc67ceda7d599a8edb74c72745a0275a33a2d1837867"
+  }
+ },
+ "specialist": {
+  "published-coverage/companions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     45,
+     46,
+     []
+    ]
+   ],
+   "source": "9c8a12cadd0c8e165579b22fb19eaea584a5cb4a45da382b22afc67f7baa906f",
+   "target": "98ad03822a858208ff13dda0dcc664739057cb6ac8a25f212322b81b385b5780"
+  },
+  "published-coverage/official_feat_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     25,
+     26,
+     [
+      "  const total=dice.die(20)+modifier;\n"
+     ]
+    ]
+   ],
+   "source": "53215b7425839a4b70a2543d0b4e577f75ff33e605ff8ff6cfebcc025f80ab03",
+   "target": "1507457c7ed55cad2aa90c1dd374d7e8f5d49e9f8193a721b7979dbd1983f86f"
+  },
+  "published-coverage/parity_blood.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     218,
+     219,
+     [
+      "   const first=day.rd[i].die(20),face=a.p.level>=15?Math.max(first,day.rd[i].die(20)):first;\n"
+     ]
+    ]
+   ],
+   "source": "9ec8dfb21adf4a0a6d07065c2bd3a186ccfc86c572bb5dbdf405d8477cd8762a",
+   "target": "81145f5f63c47e107a001ded0b883eb84feb4380cf26c3c3bf5740ee7dc8b538"
+  },
+  "published-coverage/parity_kindred.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     9,
+     10,
+     [
+      " return has(a,'Daywalker')&&d.die(20)+a.p.save[2]>=12;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     [
+      "   if(day.r.die(20)+mod<dc){st.hungryHold=prey.target;if(prey.target.m)prey.target.parityGrappler=a;}\n"
+     ]
+    ]
+   ],
+   "source": "36344aee92d73bcee506d93d3b05720b5a7f369845107be8d866d7b8cc23b2fb",
+   "target": "dcc9af1a7f01301565748316b0592e4c2d4a890d61441b0e18f677e0c97d3acb"
+  },
+  "published-coverage/source_actions_delta.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     186,
+     187,
+     [
+      "    return d.die(20)+e.m.save[4]>=dc;\n"
+     ]
+    ]
+   ],
+   "source": "5e3b5e25d1d16d7a48d21ce46d70c5af865a9b155320215e8ca12575fec81df0",
+   "target": "28d526e442c5e2fde9f55290ac3908b0ea639b6d971ebd3e7ce028bcddcc16fd"
+  },
+  "published-coverage/source_actions_delta2.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     38,
+     40,
+     [
+      "    let passed=face+e.m.save[4]>=c.owner.p.dc;\n",
+      "    if(!passed&&e.lr&&has(c.owner,'Death Hex')&&e.hp>60){e.lr--;passed=true;}\n"
+     ]
+    ]
+   ],
+   "source": "d8582309a81741f19e0a47ddf376733a8442140e929ad246604fb18558d7b49c",
+   "target": "4f54453d35da393807977e03b37fe44acfec81c85981b8c08077d90ea8ba11e7"
+  },
+  "published-coverage/source_actions_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     85,
+     87,
+     [
+      "  let result=face+e.m.save[j]>=dc;\n",
+      "  if(!result&&e.lr&&worth>=e.hp*.35){e.lr--;result=true;}\n"
+     ]
+    ]
+   ],
+   "source": "700dfba9188cb34bde7ae5e7f683a294da16db26b4e08a54aa2904736e7a7223",
+   "target": "006a974a8c252767690531568e6579d4f58517152de59cb9eff10d9bc8dc3851"
+  },
+  "published-coverage/tamer_commands.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     16,
+     18,
+     [
+      "  if(d.die(20)+(foe.m.save?.[2]??0)>=dc)return 0;\n",
+      "  if(foe.lr>0){foe.lr--;return 0;}\n"
+     ]
+    ]
+   ],
+   "source": "af9580abc2a35710c634f296885bcf8d05afaaadd0e864f41b963110d918d23b",
+   "target": "d42c3afe5789dc8621558e67e7463ab9a203368a94e87823846b9a96922be1df"
+  },
+  "published-coverage/typed_actions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     237,
+     238,
+     [
+      "      if(area){const amt=d.sum(cost===7?10:8,8);for(const f of foes.slice(0,3)){const pass=d.test(p.dc,f.m.save[3]);helpers.damage(f,pass?Math.floor(amt/2):amt,'psychic');}}\n"
+     ]
+    ]
+   ],
+   "source": "ceaa847a6b22d6bccdc61d29ecb2f79095ac1adb17a4c3585c8a1edda030ab65",
+   "target": "694edf1920a08393b9e30fa4ea58abbe8783cc3312eced298e716ee26fa6194a"
+  },
+  "published-coverage/warlord_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     199,
+     200,
+     [
+      "    const test=d.die(20)+(p.mod?.Investigation??p.stat[3]),opposed=day.r.die(20)+(e.m.deception??e.m.save[5]);\n",
+      "    if(test>opposed){marks(e).tactical={owner:a,expires:ownTurn(a)+1,damage:has(a,'Tactical Strike'),first:true};markTarget(a,e,reach);}\n"
+     ]
+    ]
+   ],
+   "source": "f0da8988c415787aba7eb3c155da734b0a353797905f82416be4be2a6f8aec24",
+   "target": "d96021de3a8aedd274df135cf13a84e75612a2c1b1cd7f4dc478ece303cf9904"
+  },
+  "runner.mjs": {
+   "edits": [
+    [
+     123,
+     123,
+     [
+      " day.specialistPositions=partyPosition;\n",
+      " day.withSpecialistCredit=(i,body,fn)=>{const previous=active,last=forceBody;active=i;forceBody=body;\n",
+      "   try{return fn();}finally{active=previous;forceBody=last;}};\n"
+     ]
+    ]
+   ],
+   "source": "6c8de067d8e53a0fc6a0ca3078f1112cbca0f7d8a85ab28f5f553030c919342e",
+   "target": "332eef2df98ac9b5917cba5c62c68f42cfb933b20a06797fbca86fd3bcccabc4"
+  },
+  "tier-adventure-days/field-trial/jobs.mjs": {
+   "edits": [
+    [
+     88,
+     89,
+     [
+      "      const e={kind:'attack',face:b,ids:solo,success:true,hostile:true,critical:b===20,urgent:d.sccUrgent,\n"
+     ]
+    ]
+   ],
+   "source": "c32a8cba7b44c4623a72f3e8895d20f55aacf65ad12c525c765618b99c0e739e",
+   "target": "4d3f456d95ed3e007bbe07cfa0abb38c4219c4ef52beaaedbd33f33acc985a9a"
+  },
+  "tier-adventure-days/trial/barbs.mjs": {
+   "edits": [
+    [
+     0,
+     2,
+     []
+    ],
+    [
+     75,
+     76,
+     [
+      "    if(q.target===e.target||q.target?.dead||q.visible===false||q.distance>60||!q.nextTest||pending(day,q.target))continue;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     []
+    ],
+    [
+     118,
+     121,
+     []
+    ],
+    [
+     155,
+     156,
+     []
+    ],
+    [
+     169,
+     170,
+     [
+      "  const final=f+bonus>=dc&&day.canBarb?sccSuccess(day,{kind:'save',face:f,success:true,hostile:true,ids:[0],distance:day.sccFieldDistance,\n"
+     ]
+    ]
+   ],
+   "source": "47fb8c2665ecc1b2dc1478cf9c17331494eb728510b9b129124df3196b2b93c7",
+   "target": "a85236c29b5f9f3c9e863f89de56c28f41e07bdd983175a892f0896a66e4d5cd"
+  },
+  "tier-adventure-days/trial/combat.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     63,
+     64,
+     [
+      "  if(e.parityScream&&(attribute===0||attribute===1))return false;\n"
+     ]
+    ],
+    [
+     85,
+     86,
+     [
+      "      turnOwner:day.sccTurn??owner,test:face=>face+e.m.save[attribute]>=dc});\n"
+     ]
+    ],
+    [
+     485,
+     486,
+     [
+      "    const h=kind==='attack'?attackRoll(d,p.prime+p.pb+blessed,e.m.ac,0,20,a):Number(!simpleEnemySave(day,e,p.dc,statIndex[kind],i));\n"
+     ]
+    ],
+    [
+     699,
+     700,
+     [
+      "    const ok=simpleEnemySave(day,foe,p.dc,4,i,true);\n"
+     ]
+    ]
+   ],
+   "source": "6ecbac3b782c91a644bcfe227ddba5fca775d548a12dadd886c71532ab1bd13d",
+   "target": "fa416431934399d0b3454b954857a8c8a9b984df5bab509a426e67ed1824e2dd"
+  },
+  "tier-adventure-days/trial/high.mjs": {
+   "edits": [
+    [
+     0,
+     3,
+     []
+    ],
+    [
+     40,
+     43,
+     []
+    ],
+    [
+     80,
+     81,
+     [
+      "          const face=day.r.die(20);if(face===20||face!==1&&face+15>=target.m.ac)\n"
+     ]
+    ],
+    [
+     105,
+     108,
+     [
+      "          if(!simpleEnemySave(day,e,a.p.dc,2,-1,false,{urgent:true})){if(e.lr){e.lr--;usedLegendary(day,e);}else canceled=true;}break;\n"
+     ]
+    ],
+    [
+     109,
+     110,
+     [
+      "        if(!canceled){const dam=day.r.sum(10,8),dealt=day.r.test(20,8)?Math.floor(dam/2):dam;\n"
+     ]
+    ],
+    [
+     173,
+     174,
+     [
+      "    d.tick();\n"
+     ]
+    ],
+    [
+     175,
+     176,
+     []
+    ],
+    [
+     177,
+     178,
+     [
+      "      if(b.hp>0){offense(d,i,[b],true,{round:r,urgent:r>=4,ally:false,present:body});bodyGone=b.hp<=0;}\n"
+     ]
+    ],
+    [
+     180,
+     181,
+     []
+    ],
+    [
+     189,
+     190,
+     [
+      "        else{offense(d,i,[pillar],true,{round:r,urgent:r>=4,ally:false,present:front});broken=pillar.hp<=0;}\n"
+     ]
+    ],
+    [
+     194,
+     195,
+     [
+      "      }else if(ordinary)offense(d,i,[golem],true,{round:r,urgent:r>=4,present:front});\n"
+     ]
+    ]
+   ],
+   "source": "e34c8141fa27e652d66e79bb5b96019c31700711c793fd910772131c4b1e05c0",
+   "target": "3783d6aee0a8b867a7154c1617605f9a8e872180e0e461e3b6873e90ed4c841b"
+  },
+  "tier-adventure-days/trial/roll.mjs": {
+   "edits": [
+    [
+     29,
+     40,
+     []
+    ],
+    [
+     41,
+     46,
+     [
+      "const folder=path.join(cache,args.run||'central');\n"
+     ]
+    ],
+    [
+     66,
+     76,
+     [
+      " const data=read('level-'+lv+'.json.gz');bindShelves(data,w);const pp=prepareProfiles(data.profiles,w);for(const p of pp)readyCombat(p);\n",
+      " const keyset=args.keys?args.keys.split('|'):Object.keys(data.families);\n"
+     ]
+    ],
+    [
+     128,
+     129,
+     []
+    ],
+    [
+     130,
+     131,
+     [
+      "       if(same!==key){results.push({...saved.get(same),key,inherit:same});continue;}\n"
+     ]
+    ],
+    [
+     133,
+     134,
+     [
+      "         const file=path.join(cache,args.policies,'level-'+lv+'.json.gz');\n"
+     ]
+    ],
+    [
+     144,
+     145,
+     []
+    ],
+    [
+     152,
+     153,
+     [
+      "       const means=sums.map(x=>x/n);\n"
+     ]
+    ],
+    [
+     156,
+     157,
+     [
+      "         blocks:Array.from(bins,x=>x/(n/8))};\n"
+     ]
+    ]
+   ],
+   "source": "94bad67ec43ba59dba1b4f63e8f37e05762c952aa191e2a165acd4a2d430a0de",
+   "target": "b9cd21274f6b0de87dd4b14aaabb22911b87bfe7728d0c0ab14fc4e9b261c84d"
+  },
+  "tier-adventure-days/trial/scenes.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     210,
+     211,
+     [
+      "    d.tick();const alive=mages.filter(x=>x.hp>0);if(alive.length<5)break;\n"
+     ]
+    ],
+    [
+     216,
+     218,
+     [
+      "      if(d.policy===0&&i===0&&turn===0&&control(d,i,local,{choke:false}))continue;\n",
+      "      offense(d,i,local,false,{round:turn+1,urgent:true});\n"
+     ]
+    ]
+   ],
+   "source": "15749b85fd9dcca31609a0e60039b01e943f114026c63b4e46708f296f2fab06",
+   "target": "0eeefced95b3dd96937afc67ceda7d599a8edb74c72745a0275a33a2d1837867"
+  }
+ },
+ "standard": {
+  "published-coverage/companions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     45,
+     46,
+     []
+    ]
+   ],
+   "source": "9c8a12cadd0c8e165579b22fb19eaea584a5cb4a45da382b22afc67f7baa906f",
+   "target": "98ad03822a858208ff13dda0dcc664739057cb6ac8a25f212322b81b385b5780"
+  },
+  "published-coverage/official_feat_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     25,
+     26,
+     [
+      "  const total=dice.die(20)+modifier;\n"
+     ]
+    ]
+   ],
+   "source": "53215b7425839a4b70a2543d0b4e577f75ff33e605ff8ff6cfebcc025f80ab03",
+   "target": "1507457c7ed55cad2aa90c1dd374d7e8f5d49e9f8193a721b7979dbd1983f86f"
+  },
+  "published-coverage/parity_blood.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     218,
+     219,
+     [
+      "   const first=day.rd[i].die(20),face=a.p.level>=15?Math.max(first,day.rd[i].die(20)):first;\n"
+     ]
+    ]
+   ],
+   "source": "9ec8dfb21adf4a0a6d07065c2bd3a186ccfc86c572bb5dbdf405d8477cd8762a",
+   "target": "81145f5f63c47e107a001ded0b883eb84feb4380cf26c3c3bf5740ee7dc8b538"
+  },
+  "published-coverage/parity_kindred.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     9,
+     10,
+     [
+      " return has(a,'Daywalker')&&d.die(20)+a.p.save[2]>=12;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     [
+      "   if(day.r.die(20)+mod<dc){st.hungryHold=prey.target;if(prey.target.m)prey.target.parityGrappler=a;}\n"
+     ]
+    ]
+   ],
+   "source": "36344aee92d73bcee506d93d3b05720b5a7f369845107be8d866d7b8cc23b2fb",
+   "target": "dcc9af1a7f01301565748316b0592e4c2d4a890d61441b0e18f677e0c97d3acb"
+  },
+  "published-coverage/source_actions_delta.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     186,
+     187,
+     [
+      "    return d.die(20)+e.m.save[4]>=dc;\n"
+     ]
+    ]
+   ],
+   "source": "5e3b5e25d1d16d7a48d21ce46d70c5af865a9b155320215e8ca12575fec81df0",
+   "target": "28d526e442c5e2fde9f55290ac3908b0ea639b6d971ebd3e7ce028bcddcc16fd"
+  },
+  "published-coverage/source_actions_delta2.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     38,
+     40,
+     [
+      "    let passed=face+e.m.save[4]>=c.owner.p.dc;\n",
+      "    if(!passed&&e.lr&&has(c.owner,'Death Hex')&&e.hp>60){e.lr--;passed=true;}\n"
+     ]
+    ]
+   ],
+   "source": "d8582309a81741f19e0a47ddf376733a8442140e929ad246604fb18558d7b49c",
+   "target": "4f54453d35da393807977e03b37fe44acfec81c85981b8c08077d90ea8ba11e7"
+  },
+  "published-coverage/source_actions_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     85,
+     87,
+     [
+      "  let result=face+e.m.save[j]>=dc;\n",
+      "  if(!result&&e.lr&&worth>=e.hp*.35){e.lr--;result=true;}\n"
+     ]
+    ]
+   ],
+   "source": "700dfba9188cb34bde7ae5e7f683a294da16db26b4e08a54aa2904736e7a7223",
+   "target": "006a974a8c252767690531568e6579d4f58517152de59cb9eff10d9bc8dc3851"
+  },
+  "published-coverage/tamer_commands.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     16,
+     18,
+     [
+      "  if(d.die(20)+(foe.m.save?.[2]??0)>=dc)return 0;\n",
+      "  if(foe.lr>0){foe.lr--;return 0;}\n"
+     ]
+    ]
+   ],
+   "source": "af9580abc2a35710c634f296885bcf8d05afaaadd0e864f41b963110d918d23b",
+   "target": "d42c3afe5789dc8621558e67e7463ab9a203368a94e87823846b9a96922be1df"
+  },
+  "published-coverage/typed_actions.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     237,
+     238,
+     [
+      "      if(area){const amt=d.sum(cost===7?10:8,8);for(const f of foes.slice(0,3)){const pass=d.test(p.dc,f.m.save[3]);helpers.damage(f,pass?Math.floor(amt/2):amt,'psychic');}}\n"
+     ]
+    ]
+   ],
+   "source": "ceaa847a6b22d6bccdc61d29ecb2f79095ac1adb17a4c3585c8a1edda030ab65",
+   "target": "694edf1920a08393b9e30fa4ea58abbe8783cc3312eced298e716ee26fa6194a"
+  },
+  "published-coverage/warlord_runtime.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     199,
+     200,
+     [
+      "    const test=d.die(20)+(p.mod?.Investigation??p.stat[3]),opposed=day.r.die(20)+(e.m.deception??e.m.save[5]);\n",
+      "    if(test>opposed){marks(e).tactical={owner:a,expires:ownTurn(a)+1,damage:has(a,'Tactical Strike'),first:true};markTarget(a,e,reach);}\n"
+     ]
+    ]
+   ],
+   "source": "f0da8988c415787aba7eb3c155da734b0a353797905f82416be4be2a6f8aec24",
+   "target": "d96021de3a8aedd274df135cf13a84e75612a2c1b1cd7f4dc478ece303cf9904"
+  },
+  "tier-adventure-days/field-trial/jobs.mjs": {
+   "edits": [
+    [
+     87,
+     88,
+     [
+      "      const e={kind:'attack',face:b,ids:solo,success:true,hostile:true,critical:b===20,urgent:d.sccUrgent,\n"
+     ]
+    ]
+   ],
+   "source": "92c21e2f8b058a73af81a4d3e476d203db82f9b8c306df26fb8b59659aa5c4c0",
+   "target": "65077a15ec5e60a77ac1d49b77d22e42341480cfab739865b665fc0d0e4a5d58"
+  },
+  "tier-adventure-days/trial/barbs.mjs": {
+   "edits": [
+    [
+     0,
+     2,
+     []
+    ],
+    [
+     75,
+     76,
+     [
+      "    if(q.target===e.target||q.target?.dead||q.visible===false||q.distance>60||!q.nextTest||pending(day,q.target))continue;\n"
+     ]
+    ],
+    [
+     98,
+     99,
+     []
+    ],
+    [
+     118,
+     121,
+     []
+    ],
+    [
+     155,
+     156,
+     []
+    ],
+    [
+     169,
+     170,
+     [
+      "  const final=f+bonus>=dc&&day.canBarb?sccSuccess(day,{kind:'save',face:f,success:true,hostile:true,ids:[0],distance:day.sccFieldDistance,\n"
+     ]
+    ]
+   ],
+   "source": "47fb8c2665ecc1b2dc1478cf9c17331494eb728510b9b129124df3196b2b93c7",
+   "target": "a85236c29b5f9f3c9e863f89de56c28f41e07bdd983175a892f0896a66e4d5cd"
+  },
+  "tier-adventure-days/trial/combat.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     61,
+     62,
+     [
+      "  if(e.parityScream&&(attribute===0||attribute===1))return false;\n"
+     ]
+    ],
+    [
+     80,
+     81,
+     [
+      "      turnOwner:day.sccTurn??owner,test:face=>face+e.m.save[attribute]>=dc});\n"
+     ]
+    ],
+    [
+     473,
+     474,
+     [
+      "    const h=kind==='attack'?attackRoll(d,p.prime+p.pb+blessed,e.m.ac,0,20,a):Number(!simpleEnemySave(day,e,p.dc,statIndex[kind],i));\n"
+     ]
+    ],
+    [
+     687,
+     688,
+     [
+      "    const ok=simpleEnemySave(day,foe,p.dc,4,i,true);\n"
+     ]
+    ]
+   ],
+   "source": "ca610c84999bea7f50269d2a98a89d735fa409b35388f46d174deba29aaf5f39",
+   "target": "9ee67923d9a319e7482418a825e5dc06e39146397f1b887abd407a9fe2849712"
+  },
+  "tier-adventure-days/trial/high.mjs": {
+   "edits": [
+    [
+     0,
+     3,
+     []
+    ],
+    [
+     40,
+     43,
+     []
+    ],
+    [
+     80,
+     81,
+     [
+      "          const face=day.r.die(20);if(face===20||face!==1&&face+15>=target.m.ac)\n"
+     ]
+    ],
+    [
+     105,
+     108,
+     [
+      "          if(!simpleEnemySave(day,e,a.p.dc,2,-1,false,{urgent:true})){if(e.lr){e.lr--;usedLegendary(day,e);}else canceled=true;}break;\n"
+     ]
+    ],
+    [
+     109,
+     110,
+     [
+      "        if(!canceled){const dam=day.r.sum(10,8),dealt=day.r.test(20,8)?Math.floor(dam/2):dam;\n"
+     ]
+    ],
+    [
+     173,
+     174,
+     [
+      "    d.tick();\n"
+     ]
+    ],
+    [
+     175,
+     176,
+     []
+    ],
+    [
+     177,
+     178,
+     [
+      "      if(b.hp>0){offense(d,i,[b],true,{round:r,urgent:r>=4,ally:false,present:body});bodyGone=b.hp<=0;}\n"
+     ]
+    ],
+    [
+     180,
+     181,
+     []
+    ],
+    [
+     189,
+     190,
+     [
+      "        else{offense(d,i,[pillar],true,{round:r,urgent:r>=4,ally:false,present:front});broken=pillar.hp<=0;}\n"
+     ]
+    ],
+    [
+     194,
+     195,
+     [
+      "      }else if(ordinary)offense(d,i,[golem],true,{round:r,urgent:r>=4,present:front});\n"
+     ]
+    ]
+   ],
+   "source": "e34c8141fa27e652d66e79bb5b96019c31700711c793fd910772131c4b1e05c0",
+   "target": "3783d6aee0a8b867a7154c1617605f9a8e872180e0e461e3b6873e90ed4c841b"
+  },
+  "tier-adventure-days/trial/roll.mjs": {
+   "edits": [
+    [
+     23,
+     34,
+     []
+    ],
+    [
+     35,
+     40,
+     [
+      "const folder=path.join(cache,args.run||'central');\n"
+     ]
+    ],
+    [
+     60,
+     70,
+     [
+      " const data=read('level-'+lv+'.json.gz');bindShelves(data,w);const pp=prepareProfiles(data.profiles,w);for(const p of pp)readyCombat(p);\n",
+      " const keyset=args.keys?args.keys.split('|'):Object.keys(data.families);\n"
+     ]
+    ],
+    [
+     122,
+     123,
+     []
+    ],
+    [
+     124,
+     125,
+     [
+      "       if(same!==key){results.push({...saved.get(same),key,inherit:same});continue;}\n"
+     ]
+    ],
+    [
+     127,
+     128,
+     [
+      "         const file=path.join(cache,args.policies,'level-'+lv+'.json.gz');\n"
+     ]
+    ],
+    [
+     138,
+     139,
+     []
+    ],
+    [
+     146,
+     147,
+     [
+      "       const means=sums.map(x=>x/n);\n"
+     ]
+    ],
+    [
+     150,
+     151,
+     [
+      "         blocks:Array.from(bins,x=>x/(n/8))};\n"
+     ]
+    ]
+   ],
+   "source": "50664d4f8e8fd7b444e984623f5a39a2356639dbc5e98a892dbba1c5ebec19c5",
+   "target": "7529b4d2ee265fa924289d894e5d44e350c942c9ac3608922e158c438177d60f"
+  },
+  "tier-adventure-days/trial/scenes.mjs": {
+   "edits": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     210,
+     211,
+     [
+      "    d.tick();const alive=mages.filter(x=>x.hp>0);if(alive.length<5)break;\n"
+     ]
+    ],
+    [
+     216,
+     218,
+     [
+      "      if(d.policy===0&&i===0&&turn===0&&control(d,i,local,{choke:false}))continue;\n",
+      "      offense(d,i,local,false,{round:turn+1,urgent:true});\n"
+     ]
+    ]
+   ],
+   "source": "15749b85fd9dcca31609a0e60039b01e943f114026c63b4e46708f296f2fab06",
+   "target": "0eeefced95b3dd96937afc67ceda7d599a8edb74c72745a0275a33a2d1837867"
+  }
+ }
+}

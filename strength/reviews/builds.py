@@ -1,6 +1,39 @@
 """Extract attested character advancement; these receipts are not scores."""
 from collections import Counter
 import re,json
+
+
+def manuscript_index():
+    """Reconstruct only the source and advancement tables, never the reviews or prior scores."""
+    import sqlite3
+    from .index import sections
+    from .original import INPUTS, source_path
+
+    db = sqlite3.connect(":memory:")
+    db.row_factory = sqlite3.Row
+    try:
+        db.executescript("""
+            CREATE TABLE document(identity TEXT PRIMARY KEY);
+            CREATE TABLE section(identity TEXT,title TEXT,body TEXT,source_line INTEGER);
+            CREATE TABLE build(identity TEXT PRIMARY KEY,source_path TEXT,career_text TEXT,
+                               source_line INTEGER,measured_key TEXT,measurement_scope TEXT);
+        """)
+        db.execute("PRAGMA foreign_keys=ON")
+        for identity, meta in sorted(json.loads((INPUTS/"sources.json").read_bytes()).items()):
+            _, _, parts, _, _ = sections(source_path(identity))
+            db.execute("INSERT INTO document VALUES(?)", (identity,))
+            db.executemany("INSERT INTO section VALUES(?,?,?,?)", ((identity,*p) for p in parts))
+            relevant = [p for p in parts if any(t in p[0] for t in ("等级路线","可执行构筑","构筑总表","固定构筑"))]
+            variant = "ValorTurret" if "咒唤微元素炮台" in identity else None
+            db.execute("INSERT INTO build VALUES(?,?,?,?,?,?)",
+                       (identity,meta["original_path"],None,relevant[0][2] if relevant else None,variant,"original"))
+        progression(db)
+        db.commit()
+        return db
+    except BaseException:
+        db.close()
+        raise
+
 PLANS=(
  ('Dora',(('Artificer',11),('Rogue',4),('Artificer',5))),
  ('Pistolero',(('Warlock',2),('Bard',18))),

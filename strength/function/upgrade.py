@@ -46,12 +46,10 @@ def metadata(output):
         for r in rows(PUB/"matched-books.csv"):
             db.execute("INSERT OR REPLACE INTO inheritance VALUES(?,?,?)",(r["受评身份与真实书架"],r["使用同书目的本职对照"],"same_book"))
         evidence(PUB/"matched-books.csv")
-        protocol=NOTES/"base-class-trial/protocol.md";evidence(protocol)
-        for ln in protocol.read_text("utf8").splitlines():
-            terms=[v.strip() for v in ln.strip("|").split("|")] if ln.startswith("|") else []
-            if len(terms)==5 and terms[0] in AXES:
-                for j,prompt in enumerate(terms[1:]):
-                    db.execute("UPDATE proposition SET prompt=? WHERE kind='controlled' AND idx=? AND branch=?",(prompt,AXES.index(terms[0]),j))
+        evidence(CONTROL_TASKS)
+        for axis, prompts in controlled_prompts().items():
+            for j, prompt in enumerate(prompts):
+                db.execute("UPDATE proposition SET prompt=? WHERE kind='controlled' AND idx=? AND branch=?",(prompt,AXES.index(axis),j))
         db.execute("CREATE TABLE IF NOT EXISTS cap(actor INTEGER,tier INTEGER,env INTEGER,cap_start REAL,source INTEGER,PRIMARY KEY(actor,tier,env)) WITHOUT ROWID")
         if (output/"baseline.sqlite3").is_file():
             with closing(sqlite3.connect((output/"baseline.sqlite3").resolve().as_uri()+"?mode=ro",uri=True)) as prev:

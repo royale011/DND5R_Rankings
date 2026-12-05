@@ -38,14 +38,22 @@ with FunctionStore(directory) as f:
    去掉 `--identity` 和 `--levels` 即列出整张准入名单。按 v2.41.4 的名单，559 个受评身份对应 588 条正式书架生涯，另保留枪法师只换一项法术的单独对照生涯。官方职业资格只以已实投的参照计算。中土职业不会产生 T3 或 T4 测试。岗位候选必须用同一份角色卡，不能把两种烹饪专精、两种季相或不同法术准备的胜出值拼成一人。
 3. `run` 初始从规则建立人物、准备窗、物资、场景和行动程序。在官方样本需要预先决定神圣新星打法时，两组独立样本各 384 次比较同阶段的做法。冒险日和现场另用确认样本，官方通常每组 2,048 次，扩展角色每组 512 次。独立题根据原规则枚举、计算概率或运行专门的五轮守闸。每个工作单元保留原始产出、实际付款、两队的原始结果和来源文件指纹。重复运行跳过已签的相同任务，输入或已签结果不符时停止。多工位分配可用 `--part 0 --parts 4` 至 `--part 3 --parts 4`。每个分片只领取自己名下的完整身份、等级、环境和题型。
 
-`rebuild.terms` 输出当前这份受评卡、替补和固定队友的直接比较项。给一张扩展书架做完整人物校准时，配齐它的已付款母职和正式本职，交给 `strength.function.cold_terms.project`。标准场与设定场的单项在这里按实际使用比例合并。同书子职独占增量另行传入同条件本职和首次授予级。缺少母职、正权重地方场或一端比较数据时，不填另一人的胜率。重新发布全榜还须通过根流程的跨域资格检验，包括 13 个本职和相同版本的六项个人 DPR。
+`rebuild.terms` 输出当前这份受评卡、替补和固定队友的直接比较项。计划会为扩展书架另排匹配本职和正式本职。使用 `terms` 的 `--published` 选项按已发表的比较方式合并 109 个功能项。两个本职可能同名，分别保留扩展抽样与官方抽样。标准场与设定场的单项在这里按实际使用比例合并。同书子职独占增量另行传入同条件本职和首次授予级。缺少母职、正权重地方场或一端比较数据时，不填另一人的胜率。重新发布全榜还须通过根流程的跨域资格检验，包括 13 个本职和相同版本的六项个人 DPR。
+
+例如，先按相同身份与等级执行 `prepare` 和 `run`，再读取含设定占比的净增。
+
+```sh
+python -m strength.function.rebuild terms work/functions "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven" 6 --published --environment setting --team bard
+```
+
+具名构筑用 `python -m strength.function.cold_named --cards work/named-damage --output work/named-functions`。卡片目录由 `strength.damage.rebuild named --refresh-cards` 创建。直接从源文构建的 512 次确认环境会同时提供普通替补和固定诗人，岗位范围由题目定义生成。旧功能库和旧构筑的场景输出均可缺席。
 
 ## 哪些是输入
 
 | 来源 | 实际用途 |
 |---|---|
 | 规则子模块、受支持的独立出版原文及资源域的出版许可 | 从法表、物品、类别、怪物数据块及逐级特性重建合法选择。资料目录里的其他外部作者稿不因此获得资格。 |
-| `docs/work-notes/tier-adventure-days/cards.json`、`field-trial/field-settings.json`、`base-class-trial/protocol.md` 与具名场景的 JS | 原始任务、时间、房间位置、遭遇顺序、休息、范围和各方的动作。 |
+| `docs/work-notes/tier-adventure-days/cards.json`、`field-trial/field-settings.json`、[44 道受控题面](model/controlled-tasks.json) 与具名场景的 JS | 原始任务、时间、房间位置、遭遇顺序、休息、范围和各方的动作。 |
 | `base-class-trial`、`official-subclass-trial`、`overall-score-trial`、`published-coverage` 中的 Python/JS 规则及人工书目资料 | 固定成长选择、准备和换备、物资份额、目标与动作选择、法术位、同调与日间库存。四旗由 `warlord-banners.json` 与 `warlord_banner_profiles.py` 共同定义。 |
 | [场景程序的版本差异](model/program-editions.json)与 [source_programs.py](source_programs.py) | 在原始程序行上重建通用、316 军阀、伏击游侠、拼接/瘟疫能力及后续规则修正的七套入口。只存代码差异。目标体型、命中类型和可选变形的事实从印刷规则重新提取。 |
 | [source_preparations.py](source_preparations.py)、[cold_context.py](cold_context.py) 与 [资源域的开卡程序](../resources/cold_cards.py) | 同一角色在四个准备窗及四档物资中的真实配置、允许取得的法术、购入时点、放弃项以及候选顺序。交换准备位时保留原位，避免按字母重排改变两项同价行动的先后。 |

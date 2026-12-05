@@ -9,6 +9,8 @@
 - [调整规则或团风](#调整规则或团风)
 - [重加权、重放和全新计算各需要什么](#重加权重放和全新计算各需要什么)
 - [构建与验证](#构建与验证)
+  - [从零生成底层模拟](#从零生成底层模拟)
+  - [核对已发布的结果](#核对已发布的结果)
 
 ## 读取结果
 
@@ -73,6 +75,26 @@ py -3.12 -m strength rank --scenario table.json --variant changed.sqlite3 --out 
 运行 `python -m strength.source_update 旧资源目录 新资源目录 --out changes.json` 可区分来源指纹、规则、资格、机会和书架变更。加 `--access` 可查两版实际持有者及合法竞争者。必须解释的条目会留在计划中。只有受影响的规则都有可执行说明时才导出场景。仅做最终排序时，Git 中的[分发清单](../data/strength/review-distribution.json)已包括所需分片；重新选择行动需完整本机库或重新生成对应动作。
 
 ## 构建与验证
+
+### 从零生成底层模拟
+
+准备 Python 3.12、Node.js、Git 和足够的本地空间。新检出使用项目锁定的六套原书。以下命令只需项目程序、规则、原稿和已提交的建模输入，无须另一台计算机或以前的成绩库。
+
+```sh
+git submodule update --init -- 5etools-src 5etools-cn 5etools-homebrew 5etools-unearthed-arcana DND5e_chm DND2014_legacy
+python -B -X utf8 -m strength.source_build run ../5r-trial --trial --workers 2
+python -B -X utf8 -m strength.source_build verify ../5r-trial --trial
+```
+
+样例从空目录生成完整资源目录，再实算 2 级武僧、6 级远程武器专家。省去 `--trial` 前另选工作目录。下面用已从原书生成并经过核验的资源目录规划全部任务，`plan` 不投掷全榜。确认磁盘和时间后，使用相同参数把 `plan` 换成 `run`，运行结束后换成 `verify`。
+
+```sh
+python -B -X utf8 -m strength.source_build plan ../5r-full --resources ../5r-trial/resources --workers 4
+```
+
+[从零复算记录](../docs/work-notes/source-rebuild/README.md)说明每层输入、实测覆盖和历史记录的边界。新目录产出逐项行动、任务与确认结果，不会覆盖正式发布。只需已有成绩或更换权重的读者不用执行这些大规模任务。
+
+### 核对已发布的结果
 
 从干净的 Git 检出核对本轮结果，使用 Python 3.12 和 Node.js。以下两项只需要仓库内的精简数据。第一项重建两种公务的独立资格并比对更正前后的分数。第二项核对两批冒险日与岗位数据、复算范围和相邻顺序。
 

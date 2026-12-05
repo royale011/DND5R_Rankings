@@ -164,7 +164,11 @@ def build_cards(output,only=(),*,source_dir=None,original_inputs=False):
     from .named_rules import PLANS
     from .store import legacy_imports
     legacy_imports()
-    output=Path(output);shared=Path(source_dir or output);src=data_for(shared);out=output/PERSONAL_ARCHIVE
+    from strength.reviews.original import INPUTS, original_bytes, source_path
+    from strength.reviews.builds import manuscript_index
+    output=Path(output);shared=Path(source_dir or output);out=output/PERSONAL_ARCHIVE
+    use_originals=original_inputs and (INPUTS/"sources.json").is_file()
+    src=manuscript_index() if use_originals else data_for(shared)
     dst=connection(out,write=True)
     try:
         dst.executescript("""CREATE TABLE IF NOT EXISTS build(id TEXT NOT NULL,variant TEXT NOT NULL,level INTEGER NOT NULL,card BLOB NOT NULL,
@@ -176,8 +180,7 @@ def build_cards(output,only=(),*,source_dir=None,original_inputs=False):
                 if only and key not in only and slug not in only:continue
                 config=PLANS[slug];path=ROOT/base["source_path"]
                 if original_inputs:
-                    from strength.reviews.original import INPUTS,original_bytes,source_path
-                    raw=source_path(key).read_bytes() if (INPUTS/"sources.json").is_file() else original_bytes(src,key)
+                    raw=source_path(key).read_bytes() if use_originals else original_bytes(src,key)
                 else:raw=path.read_bytes()
                 text=raw.decode("utf-8-sig")
                 md=text.splitlines();declared=[{"line":i,"text":line} for i,line in enumerate(md,1) if i<205 and line and

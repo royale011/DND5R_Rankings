@@ -1,0 +1,418 @@
+{
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "trace_sha256": "7675f1eacca05b3beb692a5a70e5a57d63b081545e1ed235f74d4cec62ff64a8",
+  "project_inputs": 1041,
+  "resource_inputs": {
+    "computed_observation_sources": 3,
+    "licenced_rules": 1341,
+    "scope_and_declared_scenario_inputs": 6,
+    "source_or_selection_program": 120
+  },
+  "resource_shards": 57,
+  "cold_plan": {
+    "damage_cells": 69960,
+    "function_jobs": 24283,
+    "shelf_levels": 11540,
+    "named_damage": 1920,
+    "named_function": 320,
+    "regional_windows": 25664
+  },
+  "plan_only_for_complete_roster": true,
+  "trial": {
+    "complete": true,
+    "scope": "physical measurements only",
+    "resource_shards": 57,
+    "named_damage": 6,
+    "named_levels": 1
+  },
+  "trial_ordinary_dice": {
+    "actual_new_dice_jobs": 345,
+    "already_signed_cells": 0,
+    "measured_fixed": 6,
+    "reused_dice_jobs": 0,
+    "signed_cells": 6
+  },
+  "ordinary_damage": {
+    "levels": [
+      [
+        "Monk",
+        2
+      ],
+      [
+        "Fighter",
+        2
+      ]
+    ],
+    "lanes": 12,
+    "compared_values": 120,
+    "mismatches": 0
+  },
+  "manuscript": {
+    "works": 15,
+    "careers": 16,
+    "matched_character_hashes": 320,
+    "example": "build:战士 ／ 游侠：远程武器专家",
+    "six_lane_payloads_equal": [
+      6
+    ],
+    "function_levels_equal": [
+      6,
+      18
+    ]
+  },
+  "function_comparisons": [
+    {
+      "identity": "Monk",
+      "level": 2,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 1.3322676295501878e-15,
+      "observations_sha256": "8f3e4c6c86be707ad47ee1551d82301b3b0ee82cf8cd6798663ebaba8eb6e2e2",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Monk",
+      "level": 2,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 8.881784197001252e-16,
+      "observations_sha256": "3e16ae2848c3850567b05443765f6bb426ebccd7c96ac4d0a8f67f34fec9354e",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Artificer",
+      "level": 3,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 6.661338147750939e-16,
+      "observations_sha256": "e4d4f310478f2b110ffe92069f2907762001d9bea435c88492addfbb03b9a2fe",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Artificer",
+      "level": 3,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 8.881784197001252e-16,
+      "observations_sha256": "2581784a4966483bd58e4fdd7bdccdb56235f90653d3942afad237dfd3e15202",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Paladin",
+      "level": 14,
+      "environment": "standard",
+      "selection": "field.10.0+field.11.1",
+      "independent_values": 12,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "594456ad512526f410515fcd4b012a16b80b8ffeff0034d2aac5dff0c2f600d7",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Ranger",
+      "level": 6,
+      "environment": "standard",
+      "selection": "field.12.1+field.14.0",
+      "independent_values": 12,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "c464fed17449e1a6bc35c60dfd595ef972b8e8a7deba4cdf043e3e53e2d5ef56",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Warlock",
+      "level": 9,
+      "environment": "standard",
+      "selection": "day.9",
+      "independent_values": 48,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "observations_sha256": "76f000d8e14a7018b8fddf85a60bedc071d3e29d15d9bff0b4c398e7bb067516",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Rogue",
+      "level": 18,
+      "environment": "standard",
+      "selection": "day.15+day.18",
+      "independent_values": 96,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "observations_sha256": "ec27ef0f1c6e517143928e7199886008bcca208151d2184018db59c161febff4",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Fighter",
+      "level": 14,
+      "environment": "standard",
+      "selection": "field.6.1+field.9.0",
+      "independent_values": 12,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "6b2546675f4885af8c50f075425513f5f4e7ea0516c87af5fbc252325f2f2b4b",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+      "level": 6,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 4.440892098500626e-16,
+      "observations_sha256": "e11512a03f7242ce6a64483d31bfd717f6b86412efae27c0da9ca36b20b803ff",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "338a1bc42ab559ae9ecd4125d5a67cf2807fcb8324f4bc3ae6742b354ff205bd",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Wizard",
+      "level": 14,
+      "environment": "standard",
+      "selection": "field.8.1+field.9.0",
+      "independent_values": 12,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "30b81ee23b4c38734ca255f5628792d5f55b69292b329c66d757b0b4c089b19e",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Rogue/Soulknife/XPHB",
+      "level": 10,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 9.992007221626409e-16,
+      "observations_sha256": "ae85197c50eeaa6fe2260cff2f7b1618e635f1e08ae22e05985a28bcbfef9652",
+      "publisher_seat": false
+    },
+    {
+      "identity": "Fighter [已付款本职]",
+      "level": 2,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 1.7763568394002505e-15,
+      "observations_sha256": "58194fe93caa47217571fa2c72ea69c79525807857bc1729128f710076222538",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Fighter [已付款本职]",
+      "level": 2,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 3.3306690738754696e-16,
+      "observations_sha256": "22fb13bf640542949b566daa62c0fda7c81908482b372a285ccb7f88c034e776",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Monk",
+      "level": 2,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 1.7763568394002505e-15,
+      "observations_sha256": "b429381d69a6fbc3320a4448ec78902f759ca1eae00a7839c530f4b9bee26c2b",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Monk",
+      "level": 2,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "be0cddc79eec19bcedf93b98dceafe30d5db837d12786a607e443ed55ba68b48",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Bard [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 2.220446049250313e-16,
+      "observations_sha256": "1b240d0e7948f20ce9110519d6266521db02e07027381e0d03a8ddedda0a0422",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Bard [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "aeb9ea0c57e559c75263a2165211dd24989f459827f38fd4c2e9488168761f0d",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Wizard",
+      "level": 6,
+      "environment": "standard",
+      "selection": "all",
+      "independent_values": 516,
+      "max_abs_diff": 2.220446049250313e-16,
+      "observations_sha256": "ba1c278522d2b5660245363a36a53bcd52430744b84d1cdcfb66094d7f3f279b",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Wizard",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "4016c03d03047b30f2c2ea10ae1f30b2477b0e8f5e762d4a92c983fe3bd2a7e3",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Cleric",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "0e2f89d1a1f632a08f2f6ae39d55a9704ad75b5b991a22b4b645ff9a587bcb89",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Druid",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "ece058608759d2fd3af9ffa512b52d7b396f0d99b5fbe5dd09b62719f715b426",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Monk",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "6332091929fe8c07839dbca1bd7065f75e89cfb842129ef567c8feae5817922e",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Bard [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "aeb9ea0c57e559c75263a2165211dd24989f459827f38fd4c2e9488168761f0d",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Rogue [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "ccd64707a5b526c9016520095d47f6703cedd250cb0f7d61425a498085c5897e",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Ranger [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "a99a5f822dbb00e480f8e2659f458185cf2db1012f331b6a70b65d4cf216597c",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Paladin",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "0565bc30113d1be743f3ceb71d891e79183d372f3d0d9697edbfdfb6d40bf5b2",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Artificer",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "1c71a09c8506f70959131406aa1f7b8568fbfa1c3242518096e9c04d5d2be048",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Fighter [已付款本职]",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "ed2c1a2415ad26965e964add5ad7296c9844f61330561a36ad4c0a4adfe32fa4",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Warlock",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "20228671c4b126e2ea43e49bcfff836e718f0f2743c19103da9fdfe68075750d",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "a42c7ce4445ee13d43b461036b3755877b036188f46076de9bfd97a8b08d3948",
+      "publisher_seat": true
+    },
+    {
+      "identity": "Barbarian",
+      "level": 6,
+      "environment": "standard",
+      "selection": "controls",
+      "independent_values": 426,
+      "max_abs_diff": 0.0,
+      "observations_sha256": "cefa21d26512b2e8d7250539830eb60d6acefb14a06e6effa2eb6e1c17bcfc5f",
+      "publisher_seat": true
+    }
+  ],
+  "regional": {
+    "window_seats": 25664,
+    "compared": {
+      "count": 23072,
+      "missing": 0,
+      "differences": 0,
+      "max_error": 0
+    },
+    "control_deltas": {
+      "count": 12032,
+      "missing": 0,
+      "differences": 0,
+      "max_error": 0
+    },
+    "ordinary_zero_checks": 1328,
+    "conflicting_duplicates": 0
+  },
+  "expanded_projection": {
+    "identity": "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+    "level": 6,
+    "terms": 436,
+    "maximum_pp_difference": 2.5579538487363607e-13
+  }
+}

@@ -64,6 +64,7 @@ def publisher(ctx,key,lv,mode,folder,flags):
     from .missiles import TARGETS as MM
     import characters as chars
     owner,var=split(key);related=var=='related';kind=ctx.executable(key,lv)
+    if var=='paid':owner=key
     original=deck.counterfactual
     def actual(k,l,rel):
         if k!=owner or kind!='warlord316':yield from original(k,l,rel);return
@@ -111,7 +112,12 @@ def publisher(ctx,key,lv,mode,folder,flags):
             refclass=source_case['class_name'];baseline=__import__('characters').paid_baseline(refclass)
             set_(deck,'CORE',tuple(dict.fromkeys(('Bard',refclass))))
             set_(deck,'SHARES',{refclass:ctx.paid.SHARES[refclass]} if refclass in ctx.paid.SHARES else {})
-        else:set_(deck,'CORE',('Bard',));set_(deck,'SHARES',{})
+        else:
+            # counterfactual() uses CORE to distinguish a native class card
+            # from an expanded subclass. Do not turn the control into the latter.
+            native=(owner,) if owner in __import__('library').CORE else ()
+            set_(deck,'CORE',tuple(dict.fromkeys(('Bard',*native))))
+            set_(deck,'SHARES',{})
         keep_shelves=deck.paired_shelves
         set_(deck,'paired_shelves',lambda s: (related,) if getattr(s,'key','')==owner else (False,))
         set_(deck,'targets_for',lambda l,want: [owner])
@@ -134,10 +140,10 @@ def publisher(ctx,key,lv,mode,folder,flags):
             p,ts=verify_level(folder,lv,scc=mode,panel_only=True);out[key].update(panel=p,civil=[*out[key]['civil'][:2],*ts])
         return out
 
-def measure(work,key,lv,*,scc='on',flags=FLAGS):
+def measure(work,key,lv,*,scc='on',flags=FLAGS,publisher_seat=False):
     """One process per (rules,identity,level) isolates source-era Python Card hooks."""
     work=Path(work).resolve();work.mkdir(parents=True,exist_ok=True)
-    with Cold(work) as ctx:
+    with Cold(work,publisher=publisher_seat) as ctx:
         co=ctx._cohort(key,lv)
         from parity_probe_cards import install
         install(scc)

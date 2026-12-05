@@ -23,7 +23,7 @@
    python -m strength.damage.rebuild named --output work/named --shared work/resources --refresh-cards
    ```
 
-   具名项目以原稿身份和变体分别登记。`--refresh-cards` 从 `review-index.sqlite3` 的等级路径与[受签原稿](../../data/strength/inputs/build-manuscripts/sources.json)生成，再读当版规则。也可以从已校验的 `damage-build-cards.sqlite3` 取得同一批预选，直接重掷六栏。前者可用原文判断新规是否改变既有选择，后者适合对同一张人物卡换敌人或核旧值。15稿、16条生涯、320个实级点与主榜分别计算。
+   具名项目以原稿身份和变体分别登记。`--refresh-cards` 直接从[受签原稿](../../data/strength/inputs/build-manuscripts/sources.json)重新解析成长路径、原文行号和职业等级，再读当版规则。无需准备旧评测索引。也可以从已校验的 `damage-build-cards.sqlite3` 取得同一批预选，直接重掷六栏。前者可用原文判断新规是否改变既有选择，后者适合对同一张人物卡换敌人或核旧值。15稿、16条生涯、320个实级点与主榜分别计算。
 
 ## 复用完整行动记录
 
@@ -37,6 +37,14 @@ python -m strength.damage.rebuild run --shared work/resources --output work/comp
 复用前重新生成实选人物、同一顺序的候选、同一攻击的机会成本、目标AC/豁免/生命和完整准备分布，并核当版程序与骰核。只因字母等级、总伤害或胜出动作相同，不能继承旧结论。旧军旗结果若缺少每一换装分支的共同见证，则直接重跑该栏。未选路线仍留在两套完整原档。传输小包是派工选项，不是冷启动必需品。
 
 当前结果的版本键包含实际子模块提交、未提交的规则文件差异、资源目录与准入清单的签名、物理算法及本次干预。用户给出的版本名称只用于说明。即使名称与旧版相同，输入有变仍生成新键。已经发布的 v2.41.4 保有原来的签名。
+
+## 同一窗口的通用与设定场景
+
+[地区模拟](cold_regions.py)从功能计划中的书架、设定比例与同书本职重新建立参照。它用[区域程序差异](../function/model/region-editions.json)恢复三套时序中的相关代码。人物、场地、目标、位置与两批结果均从本次输入生成。无需原来的 `tmp/published-coverage`、人物包或桥接表。使用全流程命令时已包含这一步，也可在 `strength.function.rebuild prepare` 之后单独运行。
+
+```sh
+python -m strength.damage.cold_regions work/functions work/regions
+```
 
 ## 换书或换遭遇
 

@@ -33,10 +33,9 @@ class Raw:
         install_preferences(self.db);self.preferences={r['term']:dict(r) for r in self.db.execute('SELECT * FROM preference')}
         self.titles={}
         for i,c in enumerate(json.loads((NOTES/'tier-adventure-days/cards.json').read_bytes())['cards']):self.titles[f'day.{i}']=c['name']
-        for line in (NOTES/'base-class-trial/protocol.md').read_text('utf8').splitlines():
-            q=[x.strip() for x in line.strip('|').split('|')] if line.startswith('|') else []
-            if len(q)==5 and q[0] in AXES:
-                for j,s in enumerate(q[1:]):self.titles[f'control.{AXES.index(q[0])}.{j}']=s
+        for axis, prompts in controlled_prompts().items():
+            for j, text in enumerate(prompts):
+                self.titles[f'control.{AXES.index(axis)}.{j}'] = text
     def close(self):self.db.close()
     def _data(self,co,who,lv,env,mode):
         if lv!=self.lv or env!=self.d['environment'] or mode!=0:raise ValueError('cannot substitute an unmatched physical condition')

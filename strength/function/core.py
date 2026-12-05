@@ -28,6 +28,21 @@ REF="Ref"
 FIXED="Bard@fixed"
 
 
+CONTROL_TASKS = Path(__file__).with_name("model") / "controlled-tasks.json"
+
+
+def controlled_prompts():
+    """Authored task labels only. Outcomes are always generated from the paid cards."""
+    titles = json.loads(CONTROL_TASKS.read_bytes())
+    if set(titles) != set(AXES) or any(
+        not isinstance(v, list) or len(v) != 4 or
+        not all(isinstance(s, str) and s.strip() for s in v)
+        for v in titles.values()
+    ):
+        raise ValueError("Expected exactly four prompts per controlled axis")
+    return titles
+
+
 def tier(level):
     if type(level) is not int or not 1<=level<=20:raise ValueError("level must be an actual published level from 1 through 20")
     return 1+(level>=5)+(level>=11)+(level>=17)
