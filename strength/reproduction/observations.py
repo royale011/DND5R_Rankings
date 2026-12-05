@@ -18,9 +18,13 @@ METRICS = ("n", "own", "central", "unit", "scarce", "rich")
 SCHEMA = "dnd5r-raw/1"
 
 
+def invalid_number(value):
+    raise ValueError(("Non-finite measurement", value))
+
+
 def read(file):
     b = Path(file).read_bytes()
-    return json.loads(gzip.decompress(b) if b.startswith(b"\x1f\x8b") else b)
+    return json.loads(gzip.decompress(b) if b.startswith(b"\x1f\x8b") else b, parse_constant=invalid_number)
 
 
 def put(file, data):

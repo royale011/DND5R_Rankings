@@ -25,7 +25,9 @@ class Measurements(FunctionStore):
         self.zones = {}
         for who, shelf, l, cls, kind, zone, share in self.plan["shelves"]:
             name = alias(who, shelf)
-            self.names[name] = dict(class_name=cls, cap=l)
+            if (name, l) in self.zones or kind != "public":
+                raise ValueError(("Invalid or duplicate shelf", name, l))
+            self.names[name] = dict(class_name=cls, cap=max(l, self.names.get(name, {}).get("cap", 0)))
             self.zones[name, l] = zone, share
         for paid, _ in self.refs.values():
             self.names.setdefault(paid, dict(class_name=paid.split(" [")[0], cap=20))
@@ -141,6 +143,8 @@ class Measurements(FunctionStore):
         daily = {}
         if d:
             for ix, values, r in zip(days(lv), d, ref, strict=True):
+                if len(values) not in (4, 5) or not all(-1e-9 <= x <= 1 + 1e-9 for x in values[:4]):
+                    raise ValueError(("Invalid day probabilities", name, lv, area, ix))
                 margin = 100 * (values[0] - r[0])
                 if len(values) == 5:
                     # A funded portfolio can average the within-draw contrasts

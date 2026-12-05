@@ -18,6 +18,7 @@ def numeric(folder):
     public = public_keys(folder)
     stages = []
     positions = []
+    unrounded = []
     for named, table, base in [
         (False, "score-basis.sqlite3", "baseline.sqlite3"),
         (True, "build-score-basis.sqlite3", "build-roster.sqlite3"),
@@ -29,6 +30,7 @@ def numeric(folder):
             if not named and row.subject.identity_key not in public:
                 continue
             for endpoint in (row.primary, row.alternate):
+                unrounded.append([name, t, endpoint.environment, f"{endpoint.continuous:.9f}"])
                 stages.append(
                     [
                         name,
@@ -45,7 +47,10 @@ def numeric(folder):
             order = sorted(items, key=lambda r: (-r.primary.continuous, -r.primary.net_pp, r.subject.key))
             positions.append([group, [r.subject.key for r in order]])
     return dict(
-        tier_environments=len(stages), scores_and_p=signature(stages), primary_order=signature(positions)
+        tier_environments=len(stages),
+        scores_and_p=signature(stages),
+        continuous_9dp=signature(unrounded),
+        primary_order=signature(positions),
     )
 
 
@@ -73,7 +78,7 @@ def outputs(root):
     rows = [[k, signature(normalized(root / k))] for k in sorted(documents)]
     board = root / "docs/work-notes/overall-percentiles/清单"
     tables = [[p.name, signature(normalized(p))] for p in sorted(board.glob("*.md"))]
-    if len(documents) != 582 or len(tables) != 6:
+    if not registry or len(documents) != len(registry) + 8 or len(tables) != 6:
         raise ValueError(("Missing public pages", len(documents), len(tables)))
     return dict(
         formal_pages=len(rows),

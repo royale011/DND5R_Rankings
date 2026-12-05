@@ -1,5 +1,6 @@
 """Complete the input side of the handoff, including regional comparison seats."""
 
+from pathlib import Path
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from ..function.core import CORE, FIXED, REF, NOTES
@@ -96,7 +97,10 @@ def peers(plan, output, workers):
     for k, shelf, l, cls, role, area, share in plan["shelves"]:
         if share:
             targets[l].add(area)
-    jobs = [(output, plan["plan_id"], lv, sorted(zones)) for lv, zones in sorted(targets.items())]
+    from ..function.rebuild import keyid
+
+    signature = keyid([plan["plan_id"], checksum(Path(__file__))])
+    jobs = [(output, signature, lv, sorted(zones)) for lv, zones in sorted(targets.items())]
     with ProcessPoolExecutor(workers) as executor:
         list(executor.map(run_level, jobs))
     result = []
@@ -137,7 +141,7 @@ def collect(work, resources, out, workers):
     if len(results) != check["regional_windows"]:
         raise ValueError("Incomplete regional results")
     put(out / "regions.gz", results)
-    put(out / "witnesses.gz", witnesses(work / "damage"))
+    put(out / "witnesses.gz", witnesses(work / "damage", work / "named-damage"))
     put(out / "peers.gz", peers(plan, out, workers))
     return write_bundle(
         out, plan, "fresh source jobs", source_plan_sha256=checksum(work / "source-plan.json")

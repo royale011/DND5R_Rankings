@@ -52,7 +52,7 @@ def authored(source, output):
                 dest.write_bytes(("## 兼容版原文\n\n" + section.body.strip() + "\n").encode())
 
 
-def witnesses(root):
+def witnesses(root, named=None):
     """The encounter model stores individual meteor trials separately from the six task results."""
     names = {}
     for path in sorted(root.glob("damage-current-witness*.sqlite3")):
@@ -89,7 +89,25 @@ def witnesses(root):
                 if tag in names and names[tag] != selected:
                     raise ValueError("Conflicting actor evidence")
                 names[tag] = selected
-    return [[k, v, lv, lane, data] for (k, v, lv, lane, *_), data in names.items()]
+    rows = [[k, v, lv, lane, data] for (k, v, lv, lane, *_), data in names.items()]
+    if named is not None:
+        with closing(read_only(named / "damage-build-results.sqlite3")) as db:
+            for k, variant, lv, lane, _, blob in db.execute("select * from ex order by 1,2,3,4,5"):
+                rec = unpack(blob)
+                rows.append(
+                    [
+                        k,
+                        variant,
+                        lv,
+                        lane,
+                        {
+                            n: rec[n]
+                            for n in ("task", "target", "success", "physics_route", "conditions")
+                            if n in rec
+                        },
+                    ]
+                )
+    return rows
 
 
 def migrate(source, plan, out):
@@ -148,5 +166,5 @@ def migrate(source, plan, out):
     put(out / "peers.gz", peers)
     allowed = {(alias(k, s), l) for k, s, cls, cap, role in roster(source) for l in range(1, cap + 1)}
     damage_rows(source, edition, source, out, allowed=allowed)
-    put(out / "witnesses.gz", witnesses(source))
+    put(out / "witnesses.gz", witnesses(source, source))
     return write_bundle(out, plan, "retained physical observations", edition=source.name)

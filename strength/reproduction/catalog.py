@@ -5,6 +5,7 @@ from ..storage import checksum, read_only, write_json, new_database, atomic_byte
 from .observations import read, put
 
 TABLES = {
+    "publication": ("source", "native", "category"),
     "career": ("identity", "class_name", "name", "base_source", "limit_level", "object_id"),
     "shelf": ("identity", "variant", "source", "permission"),
     "resource": ("id", "kind", "name", "file", "pointer", "page"),
@@ -41,6 +42,8 @@ def restore(file, dest):
     with new_database(path, schema) as db:
         for t, fields in TABLES.items():
             db.executemany(f"insert into {t} values(" + ",".join("?" for _ in fields) + ")", data[t])
+        db.execute("create unique index by_source on publication(source)")
+        db.execute("create index by_shelf on shelf(identity,variant)")
         db.execute("create unique index by_id on resource(id)")
         db.execute("create unique index by_career on career(identity)")
         db.execute("create index by_gate on feature_gate(identity)")
