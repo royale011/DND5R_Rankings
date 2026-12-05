@@ -1,6 +1,8 @@
 # Windows line endings in signed inputs are intentional.
 * whitespace=trailing-space,space-before-tab,cr-at-eol
 Rankings/**/*.md text eol=lf
+# Preserve the archived changelog's original mixed line endings across checkouts.
+Rankings/changelog.md -text !eol
 data/strength/objects/**/*.zlib binary
 data/strength/current.json -text
 data/strength/releases/**/release.json -text
