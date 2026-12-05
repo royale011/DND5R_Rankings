@@ -1,6 +1,6 @@
 # The Coven（GrimHollowPG24）
 
-<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
+<!-- strength_edition: v2.41.4-strength-1d3c266b34a63cca -->
 
 ## 目录
 
@@ -27,7 +27,7 @@
 
 印本按 GrimHollowPG24 识别，第 99 页，规则条目为 `/subclass/31`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json)
 
-本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-602518e4ec911ddb/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+本篇核对的资料见 [Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Grim%20Hollow%20-%20Player%27s%20Guide%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
 
 ## 队伍定位摘要
 

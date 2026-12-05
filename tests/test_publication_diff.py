@@ -54,6 +54,18 @@ class PublicationDiffTests(unittest.TestCase):
         self.new["documents"]["id"] += "\n## 新的测算表\n正文变化\n"
         self.assertEqual(list(compare(self.old, self.new)["changes"]["id"]), ["other"])
 
+    def test_only_the_signed_table_directory_is_presentation(self):
+        for snap, edition in ((self.old, "old"), (self.new, "new")):
+            snap["version"]["edition"] = edition
+            snap["documents"]["id"] += f"\n## 定位与规则依据\n[表](../../data/strength/score-tables/{edition}/表.csv#T2)"
+        self.assertEqual(compare(self.old,self.new)["counts"]["display"], 1)
+        for edit in ("表.csv#T3", "其他.csv#T2", "../old/表.csv#T2"):
+            changed=deepcopy(self.new)
+            changed["documents"]["id"]=changed["documents"]["id"].replace("表.csv#T2",edit)
+            self.assertEqual(compare(self.old,changed)["counts"]["review"], 1)
+        self.new["documents"]["id"]=self.new["documents"]["id"].replace("/new/", "/unrelated/")
+        self.assertEqual(compare(self.old,self.new)["counts"]["review"], 1)
+
     def test_measured_and_text_edits_are_not_hidden_by_formatting(self):
         self.new["notes"]["id"]["tiers"]["1"] = "新理由"
         self.new["documents"]["id"] = self.old["documents"]["id"].replace("原评", "新评")

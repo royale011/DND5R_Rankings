@@ -1,0 +1,122 @@
+{
+  "affected_score_coordinates": [
+    [
+      "Pugilist/Hand of Dread/Pugilist2024",
+      2,
+      "standard"
+    ],
+    [
+      "Pugilist/Hand of Dread/Pugilist2024",
+      2,
+      "setting"
+    ],
+    [
+      "Pugilist/Hand of Dread/Pugilist2024",
+      3,
+      "standard"
+    ],
+    [
+      "Pugilist/Hand of Dread/Pugilist2024",
+      3,
+      "setting"
+    ]
+  ],
+  "changed_profiles": 136,
+  "complete": true,
+  "field": [
+    10,
+    0,
+    0
+  ],
+  "identity": "Pugilist/Hand of Dread/Pugilist2024",
+  "levels": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "parent": "v2.41.4-strength-602518e4ec911ddb",
+  "parent_manifest": "0d7dd23a1ebe27342d7dfe22ec04bb4325fcd3d2c2be302f37a50dd9fcf7db11",
+  "qualification_sha256": "275407970ac9a7f1951d8f1e41895d1283490e9168817e88720d0d98ddad0810",
+  "replacements": {
+    "function-class-facets.json": {
+      "after": "df1d1b1ed669ec67960d79fe73ad0c7e0351c8359f7ac62759d1c88b95807e3f",
+      "before": "2476688280d01eaa9d8bad97b7d6b13019f98c5fe16396f7ed61f65c41de3a80",
+      "bytes": 462
+    },
+    "function-l06.sqlite3": {
+      "after": "5f9086d491788ca306f4c92f5eacb501f7e41a8bb53e340b16846beffdc22277",
+      "before": "212bdf78b7623092c325d89ddf0f1ebe4b3a96904902efe6d1302690be634d0d",
+      "bytes": 27312128
+    },
+    "function-l07.sqlite3": {
+      "after": "da5a76462694b3a13dc6c2a7fae36cedfb18498dd72b956c5da107ee0aa86e1a",
+      "before": "fdbce5015b6b6a014c2d2456ad467ce03e9e5a1775e4bf3c1b0300af8e590fc8",
+      "bytes": 27467776
+    },
+    "function-l08.sqlite3": {
+      "after": "a23f5ef2282b00715c163ff755449da1f8e9fd515cb976a55de1dc5880d16b1b",
+      "before": "b61ab0ada4b1a3e7c9d72b3dffa20e7ffa1878dc0aeab48a6382d89f1b0c2dc4",
+      "bytes": 34963456
+    },
+    "function-l09.sqlite3": {
+      "after": "f386d461f30f8a93d9db25f79ca0eb945d676281c2f95f8a3e57fb0dfc00770d",
+      "before": "30f3d2a9aecd59a17cef3ea0b7994f6208aa7ca6261b7c612455c33a1163ba86",
+      "bytes": 35467264
+    },
+    "function-l10.sqlite3": {
+      "after": "a976a1dfa61a37a27b13428249ef2f6905ff94ba7bf89bd2769724755ce05796",
+      "before": "3aaa95ec130349cc2268095a3814b0629feb9df9a187bd166379d4f4d9e63eba",
+      "bytes": 35581952
+    },
+    "function-l11.sqlite3": {
+      "after": "779393bc63a0ef74a8e84d300d4e73177e3c1a11793dd62fa7a86c67cb1e0d0c",
+      "before": "61ca9d8aad7d2a0de0d4fdac94528e02cd12c9a59fd034243448212db8c630cd",
+      "bytes": 35508224
+    },
+    "function-l12.sqlite3": {
+      "after": "55506f3fbdac88d9dc36030d93109c92c056a6f404dcaa0ef4a82db879d1da31",
+      "before": "6caf81a91ae9a9fb05d0f8fd6eb08f13ec3f38089e8a15691f86b88d94d390c3",
+      "bytes": 42926080
+    },
+    "function-l13.sqlite3": {
+      "after": "72a92473412715c7a38ac5ef89cd1c9d4b836c418ae1eb7bc243b016f5f9bc7e",
+      "before": "49896d97c96a449e8be1f4fc955b4ae50695a5d19c0db3393e1e8a29d6cda8ef",
+      "bytes": 43110400
+    },
+    "function-l14.sqlite3": {
+      "after": "63bb61109375a902a1f70e2d34ac1b7ee21b8475071beaba3e003c19f8561b41",
+      "before": "b19b0b5e23f364baf9322c78a5126203e73781749df1eb1b16ff39177b9927c5",
+      "bytes": 43364352
+    },
+    "function-l15.sqlite3": {
+      "after": "0d05483dc7004cb9395ff714b2f7ee039c0e99132cd4d407656ff97386c52b5f",
+      "before": "cd2ad81c696432703f4e3a0ac325143a3678662b4df6b62359c3f478e6b791b8",
+      "bytes": 43474944
+    },
+    "function-l16.sqlite3": {
+      "after": "96fa7d3fdc36bd4fda5687a94a4c3cbda0d3e3346682408852c502f408fe8aac",
+      "before": "031049c2a5122286f148d0d457fffeda9f2605990a2e11fe47df558babbab0bc",
+      "bytes": 43503616
+    },
+    "function-manifest.json": {
+      "after": "5938709c214c26db3a1ca650fe6a6e29f39bfe88d0cb66f453c0b9f4b4ba1804",
+      "before": "5c8d80392c73eb11ed340cdd68afc67e57a6da0af6253f913abaf9ea2318f362",
+      "bytes": 8869
+    },
+    "function.sqlite3": {
+      "after": "2ff08c1073fce24513e14134a5be21d6e5610bed05e398419b6156ec4b068495",
+      "before": "516374d2e5b838acfae861505d4bcdcea56757fda6825b8ab0728dee46b70cbe",
+      "bytes": 2367488
+    }
+  },
+  "source": 9261208,
+  "trials_sha256": "8c4325bf425cc4dbf4ed050bbb6049e16a91228b3937e0017dfcfa52c1005375"
+}

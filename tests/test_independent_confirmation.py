@@ -44,6 +44,10 @@ class InfluenceTests(unittest.TestCase):
                 for r in csv.DictReader((folder / influence.SOURCE).read_text("utf-8-sig").splitlines())
             ),
         )
+        if edition == "v2.41.4-strength-1d3c266b34a63cca":
+            metrics = influence.analyze(influence.samples((folder / influence.SOURCE).read_bytes())[2])
+            self.assertEqual([r["flips"] for r in metrics], [19452, 5546, 16844, 13377])
+            self.assertEqual([round(100 * r["share"], 2) for r in metrics], [32.73, 9.10, 25.77, 32.41])
         if edition == holdout.EDITION:
             metrics = influence.analyze(influence.samples((folder / influence.SOURCE).read_bytes())[2])
             self.assertEqual([r["flips"] for r in metrics], [19454, 5544, 16846, 13362])

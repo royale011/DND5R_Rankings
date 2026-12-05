@@ -1,6 +1,6 @@
 # 施法者协力者总评
 
-<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
+<!-- strength_edition: v2.41.4-strength-1d3c266b34a63cca -->
 
 ## 目录
 

@@ -99,7 +99,7 @@ class WeightPreviewTests(unittest.TestCase):
         console.log(JSON.stringify([best.val,best.p,best.band,y.references[0].ex,official.filter(r=>r.band==='EX').length]));"""
         result=json.loads(subprocess.run(['node','-e',js,str(ASSETS/'engine.js')],input=compact(model),
                                          capture_output=True,check=True).stdout)
-        if model["release"]=="v2.41.4-strength-602518e4ec911ddb":
+        if model["release"] in ("v2.41.4-strength-602518e4ec911ddb","v2.41.4-strength-1d3c266b34a63cca"):
             self.assertEqual([round(result[0],3),round(result[1],1),*result[2:]],[52.166,100,"S+",53.5,0])
 
     @unittest.skipUnless(shutil.which('node'), 'Offline JavaScript')

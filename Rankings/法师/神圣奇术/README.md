@@ -1,6 +1,6 @@
 # 神圣奇术的领域映射
 
-<!-- strength_edition: v2.41.4-strength-602518e4ec911ddb -->
+<!-- strength_edition: v2.41.4-strength-1d3c266b34a63cca -->
 
 法师的神圣奇术按实际映射的领域取用法术和特性，逐项查本职能否兑现原触发。 下表链接到每个分支的正式评测。
 

@@ -47,7 +47,7 @@ class BatchPositionTests(unittest.TestCase):
     def test_subclass_totals_and_opposite_directions(self):
         from strength.scoring import Scores
 
-        if self.folder.name != "v2.41.4-strength-602518e4ec911ddb":
+        if self.folder.name not in ("v2.41.4-strength-602518e4ec911ddb", "v2.41.4-strength-1d3c266b34a63cca"):
             self.skipTest("Frozen decision snapshot")
         bank = Scores(self.folder)
         group = [

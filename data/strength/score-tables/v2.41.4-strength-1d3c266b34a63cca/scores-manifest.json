@@ -1,0 +1,33 @@
+{
+  "band_policy": "tier-bands-v1",
+  "base_classes": 35,
+  "batch_review": "paired-position-v1",
+  "detailed_environment_rows": 4616,
+  "edition": "v2.41.4-strength-1d3c266b34a63cca",
+  "files": {
+    "T1-子职.csv": "4e886f723afbf2015ba279181ee43ca5c0b6285c344f8471808483790369a235",
+    "T2-子职.csv": "8e5ba454ec37b8f29496260af58d8ca5bd332300d6178783b5d724d53e14f083",
+    "T3-子职.csv": "41898e1910c6b9fedbbb7f012fdee68829994702e7fc14d4c7d50416e784cd9b",
+    "T4-子职.csv": "8c920d322b5c1cdd0d2aec2c763201d19f9dc3cfdde351d4bb839f4e05d4f106",
+    "全部阶段与环境.csv": "5c0160a2dda9b3c62113f1ed94bb322e4459164d7851125c2b7a6ad3581c1a06",
+    "收录范围.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "本职.csv": "4ef0ec51f43d6a4179db976d4c965e64658d9de30ac7daef81c684a70de9f78b",
+    "权重影响力.csv": "36a3698ec3f0969e5006e078a225d7f6e23d1bbb42c27de1c3a429180d8e4835",
+    "权重影响力.md": "7fef7c2124172cbe3a9f81dd5c8d06fcb4eff5744d34d05ab6c444f053bbccdb",
+    "现行分段分布.csv": "533dfb985aec9bfe1149acbd9c01fc289507745d1a98bf8a41b3a6610454c7cf",
+    "综合档位分布.csv": "d53f9d5f0cac8e6625e524852a33a3c8fb707ad0c8c29465fda0f335f1aa566e"
+  },
+  "overall_scale": "score-percentile-v3",
+  "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
+  "published_primary_stages": 2192,
+  "scope_sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+  "score_basis_sha256": "8857aaf1143613a3233813d6022734d411b62d4d258ab4c59d14263112411f13",
+  "subclasses": 524,
+  "subjects": 559,
+  "tier_subclasses": {
+    "T1": 524,
+    "T2": 524,
+    "T3": 509,
+    "T4": 509
+  }
+}

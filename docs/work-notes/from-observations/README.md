@@ -59,7 +59,11 @@ python -B -X utf8 -m strength.reproduce verify ../5r-check --compare
 
 ## 复建版的显示标准
 
-`score-percentile-v3` 复用已签逐级观测，按方案 E 重新生成线性分、相应同阶 P、两批范围、`tier-bands-v1` 十二档与独立复核表，按[机器定义](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查档。用 A、B 各自的 143 个官方子职读数重建同批参照。逐篇核对两批方向、未舍入比较、独立见证和敏感性。对照指纹只在完整生成后读取。数值源版保持不变，`expected.json` 以新计分结果和页面为准。线性版官方参照可另用 `python -m strength.linear_reference --check` 验证。
+`score-percentile-v3` 复用已签逐级观测，按方案 E 重新生成线性分、相应同阶 P、两批范围、`tier-bands-v1` 十二档与独立复核表，按[机器定义](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查档。用 A、B 各自的 143 个官方子职读数重建同批参照。逐篇核对两批方向、未舍入比较、独立见证和敏感性。对照指纹只在完整生成后读取。`expected.json` 以现行计分结果和页面为准。线性版官方参照可另用 `python -m strength.linear_reference --check` 验证。
+
+### 机动题增量的复建
+
+[独立复核](../independent-confirmation.md)保留 `physical-v1` 当时的绝对观测。运行 `--checkpoint` 时，程序核对原包与[勘误依据](../../../data/strength/corrections/dread-mobility-602/dread-update.json)后，在工作目录复制一份观测，只改惧恶之手 6–16 级的单人机动任务。每级替换 A、B 两个绝对交付率，随后照常生成全部向量、分数、评测和榜单。重新从规则测量时，角色卡本身已经包含该选择，无须再补一次。独立 C/D 数据只验证冻结的原版，不参与正式复建。
 
 ## 观测复建的原验收范围（方案 E 之前）
 

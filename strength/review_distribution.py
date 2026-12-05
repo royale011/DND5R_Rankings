@@ -33,6 +33,9 @@ def select(root=PUBLIC):
                                  'damage-class-tiers.sqlite3','damage-class-ready.json'}
             if missing:=required-doc['files'].keys():raise ValueError(('missing review inputs',missing))
             keep=sorted((set(SCORE_FILES)|required)&doc['files'].keys())
+        elif doc['version']=='v2.41.4-strength-602518e4ec911ddb':
+            # Linear v3 and the independent C/D validation keep their original signed inputs.
+            keep=sorted((set(SCORE_FILES)|set(FILES))&doc['files'].keys())
         elif doc['version']==json.loads((root/'percentiles'/'official-subclasses-equal-class-2026-12-04-v1.json').read_bytes())['release']:
             # Retain exact read inputs for the frozen official reference even after the first correction.
             keep=sorted((set(SCORE_FILES)|set(FILES))&doc['files'].keys())

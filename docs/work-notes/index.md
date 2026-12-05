@@ -2,7 +2,7 @@
 
 ## 当前评测
 
-- [四阶独立复核与权重影响](independent-confirmation.md)记录复原历史输入、双机测量及核验方法，附逐阶段证据。
+- [四阶独立复核与权重影响](independent-confirmation.md)记录复原历史输入、双机测量及核验方法，附逐阶段证据及[惧恶之手机动题勘误](independent-confirmation.md#惧恶之手的单独勘误)。
 
 - [十二档分节与自动差异审计](band-sensitivity/README.md#十二档分节与自动差异审计)记录读榜方式和版本验证。[命令与 CI 报告](../../strength/reviews/README.md#版本差异审计)可逐身份核对改变了什么。
 

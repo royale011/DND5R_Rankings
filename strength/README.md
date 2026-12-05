@@ -139,10 +139,11 @@ python -B -X utf8 -m strength.reproduce run ../5r-check --checkpoint --compare
 
 发布前用 `python -m strength.reviews.version_diff HEAD WORKTREE --json tmp/review-diff.json` 做[版本差异审计](reviews/README.md#版本差异审计)，单独检查测量、分数、档位、文字和展示变化。
 
-从干净的 Git 检出核对本轮结果，使用 Python 3.12 和 Node.js。以下两项只需要仓库内的精简数据。第一项重建两种公务的独立资格并比对更正前后的分数。第二项核对两批冒险日与岗位数据、复算范围和相邻顺序。
+从干净的 Git 检出核对本轮结果，使用 Python 3.12 和 Node.js。以下三项只需要仓库内的精简数据。依次重建两种公务的独立资格、检查[惧恶之手机动题更正](../docs/work-notes/independent-confirmation.md#惧恶之手的单独勘误)的全部逐级坐标与资格、核对两批冒险日与岗位数据及相邻顺序。
 
 ```sh
 python -m strength.function.civil_revision --verify-public
+python -m strength.function.dread_revision --verify-public
 python -m strength.repeatability --check
 ```
 

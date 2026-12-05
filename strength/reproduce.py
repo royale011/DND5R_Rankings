@@ -68,6 +68,7 @@ def verify(site, compare=False):
     for module, opts in (
         ("reviews.publication", ["--boards"]),
         ("repeatability", ["--check"]),
+        ("influence", ["--check"]),
         ("weight_preview", ["--check"]),
     ):
         subprocess.run(
@@ -105,7 +106,8 @@ def run(args):
     if args.checkpoint:
         if args.resources:
             raise ValueError("The fixed checkpoint includes its printed source registry")
-        raw = CHECKPOINT
+        from .function.dread_revision import patched
+        raw = patched(CHECKPOINT, work / "corrected-checkpoint")
         resources = restore(AUTHORED / "registry.json.gz", work / "registry")
     else:
         tasks = args.jobs.resolve() if args.jobs else work / "jobs"

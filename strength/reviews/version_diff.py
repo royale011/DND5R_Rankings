@@ -175,9 +175,17 @@ def read_measurements(text):
     return rows
 
 
-def prose(text):
+def prose(text, edition=None):
     """Strip only known generated fields. Keep unrecognized text for manual review."""
     text = text.replace("\r\n", "\n")
+    if edition:
+        # Only the signed release directory in a relative score-table link is generated.
+        # Keep the path, filename, anchor, caption and links to any other edition visible.
+        text = re.sub(
+            r"(\]\((?:\.\./)+data/strength/score-tables/)" + re.escape(edition) + r"/",
+            r"\1@edition/",
+            text,
+        )
     text = re.sub(
         r"(?ms)^<!-- strength_leaderboards:start -->.*?^<!-- strength_leaderboards:end -->", "", text
     )
@@ -325,7 +333,7 @@ def compare(a, b):
         if old == new:
             continue
         rewritten += 1
-        x, y = prose(old), prose(new)
+        x, y = prose(old, a["version"].get("edition")), prose(new, b["version"].get("edition"))
         for title in sorted(x.keys() | y.keys()):
             if x.get(title) == y.get(title):
                 continue

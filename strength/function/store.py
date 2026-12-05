@@ -41,6 +41,7 @@ class FunctionStore:
         self.names={r["name"]:dict(r) for r in self.meta.execute("SELECT * FROM actor")}
         self._auditor_names={v["id"]:k for k,v in self.names.items()}
         self.envs={r["name"]:r["id"] for r in self.meta.execute("SELECT * FROM env")}
+        self.dread_current=bool(self.meta.execute("SELECT 1 FROM evidence WHERE name='dread-mobility-602'").fetchone())
         self.preferences={r["term"]:dict(r) for r in self.meta.execute("SELECT * FROM preference")}
         self.prompts={(r["kind"],r["idx"],r["branch"],r["tier"]):dict(r) for r in self.meta.execute("SELECT * FROM proposition")}
         self.current=connection(self.root/"function-current.sqlite3") if (self.root/"function-current.sqlite3").is_file() else None
@@ -436,6 +437,11 @@ class FunctionStore:
             chosen=[db.execute("SELECT sig,profile FROM choice WHERE id=? LIMIT 1",(i,)).fetchone() for i in ids]
             parts=[(c['sig'],expand(db,c['profile'])) for c in chosen]
             for j,(signature,body) in enumerate(parts):
+                if (edition=='current' and self.dread_current and co==1 and level>=3
+                        and identity=='Pugilist/Hand of Dread/Pugilist2024'):
+                    choice=self.meta.execute("SELECT revised,profile FROM dread_choice WHERE previous=?", (signature,)).fetchone()
+                    if not choice:raise ValueError(('unmatched pact selection',identity,level,signature))
+                    parts[j]=(choice[0],unpack(choice[1]))
                 patch=changed.get((row['ordinal'],j))
                 if patch:
                     before,after,new=patch
