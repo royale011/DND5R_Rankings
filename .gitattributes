@@ -7,6 +7,7 @@ data/strength/objects/**/*.zlib binary
 data/strength/current.json -text
 data/strength/releases/**/release.json -text
 data/strength/score-tables/** -text
+data/strength/repeatability/** -text
 data/strength/percentiles/*.json -text
 docs/work-notes/overall-percentiles/**/*.csv -text
 # Preserve bytes used by source and evidence fingerprints on every contributor's checkout.

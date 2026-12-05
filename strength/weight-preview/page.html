@@ -86,6 +86,12 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
  #bandnav button:first-child{grid-row:auto;grid-column:1/-1;flex-direction:row;gap:8px}
  #bandnav button{min-height:44px}
 }
+#impact{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
+#impact summary{cursor:pointer}
+#impact table{min-width:0;margin:10px 0}
+#impact th,#impact td{white-space:normal}
+#impact td:first-child,#impact th:first-child{text-align:left}
+@media(max-width:540px){#impact th,#impact td{font-size:.8rem;padding:7px 3px}#impact td:first-child{min-width:3.1em}#impact td:last-child{white-space:normal}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -106,6 +112,12 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <div class="row" id="itemnav"></div>
 <div class="row"><strong id="finehead"></strong><button id="noarea">去掉范围伤害</button><button id="resetgroup">按本阶默认重设本组</button></div>
 <div class="sliders" id="items"></div><p id="itemhint" class="fine"></p>
+</details>
+<details id="impact"><summary>四组任务各自拉开了多少差距？</summary>
+<p class="fine" id="impactscope"></p>
+<table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>任务组</th><th>当前权重</th><th>净增方差份额</th><th>去掉该组后<br>换序 / 新增同分</th></tr></thead>
+<tbody id="impactrows"></tbody></table>
+<p class="fine">权重表示给这组任务多少比重。方差份额用该组加权贡献与总净增的协方差除以总净增方差，负值表示抵消了部分差异。去掉一组后，分别统计严格交换先后和从有先后变为同分的配对。若只给一组权重，去掉它后全部同分。这项对照沿用实测结果。</p>
 </details>
 </section>
 <section class="panel">

@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [四阶独立复核与权重影响](independent-confirmation.md)记录复原历史输入、双机测量及核验方法，附逐阶段证据。
+
 - [十二档分节与自动差异审计](band-sensitivity/README.md#十二档分节与自动差异审计)记录读榜方式和版本验证。[命令与 CI 报告](../../strength/reviews/README.md#版本差异审计)可逐身份核对改变了什么。
 
 - [方案 E 的两批跨档与小档线试算](band-sensitivity/README.md)区分公式、参照版本与分界选择的影响。后续采用[十二档与定制分界](score-interpretation.md#综合档位与临界)，[两批复核](score-interpretation.md#固定档与同批相对位置)单列。[发布后复查](band-sensitivity/README.md#十二档发布后的复查)比较同档区间串联与共同交集两种分组。[离线调线页](band-sensitivity/explore.html)保留决策前的对照。
@@ -14,7 +16,7 @@
 
 - [从零生成底层模拟](source-rebuild/README.md)列出原始输入、全量计划、干净检出复核、可再生成的计算结果和只留在计算主机的历史记录。
 
-- [综合档位、同阶分数与两批复算范围](score-interpretation.md)说明综合 EX、十个常规档、临界标记、四组权重、不可替代性和相邻名次波动，附可从公开数据重建的结果。
+- [综合档位、同阶分数与两批复算范围](score-interpretation.md)说明综合 EX、十一个常规档、临界标记、四组权重、不可替代性和相邻名次波动，附可从公开数据重建的结果。
 
 - [2 级武僧的连续签收为什么是零票](function-route-audit/civil.md)追溯受控题佐证、现场复核与继承票数，附可从 Git 直接重建的两版对照。
 

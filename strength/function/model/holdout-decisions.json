@@ -1,0 +1,1477 @@
+{
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "note": "Archived input decisions only. Each letter is a level 1-20 preparation selected from the original independent pilots. O original, F off, R reserve. Early aliases use the funded original printed parent, in the publisher sampling family.",
+  "policy_inputs_sha256": {
+    "1": "c0ee6b3463a76c60ca02f4c7ef2e4e748d8850749d722890b8fdc44d75f8cbd2",
+    "2": "86a1f2536ec779104c9263abab1ead0055796eb985178a12d283a92499bddaa5",
+    "3": "2aa608809847e0d5bb6916f1da1d30c06859594ab55c6bb3a2c773ffe3444f27",
+    "4": "d6e36f8bb25cef93d0c5eae68e4302351568f8d1dc7cfdc6e687321145e7b797",
+    "5": "1326742d6174567183277cfd939fff25b7b4cb8e4f7809ab9563a55b1087c9ed",
+    "6": "e248425983efc00b254144f80353832eb3610a18fff0b1e02795759d1d11c060",
+    "7": "db0b3f5f27a556d8303623e4a3107c0f98ff7aa493c66792d921efcc2d763715",
+    "8": "438c56ecd477d82605d2a0fa30b546dbcac4a887730aa58d2912c18e2b239239",
+    "9": "1e8ff628a7aa9dcdc7ee5720e80fcc9ff88b2ac0f04c873f4edf0f44cb975c7a",
+    "10": "7f4bc7b4fcbf94bed19491415150c711415b7d0189a401cd00d1d4f793fc03af",
+    "11": "79daeaa7e5e008d61bdd737a4dbaf1f472a378e30626e2b7efc3b5cdeff9db71",
+    "12": "64863e668c5409977ca77ae0c13b1557a66d6aebb066b2b26c4ae0839ca725b7",
+    "13": "fc93d410c8a0a49b26432c1f43660bd6519799d92e25a85fbc673bffad69c0c2",
+    "14": "d0b670fe21bab686e040fb615b69925a6bdbe51ae1fc2b711c08f9bc5711b3af",
+    "15": "bce279f2a290a77b2bb6c9d77048703ee20544507ebd9a781c27fdea2826419f",
+    "16": "e74c3ba98cdf2df6141500d16adf0e271c6d52d072abf4f08b1b91167a9f6da6",
+    "17": "18a8c24942dbfe538b79d4ad3710c86bbe566e4a638ecbfd1b231daf14b6a21d",
+    "18": "46fa829b63fbd97f2214b4783a01f35578c6163c7949c16ba42033e110e5f04c",
+    "19": "a698269cc54dcef0ee95843896633ae7a1a98b68b964167faa914227ad3350b4",
+    "20": "1cf95d2bd27da6757370edf51fd9357ee489251a6ec554c6d3aa2c64c3c042f0"
+  },
+  "alias_manifest_sha256": "6518cd55b4411721ccc2f12cc3008c509ed0b737a114da1ff333893334a49665",
+  "arms": {
+    "Artificer": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Alchemist/EFA": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Armorer/EFA": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Artillerist/EFA": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Battle Smith/EFA": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Cartographer/EFA": "OOOOOOOOOOOOOOOOFFFF",
+    "Artificer/Reanimator/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of Wild Magic/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Battlerager/SCAG": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Beast/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Berserker/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Elements/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Giant/BGG": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Spiritual Guardian/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Storm Herald/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Wild Heart/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the World Tree/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Barbarian/Path of the Zealot/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard": "OOOOOOFFFFFFFFFFFFFF",
+    "Bard/College of Creation/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Creation/TCE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Dance/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Dance/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Eloquence/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Eloquence/TCE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Glamour/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Glamour/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Lore/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Lore/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Spirits/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Spirits/RHW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Swords/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Swords/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Valor/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Valor/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Whispers/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of Whispers/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of the Moon/FRHoF": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard/College of the Moon/FRHoF@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Bard@paid-drops": "OOOOOOFFFFFFFFFFFFFF",
+    "Cleric": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Arcana Domain/AU": "OOOOOOOOOORRRRRRFFFF",
+    "Cleric/Death Domain/DMG": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Discipline Domain/WoW": "OOOOOORRRRFFFFFFFFFF",
+    "Cleric/Forge Domain/XGE": "OOOOOORRRRRRRRRRFFFF",
+    "Cleric/Grave Domain/RHW": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Knowledge Domain/FRHoF": "OOOOOOFFFFFFFFFFFFFF",
+    "Cleric/Life Domain/XPHB": "OOOOOORRRRRRRRRRFFFF",
+    "Cleric/Light Domain/XPHB": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Nature Domain/PHB": "OOOOOOOOOORRRRRRFFFF",
+    "Cleric/Order Domain/TCE": "OOOOOOOOOORRRRRRFFFF",
+    "Cleric/Peace Domain/TCE": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Shadow Domain/WoW": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/Tempest Domain/PHB": "OOOOOOFFFFFFFFFFFFFF",
+    "Cleric/Trickery Domain/XPHB": "OOOOOORRRRFFFFFFFFFF",
+    "Cleric/Twilight Domain/TCE": "OOOOOOOOOOFFFFFFFFFF",
+    "Cleric/War Domain/XPHB": "OOOOOOOOOOFFFFFFFFFF",
+    "Druid": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of Dreams/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of Spores/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of Wildfire/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of the Land/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of the Moon/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of the Sea/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of the Shepherd/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Druid/Circle of the Stars/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter": "OOOOOOOOOOOOOOOOOOOO",
+    "Fighter/Arcane Archer/AU": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Arcane Archer/AU@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Banneret/FRHoF": "OOOOOOOOOOOOOOOOOOOO",
+    "Fighter/Banneret/FRHoF@paid-drops": "OOOOOOOOOOOOOOOOOOOO",
+    "Fighter/Battle Master/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Battle Master/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Cavalier/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Cavalier/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Champion/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Champion/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Echo Knight/EGW": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Echo Knight/EGW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Eldritch Knight/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Eldritch Knight/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Psi Warrior/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Psi Warrior/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Rune Knight/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Rune Knight/TCE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Samurai/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Samurai/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Sorrow Knight/DnDBeyondDrops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter/Sorrow Knight/DnDBeyondDrops@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Fighter@paid-drops": "OOOOOOOOOOOOOOOOOOOO",
+    "Monk": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Warrior of Mercy/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Warrior of Mystic Brews/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Warrior of Shadow/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Warrior of the Elements/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Warrior of the Mystic Arts/AU": "OOOOOOOOOOOOOOOOOOOO",
+    "Monk/Warrior of the Open Hand/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Way of the Ascendant Dragon/FTD": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Way of the Astral Self/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Way of the Kensei/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Way of the Long Death/SCAG": "OOOOOOOOOOOOOOOOFFFF",
+    "Monk/Way of the Sun Soul/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of Conquest/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of Devotion/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of Glory/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of Redemption/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of Vengeance/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Ancients/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Crown/SCAG": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Ebon Blade/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Holy/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Noble Genies/FRHoF": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oath of the Watchers/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Paladin/Oathbreaker/DMG": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Beast Master/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Beast Master/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Demon Hunter/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Demon Hunter/WoW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Drakewarden/FTD": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Drakewarden/FTD@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Fey Wanderer/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Fey Wanderer/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Gloom Stalker/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Gloom Stalker/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Hollow Warden/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Hollow Warden/RHW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Horizon Walker/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Horizon Walker/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Hunter/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Hunter/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Monster Slayer/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Monster Slayer/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Swarmkeeper/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Swarmkeeper/TCE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Winter Walker/FRHoF": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger/Winter Walker/FRHoF@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ranger@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Ref": "OOOOOOFFFFFFFFFFFFFF",
+    "Rogue": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Arcane Trickster/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Rogue/Arcane Trickster/XPHB@paid-drops": "OOOOOOOOOOOOOOOOOOOO",
+    "Rogue/Assassin/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Assassin/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Inquisitive/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Inquisitive/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Mastermind/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Mastermind/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Phantom/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Phantom/RHW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Scion of the Three/FRHoF": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Scion of the Three/FRHoF@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Scout/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Scout/XGE@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Soulknife/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Soulknife/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Swashbuckler/WoW": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Swashbuckler/WoW@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Thief/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue/Thief/XPHB@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Rogue@paid-drops": "OOOOOOOOOOOOOOOOFFFF",
+    "Sorcerer": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Aberrant Sorcery/XPHB": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Clockwork Sorcery/XPHB": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Divine Soul/XGE": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Draconic Sorcery/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Sorcerer/Lunar Sorcery/DSotDQ": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Shadow Sorcery/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Sorcerer/Spellfire Sorcery/FRHoF": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Storm Sorcery/XGE": "OOOOOOOOOOOOOOOORRRR",
+    "Sorcerer/Wild Magic Sorcery/XPHB": "OOOOOOOOOOOOOOOORRRR",
+    "Warlock": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/Archfey Patron/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/Celestial Patron/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/Fiend Patron/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Warlock/Great Old One Patron/XPHB": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/The Fathomless/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/The Genie/TCE": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/The Hexblade/XGE": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/The Undying/SCAG": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/Undead Patron/RHW": "OOOOOOOOOOOOOOOOFFFF",
+    "Warlock/Vestige Patron/AU": "OOOOOOOOOOOOOOOOFFFF",
+    "Wizard": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Abjurer/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Bladesinger/FRHoF": "OOOOOOOOOOOOOOOORRRR",
+    "Wizard/Chronurgy Magic/EGW": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Conjurer/AU": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Diviner/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Enchanter/AU": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Evoker/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Graviturgy Magic/EGW": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Illusionist/XPHB": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Necromancer/AU": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Order of Scribes/TCE": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/Transmuter/AU": "OOOOOOOOOOOOOOOOOOOO",
+    "Wizard/War Magic/XGE": "OOOOOOOOOOOOOOOOOOOO"
+  },
+  "early": [
+    [
+      "Artificer/Forge Adept/ExploringEberron24",
+      1,
+      "standard",
+      "Artificer"
+    ],
+    [
+      "Artificer/Forge Adept/ExploringEberron24",
+      2,
+      "standard",
+      "Artificer"
+    ],
+    [
+      "Artificer/Maverick/ExploringEberron24",
+      1,
+      "standard",
+      "Artificer"
+    ],
+    [
+      "Artificer/Maverick/ExploringEberron24",
+      2,
+      "standard",
+      "Artificer"
+    ],
+    [
+      "Druid/ Circle of the Primeval (UA)/UA2022GiantOptions",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/ Circle of the Primeval (UA)/UA2022GiantOptions",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Blood/GrimHollowPG24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Blood/GrimHollowPG24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Cycles/PartneredDDDoD",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Cycles/PartneredDDDoD",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Dragons/GriffonsSaddlebag2",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Dragons/GriffonsSaddlebag2",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Entropy/GrimHollowPG24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Entropy/GrimHollowPG24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Fenris/NorthlandsWorldbook",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Fenris/NorthlandsWorldbook",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Flowers/FGoFD24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Flowers/FGoFD24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Mutation/GrimHollowPG24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Mutation/GrimHollowPG24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Preservation/XUA2025ApocalypticSubclasses",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Preservation/XUA2025ApocalypticSubclasses",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Shadows/BookOfEbonTides",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Shadows/BookOfEbonTides",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Spores/XUA2026UnderdarkOptions2",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Spores/XUA2026UnderdarkOptions2",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Symbiosis/SGEHPP",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Symbiosis/SGEHPP",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Twilight (UA)/UADruid",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Twilight (UA)/UADruid",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Wicker/CrookedMoon24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of Wicker/CrookedMoon24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Blighted/TalDoreiCampaignSettingReborn",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Blighted/TalDoreiCampaignSettingReborn",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the City/ValdaPlayerPack2",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the City/ValdaPlayerPack2",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Forged/ExploringEberron24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Forged/ExploringEberron24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Hive/HelianasGuidetoMonsterHunting",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Hive/HelianasGuidetoMonsterHunting",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Old Ways/CrookedMoon24",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Old Ways/CrookedMoon24",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Petal/ObojimaTallGrass",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Petal/ObojimaTallGrass",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Symbiote/CthulhuTorchlight",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Symbiote/CthulhuTorchlight",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Titan/XUA2026VillainousOptionsUpdate",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Titan/XUA2026VillainousOptionsUpdate",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Unbroken/24GriffonsSaddlebag1",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Unbroken/24GriffonsSaddlebag1",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Warden/HumblewoodTales",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Circle of the Warden/HumblewoodTales",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven",
+      1,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Druid/Mage of Witherbloom (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Druid"
+    ],
+    [
+      "Ranger [已付款本职]",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger [已付款本职]",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Beastborne/ValdaPlayerPack2",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Beastborne/ValdaPlayerPack2",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Big Game Hunter/PartneredDDDoD",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Big Game Hunter/PartneredDDDoD",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Bloodhound/FoEQuickstone",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Bloodhound/FoEQuickstone",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Corrupted Ranger/ObojimaTallGrass",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Corrupted Ranger/ObojimaTallGrass",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Field Researcher/FGoFD24",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Field Researcher/FGoFD24",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Green Reaper/GrimHollowPG24",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Green Reaper/GrimHollowPG24",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Grim Harbinger/CrookedMoon24",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Grim Harbinger/CrookedMoon24",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Primeval Guardian (UA)/UARangerAndRogue",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Primeval Guardian (UA)/UARangerAndRogue",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Primordial Archer/GrimHollowPG24",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Primordial Archer/GrimHollowPG24",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Rocborne/GriffonsSaddlebag2",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Rocborne/GriffonsSaddlebag2",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Torturer Conclave/SGEHPP",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Torturer Conclave/SGEHPP",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Trail Warden/CthulhuTorchlight",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Trail Warden/CthulhuTorchlight",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Trapper/HelianasGuidetoMonsterHunting",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Trapper/HelianasGuidetoMonsterHunting",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Vermin Lord/GrimHollowPG24",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Vermin Lord/GrimHollowPG24",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Winter Trapper/24GriffonsSaddlebag1",
+      1,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Ranger/Winter Trapper/24GriffonsSaddlebag1",
+      2,
+      "standard",
+      "Ranger"
+    ],
+    [
+      "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Apocalypse Sorcery/GrimHollowPG24",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Apocalypse Sorcery/GrimHollowPG24",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Crimson Sorcery/CrookedMoon24",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Defiled Sorcery/XUA2025ApocalypticSubclasses",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Defiled Sorcery/XUA2025ApocalypticSubclasses",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Demonic Sorcery/XUA2026VillainousOptionsUpdate",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Demonic Sorcery/XUA2026VillainousOptionsUpdate",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Desert Soul/GriffonsSaddlebag2",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Desert Soul/GriffonsSaddlebag2",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Faerzress Sorcery/XUA2026UnderdarkOptions2",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Faerzress Sorcery/XUA2026UnderdarkOptions2",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Frost Sorcery/24GriffonsSaddlebag1",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Frost Sorcery/24GriffonsSaddlebag1",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Haunted Sorcery/GrimHollowPG24",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Haunted Sorcery/GrimHollowPG24",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Heroic Sorcery/ValdaPlayerPack2",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Heroic Sorcery/ValdaPlayerPack2",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Hungering Dark/CthulhuTorchlight",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Hungering Dark/CthulhuTorchlight",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Light Weaver Sorcerous Origin/BookOfEbonTides",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Light Weaver Sorcerous Origin/BookOfEbonTides",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Nemesis Sorcery/FoEQuickstone",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Nemesis Sorcery/FoEQuickstone",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Oni Bloodline/ObojimaTallGrass",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Oni Bloodline/ObojimaTallGrass",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Phoenix Sorcery (UA)/UASorcerer",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Phoenix Sorcery (UA)/UASorcerer",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Pyromancer (PSK)/PSK",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Pyromancer (PSK)/PSK",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Runechild/TalDoreiCampaignSettingReborn",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Runechild/TalDoreiCampaignSettingReborn",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Sea Sorcery (UA)/UASorcerer",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Sea Sorcery (UA)/UASorcerer",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Skinshifter/HelianasGuidetoMonsterHunting",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Skinshifter/HelianasGuidetoMonsterHunting",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Spirit Caller/NorthlandsWorldbook",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Spirit Caller/NorthlandsWorldbook",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Stone Sorcery (UA)/UASorcerer",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Stone Sorcery (UA)/UASorcerer",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24",
+      1,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24",
+      2,
+      "standard",
+      "Sorcerer"
+    ],
+    [
+      "Wizard/Artificer (UA)/UAEberron",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Bibliomancy/CthulhuTorchlight",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Blood Magic/TalDoreiCampaignSettingReborn",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Daemonologist/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Imaskarcanist/XUA2026UnderdarkOptions",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Leyline Magic/HumblewoodTales",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Lore Mastery (UA)/UAWarlockAndWizard",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Mage of Prismari (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Mage of Quandrix (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Materializer/24GriffonsSaddlebag1",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Occultist/CrookedMoon24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Onomancy (UA)/UAClericDruidWizard",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Origami Mage/ObojimaTallGrass",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Osteomancer/SGEHPP",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Philosopher/CrookedMoon24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Plague Doctor/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Psionics (UA)/UAFighterRogueWizard",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Runecrafter (UA)/UA2022GiantOptions",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Sangromancer/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Shadow Arcane Tradition/BookOfEbonTides",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Technomancy (UA)/UAModernMagic",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Apocalypse Domain/CthulhuTorchlight",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Arcana Domain/AU",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Astral Domain/24GriffonsSaddlebag1",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Blood Domain/TalDoreiCampaignSettingReborn",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/City Domain (UA)/UAModernMagic",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Commerce Domain/FoEQuickstone",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Death Domain/DMG",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Discipline Domain/WoW",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Dragon Domain/ValdaPlayerPack2",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Eldritch Domain/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Fate Domain (UA)/UA2022WondersOfTheMultiverse",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Festus Domain/GriffonsSaddlebag2",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Forge Domain/XGE",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Freedom Domain/XUA2026UnderdarkOptions2",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Grave Domain/RHW",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Harvest Domain/CrookedMoon24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Hunt Domain/HelianasGuidetoMonsterHunting",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Inquisition Domain/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Keeper Domain/BookOfEbonTides",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Knowledge Domain/FRHoF",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Life Domain/XPHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Light Domain/XPHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Mind Domain/ExploringEberron24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Moon Domain/TalDoreiCampaignSettingReborn",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Nature Domain/PHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Night Domain/HumblewoodCampaignSetting",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Nornbound/NorthlandsWorldbook",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Order Domain/TCE",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Peace Domain/TCE",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Pestilence Domain/XUA2026VillainousOptions",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Protection Domain (UA)/UAClericDivineDomains",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Purification Domain/GrimHollowPG24",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Shadow Domain/BookOfEbonTides",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Shadow Domain/WoW",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Solidarity Domain (PSA)/PSA",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Strength Domain (PSA)/PSA",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Tempest Domain/PHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Trickery Domain/XPHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Twilight Domain/TCE",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/War Domain/XPHB",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Theurgy/Zeal Domain (PSA)/PSA",
+      2,
+      "standard",
+      "Wizard"
+    ],
+    [
+      "Wizard/Wand Lore/GriffonsSaddlebag2",
+      2,
+      "standard",
+      "Wizard"
+    ]
+  ]
+}

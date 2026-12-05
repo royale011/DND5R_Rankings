@@ -200,6 +200,29 @@
     }else throw Error('Unknown preset');
     return {fine:allTiers(model,items),weights};
   }
+  // Analyze the entire same-book subclass list, independent of UI filters,
+  // keeping each selected career environment fixed during leave-one-group-out.
+  function influence(model,results,t) {
+    const rows=results.flatMap((result,i)=>
+      model.subjects[i][3]==="subclass"&&result.rows[t]?[result.rows[t]]:[]);
+    const n=rows.length,mean=sum(rows.map(r=>r.net))/n;
+    const centered=rows.map(r=>r.net-mean);
+    const ss=sum(centered.map(x=>x*x));
+    const groups=model.defaults.map((_,g)=>{
+      const avg=sum(rows.map(r=>r.parts[g]))/n;
+      const cov=sum(rows.map((r,i)=>(r.parts[g]-avg)*centered[i]));
+      const left=rows.map(r=>sum(r.parts.filter((_,j)=>g!==j)));
+      let flips=0,newTies=0;
+      for(let i=0;i<n;i++)for(let j=0;j<i;j++){
+        const before=rows[i].net-rows[j].net,after=left[i]-left[j];
+        if(Math.abs(before)<=1e-10)continue;
+        if(Math.abs(after)<=1e-10)newTies++;
+        else if(before*after<0)flips++;
+      }
+      return {share:ss?cov/ss:null,flips,newTies};
+    });
+    return {n,pairs:n*(n-1)/2,groups};
+  }
   function project(model,weights,mixed,fine=null) {
     if (weights.length!==4 || weights.some(w=>!Number.isFinite(w)||w<0) || Math.abs(sum(weights)-1)>1e-9 ||
         !Number.isFinite(mixed)||mixed<0||mixed>1 || (fine&&fine.length!==4))throw Error('Invalid preferences');
@@ -219,15 +242,17 @@
     if(Math.abs(mixed*100-Math.round(mixed*100))>1e-9) throw Error('Expected whole percent party weights');
     const results=model.subjects.map(s=>{
       const career=s[6].map(([n,...envs],t)=>envs.map((sides,e)=>{
-        const party=sides.map((vals,j)=>sum(vals.map((x,g)=>{
+        const contributions=sides.map((vals,j)=>vals.map((x,g)=>{
           if(!ratios[g])return 0;
           const factors=scales[t][g];
           if(!factors)return x*ratios[g];
           return sum(s[9][t][e][j][g].map((v,i)=>v*factors[i]))*ratios[g];
-        })));
+        }));
+        const party=contributions.map(sum);
+        const parts=contributions[0].map((v,g)=>sum([mixed*v,bard*contributions[1][g]]));
         const net=sum([mixed*party[0],bard*party[1]]);
         const val=score(net,model.scales[t]);
-        return {val,net};
+        return {val,net,parts};
       }));
       const levels=sum(s[6].map(a=>a[0]));
       const mean=e=>sum(career.map((v,t)=>v[e].val*s[6][t][0]))/levels;
@@ -264,6 +289,6 @@
     return (value<0?'-':'')+v.toFixed(digits);
   }
   function shown(row) {return fixed(row.val,3);}
-  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly};
+  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,influence,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

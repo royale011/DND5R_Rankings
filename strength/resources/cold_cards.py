@@ -65,7 +65,7 @@ def modules():
     p.sourcespell_to_engine()
     return ss,exp,p,paid,annotate_profile,normalize_profile,fix_raw,BOOK,war
 
-def options(key,level,window,stock,*,variant='same',paid=False,mode='on'):
+def options(key,level,window,stock,*,variant='same',paid=False,mode='on',before_residual=False):
     """Return [(weight, tuple(raw legal choices))] for one real pre-encounter window and stock.
 
     Window and stock are ordered indices 0..3. Sources and spell lists are
@@ -128,7 +128,7 @@ def options(key,level,window,stock,*,variant='same',paid=False,mode='on'):
                         if DROP not in raw['releasable']:raise ValueError('the selected ordinary preparation is not owned')
                         for f in ('known','releasable'):raw[f]=[NEW if s==DROP else s for s in raw[f]]
                         raw['publication']['innateKnown']=[NEW if s==DROP else s for s in raw['publication']['innateKnown']]
-                    yield w,[fix(raw)]
+                    yield w,[raw if before_residual else fix(raw)]
             candidates=generated()
     counter=Counter();bodies={}
     for w,opts in candidates:

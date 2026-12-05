@@ -16,7 +16,7 @@ world.clericSet=new Set(world.clericList);
 world.field=JSON.parse(fs.readFileSync(new URL('./tier-adventure-days/field-trial/field-settings.json',import.meta.url),'utf8'));
 const rows=spec.profiles;
 const indexed=Object.fromEntries(Object.entries(spec.identities).map(([role,k])=>[role,world.publishedTables?.[k]]));
-bindShelves({profiles:rows,families:spec.families},{...world,publishedTables:world.publishedTables?indexed:null});
+bindShelves({lv:spec.level,profiles:rows,families:spec.families},{...world,publishedTables:world.publishedTables?indexed:null});
 let trace=null,clock=0;
 function snap(a){
   if(!a)return null;

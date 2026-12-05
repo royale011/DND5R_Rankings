@@ -40,6 +40,8 @@ jobs:
           python -m strength.function.civil_revision --verify-public
           python -m strength.linear_reference --check
           python -m strength.repeatability --check
+          python -m strength.influence --check
+          python -m strength.holdout_report --check
       - name: 读取公开原文永久链接对应的 Git 树
         run: python -m strength.reviews.ci_sources
       - name: 逐篇核对正式评测和全部分榜

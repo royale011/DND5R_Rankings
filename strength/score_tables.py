@@ -109,6 +109,8 @@ def public(folder, output):
     papers['全部阶段与环境.csv']=csv_bytes(
         ['身份','书目版本身份','类型','来源','准入依据','书目','Tier','阶段实测等级数','主副版本','环境','综合档位','综合分','官方同阶 P','未舍入综合分',
          '线性换算分','不可替代性证据','两队净增pp','混合队pp','诗人队pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp',*EXTRA_FIELDS],detail)
+    from .influence import SOURCE,outputs as influence_outputs
+    papers.update(influence_outputs(papers[SOURCE],folder.name))
     return _write(Path(output),papers,{'subjects':len(visible),'base_classes':len(base),'subclasses':len(visible)-len(base),
                                       'published_primary_stages':sum(map(len,intervals.values())),'tier_subclasses':ordered_tiers,
                                       'detailed_environment_rows':len(detail),'score_basis_sha256':checksum(matrix.path),

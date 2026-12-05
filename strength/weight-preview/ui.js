@@ -156,9 +156,26 @@
       });
       return tr;
     }
+    function drawInfluence(){
+      if(!el("impact").open)return;
+      const t=level();
+      preview.impacts??=[];
+      const {n,pairs,groups}=preview.impacts[t]??=E.influence(data,preview,t);
+      put("impactscope","T"+(t+1)+" · "+n+" 个同书子职，"+pairs.toLocaleString("zh-CN")+" 对。保留当前配比和生涯环境，忽略下方名单筛选。");
+      const body=document.createDocumentFragment();
+      groups.forEach(({share,flips,newTies},g)=>{
+        const tr=document.createElement("tr");
+        for(const text of [titles[g],weights[g]+"%",share==null?"无离散":E.fixed(100*share,2)+"%",flips.toLocaleString("zh-CN")+" / "+newTies.toLocaleString("zh-CN")]){
+          tr.insertCell().textContent=text;
+        }
+        body.append(tr);
+      });
+      el("impactrows").replaceChildren(body);
+    }
+    el("impact").ontoggle=drawInfluence;
     function draw(){
       const ti=level(),kind=el("kind").value,family=el("family").value;
-      drawBands(ti);
+      drawBands(ti);drawInfluence();
       el("family").disabled=kind==="build";
       const search=el("query").value.trim().toLowerCase(), filter=el("batchfilter").value;
       const groups=new Map(marks.map(g=>[g,[]]));

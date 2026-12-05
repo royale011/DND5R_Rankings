@@ -1,0 +1,419 @@
+{
+  "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "plan": "dce6088f3252225dc50c062ed84ab0ef1fc284be5488471159a726bf90e56052",
+  "protocol": "holdout-cd-v1",
+  "reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
+  "seeds": {
+    "field": [
+      1046653817,
+      1473862519
+    ],
+    "official": [
+      248711603,
+      519382649
+    ],
+    "publisher": [
+      248711603,
+      782950117
+    ]
+  },
+  "source_hashes": {
+    "archive": "29f148a8f94fe857209b4731fc871a064550ef670ebac90fa3925f584be867cf",
+    "conversion": "2a6463dfea0862c8cfbb7bf705774d8561a399d9f0ac81ba3a10458a87300236",
+    "decisions": "554a568122bf2698e0c41fc966d27dc7aef43dc676f9072bc4a05c5938c71380",
+    "original": "7666c0d7b7ba895b3863ebd0134b40a3979d7b1974e6f47b0a5be0f787ab3a96",
+    "reference": "b26fce86da8a7dcb15a8c456de61366537be0006a9d1d6d18de0e3afd6b132f6",
+    "table": "23900a2244a2cd0d377763bd75421353ab6828fb8f80f6afea3a72c75d81a701"
+  },
+  "tiers": {
+    "1": {
+      "ab": {
+        "across_bands": 142,
+        "adjacent_across": 5,
+        "adjacent_flips": 222,
+        "all_flips": 1739,
+        "categories": {
+          "两者稳定": 423,
+          "仅固定临界": 56,
+          "仅相对临界": 24,
+          "双重临界": 21
+        },
+        "fixed": 77,
+        "fixed_transitions": {
+          "A+/S": 7,
+          "A/A+": 4,
+          "A/B+": 4,
+          "B/B+": 5,
+          "B/C+": 5,
+          "C-/D+": 3,
+          "C/C+": 9,
+          "C/C-": 27,
+          "D/D+": 10,
+          "S/S+": 3
+        },
+        "original_c": 60,
+        "previous": 108,
+        "relative": 45,
+        "width": {
+          "maximum": 0.35011720427878856,
+          "median": 0.0767713624799704,
+          "p90": 0.14865503095634125,
+          "p95": 0.18054234279829018
+        }
+      },
+      "adjacent": 523,
+      "cd": {
+        "across_bands": 594,
+        "adjacent_across": 1,
+        "adjacent_flips": 123,
+        "all_flips": 1885,
+        "categories": {
+          "两者稳定": 410,
+          "仅固定临界": 55,
+          "仅相对临界": 37,
+          "双重临界": 22
+        },
+        "fixed": 77,
+        "fixed_transitions": {
+          "A+/S": 7,
+          "A/A+": 4,
+          "A/B+": 2,
+          "B/B+": 5,
+          "B/C+": 6,
+          "C-/D+": 2,
+          "C/C+": 7,
+          "C/C-": 35,
+          "D/D+": 9
+        },
+        "original_c": 64,
+        "previous": 79,
+        "relative": 59,
+        "width": {
+          "maximum": 0.3763086147672112,
+          "median": 0.056330723083640066,
+          "p90": 0.14451962479601832,
+          "p95": 0.19847318265762937
+        }
+      },
+      "full_width": {
+        "maximum": 0.49731261887480827,
+        "median": 0.11469004646495051,
+        "p90": 0.2236631833093483,
+        "p95": 0.2913383275631105
+      },
+      "joint": {
+        "两次都未跨": 415,
+        "两次都跨": 45,
+        "仅新批跨": 32,
+        "仅旧批跨": 32
+      },
+      "mean_abs_gap": {
+        "maximum": 0.24236957584998464,
+        "median": 0.036539055787500274,
+        "p90": 0.09126660422687394,
+        "p95": 0.15537659221765665
+      },
+      "mean_flips": 121,
+      "mean_grade_changes": 33,
+      "mean_grade_changes_previous": 52,
+      "mean_shift": -0.003031245148149657,
+      "n": 524,
+      "rms_gap": 0.06581041468179649
+    },
+    "2": {
+      "ab": {
+        "across_bands": 75,
+        "adjacent_across": 4,
+        "adjacent_flips": 254,
+        "all_flips": 1259,
+        "categories": {
+          "两者稳定": 461,
+          "仅固定临界": 39,
+          "仅相对临界": 8,
+          "双重临界": 16
+        },
+        "fixed": 55,
+        "fixed_transitions": {
+          "A+/S": 3,
+          "A/A+": 2,
+          "A/B+": 11,
+          "B/B+": 13,
+          "B/C+": 6,
+          "C-/D+": 1,
+          "C/C+": 4,
+          "C/C-": 3,
+          "D/D+": 10,
+          "S/S+": 2
+        },
+        "original_c": 46,
+        "previous": 70,
+        "relative": 24,
+        "width": {
+          "maximum": 0.3575710663823344,
+          "median": 0.0732406382125248,
+          "p90": 0.19371062580397336,
+          "p95": 0.22095796949273705
+        }
+      },
+      "adjacent": 523,
+      "cd": {
+        "across_bands": 106,
+        "adjacent_across": 2,
+        "adjacent_flips": 118,
+        "all_flips": 1118,
+        "categories": {
+          "两者稳定": 452,
+          "仅固定临界": 42,
+          "仅相对临界": 7,
+          "双重临界": 23
+        },
+        "fixed": 65,
+        "fixed_transitions": {
+          "A+/S": 3,
+          "A/A+": 1,
+          "A/B+": 5,
+          "B/B+": 10,
+          "B/C+": 18,
+          "C-/D+": 3,
+          "C/C+": 6,
+          "C/C-": 6,
+          "D/D+": 11,
+          "S/S+": 2
+        },
+        "original_c": 48,
+        "previous": 56,
+        "relative": 30,
+        "width": {
+          "maximum": 0.3567023807162215,
+          "median": 0.06681756568536201,
+          "p90": 0.13799752828084166,
+          "p95": 0.18535278731079785
+        }
+      },
+      "full_width": {
+        "maximum": 0.4052947421341102,
+        "median": 0.12536355942625832,
+        "p90": 0.2435040047978987,
+        "p95": 0.27951715204820005
+      },
+      "joint": {
+        "两次都未跨": 429,
+        "两次都跨": 25,
+        "仅新批跨": 40,
+        "仅旧批跨": 30
+      },
+      "mean_abs_gap": {
+        "maximum": 0.2777297892363393,
+        "median": 0.03831021968009907,
+        "p90": 0.09574245821072225,
+        "p95": 0.10629286663453286
+      },
+      "mean_flips": 137,
+      "mean_grade_changes": 30,
+      "mean_grade_changes_previous": 45,
+      "mean_shift": -0.02616927503680831,
+      "n": 524,
+      "rms_gap": 0.05885248600948827
+    },
+    "3": {
+      "ab": {
+        "across_bands": 21,
+        "adjacent_across": 4,
+        "adjacent_flips": 193,
+        "all_flips": 694,
+        "categories": {
+          "两者稳定": 482,
+          "仅固定临界": 15,
+          "仅相对临界": 0,
+          "双重临界": 12
+        },
+        "fixed": 27,
+        "fixed_transitions": {
+          "A+/S": 1,
+          "A/A+": 4,
+          "A/B+": 4,
+          "B/B+": 2,
+          "B/C+": 1,
+          "C-/D+": 3,
+          "C/C+": 1,
+          "C/C-": 2,
+          "D/D+": 8,
+          "S/S+": 1
+        },
+        "original_c": 20,
+        "previous": 25,
+        "relative": 12,
+        "width": {
+          "maximum": 0.27557327327355097,
+          "median": 0.02966555170823426,
+          "p90": 0.07724998298563435,
+          "p95": 0.10160651564032719
+        }
+      },
+      "adjacent": 508,
+      "cd": {
+        "across_bands": 47,
+        "adjacent_across": 4,
+        "adjacent_flips": 136,
+        "all_flips": 635,
+        "categories": {
+          "两者稳定": 460,
+          "仅固定临界": 34,
+          "仅相对临界": 5,
+          "双重临界": 10
+        },
+        "fixed": 44,
+        "fixed_transitions": {
+          "A+/S": 4,
+          "A/A+": 12,
+          "A/B+": 3,
+          "B/B+": 1,
+          "B/C+": 9,
+          "C-/D+": 3,
+          "C/C+": 1,
+          "C/C-": 2,
+          "D/D+": 8,
+          "S/S+": 1
+        },
+        "original_c": 38,
+        "previous": 40,
+        "relative": 15,
+        "width": {
+          "maximum": 0.32440234855806693,
+          "median": 0.03317088051148431,
+          "p90": 0.09773015939086349,
+          "p95": 0.14448814619997563
+        }
+      },
+      "full_width": {
+        "maximum": 0.32440234855806693,
+        "median": 0.057494136843743604,
+        "p90": 0.13328974038173413,
+        "p95": 0.16472918525758473
+      },
+      "joint": {
+        "两次都未跨": 453,
+        "两次都跨": 15,
+        "仅新批跨": 29,
+        "仅旧批跨": 12
+      },
+      "mean_abs_gap": {
+        "maximum": 0.10393603831896314,
+        "median": 0.014756280121375198,
+        "p90": 0.041076073025521964,
+        "p95": 0.052501592990878976
+      },
+      "mean_flips": 103,
+      "mean_grade_changes": 17,
+      "mean_grade_changes_previous": 20,
+      "mean_shift": 0.006939591731650662,
+      "n": 509,
+      "rms_gap": 0.02633371557452551
+    },
+    "4": {
+      "ab": {
+        "across_bands": 34,
+        "adjacent_across": 3,
+        "adjacent_flips": 221,
+        "all_flips": 872,
+        "categories": {
+          "两者稳定": 469,
+          "仅固定临界": 18,
+          "仅相对临界": 6,
+          "双重临界": 16
+        },
+        "fixed": 34,
+        "fixed_transitions": {
+          "A+/S": 5,
+          "A/A+": 4,
+          "A/B+": 2,
+          "B/B+": 2,
+          "B/C+": 1,
+          "C-/D+": 7,
+          "C/C+": 2,
+          "C/C-": 3,
+          "D/D+": 3,
+          "S/S+": 5
+        },
+        "original_c": 36,
+        "previous": 36,
+        "relative": 22,
+        "width": {
+          "maximum": 0.6788978491220803,
+          "median": 0.07356606903895369,
+          "p90": 0.22401245548585536,
+          "p95": 0.2471736561301796
+        }
+      },
+      "adjacent": 508,
+      "cd": {
+        "across_bands": 126,
+        "adjacent_across": 5,
+        "adjacent_flips": 168,
+        "all_flips": 1126,
+        "categories": {
+          "两者稳定": 449,
+          "仅固定临界": 31,
+          "仅相对临界": 8,
+          "双重临界": 21
+        },
+        "fixed": 52,
+        "fixed_transitions": {
+          "A+/S": 2,
+          "A/A+": 2,
+          "A/B+": 2,
+          "B/B+": 4,
+          "B/C+": 3,
+          "C-/D+": 17,
+          "C/C+": 2,
+          "C/C-": 3,
+          "D/D+": 17
+        },
+        "original_c": 20,
+        "previous": 20,
+        "relative": 29,
+        "width": {
+          "maximum": 0.6749347413903948,
+          "median": 0.08723320973244597,
+          "p90": 0.2889043387777619,
+          "p95": 0.3869454567112811
+        }
+      },
+      "full_width": {
+        "maximum": 0.8029975590355818,
+        "median": 0.16397468729670805,
+        "p90": 0.3515711401759347,
+        "p95": 0.4107341072006534
+      },
+      "joint": {
+        "两次都未跨": 440,
+        "两次都跨": 17,
+        "仅新批跨": 35,
+        "仅旧批跨": 17
+      },
+      "mean_abs_gap": {
+        "maximum": 0.30061906102215374,
+        "median": 0.03976407242692659,
+        "p90": 0.11805865831478712,
+        "p95": 0.13181272450537307
+      },
+      "mean_flips": 105,
+      "mean_grade_changes": 15,
+      "mean_grade_changes_previous": 14,
+      "mean_shift": -0.018476788578962466,
+      "n": 509,
+      "rms_gap": 0.06890607778457078
+    }
+  },
+  "validation": {
+    "ab_group_max_abs_error_pp": 1.127986593019159e-13,
+    "ab_max_abs_error": 1.1435297153639112e-14,
+    "ab_score_max_abs_error": 1.4210854715202004e-14,
+    "actors": 11224,
+    "levels": 10315,
+    "paired_controls": 187,
+    "per_pair_values": 1016884,
+    "physical_jobs": 11411,
+    "stages": 2066
+  }
+}

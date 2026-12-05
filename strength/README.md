@@ -5,6 +5,7 @@
 ## 目录
 
 - [读取结果](#读取结果)
+- [独立批次复核](#独立批次复核)
 - [离线调权预览](#离线调权预览)
 - [调整规则或团风](#调整规则或团风)
 - [重加权、重放和全新计算各需要什么](#重加权重放和全新计算各需要什么)
@@ -39,7 +40,28 @@ py -3.12 -m strength rank --format json --out scores.json
 
 私有发行可附 `private-repeatability.json`，记录同版两批冒险日／现场确认所得到的阶段分数。读取时核对所选发行、基表、资格表、原始证据指纹和正式阶段值；正文、CSV 和默认 CLI 使用所绑定公开发行的同批参照。只用公开参照名单构造分布，私有成绩不写回公开数据。没有匹配证据时保留待复核口径，改变权重或场景的查询不借用默认批次。两批复算保持当版环境、资格及其他分项固定，不表示统计置信区间。
 
+## 独立批次复核
+
+[四阶结果与逐项表](../data/strength/repeatability/v2.41.4-strength-602518e4ec911ddb/holdout-v1/README.md)固定数值版 `v2.41.4-strength-602518e4ec911ddb`。在仓库根目录执行以下命令。第一条从公开绝对观测重算四批结果、校验每项 A/B 与旧版并核对统计，不需要本机完整库。第二条检查当前发行的权重影响力。
+
+```sh
+python -m strength.holdout_report --check
+python -m strength.influence --check
+```
+
+要重新测量，按[从零生成底层模拟](#从零生成底层模拟)准备规则子模块和运行环境。两台机器使用同一提交，分别执行对应的测量命令。每组按身份与阶段的哈希分配，可以更换并行度。中断时用同一份计划、源码及参数续跑。将两个结果目录中的 `plan.json` 和 `rows/` 分别放回下列位置，最后一条命令将结果写入独立目录。
+
+```sh
+python -m strength.holdout tmp/confirm-a --parts 16 --partitions 0 --workers 2
+python -m strength.holdout tmp/confirm-b --parts 16 --partitions 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 --workers 16
+python -m strength.holdout_report tmp/confirm-a tmp/confirm-b --output tmp/confirm-report
+```
+
+单机可省略 `--parts` 与 `--partitions`，合并时只给一个工作目录。对照时解压读取 JSON，压缩头和压缩器可能不同。计划固定原始观测、策略选择、种子和覆盖范围。先逐项重放 A/B，逐级核对两队贡献，再核对最终阶段分，任何一项绝对差超过 10⁻⁸ 都拒绝合并。只有同一计划下恰好一份的完整任务可入表。独立复核与之后的正式勘误分开发行。
+
 ## 离线调权预览
+
+展开“四组任务各自拉开了多少差距？”，可看当前配比下四组对同阶同书子职净增差异的贡献，以及分别去掉一组后换序或新增同分的配对数。先按当前配比选定生涯环境，去掉一组时保持该环境。筛选不改变样本。详见[统计口径](../docs/work-notes/score-interpretation.md#各组对榜单的影响)。
 
 [在线预览](https://royale011.github.io/DND5R_Rankings/)与[离线下载](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)采用同一份 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、每阶 45 个可调子项与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
 
