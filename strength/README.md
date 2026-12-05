@@ -74,6 +74,22 @@ py -3.12 -m strength rank --scenario table.json --variant changed.sqlite3 --out 
 
 ## 构建与验证
 
+从干净的 Git 检出核对本轮结果，使用 Python 3.12 和 Node.js。以下两项只需要仓库内的精简数据。第一项重建两种公务的独立资格并比对更正前后的分数。第二项核对两批冒险日与岗位数据、复算范围和相邻顺序。
+
+```sh
+python -m strength.function.civil_revision --verify-public
+python -m strength.repeatability --check
+```
+
+要重新生成正式稿、清单、分榜与调权页，还需取出三套被引用的规则 JSON。以下命令适用于新检出，按仓库记录的提交取原文。CI 的 `ci_sources` 只获取引用验证所需的 Git 树，不能代替这些正文。完整重跑原始模拟另需下述输入。
+
+```sh
+git submodule update --init -- 5etools-src 5etools-homebrew 5etools-unearthed-arcana
+python -m strength.reviews.refresh
+python -m strength.reviews.publication --boards
+git diff --exit-code --ignore-submodules=all HEAD --
+```
+
 1. [资源域](resources/README.md)可在空目录按原出版规则、准入清单和人工选项约定生成合法人物卡。实际选择与属性、AC、伤害等派生量分别记录。
 2. [伤害域](damage/README.md)处理实际人物行动、配置与备选。按身份、书架、等级和六项之一恢复或重新计算，保留本人、队友和部署归因。具名构筑从[原始成长约定](../data/strength/inputs/build-manuscripts/)取材。
 3. [功能域](function/README.md)记录同一人物和替补队友对各项任务、场景及跨场资源的实际结果。评定门槛与两种队伍、两套环境的观察一起保留。
