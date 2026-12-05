@@ -96,7 +96,7 @@ class CurrentScorePolicy(unittest.TestCase):
         old = block.replace("| --- | --- | --- | --- | --- | --- |", "| --- | --- | --- | --- | --- |")
         old = re.sub(r"(?m)^(\| Tier [1-4]（[^）]+） \|) [^|]+ \|", r"\1", old)
         for version in ("score-percentile-v1", "overall-v2.0"):
-            previous = parse_overall_review_text(legacy.replace(block, old).replace(SCORE_VERSION, version))
+            previous = parse_overall_review_text(legacy.replace(block, old).replace(SCORE_VERSION, version).replace(REFERENCE_ID, "official-subclasses-equal-class-2026-12-04-v1"))
             self.assertTrue(all(r.rank is None for r in previous.rows))
             self.assertEqual([r.score for r in previous.rows], [r.score for r in doc.rows])
         with self.assertRaises(ValueError):
@@ -124,10 +124,11 @@ class CurrentScorePolicy(unittest.TestCase):
             self.assertEqual(band(t, math.nextafter(cut, 0)), "S+")
             self.assertEqual(label(t, cut, provisional=True), "EX（待复核）")
             self.assertEqual(label(t, cut, (cut - 0.01, cut + 0.01)), "EX（临界 S+）")
-        self.assertEqual(band(4, 58.912), "S+")
-        self.assertEqual(band(4, 61.188), "EX")
-        self.assertEqual(label(2, 51.317923, (51.292346, 51.3435)), "A-（临界 B+）")
-        self.assertEqual(label(2, 51.313921, (51.388324, 51.239518)), "B+（临界 A-）")
+        self.assertEqual(band(4, 58.912), "A-")
+        self.assertEqual(band(4, 61.188), "S-")
+        self.assertEqual(label(2, 51.317923, (51.292346, 51.3435)), "B+")
+        self.assertEqual(label(2, 51.859349, (51.883231,51.835467)), "A-（临界 A）")
+        self.assertEqual(label(2, 51.313921, (51.388324, 51.239518)), "B+（临界 B）")
         with self.assertRaises(ValueError):
             label(2, 51.31, (51.4, 51.5))
 
@@ -137,9 +138,9 @@ class CurrentScorePolicy(unittest.TestCase):
             self.skipTest("This test records only the frozen calibration cohort")
         stats = list(summary["by_tier"].values())
         self.assertEqual([r["calibration_ex"] for r in stats], list(EX))
-        self.assertEqual([r["batch_band_changes"] for r in stats], [36, 48, 13, 32])
-        self.assertEqual([r["across_bands"] for r in stats], [27, 63, 14, 18])
-        self.assertEqual(sum(r["all_reversals"] for r in stats), 4556)
+        self.assertEqual([r["batch_band_changes"] for r in stats], [108, 70, 25, 36])
+        self.assertEqual([r["across_bands"] for r in stats], [218, 75, 25, 13])
+        self.assertEqual(sum(r["all_reversals"] for r in stats), 4564)
 
     def test_reject_inconsistent_main_grade_and_wrong_version(self):
         sample = "<!-- strength_edition: signed -->\n" + scored_overall(

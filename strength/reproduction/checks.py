@@ -17,7 +17,9 @@ def numeric(folder):
     """Hash by stable identity, independently of SQLite row ids, timestamps and page layout."""
     public = public_keys(folder)
     from ..bands import band
+    from ..independent import votes_by_stage
     grades = []
+    witnesses = []
     stages = []
     positions = []
     unrounded = []
@@ -27,11 +29,15 @@ def numeric(folder):
     ]:
         bank = Scores(folder, table, baseline_name=base)
         results = bank.evaluate()
+        evidence=votes_by_stage(bank)
         ranks = {}
         for (name, t), row in sorted(results.items()):
             if not named and row.subject.identity_key not in public:
                 continue
             for endpoint in (row.primary, row.alternate):
+                votes=evidence[row.subject.id,t,endpoint.environment]
+                if votes is None:raise ValueError(("Incomplete independent evidence",name,t))
+                witnesses.append([name,t,endpoint.environment,sorted(votes.items())])
                 grades.append([name,t,endpoint.environment,band(t,endpoint.continuous)])
                 unrounded.append([name, t, endpoint.environment, f"{endpoint.continuous:.9f}"])
                 stages.append(
@@ -39,7 +45,6 @@ def numeric(folder):
                         name,
                         t,
                         endpoint.environment,
-                        endpoint.cap_start,
                         f"{endpoint.displayed_score:.3f}",
                         f"{official_position(t, endpoint.continuous):.1f}",
                     ]
@@ -54,6 +59,7 @@ def numeric(folder):
         scores_and_p=signature(stages),
         continuous_9dp=signature(unrounded),
         bands=signature(grades),
+        witnesses=signature(witnesses),
         primary_order=signature(positions),
     )
 
@@ -104,6 +110,8 @@ def audit_site(root, *, compare=False):
     result = {**numeric(folder), **outputs(root)}
     if compare:
         expected = read(ROOT / "docs/work-notes/from-observations/expected.json")
+        if expected["score_format"]!=report["score_format"]:
+            raise ValueError("Different scoring format")
         errors = {k: (expected[k], v) for k, v in result.items() if expected[k] != v}
         if errors:
             raise ValueError(("Independent reproduction differs from the fixed public edition", errors))

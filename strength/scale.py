@@ -17,7 +17,18 @@ class Calibration:
     step: float = 5.0
     maximum: float = 70.0
 
-    def project(self, net_pp: float, cap_start: float) -> tuple[float, float]:
+    def project(self, net_pp: float, cap_start: float | None = None) -> tuple[float, float]:
+        """Scheme E. Older callers may supply a historical gate, which has no scoring role."""
+        if not isfinite(net_pp):
+            raise ValueError(("invalid net pp",net_pp))
+        straight=self.step*(self.index_center+self.slope*(net_pp-self.net_center))
+        return straight, min(self.maximum,max(0.,straight))
+
+    def presentation_value(self, continuous: float, cap_start: float | None = None) -> float:
+        return round(continuous,3)
+
+    def archived_project(self, net_pp: float, cap_start: float) -> tuple[float, float]:
+        """Read-only comparison with archived pre-linear witnesses."""
         if not isfinite(net_pp) or not 0 <= cap_start < self.maximum:
             raise ValueError(('invalid score input', net_pp, cap_start))
         straight = self.step * (self.index_center + self.slope * (net_pp - self.net_center))
@@ -27,7 +38,7 @@ class Calibration:
             value = cap_start + self.step * excess / (self.step + excess)
         return straight, min(self.maximum, max(0.0, value))
 
-    def presentation_value(self, continuous: float, cap_start: float) -> float:
+    def archived_presentation(self, continuous: float, cap_start: float) -> float:
         upper = self.maximum if cap_start + self.step >= self.maximum else cap_start + self.step - .001
         return min(upper, round(continuous, 3))
 

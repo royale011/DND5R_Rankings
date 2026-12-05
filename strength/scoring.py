@@ -161,8 +161,8 @@ class Scores:
             net=math.fsum(w*x for w,x in zip(policy.teams,party,strict=True))
             totals={g:math.fsum(policy.teams[i]*sides[i][n] for i in (0,1)) for n,g in enumerate(groups)}
             cap=replayed.gates.get((k,t,env),self.gates[sid,t,e]);curve=self.curves[t]
-            raw,value=curve.project(net,cap)
-            by_subject[sid][t,e]=Endpoint(env,party,net,raw,value,curve.presentation_value(value,cap),cap,totals)
+            raw,value=curve.project(net)
+            by_subject[sid][t,e]=Endpoint(env,party,net,raw,value,curve.presentation_value(value),cap,totals)
         out={}
         for sid,ends in by_subject.items():
             stages=sorted({t for t,e in ends});count=sum(self.coverage[sid,t] for t in stages)
@@ -176,6 +176,14 @@ class Scores:
 
     def audit_prior(self, results, *, changed=frozenset(), selected=None, tolerance=1e-7):
         errors=[];matched=0;really_changed=set()
+        # This audit is explicitly against the historical compressed witness.
+        old_totals=defaultdict(lambda:[0.,0.])
+        old_levels=defaultdict(int)
+        for (name,t),record in results.items():
+            old_levels[name]+=record.levels
+            for end in (record.primary,record.alternate):
+                idx=ENVIRONMENTS.index(end.environment)
+                old_totals[name][idx]+=record.levels*self.curves[t].archived_project(end.net_pp,end.cap_start)[1]
         with closing(read_only(self.folder/'baseline.sqlite3')) as db:
             query='SELECT s.key,w.*,t.original_environment FROM witness w JOIN subject s ON s.id=w.subject JOIN tier t ON t.subject=w.subject AND t.tier=w.tier'
             for r in db.execute(query):
@@ -185,7 +193,11 @@ class Scores:
                     errors.append(('missing',*key));continue
                 val=row.primary if row.primary.environment==r['environment'] else row.alternate
                 delta=max(abs(val.party_pp[i]-r[c]) for i,c in enumerate(('mixed_net_pp','bard_net_pp')))
-                if delta>tolerance or val.displayed_score!=r['published_score'] or row.primary.environment!=r['original_environment']:
+                prior_curve=self.curves[r['tier']]
+                prior_x=prior_curve.archived_project(val.net_pp,val.cap_start)[1]
+                means=[v/old_levels[key[0]] for v in old_totals[key[0]]]
+                historical_env=ENVIRONMENTS[int(means[1]>means[0]+1e-10)]
+                if delta>tolerance or prior_curve.archived_presentation(prior_x,val.cap_start)!=r['published_score'] or historical_env!=r['original_environment']:
                     if key in changed:really_changed.add(key)
                     else:errors.append((*key,r['environment'],delta,val.displayed_score,r['published_score']))
                 else:matched+=1

@@ -10,6 +10,7 @@ from pathlib import Path
 
 from . import build_careers
 from .contracts import GROUP_WEIGHTS
+from .weight_items import Subitems
 from .bands import POLICY
 from tools.ranking_scale import SCORE_VERSION
 from .formal_measures import minimum_folder
@@ -38,25 +39,30 @@ def dataset(folder):
         titles={r['identity']:r['title'] for r in d.execute('SELECT identity,title FROM document')}
     from .formal_assessments import notes
     annotations=notes();subjects=[]
+    metadata=None
     for bank in (classes,builds):
+        items=Subitems(bank)
+        if metadata is not None and metadata!=items.metadata:raise ValueError("Different named subitems")
+        metadata=items.metadata
         if tuple(bank.groups)!=tuple(GROUP_WEIGHTS) or bank.curves!=classes.curves:
             raise ValueError('Incompatible scoring inputs')
         for s in sorted(bank.subjects.values(),key=lambda s:s.key):
             if s.shelf!='same' or (s.kind!='build' and s.key not in eligible):continue
-            stages=[]
+            stages=[]; fine=[]
             for t in range(1,5):
                 if (s.id,t) not in bank.coverage:continue
                 n=bank.coverage[s.id,t]
                 if n<=0 or t!=len(stages)+1:raise ValueError(('Incorrect tier coverage',s.key,t))
-                stages.append([n,*[[bank.gates[s.id,t,e],*(bank.base_points[s.id,t,e,j] for j in (0,1))]
+                fine.append([[items.values(s.id,t,e,j) for j in (0,1)] for e in (0,1)])
+                stages.append([n,*[[bank.base_points[s.id,t,e,j] for j in (0,1)]
                                    for e in (0,1)]])
             name=annotations[s.identity_key].get('title') or titles[s.identity_key] or s.zh
             family=FAMILIES[sources[s.key]['authority']] if s.kind!='build' else '具名构筑'
             subjects.append([s.key,name,s.class_name,s.kind,family,s.source,stages,
                              [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)],
-                             [observations.get((s.key,t)) for t in range(1,len(stages)+1)]])
+                             [observations.get((s.key,t)) for t in range(1,len(stages)+1)],fine])
     if {s[0] for s in subjects if s[3]!='build'}!=eligible:raise ValueError('Explorer omits eligible identities')
-    return dict(release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,defaults=list(GROUP_WEIGHTS.values()),
+    return dict(release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)
 

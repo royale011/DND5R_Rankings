@@ -38,6 +38,7 @@ jobs:
       - name: 从公开分片验证公务资格更正和两批复算范围
         run: |
           python -m strength.function.civil_revision --verify-public
+          python -m strength.linear_reference --check
           python -m strength.repeatability --check
       - name: 读取公开原文永久链接对应的 Git 树
         run: python -m strength.reviews.ci_sources

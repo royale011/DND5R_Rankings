@@ -90,8 +90,8 @@ def public(output_dir: Path, snapshot: Path = NOTES / 'overall-score-preview') -
                 pair=sums[sid,t,env]
                 cap=bands.archived_cap_start(r['标准资格上限' if env=='standard' else '设定资格上限'])
                 old=float(r[label+'分']); curve=curves[t]
-                _, continuous=curve.project(sum(pair)/2,cap)
-                if curve.presentation_value(continuous,cap)!=old:
+                _, continuous=curve.archived_project(sum(pair)/2,cap)
+                if curve.archived_presentation(continuous,cap)!=old:
                     raise ValueError(('failed numeric baseline',r['身份'],t,env,old,continuous))
                 db.execute('INSERT INTO witness VALUES(?,?,?,?,?,?,?)',(sid,t,env,*pair,cap,old))
     stats=verify(output_dir)

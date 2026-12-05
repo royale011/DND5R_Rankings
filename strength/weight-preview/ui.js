@@ -12,6 +12,74 @@
     let weights=defaults.slice(),mixed=50,page=0,timer=0;
     const inputs=[], outputs=[], limit=40;
     const standard=E.project(data,data.defaults,.5);let preview=standard;
+    let fine=E.preset(data,"default").fine, group=1, active="default";
+    const pct=x=>Number((100*x).toFixed(2))+"%";
+    const level=()=>Number(el("tier").value);
+    const descriptions={
+      default:"默认使用四组实测份额。只改组内比例时，其他组的权重不变。",
+      damage:"全阶只比较六类个人伤害。拖动队伍比例至混合队 100%，可观察普通替补对照。",
+      single:"全阶个人伤害 100%，近距与远程范围均为零，保留四类单体任务的相对比例。",
+      combat:"全阶示例采用个人伤害 40%、现场岗位 40%、受控题 20%。保留护持、先攻、豁免、生存、控场、反制、支援、机动等。排除整日任务、非战斗五项与公务，仍沿用原题条件。",
+      custom:"当前为自定义配比。上方示例会重设任务权重，恢复项目默认同时重置队伍和全部子项。"
+    };
+    const fineInputs=[],fineValues=[],buttons=[];
+    function describe(){
+      put("explain",descriptions[active]);
+      for(const key of ["reset","damage","single","combat"])
+        el(key).setAttribute("aria-pressed",String((key==="reset"?"default":key)===active));
+    }
+    function put(id,value){el(id).textContent=value}
+    function refreshItems(){
+      const t=level(),cfg=data.items[t][group],values=fine[t][group]||cfg.defaults;
+      const changed=fine.flat().filter(Boolean).length;
+      put("finecount","T"+(t+1)+" · "+(changed?"已改 "+changed+" 组":"默认配比"));
+      put("finehead","T"+(t+1)+" "+titles[group]+" · 占总评 "+weights[group]+"%");
+      el("noarea").hidden=group!==1;
+      buttons.forEach((button,i)=>{button.setAttribute("aria-pressed",String(i===group));button.textContent=titles[i]+(fine[t][i]?" · 已改":"")});
+      values.forEach((x,i)=>{
+        fineInputs[i].value=Math.round(x*1000);
+        fineValues[i].textContent=pct(x)+" ／ 总评 "+pct(x*weights[group]/100);
+        fineInputs[i].setAttribute("aria-valuetext",fineValues[i].textContent);
+      });
+      const hint=["五个整日各有不同的多场任务。可把单日调到零，余量按比例分给其他天。","每项保留原来的资源和场景组合。可独立排除一种距离或伤害形态。","每个岗位保留题目中的两种分支与替补规则。","前十一项按能力合并独立题，其余分别对应守闸、先攻、豁免和限时公务。"];
+      put("itemhint",(!weights[group]?"本组当前权重为零，调高大项后子项才计入总评。 ":"")+hint[group]);
+    }
+    function makeItems(){
+      fineInputs.length=fineValues.length=0;
+      const t=level(),cfg=data.items[t][group], container=el("items");
+      container.replaceChildren();
+      cfg.names.forEach((name,i)=>{
+        const wrap=document.createElement("label"),top=document.createElement("span"),input=document.createElement("input"),output=document.createElement("output");
+        top.className="lab";top.append(name,output);
+        input.type="range";input.min=0;input.max=1000;input.step=1;
+        input.setAttribute("aria-label",name+"组内权重");
+        input.oninput=()=>{
+          const old=fine[t][group]||cfg.defaults;
+          fine[t][group]=E.adjust(old,i,Number(input.value)/1000,cfg.defaults);
+          active="custom";recompute();
+        };
+        wrap.append(top,input);container.append(wrap);fineInputs.push(input);fineValues.push(output);
+      });
+      refreshItems();
+    }
+    function choose(name){
+      const state=E.preset(data,name);active=name;
+      weights=state.weights;fine=state.fine;
+      if(name==="default")mixed=50;
+      group=(name==="combat"?2:1);
+      makeItems();recompute();
+    }
+    titles.forEach((name,i)=>{
+      const b=document.createElement("button");b.textContent=name;b.onclick=()=>{group=i;makeItems()};
+      el("itemnav").append(b);buttons.push(b);
+    });
+    el("noarea").onclick=()=>{
+      const t=level(), d=data.items[t][1].defaults;
+      fine[t][1]=E.exclude(fine[t][1]||d,[4,5],d);
+      active="custom";recompute();
+    };
+    el("resetgroup").onclick=()=>{fine[level()][group]=null;active="custom";recompute()};
+    ["damage","single","combat"].forEach(key=>el(key).onclick=()=>choose(key));
     function draw(){
       const ti=Number(el("tier").value), kind=el("kind").value, family=el("family").value;
       el("family").disabled=kind==="build";
@@ -37,7 +105,7 @@
         const original=standard[i].rows[ti];
         const defaultBand=E.grade(data,ti,original.val,s[8][ti]);
         [page*limit+j+1,shownName,defaultBand+" · "+E.shown(original,data.scales[ti]),rec.band+" · "+E.shown(rec,data.scales[ti]),
-         p0===p1?p1:p0+" → "+p1,preview[i].env?"设定加权":"标准"].forEach((v,col)=>{
+         p0===p1?p1:p0+" → "+p1,(rec.net>0?"+":"")+E.fixed(rec.net,3),preview[i].env?"设定加权":"标准"].forEach((v,col)=>{
           const cell=document.createElement("td");cell.textContent=v;
           if(col===1){cell.className="name";cell.title=s[0]+" · "+s[5];}
           if(col===2){
@@ -56,23 +124,24 @@
       weights.forEach((w,i)=>{inputs[i].value=w;outputs[i].textContent=w+"%";inputs[i].setAttribute("aria-valuetext",w+"%");});
       el("party").value=mixed;el("mixout").textContent="混合队 "+mixed+"% ／ 固定诗人队 "+(100-mixed)+"%";
       el("party").setAttribute("aria-valuetext",el("mixout").textContent);
+      describe();refreshItems();
       if(timer)cancelAnimationFrame(timer);
-      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100);page=0;draw();});
+      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,fine);page=0;draw();});
     }
     titles.forEach((title,i)=>{
       const wrap=document.createElement("label"), cap=document.createElement("span");
       cap.className="lab";cap.append(title);const value=document.createElement("output");cap.append(value);
       const input=document.createElement("input");input.type="range";input.min=0;input.max=100;input.step=1;
       input.setAttribute("aria-label",title+"权重");input.addEventListener("input",()=>{
-        weights=E.shares(weights,i,Number(input.value),defaults);recompute();});
+        active="custom";weights=E.shares(weights,i,Number(input.value),defaults);recompute();});
       wrap.append(cap,input);el("weights").append(wrap);inputs.push(input);outputs.push(value);
     });
     el("party").oninput=()=>{mixed=Number(el("party").value);recompute();};
-    el("reset").onclick=()=>{weights=defaults.slice();mixed=50;recompute();};
-    ["tier","family","kind","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{page=0;draw();});});
+    el("reset").onclick=()=>choose("default");
+    ["tier","family","kind","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{if(id==="tier")makeItems();page=0;draw();});});
     el("prev").onclick=()=>{page--;draw();};el("next").onclick=()=>{page++;draw();};
     el("version").textContent="综合档位 "+data.scoreFormat+" · 数值版本 "+data.release+" · 官方参照 "+data.reference;
-    el("message").hidden=true;el("app").hidden=false;recompute();
+    el("message").hidden=true;el("app").hidden=false;makeItems();recompute();
   } catch(e) {
     el("message").textContent="页面未能读取内置成绩。请下载完整 HTML，并使用支持 gzip 解压的近期浏览器打开。";
     console.error(e);

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>资格压缩与冒险日 · 对照试算</title>
+<style>
+:root{color-scheme:light;--paper:#f5f3ed;--card:#fffefa;--ink:#152e32;--dim:#54696a;--rule:#d6ddd6;--teal:#09665d;--accent:#9c451a;--tint:#e5f1eb;--shade:#f8eee1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;padding:clamp(16px,3vw,38px);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tag{color:var(--teal);letter-spacing:.08em;font-weight:650;font-size:.85rem}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Songti SC",SimSun,serif}h1{font-size:clamp(1.6rem,4vw,2.25rem);font-weight:600}h2{font-size:1.32rem;margin-bottom:7px}p,.note,small{color:var(--dim);font-size:14px}.note{margin-top:9px}
+button,select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid #9daea8;border-radius:6px;padding:7px 10px;min-width:0;max-width:100%}
+button{cursor:pointer}button:hover,button.on{background:var(--teal);color:white;border-color:var(--teal)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c4723e;outline-offset:2px}
+label{display:grid;gap:5px;color:var(--dim);font-size:.9rem;min-width:0}label select,label input{width:100%;font-size:.95rem}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:clamp(12px,2vw,22px);margin-top:16px;min-width:0}
+.selectors{display:grid;grid-template-columns:90px 140px minmax(155px,1fr) minmax(215px,1.6fr);gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.row button{font-size:.85rem;padding:4px 10px}
+.controls{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;margin-top:12px}
+.hero{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:18px 0 12px}.hero div{padding:8px 12px;border-left:3px solid var(--teal);background:var(--tint);border-radius:0 5px 5px 0}.hero b{display:block;font-size:1.45rem;line-height:1.5}.hero small{display:block}
+.wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:right}
+th,td{white-space:nowrap;padding:8px 10px;border-bottom:1px solid var(--rule)}th{font-weight:500;color:var(--dim)}td:first-child,th:first-child{text-align:left;padding-left:4px}tbody tr:last-child td{border-bottom:none}tr.active td{color:var(--teal);background:var(--tint);font-weight:600}td button{padding:4px 8px;font:inherit;text-align:left}
+#id{overflow-wrap:anywhere}.accent{color:var(--accent)}#warning{font-weight:600}#method{margin:12px 0 3px}summary{cursor:pointer;font-weight:600}details p{margin:7px 0} footer{margin:20px 0}
+@media(max-width:750px){.selectors{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr 1fr}.hero div:last-child{grid-column:1/-1}.controls{grid-template-columns:1fr}.hero b{font-size:1.18rem}.panel{margin-top:12px}.wide{grid-column:1/-1}body{font-size:14px}td,th{padding:7px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#111b1c;--card:#192729;--ink:#e1eee8;--dim:#acbebc;--rule:#34484a;--teal:#88d8bf;--accent:#f4b27d;--tint:#203b37;--shade:#473829}button:hover,button.on{color:#10271f}}
+</style>
+<main>
+<header><div><div class="tag">DND 5R　／　独立试算</div><h1>资格压缩与冒险日</h1></div><strong class="accent">历史试算 · “现行”指改制前基准</strong></header>
+<p>同一份观测，比较五种计分办法和十六种日程。仅同书主线子职计算全收录名次，其他路线只比自身。</p>
+<section class="panel">
+<div class="selectors">
+<label>阶段<select id="tier"><option>T1</option><option>T2</option><option>T3</option><option selected>T4</option></select></label>
+<label>范围<select id="family"><option>同书子职</option><option>本职</option><option>构筑</option><option>备选路线</option></select></label>
+<label class="wide">搜索名称或英文身份<input id="query" type="search" autocomplete="off" placeholder="例如 逸闻学院"></label>
+<label class="wide">人物与书架<select id="pick"></select></label>
+</div>
+<div class="row" id="shortcuts"></div>
+<div class="controls"><label>试算规则<select id="rule"></select></label><label>试算日程 · 冒险日合计 50%<select id="scene"></select></label></div>
+<p class="note" id="status" role="status">正在读取本地数据…</p>
+</section>
+<div id="results" hidden>
+<section class="panel">
+<h2 id="name"></h2><p id="id"></p>
+<div class="hero" aria-live="polite"><div><small>正式分与主档</small><b id="base"></b><small id="normal"></small></div><div><small>所选规则与日程</small><b id="new"></b><small id="diff"></small></div><div><small>同阶子职名次 · 正式 → 试算</small><b id="delta"></b><small id="range"></small></div></div>
+<p id="witness"></p>
+<div class="wrap"><table><thead><tr><th>计分办法</th><th>五日等权</th><th>所选日程</th><th>名次</th><th>沿用正式线</th><th>试标线</th><th>试标 EX 线</th></tr></thead><tbody id="comparisons"></tbody></table></div>
+<p class="note">正式线使用原 P 和 EX 分界。试标线用同一批 143 个官方参照和各方案的五日等权成绩重新标定。调某一天时两套线均保持不变。</p>
+</section>
+<section class="panel"><h2>哪一天影响最大</h2><p>前两列是两队当天的席位净增，单位为百分点。右侧分别只改该日占总评的比重，其他四日均分余量，显示所选方案的分数和名次。</p>
+<div class="wrap"><table><thead><tr><th>冒险日</th><th>混合队</th><th>固定诗人队</th><th>降至 8%</th><th>升至 12%</th><th>撤去 0%</th></tr></thead><tbody id="days"></tbody></table></div>
+<p class="note" id="leverage"></p></section>
+<section class="panel"><h2>资格与贡献</h2>
+<p id="gate"></p>
+<div class="wrap"><table><thead><tr><th>正式任务组</th><th>混合队</th><th>固定诗人队</th><th>等权平均</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p class="note">表内为正式权重下的四组贡献，单位为净增百分点。上方日程调权不会改写这张基准表。</p>
+</section>
+<section class="panel" id="ladder"><h2>试算排名</h2><p>显示所选方案与日程的前五名及当前人物附近的条目。点击名称可以切换人物。</p>
+<div class="wrap"><table><thead><tr><th>子职</th><th>本职</th><th>正式名次</th><th>试算名次</th><th>正式分</th><th>试算分</th></tr></thead><tbody id="neighbors"></tbody></table></div></section>
+<section class="panel"><details><summary>五种规则与适用范围</summary>
+<p>现行按证据票数决定 55／60／65 起点。减半只扣现行差额的一半。最多扣一分限制总扣分。整体同压让所有人从 55 开始套同一曲线。资格另列保留票数，直接用线性分排序。所有数值保留 0–70 的总界限。</p>
+<p>每轮只改一天。已按受影响的题目复核资格，固定原书架、队伍、整段生涯采用环境与行动。全表同分共享名次，名次由未舍入分生成。没有新增骰流，调权与撤日没有统计置信区间含义。</p>
+<p>只有五日等权下的正式分与主档属于已发布结果。方案中的 EX 数量不构成对哪套规则更好的判断。</p>
+</details></section>
+</div>
+<footer><small id="stamp"></small></footer></main>
+<script type="application/octet-stream" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).textContent=s;
+const num=x=>x.toFixed(3),signed=x=>(x>0?"+":"")+num(x);
+let db,cohort=[],person,visible=[];
+const keys=["混合队","固定诗人队"];
+const byId=(k)=>cohort.find(r=>r.key===k);
+const rank=(r,m,j)=>r.rank.length?r.rank[m][j]:"—";
+const mark=(r,m,j)=>r.fixed[m][j];
+const tier=()=>Number($("tier").value.slice(1));
+const option=(box,name,value)=>box.add(new Option(name,value));
+const button=(name,fn)=>{const b=document.createElement("button"); b.textContent=name;b.onclick=fn;return b};
+function row(id,cells,active=false){
+ const tr=document.createElement("tr");
+ if(active)tr.className="active";
+ cells.forEach(v=>{const td=document.createElement("td");if(typeof v==="object")td.append(v);else td.textContent=v;tr.append(td)});
+ $(id).append(tr);
+}
+function select(k){$("query").value="";person=k;search();}
+function search(){
+ const key=$("query").value.trim().toLowerCase(), box=$("pick");
+ visible=cohort.filter(r=>[r.key,r.zh,r.cls,r.classCN].join(" ").toLowerCase().includes(key));
+ box.replaceChildren();
+ visible.forEach(r=>option(box,r.zh+" · "+r.classCN+" · "+r.key,r.key));
+ if(!visible.some(r=>r.key===person))person=visible[0]?.key;
+ if(person)box.value=person;
+ $("results").hidden=!person;
+ put("status",person?"找到 "+visible.length+" 项。筛选只用于定位，名次仍按完整同阶名单计算。":"没有匹配项，请换一个名称。");
+ if(person)draw();
+}
+function reset(){
+ cohort=db.rows.filter(r=>r.t===tier()&&r.family===$("family").value).sort((x,y)=>y.score-x.score||x.key.localeCompare(y.key));
+ const box=$("scene"),pos=box.selectedIndex;
+ box.replaceChildren();
+ db.scenes.forEach(([i,w],j)=>option(box,j===0?"五日等权 · 每日 10%":db.names[tier()-1][i]+" · "+w+"%",j));
+ box.selectedIndex=Math.max(0,pos);
+ search();
+}
+function draw(){
+ const r=byId(person);if(!r)return;
+ const m=Number($("rule").value),j=Number($("scene").value),s=r.trials[m][j];
+ const ranks=r.rank[m],active=db.scenes[j][0],names=db.names[r.t-1];
+ put("name",r.zh+"　T"+r.t);
+ put("id",r.key+" · "+(r.environment==="standard"?"标准环境":"设定加权")+" · "+r.n+" 个实测等级");
+ put("base",num(r.displayed)+" · "+r.label);
+ put("normal","正式线性分 "+num(r.raw[0])+"　起点 "+r.cap[0]);
+ put("new",num(s)+" · "+mark(r,m,j));
+ put("diff","相对正式分 "+signed(s-r.score)+"　沿用正式档线");
+ put("delta",ranks?rank(r,0,0)+" → "+rank(r,m,j):"单独对照");
+ put("range",ranks?"所选规则下，五次撤日名次为 "+Math.min(...ranks.filter((_,i)=>i>0&&i%3===0))+"–"+Math.max(...ranks.filter((_,i)=>i>0&&i%3===0)):"不加入子职名次");
+ put("witness","当前日程的线性分 "+num(r.raw[j])+"，按所选办法扣减 "+num(r.raw[j]-s)+" 分。");
+ for(const id of ["comparisons","matrix","days","neighbors"])$(id).replaceChildren();
+ db.models.forEach((mode,i)=>row("comparisons",[mode,num(r.trials[i][0]),num(r.trials[i][j]),rank(r,i,j),mark(r,i,j),r.custom[i][j],db.lines[r.t-1][i].toFixed(1)],i===m));
+ function outcome(phase){return num(r.trials[m][phase])+(ranks?" · #"+rank(r,m,phase):"")}
+ let peak=-1,wi=-1;
+ names.forEach((name,i)=>{
+  const shift=Math.abs(r.trials[m][i*3+3]-r.trials[m][0]);
+  if(shift>peak){peak=shift;wi=i}
+  row("days",[button(r.t+String.fromCharCode(65+i)+"　"+name,()=>{$("scene").value=String(i*3+3);draw()}),signed(r.teams[0][i]),signed(r.teams[1][i]),outcome(i*3+1),outcome(i*3+2),outcome(i*3+3)],i===active);
+ });
+ put("leverage","按相对五日等权的绝对分差，撤去「"+names[wi]+"」变化最大，为 "+num(peak)+" 分。");
+ const counts=new Map(),sc=db.scenes[j].join(":");
+ r.level.forEach(l=>(l[3][sc]||l[0]).forEach(k=>counts.set(k,(counts.get(k)||0)+1)));
+ const votes=[...counts.entries()].map(([k,n])=>k+" "+n+"/"+r.n).join("、");
+ put("gate","所选日程的现行资格要求同一项至少 "+(Math.floor(r.n/2)+1)+" 级通过。"+(votes||"没有过线的等级")+"。资格起点 "+r.cap[j]+"。");
+ ["冒险日","个人伤害","现场岗位","受控题"].forEach((n,i)=>row("matrix",[n,signed(r.matrix[0][i]),signed(r.matrix[1][i]),signed((r.matrix[0][i]+r.matrix[1][i])/2)]));
+ $("ladder").hidden=!ranks;
+ if(ranks){
+  const list=cohort.slice().sort((a,b)=>b.trials[m][j]-a.trials[m][j]||a.key.localeCompare(b.key));
+  const at=list.findIndex(y=>y.key===person);
+  list.forEach((y,i)=>{if(i<5||Math.abs(i-at)<=3)row("neighbors",[button(y.zh,()=>select(y.key)),y.classCN,rank(y,0,0),rank(y,m,j),num(y.displayed),num(y.trials[m][j])],y.key===person)});
+ }
+}
+function setup(data){
+ db=data;db.models.forEach((n,i)=>option($("rule"),n,i));
+ for(const [k,t] of [["Wizard/Chronurgy Magic/EGW",4],["Druid/Circle of Dreams/XGE",4],["Bard/College of Lore/XPHB",4],["Artificer/Artillerist/EFA",3],["Fighter/Eldritch Knight/XPHB",2]]){
+  const y=db.rows.find(r=>r.t===t&&r.key===k);
+  $("shortcuts").append(button("T"+t+" "+y.zh,()=>{$("tier").value="T"+t;$("family").value="同书子职";$("query").value="";person=k;$("scene").selectedIndex=0;reset()}));
+ }
+ for(const id of ["rule","scene"])$(id).onchange=draw;
+ $("pick").onchange=()=>{person=$("pick").value;draw()};
+ $("query").oninput=search;
+ for(const id of ["tier","family"])$(id).onchange=()=>{$("query").value="";reset()};
+ put("stamp","数据版 "+db.version+" · 已测阶段 "+db.rows.length+" · 本地离线读取");
+ person="Wizard/Chronurgy Magic/EGW";reset();
+}
+(async()=>{
+ try{
+ const bytes=Uint8Array.from(atob($("data").textContent.trim()),c=>c.charCodeAt(0));
+ setup(JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text()));
+ }catch(e){put("status","页面未能读取本地数据，请使用支持 gzip 解压的近期浏览器。");console.error(e)}
+})();
+</script>
+</html>

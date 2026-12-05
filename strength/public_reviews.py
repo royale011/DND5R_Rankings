@@ -114,6 +114,8 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
         peer=results[parent.key,r.tier] if parent else None
         why=note['tiers'][str(r.tier)].strip()+' '+numerical_reason(bank,r,labels,peer)
         rows.append((r.tier,r.primary.displayed_score,r.primary.continuous,why))
+    from .independent import profile
+    blocks.append(profile(bank,stage_rows,days))
     blocks.extend([scored_overall(rows,epoch,pairs={r.tier:boards.pairs.get((subject.key,r.tier)) for r in stage_rows}),'## '+design.title+'\n\n'+design.body])
     if not questions:raise ValueError(('missing open improvement question or supported retention decision',subject.key))
     blocks.extend(questions)

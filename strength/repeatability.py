@@ -149,7 +149,7 @@ def estimate(folder):
             if abs(sum(x) / 2 - end.contributions[label]) > 1e-8:
                 raise ValueError((key, t, label, x, end.contributions))
         fixed = end.contributions["damage"] + end.contributions["control"]
-        scores = [bank.curves[t].project(fixed + sums[0][i] + sums[1][i], end.cap_start)[1] for i in (0, 1)]
+        scores = [bank.curves[t].project(fixed + sums[0][i] + sums[1][i])[1] for i in (0, 1)]
         if min(scores) > end.continuous + 1e-8 or max(scores) < end.continuous - 1e-8:
             raise ValueError(key)
         yield r, scores, sums
@@ -181,6 +181,8 @@ def ranges(folder):
 def publish(folder, *, check=False):
     from .score_tables import csv_bytes
     from .bands import band, label, calibration, POLICY
+    from .independent import votes_by_stage, witness
+    evidence={x:votes_by_stage(b) for x,b in enumerate(banks(folder))}
     from itertools import combinations
     from .percentiles import displayed_position
 
@@ -213,7 +215,7 @@ def publish(folder, *, check=False):
                 *map(repr, parts[1]),
                 repr(e.contributions["damage"]),
                 repr(e.contributions["control"]),
-                e.cap_start,
+                witness(evidence[int(s.kind=="build")][s.id,r.tier,e.environment],r.levels),
                 label(r.tier,e.continuous,pair),*(band(r.tier,x) for x in pair),
             ]
         )
@@ -266,7 +268,7 @@ def publish(folder, *, check=False):
             "岗位 B 贡献pp",
             "固定伤害贡献pp",
             "固定受控题贡献pp",
-            "资格压缩起点",
+            "不可替代性证据",
             "综合档位","A 批档位","B 批档位",
         ],
         rows,
@@ -279,7 +281,7 @@ def publish(folder, *, check=False):
         frozen_ex=POLICY["ex_from"],
         data_sha256=checksum(file),
         by_tier=stats,
-        scope="Two held-out day and field batches with fixed control, damage, primary environment and gate. Not a confidence interval.",
+        scope="Two held-out day and field batches with fixed control, damage, primary environment; witnesses reported separately. Not a confidence interval.",
     )
     if check:
         if target.read_bytes() != detail or json.loads(note.read_bytes()) != report:

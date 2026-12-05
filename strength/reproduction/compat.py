@@ -19,7 +19,7 @@ def legacy_model(model):
 DISPLAY_ONLY = {
     "tools/rebuild_official_review_checklist.py": (
         "3473bde0cdb8d7dc1f879c8ef543ba2763b718fa9d6329ce3b77c2d55834e9a6",
-        "ef74b157ab4e5275c92e90c921393cea7fee3c84e6c806642cf183c076f766aa",
+        "485dc1d48d340be0c776c12b80bb336a41057e1c4e8e45a414212450fbc67cbd",
     ),
     "strength/source_build.py": (
         "80ae71e71c8a55ac02051ceb30e262aa29e9962c49e21d6cfa5d621769016555",
@@ -29,6 +29,10 @@ DISPLAY_ONLY = {
 
 
 def matching_dependency(name, recorded, live):
+    # The intervening version added the previous label. The solver imports
+    # roster declarations only, identical in both checklist-only changes.
+    if name=="tools/rebuild_official_review_checklist.py" and recorded=="ef74b157ab4e5275c92e90c921393cea7fee3c84e6c806642cf183c076f766aa":
+        return recorded==live or live==DISPLAY_ONLY[name][1]
     return recorded == live or DISPLAY_ONLY.get(name) == (recorded, live)
 
 

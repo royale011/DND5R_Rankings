@@ -114,7 +114,7 @@ def review(store,results,subject_key,*,policy=None,mode='current',destination=No
             target=os.path.relpath(ROOT/ref,Path(destination).parent).replace('\\','/') if destination else (ROOT/ref).as_posix()
             links.append(f'[{Path(ref).name}](<{target}>)')
         lines+=['','## '+n['topic'],'',n['text']+' '+' · '.join(links)]
-    lines+=['','## 分项怎样进入综合分','','下表为两队平均后已乘当前权重的席位净增，单位为百分点。综合分再使用当阶的尺度与已验证资格换算。','']
+    lines+=['','## 分项怎样进入综合分','','下表为两队平均后已乘当前权重的席位净增，单位为百分点。按本阶线性尺换算综合分，不可替代性证据独立评价。','']
     lines+=table(('阶段',*GROUP_LABELS.values(),'合计 pp'),((f'T{r.tier}',*(f'{r.primary.contributions[g]:+.3f}' for g in GROUP_LABELS),f'{r.primary.net_pp:+.3f}') for r in stages))
     for r in stages:
         delivery=task_contributions(store,r,p,replayed)

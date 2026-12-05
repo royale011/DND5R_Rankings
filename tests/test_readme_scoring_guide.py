@@ -58,7 +58,9 @@ class ReaderGuideTests(unittest.TestCase):
         with (ROOT/'docs/work-notes/tier-adventure-days/field-trial/conversion.csv').open(encoding='utf-8-sig') as f:
             c=next(v for v in csv.DictReader(f) if v['Tier']=='2')
         model=Calibration(*(float(c[n]) for n in ('净增中心pp','档序中心','每pp斜率')))
-        _,number=model.project(pp,float(row['资格上限起点']))
+        _,number=model.project(pp)
+        self.assertIn('不可替代性证据',row)
+        self.assertNotIn('资格上限起点',row)
         self.assertAlmostEqual(number,float(row['未舍入综合分']),places=10)
         self.assertIn(f"P{approved()[1][2].position(number)[0]:.1f}",text)
         self.assertNotIn('现行档位',row)

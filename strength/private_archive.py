@@ -101,8 +101,8 @@ def build(output_dir:Path=PRIVATE,source:Path=TRIAL):
                 db.execute('INSERT INTO subject VALUES(?,?,?,?,?)',(k,r['职业'],r['子职'],r['范围'],lock['sources'][k]));named.add(k)
             parent=parents[r['职业'],t]; pair=[float(r[n]) for n in ('混合队pp','诗人队pp')]
             base=[float(parent[p+'队净增pp']) for p in ('混合','诗人')];cap=bands.archived_cap_start(r['上限'])
-            raw,value=curves[t].project(sum(pair)/2,cap)
-            if curves[t].presentation_value(value,cap)!=float(r['定档分']):raise ValueError(('private score mismatch',key))
+            raw,value=curves[t].archived_project(sum(pair)/2,cap)
+            if curves[t].archived_presentation(value,cap)!=float(r['定档分']):raise ValueError(('private score mismatch',key))
             db.execute('INSERT INTO stage VALUES(?,?,?,?,?,?,?,?,?)',(k,t,*pair,cap,float(r['定档分']),raw,*base));sums[key]=base[:]
         delta=defaultdict(lambda:defaultdict(lambda:[0.,0.]))
         group_mapping={'整队冒险日':'days','伤害':'damage','分阶段岗位':'field','原十一项':'control','五轮守闸':'control','先攻和豁免':'control','验签和接力':'control'}

@@ -12,9 +12,9 @@ from statistics import NormalDist
 
 from .storage import PUBLIC
 
-REFERENCE_ID = 'official-subclasses-equal-class-2026-12-04-v1'
+REFERENCE_ID = 'official-subclasses-equal-class-2026-12-05-linear-v2'
 REFERENCE_FILE = PUBLIC/'percentiles'/f'{REFERENCE_ID}.json'
-REFERENCE_DIGEST = 'c81d2ac3b0b9276f186e3200f703c2ef1437f3a1ac329fc6a720d8c32d024748'
+REFERENCE_DIGEST = 'e443c13cb0a5942b5d715afabc48a2b87fa5ba8355e6efdd1b64878137a83bb9'
 NORMAL = NormalDist()
 
 

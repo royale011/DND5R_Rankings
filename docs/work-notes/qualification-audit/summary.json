@@ -1,0 +1,6195 @@
+{
+  "version": "v2.41.4-strength-602518e4ec911ddb",
+  "models": [
+    "现行",
+    "减半",
+    "最多扣一分",
+    "整体同压",
+    "资格另列"
+  ],
+  "days": [
+    [
+      -1,
+      10
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "summary": {
+    "1": {
+      "n": 524,
+      "models": {
+        "现行": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.00813614372260929,
+          "line": 48.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 36,
+          "ab_rank_reversals": 1739,
+          "小幅减权": {
+            "fixed": 263,
+            "matched": 287,
+            "moved20": 138,
+            "median_max_shift": 8.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 317,
+            "matched": 320,
+            "moved20": 169,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 412,
+            "matched": 408,
+            "moved20": 433,
+            "median_max_shift": 48.0,
+            "p90_max_shift": 125,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "减半": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.00813614372260929,
+          "line": 48.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 36,
+          "ab_rank_reversals": 1739,
+          "小幅减权": {
+            "fixed": 263,
+            "matched": 287,
+            "moved20": 138,
+            "median_max_shift": 8.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 317,
+            "matched": 320,
+            "moved20": 169,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 412,
+            "matched": 408,
+            "moved20": 433,
+            "median_max_shift": 48.0,
+            "p90_max_shift": 125,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "最多扣一分": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.00813614372260929,
+          "line": 48.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 36,
+          "ab_rank_reversals": 1739,
+          "小幅减权": {
+            "fixed": 263,
+            "matched": 287,
+            "moved20": 138,
+            "median_max_shift": 8.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 317,
+            "matched": 320,
+            "moved20": 169,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 412,
+            "matched": 408,
+            "moved20": 433,
+            "median_max_shift": 48.0,
+            "p90_max_shift": 125,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "整体同压": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.00813614372260929,
+          "line": 48.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 36,
+          "ab_rank_reversals": 1739,
+          "小幅减权": {
+            "fixed": 263,
+            "matched": 287,
+            "moved20": 138,
+            "median_max_shift": 8.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 317,
+            "matched": 320,
+            "moved20": 169,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 412,
+            "matched": 408,
+            "moved20": 433,
+            "median_max_shift": 48.0,
+            "p90_max_shift": 125,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "资格另列": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.00813614372260929,
+          "line": 48.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 36,
+          "ab_rank_reversals": 1739,
+          "小幅减权": {
+            "fixed": 263,
+            "matched": 287,
+            "moved20": 138,
+            "median_max_shift": 8.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 317,
+            "matched": 320,
+            "moved20": 169,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 33,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 412,
+            "matched": 408,
+            "moved20": 433,
+            "median_max_shift": 48.0,
+            "p90_max_shift": 125,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        }
+      },
+      "gate_checks": {
+        "现行": {
+          "counts": {
+            "55": 524
+          },
+          "paths": {},
+          "changed": []
+        },
+        "覆盖至少一半": {
+          "counts": {
+            "55": 519,
+            "60": 5
+          },
+          "paths": {
+            "三人先攻": 2,
+            "守闸兼任": 2,
+            "常态伤害": 1
+          },
+          "changed": [
+            [
+              "Artificer/Cartographer/EFA",
+              60,
+              40.69973133073035
+            ],
+            [
+              "Bard/College of Glamour/XPHB",
+              60,
+              42.784919943694184
+            ],
+            [
+              "Cleric/Tempest Domain/PHB",
+              60,
+              46.26236130886713
+            ],
+            [
+              "Cleric/Twilight Domain/TCE",
+              60,
+              44.31317413131083
+            ],
+            [
+              "Warlord/Tactician's Presence/KT-CLL",
+              60,
+              36.943002373603576
+            ]
+          ]
+        },
+        "复核差额八折": {
+          "counts": {
+            "55": 524
+          },
+          "paths": {},
+          "changed": []
+        },
+        "复核差额一点二倍": {
+          "counts": {
+            "55": 524
+          },
+          "paths": {},
+          "changed": []
+        }
+      },
+      "cards": {
+        "0:8": {
+          "name": "官道伏击与洞中人质",
+          "models": {
+            "现行": {
+              "fixed": 41,
+              "matched": 27,
+              "moved20": 10,
+              "median_shift": 1.0,
+              "mean_shift": 3.3702290076335877,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 41,
+              "matched": 27,
+              "moved20": 10,
+              "median_shift": 1.0,
+              "mean_shift": 3.3702290076335877,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 41,
+              "matched": 27,
+              "moved20": 10,
+              "median_shift": 1.0,
+              "mean_shift": 3.3702290076335877,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 41,
+              "matched": 27,
+              "moved20": 10,
+              "median_shift": 1.0,
+              "mean_shift": 3.3702290076335877,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 41,
+              "matched": 27,
+              "moved20": 10,
+              "median_shift": 1.0,
+              "mean_shift": 3.3702290076335877,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "0:12": {
+          "name": "官道伏击与洞中人质",
+          "models": {
+            "现行": {
+              "fixed": 30,
+              "matched": 68,
+              "moved20": 9,
+              "median_shift": 1.0,
+              "mean_shift": 3.0076335877862594,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 30,
+              "matched": 68,
+              "moved20": 9,
+              "median_shift": 1.0,
+              "mean_shift": 3.0076335877862594,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 30,
+              "matched": 68,
+              "moved20": 9,
+              "median_shift": 1.0,
+              "mean_shift": 3.0076335877862594,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 30,
+              "matched": 68,
+              "moved20": 9,
+              "median_shift": 1.0,
+              "mean_shift": 3.0076335877862594,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 30,
+              "matched": 68,
+              "moved20": 9,
+              "median_shift": 1.0,
+              "mean_shift": 3.0076335877862594,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "0:0": {
+          "name": "官道伏击与洞中人质",
+          "models": {
+            "现行": {
+              "fixed": 111,
+              "matched": 102,
+              "moved20": 148,
+              "median_shift": 9.0,
+              "mean_shift": 14.038167938931299,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "减半": {
+              "fixed": 111,
+              "matched": 102,
+              "moved20": 148,
+              "median_shift": 9.0,
+              "mean_shift": 14.038167938931299,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 111,
+              "matched": 102,
+              "moved20": 148,
+              "median_shift": 9.0,
+              "mean_shift": 14.038167938931299,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "整体同压": {
+              "fixed": 111,
+              "matched": 102,
+              "moved20": 148,
+              "median_shift": 9.0,
+              "mean_shift": 14.038167938931299,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "资格另列": {
+              "fixed": 111,
+              "matched": 102,
+              "moved20": 148,
+              "median_shift": 9.0,
+              "mean_shift": 14.038167938931299,
+              "top": "Druid/Circle of the Stars/XPHB"
+            }
+          }
+        },
+        "1:8": {
+          "name": "菌洞里的出气口",
+          "models": {
+            "现行": {
+              "fixed": 132,
+              "matched": 166,
+              "moved20": 9,
+              "median_shift": 2.0,
+              "mean_shift": 3.6068702290076335,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 132,
+              "matched": 166,
+              "moved20": 9,
+              "median_shift": 2.0,
+              "mean_shift": 3.6068702290076335,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 132,
+              "matched": 166,
+              "moved20": 9,
+              "median_shift": 2.0,
+              "mean_shift": 3.6068702290076335,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 132,
+              "matched": 166,
+              "moved20": 9,
+              "median_shift": 2.0,
+              "mean_shift": 3.6068702290076335,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 132,
+              "matched": 166,
+              "moved20": 9,
+              "median_shift": 2.0,
+              "mean_shift": 3.6068702290076335,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "1:12": {
+          "name": "菌洞里的出气口",
+          "models": {
+            "现行": {
+              "fixed": 108,
+              "matched": 170,
+              "moved20": 15,
+              "median_shift": 2.0,
+              "mean_shift": 4.019083969465649,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 108,
+              "matched": 170,
+              "moved20": 15,
+              "median_shift": 2.0,
+              "mean_shift": 4.019083969465649,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 108,
+              "matched": 170,
+              "moved20": 15,
+              "median_shift": 2.0,
+              "mean_shift": 4.019083969465649,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 108,
+              "matched": 170,
+              "moved20": 15,
+              "median_shift": 2.0,
+              "mean_shift": 4.019083969465649,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 108,
+              "matched": 170,
+              "moved20": 15,
+              "median_shift": 2.0,
+              "mean_shift": 4.019083969465649,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "1:0": {
+          "name": "菌洞里的出气口",
+          "models": {
+            "现行": {
+              "fixed": 341,
+              "matched": 304,
+              "moved20": 226,
+              "median_shift": 15.0,
+              "mean_shift": 22.116412213740457,
+              "top": "Druid/Circle of the City/ValdaPlayerPack2"
+            },
+            "减半": {
+              "fixed": 341,
+              "matched": 304,
+              "moved20": 226,
+              "median_shift": 15.0,
+              "mean_shift": 22.116412213740457,
+              "top": "Druid/Circle of the City/ValdaPlayerPack2"
+            },
+            "最多扣一分": {
+              "fixed": 341,
+              "matched": 304,
+              "moved20": 226,
+              "median_shift": 15.0,
+              "mean_shift": 22.116412213740457,
+              "top": "Druid/Circle of the City/ValdaPlayerPack2"
+            },
+            "整体同压": {
+              "fixed": 341,
+              "matched": 304,
+              "moved20": 226,
+              "median_shift": 15.0,
+              "mean_shift": 22.116412213740457,
+              "top": "Druid/Circle of the City/ValdaPlayerPack2"
+            },
+            "资格另列": {
+              "fixed": 341,
+              "matched": 304,
+              "moved20": 226,
+              "median_shift": 15.0,
+              "mean_shift": 22.116412213740457,
+              "top": "Druid/Circle of the City/ValdaPlayerPack2"
+            }
+          }
+        },
+        "2:8": {
+          "name": "博物馆闭馆之夜",
+          "models": {
+            "现行": {
+              "fixed": 66,
+              "matched": 115,
+              "moved20": 28,
+              "median_shift": 2.0,
+              "mean_shift": 5.293893129770993,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 66,
+              "matched": 115,
+              "moved20": 28,
+              "median_shift": 2.0,
+              "mean_shift": 5.293893129770993,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 66,
+              "matched": 115,
+              "moved20": 28,
+              "median_shift": 2.0,
+              "mean_shift": 5.293893129770993,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 66,
+              "matched": 115,
+              "moved20": 28,
+              "median_shift": 2.0,
+              "mean_shift": 5.293893129770993,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 66,
+              "matched": 115,
+              "moved20": 28,
+              "median_shift": 2.0,
+              "mean_shift": 5.293893129770993,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "2:12": {
+          "name": "博物馆闭馆之夜",
+          "models": {
+            "现行": {
+              "fixed": 98,
+              "matched": 138,
+              "moved20": 26,
+              "median_shift": 2.0,
+              "mean_shift": 4.687022900763359,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 98,
+              "matched": 138,
+              "moved20": 26,
+              "median_shift": 2.0,
+              "mean_shift": 4.687022900763359,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 98,
+              "matched": 138,
+              "moved20": 26,
+              "median_shift": 2.0,
+              "mean_shift": 4.687022900763359,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 98,
+              "matched": 138,
+              "moved20": 26,
+              "median_shift": 2.0,
+              "mean_shift": 4.687022900763359,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 98,
+              "matched": 138,
+              "moved20": 26,
+              "median_shift": 2.0,
+              "mean_shift": 4.687022900763359,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "2:0": {
+          "name": "博物馆闭馆之夜",
+          "models": {
+            "现行": {
+              "fixed": 299,
+              "matched": 297,
+              "moved20": 160,
+              "median_shift": 11.0,
+              "mean_shift": 15.977099236641221,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 299,
+              "matched": 297,
+              "moved20": 160,
+              "median_shift": 11.0,
+              "mean_shift": 15.977099236641221,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 299,
+              "matched": 297,
+              "moved20": 160,
+              "median_shift": 11.0,
+              "mean_shift": 15.977099236641221,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 299,
+              "matched": 297,
+              "moved20": 160,
+              "median_shift": 11.0,
+              "mean_shift": 15.977099236641221,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 299,
+              "matched": 297,
+              "moved20": 160,
+              "median_shift": 11.0,
+              "mean_shift": 15.977099236641221,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "3:8": {
+          "name": "夜袭中的村民",
+          "models": {
+            "现行": {
+              "fixed": 111,
+              "matched": 152,
+              "moved20": 105,
+              "median_shift": 6.0,
+              "mean_shift": 10.965648854961833,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 111,
+              "matched": 152,
+              "moved20": 105,
+              "median_shift": 6.0,
+              "mean_shift": 10.965648854961833,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 111,
+              "matched": 152,
+              "moved20": 105,
+              "median_shift": 6.0,
+              "mean_shift": 10.965648854961833,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 111,
+              "matched": 152,
+              "moved20": 105,
+              "median_shift": 6.0,
+              "mean_shift": 10.965648854961833,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 111,
+              "matched": 152,
+              "moved20": 105,
+              "median_shift": 6.0,
+              "mean_shift": 10.965648854961833,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "3:12": {
+          "name": "夜袭中的村民",
+          "models": {
+            "现行": {
+              "fixed": 143,
+              "matched": 115,
+              "moved20": 77,
+              "median_shift": 5.0,
+              "mean_shift": 8.83206106870229,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 143,
+              "matched": 115,
+              "moved20": 77,
+              "median_shift": 5.0,
+              "mean_shift": 8.83206106870229,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 143,
+              "matched": 115,
+              "moved20": 77,
+              "median_shift": 5.0,
+              "mean_shift": 8.83206106870229,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 143,
+              "matched": 115,
+              "moved20": 77,
+              "median_shift": 5.0,
+              "mean_shift": 8.83206106870229,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 143,
+              "matched": 115,
+              "moved20": 77,
+              "median_shift": 5.0,
+              "mean_shift": 8.83206106870229,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "3:0": {
+          "name": "夜袭中的村民",
+          "models": {
+            "现行": {
+              "fixed": 278,
+              "matched": 273,
+              "moved20": 312,
+              "median_shift": 34.0,
+              "mean_shift": 46.56488549618321,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "减半": {
+              "fixed": 278,
+              "matched": 273,
+              "moved20": 312,
+              "median_shift": 34.0,
+              "mean_shift": 46.56488549618321,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 278,
+              "matched": 273,
+              "moved20": 312,
+              "median_shift": 34.0,
+              "mean_shift": 46.56488549618321,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "整体同压": {
+              "fixed": 278,
+              "matched": 273,
+              "moved20": 312,
+              "median_shift": 34.0,
+              "mean_shift": 46.56488549618321,
+              "top": "Druid/Circle of the Stars/XPHB"
+            },
+            "资格另列": {
+              "fixed": 278,
+              "matched": 273,
+              "moved20": 312,
+              "median_shift": 34.0,
+              "mean_shift": 46.56488549618321,
+              "top": "Druid/Circle of the Stars/XPHB"
+            }
+          }
+        },
+        "4:8": {
+          "name": "打开山堡的退路",
+          "models": {
+            "现行": {
+              "fixed": 114,
+              "matched": 142,
+              "moved20": 20,
+              "median_shift": 1.0,
+              "mean_shift": 3.6564885496183206,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 114,
+              "matched": 142,
+              "moved20": 20,
+              "median_shift": 1.0,
+              "mean_shift": 3.6564885496183206,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 114,
+              "matched": 142,
+              "moved20": 20,
+              "median_shift": 1.0,
+              "mean_shift": 3.6564885496183206,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 114,
+              "matched": 142,
+              "moved20": 20,
+              "median_shift": 1.0,
+              "mean_shift": 3.6564885496183206,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 114,
+              "matched": 142,
+              "moved20": 20,
+              "median_shift": 1.0,
+              "mean_shift": 3.6564885496183206,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "4:12": {
+          "name": "打开山堡的退路",
+          "models": {
+            "现行": {
+              "fixed": 177,
+              "matched": 164,
+              "moved20": 43,
+              "median_shift": 1.0,
+              "mean_shift": 3.4122137404580153,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 177,
+              "matched": 164,
+              "moved20": 43,
+              "median_shift": 1.0,
+              "mean_shift": 3.4122137404580153,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 177,
+              "matched": 164,
+              "moved20": 43,
+              "median_shift": 1.0,
+              "mean_shift": 3.4122137404580153,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 177,
+              "matched": 164,
+              "moved20": 43,
+              "median_shift": 1.0,
+              "mean_shift": 3.4122137404580153,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 177,
+              "matched": 164,
+              "moved20": 43,
+              "median_shift": 1.0,
+              "mean_shift": 3.4122137404580153,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "4:0": {
+          "name": "打开山堡的退路",
+          "models": {
+            "现行": {
+              "fixed": 388,
+              "matched": 382,
+              "moved20": 106,
+              "median_shift": 6.0,
+              "mean_shift": 11.204198473282442,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 388,
+              "matched": 382,
+              "moved20": 106,
+              "median_shift": 6.0,
+              "mean_shift": 11.204198473282442,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 388,
+              "matched": 382,
+              "moved20": 106,
+              "median_shift": 6.0,
+              "mean_shift": 11.204198473282442,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 388,
+              "matched": 382,
+              "moved20": 106,
+              "median_shift": 6.0,
+              "mean_shift": 11.204198473282442,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 388,
+              "matched": 382,
+              "moved20": 106,
+              "median_shift": 6.0,
+              "mean_shift": 11.204198473282442,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        }
+      },
+      "vote_changed": 1,
+      "cap_changed": 0,
+      "leave_one_predictions": [
+        [
+          {
+            "population": {
+              "n": 134215,
+              "outcome_tied": 2811
+            },
+            "models": [
+              {
+                "correct": 80014
+              },
+              {
+                "correct": 80014
+              },
+              {
+                "correct": 80014
+              },
+              {
+                "correct": 80014
+              },
+              {
+                "correct": 80014
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133930,
+              "outcome_tied": 3096
+            },
+            "models": [
+              {
+                "correct": 79718
+              },
+              {
+                "correct": 79718
+              },
+              {
+                "correct": 79718
+              },
+              {
+                "correct": 79718
+              },
+              {
+                "correct": 79718
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 134159,
+              "outcome_tied": 2867
+            },
+            "models": [
+              {
+                "correct": 77431
+              },
+              {
+                "correct": 77431
+              },
+              {
+                "correct": 77431
+              },
+              {
+                "correct": 77431
+              },
+              {
+                "correct": 77431
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 134040,
+              "outcome_tied": 2977,
+              "prediction_tied": 9
+            },
+            "models": [
+              {
+                "correct": 81615
+              },
+              {
+                "correct": 81615
+              },
+              {
+                "correct": 81615
+              },
+              {
+                "correct": 81615
+              },
+              {
+                "correct": 81615
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133801,
+              "outcome_tied": 3220,
+              "prediction_tied": 5
+            },
+            "models": [
+              {
+                "correct": 83744
+              },
+              {
+                "correct": 83744
+              },
+              {
+                "correct": 83744
+              },
+              {
+                "correct": 83744
+              },
+              {
+                "correct": 83744
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133657,
+              "outcome_tied": 3360,
+              "prediction_tied": 9
+            },
+            "models": [
+              {
+                "correct": 81871
+              },
+              {
+                "correct": 81871
+              },
+              {
+                "correct": 81871
+              },
+              {
+                "correct": 81871
+              },
+              {
+                "correct": 81871
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 133993,
+              "outcome_tied": 3033
+            },
+            "models": [
+              {
+                "correct": 77752
+              },
+              {
+                "correct": 77752
+              },
+              {
+                "correct": 77752
+              },
+              {
+                "correct": 77752
+              },
+              {
+                "correct": 77752
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133936,
+              "outcome_tied": 3090
+            },
+            "models": [
+              {
+                "correct": 77872
+              },
+              {
+                "correct": 77872
+              },
+              {
+                "correct": 77872
+              },
+              {
+                "correct": 77872
+              },
+              {
+                "correct": 77872
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133539,
+              "outcome_tied": 3487
+            },
+            "models": [
+              {
+                "correct": 73082
+              },
+              {
+                "correct": 73082
+              },
+              {
+                "correct": 73082
+              },
+              {
+                "correct": 73082
+              },
+              {
+                "correct": 73082
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 133901,
+              "outcome_tied": 3125
+            },
+            "models": [
+              {
+                "correct": 46064
+              },
+              {
+                "correct": 46064
+              },
+              {
+                "correct": 46064
+              },
+              {
+                "correct": 46064
+              },
+              {
+                "correct": 46064
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133719,
+              "outcome_tied": 3307
+            },
+            "models": [
+              {
+                "correct": 48307
+              },
+              {
+                "correct": 48307
+              },
+              {
+                "correct": 48307
+              },
+              {
+                "correct": 48307
+              },
+              {
+                "correct": 48307
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133208,
+              "outcome_tied": 3818
+            },
+            "models": [
+              {
+                "correct": 43891
+              },
+              {
+                "correct": 43891
+              },
+              {
+                "correct": 43891
+              },
+              {
+                "correct": 43891
+              },
+              {
+                "correct": 43891
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 134313,
+              "outcome_tied": 2710,
+              "prediction_tied": 3
+            },
+            "models": [
+              {
+                "correct": 68539
+              },
+              {
+                "correct": 68539
+              },
+              {
+                "correct": 68539
+              },
+              {
+                "correct": 68539
+              },
+              {
+                "correct": 68539
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 134172,
+              "outcome_tied": 2854
+            },
+            "models": [
+              {
+                "correct": 67399
+              },
+              {
+                "correct": 67399
+              },
+              {
+                "correct": 67399
+              },
+              {
+                "correct": 67399
+              },
+              {
+                "correct": 67399
+              }
+            ]
+          },
+          {
+            "population": {
+              "outcome_tied": 7176,
+              "n": 129847,
+              "prediction_tied": 3
+            },
+            "models": [
+              {
+                "correct": 76461
+              },
+              {
+                "correct": 76461
+              },
+              {
+                "correct": 76461
+              },
+              {
+                "correct": 76461
+              },
+              {
+                "correct": 76461
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    "2": {
+      "n": 524,
+      "models": {
+        "现行": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.03919193230549922,
+          "line": 57.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 48,
+          "ab_rank_reversals": 1259,
+          "小幅减权": {
+            "fixed": 274,
+            "matched": 324,
+            "moved20": 152,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 31,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "双向微调": {
+            "fixed": 275,
+            "matched": 333,
+            "moved20": 188,
+            "median_max_shift": 14.0,
+            "p90_max_shift": 32,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "撤日": {
+            "fixed": 426,
+            "matched": 419,
+            "moved20": 410,
+            "median_max_shift": 68.5,
+            "p90_max_shift": 132,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "减半": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.05773416471299697,
+          "line": 58.0,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 48,
+          "ab_rank_reversals": 1259,
+          "小幅减权": {
+            "fixed": 274,
+            "matched": 324,
+            "moved20": 152,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 31,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "双向微调": {
+            "fixed": 275,
+            "matched": 333,
+            "moved20": 188,
+            "median_max_shift": 14.0,
+            "p90_max_shift": 32,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "撤日": {
+            "fixed": 429,
+            "matched": 420,
+            "moved20": 410,
+            "median_max_shift": 68.5,
+            "p90_max_shift": 132,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "最多扣一分": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.03919193230549922,
+          "line": 57.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 48,
+          "ab_rank_reversals": 1259,
+          "小幅减权": {
+            "fixed": 274,
+            "matched": 324,
+            "moved20": 152,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 31,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "双向微调": {
+            "fixed": 275,
+            "matched": 333,
+            "moved20": 188,
+            "median_max_shift": 14.0,
+            "p90_max_shift": 32,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "撤日": {
+            "fixed": 428,
+            "matched": 421,
+            "moved20": 410,
+            "median_max_shift": 68.5,
+            "p90_max_shift": 132,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "整体同压": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.03919193230549922,
+          "line": 57.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 48,
+          "ab_rank_reversals": 1259,
+          "小幅减权": {
+            "fixed": 274,
+            "matched": 324,
+            "moved20": 152,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 31,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "双向微调": {
+            "fixed": 275,
+            "matched": 333,
+            "moved20": 188,
+            "median_max_shift": 14.0,
+            "p90_max_shift": 32,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "撤日": {
+            "fixed": 426,
+            "matched": 419,
+            "moved20": 410,
+            "median_max_shift": 68.5,
+            "p90_max_shift": 132,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "资格另列": {
+          "top": "Druid/Circle of the Sea/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": -0.07627639712049472,
+          "line": 58.5,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 0,
+          "matched_band_change": 0,
+          "matched_ex": [],
+          "ab_cross": 48,
+          "ab_rank_reversals": 1259,
+          "小幅减权": {
+            "fixed": 275,
+            "matched": 324,
+            "moved20": 152,
+            "median_max_shift": 10.0,
+            "p90_max_shift": 31,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "双向微调": {
+            "fixed": 276,
+            "matched": 333,
+            "moved20": 188,
+            "median_max_shift": 14.0,
+            "p90_max_shift": 32,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          },
+          "撤日": {
+            "fixed": 429,
+            "matched": 421,
+            "moved20": 410,
+            "median_max_shift": 68.5,
+            "p90_max_shift": 132,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        }
+      },
+      "gate_checks": {
+        "现行": {
+          "counts": {
+            "60": 9,
+            "55": 515
+          },
+          "paths": {
+            "制造、补给与长期准备": 8,
+            "三人先攻": 2
+          },
+          "changed": []
+        },
+        "覆盖至少一半": {
+          "counts": {
+            "60": 9,
+            "55": 515
+          },
+          "paths": {
+            "制造、补给与长期准备": 8,
+            "三人先攻": 2
+          },
+          "changed": []
+        },
+        "复核差额八折": {
+          "counts": {
+            "60": 10,
+            "55": 514
+          },
+          "paths": {
+            "制造、补给与长期准备": 8,
+            "三人先攻": 3
+          },
+          "changed": [
+            [
+              "Bard/College of Dance/XPHB",
+              60,
+              51.85934914430129
+            ]
+          ]
+        },
+        "复核差额一点二倍": {
+          "counts": {
+            "60": 9,
+            "55": 515
+          },
+          "paths": {
+            "制造、补给与长期准备": 8,
+            "三人先攻": 2
+          },
+          "changed": []
+        }
+      },
+      "cards": {
+        "0:8": {
+          "name": "巨人来取城下的遗物",
+          "models": {
+            "现行": {
+              "fixed": 80,
+              "matched": 111,
+              "moved20": 37,
+              "median_shift": 5.0,
+              "mean_shift": 7.087786259541985,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 80,
+              "matched": 111,
+              "moved20": 37,
+              "median_shift": 5.0,
+              "mean_shift": 7.087786259541985,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 80,
+              "matched": 111,
+              "moved20": 37,
+              "median_shift": 5.0,
+              "mean_shift": 7.087786259541985,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 80,
+              "matched": 111,
+              "moved20": 37,
+              "median_shift": 5.0,
+              "mean_shift": 7.087786259541985,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 80,
+              "matched": 111,
+              "moved20": 37,
+              "median_shift": 5.0,
+              "mean_shift": 7.087786259541985,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "0:12": {
+          "name": "巨人来取城下的遗物",
+          "models": {
+            "现行": {
+              "fixed": 97,
+              "matched": 116,
+              "moved20": 39,
+              "median_shift": 4.0,
+              "mean_shift": 6.732824427480916,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 97,
+              "matched": 116,
+              "moved20": 39,
+              "median_shift": 4.0,
+              "mean_shift": 6.732824427480916,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 97,
+              "matched": 116,
+              "moved20": 39,
+              "median_shift": 4.0,
+              "mean_shift": 6.732824427480916,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 97,
+              "matched": 116,
+              "moved20": 39,
+              "median_shift": 4.0,
+              "mean_shift": 6.732824427480916,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 97,
+              "matched": 116,
+              "moved20": 39,
+              "median_shift": 4.0,
+              "mean_shift": 6.732824427480916,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "0:0": {
+          "name": "巨人来取城下的遗物",
+          "models": {
+            "现行": {
+              "fixed": 247,
+              "matched": 253,
+              "moved20": 315,
+              "median_shift": 35.0,
+              "mean_shift": 42.603053435114504,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 247,
+              "matched": 253,
+              "moved20": 315,
+              "median_shift": 35.0,
+              "mean_shift": 42.603053435114504,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 247,
+              "matched": 253,
+              "moved20": 315,
+              "median_shift": 35.0,
+              "mean_shift": 42.603053435114504,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 247,
+              "matched": 253,
+              "moved20": 315,
+              "median_shift": 35.0,
+              "mean_shift": 42.603053435114504,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 247,
+              "matched": 253,
+              "moved20": 315,
+              "median_shift": 35.0,
+              "mean_shift": 42.603053435114504,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "1:8": {
+          "name": "让失控城镇停机",
+          "models": {
+            "现行": {
+              "fixed": 165,
+              "matched": 182,
+              "moved20": 19,
+              "median_shift": 2.0,
+              "mean_shift": 4.057251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 165,
+              "matched": 182,
+              "moved20": 19,
+              "median_shift": 2.0,
+              "mean_shift": 4.057251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 165,
+              "matched": 182,
+              "moved20": 19,
+              "median_shift": 2.0,
+              "mean_shift": 4.057251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 165,
+              "matched": 182,
+              "moved20": 19,
+              "median_shift": 2.0,
+              "mean_shift": 4.057251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 165,
+              "matched": 182,
+              "moved20": 19,
+              "median_shift": 2.0,
+              "mean_shift": 4.057251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "1:12": {
+          "name": "让失控城镇停机",
+          "models": {
+            "现行": {
+              "fixed": 193,
+              "matched": 239,
+              "moved20": 43,
+              "median_shift": 2.0,
+              "mean_shift": 5.416030534351145,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 193,
+              "matched": 239,
+              "moved20": 43,
+              "median_shift": 2.0,
+              "mean_shift": 5.416030534351145,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 193,
+              "matched": 239,
+              "moved20": 43,
+              "median_shift": 2.0,
+              "mean_shift": 5.416030534351145,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 193,
+              "matched": 239,
+              "moved20": 43,
+              "median_shift": 2.0,
+              "mean_shift": 5.416030534351145,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 193,
+              "matched": 239,
+              "moved20": 43,
+              "median_shift": 2.0,
+              "mean_shift": 5.416030534351145,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "1:0": {
+          "name": "让失控城镇停机",
+          "models": {
+            "现行": {
+              "fixed": 383,
+              "matched": 338,
+              "moved20": 153,
+              "median_shift": 10.0,
+              "mean_shift": 17.263358778625953,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 383,
+              "matched": 338,
+              "moved20": 153,
+              "median_shift": 10.0,
+              "mean_shift": 17.263358778625953,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 383,
+              "matched": 338,
+              "moved20": 153,
+              "median_shift": 10.0,
+              "mean_shift": 17.263358778625953,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 383,
+              "matched": 338,
+              "moved20": 153,
+              "median_shift": 10.0,
+              "mean_shift": 17.263358778625953,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 383,
+              "matched": 338,
+              "moved20": 153,
+              "median_shift": 10.0,
+              "mean_shift": 17.263358778625953,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "2:8": {
+          "name": "被全城遗忘的功绩",
+          "models": {
+            "现行": {
+              "fixed": 123,
+              "matched": 150,
+              "moved20": 98,
+              "median_shift": 4.0,
+              "mean_shift": 9.179389312977099,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 123,
+              "matched": 150,
+              "moved20": 98,
+              "median_shift": 4.0,
+              "mean_shift": 9.179389312977099,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 123,
+              "matched": 150,
+              "moved20": 98,
+              "median_shift": 4.0,
+              "mean_shift": 9.179389312977099,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 123,
+              "matched": 150,
+              "moved20": 98,
+              "median_shift": 4.0,
+              "mean_shift": 9.179389312977099,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 123,
+              "matched": 150,
+              "moved20": 98,
+              "median_shift": 4.0,
+              "mean_shift": 9.179389312977099,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "2:12": {
+          "name": "被全城遗忘的功绩",
+          "models": {
+            "现行": {
+              "fixed": 114,
+              "matched": 124,
+              "moved20": 95,
+              "median_shift": 6.0,
+              "mean_shift": 9.305343511450381,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 114,
+              "matched": 124,
+              "moved20": 95,
+              "median_shift": 6.0,
+              "mean_shift": 9.305343511450381,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 114,
+              "matched": 124,
+              "moved20": 95,
+              "median_shift": 6.0,
+              "mean_shift": 9.305343511450381,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 114,
+              "matched": 124,
+              "moved20": 95,
+              "median_shift": 6.0,
+              "mean_shift": 9.305343511450381,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 114,
+              "matched": 124,
+              "moved20": 95,
+              "median_shift": 6.0,
+              "mean_shift": 9.305343511450381,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "2:0": {
+          "name": "被全城遗忘的功绩",
+          "models": {
+            "现行": {
+              "fixed": 330,
+              "matched": 358,
+              "moved20": 325,
+              "median_shift": 34.0,
+              "mean_shift": 46.587786259541986,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 331,
+              "matched": 358,
+              "moved20": 325,
+              "median_shift": 34.0,
+              "mean_shift": 46.591603053435115,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 330,
+              "matched": 358,
+              "moved20": 325,
+              "median_shift": 34.0,
+              "mean_shift": 46.587786259541986,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 330,
+              "matched": 358,
+              "moved20": 325,
+              "median_shift": 34.0,
+              "mean_shift": 46.591603053435115,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 333,
+              "matched": 358,
+              "moved20": 325,
+              "median_shift": 34.0,
+              "mean_shift": 46.591603053435115,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "3:8": {
+          "name": "火场之后还有风暴",
+          "models": {
+            "现行": {
+              "fixed": 236,
+              "matched": 258,
+              "moved20": 52,
+              "median_shift": 4.0,
+              "mean_shift": 7.213740458015267,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 236,
+              "matched": 258,
+              "moved20": 52,
+              "median_shift": 4.0,
+              "mean_shift": 7.213740458015267,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 236,
+              "matched": 258,
+              "moved20": 52,
+              "median_shift": 4.0,
+              "mean_shift": 7.213740458015267,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 236,
+              "matched": 258,
+              "moved20": 52,
+              "median_shift": 4.0,
+              "mean_shift": 7.217557251908397,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 237,
+              "matched": 258,
+              "moved20": 52,
+              "median_shift": 4.0,
+              "mean_shift": 7.217557251908397,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "3:12": {
+          "name": "火场之后还有风暴",
+          "models": {
+            "现行": {
+              "fixed": 194,
+              "matched": 218,
+              "moved20": 36,
+              "median_shift": 3.0,
+              "mean_shift": 6.557251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 194,
+              "matched": 218,
+              "moved20": 36,
+              "median_shift": 3.0,
+              "mean_shift": 6.557251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 194,
+              "matched": 218,
+              "moved20": 36,
+              "median_shift": 3.0,
+              "mean_shift": 6.557251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 194,
+              "matched": 218,
+              "moved20": 36,
+              "median_shift": 3.0,
+              "mean_shift": 6.557251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 194,
+              "matched": 218,
+              "moved20": 36,
+              "median_shift": 3.0,
+              "mean_shift": 6.557251908396947,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "3:0": {
+          "name": "火场之后还有风暴",
+          "models": {
+            "现行": {
+              "fixed": 405,
+              "matched": 369,
+              "moved20": 270,
+              "median_shift": 20.0,
+              "mean_shift": 31.383587786259543,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 408,
+              "matched": 369,
+              "moved20": 270,
+              "median_shift": 20.0,
+              "mean_shift": 31.375954198473284,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 407,
+              "matched": 371,
+              "moved20": 270,
+              "median_shift": 20.0,
+              "mean_shift": 31.37213740458015,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 404,
+              "matched": 368,
+              "moved20": 270,
+              "median_shift": 20.0,
+              "mean_shift": 31.43320610687023,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 410,
+              "matched": 370,
+              "moved20": 270,
+              "median_shift": 20.0,
+              "mean_shift": 31.43320610687023,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "4:8": {
+          "name": "多区地城的警报",
+          "models": {
+            "现行": {
+              "fixed": 88,
+              "matched": 120,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.9198473282442747,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 88,
+              "matched": 120,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.9198473282442747,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 88,
+              "matched": 120,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.9198473282442747,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 88,
+              "matched": 120,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.9198473282442747,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 88,
+              "matched": 120,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.9198473282442747,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        },
+        "4:12": {
+          "name": "多区地城的警报",
+          "models": {
+            "现行": {
+              "fixed": 118,
+              "matched": 137,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.8549618320610688,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "减半": {
+              "fixed": 118,
+              "matched": 137,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.8549618320610688,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "最多扣一分": {
+              "fixed": 118,
+              "matched": 137,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.8549618320610688,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "整体同压": {
+              "fixed": 118,
+              "matched": 137,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.8511450381679388,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 118,
+              "matched": 137,
+              "moved20": 0,
+              "median_shift": 1.0,
+              "mean_shift": 1.8511450381679388,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "4:0": {
+          "name": "多区地城的警报",
+          "models": {
+            "现行": {
+              "fixed": 300,
+              "matched": 285,
+              "moved20": 54,
+              "median_shift": 7.0,
+              "mean_shift": 8.790076335877863,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "减半": {
+              "fixed": 300,
+              "matched": 285,
+              "moved20": 54,
+              "median_shift": 7.0,
+              "mean_shift": 8.790076335877863,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 300,
+              "matched": 285,
+              "moved20": 54,
+              "median_shift": 7.0,
+              "mean_shift": 8.790076335877863,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "整体同压": {
+              "fixed": 300,
+              "matched": 285,
+              "moved20": 54,
+              "median_shift": 7.0,
+              "mean_shift": 8.790076335877863,
+              "top": "Druid/Circle of the Sea/XPHB"
+            },
+            "资格另列": {
+              "fixed": 300,
+              "matched": 285,
+              "moved20": 54,
+              "median_shift": 7.0,
+              "mean_shift": 8.790076335877863,
+              "top": "Druid/Circle of the Sea/XPHB"
+            }
+          }
+        }
+      },
+      "vote_changed": 1,
+      "cap_changed": 0,
+      "leave_one_predictions": [
+        [
+          {
+            "population": {
+              "n": 134209,
+              "outcome_tied": 2812,
+              "prediction_tied": 5
+            },
+            "models": [
+              {
+                "correct": 82819
+              },
+              {
+                "correct": 82819
+              },
+              {
+                "correct": 82819
+              },
+              {
+                "correct": 82819
+              },
+              {
+                "correct": 82819
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 134108,
+              "outcome_tied": 2913,
+              "prediction_tied": 5
+            },
+            "models": [
+              {
+                "correct": 89057
+              },
+              {
+                "correct": 89057
+              },
+              {
+                "correct": 89057
+              },
+              {
+                "correct": 89057
+              },
+              {
+                "correct": 89057
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 133400,
+              "outcome_tied": 3621,
+              "prediction_tied": 5
+            },
+            "models": [
+              {
+                "correct": 72735
+              },
+              {
+                "correct": 72735
+              },
+              {
+                "correct": 72735
+              },
+              {
+                "correct": 72735
+              },
+              {
+                "correct": 72735
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 135335,
+              "outcome_tied": 1691
+            },
+            "models": [
+              {
+                "correct": 46534
+              },
+              {
+                "correct": 46534
+              },
+              {
+                "correct": 46534
+              },
+              {
+                "correct": 46534
+              },
+              {
+                "correct": 46534
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 135279,
+              "outcome_tied": 1747
+            },
+            "models": [
+              {
+                "correct": 47335
+              },
+              {
+                "correct": 47335
+              },
+              {
+                "correct": 47335
+              },
+              {
+                "correct": 47335
+              },
+              {
+                "correct": 47335
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 135150,
+              "outcome_tied": 1876
+            },
+            "models": [
+              {
+                "correct": 46729
+              },
+              {
+                "correct": 46729
+              },
+              {
+                "correct": 46729
+              },
+              {
+                "correct": 46729
+              },
+              {
+                "correct": 46729
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 131384,
+              "outcome_tied": 5642
+            },
+            "models": [
+              {
+                "correct": 75237,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 75235
+              },
+              {
+                "correct": 75237,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 75235
+              },
+              {
+                "correct": 75235
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 131384,
+              "outcome_tied": 5642
+            },
+            "models": [
+              {
+                "correct": 73710,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 73708
+              },
+              {
+                "correct": 73710,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 73708
+              },
+              {
+                "correct": 73708
+              }
+            ]
+          },
+          {
+            "population": {
+              "outcome_tied": 8485,
+              "n": 128541
+            },
+            "models": [
+              {
+                "correct": 80794,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 80792
+              },
+              {
+                "correct": 80794,
+                "versus_linear": 2,
+                "wins": 2
+              },
+              {
+                "correct": 80792
+              },
+              {
+                "correct": 80792
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 134288,
+              "outcome_tied": 2719,
+              "prediction_tied": 19
+            },
+            "models": [
+              {
+                "correct": 58726,
+                "versus_linear": 30,
+                "wins": 22
+              },
+              {
+                "correct": 58728,
+                "versus_linear": 18,
+                "wins": 17
+              },
+              {
+                "correct": 58728,
+                "versus_linear": 26,
+                "wins": 21
+              },
+              {
+                "correct": 58712
+              },
+              {
+                "correct": 58712
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 131146,
+              "outcome_tied": 5880
+            },
+            "models": [
+              {
+                "correct": 59831,
+                "versus_linear": 30,
+                "wins": 22
+              },
+              {
+                "correct": 59833,
+                "versus_linear": 18,
+                "wins": 17
+              },
+              {
+                "correct": 59833,
+                "versus_linear": 26,
+                "wins": 21
+              },
+              {
+                "correct": 59817
+              },
+              {
+                "correct": 59817
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 134223,
+              "outcome_tied": 2784,
+              "prediction_tied": 19
+            },
+            "models": [
+              {
+                "correct": 56573,
+                "versus_linear": 30,
+                "wins": 24
+              },
+              {
+                "correct": 56571,
+                "versus_linear": 18,
+                "wins": 17
+              },
+              {
+                "correct": 56571,
+                "versus_linear": 26,
+                "wins": 21
+              },
+              {
+                "correct": 56555
+              },
+              {
+                "correct": 56555
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 135514,
+              "outcome_tied": 1512
+            },
+            "models": [
+              {
+                "correct": 59910
+              },
+              {
+                "correct": 59910
+              },
+              {
+                "correct": 59910
+              },
+              {
+                "correct": 59910
+              },
+              {
+                "correct": 59910
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 135286,
+              "outcome_tied": 1740
+            },
+            "models": [
+              {
+                "correct": 57494
+              },
+              {
+                "correct": 57494
+              },
+              {
+                "correct": 57494
+              },
+              {
+                "correct": 57494
+              },
+              {
+                "correct": 57494
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 135282,
+              "outcome_tied": 1744
+            },
+            "models": [
+              {
+                "correct": 64892
+              },
+              {
+                "correct": 64892
+              },
+              {
+                "correct": 64892
+              },
+              {
+                "correct": 64892
+              },
+              {
+                "correct": 64892
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    "3": {
+      "n": 509,
+      "models": {
+        "现行": {
+          "top": "Artificer/Artillerist/EFA",
+          "order_audit": {
+            "counts": {
+              "inverted": 141,
+              "both_teams": 33,
+              "all_groups": 0,
+              "every_team_group": 0
+            },
+            "beneficiaries": {
+              "Warlock/Celestial Patron/XPHB": 26,
+              "Artificer/Cartographer/EFA": 16,
+              "Cleric/Twilight Domain/TCE": 65,
+              "Cleric/Life Domain/XPHB": 34
+            },
+            "strict_pairs": []
+          },
+          "gap": 2.0232510532852714,
+          "line": 59.0,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 1,
+          "matched_band_change": 0,
+          "matched_ex": [
+            "Artificer/Artillerist/EFA"
+          ],
+          "ab_cross": 13,
+          "ab_rank_reversals": 693,
+          "小幅减权": {
+            "fixed": 281,
+            "matched": 273,
+            "moved20": 65,
+            "median_max_shift": 4,
+            "p90_max_shift": 21,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 294,
+            "matched": 298,
+            "moved20": 83,
+            "median_max_shift": 6,
+            "p90_max_shift": 24,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 420,
+            "matched": 413,
+            "moved20": 332,
+            "median_max_shift": 27,
+            "p90_max_shift": 57,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "减半": {
+          "top": "Artificer/Artillerist/EFA",
+          "order_audit": {
+            "counts": {
+              "inverted": 84,
+              "both_teams": 12,
+              "all_groups": 0,
+              "every_team_group": 0
+            },
+            "beneficiaries": {
+              "Artificer/Cartographer/EFA": 8,
+              "Cleric/Twilight Domain/TCE": 42,
+              "Cleric/Life Domain/XPHB": 21,
+              "Warlock/Celestial Patron/XPHB": 13
+            },
+            "strict_pairs": []
+          },
+          "gap": 1.6403867660780733,
+          "line": 59.5,
+          "top10_common": 10,
+          "mean_shift": 0.22396856581532418,
+          "rank_change": 59,
+          "max_shift": 23,
+          "reversals": 57,
+          "fixed_band_change": 85,
+          "fixed_ex": 1,
+          "matched_band_change": 3,
+          "matched_ex": [
+            "Artificer/Artillerist/EFA"
+          ],
+          "ab_cross": 24,
+          "ab_rank_reversals": 694,
+          "小幅减权": {
+            "fixed": 277,
+            "matched": 275,
+            "moved20": 66,
+            "median_max_shift": 4,
+            "p90_max_shift": 21,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 289,
+            "matched": 300,
+            "moved20": 84,
+            "median_max_shift": 5,
+            "p90_max_shift": 24,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 420,
+            "matched": 413,
+            "moved20": 331,
+            "median_max_shift": 27,
+            "p90_max_shift": 57,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "最多扣一分": {
+          "top": "Artificer/Artillerist/EFA",
+          "order_audit": {
+            "counts": {
+              "inverted": 134,
+              "both_teams": 28,
+              "all_groups": 0,
+              "every_team_group": 0
+            },
+            "beneficiaries": {
+              "Warlock/Celestial Patron/XPHB": 23,
+              "Artificer/Cartographer/EFA": 12,
+              "Cleric/Twilight Domain/TCE": 65,
+              "Cleric/Life Domain/XPHB": 34
+            },
+            "strict_pairs": []
+          },
+          "gap": 1.7184621083361478,
+          "line": 59.5,
+          "top10_common": 10,
+          "mean_shift": 0.0275049115913556,
+          "rank_change": 9,
+          "max_shift": 4,
+          "reversals": 7,
+          "fixed_band_change": 1,
+          "fixed_ex": 1,
+          "matched_band_change": 0,
+          "matched_ex": [
+            "Artificer/Artillerist/EFA"
+          ],
+          "ab_cross": 12,
+          "ab_rank_reversals": 694,
+          "小幅减权": {
+            "fixed": 280,
+            "matched": 274,
+            "moved20": 65,
+            "median_max_shift": 4,
+            "p90_max_shift": 21,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 294,
+            "matched": 299,
+            "moved20": 83,
+            "median_max_shift": 6,
+            "p90_max_shift": 24,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 10
+          },
+          "撤日": {
+            "fixed": 421,
+            "matched": 413,
+            "moved20": 332,
+            "median_max_shift": 27,
+            "p90_max_shift": 57,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "整体同压": {
+          "top": "Artificer/Artillerist/EFA",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": 0.20123686829552412,
+          "line": 58.5,
+          "top10_common": 9,
+          "mean_shift": 0.5540275049115914,
+          "rank_change": 117,
+          "max_shift": 65,
+          "reversals": 141,
+          "fixed_band_change": 5,
+          "fixed_ex": 0,
+          "matched_band_change": 21,
+          "matched_ex": [],
+          "ab_cross": 12,
+          "ab_rank_reversals": 694,
+          "小幅减权": {
+            "fixed": 282,
+            "matched": 271,
+            "moved20": 66,
+            "median_max_shift": 4,
+            "p90_max_shift": 22,
+            "ex_retained": [],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 295,
+            "matched": 296,
+            "moved20": 83,
+            "median_max_shift": 6,
+            "p90_max_shift": 25,
+            "ex_retained": [],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 420,
+            "matched": 413,
+            "moved20": 332,
+            "median_max_shift": 27,
+            "p90_max_shift": 58,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        },
+        "资格另列": {
+          "top": "Artificer/Artillerist/EFA",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": 0.7184621083361478,
+          "line": 61.0,
+          "top10_common": 9,
+          "mean_shift": 0.5540275049115914,
+          "rank_change": 117,
+          "max_shift": 65,
+          "reversals": 141,
+          "fixed_band_change": 134,
+          "fixed_ex": 2,
+          "matched_band_change": 21,
+          "matched_ex": [],
+          "ab_cross": 18,
+          "ab_rank_reversals": 694,
+          "小幅减权": {
+            "fixed": 277,
+            "matched": 271,
+            "moved20": 66,
+            "median_max_shift": 4,
+            "p90_max_shift": 22,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 10
+          },
+          "双向微调": {
+            "fixed": 289,
+            "matched": 296,
+            "moved20": 83,
+            "median_max_shift": 6,
+            "p90_max_shift": 25,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 422,
+            "matched": 413,
+            "moved20": 332,
+            "median_max_shift": 27,
+            "p90_max_shift": 58,
+            "ex_retained": [],
+            "minimum_same_top10": 8
+          }
+        }
+      },
+      "gate_checks": {
+        "现行": {
+          "counts": {
+            "55": 502,
+            "60": 7
+          },
+          "paths": {
+            "守闸兼任": 5,
+            "三人先攻": 2
+          },
+          "changed": []
+        },
+        "覆盖至少一半": {
+          "counts": {
+            "55": 501,
+            "60": 8
+          },
+          "paths": {
+            "守闸兼任": 5,
+            "三人先攻": 2,
+            "关键一人豁免": 1
+          },
+          "changed": [
+            [
+              "Wizard/Chronurgy Magic/EGW",
+              60,
+              58.25015071431767
+            ]
+          ]
+        },
+        "复核差额八折": {
+          "counts": {
+            "55": 502,
+            "60": 7
+          },
+          "paths": {
+            "守闸兼任": 5,
+            "三人先攻": 2
+          },
+          "changed": []
+        },
+        "复核差额一点二倍": {
+          "counts": {
+            "55": 503,
+            "60": 6
+          },
+          "paths": {
+            "守闸兼任": 4,
+            "三人先攻": 2
+          },
+          "changed": [
+            [
+              "Cleric/Life Domain/XPHB",
+              55,
+              56.07117582519118
+            ]
+          ]
+        }
+      },
+      "cards": {
+        "0:8": {
+          "name": "巨人前哨与袭击命令",
+          "models": {
+            "现行": {
+              "fixed": 89,
+              "matched": 75,
+              "moved20": 0,
+              "median_shift": 1,
+              "mean_shift": 1.6856581532416504,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 94,
+              "matched": 78,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.7406679764243616,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 90,
+              "matched": 75,
+              "moved20": 0,
+              "median_shift": 1,
+              "mean_shift": 1.6777996070726915,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 89,
+              "matched": 84,
+              "moved20": 0,
+              "median_shift": 1,
+              "mean_shift": 1.693516699410609,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 95,
+              "matched": 84,
+              "moved20": 0,
+              "median_shift": 1,
+              "mean_shift": 1.693516699410609,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "0:12": {
+          "name": "巨人前哨与袭击命令",
+          "models": {
+            "现行": {
+              "fixed": 70,
+              "matched": 74,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.9371316306483302,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 88,
+              "matched": 73,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.9371316306483302,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 71,
+              "matched": 73,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.9371316306483302,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 70,
+              "matched": 73,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.9371316306483302,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 100,
+              "matched": 73,
+              "moved20": 1,
+              "median_shift": 1,
+              "mean_shift": 1.9371316306483302,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "0:0": {
+          "name": "巨人前哨与袭击命令",
+          "models": {
+            "现行": {
+              "fixed": 238,
+              "matched": 185,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.662082514734774,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 249,
+              "matched": 186,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.63064833005894,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 239,
+              "matched": 185,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.662082514734774,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 238,
+              "matched": 190,
+              "moved20": 83,
+              "median_shift": 5,
+              "mean_shift": 9.524557956777995,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 263,
+              "matched": 190,
+              "moved20": 83,
+              "median_shift": 5,
+              "mean_shift": 9.524557956777995,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "1:8": {
+          "name": "阻断地区蔓延的灾厄",
+          "models": {
+            "现行": {
+              "fixed": 183,
+              "matched": 127,
+              "moved20": 11,
+              "median_shift": 2,
+              "mean_shift": 4.129666011787819,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 188,
+              "matched": 130,
+              "moved20": 11,
+              "median_shift": 2,
+              "mean_shift": 4.094302554027505,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 182,
+              "matched": 128,
+              "moved20": 11,
+              "median_shift": 2,
+              "mean_shift": 4.129666011787819,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 183,
+              "matched": 136,
+              "moved20": 11,
+              "median_shift": 2,
+              "mean_shift": 4.129666011787819,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 204,
+              "matched": 136,
+              "moved20": 11,
+              "median_shift": 2,
+              "mean_shift": 4.129666011787819,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "1:12": {
+          "name": "阻断地区蔓延的灾厄",
+          "models": {
+            "现行": {
+              "fixed": 164,
+              "matched": 187,
+              "moved20": 7,
+              "median_shift": 2,
+              "mean_shift": 3.893909626719057,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 160,
+              "matched": 193,
+              "moved20": 7,
+              "median_shift": 2,
+              "mean_shift": 3.8781925343811396,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 163,
+              "matched": 186,
+              "moved20": 7,
+              "median_shift": 2,
+              "mean_shift": 3.882121807465619,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 165,
+              "matched": 195,
+              "moved20": 7,
+              "median_shift": 2,
+              "mean_shift": 3.8703339882121806,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 162,
+              "matched": 195,
+              "moved20": 7,
+              "median_shift": 2,
+              "mean_shift": 3.8703339882121806,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "1:0": {
+          "name": "阻断地区蔓延的灾厄",
+          "models": {
+            "现行": {
+              "fixed": 332,
+              "matched": 297,
+              "moved20": 174,
+              "median_shift": 12,
+              "mean_shift": 15.948919449901767,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 330,
+              "matched": 297,
+              "moved20": 173,
+              "median_shift": 12,
+              "mean_shift": 15.866404715127702,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 332,
+              "matched": 297,
+              "moved20": 174,
+              "median_shift": 12,
+              "mean_shift": 15.944990176817289,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 332,
+              "matched": 297,
+              "moved20": 173,
+              "median_shift": 12,
+              "mean_shift": 15.889980353634577,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            },
+            "资格另列": {
+              "fixed": 327,
+              "matched": 297,
+              "moved20": 173,
+              "median_shift": 12,
+              "mean_shift": 15.889980353634577,
+              "top": "Cleric/City Domain (UA)/UAModernMagic"
+            }
+          }
+        },
+        "2:8": {
+          "name": "两支盟军和一份作战计划",
+          "models": {
+            "现行": {
+              "fixed": 57,
+              "matched": 72,
+              "moved20": 20,
+              "median_shift": 1,
+              "mean_shift": 3.658153241650295,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 87,
+              "matched": 71,
+              "moved20": 20,
+              "median_shift": 1,
+              "mean_shift": 3.6660117878192535,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 56,
+              "matched": 72,
+              "moved20": 20,
+              "median_shift": 1,
+              "mean_shift": 3.6660117878192535,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 57,
+              "matched": 57,
+              "moved20": 23,
+              "median_shift": 1,
+              "mean_shift": 3.717092337917485,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 86,
+              "matched": 57,
+              "moved20": 23,
+              "median_shift": 1,
+              "mean_shift": 3.717092337917485,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "2:12": {
+          "name": "两支盟军和一份作战计划",
+          "models": {
+            "现行": {
+              "fixed": 63,
+              "matched": 60,
+              "moved20": 22,
+              "median_shift": 2,
+              "mean_shift": 4.106090373280943,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 81,
+              "matched": 63,
+              "moved20": 24,
+              "median_shift": 2,
+              "mean_shift": 4.168958742632613,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 64,
+              "matched": 60,
+              "moved20": 22,
+              "median_shift": 2,
+              "mean_shift": 4.113948919449902,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 62,
+              "matched": 66,
+              "moved20": 24,
+              "median_shift": 2,
+              "mean_shift": 4.176817288801572,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 86,
+              "matched": 66,
+              "moved20": 24,
+              "median_shift": 2,
+              "mean_shift": 4.176817288801572,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "2:0": {
+          "name": "两支盟军和一份作战计划",
+          "models": {
+            "现行": {
+              "fixed": 240,
+              "matched": 270,
+              "moved20": 126,
+              "median_shift": 9,
+              "mean_shift": 15.017681728880158,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 240,
+              "matched": 267,
+              "moved20": 126,
+              "median_shift": 9,
+              "mean_shift": 15.06090373280943,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 239,
+              "matched": 269,
+              "moved20": 126,
+              "median_shift": 9,
+              "mean_shift": 15.029469548133596,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 241,
+              "matched": 261,
+              "moved20": 127,
+              "median_shift": 9,
+              "mean_shift": 15.218074656188605,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 242,
+              "matched": 261,
+              "moved20": 127,
+              "median_shift": 9,
+              "mean_shift": 15.218074656188605,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "3:8": {
+          "name": "穿过位面裂口把队伍带回来",
+          "models": {
+            "现行": {
+              "fixed": 70,
+              "matched": 42,
+              "moved20": 36,
+              "median_shift": 2,
+              "mean_shift": 5.119842829076621,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 88,
+              "matched": 44,
+              "moved20": 36,
+              "median_shift": 2,
+              "mean_shift": 5.139489194499018,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 71,
+              "matched": 42,
+              "moved20": 36,
+              "median_shift": 2,
+              "mean_shift": 5.1237721021611,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 71,
+              "matched": 50,
+              "moved20": 36,
+              "median_shift": 2,
+              "mean_shift": 5.202357563850688,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 100,
+              "matched": 50,
+              "moved20": 36,
+              "median_shift": 2,
+              "mean_shift": 5.202357563850688,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "3:12": {
+          "name": "穿过位面裂口把队伍带回来",
+          "models": {
+            "现行": {
+              "fixed": 61,
+              "matched": 74,
+              "moved20": 26,
+              "median_shift": 2,
+              "mean_shift": 5.6463654223968565,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 77,
+              "matched": 73,
+              "moved20": 26,
+              "median_shift": 2,
+              "mean_shift": 5.717092337917485,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 61,
+              "matched": 73,
+              "moved20": 26,
+              "median_shift": 2,
+              "mean_shift": 5.654223968565815,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 62,
+              "matched": 70,
+              "moved20": 26,
+              "median_shift": 2,
+              "mean_shift": 5.748526522593321,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 70,
+              "matched": 70,
+              "moved20": 26,
+              "median_shift": 2,
+              "mean_shift": 5.748526522593321,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "3:0": {
+          "name": "穿过位面裂口把队伍带回来",
+          "models": {
+            "现行": {
+              "fixed": 183,
+              "matched": 190,
+              "moved20": 139,
+              "median_shift": 10,
+              "mean_shift": 16.75442043222004,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 197,
+              "matched": 194,
+              "moved20": 139,
+              "median_shift": 9,
+              "mean_shift": 16.840864440078587,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 184,
+              "matched": 191,
+              "moved20": 139,
+              "median_shift": 10,
+              "mean_shift": 16.75442043222004,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 182,
+              "matched": 199,
+              "moved20": 143,
+              "median_shift": 10,
+              "mean_shift": 16.911591355599214,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 199,
+              "matched": 199,
+              "moved20": 143,
+              "median_shift": 10,
+              "mean_shift": 16.911591355599214,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "4:8": {
+          "name": "截断十轮召唤",
+          "models": {
+            "现行": {
+              "fixed": 201,
+              "matched": 217,
+              "moved20": 2,
+              "median_shift": 1,
+              "mean_shift": 2.1021611001964637,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 198,
+              "matched": 213,
+              "moved20": 2,
+              "median_shift": 1,
+              "mean_shift": 2.06286836935167,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 200,
+              "matched": 217,
+              "moved20": 2,
+              "median_shift": 1,
+              "mean_shift": 2.0785854616895874,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 203,
+              "matched": 214,
+              "moved20": 2,
+              "median_shift": 1,
+              "mean_shift": 2.0667976424361494,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 195,
+              "matched": 214,
+              "moved20": 2,
+              "median_shift": 1,
+              "mean_shift": 2.0667976424361494,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "4:12": {
+          "name": "截断十轮召唤",
+          "models": {
+            "现行": {
+              "fixed": 182,
+              "matched": 149,
+              "moved20": 3,
+              "median_shift": 1,
+              "mean_shift": 1.662082514734774,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 192,
+              "matched": 150,
+              "moved20": 3,
+              "median_shift": 1,
+              "mean_shift": 1.6267190569744596,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 183,
+              "matched": 150,
+              "moved20": 3,
+              "median_shift": 1,
+              "mean_shift": 1.6542239685658153,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 182,
+              "matched": 156,
+              "moved20": 3,
+              "median_shift": 1,
+              "mean_shift": 1.6267190569744596,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 205,
+              "matched": 156,
+              "moved20": 3,
+              "median_shift": 1,
+              "mean_shift": 1.6267190569744596,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        },
+        "4:0": {
+          "name": "截断十轮召唤",
+          "models": {
+            "现行": {
+              "fixed": 350,
+              "matched": 343,
+              "moved20": 73,
+              "median_shift": 3,
+              "mean_shift": 8.349705304518665,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "减半": {
+              "fixed": 345,
+              "matched": 343,
+              "moved20": 72,
+              "median_shift": 3,
+              "mean_shift": 8.271119842829076,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "最多扣一分": {
+              "fixed": 362,
+              "matched": 351,
+              "moved20": 71,
+              "median_shift": 3,
+              "mean_shift": 8.19253438113949,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "整体同压": {
+              "fixed": 350,
+              "matched": 342,
+              "moved20": 73,
+              "median_shift": 3,
+              "mean_shift": 8.388998035363457,
+              "top": "Artificer/Artillerist/EFA"
+            },
+            "资格另列": {
+              "fixed": 359,
+              "matched": 345,
+              "moved20": 73,
+              "median_shift": 3,
+              "mean_shift": 8.388998035363457,
+              "top": "Artificer/Artillerist/EFA"
+            }
+          }
+        }
+      },
+      "vote_changed": 0,
+      "cap_changed": 0,
+      "leave_one_predictions": [
+        [
+          {
+            "population": {
+              "n": 127187,
+              "outcome_tied": 2099
+            },
+            "models": [
+              {
+                "correct": 79634,
+                "versus_linear": 48,
+                "wins": 13
+              },
+              {
+                "correct": 79649,
+                "versus_linear": 21,
+                "wins": 7
+              },
+              {
+                "correct": 79637,
+                "versus_linear": 43,
+                "wins": 12
+              },
+              {
+                "correct": 79656
+              },
+              {
+                "correct": 79656
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 126972,
+              "outcome_tied": 2314
+            },
+            "models": [
+              {
+                "correct": 81758,
+                "versus_linear": 48,
+                "wins": 13
+              },
+              {
+                "correct": 81773,
+                "versus_linear": 21,
+                "wins": 7
+              },
+              {
+                "correct": 81761,
+                "versus_linear": 43,
+                "wins": 12
+              },
+              {
+                "correct": 81780
+              },
+              {
+                "correct": 81780
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125181,
+              "outcome_tied": 4105
+            },
+            "models": [
+              {
+                "correct": 49538,
+                "versus_linear": 48,
+                "wins": 11
+              },
+              {
+                "correct": 49553,
+                "versus_linear": 21,
+                "wins": 5
+              },
+              {
+                "correct": 49541,
+                "versus_linear": 43,
+                "wins": 10
+              },
+              {
+                "correct": 49564
+              },
+              {
+                "correct": 49564
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 128061,
+              "outcome_tied": 1225
+            },
+            "models": [
+              {
+                "correct": 67318,
+                "versus_linear": 15,
+                "wins": 2
+              },
+              {
+                "correct": 67325,
+                "versus_linear": 8,
+                "wins": 2
+              },
+              {
+                "correct": 67320,
+                "versus_linear": 13,
+                "wins": 2
+              },
+              {
+                "correct": 67329
+              },
+              {
+                "correct": 67329
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 128000,
+              "outcome_tied": 1286
+            },
+            "models": [
+              {
+                "correct": 75715,
+                "versus_linear": 15,
+                "wins": 3
+              },
+              {
+                "correct": 75720,
+                "versus_linear": 8,
+                "wins": 2
+              },
+              {
+                "correct": 75717,
+                "versus_linear": 13,
+                "wins": 3
+              },
+              {
+                "correct": 75724
+              },
+              {
+                "correct": 75724
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 127949,
+              "outcome_tied": 1337
+            },
+            "models": [
+              {
+                "correct": 45653,
+                "versus_linear": 15,
+                "wins": 3
+              },
+              {
+                "correct": 45658,
+                "versus_linear": 8,
+                "wins": 2
+              },
+              {
+                "correct": 45653,
+                "versus_linear": 13,
+                "wins": 2
+              },
+              {
+                "correct": 45662
+              },
+              {
+                "correct": 45662
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 123241,
+              "outcome_tied": 6045
+            },
+            "models": [
+              {
+                "correct": 91269,
+                "versus_linear": 170,
+                "wins": 71
+              },
+              {
+                "correct": 91281,
+                "versus_linear": 98,
+                "wins": 41
+              },
+              {
+                "correct": 91263,
+                "versus_linear": 156,
+                "wins": 61
+              },
+              {
+                "correct": 91297
+              },
+              {
+                "correct": 91297
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 123426,
+              "outcome_tied": 5860
+            },
+            "models": [
+              {
+                "correct": 88362,
+                "versus_linear": 170,
+                "wins": 70
+              },
+              {
+                "correct": 88374,
+                "versus_linear": 98,
+                "wins": 40
+              },
+              {
+                "correct": 88356,
+                "versus_linear": 156,
+                "wins": 60
+              },
+              {
+                "correct": 88392
+              },
+              {
+                "correct": 88392
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 122580,
+              "outcome_tied": 6706
+            },
+            "models": [
+              {
+                "correct": 100352,
+                "versus_linear": 162,
+                "wins": 28
+              },
+              {
+                "correct": 100395,
+                "versus_linear": 93,
+                "wins": 15
+              },
+              {
+                "correct": 100352,
+                "versus_linear": 150,
+                "wins": 22
+              },
+              {
+                "correct": 100458
+              },
+              {
+                "correct": 100458
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 127297,
+              "outcome_tied": 1989
+            },
+            "models": [
+              {
+                "correct": 96626,
+                "versus_linear": 88,
+                "wins": 41
+              },
+              {
+                "correct": 96642,
+                "versus_linear": 26,
+                "wins": 18
+              },
+              {
+                "correct": 96626,
+                "versus_linear": 84,
+                "wins": 39
+              },
+              {
+                "correct": 96632
+              },
+              {
+                "correct": 96632
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 127100,
+              "outcome_tied": 2186
+            },
+            "models": [
+              {
+                "correct": 93216,
+                "versus_linear": 87,
+                "wins": 41
+              },
+              {
+                "correct": 93229,
+                "versus_linear": 26,
+                "wins": 17
+              },
+              {
+                "correct": 93216,
+                "versus_linear": 83,
+                "wins": 39
+              },
+              {
+                "correct": 93221
+              },
+              {
+                "correct": 93221
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 126856,
+              "outcome_tied": 2430
+            },
+            "models": [
+              {
+                "correct": 100565,
+                "versus_linear": 87,
+                "wins": 65
+              },
+              {
+                "correct": 100536,
+                "versus_linear": 26,
+                "wins": 20
+              },
+              {
+                "correct": 100563,
+                "versus_linear": 83,
+                "wins": 62
+              },
+              {
+                "correct": 100522
+              },
+              {
+                "correct": 100522
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 127361,
+              "outcome_tied": 1925
+            },
+            "models": [
+              {
+                "correct": 80260,
+                "versus_linear": 350,
+                "wins": 59
+              },
+              {
+                "correct": 80324,
+                "versus_linear": 258,
+                "wins": 45
+              },
+              {
+                "correct": 80313,
+                "versus_linear": 265,
+                "wins": 43
+              },
+              {
+                "correct": 80492
+              },
+              {
+                "correct": 80492
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 127282,
+              "outcome_tied": 2004
+            },
+            "models": [
+              {
+                "correct": 80822,
+                "versus_linear": 350,
+                "wins": 59
+              },
+              {
+                "correct": 80886,
+                "versus_linear": 258,
+                "wins": 45
+              },
+              {
+                "correct": 80875,
+                "versus_linear": 265,
+                "wins": 43
+              },
+              {
+                "correct": 81054
+              },
+              {
+                "correct": 81054
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 104513,
+              "outcome_tied": 24773
+            },
+            "models": [
+              {
+                "correct": 66231,
+                "versus_linear": 283,
+                "wins": 34
+              },
+              {
+                "correct": 66291,
+                "versus_linear": 211,
+                "wins": 28
+              },
+              {
+                "correct": 66281,
+                "versus_linear": 215,
+                "wins": 25
+              },
+              {
+                "correct": 66446
+              },
+              {
+                "correct": 66446
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    "4": {
+      "n": 509,
+      "models": {
+        "现行": {
+          "top": "Wizard/Chronurgy Magic/EGW",
+          "order_audit": {
+            "counts": {
+              "inverted": 169,
+              "both_teams": 101,
+              "all_groups": 31,
+              "every_team_group": 17
+            },
+            "beneficiaries": {
+              "Druid/Circle of Dreams/XGE": 129,
+              "Wizard/Chronurgy Magic/EGW": 40
+            },
+            "strict_pairs": [
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Choreography/24GriffonsSaddlebag1"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Creation/TCE"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Dance/XPHB"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Eloquence/TCE"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Glamour/XPHB"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Lore/XPHB"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Masks/ValdaPlayerPack2"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Mercantile/GriffonsSaddlebag2"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Satire (UA)/UAKitsOfOld"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Spirits/RHW"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Swords/XGE"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Valor/XPHB"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of Whispers/XGE"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/College of the Moon/FRHoF"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven"
+              ],
+              [
+                "Druid/Circle of Dreams/XGE",
+                "Cleric/Arcana Domain/AU"
+              ]
+            ]
+          },
+          "gap": 2.251446580235367,
+          "line": 60.0,
+          "top10_common": 10,
+          "mean_shift": 0.0,
+          "rank_change": 0,
+          "max_shift": 0,
+          "reversals": 0,
+          "fixed_band_change": 0,
+          "fixed_ex": 1,
+          "matched_band_change": 0,
+          "matched_ex": [
+            "Wizard/Chronurgy Magic/EGW"
+          ],
+          "ab_cross": 32,
+          "ab_rank_reversals": 865,
+          "小幅减权": {
+            "fixed": 264,
+            "matched": 240,
+            "moved20": 214,
+            "median_max_shift": 15,
+            "p90_max_shift": 36,
+            "ex_retained": [
+              "Wizard/Chronurgy Magic/EGW"
+            ],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 306,
+            "matched": 274,
+            "moved20": 262,
+            "median_max_shift": 20,
+            "p90_max_shift": 41,
+            "ex_retained": [
+              "Wizard/Chronurgy Magic/EGW"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 454,
+            "matched": 446,
+            "moved20": 450,
+            "median_max_shift": 63,
+            "p90_max_shift": 106,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "减半": {
+          "top": "Bard/College of Lore/XPHB",
+          "order_audit": {
+            "counts": {
+              "inverted": 100,
+              "both_teams": 34,
+              "all_groups": 0,
+              "every_team_group": 0
+            },
+            "beneficiaries": {
+              "Druid/Circle of Dreams/XGE": 76,
+              "Wizard/Chronurgy Magic/EGW": 24
+            },
+            "strict_pairs": []
+          },
+          "gap": 0.958998935188653,
+          "line": 64.5,
+          "top10_common": 8,
+          "mean_shift": 0.27111984282907664,
+          "rank_change": 55,
+          "max_shift": 53,
+          "reversals": 69,
+          "fixed_band_change": 188,
+          "fixed_ex": 38,
+          "matched_band_change": 6,
+          "matched_ex": [],
+          "ab_cross": 28,
+          "ab_rank_reversals": 874,
+          "小幅减权": {
+            "fixed": 262,
+            "matched": 240,
+            "moved20": 214,
+            "median_max_shift": 16,
+            "p90_max_shift": 36,
+            "ex_retained": [
+              "Artificer/Battle Smith/EFA",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW",
+              "Wizard/Chronurgy Magic/EGW"
+            ],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 285,
+            "matched": 274,
+            "moved20": 262,
+            "median_max_shift": 20,
+            "p90_max_shift": 41,
+            "ex_retained": [
+              "Artificer/Battle Smith/EFA",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW",
+              "Wizard/Chronurgy Magic/EGW"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 438,
+            "matched": 446,
+            "moved20": 450,
+            "median_max_shift": 63,
+            "p90_max_shift": 106,
+            "ex_retained": [
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Cleric/Arcana Domain/AU"
+            ],
+            "minimum_same_top10": 7
+          }
+        },
+        "最多扣一分": {
+          "top": "Bard/College of Lore/XPHB",
+          "order_audit": {
+            "counts": {
+              "inverted": 67,
+              "both_teams": 6,
+              "all_groups": 0,
+              "every_team_group": 0
+            },
+            "beneficiaries": {
+              "Druid/Circle of Dreams/XGE": 63,
+              "Wizard/Chronurgy Magic/EGW": 4
+            },
+            "strict_pairs": []
+          },
+          "gap": 1.7631015762583928,
+          "line": 66.5,
+          "top10_common": 8,
+          "mean_shift": 0.40078585461689586,
+          "rank_change": 68,
+          "max_shift": 66,
+          "reversals": 102,
+          "fixed_band_change": 137,
+          "fixed_ex": 43,
+          "matched_band_change": 10,
+          "matched_ex": [
+            "Bard/College of Lore/XPHB"
+          ],
+          "ab_cross": 27,
+          "ab_rank_reversals": 869,
+          "小幅减权": {
+            "fixed": 245,
+            "matched": 240,
+            "moved20": 215,
+            "median_max_shift": 16,
+            "p90_max_shift": 36,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA",
+              "Artificer/Battle Smith/EFA",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of Whistles/CrookedMoon24",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW",
+              "Cleric/Knowledge Domain/FRHoF",
+              "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+              "Sorcerer/Crimson Sorcery/CrookedMoon24",
+              "Sorcerer/Divine Soul/XGE",
+              "Sorcerer/Spellfire Sorcery/FRHoF",
+              "Wizard/Chronurgy Magic/EGW",
+              "Wizard/Enchanter/AU"
+            ],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 288,
+            "matched": 275,
+            "moved20": 263,
+            "median_max_shift": 21,
+            "p90_max_shift": 41,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA",
+              "Artificer/Battle Smith/EFA",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of Whistles/CrookedMoon24",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW",
+              "Cleric/Knowledge Domain/FRHoF",
+              "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+              "Sorcerer/Crimson Sorcery/CrookedMoon24",
+              "Sorcerer/Divine Soul/XGE",
+              "Sorcerer/Spellfire Sorcery/FRHoF",
+              "Wizard/Chronurgy Magic/EGW",
+              "Wizard/Enchanter/AU"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 425,
+            "matched": 447,
+            "moved20": 450,
+            "median_max_shift": 63,
+            "p90_max_shift": 106,
+            "ex_retained": [
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW"
+            ],
+            "minimum_same_top10": 7
+          }
+        },
+        "整体同压": {
+          "top": "Bard/College of Lore/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": 0.15489629411890604,
+          "line": 60.0,
+          "top10_common": 8,
+          "mean_shift": 0.6640471512770137,
+          "rank_change": 131,
+          "max_shift": 129,
+          "reversals": 169,
+          "fixed_band_change": 2,
+          "fixed_ex": 0,
+          "matched_band_change": 17,
+          "matched_ex": [],
+          "ab_cross": 32,
+          "ab_rank_reversals": 872,
+          "小幅减权": {
+            "fixed": 266,
+            "matched": 240,
+            "moved20": 214,
+            "median_max_shift": 16,
+            "p90_max_shift": 36,
+            "ex_retained": [],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 308,
+            "matched": 274,
+            "moved20": 264,
+            "median_max_shift": 21,
+            "p90_max_shift": 41,
+            "ex_retained": [],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 454,
+            "matched": 446,
+            "moved20": 450,
+            "median_max_shift": 63,
+            "p90_max_shift": 106,
+            "ex_retained": [],
+            "minimum_same_top10": 7
+          }
+        },
+        "资格另列": {
+          "top": "Bard/College of Lore/XPHB",
+          "order_audit": {
+            "counts": {},
+            "beneficiaries": {},
+            "strict_pairs": []
+          },
+          "gap": 1.7631015762583928,
+          "line": 67.5,
+          "top10_common": 8,
+          "mean_shift": 0.6640471512770137,
+          "rank_change": 131,
+          "max_shift": 129,
+          "reversals": 169,
+          "fixed_band_change": 207,
+          "fixed_ex": 65,
+          "matched_band_change": 18,
+          "matched_ex": [
+            "Bard/College of Lore/XPHB"
+          ],
+          "ab_cross": 39,
+          "ab_rank_reversals": 872,
+          "小幅减权": {
+            "fixed": 227,
+            "matched": 241,
+            "moved20": 214,
+            "median_max_shift": 16,
+            "p90_max_shift": 36,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA",
+              "Artificer/Battle Smith/EFA",
+              "Artificer/Maverick/ExploringEberron24",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of Whistles/CrookedMoon24",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Community Domain/HumblewoodCampaignSetting",
+              "Cleric/Discipline Domain/WoW",
+              "Cleric/Dragon Domain/ValdaPlayerPack2",
+              "Cleric/Knowledge Domain/FRHoF",
+              "Cleric/Nornbound/NorthlandsWorldbook",
+              "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+              "Sorcerer/Crimson Sorcery/CrookedMoon24",
+              "Sorcerer/Divine Soul/XGE",
+              "Sorcerer/Heroic Sorcery/ValdaPlayerPack2",
+              "Sorcerer/Spellfire Sorcery/FRHoF",
+              "Wizard/Chronurgy Magic/EGW",
+              "Wizard/Diviner/XPHB",
+              "Wizard/Enchanter/AU",
+              "Wizard/Technomancy (UA)/UAModernMagic"
+            ],
+            "minimum_same_top10": 9
+          },
+          "双向微调": {
+            "fixed": 270,
+            "matched": 275,
+            "moved20": 264,
+            "median_max_shift": 21,
+            "p90_max_shift": 41,
+            "ex_retained": [
+              "Artificer/Artillerist/EFA",
+              "Artificer/Battle Smith/EFA",
+              "Artificer/Maverick/ExploringEberron24",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of Whistles/CrookedMoon24",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Community Domain/HumblewoodCampaignSetting",
+              "Cleric/Discipline Domain/WoW",
+              "Cleric/Dragon Domain/ValdaPlayerPack2",
+              "Cleric/Knowledge Domain/FRHoF",
+              "Cleric/Nornbound/NorthlandsWorldbook",
+              "Sorcerer/Ancestral Sorcery/XUA2025ArcaneSubclasses",
+              "Sorcerer/Crimson Sorcery/CrookedMoon24",
+              "Sorcerer/Divine Soul/XGE",
+              "Sorcerer/Heroic Sorcery/ValdaPlayerPack2",
+              "Sorcerer/Spellfire Sorcery/FRHoF",
+              "Wizard/Chronurgy Magic/EGW",
+              "Wizard/Diviner/XPHB",
+              "Wizard/Enchanter/AU",
+              "Wizard/Technomancy (UA)/UAModernMagic"
+            ],
+            "minimum_same_top10": 9
+          },
+          "撤日": {
+            "fixed": 422,
+            "matched": 447,
+            "moved20": 450,
+            "median_max_shift": 63,
+            "p90_max_shift": 106,
+            "ex_retained": [
+              "Artificer/Battle Smith/EFA",
+              "Bard/College of Adventurers/GrimHollowPG24",
+              "Bard/College of Choreography/24GriffonsSaddlebag1",
+              "Bard/College of Creation/TCE",
+              "Bard/College of Cuisine/HelianasGuidetoMonsterHunting",
+              "Bard/College of Dance/XPHB",
+              "Bard/College of Drama/CthulhuTorchlight",
+              "Bard/College of Eloquence/TCE",
+              "Bard/College of Fleshweaving/HelianasGuidetoMonsterHunting",
+              "Bard/College of Fools/GrimHollowPG24",
+              "Bard/College of Glamour/XPHB",
+              "Bard/College of Lore/XPHB",
+              "Bard/College of Masks/ObojimaTallGrass",
+              "Bard/College of Masks/ValdaPlayerPack2",
+              "Bard/College of Mercantile/GriffonsSaddlebag2",
+              "Bard/College of Requiems/GrimHollowPG24",
+              "Bard/College of Satire (UA)/UAKitsOfOld",
+              "Bard/College of Shadow/BookOfEbonTides",
+              "Bard/College of Spirits/RHW",
+              "Bard/College of Swords/XGE",
+              "Bard/College of Tragedy/TalDoreiCampaignSettingReborn",
+              "Bard/College of Valor/XPHB",
+              "Bard/College of Wands/FoEQuickstone",
+              "Bard/College of Whispers/XGE",
+              "Bard/College of Whistles/CrookedMoon24",
+              "Bard/College of the Dirge Singer/ExploringEberron24",
+              "Bard/College of the Moon/FRHoF",
+              "Bard/College of the Road/HumblewoodCampaignSetting",
+              "Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Mage of Silverquill (UA)/UA2021MagesOfStrixhaven",
+              "Bard/Skald/NorthlandsWorldbook",
+              "Cleric/Arcana Domain/AU",
+              "Cleric/Discipline Domain/WoW"
+            ],
+            "minimum_same_top10": 7
+          }
+        }
+      },
+      "gate_checks": {
+        "现行": {
+          "counts": {
+            "55": 507,
+            "60": 2
+          },
+          "paths": {
+            "守闸兼任": 1,
+            "关键一人豁免": 1
+          },
+          "changed": []
+        },
+        "覆盖至少一半": {
+          "counts": {
+            "55": 506,
+            "60": 3
+          },
+          "paths": {
+            "常态伤害": 1,
+            "守闸兼任": 1,
+            "关键一人豁免": 1
+          },
+          "changed": [
+            [
+              "Cleric/Discipline Domain/WoW",
+              60,
+              62.598468995813576
+            ]
+          ]
+        },
+        "复核差额八折": {
+          "counts": {
+            "55": 504,
+            "60": 5
+          },
+          "paths": {
+            "常态伤害": 1,
+            "守闸兼任": 2,
+            "关键一人豁免": 2
+          },
+          "changed": [
+            [
+              "Cleric/Discipline Domain/WoW",
+              60,
+              62.598468995813576
+            ],
+            [
+              "Warlock/Celestial Patron/XPHB",
+              60,
+              60.30818231548979
+            ],
+            [
+              "Wizard/Diviner/XPHB",
+              60,
+              61.074284290209576
+            ]
+          ]
+        },
+        "复核差额一点二倍": {
+          "counts": {
+            "55": 507,
+            "60": 2
+          },
+          "paths": {
+            "守闸兼任": 1,
+            "关键一人豁免": 1
+          },
+          "changed": []
+        }
+      },
+      "cards": {
+        "0:8": {
+          "name": "冰冠的救援与攻坚",
+          "models": {
+            "现行": {
+              "fixed": 108,
+              "matched": 98,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.19056974459725,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 116,
+              "matched": 100,
+              "moved20": 83,
+              "median_shift": 5,
+              "mean_shift": 9.241650294695482,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 101,
+              "matched": 98,
+              "moved20": 85,
+              "median_shift": 5,
+              "mean_shift": 9.288801571709234,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 108,
+              "matched": 102,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.225933202357563,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 133,
+              "matched": 102,
+              "moved20": 82,
+              "median_shift": 5,
+              "mean_shift": 9.225933202357563,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "0:12": {
+          "name": "冰冠的救援与攻坚",
+          "models": {
+            "现行": {
+              "fixed": 103,
+              "matched": 113,
+              "moved20": 64,
+              "median_shift": 4,
+              "mean_shift": 7.257367387033399,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 100,
+              "matched": 111,
+              "moved20": 64,
+              "median_shift": 4,
+              "mean_shift": 7.288801571709234,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 91,
+              "matched": 113,
+              "moved20": 64,
+              "median_shift": 4,
+              "mean_shift": 7.292730844793713,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 103,
+              "matched": 115,
+              "moved20": 66,
+              "median_shift": 4,
+              "mean_shift": 7.351669941060904,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 88,
+              "matched": 115,
+              "moved20": 66,
+              "median_shift": 4,
+              "mean_shift": 7.351669941060904,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "0:0": {
+          "name": "冰冠的救援与攻坚",
+          "models": {
+            "现行": {
+              "fixed": 310,
+              "matched": 287,
+              "moved20": 306,
+              "median_shift": 31,
+              "mean_shift": 35.82318271119843,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 283,
+              "matched": 290,
+              "moved20": 306,
+              "median_shift": 31,
+              "mean_shift": 35.87426326129666,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 303,
+              "matched": 288,
+              "moved20": 306,
+              "median_shift": 31,
+              "mean_shift": 35.84282907662082,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 311,
+              "matched": 291,
+              "moved20": 306,
+              "median_shift": 30,
+              "mean_shift": 35.850687622789785,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 294,
+              "matched": 291,
+              "moved20": 306,
+              "median_shift": 30,
+              "mean_shift": 35.850687622789785,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "1:8": {
+          "name": "让两股超凡势力同时履约",
+          "models": {
+            "现行": {
+              "fixed": 50,
+              "matched": 60,
+              "moved20": 47,
+              "median_shift": 3,
+              "mean_shift": 6.518664047151277,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 80,
+              "matched": 60,
+              "moved20": 47,
+              "median_shift": 3,
+              "mean_shift": 6.581532416502947,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 50,
+              "matched": 60,
+              "moved20": 47,
+              "median_shift": 3,
+              "mean_shift": 6.56581532416503,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 51,
+              "matched": 63,
+              "moved20": 47,
+              "median_shift": 3,
+              "mean_shift": 6.585461689587427,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 98,
+              "matched": 64,
+              "moved20": 47,
+              "median_shift": 3,
+              "mean_shift": 6.585461689587427,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "1:12": {
+          "name": "让两股超凡势力同时履约",
+          "models": {
+            "现行": {
+              "fixed": 77,
+              "matched": 89,
+              "moved20": 93,
+              "median_shift": 4,
+              "mean_shift": 9.033398821218075,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 76,
+              "matched": 90,
+              "moved20": 93,
+              "median_shift": 4,
+              "mean_shift": 9.088408644400786,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 73,
+              "matched": 88,
+              "moved20": 93,
+              "median_shift": 4,
+              "mean_shift": 9.06090373280943,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 77,
+              "matched": 88,
+              "moved20": 93,
+              "median_shift": 4,
+              "mean_shift": 9.053045186640471,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 78,
+              "matched": 88,
+              "moved20": 93,
+              "median_shift": 4,
+              "mean_shift": 9.053045186640471,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "1:0": {
+          "name": "让两股超凡势力同时履约",
+          "models": {
+            "现行": {
+              "fixed": 246,
+              "matched": 246,
+              "moved20": 320,
+              "median_shift": 29,
+              "mean_shift": 30.69941060903733,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 248,
+              "matched": 246,
+              "moved20": 322,
+              "median_shift": 29,
+              "mean_shift": 30.860510805500983,
+              "top": "Cleric/Arcana Domain/AU"
+            },
+            "最多扣一分": {
+              "fixed": 229,
+              "matched": 245,
+              "moved20": 323,
+              "median_shift": 29,
+              "mean_shift": 30.927308447937133,
+              "top": "Cleric/Arcana Domain/AU"
+            },
+            "整体同压": {
+              "fixed": 247,
+              "matched": 246,
+              "moved20": 324,
+              "median_shift": 29,
+              "mean_shift": 31.076620825147348,
+              "top": "Cleric/Arcana Domain/AU"
+            },
+            "资格另列": {
+              "fixed": 215,
+              "matched": 247,
+              "moved20": 324,
+              "median_shift": 29,
+              "mean_shift": 31.076620825147348,
+              "top": "Cleric/Arcana Domain/AU"
+            }
+          }
+        },
+        "2:8": {
+          "name": "让一支军团穿过位面出口",
+          "models": {
+            "现行": {
+              "fixed": 90,
+              "matched": 93,
+              "moved20": 2,
+              "median_shift": 2,
+              "mean_shift": 2.817288801571709,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 84,
+              "matched": 90,
+              "moved20": 2,
+              "median_shift": 2,
+              "mean_shift": 2.8447937131630647,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 75,
+              "matched": 91,
+              "moved20": 2,
+              "median_shift": 2,
+              "mean_shift": 2.8290766208251474,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 91,
+              "matched": 102,
+              "moved20": 2,
+              "median_shift": 2,
+              "mean_shift": 2.825147347740668,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 92,
+              "matched": 102,
+              "moved20": 2,
+              "median_shift": 2,
+              "mean_shift": 2.825147347740668,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "2:12": {
+          "name": "让一支军团穿过位面出口",
+          "models": {
+            "现行": {
+              "fixed": 84,
+              "matched": 85,
+              "moved20": 8,
+              "median_shift": 2,
+              "mean_shift": 3.049115913555992,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 106,
+              "matched": 89,
+              "moved20": 8,
+              "median_shift": 2,
+              "mean_shift": 3.0844793713163066,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 85,
+              "matched": 88,
+              "moved20": 8,
+              "median_shift": 2,
+              "mean_shift": 3.06090373280943,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 85,
+              "matched": 87,
+              "moved20": 8,
+              "median_shift": 2,
+              "mean_shift": 3.045186640471513,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 87,
+              "matched": 88,
+              "moved20": 8,
+              "median_shift": 2,
+              "mean_shift": 3.045186640471513,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "2:0": {
+          "name": "让一支军团穿过位面出口",
+          "models": {
+            "现行": {
+              "fixed": 249,
+              "matched": 251,
+              "moved20": 147,
+              "median_shift": 10,
+              "mean_shift": 13.115913555992142,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 222,
+              "matched": 249,
+              "moved20": 148,
+              "median_shift": 10,
+              "mean_shift": 13.155206286836934,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 228,
+              "matched": 250,
+              "moved20": 148,
+              "median_shift": 10,
+              "mean_shift": 13.174852652259332,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 250,
+              "matched": 247,
+              "moved20": 159,
+              "median_shift": 10,
+              "mean_shift": 13.245579567779961,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 244,
+              "matched": 249,
+              "moved20": 159,
+              "median_shift": 10,
+              "mean_shift": 13.245579567779961,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "3:8": {
+          "name": "破除钢铁法师的魔像工坊",
+          "models": {
+            "现行": {
+              "fixed": 160,
+              "matched": 152,
+              "moved20": 107,
+              "median_shift": 6,
+              "mean_shift": 11.878192534381139,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 184,
+              "matched": 152,
+              "moved20": 107,
+              "median_shift": 6,
+              "mean_shift": 11.929273084479371,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 150,
+              "matched": 153,
+              "moved20": 107,
+              "median_shift": 6,
+              "mean_shift": 11.88212180746562,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 161,
+              "matched": 156,
+              "moved20": 107,
+              "median_shift": 6,
+              "mean_shift": 11.87426326129666,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 164,
+              "matched": 156,
+              "moved20": 107,
+              "median_shift": 6,
+              "mean_shift": 11.87426326129666,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "3:12": {
+          "name": "破除钢铁法师的魔像工坊",
+          "models": {
+            "现行": {
+              "fixed": 179,
+              "matched": 153,
+              "moved20": 85,
+              "median_shift": 6,
+              "mean_shift": 10.098231827111984,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 163,
+              "matched": 150,
+              "moved20": 85,
+              "median_shift": 6,
+              "mean_shift": 10.165029469548134,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 153,
+              "matched": 147,
+              "moved20": 85,
+              "median_shift": 6,
+              "mean_shift": 10.12573673870334,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 181,
+              "matched": 144,
+              "moved20": 85,
+              "median_shift": 7,
+              "mean_shift": 10.17681728880157,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 186,
+              "matched": 144,
+              "moved20": 85,
+              "median_shift": 7,
+              "mean_shift": 10.17681728880157,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "3:0": {
+          "name": "破除钢铁法师的魔像工坊",
+          "models": {
+            "现行": {
+              "fixed": 300,
+              "matched": 307,
+              "moved20": 319,
+              "median_shift": 25,
+              "mean_shift": 38.10216110019646,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "减半": {
+              "fixed": 309,
+              "matched": 299,
+              "moved20": 318,
+              "median_shift": 25,
+              "mean_shift": 37.99607072691552,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 288,
+              "matched": 300,
+              "moved20": 319,
+              "median_shift": 25,
+              "mean_shift": 37.89390962671906,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 300,
+              "matched": 300,
+              "moved20": 320,
+              "median_shift": 25,
+              "mean_shift": 37.90962671905697,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 292,
+              "matched": 301,
+              "moved20": 320,
+              "median_shift": 25,
+              "mean_shift": 37.90962671905697,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "4:8": {
+          "name": "阻止维克那重写多元宇宙",
+          "models": {
+            "现行": {
+              "fixed": 44,
+              "matched": 48,
+              "moved20": 22,
+              "median_shift": 1,
+              "mean_shift": 3.520628683693517,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 51,
+              "matched": 49,
+              "moved20": 22,
+              "median_shift": 1,
+              "mean_shift": 3.5402750491159134,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 41,
+              "matched": 49,
+              "moved20": 22,
+              "median_shift": 1,
+              "mean_shift": 3.5284872298624754,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 44,
+              "matched": 48,
+              "moved20": 22,
+              "median_shift": 1,
+              "mean_shift": 3.524557956777996,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 72,
+              "matched": 48,
+              "moved20": 22,
+              "median_shift": 1,
+              "mean_shift": 3.524557956777996,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "4:12": {
+          "name": "阻止维克那重写多元宇宙",
+          "models": {
+            "现行": {
+              "fixed": 46,
+              "matched": 48,
+              "moved20": 23,
+              "median_shift": 2,
+              "mean_shift": 4.0746561886051085,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 59,
+              "matched": 50,
+              "moved20": 23,
+              "median_shift": 2,
+              "mean_shift": 4.090373280943026,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 60,
+              "matched": 51,
+              "moved20": 23,
+              "median_shift": 2,
+              "mean_shift": 4.090373280943026,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 46,
+              "matched": 54,
+              "moved20": 23,
+              "median_shift": 2,
+              "mean_shift": 4.082514734774067,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 62,
+              "matched": 54,
+              "moved20": 23,
+              "median_shift": 2,
+              "mean_shift": 4.082514734774067,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        },
+        "4:0": {
+          "name": "阻止维克那重写多元宇宙",
+          "models": {
+            "现行": {
+              "fixed": 165,
+              "matched": 189,
+              "moved20": 175,
+              "median_shift": 9,
+              "mean_shift": 17.68565815324165,
+              "top": "Wizard/Chronurgy Magic/EGW"
+            },
+            "减半": {
+              "fixed": 161,
+              "matched": 190,
+              "moved20": 175,
+              "median_shift": 9,
+              "mean_shift": 17.721021611001966,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "最多扣一分": {
+              "fixed": 150,
+              "matched": 187,
+              "moved20": 175,
+              "median_shift": 9,
+              "mean_shift": 17.728880157170924,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "整体同压": {
+              "fixed": 167,
+              "matched": 187,
+              "moved20": 175,
+              "median_shift": 9,
+              "mean_shift": 17.709233791748527,
+              "top": "Bard/College of Lore/XPHB"
+            },
+            "资格另列": {
+              "fixed": 196,
+              "matched": 187,
+              "moved20": 175,
+              "median_shift": 9,
+              "mean_shift": 17.709233791748527,
+              "top": "Bard/College of Lore/XPHB"
+            }
+          }
+        }
+      },
+      "vote_changed": 0,
+      "cap_changed": 0,
+      "leave_one_predictions": [
+        [
+          {
+            "population": {
+              "n": 127768,
+              "outcome_tied": 1518
+            },
+            "models": [
+              {
+                "correct": 82865,
+                "versus_linear": 126,
+                "wins": 75
+              },
+              {
+                "correct": 82829,
+                "versus_linear": 72,
+                "wins": 30
+              },
+              {
+                "correct": 82865,
+                "versus_linear": 44,
+                "wins": 34
+              },
+              {
+                "correct": 82841
+              },
+              {
+                "correct": 82841
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 94406,
+              "outcome_tied": 34880
+            },
+            "models": [
+              {
+                "correct": 58316,
+                "versus_linear": 122,
+                "wins": 72
+              },
+              {
+                "correct": 58284,
+                "versus_linear": 68,
+                "wins": 29
+              },
+              {
+                "correct": 58314,
+                "versus_linear": 44,
+                "wins": 32
+              },
+              {
+                "correct": 58294
+              },
+              {
+                "correct": 58294
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 127783,
+              "outcome_tied": 1503
+            },
+            "models": [
+              {
+                "correct": 84454,
+                "versus_linear": 126,
+                "wins": 75
+              },
+              {
+                "correct": 84418,
+                "versus_linear": 72,
+                "wins": 30
+              },
+              {
+                "correct": 84454,
+                "versus_linear": 44,
+                "wins": 34
+              },
+              {
+                "correct": 84430
+              },
+              {
+                "correct": 84430
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 125978,
+              "outcome_tied": 3306,
+              "prediction_tied": 2
+            },
+            "models": [
+              {
+                "correct": 79125,
+                "versus_linear": 73,
+                "wins": 15
+              },
+              {
+                "correct": 79145,
+                "versus_linear": 45,
+                "wins": 11
+              },
+              {
+                "correct": 79153,
+                "versus_linear": 25,
+                "wins": 5
+              },
+              {
+                "correct": 79168
+              },
+              {
+                "correct": 79168
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125749,
+              "outcome_tied": 3535,
+              "prediction_tied": 2
+            },
+            "models": [
+              {
+                "correct": 81418,
+                "versus_linear": 73,
+                "wins": 15
+              },
+              {
+                "correct": 81438,
+                "versus_linear": 45,
+                "wins": 11
+              },
+              {
+                "correct": 81446,
+                "versus_linear": 25,
+                "wins": 5
+              },
+              {
+                "correct": 81461
+              },
+              {
+                "correct": 81461
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125887,
+              "outcome_tied": 3397,
+              "prediction_tied": 2
+            },
+            "models": [
+              {
+                "correct": 73847,
+                "versus_linear": 73,
+                "wins": 15
+              },
+              {
+                "correct": 73867,
+                "versus_linear": 45,
+                "wins": 11
+              },
+              {
+                "correct": 73875,
+                "versus_linear": 25,
+                "wins": 5
+              },
+              {
+                "correct": 73890
+              },
+              {
+                "correct": 73890
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 126489,
+              "outcome_tied": 2797
+            },
+            "models": [
+              {
+                "correct": 86274,
+                "versus_linear": 149,
+                "wins": 4
+              },
+              {
+                "correct": 86332,
+                "versus_linear": 91,
+                "wins": 4
+              },
+              {
+                "correct": 86382,
+                "versus_linear": 39,
+                "wins": 3
+              },
+              {
+                "correct": 86415
+              },
+              {
+                "correct": 86415
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 126123,
+              "outcome_tied": 3163
+            },
+            "models": [
+              {
+                "correct": 83007,
+                "versus_linear": 149,
+                "wins": 5
+              },
+              {
+                "correct": 83065,
+                "versus_linear": 91,
+                "wins": 5
+              },
+              {
+                "correct": 83115,
+                "versus_linear": 39,
+                "wins": 4
+              },
+              {
+                "correct": 83146
+              },
+              {
+                "correct": 83146
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125268,
+              "outcome_tied": 4018
+            },
+            "models": [
+              {
+                "correct": 95893,
+                "versus_linear": 149,
+                "wins": 4
+              },
+              {
+                "correct": 95951,
+                "versus_linear": 91,
+                "wins": 4
+              },
+              {
+                "correct": 96001,
+                "versus_linear": 39,
+                "wins": 3
+              },
+              {
+                "correct": 96034
+              },
+              {
+                "correct": 96034
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 126048,
+              "outcome_tied": 3238
+            },
+            "models": [
+              {
+                "correct": 50127,
+                "versus_linear": 36,
+                "wins": 32
+              },
+              {
+                "correct": 50101,
+                "versus_linear": 6,
+                "wins": 4
+              },
+              {
+                "correct": 50106,
+                "versus_linear": 15,
+                "wins": 11
+              },
+              {
+                "correct": 50099
+              },
+              {
+                "correct": 50099
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125331,
+              "outcome_tied": 3955
+            },
+            "models": [
+              {
+                "correct": 50631,
+                "versus_linear": 36,
+                "wins": 32
+              },
+              {
+                "correct": 50605,
+                "versus_linear": 6,
+                "wins": 4
+              },
+              {
+                "correct": 50610,
+                "versus_linear": 15,
+                "wins": 11
+              },
+              {
+                "correct": 50603
+              },
+              {
+                "correct": 50603
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 125846,
+              "outcome_tied": 3440
+            },
+            "models": [
+              {
+                "correct": 48720,
+                "versus_linear": 36,
+                "wins": 32
+              },
+              {
+                "correct": 48694,
+                "versus_linear": 6,
+                "wins": 4
+              },
+              {
+                "correct": 48699,
+                "versus_linear": 15,
+                "wins": 11
+              },
+              {
+                "correct": 48692
+              },
+              {
+                "correct": 48692
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "population": {
+              "n": 128307,
+              "outcome_tied": 953,
+              "prediction_tied": 26
+            },
+            "models": [
+              {
+                "correct": 72917,
+                "versus_linear": 170,
+                "wins": 84
+              },
+              {
+                "correct": 72947,
+                "versus_linear": 116,
+                "wins": 72
+              },
+              {
+                "correct": 72959,
+                "versus_linear": 58,
+                "wins": 49
+              },
+              {
+                "correct": 72919
+              },
+              {
+                "correct": 72919
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 128217,
+              "outcome_tied": 1052,
+              "prediction_tied": 17
+            },
+            "models": [
+              {
+                "correct": 68391,
+                "versus_linear": 170,
+                "wins": 91
+              },
+              {
+                "correct": 68419,
+                "versus_linear": 116,
+                "wins": 78
+              },
+              {
+                "correct": 68427,
+                "versus_linear": 58,
+                "wins": 53
+              },
+              {
+                "correct": 68379
+              },
+              {
+                "correct": 68379
+              }
+            ]
+          },
+          {
+            "population": {
+              "n": 128120,
+              "outcome_tied": 1140,
+              "prediction_tied": 26
+            },
+            "models": [
+              {
+                "correct": 78618,
+                "versus_linear": 170,
+                "wins": 54
+              },
+              {
+                "correct": 78650,
+                "versus_linear": 116,
+                "wins": 43
+              },
+              {
+                "correct": 78686,
+                "versus_linear": 58,
+                "wins": 32
+              },
+              {
+                "correct": 78680
+              },
+              {
+                "correct": 78680
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  "whole_career_switches": [
+    [
+      "现行",
+      {
+        "drop": 42,
+        "adjust": 7
+      }
+    ],
+    [
+      "减半",
+      {
+        "drop": 42,
+        "adjust": 7
+      }
+    ],
+    [
+      "最多扣一分",
+      {
+        "drop": 42,
+        "adjust": 7
+      }
+    ],
+    [
+      "整体同压",
+      {
+        "drop": 42,
+        "adjust": 7
+      }
+    ],
+    [
+      "资格另列",
+      {
+        "drop": 42,
+        "adjust": 7
+      }
+    ]
+  ]
+}

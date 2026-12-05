@@ -73,6 +73,12 @@ class DayTables:
                     raise ValueError(('Day card differs from the measured task', key, card['name'], labels.get(key)))
             self.coordinates[lid] = t, terms
 
+    @property
+    def witnesses(self):
+        from ..independent import votes_by_stage
+        if not hasattr(self,"_witnesses"):self._witnesses=votes_by_stage(self.bank)
+        return self._witnesses
+
     def readings(self, result, endpoint):
         sid, t, env = result.subject.id, result.tier, endpoint.environment
         key = sid, t, env

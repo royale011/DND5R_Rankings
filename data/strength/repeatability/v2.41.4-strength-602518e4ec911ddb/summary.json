@@ -1,10 +1,10 @@
 {
   "by_tier": {
     "1": {
-      "across_bands": 27,
+      "across_bands": 218,
       "adjacent": 523,
       "all_reversals": 1739,
-      "batch_band_changes": 36,
+      "batch_band_changes": 108,
       "calibration_ex": 48.5,
       "intersecting_ranges": 485,
       "maximum_spread": 0.35011720427878856,
@@ -14,11 +14,11 @@
       "subclasses": 524
     },
     "2": {
-      "across_bands": 63,
+      "across_bands": 75,
       "adjacent": 523,
       "all_reversals": 1259,
-      "batch_band_changes": 48,
-      "calibration_ex": 57.5,
+      "batch_band_changes": 70,
+      "calibration_ex": 58.5,
       "intersecting_ranges": 458,
       "maximum_spread": 0.3575710663823344,
       "median_spread": 0.0732406382125248,
@@ -27,29 +27,29 @@
       "subclasses": 524
     },
     "3": {
-      "across_bands": 14,
+      "across_bands": 25,
       "adjacent": 508,
-      "all_reversals": 693,
-      "batch_band_changes": 13,
-      "calibration_ex": 59.0,
-      "intersecting_ranges": 353,
+      "all_reversals": 694,
+      "batch_band_changes": 25,
+      "calibration_ex": 61.0,
+      "intersecting_ranges": 356,
       "maximum_spread": 0.27557327327355097,
-      "median_spread": 0.02518942070900465,
-      "p90_spread": 0.07114240211700462,
-      "reversed_pairs": 194,
+      "median_spread": 0.02966555170823426,
+      "p90_spread": 0.07724998298563435,
+      "reversed_pairs": 193,
       "subclasses": 509
     },
     "4": {
-      "across_bands": 18,
+      "across_bands": 13,
       "adjacent": 508,
-      "all_reversals": 865,
-      "batch_band_changes": 32,
-      "calibration_ex": 60.0,
-      "intersecting_ranges": 412,
+      "all_reversals": 872,
+      "batch_band_changes": 36,
+      "calibration_ex": 67.5,
+      "intersecting_ranges": 413,
       "maximum_spread": 0.6788978491220803,
-      "median_spread": 0.03716117173711808,
-      "p90_spread": 0.16076185236629215,
-      "reversed_pairs": 220,
+      "median_spread": 0.07356606903895369,
+      "p90_spread": 0.22401245548585536,
+      "reversed_pairs": 221,
       "subclasses": 509
     }
   },
@@ -57,10 +57,10 @@
   "edition": "v2.41.4-strength-602518e4ec911ddb",
   "frozen_ex": [
     48.5,
-    57.5,
-    59.0,
-    60.0
+    58.5,
+    61.0,
+    67.5
   ],
-  "scope": "Two held-out day and field batches with fixed control, damage, primary environment and gate. Not a confidence interval.",
+  "scope": "Two held-out day and field batches with fixed control, damage, primary environment; witnesses reported separately. Not a confidence interval.",
   "stages": 2372
 }

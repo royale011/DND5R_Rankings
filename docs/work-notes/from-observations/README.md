@@ -53,15 +53,15 @@ python -B -X utf8 -m strength.reproduce verify ../5r-check --compare
 
 1. **从逐项观测回到统一计分。** [读取程序](../../../strength/reproduction/observations.py)按人物、书架、等级、地区和抽样组配对候选、普通替补与吟游诗人。保留两批冒险日、现场分支和受控题的绝对观测。职业和具名构筑各自还原六类伤害、常规与个人资源归因。扩展书架的同名本职对照与正式本职保留各自的抽样结果。
 2. **重算资格。** [地区对照](../../../strength/reproduction/fresh.py)用相同地点和等级的本职重新执行双岗与岗位题。T3 截击题沿用当时修正时的未投入对照。再按[现行判据](../../../strength/reproduction/reader.py)逐级核验功能、伤害和联合条件，按阶段重新计票。没有从旧分数矩阵导入资格或压缩起点。
-3. **重算分数和分项。** 每级每队每环境共 129 项，含 109 个功能项及 20 个伤害项。用[现行计分程序](../../../strength/reproduction/compile.py)分别生成职业和具名构筑矩阵，检查默认权重、改组权重和改队伍权重的直接求值。综合分继续使用现行资格压缩和固定官方同阶 P。各项具名挑战[从规则重新求解](../../../strength/reproduction/challenges.py)，本职继承只对适用印本生效。
+3. **重算分数和分项。** 每级每队每环境共 129 项，含 109 个功能项及 20 个伤害项。用[现行计分程序](../../../strength/reproduction/compile.py)分别生成职业和具名构筑矩阵，检查默认权重、改组权重和改队伍权重的直接求值。综合分只做线性换算与总界限处理。不可替代性和分项独立呈现，再查冻结官方同阶 P。各项具名挑战[从规则重新求解](../../../strength/reproduction/challenges.py)，本职继承只对适用印本生效。
 4. **还原文字和出处。** [作者输入](../../../data/strength/inputs/editorial/)保留设计判断、解释、规则出处、题面及手写的兼容原文。15 份[构筑原稿](../../../data/strength/inputs/build-manuscripts/sources.json)独立解析成 16 条成长路线。旧版综合强度段落、旧实测段落和导航未用作正文模板。设计判断、校准曲线、译名和固定百分位参照属于作者选定的输入，单靠骰子无法重新创作。
 5. **生成并核对发布内容。** [隔离发布程序](../../../strength/reproduction/site.py)从没有旧评测和成绩库的目录开始，调用现行正式生成器，重建成绩表、两批复算、正文、榜单、清单与调权页。[结果比较](../../../strength/reproduction/checks.py)在生成后执行，只统一换行、发行标识和相应的版本路径，保留正文中的数字和名次差异。
 
 ## 复建版的显示标准
 
-`score-percentile-v2` 沿用原始连续分和同阶 P，按[固定量尺](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查综合档位。两批各自重算后独立查档，只有跨档才标临界。生成器从观测重新生成临界标记，不从原评测回填。更新显示格式时，只更新评测、清单和档位的对照指纹，并复核分数、P、资格和主序指纹保持不变。
+`score-percentile-v3` 复用已签逐级观测，按方案 E 重新生成线性分、相应同阶 P、两批范围与临界标记，按[机器定义](../../../.codex/skills/official-dnd-ranking-review/references/ranking-scale.json)查档。逐篇核对独立见证与敏感性。数值源版保持不变，`expected.json` 以新计分结果和页面为准。线性版官方参照可另用 `python -m strength.linear_reference --check` 验证。
 
-## 本轮验证范围
+## 观测复建的原验收范围（方案 E 之前）
 
 参照版为 `v2.41.4-strength-602518e4ec911ddb`。快速复核包和文字、题面、印本索引合计约 10.8 MiB。没有分发 49.20 GiB 的旧归档，也没有纳入[26 份历史运行原件](../source-rebuild/historical-inventory.json)。
 

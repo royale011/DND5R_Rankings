@@ -15,7 +15,7 @@
 
 ## 读取结果
 
-正式评测按 [score-percentile-v2](../docs/work-notes/score-interpretation.md) 同时给出综合档位、三位小数综合分和一位小数的官方同阶 P。四阶使用已冻结的 143 个官方子职参照。用未舍入分数查百分位；超出参照时显示与边界的分差和固定公开名单中的位置。[公开全量预览](../docs/work-notes/overall-percentiles/清单/README.md) · [映射规则和单分查询](../docs/work-notes/2026-12-04-overall-percentiles.md)
+正式评测按 [score-percentile-v3](../docs/work-notes/score-interpretation.md) 同时给出综合档位、三位小数综合分和一位小数的官方同阶 P。四阶使用已冻结的 143 个官方子职参照。用未舍入分数查百分位；超出参照时显示与边界的分差和固定公开名单中的位置。[公开全量预览](../docs/work-notes/overall-percentiles/清单/README.md) · [映射规则和单分查询](../docs/work-notes/score-interpretation.md)
 
 运行 `py -3.12 docs/work-notes/overall-percentiles/list_scores.py` 可从当前公开数值发布重新生成预览。参考分布独立版本化，补测某项或增添一个候选时仍可查同一参照。
 
@@ -27,7 +27,7 @@ py -3.12 -m strength review --subject 'Fighter/Echo Knight/EGW' --out echo-knigh
 py -3.12 -m strength rank --format json --out scores.json
 ```
 
-默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。默认展示综合档位、综合分和固定官方同阶 P，`--bands none` 可只看分数。综合档位使用[独立分档规则](bands.py)，同一套规则也适用于具名构筑。私设不参与公开校准。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
+默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。默认展示综合档位、综合分和固定官方同阶 P，`--bands none` 可只看分数。综合档位使用[独立分档规则](bands.py)，同一套规则也适用于具名构筑。私设不参与公开校准。JSON 结果保留净增、历史资格字段、线性换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
 
 `--edition migration-2026-12-01` 可独立查阅重算前的公开数值。这个版本封存了 4,888 个环境分的复现结果，适合复核调权所产生的差异。正式更新另有发布指针。
 
@@ -39,9 +39,11 @@ py -3.12 -m strength rank --format json --out scores.json
 
 ## 离线调权预览
 
-[在线预览](https://royale011.github.io/DND5R_Rankings/)与[离线下载](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)采用同一份 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、资格门槛与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
+[在线预览](https://royale011.github.io/DND5R_Rankings/)与[离线下载](https://github.com/royale011/DND5R_Rankings/raw/refs/heads/main/docs/weight-preview/index.html)采用同一份 [index.html](../docs/weight-preview/index.html)。每次重新发布评测时，生成器从签收分片导出主路线各阶的四组贡献、两种队伍、两套环境、每阶 45 个可调子项与固定官方参照。数据和程序都内嵌在一个文件中，无需上传配置。
 
-变更组权重或两队比例时，页面重新比较整段生涯的两种环境，用未舍入分查官方百分位。只筛榜单会保留角色原有的书目。关联书目、逐题改权、换怪或禁书的影响仍用下节的数值流程计算。运行 `python -m strength.weight_preview --check` 可校验页面与当前发行逐值一致。单测另以 JavaScript 和 Python 对照默认、单组满权、单队及混合权重下的所有阶段。
+大项和队伍配比跨阶段生效。组内细分按阶段保留，默认沿用签收比重。把一个子项调高时，其他子项按原比例分摊余额。大项为零时保留子项设置，不计入净增。五日、六类伤害、十七个岗位和十七组受控／专项分别覆盖 5、20、34、70 个底层坐标，合计 129 个。伤害六类同时缩放常规、本人追加和对应的八个阶段窗口，避免去掉范围伤害时漏掉地区窗口。受控题含十一类能力、守闸、先攻、两种豁免与两种公务。[任务归组与 Python 复算](weight_items.py)
+
+变更组权重、细分或两队比例时，页面重新比较整段生涯的两种环境，用未舍入分查官方百分位。只筛榜单会保留角色原有的书目。关联书目、逐题改权、换怪或禁书的影响仍用下节的数值流程计算。运行 `python -m strength.weight_preview --check` 可校验页面与当前发行逐值一致。单测另以 JavaScript 和 Python 对照默认、单组满权、单队及混合权重下的所有阶段。
 
 ## 调整规则或团风
 
@@ -129,6 +131,6 @@ git diff --exit-code --ignore-submodules=all HEAD --
 2. [伤害域](damage/README.md)处理实际人物行动、配置与备选。按身份、书架、等级和六项之一恢复或重新计算，保留本人、队友和部署归因。具名构筑从[原始成长约定](../data/strength/inputs/build-manuscripts/)取材。
 3. [功能域](function/README.md)记录同一人物和替补队友对各项任务、场景及跨场资源的实际结果。评定门槛与两种队伍、两套环境的观察一起保留。
 4. 在已有领域观测上运行 `python -m strength.compile_vectors --domain-data <领域目录> --out <空目录>`，可以从逐级各题重新编成综合向量，无需读取先前的综合分。加 `--compare-edition <版本>` 会逐格比对已有发布。正式增量发行保留原清单、原数据块和全部未变的路径，仅引入经过复核的替换文件。
-5. [成文与验收](reviews/README.md)从同一版的分项、总分和独立设计判断生成正式稿、职业榜和总榜。用于跨版比较的首次官方同阶分布保持冻结。
+5. [成文与验收](reviews/README.md)从同一版的分项、总分和独立设计判断生成正式稿、职业榜和总榜。同一版本内固定官方参照。方案 E 用当前的 143 个官方身份和线性分重标，旧参照只供回读。
 
 完整库的内容寻址清单同时标出每块未压缩内容的 SHA-256。两台计算机可以使用不同压缩率；只要解压内容和逐文件摘要相同，便可使用相同的行动记录。历史过程日志和远程机器配置不是常规调权的输入。跨库版本、缺少联动来源或资源资格不明时，报告未完成的依赖，不补零。

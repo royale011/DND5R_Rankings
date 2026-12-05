@@ -92,6 +92,8 @@ def public(folder, output):
             distribution.append((t,mark,bases,len(group)-bases,len(group),sum('临界' in display(r,paired) for r in group)))
     papers['综合档位分布.csv']=csv_bytes(('Tier','综合档位','本职数','子职数','合计','其中两批跨档'),distribution)
     detail=[]
+    from .independent import votes_by_stage, witness
+    evidence=votes_by_stage(matrix)
     for (_,t),r in sorted(all_results.items()):
         s=r.subject
         if s.identity_key not in scope:continue
@@ -100,11 +102,11 @@ def public(folder, output):
         for order,end in (('采用',r.primary),('对照',r.alternate)):
             detail.append([s.identity_key,s.key,s.kind,s.source,docs[s.identity_key].get('authority',''),s.shelf,
                            t,r.levels,order,ENV_LABELS[end.environment],display(r,paired) if order=="采用" else band(t,end.continuous),f'{end.displayed_score:.3f}',displayed_position(t,end.continuous),
-                           *map(repr,(end.continuous,end.straight,end.cap_start,end.net_pp,*end.party_pp)),
+                           repr(end.continuous),repr(end.straight),witness(evidence[s.id,t,end.environment],r.levels),repr(end.net_pp),*map(repr,end.party_pp),
                            *(repr(end.contributions[k]) for k in ('days','damage','field','control'))])
     papers['全部阶段与环境.csv']=csv_bytes(
         ['身份','书目版本身份','类型','来源','准入依据','书目','Tier','阶段实测等级数','主副版本','环境','综合档位','综合分','官方同阶 P','未舍入综合分',
-         '线性换算分','资格上限起点','两队净增pp','混合队pp','诗人队pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail)
+         '线性换算分','不可替代性证据','两队净增pp','混合队pp','诗人队pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail)
     return _write(Path(output),papers,{'subjects':len(visible),'base_classes':len(base),'subclasses':len(visible)-len(base),
                                       'published_primary_stages':sum(map(len,intervals.values())),'tier_subclasses':ordered_tiers,
                                       'detailed_environment_rows':len(detail),'score_basis_sha256':checksum(matrix.path),
