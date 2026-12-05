@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 
+from .bands import display, order_key
 from .policy import Policy
 from .release import SCORE_FILES, hydrate
 from .report import CORE, grades, shown, stage_reason, table, task_contributions
@@ -38,7 +39,8 @@ def training_description(variants,class_names):
 
 class Boards:
     def __init__(self, folder, matrix, results, bands, *, build_data=None,assessments=None):
-        from .repeatability import ranges
+        from .repeatability import ranges,pairs
+        self.pairs=pairs(folder)
         self.ranges = ranges(folder)
         self.folder = folder
         self.bands = bands
@@ -119,14 +121,21 @@ class Boards:
                 expanded.append(key)
         return first, expanded
 
+    def grade(self, result):
+        return display(result,self.pairs)
+
+    def cell(self, result):
+        from .formal_measures import percent_position
+        return self.grade(result)+' · '+percent_position(result.tier,result.primary,include_band=False)
+
     def ordered(self, keys, t):
         return sorted((self.stages[k,t] for k in keys if (k,t) in self.stages),
-                      key=lambda r:(-r.primary.continuous,-r.primary.net_pp,r.subject.key))
+                      key=order_key)
 
     def tier_entries(self, rows, current, *, include_class=False, item='子职'):
         from .formal_measures import percent_position
-        headers=['阶段','综合分 · 官方同阶 P','两批复算范围',*(['职业'] if include_class else []),item,'具体理由']
-        return table(headers,([f'T{r.tier}',percent_position(r.tier,r.primary), self.ranges.get((r.subject.key,r.tier),'未测'),
+        headers=['阶段','综合档位','综合分 · 官方同阶 P','两批复算范围',*(['职业'] if include_class else []),item,'具体理由']
+        return table(headers,([f'T{r.tier}',self.grade(r),percent_position(r.tier,r.primary,include_band=False), self.ranges.get((r.subject.key,r.tier),'未测'),
                                *([self.named[r.subject.key].parts[1]] if include_class else []),
                                self.link(r.subject.key,current),self.reason(r)] for r in rows))
 
@@ -154,7 +163,7 @@ class Boards:
         stages=' · '.join(f'**T{x}**' if x==t else f'[T{x}](Tier-{x}.md)' for x in range(1,5))
         parts=[f'# {TIER_LABELS[t-1]} 子职完整排行','',f'<!-- strength_edition: {epoch} -->','',
                '[返回总榜](README.md) · '+stages+f' · [跨来源的本阶子职总表](../docs/work-notes/overall-percentiles/清单/T{t}-子职.md) · [具名构筑另表](构筑/README.md)','',
-               '两张表都按本阶的未舍入综合分排列。两批范围只反映冒险日和现场岗位的复算波动，固定其他分项与资格。[怎样读相邻名次](../docs/work-notes/score-interpretation.md)。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
+               '两张表先按本阶综合档位排列，同档按未舍入分细排。临界表示两批分属不同档。两批范围只反映冒险日和现场岗位的复算波动，固定其他分项与资格。[怎样读相邻名次](../docs/work-notes/score-interpretation.md)。官方表含 EGW 的三个对照子职，在扩展表也可以找到。'
                '展开单篇可见该阶段实际覆盖的等级、依据与限制。']
         for title,keys in zip(TIER_SECTIONS,self.subclass_groups(),strict=True):
             rows=self.ordered(keys,t)
@@ -229,14 +238,14 @@ class Boards:
         current = Path('Rankings/README.md')
         lines = ['# 职业、子职与构筑的四阶段总评', '', f'<!-- strength_edition: {epoch} -->', '',
                  '每名角色按实际出版等级比较标准和设定加权两套环境，整段生涯采用得分较高的一套。'
-                 '只在同一阶段比较。各阶依未舍入综合分排序，先列三位小数综合分，再列官方同阶百分位。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
+                 '只在同一阶段比较。各阶先按综合档位排列，同档按未舍入分细排。各格保留综合分和官方同阶 P。临界标记说明两批跨档，不改变主档。综合 EX 使用各阶独立分数线。13 个本职等权，143 个正式子职构成固定参照。超出参照的格子另列距边界的分差及公开名单中的位置。', '',
                  f'[两批复算与名次波动](../docs/work-notes/score-interpretation.md) · [如何读分数与设计档](../README.md#分项综合分和百分位是怎样算的) · [四阶段全部公开排名](../docs/work-notes/overall-percentiles/清单/README.md) · [原始分项与来源](../strength/README.md) · [固定参照](../data/strength/percentiles/{REFERENCE_ID}.json) · [正式版承继对照](../docs/work-notes/2026-12-04-正式版取代的旧评.md)']
         def summary(title, keys, heading):
             if not keys:
                 return
             rows = []
             for key in keys:
-                by_tier = [percent_position(t,self.stages[key,t].primary) if (key, t) in self.stages else '—'
+                by_tier = [self.cell(self.stages[key,t]) if (key, t) in self.stages else '—'
                            for t in range(1, 5)]
                 rows.append([self.link(key, current), *by_tier])
             lines.extend(['', '## ' + title, '', *table([heading, 'T1', 'T2', 'T3', 'T4'], rows)])
@@ -257,8 +266,8 @@ class Boards:
                 threshold=rows[min(PREVIEW_SIZE,len(rows))-1].primary.continuous
                 top=[r for r in rows if r.primary.continuous>=threshold]
                 lines+=['','### '+label,'',f'[查看 T{t} {section}全表，共 {len(rows)} 项](Tier-{t}.md#{section})','',
-                        *table(('阶段','综合分 · 官方同阶 P','职业','子职'),
-                               ((f'T{t}',percent_position(t,r.primary),self.named[r.subject.key].parts[1],self.link(r.subject.key,current)) for r in top))]
+                        *table(('阶段','综合档位','综合分 · 官方同阶 P','职业','子职'),
+                               ((f'T{t}',self.grade(r),percent_position(t,r.primary,include_band=False),self.named[r.subject.key].parts[1],self.link(r.subject.key,current)) for r in top))]
         from tools.audit_design_scores import parse_design_review_text
         from .reviews.index import AXES
         design_rows=[]

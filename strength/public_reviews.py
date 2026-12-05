@@ -60,7 +60,7 @@ def _parent(bank,subject):
     return next((s for s in bank.subjects.values() if s.shelf=='same' and s.kind=='base' and s.class_name==subject.class_name),None)
 
 
-def _related(bank,stages,results):
+def _related(bank,stages,results,pairs):
     from .formal_measures import percent_position
     key=stages[0].subject
     peers=[s for s in bank.subjects.values() if s.identity_key==key.identity_key and s.key!=key.key]
@@ -68,8 +68,8 @@ def _related(bank,stages,results):
     lines=[]
     for peer in peers:
         route='战士 2 级爆发变体' if peer.shelf=='Fighter2_turret' else '开放关联出版物' if peer.shelf=='related' else peer.shelf
-        lines+=['### '+route,'',*table(('阶段','主线分数与官方同阶 P','该路线分数与官方同阶 P'),
-                        ((f'T{r.tier}',percent_position(r.tier,r.primary),percent_position(r.tier,results[peer.key,r.tier].primary)) for r in stages)),'']
+        lines+=['### '+route,'',*table(('阶段','主线档位、分数与官方同阶 P','该路线档位、分数与官方同阶 P'),
+                        ((f'T{r.tier}',percent_position(r.tier,r.primary,pair=pairs.get((r.subject.key,r.tier))),percent_position(r.tier,results[peer.key,r.tier].primary,pair=pairs.get((peer.key,r.tier)))) for r in stages)),'']
     return lines
 
 
@@ -100,7 +100,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
     blocks.extend(authored)
     blocks.extend([facets.damage_block(subject,stages,parent),facets.function_block(subject,stages,parent),
                    field_section(bank,stage_rows,parent),days.render(stage_rows,parent,doc['path']),contributions(stage_rows)])
-    related=_related(bank,stage_rows,results)
+    related=_related(bank,stage_rows,results,boards.pairs)
     if related:blocks.append('## 路线对照\n\n'+'\n'.join(related))
     if subject.kind=='build':
         for s in bank.subjects.values():
@@ -114,7 +114,7 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
         peer=results[parent.key,r.tier] if parent else None
         why=note['tiers'][str(r.tier)].strip()+' '+numerical_reason(bank,r,labels,peer)
         rows.append((r.tier,r.primary.displayed_score,r.primary.continuous,why))
-    blocks.extend([scored_overall(rows,epoch),'## '+design.title+'\n\n'+design.body])
+    blocks.extend([scored_overall(rows,epoch,pairs={r.tier:boards.pairs.get((subject.key,r.tier)) for r in stage_rows}),'## '+design.title+'\n\n'+design.body])
     if not questions:raise ValueError(('missing open improvement question or supported retention decision',subject.key))
     blocks.extend(questions)
     if subject.kind=='base':blocks.append(boards.class_block(subject))
@@ -173,7 +173,7 @@ def render(folder,*,output=None,subjects=None,bands='current',collect_errors=Fal
                 for t,row in enumerate(actual.rows,1):
                     end=stage_results[subject.key,t].primary
                     expected=scored_position(t,end.displayed_score,end.continuous)
-                    if (f'{row.score:.3f}',f'P{row.percentile:.1f}',row.boundary)!=expected:raise ValueError(('mismatched tier',key,t))
+                    if row.band_label!=boards.grade(stage_results[subject.key,t]) or (f'{row.score:.3f}',f'P{row.percentile:.1f}',row.boundary)!=expected:raise ValueError(('mismatched tier',key,t))
                 name=rel.as_posix();data=text.encode('utf8');sig=hashlib.sha256(data).hexdigest()
                 prior=checksum(path) if path.is_file() else None
                 if live and prior not in {None,sig,doc['original_sha256'],previous.get(name)}:

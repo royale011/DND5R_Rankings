@@ -34,7 +34,9 @@
         const span=partial?"（仅 "+lo+(hi===lo?"":"–"+hi)+" 级）":"";
         const shownName=s[1]+(s[3]==="subclass"?" · "+(classes.get(s[2])||s[2]):"")+span;
         const p0="P"+E.fixed(standard[i].rows[ti].p,1), p1="P"+E.fixed(rec.p,1);
-        [page*limit+j+1,shownName,E.shown(standard[i].rows[ti],data.scales[ti]),E.shown(rec,data.scales[ti]),
+        const original=standard[i].rows[ti];
+        const defaultBand=E.grade(data,ti,original.val,s[8][ti]);
+        [page*limit+j+1,shownName,defaultBand+" · "+E.shown(original,data.scales[ti]),rec.band+" · "+E.shown(rec,data.scales[ti]),
          p0===p1?p1:p0+" → "+p1,preview[i].env?"设定加权":"标准"].forEach((v,col)=>{
           const cell=document.createElement("td");cell.textContent=v;
           if(col===1){cell.className="name";cell.title=s[0]+" · "+s[5];}
@@ -69,7 +71,7 @@
     el("reset").onclick=()=>{weights=defaults.slice();mixed=50;recompute();};
     ["tier","family","kind","query"].forEach(id=>{el(id).addEventListener(id==="query"?"input":"change",()=>{page=0;draw();});});
     el("prev").onclick=()=>{page--;draw();};el("next").onclick=()=>{page++;draw();};
-    el("version").textContent="数值版本 "+data.release+" · 官方参照 "+data.reference;
+    el("version").textContent="综合档位 "+data.scoreFormat+" · 数值版本 "+data.release+" · 官方参照 "+data.reference;
     el("message").hidden=true;el("app").hidden=false;recompute();
   } catch(e) {
     el("message").textContent="页面未能读取内置成绩。请下载完整 HTML，并使用支持 gzip 解压的近期浏览器打开。";

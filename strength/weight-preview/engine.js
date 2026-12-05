@@ -37,6 +37,17 @@
     const excess=straight-cap;
     return Math.min(maximum,Math.max(0,cap+step<maximum && excess>0 ? cap+step*excess/(step+excess) : straight));
   }
+  function band(model,t,val,p=percentile(model.official[t],val)) {
+    const {ascending,ex_from,percentile_cut_numerators,percentile_cut_denominator}=model.bands;
+    if(val>=ex_from[t])return "EX";
+    return ascending[percentile_cut_numerators.filter(v=>p>=v/percentile_cut_denominator).length];
+  }
+  function grade(model,t,val,pair) {
+    const main=band(model,t,val);
+    if(!pair)return main;
+    const [lo,hi]=[...pair].sort((a,b)=>a-b).map(x=>band(model,t,x));
+    return lo===hi?main:main+"（临界 "+[lo,hi].filter(x=>x!==main).join("／")+"）";
+  }
   function project(model,weights,mixed) {
     if (weights.length!==4 || weights.some(w=>!Number.isFinite(w)||w<0) || !Number.isFinite(mixed)||mixed<0||mixed>1)
       throw Error('Invalid preferences');
@@ -50,7 +61,8 @@
         const party=sides.map(vals=>sum(vals.map((x,i)=>x*ratios[i])));
         const net=sum([mixed*party[0],bard*party[1]]);
         const val=score(net,cap,model.scales[t]);
-        return {val,net,p:percentile(model.official[t],val),cap};
+        const p=percentile(model.official[t],val);
+        return {val,net,p,cap,band:band(model,t,val,p)};
       }));
       const levels=sum(s[6].map(a=>a[0]));
       const mean=e=>sum(career.map((v,t)=>v[e].val*s[6][t][0]))/levels;
@@ -81,6 +93,6 @@
     const [, , ,step,max]=scale;
     return fixed(Math.min(row.val,row.cap+step>=max?max:row.cap+step-.001),3);
   }
-  const api={sum,percentile,score,project,shares,fixed,shown};
+  const api={sum,percentile,score,project,shares,fixed,shown,band,grade};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

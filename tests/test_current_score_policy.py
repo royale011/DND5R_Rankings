@@ -8,6 +8,8 @@ import unittest
 from pathlib import Path
 
 from strength import repeatability
+from strength.bands import band, label, EX, ORDER, CUTS
+from strength.editorial import scored_overall
 from strength.contracts import GROUP_WEIGHTS, TEAMS
 from strength.formal_measures import minimum_folder
 from strength.percentiles import REFERENCE_ID, official_position
@@ -81,10 +83,22 @@ class CurrentScorePolicy(unittest.TestCase):
         doc = parse_overall_review_text(text)
         self.assertEqual(doc.version, SCORE_VERSION)
         self.assertTrue(
-            all(r.rank is None and r.score is not None and r.percentile is not None for r in doc.rows)
+            all(r.rank in ORDER and r.score is not None and r.percentile is not None for r in doc.rows)
         )
-        previous = parse_overall_review_text(text.replace(SCORE_VERSION, "overall-v2.0"))
-        self.assertEqual(previous.rows, doc.rows)
+        # Both previous unbanded numerical headers are read-only.
+        import re
+
+        with self.assertRaises(ValueError):
+            parse_overall_review_text(text.replace(SCORE_VERSION, "score-percentile-v1"))
+        legacy = text.replace("阶段 | 综合档位 | 综合分 |", "阶段 | 综合分 |", 1)
+        start = legacy.index("## 综合评分\n")
+        block = legacy[start:].split("\n## ", 1)[0]
+        old = block.replace("| --- | --- | --- | --- | --- | --- |", "| --- | --- | --- | --- | --- |")
+        old = re.sub(r"(?m)^(\| Tier [1-4]（[^）]+） \|) [^|]+ \|", r"\1", old)
+        for version in ("score-percentile-v1", "overall-v2.0"):
+            previous = parse_overall_review_text(legacy.replace(block, old).replace(SCORE_VERSION, version))
+            self.assertTrue(all(r.rank is None for r in previous.rows))
+            self.assertEqual([r.score for r in previous.rows], [r.score for r in doc.rows])
         with self.assertRaises(ValueError):
             parse_overall_review_text(text.replace("<!-- percentile_reference: " + REFERENCE_ID + " -->", ""))
         folder = minimum_folder()
@@ -93,6 +107,45 @@ class CurrentScorePolicy(unittest.TestCase):
             for file in (PUBLIC / "score-tables" / name).glob("*.csv"):
                 with file.open(encoding="utf-8-sig", newline="") as stream:
                     header = next(csv.reader(stream))
-                self.assertFalse(any("档位" in c for c in header), file.name)
                 if any("综合分" in c for c in header):
+                    self.assertTrue(any("综合档位" in c for c in header), file.name)
                     self.assertTrue(any("官方同阶 P" in c for c in header), file.name)
+
+    def test_band_boundaries_and_independent_ex(self):
+        from unittest.mock import patch
+
+        for i, cut in enumerate(CUTS):
+            with patch("strength.bands.official_position", return_value=math.nextafter(cut, 0.0)):
+                self.assertEqual(band(1, 40), ORDER[i])
+            with patch("strength.bands.official_position", return_value=cut):
+                self.assertEqual(band(1, 40), ORDER[i + 1])
+        for t, cut in enumerate(EX, 1):
+            self.assertEqual(band(t, cut), "EX")
+            self.assertEqual(band(t, math.nextafter(cut, 0)), "S+")
+            self.assertEqual(label(t, cut, provisional=True), "EX（待复核）")
+            self.assertEqual(label(t, cut, (cut - 0.01, cut + 0.01)), "EX（临界 S+）")
+        self.assertEqual(band(4, 58.912), "S+")
+        self.assertEqual(band(4, 61.188), "EX")
+        self.assertEqual(label(2, 51.317923, (51.292346, 51.3435)), "A-（临界 B+）")
+        self.assertEqual(label(2, 51.313921, (51.388324, 51.239518)), "B+（临界 A-）")
+        with self.assertRaises(ValueError):
+            label(2, 51.31, (51.4, 51.5))
+
+    def test_approved_band_fit_and_batch_scope(self):
+        summary = repeatability.publish(minimum_folder(), check=True)
+        if summary["edition"] != "v2.41.4-strength-602518e4ec911ddb":
+            self.skipTest("This test records only the frozen calibration cohort")
+        stats = list(summary["by_tier"].values())
+        self.assertEqual([r["calibration_ex"] for r in stats], list(EX))
+        self.assertEqual([r["batch_band_changes"] for r in stats], [36, 48, 13, 32])
+        self.assertEqual([r["across_bands"] for r in stats], [27, 63, 14, 18])
+        self.assertEqual(sum(r["all_reversals"] for r in stats), 4556)
+
+    def test_reject_inconsistent_main_grade_and_wrong_version(self):
+        sample = "<!-- strength_edition: signed -->\n" + scored_overall(
+            [(1, 42.0, 42.0, "受评依据")], "signed"
+        )
+        self.assertEqual(parse_overall_review_text(sample).rows[0].rank, "B")
+        for tag in ("B-", "A", "EX", "B（临界 B）", "B（临界 F）", "B（待复核）"):
+            with self.assertRaises(ValueError):
+                parse_overall_review_text(sample.replace("| B |", f"| {tag} |"))

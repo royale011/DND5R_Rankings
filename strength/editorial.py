@@ -91,7 +91,8 @@ def scored_position(tier, displayed, continuous):
     return f'{displayed:.3f}',f'P{p:.1f}',boundary
 
 
-def scored_overall(rows,epoch):
+def scored_overall(rows,epoch,*,pairs=None):
+    from .bands import label
     from .percentiles import REFERENCE_ID
     from tools.ranking_scale import SCORE_VERSION,MANIFEST,TIER_LABELS
     rows=list(rows)
@@ -101,7 +102,7 @@ def scored_overall(rows,epoch):
     if len(rows)<4:lines.append(f'<!-- published_tier_count: {len(rows)} -->')
     lines.extend([f'<!-- scale_version: {SCORE_VERSION} -->','## 综合评分',''])
     lines.extend(table(MANIFEST['percentile_table']['header'],
-                       ((TIER_LABELS[t-1],*scored_position(t,displayed,continuous),why)
+                       ((TIER_LABELS[t-1],label(t,continuous,(pairs or {}).get(t),provisional=epoch.startswith("private-")),*scored_position(t,displayed,continuous),why)
                         for t,displayed,continuous,why in rows)))
     return '\n'.join(lines)
 

@@ -11,6 +11,7 @@ from .damage.score import _terms
 from .function import FunctionStore
 from .report import CORE
 from .scoring import Scores
+from .bands import band
 from .percentiles import displayed_position
 from .score_tables import csv_bytes
 from .storage import atomic_bytes,checksum,csv_rows,new_database,read_only,write_json
@@ -74,13 +75,13 @@ def build(stage: Path, output: Path, gate_file: Path, gate_proof: Path):
     if len(results)!=52 or counts['level_team_environments']!=1040:
         raise ValueError('Wrong 13-parent coverage')
     head=['本职','英文名']
-    for t in range(1,5):head.extend([f'T{t}综合分',f'T{t}官方同阶 P'])
+    for t in range(1,5):head.extend([f'T{t}综合档位',f'T{t}综合分',f'T{t}官方同阶 P'])
     rows=[]
     for k in sorted(CORE):
         row=[scores.by_key[k].zh,k]
         for t in range(1,5):
             result=results[k,t].primary
-            row.extend([f'{result.displayed_score:.3f}',displayed_position(t,result.continuous)])
+            row.extend([band(t,result.continuous),f'{result.displayed_score:.3f}',displayed_position(t,result.continuous)])
         rows.append(row)
     atomic_bytes(output/'13个基础职业.csv',csv_bytes(head,rows))
     scope_rows=[r for r in csv_rows(stage/'public-scope.csv') if r['identity'] in CORE and r['status']=='included']

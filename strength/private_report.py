@@ -10,6 +10,7 @@ from .contracts import GROUP_WEIGHTS,TEAMS
 from .policy import Policy
 from .report import table
 from .scale import Calibration
+from .bands import label as band_label
 from .percentiles import displayed_position
 from .storage import NOTES,PRIVATE,csv_rows,read_only
 
@@ -29,7 +30,7 @@ def rankings(folder:Path=PRIVATE,policy:Policy|None=None,*,mode='current'):
             q=math.fsum(a*b for a,b in zip(p.teams,pair,strict=True));cap=r['cap_start_score'];curve=curves[t]
             _,value=curve.project(q,cap);v=curve.presentation_value(value,cap)
             if p==Policy() and v!=r['score']:raise ValueError(('private migration mismatch',k,t))
-            data[k,t]=(r['label'],r['scope'],r['class_name'],f'{v:.3f} · {displayed_position(t,value)}' if mode=='current' else f'{v:.3f}')
+            data[k,t]=(r['label'],r['scope'],r['class_name'],f'{band_label(t,value,provisional=True)} · {v:.3f} · {displayed_position(t,value)}' if mode=='current' else f'{v:.3f}')
     lines=['# 自家私设的四阶段强度评测','','本表使用私有版本的两队席位实值，历史稿仍按各自原文计算。','']
     for scope in ('现行','历史'):
         keys=sorted({k for (k,t),r in data.items() if r[1]==scope},key=lambda k:(data[k,1][2],data[k,1][0],k))

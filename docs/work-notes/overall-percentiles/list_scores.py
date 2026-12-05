@@ -71,14 +71,18 @@ class Entry:
     official: float
     published: float
     margin: float
+    grade: str
 
     @classmethod
-    def measured(cls, who, route, selection, environment, tier, raw, display, scale):
+    def measured(cls, who, route, selection, environment, tier, raw, display, scale, grade=None):
         tier=int(tier);score=float(raw)
         if tier not in range(1,5) or (1,5,11,17)[tier-1]>who.cap:
             raise ValueError(('stage outside the printed progression',who.key,tier))
         official,published,margin=scale[tier].position(score)
-        return cls(who,route,selection,environment,tier,score,f'{float(display):.3f}',official,published,margin)
+        from strength.bands import band,label
+        if grade is None:grade=label(tier,score,provisional=True)
+        if grade.partition("（")[0]!=band(tier,score):raise ValueError(("incorrect band",who.key,tier))
+        return cls(who,route,selection,environment,tier,score,f'{float(display):.3f}',official,published,margin,grade)
 
     def boundary(self):
         if self.margin==0: return ''
@@ -88,7 +92,7 @@ class Entry:
 
     def cell(self):
         suffix=self.boundary()
-        return f'{self.display} · P{self.official:.1f}'+(f'（{suffix}）' if suffix else '')
+        return f'{self.grade} · {self.display} · P{self.official:.1f}'+(f'（{suffix}）' if suffix else '')
 
 
 def audit_pairs(entries):
@@ -136,7 +140,7 @@ def public_data(scale):
                               {'base':'本职','subclass':'子职'}[s['role']],group(s['authority']),s['group'],s['source'],int(s['level_limit']))
     if subjects.keys()!=scope.keys():raise ValueError('missing printed identities')
     entries=[Entry.measured(subjects[r['身份']],SHELVES[r['书目']],r['主副版本'],r['环境'],r['Tier'],
-                            r['未舍入综合分'],r['综合分'],scale) for r in rows(tables/'全部阶段与环境.csv')]
+                            r['未舍入综合分'],r['综合分'],scale,r['综合档位']) for r in rows(tables/'全部阶段与环境.csv')]
     audit_pairs(entries)
     main=[r for r in entries if r.route=='原书' and r.selection=='采用']
     if len(main)!=manifest['published_primary_stages'] or len(entries)!=manifest['detailed_environment_rows']:
@@ -154,7 +158,7 @@ def public_data(scale):
     for r in rows(build_dir/'具名阶段明细.csv'):
         route=routes.get(r['固定路线'],r['固定路线']);key=r['身份'];info=printed[key,route]
         who=Subject(key,info['具名构筑'],'',info['20级组成'],'具名构筑','具名构筑','具名稿','',20)
-        builds.append(Entry.measured(who,route,r['主副版本'],ENVIRONMENTS[r['环境']],r['Tier'],r['未舍入综合分'],r['综合分'],scale))
+        builds.append(Entry.measured(who,route,r['主副版本'],ENVIRONMENTS[r['环境']],r['Tier'],r['未舍入综合分'],r['综合分'],scale,r['综合档位']))
     audit_pairs(builds)
     if len(printed)!=proof['careers'] or len(builds)!=2*proof['scores']:raise ValueError('missing build progressions')
     return subjects,entries,main,builds,version,build_version
@@ -199,14 +203,14 @@ def tier_page(tier, entries, *, mixed=False):
     stage=sorted((r for r in entries if r.tier==tier),key=lambda r:(-r.score,r.who.key))
     title=f'T{tier} '+('公开子职与现行私设' if mixed else '公开子职')
     lines=[f'# {title}','','[返回总览](README.md)','',
-           f'共 {len(stage)} 个子职，按未舍入综合分降序排列。精确同分共享名次。公开 P 使用固定公开收录名单。','']
+           f'共 {len(stage)} 个子职，按综合档位、档内未舍入分降序排列。精确同分共享名次。公开 P 使用固定公开收录名单。','']
     body=[];previous=None;place=0
     for i,r in enumerate(stage,1):
         if r.score!=previous:place=i;previous=r.score
         who=r.who
         name='**'+who.name+'**' if mixed and who.family=='私设' else who.name
-        body.append([place,name,who.parent,who.source_group,who.book or '—',r.environment,r.display,f'P{r.official:.1f}',r.boundary() or '—'])
-    return lines+as_table(('名次','子职','本职','来源组','出版物','环境','综合分','官方同阶 P','参照外读数'),body)
+        body.append([place,name,who.parent,who.source_group,who.book or '—',r.environment,r.grade,r.display,f'P{r.official:.1f}',r.boundary() or '—'])
+    return lines+as_table(('名次','子职','本职','来源组','出版物','环境','综合档位','综合分','官方同阶 P','参照外读数'),body)
 
 
 def write_md(path, lines):
@@ -216,9 +220,9 @@ def write_md(path, lines):
 
 def write_csv(path, entries):
     fields=('身份','名称','英文名','本职或构筑组成','类型','来源组','出版物','截止等级','路线','采用或对照','环境','Tier',
-            '综合分','未舍入综合分','官方同阶P','公开同阶P','超出官方边界的有符号分差','参照版本')
+            '综合档位','综合分','未舍入综合分','官方同阶P','公开同阶P','超出官方边界的有符号分差','参照版本')
     data=csv_bytes(fields,((r.who.key,r.who.name,r.who.english,r.who.parent,r.who.kind,r.who.source_group,r.who.book,
-                            r.who.cap,r.route,r.selection,r.environment,r.tier,r.display,repr(r.score),repr(r.official),
+                            r.who.cap,r.route,r.selection,r.environment,r.tier,r.grade,r.display,repr(r.score),repr(r.official),
                             repr(r.published),repr(r.margin),REFERENCE_ID) for r in entries))
     atomic_bytes(path,data)
 
@@ -231,7 +235,7 @@ def render_public():
     nav=' · '.join(f'[T{t} 子职 {counts[t]} 项]({name})' for t,name in enumerate(tiers,1))
     lines=['# 全收录综合分与官方同阶百分位','','公开职业及子职按四阶段列在下方。要看某个分数由哪些实测和特性产生，请从[正式评测总榜](../../../../Rankings/README.md)进入单篇。各阶排序、其他书目和构筑另有入口。','',nav,'',
            '[关联出版物及具名构筑](其他路线.md) · [未舍入分数及双环境全表](公开全部分数.csv) · [两种团风的既有试算](../全收录百分位试读.csv) · [百分位口径](../../2026-12-04-overall-percentiles.md)','',
-           f'本版收录 {len(subjects)} 个身份、{len(main):,} 个主评阶段。每格依次为综合分和官方同阶 P。13 个核心本职等权，本职内的正式子职均分该本职的权重，参照共 143 个子职。相同分数取并列权重的中点。','',
+           f'本版收录 {len(subjects)} 个身份、{len(main):,} 个主评阶段。每格依次为综合档位、综合分和官方同阶 P。13 个核心本职等权，本职内的正式子职均分该本职的权重，参照共 143 个子职。相同分数取并列权重的中点。','',
            '超出参照时，同格附距官方上沿或下沿的分差和公开同阶 P。公开参照在 T1、T2 各有 559 个身份，T3、T4 各有 537 个。阶段栏的「—」表示超出出版等级。主评环境按整段生涯采用。英文名和完整身份保存在 CSV。','',
            ' · '.join(('[13 个官方基础职业](#官方基础职业)','[扩展本职与协力者](#扩展本职与协力者)','[官方子职](#官方子职)','[UA 子职](#ua-子职)','[合作方与出版第三方子职](#合作方与出版第三方子职)')),'']
     family_counts=Counter((s.family,s.kind) for s in subjects.values())
@@ -246,7 +250,7 @@ def render_public():
     for t,f in enumerate(tiers,1):write_md(OUT/f,tier_page(t,subs))
     related=[r for r in entries if r.route!='原书' and r.selection=='采用'];named=[r for r in builds if r.selection=='采用']
     lines=['# 关联出版物及具名构筑','','[返回公开总览](README.md) · [逐阶双环境明细](公开全部分数.csv)','',
-           '每格为综合分和官方同阶 P。每种书目或固定构筑路线独立选择其整段生涯适用的环境。','',
+           '每格为综合档位、综合分和官方同阶 P。每种书目或固定构筑路线独立选择其整段生涯适用的环境。','',
            '## 关联出版物','','关联书对照采用另一套实际开放的资源。原书结果见公开总览。','']
     for typ in ('本职','子职'):
         lines+=['### '+typ,'',*career_table([r for r in related if r.who.kind==typ],base=typ=='本职'),'']

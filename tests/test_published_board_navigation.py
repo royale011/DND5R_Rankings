@@ -16,7 +16,7 @@ from strength.reviews.board_checks import _tables
 class PublishedBoardNavigationTests(unittest.TestCase):
     def setUp(self):
         b=self.boards=Boards.__new__(Boards)
-        b.all_results={};b.docs={};b.named={};b.stages={};b.ranges={('regular-a',2):'43.950–44.050'}
+        b.all_results={};b.docs={};b.named={};b.stages={};b.pairs={('regular-a',2):(43.95,44.05)};b.ranges={('regular-a',2):'43.950–44.050'}
         # Fifth and sixth really tie. An expired title sorts first at its only tier.
         for key,points,source,cap in (
             ('regular-a',44,'official',4),('regular-b',43,'official',4),
@@ -33,7 +33,7 @@ class PublishedBoardNavigationTests(unittest.TestCase):
                 end=SimpleNamespace(continuous=points,net_pp=4,displayed_score=points)
                 b.stages[key,t]=SimpleNamespace(tier=t,subject=who,primary=end)
         b.reason=lambda r:r.subject.key+' choice'
-        self.patcher=patch('strength.formal_measures.percent_position',lambda t,end:f'{end.continuous} · P50.0')
+        self.patcher=patch('strength.formal_measures.percent_position',lambda t,end,**kw:f'{end.continuous} · P50.0')
         self.patcher.start();self.addCleanup(self.patcher.stop)
 
     def test_stage_lists_are_pure_and_preserve_the_shared_guest_and_cap(self):
@@ -45,8 +45,8 @@ class PublishedBoardNavigationTests(unittest.TestCase):
             p=Path(work)/'Tier-2.md';p.write_text(b.stage_page('edition',2),'utf8')
             sections=_tables(p)
             self.assertEqual(set(sections),{('官方子职',2),('扩展子职',2)})
-            self.assertEqual(sections['官方子职',2][0][2],'43.950–44.050')
-            self.assertEqual(sections['官方子职',2][1][2],'未测')
+            self.assertEqual(sections['官方子职',2][0][3],'43.950–44.050')
+            self.assertEqual(sections['官方子职',2][1][3],'未测')
             self.assertEqual([r[-1] for r in sections['扩展子职',2]],['ua choice','guest choice'])
             self.assertEqual([r[-1] for r in sections['官方子职',2]],
                              [s+' choice' for s in ('regular-a','regular-b','regular-c','regular-d','tie-a','tie-b','guest')])

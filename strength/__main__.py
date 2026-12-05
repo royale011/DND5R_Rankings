@@ -139,7 +139,7 @@ def main(argv=None):
         case=separate_day_mix(Scenario.read(a.scenario))
         if case.resources or case.scenes:
             raise ValueError('A changed printed build needs measured alternatives for that fixed progression')
-        result=build_careers.tables(folder,a.out,policy=case.policy)
+        result=build_careers.tables(folder,a.out,policy=case.policy if a.scenario else None)
         emit({'output':str(a.out),'stages':result['source']['scores'],'files':result['files']});return
     from .edits import separate_day_mix
     scenario=separate_day_mix(Scenario.read(getattr(a,'scenario',None)))
@@ -193,6 +193,10 @@ def main(argv=None):
     from .scope import select
     store,scores,policy,replay=evaluation(folder,scenario,variant=a.variant,restrict=a.subject)
     scores=select(scores,folder,historical=a.historical)
+    paired={}
+    if a.bands=='current' and not (a.scenario or a.variant or joint):
+        from .repeatability import pairs
+        paired=pairs(folder)
     if a.command=='rank':
         if a.format=='json':
             from .report import grades
@@ -204,14 +208,19 @@ def main(argv=None):
                 row=asdict(r)
                 if bands:
                     from .percentiles import official_position
+                    from .bands import band,label
                     for side in ('primary','alternate'):
-                        row[side]['official_percentile']=official_position(r.tier,row[side]['continuous'])
+                        x=row[side]['continuous']
+                        row[side]['official_percentile']=official_position(r.tier,x)
+                        row[side]['overall_band']=band(r.tier,x)
+                        pair=paired.get((r.subject.key,r.tier)) if side=='primary' else None
+                        row[side]['band_label']=label(r.tier,x,pair)
                 records.append(row)
             text=json.dumps(records,ensure_ascii=False,indent=2,allow_nan=False)+'\n'
-        else:text=rankings(scores,mode=a.bands,show_related=a.related)
+        else:text=rankings(scores,mode=a.bands,show_related=a.related,paired=paired)
     else:
         if not a.subject or len(a.subject)!=1:parser.error('review requires exactly one --subject identity')
-        text=review(store,scores,a.subject[0],policy=policy,mode=a.bands,destination=a.out,replayed=replay)
+        text=review(store,scores,a.subject[0],policy=policy,mode=a.bands,destination=a.out,replayed=replay,paired=paired)
     if a.out:atomic_bytes(a.out,text.encode('utf8'))
     else:print(text,end='')
 

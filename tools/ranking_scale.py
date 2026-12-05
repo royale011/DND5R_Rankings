@@ -38,11 +38,20 @@ def _validate_manifest(data: object) -> dict:
             "ranking-scale manifest has a noncanonical "
             "published_tier_count_marker"
         )
-    if data.get("active_score_format") != "score-percentile-v1":
+    if data.get("overall_bands") != {
+        "ascending": ["D","C","B","B+","A-","A","A+","S-","S","S+","EX"],
+        "percentile_cut_numerators":[60,120,150,180,200,220,240,260,280],
+        "percentile_cut_denominator":3,
+        "ex_from":[48.5,57.5,59.0,60.0],
+        "frozen_from":"v2.41.4-strength-602518e4ec911ddb",
+    }:
+        raise ValueError("Unexpected score-percentile-v2 boundaries")
+    if data.get("active_score_format") != "score-percentile-v2":
         raise ValueError("Expected the current numerical score and official percentile format")
     policy = data.get("score_policy", {})
     env = data.get("dual_environment", {})
-    if (policy.get("group_weights") != {"days": .50, "damage": .10, "field": .22, "control": .18}
+    if (policy.get("order") != ["band_desc","continuous_desc","net_pp_desc","key_asc"]
+            or policy.get("group_weights") != {"days": .50, "damage": .10, "field": .22, "control": .18}
             or [env.get(k) for k in ("day", "damage", "field", "shared")] != [.50,.10,.22,.18]
             or policy.get("teams") != {"mixed": .5, "bard": .5}
             or policy.get("qualification_compression") is not True
@@ -60,9 +69,9 @@ def _validate_manifest(data: object) -> dict:
         raise ValueError("ranking-scale manifest has unexpected current headers")
     if data.get("legacy_overall_table_headers") != expected_legacy_headers:
         raise ValueError("ranking-scale manifest has unexpected legacy headers")
-    if 'percentile_table' in data and data['percentile_table'] != {
+    if data.get('percentile_table') != {
         'reference':'official-subclasses-equal-class-2026-12-04-v1',
-        'header':['阶段','综合分','官方同阶 P','参照外读数','具体理由'],
+        'header':['阶段','综合档位','综合分','官方同阶 P','参照外读数','具体理由'],
     }:
         raise ValueError('invalid versioned official percentile table')
 
@@ -205,6 +214,7 @@ def load_manifest() -> dict:
 
 MANIFEST = load_manifest()
 SCORE_VERSION = MANIFEST["active_score_format"]
+PREVIOUS_SCORE_VERSION = "score-percentile-v1"
 # Compatibility API used only by historical letter-review readers and fixtures.
 ACTIVE_OVERALL_VERSION: str = MANIFEST["active_overall_scale_version"]
 LEGACY_DEFAULT_OVERALL_VERSION: str = MANIFEST[
@@ -236,6 +246,11 @@ class OverallRow:
     score: float | None = None
     percentile: float | None = None
     boundary: str | None = None
+    band_note: str = ""
+
+    @property
+    def band_label(self):
+        return (self.rank or "") + self.band_note
 
 
 @dataclass(frozen=True)
@@ -262,7 +277,7 @@ def explicit_overall_scale_version(
         return None
     match = matches[0]
     version = match.group(1)
-    if version != SCORE_VERSION and version not in OVERALL_ORDERS:
+    if version not in (SCORE_VERSION,PREVIOUS_SCORE_VERSION) and version not in OVERALL_ORDERS:
         raise ValueError(f"unknown overall scale version {version!r}{where}")
     canonical = MANIFEST["review_marker"].format(version=version)
     if match.group(0) != canonical:
@@ -402,16 +417,19 @@ def parse_overall_review_text(
         else MANIFEST["legacy_overall_table_headers"]
     )
     percentile_format = MANIFEST.get('percentile_table',{})
-    by_percentile = header == percentile_format.get('header')
+    with_bands = header == percentile_format["header"]
+    by_percentile = with_bands or header == [x for x in percentile_format["header"] if x!="综合档位"]
+    expected_versions = (SCORE_VERSION,) if with_bands else (PREVIOUS_SCORE_VERSION, ACTIVE_OVERALL_VERSION)
+    band_labels = {}
     ref_markers = re.findall(r'^<!-- percentile_reference: ([A-Za-z0-9._-]+) -->\r?$',text,re.M)
     if by_percentile:
-        if (explicit_version not in (SCORE_VERSION, ACTIVE_OVERALL_VERSION) or ref_markers != [percentile_format['reference']] or
+        if (explicit_version not in expected_versions or ref_markers != [percentile_format['reference']] or
                 not re.search(r'^<!-- strength_edition: [A-Za-z0-9._-]+ -->\r?$',text,re.M)):
             raise ValueError(f"An official percentile table needs the numerical edition and accepted reference{where}")
         insertion=count_matches[0].start() if count_matches else scale_matches[0].start()
         if not adjacent(text[:insertion],f'<!-- percentile_reference: {ref_markers[0]} -->'):
             raise ValueError(f"Misplaced official percentile reference{where}")
-    elif ref_markers or explicit_version == SCORE_VERSION:
+    elif ref_markers or explicit_version in (SCORE_VERSION,PREVIOUS_SCORE_VERSION):
         raise ValueError(f"Percentile reference on an unrelated overall table{where}")
     if not by_percentile and header not in expected_headers:
         raise ValueError(
@@ -464,6 +482,30 @@ def parse_overall_review_text(
                 gap=re.fullmatch(direction+r' (?:\d+\.\d{3}|不足 0\.001|<0\.001) 分，公开 P((?:0|[1-9]\d?|100)\.\d)',boundary)
                 if not gap or float(gap[1])>100:raise ValueError(f"Missing percentile boundary for {tier}{where}")
             elif boundary!='—':raise ValueError(f"Unexpected percentile boundary for {tier}{where}")
+            if with_bands:
+                tag=cells[header.index("综合档位")]
+                main,_,suffix=tag.partition("（")
+                allowed=MANIFEST["overall_bands"]["ascending"]
+                if main not in allowed:
+                    raise ValueError(f"Unknown overall band for {tier}{where}")
+                rules=MANIFEST["overall_bands"]
+                ex_start=rules["ex_from"][TIER_LABELS.index(tier)]
+                # The reader sees rounded values. Publication checks the original full precision.
+                if main=="EX":
+                    if float(rank)<ex_start:
+                        raise ValueError(f"Score below EX for {tier}{where}")
+                else:
+                    edges=[0.,*(n/rules["percentile_cut_denominator"] for n in rules["percentile_cut_numerators"]),100.]
+                    index=allowed.index(main)
+                    if float(rank)>ex_start or not edges[index]-.05000001<=pct<=edges[index+1]+.05000001:
+                        raise ValueError(f"Band contradicts score or percentile for {tier}{where}")
+                if "（" in tag:
+                    other=suffix.removeprefix("临界 ").removesuffix("）").split("／")
+                    pending=main=="EX" and suffix=="待复核）" and "<!-- strength_edition: private-" in text
+                    if not pending and (suffix != "临界 "+"／".join(other)+"）" or len(other)>2 or
+                          any(x not in allowed or x==main for x in other) or len(set(other))!=len(other)):
+                        raise ValueError(f"Invalid transition for {tier}{where}")
+                band_labels[tier]=(main,tag[len(main):])
             positions[tier]=(pct,boundary)
         reason = cells[reason_index]
         if not rank:
@@ -532,7 +574,7 @@ def parse_overall_review_text(
         decorated = re.fullmatch(r"([A-Z]+[+-]*)（(\d{1,2}\.\d{3})）", rank)
         if by_percentile:
             score=float(rank)
-            rank=None
+            rank=band_labels.get(tier,(None,""))[0]
         elif decorated:
             if version != ACTIVE_OVERALL_VERSION or not re.search(r"<!-- strength_edition: [A-Za-z0-9._-]+ -->", text):
                 raise ValueError(f"a numeric rating needs its source edition{where}")
@@ -544,7 +586,7 @@ def parse_overall_review_text(
         if not by_percentile:
             validate_overall_rank(version, rank, path)
         pct,boundary=positions.get(tier,(None,None))
-        rows.append(OverallRow(tier=tier, rank=rank, reason=reason, score=score,percentile=pct,boundary=boundary))
+        rows.append(OverallRow(tier=tier, rank=rank, reason=reason, score=score,percentile=pct,boundary=boundary,band_note=band_labels.get(tier,(None,""))[1]))
     return OverallReview(version=version, rows=tuple(rows),percentile_reference=ref_markers[0] if ref_markers else None)
 
 

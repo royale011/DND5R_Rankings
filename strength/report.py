@@ -23,10 +23,11 @@ def table(head, rows):
     return [row(head),row(['---']*len(head)),*(row(r) for r in rows)]
 
 
-def shown(endpoint,bands,tier):
+def shown(endpoint,bands,tier,pair=None):
     from .percentiles import displayed_position
+    from .bands import label
     n=f'{endpoint.displayed_score:.3f}'
-    return f'{n} · {displayed_position(tier,endpoint.continuous)}' if bands else n
+    return f'{label(tier,endpoint.continuous,pair)} · {n} · {displayed_position(tier,endpoint.continuous)}' if bands else n
 
 
 def display_name(subject):
@@ -39,7 +40,8 @@ def grades(mode):
     raise ValueError(('unknown display scale',mode))
 
 
-def rankings(results, *, mode='current',show_related=False):
+def rankings(results, *, mode='current',show_related=False,paired=None):
+    paired=paired or {}
     bands=grades(mode)
     visible=[v for v in results.values() if v.subject.shelf=='same']
     bases={r.subject.key:r.subject for r in visible if r.subject.kind=='base'}
@@ -47,7 +49,7 @@ def rankings(results, *, mode='current',show_related=False):
            '分数来自两支队伍在同等预算下的任务交付。每个身份按已出版等级比较两套环境，再为整段生涯选一次主版本。空白阶段以长横线表示。','',
            '## 十三个基础职业','']
     def four(s):
-        return tuple(shown(results[s.key,t].primary,bands,t) if (s.key,t) in results else '—' for t in range(1,5))
+        return tuple(shown(results[s.key,t].primary,bands,t,paired.get((s.key,t))) if (s.key,t) in results else '—' for t in range(1,5))
     lines+=table(('本职','T1','T2','T3','T4'),((display_name(bases[k]),*four(bases[k])) for k in sorted(set(CORE)&bases.keys())))
     lines+=['','## 扩展本职与协力者','']
     lines+=table(('本职','来源','T1','T2','T3','T4'),((display_name(s),s.source,*four(s)) for s in sorted(bases.values(),key=lambda s:(s.en,s.key)) if s.key not in CORE))
@@ -56,7 +58,7 @@ def rankings(results, *, mode='current',show_related=False):
                        key=lambda r:(-r.primary.continuous,-r.primary.net_pp,r.subject.key))
         lines+=['',f'## T{t} 子职','']
         lines+=table(('子职','本职','出版来源','综合分','主环境','混合队净增 pp','诗人队净增 pp'),
-                     ((display_name(r.subject),r.subject.class_name,r.subject.source,shown(r.primary,bands,r.tier),
+                     ((display_name(r.subject),r.subject.class_name,r.subject.source,shown(r.primary,bands,r.tier,paired.get((r.subject.key,r.tier))),
                        ENV_LABELS[r.primary.environment],f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in ordered))
     if show_related:
         secondary={r.subject.key:r.subject for r in results.values() if r.subject.shelf!='same'}
@@ -92,7 +94,8 @@ def stage_reason(result, contributions, labels):
     return '同条件下两队的各项交付均与替补持平。'
 
 
-def review(store,results,subject_key,*,policy=None,mode='current',destination=None,replayed=None):
+def review(store,results,subject_key,*,policy=None,mode='current',destination=None,replayed=None,paired=None):
+    paired=paired or {}
     subject=store.by_key[subject_key];p=policy or Policy();bands=grades(mode)
     stages=[results[subject_key,t] for t in range(1,5) if (subject_key,t) in results]
     if not stages:raise KeyError(subject_key)
@@ -104,7 +107,7 @@ def review(store,results,subject_key,*,policy=None,mode='current',destination=No
             notes=[dict(r) for r in db.execute('SELECT * FROM note WHERE subject_key=? ORDER BY min_level,topic',(subject.identity_key,))]
     lines=['# '+display_name(subject),'',f'{subject.source} 收录于本次评测的第 1–{subject.level_limit} 级。本报告按整段生涯采用{ENV_LABELS[stages[0].primary.environment]}环境。','']
     lines+=table(('阶段','综合分','另一环境','混合队净增 pp','诗人队净增 pp'),
-                 ((f'T{r.tier}',shown(r.primary,bands,r.tier),shown(r.alternate,bands,r.tier),f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in stages))
+                 ((f'T{r.tier}',shown(r.primary,bands,r.tier,paired.get((r.subject.key,r.tier))),shown(r.alternate,bands,r.tier),f'{r.primary.party_pp[0]:.3f}',f'{r.primary.party_pp[1]:.3f}') for r in stages))
     for n in notes:
         links=[]
         for ref in json.loads(n['evidence_json']):

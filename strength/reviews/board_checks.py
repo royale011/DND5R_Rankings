@@ -73,7 +73,7 @@ def verify(boards,root=ROOT):
             joined[row['identity']][row['variant']]=(initial_class,newly_present)
     for k,cells,links in zip(sorted(builds),build_rows,originals,strict=True):
         dest=(root/boards.named[k]).resolve()
-        wanted=[percent_position(t,boards.stages[k,t].primary) if (k,t) in boards.stages else '—' for t in range(1,5)]
+        wanted=[boards.cell(boards.stages[k,t]) if (k,t) in boards.stages else '—' for t in range(1,5)]
         original=source_path(k,directory=root/'data/strength/inputs/build-manuscripts')
         if (len(links)!=3 or _destination(cells[0],portal)!=dest or cells[1:]!=wanted or _destination(links[0],build_hub)!=dest or
                 links[1]!=training_description(joined[k],class_names) or _destination(links[2],build_hub)!=original.resolve()):
@@ -98,7 +98,7 @@ def verify(boards,root=ROOT):
             rows=preview_rows.get((label,t),[])
             if len(rows)!=len(wanted):raise ValueError(('portal previews omit or mix entries',label,t))
             for cells,k in zip(rows,wanted,strict=True):
-                if len(cells)!=4 or _destination(cells[3],portal)!=standalone[k,t][0] or cells[1]!=percent_position(t,boards.stages[k,t].primary):
+                if len(cells)!=5 or _destination(cells[4],portal)!=standalone[k,t][0] or cells[1]!=boards.grade(boards.stages[k,t]) or cells[2]!=percent_position(t,boards.stages[k,t].primary,include_band=False):
                     raise ValueError(('incorrect portal preview',label,t,k))
                 preview_count+=1
         if set(_tables(page))!={(section,t) for section,names in parts if order(names,t)}:
@@ -120,9 +120,9 @@ def verify(boards,root=ROOT):
                 if rows:sections+=1
                 for cells,k in zip(rows,wanted,strict=True):
                     endpoint=boards.stages[k,t].primary;dest,reason=standalone[k,t]
-                    if cells[2]!=boards.ranges.get((k,t),"未测"):
+                    if cells[3]!=boards.ranges.get((k,t),"未测"):
                         raise ValueError(("incorrect paired score range",path,k,t))
-                    if cells[1]!=percent_position(t,endpoint) or _destination(cells[-2],path)!=dest or cells[-1]!=reason:
+                    if cells[1]!=boards.grade(boards.stages[k,t]) or cells[2]!=percent_position(t,endpoint,include_band=False) or _destination(cells[-2],path)!=dest or cells[-1]!=reason:
                         raise ValueError(('score, rank order, link, or reason differs from the individual review',path,title,k,t))
                     total+=1
     return {'indexes':len(jobs)+1,'tier_tables':sections,'score_reason_links':total,

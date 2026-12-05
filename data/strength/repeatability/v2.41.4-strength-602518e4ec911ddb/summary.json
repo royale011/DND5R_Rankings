@@ -1,7 +1,11 @@
 {
   "by_tier": {
     "1": {
+      "across_bands": 27,
       "adjacent": 523,
+      "all_reversals": 1739,
+      "batch_band_changes": 36,
+      "calibration_ex": 48.5,
       "intersecting_ranges": 485,
       "maximum_spread": 0.35011720427878856,
       "median_spread": 0.0767713624799704,
@@ -10,7 +14,11 @@
       "subclasses": 524
     },
     "2": {
+      "across_bands": 63,
       "adjacent": 523,
+      "all_reversals": 1259,
+      "batch_band_changes": 48,
+      "calibration_ex": 57.5,
       "intersecting_ranges": 458,
       "maximum_spread": 0.3575710663823344,
       "median_spread": 0.0732406382125248,
@@ -19,7 +27,11 @@
       "subclasses": 524
     },
     "3": {
+      "across_bands": 14,
       "adjacent": 508,
+      "all_reversals": 693,
+      "batch_band_changes": 13,
+      "calibration_ex": 59.0,
       "intersecting_ranges": 353,
       "maximum_spread": 0.27557327327355097,
       "median_spread": 0.02518942070900465,
@@ -28,7 +40,11 @@
       "subclasses": 509
     },
     "4": {
+      "across_bands": 18,
       "adjacent": 508,
+      "all_reversals": 865,
+      "batch_band_changes": 32,
+      "calibration_ex": 60.0,
       "intersecting_ranges": 412,
       "maximum_spread": 0.6788978491220803,
       "median_spread": 0.03716117173711808,
@@ -39,6 +55,12 @@
   },
   "data_sha256": "cb8e3720390b0a48a1dd8c9c4f63b35e74e97a5c36fad3df2191205ad0caa1d0",
   "edition": "v2.41.4-strength-602518e4ec911ddb",
+  "frozen_ex": [
+    48.5,
+    57.5,
+    59.0,
+    60.0
+  ],
   "scope": "Two held-out day and field batches with fixed control, damage, primary environment and gate. Not a confidence interval.",
   "stages": 2372
 }

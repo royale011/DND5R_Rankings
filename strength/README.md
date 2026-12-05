@@ -15,7 +15,7 @@
 
 ## 读取结果
 
-正式评测的综合表现采用三位小数综合分和一位小数的官方同阶 P。四阶使用已冻结的 143 个官方子职参照。用未舍入分数查百分位；超出参照时显示与边界的分差和固定公开名单中的位置。[公开全量预览](../docs/work-notes/overall-percentiles/清单/README.md) · [映射规则和单分查询](../docs/work-notes/2026-12-04-overall-percentiles.md)
+正式评测按 [score-percentile-v2](../docs/work-notes/score-interpretation.md) 同时给出综合档位、三位小数综合分和一位小数的官方同阶 P。四阶使用已冻结的 143 个官方子职参照。用未舍入分数查百分位；超出参照时显示与边界的分差和固定公开名单中的位置。[公开全量预览](../docs/work-notes/overall-percentiles/清单/README.md) · [映射规则和单分查询](../docs/work-notes/2026-12-04-overall-percentiles.md)
 
 运行 `py -3.12 docs/work-notes/overall-percentiles/list_scores.py` 可从当前公开数值发布重新生成预览。参考分布独立版本化，补测某项或增添一个候选时仍可查同一参照。
 
@@ -27,11 +27,11 @@ py -3.12 -m strength review --subject 'Fighter/Echo Knight/EGW' --out echo-knigh
 py -3.12 -m strength rank --format json --out scores.json
 ```
 
-默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。默认展示综合分和固定官方同阶 P，`--bands none` 可只看分数。字母仅用于功能、DPR、设计等独立分项。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
+默认读取 `data/strength/current.json` 指向的发布。`--data` 可选择一个已有的本地 SQLite 目录。默认展示综合档位、综合分和固定官方同阶 P，`--bands none` 可只看分数。综合档位使用[独立分档规则](bands.py)，同一套规则也适用于具名构筑。私设不参与公开校准。JSON 结果保留净增、资格上限、未压缩的换算值、连续分和两种环境。标准版和设定加权版按实际出版等级比较整个生涯，只选一次主版本。
 
 `--edition migration-2026-12-01` 可独立查阅重算前的公开数值。这个版本封存了 4,888 个环境分的复现结果，适合复核调权所产生的差异。正式更新另有发布指针。
 
-`python -m strength scores` 按当前数值发布导出 CSV。本职总表按英文名排列，四张子职表各按所属 Tier 的未舍入综合分降序排列。阶段明细包括两种队伍、两套环境、关联书架、连续分和按现行档线显示的分段。只出版到十级的角色只进入 T1、T2 子职表。私有作品运行 `python -m strength private scores`，现行稿与历史稿分别保存。
+`python -m strength scores` 按当前数值发布导出 CSV。本职总表按英文名排列，四张子职表各按所属 Tier 的综合档位、档内未舍入分降序排列。阶段明细包括两种队伍、两套环境、关联书架、连续分和对应综合档位。默认采用环境的两批跨档情况随主档显示，未实测的对照环境不套用主环境的临界标记。综合档位分布和每五分直方图分别导出。只出版到十级的角色只进入 T1、T2 子职表。私有作品运行 `python -m strength private scores`，现行稿与历史稿分别保存。
 
 从全体职业的已签数值库运行 `python -m strength scores --facets` 可另存六项 DPR 及十一项受控能力的分数和现行档。伤害表保留普通档、整阶 EX 和条件见证数。功能表一并列本人、普通替补和固定诗人的完成率，区分零增量、无法交付和对照已满。
 

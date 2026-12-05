@@ -50,6 +50,8 @@ def verify(*,write=False):
     folder=minimum_folder();edition=json.loads((folder/'release.json').read_bytes())['version'];authors=notes()
     main=Scores(folder);main_scores=main.evaluate();build,build_scores=build_careers.load(folder)
     boards=Boards(folder,main,main_scores,grades('current'),build_data=(build,build_scores),assessments=authors)
+    if not boards.pairs or set(boards.stages)-boards.pairs.keys():
+        raise ValueError("Incomplete default paired observations for the published reviews")
     registry=json.loads((PUBLIC/'formal-review-files.json').read_bytes())
     expected=set(boards.all_results);passed=[];errors={};broken={};phasetotal=0;alternates=0
     cards=day_checks.card_names()
@@ -73,19 +75,19 @@ def verify(*,write=False):
             if ambiguous:=verify_prose(body,identity=k):
                 prose_followups[k]=[{'section':f.section,'text':f.text} for f in ambiguous]
             review=parse_overall_review_text(body,path);design=parse_design_review_text(body,path)
-            if review.version!=SCORE_VERSION or review.percentile_reference!=REFERENCE_ID or any(r.rank is not None for r in review.rows):
-                raise ValueError("Current reviews require score and official percentile only")
+            if review.version!=SCORE_VERSION or review.percentile_reference!=REFERENCE_ID or any(r.rank is None for r in review.rows):
+                raise ValueError("Current reviews require band, score and official percentile")
             if design.version!=ACTIVE_DESIGN_RUBRIC_VERSION or len(design.axis_rows)!=5:raise ValueError('five design axes')
             stages=[boards.stages[k,t] for t in range(1,5) if (k,t) in boards.stages]
             if len(review.rows)!=len(stages) or len(stages)!=len(record['tiers']):raise ValueError('printed tiers')
             for r,scored in zip(stages,review.rows,strict=True):
                 triplet=scored_position(r.tier,r.primary.displayed_score,r.primary.continuous)
                 reason=record['tiers'][str(r.tier)].strip().replace('|','／').replace('\n',' ')
-                if (f'{scored.score:.3f}',f'P{scored.percentile:.1f}',scored.boundary)!=triplet or reason not in scored.reason:
+                if scored.band_label!=boards.grade(r) or (f'{scored.score:.3f}',f'P{scored.percentile:.1f}',scored.boundary)!=triplet or reason not in scored.reason:
                     raise ValueError(('score, percentile or individual tier interpretation',r.tier))
             for peer,measured in other.get(k,[]):
                 for r in stages:
-                    cells=[f'T{r.tier}',percent_position(r.tier,r.primary),percent_position(r.tier,measured[peer.key,r.tier].primary)]
+                    cells=[f'T{r.tier}',boards.cell(r),boards.cell(measured[peer.key,r.tier])]
                     if table(('tier','main','alternate'),[cells])[-1] not in body:raise ValueError(('missing alternate book or named progression',peer.key,r.tier))
                     alternates+=1
             daily=day_checks.check_tables(body,stages,other.get(k,()),day_values[boards.source[k][0]],cards)
@@ -100,6 +102,7 @@ def verify(*,write=False):
             'roles':dict(Counter(boards.all_results[k].kind for k in passed)),'adventure_days':dict(checked_days),
             'verified_files':{k:boards.named[k].as_posix() for k in passed}}
     report['publication_links']=dict(checked_sources)
+    report['score_format']=SCORE_VERSION
     report['prose_for_review']=prose_followups
     if write:
         where=PUBLIC/'formal-publication.json' if report['complete'] else ROOT/'tmp/strength-vectors/formal-review-current/publication-pending.json'
@@ -115,7 +118,7 @@ def write_checklist(report=None,boards=None):
     entries=[];builds=[]
     for k,s in boards.all_results.items():
         target=boards.named[k];book=s.source;link=f'[{target.name}]({target.as_posix().replace(" ","%20")})'
-        note=f'{link}。已核当版源文、分项、综合分与官方同阶 P。'
+        note=f'{link}。已核当版源文、分项、综合档位、临界标记、综合分与官方同阶 P。'
         if s.kind=='build':builds.append(BuildRow('- [x]',target.name,s.zh,note,SCORE_VERSION));continue
         en=s.en if s.kind=='base' else s.class_name+' - '+s.en
         if k.startswith('Wizard/Theurgy/'):

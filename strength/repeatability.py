@@ -160,15 +160,28 @@ def display_range(scores):
 
 
 @lru_cache(maxsize=2)
+def pairs(folder):
+    if not (path(folder) / "batches.json.gz").is_file():
+        return {}
+    # The CLI may initially hydrate only one of the two score banks.
+    required=("score-basis.sqlite3","baseline.sqlite3","public-scope.csv","build-score-basis.sqlite3","build-roster.sqlite3")
+    if folder.parent.resolve()==(PUBLIC/"local").resolve() and any(not (folder/n).exists() for n in required):
+        from .release import hydrate
+        hydrate(PUBLIC,required,version=folder.name)
+    return {(r.subject.key,r.tier):tuple(pair) for r,pair,_ in estimate(folder)}
+
+
 def ranges(folder):
     """Only show paired evidence belonging to this exact default edition."""
     if not (path(folder) / "batches.json.gz").exists():
         return {}
-    return {(r.subject.key, r.tier): display_range(pair) for r, pair, _ in estimate(folder)}
+    return {key:display_range(pair) for key,pair in pairs(folder).items()}
 
 
 def publish(folder, *, check=False):
     from .score_tables import csv_bytes
+    from .bands import band, label, calibration, POLICY
+    from itertools import combinations
     from .percentiles import displayed_position
 
     file = path(folder) / "batches.json.gz"
@@ -201,6 +214,7 @@ def publish(folder, *, check=False):
                 repr(e.contributions["damage"]),
                 repr(e.contributions["control"]),
                 e.cap_start,
+                label(r.tier,e.continuous,pair),*(band(r.tier,x) for x in pair),
             ]
         )
         if s.shelf == "same" and s.kind == "subclass":
@@ -214,7 +228,14 @@ def publish(folder, *, check=False):
         )
         gaps = sorted(abs(a - b) for _, (a, b) in order)
         neighbors = [(x[1], y[1]) for x, y in zip(order, order[1:])]
+        indices=[band(t,r.primary.continuous) for r,_ in order]
+        inverted=[(i,j) for i,j in combinations(range(len(order)),2)
+                  if (order[i][1][0]-order[j][1][0])*(order[i][1][1]-order[j][1][1])<0]
         stats[str(t)] = dict(
+            calibration_ex=calibration(order),
+            all_reversals=len(inverted),
+            across_bands=sum(indices[i]!=indices[j] for i,j in inverted),
+            batch_band_changes=sum(band(t,a)!=band(t,b) for _,(a,b) in order),
             subclasses=len(order),
             adjacent=len(neighbors),
             median_spread=median(gaps),
@@ -246,6 +267,7 @@ def publish(folder, *, check=False):
             "固定伤害贡献pp",
             "固定受控题贡献pp",
             "资格压缩起点",
+            "综合档位","A 批档位","B 批档位",
         ],
         rows,
     )
@@ -254,6 +276,7 @@ def publish(folder, *, check=False):
     report = dict(
         edition=folder.name,
         stages=len(rows),
+        frozen_ex=POLICY["ex_from"],
         data_sha256=checksum(file),
         by_tier=stats,
         scope="Two held-out day and field batches with fixed control, damage, primary environment and gate. Not a confidence interval.",

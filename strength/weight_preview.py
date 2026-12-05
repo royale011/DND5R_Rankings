@@ -10,6 +10,8 @@ from pathlib import Path
 
 from . import build_careers
 from .contracts import GROUP_WEIGHTS
+from .bands import POLICY
+from tools.ranking_scale import SCORE_VERSION
 from .formal_measures import minimum_folder
 from .percentiles import REFERENCE_ID, approved
 from .scope import public_keys
@@ -26,8 +28,9 @@ def dataset(folder):
     release=json.loads((folder/'release.json').read_bytes())
     if not release['verification']['complete']:raise ValueError('Unverified public score release')
     classes=Scores(folder); builds,_=build_careers.load(folder)
-    from .repeatability import ranges
+    from .repeatability import ranges,pairs
     paired = ranges(folder)
+    observations=pairs(folder)
     refs=approved()[1]; eligible=public_keys(folder)
     with (folder/'public-scope.csv').open(encoding='utf-8-sig',newline='') as f:
         sources={r['identity']:r for r in csv.DictReader(f) if r['status']=='included'}
@@ -50,9 +53,10 @@ def dataset(folder):
             name=annotations[s.identity_key].get('title') or titles[s.identity_key] or s.zh
             family=FAMILIES[sources[s.key]['authority']] if s.kind!='build' else '具名构筑'
             subjects.append([s.key,name,s.class_name,s.kind,family,s.source,stages,
-                             [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)]])
+                             [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)],
+                             [observations.get((s.key,t)) for t in range(1,len(stages)+1)]])
     if {s[0] for s in subjects if s[3]!='build'}!=eligible:raise ValueError('Explorer omits eligible identities')
-    return dict(release=release['version'],reference=REFERENCE_ID,defaults=list(GROUP_WEIGHTS.values()),
+    return dict(release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)
 

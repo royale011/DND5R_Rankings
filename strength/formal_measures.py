@@ -29,9 +29,10 @@ def minimum_folder(version=None):
     return data_folder(None,version=version,extra=FILES)
 
 
-def percent_position(tier,endpoint):
+def percent_position(tier,endpoint,*,include_band=True,pair=None):
+    from .bands import label
     val,p,bound=scored_position(tier,endpoint.displayed_score,endpoint.continuous)
-    return val+' · '+p+(f'（{bound}）' if bound!='—' else '')
+    return (label(tier,endpoint.continuous,pair)+' · ' if include_band else '')+val+' · '+p+(f'（{bound}）' if bound!='—' else '')
 
 
 class Facets:
@@ -174,7 +175,7 @@ def contributions(stages):
     out+=table(('阶段','混合队','诗人队',*GROUP_LABELS.values()),
                ((f'T{r.tier}',*(f'{v:+.3f}' for v in (*r.primary.party_pp,*(r.primary.contributions[g] for g in GROUP_LABELS)))) for r in stages))
     if any(abs(r.primary.continuous-r.alternate.continuous)>1e-10 or r.primary.environment=='setting' for r in stages):
-        out+=['','### 两种环境','',*table(('阶段','采用环境','分数与官方同阶 P','对照环境','分数与官方同阶 P'),
+        out+=['','### 两种环境','',*table(('阶段','采用环境','档位、分数与官方同阶 P','对照环境','档位、分数与官方同阶 P'),
                      ((f'T{r.tier}',ENV_LABELS[r.primary.environment],percent_position(r.tier,r.primary),ENV_LABELS[r.alternate.environment],
                        percent_position(r.tier,r.alternate)) for r in stages))]
     return '\n'.join(out)

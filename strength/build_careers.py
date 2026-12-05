@@ -126,7 +126,12 @@ def first_multiclass(folder):
     return dict(routes)
 
 
-def tables(folder,output,*,policy=None):
+def tables(folder,output,*,policy=None,paired=None):
+    from tools.ranking_scale import SCORE_VERSION
+    from .bands import band,display
+    if paired is None:
+        from .repeatability import pairs
+        paired=pairs(folder) if policy is None else {}
     from .percentiles import displayed_position, REFERENCE_ID
     from .score_tables import csv_bytes
     from .storage import atomic_bytes,write_json
@@ -141,7 +146,7 @@ def tables(folder,output,*,policy=None):
     origins={(r['identity'],r['variant']):r for r in proof['character_sources']}
     rows=[];detail=[]
     fields=['具名构筑','固定路线','20级组成','初始属性依据','身份']
-    for t in range(1,5):fields.extend([f'T{t}综合分',f'T{t}官方同阶 P'])
+    for t in range(1,5):fields.extend([f'T{t}综合档位',f'T{t}综合分',f'T{t}官方同阶 P'])
     for s in sorted(bank.by_key.values(),key=lambda s:(s.identity_key,s.shelf!='same',s.key)):
         identity,variant=cards[s.id]
         name='原稿主线' if variant=='default' else '战士2级爆发变体' if variant=='Fighter2_turret' else variant
@@ -149,25 +154,25 @@ def tables(folder,output,*,policy=None):
               '原稿' if origins[identity,variant]['printed_complete_start'] else '按原稿要求补足27点购点',identity]
         for t in range(1,5):
             r=stages[s.key,t]
-            line.extend([f'{r.primary.displayed_score:.3f}',displayed_position(t,r.primary.continuous)])
+            line.extend([display(r,paired),f'{r.primary.displayed_score:.3f}',displayed_position(t,r.primary.continuous)])
             for name,endpoint in (('采用',r.primary),('对照',r.alternate)):
-                detail.append([s.zh,identity,variant,t,name,endpoint.environment,f'{endpoint.displayed_score:.3f}',
+                detail.append([s.zh,identity,variant,t,name,endpoint.environment,display(r,paired) if name=='采用' else band(t,endpoint.continuous),f'{endpoint.displayed_score:.3f}',
                                displayed_position(t,endpoint.continuous),repr(endpoint.continuous),*map(repr,endpoint.party_pp),
                                *(repr(endpoint.contributions[g]) for g in ('days','damage','field','control'))])
         rows.append(line)
     output.mkdir(parents=True,exist_ok=True)
     atomic_bytes(output/'具名构筑.csv',csv_bytes(fields,rows))
-    atomic_bytes(output/'具名阶段明细.csv',csv_bytes(['具名构筑','身份','固定路线','Tier','主副版本','环境','综合分','官方同阶 P','未舍入综合分',
+    atomic_bytes(output/'具名阶段明细.csv',csv_bytes(['具名构筑','身份','固定路线','Tier','主副版本','环境','综合档位','综合分','官方同阶 P','未舍入综合分',
                                                 '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp'],detail))
     from dataclasses import asdict
     from .policy import Policy
-    result={'source':proof,'display_scale':'score-percentile-v1','percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
+    result={'source':proof,'display_scale':SCORE_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
             'files':{n:checksum(output/n) for n in ('具名构筑.csv','具名阶段明细.csv')}}
     write_json(output/'build-scores-manifest.json',result)
     return result
 
 
-def publish(folder,storage):
+def publish(folder,storage,*,paired=None):
     from .release import publish as seal
     proof=json.loads((folder/'build-score-ready.json').read_bytes())
     if not proof['complete'] or proof['matrix_sha256']!=checksum(folder/MATRIX) or proof['roster_sha256']!=checksum(folder/ROSTER):
@@ -175,5 +180,5 @@ def publish(folder,storage):
     version='named-builds-'+proof['matrix_sha256'][:16]
     seal(folder,version,root=storage,names=(MATRIX,ROSTER,'build-score-ready.json'),verification=proof,activate=False)
     destination=storage/'score-tables'/version
-    tables(folder,destination)
+    tables(folder,destination,paired=paired)
     return version,destination

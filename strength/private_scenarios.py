@@ -51,7 +51,8 @@ def numeric(folder,scenario,*,original=False):
 
 def evaluate(folder,scenario,*,mode='current'):
     rows=numeric(folder,scenario);by={(r['key'],r['tier']):r for r in rows}
-    def label(r):return f"{r['score']:.3f} · {displayed_position(r['tier'],r['continuous'])}" if mode=='current' else f"{r['score']:.3f}"
+    from .bands import label as band_label
+    def label(r):return f"{band_label(r['tier'],r['continuous'],provisional=True)} · {r['score']:.3f} · {displayed_position(r['tier'],r['continuous'])}" if mode=='current' else f"{r['score']:.3f}"
     text=['# 自家作品的私有评测','']
     for scope,title in (('现行','现行作品'),('历史','历史稿对照')):
         keys=sorted({r['key'] for r in rows if r['scope']==scope},key=lambda k:(by[k,1]['class_name'],by[k,1]['label']))

@@ -16,6 +16,8 @@ def signature(data):
 def numeric(folder):
     """Hash by stable identity, independently of SQLite row ids, timestamps and page layout."""
     public = public_keys(folder)
+    from ..bands import band
+    grades = []
     stages = []
     positions = []
     unrounded = []
@@ -30,6 +32,7 @@ def numeric(folder):
             if not named and row.subject.identity_key not in public:
                 continue
             for endpoint in (row.primary, row.alternate):
+                grades.append([name,t,endpoint.environment,band(t,endpoint.continuous)])
                 unrounded.append([name, t, endpoint.environment, f"{endpoint.continuous:.9f}"])
                 stages.append(
                     [
@@ -50,6 +53,7 @@ def numeric(folder):
         tier_environments=len(stages),
         scores_and_p=signature(stages),
         continuous_9dp=signature(unrounded),
+        bands=signature(grades),
         primary_order=signature(positions),
     )
 

@@ -20,7 +20,7 @@ def refresh():
     edition=current_release(PUBLIC).name
     folder=hydrate(PUBLIC,(*SCORE_FILES,*FILES,'damage-class-ready.json','damage-class-tiers.sqlite3'),version=edition)
     if not json.loads((folder/'release.json').read_bytes())['verification']['complete']:raise ValueError('Unverified numerical release')
-    from ..repeatability import publish as repeatability
+    from ..repeatability import publish as repeatability, pairs
     repeatability(folder)
     destination=PUBLIC/'score-tables'/edition
     score_tables.public(folder,destination);aspect_tables.export(folder,destination/'分项')
@@ -30,7 +30,7 @@ def refresh():
     with TemporaryDirectory(dir=PUBLIC/'local',prefix='named-refresh-') as work:
         for name in (build_careers.MATRIX,build_careers.ROSTER,'build-score-ready.json'):
             shutil.copyfile(folder/name,Path(work)/name)
-        build_careers.publish(Path(work),PUBLIC)
+        build_careers.publish(Path(work),PUBLIC,paired=pairs(folder))
     subprocess.run([sys.executable,'-X','utf8',str(ROOT/'docs/work-notes/overall-percentiles/list_scores.py')],check=True,cwd=ROOT)
     written=render(folder)
     for group in ('classes','root'):published_boards(group,folder=folder)
