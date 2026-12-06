@@ -2,9 +2,9 @@
 
 > 历史记录。2026-12-05 起使用[方案 E 与线性版固定同阶 P](score-interpretation.md)，旧示例只用于回查原版。
 
-2026 年 12 月 4 日已确认采用「综合分｜官方同阶 P」。例如无子职法师的 T4 写为 **56.460 分｜官方同阶 P50.8**。综合分保留资格上限、两种队伍和整段生涯选定的环境。P 表示该分数在一个明确的同阶参照中的位置。公开总览、T1–T4 子职排序与其他路线均按此口径生成，原发布的字母档可作历史对照。[公开全量预览](overall-percentiles/清单/README.md) · [调权试算](overall-percentiles/全收录百分位试读.csv) · [原数值明细](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv)
+2026 年 12 月 4 日已确认采用「综合分｜官方同阶 P」。例如无子职法师的 T4 写为 **56.460 分｜官方同阶 P50.8**。综合分保留资格上限、两种队伍和整段生涯选定的环境。P 表示该分数在一个明确的同阶参照中的位置。公开总览、T1–T4 子职排序与其他路线均按此口径生成，原发布的字母档可作历史对照。[公开全量预览](https://github.com/royale011/DND5R_Rankings/blob/643d479dfbbc35f7e71ebe60eafaae2327644367/docs/work-notes/overall-percentiles/清单/README.md) · [调权试算](overall-percentiles/全收录百分位试读.csv) · [原数值明细](../../data/strength/score-tables/v2.41.4-strength-b79e12fca8d74aa8/全部阶段与环境.csv)
 
-本轮预览的主表含 35 个本职和 524 个子职的 2,192 个有效阶段。29 条关联出版物路线另列，具名稿 15 份共 16 条路线。公开精确值表共 4,744 行，覆盖这些路线的采用环境与对照环境。排序使用未舍入综合分，相同实值共享名次。生成时在已签收的身份上核对出版等级和来源，另从原始参照按各本职的分数直接计数复核百分位。[公开核对清单](overall-percentiles/清单/manifest.json)
+本轮预览的主表含 35 个本职和 524 个子职的 2,192 个有效阶段。29 条关联出版物路线另列，具名稿 15 份共 16 条路线。公开精确值表共 4,744 行，覆盖这些路线的采用环境与对照环境。排序使用未舍入综合分，相同实值共享名次。生成时在已签收的身份上核对出版等级和来源，另从原始参照按各本职的分数直接计数复核百分位。[公开核对清单](https://github.com/royale011/DND5R_Rankings/blob/643d479dfbbc35f7e71ebe60eafaae2327644367/docs/work-notes/overall-percentiles/清单/manifest.json)
 
 ## 四把固定的尺
 
@@ -48,8 +48,15 @@
 
 官方参照之外仍可区分强弱。四阶分别有 95、85、29、62 个收录身份在官方下沿以下，T2 有 1 个在上沿以上。正文遇到 P0 或 P100 时改写分差，可并列全收录百分位。例如 T2 城市领域（UA）为 **56.438 分｜高于官方上沿 0.214 分**。即使多个私设都超出参照，仍能看出超出多少。中间位置只显示一位小数；在正式档线附近，如需判断两份相近设计是否真的有差别，应查看重复测量或同条件对照。
 
-现用参照编号为 `official-subclasses-equal-class-2026-12-04-v1`。以下命令查询任意合法分数，返回官方 P、超出参照的分差、全收录 P，以及用于对照的统计量。
+复查本文的 T4 示例时，在仓库根目录显式读取 2026 年 12 月 4 日的参照。55 分应得官方 P44.9。`preview.py lookup` 默认读取现行参照，不能用来复现这张历史表。
 
 ```powershell
-py -3.12 docs/work-notes/overall-percentiles/preview.py lookup 4 55
+@'
+import json
+from pathlib import Path
+from strength.percentiles import lookup
+
+ref = Path('data/strength/percentiles/official-subclasses-equal-class-2026-12-04-v1.json')
+print(lookup(json.loads(ref.read_bytes()), 4, 55))
+'@ | py -3.12 -X utf8 -
 ```

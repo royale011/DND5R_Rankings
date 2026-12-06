@@ -63,7 +63,7 @@ python -B -X utf8 -m strength.reproduce verify ../5r-check --compare
 
 ### 机动题增量的复建
 
-[独立复核](../independent-confirmation.md)保留 `physical-v1` 当时的绝对观测。运行 `--checkpoint` 时，程序核对原包与[勘误依据](../../../data/strength/corrections/dread-mobility-602/dread-update.json)后，在工作目录复制一份观测，只改惧恶之手 6–16 级的单人机动任务。每级替换 A、B 两个绝对交付率，随后照常生成全部向量、分数、评测和榜单。重新从规则测量时，角色卡本身已经包含该选择，无须再补一次。独立 C/D 数据只验证冻结的原版，不参与正式复建。
+[独立复核](../independent-confirmation.md)保留 `physical-v1` 当时的绝对观测。运行 `--checkpoint` 时，程序核对原包与[勘误依据](../../../data/strength/corrections/dread-mobility-602/dread-update.json)后，在工作目录复制一份观测，只改惧恶之手 6–16 级的单人机动任务。每级替换 A、B 两个绝对交付率，随后照常生成全部向量、分数、评测和榜单。重新从规则测量时，角色卡本身已经包含该选择，无须再补一次。C/D 用于验证原档线，后来也用于[选择 T1 的 C+ 下限](../band-sensitivity/README.md#t1-低分段修订)。复建正式综合分时不计入 C/D 的成绩。
 
 ## 观测复建的原验收范围（方案 E 之前）
 
