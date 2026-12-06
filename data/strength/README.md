@@ -15,5 +15,5 @@
 ## 历史清单与冻结参照
 
 - 机动题勘误前的[分数清单](score-tables/v2.41.4-strength-602518e4ec911ddb/scores-manifest.json)和[两批统计](repeatability/v2.41.4-strength-602518e4ec911ddb/summary.json)采用 `tier-bands-v1`，T1 的 C+ 从 P31.5 起。[四批复核](repeatability/v2.41.4-strength-602518e4ec911ddb/holdout-v1/README.md)沿用这套档线。后续调整见[T1 修订记录](../../docs/work-notes/band-sensitivity/README.md#t1-低分段修订)。
-- [初版百分位参照](percentiles/official-subclasses-equal-class-2026-12-04-v1.json)和[线性版 v2](percentiles/official-subclasses-equal-class-2026-12-05-linear-v2.json)保留旧稿读数。重建现行 `linear-v3` 时仍需初版的身份名单和[勘误前的数值版](releases/v2.41.4-strength-602518e4ec911ddb/release.json)。参照文件中的 `release` 指标定时的输入版本，当前成绩由 [current.json](current.json) 指定。
+- 回查旧稿时，在[百分位参照目录](percentiles/)中按文件名选择初版 `2026-12-04-v1` 或线性版 `2026-12-05-linear-v2`。重建现行 `linear-v3` 时仍需初版的身份名单和[勘误前的数值版](releases/v2.41.4-strength-602518e4ec911ddb/release.json)。参照文件中的 `release` 记录标定所用的数值版，当前成绩由 [current.json](current.json) 指定。
 - 更早的职业和构筑分数清单标有 `overall-v2.0`，没有 `band_policy` 字段。分项清单 `facets-manifest.json` 只校验伤害和功能分项。
