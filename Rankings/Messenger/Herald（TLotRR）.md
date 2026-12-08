@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [概览](#概览)
 - [核心机制](#核心机制)
 - [本轮重评](#本轮重评)
@@ -34,6 +35,15 @@
 印本按 TLotRR 识别，第 53 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
 本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级中甲、盾和军用武器训练增加防御与打击方式，魅力还可提高本人先攻。选择战斗风格要与所用武器一致。 |
+| T2 · 5–10 级 | 七级额外攻击为单回合提供第二次命中机会，偷袭依旧按其次数限制。把同一信使派去送信或留在战区，得分来源会不同。 |
 
 ## 概览
 

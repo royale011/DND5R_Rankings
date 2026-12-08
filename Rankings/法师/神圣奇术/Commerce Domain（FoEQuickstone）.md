@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
 本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级钱能通神仍可选择一名对象，额外目标要求额外神币。没有其他合法持币来源时，就以一个目标核算。 |
+| T2 · 5–10 级 | 6级取得神圣财富后才有长休起始库存，10级才可附赠进行生命与神币交易，按智力替代相关领域属性。 |
+| T3 · 11–16 级 | 14级提前开启公开市场，每个买卖对象须在30尺内。共用一个2d8骰面并不会复制无成本治疗，库存与不可减免的自伤分别结算。 |
+| T4 · 17–20 级 | 要与近处多人交易时，法师自己也会暴露在战线内；留位施法、留币抵御敌方魔法和用血换币在长日中互相牵制。 |
 
 ## 队伍定位调整
 

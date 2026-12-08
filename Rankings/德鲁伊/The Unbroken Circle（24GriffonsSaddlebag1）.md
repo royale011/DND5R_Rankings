@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位调整](#队伍定位调整)
 - [关键规则边界](#关键规则边界)
@@ -34,6 +35,17 @@
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
 本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级取得武器训练和强化橡棍术，荒野恢复可转变形资源给自己治疗；此时还没有多重武器攻击。 |
+| T2 · 5–10 级 | 6级橡棍精通提升攻击动作，10级战斗德鲁伊才可在施放合格戏法后再用附赠出手。不能把任何环法都换成同样的一击。 |
+| T3 · 11–16 级 | 14级自然护甲改善每轮临时生命。靠近敌人守住一个位置时，防守、武器命中与下回合的施法彼此衔接。 |
+| T4 · 17–20 级 | 本人需要以主动作放高环法术时，武器贡献会减少；在省位的长战与能接触敌人的轮次中，感知武器才稳定。 |
 
 ## 来源与版本
 

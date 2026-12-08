@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（6 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级开狂暴且能长到大型时，武器或徒手的本体伤害多一颗骰，还提升负重。大剑由2d6变3d6，效果按武器实际骰型计算。 |
+| T2 · 5–10 级 | 6级经过比自己小的敌人占据的空间，可逼力量豁免，失败倒地并失去反应。10级的凶蛮打击能把推动距离翻倍，或把原本减速改为速度归零。 |
+| T3 · 11–16 级 | 14级空间容许时可变超大型，触及增5尺、本体伤害加两颗骰。位置不足则只能变大型或维持原体型。高级输出与控制都受场地尺寸约束。 |
+| T4 · 17–20 级 | 无需推人时仍有巨体武器收益。需要护送同伴穿过敌群时，移动中击倒并剥夺反应能省下大家的行动。两者都要求可通行的真实路径。 |
 
 ## 职业定位、增量与代价
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级每项技巧各有两次长休额度，能再花一次宿敌补其中一项。处理交涉先确认目标知不知道答案、是否有提交证据的风险，不能把骰面当事实本身。 |
+| T2 · 5–10 级 | 七级本人免疫恐惧并抗心灵，有人违愿读心或心灵交流时须先通过特定豁免。这是防止他人窥探，不会因此读到对手的秘密。 |
+| T3 · 11–16 级 | 十一级要由具名技巧实际造成伤害，目标再感知豁免失败，才只对该生物隐形。其余目击者仍可看见，且目标有后续重试。 |
+| T4 · 17–20 级 | 十五级目标在规定窗口内曾未能通过技巧的豁免，又作智力、感知或魅力豁免，才可用反应减1d10。范围、免疫和先后时点都约束此支援。 |
 
 ## 职业定位、增量与代价
 

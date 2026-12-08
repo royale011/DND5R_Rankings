@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级可随意易容，隐形则按熟练次数、短休或长休恢复。让非不死者看见真容会使魅力互动劣势，因此接触、维持伪装和必要时退出都要安排。 |
+| T2 · 5–10 级 | 6级从怪物天赋中选两项，盲视、攀爬与爪、护皮及动物法术竞争名额。9级另可付附赠与3血点让近战武器或徒手每次命中添1d10力场。 |
+| T3 · 11–16 级 | 11级可以触物、付3血点把它从视线与记忆中隐去，也可在施展隐形时另付血点多带同伴。15级只选一项高级天赋，飞行和高等隐形须按各自配法评估。 |
+| T4 · 17–20 级 | 18级自己可按熟练次数施展高等隐形，短休恢复。另可用动作和3血点召来成群蝠虫或鼠一小时。前者让潜入与交战衔接，后者要有空间和准备时间。 |
 
 ## 职业定位、增量与代价
 

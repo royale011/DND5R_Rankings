@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 KT-CLL 识别，第 92 页，规则条目为 `/subclass/30`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级冲锋与英雄打击把标记绑在一次实际进攻上，自己没有接敌时仍只能依赖本职命令。 |
+| T2 · 5–10 级 | 七级屹立不倒让本人降至零时获得特定回返机会。它负责保住领袖的下一次行动，不能提前算作队友治疗。 |
+| T3 · 11–16 级 | 十一级从三十尺内盟友造成或受到伤害积另一组骰，十五级可以挽救自己的失败豁免。应把次数和来源同领导骰分开。 |
+| T4 · 17–20 级 | 十八级无敌军团延伸到合格队友将倒的窗口；领袖本人的存续、距离和使用次数决定这次保护是否可用。 |
 
 ## 职业定位、增量与代价
 

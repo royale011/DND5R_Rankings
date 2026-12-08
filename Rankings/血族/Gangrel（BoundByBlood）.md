@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级有240尺黑暗视觉，附赠花1血点长爪一分钟，可用敏捷作2d6挥砍徒手。心兽留下的外形又会给欺瞒与游说带来劣势，直到长休。 |
+| T2 · 5–10 级 | 6级能与30尺内对视的野兽心灵交流。9级用1血点融入泥土、沙或黏土并取得60尺震颤感知。另一项反应减伤对火焰和光耀无效。 |
+| T3 · 11–16 级 | 11级依付2或4血点从列出的兽形中选择，装备融合，形态肢体决定能否操作物件。15级每日一次的支配野兽可免专注，遇不到合适动物时仍可用自己的变形探路。 |
+| T4 · 17–20 级 | 18级可付2血点将原反应减伤翻倍一分钟，或让自身气化免专注。潜过封闭入口和在火焰中硬扛是两种截然不同的考题，后者仍会穿过这套减伤。 |
 
 ## 职业定位、增量与代价
 

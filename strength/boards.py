@@ -208,10 +208,11 @@ class Boards:
         return add_or_update_toc('\n'.join(parts).rstrip()+'\n')
 
     def class_block(self, subject):
+        from .reader_guides import overview_class
         path = self.named[subject.key]
         parent_is_expanded = self.docs[subject.identity_key]['authority'] not in FIRST_PARTY
         first, other = self.partition(self.classes[subject.class_name], parent_is_expanded=parent_is_expanded)
-        parts = [self.tier_board(MAIN, first, path), self.tier_board(EXPANDED, other, path)]
+        parts = [overview_class(self,subject,path),self.tier_board(MAIN, first, path), self.tier_board(EXPANDED, other, path)]
         return '\n\n'.join([START, *(p for p in parts if p), END])
 
     def hubs(self, root,epoch):
@@ -252,6 +253,9 @@ class Boards:
                            for t in range(1, 5)]
                 rows.append([self.link(key, current), *by_tier])
             lines.extend(['', '## ' + title, '', *table([heading, 'T1', 'T2', 'T3', 'T4'], rows)])
+        from .reader_guides import overview_root
+        lines += ['',overview_root(self,current)]
+        lines += ['', '以下本职表不含子职，用于核对本职能力和子职增量；选择完整人物时可先看上面的子职概览。']
         summary('十三个基础职业', sorted(k for k in self.all_results if k in CORE), '职业')
         expansion = [s for s in self.all_results.values() if s.kind == 'base' and s.key not in CORE]
         summary('扩展职业与协力者', [s.key for s in sorted(expansion, key=lambda s: (s.en, s.key))], '职业')

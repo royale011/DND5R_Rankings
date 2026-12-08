@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
 本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Keith Baker; Exploring Eberron - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Exploring%20Eberron%20-%202024.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级心灵反馈要看见30尺内的目标先成功，再花反应与引导奥秘使其重掷取低。它与神圣奥能作用的时机不同。 |
+| T2 · 5–10 级 | 6级才获得光耀转心灵；额外伤害原文点名魅力，不是从感知转智力的条款。10级心灵锚才给邻近队友三项精神豁免+2。 |
+| T3 · 11–16 级 | 14级提前获得把盟友失败的豁免骰面改成20的手段。须有可见目标和射程，DC较高时仍可能无法成功。 |
+| T4 · 17–20 级 | 守一支集中队伍时可同时提供被动加值与关键结果补救。追逐远处敌人时，靠近到反馈距离会使站位与自保成为实在成本。 |
 
 ## 队伍定位调整
 

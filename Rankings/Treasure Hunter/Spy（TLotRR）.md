@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [概要](#概要)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -33,6 +34,15 @@
 印本按 TLotRR 识别，第 59 页，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
 本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级可把智力加入洞悉和察觉，附赠搜索与识破弱点需择时。弱点对抗还要看得见三十尺内的目标并通过检定。 |
+| T2 · 5–10 级 | 七级锐眼在不超过半速移动的回合改善调查与察觉，对搜查位置和找线索有益；高速追逐中无法无条件套用。 |
 
 ## 概要
 

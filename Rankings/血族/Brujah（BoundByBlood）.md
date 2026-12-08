@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级花1血点开一分钟战斗狂热，自身回合第一次近战武器或徒手攻击造优。附赠动作可改疾走或回避。得先接近猎物，才能同时兑现速度和首击。 |
+| T2 · 5–10 级 | 6级能付血点施展恐惧术，平时威吓有优势。9级可花3血点给自己加速，结束时免去通常的失能与速度归零。仍须维持法术。 |
+| T3 · 11–16 级 | 11级以附赠和2血点给徒手每次命中添2d8黯蚀，当回合没有向敌人作攻击检定便会提前结束。15级的恐惧可免专注、迫使目标劣势，才真正容得下另一项专注。 |
+| T4 · 17–20 级 | 18级力量提高4，近战武器或徒手命中再加两颗该攻击的伤害骰。远处或隔着障碍的目标仍要求先接敌，长线供血还要与压制心兽留同一份储备。 |
 
 ## 职业定位、增量与代价
 

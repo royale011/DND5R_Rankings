@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 FoEQuickstone 识别，第 153 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
 本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级用动作预备法术时，本人至下一回合开始的防守与释放反应得到特殊处理；触发若没发生，预备这件事仍有真实成本。 |
+| T2 · 5–10 级 | 6级可用反应减半法术或其他魔法效果对本人的伤害，常备的法术反制构成另一条反应路线。对非魔法武器来袭没有同样收益。 |
+| T3 · 11–16 级 | 14级才可附赠预备，并让这次所花的位不计入通常每回合一次耗位限制。短休或长休恢复，提前再次使用要付四点术法点。 |
+| T4 · 17–20 级 | 18级掷先攻可将顺位设为31并维持多道专注；每回合结束须过魅力豁免，状态结束仅能留一道。多轮成功与首轮取胜是不同的兑现概率。 |
 
 ## 队伍定位摘要
 

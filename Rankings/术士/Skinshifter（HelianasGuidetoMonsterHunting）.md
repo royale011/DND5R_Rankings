@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [来源与社区校准](#来源与社区校准)
@@ -33,6 +34,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级把随机换皮、额外法术与普通施法放在一起考虑，表中的不利结果也是真实可能，不能当作随选飞行或额外攻击。 |
+| T2 · 5–10 级 | 6级选择性换皮才可花术法点确保获得需要的飞行、防护、隐匿或攻击适应。选定某项时就消耗了本可用于超魔的资源。 |
+| T3 · 11–16 级 | 14级受伤后可以反应付点，取得相应伤害类型抗性十分钟。它改善后续压力，须先经历一次真实伤害，并要留反应。 |
+| T4 · 17–20 级 | 18级形体变换可集中选择六项适应并解脱部分束缚，长休频率与具体适应上限仍生效。一次针对任务的组合不能代替全天随意改选。 |
 
 ## 队伍定位摘要
 

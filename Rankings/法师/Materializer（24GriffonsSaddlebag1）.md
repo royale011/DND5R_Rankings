@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [本轮重评](#本轮重评)
@@ -33,6 +34,17 @@
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
 本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级微小具现可以放置立方体，并用附赠引爆造成力场压力；用来支撑队友或封路的同一块不能又当作仍然存在的掩体。 |
+| T2 · 5–10 级 | 6级物质强化可给一件武器或护甲等临时重点，10级去物质化再处理较远物件。先核材质、尺寸与是否有真实对象。 |
+| T3 · 11–16 级 | 14级再物质化能重建符合条件的物体，配合工程、武器与临时地形选择。它不会重建任意消失的生物或无条件撤销一次死亡。 |
+| T4 · 17–20 级 | 高阶团队已有好装备时，按常态叠加临时强化的机会会减少；提前研究构造、移除机关或修复物件仍可能省下整段任务。 |
 
 ## 队伍定位摘要
 

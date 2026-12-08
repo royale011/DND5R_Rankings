@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级医学与求生受解剖专长帮助。脆骨甲需无甲无盾并花动作建立，是先期防线，不是挨上一击以后再自动获得。 |
+| T2 · 5–10 级 | 6级骨骼傀儡要求60尺内可见、具有骨骼的生物作力量豁免。10级骸骨精通可改本人骨相与外貌，情报、伪装及战斗要分开用。 |
+| T3 · 11–16 级 | 14级强化的骨骼操纵可在首次豁免失败后维持一分钟，选定的动作和控制终点均按原文。硬打高力量目标的可靠性不宜高估。 |
+| T4 · 17–20 级 | 面对有骨、可见的强敌，它能把控制收益集中到一个关键身体；面对泥怪、灵体或不明构造，须回到法师本职法术。 |
 
 ## 职业定位、增量与代价
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位调整](#队伍定位调整)
 - [冒险日](#冒险日)
@@ -33,6 +34,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级才可绑定雕像并得到第一批学院法术；远离营地临时遇到一尊雕像，并不能马上召出作战伙伴。 |
+| T2 · 5–10 级 | 5级的死者交谈和灵体卫士扩展可备菜单，6级教诲增加绑定收益。亲自维持灵体卫士会让法师靠近敌人，也占去原本能交给控制法术的专注。 |
+| T3 · 11–16 级 | 10级留反应触发战争回响，14级才叠加历史奇想。回响的感知豁免和伤害类型必须与即将落下的攻击匹配，才能放大队友一轮的集火。 |
+| T4 · 17–20 级 | 优先准备高环解题或控制时，雕像仍可移动、反应和挡位；用附赠指令与触碰修理所挣到的另一份行动，要看雕像是否熬过同一场战斗。 |
 
 ## 规则来源与映射
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 LoRDToB 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级有神导术，并从熟练的游戏中选一项赌法。出发前确定的赌具决定本次掌握的资源，不会因袋中多带一副牌就多一套能力。 |
+| T2 · 5–10 级 | 九级神导术可附赠用于30尺目标。另可附赠在本人周围引发10尺力场爆裂再传送，爆裂按每名生物敏捷豁免，贴着盟友时也会波及。 |
+| T3 · 11–16 级 | 十三级先攻已掷、第一人尚未行动时，可同一名可见生物互换次序。盟友须同意。能把强敌的先手交换走，比单纯给自己永久先攻优势有明确时机。 |
+| T4 · 17–20 级 | 十七级附赠虚化一分钟，一次补回所选赌法、速度倍增、全抗并能穿过生物或物件。长休一次，不能把三种赌法的恢复各计作一套新资源。 |
 
 ## 职业定位、增量与代价
 

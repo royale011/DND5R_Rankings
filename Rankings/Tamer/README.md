@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [本轮重评](#本轮重评)
@@ -25,6 +26,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -43,6 +45,19 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 初始伙伴有体型、挑战等级与类型门槛；收服后按伙伴规则重建。2级后的施法、鼓动和心灵羁绊也要支付本人的行动。 |
+| T2 · 5–10 级 | 5级增加伙伴战斗选项，7级扩大家族。已结契的多种伙伴提供换人余地，同一回合的命令不能按所有候选轮流兑现。 |
+| T3 · 11–16 级 | 13级交替部署及随后扩充的家族改善应对范围；受到反制或伙伴倒下的场次会减少原卡的持续交付。 |
+| T4 · 17–20 级 | 19级可保有更多羁绊，20级群体召唤持续一分钟，后续向多只伙伴统一发令仍需本人的动作。把所有动作算作各自免费将高估终局。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 队伍定位摘要
 
@@ -303,6 +318,19 @@ Tamer 按第三方新基础职业评分，不因非WotC来源自动降权；但�
 应先列该战役实际可获得的少量伙伴及其使用成本，再谈理论候选上限。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 合作方与出版第三方 | T1 | 4 | 39.022 | 39.013<br>[Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 39.068<br>[Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 4 | 42.484 | 42.374<br>[Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 42.874<br>[Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 4 | 45.077 | 44.737<br>[Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 45.339<br>[Splicer（HelianasGuidetoMonsterHunting）](Splicer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 4 | 48.298 | 47.590<br>[Necromancer（HelianasGuidetoMonsterHunting）](Necromancer%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) | 49.248<br>[Infuser（HelianasGuidetoMonsterHunting）](Infuser%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2025ArcaneSubclasses 识别，第 6 页，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Arcane Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Arcane%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级咒剑诅咒、护盾术与专注保险支持近身施法。首轮能否既标记又完成主要行动，要按实际触发时点和附赠预算展开。 |
+| T2 · 5–10 级 | 6级施法后可以争取附赠武器攻击，命中才打开后续合格的豁免劣势。用环法、打中并让敌人受控是不同判定。 |
+| T3 · 11–16 级 | 10级以诅咒保护自己，14级精通诅咒进一步改善重击、范围或周转。若敌人提前死亡或无法接敌，就要重算下一目标的设置成本。 |
+| T4 · 17–20 级 | 对同一强敌连续行动时，诅咒、武器与控制能互相支持；需要长程调查、多目标分散作战时，通常仍靠魔契师底盘。 |
 
 ## 队伍定位摘要
 

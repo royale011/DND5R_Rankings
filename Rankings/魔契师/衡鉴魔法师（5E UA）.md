@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -33,6 +34,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 开锁术、物件定位术可绕过一些检定。古灵的附赠指挥会挤占魔咒等开场附赠，3级取得学院后才有这项取舍。 |
+| T2 · 5–10 级 | 6级战士教诲能在以主动作施放魔能爆之后附武器一击，仍须有合适武器及射程；贤者教诲的四项知识检定优势适合问讯和勘察日。 |
+| T3 · 11–16 级 | 10级已有战争回响，触发他人命中后可让敌人对其中一种伤害易伤至其下回合结束。14级再得历史奇想，切换抗性与免借机移动时仍要按回合排序。 |
+| T4 · 17–20 级 | 用契约位触碰修复雕像会占动作，每环实际恢复10 HP。高环战斗里保留重伤雕像要与下一发法术竞争，能否反复短休决定部署可持续多久。 |
 
 ## 队伍定位调整
 

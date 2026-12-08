@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级调查、察觉有优势，另选两项技能及一种工具，已熟练的所选技能可获专精。调查或察觉的D20面值至多9会受束缚，之后逐回合以感知豁免摆脱。 |
+| T2 · 5–10 级 | 6级花动作和2血点看灵光，一分钟内最多问两道可判定的是非题。能否回答由DM决定，获答须真实。9级的额外动作限一击、移动类动作或使用物件。 |
+| T3 · 11–16 级 | 11级再选三项既有熟练取得专精，触物可问等于熟练加值的问题。15级的特殊庇护术可在攻击、施法后维持，使已找到线索的调查者更有机会安全撤离。 |
+| T4 · 17–20 级 | 18级四项杰作只选两项。不可察觉的远观传感器、长时心灵通讯和远距群体暗示分别服务侦察、协作与操控，不能把四套权限同时写进同一人物。 |
 
 ## 职业定位、增量与代价
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2025ApocalypticSubclasses 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（14 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级可以叠加另一种武器精通。绊步还会让目标下回合只能在动作与附赠动作中选一个。若敌人本来就不靠附赠动作，限制便弱得多。 |
+| T2 · 5–10 级 | 七级反应以魅力抬高对一次近击的AC，只有真把它改成失手才能反击。十级新增的踉跄可让对手下一次豁免劣势，接不接得到要看队友顺序。 |
+| T3 · 11–16 级 | 十五级用回气实际恢复生命或发动如潮，都能收回一次已花招式。较长的近战能多用几次，仍须逐回合命中才能兑现。 |
+| T4 · 17–20 级 | 十八级重创只在命中半血目标后尝试。体质豁免失败能压低速度与AC，且限制其攻击动作。原文写明目标得到治疗即解除。 |
 
 ## 队伍定位调整
 

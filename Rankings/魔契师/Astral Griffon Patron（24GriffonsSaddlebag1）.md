@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [附注](#附注)
@@ -33,6 +34,17 @@
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
 本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级星界飞弹给免槽攻击机会，异次元空间提供储藏。收起钥匙和收起整个大型障碍显然是不同规模的任务。 |
+| T2 · 5–10 级 | 6级位面逃脱在受伤时花反应减轻来伤并短暂离场；10级获得力场抗性和近距真实视觉，调查隐形目标须进入视域。 |
+| T3 · 11–16 级 | 14级口袋巧手令夺取或暂存关键物品更可行。成功处理对手机关的零件时很强，不等于可以直接移除一名敌方战斗员。 |
+| T4 · 17–20 级 | 异位保命能保护本人，真实视觉可留给近处侦查。需要保护数名同伴或击破远端目标时，仍由契约法术与魔能爆承担。 |
 
 ## 队伍定位摘要
 

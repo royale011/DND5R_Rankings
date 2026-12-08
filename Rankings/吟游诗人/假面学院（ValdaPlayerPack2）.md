@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级先选三张人格面具，用附赠动作更换当前佩戴的一张，长休能替换一个已知选项。开局时只能使用自己实际戴上的那组能力。 |
+| T2 · 5–10 级 | 6级每回合至多改一项D20检定为魅力，次数取魅力调整值并按长休恢复。用它过关键豁免或弥补不擅长的属性检定，取决于当天的剩余次数。 |
+| T3 · 11–16 级 | 14级准许同时佩戴两张，先前互斥的具体组合由此成立；牌库里剩余面具的能力仍要到更换之后才生效。 |
+| T4 · 17–20 级 | 在谈判与战斗交替的长日，预先留下一张防御面具可减少换装开销。真正稀缺的是同回合能发挥的两张面具及有限属性替换次数。 |
 
 ## 职业定位、增量与代价
 

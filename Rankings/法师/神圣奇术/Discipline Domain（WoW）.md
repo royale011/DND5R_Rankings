@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
 本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [class-cleric.json（2 处条目）](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级神圣箭花引导奥秘与附赠，法师仍可用主动作施法。附带治疗先要命中，神圣箭和给下一法术加命中或DC的神圣奥能共享次数。 |
+| T2 · 5–10 级 | 赎罪到6级才上身；用环法真实治疗的目标短时受祝福，随后耗位伤害术能回补。10级的光明屏障还要另留附赠及引导，申领抗性时须仍保有那份临时生命。 |
+| T3 · 11–16 级 | 14级提前获得终极忏悔，可以传送后花位追加神圣箭，伤害与治疗都逐箭结算。它提供的爆发不要求另一道主动作伤害术也在同轮再耗位。 |
+| T4 · 17–20 级 | 高环法位可换更多箭，也可保留给法师原有场控。密集队形为神圣新星与屏障创造机会，分散或没有缺血者时则按法师正常准备与攻击处理。 |
 
 ## 职业定位、增量与代价
 

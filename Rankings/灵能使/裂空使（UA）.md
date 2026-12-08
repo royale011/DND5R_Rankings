@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 XUA2025PsionUpdate 识别，第 1 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Psion Update.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20Psion%20Update.json) · [Unearthed Arcana 2025 - The Psion.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/class/Unearthed%20Arcana%202025%20-%20The%20Psion.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级迷踪步每日有一次免槽机会，一枚灵能骰可恢复。扭曲推移还须目标在念力驱使的豁免上失败，落点必须看得见、在本人30尺内且位于同一水平面。 |
+| T2 · 5–10 级 | 6级在迷踪步的同一附赠动作中接一道动作施放的灵能使戏法，可在撤离威胁后继续干预。粉碎音波扩大并向中心牵引要另付一枚骰，成功豁免的目标可站在原位。 |
+| T3 · 11–16 级 | 14级以魔法动作和四枚骰选取30尺内至多智力调整值个目标，逐个送往150尺内可见空位。营救与越障贡献突出；搬动不情愿的巨型或更小生物须过感知豁免。 |
+| T4 · 17–20 级 | 群体传送仍能在一个回合送达分散目标。面对跨位面或不可见目的地则须另谋路线；一级到十级积累的个人机动不会自然扩展到整支队伍。 |
 
 ## 队伍定位调整
 

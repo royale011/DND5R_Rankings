@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位](#队伍定位)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级可在有限次疾走中选穿人脱离、冰面击倒或近身火焰。术士施法属性能提高火焰效果，靠近目标的风险也由本人承受。 |
+| T2 · 5–10 级 | 6级偏好媒介先给本人单类抗性，靠一记消耗法术位的同型法术才把抗性扩到身边队友；术士10级没有学院授予槽。 |
+| T3 · 11–16 级 | 14级须在聚焦表现与完美体魄中选择。前者按每回合一次给元素命中后的附效，后者直接提高敏捷豁免下限，无法把两项一并算在14级。 |
+| T4 · 17–20 级 | 18级的术法特性槽可再取得此前留下的合法项。要让高环施法和元素防护共同有用，仍须选对长休时的伤害类型，并让同伴留在短暂的光环内。 |
 
 ## 规则来源与映射
 

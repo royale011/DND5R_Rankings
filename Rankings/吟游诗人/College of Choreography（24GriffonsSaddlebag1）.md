@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与版本](#规则来源与版本)
 - [核心能力概览](#核心能力概览)
 - [详细评价](#详细评价)
@@ -34,6 +35,17 @@
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
 本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 速度提高10尺，有助于保持支援距离。把激励用于鼓励队友走出威胁区时，对方要留着反应才能立即移动。 |
+| T2 · 5–10 级 | 6级敌人在借机攻击或诗人闪避期间命中他，才会承受心灵伤害。无言施展魅惑人类另有用途，前提是对象类型合适。 |
+| T3 · 11–16 级 | 14级队友可放弃原本那份临时生命，以反应作一次武器或徒手攻击；诗人自己在用附赠消耗激励时还可一并闪避。 |
+| T4 · 17–20 级 | 带高单击收益的伙伴，紧急反击更划算；若队友要留反应施放护盾术或减伤，改给防护和移动更合适。 |
 
 ## 规则来源与版本
 

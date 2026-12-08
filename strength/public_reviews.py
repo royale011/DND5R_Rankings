@@ -93,6 +93,10 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
     intro=source_details(rules,subject,doc['path']) if subject.kind!='build' else ''
     if intro:blocks.append(intro)
     if context:blocks.append('本篇核对的资料见 '+context+'。')
+    from .reader_guides import capability_section, CLASS_TITLE
+    blocks.append(capability_section(note,stage_rows))
+    if subject.kind=='base' and boards.classes[subject.class_name]:
+        blocks.append(f'选定子职后的表现另见[职业概览](#{CLASS_TITLE})，本职成绩仍作为子职增量的对照。')
     authored=[];questions=[]
     for s in sections:
         dest=questions if '开放改进' in s.title or '改进问题' in s.title else authored

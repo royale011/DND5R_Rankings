@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位调整](#队伍定位调整)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级学院法术写入法术书后仍须准备。以生物为目标施放环法后，把d6留给即将承受豁免的同伴，往往比再削弱一次攻击更划算。 |
+| T2 · 5–10 级 | 6级速度迁移可以挪走自愿同伴，也可以让敌人过魅力豁免。10级虚无方程能削弱武器攻势，需要先命中或以法术造成伤害，再突破体质豁免。 |
+| T3 · 11–16 级 | 14级获得钝击、穿刺和挥砍抗性，并能像穿过困难地形一样穿行物体。侦察者可以跨薄墙，但每五尺1d10力场伤害与退出位置都须实算。 |
+| T4 · 17–20 级 | 高环法师已有越障和撤离法术。穿隧在不便施法、墙体较薄的现场省下一次施法；30尺内反应搬运则能在敌人实际行动前改变站位。 |
 
 ## 规则来源与映射
 

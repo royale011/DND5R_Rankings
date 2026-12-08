@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [概览](#概览)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级激励伙伴需要本人动作，效果只持续到下回合开始。把本轮放掉的亲自出手扣除后，才是实际增量。 |
+| T2 · 5–10 级 | 七级伙伴突进搭在已使用的动作或附赠命令上。十级领袖坚韧还需看得见攻击者并留出反应，才能保护受击伙伴。 |
+| T3 · 11–16 级 | 十四级组合可用动作从器皿中召出第二只合格伙伴，双伙伴在场并不等于以后完全免命令。 |
+| T4 · 17–20 级 | 十八级突进进一步成长；把命令与二十级本职群体召唤放在同一时间轴，可看清哪只伙伴获得哪一次行动。 |
 
 ## 概览
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UAFighterRogueWizard 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter%2C%20Rogue%2C%20and%20Wizard.json)
 
 本篇核对的资料见 [Unearthed Arcana - Fighter, Rogue, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Fighter%2C%20Rogue%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级的灵能法器与指定戏法给具体的施法便利；等级仍按兼容后的法师学派取得，不是1级就拥有灵能职业整套底盘。 |
+| T2 · 5–10 级 | 6级思维形态让合格法术成分和个人防护改变，使用次数和持续时间有限。需要昂贵材料、非合格法术或已结束形态时仍走一般规则。 |
+| T3 · 11–16 级 | 10级提高特定灵能伤害或形态用法，14级进一步改善移动与形态。以身体穿越、隐蔽施法或耐受攻击时，要核各自触发。 |
+| T4 · 17–20 级 | 高环法师仍可利用低可见度施法或提高安全，但高环选择来自法师法术书。独立灵能使后来的预见与恢复不属于这篇。 |
 
 ## 队伍定位摘要
 

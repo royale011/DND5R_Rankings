@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本锁定](#来源与版本锁定)
 - [详细评价](#详细评价)
   - [1至4级：日备自然法术、形态与临时魔宠](#1至4级日备自然法术形态与临时魔宠)
@@ -27,6 +28,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -45,6 +47,19 @@
 印本按 XPHB 识别，第 78 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-druid.json)
 
 本篇核对的资料见 [class-druid.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-druid.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 野性变形与野性伙伴先后承担潜入和侦察。低环控制在入口、窄通道和护送任务尤其有效，开阔地域的覆盖则要另算。 |
+| T2 · 5–10 级 | 资源转换让变形与施法有更多调配空间；荆棘丛生等法术仍需真实位移及专注。准备一项强部署也会压缩其他法术的使用时点。 |
+| T3 · 11–16 级 | 高环区域效果能控制多轮空间，敌人若离开区域或打断施法者，纸面多次触发会迅速减少。此阶段普通变形并未获得月亮结社的专属战斗强化。 |
+| T4 · 17–20 级 | 18级野兽施法减少形态与施法的切换成本。高阶变形及跨地域路线仍受实际形态、施法条件和持续时间约束。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本锁定
 
@@ -304,6 +319,27 @@
 保留形态侦察和主动控场的并行价值；说明持续法术时应给出敌我双方如何合法移动和离开区域的例子。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 8 | 46.847 | 46.695<br>[月亮结社](%E6%9C%88%E4%BA%AE%E7%BB%93%E7%A4%BE.md) | 47.338<br>[海洋结社](%E6%B5%B7%E6%B4%8B%E7%BB%93%E7%A4%BE.md) |
+| 官方 | T2 | 8 | 53.910 | 53.554<br>[孢子结社](%E5%AD%A2%E5%AD%90%E7%BB%93%E7%A4%BE.md) | 56.988<br>[海洋结社](%E6%B5%B7%E6%B4%8B%E7%BB%93%E7%A4%BE.md) |
+| 官方 | T3 | 8 | 54.822 | 54.388<br>[孢子结社](%E5%AD%A2%E5%AD%90%E7%BB%93%E7%A4%BE.md) | 55.966<br>[星辰结社](%E6%98%9F%E8%BE%B0%E7%BB%93%E7%A4%BE.md) |
+| 官方 | T4 | 8 | 58.187 | 57.667<br>[海洋结社](%E6%B5%B7%E6%B4%8B%E7%BB%93%E7%A4%BE.md) | 59.473<br>[星辰结社](%E6%98%9F%E8%BE%B0%E7%BB%93%E7%A4%BE.md) |
+| 合作方与出版第三方 | T1 | 19 | 46.303 | 45.948<br>[The Unbroken Circle（24GriffonsSaddlebag1）](The%20Unbroken%20Circle%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) | 47.078<br>[城市结社（ValdaPlayerPack2）](%E5%9F%8E%E5%B8%82%E7%BB%93%E7%A4%BE%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 19 | 53.583 | 52.131<br>[The Unbroken Circle（24GriffonsSaddlebag1）](The%20Unbroken%20Circle%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) | 56.296<br>[城市结社（ValdaPlayerPack2）](%E5%9F%8E%E5%B8%82%E7%BB%93%E7%A4%BE%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 19 | 53.935 | 53.826<br>[落英结社（胧忆岛）](%E8%90%BD%E8%8B%B1%E7%BB%93%E7%A4%BE%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 55.348<br>[城市结社（ValdaPlayerPack2）](%E5%9F%8E%E5%B8%82%E7%BB%93%E7%A4%BE%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 19 | 57.304 | 56.186<br>[Circle of Cycles（PartneredDDDoD）](Circle%20of%20Cycles%EF%BC%88PartneredDDDoD%EF%BC%89.md) | 59.474<br>[城市结社（ValdaPlayerPack2）](%E5%9F%8E%E5%B8%82%E7%BB%93%E7%A4%BE%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| UA | T1 | 7 | 46.324 | 46.303<br>[原初结社（5E UA）](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)、[暮光之环（5E UA）](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)、[泰坦结社（UA）](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md) | 46.411<br>[粹丽魔法师（5E UA）](%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T2 | 7 | 53.543 | 53.515<br>[原初结社（5E UA）](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)、[暮光之环（5E UA）](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)、[泰坦结社（UA）](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md) | 53.756<br>[粹丽魔法师（5E UA）](%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 7 | 53.893 | 53.882<br>[原初结社（5E UA）](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)、[暮光之环（5E UA）](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)、[泰坦结社（UA）](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md) | 54.203<br>[靡华魔法师（5E UA）](%E9%9D%A1%E5%8D%8E%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 7 | 57.311 | 57.304<br>[原初结社（5E UA）](%E5%8E%9F%E5%88%9D%E7%BB%93%E7%A4%BE%EF%BC%885E%20UA%EF%BC%89.md)、[暮光之环（5E UA）](%E6%9A%AE%E5%85%89%E4%B9%8B%E7%8E%AF%EF%BC%885E%20UA%EF%BC%89.md)、[泰坦结社（UA）](%E6%B3%B0%E5%9D%A6%E7%BB%93%E7%A4%BE%EF%BC%88UA%EF%BC%89.md) | 57.855<br>[粹丽魔法师（5E UA）](%E7%B2%B9%E4%B8%BD%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

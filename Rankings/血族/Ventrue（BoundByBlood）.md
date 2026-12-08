@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级命令术与暗示术共用按熟练次数的短休额度，并得感知豁免优势。血源必须预选具体特征，向其他对象进食会把进食骰减半。 |
+| T2 · 5–10 级 | 6级增厚生命上限，抗魅惑、恐惧、震慑失败时可重掷。9级催眠图纹针对智力至少4者令其豁免劣势。智力至多3者自动成功，遭遇构成能直接翻转表现。 |
+| T3 · 11–16 级 | 11级已有群体暗示，15级能付更多血点换较长的法术版本。受伤时可用反应支付2点减半或4点归零，明确排除火焰与光耀。同一反应也可能留给饮血盟友。 |
+| T4 · 17–20 级 | 18级近身来袭者须通过感知豁免或改选目标，成功者免疫此灵光24小时。召唤要先触碰过对方、同位面且目标豁免失败。到场后提供服务依然需要交涉。 |
 
 ## 职业定位、增量与代价
 

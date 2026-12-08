@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级三种已学血击限自己攻击动作内的武器攻击、每回合一次。不可规避的黯蚀血价必须照付。对先前伤过的有血目标，调查、察觉或生存追踪才有优势。 |
+| T2 · 5–10 级 | 7级清醒持武器时可改酸、黯蚀或毒伤，未命中还可附赠引爆。爆区要求逐个体质豁免，自己以外的近邻也可能被误伤。 |
+| T3 · 11–16 级 | 10级血价可重掷取较低，长休可换一项血击。15级用血击后按体质回血，受该血击伤害的目标一分钟内死亡才补一次。两处都须先付旧成本。 |
+| T4 · 17–20 级 | 18级逐条强化已选血击。单只强敌不死时仍可用血涂和失手爆炸，却不应把一分钟内击杀的回用列入每回合预算。 |
 
 ## 职业定位、增量与代价
 

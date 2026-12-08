@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级近敌5尺不再妨碍远程武器攻击。扇锤要求非双手武器、空手、攻击动作、附赠与风险骰。额外两击的劣势始终存在，也不能用自动专精。 |
+| T2 · 5–10 级 | 6级打出触发破脏弹的重击后，可改为缴械，把掉落物拨到最多15尺外。10级可在掷先攻时付风险拔枪攻击，命中才压制该敌人首轮对同伴的攻击。 |
+| T3 · 11–16 级 | 14级自己每个回合一次能给远程武器攻击优势，适合压在关键正常射击上。扇锤的额外攻击明定始终劣势，不能靠这次优势抹平。 |
+| T4 · 17–20 级 | 高阶的差别来自有近敌时仍能射、开战时能抢先开火、关键命中能缴械。战场若没有可夺物品，缴械要让位给破脏弹本身。 |
 
 ## 职业定位、增量与代价
 

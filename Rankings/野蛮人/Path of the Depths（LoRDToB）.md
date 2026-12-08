@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 LoRDToB 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级取得泳速与水下呼吸，狂暴期间可用附赠让15尺内一名可见生物作力量豁免，失败拉近至多10尺。海岸和狭路给这次位移最多意义。 |
+| T2 · 5–10 级 | 6级水遁是一个动作，传送至30尺内可见空位，并在前后打一击。不能再接完整额外攻击。10级深海显化按长休选择，真知与战斗肢体要提前取舍。 |
+| T3 · 11–16 级 | 14级水遁落点周围10尺的所有生物作力量豁免，失败受3d6力场并倒地，成功半伤。选择落在友军旁会改变这次范围打击是否值得。 |
+| T4 · 17–20 级 | 面对隔断、墙头和人群，移动加一击给出可靠的重新接敌路线。原地追求单体伤害时，放弃完整攻击动作的成本依然存在。 |
 
 ## 职业定位、增量与代价
 

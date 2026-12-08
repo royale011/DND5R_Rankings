@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 LoRDToB 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json)
 
 本篇核对的资料见 [D&D Beyond; Legends of Runeterra Dark Tides of Bilgewater.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/D%26D%20Beyond%3B%20Legends%20of%20Runeterra%20Dark%20Tides%20of%20Bilgewater.json) · [六项DPR.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%88%86%E9%A1%B9/%E5%85%AD%E9%A1%B9DPR.csv) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级选择一种形态及一大一小升级。手枪30尺，狙击型双手120尺。远距离或多目标场景改变形态价值，不能把两套射程和成长合在一张卡。 |
+| T2 · 5–10 级 | 七级本职火器及其升级造成的伤害无视抗性和免疫。十级用回气的短窗提高AC和速度，在常规物理攻击被防住时仍能找到位置。 |
+| T3 · 11–16 级 | 十五级长休可换已装升级，仍要满足前提且至多两项大型升级。知道第二天会对付什么，才能把书中的配置广度转换成当场实用性。 |
+| T4 · 17–20 级 | 十八级短休一次，附赠动作可立即引发15尺半径、12d6力场的范围豁免伤害。预先放置再引发要跨两个附赠窗口，也会波及圈内同伴。T4远距范围的实测从无子职战士的约0.03%升至5.73%，表明附赠爆破确实补了原有缺口。 |
 
 ## 职业定位、增量与代价
 

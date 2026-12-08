@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 XUA2026UnderdarkOptions 识别，第 1 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级狂暴时发出20尺明亮光，只有敌人以近战攻击命中自己才受狂暴伤害加值的光耀反伤。无须反应，也无法遥控远处的敌人受伤。 |
+| T2 · 5–10 级 | 6级获得察觉专精，狂暴时明亮光范围内还有盲视。10级可把感染作为凶蛮打击的一种效果，持续伤害从感染者回合开始计算。 |
+| T3 · 11–16 级 | 14级明亮光增至30尺，附赠可迫使范围内所选目标作体质豁免，失败目盲至自己下回合末。每日免费一次，再用要花狂暴次数。 |
+| T4 · 17–20 级 | 盲视能让前排继续瞄准近处藏匿者，范围目盲则能给多位队友留攻击窗口。进场前须考虑光圈能否罩住对手，也要考虑队伍是否打算潜行。 |
 
 ## 职业定位、增量与代价
 

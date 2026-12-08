@@ -18,11 +18,10 @@ from .percentiles import REFERENCE_ID, approved, class_weights
 from .scope import public_keys
 from .scoring import Scores
 from .storage import PUBLIC, ROOT, atomic_bytes, read_only
+from .reader_guides import FAMILIES, capability_texts
 
 ASSETS=Path(__file__).with_name('weight-preview')
 PAGE=ROOT/'docs'/'weight-preview'/'index.html'
-FAMILIES={'wotc_official':'官方','wotc_official_digital':'官方','wotc_ua':'UA',
-          'wotc_ua_named_mapping':'UA','partnered_publication':'合作方与出版第三方'}
 
 
 def dataset(folder):
@@ -38,9 +37,9 @@ def dataset(folder):
     with (folder/'public-scope.csv').open(encoding='utf-8-sig',newline='') as f:
         sources={r['identity']:r for r in csv.DictReader(f) if r['status']=='included'}
     with read_only(folder/'review-index.sqlite3') as d:
-        titles={r['identity']:r['title'] for r in d.execute('SELECT identity,title FROM document')}
+        documents={r['identity']:dict(r) for r in d.execute('SELECT identity,title,path FROM document')}
     from .formal_assessments import notes
-    annotations=notes();subjects=[]
+    annotations=notes();subjects=[];guides=[]
     metadata=None
     for bank in (classes,builds):
         items=Subitems(bank)
@@ -58,11 +57,14 @@ def dataset(folder):
                 fine.append([[items.values(s.id,t,e,j) for j in (0,1)] for e in (0,1)])
                 stages.append([n,*[[bank.base_points[s.id,t,e,j] for j in (0,1)]
                                    for e in (0,1)]])
-            name=annotations[s.identity_key].get('title') or titles[s.identity_key] or s.zh
+            name=annotations[s.identity_key].get('title') or documents[s.identity_key]['title'] or s.zh
             family=FAMILIES[sources[s.key]['authority']] if s.kind!='build' else '具名构筑'
             subjects.append([s.key,name,s.class_name,s.kind,family,s.source,stages,
                              [paired.get((s.key,t), '未测') for t in range(1,len(stages)+1)],
                              [observations.get((s.key,t)) for t in range(1,len(stages)+1)],fine])
+            note=annotations[s.identity_key]
+            guides.append(dict(path=note.get('path') or documents[s.identity_key]['path'],
+                               capabilities=capability_texts(note,list(range(1,len(stages)+1)))))
     if {s[0] for s in subjects if s[3]!='build'}!=eligible:raise ValueError('Explorer omits eligible identities')
     members={row["identity"]:row["class"] for row in roster["official_subclasses"]}
     weights=class_weights(members)
@@ -72,7 +74,7 @@ def dataset(folder):
         raise ValueError("Incomplete dynamic reference roster")
     from .reader_dimensions import metadata as reader_metadata
     return dict(dimensions=reader_metadata([metadata[t] for t in range(1,5)], list(GROUP_WEIGHTS.values())),
-                cohort=cohort,batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
+                guides=guides,cohort=cohort,batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
                 release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)

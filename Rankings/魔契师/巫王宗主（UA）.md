@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2025ApocalypticSubclasses 识别，第 5 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级取得威吓专精和合格附赠命令术，仍需目标能受该法术影响并按其条文处理豁免。 |
+| T2 · 5–10 级 | 6级真正消耗契约法术位施法时才产生鼓舞或威慑的领域效应；10级报复斥责可在本人被命中后迫使敌方重掷，另需反应。 |
+| T3 · 11–16 级 | 14级命令术可多选一人，因自己而恐慌的生物自动失败。先让对方合法恐慌才能进入这条可靠链，免疫恐慌仍是实际应对。 |
+| T4 · 17–20 级 | 多个敌人已被巫王亲自吓住时，压制可以持续发挥；对没有这个前提的首领，保持反应和换用其他法术更稳。 |
 
 ## 队伍定位摘要
 

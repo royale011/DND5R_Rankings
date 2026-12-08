@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 24GriffonsSaddlebag1 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json)
 
 本篇核对的资料见 [Griffin Macaulay; The Griffon's Saddlebag, Book 1 - 2024.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Griffin%20Macaulay%3B%20The%20Griffon%27s%20Saddlebag%2C%20Book%201%20-%202024.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级位面触及按感知次数扩展触碰法术。制造虚空花引导，失守敏捷豁免的生物被拉向中心；不能假设每个目标都聚到同一格。 |
+| T2 · 5–10 级 | 6级以引导施展迷踪步时，可与30尺内自愿生物交换位置，两处空间都必须容得下相应体型。法术位正常施放的版本尚不能这样换人。 |
+| T3 · 11–16 级 | 拖敌、远距触碰与换位给了三种不同的救援路线，每种各有目标与支付。一个伤员在障碍另一边时，应先核视线与落脚空间。 |
+| T4 · 17–20 级 | 17级平时用位的迷踪步也能和自愿者对调，用引导则能尝试强行对调不愿者。敌方有豁免，安全撤回盟友相对可靠。 |
 
 ## 队伍定位调整
 

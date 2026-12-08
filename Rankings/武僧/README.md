@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
@@ -23,6 +24,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -41,6 +43,19 @@
 印本按 XPHB 识别，第 100 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-monk.json)
 
 本篇核对的资料见 [class-monk.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-monk.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 2级取得气后，疾风连击、坚强防御与疾步如风才有付费分支。3级拨挡攻击占反应，打回去还要先减伤至零并另付气。 |
+| T2 · 5–10 级 | 5级震慑拳要求命中并受每回合次数限制，买到一次控制会消耗本来可用于疾风或防御的气。10级强化气法仅覆盖 T2 最后一级。 |
+| T3 · 11–16 级 | 13级拨挡能量扩大可应对的伤害类型，14级训练有素的生还者补全豁免面。高机动用于提前就位、护送或主动离开包围时更容易转化为交付。 |
+| T4 · 17–20 级 | 18级至高防御以气换取广泛抗性，仍有力场伤害等边界。20级敏捷、感知提升同时带动攻防和气 DC，终局能力主要由本人兑现。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本
 
@@ -277,6 +292,27 @@
 为付费与免费坚强防御分别列出行动效果，能避免把免费的撤离直接读成同时获得回避。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 11 | 41.485 | 41.427<br>[秘酿武者](%E7%A7%98%E9%85%BF%E6%AD%A6%E8%80%85.md)、[永亡宗](%E6%B0%B8%E4%BA%A1%E5%AE%97.md) | 42.276<br>[命流武者](%E5%91%BD%E6%B5%81%E6%AD%A6%E8%80%85.md) |
+| 官方 | T2 | 11 | 45.379 | 45.261<br>[永亡宗](%E6%B0%B8%E4%BA%A1%E5%AE%97.md) | 46.357<br>[神龙宗](%E7%A5%9E%E9%BE%99%E5%AE%97.md) |
+| 官方 | T3 | 11 | 46.373 | 46.286<br>[永亡宗](%E6%B0%B8%E4%BA%A1%E5%AE%97.md) | 47.878<br>[秘酿武者](%E7%A7%98%E9%85%BF%E6%AD%A6%E8%80%85.md) |
+| 官方 | T4 | 11 | 49.246 | 48.037<br>[秘术武者（启封奥秘）](%E7%A7%98%E6%9C%AF%E6%AD%A6%E8%80%85%EF%BC%88%E5%90%AF%E5%B0%81%E5%A5%A5%E7%A7%98%EF%BC%89.md) | 50.414<br>[秘酿武者](%E7%A7%98%E9%85%BF%E6%AD%A6%E8%80%85.md) |
+| 合作方与出版第三方 | T1 | 12 | 41.427 | 41.427<br>[绵龙牧者（胧忆岛）](%E7%BB%B5%E9%BE%99%E7%89%A7%E8%80%85%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md)、[Warrior of Regret（GrimHollowPG24）](Warrior%20of%20Regret%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Warrior of the Leaden Crown（GrimHollowPG24）](Warrior%20of%20the%20Leaden%20Crown%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Warrior of the Living Weapon（ExploringEberron24）](Warrior%20of%20the%20Living%20Weapon%EF%BC%88ExploringEberron24%EF%BC%89.md)、[疫障武者（歪曲之月）](%E7%96%AB%E9%9A%9C%E6%AD%A6%E8%80%85%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md)、[虚灵宗（狮鹫鞍包）](%E8%99%9A%E7%81%B5%E5%AE%97%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md)、[钴魂宗（塔尔多雷）](%E9%92%B4%E9%AD%82%E5%AE%97%EF%BC%88%E5%A1%94%E5%B0%94%E5%A4%9A%E9%9B%B7%EF%BC%89.md) | 42.553<br>[Warrior of the Celestial（24GriffonsSaddlebag1）](Warrior%20of%20the%20Celestial%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 12 | 45.268 | 45.258<br>[绵龙牧者（胧忆岛）](%E7%BB%B5%E9%BE%99%E7%89%A7%E8%80%85%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 47.282<br>[Warrior of the Celestial（24GriffonsSaddlebag1）](Warrior%20of%20the%20Celestial%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 12 | 46.299 | 46.119<br>[绵龙牧者（胧忆岛）](%E7%BB%B5%E9%BE%99%E7%89%A7%E8%80%85%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 47.537<br>[Warrior of the Celestial（24GriffonsSaddlebag1）](Warrior%20of%20the%20Celestial%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 12 | 49.191 | 49.159<br>[Warrior of the Leaden Crown（GrimHollowPG24）](Warrior%20of%20the%20Leaden%20Crown%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Warrior of the Living Weapon（ExploringEberron24）](Warrior%20of%20the%20Living%20Weapon%EF%BC%88ExploringEberron24%EF%BC%89.md) | 51.262<br>[Warrior of the Celestial（24GriffonsSaddlebag1）](Warrior%20of%20the%20Celestial%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| UA | T1 | 3 | 41.427 | 41.427<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) | 41.427<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T2 | 3 | 45.261 | 45.261<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) | 45.261<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 3 | 46.285 | 46.285<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) | 46.285<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md)、[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 3 | 49.159 | 49.159<br>[Warrior of Venom（UA）](Warrior%20of%20Venom%EF%BC%88UA%EF%BC%89.md)、[净土宗（5E UA）](%E5%87%80%E5%9C%9F%E5%AE%97%EF%BC%885E%20UA%EF%BC%89.md) | 49.189<br>[纹身武者二期（UA）](%E7%BA%B9%E8%BA%AB%E6%AD%A6%E8%80%85%E4%BA%8C%E6%9C%9F%EF%BC%88UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

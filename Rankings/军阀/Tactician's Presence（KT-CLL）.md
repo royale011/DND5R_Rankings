@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 KT-CLL 识别，第 94 页，规则条目为 `/subclass/40`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 战斗计划与愿意的盟友交换已经掷出的先攻；战术洞察仍需对照敌人的欺瞒。两者都取决于真实的对象。 |
+| T2 · 5–10 级 | 七级控场改善被自己移动的友军，难测心智另给本人一条保护豁免的反应。保留或花掉这个反应会影响当轮后续。 |
+| T3 · 11–16 级 | 十一级探明破绽后的下一次合格伤害可以交给盟友，十五级高级指令还要盟友愿意消耗反应进行相应动作。 |
+| T4 · 17–20 级 | 十八级多层战术可为一次成功的领导骰检定选择两个列明效果，不能把两项写成两次独立成功。全队移动后的落点继续决定下一步。 |
 
 ## 职业定位、增量与代价
 

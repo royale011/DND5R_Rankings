@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -34,6 +35,17 @@
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级可以花变形使用融身入石、穿墙术或塑石术，连原本尚无对应环位的人物也能开辟合法通路。墙的深度与材质仍按法术原文。 |
+| T2 · 5–10 级 | 6级可以变为活化物体，大小上限先到大型，10级才到超大型；墙体扭转另能在可见生物受到攻击伤害时以反应竖起一块石墙。 |
+| T3 · 11–16 级 | 14级物体形态有固定AC和对较小单次伤害的有限阈值，防许多轻击与承受一次重击结果不同。 |
+| T4 · 17–20 级 | 石材堡垒、密闭机关和巷战容易发挥无槽开路与插墙；需要跨位面抵达或处理其他材料时，应转回真正合用的德鲁伊法术。 |
 
 ## 职业定位、增量与代价
 

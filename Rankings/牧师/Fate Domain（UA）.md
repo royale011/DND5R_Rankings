@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UA2022WondersOfTheMultiverse 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json)
 
 本篇核对的资料见 [Unearthed Arcana 2022 - Wonders of the Multiverse.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202022%20-%20Wonders%20of%20the%20Multiverse.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级缚命先触碰生物或物件，同位面感知方向；目标若不愿意可以豁免。耗位法术对已绑定目标伤害或治疗时，每回合一次额外d6。 |
+| T2 · 5–10 级 | 6级洞见打击以附赠预选30尺内对象，可让自己的一次攻击加d6，或让其对自己一道法术的下一次豁免减d6；须在原文窗口内兑现。 |
+| T3 · 11–16 级 | 用丝线维持一轮一反应的优势或劣势，适合队友连续作攻击或属性检定。若主要任务改为维持另一道强控，应改用不争专注的洞见打击。 |
+| T4 · 17–20 级 | 17级免费预见术的持续时间缩短为一分钟，长休一次。可保一场关键遭遇，无法像正常高环预见术那样覆盖整段冒险日。 |
 
 ## 队伍定位调整
 

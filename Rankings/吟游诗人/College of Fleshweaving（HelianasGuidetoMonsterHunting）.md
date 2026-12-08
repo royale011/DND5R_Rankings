@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位调整](#队伍定位调整)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级面容改造适合潜入。缝合师的针提供每日施法与激励用法，稳定倒地者和恢复真正生命是两种不同成果。 |
+| T2 · 5–10 级 | 缠线先支付动作与激励，目标力量豁免失败才受束缚。休整时的换肤能把先攻、感知或水下适应交给队员，出发前就要决定给谁。 |
+| T3 · 11–16 级 | 针刺能在命中后迫使目标作体质豁免，成功麻痹时才值得全队集中攻击。14级的魂缝移位还要求已经缝好合适对象。 |
+| T4 · 17–20 级 | 分线时可以利用魂缝赶去救人，但丝线离身超过100尺会断；强行互换另需对抗。维持攻势、控制和接应必须围绕同一批预先连接的对象安排。 |
 
 ## 来源与版本
 

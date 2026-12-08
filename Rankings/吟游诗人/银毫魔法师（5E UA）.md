@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位](#队伍定位)
 - [详细评价](#详细评价)
@@ -34,6 +35,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/11`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级取得技能熟练与学院反应。诗人原本擅长的交涉只有在这两项熟练补到实际空缺时才再得益；一次反应也只能看住一个已成功的掷骰。 |
+| T2 · 5–10 级 | 6级墨影可每天一次免槽施放黑暗术，并让自己看穿、在生物开始回合时造成心灵伤害。用法术位另施的普通黑暗术没有这两个附加效果。 |
+| T3 · 11–16 级 | 诗人14级在雄辩灌注与力量真言中择一。改伤害类型并附带恐惧或魅惑，更适合已有多目标伤害的回合；制造易伤须先以学院反应真正扭转结果。 |
+| T4 · 17–20 级 | 若选力量真言，也可用反应替受击者取得该次伤害抗性，自己承受相应心灵伤害。队伍分散、目标免疫或反应已交给反制时，两级高阶按钮不会叠出额外收益。 |
 
 ## 规则来源与映射
 

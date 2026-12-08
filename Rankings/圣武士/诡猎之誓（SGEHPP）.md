@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级花附赠和引导标定60尺猎物，启动与后续附赠可传送至其身旁。猎物降零后可免费转标，但本轮已经花掉的附赠不会返还。 |
+| T2 · 5–10 级 | 七级光环内直接知道生物的免疫、抗性与易伤，自己在同范围有盲视。先贴身查明弱点再向队友传达，不能远隔场外查全怪物档案。 |
+| T3 · 11–16 级 | 十五级用狩猎传送后立刻打中所标猎物，每回合一次至圣斩可免附赠，法术位仍照付。转标本身不是传送，不能单凭转标免去费用。 |
+| T4 · 17–20 级 | 二十级可得隐形、免擒抱麻痹束缚，武器命中附1d8坏死并穿透该额外伤害的抗性免疫。对不易靠近的猎物，保持可见的传送路线仍重要。 |
 
 ## 职业定位、增量与代价
 

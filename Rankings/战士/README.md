@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本锁定](#来源与版本锁定)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
@@ -28,6 +29,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -46,6 +48,19 @@
 印本按 XPHB 识别，第 90 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-fighter.json)
 
 本篇核对的资料见 [class-fighter.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-fighter.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 2级战术思维在失败的属性检定后使用回气资源，可以承担一次重要交付。动作如潮的额外动作也从这一级开始。 |
+| T2 · 5–10 级 | 5级额外攻击与战术转移分别增加攻击次数和回气时的机动。9级不屈提高个人抗压，面对需要多名队友同时通过的豁免时覆盖面较窄。 |
+| T3 · 11–16 级 | 11级每次攻击动作可打三次。动作如潮与每击附伤配合有可重复的收益；替代一次攻击的特殊手段仍需比较丢掉的那一击。 |
+| T4 · 17–20 级 | 17级第二次动作如潮必须分在不同回合，20级才获得第四击。对多元宇宙级任务，删除关键目标很重要，寻路、情报和多点交涉仍需其他角色承担。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本锁定
 
@@ -305,6 +320,27 @@
 应将回气的技能补救和回气移动作为同一资源的两条选择说明，并明确动作如潮对魔法动作的限制。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 11 | 44.268 | 43.106<br>[魔射手（启封奥秘）](%E9%AD%94%E5%B0%84%E6%89%8B%EF%BC%88%E5%90%AF%E5%B0%81%E5%A5%A5%E7%A7%98%EF%BC%89.md) | 45.584<br>[奥法骑士](%E5%A5%A5%E6%B3%95%E9%AA%91%E5%A3%AB.md) |
+| 官方 | T2 | 11 | 51.146 | 50.112<br>[魔射手（启封奥秘）](%E9%AD%94%E5%B0%84%E6%89%8B%EF%BC%88%E5%90%AF%E5%B0%81%E5%A5%A5%E7%A7%98%EF%BC%89.md) | 52.185<br>[旗将](%E6%97%97%E5%B0%86.md) |
+| 官方 | T3 | 11 | 50.169 | 48.656<br>[回音骑士（EGW）](%E5%9B%9E%E9%9F%B3%E9%AA%91%E5%A3%AB%EF%BC%88EGW%EF%BC%89.md) | 52.163<br>[奥法骑士](%E5%A5%A5%E6%B3%95%E9%AA%91%E5%A3%AB.md) |
+| 官方 | T4 | 11 | 50.344 | 48.247<br>[骑兵](%E9%AA%91%E5%85%B5.md) | 53.598<br>[战斗大师](%E6%88%98%E6%96%97%E5%A4%A7%E5%B8%88.md) |
+| 合作方与出版第三方 | T1 | 17 | 43.869 | 43.857<br>[地城探索家（秘密尖塔）](%E5%9C%B0%E5%9F%8E%E6%8E%A2%E7%B4%A2%E5%AE%B6%EF%BC%88%E7%A7%98%E5%AF%86%E5%B0%96%E5%A1%94%EF%BC%89.md) | 44.640<br>[英雄（克苏鲁）](%E8%8B%B1%E9%9B%84%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 17 | 50.184 | 50.058<br>[地城探索家（秘密尖塔）](%E5%9C%B0%E5%9F%8E%E6%8E%A2%E7%B4%A2%E5%AE%B6%EF%BC%88%E7%A7%98%E5%AF%86%E5%B0%96%E5%A1%94%EF%BC%89.md) | 53.061<br>[陵墓守卫（歪曲之月）](%E9%99%B5%E5%A2%93%E5%AE%88%E5%8D%AB%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 17 | 48.417 | 48.374<br>[破锋者（鬼魅幽谷）](%E7%A0%B4%E9%94%8B%E8%80%85%EF%BC%88%E9%AC%BC%E9%AD%85%E5%B9%BD%E8%B0%B7%EF%BC%89.md)、[恶血猎犬（SGEHPP）](%E6%81%B6%E8%A1%80%E7%8C%8E%E7%8A%AC%EF%BC%88SGEHPP%EF%BC%89.md)、[Bulwark Warrior（GrimHollowPG24）](Bulwark%20Warrior%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[铳士（MercerGunslinger）](%E9%93%B3%E5%A3%AB%EF%BC%88MercerGunslinger%EF%BC%89.md)、[Living Crucible（GrimHollowPG24）](Living%20Crucible%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Nightwatcher（GrimHollowPG24）](Nightwatcher%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[法外狂徒（谦卑林）](%E6%B3%95%E5%A4%96%E7%8B%82%E5%BE%92%EF%BC%88%E8%B0%A6%E5%8D%91%E6%9E%97%EF%BC%89.md)、[钢隼（狮鹫鞍包）](%E9%92%A2%E9%9A%BC%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md) | 52.211<br>[陵墓守卫（歪曲之月）](%E9%99%B5%E5%A2%93%E5%AE%88%E5%8D%AB%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 17 | 48.281 | 48.233<br>[破锋者（鬼魅幽谷）](%E7%A0%B4%E9%94%8B%E8%80%85%EF%BC%88%E9%AC%BC%E9%AD%85%E5%B9%BD%E8%B0%B7%EF%BC%89.md)、[恶血猎犬（SGEHPP）](%E6%81%B6%E8%A1%80%E7%8C%8E%E7%8A%AC%EF%BC%88SGEHPP%EF%BC%89.md)、[Bulwark Warrior（GrimHollowPG24）](Bulwark%20Warrior%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[铳士（MercerGunslinger）](%E9%93%B3%E5%A3%AB%EF%BC%88MercerGunslinger%EF%BC%89.md)、[Living Crucible（GrimHollowPG24）](Living%20Crucible%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Nightwatcher（GrimHollowPG24）](Nightwatcher%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[法外狂徒（谦卑林）](%E6%B3%95%E5%A4%96%E7%8B%82%E5%BE%92%EF%BC%88%E8%B0%A6%E5%8D%91%E6%9E%97%EF%BC%89.md)、[钢隼（狮鹫鞍包）](%E9%92%A2%E9%9A%BC%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md) | 53.609<br>[陵墓守卫（歪曲之月）](%E9%99%B5%E5%A2%93%E5%AE%88%E5%8D%AB%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) |
+| UA | T1 | 8 | 43.869 | 43.869<br>[打手（UA）](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)、[Hell Knight（UA）](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)、[猎魔人（5E UA）](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)、[斥候（5E UA）](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md)、[狙击手（5E UA）](%E7%8B%99%E5%87%BB%E6%89%8B%EF%BC%885E%20UA%EF%BC%89.md) | 45.309<br>[莽夫（5E UA）](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T2 | 8 | 50.185 | 50.184<br>[打手（UA）](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)、[Hell Knight（UA）](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)、[猎魔人（5E UA）](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)、[斥候（5E UA）](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md) | 51.290<br>[莽夫（5E UA）](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 8 | 48.375 | 48.374<br>[打手（UA）](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)、[Hell Knight（UA）](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)、[猎魔人（5E UA）](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)、[斥候（5E UA）](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md) | 51.185<br>[莽夫（5E UA）](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 8 | 48.234 | 48.233<br>[打手（UA）](%E6%89%93%E6%89%8B%EF%BC%88UA%EF%BC%89.md)、[Hell Knight（UA）](Hell%20Knight%EF%BC%88UA%EF%BC%89.md)、[猎魔人（5E UA）](%E7%8C%8E%E9%AD%94%E4%BA%BA%EF%BC%885E%20UA%EF%BC%89.md)、[斥候（5E UA）](%E6%96%A5%E5%80%99%EF%BC%885E%20UA%EF%BC%89.md) | 50.269<br>[莽夫（5E UA）](%E8%8E%BD%E5%A4%AB%EF%BC%885E%20UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

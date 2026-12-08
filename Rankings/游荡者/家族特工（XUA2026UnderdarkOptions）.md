@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 XUA2026UnderdarkOptions 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json)
 
 本篇核对的资料见 [Unearthed Arcana 2026 - Underdark Options.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Underdark%20Options.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级附赠影响不保证对方同意。蛛形魔宠须仪式召来，赞助人只包第一次材料。徽记丢失或重召的情况不能当作无限免费的眼线。 |
+| T2 · 5–10 级 | 九级对自己友好或已魅惑且距5尺的对象有攻击优势，可舍四枚偷袭骰令合格目标短暂震慑。第一次背叛后，对方态度是否还友好需重新判断。 |
+| T3 · 11–16 级 | 十三级蜘蛛有120尺黑暗视觉及30尺真实视觉，又可在召唤或休息后取得临时生命。把它派进密室虽然有机会独立侦察，仍须实际出入途径。 |
+| T4 · 17–20 级 | 十七级可用五枚偷袭骰令目标感知豁免以尝试魅惑，受伤可重试。友好术的施用对象和敌对情形也获得特定例外。其他魅惑免疫没有一起消除。 |
 
 ## 职业定位、增量与代价
 
