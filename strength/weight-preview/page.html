@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DND 5R · 队伍与任务调权</title>
+<title>DND 5R · 按你的团风看职业表现</title>
 <style>
 :root{color-scheme:light;--bg:#f4f5f0;--paper:#fff;--fg:#152e2b;--muted:#516665;--rule:#d4dfd9;--accent:#11634f;--active:#fff;--tint:#e4f0e9;--line:#8da89c}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111b1a;--paper:#192724;--fg:#f0f6f0;--muted:#b1c6c2;--rule:#364b43;--tint:#233e34;--accent:#98dfbe;--active:#10271d;--line:#637f72}}
@@ -34,7 +34,7 @@ td:not(.name){white-space:nowrap}th small,td small{font-size:.79rem;font-weight:
 tr:hover td{background:var(--bg)}.panel details p,footer p{margin-top:8px}.fine{font-size:.83rem}
 #version{display:block;overflow-wrap:anywhere;margin:12px 0}footer{padding:6px}#message{font-weight:600}[hidden]{display:none!important}
 @media(max-width:805px){.sliders,#items{grid-template-columns:repeat(2,minmax(0,1fr))}.roll td.name,.roll th.name{position:sticky;left:0;max-width:13em;background:var(--paper);box-shadow:2px 0 var(--rule)}.roll th.name{background:var(--tint)}}
-@media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#presets #reset{grid-column:1/-1}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
+@media(max-width:540px){#items{grid-template-columns:1fr}.sliders{gap:12px}#resetgroup{margin:0}#filters label{flex:1}#filters select,#filters input{width:100%}input[type=range]{height:28px}#party{flex-basis:100%}.row button{min-height:40px}#presets{display:grid;grid-template-columns:1fr 1fr}#presets #reset,#presets #combat{grid-column:1/-1}#filters h2{flex-basis:100%}#filters input{flex-basis:100%}#itemnav{gap:6px}#itemnav button{padding:.4em .6em}#tiers{width:100%}#tiers select{min-width:65%}}
 td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td details[open]{white-space:normal;min-width:14em}td details div{margin-top:3px}
 @media(max-width:540px){
  #bandbox{padding:8px 5px}
@@ -92,6 +92,15 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #impact th,#impact td{white-space:normal}
 #impact td:first-child,#impact th:first-child{text-align:left}
 @media(max-width:540px){#impact th,#impact td{font-size:.8rem;padding:7px 3px}#impact td:first-child{min-width:3.1em}#impact td:last-child{white-space:normal}}
+#weights{grid-template-columns:repeat(3,minmax(0,1fr))}
+#items{display:block}
+.ability-group{margin:12px 0;border:1px solid var(--rule);border-radius:9px;padding:12px}
+.ability-group summary{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ability-share{color:var(--muted);font-size:.8rem;font-weight:400}
+.ability-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.ability-items output,.method{display:block;font-size:.8rem;margin-top:4px}
+.method{color:var(--muted)}
+@media(max-width:620px){#weights,.ability-items{grid-template-columns:1fr}.ability-group{padding:10px}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -100,24 +109,25 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p id="message" role="status">正在读取随页保存的公开观测…</p>
 <section id="app" hidden>
 <section class="panel">
-<div class="row"><h2>四组任务的权重</h2><small>各组自动分摊余量，合计 100%</small></div>
+<div class="row"><h2>你更看重哪种表现？</h2><small>三类合计 100%，拖动一项会按比例调整另外两项</small></div>
 <div class="row" id="presets">
-<button id="reset">恢复项目默认</button><button id="damage">只看个人伤害</button><button id="single">只看单体伤害</button><button id="combat">战斗侧重示例</button><button id="onlycombat">仅战斗相关</button>
+<button id="reset">恢复项目默认</button><button id="damage">只看伤害（DPR）</button><button id="single">只看单体伤害</button><button id="onlycombat">只看战斗能力</button><button id="noncombat">只看非战斗能力</button><button id="combat">偏重伤害的战斗示例</button>
 </div>
 <p id="explain" class="fine" role="status"></p>
 <div class="sliders" id="weights"></div>
 <div id="personal" class="row"><strong>队伍比例</strong><input type="range" min="0" max="100" step="1" value="50" id="party" aria-label="混合队权重"><output for="party" id="mixout"></output></div>
-<details id="finebox"><summary>细调组内子项 <span id="finecount"></span></summary>
-<p class="fine">调权后，四阶共用大项、队伍和组内配比。五个冒险日按 A–E 对应，例如 1B 的比例会沿用到 2B、3B、4B。每组内合计 100%，旁边列出折合总评的权重。</p>
+<p class="fine">混合队与固定诗人队是两支对照队伍；后者原本已有同阶诗人处理任务，用来观察能力重叠。比例表示你希望更接近哪种队伍条件。</p>
+<details id="finebox"><summary>展开能力分类，调整具体项目 <span id="finecount"></span></summary>
+<p class="fine">每项同时显示“占本类多少”和“占总分多少”。DPR 默认占战斗类的三分之一，仍占总分 10%。同一种能力的单项测试和场景测试各有原来的比重，归类不会重复计分。调整后，四个等级阶段共用当前配比；冒险日 A–E 按顺序对应。</p>
 <div class="row" id="itemnav"></div>
 <div class="row"><strong id="finehead"></strong><button id="noarea">去掉范围伤害</button><button id="resetgroup">按本阶默认重设本组</button></div>
-<div class="sliders" id="items"></div><p id="itemhint" class="fine"></p>
+<div id="items"></div><p id="itemhint" class="fine"></p>
 </details>
-<details id="impact"><summary>四组任务各自拉开了多少差距？</summary>
+<details id="impact"><summary>三类表现各自拉开了多少差距？</summary>
 <p class="fine" id="impactscope"></p>
-<table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>任务组</th><th>当前权重</th><th>净增方差份额</th><th>去掉该组后<br>换序 / 新增同分</th></tr></thead>
+<table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>表现类别</th><th>占总分</th><th>对分差的贡献</th><th>去掉这一类后<br>交换先后 / 变为同分</th></tr></thead>
 <tbody id="impactrows"></tbody></table>
-<p class="fine">权重表示给这组任务多少比重。方差份额用该组加权贡献与总净增的协方差除以总净增方差，负值表示抵消了部分差异。去掉一组后，分别统计严格交换先后和从有先后变为同分的配对。若只给一组权重，去掉它后全部同分。这项对照沿用实测结果。</p>
+<p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
 </details>
 </section>
 <section class="panel">
@@ -134,14 +144,14 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine" id="bandhint">选择档位查看整组。人数随筛选条件变化。组内按未舍入分排列，微小分差不代表稳定的先后。</p>
 <div id="bandnav" role="group" aria-label="按综合档位筛选" aria-describedby="bandhint"></div>
 <p id="status" aria-live="polite"></p>
-<table id="results" aria-label="同阶分档榜"><thead><tr><th class="name">角色</th><th>默认档位 · 分数 · 官方 P</th><th>定制档位 · 分数 · 定制 P</th><th>定制净增<br><small>百分点</small></th><th>主评环境</th></tr></thead></table>
+<table id="results" aria-label="同阶分档榜"><thead><tr><th class="name">角色</th><th>默认档位 · 分数 · 官方 P</th><th>定制档位 · 分数 · 定制 P</th><th>换人带来的提升<br><small>百分点</small></th><th>主评环境</th></tr></thead></table>
 </section>
 <footer><details><summary>怎样读这些试算？</summary>
-<p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。默认 EX 下限依次为 48.5、58.5、61、67.5。净增是换人后多完成的任务百分点。分数触顶或触底时可比较净增。</p>
+<p>综合分按同阶线性尺换算，限于 0–70 分。不可替代性单列证据。默认 EX 下限依次为 48.5、58.5、61、67.5。“换人带来的提升”比较换入这名角色后，队伍完成目标的情况，单位为百分点。分数触顶或触底时可比较净增。</p>
 <p>调权时先为每个角色重选整段生涯的环境，再按 13 个本职等权、职内等分计算定制 P。最高同分组和更高分均为 P100，其他同分取半。定制判档按复算精度取九位小数，避免两种求和顺序把同分拆开。默认成绩仍按原始精度查档。各阶的 P 门槛不随权重改变。本职、构筑和扩展角色共用这套参照。</p>
 <p>定制权重没有独立的两批观测。试算 EX 取全体同书子职最高分，若第一领先第二至少 1 分则取第二名分数。加 1 分后向上取至 0.5 的倍数，超过 70 则空缺。恢复默认会还原正式参照和 EX 线。默认复核的固定档和同批档按 A → B 显示。</p>
-<p>“仅战斗相关”从当前配比中保留六类伤害、现场前十二项，以及受控题的六项战斗能力、五轮守闸、先攻和两项豁免。整日包含多类任务，整体归零。保留项按原总评份额分配，大项取整到 1%。若全部为零，采用项目默认的战斗部分。“战斗侧重示例”直接按 40%、40%、20% 重设。</p>
-<p>个人伤害分为六类，每类合并常规与追加资源视角、对应的本阶伤害窗口。范围伤害使用原有目标与站位。单独降低它的权重只改变机会比例，不会模拟新的敌人分布、友伤或装备配置。</p>
+<p>“只看战斗能力”沿用原有筛选算法，保留伤害、生存、控场、支援和战斗场景。冒险日包含战斗和非战斗任务，因此整组排除。原来的三种战斗测量来源仍按保留份额分配、取整到 1%，保证旧按钮的试算结果不变。“偏重伤害的战斗示例”继续采用原有比例。</p>
+<p>伤害输出（DPR）分为六类，每类合并常规与追加资源视角、对应的本阶伤害窗口。范围伤害使用原有目标与站位。单独降低它的权重只改变机会比例，不会模拟新的敌人分布、友伤或装备配置。</p>
 <p>微调不会重选法术、改写骰值或重跑遭遇。两套环境按整段生涯的实测等级加权后统一选择。未出版的阶段留空。子项按未舍入份额计算，显示值可能有舍入差。首次调整或选用示例后，当前配比按位置应用到四阶。重设本组沿用当前阶的默认比例。恢复项目默认会还原各阶原本的配比和两队各半。示例保留当前队伍比例。</p>
 </details><small id="version"></small></footer></section></main>
 <script id="model" type="application/octet-stream">@@DATA@@</script>

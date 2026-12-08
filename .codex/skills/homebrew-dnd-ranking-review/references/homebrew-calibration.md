@@ -2,43 +2,55 @@
 
 ## 规则继承、RAW 与同类对照
 
-If a homebrew uses a design pattern that already exists in official 2024 rules but the official rule itself leaves a relevant wording boundary unresolved, do not demand that the homebrew solve that official ambiguity as a mandatory wording fix. Examples include `祈愿术` duplicating spells and `进阶神圣干预` choosing `祈愿术`. In this situation, the review should state that the official RAW is itself open-ended or table-ruling-sensitive. The absence of extra regulator wording in the homebrew is not, by itself, a `必须修改` item and should not by itself lower `设计质量` or `能力设计质量`; apply design penalties only for ambiguity, abuse paths, or resource loops introduced beyond the comparable official pattern.
+自制采用官方 2024 已有的结构，而官方原文本身就留有相关歧义时，不得要求自制把上游问题全部修好。例如 `祈愿术` 复制法术、`进阶神圣干预` 选择祈愿术。评审须指出官方 RAW 本身依赖边界裁定；自制没有另加限制，不自动构成 `必须修改`，也不自动降低 `设计质量` 或 `能力设计质量`。只对超出同类官方结构、由本作新引入的歧义、滥用路线或资源循环扣分。
 
-Treat long-history open-ended spells and rules patterns as normal D&D design. `祈愿术 Wish` is not abnormal merely because it is broad or historically open-ended; judge its actual current wording and ecosystem role. Separate listed/duplication routes, which execute under printed rules without discretionary outcome adjudication, from requests beyond those routes, whose outcomes are DM-adjudicated. Never discount a listed or duplication route that already changes encounter, resource, or campaign ownership by assuming the DM will restrain it. For homebrew that grants or references `祈愿术`, do not require a subclass-specific sidebar that overwrites official `Wish` or creates a private variant. Criticize changes to the official bargain—waived stress, proxy costs, bypassed loss chance, shorter cooldowns, repeatable free loops, extra action compression, or new synergy—while leaving the official open request mode to its own text.
+### 开放式法术与规则继承
 
-Do not automatically transfer `祈愿术`'s historical-design tolerance to a separate homebrew feature that grants arbitrary spellcasting, such as "cast any spell of 5th level or lower." A non-Wish arbitrary spell pool is its own rules object. Audit its spell-list boundary or lack of one, maximum spell level, action timing, no-slot wording, material/component waiver, concentration, target/range/duration inheritance, excluded triggers such as smite-like follow-up spells, public lookup burden, and whether a fixed spell list or narrower class-list restriction would improve public readability. This audit is not an automatic design penalty; a feature can remain `强但可接受` when its level, cooldown, resource gate, state-ending cost, and inherited spell limits are real.
+`祈愿术 Wish` 等长期存在的开放式机制属于 D&D 正常设计，应看当版正文和实际作用。明确列出的效果／复制路线，按印本执行；超出这些路线的请求才由 DM 决定结果。已经能按规则改变遭遇、资源或战役的路线，不得因假设 DM 会压制而折价。
 
-When a homebrew wording has a clear inheritance relationship with an official rule, feature, spell, action, or class mechanic, evaluate it by normal rules inheritance. Parts that are not explicitly changed continue to work as the original official rule works. Do not require the homebrew to repeat every inherited part, and do not treat the absence of repeated inherited wording as a design flaw, wording flaw, or reason to lower `设计质量` / `能力设计质量`. Conversely, if the homebrew explicitly says it ignores, replaces, waives, changes, or adds a cost/condition/timing/component/resource, that explicit text overrides the inherited rule to that extent and must be scored as written.
+自制引用祈愿术时，不要求一份覆盖官方 Wish 的子职专用解释，也不擅自改成私人版本。应核本作是否额外免除压力、转移代价、绕过失去施法能力的概率、缩短冷却、形成免费循环、进一步压缩动作或增加新组合；官方开放请求部分仍按法术自身处理。
 
-Example: local 2024 Cleric `神圣干预` says the chosen Cleric spell is cast as part of the Magic action, without a spell slot or material components. Because it explicitly waives spell slots and material components, those parts override normal spellcasting. Other spell rules that are not waived still apply unless the feature says otherwise. By contrast, if a homebrew feature says the character may cast a Wizard spell as part of an Attack action but does not say spell slots, components, concentration, range, targets, or other spell rules are waived, the default reading is that those normal spellcasting rules still apply.
+另一项“任意施展五环或以下法术”之类的独立自制，不自动继承对祈愿术历史设计的容许。须独立核法表边界、最高环级、动作时点、免耗位措辞、材料／成分豁免、专注、目标／射程／持续继承、是否排除斩等特定后续触发、读表负担，以及固定法术清单或较窄职业表能否改善可读性。这项核查不自动扣分；等级、恢复、资源门槛、结束状态的代价与继承限制真实存在时，仍可判为 `强但可接受`。
 
-Do not ask the author to add long boilerplate such as "this otherwise follows all normal spellcasting rules" unless the text creates a real ambiguity. Long, repetitive clarification of inherited official rules can itself reduce readability and elegance; if a feature repeatedly restates ordinary rules that were not being changed, mark it as duplicated wording / rules bloat and consider lowering wording-related `能力设计质量` or `设计质量` when the repetition materially harms public readability.
+自制明确继承官方规则、特性、法术、动作或职业机制时，未改变的部分继续按原规则运行。不要求逐句重复继承内容，也不因未重复就扣设计分。正文明确忽略、替换、免除、改变或新增成本／条件／时点／成分／资源时，则在该范围内按例外执行。
 
-Likewise, do not ask a homebrew feature to restate normal d20 / attack-roll inheritance such as "natural 1 still misses" when the feature merely adds a bonus, replacement value, or rider to an attack roll and does not say it overrides the attack-roll rule. Verify the current 2024 local rule first, then score the feature as inheriting that rule. Only require explicit text if the feature actually replaces the d20 result, changes what counts as a hit / miss / critical hit, or creates a real uncertainty about whether the normal attack-roll rule still applies.
+例如本地 2024 牧师 `神圣干预` 明确让选定牧师法术作为魔法动作的一部分施展，并免法术位和材料成分；这两部分覆盖常规规则，其他未免除部分仍适用。自制若只说可在攻击动作中施展一道法师法术，却没免法术位、成分、专注、射程或目标，则这些常规要求仍存在。
 
-For homebrew design scoring, use the same concise-text principle as the official skill: inherited official rules should remain concise, current official same-pattern wording is strong evidence that a phrase is clear enough, and self-made exceptions must define the new boundary they create. Do not require a homebrew to replace an official-pattern phrase with a more explicit alternative unless the homebrew changes the official pattern's behavior or creates a real execution ambiguity. A formal sidebar, published rule note, or clearly included rules appendix can protect `能力设计质量` when it explains a complex exception without bloating the main feature. Ordinary `附注`, task notes, prompts, blind-review responses, private discussion, or author meta-commentary do not repair public-facing rules text unless the source or user explicitly says that material is meant to be published with the subclass.
+没有真实歧义时，不要求补“其余遵循全部常规施法规则”等冗长套话。重复既有规则若实际妨碍阅读，可记为措辞重复或规则膨胀，并据影响判断设计质量。
 
-Verified official rules terms are normal vocabulary in homebrew as well. If a term is confirmed in the current rules glossary, condition rules, action rules, monster/stat-block terminology, spell rules, item rules, or another official rules location, do not require a homebrew-specific definition merely because the term is compact. Explain it briefly in the review only when useful for readers. Require extra wording only if the homebrew changes that official meaning, creates a new exception around it, or uses the term in a way the official definition cannot execute.
+普通 d20／攻击规则也同理。先核当前官方规则；只是给攻击加值、替换数值或附伤，且未覆盖命中规则时，不必额外写“自然 1 仍失手”。只有真的替换 d20 结果、改变命中／失手／重击判据，或造成正常规则是否适用的实质歧义时，才要求明确说明。
 
-Also use the official skill's RAI / table-adjudication-room distinction. A visible, narrow, costly, late-tier, easy-to-adjudicate edge can be healthy concise design. Do not lower a homebrew's design score merely because a DM must decide a rare boundary case. Lower the score when the ambiguity hides a major power mode, changes resource ownership or action economy, creates a loop, determines target legality, or requires repeated negotiation during normal use.
+### 简洁与裁定空间
 
-When a review has suggestions for fixing that comparable official RAW problem, put them in a standalone `## 官方RAW修复建议` section rather than inside `详细评价`, `横向对照与不确定点`, or `修改建议`. This section is for official-rule repair options and their table impact, not for required homebrew changes.
+官方现有同结构措辞，是文本已经足够清楚的重要证据；自创例外须说明它新改变的边界。没有改变官方行为或制造执行歧义时，不要求换成更冗长的“保险写法”。正式旁栏、随作品发布的规则注解或清楚纳入的附录，可以解释复杂例外并改善 `能力设计质量`；普通 `附注`、任务笔记、提示词、盲评回复、私人讨论与作者元说明，除非明确随子职公开，不修复公开正文。
 
-涉及官方规则歧义时，先核实有相同权限的官方职业、子职、法术、专长、装备和构筑，逐项比较取得等级、使用频率、准备成本、资源链、覆盖范围与队伍协同。按相同条件取同阶综合分和实际任务差，说明私设的优势、代价及桌面负担。缺少依据时明确列出裁定分支。
+已核官方术语是自制可正常使用的词汇。现行术语表、状态、动作、怪物数据、法术、物品等已经定义，且足以执行时，不要求自制重新定义；有助读者时在评语中简短解释。只有改变原意、新加例外或官方定义不足以执行时才要求补充。
 
-When a homebrew gains a famous high-tier endpoint outside its normal class boundary, compare the actual access level, frequency, setup, lock-in, cooldown, and surrounding chassis against every published owner. Credit the problems that endpoint can really solve, but do not inherit another owner's spellbook, preparation economy, rituals, recovery, or broader toolkit. Decide the complete-character rank from the route's real Tier coverage and costs, then audit any boundary-changing execution separately for a break-risk label.
+可见、狭窄、有成本、较晚取得且容易裁决的边界，可以是健康的简洁设计，不因罕见情形需要 DM 决定就扣分。歧义隐藏主要强度模式、改变资源归属或动作、形成循环、决定目标是否合法，或日常使用反复需要协商时，才属于应反映在设计分中的问题。
 
-Discuss RAI / RAW effects on power, functionality, or balance ranking only when no usable official reference or reviewed analogue exists. In that case, explain which reading is being scored, why that reading is the most defensible for the project, and how the alternate reading would change the rank.
+修复同类官方 RAW 的建议另设 `## 官方RAW修复建议`，不混进本作 `详细评价`、`横向对照与不确定点` 或 `修改建议`。该节讨论官方规则修补与桌面影响，不是要求自制必须改稿。
+
+### 横向对照的依据
+
+涉及官方歧义，先核拥有相同权限的官方职业、子职、法术、专长、装备和构筑，比较取得等级、次数、准备、资源链、范围与团队配合。按相同条件读取同阶综合分和真实任务差，解释私设优势、代价与桌面负担；依据不足时列明裁定分支。
+
+自制跨越通常职业边界、取得著名高阶能力时，与各出版持有者比较实际等级、频率、准备、长期选择、恢复和周围能力。计入它真正能解决的问题，但不能顺便继承另一职业的法术书、准备机制、仪式、恢复和整套工具。完整人物按真实阶段覆盖与代价评分，改变边界的执行方式另查破界风险。
+
+只有找不到可用官方参照或已评同类时，才分支讨论 RAW／RAI 对强度、功能或平衡的影响。写清采用哪种读法、为什么较有根据，以及另一读法会改变什么评级。
 
 ## 目标范围、资源池与圣武士誓言
 
-When auditing broad target ranges, repeatable triggers, missing hard caps, or open resource loops, use neutral boundary accounting. Do not phrase a review as if a feature "should have" a long-rest cap, PC-only target, smaller ally count, narrower range, concentration, or other limiter merely because those limiters are common safety tools or appeared in an older draft / user discussion / blind review. First evaluate the current text's actual executable frequency, costs, action economy, resource gates, target availability, encounter frequency, counterplay, and table workload. Distinguish expanding a disclosed scope from creating an uncontrolled boundary: changing a target from `player character ally` to `ally`, or removing an extra long-rest limit from a feature already gated by spell slots, class resources, reaction, active state, positioning, and trigger timing, should be scored by the concrete added cases rather than treated as inherently open-ended. For NPCs, mounts, summons, and story allies, ask whether they realistically add spotlight-stealing actions, large extra DPR/control, or bookkeeping in a normal table; do not assume either zero value or adversarial NPC/summon swarms. If the current feature is still healthy, describe the broad boundary as acceptable or as a monitoring point. If it is too strong or too hard to run, explain the concrete route that makes it so. Design-score penalties must come from the current feature's real public execution burden, abuse path, or niche compression, not from the absence of a hypothetical nerf.
+宽目标、重复触发、没有额外次数上限或可能开放的资源循环，先中立地核当前正文：实际频率、费用、动作、资源门槛、合法目标、遭遇机会、反制与操作负担。不能因为长休上限、仅限 PC、较小盟友数、较短射程或专注常见，就认定本作“应该补上”。旧稿、对话或盲评出现过的限制也不自动成为标准。
 
-When a feature grants, spends, transfers, or improves access to an official resource, condition, rule object, or named game term, verify that object's own eligibility limits before judging the homebrew boundary. If the underlying object is limited to PCs, creatures, allies, spellcasters, weapon users, a specific action, a specific rest cycle, or another official scope, the homebrew normally inherits that scope unless it clearly overrides it. Expanding a feature's target words beyond the underlying object's eligible scope can be correct when the extra targets still cannot receive or use the resource, but it needs auditing when the wording actually bypasses the object's verified limit. Example principle: if a resource can only be acquired or held by a PC under the verified 2024 rule, a feature that lets an `ally` gain that resource still only works for allies who can legally gain it; if the feature explicitly makes non-PC allies able to gain or spend it, that is a real expansion and must be scored as such.
+扩大已说明的范围，与失去可执行边界是两回事。例如把 `player character ally` 改成 `ally`，或给已受法术位、职业资源、反应、状态、站位和时机限制的特性移除额外长休上限，都须看新增的实际情况。NPC、坐骑、召唤物和剧情盟友既不能默认零价值，也不能默认无限敌意堆叠；核它们在通常玩法中是否增加过多行动、DPR／控制或记账。
 
-- Strictly compare homebrew balance/functionality against official first-party, UA, partner, and third-party published options already reviewed in root `Rankings`, not merely against its own base class or other homebrews.
-- Do not discount a homebrew because it is homebrew, and do not inflate it because it is only strong inside its own class.
-- 高价值能力要在两种队伍中分别核对替代者和同时可用的贡献。遭遇、资源和战役的破界风险另列，不据此授予固定综合分。
-- Design scores should punish bad boundaries, unclear rules, broken action economy, resource loops, bounded accuracy breaks, and DM-dependent ambiguity, even when the feature is powerful.
-- Do not treat overlap with official subclasses as inherently invalid. Flag overlap only when the homebrew outperforms the official subclass in that official subclass’s main role or makes that niche mostly obsolete.
-- For homebrew Paladin Sacred Oaths, do not mechanically require the 7th-level feature to be an Aura. Not every official Paladin subclass uses a level-7 aura pattern. The correct question is whether the 7th-level feature opens a meaningful new subclass dimension: team protection, battlefield role, target access, action-economy change, anti-caster value, noncombat identity, or a clearer oath/theme expression. If the subclass also lacks Oath Spells, has an unreliable Channel Divinity, or already spent earlier budget on a narrow combat module, then a 7th-level feature that only increases the same dice/resources/numbers should be criticized as narrow functional growth rather than as "missing an aura."
+当前边界仍合理时，可以保留或列作观察点。过强或难执行时，写出造成问题的具体路线。扣分应来自真实操作负担、滥用或挤占定位，不能只因没采用想象中的削弱方案。
+
+特性授予、花费、转移或改善官方资源／状态／术语时，先核该对象本身的资格。只适用于 PC、生物、盟友、施法者、武器使用者、特定动作或休息周期等条件，除明确覆盖外继续继承。目标措辞更宽，但额外对象仍无法合法取得或使用资源时，不必然有错；真正绕过资格才是扩张。比如当版资源仅 PC 能持有，允许 `ally` 取得时仍只对有资格的盟友生效；明确让非 PC 也可取得或花费，就要按实际扩张计分。
+
+- 必须与根 `Rankings` 已评的官方第一方、UA、合作方和出版第三方比较，不只看本职或其他自制。
+- 不因“是自制”而折价，也不因只在自己职业内较强就拔高。
+- 高价值能力在两支队伍分别核替代者与同时可用的收益。遭遇、资源、战役的破界风险另列，不据此授予固定综合分。
+- 不良边界、含糊规则、破坏动作经济、资源循环、有界准确性问题和上文所述有问题的裁定依赖，即使很强，也须反映在设计评价中。
+- 与官方子职功能相似本身不无效。只有本作在该子职的主要职责中超过它，或让其定位大多失去意义时，才把重叠列为问题。
+- 自制圣武士誓言不必机械地在 7 级给灵光，官方也不是所有子职都如此。应看该级是否打开有意义的新方向：团队保护、战场职责、目标可达性、动作、反施法、非战斗身份或更清楚的誓言表达。若还缺誓言法术、引导神力不可靠，或早期已把设计投入集中到狭窄战斗用途，那么 7 级只增加同一套骰子／次数／数值的问题是成长过窄，而不是“没有灵光”。

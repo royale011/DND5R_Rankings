@@ -2,60 +2,56 @@
 
 ## 收录、译名和文件名
 
-Use this skill for any work under root `Rankings` involving official / partner / UA / third-party published / legacy-compatible D&D class, subclass, build, rule, spell, feat, item, or balance review.
+本规范用于根目录 `Rankings` 中官方、合作方、UA、出版第三方与兼容旧版的职业、子职、构筑、规则、法术、专长、物品及平衡评审。
 
-Do not use this skill for `homebrews` unless the user explicitly asks to compare a homebrew against official standards; homebrew output uses `homebrews\Rankings` and the `homebrew-dnd-ranking-review` skill.
+自制作品使用 `homebrews\Rankings` 与 `homebrew-dnd-ranking-review`。只有用户明确要求按官方标准比较时，才将这里的共用规范用于自制；输出目录仍按自制任务范围确定。
 
-按具体版本核实发布身份。WotC、UA 与已证合作方资源可有多处镜像。其余独立第三方按项目范围登记并检查同版是否在中英文 raw 投稿库内。个人投稿退出正式批量，默认资源刷新不建立外部作者榜单。
+按具体版本核实发布身份。WotC、UA 与已证合作方资源可有多处镜像。其余独立第三方按项目范围登记，并检查同版是否在中英文 raw 投稿库内。个人投稿退出正式批量，默认资源刷新不建立外部作者榜单。
 
-Never write or revise a class/subclass feature review from model memory. First verify the current feature names, levels, source tags, and wording in `5etools-src` / `5etools-cn` JSON when available, then confirm the Chinese name and local wording through `DND5e_chm` or, for missing legacy 5e-era material, `DND2014_legacy`.
+**不得凭模型记忆撰写或修改特性评价。** 有对应资料时，先打开 `5etools-src`／`5etools-cn` 的实际 JSON，核对特性名称、等级、来源标签和正文，再用 `DND5e_chm` 核中文名及措辞。当前资料缺少的旧版内容再查 `DND2014_legacy`。
 
-If community comments mention a feature that does not match the verified 5etools / local Chinese-source version being reviewed, treat that comment as historical or mismatched and do not use it as evidence for the current review.
+社区提到的特性若与已核实版本不同，只能作为历史或版本差异，不能证明当前版本如何运作。例如，评审 2024 `奉献之誓 Oath of Devotion` 时，若 `DND5e_chm\玩家手册2024\角色职业\圣武士\奉献之誓.htm` 已使用 `卫护斩 Smite of Protection`，不得把 2014 的 `Purity of Spirit` 写进当版能力。
 
-Example: for 2024 `奉献之誓 Oath of Devotion`, do not mention 2014 `Purity of Spirit` if `DND5e_chm\玩家手册2024\角色职业\圣武士\奉献之誓.htm` has the 5.5e feature `卫护斩 Smite of Protection`.
+每份评审都要独立评价最新核实的源文。正式判断的依据限于：
 
-Every review must be completed as an individual evaluation of the latest verified source. The formal review may use only:
-- the latest verified source text from `5etools-src` / `5etools-cn`, with Chinese names and local phrasing confirmed from `DND5e_chm`, `DND2014_legacy`, or the recorded effective project source for special mappings;
-- this skill and any directly applicable companion skill;
-- version-matched community discussion after local text verification.
+- 已核实的当版源文，以及由 `DND5e_chm`、`DND2014_legacy` 或项目明确采用的特殊映射正文确认的中文名称和措辞；
+- 本 skill 及直接适用的配套规范；
+- 在本地原文核实后采用的同版社区讨论。
 
-Do not let the user prompt, prior assistant wording, previous review text, file-change comparison, requested direction, or surrounding discussion determine the ranking, design score, or public-facing review conclusion. Those materials may identify what to inspect, but the final judgment must be rebuilt from the latest source, project criteria, and verified community calibration. If the prompt gives a new rule, new standard, or additional factual premise that should affect future reviews, update the relevant skill or its directly linked standards reference first, then apply it as project criteria. If the prompt merely argues for a result, treat it as a hypothesis to test, not as evidence.
+用户希望的结果、旧评、先前助手的说法、改稿方向和周围讨论只能提示需要检查什么，不能决定强度、设计分或公开结论。用户明确提出要长期采用的新规则、标准或事实条件时，先更新相关 skill 或其直接引用的规范，再依新标准评审。若只是主张某个结果，把它作为待检验的假设，不当作证据。
 
-The target audience is Chinese. When naming any official / partner / UA / third-party published class, subclass, feature, spell, feat, item, monster, rule, action, condition, weapon mastery, or other rules object, use the Chinese translation from `DND5e_chm` whenever it can be found. You may include the English name in parentheses on first mention for searchability, but the displayed name must not be English-only unless no Chinese translation can be located locally.
+面向中文读者，职业、子职、特性、法术、专长、物品、怪物、规则、动作、状态、武器精通等名称，只要 `DND5e_chm` 能查到译名，就使用该译名。首次可附英文便于检索；只有无法找到本地译名时才保留纯英文，不编造一个貌似已核实的中文名。
 
-Common abbreviations already understood by Chinese D&D communities do not need to be translated or expanded into forced Chinese wording. It is acceptable to write abbreviations such as `DPR`, `RAW`, `RAI`, `DM`, `PC`, `NPC`, `DDB`, `UA`, `T1`-`T4`, `ASI`, `BA`, `OA`, `AoE`, source abbreviations such as `PHB` / `DMG` / `MM` / `TCE` / `XGE` / `EGW`, and build shorthand when that abbreviation is the normal community term. If an abbreviation may be ambiguous in context, explain it once, but do not replace a familiar abbreviation with an awkward Chinese translation.
+中文社群常用的 `DPR`、`RAW`、`RAI`、`DM`、`PC`、`NPC`、`DDB`、`UA`、`T1`–`T4`、`ASI`、`BA`、`OA`、`AoE`，以及 `PHB`／`DMG`／`MM`／`TCE`／`XGE`／`EGW` 等书号与常见构筑简称可以保留。有歧义时首次解释，不强行改成更难懂的中文词组。
 
-Known verified terminology note: `Origin Feat(s)` is `起源专长`, as found in `DND5e_chm\玩家手册2024\专长\起源专长.htm`. Do not translate it as `出身专长`.
+已核术语：`Origin Feat(s)` 对应 `起源专长`，出处是 `DND5e_chm\玩家手册2024\专长\起源专长.htm`，不要写成 `出身专长`。
 
-Class and subclass display names, directory names, and review filenames must also match the verified Chinese name in `DND5e_chm`. If an existing ranking file uses a stale or unofficial translation, rename the file and update headings/links to the local Chinese name before continuing the review. Example: the local TCE source names `Oath of the Watchers` as `守望之誓`, so use `守望之誓.md` rather than inventing or preserving an unverified alternate translation.
+显示名、目录名和评测文件名也须使用已核中文名。旧文件的译名不符时，应改名并同步标题和链接，不能另建重复文件。例如本地 TCE 将 `Oath of the Watchers` 译作 `守望之誓`，应使用 `守望之誓.md`，不自行保留另一种未经核实的译法。
 
-Filename source markers are mandatory for non-first-party official material. If a review file is for UA, partner, or third-party content, append a full-width bracket marker after the verified Chinese class/subclass/build name:
-- UA: `子职中文名（UA）.md`; for 5e-era UA content specifically, use the resource marker `5E UA`, so the filename should be `子职中文名（5E UA）.md`.
-- Partner resource: `子职中文名（资源缩写）.md`, for example `回音骑士（EGW）.md` if a separate marked file is needed.
-- Third-party resource: `子职中文名（资源缩写或资源中文简称）.md`, using the abbreviation/name found in `DND5e_chm` where possible.
-Unmarked filenames are reserved for current official first-party published or official legacy resources. Do not let a UA replacement review occupy the unmarked official filename.
+非第一方正式资源的文件名必须带全角来源标记：
+
+- UA：`子职中文名（UA）.md`；5E 时代的 UA 使用 `子职中文名（5E UA）.md`。
+- 合作方：`子职中文名（资源缩写）.md`，例如需要单独标记时使用 `回音骑士（EGW）.md`。
+- 出版第三方：`子职中文名（资源缩写或资源中文简称）.md`，优先使用 `DND5e_chm` 已有的写法。
+
+无标记文件名只留给当前官方第一方正式出版或官方兼容旧版内容。UA 替代稿不得占用无标记的官方文件名。
 
 ## 锁定版本与校准同版材料
 
-   - Before writing, verify the source path, class/subclass name, feature names, feature levels, spell list, and any special action/resource wording. Keep these facts available in the current analysis; no separate notes file is required.
-   - Record the Chinese translation for every official / partner name you plan to mention. If the local source only exposes an English name or garbled text prevents reliable Chinese extraction, state that the Chinese translation could not be localized and keep the English name. This does not require translating common D&D community abbreviations; keep familiar abbreviations when they are clearer for CN readers.
-   - If `Get-Content`, `Select-String`, or `rg` displays mojibake for Chinese source text, do not guess the translation. Re-read the file with the correct local encoding, commonly GBK/CP936 for this repository, or inspect another local index/list page. Example PowerShell pattern: `[System.Text.Encoding]::GetEncoding(936).GetString([System.IO.File]::ReadAllBytes($path))`. Only write the Chinese name after this check.
-   - Verify the class/subclass Chinese name before choosing the output directory, filename, and top-level heading. The filename must be `[verified subclass Chinese name].md` for first-party official content, or `[verified subclass Chinese name]（source marker）.md` for UA / partner / third-party content; class summaries must stay as `README.md` inside the verified class-name directory. If a previous file has the wrong Chinese name or lacks a required source marker, move/rename it rather than creating a duplicate.
+写作前核对源文路径、职业／子职名、特性及其等级、法术表，以及特别的动作和资源措辞。在本次分析中保留这些事实即可，无须另建重复笔记。
 
-4. Version-lock the review.
-   - Only analyze features present in the verified source text.
-   - If a previous review file contains old-version features, remove or correct them.
-   - If a feature cannot be reliably found locally, explicitly say the source could not be localized and keep the analysis conservative. Do not invent feature names.
+记录准备引用的官方或合作方术语的中文译名。只有英文或乱码妨碍确认时，说明未能定位可靠译名并保留英文。`Get-Content`、`Select-String` 或 `rg` 出现乱码时不得猜译，应按原编码重读；本仓库常见 GBK／CP936，也可查另一份本地索引。例如 PowerShell：`[System.Text.Encoding]::GetEncoding(936).GetString([System.IO.File]::ReadAllBytes($path))`。
 
-6. Use community comments only after local verification.
-   - Browse when the user asks for community comments, current opinions, or calibration.
-   - Treat RPGBOT, Tabletop Builds, Treantmonk, Pack Tactics, Dungeon Dudes, Reddit, Giantitp, and D&D Beyond forums as calibration sources, not rules sources.
-   - Treat RPGBOT's 2024 PHB transition guide / change log as a high-value anti-hallucination checklist, not as rules authority. Use it to identify likely 2014-to-2024 drift points, then verify every rule name, Chinese translation, action, resource, spell list, concentration line, feat requirement, item wording, and class/subclass timing in `DND5e_chm` before writing or changing a review. If RPGBOT or another external guide disagrees with the local text, follow the local text and note the mismatch only when it materially affects the review.
+选择目录、文件名与顶层标题前先核译名。第一方使用 `[verified subclass Chinese name].md`；UA、合作方与第三方使用 `[verified subclass Chinese name]（source marker）.md`。职业汇总仍放在已核职业目录的 `README.md`。已有文件名称或标记错误时移动／改名，不另建重复稿。
 
-- Keep only comments that match the local version’s actual feature set.
-- If a community review is about 2014 content but the file is 2024, use it only as historical contrast.
-- In final responses, cite online sources used.
+评测只分析所选原文确实提供的能力。旧评混入旧版特性时必须删除或纠正；无法可靠找到某项原文时，明确说明缺口，保留结论边界，不编特性名称。
 
-- For official first-party material, check `贤者谏言` / Sage Advice only when it can realistically matter: the rule text has a known or visible RAW ambiguity, the rating depends on a contested boundary, version-matched community discussion flags a common dispute, or `开放改进问题` would propose wording/RAI changes. Do not make Sage Advice lookup mandatory for every clear, low-risk feature.
-- When Sage Advice / official rulings exist, record them in a standalone `## 贤者谏言与官方裁定参考` section or a clearly named subsection inside `开放改进问题`, depending on file size. Treat them as official interpretive evidence, not as automatic proof that the original text is well designed. A ruling can clarify RAW/RAI and still indicate that the printed feature was too terse for public play.
-- For partner / third-party material, look for source-matched errata, updated PDFs, publisher FAQ, official website rulings, DDB updates/comments, or pinned author/publisher clarification only when wording ambiguity or design scoring depends on it. Weight sources by formality: updated text / errata overrides older text; publisher FAQ or official ruling strongly clarifies; author social/Discord comments are supporting context; community speculation only identifies issues to verify. Do not let informal clarification fully repair a core rule-boundary problem in the printed text unless it is bundled with or clearly intended for publication.
+用户要求社区意见、当前讨论或校准时进行网络检索。RPGBOT、Tabletop Builds、Treantmonk、Pack Tactics、Dungeon Dudes、Reddit、Giantitp 和 D&D Beyond 论坛用于发现打法、限制和争议，不能替代规则原文。
+
+RPGBOT 的 2024 PHB 转换指南与更新记录可作为检查版本混淆的线索。写入评审前仍须在本地核对名称、中文译法、动作、资源、法术表、专注、专长条件、物品措辞与取得等级。外部指南与本地原文不符时以已核原文为准；只有差异影响结论时才说明。2014 评论用于评审 2024 内容时只能作历史对照。最终回复须引用实际使用的在线来源。
+
+官方第一方内容出现以下情况时，查 `贤者谏言`／Sage Advice：原文有已知或可见的 RAW 歧义，评分依赖争议边界，同版讨论显示常见分歧，或“开放改进问题”涉及措辞与 RAI。清楚、低风险的特性不必逐项查裁定。
+
+找到裁定后，放在独立的 `## 贤者谏言与官方裁定参考`，或“开放改进问题”下名称清楚的小节。裁定能解释 RAW／RAI，但不自动证明印本文字设计良好；需要裁定才能理解，本身也可能说明原文不够清楚。
+
+合作方和第三方只在歧义影响评审或设计判断时，查同版勘误、更新 PDF、出版方 FAQ、官网裁定、DDB 更新与评论，或作者／出版方置顶澄清。更新正式文本与勘误优先于旧文，正式 FAQ 与裁定可用于解释；作者社交媒体／Discord 发言只是旁证，社区推测只提示待核问题。未随正文提供、也没有明确准备公开附上的非正式说明，不能完全弥补印本的核心规则边界缺失。

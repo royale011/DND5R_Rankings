@@ -2,15 +2,62 @@
 
 ## 每回合耗位施法、法术环阶比较、储法与释放
 
-- Community calibration for 2024 spell timing: discussions on the 2024 one-slot-spell rule commonly distinguish "spending a spell slot" from casting without a slot through a feature, item, scroll, or other special rule. When ranking action-economy compression, do not automatically apply the old 2014 bonus-action spell restriction. Verify through the source JSON/local text whether each spell actually expends a slot, when the slot is paid, whether a long casting time is already consuming the Magic action and concentration each turn, and whether the character still has the needed action / bonus action / reaction. No-slot or feature-cast access can be valuable, but only after checking uses, recharge, components, concentration, list/preparation legality, and opportunity cost.
-- Spell-level comparison wording for light/darkness, suppression, dispelling, and similar effects must be checked against official local wording before calling a homebrew unclear. 2024 `昼明术 Daylight` uses the pattern "any 3rd-level or lower spell that created Darkness" (`任何三环或更低环阶法术创造的黑暗区域`) and does not say "the spell's original/base level." Do not automatically demand that a homebrew write "use the original spell level" when it follows this official pattern. First verify the 2024 rules for casting a spell with a higher-level slot and the specific effect text. Unless a feature explicitly says "original/base spell level" or another local rule changes it, treat a spell-level comparison as referring to the effective level of that spell effect in the current casting context, including upcasting where the general spellcasting rules make the spell a higher-level spell. If the official pattern itself leaves a table-sensitive edge case, record it as an official wording / RAW-boundary issue rather than a mandatory homebrew defect.
+### 每回合的法术位限制
 
-- Track setup tempo for stacked riders. Under the 2024 `每回合仅能施展一道消耗法术位的法术` rule, a character usually cannot cast `咒唤微元素群` and `神恩` in the same turn if both expend spell slots. If one of the spells is cast without a slot, pre-cast before initiative, or otherwise paid by a feature/item that avoids slot expenditure, the combined Action + Bonus Action setup can still consume a whole turn before normal attacks. Otherwise the full stack takes at least two turns. `魂灵环绕` plus `神恩` also normally takes two Bonus Actions across two turns; the character can still use the Action to attack during those turns, but the fully stacked state arrives later. This matters for ranking: a one-round boss fight, a mobile enemy, or a concentration break can make the theoretical dual-wield ceiling irrelevant, while a long melee attrition fight can make the same package extremely efficient.
-- `法术反制 Counterspell` trigger standard: verify the local 2024 reaction condition before deciding whether a spell release / feature-cast spell is counterspellable. The current local trigger is a Reaction when you see a creature within 60 feet casting a spell that has a Verbal, Somatic, or Material component (`当你看见60尺内一名生物施展一道具有言语、姿势或材料成分的法术时`). If any one of those components is present in the current casting / release context and the caster is seen within range, the spell can satisfy `法术反制`'s trigger. If a feature explicitly removes all observable V/S/M components, hides the casting, or says the release is not casting, then evaluate that specific wording; otherwise do not treat no-slot casting, stored-spell release, or attack-linked casting as automatically uncounterspellable.
-- Stored-spell timing and caster-identity standard: when a feature or item uses `储存法术` / stored-spell wording comparable to `储法戒指 Ring of Spell Storing` or `奥法暂滞 Arcane Abeyance`, default to this project reading unless the local source explicitly says otherwise: the spell slot and any paid casting resources are expended when the spell is stored, and the later release/casting of that stored spell expends no spell slot, no matter who releases or casts it. Separate resource payment from caster identity. For `储法戒指`, the wearer casts the stored spell, but the spell uses the original caster's slot level, spell save DC, spell attack bonus, and spellcasting ability unless the item text differs. For `奥法暂滞`, the creature holding the bead releases/casts the spell and is treated as the caster for other purposes, while the spell uses the Chronurgy Wizard's spell attack bonus and save DC. Therefore, when reviewing any stored-spell feature, identify all of these separately: who paid the spell slot/components at storage time, who takes the release/casting action, whose DC/attack/spellcasting ability is used, who concentrates, whose position/range/line of effect is used, whether the release is observable/counterspellable, and whether the source says the releasing creature is the caster "for all other purposes." This matters for 2024 spell-timing review: the release turn is a no-slot casting/release for `每回合仅能施展一道消耗法术位的法术`, but the stored spell is not free because the slot was already paid at storage time and may be wasted if the storage expires or is replaced. Do not apply this standard to ordinary "cast a spell as part of an attack/action" wording unless the text actually creates a stored spell.
-- Stored attack-spell replacement and per-hit riders: if a stored-spell or delayed-release feature says a stored spell that originally requires a melee/ranged spell attack uses a weapon attack's hit result instead of making its own spell attack roll, count that release as an additional spell-hit event for damage riders and on-hit consequences, but do not count it as another Attack-action weapon hit unless the feature says so. Check the original spell's range, components, concentration, target, damage scaling, and whether it is a cantrip or leveled spell. Example pattern: a stored 2024 `冻寒之触 Chill Touch` is a touch cantrip with a melee spell attack; if a later dagger hit releases it and the feature says the spell attack uses the dagger attack result, the spell can effectively hit without a separate spell attack roll. If `咒唤微元素群 Conjure Minor Elementals` is already active and the target is within its Emanation, that spell-hit can receive the CME per-hit rider because CME keys off attack rolls the caster makes that hit creatures in the Emanation. This is an actual DPR / hit-count interaction, separate from whether the stored spell consumed a spell slot earlier or whether another leveled spell is cast later in the same turn. Also check resource substitution, not just action compression: if cantrips, weapon hits, stored cantrips, or other no-slot hit carriers can replace a high-level follow-up attack spell under a high-slot rider, the build may save major spell slots while keeping a large portion of the burst. Example: a normal high-end Wizard CME nova may spend one 9th-level slot on `咒唤微元素群` and another high slot on `灼热射线`; a subclass that turns cantrips and weapon hits into extra CME carrier hits may still spend the 9th-level CME slot but avoid the 8th/7th-level follow-up ray slot. Score that as real resource efficiency if the positioning, concentration, hit chance, and setup are credible.
-- Attack-action cantrip replacement needs source and ability-pressure auditing. If a feature lets a character replace one attack in the Attack action with "a cantrip" and does not restrict the cantrip's source, include cantrips actually available from class, subclass, species, `魔法学徒 Magic Initiate`, other feats, multiclassing, or assumed items, while charging their opportunity costs. This can make the feature less dependent on the subclass's own cantrip list or branch spell list than a first reading suggests. The danger case is a chain, not the cantrip interface alone: source-agnostic replacement plus a multi-hit cantrip such as `魔能爆 Eldritch Blast`, credible access through `教团新进者 Cult Initiate` or Warlock levels, a casting ability that the build can actually support, and high-level per-hit riders such as `咒唤微元素群` or upcast `魂灵环绕`. `苦痛魔爆 Agonizing Blast` matters most before large per-hit riders come online; once high-slot riders dominate, the beam count and rider access usually matter more than the flat Charisma add. Do not automatically analogize every such feature to Valor Bard / Bladesinger full-caster turret lines: check spell-slot progression, casting ability, feat and ASI pressure, concentration/rider access, action economy, survivability, and multiclass prerequisites. A non-Charisma half-caster that already wants weapon stats plus Wisdom/Intelligence may technically access external attack cantrips, but it has a much less credible `魔能爆` / high-slot rider route than a Charisma full caster unless the actual build route solves those costs. Conversely, access to `克敌机先 True Strike`, blade cantrips, or other Magic Initiate cantrips can be a healthy way to patch a half-caster's tier-2+ damage when it does not also unlock the full beam/rider turret chain.
+2024 讨论中，消耗法术位施法与通过特性、物品、卷轴等免法术位施法必须分开。不能自动套用 2014 的附赠动作施法限制。逐道核对是否耗位、何时支付、长施法是否已占用每回合魔法动作与专注，以及角色是否还有所需动作／附赠／反应。免法术位或特性施法的收益，也必须计入次数、恢复、成分、专注、法表／准备合法性及机会成本。
 
-- `每回合仅能施展一道消耗法术位的法术`: distinguish slot-spent casting from no-slot class features, scrolls, magic items, innate/species/feat casts, `玄奥秘法`, `神圣干预`, `祈愿术`, and other special delivery methods. A second spell on the same turn is not automatically illegal; the question is whether it consumes a spell slot and whether the required action / bonus action / reaction, components, range, and concentration still work.
-- When a feature relaxes or overrides the 2024 one-slot-spell-per-turn rule, do not infer value from broad class labels such as "full caster", "Paladin", "Warlock", or "Wizard." Build a concrete legal-combination table by class/subclass/build: which spell or feature uses the Action, which uses the Bonus Action, whether each actually expends a spell slot, whether either requires Concentration, whether the character has both spells prepared/known, whether the class has enough spell slots/pact slots/sorcery points/other resources, and whether the same Bonus Action is already needed for attacks, Smite spells, Metamagic, Bardic Inspiration, Healing Word, Sanctuary, companion commands, or class/subclass features. If no strong same-turn Action+Bonus Action pair exists, say the feature gives little or no spell-tempo boost for that class even if the class is a strong caster.
-- Use concrete examples rather than generic claims. Sorcerer is often the clearest direct beneficiary because Metamagic can create real Bonus Action spell lines, but check the exact spell, sorcery-point cost, slot cost, and concentration. Bard, Cleric, and Druid may use Bonus Action spells such as `治愈真言 Healing Word`, `群体治愈真言 Mass Healing Word`, or `庇护术 Sanctuary` alongside an Action spell when the rule is relaxed, but that is usually rescue / defense / tempo compression rather than automatic DPR explosion. Paladin often benefits more from extra weapon attacks and pre-existing per-hit riders than from double slot-spell casting, because Smite spells and `至圣斩 Divine Smite` usually compete for the Bonus Action. Warlock benefits only when it has both a worthwhile Action spell and Bonus Action spell to spend scarce Pact slots on in the same turn; otherwise the value is mostly ordinary action compression. Wizard often gains Action spell plus `迷踪步 Misty Step`-style mobility/safety compression, not a second Action spell such as `咒唤微元素群` plus `灼热射线` unless another feature separately supplies the needed action economy.
+`每回合仅能施展一道消耗法术位的法术` 不表示同回合第二道法术必定违法。核对职业特性、卷轴、物品、种族／专长施法、`玄奥秘法`、`神圣干预`、`祈愿术` 等实际是否耗位，以及动作、成分、射程、专注能否同时满足。
+
+特性放宽这条限制时，不能只凭“全施法者”“圣武士”“魔契师”“法师”等类别推断收益。逐职业／子职／构筑列出合法组合：动作和附赠各做什么，两者是否耗位或专注，是否已经准备／学会，法术位、契约位、术法点等够不够，以及附赠动作是否还要用于攻击、斩、超魔、诗人激励、治愈真言、庇护术、伙伴指令或其他能力。没有强而合法的同回合组合，就应说明对该职业的施法节奏帮助有限，不能因职业本身强而高估。
+
+具体比较时：
+
+- 术士常能用超魔形成真实的附赠施法路线，但仍核具体法术、术法点、法术位和专注。
+- 诗人、牧师、德鲁伊可考虑 `治愈真言 Healing Word`、`群体治愈真言 Mass Healing Word`、`庇护术 Sanctuary` 与动作法术配合；收益通常是救援、防御或节奏压缩，不自动变成伤害暴涨。
+- 圣武士的斩和 `至圣斩 Divine Smite` 常争用附赠，额外武器攻击与已生效的逐次附伤可能比同回合两次耗位施法更有用。
+- 魔契师须同时有值得用稀缺契约位施展的动作和附赠法术，否则主要仍是一般动作压缩。
+- 法师常获得动作法术加 `迷踪步 Misty Step` 的移动／安全收益；没有其他动作来源，不能凭这条例外同回合使用两道动作法术，如 `咒唤微元素群` 加 `灼热射线`。
+
+### 法术环级比较
+
+光照／黑暗、压制、解除等按法术环级比较的效果，先核官方措辞再判断自制是否不清楚。2024 `昼明术 Daylight` 使用 “any 3rd-level or lower spell that created Darkness”（`任何三环或更低环阶法术创造的黑暗区域`），没有写法术的原始／本环。
+
+自制沿用这种官方格式时，不得自动要求加“只看原始环级”。先核升环的一般规则和具体效果；除非特性明确写原始／基础环级，或另一条本地规则改变判断，否则按本次施法中该效果的有效环级比较，包括一般规则使其成为高环法术的升环。官方格式本身留下需裁定的边界时，记为上游 RAW／措辞问题，不能自动要求自制负责修复。
+
+### 附伤组合的启动节奏
+
+两道都耗法术位时，通常不能同回合启动 `咒唤微元素群` 与 `神恩`。若其中一道免法术位、先攻前已施展，或由不耗位的特性／物品支付，动作＋附赠的准备仍可能占满一个回合；否则完整组合至少需两回合。
+
+`魂灵环绕` 加 `神恩` 通常也要两回合各用一次附赠。期间可用主动作攻击，但完整组合较晚才成型。一轮首领战、移动敌人或专注中断，会影响理论双持上限能否兑现；长时间近战消耗战则可能使同一组合非常有效。
+
+### 法术反制的触发
+
+判断储法释放或特性施法能否反制前，必须核本地 2024 `法术反制 Counterspell` 的反应条件：`当你看见60尺内一名生物施展一道具有言语、姿势或材料成分的法术时`。
+
+在当前施法／释放情境中，只要仍有任意一种 V／S／M 成分，施法者在可见的射程内，就可能满足触发。特性明确移除全部可观察成分、隐藏施法，或说明释放不是施法时，依具体文本判断。不能把免法术位、储法释放或与攻击绑定的施法一概视为无法反制。
+
+### 储存时付款，释放者可能是另一人
+
+使用类似 `储法戒指 Ring of Spell Storing` 或 `奥法暂滞 Arcane Abeyance` 的 `储存法术` 机制时，除本地正文另有说明，按本项目规定：法术位与施法代价在存入时支付，之后无论由谁释放／施展，都不再消耗法术位。付款人与施法者身份分别核对。
+
+储法戒指由佩戴者施法，但除物品另有规定，使用原施法者的法术位环级、豁免 DC、法术攻击加值与施法属性。奥法暂滞由持珠生物释放／施法，其他用途上视为施法者，而法术攻击加值与 DC 使用时间法师的数值。
+
+因此每项储法分别列清：谁在存入时支付法术位／成分，谁花释放动作，用谁的 DC、攻击与属性，谁维持专注，从谁的位置判断射程与效果线，是否可观察／可反制，以及原文是否规定释放者“在所有其他方面视为施法者”。
+
+释放回合在每回合耗位规则下属于不耗位施法／释放，但法术不因此免费：存入时已付成本，过期或被替换还可能浪费。普通“作为攻击／动作的一部分施法”若没有实际储存过程，不套用这条。
+
+### 储存攻击法术与逐次附伤
+
+储法／延迟释放特性若明确规定，原本需要近战或远程法术攻击的法术改用某次武器攻击的命中结果，按本项目规定，释放算额外的法术命中事件，可触发适用附伤与命中后果；除原文另说，不算攻击动作中的另一次武器命中。仍核法术原有射程、成分、专注、目标、成长，以及它是戏法还是有环法术。
+
+例如储存的 2024 `冻寒之触 Chill Touch` 是接触、近战法术攻击戏法；匕首命中释放它，且特性明确让法术攻击沿用匕首结果时，可免另掷法术攻击而命中。若 `咒唤微元素群 Conjure Minor Elementals` 已生效、目标在 emanation 内，该法术命中可按 CME 对施法者命中区域内生物的攻击检定所设条件取得附伤。这个伤害／命中次数问题，与此前储法是否耗位、同回合后来是否再施放有环法术，分别判断。
+
+还要检查是否节省后续法术位，而不只看动作。戏法、武器命中、储存戏法等免耗位载体，若能承载高环附伤，可能保留很大部分爆发而省下高环攻击法术位。普通高阶 CME 爆发可能用九环位启动 CME，再用高环位施展灼热射线；若子职的武器与戏法提供额外承载命中，可能仍付九环 CME，却省去八环／七环射线。只有站位、专注、命中率与准备可信时，才计入这份资源效率。
+
+### 用戏法替换攻击
+
+特性允许在攻击动作中把一击替换为“一个戏法”，且未限定来源时，须考虑角色真正能从职业、子职、种族、`魔法学徒 Magic Initiate`、其他专长、兼职或假定物品取得的戏法，并支付相应成本。不能只看子职自己的戏法表。
+
+高风险往往来自完整组合：不限来源的替换、多段 `魔能爆 Eldritch Blast`、通过 `教团新进者 Cult Initiate` 或魔契师等级取得权限、人物实际支持的施法属性，以及 `咒唤微元素群` 或升环 `魂灵环绕` 的逐次附伤。`苦痛魔爆 Agonizing Blast` 在大额附伤出现前较重要；高环附伤主导后，光束数量和取得附伤的途径通常比固定魅力加值更重要。
+
+不能把所有这种特性都等同于勇气诗人／剑咏法师的全施法炮台。逐项核法术位成长、施法属性、专长／ASI、专注、附伤来源、动作、生存与兼职前置。已经需要武器属性再加感知／智力的非魅力半施法者，即使能取得外部戏法，通常也比魅力全施法者更难承担魔能爆／高环附伤路线，除非真实构筑解决了这些成本。反之，只取得 `克敌机先 True Strike`、武器戏法或魔法学徒戏法、没有同时打开完整光束附伤组合时，可以是合理改善半施法者 T2 以后伤害的方式。

@@ -2,70 +2,74 @@
 
 ## 来源与评审
 
+本规范用于旧 5E UA `Mages of Strixhaven` 的五个学院子职：`衡鉴魔法师 Mage of Lorehold`、`粹丽魔法师 Mage of Prismari`、`量析魔法师 Mage of Quandrix`、`银毫魔法师 Mage of Silverquill`、`靡华魔法师 Mage of Witherbloom`。
+
 ## 六项 DPR
-本映射沿用官方 `dpr-v2.3` 的近距／远程持续、爆发与 AoE。按角色所在 Tier 使用已定稿的档线。[共用档线、EX 与子职差量](../../official-dnd-ranking-review/references/dpr-scale.md)
 
-Use this skill for the 5e-era UA `Mages of Strixhaven` subclasses:
+沿用官方 `dpr-v2.3` 的近距／远程持续、爆发与 AoE，按人物所在 Tier 使用现行档线。[共用档线、EX 与子职差量](../../official-dnd-ranking-review/references/dpr-scale.md)
 
-- `衡鉴魔法师 Mage of Lorehold`
-- `粹丽魔法师 Mage of Prismari`
-- `量析魔法师 Mage of Quandrix`
-- `银毫魔法师 Mage of Silverquill`
-- `靡华魔法师 Mage of Witherbloom`
+每种本职映射只计算该成长路线合法的打法。与本职有伤害差异时列子职 DPR 差量；新增本职原先没有的伤害用途时，正常计算和评级；完全未变则说明沿用本职。官方的“开放改进问题”要求同样适用，重点讨论跨职业映射、延后或缺失的特性等级、正式出版设定的支援，以及同一子职用于多种本职产生的 RAW／RAI 歧义。
 
-The official skill's DPR calculation and `开放改进问题` requirements apply here. For each base-class mapping, calculate DPR only for routes that are legal for that mapped class progression. If the Strixhaven subclass changes a DPR aspect from the base class, include the subclass DPR-delta table; if it enables an aspect the base class lacks, calculate and rank that aspect normally. If no DPR aspect changes, state that it follows the mapped base class. `开放改进问题` should focus on the UA multi-class mapping, delayed/missing feature slots, published Strixhaven context, and any RAW/RAI ambiguity created by using one subclass across multiple base classes.
+<a id="review-input-boundary"></a>
 
-## Review Input Boundary
+## 评审依据
 
-Follow the official skill's independent-review rule. A Strixhaven mapping review is based on the latest verified local UA source, the base-class mapping rules in this skill, the official ranking skill, and version-matched community discussion. Prompt context, older review files, and source-diff notes are only inspection aids unless a new criterion has first been recorded in the relevant skill or its directly linked standards reference.
+遵循独立评审原则，只依据最新核实的本地 UA、这里的职业映射规则、官方评分规范和同版社区讨论。提示词背景、旧评与改稿记录只帮助发现问题；只有新标准已记入适用 skill 或其直接规范后，才依它改变评价。
 
-## Local Source Rules
+<a id="local-source-rules"></a>
 
-- Treat these as `5E UA` resources.
-- Verify names, compatible classes, feature text, subclass spell tables, and prerequisites from the UA source before writing. Prefer the CN online raw-root first when available: resolve `UA2021MagesOfStrixhaven` through `https://ua.kiwee.top/_generated/index-sources.json` or `https://ua.kiwee.top/_generated/index-props.json`, then fetch the mapped translated JSON path from `https://ua.kiwee.top/`. Use `5etools-unearthed-arcana` as the local EN fallback and sanity check: resolve `ua2021magesofstrixhaven` / Strixhaven prerelease through `5etools-unearthed-arcana\_generated\index-sources.json`, then open the referenced JSON under the relevant category or `collection`. If the CN online JSON is reachable but an individual Chinese entry is missing, use `DND5e_chm` first and `DND2014_legacy` second for translation confirmation before writing a provisional Chinese rendering. Use `DND2014_legacy` / `DND5e_chm` Strixhaven text and existing `Rankings` files for Chinese name, local phrasing, and translation confirmation.
-- Default to enabling the published Strixhaven context under `DND5e_chm\斯翠海文：混沌研习` when evaluating the UA subclasses. This means Strixhaven spells, feats, backgrounds, magic items, campus assumptions, and other published setting support can be discussed as available context, while the subclass features themselves remain the 5e-era UA subclass features.
-- Follow the official skill's version-precedence and publish-date audit rules. The published Strixhaven background / feat / spell / setting system does not replace the 5e-era UA multi-class subclass mechanics unless the user explicitly asks for a conversion or comparison. If a future official or UA source republishes a same-name subclass in a newer rules era, use separate files when the official skill requires separate 2014-official / 2024-UA handling.
-- Follow the official skill's SRD 5.2.1 conversion audit when mapping 5e-era UA wording onto 2024 base classes. In particular, re-check Magic / Attack / Study / Influence / Utilize action names, Heroic Inspiration, spell preparation, always-prepared spells, Weapon Mastery, Fighting Style feats, and class-specific subclass feature slots before scoring.
-- If Strixhaven rows are added to a root checklist, also follow the official skill's checklist rules: include resource release date, avoid duplicate same-lineage entries, and record the UA source/date rather than treating the published Strixhaven setting book as the subclass source.
-- Use Chinese names from local source where available. Include English names on first mention only when useful for searchability. Follow the official skill's abbreviation rule: common CN-community abbreviations such as `UA`, `DPR`, `RAW`, `RAI`, `DM`, `PC`, `BA`, `OA`, `ASI`, and source abbreviations do not need forced Chinese translation.
-- Apply the project legacy-subclass compatibility rule: old subclass features or subclass spells that would be granted below level 3 are evaluated as coming online at level 3 in the 5.5e / 2024 environment.
+## 来源核查
 
-## Core Mapping Rule
+- 这些资源标为 `5E UA`。写作前核名称、适用职业、特性正文、子职法术表与前置条件。
+- 中文在线资料可用时，先从 `https://ua.kiwee.top/_generated/index-sources.json` 或 `https://ua.kiwee.top/_generated/index-props.json` 定位 `UA2021MagesOfStrixhaven`，再从 `https://ua.kiwee.top/` 读取实际译文 JSON。
+- 本地英文备用与交叉核对使用 `5etools-unearthed-arcana`：在 `5etools-unearthed-arcana\_generated\index-sources.json` 中定位 `ua2021magesofstrixhaven`／斯翠海文试测，再打开对应类别或 `collection` 文件。中文在线版可读但某项缺译时，先查 `DND5e_chm`，再查 `DND2014_legacy`，最后才写明暂译。旧版库、不全书和已有评测也用于确认中文名与当地措辞。
+- 默认开放 `DND5e_chm\斯翠海文：混沌研习` 的正式设定配套，包括法术、专长、背景、物品、校园条件等；学院特性本身仍按旧 UA 正文。
+- 版本与发布日期依官方规范。正式设定书的背景／专长／法术系统不自动替换旧 UA 跨职子职，除非用户要求转换或对照。将来同名新版需要分开处理时，依官方的旧正式版／新 UA 规则建独立文件。
+- 按 SRD 5.2.1 转换规范核 2024 本职，尤其是 Magic／Attack／Study／Influence／Utilize 动作、英雄激励、备法、始终准备、武器精通、战斗风格专长和子职特性等级。
+- 加入根清单时保留资源发布日期，按谱系去重，并记录实际 UA 来源／日期，不能把正式斯翠海文设定书误记为学院子职来源。
+- 有本地中文名就使用，英文仅在便于检索时首次附上。`UA`、`DPR`、`RAW`、`RAI`、`DM`、`PC`、`BA`、`OA`、`ASI` 和书号可保留。
+- 旧版在 3 级以前授予的子职特性与子职法术，按本项目兼容规则移到 3 级。
 
-Strixhaven UA subclasses do not map cleanly to one class schedule. They list feature prerequisites such as `1+`, `6+`, `10+`, and `14+`, and compatible classes receive subclass features only when that base class grants a subclass feature.
+<a id="core-mapping-rule"></a>
 
-When evaluating a Strixhaven UA subclass:
+## 核心映射规则
 
-1. Identify the base class being reviewed.
-2. Use that base class's subclass-feature levels, converted to 5.5e / 2024 compatibility.
-3. At each subclass-feature level, grant only the Strixhaven features whose prerequisite is met and whose feature slot is actually reached by that base class.
-4. If a base class skips a Strixhaven prerequisite level, the feature is delayed until the next subclass-feature level that can legally take it.
-5. If more than one unchosen Strixhaven feature is legal at the same subclass-feature level, record the choice and evaluate the strongest normal choice and the opportunity cost of not taking the other one.
-6. Do not assume every compatible class receives every `1+ / 6+ / 10+ / 14+` feature at those exact levels.
+UA 使用 `1+`、`6+`、`10+`、`14+` 等前置等级，但角色只有在本职真正授予子职特性的等级才能取得选项。因此：
 
-## Compatible Classes
+1. 先确定所评本职，采用其兼容到 2024 后的子职特性等级。
+2. 到达一个实际子职特性等级时，只能取得当时满足前置条件的学院特性。
+3. 本职没有对应等级时，延后到下一次可合法选择的子职特性等级。
+4. 多个尚未选择的特性同时合法时，记录选择，比较正常较强的选项，以及放弃另一项的代价。
+5. 不得假定所有适用本职都在 `1+ / 6+ / 10+ / 14+` 对应的原等级拿到全部特性。
 
-- `衡鉴魔法师 Mage of Lorehold`: `吟游诗人`, `魔契师`, `法师`
-- `粹丽魔法师 Mage of Prismari`: `德鲁伊`, `术士`, `法师`
-- `量析魔法师 Mage of Quandrix`: `术士`, `法师`
-- `银毫魔法师 Mage of Silverquill`: `吟游诗人`, `魔契师`, `法师`
-- `靡华魔法师 Mage of Witherbloom`: `德鲁伊`, `魔契师`
+<a id="compatible-classes"></a>
 
-## Base-Class Feature Slot Mapping
+## 适用职业
 
-Use this default 5.5e-compatible mapping unless local source or a later project rule overrides it:
+| 学院 | 适用本职 |
+| --- | --- |
+| `衡鉴魔法师 Mage of Lorehold` | `吟游诗人`、`魔契师`、`法师` |
+| `粹丽魔法师 Mage of Prismari` | `德鲁伊`、`术士`、`法师` |
+| `量析魔法师 Mage of Quandrix` | `术士`、`法师` |
+| `银毫魔法师 Mage of Silverquill` | `吟游诗人`、`魔契师`、`法师` |
+| `靡华魔法师 Mage of Witherbloom` | `德鲁伊`、`魔契师` |
 
-| Base class | Strixhaven feature slots for this project |
-|---|---|
-| `吟游诗人` | level 3 gets `1+` package; level 6 gets `6+`; level 14 can choose one legal remaining feature, usually `10+` or `14+`, not both. |
-| `德鲁伊` | level 3 gets `1+` package; level 6 gets `6+`; level 10 gets `10+`; level 14 gets `14+`. |
-| `魔契师` | level 3 gets `1+` package; level 6 gets `6+`; level 10 gets `10+`; level 14 gets `14+`. |
-| `法师` | level 3 gets `1+` package; level 6 gets `6+`; level 10 gets `10+`; level 14 gets `14+`. |
-| `术士` | level 3 gets `1+` package; level 6 gets `6+`; level 14 can choose `10+` or `14+`; level 18 can take the remaining legal feature if the subclass text and review convention allow another subclass feature slot. |
+<a id="base-class-feature-slot-mapping"></a>
 
-## Review Output Expectations
+## 本职特性等级对照
 
-- A single Strixhaven subclass may need separate review files per base class if the feature mapping changes enough to change strength or role. Do not collapse them into one file if a class loses/delays a major feature.
-- In `详细评价`, explicitly state the base class being evaluated and the feature-slot mapping used.
-- In `综合评分`, do not score the subclass as if all compatible classes receive the same package.
-- In class README leaderboards, use filenames/source markers that make both the Strixhaven subclass and base-class context clear.
+除本地源文或后续项目规范另有规定，默认按下表转换：
+
+| 本职 | 取得学院特性的等级 |
+| --- | --- |
+| `吟游诗人` | 3 级取 `1+` 组合，6 级取 `6+`；14 级只从剩余合法特性中选一项，通常为 `10+` 或 `14+`，不能两项都取。 |
+| `德鲁伊` | 3／6／10／14 级分别取 `1+`／`6+`／`10+`／`14+`。 |
+| `魔契师` | 3／6／10／14 级分别取 `1+`／`6+`／`10+`／`14+`。 |
+| `法师` | 3／6／10／14 级分别取 `1+`／`6+`／`10+`／`14+`。 |
+| `术士` | 3 级取 `1+`，6 级取 `6+`；14 级选 `10+` 或 `14+`。18 级只有在原文和评审约定允许另一子职特性槽位时，才可取剩余合法项。 |
+
+<a id="review-output-expectations"></a>
+
+## 成文要求
+
+同一学院在不同本职上的等级安排足以改变强度或职责时，分别写评测；某本职延后或缺失重大能力时，不能合成一个不作区分的结论。在“详细评价”写清本职和实际等级映射，“综合评分”也不能假定所有职业拿到相同组合。职业 README 的文件名／来源标记须能辨认学院与本职背景。

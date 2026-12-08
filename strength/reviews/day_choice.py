@@ -64,8 +64,8 @@ def _environment_choice(words, rows, alternate, setting):
     if standard >= _SWING and abs(local) <= _SMALL:
         return f'{label}在标准题上值得换入这名角色，加入对应的设定任务后，与替补的差距很小。'
     if local > standard:
-        return f'对照两种环境，{label}受设定任务的影响最大。按该设定选角时，这个席位相对普通替补更有利。'
-    return f'{label}在标准环境里的换人收益更高。按设定加权后，这道题对选用本路线的支持减弱。'
+        return f'对照两种环境，{label}受设定任务的影响最大。按该设定选角时，选用这名角色比普通替补更有利。'
+    return f'{label}在标准环境里的换人收益更高。按设定加权后，这项任务中换人的收益降低。'
 
 
 def _peer_choice(words, rows, peer, name):
@@ -110,7 +110,7 @@ def _party_choice(words, rows):
 
     a, b = (max(_DAYS, key=lambda i: rows[i][j]) for j in (0, 1))
     if a != b and min(rows[a][0]-rows[b][0], rows[b][1]-rows[a][1], rows[a][0], rows[b][1]) >= _SWING:
-        return f'混合队换入这个席位，最值得的是{words[a]}。已有固定诗人时，同一角色最能帮上忙的是{words[b]}。'
+        return f'混合队换上这名角色，最值得的是{words[a]}。已有固定诗人时，同一角色最能帮上忙的是{words[b]}。'
 
     empty = [i for i, row in enumerate(rows) if abs(min(row)) <= _SMALL and max(row) >= 2*_SWING]
     if empty:
@@ -126,7 +126,7 @@ def _party_choice(words, rows):
     i = max(_DAYS, key=lambda j: abs(rows[j][0]-rows[j][1]))
     j = int(rows[i][1] > rows[i][0])
     if abs(rows[i][0]-rows[i][1]) >= _SWING:
-        return f'{words[i]}受队形影响。比较各自的普通替补，{_TEAMS[j]}换入这个席位比{_TEAMS[1-j]}更有利。'
+        return f'{words[i]}受队形影响。比较各自的普通替补，{_TEAMS[j]}换上这名角色比{_TEAMS[1-j]}更有利。'
     if max(avg) <= -_SMALL:
         return f'按两队平均，普通替补在五题都拿到更多成果，尤以{words[lo]}差别最大。'
     if min(avg) >= _SMALL:

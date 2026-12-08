@@ -2,33 +2,36 @@
 
 ## 同名与改名资源
 
-已核实 5R 正式版承继同一出版选项时，同时撤下旧正式版和中间 UA 的当前评测。覆盖改名、试测机制被实质改写，以及依赖旧领域文本的神圣奇术映射。判断以源文、原版设计说明和正式书目为据。仅仅同名、主题接近、同在一份 UA 或占据同一本书中的职业位置，都不足以证明承继。无正式后继的独占 UA 沿用原收录规则。
+已核实 5R 正式版承继同一出版选项时，同时撤下旧正式版和中间 UA 的当前评测。包括改名、试测机制被实质改写，以及依赖旧领域正文的神圣奇术映射。判断须依据源文、原版设计说明和正式书目；同名、主题相似、出现在同一份 UA，或占据同一本书中的职业位置，都不能单独证明承继。没有正式后继的独占 UA 保留原收录规则。
 
-清理时核对数值准入、正式文稿登记和实际评测目录。核对旧稿是否进入当阶官方参照或全收录样本，再决定是否需要重算百分位。既有官方参照保持版本化；如需重定义参照，应发布新版本。已确认的具体书目与路径见[逐项版本对照](../../../../docs/work-notes/2026-12-04-正式版取代的旧评.md)。数值、展示和原始资料分别维护，历史档案不作当前榜单入口。
+清理时同时核对数值准入、文稿登记和实际评测目录。确认旧稿是否进入过当阶官方参照或全收录样本，再判断是否需要重算百分位。既有官方参照保持版本化；需要重新定义时发布新版本。已确认的书目和路径见[逐项版本对照](../../../../docs/work-notes/2026-12-04-正式版取代的旧评.md)。数值、展示和原始资料分别维护，历史档案不能充当当前榜单入口。
 
-- Version precedence for same-name classes/subclasses is mandatory. Use these three cases:
-  1. If official published and UA versions are both 2014 / 5e-era, or both 2024 / 5.5e-era, use the latest official published version as the primary review. Do not let a same-era UA replace an official version unless the user explicitly asks for a UA-only or historical comparison review.
-  2. If the official published version is 2014 / 5e-era and a separate UA version is 2024 / 5.5e-era, evaluate both as standalone current-relevant options. Keep the 2014 / 5e official version in the unmarked official filename, and create a separate 2024 / 5.5e UA file with the proper `（UA）` marker. Do not let the 2024 UA erase the 2014 official review, and do not let the 2014 official status suppress the 2024 UA review when the user asks for complete current coverage.
-  3. If no official published version exists, use the latest available UA / prerelease version. If both old UA and newer UA exist and no official version exists, use the newest UA unless the user asks to compare historical UA versions.
-- Checklist duplicate cleanup must apply the same version precedence. Remove same-era UA rows when an official counterpart exists, including obvious renamed playtest lineages such as `Love Domain` / `Unity Domain` -> `Peace Domain`, `Oath of Heroism` -> `Oath of Glory`, `Psionic Soul` / `Aberrant Mind` -> `Aberrant Sorcery`, `Clockwork Soul` -> `Clockwork Sorcery`, `The Lurker in the Deep` -> `The Fathomless`, and `The Undying Light` -> `The Celestial`. Keep UA-only options with no official successor, and keep 2024 / 5.5e UA versions beside older 2014 / 5e official versions. When the lineage is ambiguous, keep the UA row and flag it for human review rather than deleting it.
-- Partner / third-party version precedence is different from the official-vs-UA exception. If a partner or third-party class/subclass has both 2014 / 5e-era and 2024 / 5.5e-era versions, use the 2024 / 5.5e version as the active review/checklist target and treat the older version as historical unless the user explicitly asks for a legacy comparison. Do not create duplicate 2014+2024 partner/third-party rows merely because both exist. If both partner/third-party versions are from the same rules era, use the newest published version.
+同名职业／子职必须按以下优先级取舍：
 
-- Prefer the newest verified source when names collide inside the same source category:
-  - 2024 PHB / 5.5e / 5R official paths over 2014 official paths.
-  - `DND5e_chm\其他\新UA` before older UA when a UA appears to overwrite old UA content.
-  - FRHoF / current partner source over older same-name partner material when it is clearly newer.
-- Do not let a 5.5e / 2024 UA update erase an older official 5e / 2014 published subclass. If an old official subclass has a newer 5.5e / 2024 UA update, evaluate both: keep the latest official published version in the unmarked filename, and put the latest UA version in a separate `（UA）` file.
+1. 正式版与 UA 同属 2014／5E，或同属 2024／5.5E 时，以最新正式版为主。除非用户明确要求只评 UA 或作历史比较，同世代 UA 不得替代正式版。
+2. 正式版仍是 2014／5E，而另有 2024／5.5E UA 时，两者分别评审。旧正式版保留无来源标记的官方文件名，新 UA 使用 `（UA）` 标记。用户要求完整收录当前相关选项时，两者都不能被另一版挤掉。
+3. 没有正式版时，采用最新 UA／试测版。只有用户要求历史对照时才另评更早的 UA。
+
+清单去重采用同一规则。已有同世代正式后继时移除 UA 行，包括已确认的改名关系：`Love Domain`／`Unity Domain` → `Peace Domain`、`Oath of Heroism` → `Oath of Glory`、`Psionic Soul`／`Aberrant Mind` → `Aberrant Sorcery`、`Clockwork Soul` → `Clockwork Sorcery`、`The Lurker in the Deep` → `The Fathomless`、`The Undying Light` → `The Celestial`。无正式后继的独占 UA 保留；新世代 UA 可与旧世代正式版并存。承继关系不清时保留 UA 行并标出待人工核验，不直接删除。
+
+合作方／出版第三方不套用上述“旧官方＋新 UA”的例外。有 2014／5E 和 2024／5.5E 两版时，默认只把 2024／5.5E 版作为当前评审和清单目标，旧版作为历史；用户明确要求旧版比较时另论。同一世代有多次正式修订时取最新出版版，不因多个版本都存在就重复列为不同职业。
+
+同一来源类别发生重名时，优先核对最新资料：2024 PHB／5.5E／5R 官方路径优先于 2014 官方路径；新 UA 确实取代旧 UA 时先查 `DND5e_chm\其他\新UA`；FRHoF 或当前合作方来源明确较新时，优先于其同名旧稿。新的 2024 UA 不会仅因较新就删除旧官方版，仍按上面的第 2 种情况分别保留。
 
 ## 日期核对和清单
 
- - Publish-date audit is mandatory for every same-name or same-role conflict across official, UA, partner, and third-party resources. First search local structured metadata before using web search:
-   - 5etools source fields on the entity itself (`source`, `classSource`, `subclassSource`, `edition`, `released`, `published`, `date`, and similar fields when present).
-   - `5etools-src\data\generated` / `data\class\index.json` / source metadata files, when the object is first-party.
-   - `5etools-unearthed-arcana\_generated\index-meta.json`, `index-sources.json`, `index-timestamps.json`, and the referenced UA JSON file for UA / prerelease material.
-   - `5etools-homebrew\_generated\index-meta.json`, `index-sources.json`, `index-timestamps.json`, and the referenced partner / third-party JSON file for external material. Treat source names ending in `24` / `2024` or metadata edition markers as strong local evidence of a 2024 / 5.5e revision, but still open the referenced JSON if the exact mechanics matter.
-   - `DND5e_chm`, `DND2014_legacy`, existing `Rankings`, and source filenames / headings as translation and historical-version confirmation.
- - If local metadata cannot establish which same-name resource is latest, and the latest status affects whether an entry is reviewed, browse/search the web for the resource publication date or publisher release page before deciding. Record the date/source in the review reasoning or checklist-generation notes when it resolves a conflict. If neither local metadata nor web search can establish the date, keep the candidate entry only when it is mechanically distinct and mark the uncertainty instead of silently discarding it.
- - Checklist rows must include a `Resource release date` column. Fill it from 5etools `_meta.sources[].dateReleased` when available; otherwise use project-maintained manual metadata, source files/headings, `DND5e_chm`, `DND2014_legacy`, or web-verified release pages. Use `未知` only when no reliable date is available after that audit. When a row has combined sources, such as Theurgy mappings, list the component dates in source order.
- - Checklist dedupe must normalize same-lineage naming, not merely exact source strings. Labels such as `(UA)`, `(Revised)`, `(Revisited)`, `v2`, or similar test-version markers do not by themselves create a standalone class/subclass identity. Treat them as historical versions of the same option unless their mechanics are intentionally preserved by a project rule. Example: `Artificer`, `Artificer (Revised)`, and `Artificer (Revisited)` are the same class line for checklist selection. Use the latest effective source under the version-precedence rules instead of listing all of them as separate base classes.
-- Do not hard-code "current latest source" conclusions in the skill when a checklist can record them. For each checklist rebuild, verify the latest source through release dates, same-lineage dedupe, and current 5etools metadata; record the chosen source/date in the checklist row rather than relying on an old example in this skill.
- - When both official and UA are reviewed under case 2 or by explicit user request, keep them as separate files with source markers and make the version status explicit in the filename/reasoning.
+官方、UA、合作方和第三方出现同名或同角色定位冲突时，必须核对发布日期。先查本地结构化资料，再查网络：
+
+- 对象本身的 `source`、`classSource`、`subclassSource`、`edition`、`released`、`published`、`date` 等已有字段。
+- 第一方的 `5etools-src\data\generated`、`data\class\index.json` 及来源元数据。
+- UA／试测的 `5etools-unearthed-arcana\_generated\index-meta.json`、`index-sources.json`、`index-timestamps.json` 和对应 JSON。
+- 外部资料的 `5etools-homebrew\_generated\index-meta.json`、`index-sources.json`、`index-timestamps.json` 和对应 JSON。来源名末尾的 `24`／`2024` 或世代标记是修订版的重要线索；机制影响结论时仍须打开正文。
+- `DND5e_chm`、`DND2014_legacy`、已有 `Rankings`，以及文件名和标题，用于核译名与历史版本。
+
+本地资料不能确认最新版本，且该判断会影响收录时，必须查出版日期或出版方发布页。解决冲突的日期与来源写入评审理由或清单维护说明。本地与网络都不能确认日期时，只有机制确实独立的候选才暂留，并标明不确定性，不能悄悄丢弃。
+
+清单必须包含 `Resource release date` 列。优先使用 `_meta.sources[].dateReleased`，缺失时再用项目维护元数据、来源文件／标题、本地中文资料或已核实的发布页。完成核查后仍无可靠日期，才写 `未知`。神圣奇术等组合来源的日期按来源顺序并列。
+
+去重按同一设计谱系判断，不只比较完整名称。`(UA)`、`(Revised)`、`(Revisited)`、`v2` 等标记本身不构成独立身份，除非项目明确保留其机制。比如 `Artificer`、`Artificer (Revised)`、`Artificer (Revisited)` 属于同一职业谱系，按当前生效来源选取，不能全列为独立本职。
+
+不要把“当前最新来源”的临时结论硬写死在 skill 中。每次重建清单都要重新核对日期、谱系与当前 5etools 元数据，把所选来源和日期记在清单行。按第 2 种情况或用户明确要求同时评官方与 UA 时，分别建文件、保留来源标记，并在名称和说明中写清版本身份。

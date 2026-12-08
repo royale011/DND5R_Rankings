@@ -1,4 +1,4 @@
-"""Build the downloadable, offline four-group preference preview from the public signed edition."""
+"""Build the offline preference preview from unchanged signed measurements."""
 from __future__ import annotations
 
 import argparse
@@ -70,7 +70,9 @@ def dataset(folder):
     if len(cohort)!=143 or len(set(members.values()))!=13 or any(
             subjects[i][3]!='subclass' or subjects[i][4]!='官方' or len(subjects[i][6])!=4 for i,_ in cohort):
         raise ValueError("Incomplete dynamic reference roster")
-    return dict(cohort=cohort,batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
+    from .reader_dimensions import metadata as reader_metadata
+    return dict(dimensions=reader_metadata([metadata[t] for t in range(1,5)], list(GROUP_WEIGHTS.values())),
+                cohort=cohort,batchPolicy=review_policy,batchReferences=[[[r.scores,r.cumulative] for r in references[t]] for t in range(1,5)],
                 release=release['version'],reference=REFERENCE_ID,scoreFormat=SCORE_VERSION,bands=POLICY,items=[metadata[t]for t in range(1,5)],defaults=list(GROUP_WEIGHTS.values()),
                 scales=[[c.net_center,c.index_center,c.slope,c.step,c.maximum] for _,c in sorted(classes.curves.items())],
                 official=[[refs[t].official.scores,refs[t].official.cumulative] for t in range(1,5)],subjects=subjects)

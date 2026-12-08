@@ -96,4 +96,5 @@ def prepare(doc,index,edits,note):
     content=[f'<!-- design_rubric_version: {ACTIVE_DESIGN_RUBRIC_VERSION} -->','',*table(('项目','评分','具体理由'),rows)]
     if extra_sources:content+=['',source_list(dict.fromkeys(extra_sources),edits,Path(doc['path']))]
     from .reviews.prose_checks import revised_sections
-    return revised_sections(k,sections), Section('设计相关评分','\n'.join(content))
+    from .readable_prose import wording
+    return [Section(s.title,wording(s.body)) for s in revised_sections(k,sections)], Section('设计相关评分',wording('\n'.join(content)))

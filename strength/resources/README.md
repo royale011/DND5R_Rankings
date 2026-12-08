@@ -23,6 +23,13 @@ points = validate_allocation("point_cost", [15, 14, 15, 8, 10, 8])
 final = origin_scores(points["assigned"], (2, 0, 1, 0, 0, 0), {"str", "con", "dex"})
 ```
 
+## 目录
+
+- [出版准入](#出版准入)
+- [因果和精度](#因果和精度)
+- [数据与复核](#数据与复核)
+- [从原书和构筑规则重新开卡](#从原书和构筑规则重新开卡)
+
 ## 出版准入
 
 | 范围 | 生效条件 |
@@ -49,7 +56,7 @@ final = origin_scores(points["assigned"], (2, 0, 1, 0, 0, 0), {"str", "con", "de
 
 `resource-rules-*.sqlite3` 按资源类型保存数值、单位和公式。`resource-profiles-L*.sqlite3` 按角色等级保存固定卡的选择及准备、装备、能力分配和法术位预算。配置表可追溯同一人物在准备情境、物资档及候选分支上的原始份额。模型尚未测量的效果保留来源、原文指纹以及可核对的前提；没有证据推算个人已选物种或背景时，只保留可选集合。
 
-`Catalog.effects_of` 沿规则依赖找受影响的资源。`actual_holders` 列出现有卡已经取得或持有的项目。`observed_users` 返回具名事件、归属、样本级别与出处；例如奥术涌动实付按实际等级，神圣新星的整日实用见证按原 Tier 保存。对手席或队友的施放有自己的归属。`eligible_competitors` 独立检查原本可改选资源的范围、对应付款和名额，包括未购买者；结果附带的 `adoption` 为待测状态。禁用物品时先查前两组，物品增强或加入时还须核对后一组。成套比较仍需纳入受益队友和替补。[按条件筛选与实用凭据](interventions.py)
+`Catalog.effects_of` 沿规则依赖找受影响的资源。`actual_holders` 列出现有卡已经取得或持有的项目。`observed_users` 返回具名事件、归属、样本级别与出处；例如奥术涌动实付按实际等级，神圣新星的整日实用见证按原 Tier 保存。对手席或队友的施放有自己的归属。`eligible_competitors` 独立检查原本可改选资源的范围、对应的资源消耗和名额，包括未购买者；结果附带的 `adoption` 为待测状态。禁用物品时先查前两组，物品增强或加入时还须核对后一组。成套比较仍需纳入受益队友和替补。[按条件筛选与实用凭据](interventions.py)
 
 `unresolved_reference` 保存缺少唯一适用来源的印本文字或外部引用，`profile["unresolved"]` 保存只有抽象武器或能力称谓的原卡记录。它们都可以通过原始来源继续核对。
 

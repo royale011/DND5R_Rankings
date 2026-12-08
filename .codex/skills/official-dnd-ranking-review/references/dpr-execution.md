@@ -1,6 +1,6 @@
 # 六项 DPR 的建模与证据
 
-向量化评测按[数值向量与成文](strength-vectors.md)读取当前 DPR 已签分片，并由原始未舍入值产生展示档；下列早期试评及专题资料按各自版本用作证据。
+向量化评测按[数值向量与成文](strength-vectors.md)读取当前已经核对的 DPR 数据，并由原始未舍入值产生展示档；下列早期试评及专题资料按各自版本用作证据。
 
 ## 方法与已测资源
 
@@ -12,23 +12,37 @@
 
 有权重的评审先定义每个参数代表的场景、对象和成本。项目按规则、队伍目标和机会成本确定参照权重。社区讨论优先用来发现打法、反制和战役差异，涉及出现率或采用率时谨慎参考可比资料。公开注明取值、理由和证据性质。参数确定后，使用保存的测算值、权重与公式直接复算。相同输入应得相同结果。[权重的校准与复算](ranking-scale.md#权重的校准与复算)
 
-正式六项 DPR 使用 `python -m dpr.resource_matrix` 的资源与动作模型。先按发布清单的规则和投骰指纹找同版本实值，再查角色的具体条件。扩展本职沿用相同的靶标与支出判据。用官方本职的原数加子职差量时，作差的本职卡也要支付同样的备法、专长及装备成本。首次定线的矩阵保留当时的上下界，`dpr.cli` 与 `loot` 保留早期单路线的压力测试。[官方发布清单](../../../../docs/work-notes/damage-source-rebuild/README.md) · [逐级六项与归因](../../../../strength/damage/README.md) · [扩展本职的资源与精度](../../../../docs/work-notes/published-coverage/extension-damage-method.md) · [固定队友与差量核对](measurement-parity.md)
+正式六项 DPR 使用 `python -m dpr.resource_matrix` 的资源与动作模型。先按发布清单的规则和投骰指纹找同版本实测值，再查角色的具体条件。扩展本职沿用相同的靶标与支出判据。用官方本职的原数加子职差量时，作差的本职卡也要支付同样的备法、专长及装备成本。首次定线的矩阵保留当时的上下界，`dpr.cli` 与 `loot` 保留早期单路线的压力测试。[官方发布清单](../../../../docs/work-notes/damage-source-rebuild/README.md) · [逐级六项与归因](../../../../strength/damage/README.md) · [扩展本职的资源与精度](../../../../docs/work-notes/published-coverage/extension-damage-method.md) · [固定队友与差量核对](measurement-parity.md)
 
 ## 底盘与差量
 
-- 新建或实质重评职业底盘时，在 `## DPR计算摘要` 中列六项的 Tier 数值、档位和适用条件。已测行引用同版本、同来源的基线。构筑注明实际升级路线、逐轮动作、资源与配装，使用相关分项的同一标准。
-- 子职先逐条核对能力。确认伤害、命中、射程、覆盖、动作、资源或归因有实际差量时，在 `## DPR计算差异` 只列受影响的等级和分项，包含挤占旧动作带来的变化。其他格子引用底盘。经核查可归因贡献为零填 F，材料不足填待测。
+- 新建或实质重评本职能力时，在 `DPR计算摘要` 中（公开文稿置于“战斗能力”下）列六项的 Tier 数值、档位和适用条件。已测行引用同版本、同来源的基线。构筑注明实际升级路线、逐轮动作、资源与配装，使用相关分项的同一标准。
+- 子职先逐条核对能力。确认伤害、命中、射程、覆盖、动作、资源或归因有实际差量时，在 `DPR计算差异` 中（公开文稿置于“战斗能力”下）只列受影响的等级和分项，包含挤占旧动作带来的变化。其他格子引用底盘。经核查可归因贡献为零填 F，材料不足填待测。
 
 ## 分项、距离、窗口与逐轮资源账本
 
-- Categories: `近距爆发DPR（15尺内）`, `近距持续DPR（15尺内）`, `近距范围DPR（15尺内）`, `远程爆发DPR`, `远程持续DPR`, `远程范围DPR`, `防御和生存`, `治疗和临时生命`, `团队增益`, `反制施法者`, `减益`, `战场分隔`, `召唤 / 伙伴`, `技能使用`, `制造`.
-- Damage-category migration rule: older review files may still contain `近战伤害者`, `远程伤害者`, or `法术伤害者`. Do not mass-rewrite them unless the user asks for a class/subclass/build recalibration. For new reviews and future rewrites, use the six DPR categories above. If updating an old file for another reason, migrate its damage categories only when you can honestly re-evaluate the actual damage routines under the new standard.
-- `近距` in the six DPR categories means the meaningful damage routine requires the character, target, or damaging aura to be within 15 feet. This threshold is chosen to include `咒唤微元素群 Conjure Minor Elementals` while still preserving the real risk difference from 30-foot skirmish effects. Record finer distance in the reason text when relevant: `接触/5尺`, `10尺`, `15尺`, `30尺`, `60尺+`, or `120尺+`. `魂灵环绕 Spirit Shroud` is a 10-foot near-contact routine and should be marked as riskier than a 15-foot routine; ordinary 30-foot effects are not `近距` DPR unless their main damage engine also needs the 15-foot band.
-- `爆发DPR` must state which burst window is being scored:
-  - `冷启动爆发`: no pre-existing setup; the character begins the turn without the key damage rider / mark / concentration spell / stored spell already active.
-  - `预启动爆发`: legal precombat or long-duration setup is already active, such as a 10-minute spell or a stored spell paid before the fight.
-  - `设置折算爆发`: the burst uses one or more prior turns of setup; state those action, bonus-action, reaction, concentration, and spell-slot costs before crediting the damage.
-- `爆发DPR` must also state resource recovery and repeatability: `长休爆发`, `短休爆发`, `每战/低消耗爆发`, or `可连续回合维持`. Do not collapse a 9th-level spell slot, `动作如潮`, pact slots, Bardic Inspiration, spell points, Channel Divinity, and at-will weapon attacks into the same "burst" bucket without naming their recharge, daily frequency, and opportunity cost.
-- Every modeled DPR routine, including every existing calculator example, must carry a complete execution ledger before it can create rank pressure: legal action sequence by round; actions, bonus actions, and reactions consumed; precombat preparation and prior setup rounds; concentration and duration; all slots, charges, dice, ammunition, once-per-turn riders, and other resources spent; recovery cadence and executable uses per rest or encounter; target access, range, hit/save assumptions, and likely failure points. Setup rounds may still deal partial damage, so record the actual damage of each round rather than dividing a later peak by a guessed setup count. Record reaction, target-turn, and delayed damage at the time it can occur, and state whether the scoring window includes it. Revalidate old routines whenever the model gains a field that can change their result.
-- Do not compare `冷启动爆发`, `预启动爆发`, `设置折算爆发`, and steady-state DPR as if they share the same tempo. A sustained window must include setup turns and a stated resource budget; a separate post-setup steady-state number may be shown, but it cannot by itself justify the rank. If preparation plausibly occurs outside initiative, show both the favorable pre-start case and the cold-start or setup-amortized case instead of silently choosing one.
-- 按目标逐只截断过杀，用未舍入的有效削血占比查普通档。全命中天花板与原始输出比单列。EX 按实名目标及成功率另验，实际权重只计能同时兑现或值得牺牲替代动作的贡献。
+旧分类名称包括 `近距爆发DPR（15尺内）`、`近距持续DPR（15尺内）`、`近距范围DPR（15尺内）`、`远程爆发DPR`、`远程持续DPR`、`远程范围DPR`，以及 `防御和生存`、`治疗和临时生命`、`团队增益`、`反制施法者`、`减益`、`战场分隔`、`召唤 / 伙伴`、`技能使用`、`制造`。现在对读者按三类表现组织，六项伤害的计算含义不变。
+
+旧稿还可能使用 `近战伤害者`、`远程伤害者`、`法术伤害者`。没有用户要求的职业／子职／构筑重校，不批量重算这些历史结果。新评审和实质重写使用现行六项 DPR；因其他原因编辑旧文件时，只有能够按新标准真实核算打法，才迁移其伤害分类。
+
+`近距` 指主要伤害打法要求人物、目标或伤害光环进入 15 尺内。该范围容纳 `咒唤微元素群 Conjure Minor Elementals`，同时保留它与 30 尺游击手段的风险区别。有必要时进一步注明 `接触/5尺`、`10尺`、`15尺`、`30尺`、`60尺+` 或 `120尺+`。`魂灵环绕 Spirit Shroud` 需要 10 尺接近，风险高于 15 尺；通常的 30 尺能力不能算近距，除非其主要增伤机制也要求进入 15 尺。
+
+### 爆发从哪一刻开始
+
+`爆发DPR` 必须说明采用哪种窗口：
+
+- `冷启动爆发`：回合开始时，关键附伤、印记、专注法术或储存法术尚未生效。
+- `预启动爆发`：合法的战前或长时准备已经完成，例如提前施展的 10 分钟法术或已支付的储法。
+- `设置折算爆发`：此前花过一个或多个回合准备，必须先列动作、附赠、反应、专注和法术位成本，再计算伤害。
+
+还须说明恢复与重复使用方式：`长休爆发`、`短休爆发`、`每战/低消耗爆发` 或 `可连续回合维持`。九环法术位、`动作如潮`、契约位、诗人激励、法术点、引导神力和随意武器攻击，不能只写成同一种“爆发”而省略恢复、每日次数与机会成本。
+
+### 每条打法都要能逐轮复核
+
+包括已有计算器例子在内，任何用于支撑定档的打法都必须有完整执行记录：每轮合法动作顺序，动作／附赠／反应支出，战前与前置准备，专注和持续时间，法术位、充能、骰子、弹药、每回合限次附伤及其他消耗，恢复周期与每次休息／遭遇可用次数，以及目标可达性、射程、命中／豁免条件和容易失败的环节。
+
+准备回合也可能造成部分伤害，须逐轮记录，不能拿后期峰值除以猜测的准备轮数。反应伤害、目标回合伤害和延迟伤害按真正发生时点计算，并说明窗口是否包含它们。模型增加了可能影响结果的字段时，旧打法必须重新验证。
+
+不能把冷启动、预启动、折算准备后的爆发和稳定循环当作相同节奏。持续窗口必须包含启动回合和明确的资源预算；可以另列准备后的稳定输出，但它不能独自证明档位。准备有可能在先攻前完成时，同时展示预启动与冷启动／准备折算的结果，不能默选有利情形。
+
+逐只目标截断过杀，以未舍入的有效削血占比查普通档。全命中上限和原始输出比例另列。EX 仍按具名目标和成功率独立核对，只给能同时兑现，或值得放弃替代动作的收益计权。

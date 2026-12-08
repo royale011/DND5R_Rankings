@@ -2,37 +2,103 @@
 
 涉及血猎手、秘术师、铳士或魔契师契约资源时，另查[职业例外](legacy-class-cases.md)。
 
-## 转入 2024 底盘前核对
+<a id="转入-2024-底盘前核对"></a>
+## 转入 2024 本职规则前核对
 
-- Local conversion reference: `converting-to-srd-5.2.1.pdf` is an official SRD 5.1-to-SRD 5.2.1 conversion guide kept as an ignored local reference. Use it as a systematic checklist when converting legacy 5e / SRD 5.1 / 2014 / older partner / older UA material into this project's 5.5e / 2024 / SRD 5.2.1 review environment. Do not quote or cite it in review files as a rules source, and do not commit the PDF. The actual reusable conversion rules must be recorded in this skill, then verified against `5etools-src`, `5etools-cn`, `DND5e_chm`, or `DND2014_legacy`.
-- SRD 5.2.1 conversion workflow:
-  1. Apply renamed terms first. Examples that matter for review wording include `D20 Test`, `Heroic Inspiration`, `Armor Training`, `Species`, `Character Origin`, `Origin Feat`, `Magic` action, `Utilize` action, `Study` action, `Influence` action, `Hit Point Dice`, `Speed`, `Malnutrition`, `Dehydration`, and `Magical Contagions` where relevant. Use verified Chinese names from local sources when available.
-  2. Check the content type before scoring. Subclasses must be checked against the current class's subclass level structure, class chassis, spell preparation, always-prepared spells, Fighting Style feats, Weapon Mastery access, Epic Boon endpoint, and obsolete subclass chassis patches. Spells must be checked for 2024 action, slot, Ritual, preparation, concentration, component, target, and list changes. Items must be checked for current `Utilize` / Bonus Action / Magic action wording, rarity/value/crafting/scroll rules, and attunement economy. Monsters must be checked against the 2025 stat-block structure, including Initiative, gear, saving throw presentation, spellcasting action placement, Bonus Actions, Reactions, omitted/replaced stat blocks, and revised CR expectations.
-  3. Normalize capitalization / term identity in English source comparisons, but keep review output in Simplified Chinese and follow this skill's Chinese-name rule. Do not mistake a capitalization or name-only change for a mechanical buff or nerf unless the verified local text changes function.
-- SRD 5.2.1 rules-drift audit. When a legacy feature, spell, feat, item, monster, or subsystem depends on any of the following, re-read current local text before scoring: `D20 Test`; `Heroic Inspiration` as reroll rather than old Inspiration Advantage; tool + skill proficiency Advantage; Attack action weapon / Unarmed Strike scope, draw/stow per attack, and movement between attacks; Help action proficiency/proximity limits; Hide/Search/Study/Influence action boundaries; Magic action replacing Cast a Spell and interacting with magic items / magical features / Antimagic Field; Utilize replacing Use an Object; Surprise as Initiative Disadvantage; Prone blocked at Speed 0; movement through allied / incapacitated / Tiny spaces; underwater Piercing-weapon rule; saving-throw damage rolling; knockout to 1 HP and Short Rest; Armor Training terminology; background-based ability score increases; Species no longer granting ability scores/languages/alignment; character language choice; multiclass prerequisites/proficiencies being class-specific; AC calculation choice; potion drinking/administering as Bonus Action; spell scroll and crafting rules; Ritual casting without class-specific feature gate; one spell with a spell slot per turn; identifying ongoing spells; Concentration save DC maximum 30; voluntary failed saving throw; Exhaustion / Grappled / Incapacitated / Invisible / Stunned / Opportunity Attack / Unarmed Strike revisions; Emanation and other AoE terms; Bloodied / Ally / Enemy / Attitude / Magical Effect / Target / Teleportation definitions; poison, curse, contagion, travel, trap, vehicle, and magic-item value/crafting revisions when a feature references those systems.
-- Class-structure conversion audit. Before reviewing a legacy class/subclass on a 2024 chassis, check the current class for new or revised baseline features that can replace, obsolete, or recontextualize old subclass text. Current high-impact examples from the conversion guide include: Weapon Mastery and Epic Boon added to many martial/half-martial classes; Bard `魔法奥秘` / spell list / Font changes; Cleric `神圣秩序`, `受祝击`, `神圣干预`, and Greater Divine Intervention changes; Druid `原初秩序`, Wild Shape, Wild Companion, Wild Resurgence, Elemental Fury, and Beast Spells changes; Fighter Action Surge / Second Wind / Tactical features; Monk Focus, Stunning Strike, Deflect Attacks, Self-Restoration, and Disciplined Survivor changes; Paladin smite / Channel Divinity / aura / Weapon Mastery / Faithful Steed / Abjure Foes changes; Ranger spellcasting, Hunter's Mark ecosystem, and Weapon Mastery changes; Rogue Weapon Mastery, Cunning Strike, Reliable Talent, and Devious Strikes changes; Sorcerer Innate Sorcery, Sorcery Incarnate, and spell-list changes; Warlock Pact Magic / invocations / Mystic Arcanum / subclass timing changes; Wizard Scholar, Memorize Spell, Arcane Recovery, Spell Mastery, Signature Spells, and spell-list changes. Use current local class text, not this checklist alone, for final scoring.
+### 转换依据与流程
 
-- When converting any 5e-era subclass to the 5.5e / 2024 class chassis, including 2014 official subclasses, 5e-era UA subclasses, partner subclasses, and third-party subclasses, treat every subclass feature or subclass spell that the old source grants below level 3 as being gained at level 3 instead. This reflects the 2024 subclass-entry level and prevents Tier 1 over-crediting from old level-1/2 subclass timing. Example: 5E UA `城市领域`, `科技魔法`, and `机械之灵` do not receive their old level-1/2 subclass package at character level 1 or 2 in this project’s 5.5e compatibility evaluation; those benefits are evaluated as coming online at level 3.
-- For 5e-era UA / legacy-compatible content that references the modern/urban firearm rules, use the CN translated legacy source `DND2014_legacy\其他\UA\城市规则.html` as the baseline. When that file references `轻型枪械`, treat it as firearms (`枪械`) that belong to `简易远程武器 Simple Ranged Weapons`; when it references `重型枪械`, treat it as firearms that belong to `军用远程武器 Martial Ranged Weapons`. Referencing this file also means all firearm options in `枪械时代 Firearm Eras` are enabled for that review context, unless the reviewed source, user prompt, or review file explicitly narrows the assumption. For `牧师-城市领域`, `异界宗主：机械之灵 Ghost in the Machine`, and `法师-科技魔法`, default to enabling `城市规则` and all modern-style spell / technomagic spell content in `DND2014_legacy\其他\UA\新法术.html` when evaluating their functionality and balance.
-- For 5e / 2014 Cleric subclasses converted to the 5.5e / 2024 Cleric chassis, ignore subclass features that grant `重甲` / `Heavy Armor` training, `军用武器` / `Martial Weapon` proficiency, `神圣打击` / `Divine Strike`, or `强力施法` / `Potent Spellcasting` when assigning balance/functionality ranks. Those benefits are covered or overwritten by the 2024 Cleric base class through `神圣秩序` and `受祝击`; they may be mentioned only as legacy-source notes or design/compatibility issues, not as subclass power gains.
-- For 5e / 2014 Druid subclasses converted to the 5.5e / 2024 Druid chassis, treat old subclass armor-training or bonus-cantrip style chassis patches cautiously. The current Druid base class supplies `原初秩序 Primal Order` and other revised Wild Shape / Elemental Fury / spellcasting features, so do not double-credit an old subclass for a benefit now covered by the base class. Mention retained legacy flavor or compatibility friction separately from power scoring.
-- Special 5e-era UA Wizard subclass rule for `神圣奇术 Theurgy`: use `.codex/skills/theurgy-ua-ranking-review/SKILL.md` whenever reviewing or ranking Theurgy or a Theurgy-to-Cleric-domain combination. The effective project wording is stored in `Rankings\法师\神圣奇术\README.md`; the original UA wording is historical context only. When a new non-homebrew Cleric-domain review is added under root `Rankings\牧师`, also create or update the corresponding `神圣奇术（5E UA） - [牧师领域]` review under `Rankings\法师\神圣奇术`. Do not map homebrew Cleric domains to Theurgy unless the user explicitly requests it.
-- Partner / third-party 5e-era base classes are not automatically modernized, but apply explicit project compatibility patches when recorded. Current default compatibility patch: `血猎手 Blood Hunter` and `邪狱使 Illrigger` count as gaining `武器精通 Weapon Mastery` at level 1 when reviewed in the 5.5e / 2024 environment. They also use the 5.5e / 2024 `属性值提升 Ability Score Improvement` structure, replacing a level-19 ASI with `传奇恩惠 Epic Boon`. This is a baseline martial-compatibility patch, not a full 2024 redesign; do not invent other modern features unless the local source grants them or this recorded patch explicitly says so. Treat the level-19 `传奇恩惠` part as parity with the 2024 endgame feat baseline, not as a unique class advantage: it may prevent these 5e-era classes from being penalized for an obsolete ASI endpoint, but it should not by itself raise a Tier 4 rank. When creating or updating the class-level `README.md` for `血猎手` or `邪狱使`, clearly tell readers that this default compatibility patch is applied, including both level-1 `武器精通` and level-19 `传奇恩惠`, and that `传奇恩惠` is scored as baseline parity rather than an exclusive strength.
-- Compatibility patch for legacy `战斗风格 Fighting Style` grants: when a confirmed legacy option grants a named Fighting Style and that Fighting Style has a corresponding 2024 `战斗风格专长 Fighting Style Feat` in `DND5e_chm\玩家手册2024\专长\战斗风格专长.htm`, evaluate it as granting the corresponding 2024 feat version instead of the obsolete 2014 rules text. If the named Fighting Style was not rewritten in the 2024 Player's Handbook, keep the local legacy wording and state that it is not modernized. Current confirmed targets: `剑舞学院 College of Swords` and `血猎手 Blood Hunter` features that grant Fighting Style choices. This patch updates rules compatibility only; it does not grant extra ASIs, extra feat choices, extra Weapon Mastery, or unrelated 2024 class features. Example: a pure `剑舞学院` Bard does not gain `武器精通 Weapon Mastery` from this patch. If a review discusses full dual-wielding or mastery synergy for Sword Bard, mark it as a multiclass or external-build note, such as a 1-level dip into Fighter / Paladin / Barbarian / Rogue / Ranger, and do not let that multiclass ceiling inflate the pure-subclass rank unless the file is explicitly reviewing that build.
+`converting-to-srd-5.2.1.pdf` 是本地忽略的官方 SRD 5.1→5.2.1 转换指南。把旧 5E／SRD 5.1／2014／旧合作方／UA 内容放入本项目 5.5E／2024／SRD 5.2.1 环境时，用它系统检查。**不得在评审中引用它作为规则源，也不得提交 PDF**。可复用的转换规则须写入本规范，再对照 `5etools-src`、`5etools-cn`、`DND5e_chm` 或 `DND2014_legacy` 核实。
+
+1. 先核对改名：D20 Test、Heroic Inspiration、Armor Training、Species、Character Origin、Origin Feat、Magic／Utilize／Study／Influence 动作、Hit Point Dice、Speed、Malnutrition、Dehydration、Magical Contagions 等。能找到本地核实的中文名称时，使用该译名。
+2. 按内容类型检查实际变化。子职查当前取得等级、本职能力、准备法术、始终准备、战斗风格专长、武器精通、传奇恩惠，以及旧子职中已被本职替代的补足特性。法术查动作、法术位、仪式、准备、专注、成分、目标和法术表。物品查使用／附赠／魔法动作、稀有度、价值、制造、卷轴和同调。怪物查 2025 数据格式中的先攻、装备、豁免呈现、施法动作位置、附赠动作、反应、删除／替换的数据卡及 CR 预期变化。
+3. 英文比对统一大小写和术语身份，输出仍用简体中文并遵守中文命名规则。只改名称或大小写，不能当作增强／削弱，除非核实后的功能也改变。
+
+### 必须重读的跨版规则
+
+旧特性、法术、专长、物品、怪物或子系统依赖以下内容时，评分前必须重读当前本地原文，不能仅靠这份清单：
+
+- D20 检定；英雄激励改为重掷而非旧激励优势；工具＋技能熟练的优势。
+- 攻击动作的武器／徒手范围、每次攻击的拔收武器和攻击间移动；协助的熟练／距离要求；躲藏、搜索、研究、影响的边界。
+- 魔法动作替代施法动作，并与魔法物品、魔法特性、反魔法力场互动；使用动作替代使用物品；突袭改为先攻劣势。
+- 速度为 0 时无法起立；穿过盟友／失能／微型生物空间；水下穿刺武器；豁免伤害掷骰；击昏至 1 HP 与短休；护甲受训。
+- 背景提供属性提升；种族不再提供属性／语言／阵营；角色语言选择；各职业自己的兼职前提／熟练；AC 计算方式选择。
+- 喝药或喂药用附赠动作；法术卷轴与制造；仪式施法不再要求特定本职特性；每回合一道耗位法术；识别持续法术；专注豁免 DC 上限 30；自愿豁免失败。
+- 力竭、擒抱、失能、隐形、震慑、借机攻击、徒手攻击的修订；光环 Emanation 等范围术语。
+- 重伤、盟友、敌人、态度、魔法效果、目标、传送定义；特性涉及的毒、诅咒、传染病、旅行、陷阱、载具、物品价值／制造修订。
+
+### 本职结构的变化
+
+旧本职／子职接入 2024 以前，检查新本职是否替代、覆盖或改变了旧特性的意义。重点包括：
+
+- 许多武职／半武职新增武器精通和传奇恩惠。
+- 吟游诗人：魔法奥秘、法术表、激励之源。
+- 牧师：神圣秩序、受祝击、神圣干预、进阶神圣干预。
+- 德鲁伊：原初秩序、荒野变形、荒野伙伴、Wild Resurgence、Elemental Fury、野兽施法。
+- 战士：动作如潮、回气、Tactical 系列特性。
+- 武僧：气、震慑拳、拨挡攻击、自我复原、Disciplined Survivor。
+- 圣武士：至圣斩、引导神力、灵光、武器精通、忠实坐骑、斥退敌人。
+- 游侠：施法、猎人印记相关机制、武器精通。
+- 游荡者：武器精通、狡诈打击、可靠才能、Devious Strikes。
+- 术士：天生术法、Sorcery Incarnate、法术表。
+- 魔契师：契约魔法、魔能祈唤、玄奥秘法、子职取得时点。
+- 法师：学者、记忆法术、奥术回想、法术精通、招牌法术、法术表。
+
+最终评分以当前本地职业文本为准，不能仅按清单推断。
+
+### 子职入口与旧版补足特性
+
+所有 5E 时代子职，包括 2014 官方、UA、合作方和第三方，旧源文在 3 级前授予的子职特性／法术，都按 **3 级取得**评价。这对应 2024 子职入口，避免高估 T1。城市领域、科技魔法、机械之灵的旧 1／2 级组合，不能在本项目兼容评审中当作角色 1／2 级就有。
+
+旧牧师领域授予的重甲受训、军用武器熟练、神圣打击、强力施法，已由 2024 本职的神圣秩序、受祝击覆盖或替代，**不得计为子职强度／功能增益**。可作为旧源说明或兼容／设计问题提及。
+
+旧德鲁伊子职的护甲受训、额外戏法等补足也要谨慎：现行本职已有原初秩序及修订的荒野变形、Elemental Fury、施法，不能重复加分。保留的旧风格和兼容摩擦另写。
+
+### 城市 UA 与枪械
+
+5E UA／兼容旧版内容引用现代／城市枪械规则时，以中文旧源 `DND2014_legacy\其他\UA\城市规则.html` 为基准。轻型枪械属于简易远程武器，重型枪械属于军用远程武器。
+
+引用此文件时，默认启用 `枪械时代 Firearm Eras` 的全部选项，除非源文、用户要求或评审明确缩小范围。城市领域、机械之灵 Ghost in the Machine、科技魔法默认同时启用城市规则，以及 `DND2014_legacy\其他\UA\新法术.html` 中全部现代／科技魔法内容。
+
+### 神圣奇术
+
+评神圣奇术或其牧师领域映射，必须使用 `.codex/skills/theurgy-ua-ranking-review/SKILL.md`。生效文本位于 `Rankings\法师\神圣奇术\README.md`，原 UA 只作历史背景。
+
+根 `Rankings\牧师` 新增非私设领域评审时，同时在 `Rankings\法师\神圣奇术` 创建或更新对应的 `神圣奇术（5E UA） - [牧师领域]` 评审。**没有用户明确要求，不映射私设牧师领域。**
+
+### 血猎手、邪狱使及战斗风格补丁
+
+旧合作／第三方本职不自动全面现代化，但应用已记录的项目补丁。现行默认：血猎手和邪狱使在 2024 环境按 1 级取得武器精通，并使用 2024 属性值提升结构，把 19 级 ASI 替换为传奇恩惠。
+
+这只是武职兼容补丁，不是完整重制。除非本地源文或补丁明确授予，不能补入其他 2024 特性。19 级传奇恩惠用于对齐本职基准，不能单独提高 T4，也不是独占优势。本职 README 必须清楚披露 1 级武器精通、19 级传奇恩惠，以及后者只按基准对齐计分。
+
+旧选项明确授予具名战斗风格，且 `DND5e_chm\玩家手册2024\专长\战斗风格专长.htm` 有对应 2024 战斗风格专长时，按新版专长评价；2024 PHB 未重写的风格，保留本地旧措辞并说明未现代化。现已确认应用于剑舞学院和血猎手的风格选择。
+
+此补丁不额外授予 ASI、专长选择、武器精通或其他本职特性。纯职剑舞诗人不会因此有武器精通。讨论完整双持／精通组合时，应标为兼职或外部构筑，例如兼职 1 级战士、圣武士、野蛮人、游荡者或游侠；除非文章专评该构筑，不能用它抬高纯职子职档位。
 
 ## 跨版动作、法术与武器
 
-- When a review touches 2024 transition-sensitive mechanics, explicitly re-check the local wording instead of relying on memory. Current recurring high-risk checks include:
-  - `每回合仅能施展一道消耗法术位的法术`: distinguish slot-spent casting from no-slot class features, scrolls, magic items, innate/species/feat casts, `玄奥秘法`, `神圣干预`, `祈愿术`, and other special delivery methods. A second spell on the same turn is not automatically illegal; the question is whether it consumes a spell slot and whether the required action / bonus action / reaction, components, range, and concentration still work.
-  - When a feature relaxes or overrides the 2024 one-slot-spell-per-turn rule, do not infer value from broad class labels such as "full caster", "Paladin", "Warlock", or "Wizard." Build a concrete legal-combination table by class/subclass/build: which spell or feature uses the Action, which uses the Bonus Action, whether each actually expends a spell slot, whether either requires Concentration, whether the character has both spells prepared/known, whether the class has enough spell slots/pact slots/sorcery points/other resources, and whether the same Bonus Action is already needed for attacks, Smite spells, Metamagic, Bardic Inspiration, Healing Word, Sanctuary, companion commands, or class/subclass features. If no strong same-turn Action+Bonus Action pair exists, say the feature gives little or no spell-tempo boost for that class even if the class is a strong caster.
-  - Use concrete examples rather than generic claims. Sorcerer is often the clearest direct beneficiary because Metamagic can create real Bonus Action spell lines, but check the exact spell, sorcery-point cost, slot cost, and concentration. Bard, Cleric, and Druid may use Bonus Action spells such as `治愈真言 Healing Word`, `群体治愈真言 Mass Healing Word`, or `庇护术 Sanctuary` alongside an Action spell when the rule is relaxed, but that is usually rescue / defense / tempo compression rather than automatic DPR explosion. Paladin often benefits more from extra weapon attacks and pre-existing per-hit riders than from double slot-spell casting, because Smite spells and `至圣斩 Divine Smite` usually compete for the Bonus Action. Warlock benefits only when it has both a worthwhile Action spell and Bonus Action spell to spend scarce Pact slots on in the same turn; otherwise the value is mostly ordinary action compression. Wizard often gains Action spell plus `迷踪步 Misty Step`-style mobility/safety compression, not a second Action spell such as `咒唤微元素群` plus `灼热射线` unless another feature separately supplies the needed action economy.
-  - 2024 action and item changes: verify `魔法动作`, `攻击` action replacement, `研究`, `搜索`, `影响`, `隐藏`, `隐形`, object interaction, and potion wording locally. Do not assume 2014 potion/item action costs; many healing or consumable assumptions are now less exclusive because common potion use may already be a Bonus Action.
-  - Weapon and feat drift: verify `武器精通`, `轻型`, `迅击`, `双持客`, `战斗风格专长`, `箭术`, `神射手`, `巨武器大师`, `长柄武器大师`, `防御式决斗`, thrown/firearm rules, draw/stow timing, and whether a class actually receives the required Fighting Style feature or mastery access.
-  - Spell rewrites with major rank impact: re-read local 2024 text before scoring `神恩`, `至圣斩`, smite spells, `猎人印记`, `法术反制`, `灵体卫士`, `灵体武器`, `咒唤微元素群`, `咒唤林地卫士`, `繁彩球`, `尖刺丛生`, `睡眠术`, `暗示术`, `昼明术`, `力场牢笼`, `拟像术`, `形体变化`, `祈愿术`, summon/conjure spells, and any other spell whose action, concentration, target, damage timing, or slot economy changed.
-  - Class spell preparation and always-prepared spells: verify whether a feature adds spells to a list, a spellbook, known/prepared options, or makes them `始终准备`; do not treat those as equivalent. For classes that replace spells only on level-up, reconstruct realistic spell-choice pressure instead of assuming every transition-guide recommendation is simultaneously online.
+### 每回合一道耗位法术
 
-10. Account for shared 2024 assumptions.
-   - 起源专长（Origin Feats） exist; `魔法学徒（法师） Magic Initiate (Wizard)` can give many characters `护盾术 Shield`, so do not over-credit a subclass just for easy Shield access.
-   - `武器精通 Weapon Mastery` is part of the 2024 martial baseline.
-   - General magic items can affect a tier, but do not assume unlimited magic item economy.
-   - FRHoF `Circle Magic` can strongly alter full-caster/team environments; do not assume it is always active unless the file or task says so.
+必须区分耗位施法与不耗位的本职特性、卷轴、物品、天生／种族／专长施法、玄奥秘法、神圣干预、祈愿术等。第二道法术不自动违法；要查它是否耗位，以及动作、附赠动作、反应、成分、距离和专注是否仍成立。
+
+特性放宽这一规则时，不能仅凭“全施法者”“圣武士”“魔契师”“法师”推定收益。按本职／子职／构筑列具体合法组合：动作和附赠动作各用什么、是否分别耗位、是否专注、两道是否已准备／已知、法术位／契约位／术法点等是否够，以及附赠动作是否已用于攻击、至圣斩、超魔、诗人激励、治愈真言、庇护术、伙伴指挥或其他特性。没有强的动作＋附赠组合时，应说明节省施法时间的收益很小或没有，即使该本职本来很强。
+
+- 术士常因超魔能构成真实的附赠动作法术组合而直接受益，但须核对法术、术法点、位和专注。
+- 诗人、牧师、德鲁伊可能把治愈真言、群体治愈真言、庇护术与动作法术同轮施放，通常改善救助、防御和动作安排，不自动等于 DPR 暴增。
+- 圣武士往往更受益于额外武器攻击和已有每击附伤；至圣斩类法术通常争用附赠动作。
+- 魔契师须同时有值得支付稀缺契约位的动作法术和附赠法术；否则主要只是普通动作节省。
+- 法师常获得动作法术＋迷踪步的机动／安全收益。没有另一个特性提供动作，不能凭放宽耗位限制就同轮施放咒唤微元素群＋灼热射线这两道动作法术。
+
+### 其余必须核实的变化
+
+- **动作与物品**：本地核对魔法动作、攻击动作替换、研究、搜索、影响、隐藏、隐形、物件互动和药水。不得沿用 2014 药水／物品动作成本；普通药水可能已用附赠动作，使某些治疗／消耗品优势不再独占。
+- **武器与专长**：核对武器精通、轻型、迅击、双持客、战斗风格专长、箭术、神射手、巨武器大师、长柄武器大师、防御式决斗、投掷／枪械、拔收时点，以及角色是否实际取得所需风格特性或精通。
+- **影响档位的法术重写**：重读神恩、至圣斩及其他斩类法术、猎人印记、法术反制、灵体卫士、灵体武器、咒唤微元素群、咒唤林地卫士、繁彩球、尖刺丛生、睡眠术、暗示术、昼明术、力场牢笼、拟像术、形体变化、祈愿术、召唤类法术，以及其他改动动作、专注、目标、伤害时点或法术位的法术。
+- **准备和始终准备**：加入法术表、加入法术书、获得已知／准备选项和始终准备不是一回事。只在升级时替换法术的本职，必须还原实际选择压力，不能把指南建议同时视为已启用。
+
+## 共用的 2024 假设
+
+- 起源专长已经存在。魔法学徒（法师）可让许多角色取得护盾术，不能只因容易获得护盾术就高估子职。
+- 武器精通是 2024 武职基准的一部分。
+- 通用魔法物品可以影响阶段表现，但不能假设无限物品资源。
+- FRHoF 的 Circle Magic 可显著改变全施法者／队伍环境；除非文章或任务明示，不能假定始终启用。
