@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UAClericDruidWizard 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%2C%20Druid%2C%20and%20Wizard.json)
 
 本篇核对的资料见 [Unearthed Arcana - Cleric, Druid, and Wizard.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%2C%20Druid%2C%20and%20Wizard.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级有提取名字与命名施法，祝福、灾祸及针对已知真名的用法各有条件。核心敌人给了绰号，并不等于法师已有其真名。 |
+| T2 · 5–10 级 | 6级从可用言灵中实际选择并使用，部分选项能压目标的豁免或改变法术递送；10级才增加已知选择。不能把同一施法视为已用全部言灵。 |
+| T3 · 11–16 级 | 14级无情命名强化已知真名目标身上的法术属性。先在调查阶段投入资源，才能在战斗阶段用得上这次针对性。 |
+| T4 · 17–20 级 | 对有明确身份、可以反复相遇的剧情目标尤其强；对短命怪物或没有可取得真名的存在，法师需改用平常的控制。 |
 
 ## 队伍定位摘要
 

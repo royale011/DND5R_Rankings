@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 FGoFD24 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级连入的生物和一分钟时限决定传导对象。首次只伤到单个敌人时，不能按全场所有目标已经联网估值。 |
+| T2 · 5–10 级 | 6级用魔法动作种下可供侦查的蘑菇，先布置过的道路才能获益。10级死灵抗性与十五尺盲视则直接改善本人近距感知。 |
+| T3 · 11–16 级 | 14级本人真实造成死灵伤害时获得2d6临时生命。它可以替掉较低旧值，不能把多次触发的临时生命简单相加。 |
+| T4 · 17–20 级 | 在能提前种蘑菇、敌人集中又适合联网时，侦察与多目标持续获益；遇到单独敌人或专注必须另用时，网络路线明显收窄。 |
 
 ## 职业定位、增量与代价
 

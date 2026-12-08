@@ -358,7 +358,27 @@
     const view=results.map(r=>({...r,rows:r.rows.map(row=>({...row,parts:row.readerParts}))}));
     return influence({...model,defaults:model.dimensions.defaults},view,t);
   }
+  function classOverview(model,results,t,family="官方") {
+    if(!["官方","UA","合作方与出版第三方","@XPHB"].includes(family))throw Error("Unknown class overview scope");
+    const groups=new Map();
+    model.subjects.forEach((s,i)=>{
+      if(s[3]!=="subclass"||(family==="@XPHB"?s[5]!=="XPHB":s[4]!==family))return;
+      if(results[i]?.id!==s[0])throw Error("Mismatched class overview identity");
+      const row=results[i].rows[t];if(!row)return;
+      const value=row.positionScore??row.val;
+      if(!Number.isFinite(value))throw Error("Invalid class overview score");
+      if(!groups.has(s[2]))groups.set(s[2],[]);
+      groups.get(s[2]).push({i,key:s[0],value});
+    });
+    return [...groups].sort(([a],[b])=>a<b?-1:a>b?1:0).map(([name,rows])=>{
+      rows.sort((a,b)=>a.value-b.value||(a.key<b.key?-1:a.key>b.key?1:0));
+      const n=rows.length,low=rows[0].value,high=rows[n-1].value;
+      const middle=n%2?rows[(n-1)/2].value:(rows[n/2-1].value+rows[n/2].value)/2;
+      return {name,count:n,middle,low,high,lowIndices:rows.filter(r=>r.value===low).map(r=>r.i),
+        highIndices:rows.filter(r=>r.value===high).map(r=>r.i),members:rows.map(r=>r.i)};
+    });
+  }
   const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,influence,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly,
-    dimensionDefaults,dimensionAllTiers,dimensionShares,legacyPreferences,fromLegacy,dimensionPreset,dimensionCombatOnly,dimensionProject,dimensionInfluence};
+    dimensionDefaults,dimensionAllTiers,dimensionShares,legacyPreferences,fromLegacy,dimensionPreset,dimensionCombatOnly,dimensionProject,dimensionInfluence,classOverview};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

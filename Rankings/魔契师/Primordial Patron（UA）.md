@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2026VillainousOptions2 识别，第 4 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json)
 
 本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options 2.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202026%20-%20Villainous%20Options%202.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级以魔法动作在60尺内可见空位设五尺半径节点，不能把布设回合也当完整输出回合。 |
+| T2 · 5–10 级 | 6级节点内本人的AC加入魅力，并可利用节点移位；10级常态取得对应元素抗性，在节点里才提升为免疫。 |
+| T3 · 11–16 级 | 14级节点增大、持续时间延长。身在节点内花契约法术位可产生新的拉拽机会，敌人留不留在有效区仍是条件。 |
+| T4 · 17–20 级 | 异界盟友的高阶召请有自己的时限与冷却，元素愿意提供什么帮助也不是一条固定伤害。守定点比不断转移的遭遇更能利用节点。 |
 
 ## 队伍定位摘要
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级工具、防具与鲁莽施法给低阶法师生存与临场尝试。掷出了什么，才由那一道具体法术的射程、目标和动作产生结果。 |
+| T2 · 5–10 级 | 6级炼金施法可额外花位改造现有法术，10级奇想提高更换准备或随机选择的弹性。省了一项准备并不免去本次支付。 |
+| T3 · 11–16 级 | 14级掌控混乱改善鲁莽施法的上限与可控程度，仍按特性允许的实际骰表结果结算；不能把它当作法师版随意跨表。 |
+| T4 · 17–20 级 | 高阶法师已有不少可靠答案。只有新局面不匹配已准备的法术时，随机路线的机会价值才足以抵消失败与误配风险。 |
 
 ## 队伍定位摘要
 

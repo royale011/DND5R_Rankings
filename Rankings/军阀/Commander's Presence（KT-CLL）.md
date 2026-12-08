@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 KT-CLL 识别，第 87 页，规则条目为 `/subclass/14`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 未被突袭时的整队有利于开场站位。让出的攻击仍按军阀本职在友军回合兑换。 |
+| T2 · 5–10 级 | 七级起身命令以附赠动作和领导骰恢复合格盟友的战斗能力。本人是否在施令范围内，决定能否在对方回合前救回行动。 |
+| T3 · 11–16 级 | 十一级协同武击要求同伴位置满足条件，十五级壁垒则只有自己也成功通过同一效应的豁免时才帮助同伴。 |
+| T4 · 17–20 级 | 十八级不弃战友允许在使用救援命令时移动靠近目标，显著扩大道路受阻时的救援范围。实际路径和终点仍要核定。 |
 
 ## 职业定位、增量与代价
 

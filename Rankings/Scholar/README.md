@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [本轮重评](#本轮重评)
@@ -25,6 +26,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -39,6 +41,17 @@
 印本按 TLotRR 识别，第 54 页，规则条目为 `/class/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)
 
 本篇核对的资料见 [Free League; The Lord of the Rings Roleplaying.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Free%20League%3B%20The%20Lord%20of%20the%20Rings%20Roleplaying.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 学识骰使用附赠动作授予，2级机敏心智让一部分智力或感知检定、稳定伤者也可用附赠完成。两条用法会争同一个时点。 |
+| T2 · 5–10 级 | 5级短休可补回诗句次数，10级使用学识骰仍然失败时可保留此骰。治疗、专精及诗句能接力多个任务，印本截至10级。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 队伍定位摘要
 
@@ -245,6 +258,17 @@ Scholar 按第三方新基础职业口径评分，不因非WotC来源自动降�
 学识骰失败保留与治疗之手消耗生命骰宜给不同范例，使玩家清楚花掉与仍持有的资源。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 合作方与出版第三方 | T1 | 2 | 36.738 | 36.738<br>[Healing（TLotRR）](Healing%EF%BC%88TLotRR%EF%BC%89.md)、[Lore（TLotRR）](Lore%EF%BC%88TLotRR%EF%BC%89.md) | 36.738<br>[Healing（TLotRR）](Healing%EF%BC%88TLotRR%EF%BC%89.md)、[Lore（TLotRR）](Lore%EF%BC%88TLotRR%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 2 | 43.241 | 43.241<br>[Healing（TLotRR）](Healing%EF%BC%88TLotRR%EF%BC%89.md)、[Lore（TLotRR）](Lore%EF%BC%88TLotRR%EF%BC%89.md) | 43.241<br>[Healing（TLotRR）](Healing%EF%BC%88TLotRR%EF%BC%89.md)、[Lore（TLotRR）](Lore%EF%BC%88TLotRR%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

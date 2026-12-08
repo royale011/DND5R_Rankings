@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 BoundByBlood 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json（9 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json) · [04-kindred.json](../../strength/reviews/authored/04-kindred.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级有120尺穿透魔法黑暗的视力、隐匿优势和附赠躲藏。D20检定掷出1还会拖累一分钟内下一次D20检定，潜入时必须考虑后续动作。 |
+| T2 · 5–10 级 | 6级可用1血点造黑暗、2点布黑触手，两种区域都要支付施法与专注。9级可另用魔法动作在15尺内催眠一人，受伤或被人摇醒就会结束。 |
+| T3 · 11–16 级 | 11级附赠花血点临时提高力量，适合取位和近身搏斗。15级可用反应惩罚30尺内失败的检定或豁免，或10尺内打空的攻击，一次反应须在两者间选。 |
+| T4 · 17–20 级 | 18级花主动作与5血点成形一分钟，获得临时生命、AC加值、延伸徒手触及及冷伤。移入黯淡或黑暗地点的迷踪步仍另外付血，开场当轮也得让出攻击。 |
 
 ## 职业定位、增量与代价
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -22,6 +23,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -40,6 +42,19 @@
 印本按 BoundByBlood 识别，规则条目为 `/class/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)
 
 本篇核对的资料见 [Ghostfire Gaming; Vampire - The Masquerade - Bound by Blood.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Ghostfire%20Gaming%3B%20Vampire%20-%20The%20Masquerade%20-%20Bound%20by%20Blood.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 进食、血之效力和内在野兽同在初级启动；不能把一次普通休息直接记作补满血液资源。 |
+| T2 · 5–10 级 | 5级兽性狂怒要花两次内在野兽的使用，命中后重掷武器伤害也不能把两组骰全取。10级的意志防御改善本人抗压。 |
+| T3 · 11–16 级 | 14级高效进食可重掷进食骰并采用新值。它使已有血源更稳定，却没有凭空增加可接触的供血者。 |
+| T4 · 17–20 级 | 20级太古觉醒使四项能力各加2，并受本特性给定的上限约束。能否获得安全补给依然决定后续场次。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 职业定位、增量与代价
 
@@ -259,6 +274,19 @@
 宜把供血条件写进人物与战役准备，保留饥饿与日照真正影响决策的部分。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 合作方与出版第三方 | T1 | 6 | 36.234 | 35.726<br>[Gangrel（BoundByBlood）](Gangrel%EF%BC%88BoundByBlood%EF%BC%89.md) | 37.182<br>[Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 6 | 41.009 | 40.171<br>[Gangrel（BoundByBlood）](Gangrel%EF%BC%88BoundByBlood%EF%BC%89.md) | 42.025<br>[Brujah（BoundByBlood）](Brujah%EF%BC%88BoundByBlood%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 6 | 40.941 | 40.453<br>[Nosferatu（BoundByBlood）](Nosferatu%EF%BC%88BoundByBlood%EF%BC%89.md) | 43.031<br>[Ventrue（BoundByBlood）](Ventrue%EF%BC%88BoundByBlood%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 6 | 39.657 | 39.154<br>[Gangrel（BoundByBlood）](Gangrel%EF%BC%88BoundByBlood%EF%BC%89.md) | 40.431<br>[Toreador（BoundByBlood）](Toreador%EF%BC%88BoundByBlood%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

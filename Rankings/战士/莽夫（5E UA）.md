@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UAThreeSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana - Three Subclasses.json（7 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Three%20Subclasses.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级熟练武器命中并造成伤害时再加1d4，无需另外宣告。换目标、远射或动作如潮均仍须实际命中。 |
+| T2 · 5–10 级 | 7级所有豁免加1d6，用在死亡豁免上，总数达到20即可取得掷出20的效果。10级另获战斗风格，附伤骰升d6。 |
+| T3 · 11–16 级 | 15级武器重击加战士等级的平伤，16级通常附伤骰升d8。额外攻击既提高附伤次数，也增加出现重击的机会。 |
+| T4 · 17–20 级 | 18级战斗中回合开始时生命高于零且不超过半数才再生，20级武器附伤到d10。再生不能从零生命自动站起，死亡豁免则由七级条文另判。 |
 
 ## 队伍定位调整
 

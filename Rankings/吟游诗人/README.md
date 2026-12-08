@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本锁定](#来源与版本锁定)
 - [社区校准](#社区校准)
 - [详细评价](#详细评价)
@@ -28,6 +29,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -46,6 +48,19 @@
 印本按 XPHB 识别，第 58 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-bard.json)
 
 本篇核对的资料见 [class-bard.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-bard.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 激励能把失败边缘的队友拉过门槛；2级专精适合独立接下交涉或调查。早期长休间的激励次数限制连续救场。 |
+| T2 · 5–10 级 | 5级灵感泉源接入短休恢复和法术位转换。10级的魔法奥秘只覆盖 T2 末端，不能拿扩大的法表回填前五个等级。 |
+| T3 · 11–16 级 | 跨表施法可以在预警日带来位移、控制或持续伤害。用闪电之环一类路线时要实际留出法术位、移动路径和专注，其他工作须有人接手。 |
+| T4 · 17–20 级 | 高环救援和战役法术带来更强的任务替代。20级创世真言的第二目标须在第一目标十尺内，不能把任意两处的生死同时处理。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本锁定
 
@@ -318,6 +333,27 @@
 魔法奥秘的可选范围很宽，评语应说明实际准备了哪些应对，以及放弃哪一种专注或高环机会。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 10 | 42.488 | 42.403<br>[精魂学院](%E7%B2%BE%E9%AD%82%E5%AD%A6%E9%99%A2.md) | 43.155<br>[雄辩学院](%E9%9B%84%E8%BE%A9%E5%AD%A6%E9%99%A2.md) |
+| 官方 | T2 | 10 | 51.722 | 51.388<br>[低语学院](%E4%BD%8E%E8%AF%AD%E5%AD%A6%E9%99%A2.md) | 52.652<br>[魅心学院](%E9%AD%85%E5%BF%83%E5%AD%A6%E9%99%A2.md) |
+| 官方 | T3 | 10 | 56.406 | 56.198<br>[剑舞学院](%E5%89%91%E8%88%9E%E5%AD%A6%E9%99%A2.md) | 57.870<br>[逸闻学院](%E9%80%B8%E9%97%BB%E5%AD%A6%E9%99%A2.md) |
+| 官方 | T4 | 10 | 64.661 | 64.430<br>[创造学院](%E5%88%9B%E9%80%A0%E5%AD%A6%E9%99%A2.md) | 67.828<br>[逸闻学院](%E9%80%B8%E9%97%BB%E5%AD%A6%E9%99%A2.md) |
+| 合作方与出版第三方 | T1 | 17 | 42.399 | 42.399<br>[College of Adventurers（GrimHollowPG24）](College%20of%20Adventurers%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[戏剧学院（克苏鲁）](%E6%88%8F%E5%89%A7%E5%AD%A6%E9%99%A2%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md)、[College of Fleshweaving（HelianasGuidetoMonsterHunting）](College%20of%20Fleshweaving%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)、[面具学院（胧忆岛）](%E9%9D%A2%E5%85%B7%E5%AD%A6%E9%99%A2%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md)、[交易学院（狮鹫鞍包）](%E4%BA%A4%E6%98%93%E5%AD%A6%E9%99%A2%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md)、[安魂学院（GrimHollowPG24）](%E5%AE%89%E9%AD%82%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[暗影学院（黯潮之书）](%E6%9A%97%E5%BD%B1%E5%AD%A6%E9%99%A2%EF%BC%88%E9%BB%AF%E6%BD%AE%E4%B9%8B%E4%B9%A6%EF%BC%89.md)、[悲剧学院（塔尔多雷）](%E6%82%B2%E5%89%A7%E5%AD%A6%E9%99%A2%EF%BC%88%E5%A1%94%E5%B0%94%E5%A4%9A%E9%9B%B7%EF%BC%89.md)、[College of Wands（FoEQuickstone）](College%20of%20Wands%EF%BC%88FoEQuickstone%EF%BC%89.md)、[灵哨学院（歪曲之月）](%E7%81%B5%E5%93%A8%E5%AD%A6%E9%99%A2%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md)、[College of the Dirge Singer（ExploringEberron24）](College%20of%20the%20Dirge%20Singer%EF%BC%88ExploringEberron24%EF%BC%89.md)、[旅路学院（谦卑林）](%E6%97%85%E8%B7%AF%E5%AD%A6%E9%99%A2%EF%BC%88%E8%B0%A6%E5%8D%91%E6%9E%97%EF%BC%89.md)、[Skald（NorthlandsWorldbook）](Skald%EF%BC%88NorthlandsWorldbook%EF%BC%89.md) | 43.643<br>[愚者学院（GrimHollowPG24）](%E6%84%9A%E8%80%85%E5%AD%A6%E9%99%A2%EF%BC%88GrimHollowPG24%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 17 | 51.200 | 51.153<br>[面具学院（胧忆岛）](%E9%9D%A2%E5%85%B7%E5%AD%A6%E9%99%A2%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 53.338<br>[假面学院（ValdaPlayerPack2）](%E5%81%87%E9%9D%A2%E5%AD%A6%E9%99%A2%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 17 | 56.286 | 56.247<br>[面具学院（胧忆岛）](%E9%9D%A2%E5%85%B7%E5%AD%A6%E9%99%A2%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 58.769<br>[假面学院（ValdaPlayerPack2）](%E5%81%87%E9%9D%A2%E5%AD%A6%E9%99%A2%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 17 | 62.746 | 62.403<br>[灵哨学院（歪曲之月）](%E7%81%B5%E5%93%A8%E5%AD%A6%E9%99%A2%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) | 65.456<br>[假面学院（ValdaPlayerPack2）](%E5%81%87%E9%9D%A2%E5%AD%A6%E9%99%A2%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| UA | T1 | 3 | 42.437 | 42.399<br>[银毫魔法师（5E UA）](%E9%93%B6%E6%AF%AB%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) | 42.764<br>[衡鉴魔法师（5E UA）](%E8%A1%A1%E9%89%B4%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T2 | 3 | 51.616 | 51.357<br>[银毫魔法师（5E UA）](%E9%93%B6%E6%AF%AB%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) | 54.722<br>[衡鉴魔法师（5E UA）](%E8%A1%A1%E9%89%B4%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 3 | 56.443 | 56.437<br>[讽喻学院（5E UA）](%E8%AE%BD%E5%96%BB%E5%AD%A6%E9%99%A2%EF%BC%885E%20UA%EF%BC%89.md) | 59.070<br>[衡鉴魔法师（5E UA）](%E8%A1%A1%E9%89%B4%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 3 | 64.694 | 64.653<br>[讽喻学院（5E UA）](%E8%AE%BD%E5%96%BB%E5%AD%A6%E9%99%A2%EF%BC%885E%20UA%EF%BC%89.md) | 65.606<br>[衡鉴魔法师（5E UA）](%E8%A1%A1%E9%89%B4%E9%AD%94%E6%B3%95%E5%B8%88%EF%BC%885E%20UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

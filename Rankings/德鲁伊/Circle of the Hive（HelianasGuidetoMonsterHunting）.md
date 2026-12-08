@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
@@ -33,6 +34,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级集群形态和固定结社法术扩大对狭窄空间、蛛网区域的处理面。单靠反伤不能让德鲁伊成为稳定的低级伤害主力。 |
+| T2 · 5–10 级 | 6级护卫蜂后以反应减轻本人受伤，短休后才能再充分利用。飞行术和催眠图纹改善位移与控场，两道法术不能同时占同一专注。 |
+| T3 · 11–16 级 | 10级蜜肾上腺素用附赠治疗同伴，给他用反应无借机离开的位置机会；14级再获盲视等蜂群感知，适合侦察与反伏击。 |
+| T4 · 17–20 级 | 对抗看不见的近身威胁时，短距特殊感知很强；远端侦察仍要选真正够得到的路线。守卫、治疗、移动各自有反应或目标前提。 |
 
 ## 来源与版本
 

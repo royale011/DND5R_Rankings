@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本锁定](#来源与版本锁定)
 - [社区校准](#社区校准)
 - [详细评价](#详细评价)
@@ -28,6 +29,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -46,6 +48,19 @@
 印本按 XPHB 识别，第 68 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json)
 
 本篇核对的资料见 [class-cleric.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-cleric.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 圣职选择改变护甲或施法倾向。神圣火花和驱散亡灵从2级才加入，前者可保住伤者，后者须有对应生物类型。 |
+| T2 · 5–10 级 | 10级神圣干预能用一个魔法动作施放符合条件的五环及以下牧师法术。圣居或治疗祷言有关键窗口，每长休的一次机会需留给真正需要的一场。 |
+| T3 · 11–16 级 | 改善祝福打击提高本人的重复输出。要维持灵体卫士或灵体武器各需相应专注，在投入近战前还得负担暴露与施法顺序。 |
+| T4 · 17–20 级 | 群体救援和跨场准备扩展了整支队伍的容错。20级高等神圣干预给出祈愿术入口，其恢复周期不能按每日常规资源处理。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本锁定
 
@@ -310,6 +325,27 @@
 神圣干预的说明最值得配一个完整动作例子，分别交代自己、队友和当日剩余场次实际获得的机会。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 20 | 44.129 | 43.675<br>[野心领域（阿芒凯）](%E9%87%8E%E5%BF%83%E9%A2%86%E5%9F%9F%EF%BC%88%E9%98%BF%E8%8A%92%E5%87%AF%EF%BC%89.md) | 46.262<br>[风暴领域](%E9%A3%8E%E6%9A%B4%E9%A2%86%E5%9F%9F.md) |
+| 官方 | T2 | 20 | 51.936 | 50.741<br>[死亡领域](%E6%AD%BB%E4%BA%A1%E9%A2%86%E5%9F%9F.md) | 53.840<br>[诡术领域](%E8%AF%A1%E6%9C%AF%E9%A2%86%E5%9F%9F.md) |
+| 官方 | T3 | 20 | 56.639 | 56.220<br>[暮光领域](%E6%9A%AE%E5%85%89%E9%A2%86%E5%9F%9F.md) | 58.526<br>[诡术领域](%E8%AF%A1%E6%9C%AF%E9%A2%86%E5%9F%9F.md) |
+| 官方 | T4 | 20 | 59.465 | 58.644<br>[光明领域](%E5%85%89%E6%98%8E%E9%A2%86%E5%9F%9F.md) | 65.989<br>[奥秘领域（启封奥秘）](%E5%A5%A5%E7%A7%98%E9%A2%86%E5%9F%9F%EF%BC%88%E5%90%AF%E5%B0%81%E5%A5%A5%E7%A7%98%EF%BC%89.md) |
+| 合作方与出版第三方 | T1 | 18 | 43.820 | 43.415<br>[Astral Domain（24GriffonsSaddlebag1）](Astral%20Domain%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) | 45.111<br>[Hunt Domain（HelianasGuidetoMonsterHunting）](Hunt%20Domain%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 18 | 51.132 | 50.610<br>[黑夜领域（谦卑林）](%E9%BB%91%E5%A4%9C%E9%A2%86%E5%9F%9F%EF%BC%88%E8%B0%A6%E5%8D%91%E6%9E%97%EF%BC%89.md) | 53.228<br>[Astral Domain（24GriffonsSaddlebag1）](Astral%20Domain%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 18 | 56.525 | 56.221<br>[丰收领域（歪曲之月）](%E4%B8%B0%E6%94%B6%E9%A2%86%E5%9F%9F%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) | 58.862<br>[Astral Domain（24GriffonsSaddlebag1）](Astral%20Domain%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 18 | 59.419 | 59.006<br>[黑夜领域（谦卑林）](%E9%BB%91%E5%A4%9C%E9%A2%86%E5%9F%9F%EF%BC%88%E8%B0%A6%E5%8D%91%E6%9E%97%EF%BC%89.md) | 60.880<br>[巨龙领域（ValdaPlayerPack2）](%E5%B7%A8%E9%BE%99%E9%A2%86%E5%9F%9F%EF%BC%88ValdaPlayerPack2%EF%BC%89.md) |
+| UA | T1 | 5 | 44.492 | 43.717<br>[Pestilence Domain（UA）](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md) | 45.907<br>[自由领域（XUA2026UnderdarkOptions2）](%E8%87%AA%E7%94%B1%E9%A2%86%E5%9F%9F%EF%BC%88XUA2026UnderdarkOptions2%EF%BC%89.md) |
+| UA | T2 | 5 | 51.752 | 50.604<br>[Pestilence Domain（UA）](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md) | 56.982<br>[城市领域（5E UA）](%E5%9F%8E%E5%B8%82%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 5 | 57.146 | 56.254<br>[Pestilence Domain（UA）](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md) | 58.792<br>[城市领域（5E UA）](%E5%9F%8E%E5%B8%82%E9%A2%86%E5%9F%9F%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 5 | 59.677 | 59.007<br>[Pestilence Domain（UA）](Pestilence%20Domain%EF%BC%88UA%EF%BC%89.md) | 60.140<br>[Fate Domain（UA）](Fate%20Domain%EF%BC%88UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

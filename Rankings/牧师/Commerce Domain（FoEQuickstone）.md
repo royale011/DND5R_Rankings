@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 FoEQuickstone 识别，第 150 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
 本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级在敌方魔法效果的豁免掷出前选择花币或取币。钱能通神至少作用于一人，每多付一枚神币才能增加一个目标。 |
+| T2 · 5–10 级 | 6级附赠交易可以交出一枚币，从受赠目标的死灵伤害为另一人恢复；卖出时自己承受不可减免伤害换币并治疗对方。 |
+| T3 · 11–16 级 | 预知敌方魔法压力时，应在自保与多目标交涉间保留余额。靠损失自身生命维持货币循环，会给后续正面战斗留下缺口。 |
+| T4 · 17–20 级 | 17级公开市场可对30尺内至多六人分别买卖，伤害或治疗用同一次2d8。对每个对象的货币和实际生命变化仍要分别记账。 |
 
 ## 队伍定位调整
 

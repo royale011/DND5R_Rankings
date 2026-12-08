@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/9`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级增补函数可给一次攻击或豁免加d6。削减函数先让目标作感知豁免，仅影响其下一次攻击；往空处放无生物目标的法术不触发。 |
+| T2 · 5–10 级 | 6级用反应把进入30尺或在其中开始回合的生物送到可见空位，队友可自愿在魅力豁免上失败。这与同回合想留给护盾术的反应冲突。 |
+| T3 · 11–16 级 | 术士14级在虚无方程与量子穿隧中先取一项。方程先造成伤害，再过体质豁免，随后才压低武器伤害及力量、敏捷豁免；穿隧则让本人越过实体障碍。 |
+| T4 · 17–20 级 | 18级可从剩余合法选项补足另一项。穿隧每穿行五尺承受1d10力场伤害，路径越厚代价越大，重要目标也可能用豁免挡下方程。 |
 
 ## 队伍定位调整
 

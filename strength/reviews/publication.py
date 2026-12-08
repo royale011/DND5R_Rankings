@@ -82,6 +82,9 @@ def verify(*,write=False):
                 raise ValueError("Current reviews require band, score and official percentile")
             if design.version!=ACTIVE_DESIGN_RUBRIC_VERSION or len(design.axis_rows)!=5:raise ValueError('five design axes')
             stages=[boards.stages[k,t] for t in range(1,5) if (k,t) in boards.stages]
+            from ..reader_guides import capability_section, CAPABILITY_TITLE
+            if body.count('## '+CAPABILITY_TITLE+'\n')!=1 or capability_section(record,stages) not in body:
+                raise ValueError('Missing or altered source-backed capability guide')
             if len(review.rows)!=len(stages) or len(stages)!=len(record['tiers']):raise ValueError('printed tiers')
             for r,scored in zip(stages,review.rows,strict=True):
                 triplet=scored_position(r.tier,r.primary.displayed_score,r.primary.continuous)
@@ -117,6 +120,7 @@ def verify(*,write=False):
     report['band_policy']=BAND_VERSION
     report['batch_review']=dict(version=REVIEW_VERSION,counts=counts(boards.pairs[k]for k in boards.stages))
     report['independent_and_sensitivity_stages']=phasetotal
+    report['capability_guides']={'reviews':len(passed),'stages':phasetotal}
     report['prose_for_review']=prose_followups
     if write:
         where=PUBLIC/'formal-publication.json' if report['complete'] else ROOT/'tmp/strength-vectors/formal-review-current/publication-pending.json'

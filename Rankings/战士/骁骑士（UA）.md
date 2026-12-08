@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 XUA2025SubclassesUpdate 识别，第 3 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Subclasses Update.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Subclasses%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级同样要用近战武器命中并贴在5尺内限制敌人。被标记者若攻击命中别人，你随后攻击它有优势至自己下回合末。此处没有旧版那记附赠惩罚攻击。 |
+| T2 · 5–10 级 | 7级反应护卫仍可给AC加d8，10级借机命中仍可令敌人停步。选择替人挡当下的一击，可能放走随后移动的敌人。 |
+| T3 · 11–16 级 | 15级改在每场首轮让本人和坐骑加速并免借机，靠到5尺即可逼豁免推开或击倒。每个目标一回合只检一次。长战后半无法继续重复首轮冲阵。 |
+| T4 · 17–20 级 | 18级额外反应仍只用于借机攻击。有多少敌人愿意经过自己，直接决定它和普通单次反应之间的差距。 |
 
 ## 队伍定位调整
 

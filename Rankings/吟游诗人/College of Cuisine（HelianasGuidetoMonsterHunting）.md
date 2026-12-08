@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位调整](#队伍定位调整)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [cuisine-current-ready.json](../../data/strength/corrections/cuisine-20261204/cuisine-current-ready.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 休息制成的小点同一批只选一种口味。给谁带走、何时吃下和是否需要反应，决定了临时生命、防护或武器附酸伤哪一项能落实。 |
+| T2 · 5–10 级 | 慢食换护甲、盾与临时生命，快餐取得额外攻击，糕点师才选两道跨表法术。已从塑能专家取得火球术的糕点师，在6级可把名额给反制。侦察路线本来为银光锐语付出的普通准备位，与这两项额外已知分开；两项授予带进场后，本阶段混编队和固定诗人队的交付都有小幅提高。 |
+| T3 · 11–16 级 | 14级队友使用激励或点心时，主厨可以让他利用合格的反应攻击或移位。守住一个岗位时，能否让真正能行动的队友拿到点心比多备一道法术更关键。 |
+| T4 · 17–20 级 | 高环法术多了，开场口味和6级方向仍锁在本场配置里。糕点师回收法术位、快餐多打一击、慢食站稳前排分别比较，不能给单一诗人累加三份。 |
 
 ## 来源与版本
 

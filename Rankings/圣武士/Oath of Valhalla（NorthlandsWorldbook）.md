@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 NorthlandsWorldbook 识别，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json)
 
 本篇核对的资料见 [Kobold Press; Northlands Worldbook.json（8 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Kobold%20Press%3B%20Northlands%20Worldbook.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级亲自施至圣斩后花引导，使所选同伴在短窗口对该目标攻击与相关豁免有优势，命中还加雷鸣。不能转用在另一敌人，也不替同伴本人掷攻击。 |
+| T2 · 5–10 级 | 七级光环内友方免疫雷鸣，忠诚坐骑可以选择改打雷鸣。敌方没有这类伤害时，防护的实际增量主要来自特定遭遇而非每场。 |
+| T3 · 11–16 级 | 十五级必须由本人近战把敌人降到零，才可让60尺内选中的盟友获得一分钟攻击与豁免优势。纯首领开场无杂兵，不能提前领取这项红利。 |
+| T4 · 17–20 级 | 二十级化身可飞60尺，对法术和其他魔法效果豁免有优势，还能压制在光环中制造或召唤不死的尝试。遇到亡灵不等于每一敌人都在召唤。 |
 
 ## 职业定位、增量与代价
 

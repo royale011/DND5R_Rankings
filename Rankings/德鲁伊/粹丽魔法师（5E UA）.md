@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位](#队伍定位)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级雷光疾行可以穿过生物空间并避免借机攻击，冰水扫击则可能在离开目标身旁时将其击倒。每次疾走选一项，每长休次数等于熟练加值。 |
+| T2 · 5–10 级 | 6级每日选择冰、火、电一种抗性；用法术位造成同型伤害才会暂时庇护身边五尺内的同伴。10级聚焦表现才给一次额外附伤及对应的护持或减速。 |
+| T3 · 11–16 级 | 14级获得敏捷豁免熟练，骰面9及以下视作10。身处范围伤害时可靠性上升，仍要分别处理专注的体质豁免和同伴各自的防护。 |
+| T4 · 17–20 级 | 面对混合元素和分散队伍时，五尺抗性圈很难全程覆盖；能保住施法位置和敏捷豁免下限，比期待反复触发一圈火伤更可信。 |
 
 ## 规则来源与映射
 

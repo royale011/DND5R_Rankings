@@ -101,6 +101,17 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 .ability-items output,.method{display:block;font-size:.8rem;margin-top:4px}
 .method{color:var(--muted)}
 @media(max-width:620px){#weights,.ability-items{grid-template-columns:1fr}.ability-group{padding:10px}}
+.capability-note{max-width:32em;font-weight:400;white-space:normal}
+.capability-note p{margin:7px 0;color:var(--fg)}
+.capability-note summary{font-size:.83rem}
+#classlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.class-card{border:1px solid var(--rule);border-radius:9px;padding:13px;min-width:0}
+.class-card h3{margin:0;font-size:1rem}.class-card p{margin-top:7px}
+.class-card .class-score{font-size:1.05rem;color:var(--accent);font-weight:650}
+.class-card details{margin-top:9px}.class-card ul{padding-left:1.3em;font-size:.85rem}
+.class-card li{margin:5px 0}.class-card a{overflow-wrap:anywhere}
+#overview-scope{display:block;margin:12px 0 4px}
+@media(max-width:620px){#classlist{grid-template-columns:1fr}.capability-note{max-width:none}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -130,13 +141,22 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
 </details>
 </section>
+<section class="panel" id="classpanel">
+<details id="classoverview"><summary>带子职的职业概览 <span id="overviewhint" class="fine"></span></summary>
+<p class="fine">先看选定子职后，这个职业有哪些表现不同的选择。每个子职用完整人物的现有综合分；中位数表示这组选项居中的分数，偶数项取中间两分的平均。最低到最高分显示选项的差距。这些统计量不另授档位，设计质量请读各篇评测。</p>
+<label id="overview-scope">子职来源 <select id="overviewfamily"><option>官方</option><option value="@XPHB">2024 玩家手册</option><option>合作方与出版第三方</option><option>UA</option></select></label>
+<p class="fine">随上方阶段和权重更新。各来源分开查看；关联配法和构筑不重复计数，未出版阶段留空。下方榜单的来源、搜索、档位和复核筛选不改变这里的样本。</p>
+<div id="classlist"></div>
+</details>
+</section>
 <section class="panel">
 <div class="row" id="filters"><h2>同阶比较</h2>
 <label>榜单 <select id="kind"><option value="subclass">子职</option><option value="base">本职</option><option value="build">具名构筑</option></select></label>
 <label>收录范围 <select id="family"><option value="">全部来源</option><option>官方</option><option value="@XPHB">出自 2024 玩家手册</option><option>UA</option><option>合作方与出版第三方</option></select></label>
 <label>默认复核 <select id="batchfilter"><option value="">全部情况</option></select></label>
 <input id="query" type="search" placeholder="名称、职业或出版代号" aria-label="查找角色"></div>
-<p class="fine">默认分查正式参照。定制分与按相同权重重算的 143 个官方子职比较。筛选和搜索只改变可见名单。展开默认分下的复核可看两批观测。</p>
+<p class="fine">展开角色名下的“本阶关键能力”可读作用、取得时点与代价，并进入完整评测。这里的说明对应默认评测采用的路线；调权只改变已有成绩的配比，不会重新配卡。默认分下另可展开两批复核。</p>
+<p class="fine">默认分查正式参照。定制分与按相同权重重算的 143 个官方子职比较。筛选和搜索只改变可见名单。</p>
 <details id="bandbox"><summary><span id="scaleinfo"></span> · 查看分界</summary>
 <div class="roll"><table aria-label="本阶档位与分数范围"><thead><tr><th>档位</th><th id="scalehead">分数段</th><th>同阶 P</th><th><span class="population">官方子职</span>人数</th></tr></thead><tbody id="bandrows"></tbody></table></div>
 <p class="fine">先检查 EX，再按未舍入 P 查档。方括号含端点，圆括号不含。分数段端点取近似值，不能用显示分反推。多个角色同分时，P 可能跳过某些档位。人数为整份官方参照名单，D 专门列出低于其最低分的角色。</p>

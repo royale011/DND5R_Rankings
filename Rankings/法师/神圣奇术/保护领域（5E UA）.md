@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
 本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana - Cleric Divine Domains.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级获得光耀防护，先花主动作与引导，30尺内一名可见盟友随后首次被命中时反伤攻击者。不能把反伤读成免除那一击。 |
+| T2 · 5–10 级 | 6级才可用守护之盾保护五尺内另一人，10级耗位治疗别人时才附带自疗。守护反应与护盾术当轮二选一。 |
+| T3 · 11–16 级 | 14级提前选两项抗性，并可用动作触碰一次转交。让前排持有时本人失去这部分防御，重新安排站位才有价值。 |
+| T4 · 17–20 级 | 休息时按将遇到的威胁重新选型很强。无法预知伤害类型，或同一轮有多个分散受击目标时，有限反应与转交次数制约覆盖。 |
 
 ## 队伍定位调整
 

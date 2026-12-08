@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -25,6 +26,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -43,6 +45,19 @@
 印本按 KT-CLL 识别，第 84 页，规则条目为 `/class/3`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json) · [warlord-publication.md](../../docs/work-notes/published-coverage/warlord-publication.md)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 1级已有授攻，领导骰从2级才出现。因受令队友迟迟不能出手而损失的机会，与队友直接获得新行动的效果应分别结算。 |
+| T2 · 5–10 级 | 额外攻击让军阀可以自己出手同时让出另一击。战前准备和9级强化命令增加队形、回血和反应的选择。 |
+| T3 · 11–16 级 | 14级调兵以一个动作和一枚领导骰让最多五名合格友军移动，各自至多半速且不引发借机。队友能否到位决定此次主动作的价值。 |
+| T4 · 17–20 级 | 17级免疫恐慌和魅惑利于维持指挥。20级为列明的四种能力提供 d4 替代花骰，永恒军旗的回骰仍须满足回合开始没有领导骰。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 职业定位、增量与代价
 
@@ -277,6 +292,19 @@
 举旗的手、同调位和队友的真实攻击回合应放进同一个例子，尤其是让出自己的一击却因目标已经离场而落空时。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 合作方与出版第三方 | T1 | 8 | 37.650 | 36.943<br>[Tactician's Presence（KT-CLL）](Tactician%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 39.460<br>[Packleader's Presence（KT-CLL）](Packleader%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 8 | 44.478 | 42.902<br>[Tactician's Presence（KT-CLL）](Tactician%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 45.902<br>[Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 8 | 47.763 | 46.331<br>[Tactician's Presence（KT-CLL）](Tactician%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 50.784<br>[Noble's Presence（KT-CLL）](Noble%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 8 | 47.745 | 45.427<br>[Tactician's Presence（KT-CLL）](Tactician%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) | 50.823<br>[Dancer's Presence（KT-CLL）](Dancer%27s%20Presence%EF%BC%88KT-CLL%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

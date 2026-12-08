@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/8`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 按本项目在3级取得生体刺激，合格法术才能为本人或实际受影响生物恢复与法术等级相应的生命。普通奥术攻击不因学派而通用治疗。 |
+| T2 · 5–10 级 | 6级开始选择长期改造，10级法术分裂才可让合格的非自身射程、只指定另一生物的法师法术也影响本人；真实范围与次数均要满足。 |
+| T3 · 11–16 级 | 14级才可预制蛮力或迅捷胶囊，激活要附赠，一分钟后的力竭与短暂迟滞仍存在。五日实测在14–16级的首场约39.0%有可用库存，后续只有约3.7%。 |
+| T4 · 17–20 级 | 17–20级首场约17.1%、后续入场约48.4%有库存，但没有观察到「上一场已经耗掉、下一场又有机会」的分母；不能据此说每战都能重制。 |
 
 ## 队伍定位摘要
 

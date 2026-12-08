@@ -10,6 +10,13 @@
     for(const category of data.batchPolicy.categories)el("batchfilter").add(new Option(category,category));
     const titles=data.dimensions.titles;
     const classes=new Map(data.subjects.filter(s=>s[3]==="base").map(s=>[s[2],s[1].replace(/总评$/,"")]));
+    const classIndices=new Map(data.subjects.flatMap((s,i)=>s[3]==="base"?[[s[2],i]]:[]));
+    if(data.guides.length!==data.subjects.length)throw Error("Incomplete reader guides");
+    function reviewLink(i,label,anchor="关键能力速览"){
+      const a=document.createElement("a");
+      a.href="https://github.com/royale011/DND5R_Rankings/blob/main/"+data.guides[i].path.split("/").map(encodeURIComponent).join("/")+"#"+encodeURIComponent(anchor);
+      a.textContent=label;return a;
+    }
     let weights=defaults.slice(),mixed=50,timer=0;
     const inputs=[], outputs=[];
     const standard=E.dimensionProject(data,data.dimensions.defaults,.5);let preview=standard;
@@ -155,7 +162,13 @@
         const cell=tr.insertCell();
         cell.className=["name","default-score","num","gain","env"][col];
         cell.textContent=v;
-        if(col===0)cell.title=s[0]+" · "+s[5];
+        if(col===0){
+          cell.title=s[0]+" · "+s[5];
+          const block=document.createElement("details"),cap=document.createElement("summary"),text=document.createElement("p");
+          block.className="capability-note";cap.textContent="本阶关键能力";
+          text.textContent=data.guides[i].capabilities[ti];
+          block.append(cap,text,reviewLink(i,"完整评测与规则依据"));cell.append(block);
+        }
         if(col!==1)return;
         const block=document.createElement("details"),cap=document.createElement("summary");
         cap.textContent="两批复核";block.append(cap);
@@ -191,9 +204,47 @@
       el("impactrows").replaceChildren(body);
     }
     el("impact").ontoggle=drawInfluence;
+    let overviewCache=null;
+    function drawOverview(){
+      const ti=level(),family=el("overviewfamily").value,groups=E.classOverview(data,preview,ti,family);
+      put("overviewhint"," · T"+(ti+1)+" · "+groups.length+" 个职业，"+E.sum(groups.map(g=>g.count))+" 个子职");
+      if(!el("classoverview").open)return;
+      if(overviewCache?.preview===preview&&overviewCache.ti===ti&&overviewCache.family===family)return;
+      const fragment=document.createDocumentFragment();
+      const defaultsByClass=new Map(E.classOverview(data,standard,ti,family).map(g=>[g.name,g]));
+      const customized=!preview.references[ti].standard;
+      for(const g of groups){
+        const card=document.createElement("article"),heading=document.createElement("h3"),score=document.createElement("p"),range=document.createElement("p");
+        card.className="class-card";heading.textContent=(classes.get(g.name)||g.name)+" · "+g.count+" 个子职";
+        score.className="class-score";score.textContent=(customized?"定制":"默认")+"中位数 "+E.fixed(g.middle,3);
+        range.textContent="分数范围 "+E.fixed(g.low,3)+"–"+E.fixed(g.high,3);card.append(heading,score,range);
+        if(customized){
+          const d=defaultsByClass.get(g.name),p=document.createElement("p");p.className="fine";
+          p.textContent="默认中位数 "+E.fixed(d.middle,3)+" · 范围 "+E.fixed(d.low,3)+"–"+E.fixed(d.high,3);card.append(p);
+        }
+        for(const [label,indices] of [["本组最低：",g.lowIndices],["本组最高：",g.highIndices]]){
+          const p=document.createElement("p");p.className="fine";p.append(label);
+          indices.forEach((i,j)=>{if(j)p.append("、");p.append(reviewLink(i,data.subjects[i][1]));});card.append(p);
+        }
+        const details=document.createElement("details"),summary=document.createElement("summary"),list=document.createElement("ul");
+        summary.textContent="查看这 "+g.count+" 个子职";
+        for(const i of g.members.slice().reverse()){
+          const li=document.createElement("li");li.append(reviewLink(i,data.subjects[i][1])," · "+E.fixed(preview[i].rows[ti].val,3));list.append(li);
+        }
+        details.append(summary,list);card.append(details);
+        const parent=classIndices.get(g.name);
+        if(parent!==undefined){const p=document.createElement("p");p.className="fine";p.append(reviewLink(parent,"本职对照与各来源概览","带子职的职业概览"));card.append(p);}
+        fragment.append(card);
+      }
+      if(!groups.length){const p=document.createElement("p");p.textContent="这个来源在本阶段没有已出版的子职成绩。";fragment.append(p);}
+      el("classlist").replaceChildren(fragment);
+      overviewCache={preview,ti,family};
+    }
+    el("classoverview").ontoggle=drawOverview;
+    el("overviewfamily").onchange=drawOverview;
     function draw(){
       const ti=level(),kind=el("kind").value,family=el("family").value;
-      drawBands(ti);drawInfluence();
+      drawBands(ti);drawInfluence();drawOverview();
       el("family").disabled=kind==="build";
       const search=el("query").value.trim().toLowerCase(), filter=el("batchfilter").value;
       const groups=new Map(marks.map(g=>[g,[]]));

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2023PlayersHandbookP7 识别，第 4 页，规则条目为 `/subclass/3`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json)
 
 本篇核对的资料见 [Unearthed Arcana 2023 - Player's Handbook Playtest 7.json（8 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202023%20-%20Player%27s%20Handbook%20Playtest%207.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级徒手1d6，既不持武器也不持盾才升1d8。长休为单手、双手临时武器各选一项特性，不能拿到每件杂物时临时重新配。 |
+| T2 · 5–10 级 | 7级附赠徒手限定为擒抱或推撞，回合开始可让一个已擒住的目标受1d6。10级用徒手或临时武器打自己擒住的目标才有优势。 |
+| T3 · 11–16 级 | 15级临时武器命中可加熟练加值，双手临时武器伤害骰到d12，亦可并用两项指定专精。双手重打与腾手维持擒抱因而出现竞争。 |
+| T4 · 17–20 级 | 18级徒手升d8，空着双手时升d10。敌人难以擒抱时可改打临时武器，但此前依附擒抱的优势不会跟着转移。 |
 
 ## 队伍定位调整
 

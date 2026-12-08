@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本锁定](#来源与版本锁定)
 - [社区校准](#社区校准)
 - [队伍定位摘要](#队伍定位摘要)
@@ -29,6 +30,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -47,6 +49,19 @@
 印本按 XPHB 识别，第 50 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json)
 
 本篇核对的资料见 [class-barbarian.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-barbarian.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 鲁莽攻击让近距力量攻击更可靠，对手也更容易命中自己。3级原初认知才开始把狂暴带进一部分技能检定。 |
+| T2 · 5–10 级 | 额外攻击、快速移动以及先攻时的优势，有助于在第一轮找到目标。穿越障碍以后究竟能否打到敌人，仍取决于距离和地形。 |
+| T3 · 11–16 级 | 不息狂暴给倒地前线争取下一次行动。凶蛮打击舍弃一次攻击上的优势来换附伤和控制；不能把放弃前后的收益相加。 |
+| T4 · 17–20 级 | 18级不屈之力把过低的力量检定和力量豁免总值抬到力量属性值。这个保底适合搬运、破障和抵抗位移，无法替队友解决跨位面任务。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本锁定
 
@@ -324,6 +339,27 @@ XPHB野蛮人是高可靠近战压迫、钝击/穿刺/挥砍承伤和无专注�
 应继续把接敌困难和甘冒风险的鲁莽攻击分别说明。给所有近战场次预设持续优势，会掩盖这项选择本身的代价。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 11 | 41.784 | 41.586<br>[狂野魔法道途](%E7%8B%82%E9%87%8E%E9%AD%94%E6%B3%95%E9%81%93%E9%80%94.md) | 42.857<br>[狂热者道途](%E7%8B%82%E7%83%AD%E8%80%85%E9%81%93%E9%80%94.md) |
+| 官方 | T2 | 11 | 47.662 | 47.105<br>[兽心道途](%E5%85%BD%E5%BF%83%E9%81%93%E9%80%94.md) | 48.234<br>[精魂守卫道途（魔兽世界）](%E7%B2%BE%E9%AD%82%E5%AE%88%E5%8D%AB%E9%81%93%E9%80%94%EF%BC%88%E9%AD%94%E5%85%BD%E4%B8%96%E7%95%8C%EF%BC%89.md) |
+| 官方 | T3 | 11 | 44.588 | 43.971<br>[狂野魔法道途](%E7%8B%82%E9%87%8E%E9%AD%94%E6%B3%95%E9%81%93%E9%80%94.md) | 47.137<br>[精魂守卫道途（魔兽世界）](%E7%B2%BE%E9%AD%82%E5%AE%88%E5%8D%AB%E9%81%93%E9%80%94%EF%BC%88%E9%AD%94%E5%85%BD%E4%B8%96%E7%95%8C%EF%BC%89.md) |
+| 官方 | T4 | 11 | 46.751 | 46.143<br>[战狂道途](%E6%88%98%E7%8B%82%E9%81%93%E9%80%94.md) | 48.748<br>[狂热者道途](%E7%8B%82%E7%83%AD%E8%80%85%E9%81%93%E9%80%94.md) |
+| 合作方与出版第三方 | T1 | 16 | 41.556 | 41.556<br>[腹酿道途（胧忆岛）](%E8%85%B9%E9%85%BF%E9%81%93%E9%80%94%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md)、[腐鸦道途（鬼魅幽谷）](%E8%85%90%E9%B8%A6%E9%81%93%E9%80%94%EF%BC%88%E9%AC%BC%E9%AD%85%E5%B9%BD%E8%B0%B7%EF%BC%89.md)、[Path of the Demonshard（FoEQuickstone）](Path%20of%20the%20Demonshard%EF%BC%88FoEQuickstone%EF%BC%89.md)、[Path of the Depths（LoRDToB）](Path%20of%20the%20Depths%EF%BC%88LoRDToB%EF%BC%89.md)、[实验道途（歪曲之月）](%E5%AE%9E%E9%AA%8C%E9%81%93%E9%80%94%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md)、[Path of the Fractured（GrimHollowPG24）](Path%20of%20the%20Fractured%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Path of the Glacier（24GriffonsSaddlebag1）](Path%20of%20the%20Glacier%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md)、[巨像道途（塔尔多雷）](%E5%B7%A8%E5%83%8F%E9%81%93%E9%80%94%EF%BC%88%E5%A1%94%E5%B0%94%E5%A4%9A%E9%9B%B7%EF%BC%89.md)、[雷脉道途（SGEHPP）](%E9%9B%B7%E8%84%89%E9%81%93%E9%80%94%EF%BC%88SGEHPP%EF%BC%89.md)、[Path of the Primal Spirit（GrimHollowPG24）](Path%20of%20the%20Primal%20Spirit%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[Path of the Titan（NorthlandsWorldbook）](Path%20of%20the%20Titan%EF%BC%88NorthlandsWorldbook%EF%BC%89.md)、[Path of the Wrathful Dead（GrimHollowPG24）](Path%20of%20the%20Wrathful%20Dead%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[噬影徒（黯潮之书）](%E5%99%AC%E5%BD%B1%E5%BE%92%EF%BC%88%E9%BB%AF%E6%BD%AE%E4%B9%8B%E4%B9%A6%EF%BC%89.md) | 41.919<br>[蔑法道途（克苏鲁）](%E8%94%91%E6%B3%95%E9%81%93%E9%80%94%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 16 | 47.048 | 47.047<br>[腹酿道途（胧忆岛）](%E8%85%B9%E9%85%BF%E9%81%93%E9%80%94%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 49.139<br>[Path of the Depths（LoRDToB）](Path%20of%20the%20Depths%EF%BC%88LoRDToB%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 16 | 43.909 | 43.866<br>[腹酿道途（胧忆岛）](%E8%85%B9%E9%85%BF%E9%81%93%E9%80%94%EF%BC%88%E8%83%A7%E5%BF%86%E5%B2%9B%EF%BC%89.md) | 44.947<br>[蔑法道途（克苏鲁）](%E8%94%91%E6%B3%95%E9%81%93%E9%80%94%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 16 | 46.130 | 46.122<br>[Path of the Glacier（24GriffonsSaddlebag1）](Path%20of%20the%20Glacier%EF%BC%8824GriffonsSaddlebag1%EF%BC%89.md) | 47.667<br>[蔑法道途（克苏鲁）](%E8%94%91%E6%B3%95%E9%81%93%E9%80%94%EF%BC%88%E5%85%8B%E8%8B%8F%E9%B2%81%EF%BC%89.md) |
+| UA | T1 | 3 | 41.556 | 41.556<br>[哀恸道途（UA）](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)、[暗耀道途（XUA2026UnderdarkOptions）](%E6%9A%97%E8%80%80%E9%81%93%E9%80%94%EF%BC%88XUA2026UnderdarkOptions%EF%BC%89.md)、[风暴先驱道途（UA）](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md) | 41.556<br>[哀恸道途（UA）](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)、[暗耀道途（XUA2026UnderdarkOptions）](%E6%9A%97%E8%80%80%E9%81%93%E9%80%94%EF%BC%88XUA2026UnderdarkOptions%EF%BC%89.md)、[风暴先驱道途（UA）](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md) |
+| UA | T2 | 3 | 47.048 | 47.048<br>[哀恸道途（UA）](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)、[暗耀道途（XUA2026UnderdarkOptions）](%E6%9A%97%E8%80%80%E9%81%93%E9%80%94%EF%BC%88XUA2026UnderdarkOptions%EF%BC%89.md) | 48.790<br>[风暴先驱道途（UA）](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md) |
+| UA | T3 | 3 | 43.951 | 43.909<br>[暗耀道途（XUA2026UnderdarkOptions）](%E6%9A%97%E8%80%80%E9%81%93%E9%80%94%EF%BC%88XUA2026UnderdarkOptions%EF%BC%89.md) | 44.403<br>[哀恸道途（UA）](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md) |
+| UA | T4 | 3 | 46.130 | 46.130<br>[哀恸道途（UA）](%E5%93%80%E6%81%B8%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md)、[暗耀道途（XUA2026UnderdarkOptions）](%E6%9A%97%E8%80%80%E9%81%93%E9%80%94%EF%BC%88XUA2026UnderdarkOptions%EF%BC%89.md) | 46.178<br>[风暴先驱道途（UA）](%E9%A3%8E%E6%9A%B4%E5%85%88%E9%A9%B1%E9%81%93%E9%80%94%EF%BC%88UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

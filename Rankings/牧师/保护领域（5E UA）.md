@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UAClericDivineDomains 识别，第 3 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json)
 
 本篇核对的资料见 [Unearthed Arcana - Cleric Divine Domains.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Cleric%20Divine%20Domains.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级守护之盾在相邻盟友被攻击时用反应施加劣势，需要同时看见攻击者与受击者。光耀防护要先花动作及引导，只作用于下一次命中。 |
+| T2 · 5–10 级 | 6级用耗位法术治疗别人也能回自己少量生命。安全距离外支援仍要走正式治疗法术，贴身反应不能遥控另一条战线。 |
+| T3 · 11–16 级 | 被保护对象会移动，因此应优先跟随必须维持施法或操作装置的人。若敌方改用豁免范围伤害，针对攻击检定的防护就不触发。 |
+| T4 · 17–20 级 | 17级在五类伤害中选两种抗性，可在休息后改选，亦可用动作触碰转给别人。转让期间本人放弃那些抗性，队伍不因此获得两份相同保护。 |
 
 ## 队伍定位调整
 

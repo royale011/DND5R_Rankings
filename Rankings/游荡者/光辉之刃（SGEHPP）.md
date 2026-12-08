@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [10-rogues-sorcerers.json](../../strength/reviews/authored/10-rogues-sorcerers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级短休把熟练的穿刺或挥砍近战武器祝圣，同时只能有一把。对列明异常、邪魔和不死有特效。野兽也可符合击杀回点，但不享有所有同一组武器例外。 |
+| T2 · 5–10 级 | 九级圣刃命中可花点施审判锁链，对方力量失败才受光耀并束缚。防守反击也花自己的反应与相关资源，应按真实出手机会取舍。 |
+| T3 · 11–16 级 | 十三级学两道牧师戏法，英雄气概、防护善恶与虔诚信盾可免槽，但该特性只以本人为目标。能灵活自保，不代表能天天替队友加全套防护。 |
+| T4 · 17–20 级 | 十七级持圣刃可用魔法动作施灵体卫士，圈内敌人就自己偷袭的盟友距离条件另按条文处理。专注、靠近敌人和再开需三点或长休仍然约束它。 |
 
 ## 职业定位、增量与代价
 

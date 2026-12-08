@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [概览](#概览)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/6`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级可以在目标死亡后的一分钟内尝试驯服，仍受通常驯服规则限制。生命转换要从真实伙伴支出。 |
+| T2 · 5–10 级 | 七级取得指定操纵死尸路线，十级萎缩以主动作在规定距离内转移生命。伙伴失去的生命会影响它下一步能否交付。 |
+| T3 · 11–16 级 | 十四级以动作使伙伴获得一分钟不死灵光，不适合把即时爆发和随后整段灵光都计作同轮收益。 |
+| T4 · 17–20 级 | 十八级提升指定复生物的资料块，仍须符合此次施放的目标、资源和指令规则。高阶部署的贡献记在实际执行的单位。 |
 
 ## 概览
 

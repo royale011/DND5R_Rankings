@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与版本](#规则来源与版本)
 - [核心能力概览](#核心能力概览)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 FoEQuickstone 识别，第 149 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
 本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级一条术士戏法选入诗人路线；诗人戏法攻击命中或目标豁免失败，才可耗一枚激励附伤。先前的交谈条件属于另一个威慑能力，突袭时未必满足。 |
+| T2 · 5–10 级 | 6级能在攻击敌人后兼顾队友下一次豁免，前提是该回合确实走进攻与激励路线，不能在另一次附赠支援后追认。 |
+| T3 · 11–16 级 | 10级戏法附伤成长，14级能乘激励再触发敌方恐惧或帮助友方撤位。单项增益能否在同一轮落地，要逐个核对触发对象。 |
+| T4 · 17–20 级 | 15级的高额附伤每轮只进一次。对恐惧免疫者，魔杖仍可输出，但不能把同一发射击的伤害与无条件控场一起估值。 |
 
 ## 规则来源与版本
 

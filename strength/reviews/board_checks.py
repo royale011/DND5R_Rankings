@@ -79,6 +79,18 @@ def verify(boards,root=ROOT):
         if authority not in FIRST_PARTY or guest:other.append(key)
     ranking=root/'Rankings';portal=ranking/'README.md';build_hub=ranking/'构筑/README.md'
     main_text=portal.read_text('utf8');hub_text=build_hub.read_text('utf8')
+    from ..reader_guides import overview_root,overview_class,CLASS_TITLE,class_members
+    if main_text.count('## '+CLASS_TITLE+'\n')!=1 or overview_root(boards,Path('Rankings/README.md')) not in main_text:
+        raise ValueError('Official subclass overview differs from its published members')
+    overview_count=0
+    for key,parent in boards.all_results.items():
+        if parent.kind!='base':continue
+        expected=overview_class(boards,parent,boards.named[key])
+        if expected:
+            body=(root/boards.named[key]).read_text('utf8')
+            if body.count('## '+CLASS_TITLE+'\n')!=1 or expected not in body:
+                raise ValueError(('Class overview is incomplete or altered',key))
+            overview_count+=1
     from .original import source_path
     from tools.update_readme_toc import add_or_update_toc,build_toc,slugify
     from tools.ranking_scale import TIER_LABELS
@@ -169,4 +181,5 @@ def verify(boards,root=ROOT):
                     total+=1
     return {'indexes':len(jobs)+1,'tier_tables':sections,'score_reason_links':total,
             'portal_preview_rows':preview_count,'linked_build_originals':len(originals),
-            'build_progressions':sum(len(variants) for variants in joined.values())}
+            'build_progressions':sum(len(variants) for variants in joined.values()),
+            'class_overviews':overview_count,'official_overview_subclasses':sum(map(len,class_members(boards).values()))}

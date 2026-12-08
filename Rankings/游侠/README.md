@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
@@ -23,6 +24,7 @@
 - [综合评分](#综合评分)
 - [设计相关评分](#设计相关评分)
 - [开放改进问题](#开放改进问题)
+- [带子职的职业概览](#带子职的职业概览)
 - [分阶段子职排行榜](#分阶段子职排行榜)
   - [Tier 1（1-4）](#tier-11-4)
   - [Tier 2（5-10）](#tier-25-10)
@@ -41,6 +43,19 @@
 印本按 XPHB 识别，第 118 页，规则条目为 `/class/1`。[原始资料](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-ranger.json)
 
 本篇核对的资料见 [class-ranger.json](https://github.com/5etools-mirror-3/5etools-src/blob/59e39dfbedd660ddaa044eed05972fe52c1b1f0c/data/class/class-ranger.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 宿敌提供猎人印记的准备和免费次数，武器精通与战斗风格可让多击路线尽早开工。贴标或换目标需要留出附赠动作。 |
+| T2 · 5–10 级 | 额外攻击与行动能力改善接敌、先行侦察和带队穿越。需要荆棘丛生控地时，要把猎人印记腾出的专注与区域位置一起计算。 |
+| T3 · 11–16 级 | 13级持续猎人降低印记因受到伤害而被打断的风险；14级自然面纱帮助自己取得行动窗口。这些能力各自有适用条件。 |
+| T4 · 17–20 级 | 17级精准猎人只对当前标记目标得到攻击优势。20级提高印记伤害骰，面对频繁转火或必须改用另一项专注的遭遇，增幅相应收窄。 |
+
+选定子职后的表现另见[职业概览](#带子职的职业概览)，本职成绩仍作为子职增量的对照。
 
 ## 来源与版本
 
@@ -288,6 +303,27 @@
 应让读者看清猎人印记维持路线和同环地形法术的冲突，尤其避免用高等级印记的稳定性解释低等级表现。
 
 <!-- strength_leaderboards:start -->
+
+## 带子职的职业概览
+
+这里看选定子职后的完整人物，使用每个子职已有的综合分。中位数表示所列选项的中间位置，偶数项取中间两分的平均；范围列最低与最高。它们只概括这批子职，不是新的人物成绩，不另授档位或百分位。每个独立评测身份计一次，关联配法和构筑不重复加入，未出版阶段不补零。各来源分开统计，设计评分仍须阅读对应评测。
+
+同分的最低／最高项全部列出。来源范围、物资和实际配法见各篇说明，最低与最高只是这组条件下的读数，不代表其他团风下仍保持相同先后。
+
+| 来源范围 | 阶段 | 子职数 | 中位数 | 最低分及对应子职 | 最高分及对应子职 |
+| --- | --- | --- | --- | --- | --- |
+| 官方 | T1 | 11 | 43.009 | 42.904<br>[幽邃戍卫](%E5%B9%BD%E9%82%83%E6%88%8D%E5%8D%AB.md) | 43.163<br>[妖精漫游者](%E5%A6%96%E7%B2%BE%E6%BC%AB%E6%B8%B8%E8%80%85.md) |
+| 官方 | T2 | 11 | 49.753 | 49.356<br>[幽邃戍卫](%E5%B9%BD%E9%82%83%E6%88%8D%E5%8D%AB.md) | 52.219<br>[妖精漫游者](%E5%A6%96%E7%B2%BE%E6%BC%AB%E6%B8%B8%E8%80%85.md) |
+| 官方 | T3 | 11 | 47.830 | 47.403<br>[幽邃戍卫](%E5%B9%BD%E9%82%83%E6%88%8D%E5%8D%AB.md) | 50.584<br>[妖精漫游者](%E5%A6%96%E7%B2%BE%E6%BC%AB%E6%B8%B8%E8%80%85.md) |
+| 官方 | T4 | 11 | 48.168 | 47.678<br>[幽邃戍卫](%E5%B9%BD%E9%82%83%E6%88%8D%E5%8D%AB.md) | 55.107<br>[妖精漫游者](%E5%A6%96%E7%B2%BE%E6%BC%AB%E6%B8%B8%E8%80%85.md) |
+| 合作方与出版第三方 | T1 | 14 | 43.040 | 43.040<br>[Big Game Hunter（DrDhrolins24）](Big%20Game%20Hunter%EF%BC%88DrDhrolins24%EF%BC%89.md)、[Bloodhound（FoEQuickstone）](Bloodhound%EF%BC%88FoEQuickstone%EF%BC%89.md)、[巡野客（FGoFD24）](%E5%B7%A1%E9%87%8E%E5%AE%A2%EF%BC%88FGoFD24%EF%BC%89.md)、[Green Reaper（GrimHollowPG24）](Green%20Reaper%EF%BC%88GrimHollowPG24%EF%BC%89.md)、[噩兆先驱（歪曲之月）](%E5%99%A9%E5%85%86%E5%85%88%E9%A9%B1%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md)、[天鹏旅人（狮鹫鞍包）](%E5%A4%A9%E9%B9%8F%E6%97%85%E4%BA%BA%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md)、[酷刑密会（SGEHPP）](%E9%85%B7%E5%88%91%E5%AF%86%E4%BC%9A%EF%BC%88SGEHPP%EF%BC%89.md)、[Trapper（HelianasGuidetoMonsterHunting）](Trapper%EF%BC%88HelianasGuidetoMonsterHunting%EF%BC%89.md)、[Vermin Lord（GrimHollowPG24）](Vermin%20Lord%EF%BC%88GrimHollowPG24%EF%BC%89.md) | 43.252<br>[Primordial Archer（GrimHollowPG24）](Primordial%20Archer%EF%BC%88GrimHollowPG24%EF%BC%89.md) |
+| 合作方与出版第三方 | T2 | 14 | 49.664 | 49.346<br>[天鹏旅人（狮鹫鞍包）](%E5%A4%A9%E9%B9%8F%E6%97%85%E4%BA%BA%EF%BC%88%E7%8B%AE%E9%B9%AB%E9%9E%8D%E5%8C%85%EF%BC%89.md) | 50.601<br>[Bloodhound（FoEQuickstone）](Bloodhound%EF%BC%88FoEQuickstone%EF%BC%89.md) |
+| 合作方与出版第三方 | T3 | 14 | 47.446 | 47.276<br>[噩兆先驱（歪曲之月）](%E5%99%A9%E5%85%86%E5%85%88%E9%A9%B1%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) | 52.012<br>[Bloodhound（FoEQuickstone）](Bloodhound%EF%BC%88FoEQuickstone%EF%BC%89.md) |
+| 合作方与出版第三方 | T4 | 14 | 47.805 | 47.568<br>[噩兆先驱（歪曲之月）](%E5%99%A9%E5%85%86%E5%85%88%E9%A9%B1%EF%BC%88%E6%AD%AA%E6%9B%B2%E4%B9%8B%E6%9C%88%EF%BC%89.md) | 49.526<br>[Bloodhound（FoEQuickstone）](Bloodhound%EF%BC%88FoEQuickstone%EF%BC%89.md) |
+| UA | T1 | 1 | 43.162 | 43.162<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) | 43.162<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T2 | 1 | 50.001 | 50.001<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) | 50.001<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T3 | 1 | 47.594 | 47.594<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) | 47.594<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) |
+| UA | T4 | 1 | 47.863 | 47.863<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) | 47.863<br>[原始卫士（5E UA）](%E5%8E%9F%E5%A7%8B%E5%8D%AB%E5%A3%AB%EF%BC%885E%20UA%EF%BC%89.md) |
 
 ## 分阶段子职排行榜
 

@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 PartneredDDDoD 识别，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json)
 
 本篇核对的资料见 [Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json（15 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Palaeo%20Games%3B%20Dr%20Dhrolins%20Dictionary%20of%20Dinosaurs%20-%202024.json) · [08-fighters.json](../../strength/reviews/authored/08-fighters.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级可在长休用合格部位制作武具，只有自造武器可用智力攻伤。另有固定戏法及有限施法。没有尸材时不能先把整套成品列在卡上。 |
+| T2 · 5–10 级 | 7级制品成+1，可用规定材料造一只友善亡灵伙伴。10级成+2，并能用自己的攻击换伙伴攻击。伙伴虽叫肉构装，实际生物类型是亡灵。 |
+| T3 · 11–16 级 | 15级自造物成+3，攻击动作中可付附近十份起的材料，把一击换为一动作骨匠法术。随后再用的材料成本会上升，仓库里的储备不等于战时手边有货。 |
+| T4 · 17–20 级 | 18级可每日用造物术造可采集遗骸，但所得材料与制品只留一周。伙伴增伤和防护同步成长。长期资产、临时制品与伙伴存续应分别核算。 |
 
 ## 职业定位、增量与代价
 

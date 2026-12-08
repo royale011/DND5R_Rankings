@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 ValdaPlayerPack2 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json)
 
 本篇核对的资料见 [Mage Hand Press; Valda's Spire of Secrets - Player Pack 2.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Mage%20Hand%20Press%3B%20Valda%27s%20Spire%20of%20Secrets%20-%20Player%20Pack%202.json) · [09-paladins-rangers.json](../../strength/reviews/authored/09-paladins-rangers.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级对敌造成伤害后才可用附赠提升一级兽相，起始为零。兽爪和攀爬速度则不需等叠层。先选猎人印记时要推迟本轮升相。 |
+| T2 · 5–10 级 | 七级掷先攻可掷d4直接起到对应兽相，减少临场累积。骰出一和四的开战体验不同，不能只记录最顺的那次。 |
+| T3 · 11–16 级 | 十一级能把施猎人印记合入升相的同一附赠，并强化屠戮附伤，早期最明显的动作冲突才算真正缓解。 |
+| T4 · 17–20 级 | 十五级每回合一次受伤可按体质与当前兽相减伤。持续施压可保高相，也更有机会抗住回击。长时间没有造成伤害要按印本检验退相。 |
 
 ## 职业定位、增量与代价
 

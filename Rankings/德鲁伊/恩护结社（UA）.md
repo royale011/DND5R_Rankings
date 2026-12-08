@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2025ApocalypticSubclasses 识别，第 2 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json)
 
 本篇核对的资料见 [Unearthed Arcana 2025 - Apocalyptic Subclasses.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202025%20-%20Apocalyptic%20Subclasses.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级附赠花荒野变形，在120尺内可见地面设十五尺立方。受益者回合结束可得临时生命或解除指定恐慌、中毒，移动区域另需附赠。 |
+| T2 · 5–10 级 | 6级区内盟友体质豁免加感知调整值，维持专注尤其受益。10级才能按感知次数免槽、免成分施展次等或高等复原，短时阵地保护与清除长期状态是两种岗位。 |
+| T3 · 11–16 级 | 持续移动的队形要每轮付附赠才能跟上。守住固定机关的阵地更容易重复获得保护，并把本人主动作留给其他控制法术。 |
+| T4 · 17–20 级 | 高阶区域扩大至三十尺立方，能用反应减半区内可见者实际所受的一击。若四人分线，范围和一轮一个反应仍限制覆盖。 |
 
 ## 队伍定位调整
 

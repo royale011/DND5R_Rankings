@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 KT-CLL 识别，第 93 页，规则条目为 `/subclass/29`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级隐蔽接近需要合适的观察与准备窗口。行动已经暴露时，不能补记一次开场隐匿优势。 |
+| T2 · 5–10 级 | 七级花两枚领导骰施展行动无踪，仍须专注。掩蔽条件和队友是否同行决定加值能帮助多少实际检定。 |
+| T3 · 11–16 级 | 十一级游击手依赖位置变化或遮蔽，十五级在行动无踪持续中另花领导骰才能取得相应隐藏行动。 |
+| T4 · 17–20 级 | 十八级可选额外德鲁伊法术，等级与实际选项受限。继续潜行、改做法术支援、让队伍直接进攻，须从同一状态作选择。 |
 
 ## 职业定位、增量与代价
 

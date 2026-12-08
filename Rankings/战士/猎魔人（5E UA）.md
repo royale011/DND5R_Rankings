@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 UAGothicHeroes 识别，第 2 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json)
 
 本篇核对的资料见 [Unearthed Arcana - Gothic Heroes.json（9 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Gothic%20Heroes.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级四枚d8短休回满，两项侦察熟练还可用其一换盗贼工具。仪式侦测魔法和每日一次防护善恶提供了战士少见的事前调查。 |
+| T2 · 5–10 级 | 七级可一次花两骰补伤害，对异怪、妖精、邪魔、不死生物才取双骰最大值。十级升为d10，在普通野兽、人形敌人身上仍要实掷。 |
+| T3 · 11–16 级 | 十五级空池掷先攻只补一枚。若要同时留双骰对付超自然首领并保护心智豁免，短休机会比空池返还更重要。 |
+| T4 · 17–20 级 | 十八级骰升d12，单次砸双骰的上限提高。对能破专注的战斗，早一次打掉控制通常比把整池留到最后补伤更值。 |
 
 ## 队伍定位调整
 

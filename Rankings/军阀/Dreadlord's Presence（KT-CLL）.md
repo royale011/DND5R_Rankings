@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -33,6 +34,17 @@
 印本按 KT-CLL 识别，第 96 页，规则条目为 `/subclass/16`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)
 
 本篇核对的资料见 [KibblesTasty; Kibbles' Compendium of Legends and Legacies.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/KibblesTasty%3B%20Kibbles%27%20Compendium%20of%20Legends%20and%20Legacies.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 记下威压骰何时取得、何时失效。三级的威吓姿态不能自动给未受影响的敌人施加恐慌。 |
+| T2 · 5–10 级 | 七级可用领导骰施展惊恐术，铁面另保护本人的情绪不被洞悉。花骰施法要放弃这次支援用途。 |
+| T3 · 11–16 级 | 十一级惩戒标记与十五级威压距离扩张让军阀更容易指向危险目标，敌人通过豁免后可用的畏缩须按独立触发结算。 |
+| T4 · 17–20 级 | 十八级须先使目标陷入恐慌，才谈得上以威压骰继续强化。已有队友控制、免疫恐慌和持旗占手共同决定队伍净收益。 |
 
 ## 职业定位、增量与代价
 

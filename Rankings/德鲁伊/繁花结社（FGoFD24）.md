@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 FGoFD24 识别，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json)
 
 本篇核对的资料见 [Hit Point Press; The Field Guide to Floral Dragons.json（2 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Hit%20Point%20Press%3B%20The%20Field%20Guide%20to%20Floral%20Dragons.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级加入的花龙形态按自己的名单开放，可以豁免普通荒野变形的相应CR与移动限制；其他龙没有因此加入。 |
+| T2 · 5–10 级 | 6级可每日免槽对自己施展树肤术。8级新增花龙有各自数据，适合用其实际飞行、体型或生物动作核对任务。 |
+| T3 · 11–16 级 | 10级花圈要求短休、地面和15尺内受益者，14级完全绽放按原选花种取得对应效果。换兽形不等于换掉花种。 |
+| T4 · 17–20 级 | 有合适栖息生态与短休时，花圈与花龙可分别服务补给和探索；若敌方免疫所选花种的伤害，原来的高环自然法术仍负责解题。 |
 
 ## 职业定位、增量与代价
 

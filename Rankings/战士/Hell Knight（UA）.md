@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2026VillainousOptionsUpdate 识别，第 4 页，规则条目为 `/subclass/2`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
 本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（10 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [24-maturity-100-129.json](../../strength/reviews/authored/24-maturity-100-129.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级炼狱创口命中后付次数，按体质调整值短休恢复。已有创口不会在同一人身上再叠一层。目标获治疗，或有人花动作止血，均可提前结束。 |
+| T2 · 5–10 级 | 七级创口骰的1可视作6，从而更常触发恶魔好运。休息时所选抗性只在持盾或着重甲时有效。十级如潮强化的是在20尺内开始回合的已受创目标。 |
+| T3 · 11–16 级 | 十五级受创的敌人命中本人时，可花反应减伤并把重击转成普通命中。没有预先上创口的敌人，不能借此替自己挡刀。 |
+| T4 · 17–20 级 | 十八级在规定窗口内创口骰至少三次出6才得激励。角色另有激励时也可用在120尺可见的D20检定，但不能预设每轮都能靠创口补回。 |
 
 ## 队伍定位调整
 

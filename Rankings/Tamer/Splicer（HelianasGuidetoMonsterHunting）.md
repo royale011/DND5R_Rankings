@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [概览](#概览)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -32,6 +33,17 @@
 印本按 HelianasGuidetoMonsterHunting 识别，规则条目为 `/subclass/10`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)
 
 本篇核对的资料见 [Loot Tavern; Heliana's Guide To Monster Hunting.json](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Loot%20Tavern%3B%20Heliana%27s%20Guide%20To%20Monster%20Hunting.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 三级改造点从固定预算选配伙伴，选择一项专用能力就会减少其他配置空间。 |
+| T2 · 5–10 级 | 七级模块升级在长休开始选定，十级战场收集还需伙伴击败合格目标。未获胜或没有换装窗口时，旧配置继续生效。 |
+| T3 · 11–16 级 | 十四级肾上腺超载用主动作开启一分钟的特殊状态。伙伴能否行动并抵达目标，比额外改造的名目更重要。 |
+| T4 · 17–20 级 | 十八级模块行动每次休整可多用一次。把一次强力模块当作每轮普通攻击会同时高估持续和场外兼容性。 |
 
 ## 概览
 

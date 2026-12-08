@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [校准说明](#校准说明)
@@ -33,6 +34,17 @@
 印本按 XUA2026VillainousOptionsUpdate 识别，第 5 页，规则条目为 `/subclass/1`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json)
 
 本篇核对的资料见 [Unearthed Arcana 2026 - Villainous Options Update.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options%20Update.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级启动先天术法时可在30尺内可见处制造十尺半径裂隙。对手不肯留在裂隙附近时，开场位置尤其关键。 |
+| T2 · 5–10 级 | 6级自己回合里以魔法动作或附赠实际花费至少一点术法点，才可调用深渊层面效果。效果可围绕自己或填入裂隙，依条文分别过豁免。 |
+| T3 · 11–16 级 | 14级裂隙半径扩大到30尺，增加覆盖面积与站位要求。对陌生敌人仍应按选定层面的方向、状态及豁免计算。 |
+| T4 · 17–20 级 | 18级深渊爆发须主动作，体质豁免失败才会失能至自己下回合开始，非邪魔另受8d6力场伤害；重用花七点术法点或等长休。 |
 
 ## 队伍定位调整
 

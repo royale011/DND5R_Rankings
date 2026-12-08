@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [规则来源与映射](#规则来源与映射)
 - [队伍定位调整](#队伍定位调整)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 UA2021MagesOfStrixhaven 识别，规则条目为 `/subclass/14`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json)
 
 本篇核对的资料见 [Unearthed Arcana 2021 - Mages of Strixhaven.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%202021%20-%20Mages%20of%20Strixhaven.json) · [college-mapping.md](../../.codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级当敌人重掷仍成功时，不给队友学院重掷。面对能被魅惑且一次成功足以改变局面的目标，这项反应才值得留到其行动。 |
+| T2 · 5–10 级 | 6级免费墨影与普通黑暗术的能见性不同；用位施放只给原法术效果。10级后可把一次伤害法术改为光耀或心灵，再按灌注条文施加对应状态。 |
+| T3 · 11–16 级 | 14级要用致命绝望制造易伤，前提是学院银光确实使目标转为失败。若轮到难以救回的同伴受伤，则可选择以自身生命换取他的抗性。 |
+| T4 · 17–20 级 | 守在后排仍能用60尺反应保护关键回合。队伍已有别人在同一成功事件上重掷，或法师必须把反应留给反制时，这些反应能力能带来的额外提升有限。 |
 
 ## 规则来源与映射
 

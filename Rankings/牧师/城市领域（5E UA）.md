@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -33,6 +34,17 @@
 印本按 UAModernMagic 识别，第 1 页，规则条目为 `/subclass/0`。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json)
 
 本篇核对的资料见 [Unearthed Arcana - Modern Magic.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Modern%20Magic.json) · [Unearthed Arcana - Class Feature Variants.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%20-%20Class%20Feature%20Variants.json) · [全部阶段与环境.csv](../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级城市之心能为城内的一次指定魅力检定提供熟练与优势。城市之灵以动作用引导干预30尺内设施，实际可供利用的设施由地点决定。 |
+| T2 · 5–10 级 | 6级街区守望在都市环境把洞悉与察觉的熟练加值翻倍。查访与发现异样都有机会受益，野外生存并没有相同收益。 |
+| T3 · 11–16 级 | 高阶常备法术提供跨区联络和控制，但一次城市之灵仍只作用于身边30尺。建筑物里存在一台设备不足以让整座城市都服从。 |
+| T4 · 17–20 级 | 17级快速通勤从合适的公共交通站点去同城另一站，短休或长休恢复。选择任务起点和终点远比把它视为任意目的地传送重要。 |
 
 ## 队伍定位调整
 

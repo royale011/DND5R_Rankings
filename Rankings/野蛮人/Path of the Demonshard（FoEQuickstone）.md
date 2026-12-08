@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [队伍定位摘要](#队伍定位摘要)
 - [详细评价](#详细评价)
 - [冒险日](#冒险日)
@@ -32,6 +33,17 @@
 印本按 FoEQuickstone 识别，第 148 页，规则条目为 `/subclass/4`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json)
 
 本篇核对的资料见 [Keith Baker; Frontiers of Eberron Quickstone.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/Keith%20Baker%3B%20Frontiers%20of%20Eberron%20Quickstone.json) · [20-maturity-000-019.json](../../strength/reviews/authored/20-maturity-000-019.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级狂暴受可见的60尺内生物所伤时每回合可反1d4。附近盟友受伤的反偿另用本人的反应。火焰或黯蚀可择一，远处的盟友不会触发。 |
+| T2 · 5–10 级 | 6级受心灵伤害或遭规定魅惑、恐惧豁免时，有反应就必须用它免费开狂暴。10级惩罚扩散到自己10尺内其他生物，友军挤在身边也会受伤。 |
+| T3 · 11–16 级 | 14级可对受惩罚的一人再付反应逼恐惧，受波及生物数量能降低其豁免结果。已用反应替队友反伤时，可用的后续反应并不会自动刷新。 |
+| T4 · 17–20 级 | 近身敌群能让反偿有效率，密集己方阵形则加重友伤。敌人伤害来源不可见或刻意分散时，应当回到普通贴身截击。 |
 
 ## 队伍定位摘要
 

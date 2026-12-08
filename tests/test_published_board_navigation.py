@@ -25,8 +25,9 @@ class PublishedBoardNavigationTests(unittest.TestCase):
             ('half',50,'official',1),('guest',38,'egw',4),('ua',39,'ua',4),
             ('build',68,'build',4)):
             kind='build' if source=='build' else 'subclass'
-            who=SimpleNamespace(key=key,kind=kind,identity_key=key,category='EGW对照' if source=='egw' else source)
-            b.all_results[key]=who;b.docs[key]={'authority':'wotc_official' if source=='official' else 'other'}
+            who=SimpleNamespace(key=key,kind=kind,identity_key=key,shelf='same',class_name='Test',category='EGW对照' if source=='egw' else source)
+            authority='wotc_official' if source=='official' else 'wotc_ua' if source=='ua' else 'partnered_publication'
+            b.all_results[key]=who;b.docs[key]={'authority':authority}
             directory='构筑' if kind=='build' else '测试'
             b.named[key]=Path(f'Rankings/{directory}/{key}.md')
             for t in range(1,cap+1):
@@ -53,6 +54,10 @@ class PublishedBoardNavigationTests(unittest.TestCase):
                              [s+' choice' for s in ('regular-a','regular-b','regular-c','regular-d','tie-a','tie-b','guest')])
 
     def test_preview_keeps_entire_highest_occupied_band_and_old_tier_anchors(self):
+        # The new overview links the published subclasses back to their actual
+        # parent review; include that parent in this otherwise synthetic roster.
+        self.boards.all_results['Test']=SimpleNamespace(kind='base',class_name='Test',key='Test',zh='测试',en='Test')
+        self.boards.named['Test']=Path('Rankings/测试/README.md')
         with TemporaryDirectory() as work:
             p=Path(work)/'README.md';text=self.boards.root('edition',repository=p.parent);p.write_text(text,'utf8')
             sections=_tables(p)

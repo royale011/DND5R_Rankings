@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [职业定位、增量与代价](#职业定位增量与代价)
 - [冒险日](#冒险日)
   - [五个冒险日的表现](#五个冒险日的表现)
@@ -31,6 +32,17 @@
 印本按 SGEHPP 识别，规则条目为 `/subclass/5`。[原始资料](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json)
 
 本篇核对的资料见 [MonkeyDM; Steinhardt's Guide to the Eldritch Hunt Player Pack.json（7 处条目）](https://github.com/TheGiddyLimit/homebrew/blob/7af8199d26e986a7ba01c13ca212c06a6fa46e04/collection/MonkeyDM%3B%20Steinhardt%27s%20Guide%20to%20the%20Eldritch%20Hunt%20Player%20Pack.json) · [06-barbarians-bards.json](../../strength/reviews/authored/06-barbarians-bards.json)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级抗闪电，已有该抗性者还能进一步减伤。电锁先用附赠缠武器、再要当回合命中。被缚者尝试移动超过规定距离时还可用运动检定挣脱。 |
+| T2 · 5–10 级 | 6级开启狂暴可一并跃向30尺内可见地面，落点附近生物作敏捷豁免。10级体质加到敏捷检定，狂暴期间每个自己回合还能免费使用一次电步。 |
+| T3 · 11–16 级 | 14级体质调整值加入载体伤害，电锁改在移动5尺时检查，失败还失去反应。冲击范围也扩大。可先封住反应，再让队友脱离。 |
+| T4 · 17–20 级 | 高阶在平地依旧能用电步调整，但跃击要有合法落点，电锁要先命中，站得分散的敌军也不会同时进入冲击范围。 |
 
 ## 职业定位、增量与代价
 

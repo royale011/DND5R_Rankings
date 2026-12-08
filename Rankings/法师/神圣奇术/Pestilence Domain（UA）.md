@@ -5,6 +5,7 @@
 ## 目录
 
 - [定位与规则依据](#定位与规则依据)
+- [关键能力速览](#关键能力速览)
 - [来源与版本](#来源与版本)
 - [队伍定位调整](#队伍定位调整)
 - [详细评价](#详细评价)
@@ -33,6 +34,17 @@
 印本按 UAWizardRevisited 识别，规则条目为 ``。[原始资料](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json)
 
 本篇核对的资料见 [Unearthed Arcana - Wizard Revisited.json](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/subclass/Unearthed%20Arcana%20-%20Wizard%20Revisited.json) · [README.md](README.md) · [Unearthed Arcana 2026 - Villainous Options.json（2 处条目）](https://github.com/TheGiddyLimit/unearthed-arcana/blob/7c93aee12ef49937c09aa9a6a76c2199d0f142f1/collection/Unearthed%20Arcana%202026%20-%20Villainous%20Options.json) · [全部阶段与环境.csv](../../../data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca/%E5%85%A8%E9%83%A8%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%8E%AF%E5%A2%83.csv)。
+
+## 关键能力速览
+
+先看各阶段用什么能力、怎样起作用，以及使用时要付出的代价。下表列主要转折，同阶段也会继续使用先前取得且仍有效的能力；阶段中途取得的特性，从实际取得等级才开始生效。互相竞争动作、专注或资源的用法须分别选择。
+
+| 阶段 | 关键能力、作用与使用条件 |
+| --- | --- |
+| T1 · 1–4 级 | 3级先获得五尺疫区，须敌人在区内开始回合并且体质豁免失败；法师等级与智力按映射使用，不会因为推入区域就立即叠一层。 |
+| T2 · 5–10 级 | 6级才获得来源限定的死灵、毒素适应和转伤；10级才有敌人倒下后的反应爆发。此反应与护盾术、法术反制争同一机会。 |
+| T3 · 11–16 级 | 14级提前取得虫群形态，能沿墙顶移动并进入敌人位置，对合格敌人每回合一次造成伤害。施法者仍须考虑近身后能否保持其余效果。 |
+| T4 · 17–20 级 | 范围法术可以配合已形成的敌群，但遭遇缺乏持续贴身、力竭与阵亡触发时，原有远程法术通常更可靠。 |
 
 ## 来源与版本
 
