@@ -65,4 +65,4 @@ git ls-tree -r -l ad0d230e .codex/skills
 
 为保护原目录中已有的计算改动，使用独立分支 `codex/skill-compatibility-20261208` 和独立工作树交付。正式规则语料、数值库、既有评审、榜单和档线不在本次修改范围。后续试用应使用[固定任务对照](../skill-bundles/README.md#建议的后续对照)，记录真实规则错误和漏项，再决定是否继续加约束。
 
-试用提交 `752b6bf71aa1887edeb7aceae8ee0fca66394d97` 已推送并建立[草稿 PR #1](https://github.com/royale011/DND5R_Rankings/pull/1)。[首次完整 CI](https://github.com/royale011/DND5R_Rankings/actions/runs/48061911798)通过了展开版同步、全套单元测试、公开来源、逐篇及分榜、静态调权页和版本差异验收。本地另有 29 项设计量尺、2 项 CI 来源测试通过。后续提交仅补这项交付记录；最新状态以 PR 的检查结果为准。原工作区的 Git 状态相较本轮开始没有新增或减少条目。
+试用提交 `752b6bf71aa1887edeb7aceae8ee0fca66394d97` 已推送并建立[草稿 PR #1](https://github.com/royale011/DND5R_Rankings/pull/1)。[首次完整 CI](https://github.com/royale011/DND5R_Rankings/actions/runs/48061911798)通过了展开版同步、全套单元测试、公开来源、逐篇及分榜、静态调权页和版本差异验收。本地另有 29 项设计量尺、2 项 CI 来源测试通过。后续提交补充交付记录及用户继续讨论的 PvE／兰彻斯特研究，核心实现未再改变；最新状态以 PR 的检查结果为准。原工作区的 Git 状态相较本轮开始没有新增或减少条目。
