@@ -2,6 +2,14 @@
 
 请从仓库根目录运行，使用 Python 3.12 或更高版本、Node.js 和 Git。纯 CPU 能完成全部数值，不需要局域网工作站、SSH、GPU 或已有服务。两台机器保留的完整签收档案含未选行动、准备费、部署和替代动作。它既能供查证，也能作为只读的加速来源。新计算始终写入另一个目录。
 
+## 目录
+
+- [从原始输入开始](#从原始输入开始)
+- [复用完整行动记录](#复用完整行动记录)
+- [同一窗口的通用与设定场景](#同一窗口的通用与设定场景)
+- [换书或换遭遇](#换书或换遭遇)
+- [验收与成本](#验收与成本)
+
 ## 从原始输入开始
 
 1. 用[资源域](../resources/README.md)准备同版的 `public-scope.csv` 和 `resource-index.sqlite3`。修改具体资源或重建具名人物时，也需要同版 `resource-manifest.json` 及实际查询到的分片。人物纳入仅认当前名单中的 `included`。书架、来源、等级上限取资源索引。数值程序保留独立对照与已付款母职，它们不会增加榜单人数。
@@ -16,7 +24,7 @@
    ```
 
 3. `run` 写每一张已付配置、综合支付和实际掷骰来源。最终六栏各存十个未舍入值，包括本人日常、本人追加、两个窗口的原始削血和部署归属，以及常态、稀缺和丰富配发。主体、部署和队友的独立机会均保留。某个配置出错时保留此前已提交的结果，使用相同命令可续算。可加 `--identity Fighter --levels 1 --lanes close_burst` 建小样本。长批可用 `--part 0 --parts 4` 等按完整人物、书架和等级互斥分派，多个进程可在同一新目录签到。不同主机应分别落盘，归并时以身份、书架、实际等级、分项和固定配置作键并核对原数。
-4. 用运行收据返回的 `edition` 检查完备性。`verify` 重新按原始份额合计十列，逐项验证配置、总数及指纹。中土角色止于十级，早期实验游侠止于五级。v2.41.4 的职业、对照及关联书架共595种组合、69,960个合法等级分项。若书目改变，前述数字只用于与旧版比较。
+4. 用运行收据返回的 `edition` 检查完备性。`verify` 重新按原始份额合计十列，逐项验证配置、总数及指纹。中土角色止于十级，早期实验游侠止于五级。v2.41.4 的职业、对照及关联资料范围共595种组合、69,960个合法等级分项。若书目改变，前述数字只用于与旧版比较。
 
    ```sh
    python -m strength.damage.rebuild verify --output work/damage --edition <运行收据中的edition>
@@ -48,7 +56,7 @@ python -m strength.damage.cold_regions work/functions work/regions
 
 ## 换书或换遭遇
 
-- `source-diff --before <旧资源目录> --after <新资源目录> --output work/source-impact.json` 按稳定资源ID比较原文，并同时查旧、新两边的取得资格，可用 `--resource <稳定ID>` 缩小范围。书架变化、被移除的法术和新出现的合法选项须一同考虑。新增或改写的自然语言若超出已实现效果，列表明确要求人工核定。补好动作、时点、支付和来源后才进入生产，不能以旧数或零分代替。
+- `source-diff --before <旧资源目录> --after <新资源目录> --output work/source-impact.json` 按稳定资源ID比较原文，并同时查旧、新两边的取得资格，可用 `--resource <稳定ID>` 缩小范围。可用资料范围的变化、被移除的法术和新出现的合法选项须一同考虑。新增或改写的自然语言若超出已实现效果，列表明确要求人工核定。补好动作、时点、支付和来源后才进入生产，不能以旧数或零分代替。
 - `target-diff --before <旧XMM.json> --after <新XMM.json> --output work/targets.json` 直接比较20级乘六栏的生命、AC、豁免及目标数。更改一只怪物未必改变相应挑战等级的中位数。具名见证使用具体怪物，仍要复核它自己是否改变。
 - 自定义基准使用 `damage.target` 指明受影响人物、等级、栏位，以及 `hp`、`ac`、`count`、`saves` 中的实际改变。用 `impact` 查派工，再用 `run --change <文件> --predecessor <原档>` 实算。只换构筑份额用 `damage.profile`，六项原始伤害不会因字母调档被重掷。五个冒险日的故事顺序属功能/综合域，不会自动改变独立DPR靶场。
 - Python 总控可调用 `strength.damage.rebuild.prepare/run/impact/verify`、`strength.damage.rebuild_delta.source_delta/target_delta` 与 `strength.damage.rebuild_join.install_overlay`。最后一个入口把局部结果按逻辑身份映回母版实际地址，然后可交给 `Reader(parent,edition=...,variant_dir=...)`。保留其返回的新增行动目录，才能继续追溯新测路线。尚未测齐的受影响项不能伪装成沿用母版。

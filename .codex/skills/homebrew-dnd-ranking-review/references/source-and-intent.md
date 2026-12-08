@@ -2,45 +2,62 @@
 
 ## 可用证据与评审模式
 
-Never evaluate a homebrew interaction with official content from model memory. If the homebrew mentions an official class, subclass, feature, feat, item, spell, monster stat block, condition, action, or rule term, first verify the current mechanics through `5etools-src` / `5etools-cn` JSON when available, then confirm the Chinese name and local wording through `DND5e_chm` or, for missing legacy 5e-era material, `DND2014_legacy`, using the shared verification rules from the official skill.
+**不得凭模型记忆判断自制与官方内容的互动。** 自制引用了官方职业、子职、特性、专长、物品、法术、怪物数据、状态、动作或规则术语时，先查可用的 `5etools-src`／`5etools-cn` JSON，再按共用规范用 `DND5e_chm` 核中文名和措辞；缺少的旧 5E 内容查 `DND2014_legacy`。
 
-If a homebrew source contains both English and Chinese, use the Chinese text as authoritative for the archived `原文` unless the user says otherwise. Preserve homebrew-created names as written in the source. For official / partner / UA / third-party names embedded in homebrew text, use the verified Chinese translation from `DND5e_chm` in the review whenever it can be found. Common abbreviations already understood by Chinese D&D communities do not need to be translated into awkward Chinese wording; keep them when they are the clearer community term, and explain once only when context makes them ambiguous.
+同时有中英文源稿时，除非用户另有要求，归档 `原文` 以中文为准。自制名称按作者原文保留；其中官方、合作方、UA 和出版第三方的名称，有已核本地译名就使用。常见社群缩写可保留，歧义处解释一次，不强译成生硬的词组。
 
-Out-of-boundary or overpowered content is included in balance ranking. Do not silently “fix” it before scoring. Point it out in `详细评价` and `修改建议` as future refinement material.
+超出常规边界或过强的能力也须按现行原文计入强度。不得先替作者削弱再评分；问题和未来改法写在“详细评价”“修改建议”中。
 
-Every homebrew review must be completed as an individual evaluation of the latest source text. For ordinary public-release review sections, the only valid inputs are:
-- the latest formal homebrew source text outside author-note / meta sections;
-- this skill and the delegated shared standards from the official skill;
-- verified official / UA / partner / third-party calibration files and version-matched community discussion.
+每份自制独立评价最新正文。面向普通玩家公开发布的评审只依据：
 
-Do not let the user prompt, current conversation, our conversation, previous assistant wording, older review text, archived review files, archived source versions, source-diff direction, blind-review comments, GPT review files, author notes, personal notes, task notes, or change-comparison narrative determine public-facing power ranks, function ranks, balance ranks, overall ranks, public-oriented design scores, `详细评价`, `分项评分`, or `综合评分`. Those materials may tell you what to inspect, but the conclusion must be rebuilt from the latest formal text and the standards. If the user provides a lasting rule, criterion, or factual assumption that should affect future reviews, first update the relevant skill or its directly linked standards reference, then evaluate from that rule. Keep task-specific assumptions in the affected review without making them repository-wide standards. If the prompt provides a preferred result, treat it only as a hypothesis to verify.
+- 作者附注／元说明以外的最新正式自制正文；
+- 本 skill 与明确共用的官方评审规范；
+- 已核实的官方、UA、合作方、出版第三方对照，以及同版社区讨论。
 
-For both power and design rankings, "out of context" means any note-only material or content-unrelated outside material is excluded from scoring. Do not use author history, intended changes, abandoned versions, archived versions, archived reviews, blind-review pressure, unrelated community comments, personal therapy/context, private conversation, or non-published side documents to raise or lower ranks. Do not give credit because the current version fixed an archived version's problem, and do not penalize because an older version had that problem; score only the current formal text. Only use outside material when it directly verifies or calibrates the current formal content: official / UA / partner / third-party source text, same-version rules references, verified errata/FAQ/Sage Advice, version-matched community rules discussion about the same mechanics, and existing project calibration files.
+用户希望的分数、当前或旧对话、助手旧说法、旧评与归档稿、改稿方向、盲评／GPT 评测、作者和私人附注、任务说明及版本比较叙事，都不能决定公开的强度、功能、平衡、综合分、设计分或“详细评价”。它们只能提示要检查的问题；结论仍从当前正式正文与标准重建。
 
-Resource-enablements are not note-derived personal context. If the formal source, user task, project standard, or review file explicitly enables an expanded resource, optional rule, UA package, partner/third-party book, homebrew module, house rule, firearm era, feat pool, spell package, magic-item environment, or other external rules resource for the review, treat that resource as a shared campaign environment for everyone who can legally access it. Do not score the reviewed homebrew as if it alone owns the enabled resource. Give credit only when the homebrew has exclusive access, earlier timing, lower opportunity cost, better action economy, stronger scaling, better compatibility, or a feature that uniquely exploits that shared resource. If the enabled resource materially buffs official / UA / partner / third-party competitors too, horizontally recalibrate against those competitors before assigning ranks.
+用户提出要长期采用的新规则、标准或事实条件时，先更新相应 skill 或直接规范，再依它评审。只适用于当次任务的条件写在该评审，不升级为全库标准。偏好的结论仅作待检验假设。
 
-When assigning ordinary public-facing design ranks, deliberately simulate an out-of-context reader. Score `设计质量`, `主题`, `能力设计质量`, `主题与能力关联度`, and `结构成熟度` from the formal public text and shared rubric, not from the creation story, author recovery, previous-version trauma, assistant/user conversation, iteration count, or how much better the current version is than an older draft. Put those materials only in standalone sections such as `版本变迁讨论`, `附注任务处理`, `设计相关评分 - 个人期望`, or `历史版本价值`. A homebrew can deserve high creator-facing / historical praise while still receiving a lower public `设计质量` because the rules surface is dense, edge-case heavy, or costly for strangers to run. Conversely, a complex design may receive high `结构成熟度` when its current play loop and progression form a stable, distinctive, intentionally integrated whole, without using that score to erase actual feature-level burden.
+### 独立阅读当前正文
 
-When comparing a homebrew feature to a verified official / UA / partner / third-party reference, state both the homebrew's major gains and its real costs, limits, regulators, timing restrictions, resource pressure, or counterplay before calling it too strong, too weak, acceptable, or unclear. This does not require a formal comparison table; include it naturally in `详细评价`, `横向对照与不确定点`, or `修改建议`.
+脱离对话背景评价，意味着排除仅存在于附注或与正文无关的外部材料。作者历史与个人经历、计划修改、废弃或归档版本、盲评压力、无关社区意见、私人对话和未公开的补充文件，都不能使公开评分升降。当前稿修好了旧问题，不额外加分；旧稿曾有问题，也不据此扣当前稿。
 
-Do not let memory of an "expected" or "safer" version become an invisible baseline. This includes not only archived drafts, but also any remembered shape from prior conversations, blind-review experiments, previous review conclusions, author debates, or an internalized idea that the feature "normally would" have a specific limiter. When a review says a boundary is wide or a feature is costly to run, it must be because the current formal text creates a concrete, presently executable issue under the shared official / UA / partner / third-party calibration pool. If the same sentence would read as "this is worse because it is not the older / safer / expected version," rewrite it. Current text plus verified ecosystem baselines are the only public-score comparison points.
+外部资料只有直接核实或校准当前内容时才能采用，例如当版规则、已核勘误／FAQ／贤者谏言、同机制的同版社区讨论和项目现有校准。
 
-Version-to-version changes should be discussed in a standalone section such as `本次改动判断` or `版本变化说明`. That section may explain what changed and whether the changed text matters, but the changed-from-previous-version narrative must not appear as a justification inside public `详细评价`, public `设计相关评分`, balance/function ranks, or `综合评分`. Public review content should read as a review of the current version, not as a response to the previous version or to the prompt.
+五项普通设计分——`设计质量`、`主题`、`能力设计质量`、`主题与能力关联度`、`结构成熟度`——须能由只看正式正文和量尺的读者理解。创作故事、作者的恢复历程、旧版受挫经历、迭代次数、对话，以及“比旧稿进步多少”，另放在 `版本变迁讨论`、`附注任务处理`、`设计相关评分 - 个人期望` 或 `历史版本价值` 等独立部分。
 
-When the user asks for a new review of an existing homebrew file, rebuild the actual `详细评价`, `分项评分`, `综合评分`, and ordinary `设计相关评分` as if the current formal source were a brand-new file. Do not let the diff from the previous source version determine what to praise, criticize, raise, lower, or emphasize. Use previous versions only for the archive workflow and, if useful, a separate `本次改动判断` / `版本变化说明` section. This prevents ranking and review drift caused by reacting to the change history instead of judging the current playable text.
+有历史或个人价值的作品，公开规则仍可能因密度、边界复杂或陌生读者难以执行而得到较低设计分。反过来，复杂设计若当前循环与成长已经稳定、独特且整合得当，也可有较高结构成熟度；不能用成熟度抹去实际操作负担。
+
+不得把记忆中的“预期版本”“较安全版本”偷偷当作基准，包括旧对话、盲评实验、旧评、作者争论或“通常应该有限制”的印象。认为边界过宽或难以执行，必须指出当前正式文本在共同对照环境中造成的具体、可执行问题。不能仅因它没有采用旧稿或想象中的削弱方案，就判它更差。
+
+### 共用环境与横向比较
+
+正式源文、用户任务、项目标准或评审明确开放的扩展资源、可选规则、UA、合作／第三方书、自制模块、房规、枪械时代、专长池、法术包或魔法物品环境，属于所有合法使用者的共同条件，不属于只给当前作品的个人附注优势。
+
+只有独占权限、较早取得、更低成本、更好的动作效率、成长或兼容性，以及独有的利用方式，才算本作额外收益。新环境也明显增强其他职业时，先与这些同条件对手重新比较，再定档。
+
+评价某特性太强、太弱、可接受或尚有歧义前，必须同时写出主要收益和真实成本、限制、时机、资源压力或反制。可以自然写入“详细评价”“横向对照与不确定点”或建议，不强制另做比较表。
+
+### 重评与版本说明
+
+版本变化另写 `本次改动判断` 或 `版本变化说明`，说明改了什么、影响在哪里。不能把“相对旧稿怎样”当作普通公开详细评价、设计分、功能分或综合分的理由。
+
+用户要求重评已有文件时，按首次读到当前正式稿的方式重建 `详细评价`、`分项评分`、`综合评分` 与普通 `设计相关评分`。不让 diff 决定该赞扬什么、批评什么、升降什么或强调什么。旧版只用于归档，以及必要的独立版本说明。
 
 ## 附注、外部材料和改编出处
 
-3. Read the source homebrew file.
-   - Use the current file in `homebrews`.
-   - Archive the Chinese source text in `原文`; if both English and Chinese are present, use Chinese only unless the user asks otherwise.
-   - Preserve author notes such as `附注`, `Note`, `设计意图`, `设计目标`, `个人意图`, or similar. These notes are part of `原文`, except private note details that the user or source explicitly asks not to preserve in the review; retain only that exclusion boundary, without reproducing those details. This exception does not remove ordinary author notes.
-   - For the ordinary public-release review, treat author notes as out-of-scope evidence. Do not use note contents to justify `详细评价`, balance/function ranks, `综合评分`, or ordinary public-facing design ranks. Those sections evaluate only the playable rules text, public-facing theme text, and mechanics outside the note section.
-   - Default assumption: anything under an author-note / notes section is not part of the homebrew's formal published text and would be removed before publication, unless the source or user explicitly says a specific note is meant to remain in the published text. This includes `附注`, `Note`, `设计意图`, `设计目标`, `个人意图`, task lists, blind-review prompts, implementation comments, and similar meta text.
-   - Exception for explicitly non-public material: if the source note, user task, or prompt clearly says the material is not public-facing / not player-available / only a private NPC, boss, setting, archive, or experiment, then the note defines the review mode instead of being ignored. In that case, do not force a public-player ecosystem review, do not generate public strength ranks, `分项评分`, `综合评分`, or public-release modification demands unless the user explicitly asks for them. Write the review as a private/design/completeness review, following the stated task boundary and using normal rules analysis only where it helps explain coherence, executability, or table handling. This exception is narrow: ordinary design notes, author preferences, blind-review tasks, or desired outcomes still do not control public rankings for material that is otherwise being reviewed as a public homebrew.
-   - External materials that are introduced only by the notes section inherit the same exclusion for public-release scoring. This includes English drafts, prompts, GPT / human blind reviews, review notes, implementation comments, and external feedback files named by notes. You may discuss them in `附注任务材料处理`, `设计相关评分 - 个人期望`, or advice sections when the user asks, but they must not determine public-purpose `详细评价`, balance/function ranks, `综合评分`, or ordinary design ranks.
-   - If a note-derived external review points out a possible issue, verify the issue independently from the formal homebrew text, official local rules, and ecosystem calibration before using it. In public-purpose sections, present the conclusion as your own objective analysis of the formal text, not as “the blind review said so.”
-   - If author notes state personal/table-specific design purpose, normal balance/function ranks still use the full ecosystem standard, but the review must also include `设计相关评分 - 个人期望`.
-   - Do not cite or rely on author-note contents when justifying ordinary non-personal design ranks such as `设计质量`, `主题`, `能力设计质量`, `主题与能力关联度`, or `结构成熟度`. Those ranks judge the text and mechanics as public-facing material. Mention note contents only in `设计相关评分 - 个人期望`, personal-intent advice, or a neutral source-change note such as `本次改动判断`, and only under the aspect they actually inform, such as stated private goal, intended table power, author fantasy, adaptation purpose, or pending author questions.
-   - If the source says it is `基于...改编` / `based on...`, verify the origin resource before judging personal design purpose and adaptation quality. Prefer structured local project resources first (`5etools-src`, `5etools-cn`, then `DND5e_chm`, `DND2014_legacy`, `Rankings`, `homebrews`, PDFs or text files named by the source). If the source cannot be verified locally and network is unavailable or not requested, state the uncertainty rather than inventing the baseline.
-   - For `看门狗 Watch Dog` or any homebrew that references 5e-era UA / legacy-compatible modern firearm rules, follow the official skill's `DND2014_legacy\其他\UA\城市规则.html` baseline and firearm-category mapping. Use the CN translated legacy source, not an external or obsolete PDF path, as the review source.
+先读 `homebrews` 中当前文件。归档的 `原文` 默认只使用中文；中英文并存时，除用户要求外不抄两份。
+
+作者的 `附注`、`Note`、`设计意图`、`设计目标`、`个人意图` 等通常也保留在原文中。用户或源文明确要求不在评审保存的私密细节，才排除；只保留排除边界，不转述那些细节。这条例外不表示删除普通作者附注。
+
+普通公开评审默认附注不会随正式作品发布。附注、任务列表、盲评提示、实现说明等，只能帮助了解工作，不直接支撑普通详细评价、强度／功能／综合分或公开设计分。正文和公开主题才是评价对象。用户或源文明确指出某条附注会随正文公开时，再按其实际身份处理。
+
+**私人用途例外：** 源文附注或用户任务明确限定为不公开、不供玩家选用、只用于私人 NPC、Boss、设定、归档或实验时，这个限定决定评审模式，不能忽略。应按私人设计、完整性和可执行性评价；除非明确要求，不强行加入玩家生态强度表、`分项评分`、`综合评分` 或公开发布修改要求。这个例外仅适用于明确的用途限制，普通设计偏好、盲评任务或希望的结果不能决定本来按公开玩家选项评审的分数。
+
+只有附注引入的英文草稿、提示词、GPT／人工盲评、评审笔记、实现备注和外部反馈，也不直接作为公开评分依据。用户要求时可放在 `附注任务材料处理`、`设计相关评分 - 个人期望` 或建议部分。它们指出的问题须从正式自制正文、当版规则和共同对照中独立验证；公开结论写成对正文的分析，不能只说“盲评认为如此”。
+
+作者提出个人或特定桌面的设计目标时，常规强度仍用共同生态标准，并另列 `设计相关评分 - 个人期望`。私人目标、期望强度、作者幻想、改编目的和待讨论问题，只在它们实际涉及的个人维度、建议或中立版本说明中使用，不能用来证明普通五项设计分。
+
+源文写明 `基于...改编`／`based on...` 时，评价改编质量和个人目的前必须核原作。先查结构化本地资料：`5etools-src`、`5etools-cn`，再查 `DND5e_chm`、`DND2014_legacy`、`Rankings`、`homebrews`，以及源文点名的 PDF 或文本。本地无法验证且网络不可用或未要求网络核查时，说明不确定性，不编原作基准。
+
+`看门狗 Watch Dog` 或其他引用旧 UA／兼容现代枪械规则的作品，使用官方 skill 所定的 `DND2014_legacy\其他\UA\城市规则.html` 及枪械类别映射，以这份中文旧版源文为依据，不改用外部或过时 PDF 路径。

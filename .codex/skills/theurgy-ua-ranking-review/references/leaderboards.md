@@ -1,33 +1,36 @@
 # 领域范围、目录与分榜
 
-## Domain Scope
+<a id="domain-scope"></a>
 
-- Map Theurgy to every existing non-homebrew Cleric domain that has a root `Rankings\牧师` review.
-- Include official, 5E UA, newer UA, partner, and third-party published Cleric domains.
-- Exclude all homebrew Cleric domains. Homebrew Cleric content is not mapped to Theurgy unless the user explicitly requests it later.
-- When a new non-homebrew Cleric-domain review is added under root `Rankings\牧师`, create or update the corresponding Theurgy review in the same pass.
-- Domain source selection follows the official skill's same-name version-precedence and publish-date audit rules. Use the latest official published domain as the primary mapped official version; if no official version exists, use the latest UA / prerelease version from `5etools-unearthed-arcana` when available. If the latest official version is 2014 / 5e and a separate 2024 / 5.5e UA update exists, create separate Theurgy mappings for both versions with their source markers instead of letting either one overwrite the other. For partner / third-party domains, if both 2014 / 5e and 2024 / 5.5e versions exist, map only the 2024 / 5.5e version by default unless the user asks for a legacy comparison.
-- When Theurgy mappings are represented in a checklist, follow the official skill's release-date column and same-lineage dedupe rules. Combined-source rows should keep both the Theurgy UA source and the mapped domain source, with release dates listed in the same source order.
+## 领域范围
 
-## Output Structure
+- 根 `Rankings\牧师` 中所有已有评测的非自制领域都要建立神圣奇术映射，包括官方、5E UA、新 UA、合作方和出版第三方。
+- 自制牧师领域默认排除，只有用户明确要求时才映射。
+- 新增一个非自制牧师领域评测时，同步创建或更新对应的神圣奇术评测。
+- 领域版本按官方 skill 的同名优先级与发布日期规则处理。以最新正式出版版作为正式映射；没有正式版时，优先使用 `5etools-unearthed-arcana` 可取得的最新 UA／试测版。
+- 最新官方版仍是 2014／5E，而另有 2024／5.5E UA 时，两版分别映射并带来源标记，不互相覆盖。合作方／第三方同时有 2014 和 2024 版时，默认只映射 2024／5.5E 版，除非用户要求旧版比较。
+- 清单沿用公开评审的发布日期列和同谱系去重规则。组合来源行同时保留神圣奇术 UA 和被映射领域的来源，发布日期按相同顺序列出。
 
-- Base directory: `Rankings\法师\神圣奇术`.
-- The base file is `Rankings\法师\神圣奇术\README.md`.
-- Standalone review files live under that directory, one file per Cleric-domain mapping.
-- Use the Cleric domain's verified Chinese name and source marker in the Theurgy file name, preserving UA / partner / third-party markers where applicable.
+<a id="output-structure"></a>
 
-Theurgy is not a root-level class and must not be added as a base class to root `Rankings\README.md`.
+## 输出结构
 
-## Leaderboard Rules
+基础目录为 `Rankings\法师\神圣奇术`，入口为其中的 `README.md`。每个牧师领域映射各有一份独立评测。文件名使用已核实的领域中文名，并保留适用的 UA／合作方／第三方来源标记。
 
-`Rankings\法师\神圣奇术\README.md` should behave like a class README for the Theurgy mapping set:
+神圣奇术不是根目录的独立基础职业，不得加入根 `Rankings\README.md` 的本职列表。
 
-- Include `分阶段子职排行榜` for Theurgy mappings based on official first-party Cleric domains.
-- Include `UA/合作方/第三方子职分阶段排行榜` for Theurgy mappings based on UA, partner, or third-party Cleric domains.
-- Include and maintain an up-to-date `## 目录` near the top, following the official README table-of-contents rule.
+<a id="leaderboard-rules"></a>
 
-`Rankings\法师\README.md` must include all Theurgy-domain combinations in the Wizard UA / partner / third-party leaderboard, because Theurgy itself is 5E UA. Use this display format:
+## 分榜规则
+
+`Rankings\法师\神圣奇术\README.md` 作为这一组映射的入口：
+
+- 以官方第一方领域为基础的映射列入 `分阶段子职排行榜`。
+- 以 UA、合作方和第三方领域为基础的映射列入 `UA/合作方/第三方子职分阶段排行榜`。
+- 按官方 README 规则，在靠前位置维护最新的 `## 目录`。
+
+神圣奇术本身属于 5E UA，因此法师 `Rankings\法师\README.md` 的所有领域组合都放进 UA／合作方／第三方榜。显示格式为：
 
 `神圣奇术（5E UA） - [牧师领域中文名]`
 
-The root `Rankings\README.md` must use the same display format. For root `Rankings\README.md` only, all Theurgy-domain combinations, including mappings based on official first-party Cleric domains, must be excluded from root `分阶段子职排行榜` and placed only in root `UA/合作方/第三方子职分阶段排行榜`, because Theurgy itself is a 5E UA Wizard subclass.
+根 `Rankings\README.md` 也使用这个格式。根榜中，包括映射自官方第一方领域的组合在内，全部神圣奇术映射只进入 `UA/合作方/第三方子职分阶段排行榜`，不得进入根 `分阶段子职排行榜`。

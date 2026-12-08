@@ -2,26 +2,78 @@
 
 ## 双持、逐次命中及条件攻击
 
-- Be especially vigilant with melee / short-range / multi-hit damage-increment resources. This is a general mechanism check, not a closed list of spell names. Whenever an option adds damage or riders per hit, per attack, per ray, per projectile, per weapon hit, per spell attack, per creature hit, per turn with many triggers, through a short-range aura, or through a companion/summon/partner attack loop, calculate the actual throughput before changing ranks. Verify at least: who receives the rider, what attack types qualify, whether it triggers once per turn or on every hit, casting or activation action, bonus action / reaction pressure, concentration, range, duration, target access, pre-cast feasibility, spell-slot or class-resource cost, scaling, and whether the build can realistically produce enough hits while surviving at that range. Do not treat these resources as limited to the examples below; apply the same audit to spells, feats, magic items, class features, subclass features, maneuvers, companions, summons, partner / third-party rules, and homebrew analogues.
-- For multi-hit DPR math, write the number of expected hit opportunities before writing the rank. Check amplifiers such as `魔能爆` beams, `灼热射线` rays, `吉姆的魔法飞弹` projectiles, `额外攻击`, `动作如潮`, dual-wield / bonus-action attacks, reaction attacks, companion attacks, summon attacks, and any third-party multiattack loop. Also check whether the rider applies to spell attacks, weapon attacks, melee attacks, ranged attacks, or only attacks against creatures within a short range. If a class/subclass/build has access to `魂灵环绕 Spirit Shroud`, `咒唤微元素群 Conjure Minor Elementals`, or a similar per-hit rider and also has any meaningful multi-hit route, explicitly evaluate that interaction. This is mandatory, not optional color text: count weapon hits, spell-attack hits, stored/released spell-hit events, bonus-action hits, reaction hits, familiar/companion hits if the rider applies, and whether the relevant attacks occur after the rider is active. Then compare that DPR line against the same character's normal concentration/control/support uses, spell-slot limits, setup tempo, range requirement, and survivability. Do not assume the rider package is available merely because the spell is on a list, and do not ignore it when the subclass itself creates extra hit events or safer short-range delivery. High theoretical DPR should not automatically raise `综合评分`: the review must still account for accuracy, defenses, concentration protection, enemy reach, flight, teleportation, resistance/immunity, action setup, and whether the character gives up stronger control/support concentration.
-- Conditional extra attack opportunities are not a separate DPR aspect. Treat them as a DPR correction layer inside existing aspects. If the option grants the reviewed character an extra attack opportunity, score it under the relevant DPR aspect as a conditional upper edge rather than as baseline DPR. If it grants an ally or the party the attack opportunity, score the main value under `团队增益`, then note in the relevant DPR aspect and `综合评分` reason how much team DPR it can convert into. Always record: trigger frequency, who controls the trigger, whether enemy behavior can avoid it, reaction / Bonus Action / resource competition, range and positioning, whether it can carry per-hit riders, whether it can enable high-value ally attacks such as off-turn Sneak Attack or heavy weapon bursts, and whether the feature still has deterrence value when it does not trigger. Only adjust a DPR or overall rank when the trigger is common or controllable enough, reaction competition is acceptable, and the added attack can reliably carry meaningful damage; otherwise describe it as conditional threat or deterrence rather than stable DPR.
-- Dual-wielding is a concrete 2024 hit-count amplifier and must be counted precisely. Local `迅击 Nick` says that when you make the extra attack provided by the `轻型 Light` property, you can make that attack as part of the `攻击` action instead of as a Bonus Action, but you still make only one extra attack from the `轻型` property each turn. Local `双持客 Dual Wielder` says that after you take the Attack action and attack with a Light weapon, you can use a Bonus Action later that turn to make one extra attack with another melee weapon that lacks the Two-Handed property; this `双持客` attack is not the same attack as the `轻型` property attack. Therefore a normal Extra Attack character can commonly reach four weapon-hit opportunities in a turn after setup: two attacks from `额外攻击`, one `迅击` / Light-property off-hand attack inside the Attack action, and one `双持客` Bonus Action attack. This is most valuable for two-attack martial or half-caster builds that have meaningful every-hit riders. Fighter-style attack scaling changes the comparison: because Fighters have more attacks and more feats, `长柄武器大师` + `巨武器大师` can often beat dual-wielding through stable proficiency-bonus damage per hit, bonus-action attack access, and better feat synergy. Fighter 11/20 can still use dual-wielding for five/six attacks before `动作如潮`, and `动作如潮` can add another full Attack action but not another `迅击` or `双持客` attack beyond their once-per-turn / Bonus Action limits. When scoring this route, check the feat cost, weapon restrictions, draw/stow logistics, whether a Fighting Style or class feature adds the ability modifier to off-hand damage, competing `长柄武器大师` / `巨武器大师` damage, and whether the Bonus Action is already needed by Rage, Hunter's Mark transfer, Cunning Action, Smite casting, Channel Divinity, companion commands, or subclass features.
+### 先数命中机会，再评价附伤
+
+对近战、短距离和多次命中的附伤资源，必须先算实际能触发几次，再改评分。这是通用机制检查，不是封闭的法术名单。每次命中、攻击、射线、投射物、武器命中、法术攻击、命中生物，或短距离光环、每回合多次触发、伙伴／召唤物／队友连击，都须检查。
+
+至少核对：谁取得附伤、哪些攻击符合、每回合一次还是每次命中、施法／启用动作、附赠动作／反应压力、专注、距离、持续、能否接近目标、战前准备是否可行、法术位／本职资源、成长，以及角色能否在该距离存活并打出足够命中。法术、专长、物品、本职／子职特性、战技、伙伴、召唤、合作／第三方和私设的类似效果都适用。
+
+多次命中的 DPR 必须先写攻击机会数，再写档位。检查魔能爆的束数、灼热射线、吉姆的魔法飞弹、额外攻击、动作如潮、双持／附赠攻击、反应攻击、伙伴、召唤物和第三方多重攻击；同时核对附伤适用法术／武器、近战／远程，还是只适用于短距离内生物。
+
+角色可取得 `魂灵环绕 Spirit Shroud`、`咒唤微元素群 Conjure Minor Elementals` 或类似逐次命中附伤，又有实际多次命中路线时，**必须明确评价组合**，不能当作可有可无的附注。数清武器、法术攻击、储存／释放法术、附赠、反应，以及符合附伤规则的魔宠／伙伴命中，并确认攻击发生在附伤启用之后。
+
+把这条 DPR 与同角色通常的专注控制／支援、法术位、准备轮、距离和生存比较。法术在表上不代表组合已经可用；子职本身增加命中或改善短距离安全时，也不得忽略。理论 DPR 高不自动提高综合评分；仍须计命中、防御、专注保护、敌人触及、飞行、传送、抗性／免疫、动作准备，以及放弃更强控制／支援专注的损失。
+
+### 有条件的额外攻击
+
+条件攻击属于既有 DPR 方面中的修正，不另立评分方面。授予角色自己的攻击，列为对应 DPR 的条件上沿，不能直接当常态；授予盟友／队伍的攻击，主要计入 `团队增益`，再在对应 DPR 和综合理由中说明能转化多少队伍伤害。
+
+必须记录触发频率、由谁控制、敌人能否避开、反应／附赠动作／资源竞争、距离站位、能否携带逐次命中附伤、能否触发回合外偷袭或重武器爆发，以及不触发时是否仍有威慑。只有触发足够常见或可控、反应竞争可接受、额外攻击能可靠带来有效伤害时，才调整 DPR 或综合档；否则写成条件威胁或威慑。
+
+### 2024 双持的攻击次数
+
+本地 `迅击 Nick` 将轻型属性提供的额外攻击移入攻击动作，不再使用附赠动作，但轻型属性每回合仍只给一次额外攻击。`双持客 Dual Wielder` 则在以轻型武器执行攻击动作后，允许本回合稍后用附赠动作，以另一件不具双手属性的近战武器再攻击一次；它与轻型属性的攻击不是同一次。
+
+因此普通有额外攻击的角色，准备完成后通常可有四次武器攻击机会：攻击动作两次、迅击／轻型一次、双持客附赠动作一次。对本来只有两次攻击、又有显著每击附伤的武职／半施法构筑尤其有用。
+
+战士攻击和专长更多，比较会变化：长柄武器大师＋巨武器大师常可凭稳定的逐击熟练加值伤害、附赠攻击和专长配合胜过双持。战士 11／20 级仍可在动作如潮前双持攻击五／六次；动作如潮增加完整攻击动作，但不能突破迅击每回合一次或双持客的附赠动作限制。
+
+核对专长费用、武器限制、拔出／收起、战斗风格或特性能否给副手伤害加属性调整值，与长柄／巨武器路线的比较，以及附赠动作是否已被狂暴、转移猎人印记、灵巧动作、至圣斩类法术、引导神力、伙伴指挥或子职占用。
 
 ## CME、魂灵环绕与高环连击
 
-- Track setup tempo for stacked riders. Under the 2024 `每回合仅能施展一道消耗法术位的法术` rule, a character usually cannot cast `咒唤微元素群` and `神恩` in the same turn if both expend spell slots. If one of the spells is cast without a slot, pre-cast before initiative, or otherwise paid by a feature/item that avoids slot expenditure, the combined Action + Bonus Action setup can still consume a whole turn before normal attacks. Otherwise the full stack takes at least two turns. `魂灵环绕` plus `神恩` also normally takes two Bonus Actions across two turns; the character can still use the Action to attack during those turns, but the fully stacked state arrives later. This matters for ranking: a one-round boss fight, a mobile enemy, or a concentration break can make the theoretical dual-wield ceiling irrelevant, while a long melee attrition fight can make the same package extremely efficient.
+### 准备需要几轮
 
-- Per-hit rider access should be verified from spell-list / subclass-list JSON each time instead of memorized from examples. Critical recurring guardrails: do not treat a feat that grants only a 1st-level spell, such as `妖精触碰 Fey-Touched`, as access to a 3rd-level rider such as `魂灵环绕 Spirit Shroud`; do not assume a dip learns spells above the dip's actual class level; and do not rank a class as if every expanded-list spell is prepared, known, or worth the concentration. If an old example matters, re-open the spell and class/subclass JSON before using it.
- - Wizard-specific close-range rider calibration: `魂灵环绕`, `咒唤微元素群`, and similar per-hit riders become much more credible when the Wizard subclass can actually survive near the target and keep concentration. Count this more favorably for `剑咏者`, `战争魔法`, `防护师`, and other subclasses with real AC, reaction defense, warding, saving-throw, or concentration-stability improvements. For ordinary fragile Wizard subclasses, short-range ray/rider bursts remain available but should be described as high-risk nova lines rather than default DPR. Do not score every Wizard subclass as if it safely stands within 10-15 feet for multiple rounds.
- - High-slot rider-slot accounting: when calculating `咒唤微元素群` / `魂灵环绕` plus multi-hit spells such as `灼热射线`, `焰火迸射`, `吉姆的魔法飞弹`, `魔能爆`, or similar attack sequences, track exactly which spell slot is spent on the concentration rider and which spell slot remains for the follow-up multi-hit spell. Do not assume both the rider and the ray spell are upcast with the same top-end slot. Example: if a Wizard spends an 8th-level slot on `咒唤微元素群`, the later `灼热射线` must usually use a different lower or remaining slot; if the same character spends an 8th-level slot on `魂灵环绕`, the same caution applies in reverse, because the high slot is now locked into the rider and not available for the ray spell. This matters most for limited 6th-9th-level slots, pact-slot ceilings, half-casters, and 1/3 casters. Count the burst only after checking actual slot tables, action timing, concentration, range, and whether the high-level slot would normally be better spent on a true high-level spell.
-- For `咒唤微元素群 Conjure Minor Elementals`, `魂灵环绕 Spirit Shroud`, `繁彩球 Chromatic Orb`, `灼热射线`, and similar DPR-sensitive spells, verify the current spell level, action, range, concentration, slot scaling, target cap, and class/subclass access from JSON/local text before using old calculations. Keep only reusable math principles in the skill: per-hit riders scale with actual qualifying hit count; high-slot riders consume the high slot and leave different slots for follow-up multi-hit spells; 1/3 casters and half-casters must be checked against their actual slot tables; attack-roll chain/AOE spells need both bounce/target mechanics and hit chance; and any special build case should be recalculated through `dpr` or a local scratch calculation rather than copied from an old example.
+按 2024 每回合一道耗位法术规则，咒唤微元素群与神恩若都耗位，通常不能同回合施放。若其中之一不耗位、先攻前预施放，或由特性／物品另行支付，动作＋附赠动作的准备仍可能占满一轮，之后才开始正常攻击；否则完整叠加至少两轮。
 
-- For class-native lower-ceiling rider spells such as `月光涌泉 Fount of Moonlight`, check the exact class/subclass access and hit engine before comparing them to high-slot riders. A lower-DPR spell can still matter when it is easier to access, uses the class's natural action loop, or adds defensive/control riders. Do not turn one Bard/Druid subclass example into a generic rule; re-read the feature that creates the extra hit or melee loop.
-- Compare these resources against `加速术 Haste` carefully. If the same character casts both, they usually compete for concentration; if an ally casts `加速术`, it is not paid from the same concentration budget and should not be used to erase the value of the character's own rider spell. `加速术` mainly grants one extra attack plus defense/mobility, while per-hit riders can exceed it when the character has many hit opportunities, especially through beams, rays, projectiles, `动作如潮`, or bonus/reaction attacks. Conversely, per-hit riders can underperform in short fights, against mobile or ranged enemies, when the setup action loses a critical round, or when the character cannot remain within the required 10-15 feet.
+魂灵环绕＋神恩通常也要两轮各一个附赠动作。期间仍可用动作攻击，但完整收益较晚出现。一轮结束的首领战、机动敌人或断专注可能让双持理论上限无从发挥；长时间近战消耗战则可能非常高效。
+
+### 获取途径、距离与法术位
+
+每次必须查法术表／子职表 JSON，不得记忆套用旧例。只授予一环法术的妖精触碰不能取得三环魂灵环绕；兼职不能学到超出该兼职实际职业等级的法术；扩展表也不等于全部已准备、已知或值得专注。旧例确有用时，先重读法术和本职／子职 JSON。
+
+法师的近距离附伤只有在能存活并维持专注时才更可信。剑咏者、战争魔法、防护师等有实际 AC、反应防御、护盾、豁免或专注稳定收益的子职，可以更充分计入。普通脆弱法师仍可打短距离射线爆发，但应写成高风险爆发路线；不得假定每个法师都能安全站在 10–15 尺内多轮。
+
+咒唤微元素群／魂灵环绕配灼热射线、焰火迸射、吉姆的魔法飞弹、魔能爆或类似攻击时，必须分别记附伤消耗哪个法术位、后续多击还剩哪个位。不得把同一个最高环位同时用于两道法术。例如八环位已用于咒唤微元素群，灼热射线通常只能用另一个剩余或更低环位；用于魂灵环绕也一样。六至九环稀缺位、契约位上限、半施法和三分之一施法者尤其要查。确认实际法术位表、动作、专注、距离，以及高环位是否更值得用于真正高环法术后，才计爆发。
+
+对咒唤微元素群、魂灵环绕、繁彩球、灼热射线等敏感法术，使用旧计算前必须核对当前环阶、动作、距离、专注、升环、目标上限和本职／子职访问。规范只保留可复用原则：附伤随符合条件的实际命中数增长；附伤耗掉的高环位不能再供后续法术使用；半施法和三分之一施法查各自位表；攻击骰连锁／范围法术同时计算弹射／目标规则和命中率。特殊构筑必须经 `dpr` 或本地临时计算重新核算，不能照抄旧例。
+
+本职原生但伤害上限较低的附伤，例如 `月光涌泉 Fount of Moonlight`，也要查准确访问和命中方式。较低 DPR 可以因易取得、符合本职常用行动、带防御／控制而仍有价值。不得把一个诗人／德鲁伊子职例子推广为通则；重读提供额外命中或近战方式的特性。
+
+### 与加速术比较
+
+同一角色施放时，附伤与加速术通常竞争专注；队友施放的加速术不占本人的专注，不能据此抹掉自己的附伤价值。加速术主要提供一次额外攻击及防御／机动；多束、多射线、多投射物、动作如潮或附赠／反应攻击很多时，每击附伤可能更高。短战、机动／远程敌人、准备动作错过关键轮，或无法保持所需 10–15 尺距离时，附伤也可能更差。
 
 ## 区域进入、强迫移动与桌面负担
 
-- Official area-trigger wording calibration: 2024 `月华之光 Moonbeam` uses the pattern that a save is required when the spell area enters a creature's space, when a creature enters the spell area, or when it ends its turn there, and then caps the save to once per creature per turn. Do not treat this wording pattern itself as unclear, nonstandard, or a mandatory homebrew fix. If a homebrew follows this pattern, score the actual mechanics instead: area size and mobility, origin count, trigger frequency, once-per-turn cap, concentration or active-state cost, target count, forced-movement implications, and table-operation burden. Penalize only when the homebrew omits a needed cap, changes the official trigger in a confusing way, or makes the repeated area tracking materially heavier than comparable official spells.
-- Movement-triggered damage and hazard calibration: for spells or features that trigger when an aura/emanation/area enters a creature's space, when a creature enters the area, when a creature moves within the area, or when it ends its turn there, read the exact 2024 wording before scoring. Check whether the area is centered on the caster, whether it moves with the caster, whether the caster can see the target, whether the trigger is once per turn / once per round / once per creature / no cap, whether forced movement counts, and whether the effect is concentration. Local 2024 `咒唤林地卫士 Conjure Woodland Beings` is a self-centered 10-foot `光环 Emanation`, Action, concentration up to 10 minutes, 5d8 force damage plus 1d8 per slot above 4th, and the creature makes the save only once per turn. Moving the caster can make the Emanation enter enemies' spaces, and different creatures can be tagged on the same turn, but a single creature is not hit repeatedly on the same turn. Evaluate Moon Druid and other mobile/durable casters by actual movement, Disengage access, Wild Shape / mount / teleport options, concentration protection, enemy reach, opportunity attacks, line of sight, and whether the character gives up stronger concentration spells.
-- Table-operation burden is a real design axis, separate from wording density. Community play discussion commonly tolerates one-time AoE saves such as a Fireball-style resolution, and can tolerate ongoing areas when the area is small, visually easy to track, or limited to a few targets. The burden rises sharply when a feature creates a large or multi-origin aura/emanation, repeatedly forces every affected enemy to save on its own turn or at round boundaries, applies a short-duration condition that must be rechecked each turn, or requires the DM to remeasure many creatures every round. Audit the expected number of creatures, radius, origin count, trigger timing, save frequency, state duration, condition severity, whether the effect is instantaneous or persistent, whether it can be represented with a clear template, and whether it stacks with normal monster turns. High table workload can lower `能力设计质量` or `设计质量` even when the mechanic is balanced and clearly worded; conversely, replacing repeated mass checks with a persistent state, fixed aura benefit, once-per-round trigger, or smaller/clearer area can improve design quality without changing raw power much.
-- `荆棘丛生 Spike Growth` forced-movement calibration: local 2024 text deals 2d4 piercing for every 5 feet a creature moves into or within the area and does not restrict the movement to voluntary movement. Community discussion commonly treats dragging, pushing, pulling, `推斥魔爆`, `荆棘鞭`, `心灵遥控`, grappling, Swarmkeeper movement, and similar forced movement as valid damage triggers unless a table house-rules otherwise. Credit this strongly only when the class/subclass/build can both access `荆棘丛生` and reliably create forced movement or lock enemies in the terrain; if it only needs teammates to move targets, write it as a team-combo value rather than raising the solo rank. Count difficult terrain, camouflage, concentration, friendly positioning, creature size, flying/teleporting enemies, resistance to piercing, and map chokepoints.
+### 按准确触发条件计数
+
+2024 `月华之光 Moonbeam` 在区域进入生物空间、生物进入区域，或在其中结束回合时要求豁免，并限制每个生物每回合一次。这种官方结构本身不算含糊、非标准，也不自动需要私设改写。
+
+使用相同结构时，评价实际范围和移动、中心数量、触发频率、每回合上限、专注／启用状态代价、目标数、强制移动及执行负担。只有缺少必要上限、混乱地改动触发，或反复区域记录明显比官方类似法术繁重，才因此扣分。
+
+光环／区域进入生物空间、生物进入或在区域内移动、在其中结束回合，必须逐句查 2024 原文。核对是否以施法者为中心、是否随其移动、是否要看见目标、上限按回合／轮／生物还是没有、强制移动是否计入，以及是否专注。
+
+本地 2024 `咒唤林地卫士 Conjure Woodland Beings` 为自身中心 10 尺光环 Emanation，动作施放，专注至多 10 分钟，5d8 力场伤害，每高于四环一环加 1d8，每个生物每回合只豁免一次。移动施法者可让光环扫入敌人空间，同回合可触及不同敌人，但不能对同一敌人反复触发。月亮德鲁伊等耐久／机动施法者必须按实际移动、撤离、荒野变形／坐骑／传送、专注保护、敌人触及、借机攻击、视线和放弃的其他专注法术评价。
+
+### 桌面执行负担
+
+执行负担独立于文字长短。社区通常能接受火球式的一次范围豁免；持续区域若小、易观察或只影响少数目标，也较易操作。大范围或多中心光环、每名敌人各自回合或轮次边界反复豁免、每轮复查的短状态，以及 DM 每轮重新量大量目标，会明显增加负担。
+
+检查预计生物数量、半径、中心数、触发时点、豁免频率、状态持续和严重程度、瞬时还是持续、能否用清楚的区域模板表示，以及是否叠加在怪物正常回合之外。即使平衡且措辞清楚，过高负担仍可降低能力／整体设计质量。改为持续状态、固定光环收益、每轮一次，或更小更清楚的区域，有时不大改强度也能改善设计。
+
+### 荆棘丛生与强制移动
+
+本地 2024 `荆棘丛生 Spike Growth` 在生物进入或于区域内每移动 5 尺时造成 2d4 穿刺，不限定自愿移动。社区通常把拖拽、推拉、推斥魔爆、荆棘鞭、心灵遥控、擒抱、虫群守卫移动等视为合法触发，除非桌面另设房规。
+
+只有角色既能取得荆棘丛生，又能可靠强制移动或把敌人困在区域时，才充分计入个人收益；依靠队友搬动目标的，写成队伍组合价值，不能直接提高单人档位。计算困难地形、伪装、专注、友方站位、体型、飞行／传送敌人、穿刺抗性和地图隘口。

@@ -2,14 +2,50 @@
 
 ## 双持路线、爆发与触发条件
 
-- Paladin dual-wield calibration must be conditional, not a class-wide default. The main value is not the off-hand weapon die by itself; it is turning every-hit riders into slot-efficient sustained damage. At level 5+, `迅击` + `双持客` can give a Paladin four hit opportunities after setup, and `神恩 Divine Favor` adds 1d4 radiant per weapon hit without concentration. This includes ranged weapon attacks, so `神恩` improves bow/crossbow/thrown backup turns as well as melee turns. Re-read the 2024 `战斗风格` wording before judging ranged Paladin: local Fighter / Paladin / Ranger class text grants a `战斗风格专长`, and local `箭术 Archery` is a `战斗风格专长`, so Paladins can legally choose `箭术`. However, do not overrate this as a Fighter/Ranger-equivalent ranged-DPR package: `箭术` competes with `防御`, `对决`, `巨武器战斗`, `防护` / `援护`, and `受祝福的勇士`; `至圣斩` is melee weapon / unarmed only; `光耀打击` applies to melee weapon attacks / unarmed strikes; and ranged turns still compete with the class's aura-frontline job. Ordinary Paladins are also feat-starved: `双持客` competes with ability scores, `巨武器大师`, `长柄武器大师`, defensive feats, and species / origin-feat plans, while `妖精触碰` for `猎人印记` or `脆弱诅咒` is often not a viable default. Therefore do not credit a Paladin or Paladin subclass with the full dual-wield rider package unless the local spell list, subclass, setting feat, or build route gives a real per-hit rider with acceptable opportunity cost. Clear positive cases include `复仇之誓` with oath `猎人印记`, `惩戒之誓（歪曲之月）` when the same resource's `教团新进者 Cult Initiate` origin feat is chosen for `脆弱诅咒` instead of another origin-feat package such as `魔法学徒` for `护盾术` / `吸收元素`, and `巨灵贵族之誓` after it gains `魂灵环绕` at level 9 and especially `咒唤微元素群` at level 13. For other Paladins, sword-and-shield, two-handed `巨武器大师`, or `长柄武器大师` plans may be more realistic; do not raise their melee, ranged, or overall ranks merely because the class could theoretically spend scarce feats on rider support.
-- Paladin smite comparison must separate sustained rider math from one-hit burst, rider effects, and Bonus Action pressure. Local 2024 `至圣斩 Divine Smite` is a 1st-level Paladin spell with casting time `Bonus Action, taken immediately after you hit a creature with a melee weapon or an Unarmed Strike`; it adds 2d8 at 1st level and +1d8 per higher slot, with another +1d8 against Fiends or Undead. It remains valuable for immediate burst and for spending a slot only after a hit, but it is not the 2014 no-action class feature and cannot be treated as free action economy. When a class/subclass feature triggers from casting `至圣斩`, score the trigger together with the Bonus Action cost and its conflict with `神恩`, `猎人印记`, `脆弱诅咒`, dual-wield Bonus Action attacks, Channel Divinity activation, subclass commands, or other Bonus Action plans. Local `炽焰斩 Searing Smite` starts at 1d6 on the hit and 1d6 at the start of each target turn until it ends, and all of that damage increases by 1d6 per higher slot; its value depends on target Constitution saves and how many upkeep ticks occur. Smite spells such as `雷鸣斩`, `愤怒斩`, `致盲斩`, `震慑斩`, and `放逐斩` should be scored for their riders as well as damage. Dual-wield rider stacking is mainly a substitute for low-level damage-only slot spending and a sustained-damage plan when the Bonus Action is free; it is not a blanket replacement for control smites, high-level smites, or emergency burst.
-- Paladin features that trigger from `至圣斩 Divine Smite` or other smite spells must be scored with the current 2024 cost stack, not as free follow-up riders. Check the hit requirement, Bonus Action timing, spell-slot expenditure, one-slot-spell-per-turn limit, Channel Divinity or subclass-resource competition, and whether the Paladin first has no Heroic Inspiration / no mark / no existing state if the trigger depends on that. A repeatable trigger can still be fair when these costs are real; conversely, if a feature removes several of these costs or refunds them, treat that as a major action/resource-economy gain.
-- Paladin concentration correction: local 2024 `神恩 Divine Favor` does not require concentration, and most 2024 Paladin smite spells also do not require concentration. Do not write or score them as if they automatically compete with `祝福术`, `妖火`, `催眠图纹`, `拂晓`, `魂灵环绕`, or other concentration plans. Verify each smite locally before scoring; current 2024 exceptions recorded in the local spell index are `闪耀斩 Shining Smite` and `放逐斩 Banishing Smite`, which still require concentration. No-concentration does not mean no cost: these spells still compete through Bonus Action casting / trigger timing, spell slots, hit requirements, saving throws, duration, target access, and the one-spell-with-a-slot-per-turn rule.
-- Track setup tempo for stacked riders. Under the 2024 `每回合仅能施展一道消耗法术位的法术` rule, a character usually cannot cast `咒唤微元素群` and `神恩` in the same turn if both expend spell slots. If one of the spells is cast without a slot, pre-cast before initiative, or otherwise paid by a feature/item that avoids slot expenditure, the combined Action + Bonus Action setup can still consume a whole turn before normal attacks. Otherwise the full stack takes at least two turns. `魂灵环绕` plus `神恩` also normally takes two Bonus Actions across two turns; the character can still use the Action to attack during those turns, but the fully stacked state arrives later. This matters for ranking: a one-round boss fight, a mobile enemy, or a concentration break can make the theoretical dual-wield ceiling irrelevant, while a long melee attrition fight can make the same package extremely efficient.
+### 双持是否值得采用
+
+圣武士双持必须按具体路线判断，不能作为全职业默认配置。它的主要收益是让逐次命中附伤在同一份资源下触发更多次。5 级起，`迅击`＋`双持客` 在完成准备后可提供四次命中机会；免专注的 `神恩 Divine Favor` 每次武器命中加 1d4 光耀，也适用于弓、弩、投掷等远程武器攻击。
+
+评价远程圣武士前，重读 2024 `战斗风格`。本地战士／圣武士／游侠均授予 `战斗风格专长`，`箭术 Archery` 也属于该类别，因此圣武士可以合法选择 `箭术`。但这不自动等同于战士或游侠的远程输出：它与 `防御`、`对决`、`巨武器战斗`、`防护`／`援护`、`受祝福的勇士` 竞争；`至圣斩` 只适用于近战武器或徒手，`光耀打击` 也限近战武器攻击／徒手打击；远程回合还可能影响前线灵光职责。
+
+普通圣武士的专长位紧张，`双持客` 要与属性、`巨武器大师`、`长柄武器大师`、防御专长和种族／起源方案比较。为 `猎人印记` 或 `脆弱诅咒` 另取 `妖精触碰` 往往不能当默认。因此，只有法术表、子职、设定专长或具体构筑确实以可接受代价提供逐次附伤时，才计完整双持组合。
+
+明确可考虑的例子：
+
+- `复仇之誓` 自带誓言 `猎人印记`。
+- `惩戒之誓（歪曲之月）` 选择同资源的 `教团新进者 Cult Initiate` 起源专长取得 `脆弱诅咒`；同时要计放弃其他起源方案的代价，如以 `魔法学徒` 取得 `护盾术`／`吸收元素`。
+- `巨灵贵族之誓` 在 9 级取得 `魂灵环绕`，尤其在 13 级取得 `咒唤微元素群` 后。
+
+其他圣武士可能更适合剑盾、双手 `巨武器大师` 或 `长柄武器大师`。不能因为理论上能花稀缺专长凑出附伤，就提高其近战、远程或综合评级。
+
+### 各种斩如何比较
+
+持续附伤、单击爆发、附加效果和附赠动作压力分别计算。2024 `至圣斩 Divine Smite` 是 1 环圣武士法术，时机为 `Bonus Action, taken immediately after you hit a creature with a melee weapon or an Unarmed Strike`。1 环增加 2d8，每高一环多 1d8；对邪魔或不死生物再多 1d8。它适合立即爆发，并能在命中后才消耗法术位，但不能当成 2014 年无需动作的职业特性。
+
+特性由施展 `至圣斩` 触发时，须同时算附赠动作，以及与 `神恩`、`猎人印记`、`脆弱诅咒`、双持附赠攻击、引导神力启动、子职指令或其他附赠方案的竞争。
+
+本地 `炽焰斩 Searing Smite` 在命中时造成 1d6，之后目标每回合开始再受 1d6，直到结束；两部分都随升环每环增加 1d6。价值取决于体质豁免和实际持续几次。`雷鸣斩`、`愤怒斩`、`致盲斩`、`震慑斩`、`放逐斩` 等还须评附加效果。
+
+双持叠附伤主要替代低环纯伤害法术位的花法，也适用于附赠动作空闲时的持续输出。不能一概替代控制型斩、高环斩或急需的爆发。
+
+至圣斩或其他斩触发的子职收益必须计入当前 2024 的完整代价：命中条件、附赠时机、法术位、每回合消耗法术位施法限制、引导神力或子职资源竞争，以及触发前是否必须没有英雄激励、没有印记或没有某种状态。重复触发不自动超模；若这些成本真实存在，仍可能合理。反之，移除或返还数项成本，就是重要的动作／资源收益。
+
+### 专注与启动顺序
+
+2024 `神恩 Divine Favor` 不需专注，多数圣武士斩法术也不需专注。不能自动认定它们与 `祝福术`、`妖火`、`催眠图纹`、`拂晓`、`魂灵环绕` 等冲突。每个斩仍须查本地原文；当前索引中的例外为仍需专注的 `闪耀斩 Shining Smite` 和 `放逐斩 Banishing Smite`。
+
+免专注并不免除附赠施法／触发时机、法术位、命中、豁免、持续时间、目标可达性和每回合消耗法术位施法的限制。
+
+叠加附伤时记录真正的启动节奏。受 `每回合仅能施展一道消耗法术位的法术` 限制，若两者都消耗法术位，通常不能同回合施展 `咒唤微元素群` 和 `神恩`。某一道免法术位、已在先攻前施放，或由特性／物品支付且不耗位时，动作＋附赠的准备仍可能占满一个回合，之后才能正常攻击；否则完整叠加至少需要两回合。
+
+`魂灵环绕` 与 `神恩` 通常也需要两个回合各用一次附赠动作。期间仍可用主动作攻击，但完整叠加较晚才到位。一回合首领战、会移动的敌人或专注中断，可能让理论上限难以兑现；长时间近战消耗战则可能让同一组合很有效。
 
 ## 准备次数与始终准备
 
-- Current Paladin calibration: local 2024 `圣武士` prepares a limited number of spells shown in the class table. When that number increases, the Paladin chooses additional spells of levels for which they have spell slots; after each Long Rest, the Paladin can replace one prepared spell with another Paladin spell for which they have spell slots. Other features may grant always-prepared spells that do not count against this number. Therefore a Paladin subclass or homebrew that adds Wizard / Cleric / Druid / Bard / Warlock spells to the Paladin preparation menu should be scored as expanded locked/slow-swapped choices unless it explicitly grants extra prepared spells, all-spells-known preparation, or a different replacement cadence.
-- Subclass spell tables that explicitly say the spells are `始终准备` / always prepared are extra prepared spells and do not count against the class table's prepared-spell limit. Verify the local base-class wording before applying this: PHB2024 local text for `圣武士`, `牧师`, and `德鲁伊` says that spells another class feature makes always prepared do not count against the number prepared through that class's preparation feature and count as that class's spells. Example: PHB2024 `奉献之誓` oath spells say the oath's magic makes you always have the listed spells prepared at the listed Paladin levels, so they are scored as free always-prepared Paladin spells. Do not apply this to features that merely add spells to a preparation menu, spell list, known-spell list, or spellbook, or to text that explicitly requires normal preparation/replacement.
-- When scoring subclass bonus spells, check each listed spell against the base class's existing spell list and preparation model. A bonus spell already on the base class list is still useful if it is always prepared, because it saves a prepared/known slot and may make a situational spell painless to carry; however, it is not new access and should not be credited like a cross-list spell. Separate "new spell access", "free always-prepared copy of an existing class spell", and "already easy to prepare anyway" in the review reason, especially for high-tier half-caster spells whose slot count is already narrow.
+2024 `圣武士` 的准备法术数依职业表。数量增加时，选择有对应法术位环级的新法术；每次长休后只能把一道已准备圣武士法术换成另一道可用环级法术。其他特性授予的始终准备法术可不占该数量。
+
+因此，只把法师／牧师／德鲁伊／诗人／魔契师法术加入圣武士可准备范围的特性，默认是扩大选择菜单，仍受数量和缓慢换备限制。只有正文明确授予额外准备、全表准备或不同替换节奏时，才按其例外计算。
+
+明确写 `始终准备`／always prepared 的子职法术是额外准备，不占职业表上限。使用前先核本职措辞：本地 PHB2024 `圣武士`、`牧师`、`德鲁伊` 都说明，另一职业特性使其始终准备的法术不占准备数量，并算作该职业法术。例如 `奉献之誓` 按所列圣武士等级始终准备誓言法术。不能将这条套给仅扩充可准备菜单、职业法表、已知法术表、法术书，或明确要求正常准备／替换的特性。
+
+逐道比较子职赠法与本职现有法表。原本就在本职表上的法术若始终准备，仍能节约准备／已知名额，让情境法术更容易随身携带；但不能当成首次跨表取得。评语须分开说明新法术权限、已有本职法术的免费始终准备，以及本来就容易准备的选项，尤其要考虑高阶半施法者有限的法术位。

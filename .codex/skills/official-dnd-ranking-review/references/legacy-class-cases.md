@@ -1,8 +1,32 @@
 # 血猎手、秘术师、铳士与契约资源
 
-- Blood Hunter damage-loop calibration: when reviewing `血猎手 Blood Hunter`, count `猩红仪式 Crimson Rite` as a real per-hit, normally pre-combat, no-concentration damage increment, but verify the current die timing, HP cost, activation requirements, and number of weapons affected. For subclasses that add spells or other riders, recalculate the actual hit loop and slot ceiling from source text instead of importing old Paladin or Warlock comparisons.
-- 5e-era UA base-class compatibility patch for `秘术师 Mystic`: use the 5.5e / 2024 `属性值提升 Ability Score Improvement` endpoint structure by replacing only the level-19 ASI with `传奇恩惠 Epic Boon`. Do not grant `武器精通 Weapon Mastery` to Mystic unless a future local source or explicit user instruction says so. Treat level-1 Mystic subclass/order features as being gained at level 3 in the 5.5e / 2024 evaluation, matching the project’s legacy-subclass conversion rule. Mystic reviews must analyze the full `灵能灵术与灵能天赋 Psionic Disciplines and Talents` system before scoring: read the local discipline/talent source text, identify the best and most common discipline picks for each tier and order, and judge the class by actual psi-point economy, concentration-equivalent focus pressure, action economy, save types, damage/control/defense scaling, and known community optimization. As a community reference, consult Giantitp `Mind Over Matter: A Guide to the 5e Mystic` (`https://forums.giantitp.com/showthread.php?542539-Mind-Over-Matter-A-Guide-to-the-5e-Mystic`) when accessible; if direct access is blocked, use search-indexed snippets and other accessible community guides only as secondary calibration, with local source text remaining authoritative.
-- Special published-third-party assumption for `铳士 Gunslinger` only: when reviewing the `瓦尔达的秘密尖塔` Gunslinger class or its subclasses, assume `文艺复兴枪械 Renaissance Firearms` are enabled by default, because this best aligns with the 5.5e / 2024 PHB firearm baseline. Do not assume `工业时代枪械 Industrial Age Firearms` or `现代枪械 Modern Firearms` by default; treat those as DM-permission / campaign-tech assumptions and state how they would change the score only in analysis. For Gunslinger only, also treat TCE `枪手 Gunner` as an available and normally optimized `通用专长 General Feat` by Tier 2 unless the review explicitly describes a feat-starved or no-firearm route. Local TCE text grants firearm proficiency, +1 Dexterity, ignores the firearm `装填` property, and removes disadvantage for ranged attacks within 5 feet of hostile creatures. This means default Renaissance firearms should not be scored as if `装填` permanently suppresses the Gunslinger’s `额外攻击` after the feat comes online, but the feat slot remains a real opportunity cost. This special assumption does not apply to other classes unless the user explicitly says so.
-- When reviewing `铳士 Gunslinger`, remember that all Gunslingers have access to the class's common `战技选项 Maneuver Options`; subclass-marked maneuvers are additional subclass-specific maneuvers, not the whole maneuver system. Also verify spell access from both `DND5e_chm\第三方\瓦尔达的秘密尖塔\铳士\法术.htm` and the broader `DND5e_chm\第三方\瓦尔达的秘密尖塔\法术.htm` when a Gunslinger subclass prepares or learns spells from a normal class list such as `法师` spells.
-- Gunslinger damage-stacking calibration: do not treat `铳士 Gunslinger` as if it had Fighter attack scaling. Verify its actual attack count, firearm dice, maneuver/risk mechanics, feat pressure, subclass riders, and any spellcasting subclass slot table before scoring DPR. If a Gunslinger subclass gains Wizard-list rider spells, apply the general per-hit-rider and high-slot-accounting rules above, especially concentration conflict and 1/3-caster slot ceilings; do not reuse old Eldritch Knight or full-caster math without recalculation.
-- Warlock short-rest and pact-unit calibration: do not score `魔契师 Warlock` like either a normal prepared full caster or a normal martial. Count the actual `契约魔法 Pact Magic` table by tier and by expected short rests: with no short rest the class is slot-starved, with one short rest it can rival or exceed same-tier casters in high-impact slot repetitions, and with two reliable short rests it can spend far more high-level slots than a normal full caster at T1-T2. This remains campaign-pacing sensitive; do not assume infinite short rests or no short rests unless the review says so. Also count `邪魔活力 Fiendish Vigor` as a real level-2 defensive floor: it casts `虚假生命 False Life` without a spell slot and uses the maximum temporary hit point result, but it is not upcast because no spell slot is spent. Count `链之魔契 Pact of the Chain` as more than scouting: it is a cheap no-slot `寻获魔宠 Find Familiar` route with special forms, combat/utility bodies, touch-spell delivery, Help/positioning/trigger bait, and sometimes meaningful attacks or special traits. Do not pre-credit later Chain-focused invocations unless the tier and file actually evaluate those invocations, but do not underrate the base pact as a ribbon. Apply the same check to builds that take Warlock in Tier 1, such as `The Celestial Generalist`, Sorlock, Paladin/Warlock, and Valor Bard/Warlock packages: credit the early Warlock defensive/companion/resource floor, but also charge the delayed main-class subclass, Extra Attack, Aura, Metamagic, Magical Secrets, or spell-level breakpoints.
+## 血猎手
+
+`血猎手 Blood Hunter` 的 `猩红仪式 Crimson Rite` 是逐次命中的实际增伤，通常可战前启动且无需专注。仍须核对当前骰值变化时点、生命代价、启动条件和影响几把武器。子职另加法术或附伤时，按源文重算实际攻击循环与法术位上限，不能照搬旧圣武士或魔契师的比较结果。
+
+## 秘术师
+
+5E UA `秘术师 Mystic` 只将 19 级 ASI 按 2024 `属性值提升 Ability Score Improvement` 结构替换为 `传奇恩惠 Epic Boon`。除非后续原文或用户明确规定，否则不得额外授予 `武器精通 Weapon Mastery`。原 1 级结社／子职特性按本项目旧子职转换规则移到 3 级。
+
+评分前必须读完整的 `灵能灵术与灵能天赋 Psionic Disciplines and Talents` 正文，查各阶、各结社较强与常见的选项。依据实际灵能点、类似专注的压力、动作、豁免类型、伤害／控制／防护成长及已核社区优化判断。可参考 Giantitp 的 `Mind Over Matter: A Guide to the 5e Mystic`：`https://forums.giantitp.com/showthread.php?542539-Mind-Over-Matter-A-Guide-to-the-5e-Mystic`。直接访问受阻时，索引摘要和其他可读指南只作次级校准，本地原文仍是规则依据。
+
+## 铳士
+
+以下默认条件仅适用于《瓦尔达的秘密尖塔》的 `铳士 Gunslinger` 及其子职，不自动用于其他职业：
+
+- 默认开放 `文艺复兴枪械 Renaissance Firearms`，以对齐 2024 PHB 的枪械环境。不默认开放 `工业时代枪械 Industrial Age Firearms` 或 `现代枪械 Modern Firearms`；它们属于 DM 许可和战役技术条件，可单独分析改变后的表现。
+- 除非评审明确采用专长紧缺或无枪械路线，T2 起把 TCE `枪手 Gunner` 作为可选且通常会优化取得的 `通用专长 General Feat`。该特性在本地文本中提供枪械熟练、敏捷 +1、忽略枪械 `装填`，并移除敌对生物 5 尺内远程攻击的劣势。取得后，不能仍把 `装填` 当成永久压制 `额外攻击` 的限制；专长位的机会成本仍须计算。
+- 所有铳士都能选职业共有的 `战技选项 Maneuver Options`。带子职标记的战技是额外专属选项，不是整个战技系统。
+- 子职从法师等普通职业法表学习或准备法术时，同时查 `DND5e_chm\第三方\瓦尔达的秘密尖塔\铳士\法术.htm` 和 `DND5e_chm\第三方\瓦尔达的秘密尖塔\法术.htm`。
+
+不得把铳士当成战士的攻击成长。算 DPR 前核对真实攻击次数、枪械骰、战技／风险机制、专长压力、子职附伤与施法子职的法术位表。取得法师法表的逐次命中附伤时，依共用规则核专注竞争和高环法术位分配，尤其注意三分之一施法者的上限；不能直接复用奥法骑士或全施法者的旧计算。
+
+## 魔契师的短休与契约收益
+
+`魔契师 Warlock` 不能按普通每日备法的全施法者，也不能按普通武职评分。逐阶按 `契约魔法 Pact Magic` 表和预计短休次数计数：没有短休时法术位紧缺；一次短休时，高价值法术的重复次数可能追平或超过同阶施法者；两次可靠短休时，T1–T2 的高环法术位使用次数可能明显更多。这取决于战役节奏，除非评审已明确采用，否则不能假设无限短休或完全没有短休。
+
+`邪魔活力 Fiendish Vigor` 在 2 级提供实际防御基础：不消耗法术位施展 `虚假生命 False Life`，临时生命取最大值；没有消耗法术位，不能视为升环。
+
+`链之魔契 Pact of the Chain` 除侦察外，还提供便宜、免法术位的 `寻获魔宠 Find Familiar`、特殊形态、战斗与工具用途、接触法术传递、帮助、站位和诱导触发，有时也包含有用的攻击或特殊能力。不能提前计入未取得的链契强化祈唤，也不能把基础魔契一概当作只有风味的附赠内容。
+
+T1 兼职魔契师的构筑也要核这些早期防御、伙伴和资源收益，例如 `The Celestial Generalist`、Sorlock、圣武士／魔契师、勇气诗人／魔契师。与此同时，须计入延后取得主职子职、额外攻击、灵光、超魔、魔法奥秘或更高环法术的代价。

@@ -18,16 +18,15 @@
 
 私有评测定稿时核对来源、独立版本、测量及设计理由。外部作者榜与外部清单已退出当前流程。
 
-`具体理由` must explain whether the score comes mainly from the base class, from the homebrew increment, or from their interaction. A strong base class cannot erase a weak homebrew increment, and a strong homebrew increment can raise a weaker chassis only when it solves real tier problems.
+`具体理由`必须说明表现主要来自本职、自制新增能力，还是两者的配合。本职很强不能掩盖自制部分收益有限；自制能力只有解决了该阶段的实际问题，才足以改善较弱本职的表现。
 
 涉及超模、亏模或资源效率的判断，执行共用的[数值核对与判断边界](../../official-dnd-ranking-review/references/review-output.md#数值核对与判断边界)。每份自制中承担这些结论的特性应有同阶具名对照和必要计算；没有完整模拟时，区分局部数值诊断与正式综合评分。
 
 ## 公开发布与个人意图建议
 
 ### 分开写两类建议
-   - Do not rely on a central `homebrews\Rankings\README.md` for improvement advice.
-   - Every review file should include `## 修改建议`.
-   - If the homebrew has personal design-purpose sections, split advice into:
+
+每份评测都要有 `## 修改建议`，不能只把建议放在已停用的 `homebrews\Rankings\README.md`。作者提出个人设计目标时，分成：
 
 ```markdown
 ## 修改建议 - 公开发布
@@ -35,25 +34,30 @@
 ## 修改建议 - 个人意图
 ```
 
-   - In advice sections, explicitly separate:
-     - `必须修改`: rules, balance, wording, resource, action-economy, or bounded-accuracy problems that should be changed.
-     - `可以保留`: strong or unusual choices that are acceptable.
-     - `强但可接受`: features above baseline that are tolerable because of cost, timing, niche, risk, or intended role.
-     - `仅公开发布时是问题`: elements that are fine for a private table or personal fantasy but likely unacceptable for public release.
-     - `主观口味批评`: criticism based on tone, theme preference, elegance, or overlap taste rather than mechanical defect.
-   - Do not pad `修改建议` with invented defects. It is valid for `必须修改` to be `无`, and it is useful to say that a feature needs no change when it is clear, thematic, sufficiently regulated, or strong but acceptable. Good review preserves good design instead of only removing risk.
-   - For public-release advice, compare against official / UA / partner / third-party calibrated ecosystem standards.
-   - For personal-intent advice, judge whether the text achieves the stated author purpose without pretending that personal intent changes normal balance ranks.
-   - Homebrew reviews may also include `## 开放改进问题` when the issue is better framed as a design question than a direct fix. Use the same independent-improvement logic as the official skill, but keep formal public-purpose judgment separate from notes, prompts, blind reviews, and private author discussion. If the open question comes from note-derived material, place it in the personal/notes-related section rather than using it to justify public ranking.
+建议中区分以下情况：
+
+- `必须修改`：确实需要修正的规则、平衡、措辞、资源、动作或有界准确性问题。
+- `可以保留`：虽然强或少见，但可以接受的选择。
+- `强但可接受`：高于通常水平，但因成本、取得时点、用途、风险或职责而合理。
+- `仅公开发布时是问题`：私人桌面或个人创作目标下可用，公开后可能不合适。
+- `主观口味批评`：对语气、主题、简洁程度或功能相似性的偏好，不属于机制缺陷。
+
+不得为了填满建议而编造问题。`必须修改` 可以写 `无`；能力清楚、贴合主题、限制足够，或虽强但可接受时，可以明确建议保留。
+
+公开发布建议按官方、UA、合作方和出版第三方的共同标准比较。个人意图建议判断作品是否达到作者明确的目标，不能让个人愿望改变常规强度评分。
+
+更适合讨论、尚无稳妥改法的问题，可以另列 `## 开放改进问题`。仍要独立查证，并把普通公开判断与附注、提示词、盲评及私人讨论分开。问题若只来自附注材料，放在个人意图／附注相关小节，不直接作为公开评分理由。
 
 ## 收尾与检索
 
 ### 验证与交付
-   - Update the affected review, required source archive, and any applicable existing checklist; maintain useful private task documentation under the shared record policy, then report the result and validation. A duplicate operation log or memory entry is unnecessary.
-   - 将长期改动写入生效的 skill 或其直接引用的规范。共享 DPR 规则维护在官方 DPR 规范。
-   - Keep private source/history under `homebrews`; the deprecated homebrew README remains unmaintained.
+- 更新受影响的评测、必要的原文归档与已有清单。按共用记录规范维护有复盘价值的私有工作文档，然后报告结果和验证，不另造重复日志或记忆副本。
+- 将长期改动写入生效的 skill 或其直接引用的规范。共享 DPR 规则维护在官方 DPR 规范。
+- 私人源文和历史仍放在 `homebrews`，停用的自制 README 不恢复维护。
 
-## Practical Search Pattern
+<a id="practical-search-pattern"></a>
+
+## 检索命令
 
 ```powershell
 rg -n "Homebrew Feature|中文名|English Name" .\homebrews
@@ -61,4 +65,4 @@ rg -n "Official Spell|Feat|Item|Feature|Monster|Rule" .\5etools-src\data .\5etoo
 rg -n "原文|综合强度|设计质量|能力设计质量" .\homebrews\Rankings
 ```
 
-Open the matched local source before writing. Search results are not enough when wording matters.
+写作前打开命中的本地原文。精确措辞影响判断时，搜索摘要不足以作为依据。

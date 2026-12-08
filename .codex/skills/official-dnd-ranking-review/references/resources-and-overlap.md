@@ -1,38 +1,102 @@
 # 资源、触发与替代
 
-## 底盘、支出、修正与专注
+<a id="底盘支出修正与专注"></a>
+## 本职能力、支出、修正与专注
 
-- Identify which core or supplement rules the feature text relies on. Do not treat a feature sentence in isolation when PHB / DMG / MM / XGE / TCE / FRHoF or another local rule changes the real effect. Example: under 2024 `每回合仅能施展一道消耗法术位的法术 One Spell with a Spell Slot per Turn`, old bonus-action spell limits may be redundant or less meaningful than in 2014.
+### 先核对规则和资源
 
-- Read the base class again when reviewing a subclass. Record the exact resource amount, recharge timing, and feature conflicts for class resources such as `动作如潮`, `回气`, Channel Divinity, Rage, Focus/Ki, Bardic Inspiration, Wild Shape, spell slots, pact slots, prepared spells, and similar class currencies.
-- Multiple options that spend the same class resource are not a design flaw by themselves. Paladin subclasses, especially legacy / 2014-era oaths, often have two Channel Divinity options at the same subclass level, and current reviews should not penalize that pattern merely for existing. Audit the actual relationship instead: whether the options are cleanly separated, compete for scarce uses in a meaningful way, stack into a refund / loop / action-compression engine, or make the feature hard to run because a core state and a resource-conversion trigger both pull from the same class currency.
-- Action-economy conflict can affect design scores, but only when the conflict materially harms the intended play pattern. Meaningful choices are healthy design when each option is clear, separately valuable, and the player understands the tradeoff. Lower `设计质量` or `能力设计质量` when the reviewed option's own core features repeatedly block each other, require too many setup turns before the subclass feels online, hide a mandatory sequence behind several Bonus Actions / Reactions / Concentration gates, or make a granted feature frequently unusable because the same action/resource is already claimed by the class chassis. For always-prepared identity spells, separate thematic fit from routine-use expectation: a spell can strongly define the subclass fantasy while remaining a situational button because it costs a Bonus Action, spell slot, concentration, or a competing class resource. Record whether the conflict is purposeful tension, normal opportunity cost, or accidental self-sabotage; do not penalize merely because a powerful or flavorful feature has a real action cost.
-- Separate resource ceiling from practical throughput. A feature that looks extreme may be limited by short-rest/long-rest recharge, action cost, concentration, spell slots, prepared spell count, limited uses, saving throws, positioning, or competition with the class’s normal best turn.
-- Do not overrate post-roll or post-failure correction by treating it as automatically stronger than a constant bonus. For a single attack roll, a feature that adds `+X` only after a miss is mathematically equivalent to a constant `+X` to that same roll, assuming both follow the same natural-1 / automatic-miss and impossible-AC boundaries. Its practical value is salience and tactical targeting: it is not visibly wasted on rolls that already hit and may be saved for a later attack in the same turn if the earlier attack hits. The real comparison must count coverage and throughput: once-per-turn post-miss correction affects at most one attack, while a constant bonus that applies to every attack can scale with Extra Attack, bonus-action attacks, reaction attacks, and multiattack routines. Extra Attack can make a once-per-turn correction more likely to find a near-miss window, but it does not multiply the correction across every attack; do not write that multiattack "amplifies" or "scales" the correction unless the reason explicitly states the once-per-turn cap and the actual expected-hit opportunity being counted. When comparing features like a Paladin oath's miss correction against `Sacred Weapon`-style constant bonuses, record activation action, duration, end conditions, number of attacks covered, weapon / melee / ranged / unarmed restrictions, and whether the correction can target a high-value rider attack. Do not accept conservative "post-failure is dangerous" reasoning unless the actual expected-hit gain, coverage, resource cost, and action economy exceed ecosystem baselines.
-- Treat official same-pattern post-roll / post-failure timing as clear enough. If a current 2024 feature uses a structure like "when the creature fails a D20 Test / 当其在一次 D20 检定中失败时" plus "add a die or modifier to that roll/check, possibly turning failure into success," then a reviewed feature using the same structure should be read as a post-failure trigger. Do not require extra wording such as "after you know the check failed" unless the feature lacks a failure trigger, changes who chooses to spend the resource, creates a reaction/timing conflict, or needs to distinguish "after the roll but before the result" from "after failure." Example baseline: 2024 `诗人激励 Bardic Inspiration` uses the failed-D20-Test plus possible-success structure.
-- Treat concentration as a real resource, not a parenthetical cost. For any feature or spell that requires concentration, ask what it is replacing at that level and whether it is worth concentrating on compared with the class's best spells/features. Example: `重力魔法` `调节密度` and `事件视界` have real tactical value, but they compete with Wizard concentration staples; do not score them as if they can run alongside the same caster's best control, summon, wall, or defense concentration spell. Conversely, no-concentration features that duplicate a concentration spell may be stronger than they first look.
-- Community calibration for concentration-bound class identity: the 2024 Ranger discussion repeatedly centers on `猎人印记` consuming concentration and bonus actions while several other Ranger combat spells have lost concentration. When a class feature is tied to a concentration spell, compare the whole package against the class's actual no-concentration alternatives and its best concentration alternatives. A feature can be strong as an attrition/default mode while still being bad design if it makes higher-level spell slots, subclass commands, or capstones feel locked behind a low-level concentration effect. If a Ranger subclass instead spends `宿敌 Favored Enemy` uses as an alternate resource, audit it separately: this usually avoids the concentration lock of `猎人印记`, but still competes with the free `猎人印记` uses, Bonus Action setup/transfer, and other Bonus Action plans such as dual-wielding, companion commands, or smite-style spells. Do not penalize this automatically; score whether the alternate use creates a clearer subclass engine, an awkward split resource, or both.
+必须确认特性依赖哪些核心或扩展规则。PHB、DMG、MM、XGE、TCE、FRHoF 等本地规则可能改变实际效果，不能孤立地读一句特性。例如在 2024 `每回合仅能施展一道消耗法术位的法术 One Spell with a Spell Slot per Turn` 下，旧版附赠动作施法限制可能重复，或不再具有 2014 年时的限制力。
+
+评子职必须重读本职，记录资源数量、恢复时点和特性冲突，包括动作如潮、回气、引导神力、狂暴、气／专注点、诗人激励、荒野变形、法术位、契约法术位、准备法术等。
+
+多个选项共用资源不自动构成设计缺陷。圣武士，尤其旧版誓言，在同一子职等级给两个引导神力选项是常见做法。要检查选项是否清楚分工、是否形成有意义的次数竞争、是否叠出返还／循环／节省动作的组合，以及核心状态和资源转换都消耗同一种资源时是否难以执行。
+
+### 动作冲突是否妨碍玩法
+
+动作竞争只有实际妨碍预期玩法时，才影响设计评分。每个选项清楚、有独立价值且玩家理解取舍时，竞争可以是良好设计。以下情况则可降低 `设计质量` 或 `能力设计质量`：核心特性反复互相阻挡；准备太多轮后子职才开始发挥；必要顺序藏在多次附赠动作、反应或专注要求后；授予的特性常因本职已经占用同一动作／资源而无法使用。
+
+始终准备的主题法术要分别看风格契合和日常使用频率。它可能很符合角色想象，却因附赠动作、法术位、专注或本职资源竞争而只适合特定情境。说明这是刻意的取舍、正常机会成本，还是意外的自相冲突；不得仅因强力或有风格的特性要支付动作就扣分。
+
+资源总量不等于实际能用出的次数。短休／长休恢复、动作、专注、法术位、准备数量、次数、豁免、站位及本职常用最佳行动都可能限制收益。
+
+### 掷骰后或失败后修正
+
+不得把失败后修正自动看成比常驻加值更强。对同一次攻击，未命中后才加 `+X`，与始终对该次攻击加 `+X` 在数学上等价，前提是两者遵循相同的天然 1／自动失手和不可达到 AC 边界。失败后选择的实际优点是更容易把资源用在需要的地方：已命中时不显得浪费；本回合前一次攻击命中时，也可留给后一次。
+
+真正比较的是覆盖范围和实际次数。每回合一次的修正最多改善一次攻击；对所有攻击生效的常驻加值可覆盖额外攻击、附赠攻击、反应攻击和多重攻击。攻击次数增加，可以提高遇到“差一点命中”的机会，不能让一次修正覆盖每次攻击。若写多次攻击“放大”或“提升”修正收益，必须同时写明每回合一次上限，以及实际计算的是哪一次预期命中机会。
+
+比较誓言的失手修正与 `Sacred Weapon` 类常驻加值时，记录启用动作、持续时间、结束条件、覆盖攻击数、武器／近战／远程／徒手限制，以及能否修正带有高价值附伤的攻击。除非预期命中增量、覆盖、费用和动作确实超出同类参照，不得以“失败后决定很危险”代替计算。
+
+若现行 2024 特性使用“当其在一次 D20 检定中失败时”并“为此次掷骰／检定加骰或修正，可能转为成功”的结构，所评特性使用相同结构时，应明确按失败后触发读取。2024 `诗人激励 Bardic Inspiration` 就是参照。不得额外要求补写“在你知道失败以后”，除非没有失败触发、改变了谁决定花费、产生反应／时点冲突，或确实要区分“掷骰后、结果前”和“失败后”。
+
+### 专注是实际资源
+
+每个需要专注的法术／特性，都必须说明它替代了该等级的什么选择，以及是否值得放弃本职最佳专注法术／特性。重力魔法的 `调节密度`、`事件视界` 有战术价值，但不能按与同一法师最佳控制、召唤、墙或防御专注同时运行计分。反之，复制专注法术效果却不需专注的特性可能比初看更强。
+
+2024 游侠讨论常关注 `猎人印记` 占用专注和附赠动作，而其他若干战斗法术已取消专注。特性绑定专注法术时，要把完整组合与实际可用的无专注选择、最佳专注选择分别比较。它可以是强的常态／消耗战方式，却仍可能因高环法术位、子职指挥或顶级特性都被低环专注绑住而设计不佳。
+
+子职若把 `宿敌 Favored Enemy` 次数改作另一资源，则须单独评价。通常它避开猎人印记的专注绑定，但仍与免费印记次数、附赠动作启用／转移，以及双持、伙伴指挥、至圣斩类法术等竞争。不能自动扣分；要判断它使子职运作更清楚，还是把同一资源分得别扭，或两者都有。
 
 ## 持续状态、比较对象与代价
 
-- Evaluate unwanted interruption consequences. If a feature can end early because concentration breaks, the caster is incapacitated, the caster dies, range/line/position is lost, a required per-turn action is missed, a companion disappears, or a maintained effect is dispelled/suppressed, ask what immediately happens to affected creatures, objects, terrain, summons, flight, restraints, shared attunement, temporary forms, or delayed costs. Verify the relevant local rules rather than assuming the effect simply “turns off safely.” Example: if a concentration feature grants allies a fly speed and then concentration breaks while allies are airborne, 2024 `飞行` says a creature falls when it loses its fly speed unless it can hover or another effect keeps it aloft, and `坠落` can cause 1d6 bludgeoning damage per 10 feet, up to 20d6, plus prone on landing unless all falling damage is avoided. This risk affects practical strength, action planning, and design wording even if it does not always change the rank.
-- Compare “on par with” designs to the closest official feature or spell before scoring ceiling and design quality. Similar scale, action economy, duration, concentration, spell level, target type, and resource frequency matter. Examples: a 360-foot storm should be compared to `复仇风暴`, including that `复仇风暴` is a 9th-level concentration spell; a fire-damage maximization feature should be compared to `塑能师` `超限导能`, including that `超限导能` has spell-level limits while an unrestricted maximizer could interact with `流星爆`. If an option removes an official limiter, raise balance risk and possibly ranking; if it adds tighter frequency/target/turn limits, do not overstate the ceiling.
-- For any feature that maximizes, rerolls, upgrades, copies, doubles, adds, or otherwise manipulates a number of damage dice, count both the number of dice and the die faces. A cap like “12 damage dice” is not the same as “12d6”: 12d6 averages 42 and maximizes to 72, while 12d8 averages 54 and maximizes to 96, 12d10 averages 66 and maximizes to 120, and 12d12 averages 78 and maximizes to 144. If the design is meant to match a specific official benchmark, decide whether the wording actually caps the benchmark or only caps dice count. Example: if a fire maximization option is meant to sit near `塑能师` `超限导能` and 5th-level `灼热射线` (six rays at 2d6 each, 12d6 total), “up to 12 fire damage dice” still allows larger die faces from spells, monster actions, magic items, partner/third-party content, or homebrew. In official reviews, evaluate the first-party default environment separately from open-content / partner / third-party / monster-ally assumptions, and mark whether the wording would need an equivalent-d6 cap, a maximum total die-face cap such as 72, a fixed expected-value bonus, or a spell-level/source restriction to preserve the benchmark.
-- Evaluate severe costs by asking what can actually pay or undo them in that tier. Death, disintegration, lost bodies, exhaustion, expensive material components, 9th-level spell slots, once-per-long-rest spell access, and treasure economy all matter. Example: if an option kills and ashes the target after a 24-hour super-buff, verify whether only `完全复生术` or `祈愿术` can restore the target, the required spell level and material component cost, who can cast it, and whether a Tier 4 party can reasonably afford that cost repeatedly. A cost that is payable once for a final boss fight is not the same as a free drawback, and it should still affect design quality and repeated-use ranking.
+### 效果中断后发生什么
+
+特性可能因专注中断、施法者失能／死亡、距离／路径／站位丢失、未支付每回合动作、伙伴消失，或维持效果被解除／压制而提前结束。必须查清受影响生物、物品、地形、召唤物、飞行、束缚、共享同调、临时形态和延迟费用会立即发生什么，不能假定效果总会安全关闭。
+
+例如专注特性给盟友飞行速度后断专注，2024 飞行规则规定失去飞速时会坠落，除非能够悬浮或另有效果保持滞空；坠落每 10 尺造成 1d6 钝击，上限 20d6，落地倒地，除非免除全部坠落伤害。即使不一定改档，这类风险也影响实际强度、动作安排和设计措辞。
+
+### 找相近的官方参照
+
+声称“与某能力相当”时，先比较最接近的官方特性／法术，再判上限和设计。要对齐规模、动作、持续时间、专注、环阶、目标类型和资源频率。例如 360 尺风暴要与九环专注 `复仇风暴` 比较；火焰伤害最大化要与塑能师 `超限导能` 比较，并考虑其环阶限制，以及不限环阶时与 `流星爆` 的互动。移除官方限制可增加强度和设计风险；增加次数、目标或回合限制时也不能夸大上限。
+
+涉及伤害骰最大化、重掷、升级、复制、翻倍、加骰等操作，必须同时数骰数和骰面。“最多 12 颗伤害骰”不等于“12d6”：12d6 均值 42、最大 72；12d8 为 54／96；12d10 为 66／120；12d12 为 78／144。
+
+若以超限导能和五环 `灼热射线`（六束，每束 2d6，共 12d6）为参照，“最多 12 颗火焰伤害骰”仍可能从法术、怪物动作、魔法物品、合作／第三方或私设取得更大骰面。公开评审须区分第一方默认环境与开放内容／怪物盟友假设；说明若要守住该参照，是否需要等效 d6 上限、如 72 的总骰面上限、固定期望值加成，或环阶／来源限制。
+
+### 严重代价是否能支付
+
+按所评阶段检查死亡、解离、遗失身体、力竭、昂贵成分、九环位、每长休一次施法机会和财宝消耗，实际由谁支付、如何解除。若 24 小时强增益结束会让目标死亡化灰，要核对是否只有 `完全复生术` 或 `祈愿术` 可救回、环阶和材料费用、谁会施放，以及 T4 队伍能否反复承担。最终首领战能支付一次，不等于没有副作用；仍影响设计和重复使用的强度。
 
 ## 可替代性、特性叠加、命中与精通
 
-- Explain whether a feat/item/species interaction is actually worth the opportunity cost. Compare against common competing choices such as Great Weapon Master, Polearm Master, Magic Initiate, resilient defenses, ASI pressure, and concentration economy.
-- Evaluate action economy explicitly: action, bonus action, reaction, concentration, free/no-action timing, precombat setup, companion command, and whether the feature competes with the class’s normal damage/control/defense loop. A “ribbon” that is free and does not compete with key actions/resources may matter more than its text size suggests; a powerful feature that consumes the same action as the class’s best turn may matter less.
-- Distinguish raw ceiling from practical reliability for multi-step engines. If a feature package needs multiple turns, repeated bonus actions, maintained states, concentration, form changes, aura uptime, stored effects, or other setup before its real payoff, evaluate the earliest realistic payoff round, action conflicts, whether the setup can be interrupted before payoff, whether interruption resets or only delays the line, and whether the reviewed version itself contains protection against that interruption. Interruptible setup lowers expected value and increases counterplay compared with immediate, passive, or protected engines, even when the maximum payoff is unchanged. Do not import protection from another version, later draft, note, or similarly named feature unless it is present in the verified source being reviewed.
-- Short scaling shorthand is not a clarity flaw by itself. Terms such as PB / proficiency bonus, ability modifier, class level, spell level, and highest prepared spell level are all understandable to normal D&D readers when used in their ordinary meaning. The review should only flag them when the chosen scaling changes the actual power curve, multiclass behavior, or table expectation compared with a nearby alternative. For example, PB can be cleaner than "highest-level class spell you can prepare," but it may also unlock higher spell-level comparisons earlier or interact differently with multiclassing; score that mechanical curve honestly rather than calling the abbreviation unclear.
-- Temporary hit point features need amount/scope/timing separation. Do not treat one-time high temporary hit points, small recurring temporary hit points, self-only upkeep, and party-wide recurring engines as the same defensive package. Check the amount, refresh window, target scope, action/resource cost, whether the old temporary hit points are replaced rather than stacked, whether the state can be interrupted, and whether the feature competes with common sources such as `英雄气概 Heroism`, `虚假生命 False Life`, Twilight-like party THP, Warlock `邪魔活力`, or normal healing. Small ability-modifier THP each turn can be good emotional/attrition design without becoming a high-rank defense engine; large party-wide THP or no-action refreshes can change ranks.
-- Check whether the feature's benefit is already available from the class chassis, common spells, `武器精通`, feats, species traits, magic items, or widely used party tactics before calling it a major strength. Apply this to every scoring aspect, not only advantage or DPR: damage riders, accuracy, defense, saves, resistance, healing, temporary hit points, mobility, forced movement, prone/restraining, debuff, anti-caster tools, battlefield division, summons/companions, skills, crafting, information gathering, ritual utility, and exploration.
-- For each overlap, ask what is actually left: lower action cost, no-save reliability, no-concentration, no spell slot, no resource, earlier level, longer duration, bigger range, team-wide effect, off-turn/reaction compatibility, better scaling, better target type, fewer counters, or lower opportunity cost. Credit those differences directly after checking realistic acquisition and use costs. Common or copied effects do not by themselves lower design quality: distinguish a lack of extra uniqueness evidence from a feature that repeatedly has no meaningful use, conflicts with its own chassis, or leaves an important mechanical responsibility unfulfilled. Do not over-score the relevant function as if the common baseline were unavailable.
-- Audit inner feature stacking before finalizing any subclass score. Do not evaluate subclass features only one by one: check whether earlier subclass features create a trigger, stored effect, no-slot release, extra target, extra hit, extra reaction, concentration owner, resource refund, or action window that later subclass features can use in the same turn or adventuring day. Also check how those subclass features stack with the base class chassis, including Extra Attack, class spellcasting, spell preparation, class resources, Weapon Mastery, Fighting Style, Channel Divinity, Rage/Focus-like states, Cunning Action, Bardic Inspiration, Pact Magic / Mystic Arcanum, and Artificer item systems. If a feature is paid in an earlier turn or at storage time and released later without spending a spell slot, it can often coexist with another spell cast with a spell slot in the release turn under the 2024 one-slot-spell-per-turn rule; if both effects spend a spell slot in the same turn, the limit usually matters. Write this explicitly in `详细评价` and `综合评分` when it changes the Tier 3-4 ceiling or creates a late-tier spike. Example pattern: a level-10 stored touch spell that spends the slot at storage time and releases without a slot can stack with a level-14 "cast a spell as part of the Attack action" feature if the latter is the only spell-slot expenditure in that release turn.
-- Be precise with attack wording. `武器攻击` is broader than `近战武器攻击` or `远程武器攻击`; if a feature says only `武器攻击`, evaluate it as applying to both melee weapon attacks and ranged weapon attacks unless another clause, weapon property, range, target, or trigger narrows it. If the text later requires at least one `近战武器攻击`, a melee hit, a creature within reach, a thrown/ranged attack, or a specific weapon mode, apply that narrower trigger exactly. This affects DPR, target access, safety, Counterspell/close-range risk, Weapon Mastery triggers, dual-wield loops, thrown-weapon loops, and whether a feature can be used from range without entering melee.
-- Advantage is a common example, not a special-only case: `烦扰` / `Vex`, `失衡` / `Topple`, prone, invisibility, help actions, and spells such as `闪耀斩` can make a cheap advantage feature less unique at later tiers. Still credit the feature if it is cheaper, no-save, no-concentration, no-slot, works before the first hit, applies to more attacks, works at range, or stacks with reaction/off-turn attacks; but do not score it as if no other advantage engine exists.
-- Community calibration for weapon mastery advantage: `烦扰` is easy advantage but usually needs a hit first and is strongest when it can chain on the same target; `失衡` can create prone advantage for melee allies but may penalize ranged allies and usually involves a save. When comparing a subclass advantage engine against weapon mastery, write whether the feature works before the first attack, works for ranged attacks, bypasses saves, helps the whole team, supports off-turn attacks, or avoids weapon restrictions.
-- Evaluate replaceability with actual costs. If a class identity uses an effect that common feats, spells, magic items, or party tactics can also provide, compare level, acquisition/build investment, preparation/known choice, actions, resources, concentration, coverage, reliability, and remaining uses. An alternative used by the same character competes for that character's costs; an ally's similar spell may reduce team duplication value but does not consume the reviewed character's concentration or action and does not automatically erase independent usefulness. Later features may deepen or protect a niche, but a common effect need not become exclusive or best-in-slot to be healthy. Lower design credit only for the concrete failure of usable increment or role delivery, not for resemblance or replaceability alone.
-- Community calibration for `猎人印记` vs `脆弱诅咒`: discussion generally treats their damage role as similar but not identical. In 2024, `脆弱诅咒` ability-check disadvantage is narrower in combat because many old contest/counterplay cases moved to saving throws, and it deals a more commonly resisted damage type; `猎人印记` has tracking utility, force damage, and simpler components, but it remains concentration and often bonus-action constrained. When judging replaceability, compare damage type, components, target transfer, tracking/skill utility, immunity/resistance, and the fact that both compete with stronger concentration options.
-- For resource-conversion mechanics, count the resource at each tier and account for every competing feature that spends it. Compare to official analogues with the same rigor. Example: compare a luck/Portent-style home or partner mechanic against `预言师` `预兆` / `高等预兆` and `时间魔法` `收束未来`, including whether costs such as `力竭` can be mitigated by high-level wizard tools like `拟像术` or other immunity/avoidance methods when those assumptions are table-legal.
+### 实际成本与连续步骤
+
+专长／物品／种族组合必须与常见竞争选择比较，包括巨武器大师、长柄武器大师、魔法学徒、韧性防御、属性提升压力和专注。明确计算动作、附赠动作、反应、专注、免费／无动作时点、战前准备、伙伴指挥，以及与本职伤害／控制／防御方式的竞争。免费且不抢关键资源的装饰性能力可能有实际价值；抢占最佳行动的强能力则可能用不出来。
+
+多步骤组合必须区分理论上限和可靠性。需要多轮、反复附赠动作、持续状态、专注、形态变化、光环、储存效果等准备时，记录最早合理获益轮、动作冲突、能否在获益前被打断、打断后重置还是仅延迟，以及本次源文是否提供保护。相比立即、被动或受保护的效果，可打断准备会降低期望收益、增加应对空间。不得从别版、后稿、附注或同名特性借入本版没有的保护。
+
+PB／熟练加值、属性调整值、本职等级、法术环阶、最高已准备法术环阶等普通缩写，本身不是清晰度缺陷。只有它与邻近替代写法相比改变成长曲线、兼职表现或桌面预期时，才需指出。PB 可能比“你能准备的最高本职法术环阶”简洁，也可能更早提高比较环阶或改变兼职收益；应评价机械差异，不能只说缩写难懂。
+
+### 临时生命值
+
+一次性大量临时生命、每轮少量刷新、仅自己维持和全队反复刷新不能视为同一种防御。核对数值、刷新时点、目标范围、动作／资源、旧临时生命被替换而非叠加、状态能否打断，以及与英雄气概、虚假生命、暮光类全队临时生命、魔契师邪魔活力或普通治疗的竞争。
+
+每轮少量属性调整值临时生命，可以带来良好的消耗战和使用感受，不自动成为高档防御；大量全队临时生命或无动作刷新则可能改变档位。
+
+### 重复效果还剩什么新增收益
+
+称为主要强项前，先检查本职、常用法术、武器精通、专长、种族、物品或常用队伍战术是否已经提供类似效果。所有方面都要查：附伤、命中、防御、豁免、抗性、治疗、临时生命、机动、强制移动、倒地／束缚、削弱、反施法、分割战场、召唤／伙伴、技能、制造、情报、仪式和探索。
+
+逐项说明新增的差别：更省动作、免豁免、无专注、不耗位／资源、更早取得、更长持续、更远距离、全队受益、回合外／反应兼容、成长更好、目标更广、更难反制或更低机会成本。核实取得与使用费用后，直接计这些差别。常见或复制效果不自动降低设计；缺少独特性证据，不等于反复无用、与本职冲突或未完成必要的功能。也不能按其他常见办法不存在来高估。
+
+同一角色使用替代办法，会竞争自己的资源；队友的类似法术会影响队伍重复价值，但不会占用所评角色的动作或专注，也不自动抹掉独立使用的价值。比较等级、获取／构筑投入、准备／已知选择、动作、资源、专注、覆盖、可靠性和剩余次数。后续特性可以深化或保护角色作用，但效果不必独占或最优才是健康设计。只有具体的新增收益不足或功能落空，才因此扣设计分。
+
+### 子职内部和本职的叠加
+
+定分前必须检查组合，不能逐个特性孤立评价。早期子职特性是否提供触发、储存效果、不耗位释放、额外目标／命中／反应、专注承担者、资源返还或动作时机，让后续特性能在同一回合／冒险日利用？还须检查与额外攻击、本职施法、准备、资源、武器精通、战斗风格、引导神力、狂暴／气类状态、灵巧动作、诗人激励、契约魔法／玄奥秘法及奇械师物品系统的叠加。
+
+在先前回合或储存时支付法术位、之后不耗位释放的效果，按 2024 每回合一道耗位法术规则，通常可与释放回合的另一道耗位法术共存；同回合两者都耗位时通常受限。若改变 T3–T4 上限或造成后期突增，必须在 `详细评价` 和 `综合评分` 写明。例如 10 级储存触及法术时耗位、之后免费释放，可与 14 级“作为攻击动作一部分施法”组合，只要后者是释放回合唯一耗位施法。
+
+### 攻击措辞与优势
+
+`武器攻击` 比 `近战武器攻击` 或 `远程武器攻击` 广。只写武器攻击时，除非其他条款、武器属性、射程、目标或触发缩小范围，应同时评价近战和远程。后文若要求至少一次近战武器攻击、近战命中、触及内生物、投掷／远程攻击或特定武器模式，必须准确应用。这影响 DPR、目标可及性、安全、近距离反制风险、精通触发、双持／投掷，以及能否留在远处使用。
+
+优势只是重复效果的一例。烦扰 Vex、失衡 Topple、倒地、隐形、协助和闪耀斩等，可能降低后期廉价优势的独特性。但更省、免豁免、无专注、不耗位、首次命中前可用、覆盖更多攻击、远程可用或兼容回合外反应攻击，仍应得到相应评价，不能当其他优势方式不存在。
+
+武器精通的具体差别也须写明：烦扰通常先要命中，连续攻击同一目标时最强；失衡通常要豁免，可让近战盟友获益，却可能妨碍远程盟友。比较子职优势时，说明是否覆盖第一击、远程、全队、回合外，是否绕过豁免或武器限制。
+
+### 猎人印记、脆弱诅咒与资源转换
+
+社区通常认为两者伤害作用相近但不相同。2024 脆弱诅咒造成属性检定劣势，但许多旧对抗场景改成豁免，战斗用途变窄，伤害类型也更常遭抗性。猎人印记有追踪用途、力场伤害和较简单成分，但仍受专注与附赠动作限制。比较替代性时，要查伤害类型、成分、转移目标、追踪／技能用途、免疫／抗性，并考虑两者都与更强专注选择竞争。
+
+资源转换机制必须按阶段数清资源，列出所有竞争用途；官方类似机制也用同样严格的标准。例如幸运／预兆类合作或私设机制，要对照预言师 `预兆`／`高等预兆` 和时间魔法 `收束未来`，并在桌面合法时，检查拟像术或其他免疫／规避办法能否减轻力竭等代价。

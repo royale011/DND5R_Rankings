@@ -6,76 +6,90 @@
     const binary=Uint8Array.from(atob(el("model").textContent.trim()),c=>c.charCodeAt(0));
     const stream=new Blob([binary]).stream().pipeThrough(new DecompressionStream("gzip"));
     const data=JSON.parse(await new Response(stream).text());
-    const defaults=data.defaults.map(v=>Math.round(v*100));
+    const defaults=data.dimensions.defaults.map(v=>Math.round(v*100));
     for(const category of data.batchPolicy.categories)el("batchfilter").add(new Option(category,category));
-    const titles=["冒险日","个人伤害","现场岗位","受控题"];
+    const titles=data.dimensions.titles;
     const classes=new Map(data.subjects.filter(s=>s[3]==="base").map(s=>[s[2],s[1].replace(/总评$/,"")]));
     let weights=defaults.slice(),mixed=50,timer=0;
     const inputs=[], outputs=[];
-    const standard=E.project(data,data.defaults,.5);let preview=standard;
+    const standard=E.dimensionProject(data,data.dimensions.defaults,.5);let preview=standard;
     let shared=null,group=1,active="default",fallback=false;
     function editItems(){
-      if(!shared)shared=E.itemDefaults(data,level());
+      if(!shared)shared=E.dimensionDefaults(data,level());
       return shared;
     }
     const pct=x=>Number((100*x).toFixed(2))+"%";
     const level=()=>Number(el("tier").value);
     const descriptions={
-      default:"默认使用四组实测份额。只改组内比例时，其他组的权重不变。",
-      damage:"全阶只比较六类个人伤害。拖动队伍比例至混合队 100%，可观察普通替补对照。",
-      single:"全阶个人伤害 100%，近距与远程范围均为零，保留四类单体任务的相对比例。",
-      combat:"全阶示例采用个人伤害 40%、现场岗位 40%、受控题 20%。保留护持、先攻、豁免、生存、控场、反制、支援、机动等。排除整日任务、非战斗五项与公务，仍沿用原题条件。",
-      onlycombat:"已移除整日、非战斗五项和限时公务。伤害、战斗岗位与受控题按保留下来的总评份额重新分配，队伍比例不变。",
-      custom:"四阶共用当前配比。切换阶段只更换题目和成绩，组内各项按顺序对应。"
+      default:"默认：冒险日 50%、战斗能力 30%、非战斗能力 20%。每项占总分的比重沿用正式评测。",
+      damage:"只比较六类伤害输出。它反映打掉目标生命值的能力，完整战斗还要考虑自保、控场和队友。",
+      single:"只比较近、远距离对单个目标的持续和爆发伤害，四项之间保留原有比例。",
+      combat:"沿用原有战斗示例：伤害占 40%，其余 60% 用于生存、控场、支援和战斗场景。可展开下方分类继续调整。",
+      onlycombat:"只保留当前配比中的战斗能力，沿用原有筛选算法重新分配比重。冒险日包含多种任务，因此整组排除。",
+      noncombat:"只比较情报、交涉、探索、补给和重大冒险任务，保留这些项目原有的相对比重。",
+      custom:"当前配比用于四个等级阶段。切换阶段可以看该阶段的任务和结果。"
     };
-    const fineInputs=[],fineValues=[],buttons=[];
+    const fineInputs=[],fineValues=[],buttons=[],sectionValues=[];
     function describe(){
       put("explain",active==="onlycombat"&&fallback
         ?"原配比没有战斗权重，已改用项目默认的战斗部分。队伍比例和五个冒险日的组内配比不变。"
         :descriptions[active]);
-      for(const key of ["reset","damage","single","combat","onlycombat"])
+      for(const key of ["reset","damage","single","combat","onlycombat","noncombat"])
         el(key).setAttribute("aria-pressed",String((key==="reset"?"default":key)===active));
     }
     function put(id,value){el(id).textContent=value}
     function refreshItems(){
-      const t=level(),cfg=data.items[t][group],values=shared?.[group]||cfg.defaults;
-      const changed=g=>shared&&shared[g].some((v,i)=>Math.abs(v-data.items[t][g].defaults[i])>1e-14);
+      const t=level(),cfg=data.dimensions.items[t][group],values=shared?.[group]||cfg.defaults;
+      const changed=g=>shared&&shared[g].some((v,i)=>Math.abs(v-data.dimensions.items[t][g].defaults[i])>1e-14);
       put("finecount","T"+(t+1)+" · "+(shared?"四阶共用":"各阶默认"));
-      put("finehead","T"+(t+1)+" "+titles[group]+" · 占总评 "+weights[group]+"%");
+      put("finehead","T"+(t+1)+" "+titles[group]+" · 占总分 "+pct(weights[group]/100));
       el("noarea").hidden=group!==1;
       buttons.forEach((button,i)=>{button.setAttribute("aria-pressed",String(i===group));button.textContent=titles[i]+(changed(i)?" · 已改":"")});
       values.forEach((x,i)=>{
         fineInputs[i].value=Math.round(x*1000);
-        fineValues[i].textContent=pct(x)+" ／ 总评 "+pct(x*weights[group]/100);
+        fineValues[i].textContent="本类 "+pct(x)+" · 总分 "+pct(x*weights[group]/100);
         fineInputs[i].setAttribute("aria-valuetext",fineValues[i].textContent);
       });
-      const hint=["五个整日各有不同的多场任务。可把单日调到零，余量按比例分给其他天。","每项保留原来的资源和场景组合。可独立排除一种距离或伤害形态。","每个岗位保留题目中的两种分支与替补规则。","前十一项按能力合并独立题，其余分别对应守闸、先攻、豁免和限时公务。"];
+      sectionValues.forEach(({indices,output})=>{
+        const part=E.sum(indices.map(i=>values[i]));
+        output.textContent="本类 "+pct(part)+" · 总分 "+pct(part*weights[group]/100);
+      });
+      const hint=data.dimensions.descriptions;
       put("itemhint",(!weights[group]?"本组当前权重为零，调高大项后子项才计入总评。 ":"")+hint[group]);
     }
     function makeItems(){
-      fineInputs.length=fineValues.length=0;
-      const t=level(),cfg=data.items[t][group], container=el("items");
+      fineInputs.length=fineValues.length=sectionValues.length=0;
+      const t=level(),cfg=data.dimensions.items[t][group], container=el("items");
       container.replaceChildren();
-      cfg.names.forEach((name,i)=>{
-        const wrap=document.createElement("label"),top=document.createElement("span"),input=document.createElement("input"),output=document.createElement("output");
-        top.className="lab";top.append(name,output);
-        input.type="range";input.min=0;input.max=1000;input.step=1;
-        input.setAttribute("aria-label",name+"组内权重");
-        input.oninput=()=>{
-          const items=editItems();
-          items[group]=E.adjust(items[group],i,Number(input.value)/1000,cfg.defaults);
-          active="custom";recompute();
-        };
-        wrap.append(top,input);container.append(wrap);fineInputs.push(input);fineValues.push(output);
+      cfg.sections.forEach(({title,indices,description},sectionIndex)=>{
+        const section=document.createElement("details"),summary=document.createElement("summary"),sectionOutput=document.createElement("span"),grid=document.createElement("div");
+        section.className="ability-group";section.open=group===0||sectionIndex===0;
+        summary.append(title,sectionOutput);sectionOutput.className="ability-share";
+        const explanation=document.createElement("p");explanation.className="fine";explanation.textContent=description;
+        grid.className="ability-items";section.append(summary,explanation,grid);container.append(section);
+        sectionValues.push({indices,output:sectionOutput});
+        indices.forEach(i=>{
+          const name=cfg.names[i],wrap=document.createElement("label"),top=document.createElement("span"),input=document.createElement("input"),output=document.createElement("output"),method=document.createElement("small");
+          top.className="lab";top.append(name);
+          method.textContent=cfg.methods[i];method.className="method";
+          input.type="range";input.min=0;input.max=1000;input.step=1;
+          input.setAttribute("aria-label",name+"（"+cfg.methods[i]+"）在"+titles[group]+"中的权重");
+          input.oninput=()=>{
+            const items=editItems();
+            items[group]=E.adjust(items[group],i,Number(input.value)/1000,cfg.defaults);
+            active="custom";recompute();
+          };
+          wrap.append(top,method,output,input);grid.append(wrap);fineInputs[i]=input;fineValues[i]=output;
+        });
       });
       refreshItems();
     }
     function choose(name){
-      const state=name==="onlycombat"?E.combatOnly(data,level(),weights,shared):E.preset(data,name,level());
+      const state=name==="onlycombat"?E.dimensionCombatOnly(data,level(),weights,shared):E.dimensionPreset(data,name,level());
       active=name;fallback=Boolean(state.fallback);
       weights=state.weights;shared=name==="default"?null:state.fine[level()];
       if(name==="default")mixed=50;
-      group=(name==="combat"||name==="onlycombat"?2:1);
+      group=name==="noncombat"?2:1;
       makeItems();recompute();
     }
     titles.forEach((name,i)=>{
@@ -83,12 +97,16 @@
       el("itemnav").append(b);buttons.push(b);
     });
     el("noarea").onclick=()=>{
-      const t=level(), d=data.items[t][1].defaults;
-      const items=editItems();items[1]=E.exclude(items[1],[4,5],d);
+      const t=level(), cfg=data.dimensions.items[t][1];
+      const indices=cfg.slots.flatMap(([g,i],k)=>g===1&&i>=4?[k]:[]);
+      const items=editItems(),damage=cfg.slots.flatMap(([g],i)=>g===1?[i]:[]);
+      const mass=E.sum(damage.map(i=>items[1][i]));
+      const kept=E.exclude(damage.map(i=>items[1][i]),damage.flatMap((i,j)=>indices.includes(i)?[j]:[]),damage.map(i=>cfg.defaults[i]));
+      damage.forEach((i,j)=>items[1][i]=mass*kept[j]);
       active="custom";recompute();
     };
-    el("resetgroup").onclick=()=>{editItems()[group]=data.items[level()][group].defaults.slice();active="custom";recompute()};
-    ["damage","single","combat","onlycombat"].forEach(key=>el(key).onclick=()=>choose(key));
+    el("resetgroup").onclick=()=>{editItems()[group]=data.dimensions.items[level()][group].defaults.slice();active="custom";recompute()};
+    ["damage","single","combat","onlycombat","noncombat"].forEach(key=>el(key).onclick=()=>choose(key));
     function drawBands(t) {
       const {standard:official,scale,ex,ranges,counts}=preview.references[t];
       const ps=E.cuts(data,t).map(x=>Number.isInteger(x*2)?String(x):Math.floor(x)+"⅓");
@@ -160,12 +178,12 @@
       if(!el("impact").open)return;
       const t=level();
       preview.impacts??=[];
-      const {n,pairs,groups}=preview.impacts[t]??=E.influence(data,preview,t);
+      const {n,pairs,groups}=preview.impacts[t]??=E.dimensionInfluence(data,preview,t);
       put("impactscope","T"+(t+1)+" · "+n+" 个同书子职，"+pairs.toLocaleString("zh-CN")+" 对。保留当前配比和生涯环境，忽略下方名单筛选。");
       const body=document.createDocumentFragment();
       groups.forEach(({share,flips,newTies},g)=>{
         const tr=document.createElement("tr");
-        for(const text of [titles[g],weights[g]+"%",share==null?"无离散":E.fixed(100*share,2)+"%",flips.toLocaleString("zh-CN")+" / "+newTies.toLocaleString("zh-CN")]){
+        for(const text of [titles[g],pct(weights[g]/100),share==null?"没有差异可分解":E.fixed(100*share,2)+"%",flips.toLocaleString("zh-CN")+" / "+newTies.toLocaleString("zh-CN")]){
           tr.insertCell().textContent=text;
         }
         body.append(tr);
@@ -214,19 +232,19 @@
       table.hidden=!total;
     }
     function recompute(){
-      weights.forEach((w,i)=>{inputs[i].value=w;outputs[i].textContent=w+"%";inputs[i].setAttribute("aria-valuetext",w+"%");});
+      weights.forEach((w,i)=>{inputs[i].value=w;outputs[i].textContent=pct(w/100);inputs[i].setAttribute("aria-valuetext",pct(w/100));});
       el("party").value=mixed;el("mixout").textContent="混合队 "+mixed+"% ／ 固定诗人队 "+(100-mixed)+"%";
       el("party").setAttribute("aria-valuetext",el("mixout").textContent);
       describe();refreshItems();
       if(timer)cancelAnimationFrame(timer);
-      timer=requestAnimationFrame(()=>{timer=0;preview=E.project(data,weights.map(w=>w/100),mixed/100,E.allTiers(data,shared));draw();});
+      timer=requestAnimationFrame(()=>{timer=0;preview=E.dimensionProject(data,weights.map(w=>w/100),mixed/100,E.dimensionAllTiers(data,shared));draw();});
     }
     titles.forEach((title,i)=>{
       const wrap=document.createElement("label"), cap=document.createElement("span");
       cap.className="lab";cap.append(title);const value=document.createElement("output");cap.append(value);
       const input=document.createElement("input");input.type="range";input.min=0;input.max=100;input.step=1;
       input.setAttribute("aria-label",title+"权重");input.addEventListener("input",()=>{
-        editItems();active="custom";weights=E.shares(weights,i,Number(input.value),defaults);recompute();});
+        editItems();active="custom";weights=E.dimensionShares(weights,i,Number(input.value),defaults);recompute();});
       wrap.append(cap,input);el("weights").append(wrap);inputs.push(input);outputs.push(value);
     });
     el("party").oninput=()=>{editItems();mixed=Number(el("party").value);recompute();};

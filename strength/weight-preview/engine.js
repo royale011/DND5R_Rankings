@@ -289,6 +289,76 @@
     return (value<0?'-':'')+v.toFixed(digits);
   }
   function shown(row) {return fixed(row.val,3);}
-  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,influence,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly};
+  function dimensionDefaults(model,t) {
+    return model.dimensions.items[t].map(g=>g.defaults.slice());
+  }
+  function dimensionAllTiers(model,items) {
+    return allTiers({items:model.dimensions.items},items);
+  }
+  function dimensionShares(current,index,value,defaults) {
+    if(!Number.isInteger(value)||value<0||value>100||!Number.isInteger(index)||index<0||index>=3)throw Error("Invalid dimension weight");
+    const others=[0,1,2].filter(i=>i!==index), out=[0,0,0];out[index]=value;
+    const source=others.some(i=>current[i]>0)?current:defaults;
+    const rest=wholeShares(others.map(i=>source[i]),100-value);
+    others.forEach((i,j)=>out[i]=rest[j]);
+    return out;
+  }
+  function legacyPreferences(model,weights,fine=null) {
+    if(weights.length!==3||weights.some(x=>!Number.isFinite(x)||x<0)||Math.abs(sum(weights)-1)>1e-9||fine&&fine.length!==4)throw Error("Invalid reader preferences");
+    let common=null;
+    const levels=model.dimensions.items.map((groups,t)=>{
+      const amounts=model.items[t].map(g=>g.defaults.map(()=>0));
+      if(fine?.[t]&&fine[t].length!==3)throw Error("Expected three reader groups");
+      groups.forEach((g,d)=>{
+        const values=fine?.[t]?.[d]??g.defaults;
+        if(values.length!==g.slots.length||values.some(x=>!Number.isFinite(x)||x<0)||Math.abs(sum(values)-1)>1e-9)throw Error("Invalid reader subitems");
+        g.slots.forEach(([old,i],k)=>amounts[old][i]=weights[d]*values[k]);
+      });
+      const mass=amounts.map(sum).map((x,g)=>Math.abs(x-model.defaults[g])<1e-14?model.defaults[g]:x);
+      if(common&&mass.some((x,g)=>Math.abs(x-common[g])>1e-12))throw Error("Reader preferences must share the same group mix across tiers");
+      common??=mass;
+      return amounts.map((group,g)=>mass[g]?normalize(group):model.items[t][g].defaults.slice());
+    });
+    const unchanged=common.every((x,g)=>x===model.defaults[g])&&levels.every((groups,t)=>groups.every((v,g)=>v.every((x,i)=>Math.abs(x-model.items[t][g].defaults[i])<1e-14)));
+    return {weights:common,fine:unchanged?null:levels};
+  }
+  function fromLegacy(model,t,weights,items=null) {
+    const source=items??itemDefaults(model,t);
+    const values=model.dimensions.items[t].map(g=>g.slots.map(([old,i])=>weights[old]*source[old][i]));
+    const masses=values.map(sum);
+    return {weights:masses.map(x=>x*100),fine:dimensionAllTiers(model,values.map((v,d)=>masses[d]?normalize(v):dimensionDefaults(model,t)[d]))};
+  }
+  function dimensionPreset(model,name,t=0) {
+    if(name==="default")return {weights:model.dimensions.defaults.map(x=>x*100),fine:dimensionAllTiers(model,null)};
+    if(name==="noncombat")return {weights:[0,0,100],fine:dimensionAllTiers(model,dimensionDefaults(model,t))};
+    const old=preset(model,name,t);
+    return fromLegacy(model,t,old.weights.map(x=>x/100),old.fine[t]);
+  }
+  function dimensionCombatOnly(model,t,weights,items=null) {
+    const old=legacyPreferences(model,weights.map(x=>x/100),dimensionAllTiers(model,items));
+    const kept=combatOnly(model,t,old.weights,old.fine?.[t]??null);
+    return {...fromLegacy(model,t,kept.weights.map(x=>x/100),kept.fine[t]),fallback:kept.fallback};
+  }
+  function dimensionProject(model,weights,mixed,fine=null) {
+    const old=legacyPreferences(model,weights,fine);
+    const results=project(model,old.weights,mixed,old.fine);
+    const sides=[mixed,1-mixed];
+    results.forEach((result,si)=>result.rows.forEach((row,t)=>{
+      row.readerParts=model.dimensions.items[t].map(group=>sum(group.slots.flatMap(([g,i])=>{
+        const ratio=old.weights[g]/model.defaults[g];
+        const inner=old.fine?.[t]?.[g]?.[i]??model.items[t][g].defaults[i];
+        const factor=inner/model.items[t][g].defaults[i];
+        return sides.map((share,j)=>model.subjects[si][9][t][result.env][j][g][i]*ratio*factor*share);
+      })));
+      if(Math.abs(sum(row.readerParts)-row.net)>1e-8)throw Error("Reader groups changed the score");
+    }));
+    return results;
+  }
+  function dimensionInfluence(model,results,t) {
+    const view=results.map(r=>({...r,rows:r.rows.map(row=>({...row,parts:row.readerParts}))}));
+    return influence({...model,defaults:model.dimensions.defaults},view,t);
+  }
+  const api={sum,percentile,cuts,intervals,distribution,customEX,score,project,influence,shares,fixed,shown,band,grade,compareBatches,adjust,exclude,preset,itemDefaults,allTiers,combatOnly,
+    dimensionDefaults,dimensionAllTiers,dimensionShares,legacyPreferences,fromLegacy,dimensionPreset,dimensionCombatOnly,dimensionProject,dimensionInfluence};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.WeightPreview=api;
 })(globalThis);

@@ -2,23 +2,64 @@
 
 ## 法术位、免费施展、备法与卷轴
 
-- For every caster or spell-granting subclass/build, check spell-slot progression, prepared/known spell count, preparation change rules, subclass bonus spells, spell-list scope, combat spell value, noncombat spell value, and whether the feature’s delivery mode actually improves the spells worth casting. Do not assume “more spell access” is strong without naming the spells and the use case.
-  - When a feature casts a named spell for free, without a spell slot, with a fixed resource, or through a nonstandard delivery mode, verify the spell's actual casting level and scaling text before scoring it. If the feature does not say it is cast at a higher level, expends a higher-level slot, or otherwise scales the spell, default to the spell's base level. Do not credit high-tier scaling from the character's available spell slots unless the feature actually uses those slots or says the spell is upcast. This matters especially for summon spells, multiattack/HP-scaling stat blocks, upcast damage riders, and "free once/for points" spellcasting features: separate the value of the spell's rider or delivery mode from the value of an upcast spell.
-- Verify each class's actual 2024 spell-preparation model before scoring any spell-list expansion. The word "prepared" is not enough by itself: check the class table's prepared-spell count, when that count increases, whether the class can rebuild its list on a long rest, replace only one spell on a long rest, replace only on level-up, prepare from a spellbook, or receives always-prepared spells. A feature that expands "the spells you can prepare" usually expands the menu, not the number of prepared spells, unless it explicitly says otherwise. Do not turn expanded access to a whole class list into "all spells from that list are prepared" without text support.
+每个施法职业、授法子职或构筑，都须核对法术位成长、已准备／已知数量、换备方式、子职赠法、法表范围，以及具体法术在战斗和非战斗中的作用。还要看授法方式是否改善了值得使用的法术。不能只说“法术更多，所以更强”，须指出法术和用途。
 
-  - Subclass spell tables that explicitly say the spells are `始终准备` / always prepared are extra prepared spells and do not count against the class table's prepared-spell limit. Verify the local base-class wording before applying this: PHB2024 local text for `圣武士`, `牧师`, and `德鲁伊` says that spells another class feature makes always prepared do not count against the number prepared through that class's preparation feature and count as that class's spells. Example: PHB2024 `奉献之誓` oath spells say the oath's magic makes you always have the listed spells prepared at the listed Paladin levels, so they are scored as free always-prepared Paladin spells. Do not apply this to features that merely add spells to a preparation menu, spell list, known-spell list, or spellbook, or to text that explicitly requires normal preparation/replacement.
-  - When scoring subclass bonus spells, check each listed spell against the base class's existing spell list and preparation model. A bonus spell already on the base class list is still useful if it is always prepared, because it saves a prepared/known slot and may make a situational spell painless to carry; however, it is not new access and should not be credited like a cross-list spell. Separate "new spell access", "free always-prepared copy of an existing class spell", and "already easy to prepare anyway" in the review reason, especially for high-tier half-caster spells whose slot count is already narrow.
-  - Apply the same audit to every class rather than assuming a universal model. Bard-style `魔法奥秘`, Sorcerer / Warlock known-or-prepared pressure, Wizard spellbook preparation, Cleric / Druid daily preparation, Ranger / Paladin slow replacement, Artificer / third-party preparation, and UA / homebrew spell systems can all produce different practical strength from the same written spell-list expansion.
-- If a caster can change prepared/known spells only when leveling up, treat each spell choice as a long-term build commitment, not a daily toolbox. Identify which spells are actually worth locking at each tier, then explain what is crowded out. Examples of high-pressure locked choices include defense (`护盾术`, `吸收元素` if locally available), encounter control (`催眠图纹`, `恐惧术`, `缓慢术`, `放逐术`), anti-caster tools (`法术反制`, `解除魔法`, `沉默术`), mobility/escape (`迷踪步`, `任意门`), healing/recovery (`治愈真言`, `次等复原术`, `回生术`), summon/companion spells (`野兽召唤术`, `妖精召唤术`, `亡灵召唤术`, `龙类召唤术`), and battlefield division (`蛛网术`, `力墙术`, `力场墙`, `墙`-type spells where locally present). A class with level-up-only swaps can still be strong, but its rank must reflect lower day-to-day adaptability and the real opportunity cost of carrying situational spells.
-- Bard-specific example: 2024 `吟游诗人` can replace only one prepared spell when gaining a Bard level. `魔法奥秘` expands future preparations and replacement choices to the Bard/Cleric/Druid/Wizard lists, but it does not create daily full-list preparation. At level 10, optimized Bards often need to replace several low-level transitional Bard spells over multiple later levels because cross-list staples such as `法术反制`, `解除魔法`, `回生术`, `野兽召唤术` / `妖精召唤术`, `力墙术` / `力场墙`, `护盾术`, `迷踪步`, or another table-specific answer are competing for limited prepared slots and replacement opportunities. At Tier 4, `祈愿术` is a viable and often premium Magical Secrets choice once the Bard has 9th-level spell access, but choosing it further increases spell-choice pressure rather than granting every other high-level Wizard/Cleric/Druid answer at the same time. When ranking Bard or Bard subclasses, credit `魔法奥秘` as a major power spike, but do not score every possible cross-list role as simultaneously online immediately at level 10 or level 17.
-- Community calibration for 2024 `魔法奥秘`: when evaluating a Bard that starts play above level 10, reconstruct spell choices level by level instead of assuming the character appears with every possible cross-list slot already optimized. Community discussions commonly count one new Magical Secrets-eligible prepared spell when the prepared-spell number increases and one replacement on Bard level-up; this matters for how quickly a Bard can purge low-level transitional spells. Also verify cantrips locally: `魔法奥秘` keys off prepared spells of level 1+ in the Bard table, so do not assume it grants cross-list cantrips unless a subclass/feature says so.
-- Spell scroll interaction matters for caster rankings. Under the 2024 `法术卷轴` rule and local `贤者谏言2025`, the spell on a scroll must be on a spell list used by the character. For Bards, `魔法奥秘` does not let them read every Wizard/Cleric/Druid scroll. A cross-list spell counts as a Bard spell for scroll use only if the Bard has actually prepared that spell through `魔法奥秘`. Example: a Bard can use a `灵体卫士` scroll only if `灵体卫士` is currently prepared through `魔法奥秘`; otherwise the Bard cannot understand that scroll. When ranking Bard scroll access, treat scrolls as improving depth for already-locked Magical Secrets choices, not as solving every missing role.
-- EGW `秘迹学法术 Dunamancy Spells` are not a normal Wizard / Bard / Cleric / Druid spell-list expansion. Local EGW text says these spells can be used directly by the Wizard subclasses in that chapter (`时间魔法` and `重力魔法`) and should not simply be added to other casting classes' full spell lists; a DM may award other casters a small number of such spells as campaign rewards. Therefore do not credit ordinary `魔法奥秘` with access to `秘迹学法术` such as `灵敏之赐`, `时流刹转`, `暗黑星辰`, `饕餮虚空`, or similar unless another verified local rule explicitly adds them to a usable spell list or the table assumption says the DM awarded them. Conversely, when ranking `时间魔法（EGW）` and `重力魔法（EGW）`, count their relevant `秘迹学法术` as part of the subclass ecosystem and compare those spells against official Wizard subclass ceilings.
-- When scoring a level-up-only caster, do not give full credit in every spell-related aspect merely because the spell list contains options. Credit only the functions that a reasonable optimized character can afford to lock simultaneously at that tier. If choosing `法术反制` means delaying `催眠图纹`, a summon, healing, or mobility, discuss that tradeoff in the relevant aspect and overall reason.
+特性免费、免法术位、用固定资源或以特殊方式施展具名法术时，先核施法环级与成长文本。没有明确升环、支付更高法术位或其他成长规定时，按法术本环计算。角色拥有高环法术位，不代表免费施法自动升环；召唤物的多重攻击与 HP、升环附伤、免费一次或花点数施法尤其要检查。法术本身的附效／特殊施放方式，与升环收益分别评价。
+
+### 扩充法表不等于增加准备数
+
+2024 规则里的“prepared”不能单独证明准备方式。核职业表的准备数、何时增加、长休能否整表更换、是否只换一道、是否只在升级时更换，以及法术书或始终准备的例外。扩大“可以准备的法术”通常只扩大菜单；没有原文依据，不得当作整张法表同时准备。
+
+明确写 `始终准备`／always prepared 的子职法术，才按额外准备、不占职业准备上限处理，且仍须先核本职文本。本地 PHB2024 `圣武士`、`牧师`、`德鲁伊` 明确规定：其他职业特性使其始终准备的法术不占该职业准备数，并算作该职业法术。比如 `奉献之誓` 按表列圣武士等级始终准备誓言法术。仅扩充可选法表、已知表或法术书，或明确要求正常准备／更换的特性，不套用这个例外。
+
+逐道核对子职赠法是否已经在本职法表。已有法术若始终准备，仍能节省已知／准备名额，让情境法术更容易携带；但不算首次跨表取得。评语区分首次取得、已有本职法术的免费始终准备，以及本来就容易准备的选项，尤其注意高阶半施法者有限的法术位。
+
+各职业分别核对。诗人的 `魔法奥秘`、术士／魔契师的选择压力、法师法术书、牧师／德鲁伊的每日备法、游侠／圣武士的缓慢替换、奇械师／第三方和 UA／自制的独立施法系统，都可能让同一段扩表文本产生不同收益。
+
+### 升级才可换法术的代价
+
+只能升级更换时，每个选择都属于长期构筑投入，不是每日任取的工具。逐阶列出值得保留的法术，并说明挤掉什么。常见竞争包括：
+
+- 防御：`护盾术`，以及本地可用时的 `吸收元素`。
+- 控场：`催眠图纹`、`恐惧术`、`缓慢术`、`放逐术`。
+- 反制：`法术反制`、`解除魔法`、`沉默术`。
+- 机动和逃脱：`迷踪步`、`任意门`。
+- 治疗与恢复：`治愈真言`、`次等复原术`、`回生术`。
+- 召唤与伙伴：`野兽召唤术`、`妖精召唤术`、`亡灵召唤术`、`龙类召唤术`。
+- 战场分隔：`蛛网术`、`力墙术`、`力场墙`，以及本地确有的其他 `墙` 类法术。
+
+只能升级换法术的职业仍可能很强，但评价必须反映每日适应性较低，以及携带情境法术的机会成本。不能因为法表上有某个选项，就在所有相关功能上同时给足收益。选择 `法术反制` 若意味着延后控场、召唤、治疗或移动法术，须在相应分项和综合理由中说明。
+
+### 吟游诗人与魔法奥秘
+
+2024 `吟游诗人` 每获得一个诗人等级，只能替换一道已准备法术。`魔法奥秘` 扩大以后新增与替换时可选择的诗人／牧师／德鲁伊／法师法表，不授予每日整表换备。
+
+10 级时，`法术反制`、`解除魔法`、`回生术`、`野兽召唤术`／`妖精召唤术`、`力墙术`／`力场墙`、`护盾术`、`迷踪步` 以及团风所需的其他解法，都在竞争有限的准备数与换法机会。优化角色往往要用随后多个等级，逐步替换早期过渡法术。T4 取得九环法术权限后，`祈愿术` 通常是很有价值的魔法奥秘选择，但会继续占用名额，不会同时授予其他所有高环解法。
+
+因此，魔法奥秘是重要的成长节点，但不能把所有跨表职责都视作 10 级或 17 级刚到就同时可用。即使角色从 10 级以上开始游戏，也要逐级还原选择。社区常按“准备数增加时新增一道符合条件的法术，诗人升级时再换一道”计算替换速度；实际仍核本地正文。魔法奥秘针对诗人表中 1 环及以上的准备法术，不默认授予跨表戏法，除非其他特性明确允许。
+
+### 卷轴与秘迹学法术
+
+按 2024 `法术卷轴` 和本地 `贤者谏言2025`，卷轴法术须属于角色使用的法表。魔法奥秘不会让诗人自动读懂所有法师／牧师／德鲁伊卷轴；只有实际通过魔法奥秘准备了那道跨表法术，它才算诗人法术。比如当前准备了 `灵体卫士`，才可使用其卷轴；否则不能读懂。卷轴可以加深已选魔法奥秘法术的使用次数，不能自动补齐所有未选职责。
+
+EGW `秘迹学法术 Dunamancy Spells` 不是普通职业法表的整体扩充。本地 EGW 允许该章的 `时间魔法`、`重力魔法` 学派直接使用；其他施法者可由 DM 作为战役奖励取得少量法术，不能把整批加入其他职业法表。
+
+除非另一条已核规则明确加入可用法表，或评测明确假定 DM 已授予，否则普通魔法奥秘不能取得 `灵敏之赐`、`时流刹转`、`暗黑星辰`、`饕餮虚空` 等秘迹学法术。评审 `时间魔法（EGW）`、`重力魔法（EGW）` 时，则应计入其相关秘迹学法术，并与官方法师子职的能力上限比较。
 
 ## 物种、专长和额外法表入口
 
-- Check species, origin feats, general feats, setting feats, and common magic items that realistically interact with the class/subclass at each tier. Verify feat spell-level limits, item activation, attunement, recharge, and opportunity cost from JSON/local text. Do not infer access to higher-level rider spells from a feat or item that grants only a lower-level spell; when a feat-rich route uses a low-level concentration rider, score it as that low-level rider package rather than as a shortcut to later spells.
-- Wizard feat-entry calibration: for ordinary Wizard subclasses, do not assume `妖精触碰` for `猎人印记` / `脆弱诅咒` as a default DPR plan. Wizards are usually feat- and ASI-sensitive because Intelligence, concentration protection, initiative, defensive feats, ritual/spellbook economy, and general survivability compete for the same choices; spending a general feat on a 1st-level concentration damage rider is normally inferior to stronger Wizard concentration spells. A setting-specific exception can be considered when the source itself provides a low-opportunity-cost route. Current recorded example: `神秘学者（歪曲之月）` may reasonably consider the same book's `教团新进者 Cult Initiate` origin feat for `脆弱诅咒`, because it does not consume a general feat and fits that source ecosystem. Even then, score it as a concentration rider that competes with Wizard control, not as free damage.
-- Community calibration for `魔法学徒`: `魔法学徒（法师）` is widely valued because `护盾术`, `寻获魔宠`, `剑刃防护`, and similar options can patch defenses or utility early, and the 2024 feat lets the 1st-level spell be cast once without a slot and also with any spell slots the character has. Do not treat this as free universal defense. Score the actual opportunity cost against `警觉`, `音乐家`, `幸运`, `强韧`, weapon/damage feats, ASI pressure, reaction economy, component/free-hand requirements, and encounter mix. `护盾术` is much less valuable against saving-throw-heavy encounters or when a later feature such as `防御决斗术` covers the same reaction-defense niche; `寻获魔宠` may outperform it in scouting/help-heavy campaigns.
-- Community calibration for `魔法学徒（德鲁伊）` / `橡棍术`: Charisma/Intelligence/Wisdom-based weapon plans can be real, especially for Paladins, Valor Bards, Eldritch Knights, Bladesingers, or homebrew gishes, but check bonus-action startup, weapon mastery limits, heavy-armor Strength requirements, shield/component/free-hand rules, and general feat stat bonuses. A build becoming SAD is not automatically higher damage or better defense if it delays Great Weapon Master, Polearm Master, War Caster, Defensive Duelist, an ASI, or class-specific action economy.
+逐阶检查与职业实际有关的种族、起源专长、通用专长、设定专长和常见魔法物品。用原文核法术环级限制、物品启动、同调、充能恢复及机会成本。只授低环法术的专长／物品不能默认提供高环附伤；专长较多的路线采用低环专注附伤时，仍按这套低环组合评分。
+
+### 法师的专长选择
+
+普通法师子职不默认用 `妖精触碰` 取得 `猎人印记`／`脆弱诅咒` 作为 DPR 主线。智力、专注保护、先攻、防御、仪式／法术书与生存都竞争 ASI 和专长；花通用专长取得一环专注附伤，通常不如已有的强法师专注法术。
+
+来源本身提供低成本入口时可另论。当前记录的例子是 `神秘学者（歪曲之月）` 可考虑同书的 `教团新进者 Cult Initiate` 起源专长取得 `脆弱诅咒`，因为不占通用专长且符合该书环境。即便如此，它仍与法师控场争用专注，不能算免费伤害。
+
+### 魔法学徒
+
+`魔法学徒（法师）` 常用于早期补防御或工具能力，例如 `护盾术`、`寻获魔宠`、`剑刃防护`。2024 专长的一环法术可免费施展一次，也可用角色已有法术位施展，但不能当作所有角色都免费拥有的防御。
+
+实际比较放弃 `警觉`、`音乐家`、`幸运`、`强韧`、武器／伤害专长或 ASI 的代价，同时核反应、成分、空手和遭遇条件。豁免威胁较多，或后续 `防御决斗术` 已承担相似反应防护时，护盾术收益会减少；侦察和帮助较多的战役中，寻获魔宠可能更有用。
+
+`魔法学徒（德鲁伊）`／`橡棍术` 可以支持魅力、智力或感知主导的武器路线，特别是圣武士、勇气诗人、奥法骑士、剑咏者或自制近战施法者。仍须核附赠启动、武器精通限制、重甲力量要求、盾牌／成分／空手和通用专长的属性加值。变为单属性依赖，不自动意味着更高输出或防御；若延后巨武器大师、长柄武器大师、战地施法者、防御决斗术、ASI 或职业动作循环，须计入代价。

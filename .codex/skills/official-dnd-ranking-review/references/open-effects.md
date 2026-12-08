@@ -2,29 +2,118 @@
 
 ## 正常遭遇与上限
 
-- Open-ended or unbounded-looking wording is an audit trigger, not a conclusion. Do not automatically penalize a feature merely because it has no explicit target cap, compresses action economy, copies spells, loosens the 2024 spell-slot-per-turn rule, stores spells, grants broad ally benefits, or could become scary with future hypothetical resources. First list the strongest currently legal executable routes under verified rules: level and tier, action sequence, resource cost and recharge, trigger control, number of meaningful targets in a normal playable encounter, concentration and component limits, counterplay, official / UA / partner / third-party horizontal baselines, and whether the route needs extreme NPC/army/summon density or permissive DM setup. Distinguish an expanded disclosed scope from true unboundedness: broadening `player character ally` to `ally`, or removing a secondary long-rest cap from an effect already gated by spell slots, class resources, reaction, active state, positioning, and trigger timing, does not by itself create open-ended power. Score the actual extra executable cases it adds, such as mounts, summons, hirelings, story NPCs, or extra uses across a long adventuring day. In normal high-tier play, NPC allies and summons should be evaluated by their real table role: whether they add meaningful actions, steal PC spotlight, create bookkeeping, or need protection, not by assuming a sane DM will let them overshadow the party. Evaluate only the resource range that is currently published and enabled for the review; a normal human campaign can decide its allowed official books, UA, partner/third-party sources, adventures, and optional rules. Do not require a feature to be future-proof against all possible unreleased resources. If the danger exists only in future unreleased content, unusual mass-combat assumptions, or an already-table-sensitive official RAW pattern, describe it as boundary risk or publication guidance rather than stable power or a required fix. If the current executable route is actually stronger, cheaper, earlier, broader, or less counterable than ecosystem baselines, score that difference honestly. Lower design quality or recommend a boundary fix when the verified route also shows that its constraints fail to control material abuse, abnormal resource/action compression, niche displacement, or public execution burden; a nominal limit is not proof of effective control. Disclosed broad scope, an ordinary ecosystem advantage, or a strong but bounded payoff is not itself a design defect and does not require a hard cap.
-- Encounter/story-specific counters, immunities, and always-on detection require DM-design-space calibration, not a reflexive "OP" or "weak/niche" conclusion. Community encounter-design discussion commonly recognizes that human DMs adjust encounters around the party: sometimes a feature hard-counters a prepared situation as a reward, spotlight scene, or emotional payoff, while later encounters challenge different axes. Ask whether the feature invalidates an occasional scene, a broad combat/narrative family, a campaign theme, a monster ecology, or a secrecy/social/investigation tool; whether it requires adversarial hard counters; and whether it rewards investment or erases play. For immunity-like features, separate raw frequency from reliance: use 5etools monster JSON / spell data to count how often the damage type or condition appears at the reviewed tier, then ask whether it is the main threat, a recharge/signature action, a rider, or an optional spell. Keep official baselines as calibration, not templates: Paladin `勇气灵光 Aura of Courage` is an accepted encounter-shaping class payoff against Frightened; late self-only immunity such as Forge Cleric `火与锻造圣徒 Saint of Forge and Fire` is not a blanket precedent for party-wide damage immunity auras. For legacy features that grant resistance to "nonmagical" bludgeoning/piercing/slashing, do not silently convert that into full 2024 B/P/S resistance; record it as a legacy-conversion decision unless the reviewed source explicitly modernizes it.
-- Long-history open-ended spells and rules patterns are normal D&D design, not abnormal defects. `祈愿术 Wish` has existed across multiple editions; do not treat a feature as poorly designed merely because it grants or resembles that established pattern. Separate the current spell's listed/duplication routes, which execute under their printed rules without discretionary outcome adjudication, from a request beyond those routes, whose outcome is DM-adjudicated. Never discount a listed or duplication route that already changes encounter, resource, or campaign ownership by assuming the DM will restrain it. Do not write or demand subclass-specific "Wish rules" that imply every official `祈愿术` follows that subclass's interpretation, unless the source deliberately creates a replacement. Still verify exact current wording, costs, stress, loss chance, access, timing, and downstream limits. Criticize extra risk introduced by the reviewed option—removing drawbacks, creating a no-cost loop, laundering costs through proxies, changing who pays stress, bypassing cooldowns, compressing action economy, or adding a new synergy—without treating the official spell's deliberately open request mode as a defect by itself.
-- Do not automatically transfer `祈愿术`'s historical-design tolerance to a different feature that grants arbitrary spellcasting such as "cast any spell of 5th level or lower." A non-Wish arbitrary spell pool is its own rules object and must be audited separately: spell-list boundary or lack thereof, maximum spell level, action timing, no-slot wording, material/component waiver, concentration, target/range/duration inheritance, excluded triggers such as smite-like follow-up spells, public lookup burden, and whether a fixed spell list or narrower class-list restriction would improve public readability. This audit is not an automatic penalty; a feature can remain strong but acceptable when its level, cooldown, resource gate, state-ending cost, and inherited spell limits are real.
+### 先检查实际组合，再判断是否失控
+
+措辞开放或看起来没有上限，只是需要核查的信号，不能直接得出强度或设计结论。不得仅因特性没有明确目标上限、节省动作、复制或储存法术、放宽 2024 每回合法术位限制、广泛增益盟友，或可能与未来资源组合，就自动扣分。
+
+先列出现行规则下最强、合法且能执行的路线：取得等级与阶段、动作顺序、资源消耗与恢复、触发是否可控、正常遭遇中有意义的目标数量、专注和成分限制、应对办法，以及官方／UA／合作方／第三方的横向参照。说明是否依赖极端的 NPC、军队、召唤物密度或宽松的 DM 布置。
+
+适用范围扩大不等于没有限制。例如把“玩家角色盟友”扩大为“盟友”，或取消一个已经受法术位、本职资源、反应、启用状态、站位和触发时点约束的长休次数上限，本身并不证明失控。应评价它实际增加了什么：坐骑、召唤物、雇员、剧情 NPC，或漫长冒险日中的额外使用次数。高等级的 NPC 盟友和召唤物要按实际作用判断：是否增加有效行动、抢走玩家表现机会、增加记录工作，或需要队伍保护；不要预设正常 DM 会让它们凌驾于玩家队伍。
+
+只评价本轮已出版且启用的资源。正常战役可以决定允许哪些官方书、UA、合作／第三方内容、冒险和可选规则；不要求特性防住所有未来未出版内容。只存在于未来资源、罕见大规模战斗假设，或本来就依赖桌面裁定的官方 RAW 组合中的风险，写成适用边界或出版建议，不算稳定强度，也不自动要求修改。
+
+若现行可执行组合确实比参照更强、更省、更早、更广或更难应对，必须如实计分。若进一步证明已有约束无法控制严重滥用、异常的资源／动作节省、挤占其他角色作用或公开执行负担，可以降低设计评分或建议补充边界。写了次数限制不等于限制有效；明确的宽泛适用范围、生态内的普通优势或强但有限的收益，也不自动构成设计缺陷或需要硬上限。
+
+### 免疫、侦测和特定遭遇的克制
+
+对特定故事／遭遇的克制、免疫和常驻侦测，要看它给 DM 留下多少设计空间，不能条件反射地判“超模”或“弱、太窄”。社区的遭遇设计讨论通常承认 DM 会围绕队伍调整挑战：一次完全克制既定场景，可以是投入的回报、角色表现机会或情绪高潮，之后再挑战其他方面。
+
+检查它消除的是偶尔一场挑战、一整类战斗／叙事、战役主题、怪物生态，还是保密、社交、调查手段；是否逼迫 DM 使用针对性硬克制；是在奖励角色投入，还是直接跳过游戏过程。
+
+免疫类特性要分别看出现频率和威胁依赖度。使用 5etools 怪物 JSON／法术数据统计所评阶段的伤害类型或状态，再区分它是主要威胁、充能／招牌动作、附带效果，还是可选法术。官方内容用于校准，不是照抄模板：圣武士 `勇气灵光 Aura of Courage` 是可接受的、能改变恐慌类遭遇的本职回报；锻造牧师 `火与锻造圣徒 Saint of Forge and Fire` 这样的高等级自身免疫，不能一概用来证明全队伤害免疫光环合理。旧特性只抵抗“非魔法”钝击／穿刺／挥砍时，不得默默改成 2024 全部对应伤害抗性；除非源文明确更新，否则列为旧版转换决定。
+
+### 祈愿术和任意法术池
+
+长期存在的开放法术和规则模式属于 D&D 正常设计。`祈愿术 Wish` 跨多个版本存在，不得仅因某特性授予或类似它，就认定设计差。必须区分现行法术列出的效果／复制法术方式，以及超出这些范围、由 DM 裁定结果的愿望。前者按印刷规则执行；若已经改变遭遇、资源或战役中的主导权，不得假设 DM 会限制而打折。
+
+除非源文有意替代原法术，不得自拟或要求一套子职专属“祈愿术规则”，使读者误以为所有官方祈愿术都按此解释。仍须核对当前原文、费用、压力、失去法术的概率、获取方式、时点和后续限制。应批评所评选项额外引入的风险，例如取消副作用、无成本循环、由替身承担费用或压力、跳过冷却、节省动作或新增组合；祈愿术本来开放的请求模式不是缺陷本身。
+
+这份历史宽容不能自动转用于“施放任意五环或更低法术”之类的其他特性。非祈愿术的任意法术池必须独立检查：法术表范围或是否不限表、最高环阶、动作时点、不耗法术位的措辞、成分豁免、专注、继承的目标／射程／持续时间、是否排除至圣斩类后续触发法术、公开查阅负担，以及固定法术表或更窄职业表是否能改善可读性。检查并不等于扣分；等级、冷却、资源门槛、结束状态的代价和原法术限制确实有效时，特性可以很强且合理。
 
 ## 从可用目标到合法的操作链
 
-- Audit abuse paths, not only intended use. For any feature that targets `友方`, `盟友`, `自愿生物`, `非敌对生物`, a controlled creature, an incapacitated creature, a summoned/created creature, or a creature whose attitude can be changed, ask whether the party can turn an enemy into a legal target and then weaponize the effect or downside. Write the possible procedure, required spells/features, saves, concentration, duration, action timing, resource cost, death/revival cost, DM adjudication, and failure points before deciding whether it changes balance or mostly damages design quality. Grade abuse severity by payoff: if the only abuse is protective and does not create significant extra damage, control, forced movement, action denial, instant kill, resource theft, or other offensive payoff against the affected target or its side, worry less and usually treat it as wording cleanup rather than a major balance issue. Example: protecting a controlled enemy is usually much less concerning than using that controlled enemy for maximized damage, lockdown, resource extraction, or no-save death. If a feature grants a 24-hour super-buff and kills/ashes the target when the caster dies, check whether `支配怪物`, `支配类人`, `暗示术`, social coercion, charm effects, or another table-permitted control can make an enemy count as a friendly creature, then trigger the lethal drawback intentionally. Such a path may be unreliable because of target-legality rulings, failed saves, legendary resistance, concentration, timing, caster-death cost, `完全复生术` economy, and DM scrutiny; but if the wording enables it cleanly, it should affect balance and design scores.
-- Treat `暗示术` and `群体暗示术` as real but DM-sensitive abuse tools, not generic domination. Local 2024 `暗示术` is a 2nd-level concentration spell lasting up to 8 hours; the suggestion must be achievable, must not involve obvious harm to the target or its allies, requires the target to hear and understand, fails against charm-immune creatures, and ends if the caster or allies damage the target. Community examples of pressure points include forcing an NPC to answer questions truthfully for hours, making a shopkeeper sell goods for 1 copper, asking enemies to leave combat and find harmless work, or telling guards/soldiers to put down weapons and perform another nonharmful task. For scoring, this means:
-  - Do not count `暗示术` as reliable mind-control access to every friendly-target exploit; the target must be charmed, the wording must be table-reasonable, and direct self/ally harm is blocked.
-  - It can still support abuse when the requested behavior is framed as nonharmful, achievable, and socially plausible, such as "stop fighting and leave", "bring me the key", "cooperate with this ritual", "stand here while we prepare", "lend your help to this ally", or "come with us for questioning". If that behavior makes the target a legal `友方` / `盟友` / `非敌对` target for another feature, record the exact wording and the DM ruling dependency.
-  - Economic/social coercion is not free utility. Community discussion commonly treats magical swindling, forced testimony, and coerced bargains as crimes or campaign-level consequences. Rankings may credit the spell's control/social ceiling, but design notes should flag table consent, legal consequences, hostile witnesses, anti-charm law enforcement, `解除魔法`, and later retaliation.
-- Include high-level abuse frameworks in that audit, but do not automatically treat every theoretical chain as default play. Typical real abuse appears when a feature's intended limiter is resource ownership, duration, body risk, action economy, or punishment, and another effect moves that limiter elsewhere. Check at least these frameworks when relevant:
-  - Summon / created creature plus `异界誓缚` (`Planar Binding`): 2024 `异界誓缚` is available to Bard, Cleric, Druid, Warlock, and Wizard; it targets Celestial, Elemental, Fey, or Fiend creatures, costs a 1000+ GP consumable gem, takes 1 hour, requires the target to remain within 60 feet during casting, and extends the duration of a summoned/created target to match the binding. If a class/subclass summons one of those creature types, ask whether the party can bind it into a 24-hour, 10-day, 30-day, 180-day, or 366-day servant and whether that turns a combat-duration companion into long-term action economy, scouting, spell delivery, damage, or utility. If the subclass only creates a short-lived nonmatching creature type, or if the table cannot hold the target in range through the casting, do not over-credit the abuse.
-  - `魔魂壶` (`Magic Jar`) plus transformation/body access: 2024 `魔魂壶` is a Wizard spell. The caster keeps their game statistics but uses the host body's hit points, Hit Dice, Strength, Dexterity, Constitution, speed, and senses. Abuse exists when class/subclass features were balanced around the caster's fragile body, low physical scores, death risk, or limited senses, but the caster can operate from a stronger Humanoid body. Audit target type, protection from `防护善恶` / `防护法阵`, Charisma save, jar range, jar destruction, host death, and whether transformation or other body-changing effects create a valid or better host. Treat it as high-risk table tech, not baseline unless the build/class can reliably supply it.
-  - `拟像术` (`Simulacrum`): 2024 `拟像术` is a Wizard spell, creates a Beast or Humanoid construct copy with half hit point maximum, no leveling, no short rests or long rests, cannot cast `拟像术`, is costly to repair, and a new casting destroys the old simulacrum. Abuse exists when the simulacrum can spend spell slots, class/subclass resources, reactions, once-per-rest features, item charges, or accept backlash/punishment instead of the original character. This can change the evaluation of features whose limiter is “you pay the resource / you take the consequence,” including exhaustion, backlash damage, dangerous spell use, or limited high-impact reactions. Also check whether the feature text says “you,” “a creature,” “a copy,” “a spell you cast,” or otherwise blocks proxy use.
- - `祈愿术` (`Wish`): 2024 `祈愿术` is on the Sorcerer and Wizard lists, and may also be accessed by other characters through verified class features, subclass features, feats, magic items, or build routes. Apply the same `祈愿术` duplication rule to every option that actually casts `祈愿术`; do not treat a homebrew, subclass, Bard route, Cleric route, or item route differently unless that access feature adds its own restriction. The verified local text says that when the basic use duplicates another spell, the caster does not need to satisfy any prerequisite required by the target spell, including costly material components, to make that spell take effect (`你不需要满足目标法术所需的任何前提条件（包括有价值的材料成分）就可以让该法术生效`). In this project, treat "any prerequisite" as including the target spell's own casting time, components, ordinary spell-list access, slot expenditure, and other casting prerequisites unless the duplicating feature or the target spell preserves a specific downstream limit. Non-duplication uses impose real stress, including spellcasting backlash, Strength 3 for 2d4 days, and 33% chance to lose `祈愿术`. Abuse exists when that stress is carried by a simulacrum, bound creature, monster, magic item, or other proxy, or when `祈愿术` bypasses the material/time/target restrictions that normally keep another spell from enabling a class/subclass feature. Separate spell-duplication use from open-ended reality reshaping; the former is rules-constrained, the latter is DM-adjudicated and should not define default rankings unless the review explicitly assumes permissive high-level play.
-   - Before using "has `祈愿术`" or "lacks default `祈愿术`" as a high-tier ranking limiter, verify the current local spell list for that class and any class feature that expands spell preparation. Do not rely on memory from older editions or informal community shorthand. In particular, PHB2024 Sorcerer has `祈愿术` on the Sorcerer spell list, so Sorcerer Tier 4 reviews must not cite lack of default `祈愿术` as a weakness. PHB2024 Bard can choose `祈愿术` through `魔法奥秘` once it has 9th-level Bard spell access, so Bard Tier 4 reviews must treat `祈愿术` as a viable locked-in Magical Secrets choice, not as absent. Bard can still be limited by prepared-spell pressure, level-up replacement pace, scroll limitations, lack of Wizard spellbook / ritual / scroll-scribing economy, lack of daily full-list preparation, and subclass increment quality. Sorcerer can still be limited by known/prepared spell pressure, lack of Wizard spellbook / ritual / scroll-scribing economy, lack of daily full-list preparation, and subclass increment quality.
- - Action-economy compression through replicated spells: 2024 `神圣干预` lets a Cleric use a Magic action to choose a 5th-level or lower Cleric spell with casting time other than Reaction and cast it as part of that action without a spell slot or material components. `进阶神圣干预` lets that same feature choose `祈愿术`; `祈愿术` itself is an action and can duplicate any 8th-level or lower spell without the target spell's prerequisites. Because those prerequisites include the target spell's casting time under this project standard, `祈愿术` can turn many long-casting-time duplicated spells into the action used to cast `祈愿术`, unless a more specific local rule says otherwise. Whenever a class/subclass/build relies on a spell's long casting time, material cost, location setup, or downtime footprint as the limiter, check whether `神圣干预`, `进阶神圣干预`, or `祈愿术` compresses it into an action or bypasses the setup. Examples include, but are not limited to, `守卫刻纹` (1 hour), `治疗祷言` (10 minutes), `圣居` (24 hours), `克隆术` (1 hour plus 120-day maturation remains relevant), and `海啸术` (1 minute). Do not assume every duplicated spell loses all downstream limits: read the replicated spell and preserve any duration, target, maturation, placement, concentration, area, trigger, or post-casting requirement that still applies.
-    Community calibration: public discussion around 2024 `神圣干预` often centers on whether this wording truly compresses long casting times, especially for `圣居`, `治疗祷言`, and `守卫刻纹`. The project default is the verified local wording: the selected spell is cast as part of the Magic action. Still, if a rank depends on instant `圣居`, action `治疗祷言`, free resurrection/restoration, action `守卫刻纹`, or action `异界誓缚` setup, write the dependency explicitly and mark it as table-ruling-sensitive. Also check counterplay: `解除魔法`, `法术反制` if components/casting are observable and table rules allow it, creature-type limits, range, line of effect, and encounter relocation can reduce the practical ceiling.
-  - `守卫刻纹` (`Glyph of Warding`) spell glyph abuse: 2024 `守卫刻纹` can store a prepared spell, trigger it later, and if the stored spell requires concentration, the effect lasts for its maximum duration without anyone concentrating. The glyph is destroyed if the warded object/surface is moved more than 10 feet from the casting location, so the real abuse is not “carry a glyph anywhere” by default; it is prebuilding a fixed buff/trap room, stacking multiple paid glyphs, converting concentration buffs or area spells into no-concentration triggers, and then using teleportation, `半位面`, base defenses, or planned encounter locations to bring targets to the glyphs. Audit spell level, upcast slot, 200+ GP diamond dust per glyph, 1-hour casting time unless compressed, trigger wording, target legality, whether the stored spell can target the triggering creature or area, and whether the reviewed feature makes glyph setup easier or more rewarding.
-    Community calibration: `守卫刻纹` + extradimensional storage is commonly discussed as a "buff room", "god box", or demiplane staging exploit. Do not turn that into a blanket S rank for every class that can eventually cast the spells. Treat it as high-level infrastructure that needs downtime, money, spell preparation, slot expenditure, legal triggers, a stable location, and encounter access. It increases the ceiling of prepared full casters and specific builds; it should change a subclass score only when that subclass materially improves the setup, access, trigger reliability, spell storage payoff, or ability to force enemies/allies through the room.
-  - `半位面` (`Demiplane`) storage and staging abuse: 2024 `半位面` creates or reconnects to a persistent 30-foot room through a 1-hour door; objects left inside remain there, creatures can remain unless they choose ejection when the door disappears, and the caster can reconnect to a known demiplane. Abuse exists when a party uses it as a portable fixed location for `守卫刻纹` stacks, stored bodies, `克隆术` containers, bound creatures, dangerous objects, prebuilt terrain, or delayed-cost features. This does not automatically make every stored setup combat-reliable: check access action, who knows the demiplane, whether enemies can follow, whether glyphs/objects were ever moved more than allowed, whether creatures can survive/wait there, and whether the encounter gives time to open and trigger the room.
-  - `涅斯图魔法灵光` (`Nystul's Magic Aura`) type/aura manipulation: 2024 local text says the `伪装` effect can make spells and other magical effects treat a willing creature as another creature type, and the `虚假灵光` effect can alter an object's apparent magic aura. Community discussion often brings this up as counterplay or support for `圣居`, creature-type triggers, detection, glyph conditions, and some binding/control assumptions. Before crediting it as an exploit, verify target willingness, 24-hour duration, 30-day permanence setup, dispel vulnerability, whether the relevant effect checks actual type or magically perceived type, and whether the table treats this as affecting targeting restrictions or only detection/trigger processing. This is a real rules interaction, but it is table-sensitive enough that it should usually be a caveat or design-risk modifier unless the reviewed option directly enables it.
-  - Combined chains: `拟像术` + `祈愿术`, `魔魂壶` + transformation, summon + `异界誓缚` + subclass aura/buff, or any combination with magic items, monster allies, or partner/third-party content can magnify a feature far beyond its printed class boundary. For each chain, state who can access each piece, whether one character can self-enable it or needs a party member, what level and material cost it requires, how many saves/concentration checks/DM rulings it needs, what failure does, and whether it is stable enough to affect balance ranking or should mainly affect design risk notes.
-- When applying abuse analysis, separate four environments: (1) default single-class/default party assumptions, (2) ordinary party cooperation with official spells, (3) magic item / monster ally / story reward assumptions, and (4) open partner / third-party / homebrew assumptions. Stable, repeatable abuse in environments 1-2 can change balance rankings. Environment 3-4 abuse usually belongs in caveats or design-quality risk unless the reviewed content itself grants the enabling piece.
+### 检查目标能否被转化
+
+不能只看预期用途。特性若能作用于友方、盟友、自愿／非敌对生物、受控／失能生物、召唤／创造生物，或态度可改变的生物，必须检查队伍能否把敌人变成合法目标，再利用效果或副作用攻击它。
+
+判断前写出完整过程、所需法术／特性、豁免、专注、持续时间、动作时点、资源费用、死亡／复活代价、DM 裁定和失败环节。按实际收益判断严重程度：如果只是保护受控敌人，未增加显著伤害、控制、强制移动、行动剥夺、即死、资源掠夺或其他进攻收益，通常只需澄清措辞，风险低于借它最大化伤害、封锁行动或免豁免杀死目标。
+
+例如某特性提供 24 小时强力增益，但施法者死亡会让目标死亡或化灰，应检查 `支配怪物`、`支配类人`、`暗示术`、社交胁迫、魅惑或桌面允许的其他控制，能否把敌人变成友方，再故意触发致命副作用。目标资格、豁免失败、传奇抗性、专注、时点、施法者死亡代价、`完全复生术` 成本和 DM 审核都可能让路线不可靠；但若措辞明确允许，仍须影响强度和设计判断。
+
+### 暗示术不是通用支配
+
+`暗示术` 和 `群体暗示术` 是实际可用、但依赖 DM 裁定的工具，不能等同于支配。当前本地 2024 `暗示术` 为二环、专注至多 8 小时；建议必须可完成，不得明显伤害目标或其盟友；目标须能听见并理解，不能免疫魅惑；施法者或盟友伤害目标会结束法术。
+
+社区常讨论的例子包括数小时如实回答问题、让商人用 1 铜币出售商品、让敌人离开战斗去做无害工作，或让守卫／士兵放下武器去做别的无害任务。评分时必须区分：
+
+- 不能把暗示术当成稳定开启所有“友方目标”组合的精神控制。目标须能受魅惑影响，建议须符合桌面认可的合理性，不能直接伤害本人或盟友。
+- 若行为被表述为无害、可完成且符合社交情境，仍可能形成组合，例如“停战离开”“把钥匙拿来”“配合仪式”“在这里等我们准备”“帮助这名盟友”“随我们接受询问”。若另一特性据此将目标视为友方／盟友／非敌对，必须记录准确措辞及所需 DM 裁定。
+- 经济／社交胁迫不是免费便利。社区讨论常把魔法诈骗、强制证词和胁迫交易视为犯罪或战役级后果。可计控制／社交上限，但设计说明必须提示桌面共识、法律后果、敌对证人、反魅惑执法、`解除魔法` 和事后报复。
+
+### 高等级组合逐项核查
+
+高等级组合也必须检查，但理论链条不能自动成为默认玩法。常见问题是某特性本来靠资源归属、持续时间、身体风险、动作或惩罚限制，另一效果却把代价转给了别处。相关时至少检查以下方式。
+
+#### 召唤／创造生物与异界誓缚
+
+2024 `异界誓缚 Planar Binding` 可供吟游诗人、牧师、德鲁伊、魔契师和法师使用，目标为天界、元素、妖精或邪魔，消耗价值至少 1000 GP 的宝石，施法 1 小时，期间目标须一直在 60 尺内；召唤／创造目标的持续时间会延长到与誓缚一致。
+
+若本职／子职能召唤上述类型，检查能否将它变为 24 小时、10 天、30 天、180 天或 366 天的仆从，把战斗期间的伙伴变成长效行动、侦察、传递法术、伤害或功能来源。类型不符、持续太短，或不能在施法期间把目标留在范围内时，不得高估。
+
+#### 魔魂壶与身体转换
+
+2024 `魔魂壶 Magic Jar` 属于法师法术。施法者保留自己的游戏数据，但改用宿主的生命值、生命骰、力量、敏捷、体质、速度和感官。若特性原本靠脆弱身体、低身体属性、死亡风险或受限感官平衡，更强类人生物宿主可能改变这些限制。
+
+核对目标类型、`防护善恶`／`防护法阵`、魅力豁免、壶的距离、壶被摧毁、宿主死亡，以及变形或其他换身效果能否创造合法／更好的宿主。除非角色能可靠取得这些条件，否则作为高风险桌面技巧，不作默认。
+
+#### 拟像术代付资源和后果
+
+2024 `拟像术 Simulacrum` 属于法师法术，创造野兽或类人生物的构装体复制品；生命上限减半，不能升级、短休、长休或施放拟像术，修复昂贵，再施放会摧毁旧拟像。
+
+检查拟像能否替本人消耗法术位、本职／子职资源、反应、每休息次数、物品充能，或承担反噬与惩罚。这会影响靠“你支付资源／承受后果”限制的特性，包括力竭、反噬伤害、危险施法或次数有限的强反应。核对原文的“你”“一个生物”“复制品”“你施放的法术”等是否阻止代付。
+
+#### 祈愿术的复制与压力
+
+2024 `祈愿术 Wish` 在术士和法师表中；其他角色也可能通过经核实的本职、子职、专长、魔法物品或构筑取得。凡实际施放祈愿术，都适用同一复制规则；除非获取特性自己另加限制，不得因私设、诗人、牧师、子职或物品路线而区别处理。
+
+经核实的本地文本为：`你不需要满足目标法术所需的任何前提条件（包括有价值的材料成分）就可以让该法术生效`。本项目将“任何前提条件”解释为包括被复制法术的施法时间、成分、通常法术表访问、法术位消耗和其他施法前提；复制特性或目标法术明确保留的后续限制仍生效。
+
+非复制用途有实际压力，包括施法反噬、力量降为 3 持续 2d4 天，以及 33% 概率失去祈愿术。检查拟像、被誓缚生物、怪物、物品或其他替身能否承受压力，或祈愿术能否绕过通常限制某特性组合的材料／时间／目标条件。复制法术有规则约束；开放改写现实由 DM 裁定，除非评审明示宽松高等级环境，否则不决定默认排名。
+
+在把“有／没有默认祈愿术”作为高阶限制以前，必须查当前本地职业法术表及扩大准备范围的特性，不得依赖旧版记忆或社区简称。PHB2024 术士表包含祈愿术，T4 不得把缺少默认祈愿术当弱点。PHB2024 吟游诗人取得九环诗人法术后，可通过魔法奥秘选择祈愿术；T4 须视为可锁定的选择，不能当成没有。两者仍受准备／已知法术压力、缺少法师法术书／仪式／抄卷体系、不能每日从完整表准备，以及子职新增收益的限制；诗人还须考虑升级替换速度和卷轴限制。
+
+#### 复制法术节省施法时间
+
+2024 `神圣干预` 让牧师以魔法动作选择施法时间不是反应的五环或更低牧师法术，并作为该动作一部分施放，不耗法术位或材料成分。`进阶神圣干预` 可选择祈愿术。祈愿术自身用一个动作，可以复制任意八环或更低法术；按本项目对前提条件的解释，通常也省去被复制法术的长施法时间，除非更具体的本地规则另有要求。
+
+若特性靠长施法时间、材料费用、地点布置或休整需求限制，必须检查神圣干预、进阶神圣干预或祈愿术能否以一个动作完成或绕过布置。例如 `守卫刻纹`（1 小时）、`治疗祷言`（10 分钟）、`圣居`（24 小时）、`克隆术`（1 小时，但 120 天成熟仍须等待）和 `海啸术`（1 分钟）。必须重读被复制法术；持续时间、目标、成熟、放置、专注、区域、触发和施放后的要求，不会一概消失。
+
+社区对 2024 神圣干预的争论常集中于它是否压缩长施法时间，尤其是圣居、治疗祷言和守卫刻纹。本项目按核实的本地措辞，所选法术作为魔法动作的一部分施放。若排名依赖瞬发圣居、动作治疗祷言、免费复活／复原、动作守卫刻纹或动作异界誓缚布置，必须明确写出，并标记桌面裁定敏感性。检查解除魔法、在成分／施法可观察且桌面规则允许时的法术反制、目标类型、距离、效果路径及转移战场等应对办法。
+
+#### 守卫刻纹与固定增益房间
+
+2024 `守卫刻纹 Glyph of Warding` 可以储存准备的法术、稍后触发；储存法术若需专注，触发后可无专注持续至最长时间。但被守护物品／表面离施法点超过 10 尺就会摧毁刻纹，默认不能随身携带到处使用。
+
+实际需检查的是预建固定增益／陷阱房、支付多个刻纹的费用、将专注增益／范围法术变成无专注触发，再用传送、半位面、基地防御或预选遭遇地点带目标进入。核对法术环阶、升环法术位、每个刻纹至少 200 GP 的钻石粉、未被压缩时 1 小时施法、触发措辞、目标资格、储存法术能否作用于触发生物／区域，以及所评特性是否降低布置难度或增加收益。
+
+社区所谓“buff room”“god box”或半位面增益室，不能让所有最终会施法的职业一律得 S。它需要休整、钱、准备、法术位、合法触发、稳定位置和进入遭遇的办法。可以提高准备充分的全施法者与特定构筑的上限；只有子职实质改善布置、取得方式、触发可靠性、储法收益或让敌友通过房间的能力时，才改变该子职评分。
+
+#### 半位面的存放与部署
+
+2024 `半位面 Demiplane` 通过持续 1 小时的门创造或重连一个持久的 30 尺房间。物品可以留存；生物在门消失时若不选择被逐出，也可留在其中；施法者可重连已知半位面。
+
+检查队伍能否把它当成可随时接入的固定地点，储存多重刻纹、身体、克隆术容器、被誓缚生物、危险物品、预制地形或延迟代价特性。储存不等于战斗中可靠可用：核对开门动作、谁知道该半位面、敌人能否跟入、刻纹／物品是否曾超距移动、生物能否存活等待，以及遭遇是否给足开门和触发时间。
+
+#### 涅斯图魔法灵光与类型判定
+
+2024 本地 `涅斯图魔法灵光 Nystul's Magic Aura` 的 `伪装` 可让法术及其他魔法效果把自愿生物视为另一类型；`虚假灵光` 改变物品表现出的魔法灵光。社区常讨论它对圣居、类型触发、侦测、刻纹条件及部分誓缚／控制的支持或反制。
+
+计入组合前，核对目标自愿、24 小时持续、连续 30 天形成永久效果、能否解除、相关效果检查实际类型还是魔法感知类型，以及桌面是否认为它改变目标限制或只影响侦测／触发。确有规则互动，但通常应写成条件说明或设计风险；除非所评选项直接提供关键条件，不宜当稳定收益。
+
+#### 多条路线组合
+
+`拟像术`＋`祈愿术`、`魔魂壶`＋变形、召唤＋`异界誓缚`＋子职光环／增益，以及与物品、怪物盟友、合作／第三方内容的组合，都可能远超单独本职范围。逐条说明谁能取得每部分、能否自给还是需要队友、等级与材料费用、豁免／专注检定／DM 裁定次数、失败后果，以及是否稳定到足以影响强度，或主要应列为设计风险。
+
+## 区分组合所需的环境
+
+必须区分四种环境：默认纯职／默认队伍、使用官方法术的普通队伍合作、魔法物品／怪物盟友／剧情奖励，以及开放合作／第三方／私设内容。前两种环境中稳定可重复的滥用可以改变强度评分；后两种通常写进条件说明或设计风险，除非所评内容本身授予了关键条件。

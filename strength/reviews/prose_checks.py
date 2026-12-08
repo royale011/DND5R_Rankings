@@ -27,6 +27,7 @@ _EXPLICIT = re.compile(
     rf'不(?:到|进|足以升(?:到)?)\s*{_RANK}\s*(?:的原因|$)'
 )
 _SKIP = {
+    '冒险日','战斗能力','非战斗能力',
     '目录','综合评分','设计相关评分','分项评分','分项理由','DPR计算摘要','DPR计算差异',
     '分阶段子职排行榜','UA/合作方/第三方子职分阶段排行榜','路线对照','变体的实测分项','具名实测与适用条件',
 }
@@ -121,7 +122,8 @@ def inspect_prose(text):
 @cache
 def retained():
     source=json.loads((_HERE/'prose-reviewed.json').read_bytes())
-    return {(identity,section,clause):why for identity,rows in source.items() for section,clause,why in rows}
+    from ..readable_prose import wording
+    return {(identity,section,wording(clause)):why for identity,rows in source.items() for section,clause,why in rows}
 
 
 def verify_prose(text, identity=None):

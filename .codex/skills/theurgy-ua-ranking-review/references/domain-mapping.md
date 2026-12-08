@@ -2,56 +2,79 @@
 
 ## 评审对象和来源
 
-The official skill's DPR calculation and `开放改进问题` requirements apply here. For `神圣奇术` as the base mapping hub, list DPR only where the Wizard + Theurgy package or mapped domain creates a meaningful route; impossible aspects receive the official brief `F` explanation. For individual domain mappings, add DPR calculations only when the mapped domain changes a Wizard/Theurgy baseline aspect, such as adding close-range riders, weapon incentives, spell AoE, or damage conversion. `开放改进问题` should focus on Theurgy's domain-spell lock-in, level-14 domain-17 compression, Wizard/Cleric chassis mismatch, and mapped-domain RAW ambiguities rather than repeating generic Wizard commentary.
+本规范沿用公开评审 skill 对 DPR 计算和 `开放改进问题` 的要求。作为映射总入口的 `神圣奇术`，只在法师本职、神圣奇术或映射领域能形成实际伤害路线时列 DPR；无法实现的方面按公开规范简短说明 `F`。单个领域只有改变了法师／神圣奇术的基准表现，才补对应 DPR，例如近战附伤、武器路线、范围法术或伤害转换。
 
-## Effective Source
+`开放改进问题` 应讨论领域法术对选择的限制、14 级提前取得领域 17 级特性、法师与牧师的职业适配，以及映射后的 RAW 歧义。不要重复泛泛的法师评价。
 
-- Treat `神圣奇术 Theurgy` as a `5E UA` resource.
-- The original 5e UA text is only used for source identity and historical comparison. When that original source must be checked, prefer the CN online raw-root if available: resolve Wizard Revisited (UAWizardRevisited, 2017-03-20) through `https://ua.kiwee.top/_generated/index-sources.json` or `https://ua.kiwee.top/_generated/index-props.json`, then fetch the mapped translated JSON path from `https://ua.kiwee.top/`. Use `5etools-unearthed-arcana` as the local EN fallback and sanity check: resolve the relevant Theurgy UA source, usually the Warlock/Wizard UA source entry, through `5etools-unearthed-arcana\_generated\index-sources.json`, then open the referenced JSON. If the CN online JSON is reachable but an individual Chinese entry is missing, use `DND5e_chm` first and `DND2014_legacy` second for translation confirmation before writing a provisional Chinese rendering. Use `DND2014_legacy` / `DND5e_chm` and existing `Rankings` files for Chinese name, local phrasing, and translation confirmation.
-- Follow the official skill's SRD 5.2.1 conversion audit when checking old Theurgy wording or mapped legacy Cleric domains. The project-effective text below remains authoritative, but action names, spell preparation, always-prepared spells, Channel Divinity resource assumptions, armor/weapon training, Magic action, Study action, and level-3 subclass-entry conversion must still be checked against current 2024 class rules before scoring.
-- The effective mechanics for project review are the credited 5.5e-compatible text stored in `Rankings\法师\神圣奇术\README.md`, under the heading `神圣奇术规则（by 落雨随枫）`.
-- Do not use model memory for Theurgy feature text. Re-read `Rankings\法师\神圣奇术\README.md` before every Theurgy review pass.
+<a id="effective-source"></a>
+## 生效源文
 
-## Core Compatibility Rules
+- `神圣奇术 Theurgy` 归入 `5E UA`。
+- 原版 5E UA 用于确认来源身份和历史差异。需要查原版时，优先使用中文在线原始数据：通过 `https://ua.kiwee.top/_generated/index-sources.json` 或 `https://ua.kiwee.top/_generated/index-props.json` 定位 Wizard Revisited（UAWizardRevisited，2017-03-20），再从 `https://ua.kiwee.top/` 读取映射的中文 JSON。英文回退和交叉检查使用 `5etools-unearthed-arcana`：先查 `5etools-unearthed-arcana\_generated\index-sources.json` 中对应的 Theurgy UA 来源，通常在 Warlock/Wizard UA 条目中，再打开所指 JSON。中文在线 JSON 能访问但缺少个别译文时，依次查 `DND5e_chm`、`DND2014_legacy`，之后才使用暂译。这两套资料及已有 `Rankings` 可辅助核对中文名称和表达。
+- 检查旧版神圣奇术或旧牧师领域时，执行公开 skill 的 SRD 5.2.1 兼容检查。下述项目生效文本仍优先；评分前还必须按 2024 本职规则核对动作名称、法术准备、始终准备法术、引导神力资源、护甲与武器受训、魔法动作、研究动作，以及子职入口移至 3 级的影响。
+- 本项目采用 `Rankings\法师\神圣奇术\README.md` 中署名的兼容 5.5E 文本，标题为 `神圣奇术规则（by 落雨随枫）`。
+- 每轮神圣奇术评审前都必须重读上述 README，不得凭模型记忆补写特性。
 
-Use these project rules when mapping a Cleric domain onto Theurgy:
+<a id="core-compatibility-rules"></a>
+## 领域映射规则
 
-- All domain spells and Cleric spells added to the spellbook by Theurgy count as Wizard spells for the Theurgy character.
-- Other Wizards cannot copy Cleric spells gained by Theurgy from that spellbook.
-- `奥术入信 Arcane Initiate`: whenever the character gains a Wizard level, one Wizard spell that would be added to the spellbook may be replaced by a spell from the chosen Cleric domain, limited by spell slots. After all domain spells are added, the replacement may use any Cleric-list spell, still limited by spell slots.
-- `引导奥秘 Channel Arcana` uses the domain's level-3 Channel Divinity option through the Theurgy Channel Arcana resource.
-- If a Theurgy feature uses wording that refers to Cleric level, replace it with Wizard level.
-- Channel Arcana / Channel Divinity use count follows the multiclass Channel Divinity rule.
-- Save DC for Channel Arcana effects equals Wizard spell save DC.
-- Wisdom-based uses/effects from mapped Cleric-domain features become Intelligence-based.
-- If a mapped domain feature points to Cleric spells, it points to the Theurgy character's Wizard spells.
-- `奥术侍僧 Arcane Acolyte` at Wizard 6 grants the chosen domain's level-3 non-Channel-Divinity benefits, but never grants weapon or armor proficiency.
-- `奥术祭司 Arcane Priest` at Wizard 10 grants the chosen domain's level-6 benefit.
-- `奥术大祭司 Arcane High Priest` at Wizard 14 grants the chosen domain's level-17 benefit.
+将牧师领域映射到神圣奇术时，必须遵守以下规则：
 
+- 通过神圣奇术加入法术书的领域法术和牧师法术，都视为该角色的法师法术。其他法师不能从这本法术书抄录这些牧师法术。
+- `奥术入信 Arcane Initiate`：每次取得法师等级，可以将本来加入法术书的一道法师法术替换为所选领域的一道领域法术，环阶受法术位限制。所有领域法术加入后，才可改从完整牧师法术表中选择，仍受法术位限制。
+- `引导奥秘 Channel Arcana` 使用领域 3 级的引导神力选项，消耗神圣奇术的引导奥秘资源。引导奥秘／引导神力次数按兼职引导神力规则处理。
+- 特性提到的牧师等级改为法师等级；引导奥秘的豁免 DC 使用法师法术豁免 DC；领域特性中基于感知的次数或效果改用智力；领域特性指向的牧师法术改为该角色的法师法术。
+- 法师 6 级的 `奥术侍僧 Arcane Acolyte` 取得所选领域 3 级中不属于引导神力的收益，但绝不授予武器或护甲熟练。
+- 法师 10 级的 `奥术祭司 Arcane Priest` 取得领域 6 级特性。
+- 法师 14 级的 `奥术大祭司 Arcane High Priest` 取得领域 17 级特性。
+
+<a id="review-focus"></a>
 ## 逐领域的得失
 
-## Review Focus
+每篇评审都必须分别说明三部分贡献：
 
-Each Theurgy-domain review must explicitly separate:
+- **法师本职**：法术书、仪式、准备的法师法术、`奥术回想`、`记忆法术`、高环法师法术、`法术精通`、`招牌法术`。
+- **神圣奇术本身**：领域／牧师法术转入法术书、引导奥秘、`神圣奥能`，以及取得牧师法术的选择压力。
+- **领域新增收益**：法师 3／6／10／14 级实际取得的领域法术和特性。
 
-- Wizard chassis contribution: spellbook, rituals, prepared Wizard list, `奥术回想`, `记忆法术`, high-level Wizard spells, `法术精通`, and `招牌法术`.
-- Theurgy base package: domain/Cleric spellbook conversion, Channel Arcana, `神圣奥能`, and Cleric-list access pressure.
-- Domain increment: the actual mapped domain spells and features at Wizard 3 / 6 / 10 / 14.
-- Cleric spell access timing: before every chosen domain spell has been added to the spellbook, `奥术入信` is mostly locked to that domain's domain-spell list. A normal Cleric domain has ten domain spells, but the actual open-Cleric-list timing depends on domain-spell redundancy, Wizard spellbook access, and scroll-scribing assets. In the best reasonable case, if the reviewer can identify the two domain spells that are actually worth taking through `奥术入信` at lower levels, the remaining domain spells are already Wizard spells or can be acquired as Wizard spells through ordinary spellbook / scroll-scribing rules, and the DM allows enough scroll, gold, and downtime support, the theoretical minimum level for the first free Cleric-list replacement is Wizard level 10. In the worst normal case, the Theurgy Wizard must spend levels 3-12 adding all ten domain spells, so open Cleric-list replacement starts at level 13. From the first open pick onward, this is still only one Cleric-list replacement per Wizard level; it is not the same as a true Cleric preparing from the whole Cleric list every day. Like Bard `魔法奥秘 Magical Secrets`, early free picks may need to backfill low-level staples that the character did not previously have, rather than immediately taking the highest-level Cleric spells. Every Theurgy-domain review must state whether that domain is closer to the level-10 early-open case, the level-13 worst case, or a middle case, and whether the domain spells themselves are strong enough that the delay is acceptable. Domains with weak, narrow, redundant, or low-level-heavy domain spells delay access to the open Cleric list and should not be scored as if the Theurgy Wizard freely chooses from the whole Cleric list from level 3. Domains with strong always-useful domain spells or fewer painful redundancies reach the open-Cleric-list phase with less opportunity cost.
-- Chassis synergy check: do not assume a Cleric-domain feature remains equally good on a Wizard. If the mapped domain encourages melee, weapon attacks, standing in a duration aura, armor/shield tanking, or repeated front-line concentration, ask whether the Wizard chassis can actually support that plan. In 5.5e / 2024, `克敌先击 True Strike` no longer grants advantage; it is an action-cast cantrip that makes one attack with a proficient weapon worth at least 1 CP, uses the spellcasting ability for that attack and damage roll, can convert the damage type to radiant, and gains extra radiant damage at cantrip breakpoints. A Wizard can also use `魔法学徒（德鲁伊） Magic Initiate (Druid)` as an `起源专长` route to obtain `橡棍术 Shillelagh`, improving staff/club-based melee ability. These are real melee patches, but they do not grant armor/shield proficiency, Extra Attack, martial durability, free advantage, or a front-line action loop; they also carry origin-feat, bonus-action/setup, weapon, and action-opportunity costs. Domains such as War- or Death-style packages must be scored by actual Wizard usability, not by how well they work on Cleric.
-- Abuse vigilance: some mapped domains can create unusual timing or multiclass openings because Theurgy moves a Cleric domain's level-17 feature to Wizard level 14. The main warning case is `奥秘领域 Arcana Domain`: if its level-17 feature grants high-level Wizard spells, a Theurgy Wizard may receive those spell choices at Wizard 14. A pure Wizard 14 cannot yet cast 8th- or 9th-level spells, but a multiclass character may later obtain 8th/9th-level spell slots through the multiclass spellcasting rules while keeping those granted spells known/in the spellbook, then combine them with other class benefits such as Sorcerer metamagic, Bardic Inspiration or martial Bard features, Artificer utility, Paladin/Ranger martial chassis, or Paladin aura if ability scores allow. Treat these as abuse vectors to analyze explicitly; do not automatically declare them `EX` or `S+`, but do not ignore the rule interaction.
-- Limits: level-up-only spellbook replacement pressure, prepared spell pressure, action economy, concentration conflict, Channel Arcana use limits, table sensitivity of Cleric spell access as Wizard spells, and whether the domain feature still works cleanly when moved to an Intelligence-based Wizard.
+### 何时能自由选牧师法术
 
-Do not score every Theurgy mapping as `S` merely because the Wizard chassis is strong. If the domain contributes little beyond spell access, say that the result mainly rides the Wizard chassis and use the appropriate `S-` / `A+` / lower rank.
+在全部领域法术都加入法术书以前，`奥术入信` 主要受该领域法术表限制。普通领域有十道领域法术；何时开放完整牧师表，取决于重复法术、法术书获取条件和抄卷资源。
 
-Theurgy-domain reviews must not be generated with a fixed repeating paragraph shell. Avoid using the same three headings or stock clauses in every mapped-domain file, such as repeatedly splitting every `详细评价` into `领域法术与开放牧师表时间` / `映射特性与法师底盘` / `本轮校准结论`, or repeatedly saying that a score cannot be raised only because of the Wizard chassis. Those checks remain required, but the prose must be written around the actual mapped domain: what its domain spells do to `奥术入信`, what its Channel Divinity option does through `引导奥秘`, whether its non-Channel features survive on a Wizard, whether it asks for armor/weapon/front-line behavior the Wizard does not have, and whether the level-14 early domain-17 mapping creates a real boundary issue. `队伍定位调整`, `详细评价`, `综合评分` reasons, and design-score reasons should read as domain-specific analysis, not as a template with the domain name replaced.
+最有利的合理情况是：低等级真正需要用 `奥术入信` 取得的只有两道，其他领域法术本来就是法师法术，或能按普通法术书／抄卷规则取得，而且 DM 提供了足够卷轴、金币和休整时间。评审必须具体指出这两道法术，才能使用理论上最早的 **法师 10 级**首次自由选牧师法术的情况。普通最差情况则要从 3–12 级逐一加入十道领域法术，**13 级**才开始自由替换。
 
-## Mapping Examples
+开放后仍是每个法师等级最多一次牧师法术替换，绝不是像牧师那样每天从完整表准备。与吟游诗人的 `魔法奥秘 Magical Secrets` 相似，最初几次自由选择可能需要补齐早期缺少的低环常用法术，不能全部当成最高环新法术。
 
-Use these as sanity checks when building a full review:
+每篇必须说明更接近 10 级、13 级还是中间情况，并判断领域法术本身是否值得这段等待。弱、狭窄、重复或偏重低环的领域法术会推迟自由选择；不能按 3 级起就能自由选完整牧师表评分。常用法术多、重复选择代价低的领域，进入自由选择阶段时损失较少。
 
-- `神圣奇术（5E UA） - 知识领域`: level 3 gains Theurgy base package, `神圣奥能`, and the domain's level-3 Channel Divinity option through `引导奥秘`; level 6 gains the domain's level-3 non-Channel-Divinity benefits through `奥术侍僧`, excluding weapon/armor proficiency; level 10 gains the domain's level-6 feature; level 14 gains the domain's level-17 feature. Any Wisdom-based wording becomes Intelligence-based.
-- `神圣奇术（5E UA） - 生命领域`: level 6 does not grant heavy armor or weapon proficiency even if a legacy source would; the mapped healing feature matters only if the Theurgy Wizard actually prepares and casts healing spells. Domain spells become Wizard spells in the spellbook, but prepared-spell pressure remains real.
-- `神圣奇术（5E UA） - 光明领域`: level 3 can use the domain's Channel Divinity option through Channel Arcana; level 6 receives the domain's level-3 non-Channel-Divinity defensive/light feature; level 10 receives the domain's level-6 protection/reaction-style feature if present in the verified source; level 14 receives the domain's level-17 offensive light/fire feature. Check whether action/reaction and concentration costs compete with normal Wizard defenses and control.
-- `神圣奇术（5E UA） - 和平领域`: if using the mapped official/legacy domain source, do not assume the Theurgy Wizard gets a Cleric's whole domain package at level 3. Channel Divinity comes through Channel Arcana at level 3, non-Channel level-3 benefits arrive at Wizard 6, level-6 benefits at Wizard 10, and level-17 benefits at Wizard 14. This timing can still be very strong, but the delay and resource channel matter.
+### 领域特性能否适用于法师
+
+牧师用得好的特性，不一定适合法师。领域若鼓励近战、武器攻击、长时间站在光环内、靠护甲盾牌承伤或在前线维持专注，必须核对法师实际能否支撑。
+
+2024／5.5E 的 `克敌先击 True Strike` 不再提供优势。它是以动作施放的戏法，用一件自己熟练且价值至少 1 CP 的武器攻击一次，攻击和伤害使用施法属性，可将伤害变为光耀，并在戏法升级点增加光耀伤害。法师也可以通过起源专长 `魔法学徒（德鲁伊） Magic Initiate (Druid)` 取得 `橡棍术 Shillelagh`，改善短棍／木棒近战。
+
+这些是实际可用的补足方式，但不授予护甲／盾牌熟练、额外攻击、武职耐久、免费优势或完整的前线行动方式。还要计算起源专长、附赠动作和准备、武器及动作机会成本。战争、死亡等领域必须按法师实际能用出的效果评分。
+
+### 提前取得高等级领域特性
+
+神圣奇术把领域 17 级特性提前到法师 14 级，可能产生异常的取得时点或兼职组合。重点检查 `奥秘领域 Arcana Domain`：若其 17 级特性授予高环法师法术，神圣奇术可能在法师 14 级先取得这些选择。
+
+纯职法师 14 级还不能施放八、九环法术，但兼职角色之后可能通过兼职施法规则取得对应法术位，同时保留已知／法术书中的法术，并组合术士超魔、诗人激励或武职诗人特性、奇械师功能、圣武士／游侠武职能力，或在属性允许时加入圣武士灵光。必须具体分析这些组合，不能直接判 `EX` 或 `S+`，也不能忽略。
+
+### 限制和行文
+
+必须检查升级时才能替换法术的压力、准备数量、动作竞争、专注冲突、引导奥秘次数、将牧师法术视为法师法术所需的桌面裁定，以及领域特性改用智力后是否仍能顺畅运行。
+
+不要只因法师本职强就把所有映射都评为 `S`。领域若主要只增加法术访问，应如实说明主要收益来自本职，并按现行评分标准查档。旧规范中的 `S-` 不属于现行综合档位，不得沿用。
+
+不得用循环套话批量生成领域评审。不要每篇都固定套用“领域法术与开放牧师表时间／映射特性与法师底盘／本轮校准结论”三段，也不要重复一句“不能只因法师本职强就加分”。这些检查仍然必须做，但文字应围绕该领域的实际表现：它怎样影响 `奥术入信`，引导神力通过引导奥秘能做什么，其他特性能否在法师身上保留效果，是否要求法师缺少的护甲、武器或前线能力，以及 14 级提前映射是否产生实际问题。`队伍定位调整`、`详细评价`、`综合评分` 理由和设计评分理由都必须具体到该领域。
+
+<a id="mapping-examples"></a>
+## 映射示例
+
+完整评审可用下列例子核对时点：
+
+- **知识领域**：3 级取得神圣奇术基础特性、`神圣奥能`，并通过引导奥秘使用领域 3 级引导神力；6 级通过奥术侍僧取得领域 3 级其他收益，排除武器／护甲熟练；10 级取得领域 6 级特性；14 级取得领域 17 级特性。感知相关措辞改用智力。
+- **生命领域**：即使旧源文授予熟练，6 级也不取得重甲或武器熟练。治疗特性只有在法师实际准备并施放治疗法术时才有收益。领域法术进入法术书后视为法师法术，仍占准备资源。
+- **光明领域**：3 级通过引导奥秘使用领域引导神力；6 级取得领域 3 级非引导神力的防御／光明特性；10 级取得经核实源文中的领域 6 级保护／反应特性；14 级取得领域 17 级光明／火焰进攻特性。核对动作、反应、专注是否与普通法师防御和控制竞争。
+- **和平领域**：使用映射的官方／旧版领域时，不得假设法师 3 级就取得牧师完整领域组合。引导神力在 3 级通过引导奥秘取得，领域 3 级其他收益在法师 6 级取得，领域 6 级收益在法师 10 级取得，领域 17 级收益在法师 14 级取得。即使组合很强，也必须计算延迟和资源限制。

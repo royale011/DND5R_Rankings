@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [三类表现与读者文案](2026-12-08-reader-dimensions.md)记录能力归类、公开说明和页面调整；原始子项权重、成绩与档位保持不变。新的 PvE 建模暂缓。
+
 - [T1 低分段修订](band-sensitivity/README.md#t1-低分段修订)只调整 C+ 下限至 P33.5，记录改档范围和四批对照。
 
 - [四阶独立复核与权重影响](independent-confirmation.md)记录复原历史输入、双机测量及核验方法，附逐阶段证据及[惧恶之手机动题勘误](independent-confirmation.md#惧恶之手的单独勘误)。

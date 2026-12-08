@@ -1,46 +1,95 @@
-# 设计质量的判例与适用条件
+# 设计评价的常见问题与适用条件
 
 ## 五项评分与设定绑定资源
 
-9. Apply design-score separation.
-   - Five design items: `设计质量`, `主题`, `能力设计质量`, `主题与能力关联度`, `结构成熟度`. Before assigning any design row, read [设计评分细则 v2.1](design-rubric-v2.md); it is the authority for each item's grade anchors, adjacent boundaries, unrated status and rubric-version marker.
-   - `设计质量` is the overall design judgment. It should synthesize theme, feature design, theme-feature alignment, structural maturity, clarity, complexity, compatibility, resource boundaries, table burden, abuse risk, and ecosystem health. Do not write it as a second copy of `能力设计质量`, and do not calculate it as an arithmetic average of the other rows.
-   - Make design ranks from a cold, individual reading of the current public text. Do not let author history, previous review conclusions, current conversation, our conversation, prompt pressure, source-diff direction, emotional context, or version-recovery narrative silently raise or lower `设计质量`, `主题`, `能力设计质量`, `主题与能力关联度`, or `结构成熟度`. Those materials may be discussed in a separate historical/context section when relevant, but the ordinary design table must be scoreable by a reader who only sees the current formal source and this rubric.
-   - Separate public design execution from historical / authorial / emotional completion. A work can have high `主题` and `主题与能力关联度` because its current text expresses a coherent fantasy, while `设计质量` or `能力设计质量` is lower because the public rules surface is dense, cognitively costly, edge-case heavy, or table-trust dependent. Conversely, a historically important recovery or creator-facing breakthrough does not automatically make the public design score `A`.
-   - Use the five separate item tables in [设计评分细则 v2.1](design-rubric-v2.md), not a mixed theme/mechanics anchor. Give positive evidence for high grades and the actual scope/consequence of gaps for lower grades; absence of an invalid penalty does not by itself prove `S`. The grade alphabet remains `design-v1.0`; the active judgment rubric is `design-rubric-v2.1`. Keep old unmarked design tables on the legacy rubric until independently re-reviewed.
-   - `主题` evaluates concept, fantasy, identity, source fit, and how recognizable the class/subclass is as a theme. It should not be used to praise mechanics unless the mechanics are only being mentioned as theme expression.
-   - When a class, subclass, feat, spell, item, or build is bound to setting lore, verify the latest relevant lore context online before judging source fit or theme drift. Do not trust model-memory setting knowledge first, especially for living settings such as the Forgotten Realms where current products may be in the late 15th or early 16th century DR and may differ from older novels, campaign books, or wiki-era assumptions. Use online lore/context checks to understand current status, then use the verified 5etools JSON plus `DND5e_chm` / `DND2014_legacy` translation confirmation as the mechanical authority for feature names and rules wording.
-   - Mandatory lore-bound design checks apply to setting-bound partner / third-party resources unless the user explicitly narrows the task. Current mandatory range includes, but is not limited to, `荒洲探险家指南` / EGW and Tal'Dorei / Exandria, `血猎手 Blood Hunter` as a Critical Role / Exandria / Claret Orders class, `鬼魅幽谷` / Grim Hollow and Etharis, `歪曲之月` / The Crooked Moon and Druskenvald or Wickermoor Hollow, `德拉肯海姆` / Drakkenheim and delerium contamination, `谦卑林` / Humblewood and Everden, `黯潮之书` / Book of Ebon Tides and the Shadow Realm, `胧忆岛` / Obojima: Tales from the Tall Grass and Tales from Yatamon, `阿芒凯` / Plane Shift: Amonkhet, and Cthulhu-mythos setting content. Also apply this rule to `斯翠海文` / Strixhaven UA because the subclass concepts are tied to Arcavios and the five colleges. For first-party setting-bound subclasses, include at least `精魂学院 College of Spirits` and `死灵宗主 The Undead` as `鸦阁 Ravenloft` / Domains of Dread options, and `月之术法 Lunar Sorcery` as `龙枪 Dragonlance` / Krynn moon-magic content. Explicitly excluded from this mandatory lore-bound pass unless the user asks otherwise: `邪狱使 Illrigger`, `铳士 Gunslinger`, `拳斗士 Pugilist`, and all `秘密尖塔` / Valda's Spire subclasses.
-   - For local `血猎手 Blood Hunter`, treat the reviewed source as the 2022 D&D Beyond / Critical Role update when the local file matches that version. Community discussion and news around the 2022 update commonly note that the class became more flexible and less punishing than earlier versions, but still carries self-damage, resource fragmentation, attribute pressure, and 5e-era text complexity. Use that as power-calibration context only after verifying the local features; do not raise or lower Blood Hunter ranks merely because it is Critical Role / Exandria material.
-   - Do not treat every partner / third-party book as lore-bound by default. If the source is primarily campaign-agnostic or plug-and-play, such as `狮鹫鞍包`, run the lore-bound design check only when the individual review file or source text explicitly binds the option to a named setting, faction, region, god, cosmology, or story premise. Otherwise, review it as a portable mechanical/theme option and remove it from lore-specific calibration passes.
-   - If the setting or lore source for a partner / third-party / UA option is unclear from the local file, search the web first to identify the current source setting and its main fantasy before scoring `主题` or `主题与能力关联度`. Do not guess a setting from the subclass name alone.
+设计分包括 `设计质量`、`主题`、`能力设计质量`、`主题与能力关联度`、`结构成熟度`。定任何一项前，必须读[设计评分细则 v2.1](design-rubric-v2.md)，以其中各项的档位、相邻边界、暂不评级条件和版本标记为准。
+
+`设计质量` 是对整体设计的判断，要综合主题、能力、两者配合、结构成熟度、清楚程度、复杂性、兼容性、资源边界、桌面负担、滥用风险及生态影响。它不是“能力设计质量”的复述，也不对其他行作算术平均。
+
+每次独立阅读当前公开正文。作者历史、旧评、当前或过去对话、提示词压力、改稿方向、情绪背景与版本恢复叙事，不得使普通五项设计分升降。必要时另设历史／背景部分；设计表须能由只见当前正文和量尺的读者理解。
+
+公开规则的执行质量与创作过程的历史／个人价值分开。主题清楚、幻想一致，可以让“主题”与“关联度”较高，同时规则密集、边界复杂或陌生桌面难执行，使总体或能力设计较低。创作者取得重要进展也不自动等于公开设计 `A`。
+
+分别使用五张评分表，不把主题与机制混成同一锚点。高分给正面证据，低分说明缺口的范围和后果；排除了不成立的扣分理由，不等于已证明 `S`。档位字符仍为 `design-v1.0`，判断细则为 `design-rubric-v2.1`。旧的未标记设计表，未经独立重评继续按旧规则读取。
+
+### 主题与世界观
+
+“主题”看概念、幻想、身份、来源贴合度，以及读者能否辨认该职业／子职的主题。提机制时只能用来说明主题表达，不能借此赞扬强度。
+
+职业、子职、专长、法术、物品或构筑明确绑定世界观时，评价来源贴合或主题偏移前，必须在线核相关的最新设定，不能先信模型记忆。尤其被遗忘的国度等持续出版世界，当前产品可能已到 DR 十五世纪末或十六世纪初，与旧小说、战役书或旧 Wiki 假设不同。世界观资料用于核背景；特性名称与机制仍以已核 5etools JSON 和本地中文文本为准。
+
+除用户明确收窄任务，下列绑定设定的资源必须核世界观，且不限于这些例子：
+
+- `荒洲探险家指南`／EGW、Tal'Dorei／Exandria。
+- `血猎手 Blood Hunter` 的 Critical Role／Exandria／Claret Orders 背景。
+- `鬼魅幽谷`／Grim Hollow 的 Etharis。
+- `歪曲之月`／The Crooked Moon 的 Druskenvald 或 Wickermoor Hollow。
+- `德拉肯海姆`／Drakkenheim 的 delerium 污染。
+- `谦卑林`／Humblewood 的 Everden。
+- `黯潮之书`／Book of Ebon Tides 的 Shadow Realm。
+- `胧忆岛`／Obojima: Tales from the Tall Grass、Tales from Yatamon。
+- `阿芒凯`／Plane Shift: Amonkhet，以及克苏鲁神话设定内容。
+- `斯翠海文`／Strixhaven UA 的 Arcavios 与五学院。
+- 第一方中至少包括 `精魂学院 College of Spirits`、`死灵宗主 The Undead` 的 `鸦阁 Ravenloft`／Domains of Dread，以及 `月之术法 Lunar Sorcery` 的 `龙枪 Dragonlance`／Krynn 月之魔法。
+
+除用户另有要求，`邪狱使 Illrigger`、`铳士 Gunslinger`、`拳斗士 Pugilist` 和全部 `秘密尖塔`／Valda's Spire 子职不列入这项强制世界观检查。
+
+本地血猎手若与 2022 D&D Beyond／Critical Role 更新一致，就按该版评价。关于该次更新更灵活、较少自损惩罚，但仍有生命消耗、资源分散、属性压力和旧 5E 文本复杂性的讨论，只能在核特性后用于强度校准；不能因它属于 Critical Role／Exandria 就升降档。
+
+也不能默认所有合作方／第三方书都绑定世界观。`狮鹫鞍包` 等可跨战役使用的资源，只有本作明确绑定某世界、阵营、地区、神祇、宇宙观或故事前提时，才做相应世界观检查。否则按可移植的机制与主题评价。来源设定不清时，评分“主题”或“关联度”前先查明，不根据子职名猜。
 
 ## 继承术语、上游歧义与主题偏移
 
-- `能力设计质量` evaluates the actual feature mechanics: action economy, resources, recharge, scaling, rules clarity, target limits, concentration / reaction pressure, bounded-accuracy impact, compatibility patches, bookkeeping, and exploit resistance. It may be lower than power when the feature is strong but unhealthy.
-- Do not lower `能力设计质量` or `设计质量` merely from raw word count, number of subfeatures, number of options, or the existence of one complex feature cluster. Separate: (1) one-time onboarding / build-choice complexity, (2) occasional reference or lookup burden, and (3) recurring operational burden during ordinary play. Judge whether complexity is localized, modular, player-controlled, infrequent, cross-table executable, and proportionate to a distinct mechanical or thematic payoff. Necessary and well-organized complexity remains a real cost, but it does not automatically cap a design at `A-`; conversely, thematic necessity does not excuse repeated bookkeeping, mass rolling, frequent lookup, or recurrent table negotiation.
-- Official design often uses concise natural language and assumes DM adjudication. Do not punish concise wording by itself. Good feature text should stay brief when it merely inherits ordinary rules, but it must become precise when it creates an exception to action economy, spell slots, components, concentration, caster identity, target legality, duration, recharge, hit/save resolution, or resource ownership. Repeating inherited default rules can lower elegance/readability; omitting the critical boundary of a self-made exception can lower `能力设计质量` and sometimes `设计质量`.
-- Some RAI / table-adjudication room is healthy design, not a defect. It is usually acceptable when the open edge is visible to the reader, narrow in scope, easy for a DM to decide at the table, tied to a late-tier or costly feature, and does not decide who pays resources, who takes actions, who counts as caster/target, whether concentration/components are waived, whether a recharge loop exists, or whether the feature works at all. It is usually a design problem when the open edge hides a major power mode, changes target legality, shifts resource ownership, creates a loop, determines whether an encounter/story tool is bypassed, or forces repeated table negotiation during ordinary use. When scoring, distinguish "concise but adjudicable" from "underdefined exception"; the former may be noted without lowering rank, while the latter can lower `能力设计质量` or `设计质量`.
-- Treat current official same-pattern wording as strong evidence that a phrase is clear enough for public rules text. If a 2024 official feature uses the same timing / resource / action structure, do not require a more explicit alternative merely because it sounds safer. Recommend a wording change only when the reviewed text creates a real execution ambiguity, changes the official pattern's behavior, or combines that pattern with a new exception. Example: 2024 Paladin `圣洁武器 Sacred Weapon` and `仇敌誓言 Vow of Enmity` use `当你执行攻击动作时` for Channel Divinity effects tied to the Attack action. For the same kind of feature, `作为该攻击动作的一部分` can be a stylistic alternative, but it is not required for clarity by itself.
-- For spell-delivery features, distinguish explicit waivers from inherited spell rules. When a feature clearly states the changed boundaries, such as action used, eligible spell list / level, excluded casting times, no spell slot, or waived material components, any unmentioned target, range, duration, concentration, attack/save, and non-waived components continue to follow the spell's normal rules unless the feature says otherwise. 2024 `神圣干预 Divine Intervention` is a useful official pattern: it does not restate every target/range/duration/concentration rule, yet the inheritance is clear. For arbitrary spell-pool features, still audit spell-list boundary, lookup burden, cooldown, action timing, components, and concentration; a catch-all reminder that unchanged spell rules still apply may be suggested for reader comfort, but it is not mandatory and should not be treated as a design flaw when the inherited rules are already clear to a normal table.
-- Do not demand redundant reminders for normal d20 inheritance. In 2024 rules, `攻击检定` is a `D20 检定`, and the `重击` / attack-roll rules already handle natural 20 on attacks as an automatic hit and critical hit regardless of modifiers or AC. Natural 1 / automatic miss on attacks should be verified from the current local attack-roll wording before citing it, but if the current rule already provides it, a feature that merely adds to an attack roll does not need to restate "natural 1 still misses." Do not generalize attack-roll natural 1/20 rules into all ability checks or saving throws unless the current verified source says so.
-- Treat verified official rules terms as normal vocabulary. If a word or phrase can be verified in the current rules glossary, condition rules, action rules, monster/stat-block terminology, spell rules, item rules, or another official rules location, and its meaning is sufficient for the reviewed feature, do not require the reviewed text to define or manage it again. Use a short explanation in the review only when readers may need orientation. Example: if `Bloodied` / `浴血` is verified as an official rules-glossary term, a feature may use that term without a homebrew-specific definition; evaluate the feature's trigger, scaling, and effect, not the mere use of the term. Require extra wording only when the feature changes the official term's meaning, combines it with a new exception, or relies on a term whose official meaning is not actually sufficient for execution.
-- Do not reduce a rules condition or keyword to its most common optimization stereotype when scoring theme. Conditions such as `Invisible`, `Frightened`, `Charmed`, `Blinded`, `Prone`, `Restrained`, or `Bloodied` can express protection, pressure, panic, concealment, revelation, desperation, or transformation depending on the surrounding feature. Judge the actual rules context: light level, visible emanations, enemy knowledge of the area, target count, action cost, duration, counterplay, whether hiding is actually enabled, whether attacks reveal position, and what the feature's other effects are doing. For example, granting `Invisible` inside a bright protective aura is not automatically a stealth feature; it may be a defensive veil or "known light, unknown figures" effect if the text and mechanics support that reading. Penalize theme drift only when the actual play pattern contradicts or replaces the stated fantasy, not because a keyword is commonly associated with another archetype.
-- When a feature grants, spends, transfers, or improves access to a resource, condition, rule object, or named game term, verify that object's own eligibility limits before judging the feature boundary. If the underlying object is limited to PCs, creatures, allies, spellcasters, weapon users, a specific action, a specific rest cycle, or another official scope, the reviewed feature normally inherits that scope unless it clearly overrides it. Expanding target wording beyond the underlying object's eligible scope is not automatically unbounded when the extra targets still cannot receive or use the resource; it becomes a real audit point when the wording actually bypasses the object's verified limit.
-- For third-party / partner design scoring, apply the same precision principle more directly because public non-WotC text has less access to future official rulings. A printed sidebar, formal FAQ, bundled rule note, or updated source text can protect design quality when it cleanly explains a complex exception without bloating the main feature. Outside clarifications can mitigate but should not erase the penalty for a core published feature that cannot be run cross-table without the clarification.
-- `主题与能力关联度` evaluates whether the mechanics actually deliver the stated theme. A strong feature that could belong to any subclass should not automatically score high here.
-- Be vigilant for design-expression drift: a class/subclass may state or imply one fantasy, but its actual feature incentives, action loop, resource pressure, or table behavior may express something else. Judge the intended theme, the actual mechanics, and the resulting play pattern as three separate layers before scoring alignment. Examples of drift include: a protector theme that mainly rewards personal DPR, a control theme whose best play is passive damage, a scholarly theme that functions mostly as arbitrary spell theft, a monster-hunter theme that lacks target access or information tools, or a subclass whose named feature suggests one narrative but mechanically pushes an unrelated optimization loop.
-- Design-expression drift should normally lower `主题与能力关联度`. If the drift is broad enough that the subclass reads as unfocused, parasitic on generic class power, or misleading to players, also lower `设计质量`. If the drift comes from unclear triggers, mismatched resources, action-economy incentives, or exploit-prone wording, it may also lower `能力设计质量`.
-- Do not punish a subclass merely because it has secondary tools outside its theme. Punish drift only when the strongest or most repeated play pattern contradicts, buries, or replaces the advertised fantasy.
+### 复杂度与规则边界
+
+“能力设计质量”看动作、资源、恢复、成长、规则清楚程度、目标限制、专注／反应压力、有界准确性、兼容补丁、记账和滥用防范。能力强但不健康时，设计分可以低于强度。
+
+不单凭字数、子效果／选项数量或一个复杂能力组扣分。分清一次学习／构筑选择、偶尔查表，以及通常游戏中的反复操作负担。核复杂性是否集中、模块清楚、由玩家控制、不常发生、跨桌可执行，并与独特机制或主题收益相称。必要而有条理的复杂度仍有成本，但不自动把设计封顶在 `A-`；主题需要也不能开脱反复记账、大量投骰、频繁查阅或不断协商。
+
+继承普通规则时可以简洁。自己改变动作、法术位、成分、专注、施法者身份、目标合法性、持续、恢复、命中／豁免或资源归属时，必须写清新增边界。重复常规规则可能损害阅读，漏掉自创例外的关键边界则可能降低能力或整体设计质量。
+
+可见、范围窄、容易当场裁决、取得较晚或成本较高，且不决定谁支付、谁行动、谁算施法者／目标、是否免专注／成分、是否形成循环或能否运行的边缘裁定，通常可以接受。隐藏主要强度模式、改变目标／资源、形成循环、决定能否绕过遭遇或剧情，或日常反复协商的歧义，则应按问题影响扣分。区分“简洁且能裁决”和“例外缺少定义”。
+
+官方同结构措辞是清楚程度的重要证据，不因更长的写法看起来保险就要求重写。例如 2024 圣武士 `圣洁武器 Sacred Weapon` 和 `仇敌誓言 Vow of Enmity` 使用 `当你执行攻击动作时`；同类特性写 `作为该攻击动作的一部分` 可是风格选择，但不是必补的澄清。只有实际改变行为、引入新例外或产生真实执行歧义时，才建议改。
+
+### 施法、d20 和术语继承
+
+授法特性明确改变动作、可选法表／环级、排除施法时间、免法术位或材料成分时，未提及的目标、射程、持续、专注、攻击／豁免和其余成分仍按法术正常规则，除非正文另说。2024 `神圣干预 Divine Intervention` 没有重抄所有常规法术规则，继承关系仍清楚。
+
+任意法术池仍须核法表边界、查表负担、恢复、动作、成分和专注。为读者方便可建议一句常规规则提醒，但普通桌面已能明确继承时，不把缺少这句当作设计缺陷。
+
+`攻击检定` 是 `D20 检定`；2024 重击／攻击规则已经处理攻击自然 20 不看修正和 AC 而命中、重击。自然 1 自动失手仍先核当前本地原文；规则已提供时，单纯给攻击加值的特性不必重述“自然 1 仍失手”。不得把攻击的自然 1／20 规则推广到所有能力检定和豁免，除非当版文本明确如此。
+
+已核术语表、状态、动作、怪物数据、法术、物品或其他官方来源的用语，足以执行时不必重新定义。比如 `Bloodied`／`浴血` 已是正式术语，就评其触发、成长与效果，而不是因用了该词扣分。只有改变术语原意、叠加新例外或既有定义不足以执行时，才需要额外说明。
+
+### 主题是否与玩法一致
+
+不能只按关键词最常见的优化印象评主题。`Invisible`、`Frightened`、`Charmed`、`Blinded`、`Prone`、`Restrained`、`Bloodied` 可随上下文表达保护、压迫、惊惧、遮蔽、揭露、绝境或变形。
+
+要看实际光照、可见光环、敌人是否知道区域、目标数、动作、持续、反制、能否躲藏、攻击是否暴露位置，以及其他效果。例如明亮保护光环中赋予 Invisible，不必然是潜行；文本与机制支持时，也可能是防护遮蔽，或看见光却看不清身影。只有实际玩法违背或取代宣称的幻想时才扣主题偏移，不因关键词常用于另一种角色而扣分。
+
+“主题与能力关联度”看机制是否真正实现主题。强而通用、放在哪个子职都合适的能力，不自动得高关联度。分别判断设计声称的幻想、实际机制和玩家会反复采用的玩法。例如保护者主要奖励个人 DPR，控制者最优玩法只是被动伤害，学者主要靠任意偷取法术，猎魔者缺乏找目标或调查手段，或名字说一种故事、循环却鼓励另一种行为。
+
+这类偏移通常影响关联度。广泛到主题失焦、完全依赖通用本职强度或误导玩家时，也影响整体设计。来自触发不清、资源不配、动作激励或易滥用措辞时，还可能影响能力设计。但少量主题之外的辅助工具本身不扣分，只有最强或最常用的玩法压过、违背或取代主题时才处理。
+
+### 资源资格与出版解释
+
+特性授予、花费、转移或改善某资源、状态、规则对象或术语时，先核对象本身的使用资格。仅限 PC、生物、盟友、施法者、武器使用者、特定动作或休息周期等限制，除明确覆盖外继续继承。目标措辞更宽，但额外对象仍不能合法取得或使用时，不自动无边界；实际绕过资格才需专门审查。
+
+合作方与第三方也采用同一精确原则，且公开非 WotC 文本更难依赖未来官方裁定补充。正式旁栏、FAQ、随附规则注记或修订正文，若能简洁解释复杂例外，可以改善设计评价。外部澄清可减轻问题，却不应抹去一项离开澄清就无法跨桌执行的核心印本缺陷。
 
 ## 结构成熟度、历史与设计理由
 
-- `结构成熟度` evaluates the current formal design's observable completeness and integration: whether feature responsibilities are complete, resource / action / scaling boundaries are resolved, progression is coherent, and an obvious low-cost change could make it clearly simpler, safer, or more effective without sacrificing a named play or thematic value. It does not evaluate age, iteration count, popularity, publication status, author confidence, emotional importance, or how many archived drafts exist.
-- `结构成熟度` must also judge whether the core play loop and level progression form a stable, distinctive, intentionally integrated whole. An open structure, asymmetrical feature distribution, emergent interaction, or reasonable room for DM adjudication does not by itself indicate low maturity when it is deliberate, bounded, and executable. Conversely, technical neatness alone is not maturity when the resulting play loop is unstable, repetitive, incoherent, or dependent on unresolved table negotiation.
-- Structural-maturity grade anchors are defined separately in [设计评分细则 v2.1](design-rubric-v2.md#结构成熟度). Distinguish resolved tradeoffs from unfinished or failed interfaces; a simple passive design may be mature, while technical neatness alone is insufficient. Use `暂不评级` for unavailable evidence, never `F`; `F` requires verified absence or failure in the complete formal object. Do not import the legacy maturity `F = insufficient to judge` meaning into v2.
-- High structural maturity does not mean every change is harmful. Distinguish deliberate integration from unintended entanglement: if changing one feature causes opaque cascading failures because responsibilities are accidentally entangled, that is low maturity, not high maturity. A high-maturity reason must identify why plausible improvements exchange one named play or thematic value for another, rather than merely saying the reviewer cannot think of changes.
-- Historical versions, playtest history, author notes, and development discussion can increase confidence or support a separate history section, but they do not raise public `结构成熟度`. Score only the maturity observable in the current formal text. A source can therefore be structurally mature on first publication or structurally immature after many revisions.
-- Let structural maturity affect `设计质量` without erasing other costs. High structural maturity can prevent the same necessary complexity from being charged twice: for example, `能力设计质量 A-` can coexist with `结构成熟度 S` and an overall `设计质量 A` when theme and alignment are also strong and the complexity is structurally resolved. It cannot lift a design with major clarity, exploit, balance, or table-operation defects into a high overall rank. Low structural maturity may lower overall design more sharply because unresolved structure is a whole-design problem. Treat a one-small-grade upward difference between feature quality and overall design as a guardrail, not a formula; never mass-average or mechanically recalculate ranks.
-- For every design row, the reason must justify that row's own item. Avoid reusing the same sentence for `设计质量`, `能力设计质量`, and `结构成熟度`, and avoid class-wide template phrases when a feature-specific reason can be written.
-- High power is not automatically good design.
-- Overpowered action economy, bounded accuracy breaks, resource loops, old-version incompatibility, DM-dependent ambiguity, or feature bloat can lower design quality even if strength is high.
+结构成熟度只看当前正式设计可观察的完整和整合程度：各能力是否各负其责，资源／动作／成长边界是否落实，升级安排是否连贯，以及是否有明显低成本改动能在不牺牲具体玩法或主题价值的前提下，让它更简单、安全或有效。它不评价年龄、迭代次数、热度、出版身份、作者信心、情感重要性或归档稿数量。
+
+核心循环和升级安排须形成稳定、独特、经过整合的整体。开放结构、不对称分配、自然产生的互动或合理裁定空间，只要有意、可控且能执行，不自动降低成熟度；技术表面整齐，也不能掩盖不稳定、重复、矛盾或尚需反复协商的循环。
+
+具体档位按[设计评分细则 v2.1](design-rubric-v2.md#结构成熟度)。区分明确取舍和未完成／失败的接口。简单被动可以成熟，技术整齐本身不够。证据不足用 `暂不评级`，不能用 `F`；F 必须是完整对象中已核实的缺失或失败。不得把旧版 `F = insufficient to judge` 的含义带入 v2。
+
+高成熟度也不表示任何改动都有害。若改一个特性会因职责意外纠缠而引起难以理解的连锁失败，这是低成熟度。高分理由要说明合理改进会交换哪一种具体玩法或主题价值，不能只说想不到还能怎么改。
+
+历史版本、测试经历、作者附注和开发讨论可帮助理解，或支持独立历史章节，但不提高公开结构成熟度。初次发表就可能成熟，反复改稿后也可能仍不成熟。
+
+成熟度影响整体设计，但不能抹掉其他成本。必要复杂性已经解决时，避免重复扣同一个问题：例如主题和关联度都强，`能力设计质量 A-`、`结构成熟度 S` 可以对应整体 `设计质量 A`。它不能把有重大规则、滥用、平衡或操作缺陷的设计抬到高档。结构未完成属于整体问题，可能更明显地拉低总设计。“整体比能力设计高一小档”只能作为防止失衡的参考，不能变成公式、批量平均或机械重算。
+
+每行理由必须回答该行问题。不得给整体设计、能力设计和成熟度复用同一句话；能指出本作具体机制时，不用全职业通用赞语。强度高不自动等于好设计，过强动作、有界准确性破坏、资源循环、旧版不兼容、实际裁定负担或特性膨胀仍可降低设计质量。

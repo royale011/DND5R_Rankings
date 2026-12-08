@@ -98,15 +98,21 @@ def _draft(bank,results,subject,doc,ed,additions,note,facets,rules,labels,epoch,
         dest=questions if '开放改进' in s.title or '改进问题' in s.title else authored
         dest.append('## '+s.title+'\n\n'+s.body)
     blocks.extend(authored)
-    blocks.extend([facets.damage_block(subject,stages,parent),facets.function_block(subject,stages,parent),
-                   field_section(bank,stage_rows,parent),days.render(stage_rows,parent,doc['path']),contributions(stage_rows)])
+    damage=facets.damage_block(subject,stages,parent).replace('### 具名 EX 见证','#### 具名 EX 见证').replace('## DPR计算','### DPR计算',1)
+    blocks.extend(['## 冒险日',days.render(stage_rows,parent,doc['path']),
+                   '<a id="分项评分"></a>\n\n## 战斗能力',damage,
+                   facets.function_block(subject,stages,parent,combat=True,heading='### 生存、控制与团队配合'),
+                   field_section(bank,stage_rows,parent,combat=True),'## 非战斗能力',
+                   facets.function_block(subject,stages,parent,combat=False,heading='### 探索、交涉与冒险准备'),
+                   field_section(bank,stage_rows,parent,combat=False),contributions(bank,stage_rows)])
     related=_related(bank,stage_rows,results,boards.pairs)
     if related:blocks.append('## 路线对照\n\n'+'\n'.join(related))
     if subject.kind=='build':
         for s in bank.subjects.values():
             if s.identity_key!=subject.identity_key or s.key==subject.key:continue
-            blocks.append('## 变体的实测分项\n\n'+facets.damage_block(s,stages).replace('## DPR计算摘要','### 六项伤害',1)+'\n\n'+
-                          facets.function_block(s,stages).replace('## 分项评分','### 十一项受控能力',1))
+            blocks.append('## 变体的实测分项\n\n'+('以下只对应战士 2 级爆发变体，与正文的主路线分开读取。\n\n' if s.shelf=='Fighter2_turret' else '')+facets.damage_block(s,stages).replace('## DPR计算摘要','### 六项伤害',1)+'\n\n'+
+                          facets.function_block(s,stages,combat=True,heading='### 生存、控制与团队配合')+'\n\n'+
+                          facets.function_block(s,stages,combat=False,heading='### 非战斗能力'))
     extras=evidence_notes(comments,subject,doc['path'])
     if extras:blocks.append('\n'.join(extras))
     rows=[]

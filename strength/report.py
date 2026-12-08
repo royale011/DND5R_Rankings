@@ -8,6 +8,8 @@ from contextlib import closing
 from pathlib import Path
 
 from .policy import Policy
+from .reader_dimensions import TITLES as READER_TITLES, regroup
+from .readable_prose import wording
 from .storage import ROOT,atomic_bytes,read_only
 
 
@@ -87,11 +89,11 @@ def task_contributions(store,r,policy,replayed=None):
 
 def stage_reason(result, contributions, labels):
     """One measured explanation is shared by the individual review and every leaderboard entry."""
-    group, amount = max(result.primary.contributions.items(), key=lambda pair: pair[1])
+    group, amount = max(zip(READER_TITLES, regroup(contributions)), key=lambda pair: pair[1])
     positive = [(value, key) for key, value in contributions.items() if value > 1e-10]
     if positive:
         value, key = max(positive, key=lambda pair: (pair[0], pair[1]))
-        return f'{term_label(key, labels)}贡献 {value:+.3f} pp。{GROUP_LABELS[group]}合计 {amount:+.3f} pp。'
+        return wording(f'{term_label(key, labels)}贡献 {value:+.3f} pp。{group}合计 {amount:+.3f} pp。')
     if negative := [(value, key) for key, value in contributions.items() if value < -1e-10]:
         value, key = min(negative)
         return f'{term_label(key, labels)}较替补低 {abs(value):.3f} pp。两队平均净增 {result.primary.net_pp:+.3f} pp。'
@@ -122,10 +124,11 @@ def review(store,results,subject_key,*,policy=None,mode='current',destination=No
             target=os.path.relpath(ROOT/ref,Path(destination).parent).replace('\\','/') if destination else (ROOT/ref).as_posix()
             links.append(f'[{Path(ref).name}](<{target}>)')
         lines+=['','## '+n['topic'],'',n['text']+' '+' · '.join(links)]
-    lines+=['','## 分项怎样进入综合分','','下表为两队平均后已乘当前权重的席位净增，单位为百分点。按本阶线性尺换算综合分，不可替代性证据独立评价。','']
-    lines+=table(('阶段',*GROUP_LABELS.values(),'合计 pp'),((f'T{r.tier}',*(f'{r.primary.contributions[g]:+.3f}' for g in GROUP_LABELS),f'{r.primary.net_pp:+.3f}') for r in stages))
+    deliveries={r.tier:task_contributions(store,r,p,replayed) for r in stages}
+    lines+=['','## 分项怎样进入综合分','','下表为换入该角色后，两队平均增加的目标完成率；各项已乘当前权重，单位为百分点。按本阶线性公式换算综合分，不可替代性证据独立评价。','']
+    lines+=table(('阶段',*READER_TITLES,'合计 pp'),((f'T{r.tier}',*(f'{x:+.3f}' for x in regroup(deliveries[r.tier])),f'{r.primary.net_pp:+.3f}') for r in stages))
     for r in stages:
-        delivery=task_contributions(store,r,p,replayed)
+        delivery=deliveries[r.tier]
         if not math.isclose(sum(delivery.values()),r.primary.net_pp,abs_tol=1e-7):
             raise ValueError('The explanation is not from the same policy or counterfactual as its score')
         order=sorted(delivery,key=lambda key:(-delivery[key],key))
@@ -135,7 +138,7 @@ def review(store,results,subject_key,*,policy=None,mode='current',destination=No
         if top:lines.append('该阶段提供最多席位净增的任务为'+'、'.join(f'{term_label(k,labels)}（{delivery[k]:+.3f} pp）' for k in top)+'。')
         if low:lines.append('在'+'、'.join(f'{term_label(k,labels)}（{delivery[k]:+.3f} pp）' for k in low)+'任务中，同一位置换回替补的交付更高。')
         if not top and not low:lines.append('本阶段各题在当前配比下与替补持平。')
-    return '\n'.join(lines)+'\n'
+    return wording('\n'.join(lines)+'\n')
 
 
 def save(text,path):atomic_bytes(Path(path),text.encode('utf8'))
