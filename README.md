@@ -369,6 +369,8 @@ python -m strength render-reviews --subject 'Fighter/Echo Knight/EGW' --out revi
 
 ## 维护评测
 
+评审工具有[模块入口与完整展开版](docs/skill-bundles/README.md)两种阅读方式。模型容易漏读引用时可试用对应展开版；它由现行规范生成，保留相同的源文核查、数值证据和私有边界要求。展开文件不替代规则资料或计算，也不代表已经验证对任意模型的评分正确性。
+
 使用[正式评测规范](.codex/skills/official-dnd-ranking-review/SKILL.md)和[正文与证据说明](strength/reviews/README.md)逐篇核查。子职只重复影响本身读数的本职规则。独立判断保存在作者记录中，原始数值和评语都有可定位的来源。正式 Markdown、职业索引和总榜共用同一版读数。
 
 [维护工具](tools/README.md)说明如何重新生成并验收评测、职业榜和核对清单。公开的重要决定和计算验证保存在[工作笔记](docs/work-notes/index.md)。本地自制仍可按[私人评测规范](.codex/skills/homebrew-dnd-ranking-review/SKILL.md)保留多版对照、设计建议及创作者指定的例外。

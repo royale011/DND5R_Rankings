@@ -21,6 +21,8 @@
 
 ## 来源和版式
 
+`python tools/build_review_skill_bundles.py` 从现行规范同步四个评审入口的核心约束，并生成 [完整展开版](../docs/skill-bundles/README.md)。加 `--check` 只查一致性，陈旧副本会阻止 CI 通过；修改规范后应重新生成，不能手工维护另一套大 skill。
+
 项目首页的五项设计档表从正式量尺同步。修改设计标准后可运行 `python -m strength.reviews.design_guide` 更新，或加 `--check` 单独核对。整版评测发布会同步并验证这五张表。
 
 - `rebuild_official_review_checklist.py` 在当前发布中读取正式验收的项目。使用 `--discover` 检查来源新增项，复核正式版、兼容旧版、UA 与同名异书之后再纳入。

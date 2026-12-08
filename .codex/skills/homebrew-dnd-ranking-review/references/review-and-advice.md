@@ -20,6 +20,8 @@
 
 `具体理由` must explain whether the score comes mainly from the base class, from the homebrew increment, or from their interaction. A strong base class cannot erase a weak homebrew increment, and a strong homebrew increment can raise a weaker chassis only when it solves real tier problems.
 
+涉及超模、亏模或资源效率的判断，执行共用的[数值核对与判断边界](../../official-dnd-ranking-review/references/review-output.md#数值核对与判断边界)。每份自制中承担这些结论的特性应有同阶具名对照和必要计算；没有完整模拟时，区分局部数值诊断与正式综合评分。
+
 ## 公开发布与个人意图建议
 
 ### 分开写两类建议
