@@ -137,10 +137,13 @@ export class InformationOpportunity {
   }
 }
 
-const stores = new WeakMap();
+const stores = new WeakMap(), memoryMasks = new WeakMap();
 export class KnowledgeLedger {
-  constructor() { stores.set(this, new Map()); Object.freeze(this); }
-  factsFor(actor) { return copy(stores.get(this).get(actor) ?? []); }
+  constructor() { stores.set(this, new Map()); memoryMasks.set(this,new Map()); Object.freeze(this); }
+  factsFor(actor) {
+    const masks=memoryMasks.get(this).get(actor)??[];
+    return copy((stores.get(this).get(actor)??[]).filter(f=>!masks.some(m=>m.ids.has(f.id))));
+  }
 }
 function record(ledger, actor, claims, event, provenance) {
   if (!claims.length) return [];
@@ -176,6 +179,34 @@ export function createInformationState({verifyLongRest=null}={}) {
     lastTime:-Infinity,verifyLongRest});
   return state;
 }
+// One private source-effect authority per shared knowledge state. This is not
+// a player declaration or a spell resolver: the caller must authenticate the
+// actual world/paid-effect receipt and its selected victims and memory window.
+// Retain original observations for lawful restoration, without exposing them
+// through ledger reads, action menus or a newly constructed resolver.
+export function bindMemoryEffects({state,clock,verify}) {
+  const shared=informationStates.get(state);
+  if(!shared || shared.memoryAuthority || typeof clock!=='function' || typeof verify!=='function')
+    throw new TypeError('one authenticated memory authority per shared world required');
+  shared.memoryAuthority=true;
+  const accepted=new WeakSet(), eventIds=new Set(), masks=memoryMasks.get(shared.ledger);
+  const rejected=()=>copy({status:'rejected'});
+  return Object.freeze({accept(event){
+    const at=clock(), nat=v=>Number.isSafeInteger(v)&&v>=0;
+    if(!obj(event)||!nat(at)||at<shared.lastTime||event.at!==at||!text(event.id)||eventIds.has(event.id)||
+      accepted.has(event)||!text(event.actor)||!text(event.curse)||!text(event.sourceRef)||
+      !['forget','restore'].includes(event.kind))return rejected();
+    if(event.kind==='forget'&&!(nat(event.from)&&nat(event.through)&&event.from<=event.through&&event.through<=at))return rejected();
+    try { if(verify(event)!==true)return rejected(); } catch { return rejected(); }
+    const prior=masks.get(event.actor)??[];
+    masks.set(event.actor,event.kind==='forget'?
+      [...prior,{curse:event.curse,ids:new Set((stores.get(shared.ledger).get(event.actor)??[])
+        .filter(f=>f.at>=event.from&&f.at<=event.through).map(f=>f.id))}]:prior.filter(m=>m.curse!==event.curse));
+    shared.lastTime=at;accepted.add(event);eventIds.add(event.id);
+    return copy({status:'accepted',actor:event.actor,eventId:event.id,kind:event.kind,at});
+  }});
+}
+
 function serial(map,actor){const n=(map.get(actor)??0)+1;map.set(actor,n);return n;}
 function decisionFact(f) {
   // Source receipts stay in the audit ledger. Technical event identifiers may

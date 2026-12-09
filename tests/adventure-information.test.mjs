@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createInformationResolver, createInformationState, describeAction, SPELLS } from '../strength/adventure/information.mjs';
+import { createInformationResolver, createInformationState, bindMemoryEffects, describeAction, SPELLS } from '../strength/adventure/information.mjs';
 import {RestAuthority} from '../strength/adventure/rest.mjs';
 
 // Synthetic world/Actor-ledger fixtures. They supply adjudication inputs and
@@ -362,4 +362,55 @@ test('an interrupted externally scheduled action keeps its paid cost and yields 
   assert.equal(e.status,'interrupted');assert.equal(e.trace.payment,'paid');
   assert.equal(e.trace.costs.length,1);assert.deepEqual(s.ledger.factsFor('scout'),[]);
   assert.ok(!w.calls.some(c=>c.name==='skill'||c.name==='perceive'));
+});
+
+
+test('authenticated memory loss changes usable knowledge across resolvers, not other recipients or the preserved source journal',()=>{
+  const state=createInformationState(),issued=new WeakSet();
+  const f=fixture({geometry:()=>access,perceive:({at})=>({observations:at===0?[identity('recipient')]:[
+    {sense:'sight',subject:'gate',predicate:'attack',value:'gargoyles'}]}),communication:()=>({ok:true})},state);
+  const s=f.session(['observe','report']),memory=bindMemoryEffects({state,clock:f.adapters.now,verify:e=>issued.delete(e)});
+  action(s,'witness','observe');f.advance(3);action(s,'witness','observe');
+  const before=s.projectDecision('witness').facts,seen=before.find(f=>f.subject==='gate');
+  const delivered=action(s,'witness','report',{to:'recipient',factIds:[seen.id]});assert.equal(s.receive(delivered).status,'received');
+  f.advance(5);
+  const loss=Object.freeze({id:'fog-ended',actor:'witness',curse:'gwishin-memory',sourceRef:'fixture:source-adjudicated-fog',kind:'forget',at:8,from:2,through:8});
+  assert.equal(memory.accept(loss).status,'rejected');issued.add(loss);
+  assert.equal(memory.accept({...loss}).status,'rejected');assert.equal(memory.accept(loss).status,'accepted');
+  assert.equal(memory.accept(loss).status,'rejected');
+  assert.deepEqual(s.projectDecision('witness').facts,before.filter(f=>f.at<2));
+  assert.ok(s.projectDecision('recipient').facts.some(f=>f.subject==='gate'),'another actor was not selected');
+  assert.equal(action(s,'witness','report',{to:'recipient',factIds:[seen.id]}).status,'invalid');
+  const next=f.session(['observe','report']);assert.deepEqual(next.projectDecision('witness'),s.projectDecision('witness'));
+  f.advance(1);
+  const restore=Object.freeze({id:'actual-paid-restoration',actor:'witness',curse:loss.curse,sourceRef:'fixture:source-adjudicated-restoration',kind:'restore',at:9});
+  issued.add(restore);assert.equal(memory.accept(restore).status,'accepted');
+  assert.deepEqual(next.projectDecision('witness').facts,before,'restoration reopens the same observations, not invented facts');
+  assert.equal(action(next,'witness','report',{to:'recipient',factIds:[seen.id]}).status,'resolved');
+  assert.throws(()=>bindMemoryEffects({state,clock:f.adapters.now,verify:()=>true}),/one authenticated/);
+});
+
+test('overlapping memory effects, fresh learning and interrupted reports preserve their own causal times',()=>{
+  const state=createInformationState(),issued=new WeakSet();
+  const f=fixture({geometry:()=>access,perceive:()=>({observations:[identity('recipient'),
+    {sense:'sight',subject:'gate',predicate:'attack',value:'gargoyles'}]}),communication:()=>({ok:true})},state);
+  const s=f.session(['observe','report']),memory=bindMemoryEffects({state,clock:f.adapters.now,verify:e=>issued.delete(e)});
+  action(s,'witness','observe');
+  const fact=s.projectDecision('witness').facts.find(f=>f.subject==='gate');
+  const pending=s.prepare({actor:'witness',opportunity:'report',args:{to:'recipient',factIds:[fact.id]}});
+  assert.equal(pending.status,'pending');s.charge(pending.handle,'authorized-fixture-report');
+  f.advance(1);
+  const effect=(id,curse,kind='forget')=>{const e=Object.freeze({id,curse,kind,actor:'witness',sourceRef:'fixture:verified-effect',at:f.adapters.now(),from:0,through:1});issued.add(e);return e;};
+  assert.equal(memory.accept(effect('a','first')).status,'accepted');assert.equal(memory.accept(effect('b','second')).status,'accepted');
+  assert.equal(s.finish(pending.handle,{status:'completed'}).status,'failed','forgotten before speech completed');
+  action(s,'witness','observe');
+  assert.ok(s.projectDecision('witness').facts.every(f=>f.at===1),'new learning after loss in the same second is retained');
+  assert.ok(s.projectDecision('witness').facts.length);
+  assert.equal(memory.accept(effect('restore-a','first','restore')).status,'accepted');
+  assert.ok(s.projectDecision('witness').facts.every(f=>f.at===1),'another active effect still hides old memory');
+  f.advance(1);action(s,'witness','observe');
+  const learned=s.projectDecision('witness').facts;assert.ok(learned.length);assert.ok(learned.every(f=>f.at>=1));
+  assert.equal(memory.accept(effect('restore-b','second','restore')).status,'accepted');
+  assert.ok(s.projectDecision('witness').facts.some(f=>f.id===fact.id));
+  assert.ok(s.projectDecision('witness').facts.some(f=>f.at===2),'new observations are retained too');
 });
