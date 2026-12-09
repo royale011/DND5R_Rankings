@@ -111,8 +111,8 @@ def build(work, picks, *, variant='same', paid=False):
         raise ValueError('external work directory required')
     for pick in picks:
         cls, level, window, stock, _, _ = pick.split(':')
-        if cls not in ('Wizard','Cleric','Warlock','Rogue') or (level,window,stock) != ('5','0','0'):
-            raise ValueError('only level five, zero-window, zero-stock base selections reviewed')
+        if cls not in ('Wizard','Cleric','Warlock','Rogue') or (window,stock) != ('0','0') or not (level=='5' or cls=='Rogue' and level=='1'):
+            raise ValueError('level five base selections or level one Rogue; zero window/stock required')
     base = party.build(work, picks, variant=variant, paid=paid)
     frozen = tree(base)
     with tempfile.TemporaryDirectory(dir=work) as tmp:

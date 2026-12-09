@@ -162,7 +162,7 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
   const actors=Object.freeze(party.actors.map(m=>m.actor)),world=actors[0].w;
   const profiles=Object.freeze(actors.map(a=>a.p));
   check(new Set(actors).size===4 && new Set(profiles).size===4 && actors.every((a,i)=>a.w===world && a.day===0 && a.window===0 &&
-    a.policy==='original' && a.p.level===5 && a.p.adventureActorId===party.actors[i].id && !a.p.publication && !a.p.short &&
+    a.policy==='original' && (a.p.level===5 || a.p.cls==='Rogue'&&a.p.level===1) && a.p.adventureActorId===party.actors[i].id && !a.p.publication && !a.p.short &&
     !a.p.named && chassis.has(a.p.cls)),'unsupported or inconsistent source party');
   for(const [i,m] of party.actors.entries())if(m.identity==='Wizard')bindDefense(m,members[i].inventory,clock);
   const versions=party.actors.map(m=>m.io.snapshot().version);
