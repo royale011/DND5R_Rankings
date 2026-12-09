@@ -133,6 +133,33 @@ def check_wizards(packet):
 
 
 class SourceAccessTests(unittest.TestCase):
+    def test_all_late_wizard_histories_keep_their_common_paid_evidence(self):
+        with tempfile.TemporaryDirectory(prefix='source-access-') as folder:
+            _,packet=build(Path(folder),'Wizard',17)
+            ambiguous=[]
+            for family in packet['profiles']:
+                for alt in family['alternatives']:
+                    self.assertIsNotNone(alt['planner'])
+                    self.assertTrue(alt['representedSpellbook'])
+                    self.assertFalse([g for g in alt['gaps'] if g['basis'] in ('book','known','chosen')])
+                    evidence=alt['cardWitness']
+                    if evidence.get('featAtAlternatives'):
+                        ambiguous.append(evidence)
+                        self.assertIsNone(evidence['featAt'])
+                        self.assertGreater(len(evidence['featAtAlternatives']),1)
+                        self.assertEqual(len(alt['planner']['alwaysPrepared']),5)
+            self.assertTrue(ambiguous)
+
+    def test_actual_supplement_class_variant_is_qualified_without_optional_list_guessing(self):
+        source=AccessSources()
+        hit=source.rows('5etools-src/data/spells/spells-xge.json','spell')[('Absorb Elements','XGE')][0]
+        raw=hit[0]
+        ref,proof=source.list_member(raw,'Wizard','XPHB',(raw,{'Wizard'}))
+        self.assertIn('/classVariant/',ref['pointer'])
+        self.assertEqual(proof['rule'],'selected-source-extension')
+        self.assertEqual(proof['definedInSource'],'XGE')
+        self.assertIsNone(source.list_member(raw,'Cleric','XPHB',(raw,{'Wizard'}))[0])
+
     def test_real_source_planner(self):
         for identity,level in [('Wizard',9),('Cleric',5),('Bard',5)]:
             with self.subTest(identity=identity),tempfile.TemporaryDirectory(prefix='source-access-') as folder:
@@ -170,6 +197,7 @@ class SourceAccessTests(unittest.TestCase):
         public = Mock(spec=AccessSources)
         ref = {'pointer':'/SCC/Silvery Barbs/class/2'}
         public.membership.side_effect = lambda s,n,c,cs: ref if (s,n,c,cs)==('SCC','Silvery Barbs','Wizard','PHB') else None
+        public.source_extension.return_value=None
         public.rows.return_value = {}
         public.publication.side_effect = lambda s: (date(2021 if s=='SCC' else 2024,1,1), {'sourceId':s})
         r = dict(name='Silvery Barbs',source='SCC',level=1)

@@ -107,7 +107,7 @@ def qualify(sel, spells, features):
         membership = a['membershipEvidence'].get(n, {})
         member = (same(membership.get('classRef'), a['classRef']) and same(membership.get('spellRef'), native['ref']) and
                   same(membership.get('membershipRef'), a['inventory'].get(n)) and
-                  ((membership['rule'] == 'exact' and membership['owner'] == cls and membership['ownerSource'] == 'XPHB') or
+                  ((membership['rule'] in ('exact','selected-source-extension') and membership['owner'] == cls and membership['ownerSource'] == 'XPHB') or
                    (membership['rule'] == 'classSpells' and membership['membershipRef']['pointer'].startswith(a['classRef']['pointer']+'/classSpells/'))))
         payment = None
         families = ['slot', 'ritual']
@@ -123,12 +123,13 @@ def qualify(sel, spells, features):
             e = a['featureEvidence'][gid]
             feat = read_ref(e['featRef'])
             # project() checked the actual unlocked prepared UID and Card.base_access mode.
-            if (feat['name'], feat['source']) == ('Evocation Adept', 'AU') and same(ref, e['featRef']) and same(e['classRef'], a['classRef']) and same(e['spellRef'], native['ref']) and 4 <= e['featAt'] <= lv and spellcasting:
+            times=e.get('featAtAlternatives',[e['featAt']])
+            if (feat['name'], feat['source']) == ('Evocation Adept', 'AU') and same(ref, e['featRef']) and same(e['classRef'], a['classRef']) and same(e['spellRef'], native['ref']) and times and all(type(t) is int and 4<=t<=lv for t in times) and spellcasting:
                 payment = dict(ref, name=feat['name'])
         elif basis == 'always' and n in plan['alwaysPrepared']:
             if cls == 'Wizard' and n in a['representedSpellbook']:
                 payment = next((f for f in (feature('Spell Mastery', 18), feature('Signature Spells', 20)) if same(ref, f)), None)
-            elif cls == 'Warlock' and n == 'Contact Other Plane' and same(ref, a['classRef']):
+            elif cls == 'Warlock' and n == 'Contact Other Plane' and (same(ref, a['classRef']) or same(ref,feature('Contact Patron',9))):
                 payment = feature('Contact Patron', 9)
         elif cls == 'Wizard' and basis == 'spell-mastery' and same(ref, feature('Spell Mastery', 18)) and n in plan['alwaysPrepared'] and n in a['representedSpellbook'] and native['level'] in (1, 2) and native['time'] == [dict(number=1, unit='action')]:
             payment, families = feature('Spell Mastery', 18), ['mastery']

@@ -37,6 +37,17 @@ node "$adventure_bundle/adventure/live_pilot.mjs" '{"seed":3,"controller":"searc
 
 `transport.mjs` 按不同乘员记录 Plane Shift 的实际移动，不强制最后返程，也没有第三次或第四次使用的收益截断。现有独立运输测试仍是机制回归，不是 4C 的新版成绩。
 
+`museum_edition.py` 构建四名 Tier 1 游荡者的博物馆路线，逐人调查、传话、藏身、休息、取物和交接。接应人改地点或没有按时出现时，要按实际位置结算；物品出了馆仍不等于送达。“同伴还在馆内”与“同伴被拘押”分别处理，未实现的拘押部分不算分。
+
+`evacuation_edition.py` 构建真实牧师资源驱动的跨位面接力。决策只根据已知目的地、本人剩余资源和实际听到的接收结果安排往返。普通施法需要对应方向的音叉，高等干预使用其自身规则；每次仍由原生 Actor 付款。接收处拒收、人数超限、缺返程音叉或时间耗尽都各自结算。该回归仅覆盖运输／接收片段，未模拟 4C 的前后队战斗。
+
+```bash
+museum_bundle=$(python -m strength.adventure.museum_edition --work /tmp/adventure-museum)
+node "$museum_bundle/museum.mjs" --condition diverted --seed 924
+evacuation_bundle=$(python -m strength.adventure.evacuation_edition --work /tmp/adventure-evacuation)
+node "$evacuation_bundle/evacuation.mjs" --forks outward-only --receiver open
+```
+
 `battle_edition.py` 在复制的执行包中把原生战斗变成可停顿的分步执行，保留先攻、随机流、敌人与角色对象。同步运行与分步运行已有真实源文队伍对照。当前共用时钟桥接只接受经过核实的全队战斗；队伍拆岗、额外并行动作及场地几何未绑定时会拒绝计分。
 
 ## 验证和迁移边界

@@ -10,6 +10,7 @@ from collections import defaultdict
 from datetime import date
 from functools import lru_cache
 import json
+import re
 
 from .access_evidence import DATA, PublicSources, SheetWitnesses, pathref
 
@@ -115,7 +116,23 @@ class CardWitnesses(SheetWitnesses):
 
     def card(self, profile):
         hits = self.final.get(signature(profile), ())
-        return hits[0] if hits and all(w == hits[0] for w in hits) else None
+        if not hits or any(w is None for w in hits):
+            return None
+        if all(w == hits[0] for w in hits):
+            return hits[0]
+        # At later levels different legal ASI histories can normalize to the
+        # same current profile. Keep their common evidence, not an invented
+        # unique history or an empty book. Any other discrepancy still fails.
+        def common(w):
+            return {k:v for k,v in w.items() if k not in ('variant','featAt')}
+        variants={re.sub(r'塑能\d+','塑能已选',w['variant']) for w in hits}
+        if len(variants)!=1 or not all(common(w)==common(hits[0]) for w in hits):
+            return None
+        levels=sorted({w['featAt'] for w in hits})
+        if not all(type(lv) is int and lv>=4 for lv in levels):
+            return None
+        return {**hits[0],'featAt':None,'featAtAlternatives':levels,'variant':None,
+                'variantAlternatives':sorted({w['variant'] for w in hits})}
 
 
 def owned_base_book(row, card):
@@ -130,6 +147,15 @@ def owned_base_book(row, card):
 
 
 class AccessSources(PublicSources):
+    def source_extension(self,rec,cls,class_source):
+        path=f'{DATA}/spells/sources.json'
+        _,doc=self.reader.read_file(path)
+        for i,row in enumerate(doc.get(rec['source'],{}).get(rec['name'],{}).get('classVariant',())):
+            if (row.get('name'),row.get('source'),row.get('definedInSource'))==(cls,class_source,rec['source']):
+                from .access_evidence import escape
+                return self.at(path,f'/{escape(rec["source"])}/{escape(rec["name"])}/classVariant/{i}')[1]
+        return None
+
     @lru_cache(maxsize=None)
     def always_prepared_rule(self):
         path=f'{DATA}/book/book-xphb.json'
@@ -167,6 +193,12 @@ class AccessSources(PublicSources):
         direct = self.membership(src, name, cls, class_source)
         if direct:
             return direct, dict(rule='exact', owner=cls, ownerSource=class_source)
+        selected = bool(model_entry and cls in model_entry[1] and
+                        all(model_entry[0].get(k)==rec.get(k) for k in ('name','source','level')))
+        extension=self.source_extension(rec,cls,class_source)
+        if extension and selected:
+            return extension,dict(rule='selected-source-extension',owner=cls,ownerSource=class_source,
+                                  definedInSource=rec['source'])
         # cards.native uses spell_data's owner names for the selected row.
         # That admits legacy supplements, but a union of names cannot tell us
         # *which printing* has that membership. Require both pieces of proof.
@@ -177,7 +209,7 @@ class AccessSources(PublicSources):
             return None, None
         if self.rows(f'{DATA}/spells/spells-xphb.json', 'spell').get((name, 'XPHB')):
             return None, None
-        legacy = self.membership(src, name, cls, 'PHB')
+        legacy = self.membership(src, name, cls, 'PHB') or self.source_extension(rec,cls,'PHB')
         if not legacy:
             return None, None
         old, revised = self.publication(src), self.publication('XPHB')

@@ -116,10 +116,15 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     once = set(sheet['onceSlot']) if sheet else unlocked['onceSlot'] & known
     expanded = set(sheet['expanded']) if sheet else unlocked['list']
     cans = set(sheet['cantrips']) if sheet else set()
-    if base_card and cls == 'Druid' and 'Speak with Animals' in known:
-        always.add('Speak with Animals')
-    if base_card and cls == 'Warlock' and lv >= 9 and 'Contact Other Plane' in known:
-        always.add('Contact Other Plane')
+    intrinsic_always={}
+    if base_card:
+        for owner,spell,feature,minimum in [('Druid','Speak with Animals','Druidic',1),
+                ('Warlock','Contact Other Plane','Contact Patron',9),('Ranger',"Hunter's Mark",'Favored Enemy',1),
+                ('Paladin','Divine Smite',"Paladin's Smite",2)]:
+            if cls==owner and lv>=minimum and spell in known:
+                ref=public.class_feature(base_obj,feature,lv)
+                if ref:always.add(spell);intrinsic_always[spell]=ref
+                else:gap('always','intrinsic prepared grant lacks its feature source',spell)
 
     spell_cache = {}
     prints = {}
@@ -180,7 +185,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             detail = dict(rule=field)
         else:
             for owner, src in list_owners:
-                qualifier, detail = public.list_member(r, n_cls := owner, src, model.get(n) if base_card else None)
+                qualifier, detail = public.list_member(r, n_cls := owner, src, model.get(n))
                 if qualifier:
                     entry = public.class_entry(n_cls,src)
                     detail['listClassRef'] = entry[1] if entry else class_ref
@@ -296,9 +301,10 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     formula_names = set(formula['shelf']) if formula else arc
     original_always = set(always)
     adept_always, adept_ref = set(), None
-    if card and card['featAt'] and p.get('evocation'):
+    feat_levels=card.get('featAtAlternatives',[card['featAt']]) if card else []
+    if card and any(feat_levels) and p.get('evocation'):
         hits = public.rows('5etools-src/data/feats.json','feat').get(('Evocation Adept','AU'),())
-        if len(hits)!=1 or not 4<=card['featAt']<=lv or not source_rank:
+        if len(hits)!=1 or not all(type(x) is int and 4<=x<=lv for x in feat_levels) or not source_rank:
             gap('evocation-adept','paid feat prerequisite or exact source is missing')
         else:
             feat,adept_ref=public.at('5etools-src/data/feats.json',hits[0][1])
@@ -323,7 +329,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     for n in sorted(always):
         if n not in original_always:
             continue
-        ref = subject_ref
+        ref = intrinsic_always.get(n,subject_ref)
         if wizard and card:
             if n in card['signature']:
                 ref = feature_refs.get('Signature Spells',ref)
@@ -332,7 +338,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         grant(n,'prepared','acquired','always',ref)
     for n in sorted(adept_always):
         gid=grant(n,'prepared','acquired','evocation-adept-always',adept_ref)
-        feature_evidence[gid]=dict(mode=card['featMode'],featAt=card['featAt'],producer=card['accessProducer'],
+        feature_evidence[gid]=dict(mode=card['featMode'],featAt=card['featAt'],featAtAlternatives=feat_levels,producer=card['accessProducer'],
                                    featRef=adept_ref,classRef=class_ref,spellRef=prints[n]['sourceRef'])
 
     ordinary, fixed, learned_slots = set(), set(), []
@@ -407,6 +413,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     card_summary = None
     if card:
         card_summary = {k:card[k] for k in ('sheet','variant','featAt','profileProducer','capacity')}
+        card_summary.update({k:card[k] for k in ('featAtAlternatives','variantAlternatives') if k in card})
         card_summary['sha256'] = stamp(card)
         if wizard:
             card_summary.update(bookProducer=card['bookProducer'], extraProducer=card['extraProducer'],
