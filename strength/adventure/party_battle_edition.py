@@ -11,7 +11,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from . import battle_edition as battle, party_edition as party
+from . import battle_edition as battle, party_edition as party, turn_rules
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once, source_rows
 from .skill_check_rules import transform as skill_checks
@@ -218,10 +218,11 @@ def common_session():
     b = battle.session_clock((HERE/'session.mjs').read_bytes())
     b = once(b,b'  #nativeSerial = 0;',b'''  #nativeSerial = 0;
   get nativeActive(){return this.#nativeLane!==null;}
-  permitsRest(id){return !this.#closed && !this.#occupiedBy(id,'exclusive');}''')
+  permitsRest(id){return !this.#closed && !this.currentTurn(id) && !this.#occupiedBy(id,'exclusive');}''')
     b = once(b,b'    if(this.#nativeLane)return true;',b'    if(this.#nativeLane || this.#nativeClock.resting(actorId))return true;')
     b = once(b,b'    if(nativeClock){nativeClock.attach',b"    requireThat(nativeClock,'source Day clock required');\n    if(nativeClock){nativeClock.attach")
-    return once(b,b'      this.#clockTo(to);',b'      to=Math.min(to,this.#deadline?.at??Infinity);this.#clockTo(to);')
+    b = once(b,b'      this.#clockTo(to);',b'      to=Math.min(to,this.#deadline?.at??Infinity);this.#clockTo(to);')
+    return turn_rules.session(b, native=True)
 
 
 def scene_binding(b):
@@ -234,7 +235,7 @@ def scene_binding(b):
     b = once(b, b'  session=new AdventureSession({...scene', b'''  let facts;
   if(bindScene){
     ({scene,facts}=bindScene({party,day,session:()=>session}));
-    check(scene && !['actors','sourceSnapshot','nativeClock','knowledgeView'].some(k=>Object.hasOwn(scene,k)) &&
+    check(scene && !['actors','sourceSnapshot','nativeClock','knowledgeView','turnAuthority'].some(k=>Object.hasOwn(scene,k)) &&
       (facts===undefined || typeof facts==='function'),'competing session or invalid fact projection');
   }
   session=new AdventureSession({...scene''')
@@ -283,8 +284,10 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         actions.write_bytes(actions_bytes)
         write(adv/'skill-check-rules.json', encode(skill_evidence))
         actors.write_bytes(guarded_actor(actors.read_bytes(),bridge))
+        packet['ownTurns'] = turn_rules.install_battle(dest, adv, packet['nativePath'])
         corrected, reaction_evidence = battle.reaction_rules(combat.read_bytes())
-        b = battle.combat_steps(corrected)
+        packet['incapacitationRule'] = reaction_evidence['rules']['Incapacitated']
+        b = turn_rules.battle_dispatch(battle.combat_steps(corrected))
         b = once(b, setup, b"export function setup(){throw Error('legacy setup cannot debit enrolled Actors');}\n")
         # Generic cantrips keep the explicitly bounded native formula. The
         # component check creates neither a grant nor a native payment.
@@ -305,9 +308,9 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         b = once((HERE/'battle_clock.mjs').read_bytes(), b'  let attached=false,', b'''  must(!clocked.has(day),'Day already has a clock');clocked.add(day);
   let attached=false,''')
         b = once(b, b'        sameParty();must(day.hours', b'        certifyParty(day,now);sameParty();must(day.hours')
-        write(adv/'battle_clock.mjs', b + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
+        write(adv/'battle_clock.mjs', turn_rules.battle_clock(b) + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
         write(adv/'session.mjs',common_session())
-        write(adv/'party_battle.mjs', scene_binding((HERE/'party_battle.mjs').read_bytes()))
+        write(adv/'party_battle.mjs', scene_binding(turn_rules.battle_entry((HERE/'party_battle.mjs').read_bytes())))
         for n in ('battle_operations','visible_arena'):
             shutil.copyfile(HERE/(n+'.mjs'),adv/(n+'.mjs'))
         write(adv/'operation_rules.mjs',rules())

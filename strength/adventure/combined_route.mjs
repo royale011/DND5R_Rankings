@@ -34,13 +34,12 @@ const stamp=(id,methods)=>({id,edition,sourceRef:source(id),testRefs,begin:()=>(
 const plan=(channel='main',duration=6)=>({channel,duration,payment:null});
 const refusal=reason=>({ok:false,reason});
 const nativeResult=s=>s.audit().findLast(e=>e.type==='native-step' && e.done)?.result;
+const timedMain=new Set(['relocation:learn','obstacle:Passwall','lift-dispatch','relocation:Teleport','give-dispatch']);
 
 /** The successful route uses one real short rest (Memorize Spell), two six-
  * second passage legs per actor, an initiative arena with six-second rounds,
- * and a later object-only Teleport. No improvised refresh of Actor.round/slots.
- * Spell actions reserve their main channel for a six-second exploration tick.
- * Battle is a whole-party lease, so no exploration action overlaps initiative.
- * Timing after the lease waits for the last relevant own-turn offset as needed.
+ * and a later object-only Teleport. The courier's authored exploration action
+ * windows run on the same clock, outside the whole-party initiative lease.
  */
 export function openCombinedRoute({variant='ordinary',seed=821}={}){
   check(['ordinary','iron','absent','early-deadline'].includes(variant),'unknown authority variant');
@@ -169,6 +168,13 @@ export function openCombinedRoute({variant='ordinary',seed=821}={}){
     // This scene has no reviewed creature-mode or alternate-object placement.
     return {observation:o,attempts:v.attempts.filter(d=>d.adapterId!=='relocation:Teleport'||d.objectId===item).concat(extra)};
   }
+  function courierWindow(stage){
+    if(session.currentTurn(courier))return;
+    const at=session.nextOwnTurnAt(courier);
+    if(at>=closeAt)return;
+    session.scheduleOwnTurn({at,actorId:courier,sourceRef:source('exploration-window/'+stage)});
+    session.advanceTo(at);
+  }
   function act(id,d){
     check(session.now<closeAt,'deadline reached');
     check(view(id).attempts.some(p=>equal(p,d)),'not a discovered declaration');
@@ -181,21 +187,24 @@ export function openCombinedRoute({variant='ordinary',seed=821}={}){
       if(session.now>=closeAt){party.rests.abandon(id);return;}
       const r=party.rests.apply(party.rests.finish(id).recovery);
       check(r.status==='applied','did not finish native recovery');
-      m.prepare(r.event,m.access().ordinaryPrepared.map(n=>n===d.drop?d.spell:n));return;
+      m.prepare(r.event,m.access().ordinaryPrepared.map(n=>n===d.drop?d.spell:n));
+      courierWindow('panel');return;
     }
     if(d.adapterId==='engage'){
       check(session.startNative({zone:court,names:['Orog','Orog'],operationId:operations[0].id,arena,options:{rounds,reach:15,needKill:true}}),
         'native encounter refused');
       // Advance to real queued steps, not a fabricated duration or outcome.
       while(session.nativeActive)session.nextEvent();
-      const lastOwn=session.audit().findLast(e=>e.type==='native-step' && e.boundary.kind==='turn' && e.boundary.index===0);
-      if(lastOwn && session.now<lastOwn.at+6)session.advanceTo(lastOwn.at+6);
+      if(session.lastOwnTurn(courier)?.kind==='native' && cageOpen(session))courierWindow('released-cage');
       return;
     }
+    if(id===courier && timedMain.has(d.adapterId))courierWindow(d.adapterId);
     const [q]=session.quotes(id,d);check(q,'no current payment');
     const action=session.start(q),end=q.at+q.duration;
     obstacle.scheduleExpiry(session,d,action,end,closeAt);
-    session.advanceTo(end);return action;
+    session.advanceTo(end);
+    if(id===courier && d.adapterId==='lift-dispatch' && session.position(item).holder===id)courierWindow('held-dispatch');
+    return action;
   }
   return Object.freeze({...bundle,goal,view,act,rankEligible:false,scope,
     assessment:()=>relocation.assessment(session),barrier:obstacle.barrier});

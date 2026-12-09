@@ -5,11 +5,12 @@ python -m strength.adventure.obstacle_edition --work /tmp/obstacles
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 import tempfile
 
-from . import party_edition, source_access
+from . import party_edition, source_access, turn_rules
 from .live_pilot import encode, sha
 from .native_edition import source_rows
 
@@ -62,8 +63,19 @@ def build(work, picks=None):
     native = party_edition.build(work, list(dict.fromkeys(picks)))
     if sha((native/'manifest.json').read_bytes()) != native.name:
         raise ValueError('invalid party address')
-    files = {n: (HERE/n).read_bytes() for n in ('session.mjs', 'obstacle_policy.mjs', 'obstacles.mjs')}
-    files['obstacle.json'] = encode(dict(native=native.name, picks=picks, prints=prints,
+    actor_path = json.loads((native/'packet.json').read_bytes())['nativePath']
+    refs = turn_rules.evidence(native, actor_path, parent=native.name)
+    base_session = (HERE/'session.mjs').read_bytes()
+    derived = turn_rules.session(base_session, standalone=True)
+    files = {'session.mjs': derived,
+             'obstacle_policy.mjs': (HERE/'obstacle_policy.mjs').read_bytes(),
+             'obstacles.mjs': turn_rules.obstacle_entry((HERE/'obstacles.mjs').read_bytes()),
+             'turn_authority.mjs': (HERE/'turn_authority.mjs').read_bytes(),
+             'own-turn-binding.mjs': turn_rules.binding(f'../{native.name}/{actor_path}',
+                                                        f"../{native.name}/{refs['healing']['path']}", refs)}
+    files['obstacle.json'] = encode(dict(native=native.name, picks=picks, prints=prints, ownTurns=refs,
+                                          derivedSession=dict(path='session.mjs', originalSha256=sha(base_session),
+                                                              sha256=sha(derived)),
                                           producer=sha(Path(__file__).read_bytes())))
     manifest = encode({n: sha(b) for n, b in files.items()})
     files['manifest.json'] = manifest
