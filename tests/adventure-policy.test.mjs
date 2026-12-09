@@ -78,3 +78,24 @@ test('compiled public forecasts cannot be changed through nested references',()=
   assert.throws(()=>{model.operators[0].outcomes[0].probability=0;},TypeError);
   assert.throws(()=>model.operators.push(source),TypeError);
 });
+
+
+test('work can finish under protection whose planned duration extends beyond the mission deadline',()=>{
+  const state={time:0,facts:{done:false,guarding:false},resources:{}};
+  const guard=op('guard',{done:false,guarding:false},{facts:{guarding:false}},
+    {duration:30,start:{facts:{guarding:true}},failure:{facts:{guarding:false}}});
+  const work=op('work',{done:false,guarding:true},{facts:{done:true}},
+    {actor:'b',duration:2,throughout:{facts:{guarding:true}}});
+  const r=decide(state,[guard,work],{}, {deadline:5});
+  assert.equal(r.actionId,'guard');assert.equal(r.predictedValue,1);
+  const pending={...state,facts:{done:false,guarding:true},pending:[{operatorId:'guard',due:30}]};
+  assert.equal(decide(pending,[guard,work],{}, {deadline:5}).predictedValue,1);
+});
+
+test('a pointless unfinished cast need not be started merely because it is declarable',()=>{
+  const state={time:0,facts:{done:false},resources:{slot:1}};
+  const cast=op('cast',{done:false},{facts:{done:true}},{duration:30,cost:{slot:1}});
+  const r=decide(state,[cast],{slot:1},{deadline:5});
+  assert.equal(r.actionId,null);assert.equal(r.wait,false);assert.equal(r.predictedValue,0);
+  assert.deepEqual(state.resources,{slot:1});
+});

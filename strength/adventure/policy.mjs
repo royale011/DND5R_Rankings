@@ -57,10 +57,10 @@ export function chooseAction({state,model,deadline,nodeBudget=4000,horizon=24}){
   ok(integer(nodeBudget)&&nodeBudget>0&&integer(horizon)&&horizon>0,'positive budgets required');
   facts(state.facts);amounts(state.resources);
   ok(Object.keys(state.resources).length===Object.keys(model.capacities).length&&Object.entries(state.resources).every(([k,v])=>Object.hasOwn(model.capacities,k)&&v<=model.capacities[k]),'resources do not match capacities');
-  const pending=(state.pending??[]).map((p,i)=>{const a=model.operators.find(a=>a.id===p.operatorId);ok(a&&integer(p.due)&&p.due>=state.time&&p.due<=deadline,'invalid known pending action');return{serial:i,due:p.due,action:a};});
+  const pending=(state.pending??[]).map((p,i)=>{const a=model.operators.find(a=>a.id===p.operatorId);ok(a&&integer(p.due)&&p.due>=state.time,'invalid known pending action');return{serial:i,due:p.due,action:a};});
   const initial={time:state.time,facts:cp(state.facts),resources:cp(state.resources),pending,serial:pending.length};
   const stats={expanded:0,budgetCutoff:false,horizonCutoff:false,cycleCuts:0};
-  const legal=(s,a)=>s.time<deadline&&s.time+a.duration<=deadline&&meets(s,a.require)&&affordable(s,a)&&!s.pending.some(p=>conflict(a,p.action));
+  const legal=(s,a)=>s.time<deadline&&integer(s.time+a.duration)&&meets(s,a.require)&&affordable(s,a)&&!s.pending.some(p=>conflict(a,p.action));
   function heuristic(s){const g=goalValue(s,model.goal),p=Object.entries(model.progress).reduce((v,[k,w])=>v+(s.facts[k]===true?w:0),0);return g+(1-g)*Math.min(.49,p);}
   function signature(s){const n=cp(s);delete n.serial;n.pending.sort((a,b)=>a.due-b.due||a.serial-b.serial).forEach((p,i)=>{p.serial=i;p.action=p.action.id;});return observableKey(n);}
   function search(s,depth,budget,seen){
@@ -77,7 +77,7 @@ export function chooseAction({state,model,deadline,nodeBudget=4000,horizon=24}){
   const candidates=model.operators.filter(a=>legal(initial,a));
   const roots=[...(initial.pending.length?[null]:[]),...candidates];
   ok(roots.length<=nodeBudget,'budget must inspect each first alternative');
-  const allocation=Math.max(1,Math.floor(nodeBudget/Math.max(1,roots.length))),evaluated=[];
+  const allocation=Math.max(1,Math.floor(nodeBudget/Math.max(1,roots.length))),evaluated=initial.pending.length?[]:[{actionId:null,wait:false,predictedValue:goalValue(initial,model.goal),complete:true,expanded:0}];
   for(const a of roots){const b={n:allocation};let r;
     if(a)r=search(start(initial,a,model),horizon-1,b,new Set([signature(initial)]));
     else{let v=0,complete=true;for(const o of next(initial,model,deadline)){const z=search(o.state,horizon-1,b,new Set([signature(initial)]));v+=o.probability*z.value;complete&&=z.complete;}r={value:v,complete};}
