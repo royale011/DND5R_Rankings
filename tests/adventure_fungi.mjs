@@ -3,7 +3,7 @@ import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {test} from 'node:test';
 
-const {chooseFungiAction,workAssignment,moveOffer}=await import(pathToFileURL(join(process.argv[2],'adventure/fungi_policy.mjs')));
+const {chooseFungiAction,workAssignment,moveOffer,movementCost}=await import(pathToFileURL(join(process.argv[2],'adventure/fungi_policy.mjs')));
 const {openFungi,playFungi,times}=await import(pathToFileURL(join(process.argv[2],'adventure/fungi.mjs')));
 const H=3600, midnight=times['supply-window'], rise=times['first-dawn'];
 const A=t=>t.session.audit();
@@ -601,4 +601,44 @@ test('actual paid relay of the kit lets the Warlock use its held Rapier for the 
   const clear=events(t,'Shatter Fire Crystal')[0];assert(clear);assert.equal(clear.actorId,'warlock');assert.equal(clear.detail.tool,'Rapier');
   assert.equal(clear.payment.cost.main,1);assert.equal(clear.detail.weaponOrTool,'5etools-src/data/items-base.json#/baseitem/157');
   assert(!Object.hasOwn(clear.detail,'dc'));assert.deepEqual(t.result().coverage.executionFaults,[]);sameActors(t,actors,io);
+});
+
+
+test('own held Wizard spellbook is an actual focus after pouch handover; S-only and costly materials keep their conditions',()=>{
+  const t=openFungi({level:1,seed:2}),p=t.player,m=t.party.actors[0],a=m.actor;
+  const initial=a.slots[0],base=10+a.p.stat[1];assert.equal(a.p.ac,base);
+  handle(t,'wizard','draw','Component Pouch','main');handle(t,'wizard','give','Component Pouch','main','warlock');
+  assert.equal(state(t,'wizard').inventory.componentPouch,false);assert.equal(quotes(t,'wizard','Mage Armor','slot').length,0);
+  handle(t,'rogue','give','Rapier','main','wizard');handle(t,'wizard','draw','spellbook','main');
+  const snap=m.io.snapshot();assert.equal(snap.state.inventory.freeHands,0);assert(snap.state.inventory.held.includes('spellbook'));
+  assert.equal(quotes(t,'wizard','Ray of Frost','cantrip').length,0,'a focus is not a free S-only hand');
+  assert.equal(quotes(t,'wizard','Magic Missile','slot').length,0);
+  assert(quotes(t,'wizard','Minor Illusion','cantrip').length,'S and noncostly M can use the same held-focus hand');
+  assert.equal(quotes(t,'wizard','Find Familiar','slot').length,0,'a spellbook focus does not supply consumed incense');
+  const grant=m.sourceInventory.find(g=>g.resource==='Mage Armor'&&g.families.includes('slot'));
+  const req={actorId:m.id,claim:{spell:'Mage Armor',route:'slot',grantId:grant.grantId}},q=m.io.enumerate(req,snap)[0];assert(q);
+  handle(t,'wizard','give','spellbook','main','warlock');
+  assert.equal(m.io.commit(req,{...q,expectedVersion:snap.version,actionId:'old-book-custody',phase:'start'}),false);
+  assert.equal(quotes(t,'wizard','Mage Armor','slot').length,0);assert.equal(a.slots[0],initial);
+  assert.equal(quotes(t,'warlock','Hex','slot').length,0,'someone else’s Wizard book is not a Warlock focus, even with both hands full');
+  handle(t,'warlock','give','spellbook','main','wizard');
+  assert.equal(state(t,'wizard').inventory.freeHands,0);act(t,'wizard','self-mage-armor');
+  assert.equal(a.slots[0],initial-1);assert.equal(a.p.ac,13+a.p.stat[1]);
+  assert.equal(t.party.actors[0].actor,a);assert.equal(t.day.party[0],a);
+  handle(t,'wizard','give','spellbook','main','warlock');
+  assert.equal(quotes(t,'wizard','Mage Armor','slot').length,0);
+  assert.equal(a.p.ac,13+a.p.stat[1],'losing a focus does not end the already cast non-concentration armor');
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
+});
+
+
+test('XPHB allied spaces have no added movement tax; real entry still cannot end in another occupied space',()=>{
+  const view={actorId:'worker',point:[0,0],movement:30,allies:[{id:'worker',point:[0,0]},{id:'ally',point:[10,0]}],foes:[]};
+  assert.equal(movementCost(view,[30,0]),30);
+  const move=moveOffer(view,[30,0]);assert.equal(move.status,'ready');assert.equal(move.cost,30);assert.deepEqual(move.to,[30,0]);
+  assert.equal(moveOffer(view,[10,0]).status,'unbound','ending inside another creature remains prohibited');
+  const t=openFungi({level:2,seed:10});playFungi(t);
+  const moves=events(t,'approach');assert(moves.length);
+  for(const e of moves){assert.equal(e.detail.movementCost,e.detail.feet);assert.match(e.detail.spaceRuleRef,/book-xphb\.json#\/bookData\/0\/data\/1\/entries\/16\/entries\/3\/entries\/9$/);}
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
 });

@@ -19,6 +19,10 @@ ADVENTURE = 'adventure/adventure-dosi.json'
 CH = '/adventureData/0/data/2/entries'
 B = CH + '/3/entries/6/entries'
 RECORDS = {
+    'creature-space': ('book/book-xphb.json', '/bookData/0/data/1/entries/16/entries/3/entries/9', 'a8cbeaefd7fefe4fd39c7fed56e42c2e9193db63f52a1fbddd9f3b6b5ec47b75'),
+    'wizard-spellcasting': ('class/class-wizard.json', '/classFeature/16', '438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7'),
+    'somatic-components': ('book/book-xphb.json', '/bookData/0/data/7/entries/3/entries/6/entries/3', '35d2330edaa0398cd570d110a9a1a9938cdfa1b33b3295443f75a215dda3ba74'),
+    'material-components': ('book/book-xphb.json', '/bookData/0/data/7/entries/3/entries/6/entries/4', '1ce195840096fe395aa5ac6d68897eb3035522b19c40f11a3b9c394329aecebd'),
     'features': (ADVENTURE, CH+'/2', 'a9cdba2558149595b74c6726f25cffabb590e692e68a2de208375fc3bee5bf89'),
     'travel': (ADVENTURE, CH+'/3/entries/1', '0c662bff6613fa27738ccb3febc7f3ab468b7ec2cb0c4b711831f8cf372e83f3'),
     'tide': (ADVENTURE, CH+'/3/entries/4', 'fbdb1e7f3666fb02bf1d46b67aae6dcc6975eaca56c0821f2d0ac786f1894c8a'),
@@ -192,7 +196,12 @@ def qualify(packet, data, picks):
                 bonus = data['gear']['Shield']['ac'] if shield else 0
                 if data['gear'][armor]['ac'] + dex + bonus != p['ac']:
                     raise ValueError(f'Seagrow loan AC differs from selection: {pick}')
-            qualified[pick] = dict(profileRef=sel['sourceId'], profileSha256=PROFILES[cls][lv-1], armor=armor,
+            wizard_focus = [gid for gid, rule in sel['rules'].items() if cls == 'Wizard' and
+                            rule.get('basis') in ('spellbook', 'wizard-ritual', 'class-cantrip')]
+            if cls == 'Wizard' and not any(f['sourceId'] == 'XPHB:'+data['refs']['wizard-spellcasting']['ref']
+                                           for f in sel['classFeatures']):
+                raise ValueError('unbound Wizard spellbook focus origin')
+            qualified[pick] = dict(wizardFocusGrants=wizard_focus, profileRef=sel['sourceId'], profileSha256=PROFILES[cls][lv-1], armor=armor,
                                    shield=shield, bookRef=next((f['sourceId'] for f in sel['classFeatures']
                                        if cls == 'Wizard' and f['name'] == 'Spellcasting'), None),
                                    originRefs=[data['refs'][k]['ref'] for k in ('Human', 'Skilled')],

@@ -10,19 +10,10 @@ const segmentDistance=(a,b,p)=>{
   const t=n?Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/n)):0;
   return distance([a[0]+t*dx,a[1]+t*dy],p);
 };
-function throughSpace(a,b,p){
-  const length=distance(a,b);if(!length)return 0;
-  const ux=(b[0]-a[0])/length,uy=(b[1]-a[1])/length,x=p[0]-a[0],y=p[1]-a[1];
-  const along=x*ux+y*uy,off=x*uy-y*ux,r2=2.5**2-off**2;
-  if(r2<=0)return 0;
-  const span=Math.sqrt(r2);return Math.max(0,Math.min(length,along+span)-Math.max(0,along-span));
-}
-// Existing continuous-feet surface: 5-ft creature footprints, allied space
-// costs extra movement. Leaving a visible hostile reach is not implemented.
-export function movementCost(view,to){
-  return distance(view.point,to)+view.allies.filter(a=>a.id!==view.actorId)
-    .reduce((n,a)=>n+throughSpace(view.point,to,a.point),0);
-}
+// This declared flat scene has ordinary ground. Under XPHB an ally's
+// occupied space does not add Difficult Terrain cost. Ending in an occupied
+// space and unbound hostile paths are checked independently below.
+export function movementCost(view,to){return distance(view.point,to);}
 export function moveOffer(view,to){
   if(view.movement<1e-6||distance(view.point,to)<1e-6)return null;
   let lo=0,hi=distance(view.point,to);

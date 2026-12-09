@@ -350,7 +350,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
         frame.movement=Math.max(0,frame.movement-cost);if(frame.movement<1e-6)frame.movement=0;pc[i]=[...decision.to];
         const arrived=near(pc[i],vent)&&!atVent.has(id),effects=[];
         if(arrived){effects.push(transfer(B6,VENT,id,projected),obs('vent','approach','safe'));atVent.add(id);}
-        emit(effects,{action:'approach',actorId:id,from:old,to:pc[i],feet:gap(old,pc[i]),movementCost:cost,speed:a.p.speed,
+        emit(effects,{action:'approach',actorId:id,from:old,to:pc[i],feet:gap(old,pc[i]),movementCost:cost,spaceRuleRef:ref('creature-space'),speed:a.p.speed,
           movementAvailable:view.movement,remainingMovement:frame.movement,arrived});
       }else if(['draw','stow','take','give'].includes(decision.kind))manipulate(i,decision);
       else if(decision.kind==='whack')whack(i,decision,join);

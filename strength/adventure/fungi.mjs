@@ -309,10 +309,25 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     const inventory=()=>({carried:entities.filter(e=>e.kind==='item'&&held(e.id)===id).map(e=>e.id),held:[...hands.get(id)],freeHands:freeHands(id),canSpeak:true,freeHand:freeHands(id)>0,
       wearingArmor:has('armor'),usingShield:has('shield'),componentPouch:held('Component Pouch')===id,
       ...(i===3&&{arrows:held('Arrows (20)')===id?stock.arrows:0})});
+    const focusGrants=new Set(selected(pick).wizardFocusGrants);
+    const ownWizardSpell=(spell,g)=>{
+      if(id!=='wizard'||g?.resource!==spell||typeof g.id!=='string')return false;
+      let key;try{key=JSON.parse(g.id);}catch{return false;}
+      return Array.isArray(key)&&key.length===3&&key[0]===id&&key[1]===selected(pick).profileRef&&focusGrants.has(key[2]);
+    };
+    const components=(spell,c,g)=>{
+      const free=freeHands(id)>0;
+      const focus=ownWizardSpell(spell,g)&&held('spellbook')===id&&hands.get(id).has('spellbook');
+      const material=c.materials.length>0&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&
+        (focus||held('Component Pouch')===id&&free));
+      // A focus hand can perform S with that spell's M. S-only still needs a
+      // free hand, and a carried book is not an in-hand spellcasting focus.
+      return (!c.materials.length||material)&&(!c.somatic||free||material&&focus);
+    };
     return {id,pick,zone:'threshold',lastLongRestFinished:null,inventory:{read:()=>{
       const pack=inventory();return {revision:JSON.stringify(pack),...pack};},
       readableBook:()=>id==='wizard'&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
-      allows:(_n,c)=>(!c.somatic||freeHands(id)>0)&&(!c.materials.length||freeHands(id)>0)&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&held('Component Pouch')===id)}};
+      allows:components}};
   });
   h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,command,stock,equipment,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
     bindScene({npcRegistry}){
