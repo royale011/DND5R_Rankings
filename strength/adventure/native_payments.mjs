@@ -14,7 +14,7 @@ const same=(a,b)=>a&&b&&['path','pointer','sha256','sourceId'].every(k=>a[k]===b
 /** qualified, when supplied by the party producer, is a closed lookup of
  * compiled actor-grant bindings. A miss is final: never fall back to a name
  * or to the standalone entry's explicit-feature-grant convention. */
-export function nativePayments({actor:a, access, catalog, index, inventory, dice, cooldowns, profileRef, gaps, qualified=null,toolComponents=null}) {
+export function nativePayments({actor:a, access, catalog, index, inventory, dice, cooldowns, profileRef, gaps, qualified=null,toolComponents=null,pactBook=null}) {
   check(a instanceof Actor && profileRef && typeof inventory?.allows==='function' && typeof inventory.read==='function','missing native IO authority');
   const id=a.p.adventureActorId, nonce=digest([profileRef,id]);
   let epoch=0;
@@ -43,7 +43,8 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
   }
   const feature=(g,cls,name,level)=>same(g.sourceRef,index.feature(cls,name,level));
   const ready=(s,g)=>g.acquisition==='acquired'||(g.acquisition==='class-list' && s.classListPrepared.includes(g.resource));
-  const baseGrant=(s,g)=>g.route==='prepared' && (qualified?qualified(g)?.families.includes('slot'):feature(g,s.cls,preparedSource(s.cls),1));
+  const tomeGrant=g=>qualified?.(g)?.basis==='pact-tome';
+  const baseGrant=(s,g)=>g.route==='prepared' && (tomeGrant(g)?pactBook?.permits(g)===true:qualified?qualified(g)?.families.includes('slot'):feature(g,s.cls,preparedSource(s.cls),1));
   const prepared=(s,g)=>baseGrant(s,g) && ready(s,g) && ordinary(s,g.resource) && a.prepared.has(g.resource) && !a.arcanum.has(g.resource);
   function mystic(s,g,rank){
     return s.cls==='Warlock' && !s.formulaBook && rank>=6 && rank<=9 && s.level>=2*rank-1 && g.route==='direct' && g.acquisition==='acquired' &&
@@ -69,6 +70,7 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
     if(!g)return gap('missing current actor grant: '+String(claim.grantId),{resource:claim.spell});
     if(!supported)return gap('unreviewed source chassis',g);
     if(g.resource!==claim.spell || g.acquisition==='eligible' || unable() || a.rageOn)return [];
+    if(tomeGrant(g)&&pactBook?.permits(g)!==true)return [];
     const routes=endpoints(s,g), out=[];
     if(claim.route!=null && !routes.includes(claim.route))return [];
     const print=catalog.find(g.resource,g.route)?.sourceRef, spell=g.resource, def=a.w.spells[spell];
@@ -91,8 +93,10 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
       let authority=null;
       if(route==='cantrip'){
         const rule=qualified?.(g);
-        if(rank!==0 || def.source!=='XPHB' || rule?.basis!=='class-cantrip' || g.route!=='direct' ||
-           g.acquisition!=='acquired' || !a.p.known.has(spell) || !same(rule.ruleRef,index.feature(s.cls,preparedSource(s.cls),1)))continue;
+        if(rank!==0 || def.source!=='XPHB' || g.acquisition!=='acquired')continue;
+        if(tomeGrant(g)){
+          if(g.route!=='prepared'||pactBook?.permits(g)!==true)continue;
+        }else if(rule?.basis!=='class-cantrip' || g.route!=='direct' || !a.p.known.has(spell) || !same(rule.ruleRef,index.feature(s.cls,preparedSource(s.cls),1)))continue;
         authority={route,authorized:true,source:rule.ruleRef,requirements:'as-written'};
       }
       if(route==='mastery'){
@@ -137,6 +141,7 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
         const cost={grantId:g.id,sourceRef:g.sourceRef,printRef:print,spell,route,rank:min,slotRank:route==='wish'?9:route==='slot'?min:null,
           cast,channel,duration};
         if(qualified)cost.ruleRef=qualified(g).ruleRef;
+        if(tomeGrant(g))cost.bookReceipt=pactBook.receipt(g);
         out.push({path:JSON.stringify([g.id,route,min]),cost});
       }
     }

@@ -6,6 +6,8 @@ import {nativePayments} from './native_payments.mjs';
 import {bindMartialResources} from './martial_resources.mjs';
 import {artificerComponents,prepareAtRest} from './class_casting.mjs';
 import {bindCantripLane} from './cantrip_replacement.mjs';
+import {bindPactTome} from './pact_tome.mjs';
+import {bindCastingActor} from './casting_inventory.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
 import {createPreparationPlanner,normalizeAccess} from './preparation.mjs';
 import {RestAuthority} from './rest.mjs';
@@ -60,7 +62,13 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       if(!handler)missing('unimplemented subclass feature acquisition or effect',ref.name,ref);
     }
     if(sel.martial)missing('optional short-rest Hit Dice spending and unbound effect lifetimes are not implemented',null,sel.martial.ruleRefs['Short Rest']);
-    for(const g of [...a.planner.grants,...sel.direct]){
+    if(sel.tome)inventoryRow(sel.tome.featureRef,'Pact of the Tome','source-tome-lifetime',
+      {acquisition:sel.tome.invocations,selection:sel.tome.selection,historicalBookIntent:sel.tome.historicalBookIntent});
+    for(const feature of sel.tome?.invocations.known??[])if(feature.name!=='Pact of the Tome'){
+      inventoryRow(feature.sourceRef,feature.name,null,{acquisition:feature});
+      missing('recorded invocation choice; effect not implemented by the Tome transaction binding',feature.name,feature.sourceRef);
+    }
+    for(const g of [...a.planner.grants,...sel.direct,...(sel.tome?.grants??[])]){
       const gid=key(id,sel.sourceId,g.id),spec=sel.rules[g.id],payable=spec?.families.length;
       grants.push({...g,id:gid});
       if(spec){
@@ -128,11 +136,21 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     }
     world.adventurePrepared[id]={prepared:[...s.prepared],arcanum:[...s.arcanum]};
     const actor=new Actor(p,world,0,0,'original');if(h?.remainingLongRests)actor.di=false;
-    const access=()=>planner?planner.access:s;
+    bindCastingActor(m.inventory,actor);
+    const baseAccess=()=>planner?planner.access:s;
+    const tome=bindPactTome({sel,actor,inventory:m.inventory,baseAccess,grants,specs,catalog,clock,gaps,
+      consumeWindow(event){
+        check(event&&event===r.tomeWindow&&event.actorId===id&&event.at===clock()&&event.completed===true&&
+          ['short-rest','long-rest'].includes(event.kind)&&event.origin==='physical-period'&&!rests.state(id).active,
+          'not at this actor\'s actually completed Tome rest window');
+        rests.consume(event,'pact-tome');r.tomeWindow=null;
+      }});
+    const access=()=>tome?tome.access:baseAccess();
     const binding=sel.martial?bindMartialResources({actor,sel,index,catalog,inventory:m.inventory,dice,rests:()=>rests,currentTurn}):null;
     const io=binding?.io??nativePayments({actor,access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
-      toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id)});
-    r.actor=actor;r.io=io;r.window=null;r.cantripWindow=null;
+      toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id),pactBook:tome});
+    tome?.setCommit(io.bindCommitted);
+    r.actor=actor;r.io=io;r.window=null;r.cantripWindow=null;r.tomeWindow=null;
     const prepare=(event,ordinaryPrepared)=>{
       check(planner,'no spell preparation for this selection');
       return prepareAtRest({r,planner,specs,clock,rests,event,ordinaryPrepared});
@@ -144,12 +162,13 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     };
     actors.push(Object.freeze({id,identity:sel.identity,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
       access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished,
+      ...(sel.tome&&{tome:tome?Object.freeze({conjure:tome.conjure,view:tome.view}):null,tomeEvidence:sel.tome}),
       ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight}),
       ...(sel.subclass&&{baseClass:cls,subclass:sel.subclass,familyWeight:sel.familyWeight})}));
   }
   // Even a scheduler applying an interrupted-long-rest receipt takes this
   // same path. Observers see the actual event identity, not a history copy.
-  function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.finished=null;}
+  function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.tomeWindow=null;r.finished=null;}
   function requireRestBoundary(id){const r=rows.get(id);check(!r?.sel.martial || !currentTurn?.(r.actor),'cannot rest on an active martial turn');}
   class PartyRests extends RestAuthority{
     begin(id,...args){requireRestBoundary(id);const result=super.begin(id,...args);closeWindows(id);return result;}
@@ -164,10 +183,11 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       }else this.consume(e,'recovery-observers');
       // A same-tick new period between finish and apply closes the old window too.
       r.cantripWindow=e.kind==='long-rest' && r.finished===handle?e:null;
+      r.tomeWindow=r.sel.tome&&e.origin==='physical-period'&&r.finished===handle?e:null;
       r.window=r.sel.martial?null:e;return result;
     }
   }
-  rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
+  rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','pact-tome','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
     revision:id=>rows.get(id).io.snapshot().version,recover:req=>rows.get(req.actorId).io.recover(req)});
   const informationState=createInformationState({verifyLongRest:e=>e?.kind==='long-rest' && rests.consume(e,'information')===e});
   resolver=bindInformation(informationState);check(typeof resolver?.acceptRecovery==='function','need actual information recovery observer');

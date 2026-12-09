@@ -7,6 +7,8 @@ value has ONLY growth (ordered arrays of Name|Source UIDs, one per Wizard
 level) and prepared (ordinary spell names). Optional --cantrip-choices FILE:
 map an exact pick to its complete initial array of class cantrip Name|Source
 UIDs. Both branches may apply to one pick. Unspecified picks stay fixed.
+Optional --invocation-choices FILE supplies an explicit initial L1/L2 Warlock
+invocation journal; absent entries retain unresolved historical positions.
 Exact reviewed XPHB subclass identities use Class/Subclass/Source as the pick
 prefix and currently use fixed represented builds only.
 """
@@ -21,7 +23,7 @@ import shutil
 import tempfile
 
 from strength.function.core import packed
-from . import inputs, source_access, subclass_casting
+from . import inputs, source_access, subclass_casting, pact_tome
 from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import isolate, once, source_rows
 
@@ -441,7 +443,7 @@ def _subclass_payments(b, selections):
                 b'!same(rule.ruleRef,subclass?.castingSource??index.feature(s.cls,preparedSource(s.cls),1))')
 
 
-def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None):
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
     growth_choices = {} if growth_choices is None else growth_choices
@@ -450,6 +452,8 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         require(isinstance(choice, dict) and choice.keys() == {'growth', 'prepared'}, 'expected only growth and prepared')
     cantrip_choices = {} if cantrip_choices is None else cantrip_choices
     require(isinstance(cantrip_choices, dict) and cantrip_choices.keys() <= set(picks), 'cantrip choices must map exact selected picks')
+    invocation_choices = {} if invocation_choices is None else invocation_choices
+    require(isinstance(invocation_choices, dict) and invocation_choices.keys() <= set(picks), 'invocation choices must map exact selected picks')
     os.environ['DND5R_SOURCE_ONLY_ROSTER'] = '1'
     from strength.function.cold_context import Cold
     work.mkdir(parents=True, exist_ok=True)
@@ -477,12 +481,14 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             sel, refs = _derive(pick, sel, inp, access, cantrip_choices[pick])
             branch_sources.extend(refs)
         qualify(sel, spells, features, inp['world'])
+        tome_sources = pact_tome.qualify(pick, sel, spells, inp['world'], access['producers'], invocation_choices.get(pick))
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
         selections[pick] = sel
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
         extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
+        extra.extend(tome_sources)
         extra.extend(sel.pop('subclassSources', ()))
         if 'martial' in sel:
             extra.extend(sel['martial']['ruleRefs'].values())
@@ -505,7 +511,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         if has_subclasses:
             io = adv/'native_payments.mjs'
@@ -552,6 +558,8 @@ if __name__ == '__main__':
                    help='initial build JSON: {"exact --pick": {"growth": [["Name|Source", ...], ...], "prepared": ["Name", ...]}}')
     p.add_argument('--cantrip-choices', metavar='FILE', type=growth_file,
                    help='whole initial class selection: {"exact --pick": ["Name|Source", ...]}')
+    p.add_argument('--invocation-choices', metavar='FILE', type=growth_file,
+                   help='explicit initial invocation journal keyed by exact pick; unknown historical slots stay unresolved when omitted')
     args = p.parse_args()
     print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices,
-                cantrip_choices=args.cantrip_choices))
+                cantrip_choices=args.cantrip_choices, invocation_choices=args.invocation_choices))
