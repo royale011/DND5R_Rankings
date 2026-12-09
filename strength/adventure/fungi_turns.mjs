@@ -1,6 +1,7 @@
 // B6 authority. Uses the already-enrolled Day, Actor IO and initiative slots.
 // Feet are an authored flat play surface, not coordinates read off a map.
 import {readFileSync} from 'node:fs';
+import {bindCommands} from './command_effects.mjs';
 import {attackRoll,healAmount} from './native-battle.mjs';
 import {chooseFungiAction,fungiCandidates,moveOffer,movementCost} from './fungi_policy.mjs';
 
@@ -9,7 +10,7 @@ export const ref=k=>binding.refs[k].ref;
 export const picks=binding.picks;
 export const selected=pick=>structuredClone(binding.qualified[pick]);
 export const loanItem=name=>structuredClone(binding.gear[name]);
-export const TEST=['tests/adventure_fungi.mjs'];
+export const TEST=['tests/adventure_fungi.mjs','tests/adventure_command.mjs'];
 export const REF='project:1B-escorted-threshold-B6-v1';
 export const obs=(subject,field,value)=>({kind:'observed',subject,field,value});
 export const need=(x,m)=>{if(!x)throw Error(m);return x;};
@@ -62,7 +63,7 @@ function pcInjury(m,dice,parts,critical){
       ruleRefs:['hit points','temporary hp','death save','unconscious','prone'].map(ref)}};
 }
 
-export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,equipment,onClear,sourceStatus}){
+export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,command,equipment,onClear,sourceStatus}){
   const ids=roster.map(m=>m.id),vent=[ventFeet,0];
   const pc=startPoints.map(p=>[...p]), fume=day.lv===1?2:3;
   for(const m of roster)m.actor.prone=!!m.actor.prone;
@@ -86,6 +87,8 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
     }};
     r.actor=Object.freeze({id,role:'npc',identity:name,zone:B6,io});return r;
   });
+  const commands=bindCommands({source:binding.commandSource,roster,targets:rows,frame:()=>frame,
+    visible:(i,t)=>near(pc[i],t.xy,60),save,ownMain:own});
   const foeBy=new Map(rows.map(r=>[r.e,r]));
   const active=()=>rows.filter(r=>!r.e.dormant&&r.e.hp>0);
   const fromPC=i=>({id:ids[i],i,xy:pc[i]});
@@ -170,13 +173,21 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
     r.lastTurn=round;
     if(e.hp<=0)return true;
     need(!e.stopped&&!e.sealed,'unbound B6 NPC condition');
-    const targets=day.party.flatMap((a,i)=>able(a)?[fromPC(i)]:[]).sort((a,b)=>gap(a.xy,r.xy)-gap(b.xy,r.xy));
-    if(!targets.length)return true;
-    const drake=r.name==='Fume Drake',t=targets[0];
+    const drake=r.name==='Fume Drake';
     if(drake&&!r.charged){
       const face=day.r.die(6);r.charged=face>=r.e.m.recharge;
       note({action:'Recharge',actorId:r.id,face,charged:r.charged},r.name);
     }
+    const imposed=commands.nextTurn(r.id);
+    if(imposed){
+      const held=frame.positions.filter(p=>p.holder===r.id&&p.kind==='item');
+      need(!imposed.dropHeld||held.length===0,'Command Drop needs real NPC held-item release binding');
+      note({action:'Command turn',actorId:r.id,...imposed,dropped:[],position:[...r.xy]},r.name);
+      return true;
+    }
+    const targets=day.party.flatMap((a,i)=>able(a)?[fromPC(i)]:[]).sort((a,b)=>gap(a.xy,r.xy)-gap(b.xy,r.xy));
+    if(!targets.length)return true;
+    const t=targets[0];
     enemyMove(r,t,drake&&r.charged?10:5);
     if(drake&&r.charged&&cone(r.xy,t.xy,t.xy)){
       own(index,r.id,'Scalding Breath',ref(r.name),()=>{
@@ -212,7 +223,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
     need(a.pay(name,q),'unpaid spell effect');
     return q[1];
   }
-  const implemented=new Set(['Magic Missile','Ray of Frost','Sacred Flame','Eldritch Blast','Healing Word']);
+  const implemented=new Set(['Command','Magic Missile','Ray of Frost','Sacred Flame','Eldritch Blast','Healing Word']);
   const freeze=x=>{if(x&&typeof x==='object'){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
   function spellOptions(i){
     const m=roster[i],a=m.actor,free=equipment.freeHands(m.id),access=m.access();
@@ -230,14 +241,14 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
       const eligible=chosen&&(!rule.level||!a.slotTurn&&a.slots.some((n,j)=>n>0&&j+1>=rule.level));
       const ready=eligible&&grants.some(g=>m.io.enumerate({actorId:m.id,claim:{spell:name,route:family,grantId:g.grantId}},m.io.snapshot()).some(q=>q.cost.duration===6));
       return [{name,sourceRef:rule.sourceRef,family,selection:chosen?'selected':'not-currently-selected',range:rule.range,channel:rule.channel,eligible,ready:ready&&implemented.has(name),
-        handsBlocked:eligible&&!!rule.components.s&&free===0,status:implemented.has(name)?'bound':'effect-unbound'}];
+        handsBlocked:eligible&&!!rule.components.s&&free===0,status:implemented.has(name)?name==='Command'?'partial':'bound':'effect-unbound',...(name==='Command'&&{boundOptions:['Halt','Drop']})}];
     });
   }
   function turnView(i,forTurn=true){
     const id=ids[i],a=day.party[i];
     // Only local visible identities/positions and the party's declared shared
     // kit. Exact NPC HP/AC/resistances, dormant bodies and future dice stay out.
-    return freeze(structuredClone({actorId:id,...(forTurn?{now:frame.now}:{}),preference:policy,canAct:able(a),point:pc[i],
+    return freeze(structuredClone({actorId:id,...(forTurn?{now:frame.now}:{}),preference:policy,commandPreference:command,canAct:able(a),point:pc[i],
       speed:a.p.speed,movement:forTurn?frame.movement:0,main:forTurn&&!frame.paid,bonus:a.bonus,objectUsed:forTurn?frame.objectUsed:true,prone:!!a.prone,
       hands:equipment.hands(id),freeHands:equipment.freeHands(id),
       own:{hp:a.hp,slots:[...a.slots],slotTurn:!!a.slotTurn},
@@ -282,6 +293,10 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
   function executeCast(i,d){
     const id=ids[i],a=day.party[i],p=a.p,die=day.rd[i],name=d.spell;
     need(implemented.has(name),'effect not bound');
+    if(name==='Command'){
+      need(commands.cast(i,{word:d.word,targetIds:[d.target],rank:1}),'Command payment unavailable');
+      return;
+    }
     const rank=cast(i,name,binding.spells[name].level);
     need(rank!==null,'observed spell payment became unavailable');
     if(name==='Healing Word'){
@@ -395,7 +410,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,e
     setInitialArrows(n){need(!started&&Number.isInteger(n)&&n>=0&&n<=20,'only a prior ammunition boundary fixture');stock.arrows=n;fixtureNotes.push({arrows:n,sourceRef:'test:prior-ammunition-balance'});},
     setHiddenNpcHp(id,hp){need(!started&&Number.isInteger(hp)&&hp>0,'only a prior private wound fixture');const r=rows.find(r=>r.id===id);need(r&&hp<=r.e.m.hp,'invalid private wound');r.e.hp=hp;fixtureNotes.push({id,hp,sourceRef:'test:private-prior-wound'});},
     point:id=>[...pc[ids.indexOf(id)]],
-    coverage:()=>({testingOnly:fixtureNotes.length>0,fixtureNotes:[...fixtureNotes],candidateGaps:[...candidateGaps],unimplemented:['Command effects','Eldritch Blast object-break adjudication','unresolved invocation/focus grants','shield/armor handling and unbound control/opportunity routes']}),
+    coverage:()=>({testingOnly:fixtureNotes.length>0,fixtureNotes:[...fixtureNotes],candidateGaps:[...candidateGaps],unimplemented:['Command Approach/Flee/Grovel, overlapping commands and NPC held-item Drop','Eldritch Blast object-break adjudication','unresolved invocation/focus grants','shield/armor handling and unbound control/opportunity routes']}),
     actors:rows.map(r=>r.actor),adapters,open,started:()=>started,
     returnToEntrance(id){
       const i=ids.indexOf(id);

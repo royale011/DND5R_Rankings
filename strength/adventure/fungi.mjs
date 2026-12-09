@@ -46,9 +46,9 @@ const limits=Object.freeze([
   'Prone persists after HP recovery. Native own turns stand using half Speed; local travel can stand and walk, or crawl at doubled movement cost. Extended overland crawling needs a separate pace binding.',
 ]);
 
-export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',...extra}={}){
+export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',command='none',...extra}={}){
   need(!Object.keys(extra).length&&[1,2].includes(level)&&['near','deep'].includes(geometry)&&
-    ['sweep','rush'].includes(policy)&&['verified','unseen'].includes(source),'unbound Seagrow options');
+    ['none','Halt','Drop'].includes(command)&&['sweep','rush'].includes(policy)&&['verified','unseen'].includes(source),'unbound Seagrow options');
   const ventFeet=geometry==='near'?35:65,stock={arrows:20},poison=new Set(),gaps=[];
   let h,s,registry,openedAt=null,awakeAt=null,giftAt=null,tarakAt=null,missedAt=null,nextTide=0,giftStatus='pending';
   const rests=new Map(),restRisks=new Map(),report=new Map(ids.map(i=>[i,[]])),link=new Map();
@@ -314,7 +314,7 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       readableBook:()=>id==='wizard'&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
       allows:(_n,c)=>(!c.somatic||freeHands(id)>0)&&(!c.materials.length||freeHands(id)>0)&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&held('Component Pouch')===id)}};
   });
-  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,stock,equipment,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
+  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,command,stock,equipment,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
     bindScene({npcRegistry}){
       registry=npcRegistry;
       return {scene:{zones,edges,entities,adapters,verification:{sourceRef:REF,times},

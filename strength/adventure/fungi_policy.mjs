@@ -1,3 +1,4 @@
+import {chooseCommand} from './command_effects.mjs';
 // Pure player policy. Inputs are immutable observations, own resources and an
 // explicit safety preference. No Actor, private NPC record, RNG or result API.
 export const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
@@ -84,6 +85,12 @@ export function fungiCandidates(view){
       else out.push(interaction(view,item.holder===view.actorId?'draw':'take',item.id));
     }else if(!close(view.point,view.vent.point))out.push(moveOffer(view,work.goal));
     else if(view.main)out.push({kind:'whack',item:item.id,status:'ready'});
+  }
+  if(view.main){
+    const spell=view.spells.find(s=>s.name==='Command');
+    const c=chooseCommand({word:view.commandPreference,available:spell?.ready===true,
+      targets:view.foes.map(t=>({id:t.id,creature:true,visible:true,distance:distance(view.point,t.point)}))});
+    if(c)out.push({kind:'cast',spell:'Command',word:c.word,target:c.targetIds[0],channel:'main',status:'ready'});
   }
   if(view.main&&view.foes.length){
     const target=[...view.foes].sort((a,b)=>distance(view.point,a.point)-distance(view.point,b.point)||byId(a,b))[0];

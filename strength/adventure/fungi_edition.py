@@ -9,6 +9,7 @@ import tempfile
 from . import party_battle_edition as party, ritual_edition as ritual
 from .live_pilot import HERE, ROOT, encode, refresh_runtime_manifests, sha, tree
 from .native_edition import once
+from .command_rules import command_source
 
 CLASSES = ('Wizard', 'Cleric', 'Warlock', 'Rogue')
 CHOICES = {'Wizard': ('Ray of Frost', 'Mage Hand', 'Minor Illusion'),
@@ -170,7 +171,7 @@ def sources():
                 if not match:
                     raise ValueError('unreviewed Fume Drake recharge tag')
                 monsters[key]['recharge'] = int(match[1] or 6)
-    return dict(refs=refs, monsters=monsters, gear=gear, spells=spells)
+    return dict(refs=refs, monsters=monsters, gear=gear, spells=spells, commandSource=command_source())
 
 
 def qualify(packet, data, picks):
@@ -225,7 +226,7 @@ def combat_port(combat):
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('fungi.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs'):
+    for name in ('fungi.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs', 'command_effects.mjs'):
         shutil.copyfile(HERE/name, adv/name)
     combat = dest/packet['combatPath']
     combat.write_bytes(combat_port(combat.read_bytes()))

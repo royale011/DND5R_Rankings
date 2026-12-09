@@ -521,14 +521,15 @@ test('shield plus tool leaves no somatic/material hand, while real V-only Healin
   const t=openFungi({level:2,seed:1}),p=t.player;handle(t,'cleric','take','crowbar');
   assert.equal(state(t,'cleric').inventory.freeHands,0);assert(state(t,'cleric').inventory.usingShield);
   assert.equal(quotes(t,'cleric','Sacred Flame','cantrip').length,0);assert.equal(quotes(t,'cleric','Guidance','cantrip').length,0);
-  assert(quotes(t,'cleric','Healing Word','slot').length);assert(quotes(t,'cleric','Command','slot').length,'V-only payment eligibility is separate from the unbound effect');
+  assert(quotes(t,'cleric','Healing Word','slot').length);assert(quotes(t,'cleric','Command','slot').length,'V-only payment remains legal; Command effects have separate real source cases');
   walk(t,'b6');Object.assign(t.day.party[3],{hp:0,stable:true,incapacitated:true});battle(t);
   const heal=events(t,'Healing Word').find(e=>e.detail.target==='rogue');assert(heal);
   assert.equal(heal.before.cleric.state.inventory.freeHands,0);assert(heal.detail.healed>0);assert(t.day.party[3].incapacitated,'healing does not erase another control');
   const step=A(t).find(e=>e.id===heal.nativeStep);assert(step.payments.some(q=>q.actorId==='cleric'&&q.spell==='Healing Word'&&q.family==='slot'));
   const clear=events(t,'Shatter Fire Crystal')[0];assert(clear&&clear.actorId==='cleric');
   const observation=events(t,'pc-decision').find(e=>e.detail.actorId==='cleric').detail.observation;
-  assert.equal(observation.spells.find(s=>s.name==='Command').status,'effect-unbound');
+  assert.equal(observation.spells.find(s=>s.name==='Command').status,'partial');
+  assert.deepEqual(observation.spells.find(s=>s.name==='Command').boundOptions,['Halt','Drop']);
   assert(t.result().coverage.unimplemented.some(x=>/invocation\/focus/.test(x)));assert.deepEqual(t.result().coverage.executionFaults,[]);
   const full=openFungi();handle(full,'rogue','give','Rapier','object','wizard');handle(full,'wizard','take','crowbar');
   assert.equal(state(full,'wizard').inventory.freeHands,0);assert.equal(state(full,'wizard').inventory.componentPouch,true);
