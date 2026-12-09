@@ -14,6 +14,7 @@ import tempfile
 from . import battle_edition as battle, party_edition as party
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once, source_rows
+from .skill_check_rules import transform as skill_checks
 
 EDITION = 'adventure-party-battle-v2'
 BASE = ('Wizard', 'Cleric', 'Warlock', 'Rogue')
@@ -258,7 +259,9 @@ def build(work, picks, *, variant='same', paid=False):
         # A bundle may contain several levels of selections; each enrolled Day
         # must have exactly four actors of one level.
         write(adv/'battle-levels.json', encode(level_rules(packet)))
-        actions.write_bytes(adopt(actions,bridge))
+        actions_bytes, skill_evidence = skill_checks(adopt(actions,bridge))
+        actions.write_bytes(actions_bytes)
+        write(adv/'skill-check-rules.json', encode(skill_evidence))
         actors.write_bytes(guarded_actor(actors.read_bytes(),bridge))
         b = battle.combat_steps(combat.read_bytes())
         b = once(b, setup, b"export function setup(){throw Error('legacy setup cannot debit enrolled Actors');}\n")

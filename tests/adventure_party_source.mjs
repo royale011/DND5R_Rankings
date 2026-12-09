@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
+import {AdventureSession} from '../strength/adventure/session.mjs';
 const [dir,...picks]=JSON.parse(readFileSync(process.argv[2]));
 const load=n=>import(pathToFileURL(`${dir}/adventure/${n}.mjs`));
 const {openParty}=await load('party_source'),{Actor,Dice}=await load('native');
@@ -36,6 +37,27 @@ const [br]=payable(w,book,'ritual');held=false;revision++;assert.deepEqual(quote
 const [cr,cq]=payable(c,rows(c,'class-list'),'slot');assert.deepEqual(quotes(w,cr),[]);
 const [kr,kq]=payable(k,rows(k,'paid-selection'),'slot');
 const alt=c.sourceInventory.filter(x=>x.grantId!==cr.claim.grantId && x.families?.includes('slot')).map(g=>{const r=req(g,'slot');return [r,quotes(c,r).find(q=>q.cost.slotRank===cq.cost.slotRank)];}).find(([,q])=>q);assert.ok(alt,'another spell competing for the same rank');
+// Positive HP does not grant actions while Incapacitated. Both normalized
+// native condition fields must reach IO snapshots, payment and Session menus.
+for(const owner of [c.actor,c.actor.special]){
+  const before=c.io.snapshot(),old=quotes(c,cr)[0];assert.ok(old);assert.ok(c.actor.hp>0);
+  owner.incapacitated=true;
+  assert.equal(c.io.snapshot().state.incapacitated,true);
+  assert.deepEqual(quotes(c,cr),[]);assert.equal(c.io.commit(cr,old),false);
+  let resolved=0;
+  const s=new AdventureSession({sourceSnapshot:party.sourceSnapshot,
+    actors:[{id:c.id,identity:c.identity,zone:'room',io:c.io}],zones:[{id:'room',sourceRef:'test:incapacitated-action'}],
+    geometry:{sense:()=>({})},knowledgeView:()=>[],adapters:[{id:'work',edition:party.edition,sourceRef:'XPHB:Incapacitated',
+      testRefs:['tests/adventure_party_source.mjs'],propose:()=>[{}],precheck:()=>({channel:'main',duration:6,payment:null}),
+      begin:()=>({ok:true}),resolve:()=>{resolved++;return {ok:true};}}]});
+  s.advanceTo(now);assert.equal(s.now,party.clock());
+  assert.deepEqual(s.view(c.id).attempts,[]);assert.throws(()=>s.quotes(c.id,{adapterId:'work'}),/incapacitated/);
+  delete owner.incapacitated;assert.deepEqual(c.io.snapshot(),before);
+  const [ticket]=s.quotes(c.id,{adapterId:'work'});s.start(ticket);
+  owner.incapacitated=true;now+=6;s.advanceTo(now);assert.equal(s.now,party.clock());assert.equal(resolved,0);
+  assert.ok(s.audit().some(e=>e.type==='interruption'&&e.reason.includes('incapacitated')));
+  delete owner.incapacitated;assert.deepEqual(c.io.snapshot(),before);
+}
 const initial=c.actor.slots.slice(),initialK=k.actor.slots.slice();assert.equal(c.io.commit(cr,cq),true);assert.equal(c.io.commit(...alt),false);assert.equal(c.actor.slots[cq.cost.slotRank-1],initial[cq.cost.slotRank-1]-1);
 // Requote: shared component custody can independently have changed revision.
 assert.equal(k.io.commit(kr,quotes(k,kr)[0]),true);assert.equal(k.actor.slots[kq.cost.slotRank-1],initialK[kq.cost.slotRank-1]-1);

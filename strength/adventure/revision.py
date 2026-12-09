@@ -10,12 +10,18 @@ import json
 from pathlib import Path
 import tempfile
 
+from .skill_check_rules import transform as skill_checks
+
 HERE = Path(__file__).resolve().parent
 EDITION = 'adventure-policy-development-v1'
 
 
 def install(original: dict[str, str]) -> dict[str, str]:
     files = dict(original)
+    actions = 'tier-adventure-days/trial/actions.mjs'
+    patched, evidence = skill_checks(files[actions].encode('utf8'))
+    files[actions] = patched.decode('utf8')
+    files['adventure/skill-check-rules.json'] = json.dumps(evidence, ensure_ascii=False, sort_keys=True)
 
     def edit(path, old, new, count=1):
         actual = files[path].count(old)

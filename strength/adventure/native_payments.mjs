@@ -22,6 +22,7 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
     gaps.add(JSON.stringify({profileRef,actorId:id,grant:g?.id??null,resource:g?.resource??null,sourceId:g?.sourceRef?.sourceId??profileRef,reason,native}));
     return [];
   };
+  const unable=()=>a.dead||a.hp<=0||!!a.incapacitated||!!a.special?.incapacitated;
   const supported=!a.p.short && !a.p.publication && !a.p.named && (['Cleric','Wizard','Warlock','Rogue'].includes(a.p.cls) ||
     qualified && ['Bard','Druid','Sorcerer','Paladin','Ranger','Artificer'].includes(a.p.cls));
   if(!supported)gap('unreviewed source chassis; casting and native reconstruction disabled');
@@ -33,7 +34,7 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
     const {revision:inventoryRevision,...visibleInventory}=inv;
     const resources=Object.fromEntries(['surge','wind','rages','channel','focus','wild','inspire','lay','quicken','psi','genius','healPool']
       .filter(k=>Number.isFinite(a[k])).map(k=>[k,a[k]]));
-    const state=structuredClone({hp:a.hp,maxHp:a.p.hp,dead:a.dead,incapacitated:a.dead||a.hp<=0,temp:a.temp,hd:a.hd,con:a.con,
+    const state=structuredClone({hp:a.hp,maxHp:a.p.hp,dead:a.dead,incapacitated:unable(),temp:a.temp,hd:a.hd,con:a.con,
       level:a.p.level,mod:a.p.mod,stat:a.p.stat,advantage:a.p.adv,checkFloor:a.p.floor,speed:a.p.speed,resources,
       slots:a.slots,maxSlots:a.p.slots,
       arcanum:sorted(a.arcanum),prepared:sorted(a.prepared),used:sorted(a.used),slotTurn:!!a.slotTurn,spent:a.spent,di:a.di,greater:a.greater,
@@ -67,7 +68,7 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
     const g=s.grants.find(x=>x.id===claim.grantId);
     if(!g)return gap('missing current actor grant: '+String(claim.grantId),{resource:claim.spell});
     if(!supported)return gap('unreviewed source chassis',g);
-    if(g.resource!==claim.spell || g.acquisition==='eligible' || a.dead || a.hp<=0 || a.rageOn)return [];
+    if(g.resource!==claim.spell || g.acquisition==='eligible' || unable() || a.rageOn)return [];
     const routes=endpoints(s,g), out=[];
     if(claim.route!=null && !routes.includes(claim.route))return [];
     const print=catalog.find(g.resource,g.route)?.sourceRef, spell=g.resource, def=a.w.spells[spell];

@@ -14,6 +14,7 @@ from pathlib import Path
 from . import native_edition as parent
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once
+from .skill_check_rules import transform as skill_checks
 
 EDITION = 'adventure-native-battle-steps-v1'
 
@@ -110,6 +111,10 @@ def build(work, picks, *, variant='same', paid=False):
         trial = combat.parent
         original = combat.read_bytes()
         adv = dest/'adventure'
+        actions = trial/'actions.mjs'
+        actions_bytes, skill_evidence = skill_checks(actions.read_bytes())
+        actions.write_bytes(actions_bytes)
+        write(adv/'skill-check-rules.json', encode(skill_evidence))
         combat.write_bytes(combat_steps(original))
         actors.write_bytes(observed_actor(actors.read_bytes()))
         shutil.copyfile(HERE/'battle-observations.mjs', trial/'battle-observations.mjs')
