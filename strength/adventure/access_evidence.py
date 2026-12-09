@@ -91,8 +91,12 @@ class PublicSources:
         return self.at(path, rows[0][1]) if len(rows) == 1 else None
 
     def subject(self, s):
+        from library import registry
+        from .source_inheritance import BindingGap, resolve
+        if s.path.suffix != '.json' or s.mapped:
+            raise BindingGap('selected subject is not a single public JSON record')
         section = 'class' if s.base else 'subclass'
-        return self.locate(s.obj, section, f'{DATA}/class/class-{s.cls.lower()}.json', exact=True)
+        return resolve(self,s.path,section,s.obj,registry()[1][section])
 
     def spell(self, obj):
         return self.locate(obj, 'spell', f"{DATA}/spells/spells-{obj['source'].lower()}.json")

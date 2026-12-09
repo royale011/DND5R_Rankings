@@ -14,7 +14,8 @@ from pathlib import Path
 
 from .access_evidence import pathref, sha
 from .card_evidence import AccessSources, CardWitnesses, book_fields, owned_base_book
-from . import mapped_access
+from . import mapped_access, source_inheritance
+from .source_inheritance import BindingGap, Record
 
 EDITION = 'adventure-source-access-v1'
 DAILY = {'Cleric', 'Druid', 'Paladin', 'Ranger'}
@@ -63,27 +64,34 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             return {**build, 'status':'unsupported', 'planner':None,
                     'gaps':[dict(basis='mapping', reason='cannot bind the selected public domain, copy lineage and original UA') ]}
         build['mapping'] = mapping
-        # All class fields come from the Wizard. The subject rule is a signed
-        # markdown section, not that class, the Cleric domain, or the old UA.
-        subject = public.class_entry('Wizard','XPHB')
-    else:
-        subject = public.class_entry(cls, 'EFA' if cls=='Artificer' else 'XPHB') if base_card else public.subject(s) if s and s.cls == cls else None
-    if not subject:
-        return {**build, 'status':'unsupported', 'planner':None,
-                'gaps':[{'basis':'subject', 'reason':'selected class/subclass object cannot be bound uniquely to a public source object; no build data exported (use --index for public mirrors)'}]}
-    obj, subject_ref = subject
-    base = subject if mapping or base_card or s.base else public.subject(cb.base_subject(cls))
-    if mapping:
-        subject_ref = mapping['ruleRef']
-    if base is None:
-        return {**build, 'status':'unsupported', 'planner':None, 'subjectRef':subject_ref,
-                'gaps':[{'basis':'class', 'reason':'base class of this subclass has no unique verified public record'}]}
-    base_obj, class_ref = base
+    try:
+        if base_card or mapping:
+            entry = public.class_entry(cls, 'EFA' if cls=='Artificer' else 'XPHB')
+            if not entry or '_copy' in entry[0]:
+                raise BindingGap('expected a unique direct public base class record')
+            subject = Record(*entry)
+        elif s and s.cls == cls:
+            subject = public.subject(s)
+        else:
+            raise BindingGap('no selected public subject for this alternative')
+        if subject.steps:
+            build['subjectComposition'] = subject.evidence()
+        base = subject if base_card or mapping or s.base else public.subject(cb.base_subject(cls))
+        if base is not subject and base.steps:
+            build['classComposition'] = base.evidence()
+    except BindingGap as exc:
+        return {**build,'status':'unsupported','planner':None,'gaps':[dict(basis='subject',reason=str(exc))]}
+    obj,subject_ref = subject.value,mapping['ruleRef'] if mapping else subject.raw_ref
+    base_obj,class_ref = base.value,base.raw_ref
+    copied = bool(subject.steps or base.steps)
     class_source = base_obj['source']
     x24 = class_source == 'XPHB'
     sheet = witnesses.find(p)
     card = witnesses.card(p) if base_card else None
     pub = bool(p.get('publication'))
+    # This producer uses inputs.profile(Subject), not the published-sheet DB.
+    original_card = (copied and not pub and ident in modules[2].inputs.SUBJECTS and
+                     s.group in ('官方','EGW对照','Plane Shift 出版对照'))
     gaps = []
 
     def gap(basis, reason, resource=None, **details):
@@ -103,9 +111,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         gap('sheet_data', 'no unique raw_profile return with a typed sheet equals this final alternative; expanded, fixed, paid book and cantrip choices cannot be reconstructed from known')
 
     model = spell_data()
-    # This is the table actually read by the base profile loop. recon.SPELLS
-    # is a narrower vocabulary for a different stage, not a printing override.
-    records = modules[2].inputs.SPELL if base_card else cs.db(ident, related)
+    records = modules[2].inputs.SPELL if base_card or original_card else cs.db(ident, related)
     source_rank = None
     if base_card:
         source_rank = cb.top(cards.slot_table(cls, lv))
@@ -165,6 +171,25 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         prints[n] = dict(rank=rec['level'], source=rec['source'], sourceRef=ref)
         return rec
 
+    # The copy authenticates data, not a grant. Bind each projected route to
+    # the selected branch, unlock, literal UID and actual producer printing.
+    additional_refs = {}
+    if copied:
+        entries = source_inheritance.additional(public,subject,branch,lv,source_rank,base=s.base,gap=gap)
+        proof = []
+        for kind,group in [('always',always),('free',free),('onceSlot',once),('list',expanded)]:
+            for n in sorted(group):
+                r = printed(n,kind)
+                ref,reprint = source_inheritance.qualify(public,entries,kind,r,x24) if r else (None,None)
+                if (not ref or n not in unlocked[kind] or kind=='free' and not sheet and n not in rawfree):
+                    group.remove(n)
+                    gap(kind,'no verified unlocked additional-spell route for this printing and producer position',n)
+                else:
+                    additional_refs[kind,n] = ref
+                    proof.append(dict(kind=kind,resource=n,branch=branch,grantRef=ref,reprintRef=reprint,
+                                      spellRef=prints[n]['sourceRef']))
+        build['additionalSpellEvidence'] = proof
+
     full_list = ((x24 and cls in DAILY) or (cls == 'Artificer' and class_source == 'TCE') or
                  base_obj.get('preparedSpellsChange') == 'restLong' or
                  (cls == 'Apothecary' and p.get('fullLongPreparation') is True and 'preparedSpells' in base_obj))
@@ -187,11 +212,11 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     if not base_card and cls == 'Spellcaster Sidekick' and not sheet:
         gap('class-list', 'sidekick spell list depends on the selected mode')
     explicit = {}
-    for owner, ref, field in ((base_obj,class_ref,'classSpells'), (obj,subject_ref,'subclassSpells')):
-        for i, uid in enumerate(owner.get(field, ())):
-            if isinstance(uid, str):
+    for owner,field in ((base,'classSpells'), (subject,'subclassSpells')):
+        for i, uid in enumerate(owner.value.get(field, ())):
+            if isinstance(uid, str) and not (copied and '#' in uid):
                 bits = uid.split('#')[0].split('|')
-                explicit[bits[0].casefold(), (bits[1] if len(bits)>1 and bits[1] else 'PHB').casefold()] = (ref, field, i)
+                explicit[bits[0].casefold(), (bits[1] if len(bits)>1 and bits[1] else 'PHB').casefold()] = (owner,field,i)
     for n in sorted(set(legal) | expanded):
         r = records.get(n)
         if not r or source_rank is None or not 0 <= r['level'] <= source_rank:
@@ -201,11 +226,11 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             continue
         uid = explicit.get((n.casefold(),r['source'].casefold()))
         if n in expanded:
-            qualifier = subject_ref
+            qualifier = additional_refs.get(('list',n),subject_ref)
             detail = dict(rule='expanded', branch=branch)
         elif uid:
-            ref, field, index = uid
-            qualifier = public.at(ref['path'], f"{ref['pointer']}/{field}/{index}")[1]
+            owner,field,index = uid
+            qualifier = owner.ref_at(public,field,index)
             detail = dict(rule=field)
         else:
             for owner, src in list_owners:
@@ -254,6 +279,11 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             paid_refs = {r['resource']:mapping['initiateRef'] for r in journal['replacements']}
         elif sheet:
             book = set(sheet['book'])
+        elif original_card:
+            # Only the returned Wizard ordinary/book positions of this option;
+            # no growth journal, no reconstruction from ritual, known or feats.
+            book = set().union(*book_fields(p).values())
+            gap('book','only explicit final Wizard book positions bound; latent growth acquisitions not reconstructed')
         elif base_card:
             book = owned_base_book(p, card)
             if card:
@@ -266,6 +296,10 @@ def project(packet, p, family, alternative, modules, public, witnesses):
                 gap('book', 'no unique bound base Card; retaining only explicit ordinary and book positions')
         else:
             gap('book', 'no bound final paid spellbook; a publication Wizard delta is not an acquisition ledger')
+        if copied:
+            for n in sorted(book-inventory.keys()):
+                gap('book','book position lacks verified list membership for this printing',n)
+            book.intersection_update(inventory)
     elif sheet and sheet['book']:
         gap('book', 'typed book exists but its preparation rule is not the XPHB Wizard rule')
 
@@ -360,7 +394,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     for n in sorted(always):
         if n not in original_always:
             continue
-        ref = intrinsic_always.get(n,subject_ref)
+        ref = additional_refs.get(('always',n),intrinsic_always.get(n,subject_ref))
         if wizard and card:
             if n in card['signature']:
                 ref = feature_refs.get('Signature Spells',ref)
@@ -382,9 +416,9 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             continue
         if wizard and n in book or full_list and n in inventory:
             ordinary.add(n)
-        elif learned and (n in inventory or sheet and n in sheet['chosen']):
+        elif learned and (n in inventory or not copied and sheet and n in sheet['chosen']):
             fixed.add(n)
-            grant(n,'prepared','acquired','paid-selection',subject_ref)
+            grant(n,'prepared','acquired','paid-selection',inventory[n] if copied else subject_ref)
         else:
             gap('chosen', 'selected position lacks verified book membership, applicable class list or learned-spell rule', n)
 
@@ -394,7 +428,12 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         for n in sorted(group):
             r = printed(n,basis)
             if r and (basis != 'selected-cantrip' or r['level'] == 0):
-                grant(n,'direct','acquired',basis,subject_ref)
+                if copied and basis=='selected-cantrip' and n not in inventory:
+                    gap(basis,'selected cantrip lacks a verified applicable list',n)
+                    continue
+                ref = (inventory.get(n) if basis=='selected-cantrip' else
+                       additional_refs.get(('free' if basis=='free-use' else 'onceSlot',n))) if copied else None
+                grant(n,'direct','acquired',basis,ref or subject_ref)
     for n in sorted(mastery):
         if not printed(n,'mastery'):
             continue
@@ -473,11 +512,12 @@ def build(identity, level, *, index=None, window=0, stock=0, variant='same', pai
         public = AccessSources(catalog)
         profiles = [dict(weight=row['weight'], alternatives=[project(packet,p,i,j,modules,public,wi)
                     for j,p in enumerate(row['alternatives'])]) for i,row in enumerate(packet['profiles'])]
-        import casting_book, character_spells, recon_cards, spell_growth, cards
+        import casting_book, character_spells, recon_cards, spell_growth, cards, library
         from strength.resources import cold_cards
         from dpr.resource_matrix import model
         producers = [pathref(m.__file__, 'module') for m in
-                     (inputs,cold_cards,casting_book,character_spells,recon_cards,spell_growth,cards,modules[2].inputs,model)]
+                     (inputs,cold_cards,casting_book,character_spells,recon_cards,spell_growth,cards,modules[2].inputs,model,
+                      library,source_inheritance)]
         if s and s.mapped:
             import barbs_profiles
             producers.extend(pathref(m.__file__, 'module') for m in (mapped_access, modules[2], barbs_profiles))

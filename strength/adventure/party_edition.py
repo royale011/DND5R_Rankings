@@ -4,7 +4,9 @@ python -m strength.adventure.party_edition --work /tmp/party --pick Wizard:17:0:
 
 Optional --growth-choices FILE: JSON object keyed by exact --pick strings. Each
 value has ONLY growth (ordered arrays of Name|Source UIDs, one per Wizard
-level) and prepared (ordinary spell names). Unspecified picks stay fixed.
+level) and prepared (ordinary spell names). Optional --cantrip-choices FILE:
+map an exact pick to its complete initial array of class cantrip Name|Source
+UIDs. Both branches may apply to one pick. Unspecified picks stay fixed.
 """
 from __future__ import annotations
 
@@ -187,6 +189,9 @@ def qualify(sel, spells, features):
         families = ['slot', 'ritual']
         if basis == 'class-list' and same(ref, a['inventory'].get(n)) and g['acquisition'] == 'class-list':
             payment = membership_rule(a, n, native, spellcasting, None)
+        elif (basis == 'class-cantrip' and n in a['classCantrips'] and native['level'] == 0 and
+              (g['route'], g['acquisition']) == ('direct', 'acquired') and same(ref, spellcasting)):
+            payment, families = membership_rule(a, n, native, spellcasting, None), ['cantrip']
         elif basis == 'paid-selection' and n in selected and n in a['learnedSlots'] and n in base_profile['known'] and same(ref, a['classRef']):
             payment = membership_rule(a, n, native, spellcasting, secrets)
         elif cls == 'Wizard' and basis == 'spellbook' and n in a['representedSpellbook'] and same(ref, spellcasting):
@@ -263,13 +268,15 @@ def _initial_growth(pick, inp, projection, original, choices):
     return selection, result['sources']
 
 
-def build(work, picks, *, variant='same', paid=False, growth_choices=None):
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
     growth_choices = {} if growth_choices is None else growth_choices
     require(isinstance(growth_choices, dict) and growth_choices.keys() <= set(picks), 'growth choices must map exact selected picks')
     for choice in growth_choices.values():
         require(isinstance(choice, dict) and choice.keys() == {'growth', 'prepared'}, 'expected only growth and prepared')
+    cantrip_choices = {} if cantrip_choices is None else cantrip_choices
+    require(isinstance(cantrip_choices, dict) and cantrip_choices.keys() <= set(picks), 'cantrip choices must map exact selected picks')
     os.environ['DND5R_SOURCE_ONLY_ROSTER'] = '1'
     from strength.function.cold_context import Cold
     work.mkdir(parents=True, exist_ok=True)
@@ -286,9 +293,13 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None):
             cache[key] = (inputs.produce(cls, key[1], **opts), source_access.build(cls, key[1], **opts))
         inp, access = cache[key]
         sel = join(pick, inp, access)
-        growth_sources = []
+        branch_sources = []
         if pick in growth_choices:
-            sel, growth_sources = _initial_growth(pick, inp, access, sel, growth_choices[pick])
+            sel, branch_sources = _initial_growth(pick, inp, access, sel, growth_choices[pick])
+        if pick in cantrip_choices:
+            from .cantrip_choices import _derive
+            sel, refs = _derive(pick, sel, inp, access, cantrip_choices[pick])
+            branch_sources.extend(refs)
         qualify(sel, spells, features)
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
@@ -296,7 +307,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None):
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
         extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
-        for ref in [*access['sources'], *growth_sources, *extra]:
+        for ref in [*access['sources'], *branch_sources, *extra]:
             require(ref.get('visibility', 'public') == 'public', 'nonpublic source')
             read_ref(ref)
             ref = dict(ref, visibility='public')
@@ -322,7 +333,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None):
                       nativePath=path, originalNative=legacy[path], legacyTree=sha(encode(legacy)))
         # source_access.stamp uses producer key order. Keep the embedded child
         # packet and projection independently re-hashable after deserialization.
-        write(dest/'packet.json', packed(packet).encode() if growth_choices else encode(packet))
+        write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices else encode(packet))
         refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         out = work/sha(manifest)
@@ -338,10 +349,10 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None):
 def growth_file(path):
     def unique(pairs):
         obj = dict(pairs)
-        require(len(obj) == len(pairs), 'duplicate growth choices JSON key')
+        require(len(obj) == len(pairs), 'duplicate initial choices JSON key')
         return obj
     obj = json.loads(Path(path).read_text(encoding='utf8'), object_pairs_hook=unique)
-    require(isinstance(obj, dict), 'growth choices file must contain an object keyed by pick')
+    require(isinstance(obj, dict), 'initial choices file must contain an object keyed by pick')
     return obj
 
 
@@ -353,5 +364,8 @@ if __name__ == '__main__':
     p.add_argument('--paid', action='store_true')
     p.add_argument('--growth-choices', metavar='FILE', type=growth_file,
                    help='initial build JSON: {"exact --pick": {"growth": [["Name|Source", ...], ...], "prepared": ["Name", ...]}}')
+    p.add_argument('--cantrip-choices', metavar='FILE', type=growth_file,
+                   help='whole initial class selection: {"exact --pick": ["Name|Source", ...]}')
     args = p.parse_args()
-    print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices))
+    print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices,
+                cantrip_choices=args.cantrip_choices))

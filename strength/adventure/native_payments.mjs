@@ -88,6 +88,12 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
       if(route==='ritual' && !(def.ritual && d.rules.ritual))continue;
       if(route==='arcanum' && !mystic(s,g,rank))continue;
       let authority=null;
+      if(route==='cantrip'){
+        const rule=qualified?.(g);
+        if(rank!==0 || def.source!=='XPHB' || rule?.basis!=='class-cantrip' || g.route!=='direct' ||
+           g.acquisition!=='acquired' || !a.p.known.has(spell) || !same(rule.ruleRef,index.feature(s.cls,preparedSource(s.cls),1)))continue;
+        authority={route,authorized:true,source:rule.ruleRef,requirements:'as-written'};
+      }
       if(route==='mastery'){
         if(!qualified || !s.alwaysPrepared.includes(spell) || !s.longBook.includes(spell) || !a.prepared.has(spell))continue;
         authority={route,authorized:true,source:qualified(g).ruleRef,requirements:'as-written'};

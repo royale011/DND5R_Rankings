@@ -224,7 +224,76 @@
         "evidence_code": "9609755983ed3422aacb84bf793adf4ee6fc662fdf8f3bd1bb11107fdeae51c5",
         "card_evidence_code": "cd0f9c7f6d35688ee29413bfbed5d1c21797d6c28d9b32fc6394ed46ee2f02ef"
       }
+    },
+    {
+      "id": "inheritance-recheck",
+      "scope": "source-projection-only",
+      "ranking_eligible": false,
+      "plan_sha256": "be194154fdd8de6b315752d725319b19e1a88ec223a7551ddde328e590a291e1",
+      "report_sha256": "48b86887106133ab7a10070e7447acad753e460c3295602db7510f7bb84eeced",
+      "source_census_sha256": "56bd058c812eeaa65c44202cda1f1cc7e48c4228546774f432dd7ae2e632ae37",
+      "cases": 284,
+      "status_counts": {
+        "alternatives:partial": 2078,
+        "alternatives:projected": 97,
+        "projected": 284
+      },
+      "changed_inputs": [],
+      "source_file_hashes": {
+        "5etools-homebrew/collection/D&D Beyond; D&D Beyond Drops.json": "c9e023ca8a9b40a0027742988bcc8531b682992632b5fe3de4b5a7adbc298cae",
+        "5etools-src/data/class/class-barbarian.json": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+        "5etools-src/data/class/class-bard.json": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+        "5etools-src/data/class/class-cleric.json": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+        "5etools-src/data/class/class-druid.json": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+        "5etools-src/data/class/class-fighter.json": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+        "5etools-src/data/class/class-monk.json": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+        "5etools-src/data/class/class-paladin.json": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+        "5etools-src/data/class/class-ranger.json": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+        "5etools-src/data/class/class-rogue.json": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+        "5etools-src/data/class/class-sorcerer.json": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+        "5etools-src/data/class/class-warlock.json": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+        "5etools-src/data/class/class-wizard.json": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+        "5etools-src/data/spells/sources.json": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+        "5etools-src/data/spells/spells-aag.json": "b93bba21b59b457c04c387d7fddbf185bf5eeac16cecff8b6224736149b960a1",
+        "5etools-src/data/spells/spells-ai.json": "9bfe1cc5da489e8f5a803aaf3c965b1a1f77dff5d911b7a5a407822502a59ddb",
+        "5etools-src/data/spells/spells-aitfr-avt.json": "d6df59a02812d07ffe6f1d5e5317805eea677586b75d693f1d9904fb0468dcb9",
+        "5etools-src/data/spells/spells-au.json": "eb359842ce562c83edb21c1d60e0b5e6c1fe965469c8dc5e8c8c855f3f702422",
+        "5etools-src/data/spells/spells-bmt.json": "cdbcb5381e2296e3d1ffdf11b5442be3ddb4c32fff62a60694c6bf1b49af7741",
+        "5etools-src/data/spells/spells-egw.json": "26391bfe984b09ce963daa386d7dc0eb216590131d38379f4cdaee0de2e48dbd",
+        "5etools-src/data/spells/spells-frhof.json": "f6fb29299504a658c1f3828bdf9b9413c9f66bbe3b615d55acfecf0be01666e5",
+        "5etools-src/data/spells/spells-ftd.json": "f639b4dea7a3e66d720826c17178c41d878f1cf96c1490443765ab1a1a54377a",
+        "5etools-src/data/spells/spells-idrotf.json": "b57aa142fc19fe209332a852a9aa31a99ba8d03d4a4a39348f8f0dbb9d6ea813",
+        "5etools-src/data/spells/spells-llk.json": "ec4eb3de178b7140067842f6b7ba72fe8c1c9d2ef253722bec102266df0e1f04",
+        "5etools-src/data/spells/spells-phb.json": "41731ecfc0b4da49315e65e7999181b276a1cb40ee3136f75b4051e6ba115dd3",
+        "5etools-src/data/spells/spells-sato.json": "4ebeaf6278bc90dbb948588fad5c39a32e0b1e40becc94929e5a17d50756f680",
+        "5etools-src/data/spells/spells-scc.json": "76cfd4b23cb6c21b74c2e24aaff55113f343b699aafaf8a11656e83978b52ed8",
+        "5etools-src/data/spells/spells-tce.json": "c5cec734c8d6700032313ac7117d0d9c6891e6a21b5a4933e91e47cc82356b32",
+        "5etools-src/data/spells/spells-wow.json": "3f730a896736ad437b5773462f4eefc155d2305bd3d6e9b21749346a44496943",
+        "5etools-src/data/spells/spells-xge.json": "14a181a18cabcf68d4a21b72c93dafdae15bd6cc4f192be75148bc6a8d60c394",
+        "5etools-src/data/spells/spells-xphb.json": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+        "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - Psion Update.json": "5c6b709382ce7cc8938bcea2f525178f4a7777610c2760ef1ac151dcd43881cf",
+        "5etools-unearthed-arcana/class/Unearthed Arcana 2025 - The Psion.json": "e3142708eee1cccf9d821dc292fa0ca13823950efb83093671019761464ce8dc",
+        "5etools-unearthed-arcana/subclass/Unearthed Arcana 2021 - Mages of Strixhaven.json": "18f5cfa2d28b35fb818228a03327dd90576da0c0b2a2e6858f830be256647a7f",
+        "docs/work-notes/base-class-trial/cards.py": "421083ac7037dcdd1dcb91a777c2de34bde322981226f25a640647c880ee846f",
+        "docs/work-notes/functional-pilot/recon_cards.py": "3a9bd266a27ebe14ecbdf9ead70a8d0996b4505668ee7314d1bd81f5cfe70a73",
+        "docs/work-notes/published-coverage/casting_book.py": "eb10aa524a5ab4442c52f20fa7f62700400fcc31c97913d9e8a525dc97a1be8b",
+        "docs/work-notes/published-coverage/character_spells.py": "054be3390a3fcb483c2bd73fba4b0bb4bfeb3b7bda1c4e5165a2cb0fda5db8fd",
+        "docs/work-notes/published-coverage/library.py": "2628360216fa810d590fd9bac2177f79396b1b83deaed4348d4dda56fc772a99",
+        "docs/work-notes/published-coverage/spell_growth.py": "24305cde4a92b50e691135033797ea67f356d5790b1367cffe78bdcdeccdefe6",
+        "docs/work-notes/tier-adventure-days/trial/inputs.py": "847e757d7009406dfa57ad611525b117741d40c4b8d44083fb5ee1e80a9ff001",
+        "dpr/resource_matrix/model.py": "4023af42145c2031e3593819f1068a2bc71b98289318fcccf754a06e2028d178",
+        "strength/adventure/inputs.py": "be6134255750e4f91280a3d416f58f1923d22738613f40e88d7f6e01e61c549e",
+        "strength/adventure/source_inheritance.py": "b350c2dbd1c681c9f3babe01350c305ca2fb0996c7fd44a63afcf6d3ed2ce368",
+        "strength/resources/cold_cards.py": "31e4549796c65b0e8ffd6a3ad1920d704f910237a8aa135cfa997eb8f4c2106e"
+      },
+      "projection_implementation": {
+        "projection_code": "df433e5d174949bde9b53f917231390f505e4989b62aeb652bfabbb833a7d160",
+        "evidence_code": "4a55b6d81de4bc3e7085c86412952a6c00f7e3a92cc0b4d7be202df9ecd0635d",
+        "card_evidence_code": "cd0f9c7f6d35688ee29413bfbed5d1c21797d6c28d9b32fc6394ed46ee2f02ef"
+      }
     }
   ],
-  "cases_sha256": "f49f3165fa7fdc6feee3cc995543e23b6d993917d5a28e0e53faa94cc151f22d"
+  "cases_sha256": "20e71fb7690d72779314f2e3f1a6ad28152de5e15ea9173bcbca36b640e86382",
+  "inheritance_recheck_cases": 284,
+  "inheritance_recheck_projection_errors": 0
 }
