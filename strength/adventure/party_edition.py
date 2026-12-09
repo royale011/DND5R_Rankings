@@ -143,7 +143,44 @@ def membership_rule(a, n, native, spellcasting, secrets):
     return None
 
 
-def qualify(sel, spells, features):
+def qualify_cantrip_window(sel, world, idx, feature, rules, direct):
+    """Compile prospective bindings, outside the immutable acquisition packet."""
+    from .cantrip_choices import BASIS, EDITION as initial_edition, SECTIONS
+    child, a, cls = sel.get('sourcePacket', {}), sel['access'], sel['identity']
+    if cls not in ('Wizard', 'Artificer') or child.get('edition') != initial_edition:
+        return
+    initial = child['rules']
+    section = read_ref(initial['sectionRef'])
+    sentence = ('Whenever you finish a {@variantrule Long Rest|XPHB}, you can replace one of your cantrips '
+                f'from this feature with another {cls} cantrip of your choice.')
+    require(same(feature, initial['featureRef']) and source_access.stamp(section) == SECTIONS[cls] and
+            any(e.endswith(sentence) for e in section['entries']), 'review changed class cantrip replacement rule')
+    selected = set(a['classCantrips'])
+    require(len(selected) == len(child['journal']) == initial['capacity'] and
+            {r['uid'] for r in child['journal']} == {n+'|XPHB' for n in selected}, 'incomplete initial class lane')
+    options = []
+    for n, native in idx.items():
+        pr, definition = a['prints'].get(n), world['spells'].get(n)
+        if not (native['level'] == 0 and pr and pr['rank'] == 0 and same(pr['sourceRef'], native['ref']) and
+                definition and definition['level'] == 0 and definition['source'] == pr['source'] == 'XPHB' and
+                not definition.get('permissionBooks') and membership_rule(a, n, native, feature, None) == feature):
+            continue
+        raw = read_ref(native['ref'])
+        if raw.get('isReprinted') or raw.get('reprintedAs'):
+            continue
+        gid = packed([BASIS, 'direct', n])
+        spec = dict(basis=BASIS, families=['cantrip'], ruleRef=feature, printRef=native['ref'])
+        if n in selected:
+            require(rules.get(gid) == spec, 'unbound initial class cantrip: '+n)
+        else:
+            direct.append(dict(id=gid, resource=n, route='direct', acquisition='eligible', sourceRef=initial['featureRef']))
+            rules[gid] = spec
+        options.append(dict(uid=n+'|XPHB', grantId=gid, membershipEvidence=a['membershipEvidence'][n]))
+    require(selected <= {idx_name['uid'].split('|')[0] for idx_name in options}, 'initial selection outside reviewed pool')
+    sel['cantripReplacement'] = dict(ruleRef=initial['sectionRef'], printingScope='XPHB', options=options)
+
+
+def qualify(sel, spells, features, world):
     a, cls, lv = sel['access'], sel['identity'], sel['level']
     plan = a['planner']
     base = read_ref(a['classRef'])
@@ -242,6 +279,7 @@ def qualify(sel, spells, features):
             add(n, 'wish', wish['ref'])
         if 'arcanum' in wish_routes:
             add(n, 'wishArcanum', wish['ref'])
+    qualify_cantrip_window(sel, world, idx, spellcasting, rules, direct)
     sel.update(classFeatures=[r['ref'] for r in owned], rules=rules, direct=direct, bindingGaps=missing)
 
 
@@ -300,7 +338,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             from .cantrip_choices import _derive
             sel, refs = _derive(pick, sel, inp, access, cantrip_choices[pick])
             branch_sources.extend(refs)
-        qualify(sel, spells, features)
+        qualify(sel, spells, features, inp['world'])
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
         selections[pick] = sel
@@ -324,7 +362,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'class_casting', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'class_casting', 'cantrip_replacement', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()

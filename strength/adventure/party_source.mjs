@@ -4,6 +4,7 @@ import {loadEdition} from './native_source.mjs';
 import {Actor,prepareProfiles} from './native.mjs';
 import {nativePayments} from './native_payments.mjs';
 import {artificerComponents,prepareAtRest} from './class_casting.mjs';
+import {bindCantripLane} from './cantrip_replacement.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
 import {createPreparationPlanner} from './preparation.mjs';
 import {RestAuthority} from './rest.mjs';
@@ -86,9 +87,9 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   const actors=[];
   for(const [id,r] of rows){
     const {member:m,sel,grants,sourceInventory}=r,a=sel.access;
-    const planner=createPreparationPlanner({catalog,actorId:id,...a.planner,grants});
-    const s=planner.access,{cls,level}=s;
     const [p]=prepareProfiles([{...structuredClone(sel.profile),adventureActorId:id}],world);
+    const planner=bindCantripLane(createPreparationPlanner({catalog,actorId:id,...a.planner,grants}),sel,p);
+    const s=planner.access,{cls,level}=s;
     check(p.cls===cls && p.level===level && !p.short && !p.publication && !p.named,'unreviewed actor');
     const h=m.interventionHistory;
     if(cls==='Cleric' && level>=20){
@@ -103,23 +104,33 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     const actor=new Actor(p,world,0,0,'original');if(h?.remainingLongRests)actor.di=false;
     const io=nativePayments({actor,access:()=>planner.access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
       toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id)});
-    r.actor=actor;r.io=io;r.window=null;
+    r.actor=actor;r.io=io;r.window=null;r.cantripWindow=null;
     const prepare=(event,ordinaryPrepared)=>prepareAtRest({r,planner,specs,clock,rests,event,ordinaryPrepared});
+    const replaceCantrip=(event,dropped,chosen)=>{
+      check(sel.cantripReplacement && event && event===r.cantripWindow && event.actorId===id && event.kind==='long-rest' &&
+        rests.now()===event.at,'not at this actor\'s class cantrip replacement window');
+      return planner.replaceCantrip(event,dropped,chosen,()=>rests.consume(event,'class-cantrip'));
+    };
     actors.push(Object.freeze({id,identity:cls,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
-      access:()=>planner.access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,lastLongRestFinished:m.lastLongRestFinished}));
+      access:()=>planner.access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished}));
   }
   // Even a scheduler applying an interrupted-long-rest receipt takes this
   // same path. Observers see the actual event identity, not a history copy.
+  function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.finished=null;}
   class PartyRests extends RestAuthority{
-    begin(id,...args){const result=super.begin(id,...args);rows.get(id).window=null;return result;}
-    resume(id,...args){const result=super.resume(id,...args);rows.get(id).window=null;return result;}
+    begin(id,...args){const result=super.begin(id,...args);closeWindows(id);return result;}
+    resume(id,...args){const result=super.resume(id,...args);closeWindows(id);return result;}
+    abandon(id){super.abandon(id);closeWindows(id);}
+    finish(id){const result=super.finish(id);rows.get(id).finished=result.recovery;return result;}
     apply(handle){const result=super.apply(handle);if(result.status!=='applied')return result;
       const e=result.event,r=rows.get(e.actorId);
       if(e.kind==='long-rest'){r.io.afterRecovery(e);check(resolver.acceptRecovery(e)?.status==='accepted','information recovery was not accepted');}else this.consume(e,'recovery-observers');
+      // A same-tick new period between finish and apply closes the old window too.
+      r.cantripWindow=e.kind==='long-rest' && r.finished===handle?e:null;
       r.window=e;return result;
     }
   }
-  rests=new PartyRests({clock,actors,health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
+  rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
     revision:id=>rows.get(id).io.snapshot().version,recover:req=>rows.get(req.actorId).io.recover(req)});
   const informationState=createInformationState({verifyLongRest:e=>e?.kind==='long-rest' && rests.consume(e,'information')===e});
   resolver=bindInformation(informationState);check(typeof resolver?.acceptRecovery==='function','need actual information recovery observer');
