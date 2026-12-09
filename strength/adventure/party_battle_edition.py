@@ -11,7 +11,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from . import battle_edition as battle, party_edition as party, turn_rules, combat_horizon
+from . import battle_edition as battle, party_edition as party, turn_rules, combat_horizon, damage_selection
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once, source_rows
 from .skill_check_rules import transform as skill_checks
@@ -299,7 +299,12 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         # component check creates neither a grant nor a native payment.
         anchor = b"  if(e.m.name==='Vecna the Archlich'&&e.reactions&&e.sight&&!e.reacted)"
         b = once(b,anchor,b'  checkGenericComponents(a);\n'+anchor)
+        b, damage_evidence = damage_selection.combat(b, damage_selection.bridge(combat, adv))
         combat.write_bytes(b + f'import {{checkGenericComponents}} from {json.dumps(bridge)};\n'.encode())
+        packet['damageSelection'] = damage_selection.EVIDENCE
+        damage_evidence['installedCombat'] = dict(path=packet['combatPath'], sha256=sha(combat.read_bytes()))
+        write(dest/damage_selection.EVIDENCE, encode(damage_evidence))
+        damage_selection.assets(dest, adv, packet)
         horizon_evidence['installationScope'] = 'party_battle_edition before downstream scene-specific ports'
         horizon_evidence['installedFiles'] = {name: dict(path=path.relative_to(dest).as_posix(),
                                                         sha256=sha(path.read_bytes()))
@@ -319,9 +324,9 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         b = once((HERE/'battle_clock.mjs').read_bytes(), b'  let attached=false,', b'''  must(!clocked.has(day),'Day already has a clock');clocked.add(day);
   let attached=false,''')
         b = once(b, b'        sameParty();must(day.hours', b'        certifyParty(day,now);sameParty();must(day.hours')
-        write(adv/'battle_clock.mjs', turn_rules.battle_clock(b) + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
+        write(adv/'battle_clock.mjs', damage_selection.clock(turn_rules.battle_clock(b)) + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
         write(adv/'session.mjs',common_session())
-        write(adv/'party_battle.mjs', scene_binding(turn_rules.battle_entry((HERE/'party_battle.mjs').read_bytes())))
+        write(adv/'party_battle.mjs', damage_selection.party(scene_binding(turn_rules.battle_entry((HERE/'party_battle.mjs').read_bytes()))))
         for n in ('battle_operations','visible_arena'):
             shutil.copyfile(HERE/(n+'.mjs'),adv/(n+'.mjs'))
         write(adv/'operation_rules.mjs',rules())

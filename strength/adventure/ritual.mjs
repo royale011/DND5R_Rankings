@@ -27,6 +27,7 @@ const limits=Object.freeze([
   'Source enemy identity, AC/HP/save/init and selected actions only. Does not implement full NPC spells, Mage Armor defaults, Counterspell/Shield, Rath’s Illusory Self/items, Severin’s ignition/legendary actions/mask interactions, or all cult guard traits.',
   'Spire placement uses the 50-ft flight layer, active pre-cast Fly, damage concentration/fall and grounded chapel continuation. The rite itself specifies own actions, not a concentrating spell. No Fly recast, renewed air placement, or other relocation/isolation geometry.',
   'Only Command: Halt is bound as a native action-denial cause on this board. Generic stopped counters, hypothetical wall isolation and unverified conditions are not equivalent to incapacitation.',
+  'Default chooseSpell damage selection uses certified visible target handles, actual owned spell candidates and declared neutral forecasts. Control, special alternatives and physical fallback remain separately bounded/truth-aware; predictions are not scores.',
   'Prisoner source batch uses the ten ambulatory Commoners at area 17 with a Harper guide. The second column’s arrival and allied diversion are bound; an unresolved contact is not simulated combat.'
 ]);
 
@@ -115,7 +116,7 @@ export function openRitual({seed=1,variant='assault',evacuation='near',...extra}
   const members=binding.picks.map((pick,i)=>({id:ids[i],pick,zone:'briefing',lastLongRestFinished:null,
     inventory:{read:()=>({revision:'unchanged',held:[],canSpeak:true,freeHand:true,wearingArmor:/^(Rogue|Cleric):/.test(pick),usingShield:false,componentPouch:true}),
       readableBook:()=>false,armorHistory:()=>({actorId:ids[i],donCount:0}),allows:(_n,c)=>c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp)}}));
-  h=openPartyBattle({members,seed,ritual:{variant,edition},scene:{zones,edges,entities,adapters,worldEvents:events,
+  h=openPartyBattle({members,seed,ritual:{variant,edition},scene:{zones,edges,entities,adapters,worldEvents:events,damagePolicy:true,
     briefing:{clock:'Assault at 96 s, allied breach detail withdraws at 216 s. No award for mere postponement at withdrawal.',route:'Area 17 via the black chapel; scout can supply a report for the allied detachment.'},
     geometry:{sense:({actorId})=>{const z=at(actorId);return {at:z,...(z==='briefing'&&{intel:holder('intel')}),
       ...(['pens','threshold'].includes(z)&&{escortDefeated:state().escortDefeated,released})};}},

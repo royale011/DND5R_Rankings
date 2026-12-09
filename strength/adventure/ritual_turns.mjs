@@ -118,6 +118,17 @@ export function ritualRegistry(day,roster,{variant,edition,...rest}){
         (temple?r.id==='rath'&&r.altitude===0&&gap(r)===40:guardIds.includes(r.id)&&gap(r)===5);
     });
     const arena={sourceRef:temple?refs.layout.ref:refs.pens.ref,testRefs,...sight,turnOffset:b=>Math.floor(6*b.ordinal/b.count),
+      // The existing single-target PC lane below already adjudicates this
+      // visible approach. Project only that actual target's handle/distance;
+      // never its printed identity, HP, defenses, slots or hidden ritual role.
+      observeDamage({actor,actorId,foes:targets,positions:p}){
+        requireThat(p.some(x=>x.id===actorId&&x.at===zone),'PC observation outside its source lane');
+        return {sourceRef:temple?refs.layout.ref:refs.pens.ref,targets:targets.flatMap(e=>{
+          const r=byFoe.get(e);
+          requireThat(group.includes(r)&&r.id!=='severin'&&p.some(x=>x.id===r.id&&x.at===foothold(r)), 'unbound PC target observation');
+          return e.sight!==false&&gap(r)<=(actor.p.cls==='Cleric'?60:80)?[{target:e,handle:r.id,distanceFt:gap(r)}]:[];
+        })};
+      },
       certify:({positions:p})=>group.every(r=>p.some(x=>x.id===r.id&&x.at===foothold(r)))};
     function playerTurn(_,i,r){
       const a=day.party[i];
