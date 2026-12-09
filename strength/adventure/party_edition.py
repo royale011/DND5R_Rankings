@@ -7,6 +7,8 @@ value has ONLY growth (ordered arrays of Name|Source UIDs, one per Wizard
 level) and prepared (ordinary spell names). Optional --cantrip-choices FILE:
 map an exact pick to its complete initial array of class cantrip Name|Source
 UIDs. Both branches may apply to one pick. Unspecified picks stay fixed.
+Exact reviewed XPHB subclass identities use Class/Subclass/Source as the pick
+prefix and currently use fixed represented builds only.
 """
 from __future__ import annotations
 
@@ -19,9 +21,9 @@ import shutil
 import tempfile
 
 from strength.function.core import packed
-from . import inputs, source_access
+from . import inputs, source_access, subclass_casting
 from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, refresh_runtime_manifests
-from .native_edition import isolate, source_rows
+from .native_edition import isolate, once, source_rows
 
 EDITION = 'adventure-party-transactions-v1'
 MARTIAL = ('Fighter', 'Barbarian', 'Monk')
@@ -89,7 +91,8 @@ def tools_rule(feature):
 def join(pick, inp, projection):
     name, *indices = pick.split(':')
     lv, win, stock, family, alt = map(int, indices)
-    require(name in REVIEWED and min(map(int, indices)) >= 0, 'unreviewed identity or negative selection')
+    registered = subclass_casting.SUBJECTS.get(name)
+    require((name in REVIEWED or registered) and min(map(int, indices)) >= 0, 'unreviewed identity or negative selection')
     for k, v in dict(identity=name, level=lv, window=win, stock=stock).items():
         require(inp[k] == projection[k] == v, 'wrong selected ' + k)
     for k in ('variant', 'paid', 'input_edition', 'cohort', 'producer_sha256', 'source_spell_count'):
@@ -103,14 +106,19 @@ def join(pick, inp, projection):
             a['profile_sha256'] == source_access.stamp(p), 'different source alternative')
     # Source access already produces a real empty spell projection for these
     # base classes. A missing planner still means absent/unsupported evidence.
-    require(a['planner'] is not None and name == p['cls'] and lv == p['level'] and
-            not (p.get('short') or p.get('publication') or p.get('named')), 'unreviewed class, publication or build')
+    require(a['planner'] is not None and (registered[0] if registered else name) == p['cls'] and lv == p['level'] and
+            not (p.get('publication') or p.get('named') or (not registered and p.get('short'))),
+            'unreviewed class, publication or build')
     ptr = f'/profiles/{family}/alternatives/{alt}'
-    return dict(identity=name, level=lv, window=win, stock=stock, family=family, alternative=alt,
-                variant=inp['variant'], paid=inp['paid'], cohort=inp['cohort'], familyWeight=row['weight'],
-                producerSha256=inp['producer_sha256'], inputSha256=h, pointer=ptr,
-                sourceId=f'{inp["input_edition"]}:{h}#{ptr}', profile=p, access=a,
-                projectionSha256=source_access.stamp(projection), accessPointer=ptr)
+    sel = dict(identity=name, level=lv, window=win, stock=stock, family=family, alternative=alt,
+               variant=inp['variant'], paid=inp['paid'], cohort=inp['cohort'], familyWeight=row['weight'],
+               producerSha256=inp['producer_sha256'], inputSha256=h, pointer=ptr,
+               sourceId=f'{inp["input_edition"]}:{h}#{ptr}', profile=p, access=a,
+               projectionSha256=source_access.stamp(projection), accessPointer=ptr)
+    if registered:
+        sel['subclass'] = subclass_casting.ancestry(sel)
+        sel['accessSha256'] = source_access.stamp(a)
+    return sel
 
 
 def membership_rule(a, n, native, spellcasting, secrets):
@@ -250,7 +258,7 @@ def martial_selection(sel, base, owned, features, world):
                             for j, label in enumerate(g['colLabels']) if label == column]
             maximum = int(g['rows'][lv-1][j])
             capacity_ref = source_ref(class_ref['path'], f"{class_ref['pointer']}/classTableGroups/{i}/rows/{lv-1}/{j}",
-                                      dict(name=column, source='XPHB'))
+                                       dict(name=column, source='XPHB'))
             require(maximum == world['tables'][cls][lv-1][column], 'native class capacity differs from XPHB table: '+name)
         else:
             maximum = 2 if rows[-1]['level'] == 17 else 1
@@ -265,11 +273,14 @@ def martial_selection(sel, base, owned, features, world):
 
 
 def qualify(sel, spells, features, world):
-    a, cls, lv = sel['access'], sel['identity'], sel['level']
-    plan = a['planner']
+    a, cls, lv = sel['access'], sel['profile']['cls'], sel['level']
     base = read_ref(a['classRef'])
     src = CLASS_SOURCE[cls]
-    require(same(a['classRef'], a['subjectRef']) and (base['name'], base['source']) == (cls, src), 'not the reviewed base class')
+    if sel['identity'] in subclass_casting.SUBJECTS:
+        require(sel.get('subclass') == subclass_casting.ancestry(sel), 'unverified subclass ancestry')
+    else:
+        require(sel['identity'] == cls and same(a['classRef'], a['subjectRef']) and
+                (base['name'], base['source']) == (cls, src), 'not the reviewed base class')
     uids = {v if isinstance(v, str) else v.get('classFeature') for v in base['classFeatures']}
     def active(r):
         if (r['className'], r['classSource']) != (cls, src) or not 1 <= r['level'] <= lv:
@@ -296,6 +307,10 @@ def qualify(sel, spells, features, world):
     idx = {r['ref']['name']:r for r in spells}
     require(len(idx) == len(spells), 'ambiguous native XPHB print')
     rules, direct, missing = {}, [], []
+    if sel.get('subclass'):
+        a, rules = subclass_casting.compile_access(sel, idx, feature, spellcasting)
+        missing.extend(sel.pop('subclassGaps'))
+    plan = a['planner']
     selected = set(a['selectedBuild']['selected'])
     base_profile = plan['profile']
     if spellcasting:
@@ -303,6 +318,9 @@ def qualify(sel, spells, features, world):
         require(len(a['learnedSlots']) <= limit and base_profile['prepCapacity'] <= limit, 'selection exceeds printed preparation capacity')
     for g in plan['grants']:
         gid, n, ref = g['id'], g['resource'], g['sourceRef']
+        if sel.get('subclass'):
+            # Eligible list rows are not unresolved grants or purchases.
+            continue
         basis, pr = a['grantBasis'][gid], a['prints'][n]
         native = idx.get(n)
         read_ref(ref)
@@ -393,6 +411,36 @@ def _initial_growth(pick, inp, projection, original, choices):
     return selection, result['sources']
 
 
+def _subclass_payments(b, selections):
+    """Derive the IO admission from joined, qualified selections, never requests."""
+    admissions = {}
+    for sel in selections.values():
+        sub = sel.get('subclass')
+        if sub is not None:
+            admissions[sel['sourceId']] = dict(
+                cls=sel['profile']['cls'], short=sel['profile']['short'], level=sel['level'],
+                **{k:sub[k] for k in ('subjectRef', 'baseRef', 'acquisitionRef', 'acquiredAt', 'active')},
+                castingSource=sub['casting']['featureRef'])
+    # None of these four labels dispatch a feature in prepareProfiles,
+    # Actor construction, can/pay or rest. The isolated long rest constructs
+    # from the same p; no identity masking or subclass effect adapter is needed.
+    b = once(b, b'/** qualified,', b'const subclassProfiles=new Map('+encode(list(admissions.items()))+b');\n\n/** qualified,')
+    b = once(b, b'  const supported=!a.p.short', b'''  const subclass=subclassProfiles.get(profileRef);
+  const matchesSubclass=()=>a.p.cls===subclass.cls && a.p.level===subclass.level && a.p.short===subclass.short &&
+    (a.p.level>=subclass.acquiredAt)===subclass.active && !a.p.publication && !a.p.named;
+  const supported=(subclass ? typeof qualified==='function' && matchesSubclass() : !a.p.short)''')
+    b = once(b, b'  if(!supported)gap(', b'''  if(supported && subclass){
+    for(const ref of [subclass.subjectRef,subclass.baseRef,subclass.acquisitionRef])catalog.verifySource(ref);
+    if(subclass.castingSource)catalog.verifySource(subclass.castingSource);
+  }
+  const admitted=()=>supported && (!subclass || matchesSubclass());
+  if(!admitted())gap(''')
+    b = once(b, b'if(!supported)return', b'if(!admitted())return')
+    b = once(b, b'if(!supported || r.actorId', b'if(!admitted() || r.actorId')
+    return once(b, b'!same(rule.ruleRef,index.feature(s.cls,preparedSource(s.cls),1))',
+                b'!same(rule.ruleRef,subclass?.castingSource??index.feature(s.cls,preparedSource(s.cls),1))')
+
+
 def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
@@ -410,12 +458,15 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
     spells = list(source_rows('5etools-src/data/spells/spells-xphb.json', 'spell', lambda r: True))
     features = [row for cls in sorted(REVIEWED) for row in feature_rows(cls)]
     for pick in picks:
-        cls, level, win, stock, _, _ = pick.split(':')
-        require(cls in REVIEWED, 'subclasses, publications, named multiclasses and other chassis are not reviewed: '+cls)
-        key = cls, int(level), int(win), int(stock)
+        identity, level, win, stock, _, _ = pick.split(':')
+        require(identity in REVIEWED or identity in subclass_casting.SUBJECTS,
+                'unreviewed subject (including legacy, private, mapped or publication): '+identity)
+        if identity in subclass_casting.SUBJECTS:
+            require(pick not in growth_choices and pick not in cantrip_choices, 'subclass build edits are not supported')
+        key = identity, int(level), int(win), int(stock)
         if key not in cache:
             opts = dict(window=key[2], stock=key[3], variant=variant, paid=paid)
-            cache[key] = (inputs.produce(cls, key[1], **opts), source_access.build(cls, key[1], **opts))
+            cache[key] = (inputs.produce(identity, key[1], **opts), source_access.build(identity, key[1], **opts))
         inp, access = cache[key]
         sel = join(pick, inp, access)
         branch_sources = []
@@ -432,6 +483,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
         extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
+        extra.extend(sel.pop('subclassSources', ()))
         if 'martial' in sel:
             extra.extend(sel['martial']['ruleRefs'].values())
             extra.extend(r['capacityRef'] for r in sel['martial']['resources'])
@@ -442,6 +494,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             k = ref['sourceId'], ref['path'], ref['pointer']
             require(k not in sources or sources[k] == ref, 'inconsistent source alias')
             sources[k] = ref
+    has_subclasses = any('subclass' in sel for sel in selections.values())
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         original, dest = Path(tmp)/'legacy', Path(tmp)/'party'
         with Cold(Path(tmp)/'cold') as cold:
@@ -454,14 +507,19 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         adv.mkdir()
         for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
+        if has_subclasses:
+            io = adv/'native_payments.mjs'
+            io.write_bytes(_subclass_payments(io.read_bytes(), selections))
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()
         packet = dict(edition=EDITION, world=world, selections=selections, sources=list(sources.values()),
                       index=dict(spells=spells, features=features), producerSha256=sha(Path(__file__).read_bytes()),
                       nativePath=path, originalNative=legacy[path], legacyTree=sha(encode(legacy)))
+        if has_subclasses:
+            packet['subclassProducerSha256'] = sha(Path(subclass_casting.__file__).read_bytes())
         # source_access.stamp uses producer key order. Keep the embedded child
         # packet and projection independently re-hashable after deserialization.
-        write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices else encode(packet))
+        write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices or has_subclasses else encode(packet))
         refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         out = work/sha(manifest)

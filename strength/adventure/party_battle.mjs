@@ -213,7 +213,7 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
   const sourceRef=`${party.edition}:${combatPath}#battle`;
   const roster=party.actors.map(m=>({...m,sourceRef:m.selection}));
   const native=nativeDayClock({day,members:roster,edition:party.edition,sourceRef,payRef:`${party.edition}:${actorPath}#Actor.pay`,operations});
-  const nativeClock=Object.freeze({...native,resting:id=>!!party.rests.state(id).active,open(spec,...args){
+  const nativeClock=Object.freeze({...native,resting:id=>party.actors.some(m=>m.id===id)&&!!party.rests.state(id).active,open(spec,...args){
     check(Array.isArray(spec.names)&&spec.names.every(n=>typeof n==='string'&&Object.hasOwn(world.monsters,n)), 'native monster names from enrolled world required');
     return native.open(spec,...args);
   }});

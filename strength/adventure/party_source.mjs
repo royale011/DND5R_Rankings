@@ -15,6 +15,7 @@ import {createInformationState as bundledInformationState} from './information.m
 
 const key=(...parts)=>JSON.stringify(parts);
 const testRefs=['tests/test_adventure_party_edition.py','tests/test_adventure_base_casters.py'];
+const subclassTests=['tests/test_adventure_subclass_party.py'];
 const freeze=x=>{if(x && typeof x==='object' && !Object.isFrozen(x)){Object.freeze(x);for(const v of Object.values(x))freeze(v);}return x;};
 
 /** members: [{id,pick,inventory,lastLongRestFinished,interventionHistory?}].
@@ -39,7 +40,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   for(const member of members){
     const {id,pick}=member,sel=Object.hasOwn(packet.selections,pick)&&packet.selections[pick];
     check(sel && typeof id==='string' && id && !member.grants,'missing selection/id or foreign grant input');
-    const a=sel.access,grants=[],sourceInventory=[];
+    const a=sel.transactionAccess??sel.access,grants=[],sourceInventory=[];
     const missing=(reason,resource,sourceRef,extra={})=>gaps.add(JSON.stringify({actorId:id,profileRef:sel.sourceId,reason,resource,sourceRef,...extra}));
     const inventoryRow=(sourceRef,resource,handler,extra={})=>sourceInventory.push({sourceRef,resource,handler,...extra});
     for(const row of a.gaps)missing(row.reason,row.resource??null,row.spellRef??row.classRef??a.subjectRef,row);
@@ -52,25 +53,34 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       inventoryRow(f,f.name,handler,acquisition?{acquisition,...(rule&&{resourceRule:rule})}:{});
       if(!handler)missing(rule?.use.kind==='self-heal'?'missing martial own-turn authority':rule?'unresolved martial effect or timing':'no complete task feature handler',f.name,f);
     }
+    for(const {ref,level,parentRef} of sel.subclass?.features??[]){
+      const handler=sel.subclass.casting.featureRef?.sourceId===ref.sourceId || Object.values(sel.rules).some(r=>r.ruleRef.sourceId===ref.sourceId)
+        ?'native-casting-transaction':null;
+      inventoryRow(ref,ref.name,handler,{acquisition:{kind:'subclass-feature',level,parentRef}});
+      if(!handler)missing('unimplemented subclass feature acquisition or effect',ref.name,ref);
+    }
     if(sel.martial)missing('optional short-rest Hit Dice spending and unbound effect lifetimes are not implemented',null,sel.martial.ruleRefs['Short Rest']);
     for(const g of [...a.planner.grants,...sel.direct]){
-      const gid=key(id,sel.sourceId,g.id),spec=sel.rules[g.id];
+      const gid=key(id,sel.sourceId,g.id),spec=sel.rules[g.id],payable=spec?.families.length;
       grants.push({...g,id:gid});
       if(spec){
         specs.set(gid,spec);
+        if(a.planner.profile.cls==='Cleric' && spec.basis==='class-list')world.clericSet.add(g.resource);
+      }
+      if(payable){
         const k=key(g.resource,g.route);
         if(!adapters.has(k))adapters.set(k,{id:k,resource:g.resource,routes:[g.route],sourceRef:spec.printRef,effectTags:[],
-          limits:{scope:'casting-transaction-only'},testRefs,status:'partial'});
-        if(sel.identity==='Cleric' && spec.basis==='class-list')world.clericSet.add(g.resource);
+          limits:{scope:'casting-transaction-only'},testRefs:sel.subclass?subclassTests:testRefs,status:'partial'});
         missing('missing task effect/target handler',g.resource,spec.printRef,{grantId:gid});
         const d=index.describe(spec.printRef,'slot');
         if(!d || world.spells[g.resource]?.level!==d.rules.level || world.spells[g.resource]?.permissionBooks)
           missing('missing reviewed spell descriptor or native definition/permission (conditional casting times require a real trigger)',g.resource,spec.printRef,{grantId:gid});
         else if(d.rules.baseTime.unit==='reaction')missing('reaction/duplication selector or real trigger and turn authority required',g.resource,spec.printRef,{grantId:gid});
       }
-      inventoryRow(g.sourceRef,g.resource,spec?'native-casting-transaction':null,{canonicalGrantId:g.id,grantId:gid,
+      inventoryRow(g.sourceRef,g.resource,payable?'native-casting-transaction':null,{canonicalGrantId:g.id,grantId:gid,
         basis:a.grantBasis[g.id]??spec?.basis,families:spec?.families??[],ruleRef:spec?.ruleRef??null,
-        printRef:spec?.printRef??a.prints[g.resource]?.sourceRef??null});
+        printRef:spec?.printRef??a.prints[g.resource]?.sourceRef??null,
+        ...(sel.subclassGrantEvidence?.[g.id]&&{evidence:sel.subclassGrantEvidence[g.id]})});
     }
     // These profile lanes can represent additional routes even for a spell
     // which already has a working prepared transaction. They are not grants.
@@ -95,12 +105,18 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   const cooldowns=new RestCooldowns({acceptLongRest:e=>rests.consume(e,'recovery-observers')===e});
   const actors=[];
   for(const [id,r] of rows){
-    const {member:m,sel,grants,sourceInventory}=r,a=sel.access;
-    const [p]=prepareProfiles([{...structuredClone(sel.profile),adventureActorId:id}],world);
+    const {member:m,sel,grants,sourceInventory}=r,a=sel.transactionAccess??sel.access;
+    const raw=structuredClone(sel.profile);
+    const [p]=prepareProfiles([{...raw,adventureActorId:id}],world);
     const args={catalog,actorId:id,...a.planner,grants};
-    const planner=sel.martial?null:bindCantripLane(createPreparationPlanner(args),sel,p);
+    const planner=sel.martial?null:bindCantripLane(createPreparationPlanner(args),sel.subclass?{...sel,access:a}:sel,p);
     const s=planner?planner.access:normalizeAccess(args),{cls,level}=s;
-    check(p.cls===cls && p.level===level && !p.short && !p.publication && !p.named,'unreviewed actor');
+    check(p.cls===cls && p.level===level && (sel.subclass?p.short===sel.profile.short:!p.short) && !p.publication && !p.named,'unreviewed actor');
+    const casting=sel.subclass?.casting;
+    if(casting?.ability){
+      const i=['str','dex','con','int','wis','cha'].indexOf(casting.ability);
+      check(i>=0 && Number.isSafeInteger(p.stat[i]) && p.prime===p.stat[i],'profile differs from verified casting ability');
+    }
     const h=m.interventionHistory;
     if(cls==='Cleric' && level>=20){
       check(h && sel.classFeatures.some(f=>f.name==='Greater Divine Intervention'),'level 20 requires explicit intervention history and feature');p.greater=true;
@@ -126,9 +142,10 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
         rests.now()===event.at,'not at this actor\'s class cantrip replacement window');
       return planner.replaceCantrip(event,dropped,chosen,()=>rests.consume(event,'class-cantrip'));
     };
-    actors.push(Object.freeze({id,identity:cls,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
+    actors.push(Object.freeze({id,identity:sel.identity,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
       access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished,
-      ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight})}));
+      ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight}),
+      ...(sel.subclass&&{baseClass:cls,subclass:sel.subclass,familyWeight:sel.familyWeight})}));
   }
   // Even a scheduler applying an interrupted-long-rest receipt takes this
   // same path. Observers see the actual event identity, not a history copy.
@@ -156,5 +173,5 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   resolver=bindInformation(informationState);check(typeof resolver?.acceptRecovery==='function','need actual information recovery observer');
   const sourceSnapshot=digest([E.address,actors.map(a=>[a.id,a.selection])]);
   return Object.freeze({edition:E.address,sourceSnapshot,actors:Object.freeze(actors),clock,rests,cooldowns,informationState,information:resolver,catalog,gaps,
-    attestSources:()=>({complete:false,rankEligible:false,sourceSnapshot,reason:'represented base selections and limited casting or martial resource transactions; not a task handler or acquisition census'})});
+    attestSources:()=>({complete:false,rankEligible:false,sourceSnapshot,reason:'represented base and reviewed subclass selections; limited casting or martial resource transactions, not task effect or acquisition coverage'})});
 }

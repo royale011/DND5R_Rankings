@@ -42,11 +42,24 @@
     this.#nativeLane=null;this.#quotes=new WeakMap();
     this.#emit('native-release',this.#nativeFields({reason}));
   }
+  #recordNativeNPC(event,q,before,step) {
+    // Only the synchronous private lane can return these committed events. No
+    // Session view, proposal, world schedule or adapter can mint a native payment.
+    const {actorId=null, payment=null, adapterId, effects, detail=null}=event;
+    const adapter=this.#adapter(adapterId), ownMain=actorId!==null;
+    requireThat(this.#verification && (!ownMain || (this.#verification.groups.npc.includes(actorId) &&
+      q.boundary.kind==='turn' && payment?.paid===true)), 'unbound native NPC action record');
+    const next=this.#stage(effects,adapter);
+    this.#emit(ownMain?'completion':'world',this.#nativeFields({actorId,adapterId,sourceRef:adapter.sourceRef,
+      adapterSourceRef:adapter.sourceRef, startedAt:this.#now,due:this.#now,elapsed:0,channel:ownMain?'main':null,
+      boundary:q.boundary,nativeStep:step.id,payment,before,after:this.#all(),...this.#install(next),effects,detail}));
+  }
   #runNative() {
     const lane=this.#nativeLane,before=this.#all();
     try {
-      const q=lane.step(this.#now,this.#positions());
-      this.#emit('native-step',this.#nativeFields({...q,before,after:this.#all()}));
+      const {npcEvents,...q}=lane.step(this.#now,this.#positions());
+      const step=this.#emit('native-step',this.#nativeFields({...q,before,after:this.#all()}));
+      for(const e of npcEvents??[])this.#recordNativeNPC(e,q,before,step);
       if(q.done)this.#closeNative('finished');
       else requireThat(seconds(lane.due)&&lane.due>=this.#now,'invalid native wakeup');
     }catch(e){this.#nativeFault(e);this.#closeNative('unscorable');}
