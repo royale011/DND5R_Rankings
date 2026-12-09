@@ -1,6 +1,6 @@
-"""Materialize the source party + common battle clock sibling (not a scored card).
+"""Materialize a bounded source party + common battle clock sibling (not a scored card).
 
-python -m strength.adventure.party_battle_edition --work /tmp/shared --pick Wizard:5:0:0:0:0 --pick Cleric:5:0:0:0:0 --pick Warlock:5:0:0:0:0 --pick Rogue:5:0:0:0:0
+python -m strength.adventure.party_battle_edition --work /tmp/shared --pick Wizard:1:0:0:0:0 --pick Cleric:1:0:0:0:0 --pick Warlock:1:0:0:0:0 --pick Rogue:1:0:0:0:0
 """
 from __future__ import annotations
 
@@ -15,7 +15,58 @@ from . import battle_edition as battle, party_edition as party
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once, source_rows
 
-EDITION = 'adventure-party-battle-v1'
+EDITION = 'adventure-party-battle-v2'
+BASE = ('Wizard', 'Cleric', 'Warlock', 'Rogue')
+
+# Pin the actual generated modules, including level-dependent dispatch,
+# reaction, recovery and skill code, not similarly named work-note scripts.
+NATIVE = {
+    'actors.mjs': 'b6e79d74daae674ab6ecad6deea60b9ff8d76ed6fab73b3955b8412d9a13376a',
+    'actions.mjs': '52f17aaf0a63ae56536de9cbb4ab9d56796688e29ff48ce7152364d5291469ec',
+    'combat.mjs': 'f4db3bf7f350b0bddd4b1c06188a29129f46231884a25dd4352399679c8d7964',
+    'healing.mjs': 'a612fe03dba5967c8621b93d25a7abd7b57936d1015e134835c28a769e92e48a',
+}
+
+# Active only for features attached to the selected printed base class. These
+# refine the parent inventory's generic 'no complete handler' evidence.
+FEATURE_GAPS = {
+    'Wizard': {
+        'Spellcasting': 'Represented canonical preparation only, not a complete spellbook or level-up journal. No source-bound generic Ray of Frost effect or speed rider.',
+        'Arcane Recovery': 'Native short rest chooses slot recovery automatically; no player choice of recovery or slot allocation.',
+        'Spell Mastery': 'Only selected qualified action spell transactions; no mastery replacement window or general effect coverage.',
+        'Signature Spells': 'Always-prepared and ordinary slots are distinct from the free casts. Native free-use selector has no qualified signature payment/recovery binding.',
+    },
+    'Cleric': {
+        'Divine Order': 'Native profile AC and modifiers are represented build values, not a live equipment or divine-order choice binding.',
+        'Channel Divinity': 'Native balance and rest recovery only; no Divine Spark, Turn Undead or Sear Undead dispatch.',
+        'Blessed Strikes': 'The legacy cantrip formula assumes a Wisdom damage bonus; it does not verify the choice between Divine Strike and Potent Spellcasting.',
+        'Improved Blessed Strikes': 'No improved strike damage or vitality target and temporary-HP binding.',
+        'Divine Intervention': 'Scene IO can qualify the transaction; no native same-action effect selection, including spells with a replaced casting time.',
+        'Greater Divine Intervention': 'Explicit prior-use history required. Scene payment/recovery does not implement general Wish effects; native dispatch cannot duplicate spells through Wish.',
+    },
+    'Warlock': {
+        'Pact Magic': 'Only selected actor-owned Pact Magic grants and native slot recovery; no general Hex, Armor of Agathys or other dynamic effect handler.',
+        'Eldritch Invocations': 'The legacy blast formula assumes a damage bonus from level 2 without verifying the invocation choice. No tome free casts or live familiar/companion initiative and actions; native mastery/task flags are not grants.',
+        'Magical Cunning': 'No one-minute rite, selection of Pact Magic recovery or once-per-long-rest use binding.',
+        'Contact Patron': 'The represented free cast and automatic save are not bound by the native dispatcher.',
+        'Mystic Arcanum': 'Selected arcanum transaction and long-rest use only; no general target, duration, effect or level-up replacement binding; no automatic Foresight.',
+        'Eldritch Master': 'Full Pact Magic recovery through Magical Cunning needs its own elapsed rite and use binding.',
+    },
+    'Rogue': {
+        'Sneak Attack': 'Native damage and simplified ally/advantage eligibility only; not a full finesse, proximity or off-turn target test.',
+        'Weapon Mastery': 'No choice or mastery rider binding for native weapons.',
+        'Cunning Action': 'No geometry-aware Dash, Disengage or Hide in the own-turn dispatcher.',
+        'Steady Aim': 'Legacy ranged bonus-action approximation only; no full movement, next-attack or speed-zero binding.',
+        'Uncanny Dodge': 'Legacy automatic physical-damage reaction is not a verified visible-hit trigger or player reaction choice.',
+        'Cunning Strike': 'No forgoing Sneak Attack dice for target-specific strike effects.',
+        'Evasion': 'Native evasion in the breath path only; not a general Dexterity-save or incapacitation binding.',
+        'Reliable Talent': 'Native trained-check floor; no claim that arbitrary scene tools are proficient.',
+        'Improved Cunning Strike': 'No two-effect Sneak Attack selection.',
+        'Devious Strikes': 'No Daze, Knock Out or Obscure effect binding.',
+        'Elusive': 'No general incoming advantage and incapacitation binding.',
+        'Stroke of Luck': 'Native Investigation/skill check fallback and short/long-rest reset only, not all failed D20 Tests or discretionary use.',
+    },
+}
 
 
 def reviewed(path, start, end, expected):
@@ -26,6 +77,58 @@ def reviewed(path, start, end, expected):
     if sha(section) != expected:
         raise ValueError(f'unreviewed {path.name} setup effects')
     return section
+
+
+def level_rules(packet):
+    coverage = {}
+    for pick, sel in packet['selections'].items():
+        cls, lv, p = sel['identity'], sel['level'], sel['profile']
+        ref = sel['access']['classRef']
+        row = party.read_ref(ref)
+        party.require((row['name'], row['source']) == (cls, 'XPHB'), 'unverified battle class source')
+        features = [(f, party.read_ref(f)) for f in sel['classFeatures']]
+        gaps = [dict(resource=f['name'], sourceRef=f, atLevel=r['level'], reason=FEATURE_GAPS[cls][f['name']])
+                for f, r in features if f['name'] in FEATURE_GAPS[cls]]
+        if p.get('evocation'):
+            gaps.append(dict(profileField='evocation', resource='evocation build flag', sourceRef=sel['sourceId'],
+                             reason='Only independently qualified feat spell grants count; no automatic evocation effect.'))
+        if p.get('flags') or p.get('skillTraits') or p.get('mode') or p.get('gear') or p.get('stored'):
+            raise ValueError(f'unreviewed native profile flags, traits or gear for {pick}')
+        if p.get('taskPermissions', {}).get('familiar'):
+            gaps.append(dict(profileField='taskPermissions.familiar', resource='Find Familiar', sourceRef=sel['sourceId'],
+                             reason='Permission flag is not a summoned creature or a companion lifetime/timing binding.'))
+        # Pact slots are all one rank; Mystic Arcanum is never an extra slot.
+        groups = row['classTableGroups']
+        tab = packet['world']['tables'][cls][lv-1]
+        if cls == 'Warlock':
+            [group] = [t for t in groups if t['colLabels'][-2:] == ['Spell Slots', 'Slot Level']]
+            count, rank = group['rows'][lv-1][-2:]
+            slots = [count if i == rank else 0 for i in range(1, 6)]
+            rows = {s['ref']['name']: s for s in packet['index']['spells']}
+            lists = party.document('5etools-src/data/spells/sources.json')[1]['XPHB']
+            ranks = []
+            for n in p['arcanum']:
+                s = rows.get(n)
+                party.require(s and {'name': 'Warlock', 'source': 'XPHB'} in lists.get(n, {}).get('class', []),
+                              f'unverified Warlock arcanum: {n}')
+                ranks.append(s['level'])
+            unlocks = [r['level'] for f, r in features if f['name'] == 'Mystic Arcanum']
+            party.require(sorted(ranks) == [(l+1)//2 for l in sorted(unlocks)], 'unverified Warlock arcanum rank progression')
+        elif cls == 'Rogue':
+            slots = []
+        else:
+            [group] = [t for t in groups if t.get('title') == 'Spell Slots per Spell Level']
+            slots = group['rowsSpellProgression'][lv-1]
+        party.require(p['slots'] == slots, f'unverified native slot progression for {pick}')
+        if cls == 'Cleric':
+            [group] = [t for t in groups if t['colLabels'][0] == 'Channel Divinity']
+            party.require(group['rows'][lv-1][0] == tab.get('Channel Divinity', 0), 'unverified Channel Divinity progression')
+            # At 20 the parent binds ownership from the feature and requires
+            # interventionHistory. Don't infer intervention readiness there.
+            party.require(p['readyDI'] == any(f['name'] == 'Divine Intervention' for f, _ in features),
+                          'unverified Divine Intervention profile')
+        coverage[pick] = dict(profileRef=sel['sourceId'], classRef=ref, level=lv, gaps=gaps)
+    return coverage
 
 
 def adopt(actions, bridge):
@@ -57,9 +160,20 @@ def guarded_actor(b, bridge):
     this.day=day;''')
     b = once(b, b'const recovered=new Actor(p,w,day,3,policy);Object.assign(this,recovered);',
              b'this.#initialize(p,w,day,3,policy);')
+    # Day.check already spends this native key on a failed check. XPHB
+    # restores it on either rest, not only on reconstruction.
+    b = once(b, b'    this.shortCount++;this.rageOn=', b'''    if(this.p.cls==='Rogue'&&this.p.level===20)this.used.delete('luck');
+    this.shortCount++;this.rageOn=''')
     b = once(b, b'  can(n,min=0,options={}) {', b'''  can(n,min=0,options={}) {
     const price=this.#nativeCan(n,min,options);
-    return price && combatPrice(this,n,price,false)===false ? null : price;
+    if(!price || combatPrice(this,n,price,false)!==false)return price;
+    // Unsupported free/signature or mastery routes don't also lock a legal
+    // prepared slot cast. Re-quote the same spell through source IO.
+    if(!options.adventureFamily && ['free','mastery'].includes(price[0])){
+      const slot=this.#nativeCan(n,min,{...options,adventureFamily:'slot'});
+      if(slot && combatPrice(this,n,slot,false)===true)return slot;
+    }
+    return null;
   }
   #nativeCan(n,min,options) {''')
     b = once(b, b'    const result=this.#nativePay(n,payment);', b'''    const bound=combatPrice(this,n,payment,true);
@@ -85,6 +199,10 @@ def rules():
             "isn't wearing armor" in row['entries'][0] and '13 plus its Dexterity modifier' in row['entries'][0]
             and 'ends early if the target dons armor' in row['entries'][0]):
         raise ValueError('changed self Mage Armor rule')
+    [luck] = [f['ref'] for f in party.feature_rows('Rogue') if f['ref']['name'] == 'Stroke of Luck' and f['level'] == 20]
+    if not any("until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}" in t
+               for t in party.read_ref(luck)['entries']):
+        raise ValueError('changed Stroke of Luck recovery rule')
     checks = {}
     for cls, name in [('Cleric','Sacred Flame'),('Wizard','Ray of Frost'),('Warlock','Eldritch Blast')]:
         [r] = source_rows(path,'spell',lambda r: r['name']==name)
@@ -111,8 +229,8 @@ def build(work, picks, *, variant='same', paid=False):
         raise ValueError('external work directory required')
     for pick in picks:
         cls, level, window, stock, _, _ = pick.split(':')
-        if cls not in ('Wizard','Cleric','Warlock','Rogue') or (window,stock) != ('0','0') or not (level=='5' or cls=='Rogue' and level=='1'):
-            raise ValueError('level five base selections or level one Rogue; zero window/stock required')
+        if cls not in BASE or level not in {str(l) for l in range(1, 21)} or (window, stock) != ('0', '0'):
+            raise ValueError('only levels 1–20, zero-window, zero-stock base selections reviewed')
     base = party.build(work, picks, variant=variant, paid=paid)
     frozen = tree(base)
     with tempfile.TemporaryDirectory(dir=work) as tmp:
@@ -123,6 +241,9 @@ def build(work, picks, *, variant='same', paid=False):
         actors = dest/packet['nativePath']
         trial, adv = actors.parent, dest/'adventure'
         actions, combat = trial/'actions.mjs', trial/'combat.mjs'
+        for name, expected in NATIVE.items():
+            if sha((trial/name).read_bytes().replace(b'\r\n', b'\n')) != expected:
+                raise ValueError(f'unreviewed generated native battle module: {name}')
         rel = os.path.relpath(trial,adv).replace(os.sep,'/')
         bridge = os.path.relpath(adv/'party_battle.mjs',trial).replace(os.sep,'/')
         reviewed(trial/'barbs.mjs', b'export function attachBarbs', b'function inert',
@@ -134,12 +255,15 @@ def build(work, picks, *, variant='same', paid=False):
         packet.update(edition=EDITION, partyEdition=base.name, dayPath=actions.relative_to(dest).as_posix(),
                       combatPath=combat.relative_to(dest).as_posix(), originalDay=sha(actions.read_bytes()),
                       originalCombat=sha(combat.read_bytes()), bridgeProducer=sha(Path(__file__).read_bytes()))
+        # A bundle may contain several levels of selections; each enrolled Day
+        # must have exactly four actors of one level.
+        write(adv/'battle-levels.json', encode(level_rules(packet)))
         actions.write_bytes(adopt(actions,bridge))
         actors.write_bytes(guarded_actor(actors.read_bytes(),bridge))
         b = battle.combat_steps(combat.read_bytes())
         b = once(b, setup, b"export function setup(){throw Error('legacy setup cannot debit enrolled Actors');}\n")
-        # Generic native cantrip is not Actor.pay and has no acquisition grant.
-        # Keep its bounded combat assumption, not a new source-qualified cast.
+        # Generic cantrips keep the explicitly bounded native formula. The
+        # component check creates neither a grant nor a native payment.
         anchor = b"  if(e.m.name==='Vecna the Archlich'&&e.reactions&&e.sight&&!e.reacted)"
         b = once(b,anchor,b'  checkGenericComponents(a);\n'+anchor)
         combat.write_bytes(b + f'import {{checkGenericComponents}} from {json.dumps(bridge)};\n'.encode())
@@ -155,8 +279,6 @@ def build(work, picks, *, variant='same', paid=False):
         payments.write_bytes(b+b"\nimport {wizardDefense} from './party_battle.mjs';\n")
         b = once((HERE/'battle_clock.mjs').read_bytes(), b'  let attached=false,', b'''  must(!clocked.has(day),'Day already has a clock');clocked.add(day);
   let attached=false,''')
-        # Mandatory source-side guard at each boundary, in addition to the
-        # existing trusted arena's geometry/timing checks.
         b = once(b, b'        sameParty();must(day.hours', b'        certifyParty(day,now);sameParty();must(day.hours')
         write(adv/'battle_clock.mjs', b + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
         write(adv/'session.mjs',common_session())

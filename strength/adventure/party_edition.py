@@ -1,4 +1,4 @@
-"""Build a party casting edition in a fresh process, outside the repository.
+"""Build a source-selected party edition in a fresh process, outside the repository.
 
 python -m strength.adventure.party_edition --work /tmp/party --pick Wizard:17:0:0:0:0 --pick Cleric:17:0:0:0:0
 
@@ -24,7 +24,8 @@ from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, 
 from .native_edition import isolate, source_rows
 
 EDITION = 'adventure-party-transactions-v1'
-CLASS_SOURCE = dict.fromkeys(('Cleric', 'Wizard', 'Warlock', 'Rogue', 'Bard', 'Druid', 'Sorcerer', 'Paladin', 'Ranger'), 'XPHB')
+MARTIAL = ('Fighter', 'Barbarian', 'Monk')
+CLASS_SOURCE = dict.fromkeys(('Cleric', 'Wizard', 'Warlock', 'Rogue', 'Bard', 'Druid', 'Sorcerer', 'Paladin', 'Ranger', *MARTIAL), 'XPHB')
 CLASS_SOURCE['Artificer'] = 'EFA'
 REVIEWED = CLASS_SOURCE.keys()
 
@@ -81,7 +82,7 @@ def tools_rule(feature):
             'review changed EFA Tools Required')
     path = '5etools-src/data/items.json'
     [(i, group)] = [(i, r) for i, r in enumerate(document(path)[1]['itemGroup'])
-                     if (r['name'], r['source']) == ("Artisan's Tools", 'XPHB')]
+                    if (r['name'], r['source']) == ("Artisan's Tools", 'XPHB')]
     return dict(ruleRef=feature, groupRef=source_ref(path, f'/itemGroup/{i}', group), artisanUids=group['items'])
 
 
@@ -100,6 +101,8 @@ def join(pick, inp, projection):
     p, a = row['alternatives'][alt], other['alternatives'][alt]
     require(a['family'] == family and a['alternative'] == alt and row['weight'] == other['weight'] and
             a['profile_sha256'] == source_access.stamp(p), 'different source alternative')
+    # Source access already produces a real empty spell projection for these
+    # base classes. A missing planner still means absent/unsupported evidence.
     require(a['planner'] is not None and name == p['cls'] and lv == p['level'] and
             not (p.get('short') or p.get('publication') or p.get('named')), 'unreviewed class, publication or build')
     ptr = f'/profiles/{family}/alternatives/{alt}'
@@ -180,6 +183,87 @@ def qualify_cantrip_window(sel, world, idx, feature, rules, direct):
     sel['cantripReplacement'] = dict(ruleRef=initial['sectionRef'], printingScope='XPHB', options=options)
 
 
+# Hashes of the reviewed XPHB feature entries, not of the legacy simulations.
+# In particular, Second Wind has no below-half-HP restriction from the old AI.
+MARTIAL_RULES = {
+    'Second Wind': '9328bf5879047dba4b93747c225c9b1bd1270c0ac63882c147babbf3d91b6d6c',
+    'Rage': 'cdf18429f13c785713b517cf74732990072c7754053226ef9f7333e0155cb174',
+    "Monk's Focus": '8d69236270cee9a627bfec6d48cae702fcaa99beaf29d38f8c8a87acecde5f07',
+    'Action Surge': 'a97eaae96178105fdf999445c013166e0dae501cb7198a84233935bd32cf7521',
+}
+
+
+def nested_class_uids(entries):
+    for e in entries:
+        if isinstance(e, dict):
+            if e.get('type') == 'refClassFeature':
+                yield e['classFeature']
+            yield from nested_class_uids(e.get('entries', ()))
+
+
+def martial_selection(sel, base, owned, features, world):
+    a, cls, lv = sel['access'], sel['identity'], sel['level']
+    plan, p = a['planner'], sel['profile']
+    require(a['status'] == 'projected' and not plan['grants'] and not plan['alwaysPrepared'] and
+            not any(plan['profile'][k] for k in ('known', 'releasable', 'prepCapacity', 'longBook', 'shortBook',
+                                                 'fullLongPreparation', 'arcanum', 'formulaBook')) and
+            not any(p.get(k) for k in ('slots', 'known', 'arcanum', 'free', 'mastery', 'ritual', 'prepCapacity')),
+            'expected a verified empty spell projection for this martial binding')
+    all_rows = {'|'.join((r['ref']['name'], cls, 'XPHB', str(r['level']))):r for r in features if r['className'] == cls}
+    acquisitions = {}
+    listed = {v['classFeature'].removesuffix('|XPHB') for v in base['classFeatures']
+              if isinstance(v, dict) and v.get('gainSubclassFeature')}
+    def add(row, parent=None):
+        ref, level = row['ref'], row['level']
+        if ref['sourceId'] in acquisitions:
+            return
+        uid = '|'.join((ref['name'], cls, 'XPHB', str(level)))
+        kind = 'subclass-choice-unbound' if uid in listed else 'class-feature' if parent else 'class-level'
+        acquisitions[ref['sourceId']] = dict(kind=kind, level=level, parentRef=parent)
+        for child in nested_class_uids(read_ref(ref)['entries']):
+            child = child.removesuffix('|XPHB')
+            r = all_rows.get(child)
+            require(r and r['level'] <= lv, 'unbound nested XPHB class feature: '+child)
+            add(r, ref)
+    for row in owned:
+        add(row)
+    qualified = [r for r in features if r['ref']['sourceId'] in acquisitions]
+
+    path = '5etools-src/data/variantrules.json'
+    rest_refs = {r['ref']['name']:r['ref'] for r in source_rows(path, 'variantrule',
+                  lambda r: r['name'] in ('Short Rest', 'Long Rest', 'Bonus Action', 'Temporary Hit Points'))}
+    require(len(rest_refs) == 4, 'missing XPHB martial timing and rest rules')
+    resources = []
+    class_ref = a['classRef']
+    for name, native, column, short, use in (
+        ('Second Wind', 'wind', 'Second Wind', 1, dict(kind='self-heal', channel='bonus', dice=[1, 10], add='class-level')),
+        ('Rage', 'rages', 'Rages', 1, dict(kind='unresolved', channel='bonus', condition='not wearing Heavy armor')),
+        ("Monk's Focus", 'focus', 'Focus Points', 'all', dict(kind='unresolved', channel='depends-on-feature')),
+        ('Action Surge', 'surge', None, 'all', dict(kind='unresolved', channel='own-turn', condition='extra non-Magic action, once per turn')),
+    ):
+        rows = sorted((r for r in qualified if r['ref']['name'] == name), key=lambda r:r['level'])
+        if not rows:
+            continue
+        require(all(sha(encode(read_ref(r['ref'])['entries'])) == MARTIAL_RULES[name] for r in rows), 'review changed '+name)
+        if column:
+            [(i, j, g)] = [(i, j, g) for i, g in enumerate(base['classTableGroups'])
+                            for j, label in enumerate(g['colLabels']) if label == column]
+            maximum = int(g['rows'][lv-1][j])
+            capacity_ref = source_ref(class_ref['path'], f"{class_ref['pointer']}/classTableGroups/{i}/rows/{lv-1}/{j}",
+                                      dict(name=column, source='XPHB'))
+            require(maximum == world['tables'][cls][lv-1][column], 'native class capacity differs from XPHB table: '+name)
+        else:
+            maximum = 2 if rows[-1]['level'] == 17 else 1
+            capacity_ref = rows[-1]['ref']
+        resources.append(dict(resource=name, counter=native, featureRef=rows[0]['ref'], acquiredAt=rows[0]['level'],
+                              capacityRef=capacity_ref, maximum=maximum, use=use,
+                              actionRef=rest_refs['Bonus Action'] if use['channel'] == 'bonus' else None,
+                              recovery={'short':short, 'long':'all'},
+                              recoveryRefs={kind:rest_refs[kind.title()+' Rest'] for kind in ('short', 'long')}))
+    sel.update(classFeatures=[r['ref'] for r in qualified], martial=dict(resources=resources, acquisitions=acquisitions,
+               ruleRefs=rest_refs), rules={}, direct=[], bindingGaps=[])
+
+
 def qualify(sel, spells, features, world):
     a, cls, lv = sel['access'], sel['identity'], sel['level']
     plan = a['planner']
@@ -193,6 +277,9 @@ def qualify(sel, spells, features, world):
         uid = '|'.join([r['ref']['name'], cls, src, str(r['level'])])
         return uid in uids or uid+'|'+src in uids
     owned = [r for r in features if active(r)]
+    if cls in MARTIAL:
+        martial_selection(sel, base, owned, features, world)
+        return
     def feature(n, level):
         hits = [r['ref'] for r in owned if r['ref']['name'] == n and r['level'] == level]
         return hits[0] if len(hits) == 1 else None
@@ -256,7 +343,7 @@ def qualify(sel, spells, features, world):
         if payment:
             rules[gid] = dict(basis=basis, families=families, ruleRef=payment, printRef=native['ref'])
         else:
-            missing.append(dict(grant=gid, resource=n, sourceRef=ref, reason='no transaction binding: '+basis))
+            missing.append(dict(grant=gid, sourceRef=ref, resource=n, reason='no transaction binding: '+basis))
 
     def add(n, route, ref):
         gid = json.dumps(['party-feature', route, n], separators=(',', ':'))
@@ -345,6 +432,9 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
         extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
+        if 'martial' in sel:
+            extra.extend(sel['martial']['ruleRefs'].values())
+            extra.extend(r['capacityRef'] for r in sel['martial']['resources'])
         for ref in [*access['sources'], *branch_sources, *extra]:
             require(ref.get('visibility', 'public') == 'public', 'nonpublic source')
             read_ref(ref)
@@ -362,7 +452,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'class_casting', 'cantrip_replacement', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()
@@ -390,7 +480,7 @@ def growth_file(path):
         require(len(obj) == len(pairs), 'duplicate initial choices JSON key')
         return obj
     obj = json.loads(Path(path).read_text(encoding='utf8'), object_pairs_hook=unique)
-    require(isinstance(obj, dict), 'initial choices file must contain an object keyed by pick')
+    require(isinstance(obj, dict), 'initial choices must be a JSON object keyed by pick')
     return obj
 
 

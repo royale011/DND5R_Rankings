@@ -3,10 +3,11 @@
 import {loadEdition} from './native_source.mjs';
 import {Actor,prepareProfiles} from './native.mjs';
 import {nativePayments} from './native_payments.mjs';
+import {bindMartialResources} from './martial_resources.mjs';
 import {artificerComponents,prepareAtRest} from './class_casting.mjs';
 import {bindCantripLane} from './cantrip_replacement.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
-import {createPreparationPlanner} from './preparation.mjs';
+import {createPreparationPlanner,normalizeAccess} from './preparation.mjs';
 import {RestAuthority} from './rest.mjs';
 import {RestCooldowns} from './casting.mjs';
 import {check,digest} from './live_actor.mjs';
@@ -21,12 +22,16 @@ const freeze=x=>{if(x && typeof x==='object' && !Object.isFrozen(x)){Object.free
  * supplies the task's resolver constructed with that exact opaque state and
  * its real opportunities/IO. It is the information observer, NOT a second
  * recovery implementation. Only long rest affects long-rest information uses.
+ * Optional currentTurn(actor) belongs to the trusted scheduler: return the same
+ * identity object during this exact Actor's turn and null otherwise. It does
+ * not open a turn, refresh an action, start combat or pay for a declaration.
  * No source grants or feature overrides are accepted from a declaration.
  */
-export function openParty({members,clock,dice,createInformationState,bindInformation}){
+export function openParty({members,clock,dice,createInformationState,bindInformation,currentTurn=null}){
   const E=loadEdition(),{packet,index}=E;
   check(packet.edition==='adventure-party-transactions-v1','expected a party edition');
   check(typeof clock==='function' && createInformationState===bundledInformationState && typeof bindInformation==='function','missing bundled information or shared world authority');
+  check(currentTurn===null || typeof currentTurn==='function','invalid martial turn authority');
   check(members?.length && members.length===new Set(members.map(m=>m.id)).size,'empty party or duplicate actor');
   const world=structuredClone(packet.world),gaps=new Set(),rows=new Map(),specs=new Map(),adapters=new Map();
   freeze(packet);
@@ -41,9 +46,13 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     for(const row of sel.bindingGaps)missing(row.reason,row.resource,row.sourceRef,{canonicalGrantId:row.grant});
     inventoryRow(a.subjectRef,sel.identity,null);
     for(const f of sel.classFeatures){
-      inventoryRow(f,f.name,null);
-      missing('no complete task feature handler',f.name,f);
+      const acquisition=sel.martial?.acquisitions[f.sourceId];
+      const rule=sel.martial?.resources.find(r=>r.featureRef.sourceId===f.sourceId);
+      const handler=rule?.use.kind==='self-heal'&&currentTurn?'native-martial-self-heal':null;
+      inventoryRow(f,f.name,handler,acquisition?{acquisition,...(rule&&{resourceRule:rule})}:{});
+      if(!handler)missing(rule?.use.kind==='self-heal'?'missing martial own-turn authority':rule?'unresolved martial effect or timing':'no complete task feature handler',f.name,f);
     }
+    if(sel.martial)missing('optional short-rest Hit Dice spending and unbound effect lifetimes are not implemented',null,sel.martial.ruleRefs['Short Rest']);
     for(const g of [...a.planner.grants,...sel.direct]){
       const gid=key(id,sel.sourceId,g.id),spec=sel.rules[g.id];
       grants.push({...g,id:gid});
@@ -88,8 +97,9 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   for(const [id,r] of rows){
     const {member:m,sel,grants,sourceInventory}=r,a=sel.access;
     const [p]=prepareProfiles([{...structuredClone(sel.profile),adventureActorId:id}],world);
-    const planner=bindCantripLane(createPreparationPlanner({catalog,actorId:id,...a.planner,grants}),sel,p);
-    const s=planner.access,{cls,level}=s;
+    const args={catalog,actorId:id,...a.planner,grants};
+    const planner=sel.martial?null:bindCantripLane(createPreparationPlanner(args),sel,p);
+    const s=planner?planner.access:normalizeAccess(args),{cls,level}=s;
     check(p.cls===cls && p.level===level && !p.short && !p.publication && !p.named,'unreviewed actor');
     const h=m.interventionHistory;
     if(cls==='Cleric' && level>=20){
@@ -102,32 +112,42 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     }
     world.adventurePrepared[id]={prepared:[...s.prepared],arcanum:[...s.arcanum]};
     const actor=new Actor(p,world,0,0,'original');if(h?.remainingLongRests)actor.di=false;
-    const io=nativePayments({actor,access:()=>planner.access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
+    const access=()=>planner?planner.access:s;
+    const binding=sel.martial?bindMartialResources({actor,sel,index,catalog,inventory:m.inventory,dice,rests:()=>rests,currentTurn}):null;
+    const io=binding?.io??nativePayments({actor,access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
       toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id)});
     r.actor=actor;r.io=io;r.window=null;r.cantripWindow=null;
-    const prepare=(event,ordinaryPrepared)=>prepareAtRest({r,planner,specs,clock,rests,event,ordinaryPrepared});
+    const prepare=(event,ordinaryPrepared)=>{
+      check(planner,'no spell preparation for this selection');
+      return prepareAtRest({r,planner,specs,clock,rests,event,ordinaryPrepared});
+    };
     const replaceCantrip=(event,dropped,chosen)=>{
       check(sel.cantripReplacement && event && event===r.cantripWindow && event.actorId===id && event.kind==='long-rest' &&
         rests.now()===event.at,'not at this actor\'s class cantrip replacement window');
       return planner.replaceCantrip(event,dropped,chosen,()=>rests.consume(event,'class-cantrip'));
     };
     actors.push(Object.freeze({id,identity:cls,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
-      access:()=>planner.access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished}));
+      access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished,
+      ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight})}));
   }
   // Even a scheduler applying an interrupted-long-rest receipt takes this
   // same path. Observers see the actual event identity, not a history copy.
   function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.finished=null;}
+  function requireRestBoundary(id){const r=rows.get(id);check(!r?.sel.martial || !currentTurn?.(r.actor),'cannot rest on an active martial turn');}
   class PartyRests extends RestAuthority{
-    begin(id,...args){const result=super.begin(id,...args);closeWindows(id);return result;}
-    resume(id,...args){const result=super.resume(id,...args);closeWindows(id);return result;}
+    begin(id,...args){requireRestBoundary(id);const result=super.begin(id,...args);closeWindows(id);return result;}
+    resume(id,...args){requireRestBoundary(id);const result=super.resume(id,...args);closeWindows(id);return result;}
     abandon(id){super.abandon(id);closeWindows(id);}
     finish(id){const result=super.finish(id);rows.get(id).finished=result.recovery;return result;}
     apply(handle){const result=super.apply(handle);if(result.status!=='applied')return result;
       const e=result.event,r=rows.get(e.actorId);
-      if(e.kind==='long-rest'){r.io.afterRecovery(e);check(resolver.acceptRecovery(e)?.status==='accepted','information recovery was not accepted');}else this.consume(e,'recovery-observers');
+      if(e.kind==='long-rest'){
+        if(r.sel.martial)this.consume(e,'recovery-observers');else r.io.afterRecovery(e);
+        check(resolver.acceptRecovery(e)?.status==='accepted','information recovery was not accepted');
+      }else this.consume(e,'recovery-observers');
       // A same-tick new period between finish and apply closes the old window too.
       r.cantripWindow=e.kind==='long-rest' && r.finished===handle?e:null;
-      r.window=e;return result;
+      r.window=r.sel.martial?null:e;return result;
     }
   }
   rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
@@ -136,5 +156,5 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   resolver=bindInformation(informationState);check(typeof resolver?.acceptRecovery==='function','need actual information recovery observer');
   const sourceSnapshot=digest([E.address,actors.map(a=>[a.id,a.selection])]);
   return Object.freeze({edition:E.address,sourceSnapshot,actors:Object.freeze(actors),clock,rests,cooldowns,informationState,information:resolver,catalog,gaps,
-    attestSources:()=>({complete:false,sourceSnapshot,reason:'represented base selections and partial casting transactions only; not a task handler or acquisition census'})});
+    attestSources:()=>({complete:false,rankEligible:false,sourceSnapshot,reason:'represented base selections and limited casting or martial resource transactions; not a task handler or acquisition census'})});
 }

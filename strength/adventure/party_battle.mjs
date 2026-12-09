@@ -1,5 +1,6 @@
 // Authority entry in the addressed edition. Controllers receive session.view(id),
 // never this object, scene bindings, inventories, RNGs, or the enrollment ticket.
+import {readFileSync} from 'node:fs';
 import {openParty} from './party_source.mjs';
 import {Actor,Day,Dice,readyCombat,inDispatch,actorPath,combatPath} from './native-battle.mjs';
 import {nativeDayClock} from './battle_clock.mjs';
@@ -10,7 +11,9 @@ import {check,digest} from './live_actor.mjs';
 
 const pending=new WeakMap(), bindings=new WeakMap(), days=new WeakMap(), defenses=new WeakMap();
 const chassis=new Set(['Wizard','Cleric','Warlock','Rogue']);
+const replacementRoutes=new Set(['intervention','grand','wish','wishArcanum']);
 const pin=(obj,k,value)=>Object.defineProperty(obj,k,{value,enumerable:true,writable:false,configurable:false});
+const freeze=x=>{if(x && typeof x==='object' && !Object.isFrozen(x)){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
 
 // Only openPartyBattle can mint this one-use capability; the public Day
 // constructor cannot create a Day from an actor array, even genuine Actors.
@@ -32,7 +35,14 @@ export function combatPrice(a,spell,price,commit){
   try{
     const [route,rank]=price??[];
     const candidates=(b.grants.get(spell)??[]).filter(g=>g.families.includes(route));
-    if(!candidates.length)b.gaps.add(JSON.stringify({actorId:b.member.id,spell,route,reason:'no source-bound native payment family'}));
+    const gap=(reason,extra)=>b.gaps.add(JSON.stringify({actorId:b.member.id,profileRef:b.member.selection,spell,route,reason,...extra}));
+    if(replacementRoutes.has(route)){
+      // This dispatcher assumes the selected spell's ordinary action and effect.
+      // A six-second replacement transaction is not such an effect binding.
+      gap('native dispatch has no same-action spell selection/effect binding for Intervention or Wish',{sourceRef:candidates[0]?.ruleRef});
+      check(!commit,'native effect attempted without a bound payment');return false;
+    }
+    if(!candidates.length)gap('no source-bound native payment family');
     for(const g of candidates){
       const req={actorId:b.member.id,claim:{spell,route,rank,grantId:g.grantId}};
       const io=b.member.io, snap=io.snapshot();
@@ -41,7 +51,7 @@ export function combatPrice(a,spell,price,commit){
       const q=io.enumerate(req,snap).find(x=>x.cost.rank===rank);
       if(!q)continue;
       if(q.cost.duration!==6){
-        b.gaps.add(JSON.stringify({actorId:b.member.id,spell,route,duration:q.cost.duration,reason:'native turn cannot run this casting time'}));
+        gap('native turn cannot run this casting time',{duration:q.cost.duration,sourceRef:g.printRef});
         continue;
       }
       if(!commit)return true;
@@ -114,7 +124,10 @@ export function certifyParty(day,now){
   for(const a of day.party){
     const b=bindings.get(a);
     check(!party.rests.state(b.member.id).active,'active rest has no concurrent combat binding');
-    check(!a.gems.length && !a.bodies.length && !a.summon && !a.storyHaste,'unbound extra body/action timing');
+    check(!a.gems.length && !a.bodies.length && !a.summon && !a.cannon && !a.storyHaste && !a.special.beastCompanion,
+      'unbound extra body/action timing');
+    check(a.con!=='Spirit Guardians' || Number.isInteger(a.spiritRank) && a.spiritRank>=3,
+      'active Spirit Guardians lacks native cast rank and effect binding');
     if(defenses.has(a))void a.p.ac; // refuse unsupported equipment/history before rolling
   }
 }
@@ -159,15 +172,27 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
   const clock=()=>session?.now??0,dice=new Dice(seed);
   const party=openParty({members,dice,clock,createInformationState,bindInformation:state=>createInformationResolver({state,
     opportunities:information.opportunities,adapters:{...information.adapters,now:clock}})});
+  // openParty has verified every member of this addressed edition, including
+  // the rule evidence compiled from the same packet selections.
+  const reviewed=JSON.parse(readFileSync(new URL('./battle-levels.json',import.meta.url)));
   const actors=Object.freeze(party.actors.map(m=>m.actor)),world=actors[0].w;
-  const profiles=Object.freeze(actors.map(a=>a.p));
+  const profiles=Object.freeze(actors.map(a=>a.p)),level=profiles[0].level;
+  check(Number.isInteger(level) && level>=1 && level<=20 && profiles.every(p=>p.level===level),
+    'native party must have one shared level in 1–20; mixed levels are not bound');
   check(new Set(actors).size===4 && new Set(profiles).size===4 && actors.every((a,i)=>a.w===world && a.day===0 && a.window===0 &&
-    a.policy==='original' && (a.p.level===5 || a.p.cls==='Rogue'&&a.p.level===1) && a.p.adventureActorId===party.actors[i].id && !a.p.publication && !a.p.short &&
-    !a.p.named && chassis.has(a.p.cls)),'unsupported or inconsistent source party');
+    a.policy==='original' && a.p.adventureActorId===party.actors[i].id && !a.p.publication && !a.p.short &&
+    !a.p.named && chassis.has(a.p.cls) && !a.p.gear.size && !a.p.stored && !Object.keys(a.p.flags).length && !a.p.skillTraits.length),
+    'unsupported or inconsistent source party');
+  const featureGaps=freeze(party.actors.flatMap((m,i)=>{
+    const pick=members[i].pick,rule=Object.hasOwn(reviewed,pick)&&reviewed[pick];
+    check(rule?.profileRef===m.selection && rule.level===level,'missing reviewed battle source selection');
+    return rule.gaps.map(g=>({actorId:m.id,profileRef:m.selection,...g}));
+  }));
+  for(const g of featureGaps)party.gaps.add(JSON.stringify(g));
   for(const [i,m] of party.actors.entries())if(m.identity==='Wizard')bindDefense(m,members[i].inventory,clock);
   const versions=party.actors.map(m=>m.io.snapshot().version);
   const ticket=Object.freeze({});pending.set(ticket,{actors,profiles,world,dice,seed});
-  const day=new Day(world,profiles,profiles[0].level,0,'original','ordinary',seed,ticket);
+  const day=new Day(world,profiles,level,0,'original','ordinary',seed,ticket);
   check(!pending.has(ticket) && day.party===actors && day.r===dice,'Day failed to adopt exact roster/RNG');
   for(const k of ['party','w','r','rd'])pin(day,k,k==='rd'?Object.freeze(day.rd):day[k]);
   for(const k of ['tick','rest','overnight'])pin(day,k,()=>{throw Error('use the session clock and party RestAuthority');});
@@ -182,7 +207,7 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
     check(m.io.snapshot().version===versions[i],'Day setup changed source balances, custody or preparation');
   }
   days.set(day,party);
-  const enrollment=Object.freeze({sourceSnapshot:party.sourceSnapshot,at:0,seed,versions:Object.freeze(versions),
+  const enrollment=Object.freeze({sourceSnapshot:party.sourceSnapshot,at:0,seed,level,versions:Object.freeze(versions),
     dayLinks:'attachBarbs and linkParty',profileSetup:'readyCombat offense candidates; derive base Wizard AC from custody and paid effects',
     skipped:'No briefing/rites/foresight or legacy setup. No starting Mage Armor debit or buff.'});
   const sourceRef=`${party.edition}:${combatPath}#battle`;
@@ -201,6 +226,6 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
     const original=party.rests[method].bind(party.rests);
     pin(party.rests,method,(...args)=>{check(!session.nativeActive && (method==='apply'||session.permitsRest(args[0])),'rest overlaps an occupied channel');return original(...args);});
   }
-  return Object.freeze({party,day,session,nativeClock,enrollment,coverage:Object.freeze({complete:false,rankEligible:false,limits,
+  return Object.freeze({party,day,session,nativeClock,enrollment,coverage:Object.freeze({complete:false,rankEligible:false,limits,featureGaps,
     sourceSnapshot:party.sourceSnapshot,enrollmentDigest:digest(enrollment)})});
 }
