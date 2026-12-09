@@ -54,8 +54,8 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     key = stamp(p)
     build = dict(profile_sha256=key, family=family, alternative=alternative)
     s = modules[0].get(ident)
-    base_card = ident == cls and cls in CORE24 and not p.get('short') and not p.get('publication')
-    subject = public.class_entry(cls, 'XPHB') if base_card else public.subject(s) if s and s.cls == cls else None
+    base_card = ident == cls and cls in CORE24 | {'Artificer'} and not p.get('short') and not p.get('publication')
+    subject = public.class_entry(cls, 'EFA' if cls=='Artificer' else 'XPHB') if base_card else public.subject(s) if s and s.cls == cls else None
     if not subject:
         return {**build, 'status':'unsupported', 'planner':None,
                 'gaps':[{'basis':'subject', 'reason':'selected class/subclass object cannot be bound uniquely to a public source object; no build data exported (use --index for public mirrors)'}]}
@@ -398,7 +398,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     # printed always-prepared rule exempts known overlaps. A later legal window
     # may fill these proved vacancies; unknown omitted positions stay locked.
     vacancies=0;vacancy_ref=None
-    if (base_card and x24 and card and (full_list or wizard) and
+    if (base_card and (x24 or cls=='Artificer' and class_source=='EFA') and card and (full_list or wizard) and
             type(reported) is int and reported==prep_cap==len(selected) and
             card['fields']==book_fields(p) and selected<=ordinary|always):
         vacancies=len(selected & always)

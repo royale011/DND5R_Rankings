@@ -1,4 +1,5 @@
 import {Actor, Day, battleSteps, advanceBarbs, observeDuring} from './native-battle.mjs';
+import {bindOwnTurnOperations} from './battle_operations.mjs';
 
 const must = (x, why) => { if (!x) throw new Error(why); };
 const named = s => typeof s==='string' && s.length>0;
@@ -24,7 +25,7 @@ function options(input, ids) {
 // bundled Actor.pay. Member.sourceRef identifies the selected source profile.
 // The common clock owns elapsed seconds; no adapter may call Day.tick/rest to
 // move time on its own. Owner-turn counters still belong to native turns.
-export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed}) {
+export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed,operations=[]}) {
   must(day instanceof Day && [edition,sourceRef,payRef].every(named),'missing native day/provenance');
   must(Array.isArray(members)&&members.length===day.party.length && members.length>0 && members.length<=4,
     'incomplete native party');
@@ -35,6 +36,7 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed})
   must(new Set(roster.map(m=>m.id)).size===roster.length&&new Set(roster.map(m=>m.actor)).size===roster.length,
     'duplicate native member');
   const ids=Object.freeze(roster.map((_,i)=>i));
+  const operationFor=bindOwnTurnOperations(day,roster,operations);
   let attached=false,seconds=0,hours=day.hours;
   function sameParty(){must(roster.length===day.party.length&&roster.every((m,i)=>m.actor===day.party[i]),'shared Actor replaced');}
   return Object.freeze({edition,sourceRef,
@@ -51,13 +53,13 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed})
       // Other reviewed wall-time lifetimes, NEVER another turn refresh.
       onElapsed?.({day,from,to});
     },
-    // arena is a trusted scene binding, never controller input. certify returns
-    // true only for a represented native arena, legal entry state, native pets,
-    // lifetimes, and known joint timing with any other authored world work.
-    // Supply an ordinal-to-second rule from the encounter adjudication, not
-    // guessed initiatives divided into six bins. Ties: world, then native order.
-    // The driver does not infer targeting/range merely from sharing a zone.
-    open({zone,names,options:input={},arena},start,positions){
+    // arena and names are trusted scene bindings, never controller input. Only
+    // an installed operation ID can select work. No turn or foe state is passed
+    // to a controller. certify returns true only for a represented native arena,
+    // legal entry state, native pets, lifetimes, and known joint timing.
+    // Ties: world, then native order. Sharing a zone does not establish range.
+    open({zone,names,options:input={},arena,operationId,...unknown},start,positions){
+      must(!Object.keys(unknown).length,'unbound native encounter field');
       must(attached&&start===seconds&&hours===day.hours,'unsynchronized native clock');
       must(named(zone)&&Array.isArray(names)&&names.length && names.every(n=>typeof n==='string'?day.w.monsters[n]:n?.m&&Number.isFinite(n.hp)),
         'unsupported native encounter');
@@ -65,22 +67,25 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed})
         typeof arena.certify==='function'&&typeof arena.turnOffset==='function','missing arena or joint timing binding');
       const o=options(input,ids);
       const foes=names.slice();
+      const operation=operationId===undefined?null:operationFor(operationId,zone,arena);
       // Only geometry queries, not alternate decisions or owner turn handlers.
       for(const key of ['position','windowReachable'])if(arena[key]!==undefined){
         must(typeof arena[key]==='function','invalid arena geometry');o[key]=arena[key].bind(arena);
       }
-      let edge=Object.freeze({kind:'encounter',round:0}), due=start, closed=false;
+      let edge=Object.freeze({kind:'encounter',round:0}), due=start, closed=false, receipt=null;
       function certify(now,positions){
         sameParty();must(day.hours===hours,'native hours advanced outside the session clock');
         must(roster.every(m=>!m.actor.away&&positions.find(p=>p.id===m.id)?.at===zone),'split party/geometry not bound');
         must(arena.certify({day,zone,now,positions,boundary:edge,options:o})===true,'native geometry, lifetime or joint action timing not certified');
+        operation?.certifyTask(now);
       }
       certify(start,positions);
-      const it=battleSteps(day,foes,o,true);
+      const it=battleSteps(day,foes,operation?{...o,operate:(_,i,r)=>operation.operate(i,r,seconds,row=>{receipt=row;})}:o,true);
       return Object.freeze({timingRef:arena.sourceRef,get due(){return due;},
         step(now,positions){
           must(!closed&&now===due&&now===seconds,'out-of-order native commit');certify(now,positions);
           const boundary=edge,payments=[];
+          receipt=null;
           const q=observeDuring(roster,payments,()=>it.next());
           let result=null;
           if(q.done){
@@ -94,7 +99,7 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed})
             must(integer(offset)&&offset<=SIX&&(edge.kind!=='turn'||offset<SIX),'unbound native turn instant');
             due=t+offset;must(integer(due)&&due>=now,'native timing contradicts initiative');
           }
-          return {boundary,done:q.done,result,payments,timingRef:arena.sourceRef};
+          return {boundary,done:q.done,result,payments,timingRef:arena.sourceRef,...(receipt && {operation:receipt})};
         },
         close(){try{if(!closed)it.return();}finally{closed=true;due=Infinity;}}
       });

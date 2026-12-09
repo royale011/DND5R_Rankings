@@ -66,7 +66,11 @@ class CardWitnesses(SheetWitnesses):
         if code is self.access_code:
             if result == '塑能专家':
                 parent = frame.f_back
-                if parent is not None and parent.f_code is self.profile_code:
+                # Subject.base_access may delegate to Card.base_access. Follow
+                # that exact invocation, not a second hypothetical base build.
+                while parent is not None and parent.f_code is not self.profile_code:
+                    parent=parent.f_back
+                if parent is not None:
                     args = frame.f_locals
                     c = parent.f_locals['c']
                     if args['self'] is c and c.cls == self.identity and not args['ritual']:
@@ -75,7 +79,7 @@ class CardWitnesses(SheetWitnesses):
         if code is self.profile_code:
             modes = self.modes.pop(frame, set())
             c = frame.f_locals['c']
-            if c.cls != self.identity or isinstance(c, self.inputs.Subject) or not isinstance(result, dict):
+            if c.cls != self.identity or not isinstance(result, dict):
                 return
             selected = set(result['releasable'])
             before = set(c.known).intersection(frame.f_globals['SPELL_NAMES'])

@@ -113,7 +113,17 @@ def build(work, picks, *, variant='same', paid=False):
         combat.write_bytes(combat_steps(original))
         actors.write_bytes(observed_actor(actors.read_bytes()))
         shutil.copyfile(HERE/'battle-observations.mjs', trial/'battle-observations.mjs')
-        shutil.copyfile(HERE/'battle_clock.mjs', adv/'battle_clock.mjs')
+        for name in ('battle_clock.mjs', 'battle_operations.mjs'):
+            shutil.copyfile(HERE/name, adv/name)
+        # Bind the operation to this exact rule record, not an unverified label.
+        rules = list(parent.source_rows('5etools-src/data/actions.json', 'action', lambda r: r['name']=='Study'))
+        if len(rules)!=1 or rules[0]['time'] != [dict(number=1,unit='action')]:
+            raise ValueError('unreviewed Study action rule')
+        raw_rules=json.loads((ROOT/'5etools-src/data/actions.json').read_bytes())['action']
+        study=raw_rules[int(rules[0]['ref']['pointer'].split('/')[-1])]
+        if not any('Investigation|XPHB' in json.dumps(e) and 'ciphers' in json.dumps(e) for e in study['entries']):
+            raise ValueError('unreviewed cipher check rule')
+        write(adv/'operation_rules.mjs', ('export const studyRule=Object.freeze('+json.dumps(rules[0]['ref'])+');\n').encode())
         write(adv/'session.mjs', session_clock((HERE/'session.mjs').read_bytes()))
         rel = os.path.relpath(trial, adv).replace(os.sep, '/')
         modules = [('Actor', 'actors'), ('Day', 'actions'), ('advanceBarbs', 'barbs'),

@@ -3,6 +3,7 @@
 import {loadEdition} from './native_source.mjs';
 import {Actor,prepareProfiles} from './native.mjs';
 import {nativePayments} from './native_payments.mjs';
+import {artificerComponents,prepareAtRest} from './class_casting.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
 import {createPreparationPlanner} from './preparation.mjs';
 import {RestAuthority} from './rest.mjs';
@@ -11,8 +12,7 @@ import {check,digest} from './live_actor.mjs';
 import {createInformationState as bundledInformationState} from './information.mjs';
 
 const key=(...parts)=>JSON.stringify(parts);
-const uniq=xs=>[...new Set(xs)];
-const testRefs=['tests/test_adventure_party_edition.py'];
+const testRefs=['tests/test_adventure_party_edition.py','tests/test_adventure_base_casters.py'];
 const freeze=x=>{if(x && typeof x==='object' && !Object.isFrozen(x)){Object.freeze(x);for(const v of Object.values(x))freeze(v);}return x;};
 
 /** members: [{id,pick,inventory,lastLongRestFinished,interventionHistory?}].
@@ -55,7 +55,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
         missing('missing task effect/target handler',g.resource,spec.printRef,{grantId:gid});
         const d=index.describe(spec.printRef,'slot');
         if(!d || world.spells[g.resource]?.level!==d.rules.level || world.spells[g.resource]?.permissionBooks)
-          missing('missing reviewed spell descriptor or native definition/permission',g.resource,spec.printRef,{grantId:gid});
+          missing('missing reviewed spell descriptor or native definition/permission (conditional casting times require a real trigger)',g.resource,spec.printRef,{grantId:gid});
         else if(d.rules.baseTime.unit==='reaction')missing('reaction/duplication selector or real trigger and turn authority required',g.resource,spec.printRef,{grantId:gid});
       }
       inventoryRow(g.sourceRef,g.resource,spec?'native-casting-transaction':null,{canonicalGrantId:g.id,grantId:gid,
@@ -102,30 +102,9 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     world.adventurePrepared[id]={prepared:[...s.prepared],arcanum:[...s.arcanum]};
     const actor=new Actor(p,world,0,0,'original');if(h?.remainingLongRests)actor.di=false;
     const io=nativePayments({actor,access:()=>planner.access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
-      qualified:g=>specs.get(g.id)});
+      toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id)});
     r.actor=actor;r.io=io;r.window=null;
-    function prepare(event,ordinaryPrepared){
-      check(event && event===r.window && clock()===event.at && event.actorId===id,'not at this actor\'s completed rest');
-      const short=event.kind==='short-rest',book=cls==='Wizard';
-      check(book && (!short||level>=5) || cls==='Cleric' && !short,'no reviewed preparation window');
-      const state=planner.access,capacity=state.prepCapacity,route=book?(short?'shortBook':'longBook'):'class-list';
-      const rule=sel.classFeatures.find(f=>f.name===(short?'Memorize Spell':'Spellcasting'));
-      check(rule && (book||state.fullLongPreparation),'missing active preparation feature');
-      const locked=new Set([...state.alwaysPrepared,...state.fixedPrepared,...state.arcanum]);
-      const pool=uniq(grants.filter(g=>specs.get(g.id)?.basis===(book?'spellbook':'class-list') && !locked.has(g.resource)).map(g=>g.resource));
-      const old=state.ordinaryPrepared;
-      check(Array.isArray(ordinaryPrepared) && ordinaryPrepared.length<=capacity && ordinaryPrepared.length>=old.length &&
-        new Set(ordinaryPrepared).size===ordinaryPrepared.length && ordinaryPrepared.every(n=>old.includes(n)||pool.includes(n)), 'invalid represented occupations');
-      const added=ordinaryPrepared.filter(n=>!old.includes(n));
-      if(short)check(ordinaryPrepared.length===old.length && added.length<=1,'Memorize Spell replaces one spell');
-      if(book)for(const n of added)check(m.inventory.readableBook?.(id,{resource:n,route:'preparation'})===true,'cannot study actual book');
-      if(ordinaryPrepared.length>old.length)check(a.occupancy.confirmedVacancies>0 && a.occupancy.vacancyRuleRef,'no proved vacancies');
-      rests.consume(event,'preparation');r.window=null;
-      const grant=planner.registerWindowGrant({id:'prep:'+event.id,actorId:id,sourceRef:rule,eventId:event.id,windowKind:event.kind,
-        accessRoute:route,cls,minLevel:short?5:1,eligiblePool:pool,remainingChanges:short?1:capacity,capacity,mode:short?'replace':'refill'});
-      const token=planner.openWindow(event,grant);
-      io.bindCommitted(planner.commitPrep(token,{ordinaryPrepared,formulaPrepared:state.formulaPrepared}));
-    }
+    const prepare=(event,ordinaryPrepared)=>prepareAtRest({r,planner,specs,clock,rests,event,ordinaryPrepared});
     actors.push(Object.freeze({id,identity:cls,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
       access:()=>planner.access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,lastLongRestFinished:m.lastLongRestFinished}));
   }

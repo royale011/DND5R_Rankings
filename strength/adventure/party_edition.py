@@ -17,7 +17,9 @@ from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, 
 from .native_edition import isolate, source_rows
 
 EDITION = 'adventure-party-transactions-v1'
-REVIEWED = {'Cleric', 'Wizard', 'Warlock', 'Rogue'}
+CLASS_SOURCE = dict.fromkeys(('Cleric', 'Wizard', 'Warlock', 'Rogue', 'Bard', 'Druid', 'Sorcerer', 'Paladin', 'Ranger'), 'XPHB')
+CLASS_SOURCE['Artificer'] = 'EFA'
+REVIEWED = CLASS_SOURCE.keys()
 
 
 def require(ok, message):
@@ -48,11 +50,38 @@ def same(a, b):
     return bool(a and b and all(a[k] == b[k] for k in ('path', 'pointer', 'sha256')))
 
 
+def source_ref(path, pointer, row):
+    return dict(path=path, pointer=pointer, sha256=document(path)[0], visibility='public',
+                sourceId=f'{row["source"]}:{path}#{pointer}', name=row['name'])
+
+
+def feature_rows(cls):
+    path = f'5etools-src/data/class/class-{cls.lower()}.json'
+    for i, row in enumerate(document(path)[1]['classFeature']):
+        if (row['source'], row['className'], row['classSource']) == (CLASS_SOURCE[cls], cls, CLASS_SOURCE[cls]):
+            yield dict(ref=source_ref(path, f'/classFeature/{i}', row), className=cls,
+                       classSource=row['classSource'], level=row['level'])
+
+
+def tools_rule(feature):
+    # EFA requires a focus in hand even for an otherwise V-only spell. The
+    # other artisan's tool must be one with which this actor has proficiency.
+    sections = [s for e in read_ref(feature)['entries'] if isinstance(e, dict) for s in e['entries']
+                if isinstance(s, dict) and s.get('name') == 'Tools Required']
+    [text] = sections[0]['entries'] if len(sections) == 1 else []
+    require(all(s in text for s in ("{@item Thieves' Tools|XPHB}", "{@item Tinker's Tools|XPHB}",
+                "{@item Artisan's Tools|XPHB} with which you have proficiency", 'focuses in hand', '{@i M} component')),
+            'review changed EFA Tools Required')
+    path = '5etools-src/data/items.json'
+    [(i, group)] = [(i, r) for i, r in enumerate(document(path)[1]['itemGroup'])
+                     if (r['name'], r['source']) == ("Artisan's Tools", 'XPHB')]
+    return dict(ruleRef=feature, groupRef=source_ref(path, f'/itemGroup/{i}', group), artisanUids=group['items'])
+
+
 def join(pick, inp, projection):
     name, *indices = pick.split(':')
     lv, win, stock, family, alt = map(int, indices)
-    require(name in REVIEWED and min(indices, key=int) is not None and min(map(int, indices)) >= 0,
-            'unreviewed identity or negative selection')
+    require(name in REVIEWED and min(map(int, indices)) >= 0, 'unreviewed identity or negative selection')
     for k, v in dict(identity=name, level=lv, window=win, stock=stock).items():
         require(inp[k] == projection[k] == v, 'wrong selected ' + k)
     for k in ('variant', 'paid', 'input_edition', 'cohort', 'producer_sha256', 'source_spell_count'):
@@ -74,28 +103,73 @@ def join(pick, inp, projection):
                 projectionSha256=source_access.stamp(projection), accessPointer=ptr)
 
 
+def membership_rule(a, n, native, spellcasting, secrets):
+    """Return the active feature admitting this *printing* on this list."""
+    m = a['membershipEvidence'].get(n, {})
+    ref = a['inventory'].get(n)
+    if not (same(m.get('classRef'), a['classRef']) and same(m.get('spellRef'), native['ref']) and
+            same(ref, m.get('membershipRef'))):
+        return None
+    pr = a['prints'][n]
+    row = read_ref(ref)
+    if m['rule'] == 'classSpells':
+        if (ref['path'] == a['classRef']['path'] and ref['pointer'].startswith(a['classRef']['pointer']+'/classSpells/') and
+                isinstance(row, str) and row.casefold() == f'{n}|{pr["source"]}'.casefold()):
+            return spellcasting
+        return None
+    lane = {'exact':'class', 'selected-source-extension':'classVariant'}.get(m['rule'])
+    if not lane:
+        return None
+    escaped = n.replace('~', '~0').replace('/', '~1')
+    if (ref['path'] != '5etools-src/data/spells/sources.json' or
+            not ref['pointer'].startswith(f'/{pr["source"]}/{escaped}/{lane}/') or
+            (row['name'], row['source']) != (m['owner'], m['ownerSource']) or
+            (lane == 'classVariant' and row.get('definedInSource') != pr['source'])):
+        return None
+    owner = read_ref(m['listClassRef'])
+    if (owner['name'], owner['source']) != (row['name'], row['source']):
+        return None
+    if same(m['listClassRef'], a['classRef']):
+        return spellcasting
+    if secrets and row['source'] == 'XPHB' and row['name'] in ('Cleric', 'Druid', 'Wizard'):
+        return secrets
+    return None
+
+
 def qualify(sel, spells, features):
     a, cls, lv = sel['access'], sel['identity'], sel['level']
-    profile, plan = sel['profile'], a['planner']
+    plan = a['planner']
     base = read_ref(a['classRef'])
-    require(same(a['classRef'], a['subjectRef']) and (base['name'], base['source']) == (cls, 'XPHB'),
-            'not the reviewed base class')
+    src = CLASS_SOURCE[cls]
+    require(same(a['classRef'], a['subjectRef']) and (base['name'], base['source']) == (cls, src), 'not the reviewed base class')
     uids = {v if isinstance(v, str) else v.get('classFeature') for v in base['classFeatures']}
     def active(r):
-        if r['className'] != cls or not 1 <= r['level'] <= lv:
+        if (r['className'], r['classSource']) != (cls, src) or not 1 <= r['level'] <= lv:
             return False
-        uid = '|'.join([r['ref']['name'], cls, 'XPHB', str(r['level'])])
-        return uid in uids or uid+'|XPHB' in uids
+        uid = '|'.join([r['ref']['name'], cls, src, str(r['level'])])
+        return uid in uids or uid+'|'+src in uids
     owned = [r for r in features if active(r)]
     def feature(n, level):
         hits = [r['ref'] for r in owned if r['ref']['name'] == n and r['level'] == level]
         return hits[0] if len(hits) == 1 else None
     spellcasting = feature('Pact Magic' if cls == 'Warlock' else 'Spellcasting', 1)
+    secrets = feature('Magical Secrets', 10) if cls == 'Bard' else None
+    if cls == 'Artificer':
+        sel['toolsRequired'] = tools_rule(spellcasting)
+    # These are unlocked prepared UIDs, not a search through feature prose
+    # for any mention of a spell (examples and recommendations confer nothing).
+    inherent = {('Druid', 'Speak with Animals'):('Druidic', 1), ('Warlock', 'Contact Other Plane'):('Contact Patron', 9),
+                ('Ranger', "Hunter's Mark"):('Favored Enemy', 1), ('Paladin', 'Divine Smite'):("Paladin's Smite", 2)}
+    prepared_uids = {uid.casefold() for row in base.get('additionalSpells', ()) for when, entries in row.get('prepared', {}).items()
+                     if when.isdecimal() and int(when) <= lv and isinstance(entries, list) for uid in entries if isinstance(uid, str)}
     idx = {r['ref']['name']:r for r in spells}
     require(len(idx) == len(spells), 'ambiguous native XPHB print')
     rules, direct, missing = {}, [], []
     selected = set(a['selectedBuild']['selected'])
     base_profile = plan['profile']
+    if spellcasting:
+        limit = base['preparedSpellsProgression'][lv-1]
+        require(len(a['learnedSlots']) <= limit and base_profile['prepCapacity'] <= limit, 'selection exceeds printed preparation capacity')
     for g in plan['grants']:
         gid, n, ref = g['id'], g['resource'], g['sourceRef']
         basis, pr = a['grantBasis'][gid], a['prints'][n]
@@ -104,17 +178,12 @@ def qualify(sel, spells, features):
         if not native or not same(pr['sourceRef'], native['ref']) or pr['rank'] != native['level']:
             missing.append(dict(grant=gid, sourceRef=ref, resource=n, reason='no reviewed native binding for selected spell printing'))
             continue
-        membership = a['membershipEvidence'].get(n, {})
-        member = (same(membership.get('classRef'), a['classRef']) and same(membership.get('spellRef'), native['ref']) and
-                  same(membership.get('membershipRef'), a['inventory'].get(n)) and
-                  ((membership['rule'] in ('exact','selected-source-extension') and membership['owner'] == cls and membership['ownerSource'] == 'XPHB') or
-                   (membership['rule'] == 'classSpells' and membership['membershipRef']['pointer'].startswith(a['classRef']['pointer']+'/classSpells/'))))
         payment = None
         families = ['slot', 'ritual']
-        if basis == 'class-list' and member and same(ref, membership['membershipRef']) and g['acquisition'] == 'class-list':
-            payment = spellcasting
-        elif basis == 'paid-selection' and member and n in selected and n in base_profile['known'] and same(ref, a['classRef']):
-            payment = spellcasting
+        if basis == 'class-list' and same(ref, a['inventory'].get(n)) and g['acquisition'] == 'class-list':
+            payment = membership_rule(a, n, native, spellcasting, None)
+        elif basis == 'paid-selection' and n in selected and n in a['learnedSlots'] and n in base_profile['known'] and same(ref, a['classRef']):
+            payment = membership_rule(a, n, native, spellcasting, secrets)
         elif cls == 'Wizard' and basis == 'spellbook' and n in a['representedSpellbook'] and same(ref, spellcasting):
             payment = spellcasting
         elif cls == 'Wizard' and basis == 'wizard-ritual' and n in a['representedSpellbook'] and same(ref, feature('Ritual Adept', 1)):
@@ -129,8 +198,10 @@ def qualify(sel, spells, features):
         elif basis == 'always' and n in plan['alwaysPrepared']:
             if cls == 'Wizard' and n in a['representedSpellbook']:
                 payment = next((f for f in (feature('Spell Mastery', 18), feature('Signature Spells', 20)) if same(ref, f)), None)
-            elif cls == 'Warlock' and n == 'Contact Other Plane' and (same(ref, a['classRef']) or same(ref,feature('Contact Patron',9))):
-                payment = feature('Contact Patron', 9)
+            elif (cls,n) in inherent and f'{n}|{pr["source"]}'.casefold() in prepared_uids:
+                source = feature(*inherent[cls,n])
+                if same(ref, source) or same(ref, a['classRef']):
+                    payment = source
         elif cls == 'Wizard' and basis == 'spell-mastery' and same(ref, feature('Spell Mastery', 18)) and n in plan['alwaysPrepared'] and n in a['representedSpellbook'] and native['level'] in (1, 2) and native['time'] == [dict(number=1, unit='action')]:
             payment, families = feature('Spell Mastery', 18), ['mastery']
         elif cls == 'Warlock' and basis == 'fixed-arcanum' and same(ref, a['classRef']) and n in base_profile['arcanum'] and 6 <= native['level'] <= 9 and lv >= 2*native['level']-1:
@@ -173,10 +244,7 @@ def build(work, picks, *, variant='same', paid=False):
     document.cache_clear()
     selections, sources, cache, world = {}, {}, {}, None
     spells = list(source_rows('5etools-src/data/spells/spells-xphb.json', 'spell', lambda r: True))
-    features = []
-    for cls in sorted(REVIEWED):
-        features.extend(source_rows(f'5etools-src/data/class/class-{cls.lower()}.json', 'classFeature',
-                                    lambda r: r.get('className') == cls and r.get('classSource') == 'XPHB'))
+    features = [row for cls in sorted(REVIEWED) for row in feature_rows(cls)]
     for pick in picks:
         cls, level, win, stock, _, _ = pick.split(':')
         require(cls in REVIEWED, 'subclasses, publications, named multiclasses and other chassis are not reviewed: '+cls)
@@ -192,7 +260,8 @@ def build(work, picks, *, variant='same', paid=False):
         selections[pick] = sel
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
-        for ref in access['sources']:
+        extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
+        for ref in [*access['sources'], *extra]:
             require(ref.get('visibility', 'public') == 'public', 'nonpublic source')
             read_ref(ref)
             ref = dict(ref, visibility='public')
@@ -209,7 +278,7 @@ def build(work, picks, *, variant='same', paid=False):
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'class_casting', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()

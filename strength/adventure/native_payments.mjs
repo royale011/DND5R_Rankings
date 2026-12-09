@@ -14,7 +14,7 @@ const same=(a,b)=>a&&b&&['path','pointer','sha256','sourceId'].every(k=>a[k]===b
 /** qualified, when supplied by the party producer, is a closed lookup of
  * compiled actor-grant bindings. A miss is final: never fall back to a name
  * or to the standalone entry's explicit-feature-grant convention. */
-export function nativePayments({actor:a, access, catalog, index, inventory, dice, cooldowns, profileRef, gaps, qualified=null}) {
+export function nativePayments({actor:a, access, catalog, index, inventory, dice, cooldowns, profileRef, gaps, qualified=null,toolComponents=null}) {
   check(a instanceof Actor && profileRef && typeof inventory?.allows==='function' && typeof inventory.read==='function','missing native IO authority');
   const id=a.p.adventureActorId, nonce=digest([profileRef,id]);
   let epoch=0;
@@ -22,7 +22,8 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
     gaps.add(JSON.stringify({profileRef,actorId:id,grant:g?.id??null,resource:g?.resource??null,sourceId:g?.sourceRef?.sourceId??profileRef,reason,native}));
     return [];
   };
-  const supported=!a.p.short && !a.p.publication && !a.p.named && ['Cleric','Wizard','Warlock','Rogue'].includes(a.p.cls);
+  const supported=!a.p.short && !a.p.publication && !a.p.named && (['Cleric','Wizard','Warlock','Rogue'].includes(a.p.cls) ||
+    qualified && ['Bard','Druid','Sorcerer','Paladin','Ranger','Artificer'].includes(a.p.cls));
   if(!supported)gap('unreviewed source chassis; casting and native reconstruction disabled');
   const compatible=s=>s && s.actorId===id && s.edition===catalog.edition && s.cls===a.p.cls && s.level===a.p.level;
   function bound(){const b=a.w.adventurePrepared?.[id];return b && equal(a.prepared,b.prepared) && equal(a.arcanum,b.arcanum);}
@@ -109,6 +110,10 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
       }
       let cast;
       try {cast=effectiveCast(d,route,authority);} catch(e){gap(e.message,g);continue;}
+      if(s.cls==='Artificer'){
+        if(typeof toolComponents!=='function' || typeof inventory.artificerFocus!=='function'){gap('missing EFA in-hand focus authority',g);continue;}
+        if(!toolComponents(cast))continue;
+      }
       if(cast.components.materials.some(m=>m.consumed) && typeof inventory.spend!=='function'){gap('no atomic external consumed-component payment',g);continue;}
       if(inventory.allows(spell,cast.components,g,req)!==true)continue;
       const {base,extraSeconds}=cast.timing, unit={action:6,bonus:6,minute:60,hour:3600}[base.unit];

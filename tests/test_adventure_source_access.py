@@ -133,6 +133,28 @@ def check_wizards(packet):
 
 
 class SourceAccessTests(unittest.TestCase):
+    def test_efa_artificer_keeps_paid_feat_sources_without_inventing_a_book(self):
+        with tempfile.TemporaryDirectory(prefix='artificer-access-') as folder:
+            _,packet=build(Path(folder),'Artificer',9)
+            seen=0
+            for family in packet['profiles']:
+                for alt in family['alternatives']:
+                    self.assertIsNotNone(alt['cardWitness'])
+                    self.assertEqual(alt['subjectRef'],alt['classRef'])
+                    self.assertTrue(alt['planner']['profile']['fullLongPreparation'])
+                    self.assertEqual(alt['representedSpellbook'],[])
+                    self.assertEqual(alt['occupancy']['rulePreparationLimit'],9)
+                    self.assertFalse([g for g in alt['gaps'] if g['basis'] in ('known','chosen','capacity')])
+                    feats=[g for g in alt['planner']['grants'] if alt['grantBasis'][g['id']]=='evocation-adept-always']
+                    if alt['cardWitness']['featAt']:
+                        seen+=1
+                        self.assertEqual({g['resource'] for g in feats},{'Chromatic Orb','Shatter','Fireball'})
+                        for g in feats:
+                            self.assertEqual(g['route'],'prepared')
+                            self.assertEqual(g['sourceRef']['path'],'5etools-src/data/feats.json')
+                    else:self.assertEqual(feats,[])
+            self.assertEqual(seen,4)
+
     def test_all_late_wizard_histories_keep_their_common_paid_evidence(self):
         with tempfile.TemporaryDirectory(prefix='source-access-') as folder:
             _,packet=build(Path(folder),'Wizard',17)

@@ -59,3 +59,22 @@ test('invalid models and truncated search cannot claim complete measurements',()
   assert.ok(r.diagnostics.horizonCutoff||r.diagnostics.budgetCutoff);
   assert.ok(!Object.hasOwn(r,'successRate'));
 });
+
+
+test('the exclusive deadline cancels completion without erasing earlier protected work',()=>{
+  const state={time:0,facts:{done:false},resources:{slot:1}};
+  const cast=op('cast',{done:false},{facts:{done:true}},{duration:3,cost:{slot:1},payment:'completion'});
+  assert.equal(decide(state,[cast],{slot:1},{deadline:3}).predictedValue,0);
+  assert.equal(decide(state,[cast],{slot:1},{deadline:4}).predictedValue,1);
+  const instant=op('instant',{done:false},{facts:{done:true}},{duration:0});
+  assert.equal(decide({...state,time:3},[instant],{slot:1},{deadline:3}).actionId,null);
+});
+
+test('compiled public forecasts cannot be changed through nested references',()=>{
+  const source=op('step',{done:false},{facts:{done:true}});
+  const model=compileForecast({capacities:{},operators:[source],goal:{kind:'all',facts:{done:true}}});
+  source.outcomes[0].effect.facts.done=false;
+  assert.equal(model.operators[0].outcomes[0].effect.facts.done,true);
+  assert.throws(()=>{model.operators[0].outcomes[0].probability=0;},TypeError);
+  assert.throws(()=>model.operators.push(source),TypeError);
+});
