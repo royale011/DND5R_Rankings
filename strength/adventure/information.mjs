@@ -175,7 +175,7 @@ export function createInformationState({verifyLongRest=null}={}) {
   if(verifyLongRest!==null&&typeof verifyLongRest!=='function')throw new TypeError('missing recovery verifier');
   const state=Object.freeze({});
   informationStates.set(state,{ledger:new KnowledgeLedger(),repeat:new Map(),scryLock:new Map(),deadLock:new Map(),
-    events:new Map(),handles:new Map(),castsAt:new Map(),restEvents:new WeakSet(),transfers:new WeakMap(),
+    events:new Map(),handles:new Map(),castsAt:new Map(),restEvents:new WeakSet(),transfers:new WeakMap(),memoryVersions:new Map(),
     lastTime:-Infinity,verifyLongRest});
   return state;
 }
@@ -202,6 +202,7 @@ export function bindMemoryEffects({state,clock,verify}) {
     masks.set(event.actor,event.kind==='forget'?
       [...prior,{curse:event.curse,ids:new Set((stores.get(shared.ledger).get(event.actor)??[])
         .filter(f=>f.at>=event.from&&f.at<=event.through).map(f=>f.id))}]:prior.filter(m=>m.curse!==event.curse));
+    shared.memoryVersions.set(event.actor,(shared.memoryVersions.get(event.actor)??0)+1);
     shared.lastTime=at;accepted.add(event);eventIds.add(event.id);
     return copy({status:'accepted',actor:event.actor,eventId:event.id,kind:event.kind,at});
   }});
@@ -286,12 +287,16 @@ export function createInformationResolver({ adapters, opportunities = [], state 
 
   function receive(event) {
     // WeakMap identity is the session capability. A copied, foreign, failed,
-    // or replayed receipt cannot convey anything. Delivery is not backdated.
+    // or replayed receipt cannot convey anything. Speech/telepathy was actually
+    // delivered at event.at; consuming its receipt later is not new learning.
+    // A same-second memory event also closes that causal delivery boundary.
     if (busy) throw new Error('Reentrant information resolution');
     const delivery = transfers.get(event);
     if (!delivery) return copy({ status: 'rejected', facts: [] });
     const at = now();
     transfers.delete(event);
+    if(at!==event.at || delivery.memoryVersion!==(shared.memoryVersions.get(delivery.to)??0))
+      return copy({status:'unsupported',gap:'communication: delivery receipt was not accepted at its causal boundary',facts:[]});
     const rows = delivery.facts.filter(f => fresh(f, at)).flatMap(f => record(ledger, delivery.to, [fact(f, 'transfer')],
       { ...event, at }, { via: delivery.via, from: event.actor, priorEvent: f.sourceEvent, heardAt: event.at }));
     return copy({ status: 'received', facts: rows });
@@ -595,12 +600,13 @@ export function createInformationResolver({ adapters, opportunities = [], state 
             if (telepathy && (!l || l.owner !== target || l.distanceFt > 100)) return 'failed';
             const rows = known(actor, at).filter(f => args.factIds.includes(f.id));
             if (rows.length !== new Set(args.factIds).size) return 'failed';
+            const memoryVersion=shared.memoryVersions.get(target)??0;
             const g = geom(telepathy ? 'familiarReport' : 'speech', { link: l, recipient: target });
             if (!ok(g, 'geometry.report')) return 'failed';
             if (!telepathy && !ok(world('communication', 'executeSpeech', { scope: scope(g, 'geometry.speech'), recipient: target, facts: rows }), 'communication')) return 'failed';
             // familiarReport geometry must attest actual telepathic delivery,
             // not just range. The sender's familiar link alone is insufficient.
-            delivery = { to: target, facts: rows, via: telepathy ? 'familiarTelepathy' : 'speech' };
+            delivery = { to: target, facts: rows, via: telepathy ? 'familiarTelepathy' : 'speech', memoryVersion };
             return 'resolved';
           }
           case 'Arcane Eye': case 'Clairvoyance': {

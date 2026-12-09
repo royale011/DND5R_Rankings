@@ -54,14 +54,18 @@ card('2B',80,'kftgv','Planning the Heist','Moved key and damaged controller. Lat
   part('lanes',55,mean(...[1,2,3].map(i=>safeArr('residents'+i,'past-lane'+i,S('lane'+i,'hazard','safe'),before('lane'+i+'-window'))))),
   part('control',45,S('town-controller','mode','permanent-control')));
 // The source curse removes selected memories, not written objects. A lawful
-// source binding can certify retained/restored testimony. Actual co-located
-// speech and receiver acceptance remain separate from owning that knowledge.
+// source binding can certify retained/restored testimony. `hearing` identifies
+// the actual authorized recipient, not a mandatory meeting zone. Its testimony
+// reading is emitted ONLY after a genuine accepted receipt: the source mechanism
+// owns timing, range, knowledge, language and target checks. A declaration,
+// sender-side utterance or merely restored memory is not this reading. Ordinary
+// speech and source-qualified remote delivery need not share a channel/location.
 const record=i=>any(
   transfer('record'+i,'hearing',S('record'+i,'provenance','verifiable-history'+i),
     any(S('record'+i,'medium','artifact'),S('record'+i,'medium','durable-record'))),
-  ever(all(main,at(A,'hearing'),at('hearing','hearing'),R('hearing','testimony','verifiable-history'+i),
+  ever(all(R('hearing','testimony','verifiable-history'+i),
     S('record'+i,'provenance','verifiable-history'+i),S('record'+i,'medium','verified-testimony'))));
-card('2C',92,'jttrc','Gwishin of Dae Won-Ha','Visits or unverified recollections are not delivered proof. The fog targets selected memories, not writing; protected or lawfully restored testimony can count after actual qualified delivery.',
+card('2C',92,'jttrc','Gwishin of Dae Won-Ha','Visits, utterances and unverified recollections are not accepted receipts. The fog targets selected memories, not writing; qualified delivery must actually reach the authorized recipient by a source-legal mechanism, including a moved recipient or supported remote route.',
   part('witnesses',50,both(record)),part('correction',50,ever(all(R('spirit','response','accepted-correction'),S('public-record','history','corrected')))));
 card('2D',102,'drde-bts','Rescue the Villagers','One fire, distinct victims, actual positions and initiative; variable collapse. Both gems acquired is not installation.',
   part('rescues',65,mean(...['pinned','unconscious','kitchen'].map(p=>safeArr(p,'fire-safe',before('collapse'),S(p,'vitality','alive'))))),
@@ -93,9 +97,15 @@ card('4A',186,'icc','F2: Frostwing Hall','Preserve actual damage, healing and un
   part('dragon',45,dragon),part('threat',45,S('chamber','hostile-threat','removed')),
   part('quest-item',10,transfer('quest-item','next-executor',any(all(gave('quest-item','dragon'),dragon),past(ever(all(gave('quest-item','dragon'),dragon)))))));
 const truce=all(...['trade-authority','hostage-authority'].map(id=>n('issued',id,'orders','ceasefire-in-force',id)));
-card('4B',198,'aud',"A Coward's Proposal",'Actual authorities, full agreed scope, expirations and next-day performance. A promise, illusion or another issuer cannot cancel either force’s orders.',
-  part('trade',25,ever(all(n('actorIs','trade-authority'),R('trade-road','access','agreed-scope'),before('trade-window')))),
-  part('hostage',25,ever(all(n('actorIs','hostage-authority'),R('hostage','custody','released'),before('hostage-window')))),
+// A delegate's current, task-specific authorization is a reading ON that actor,
+// issued by the actual authority (not a declaration or the delegate's own claim).
+// The source binding records agreed scope and every expiry/revocation. A granted
+// permission still needs the matching actual outcome, in its own time window.
+const authorized=(authority,permission)=>any(n('actorIs',authority),
+  n('issued',A,permission,'agreed-scope-in-force',authority));
+card('4B',198,'aud',"A Coward's Proposal",'Actual authorities or their currently authorized delegates must perform the full agreed result before its window. Delegation is per actor, task and scope; promises, impersonation, expired/revoked authority and partial execution do not count. Both ceasefires and next-day performance remain required.',
+  part('trade',25,ever(all(authorized('trade-authority','trade-authorization'),R('trade-road','access','agreed-scope'),before('trade-window')))),
+  part('hostage',25,ever(all(authorized('hostage-authority','hostage-authorization'),R('hostage','custody','released'),before('hostage-window')))),
   part('truce',50,all(truce,ever(all(truce,from('next-day'),R('protected-area','inspection','safe-agreed-scope'))),S('protected-area','inspection','safe-agreed-scope'))));
 card('4C',210,'tofw','Portal to Xaos','Lead/rear units are separate from 1,000 distinct main passengers. Capacity, return trips and admission matter, not nominal spell capacity.',
   part('guards',55,mean(...['vanguard','rearguard'].map(id=>safeArr(id,'safe-destination',S(id,'transit','safe'))))),

@@ -51,6 +51,8 @@ RECORDS = {
     'temporary hp': ('variantrules.json', '/variantrule/221', '55cf642e4a5abd0a34b240e3ef7bea23e92a66ee9af64102ff6b1c7285bd40de'),
     'death save': ('variantrules.json', '/variantrule/51', '96ad215af82efc0897e5126ee5fa0929955979e5156a266ade6438ccbb76cc55'),
     'unconscious': ('conditionsdiseases.json', '/condition/29', 'd5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741'),
+    'prone': ('conditionsdiseases.json', '/condition/23', '0a991aba5476f5d5cea8df2d924673346311a9492a7d92cb981d9e25eff68137'),
+    'crawl': ('variantrules.json', '/variantrule/34', '8317561f9d2ee27842c12f0599a6b258472c61a7570a72f5883e538ac639457e'),
     'sneak': ('class/class-rogue.json', '/classFeature/24', '409139985f008cc1dfc0ad9dbc8f567eb6b473742085035e8906313f54f33ff7'),
     'utilize': ('actions.json', '/action/46', 'a4d0209a477e9044bc3687badd5af090f100ab754eafb14d2a7cdcbec7962bbe'),
     'rest': ('variantrules.json', '/variantrule/147', '8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052'),
@@ -183,6 +185,8 @@ def install(dest, packet):
     n = adv/'battle_clock.mjs'
     n.write_bytes(once(n.read_bytes(), b'positions.find(p=>p.id===m.id)?.at===zone',
                        b'(npc?.partyPosition ? npc.partyPosition(m.id,positions) : positions.find(p=>p.id===m.id)?.at===zone)'))
+    n = adv/'native_payments.mjs'
+    n.write_bytes(once(n.read_bytes(), b'hp:a.hp,maxHp:a.p.hp,', b'hp:a.hp,maxHp:a.p.hp,prone:!!a.prone,'))
 
 
 def build(work):

@@ -121,21 +121,60 @@ test('2C: two receipts need qualified evidence; the source fog does not erase a 
   opts.steps.splice(1,0,world(5,read('record2','medium','unverified-recollection')));
   check(run('2C',opts),'witnesses',.5);
 });
-test('2C: qualified retained/restored testimony counts after speech reaches a present receiver',()=>{
+test('2C: qualified retained/restored testimony counts only after the mechanism certifies an accepted receipt',()=>{
   const opts={npcs:['witness1','witness2'],entities:[person('hearing'),item('record1'),item('record2')],zones:['hearing'],steps:[
     world(0,read('hearing','testimony','none'),read('public-record','history','uncorrected'),read('spirit','response','waiting'),
       ...[1,2].flatMap(i=>[read('record'+i,'provenance','verifiable-history'+i),read('record'+i,'medium',i===1?'verified-testimony':'forgotten')])),
     world(1,move('start','hearing','witness1','hearing')),
     act(2,'witness1',read('hearing','testimony','verifiable-history1')),
-    act(3,'witness2',read('hearing','testimony','verifiable-history2'))]};
-  check(run('2C',opts),'witnesses',.5,'no remote or forgotten report');
+    act(3,'witness2',read('witness2','speech','forgotten-no-report'))]};
+  check(run('2C',opts),'witnesses',.5);
   opts.steps.push(world(4,read('record2','medium','verified-testimony')),
-    act(5,'witness2',read('hearing','testimony','verifiable-history2')));
-  check(run('2C',opts),'witnesses',.5,'restoration alone does not communicate');
+    act(5,'witness2',read('witness2','speech','out-of-range-no-receipt')));
+  check(run('2C',opts),'witnesses',.5);
   opts.steps.push(world(6,move('start','hearing','witness2')),act(7,'witness2',read('hearing','testimony','verifiable-history2')));
   check(run('2C',opts),'witnesses',1);
   // These are objective semantics only. Real source-effect/knowledge handlers
   // must prove which testimony is retained/restored and verify its provenance.
+});
+function testimonyCase(channel='exclusive'){
+  return {npcs:['witness1','witness2'],entities:[person('hearing'),item('record1'),item('record2')],zones:['hearing','annex'],steps:[
+    world(0,read('hearing','testimony','none'),read('public-record','history','uncorrected'),read('spirit','response','waiting'),
+      ...[1,2].flatMap(i=>[read('record'+i,'provenance','verifiable-history'+i),read('record'+i,'medium','verified-testimony')])),
+    world(1,move('start','hearing','witness1','witness2','hearing')),
+    {...act(2,'witness1',read('hearing','testimony','verifiable-history1')),channel,duration:6},
+    {...act(9,'witness2',read('hearing','testimony','verifiable-history2')),channel,duration:6}]};
+}
+test('2C: identical accepted testimony may use a main or an exclusive occupied interval',()=>{
+  for(const channel of ['main','exclusive'])check(run('2C',testimonyCase(channel)),'witnesses',1);
+});
+test('2C: qualified remote receipt and a moved authorized recipient are not fixed to the hearing zone',()=>{
+  // This fixture certifies a bounded legal remote receipt; it does not implement
+  // Sending or waive any real mechanism's time, range, language or word limits.
+  const opts=testimonyCase();
+  opts.steps[1]=world(1,move('start','hearing','hearing'));
+  opts.steps.splice(3,0,world(4,move('hearing','annex','hearing')),
+    world(8,move('start','annex','witness2')));
+  const {s}=scene(opts);
+  assert.equal(s.position('witness1').at,'start');assert.equal(s.position('hearing').at,'annex');
+  check(evaluateObjectives(s,cardContract('2C')),'witnesses',1);
+  // A genuine receipt by someone else is not a receipt by the authorized target.
+  const wrong=structuredClone(opts);wrong.entities.push(person('other-recipient'));
+  wrong.steps[2].effects=[read('other-recipient','testimony','verifiable-history1')];
+  check(run('2C',wrong),'witnesses',.5);
+});
+test('2C: utterances, declarations, interrupted work and invalid provenance cannot manufacture receipts',()=>{
+  const opts=testimonyCase(),forged=read('hearing','testimony','verifiable-history1');
+  opts.steps=opts.steps.slice(0,3);opts.steps[2]={...opts.steps[2],effects:[read('witness1','speech','spoken')],
+    declaration:{effects:[forged],received:true},information:[{...forged,sourceRef:src}]};
+  check(run('2C',opts),'witnesses',0);
+  const interrupted=testimonyCase();interrupted.steps=interrupted.steps.slice(0,3);interrupted.end=7;
+  const {s}=scene(interrupted);assert.ok(s.audit().some(e=>e.type==='interruption'&&e.adapterId==='step2'));
+  check(evaluateObjectives(s,cardContract('2C')),'witnesses',0); // the six-second report has not finished
+  for(const change of [read('record1','medium','forgotten'),read('record1','provenance','unverified-history')]){
+    const unqualified=testimonyCase();unqualified.steps.splice(2,0,world(2,change));
+    check(run('2C',unqualified),'witnesses',.5);
+  }
 });
 test('2D: three different rescues under one collapse; carrying both gems to town is not joint installation',()=>{
   const victims=['pinned','unconscious','kitchen'],gems=['B6-gem','B13-gem'];const opts={entities:[...victims.map(person),...gems.map(item)],zones:['fire-safe','vane'],times:{collapse:3,nightfall:20},
@@ -197,12 +236,65 @@ test('4A: dead dragon despite freed bonds/dead guards; ally item obtained withou
   opts.states={};opts.steps.push(act(2,'hero',give('quest-item','start','hero','next-executor')));check(run('4A',opts),'quest-item',true);
 });
 test('4B: impersonating issuer, promises and expired ceasefire do not prove next-day performance',()=>{
-  const ids=['trade-authority','hostage-authority'];const opts={npcs:ids,times:{'trade-window':5,'hostage-window':9,'next-day':50},steps:[act(1,'hero',read('trade-road','access','agreed-scope')),
+  const ids=['trade-authority','hostage-authority'];const opts={npcs:ids,times:{'trade-window':5,'hostage-window':9,'next-day':50},steps:[act(1,'hero',read('hero','trade-authorization','not-authorized'),read('trade-road','access','agreed-scope')),
     act(2,ids[1],read('hostage','custody','released'),read(ids[1],'orders','ceasefire-in-force')),act(3,ids[0],read(ids[0],'orders','ceasefire-in-force')),
     world(45,read(ids[1],'orders','expired')),world(50,read('protected-area','inspection','safe-agreed-scope'))]};
   const r=run('4B',opts);check(r,'trade',false);check(r,'hostage',true);check(r,'truce',false);
   opts.steps.splice(4,0,act(49,'hero',read(ids[1],'orders','ceasefire-in-force')));check(run('4B',opts),'truce',false);
   opts.steps[4].actor=ids[1];check(run('4B',opts),'truce',true);
+});
+function delegatedCase({tradeIssuer='trade-authority',hostageIssuer='hostage-authority',
+  tradeGrantee='trade-deputy',hostageGrantee='hostage-guard',tradePerformer='trade-deputy',hostagePerformer='hostage-guard',
+  tradePermission='trade-authorization',hostagePermission='hostage-authorization',scope='agreed-scope-in-force',
+  tradeResult='agreed-scope',hostageResult='released',updates=[],times={}}={}){
+  const npcs=['trade-authority','hostage-authority','trade-deputy','hostage-guard','other-helper'];
+  return {npcs,times:{'trade-window':30,'hostage-window':40,'next-day':50,...times},end:60,steps:[
+    world(0,...['hero',...npcs].flatMap(id=>['trade-authorization','hostage-authorization'].map(field=>read(id,field,'not-authorized')))),
+    act(1,'trade-authority',read('trade-authority','orders','ceasefire-in-force')),
+    act(2,'hostage-authority',read('hostage-authority','orders','ceasefire-in-force')),
+    act(3,tradeIssuer,read(tradeGrantee,tradePermission,scope)),act(4,hostageIssuer,read(hostageGrantee,hostagePermission,scope)),
+    {...act(6,tradePerformer,read('trade-road','access',tradeResult)),duration:6,channel:'exclusive'},
+    {...act(13,hostagePerformer,read('hostage','custody',hostageResult)),duration:6,channel:'exclusive'},
+    world(50,read('protected-area','inspection','safe-agreed-scope')),...updates].sort((a,b)=>a.at-b.at)};
+}
+test('4B: actual authorities and currently authorized delegates receive equal result credit',()=>{
+  for(const opts of [delegatedCase(),delegatedCase({tradePerformer:'trade-authority',hostagePerformer:'hostage-authority'})]){
+    const r=run('4B',opts);check(r,'trade',true);check(r,'hostage',true);check(r,'truce',true);
+  }
+});
+test('4B: grants bind actual issuer, performer, task, scope and validity at completion',()=>{
+  const invalid=[
+    {tradeIssuer:'hero',hostageIssuer:'hero'},
+    {tradeGrantee:'other-helper',hostageGrantee:'other-helper'},
+    {tradePermission:'hostage-authorization',hostagePermission:'trade-authorization'},
+    {scope:'partial-scope-in-force'},
+    ...['expired','revoked'].map(value=>({updates:[world(10,read('trade-deputy','trade-authorization',value)),
+      world(17,read('hostage-guard','hostage-authorization',value))]})),
+    {updates:[world(9,read('trade-deputy','trade-authorization','expired')),
+      act(10,'hero',read('trade-deputy','trade-authorization','agreed-scope-in-force')),
+      world(16,read('hostage-guard','hostage-authorization','expired')),
+      act(17,'hero',read('hostage-guard','hostage-authorization','agreed-scope-in-force'))]}
+  ];
+  for(const opts of invalid){const r=run('4B',delegatedCase(opts));check(r,'trade',false);check(r,'hostage',false);check(r,'truce',true);}
+});
+test('4B: permission alone, partial fulfillment and missed windows are not actual agreed results',()=>{
+  for(const opts of [
+    {tradeResult:'promised',hostageResult:'promised'},
+    {tradeResult:'partial-scope',hostageResult:'partly-released'},
+    {times:{'trade-window':12,'hostage-window':19}}
+  ]){const r=run('4B',delegatedCase(opts));check(r,'trade',false);check(r,'hostage',false);check(r,'truce',true);}
+});
+test('4B: declaration or information cannot forge a delegate authorization; missing authority remains unproven',()=>{
+  const opts=delegatedCase();
+  for(const step of opts.steps.filter(s=>[3,4].includes(s.at))){
+    step.declaration={effects:step.effects,authorized:true};step.information=step.effects.map(e=>({...e,sourceRef:src}));step.effects=[];
+  }
+  const denied=run('4B',opts);check(denied,'trade',false);check(denied,'hostage',false);
+  // No read proving either permission or its absence is an implementation gap,
+  // not a fabricated denial or an awarded delegation.
+  opts.steps[0].effects=[];const unknown=run('4B',opts);
+  assert.equal(row(unknown,'trade').value,null);assert.equal(row(unknown,'hostage').value,null);
+  assert.equal(unknown.scorable,false);assert.equal(unknown.value,null);
 });
 test('4C: 1,000 separate main-column identities: no credit for nominal capacity, waiting at intake, or repeat arrival',()=>{
   const ids=Array.from({length:1000},(_,i)=>'p'+i);

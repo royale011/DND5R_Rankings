@@ -18,7 +18,7 @@ const gap=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 const step=(from,to,d)=>{const r=gap(from,to);return r<=d?to:from.map((x,i)=>x+(to[i]-x)*d/r);};
 const near=(a,b,feet=5)=>gap(a,b)<=feet+1e-8;
 const B6='b6', VENT='vent', ROOM='b6-source', CLEAR='shatter-fire-crystal';
-const health=a=>({hp:a.hp,temp:a.temp,stable:a.stable,successes:a.successes,failures:a.failures,dead:a.dead});
+const health=a=>({hp:a.hp,temp:a.temp,stable:a.stable,successes:a.successes,failures:a.failures,dead:a.dead,prone:!!a.prone});
 const part=(type,rolled,magical=false)=>({type,rolled,magical});
 
 export function transfer(from,to,id,positions){
@@ -55,14 +55,16 @@ function pcInjury(m,dice,parts,critical){
       a.dead=amount>=a.p.hp||a.failures>=3;
     }
   }
+  if(a.hp<=0)a.prone=true;
   return {id:m.id,parts:applied,amount,critical,before,after:health(a),hpBefore:before.hp,hpAfter:a.hp,dead:a.dead,
     authority:{profileRef:proof.profileRef,originRefs:proof.originRefs,modifiers:proof.modifiers,
-      ruleRefs:['hit points','temporary hp','death save'].map(ref)}};
+      ruleRefs:['hit points','temporary hp','death save','unconscious','prone'].map(ref)}};
 }
 
 export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,onClear,sourceStatus}){
   const ids=roster.map(m=>m.id),operator=ids[3],vent=[ventFeet,0],work=[ventFeet-5,0];
   const pc=startPoints.map(p=>[...p]), fume=day.lv===1?2:3;
+  for(const m of roster)m.actor.prone=!!m.actor.prone;
   let frame=null,started=false,openedAt=null,lastRound=0,verifiedFinish=false;
   const adapter=(id,sourceRef,observes)=>Object.freeze({id,edition,sourceRef,testRefs:TEST,observes,propose:()=>[]});
   const adapters=[adapter(ROOM,ref('B6'),['approach','air','light','obstruction','presence']),
@@ -170,10 +172,11 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
         for(const [label,type] of drake?[['Bite','fire']]:[['Bite','piercing'],['Tail','bludgeoning']]){
           if(day.party[t.i].dead)break;
           const a=day.party[t.i],face=day.r.die(20),bonus=drake?4:3,ac=a.p.ac;
-          const final=a.hp<=0?Math.max(face,day.r.die(20)):face;
+          const edge=a.hp<=0||a.prone?1:0,second=edge?day.r.die(20):null;
+          const final=edge?Math.max(face,second):face;
           const hit=final===20||final!==1&&final+bonus>=ac,crit=hit&&(final===20||a.hp<=0),n=crit?2:1;
           const damage=hit?[part(type,day.r.sum(n,4)+(drake?2:1)),...(drake?[]:[part('fire',day.r.sum(n,6))])]:[];
-          attacks.push({label,face:final,bonus,ac,hit,crit,...injury(t,damage,{critical:crit})});
+          attacks.push({label,face:final,rolls:second===null?[face]:[face,second],edge,bonus,ac,hit,crit,...injury(t,damage,{critical:crit})});
         }
         return {attacks,reach:gap(r.xy,t.xy)};
       });
@@ -202,13 +205,13 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
       }
     }
     if(!t)return;
-    const range=gap(pc[i],t.xy),rangedEdge=poison.has(ids[i])||closeHostiles(pc[i])?-1:0;
+    const range=gap(pc[i],t.xy),rangedEdge=a.prone||poison.has(ids[i])||closeHostiles(pc[i])?-1:0;
     if(i===3){
       const melee=range<=5+1e-8,name=melee?'Rapier':'Shortbow';
       if(range>(melee?5+1e-8:80)||position(name)?.holder!==ids[i]||!melee&&(stock.arrows===0||position('Arrows (20)')?.holder!==ids[i]))return;
       own(i,ids[i],name,ref(name),()=>{
         if(!melee)stock.arrows--;
-        const edge=melee?(poison.has(ids[i])?-1:0):rangedEdge;
+        const edge=melee?(a.prone||poison.has(ids[i])?-1:0):rangedEdge;
         const h=attackRoll(d,p.stat[1]+p.pb,t.e.m.ac,edge,20,a,t.e);
         const sneak=h&&edge>=0&&day.party.some((b,j)=>j!==i&&able(b)&&near(pc[j],t.xy));
         const damage=h?enemyDamage(t,[part('piercing',d.sum(h,melee?8:6)+p.stat[1]+(sneak?d.sum(h,6):0))]):null;
@@ -237,16 +240,27 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
   }
   function pcTurn(_,i,round,foes,join){
     const id=ids[i],a=day.party[i];
+    if(frame.down&&a.hp>0){
+      note({action:'native-death-save',sourceRef:ref('death save'),actorId:id,before:frame.down,after:health(a)});
+      frame.down=null;
+    }
     if(!able(a))return true;
+    let movement=a.p.speed;
+    // Regaining HP (including a natural 20) ends Unconscious, not Prone.
+    // This fixed native tactic stands at the start of an able own turn.
+    if(a.prone&&movement>0){
+      const spent=Math.floor(movement/2);a.prone=false;movement-=spent;
+      note({action:'Stand Up',actorId:id,sourceRef:ref('prone'),movementSpent:spent,speed:a.p.speed,remainingMovement:movement});
+    }
     const pending=openedAt===null&&id===operator&&(policy==='rush'||!active().length);
     if(pending){
-      const old=pc[i],limit=a.p.speed,next=step(old,work,limit);
+      const old=pc[i],limit=movement,next=step(old,work,limit);
       const inPath=active().some(r=>Math.abs(r.xy[1])<=5&&r.xy[0]>=old[0]-5&&r.xy[0]<=next[0]+5);
       if(!closeHostiles(old)&&!inPath&&gap(old,next)>0){
         pc[i]=next;
         const arrived=near(next,vent)&&near(next,work,0);
         frame.events.push(world(arrived?[transfer(B6,VENT,id,frame.positions),obs('vent','approach','safe')]:[],
-          {action:'approach',actorId:id,from:old,to:next,feet:gap(old,next),speed:limit,arrived}));
+          {action:'approach',actorId:id,from:old,to:next,feet:gap(old,next),speed:a.p.speed,movementAvailable:limit,arrived}));
       }
       const reach=gap(pc[i],vent),tool=position('crowbar');
       if(reach>5+1e-8||tool?.holder!==id){
@@ -270,7 +284,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
     need(id==='seagrow-b6'&&zone===B6&&!started&&ids.every(i=>positions.some(p=>p.id===i&&p.at===B6)),
       'B6 needs one assembled source approach');
     need(sourceStatus(),'unseen or uncertified B6 source');
-    for(const m of roster)defense(m);
+    for(const m of roster){defense(m);if(m.actor.hp<=0)m.actor.prone=true;}
     started=true;
     const arena={sourceRef:REF,testRefs:TEST,turnOffset:b=>Math.floor(6*b.ordinal/b.count),
       sightRef:ref('B6'),canSeeAttacker:({attacker,defenderId})=>foeBy.has(attacker)&&ids.includes(defenderId),
@@ -293,6 +307,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
         if(boundary.kind==='turn'){
           lastRound=boundary.round;
           const a=day.party[boundary.index];
+          if(a&&a.hp<=0)a.prone=true;
           if(a&&a.hp<=0&&!a.dead&&!a.stable)frame.down=health(a);
           if(boundary.index===3&&day.party[3].hp<=0&&openedAt===null)
             note({action:'operator-down-at-turn-start',actorId:operator,round:boundary.round,reach:gap(pc[3],vent)});
@@ -310,6 +325,11 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
       }};
   }
   return Object.freeze({actors:rows.map(r=>r.actor),adapters,open,started:()=>started,
+    returnToEntrance(id){
+      const i=ids.indexOf(id);
+      need(i>=0&&verifiedFinish&&!active().length&&near(pc[i],work,0),'unbound completed vent return');
+      pc[i]=[0,0];
+    },
     read:id=>({light:openedAt===null?'smoky-orange':'bright-sunlight',crystal:openedAt===null?'intact':'shattered',
       ventDistance:gap(pc[ids.indexOf(id)],vent),point:[...pc[ids.indexOf(id)]],foes:active().map(r=>({id:r.id,name:r.name,point:[...r.xy]}))}),
     exitFeet:id=>Math.ceil(gap(pc[ids.indexOf(id)],[0,0])),

@@ -414,3 +414,48 @@ test('overlapping memory effects, fresh learning and interrupted reports preserv
   assert.ok(s.projectDecision('witness').facts.some(f=>f.id===fact.id));
   assert.ok(s.projectDecision('witness').facts.some(f=>f.at===2),'new observations are retained too');
 });
+
+test('late speech and telepathy receipts are execution gaps, not fresh learning after memory loss',()=>{
+  for(const method of ['report','familiarReport'])for(const sameSecond of [false,true]){
+    const state=createInformationState(),issued=new WeakSet();
+    const f=fixture({geometry:()=>access,communication:()=>({ok:true}),
+      familiar:()=>({ok:true,owner:'recipient',body:'sender',distanceFt:5}),
+      perceive:()=>({observations:[identity('recipient'),{sense:'sight',subject:'fog',predicate:'seen',value:true}]})},state);
+    const s=f.session(['observe',method]),memory=bindMemoryEffects({state,clock:f.adapters.now,verify:e=>issued.delete(e)});
+    action(s,'sender','observe');f.advance(1);
+    const fact=s.projectDecision('sender').facts.find(f=>f.subject==='fog');
+    const report=()=>action(s,'sender',method,{to:'recipient',factIds:[fact.id]});
+    const receipt=report();assert.equal(receipt.status,'resolved');
+    if(!sameSecond)f.advance(1);
+    const loss=Object.freeze({id:'fog-ended',actor:'recipient',curse:'gwishin-memory',sourceRef:'fixture:verified-fog',
+      kind:'forget',at:f.adapters.now(),from:0,through:f.adapters.now()});
+    issued.add(loss);assert.equal(memory.accept(loss).status,'accepted');
+    const reopened=f.session(['observe',method]);
+    const late=reopened.receive(receipt);
+    assert.equal(late.status,'unsupported');assert.match(late.gap,/causal boundary/);
+    assert.deepEqual(late.facts,[]);assert.deepEqual(reopened.projectDecision('recipient').facts,[]);
+    assert.equal(reopened.receive(receipt).status,'rejected');
+    // This is a genuinely repeated communication, after the loss, including
+    // the same timestamp. Its new receipt must remain usable and recoverable.
+    const fresh=report();assert.equal(reopened.receive(fresh).status,'received');
+    const learned=reopened.projectDecision('recipient').facts;
+    assert.equal(learned.length,1);assert.equal(learned[0].provenance.heardAt,f.adapters.now());
+  }
+});
+
+test('receipt consumption must be immediate, while another recipient memory change cannot invalidate it',()=>{
+  const state=createInformationState(),issued=new WeakSet();
+  const f=fixture({geometry:()=>access,communication:()=>({ok:true}),
+    perceive:()=>({observations:[identity('recipient'),{sense:'sight',subject:'fog',predicate:'seen',value:true}]})},state);
+  const s=f.session(['observe','report']),memory=bindMemoryEffects({state,clock:f.adapters.now,verify:e=>issued.delete(e)});
+  action(s,'sender','observe');
+  const fact=s.projectDecision('sender').facts.find(f=>f.subject==='fog');
+  const report=()=>action(s,'sender','report',{to:'recipient',factIds:[fact.id]});
+  const delayed=report();f.advance(1);
+  assert.equal(s.receive(delayed).status,'unsupported');
+  const fresh=report(),other=Object.freeze({id:'other-loss',actor:'other',curse:'gwishin-memory',sourceRef:'fixture:verified-fog',
+    kind:'forget',at:1,from:0,through:1});
+  issued.add(other);assert.equal(memory.accept(other).status,'accepted');
+  assert.equal(s.receive(fresh).status,'received');
+  assert.equal(s.projectDecision('recipient').facts.length,1);
+});

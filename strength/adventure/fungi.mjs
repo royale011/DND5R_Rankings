@@ -41,6 +41,7 @@ const limits=Object.freeze([
   'Exact base level-1/2 projections, 1B mundane loan kit and no additional passive or ongoing damage defenses. Human/Skilled is the scenario damage qualifier, not a full species/origin simulation or change to the selected profile. Owned native spell payments with no free defense or slot substitution.',
   'One RAW strong whack, not the ordinary two-action project variant. Authored midnight closes only the same-day window. Source warrants a gift on presence at waking; late receipt or receipt implicating sleep, capacity or ongoing rest is unbound.',
   'Non-ambulatory evacuation, further attempts after a 24-round incomplete observation and brewing after Tarak accepts the morel require additional bindings.',
+  'Prone persists after HP recovery. Native own turns stand using half Speed; local travel can stand and walk, or crawl at doubled movement cost. Extended overland crawling needs a separate pace binding.',
 ]);
 
 export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',...extra}={}){
@@ -137,25 +138,44 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     return apply([],{to,facts},facts);
   },{onApply:addFacts});
 
-  const localWalks=o=>edges.filter(e=>e.from===o.visible.at&&e.id!=='b6>vent'&&
+  const localWalks=o=>edges.filter(e=>o.own.state.speed>0&&e.from===o.visible.at&&e.id!=='b6>vent'&&
     (e.to!=='b6'||e.from==='vent'||!o.visible.b6Visited&&(o.visible.canFollowOdor||o.facts.some(f=>f.subject==='odor')))&&
     (e.to!=='b5'||o.visible.cooperation==='friendly')&&
     (e.sourceRef!==ref('tide')||o.visible.tide==='low')&&
-    (!['vent','b6'].includes(e.from)||o.visible.leaveB6)).map(e=>({to:e.to}));
+    (!['vent','b6'].includes(e.from)||o.visible.leaveB6)).flatMap(e=>[{to:e.to},
+      ...(o.own.state.prone&&e.sourceRef!==ref('travel')?[{to:e.to,posture:'crawl'}]:[])]);
   const walkFeet=(e,id)=>e.feet+(e.id==='b6>threshold'?registry.exitFeet(id):0);
-  const travelTime=(e,id,speed)=>e.sourceRef===ref('travel')?2*HOUR+20*60:Math.max(1,Math.ceil(6*walkFeet(e,id)/speed));
+  const standCost=(id,speed)=>actor(id).prone?Math.floor(speed/2):0;
+  const travelTime=(e,id,speed,posture)=>{
+    const cost=posture==='crawl'?0:standCost(id,speed);
+    return e.sourceRef===ref('travel')?2*HOUR+20*60+Math.ceil(6*cost/speed):
+      Math.max(1,Math.ceil(6*(walkFeet(e,id)*(posture==='crawl'?2:1)+cost)/speed));
+  };
+  action('stand','prone',o=>yes(o.own.state.prone&&o.own.state.speed>0),ctx=>apply([],null,
+    [{sourceRef:ref('prone'),movementSpent:standCost(ctx.actorId,ctx.own.state.speed),speed:ctx.own.state.speed}]),
+    {channel:'movement',duration:o=>Math.ceil(6*standCost(o.actorId,o.own.state.speed)/o.own.state.speed),
+      onApply:ctx=>{actor(ctx.actorId).prone=false;}});
   action('walk','travel',ctx=>localWalks(ctx),ctx=>{
     const id=ctx.actorId,from=at(id),to=ctx.attempt.to,edge=edges.find(e=>e.from===from&&e.to===to);
-    if(!edge||ctx.now-ctx.startedAt!==travelTime(edge,id,ctx.own.state.speed))return refused('route changed before arrival');
+    const crawl=ctx.attempt.posture==='crawl',standing=!crawl&&actor(id).prone;
+    if(!edge||ctx.now-ctx.startedAt!==travelTime(edge,id,ctx.own.state.speed,ctx.attempt.posture))return refused('route changed before arrival');
     if(edge.sourceRef===ref('tide')&&(tide(ctx.startedAt)!=='low'||ctx.now>=tideBoundary(ctx.startedAt)))return refused('low-tide lane flooded in transit');
     if(to==='b5'&&openedAt===null)return refused('unbound hostile sanctum entry');
-    const effects=[transfer(from,to,id,ctx.positions)],details=[{sourceRef:edge.sourceRef,from,to,feet:walkFeet(edge,id)}];
+    const effects=[transfer(from,to,id,ctx.positions)],details=[{sourceRef:edge.sourceRef,from,to,feet:walkFeet(edge,id),
+      movementSpent:walkFeet(edge,id)*(crawl?2:1)+(standing?standCost(id,ctx.own.state.speed):0),
+      posture:crawl?'crawl':'walk',standingCost:standing?standCost(id,ctx.own.state.speed):0,
+      ...(crawl||standing?{postureSourceRef:ref(crawl?'crawl':'prone')}:{})}];
+    const payload={standing,b6Entrance:from==='vent'&&to==='b6'};
     if(to==='b5'&&awakeAt!==null&&giftAt===null){
-      return apply(effects,{late:true},[...details,{sourceRef:ref('ending'),receipt:'late-receipt-unbound',awakeAt}]);
+      return apply(effects,{...payload,late:true},[...details,{sourceRef:ref('ending'),receipt:'late-receipt-unbound',awakeAt}]);
     }
-    return accepted(effects,details);
-  },{channel:'exclusive',duration:(o,d)=>travelTime(edges.find(e=>e.from===o.visible.at&&e.to===d.to),o.actorId,o.own.state.speed),
-    onApply(){giftStatus='late-receipt-unbound';gap('Late receipt of Sinensa’s gift is not adjudicated by the waking event',ref('ending'));}});
+    return standing||payload.b6Entrance?apply(effects,payload,details):accepted(effects,details);
+  },{channel:'exclusive',duration:(o,d)=>travelTime(edges.find(e=>e.from===o.visible.at&&e.to===d.to),o.actorId,o.own.state.speed,d.posture),
+    onApply(ctx,{payload}){
+      if(payload.standing)actor(ctx.actorId).prone=false;
+      if(payload.b6Entrance)registry.returnToEntrance(ctx.actorId);
+      if(payload.late){giftStatus='late-receipt-unbound';gap('Late receipt of Sinensa’s gift is not adjudicated by the waking event',ref('ending'));}
+    }});
 
   world('tide-shift','tide',ctx=>accepted([obs('B1','tide',tide(ctx.now))]),undefined,['tide']);
   world('supply-window-closes','ending',ctx=>{

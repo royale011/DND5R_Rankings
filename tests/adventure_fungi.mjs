@@ -99,8 +99,10 @@ function battleTrace(t,initial,roster){
   return {ownSteps,clear};
 }
 
-test('level 2 seed 20: B6, ambulatory exit, real rest, next-morning gift, Tarak',()=>{
-  const t=openFungi({level:2,seed:20}),{player:p}=t;
+// Seed 20 is retained below as a real corrected casualty. This successful
+// mechanism example does not preserve that old outcome or estimate a rate.
+test('level 2 seed 6: B6, ambulatory exit, real rest, next-morning gift, Tarak',()=>{
+  const t=openFungi({level:2,seed:6}),{player:p}=t;
   const roster=[...t.day.party],io=t.party.actors.map(m=>m.io);
   const r=playFungi(t);
   assert(r.coverage.routeVerified);
@@ -182,6 +184,34 @@ test('level 1 seed 1: deep approach, blocked early, one hatch, valid receipt',()
   const {clear}=battleTrace(t,['drake-1','drake-2'],['drake-1','drake-2','fire-snake']);
   assert(events(t,'crystal-refused').some(e=>e.at<clear.at&&e.detail.blocked&&e.detail.reach>5));
   assert(events(t,'approach').every(e=>e.detail.feet<=e.detail.speed));
+});
+
+test('completed vent return updates the live point, so the next exit does not charge the same distance twice',()=>{
+  for(const opts of [{level:2,seed:6},{seed:1,geometry:'deep',policy:'rush'}]){
+    const t=openFungi(opts),p=t.player,feet=opts.geometry==='deep'?60:30;
+    walk(t,'b6');battle(t);
+    assert.equal(at(t,'rogue'),'vent');
+    assert.deepEqual(p.view('rogue').observation.visible.b6.point,[feet,0]);
+    const started=p.now();walk(t,'b6',['rogue']);
+    assert.equal(p.now()-started,6*feet/30);
+    assert.deepEqual(p.view('rogue').observation.visible.b6.point,[0,0]);
+    const exit=p.now();walk(t,'threshold',['rogue']);
+    assert.equal(p.now()-exit,2,'only the 10-ft entrance link remains');
+    const moves=A(t).filter(e=>e.type==='completion'&&e.actorId==='rogue'&&e.adapterId==='walk'&&e.at>started);
+    assert.deepEqual(moves.map(e=>e.information[0].feet),[feet,10]);
+    assert.deepEqual(t.result().coverage.executionFaults,[]);
+  }
+});
+
+test('the actual shorter exit reaches camp before the low-tide lane closes',()=>{
+  const t=openFungi({level:2,seed:6}),p=t.player;
+  walk(t,'b6');battle(t);
+  p.wait(21570);walk(t,'b6',['rogue']);walk(t,'threshold');
+  assert.equal(p.now(),21580,'party arrival includes each actual remaining distance');
+  walk(t,'camp');assert.equal(p.now(),21598);
+  assert(p.ids.every(id=>at(t,id)==='camp'));
+  p.wait(6*H);assert.equal(p.view('rogue').observation.visible.tide,'high');
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
 });
 
 test('level 1 seeds 4 and 12: real harm can prevent extraction or all vent work',()=>{
@@ -310,7 +340,7 @@ test('actual cave poison, false and early rest, fresh-air end and continuing tid
 });
 
 test('absent arrival after waking and asleep-present receipt are distinct bounds',()=>{
-  const t=openFungi({seed:20,level:2}),p=t.player;
+  const t=openFungi({seed:6,level:2}),p=t.player;
   const r=playFungi(t,{camp:false,attend:false});
   assert.equal(r.awakeAt,rise); assert.equal(r.giftStatus,'absent-at-waking');
   assert.deepEqual(world(t,'sinensa-wakes')[0].information[0].present,[]);
@@ -321,7 +351,7 @@ test('absent arrival after waking and asleep-present receipt are distinct bounds
   assert.equal(t.result().morel.holder,'Sinensa'); assert.equal(t.result().giftAt,null);
   assert.equal(t.result().sameDay.missedAt,midnight);
 
-  const sleep=openFungi({seed:20,level:2}),q=sleep.player,id='wizard';
+  const sleep=openFungi({seed:6,level:2}),q=sleep.player,id='wizard';
   walk(sleep,'b6'); battle(sleep); leaveB6(sleep); walk(sleep,'b5',[id]);
   q.wait(rise-2*H); q.restStart(id,'long'); q.wait(rise);
   const row=world(sleep,'sinensa-wakes')[0];
@@ -334,4 +364,117 @@ test('absent arrival after waking and asleep-present receipt are distinct bounds
   q.wait(rise+6*H); assert.equal(q.restFinish(id).status,'applied');
   assert.deepEqual(sleep.result().coverage.executionFaults,[]);
   assert.equal(sleep.result().giftAt,null); assert.equal(sleep.result().sameDay.missedAt,midnight);
+});
+
+test('source seed 8: actual healing preserves Prone until the next own turn, including incoming melee advantage',()=>{
+  const t=openFungi({level:2,seed:8,geometry:'near',policy:'rush'});playFungi(t,{camp:false,attend:false});
+  const heal=events(t,'Healing Word').find(e=>e.detail.target==='rogue'&&e.detail.before.hp===0&&e.detail.healed>0);
+  assert(heal);assert.equal(heal.detail.after.prone,true);
+  const audit=A(t),i=audit.indexOf(heal),next=audit.findIndex((e,j)=>j>i&&e.type==='native-step'&&e.boundary.kind==='turn'&&e.boundary.index===3);
+  assert(next>i);
+  const attack=audit.slice(i+1,next).find(e=>e.detail?.attacks?.some(a=>a.id==='rogue'&&a.before.hp>0));
+  assert(attack&&attack.detail.reach<=5);
+  for(const hit of attack.detail.attacks.filter(a=>a.id==='rogue'&&a.before.hp>0)){
+    assert.equal(hit.before.prone,true);assert.equal(hit.edge,1);assert.equal(hit.rolls.length,2);
+    assert.equal(hit.face,Math.max(...hit.rolls));
+    assert.equal(hit.crit,hit.hit&&hit.face===20,'Prone alone does not grant automatic critical hits');
+  }
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
+});
+
+test('source seed 20: natural 20 restores HP while still Prone; standing is a separate movement cost, and the old success is not retained',()=>{
+  const t=openFungi({level:2,seed:20}),r=playFungi(t);
+  const saved=events(t,'native-death-save').find(e=>e.detail.before.hp===0&&e.detail.after.hp===1);
+  assert(saved);assert.equal(saved.detail.after.prone,true);
+  const stood=events(t,'Stand Up').find(e=>e.nativeStep===saved.nativeStep&&e.detail.actorId===saved.detail.actorId);
+  assert(stood);assert(A(t).indexOf(saved)<A(t).indexOf(stood));
+  assert.equal(stood.detail.movementSpent,15);assert.equal(stood.detail.remainingMovement,15);
+  assert.equal(r.coverage.routeVerified,false);assert.equal(r.tarakAt,null);
+  assert(t.day.party[3].dead&&t.day.party[3].hp===0);
+  assert(r.coverage.material.some(g=>/Non-ambulatory/.test(g.reason)));
+  assert.deepEqual(r.coverage.executionFaults,[]);
+});
+
+test('a source Prone fixture consumes native movement before the next actual crystal approach',()=>{
+  const t=openFungi({seed:1,geometry:'deep',policy:'rush'}),p=t.player;
+  walk(t,'b6');assert(p.enterB6());let applied=false;
+  while(t.session.nativeActive){
+    p.wait(p.now()+1);
+    const local=p.view('rogue').observation.visible.b6;
+    if(!applied&&local&&local.crystal==='intact'&&!local.foes.length){
+      // Authority-side preexisting condition at a live boundary; no player
+      // spell, damage, resource or score is invented by this mechanism fixture.
+      t.day.party[3].prone=true;applied=true;
+    }
+  }
+  assert(applied);
+  const stood=events(t,'Stand Up').find(e=>e.detail.actorId==='rogue');assert(stood);
+  const move=events(t,'approach').find(e=>e.nativeStep===stood.nativeStep);assert(move);
+  assert.equal(stood.detail.movementSpent,15);assert.equal(move.detail.movementAvailable,15);assert(move.detail.feet<=15);
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
+});
+
+test('post-battle standing, walking and crawling charge actual time without refreshing own turns or other conditions',()=>{
+  for(const crawl of [false,true]){
+    const t=openFungi({seed:1,geometry:'deep',policy:'rush'}),p=t.player;
+    walk(t,'b6');battle(t);const rogue=t.day.party[3];assert.equal(at(t,'rogue'),'vent');
+    // Posture-only authority fixture; the movement and ledgers remain real.
+    rogue.prone=true;
+    const turn=t.session.lastOwnTurn('rogue'),owners=rogue.special.ownerTurns,slots=[...rogue.slots],hp=rogue.hp;
+    const declaration=option(t,'rogue','walk',d=>d.to==='b6'&&(crawl?d.posture==='crawl':!d.posture));assert(declaration);
+    const before=p.now(),n=p.start('rogue',declaration);
+    assert.equal(n,crawl?24:15);assert.equal(rogue.prone,true,'quotation and start do not stand for free');
+    p.wait(before+n);assert.equal(rogue.prone,crawl);
+    assert.deepEqual(p.view('rogue').observation.visible.b6.point,[0,0]);
+    const moved=A(t).findLast(e=>e.adapterId==='walk'&&e.actorId==='rogue'&&e.type==='completion');
+    assert.equal(moved.information[0].feet,60);assert.equal(moved.information[0].movementSpent,crawl?120:75);
+    if(crawl){
+      const d=option(t,'rogue','stand');assert(d);
+      rogue.incapacitated=true;assert.throws(()=>p.start('rogue',d));
+      assert.equal(rogue.incapacitated,true);assert.equal(rogue.prone,true);
+      rogue.incapacitated=false;
+      const begin=p.now(),time=p.start('rogue',d);assert.equal(time,3);p.wait(begin+time);
+      assert.equal(rogue.prone,false);
+    }
+    assert.equal(rogue.special.ownerTurns,owners);assert.deepEqual(t.session.lastOwnTurn('rogue'),turn);
+    assert.deepEqual([...rogue.slots],slots);assert.equal(rogue.hp,hp);
+    assert.equal(t.result().coverage.executionFaults.length,0);
+  }
+});
+
+test('a real Wizard can stand on the movement channel while paying and completing same-window Mage Armor',()=>{
+  for(const order of [['stand','self-mage-armor'],['self-mage-armor','stand']]){
+    const t=openFungi({level:2,seed:6}),p=t.player,s=t.session,m=t.party.actors[0],a=m.actor;
+    // A conscious Prone source Actor, with an authority-scheduled six-second
+    // exploration window. Neither the movement nor a query opens a new turn.
+    a.prone=true;
+    s.scheduleOwnTurn({actorId:'wizard',at:0,sourceRef:'test:1B-reviewed-exploration-window'});p.wait(0);
+    const turn=s.currentTurn('wizard'),owners=a.special.ownerTurns,slots=[...a.slots];
+    const choice=id=>option(t,'wizard',id),cast=choice('self-mage-armor'),stand=choice('stand');
+    assert(cast&&stand&&turn);assert.equal(state(t,'wizard').incapacitated,false);
+    assert.equal(t.session.position('Component Pouch').holder,'wizard');
+    assert.equal(state(t,'wizard').inventory.componentPouch,true);
+    const [spellQuote]=s.quotes('wizard',cast),[standQuote]=s.quotes('wizard',stand);
+    assert.equal(spellQuote.channel,'main');assert.equal(spellQuote.duration,6);assert.equal(spellQuote.cost.slotRank,1);
+    assert.equal(spellQuote.cost.cast.components.verbal,true);assert.equal(spellQuote.cost.cast.components.somatic,true);
+    assert(spellQuote.cost.cast.components.materials.every(c=>c.focusOrPouchAllowed&&!c.consumed&&!c.minCp));
+    assert.equal(standQuote.channel,'movement');assert.equal(standQuote.duration,3);
+    assert.deepEqual([...a.slots],slots);assert.equal(a.prone,true,'quotes do not stand or spend');
+    for(const id of order)assert.equal(p.start('wizard',choice(id)),id==='stand'?3:6);
+    assert.equal(p.now(),0,'both actions begin in the same real window');
+    assert.equal(a.slots[0],slots[0]-1);assert.equal(a.slotTurn,true);
+    p.wait(2);assert.equal(a.prone,true);assert.equal(state(t,'wizard').defense.effect,'not-cast');
+    p.wait(3);assert.equal(a.prone,false);assert.equal(state(t,'wizard').defense.effect,'not-cast');
+    assert.equal(s.currentTurn('wizard'),turn);assert.equal(a.slotTurn,true);
+    p.wait(6);assert.equal(state(t,'wizard').defense.effect,'active');assert.equal(a.p.ac,13+a.p.stat[1]);
+    const rows=A(t).filter(e=>e.type==='completion'&&e.actorId==='wizard');
+    assert.deepEqual(rows.map(e=>[e.adapterId,e.startedAt,e.at,e.channel]),[['stand',0,3,'movement'],['self-mage-armor',0,6,'main']]);
+    assert.equal(rows[0].information[0].movementSpent,15);assert.equal(rows[0].payment,null);
+    assert.equal(rows[1].payment.paid,true);
+    const paid=A(t).filter(e=>e.type==='payment'&&e.actorId==='wizard'&&e.accepted);
+    assert.equal(paid.length,1);assert.equal(paid[0].adapterId,'self-mage-armor');
+    assert.equal(a.slots[0],slots[0]-1);assert.equal(a.slotTurn,true);
+    assert.equal(a.special.ownerTurns,owners);assert.equal(s.lastOwnTurn('wizard'),turn);assert.equal(s.currentTurn('wizard'),null);
+    assert.deepEqual(t.result().coverage.executionFaults,[]);
+  }
 });
