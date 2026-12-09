@@ -40,6 +40,8 @@ const limits=Object.freeze([
   'NPC average HP; 2 initial Drakes at level 1, 3 + 2 hatch reinforcements at level 2; MM (2014) Fire Snake. Surface cone/area, bounded movement, attacks, recharge, mixed damage, death burst, Heated Body and source defenses. No vertical/reaction play or full class options.',
   'Exact base level-1/2 projections, 1B mundane loan kit and no additional passive or ongoing damage defenses. Human/Skilled is the scenario damage qualifier, not a full species/origin simulation or change to the selected profile. Owned native spell payments with no free defense or slot substitution.',
   'One RAW strong whack, not the ordinary two-action project variant. Authored midnight closes only the same-day window. Source warrants a gift on presence at waking; late receipt or receipt implicating sleep, capacity or ongoing rest is unbound.',
+  'Shared loan weapons/tools are initially in accessible carrying places; only the Rogue initially wields the Rapier. A worn shield occupies a hand and is not automatically doffed on unconsciousness. Noncombat handling occurs in declared assembly positions; native handling uses the actual B6 points.',
+  'Ordinary free object interaction and Utilize are separate budgets. Shortbow attacks require two hands, with one weapon equip/unequip bound to the actual Attack. Shield doffing, contested taking, other focus/invocation grants and opportunity-attack movement need additional bindings.',
   'Non-ambulatory evacuation, further attempts after a 24-round incomplete observation and brewing after Tarak accepts the morel require additional bindings.',
   'Prone persists after HP recovery. Native own turns stand using half Speed; local travel can stand and walk, or crawl at doubled movement cost. Extended overland crawling needs a separate pace binding.',
 ]);
@@ -77,7 +79,68 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     if(i===3)for(const name of ['crowbar','Rapier','Shortbow','Arrows (20)'])lend(id,name,name,name==='Arrows (20)'?20:1);
     gearBy.set(id,kit);
   }
-  const held=id=>s?s.position(id).holder:entities.find(e=>e.id===id)?.holder;
+  const rawPosition=id=>s?s.position(id):{...entities.find(e=>e.id===id),at:'threshold'};
+  const place=id=>s?.nativeActive?registry?.position(id)??rawPosition(id):rawPosition(id);
+  const held=id=>place(id)?.holder;
+  const staging={wizard:[0,-5],cleric:[5,0],warlock:[5,-5],rogue:[0,0]};
+  const hands=new Map(ids.map(id=>[id,new Set(id==='rogue'?['Rapier']:[])])),ground=new Map(),travelActions=new Map();
+  const moving=id=>{const actionId=travelActions.get(id);if(!actionId)return false;
+    if(s.audit().some(e=>e.actionId===actionId&&['completion','failure','interruption'].includes(e.type))){travelActions.delete(id);return false;}return true;};
+  const movable=new Map([['crowbar',{type:'tool',strongWhack:true}],['Rapier',{type:'weapon',strongWhack:true}],
+    ['Shortbow',{type:'weapon',strongWhack:true}],['Arrows (20)',{type:'ammunition',strongWhack:false}],['Component Pouch',{type:'component-pouch',strongWhack:false}],
+    ['spellbook',{type:'book',strongWhack:false}],['supplies',{type:'supply',strongWhack:false}]]);
+  const point=id=>['b6','vent'].includes(place(id)?.at)&&registry?registry.point(id):[...staging[id]];
+  const freeHands=id=>2-hands.get(id).size-Number(!!gearBy.get(id).shield&&held(gearBy.get(id).shield)===id);
+  const samePlace=(a,b)=>a===b||['b6','vent'].includes(a)&&['b6','vent'].includes(b);
+  const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  function itemPoint(id){const p=place(id);return p.holder?point(p.holder):ground.get(id)?.point;}
+  function itemsFor(id){
+    const z=place(id).at;
+    return [...movable].filter(([name])=>{const p=place(name);return p&&samePlace(p.at,z)&&(!p.holder||ids.includes(p.holder))&&(!p.holder||p.holder===id||!moving(p.holder))&&itemPoint(name);})
+      .map(([name,meta])=>{const p=place(name);return {id:name,name,...meta,holder:p.holder,at:p.at,point:[...itemPoint(name)],
+        placement:p.holder?(hands.get(p.holder).has(name)?'held':'stowed'):'ground',accessible:true};});
+  }
+  function itemEffects(item,from,to){
+    const p=place(item),a=p.at,b=place(to).at;
+    if(a===b)return [give(item,from,to,a)];
+    need(samePlace(a,b),'unbound cross-site object handling');
+    // B6/vent are landmarks, not a ban on physically handing across a 5-ft
+    // boundary. Move only this object over the existing local edge, then hold.
+    return [...(from===null?[]:[give(item,from,null,a)]),
+      {kind:'transfer',mode:'movement',from:a,to:b,edgeId:`${a}>${b}`,ids:[item],capacity:0,loads:[{id:item,units:0}]},give(item,null,to,b)];
+  }
+  function manipulate(id,kind,item,to=null){
+    need(movable.has(item),'unbound item or armor/shield handling');
+    const p=place(item),own=place(id),meta=movable.get(item),inHand=hands.get(id).has(item);
+    let effects=[],receiver=id;
+    if(kind==='stow')need(p.holder===id&&inHand,'item not in own hand');
+    else if(kind==='draw')need(p.holder===id&&!inHand&&freeHands(id)>0,'no own accessible item or free hand');
+    else if(kind==='give'){
+      need(p.holder===id&&inHand&&ids.includes(to)&&to!==id&&nowAble(to)&&!moving(to)&&freeHands(to)>0&&
+        samePlace(own.at,place(to).at)&&dist(point(id),point(to))<=5+1e-8,'handoff needs an adjacent able receiver and an empty hand');
+      receiver=to;effects=itemEffects(item,id,to);
+    }else if(kind==='take'){
+      need(p.holder!==id&&(!p.holder||!moving(p.holder))&&freeHands(id)>0&&samePlace(own.at,p.at)&&dist(point(id),itemPoint(item))<=5+1e-8&&
+        (p.holder===null||ids.includes(p.holder)&&!hands.get(p.holder).has(item)),'item not locally reachable and accessible; taking a held item requires its giver');
+      if(p.holder===null)need(ground.get(item)?.zone===p.at,'unbound dropped-item position');
+      effects=itemEffects(item,p.holder,id);
+    }else throw Error('unbound manipulation');
+    return {effects,detail:{action:kind+'-item',actorId:id,item,to:kind==='give'?to:null,fromHolder:p.holder,
+      sourceRef:ref('interaction'),reach:kind==='give'?dist(point(id),point(to)):kind==='take'?dist(point(id),itemPoint(item)):0},
+      apply(){
+        if(kind==='stow')hands.get(id).delete(item);
+        else {if(p.holder)hands.get(p.holder).delete(item);hands.get(receiver).add(item);}
+      }};
+  }
+  const equipment={position:place,point,items:itemsFor,freeHands,hands:id=>[...hands.get(id)],
+    canWhack:(id,item)=>movable.get(item)?.strongWhack&&held(item)===id&&hands.get(id).has(item),
+    manipulate,
+    drop(id){
+      const z=place(id).at,xy=point(id),items=[...hands.get(id)];
+      for(const name of items){need(held(name)===id,'unbound held-item custody');ground.set(name,{zone:z,point:[...xy]});}
+      hands.get(id).clear();
+      return {effects:items.map(name=>give(name,id,null,z)),detail:{action:'drop-held-items',actorId:id,items,point:xy,sourceRef:ref('unconscious')}};
+    }};
   const loans=()=>({provider:'Tarak (authored expedition loan)',sourceRef:REF,items:structuredClone(loanRows),
     budgetCp:loanRows.reduce((n,x)=>n+x.replacementCp,0),
     spellbook:{holder:held('spellbook'),sourceRef:selected(picks[level][0]).bookRef}});
@@ -89,6 +152,36 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       need(propose(o).some(x=>equal(x,args)),'Seagrow action unavailable from personal observations');
       return {channel,duration:duration(o,args),payment:null};},begin:()=>({ok:true}),resolve,...(onApply&&{apply:onApply})});
   }
+  const objectUses=new Map();
+  const availableHandling=o=>!['b6','vent'].includes(o.visible.at)||o.visible.leaveB6;
+  function handlingOffers(o){
+    if(!availableHandling(o))return [];
+    const offers=[];
+    for(const item of o.visible.items){
+      if(item.holder===o.actorId){
+        if(item.placement==='held'){
+          offers.push({kind:'stow',item:item.id});
+          for(const to of ids.filter(id=>id!==o.actorId&&s&&samePlace(at(id),o.visible.at)&&nowAble(id)&&!moving(id)&&freeHands(id)>0&&dist(point(id),point(o.actorId))<=5+1e-8))offers.push({kind:'give',item:item.id,to});
+        }else if(o.visible.freeHands>0)offers.push({kind:'draw',item:item.id});
+      }else if(item.placement!=='held'&&o.visible.freeHands>0&&dist(o.visible.point,item.point)<=5+1e-8)offers.push({kind:'take',item:item.id});
+    }
+    const turn=s.currentTurn(o.actorId),free=!turn||objectUses.get(o.actorId)!==turn.id;
+    return offers.flatMap(a=>[...(free?[{...a,channel:'object'}]:[]),{...a,channel:'main'}]);
+  }
+  adapters.push({...meta('handle-item','interaction'),propose:handlingOffers,precheck(o,d){const {adapterId,...a}=d;
+    need(handlingOffers(o).some(x=>equal(x,a)),'not an observed local object interaction');
+    return {channel:d.channel==='object'?'free':'main',duration:d.channel==='object'?0:6,payment:null};
+  },begin:()=>({ok:true}),resolve(ctx){
+    const turn=s.currentTurn(ctx.actorId);
+    if(!turn||ctx.attempt.channel==='object'&&objectUses.get(ctx.actorId)===turn.id)return refused('no unused own-turn object interaction');
+    const {adapterId,...wanted}=ctx.attempt;
+    if(!handlingOffers(s.view(ctx.actorId).observation).some(x=>equal(x,wanted)))return refused('local handling conditions changed');
+    const op=manipulate(ctx.actorId,ctx.attempt.kind,ctx.attempt.item,ctx.attempt.to);
+    return apply(op.effects,{turn:turn.id},[op.detail]);
+  },apply(ctx,{payload}){
+    manipulate(ctx.actorId,ctx.attempt.kind,ctx.attempt.item,ctx.attempt.to).apply();
+    if(ctx.attempt.channel==='object')objectUses.set(ctx.actorId,payload.turn);
+  }});
   let serial=0;
   const scheduled=new Map();
   function schedule(id,t,k,payload={}){
@@ -144,7 +237,7 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     (e.sourceRef!==ref('tide')||o.visible.tide==='low')&&
     (!['vent','b6'].includes(e.from)||o.visible.leaveB6)).flatMap(e=>[{to:e.to},
       ...(o.own.state.prone&&e.sourceRef!==ref('travel')?[{to:e.to,posture:'crawl'}]:[])]);
-  const walkFeet=(e,id)=>e.feet+(e.id==='b6>threshold'?registry.exitFeet(id):0);
+  const walkFeet=(e,id)=>e.id==='vent>b6'?registry.exitFeet(id):e.feet+(e.id==='b6>threshold'?registry.exitFeet(id):0);
   const standCost=(id,speed)=>actor(id).prone?Math.floor(speed/2):0;
   const travelTime=(e,id,speed,posture)=>{
     const cost=posture==='crawl'?0:standCost(id,speed);
@@ -187,20 +280,20 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     const present=ids.filter(id=>at(id)==='b5');
     // Presence and ability to execute this specific custody transfer are not
     // the same predicate. Do not silently wake a sleeper or interrupt rest.
-    const receiver=present.find(id=>nowAble(id)&&!h.party.rests.state(id).active)??null;
+    const receiver=present.find(id=>nowAble(id)&&!moving(id)&&freeHands(id)>0&&!h.party.rests.state(id).active)??null;
     const effects=[obs('Sinensa','consciousness','awake')];
     if(receiver){need(held('supplies')==='Sinensa','missing Sinensa morel custody');effects.push(give('supplies','Sinensa',receiver,'b5'));}
     const status=receiver?'received':present.length?'present-receipt-unbound':'absent-at-waking';
     return apply(effects,{receiver,status},[{sourceRef:ref('ending'),item:'ruby morel',present,receiver,status}]);
   },(ctx,{payload})=>{
     awakeAt=ctx.now;giftStatus=payload.status;
-    if(payload.receiver)giftAt=ctx.now;
+    if(payload.receiver){giftAt=ctx.now;hands.get(payload.receiver).add('supplies');}
     if(payload.status==='present-receipt-unbound')gap('Present at waking; receipt involving sleep, an active rest or incapacitation needs adjudication',ref('ending'));
   },['consciousness']);
   action('deliver-morel','ending',o=>yes(o.visible.at==='dragons-rest'&&o.visible.morel==='in-hand'),ctx=>{
     if(at(ctx.actorId)!=='dragons-rest'||held('supplies')!==ctx.actorId||at('Tarak')!=='dragons-rest')return refused('no morel at Tarak');
     return apply([give('supplies',ctx.actorId,'Tarak','dragons-rest')]);
-  },{onApply:ctx=>{tarakAt=ctx.now;}});
+  },{onApply:ctx=>{tarakAt=ctx.now;hands.get(ctx.actorId).delete('supplies');}});
   world('cave-rest-exposure','features',(ctx,payload)=>{
     const {id,place,event}=payload;
     need(restRisks.delete(event.id)&&at(id)===place&&event.at===ctx.now&&event.actorId===id&&event.kind==='long-rest',
@@ -213,28 +306,29 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
   },(_,{payload})=>{if(payload.condition)poison.add(payload.id);else poison.delete(payload.id);},['poisoned']);
 
   const members=picks[level].map((pick,i)=>{const id=ids[i],kit=gearBy.get(id),has=k=>!!kit[k]&&held(kit[k])===id;
-    const inventory=()=>({held:entities.filter(e=>e.kind==='item'&&held(e.id)===id).map(e=>e.id),canSpeak:true,freeHand:true,
-      wearingArmor:has('armor'),usingShield:has('shield'),componentPouch:has('pouch'),
+    const inventory=()=>({carried:entities.filter(e=>e.kind==='item'&&held(e.id)===id).map(e=>e.id),held:[...hands.get(id)],freeHands:freeHands(id),canSpeak:true,freeHand:freeHands(id)>0,
+      wearingArmor:has('armor'),usingShield:has('shield'),componentPouch:held('Component Pouch')===id,
       ...(i===3&&{arrows:held('Arrows (20)')===id?stock.arrows:0})});
     return {id,pick,zone:'threshold',lastLongRestFinished:null,inventory:{read:()=>{
       const pack=inventory();return {revision:JSON.stringify(pack),...pack};},
       readableBook:()=>id==='wizard'&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
-      allows:(_n,c)=>i!==3&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&has('pouch'))}};
+      allows:(_n,c)=>(!c.somatic||freeHands(id)>0)&&(!c.materials.length||freeHands(id)>0)&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&held('Component Pouch')===id)}};
   });
-  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,stock,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
+  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,stock,equipment,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
     bindScene({npcRegistry}){
       registry=npcRegistry;
       return {scene:{zones,edges,entities,adapters,verification:{sourceRef:REF,times},
         briefing:{request:'Tarak asked about rare fungi; the party reached the escorted cave threshold at noon.',
-          route:'Dry stairs/low-tide foot lane; prior B1/B2 clearance and escort are outside this run.'},
+          route:'Dry stairs/low-tide foot lane; prior B1/B2 clearance and escort are outside this run.',
+          prior:{lowTideEveryHours:12,highTideAfterHours:6,firstDawn:DAWN,daySeconds:DAY,sharedKit:'party members consent to taking accessible stowed expedition loans; held items require their giver'}},
         geometry:{sense({actorId,now,positions}){
           const z=positions.find(x=>x.id===actorId).at,interior=!['camp','dragons-rest'].includes(z),inB6=z==='b6'||z==='vent';
           const local=inB6&&registry.started()&&source==='verified'?registry.read(actorId):null;
-          return {at:z,tide:tide(now),light:local?.light??(interior?'dim-fungi':'day-dependent'),poisoned:poison.has(actorId),
+          return {at:z,point:point(actorId),items:itemsFor(actorId),hands:[...hands.get(actorId)],freeHands:freeHands(actorId),tide:tide(now),light:local?.light??(interior?'dim-fungi':'day-dependent'),poisoned:poison.has(actorId),
             ...(z==='threshold'&&{canFollowOdor:true,b6Visited:registry.started(),cooperation:openedAt===null?'escorted':'friendly'}),
             contacts:z==='threshold'?contact.filter(peer=>connected(actorId,peer,now)):[],
             companions:ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)),
-            morel:held('supplies')===actorId?'in-hand':null,
+            morel:held('supplies')===actorId?(hands.get(actorId).has('supplies')?'in-hand':'carried'):null,
             ...(z==='b5'&&{sinensa:awakeAt===null?'unconscious':'awake'}),
             ...(local&&{b6:local,leaveB6:registry.state().verifiedFinish&&registry.state().active.length===0})};
         }}},facts:id=>report.get(id)};
@@ -256,16 +350,31 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     return {...v,attempts:s.nativeActive||h.party.rests.state(id).active?[]:v.attempts};};
   function start(id,d){
     need(view(id).attempts.some(a=>equal(a,d)),'not an observed Seagrow declaration');
-    const [q]=s.quotes(id,d);s.start(need(q,'no Seagrow action quote'));return q.duration;
+    if(d.adapterId==='walk'&&d.to==='b6'&&at(id)==='threshold'){
+      const enterAt=Math.max(s.now,...ids.map(who=>s.nextOwnTurnAt(who)));if(enterAt>s.now)wait(enterAt);
+    }
+    if(!['walk','stand'].includes(d.adapterId)&&!s.currentTurn(id)){
+      const at=s.nextOwnTurnAt(id);s.scheduleOwnTurn({actorId:id,at,sourceRef:ref('interaction')});wait(at);
+    }
+    const [q]=s.quotes(id,d);const actionId=s.start(need(q,'no Seagrow action quote'));if(d.adapterId==='walk')travelActions.set(id,actionId);return q.duration;
   }
   function enterB6(){
     need(group('b6'),'team not at crystal cave');
+    const at=Math.max(s.now,...ids.map(id=>s.nextOwnTurnAt(id)));if(at>s.now)wait(at);
     return s.startNative({zone:'b6',npcOperationId:'seagrow-b6'});
   }
   function restStart(id,kind){
     need(ids.includes(id),'only party rest actors');
     const place=at(id);
     need(['threshold','camp','dragons-rest'].includes(place)||place==='b5'&&openedAt!==null,'rest location is outside the bound route');
+    // The expedition puts handheld gear back in its accessible carrying
+    // places before rest, paying real interactions and elapsed own windows.
+    for(const item of [...hands.get(id)]){
+      const d=view(id).attempts.find(a=>a.adapterId==='handle-item'&&a.kind==='stow'&&a.item===item&&a.channel==='object')??
+        view(id).attempts.find(a=>a.adapterId==='handle-item'&&a.kind==='stow'&&a.item===item);
+      need(d,'rest gear handling is unbound');const duration=start(id,d);wait(clock()+duration);
+    }
+    const ready=s.nextOwnTurnAt(id);if(ready>s.now)wait(ready);
     h.party.rests.begin(id,kind);rests.set(id,place);
   }
   function restFinish(id){
@@ -286,12 +395,12 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     else if(b.verifiedFinish&&openedAt!==null&&ids.some(i=>!nowAble(i)))missing.push({reason:'Non-ambulatory evacuation not bound',sourceRef:REF});
     return {at:clock(),battle:b,openedAt,awakeAt,giftAt,giftStatus,tarakAt,morel:s.position('supplies'),poisoned:[...poison],loans:loans(),
       sameDay:{window:WINDOW,received:giftAt!==null&&giftAt<WINDOW,missed:missedAt!==null,missedAt},
-      coverage:{rankEligible:false,complete:false,routeVerified:tarakAt!==null&&b.verifiedFinish&&!missing.length&&assessment.scorable,
+      coverage:{...registry.coverage(),rankEligible:false,complete:false,routeVerified:tarakAt!==null&&b.verifiedFinish&&!missing.length&&assessment.scorable&&!registry.coverage().testingOnly,
         executionFaults:assessment.executionFaults,material:missing,sourceSnapshot:h.enrollment.sourceSnapshot,limits,bounds:REF}};
   }
   wait(0);
-  return Object.freeze({player:Object.freeze({ids,now:clock,view,start,wait,enterB6,restStart,restFinish}),
-    result,session:s,day:h.day,party:h.party});
+  return Object.freeze({player:Object.freeze({ids,now:clock,inCombat:()=>s.nativeActive,view,start,wait,enterB6,restStart,restFinish}),
+    result,session:s,day:h.day,party:h.party,referee:Object.freeze({registry})});
 }
 
 export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
@@ -311,8 +420,8 @@ export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
   doOne(k,opt(k,'share-report',a=>a.to===w));
   if(armor)doOne(w,opt(w,'self-mage-armor'));
   if(!groupWalk('b6')||!p.enterB6())return trial.result();
-  while(trial.session.nativeActive)p.wait(p.now()+1);
-  if(!p.ids.every(id=>p.view(id).observation.own.state.hp>0)||trial.result().openedAt===null)return trial.result();
+  while(p.inCombat())p.wait(p.now()+1);
+  if(!p.ids.every(id=>p.view(id).observation.own.state.hp>0)||p.view(w).observation.visible.b6?.crystal!=='shattered')return trial.result();
   const atVent=p.ids.filter(id=>p.view(id).observation.visible.at==='vent');
   if(atVent.length&&!groupWalk('b6',atVent)||!groupWalk('threshold'))return trial.result();
   if(camp){
@@ -320,15 +429,16 @@ export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
     for(const id of p.ids)p.restStart(id,'long');
     p.wait(p.now()+8*HOUR);
     for(const id of p.ids)p.restFinish(id);
-    if(tide(p.now())==='high')p.wait(tideBoundary(p.now()));
+    if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
     if(attend&&!groupWalk('threshold'))return trial.result();
   }
-  const rise=dawn(trial.result().openedAt);
+  const prior=p.view(w).observation.briefing.prior;
+  const rise=prior.firstDawn+prior.daySeconds*Math.ceil((p.now()-prior.firstDawn)/prior.daySeconds);
   if(attend&&!groupWalk('b5'))return trial.result();
   p.wait(Math.max(p.now(),rise));
   if(!attend)return trial.result();
   if(!groupWalk('threshold'))return trial.result();
-  if(tide(p.now())==='high')p.wait(tideBoundary(p.now()));
+  if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
   if(!groupWalk('camp')||!groupWalk('dragons-rest'))return trial.result();
   const carrier=p.ids.find(id=>opt(id,'deliver-morel'));
   if(carrier)doOne(carrier,opt(carrier,'deliver-morel'));

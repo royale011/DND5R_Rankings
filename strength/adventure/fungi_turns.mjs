@@ -2,6 +2,7 @@
 // Feet are an authored flat play surface, not coordinates read off a map.
 import {readFileSync} from 'node:fs';
 import {attackRoll,healAmount} from './native-battle.mjs';
+import {chooseFungiAction,fungiCandidates,moveOffer,movementCost} from './fungi_policy.mjs';
 
 const binding=JSON.parse(readFileSync(new URL('./fungi-binding.json',import.meta.url)));
 export const ref=k=>binding.refs[k].ref;
@@ -61,11 +62,12 @@ function pcInjury(m,dice,parts,critical){
       ruleRefs:['hit points','temporary hp','death save','unconscious','prone'].map(ref)}};
 }
 
-export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,onClear,sourceStatus}){
-  const ids=roster.map(m=>m.id),operator=ids[3],vent=[ventFeet,0],work=[ventFeet-5,0];
+export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,equipment,onClear,sourceStatus}){
+  const ids=roster.map(m=>m.id),vent=[ventFeet,0];
   const pc=startPoints.map(p=>[...p]), fume=day.lv===1?2:3;
   for(const m of roster)m.actor.prone=!!m.actor.prone;
-  let frame=null,started=false,openedAt=null,lastRound=0,verifiedFinish=false;
+  let frame=null,projected=null,started=false,openedAt=null,lastRound=0,verifiedFinish=false;
+  const atVent=new Set(),candidateGaps=new Set(),fixtureNotes=[];
   const adapter=(id,sourceRef,observes)=>Object.freeze({id,edition,sourceRef,testRefs:TEST,observes,propose:()=>[]});
   const adapters=[adapter(ROOM,ref('B6'),['approach','air','light','obstruction','presence']),
     adapter(CLEAR,ref('crystal'),['obstruction','air','light','crystal']),
@@ -88,7 +90,24 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
   const active=()=>rows.filter(r=>!r.e.dormant&&r.e.hp>0);
   const fromPC=i=>({id:ids[i],i,xy:pc[i]});
   const victims=()=>[...day.party.flatMap((a,i)=>a.dead?[]:[fromPC(i)]),...active()];
-  const position=id=>frame.positions.find(p=>p.id===id);
+  const position=id=>projected?.find(p=>p.id===id);
+  // A prospective view of this one native step's ordered effects, rebuilt
+  // from Session positions at every boundary. Session remains the sole
+  // persistent custody ledger and validates/commits these same effects.
+  function stage(effects){
+    for(const e of effects){
+      if(e.kind==='custody'){const p=position(e.entityId);need(p&&p.holder===e.fromHolder&&p.at===e.at,'native custody precondition');
+        if(e.toHolder!==null)need(position(e.toHolder)?.at===e.at,'native custody reach zone');
+        Object.assign(p,{holder:e.toHolder,zone:e.toHolder===null?e.at:null});
+      }else if(e.kind==='transfer'){for(const id of e.ids){const p=position(id);need(p?.holder===null&&p.at===e.from,'native transfer precondition');p.zone=e.to;}}
+      for(const p of projected){let root=p;while(root.holder!==null)root=position(root.holder);p.at=root.zone;}
+    }
+  }
+  function emit(effects,detail,adapterId=ROOM){stage(effects);frame.events.push(world(effects,detail,adapterId));}
+  function dropHands(i){
+    if(!equipment.hands(ids[i]).length)return;
+    const q=equipment.drop(ids[i]);emit(q.effects,q.detail);
+  }
   const closeHostiles=(point,range=5)=>active().some(r=>near(r.xy,point,range));
   function note(detail,adapterId=ROOM){frame.events.push(world([],detail,adapterId));}
   function save(t,ability,dc){
@@ -100,7 +119,10 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
       ...(automaticFailure&&{automaticFailure,ruleRef:ref('unconscious')})};
   }
   function injury(t,parts,{critical=false}={}){
-    return t.e?enemyDamage(t,parts):pcInjury(roster[t.i],day.rd[t.i],parts,critical);
+    if(t.e)return enemyDamage(t,parts);
+    const outcome=pcInjury(roster[t.i],day.rd[t.i],parts,critical);
+    if(day.party[t.i].hp<=0)dropHands(t.i);
+    return outcome;
   }
   function enemyDamage(r,parts){
     const {e}=r, hp=e.hp;
@@ -190,95 +212,139 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
     need(a.pay(name,q),'unpaid spell effect');
     return q[1];
   }
-  function fight(i){
-    const a=day.party[i],d=day.rd[i],p=a.p;
-    const t=active().sort((x,y)=>gap(pc[i],x.xy)-gap(pc[i],y.xy))[0];
-    if(i===1){
-      const patient=day.party.findIndex((b,j)=>!b.dead&&b.hp<=0&&near(pc[i],pc[j],60));
-      if(patient>=0&&a.bonus){
-        const rank=cast(i,'Healing Word',1);
-        if(rank){
-          const points=d.sum(2*rank,4)+p.prime;
-          const target=day.party[patient],before=health(target),healed=healAmount(target,points);
-          note({action:'Healing Word',actorId:ids[i],channel:'bonus',rank,points,healed,before,after:health(target),target:ids[patient],sourceRef:ref('Healing Word')});
-        }
-      }
-    }
-    if(!t)return;
-    const range=gap(pc[i],t.xy),rangedEdge=a.prone||poison.has(ids[i])||closeHostiles(pc[i])?-1:0;
-    if(i===3){
-      const melee=range<=5+1e-8,name=melee?'Rapier':'Shortbow';
-      if(range>(melee?5+1e-8:80)||position(name)?.holder!==ids[i]||!melee&&(stock.arrows===0||position('Arrows (20)')?.holder!==ids[i]))return;
-      own(i,ids[i],name,ref(name),()=>{
-        if(!melee)stock.arrows--;
-        const edge=melee?(a.prone||poison.has(ids[i])?-1:0):rangedEdge;
-        const h=attackRoll(d,p.stat[1]+p.pb,t.e.m.ac,edge,20,a,t.e);
-        const sneak=h&&edge>=0&&day.party.some((b,j)=>j!==i&&able(b)&&near(pc[j],t.xy));
-        const damage=h?enemyDamage(t,[part('piercing',d.sum(h,melee?8:6)+p.stat[1]+(sneak?d.sum(h,6):0))]):null;
-        if(h&&melee&&t.name==='Fire Snake')note({action:'Heated Body',actorId:t.id,sourceRef:ref(t.name),
-          ...injury(fromPC(i),[part('fire',day.r.die(6))])},t.name);
-        return {target:t.id,range,hit:!!h,critical:h===2,sneak:!!sneak,edge,damage,...(!melee&&{arrowsLeft:stock.arrows})};
-      });
-      return;
-    }
-    if(i===0&&range<=120&&t.e.hp>=5){
-      const rank=cast(i,'Magic Missile',1);
-      if(rank){own(i,ids[i],'Magic Missile',ref('Magic Missile'),()=>{
-        const darts=Array.from({length:rank+2},()=>d.die(4)+1);
-        return {target:t.id,range,rank,darts,damage:enemyDamage(t,[part('force',darts.reduce((n,x)=>n+x,0),true)])};
-      });return;}
-    }
-    const name=['Ray of Frost','Sacred Flame','Eldritch Blast'][i],type=['cold','radiant','force'][i];
-    if(range>(i===2?120:60)||cast(i,name,0)===null)return;
-    own(i,ids[i],name,ref(name),()=>{
-      const roll=i===1?save(t,1,p.dc):null;
-      const h=roll?Number(!roll.passed):attackRoll(d,p.prime+p.pb,t.e.m.ac,rangedEdge,20,a,t.e);
-      if(h&&i===0)t.speedUntil=i;
-      return {target:t.id,range,edge:roll?null:rangedEdge,save:roll,hit:!!h,critical:h===2,
-        damage:h?enemyDamage(t,[part(type,d.sum(h,i===2?10:8),true)]):null};
+  const implemented=new Set(['Magic Missile','Ray of Frost','Sacred Flame','Eldritch Blast','Healing Word']);
+  const freeze=x=>{if(x&&typeof x==='object'){for(const v of Object.values(x))freeze(v);Object.freeze(x);}return x;};
+  function spellOptions(i){
+    const m=roster[i],a=m.actor,free=equipment.freeHands(m.id),access=m.access();
+    return Object.entries(binding.spells).flatMap(([name,rule])=>{
+      const family=rule.level?'slot':'cantrip';
+      const grants=[...new Map([
+        ...m.sourceInventory.filter(g=>g.resource===name&&g.families?.includes(family)).map(g=>[g.grantId,g]),
+        ...(access.grants??[]).filter(g=>g.resource===name&&g.acquisition!=='eligible').map(g=>[g.id,{grantId:g.id}]),
+      ]).values()].filter(g=>typeof g.grantId==='string');
+      if(!grants.length)return [];
+      // Independent prepared cantrip lanes (e.g. a bound Tome) do not have to
+      // be duplicated into the old p.known export. IO remains final authority.
+      const prepared=a.prepared.has(name)||['prepared','ordinaryPrepared','alwaysPrepared','fixedPrepared'].some(k=>access[k]?.includes(name));
+      const chosen=rule.level?prepared:a.p.known.has(name)||access.classCantrips?.includes(name)||prepared;
+      const eligible=chosen&&(!rule.level||!a.slotTurn&&a.slots.some((n,j)=>n>0&&j+1>=rule.level));
+      const ready=eligible&&grants.some(g=>m.io.enumerate({actorId:m.id,claim:{spell:name,route:family,grantId:g.grantId}},m.io.snapshot()).some(q=>q.cost.duration===6));
+      return [{name,sourceRef:rule.sourceRef,family,selection:chosen?'selected':'not-currently-selected',range:rule.range,channel:rule.channel,eligible,ready:ready&&implemented.has(name),
+        handsBlocked:eligible&&!!rule.components.s&&free===0,status:implemented.has(name)?'bound':'effect-unbound'}];
     });
+  }
+  function turnView(i,forTurn=true){
+    const id=ids[i],a=day.party[i];
+    // Only local visible identities/positions and the party's declared shared
+    // kit. Exact NPC HP/AC/resistances, dormant bodies and future dice stay out.
+    return freeze(structuredClone({actorId:id,...(forTurn?{now:frame.now}:{}),preference:policy,canAct:able(a),point:pc[i],
+      speed:a.p.speed,movement:forTurn?frame.movement:0,main:forTurn&&!frame.paid,bonus:a.bonus,objectUsed:forTurn?frame.objectUsed:true,prone:!!a.prone,
+      hands:equipment.hands(id),freeHands:equipment.freeHands(id),
+      own:{hp:a.hp,slots:[...a.slots],slotTurn:!!a.slotTurn},
+      vent:{point:vent,condition:openedAt===null?'intact':'shattered'},
+      allies:roster.map((m,j)=>({id:m.id,point:pc[j],canAct:able(m.actor),down:m.actor.hp<=0,dead:m.actor.dead,
+        hands:equipment.hands(m.id),freeHands:equipment.freeHands(m.id)})),
+      foes:active().map(r=>({id:r.id,name:r.name,point:r.xy})),items:equipment.items(id),spells:spellOptions(i),
+      sourceGaps:roster[i].sourceInventory.filter(g=>g.handler===null&&!g.families?.length).map(g=>({resource:g.resource,basis:g.basis??g.profileField??'feature',sourceRef:g.sourceRef?.sourceId??null,status:'source-or-effect-unbound'})),
+      // These two weapon attacks retain the reviewed Rogue source binding.
+      // Strong-whack use is independent of this ordinary attack qualification.
+      weapons:a.p.cls==='Rogue'?[{id:'Rapier',name:'Rapier',range:5,hands:1,ready:true},{id:'Shortbow',name:'Shortbow',range:80,hands:2,ready:stock.arrows>0&&position('Arrows (20)')?.holder===id,ammunition:{entityId:'Arrows (20)',onPerson:position('Arrows (20)')?.holder===id,count:position('Arrows (20)')?.holder===id?stock.arrows:0}}]:[]}));
+  }
+  function manipulate(i,d,attackPart=false){
+    const id=ids[i],op=equipment.manipulate(id,d.kind,d.item,d.to);
+    const perform=()=>{op.apply();stage(op.effects);return {...op.detail,cost:attackPart?{attackWeaponInteraction:1}:d.channel==='object'?{objectInteraction:1}:{main:1}};};
+    if(attackPart){
+      need(frame.paid&&!frame.attackObjectUsed,'weapon handling must belong to this actual Attack');frame.attackObjectUsed=true;
+      frame.events.push(world(op.effects,{...perform(),sourceRef:ref('attack'),timing:'native-own-turn'}));
+    }else if(d.channel==='object'){
+      need(!frame.objectUsed,'own free interaction already used');frame.objectUsed=true;
+      frame.events.push(world(op.effects,{...perform(),timing:'native-own-turn'}));
+    }else own(i,id,'Utilize: '+d.kind,ref('utilize'),perform,op.effects);
+  }
+  function attack(i,d){
+    const a=day.party[i],p=a.p,die=day.rd[i],t=active().find(r=>r.id===d.target),name=d.item;
+    need(t&&['Rapier','Shortbow'].includes(name)&&a.p.cls==='Rogue','unbound weapon attack source');
+    const melee=name==='Rapier',range=gap(pc[i],t.xy);
+    need(range<=(melee?5+1e-8:80),'weapon out of range');
+    own(i,ids[i],name,ref(name),()=>{
+      if(!equipment.hands(ids[i]).includes(name))manipulate(i,{kind:position(name).holder===ids[i]?'draw':'take',item:name},true);
+      need(position(name).holder===ids[i]&&equipment.hands(ids[i]).includes(name),'weapon not actually held');
+      need(melee||equipment.freeHands(ids[i])>=1,'Shortbow requires two hands during the attack');
+      if(!melee){need(stock.arrows>0&&position('Arrows (20)').holder===ids[i],'no actual arrows');stock.arrows--;}
+      const edge=a.prone||poison.has(ids[i])||!melee&&closeHostiles(pc[i])?-1:0;
+      const h=attackRoll(die,p.stat[1]+p.pb,t.e.m.ac,edge,20,a,t.e);
+      const sneak=h&&edge>=0&&day.party.some((b,j)=>j!==i&&able(b)&&near(pc[j],t.xy));
+      const damage=h?enemyDamage(t,[part('piercing',die.sum(h,melee?8:6)+p.stat[1]+(sneak?die.sum(h,6):0))]):null;
+      if(h&&melee&&t.name==='Fire Snake')note({action:'Heated Body',actorId:t.id,sourceRef:ref(t.name),...injury(fromPC(i),[part('fire',day.r.die(6))])},t.name);
+      return {target:t.id,range,hit:!!h,critical:h===2,sneak:!!sneak,edge,damage,handUse:melee?1:2,...(!melee&&{arrowsLeft:stock.arrows})};
+    });
+  }
+  function executeCast(i,d){
+    const id=ids[i],a=day.party[i],p=a.p,die=day.rd[i],name=d.spell;
+    need(implemented.has(name),'effect not bound');
+    const rank=cast(i,name,binding.spells[name].level);
+    need(rank!==null,'observed spell payment became unavailable');
+    if(name==='Healing Word'){
+      const j=ids.indexOf(d.target),target=day.party[j];need(j>=0&&!target.dead&&near(pc[i],pc[j],60),'healing target not in range');
+      const points=die.sum(2*rank,4)+p.prime,before=health(target),healed=healAmount(target,points);
+      note({action:name,actorId:id,channel:'bonus',rank,points,healed,before,after:health(target),target:ids[j],sourceRef:ref(name)});return;
+    }
+    const t=active().find(r=>r.id===d.target);need(t&&gap(pc[i],t.xy)<=binding.spells[name].range,'unbound creature target or range');
+    own(i,id,name,ref(name),()=>{
+      const range=gap(pc[i],t.xy);
+      if(name==='Magic Missile'){
+        const darts=Array.from({length:rank+2},()=>die.die(4)+1);
+        return {target:t.id,range,rank,darts,damage:enemyDamage(t,[part('force',darts.reduce((n,x)=>n+x,0),true)])};
+      }
+      const sacred=name==='Sacred Flame',edge=a.prone||poison.has(id)||closeHostiles(pc[i])?-1:0;
+      const roll=sacred?save(t,1,p.dc):null;
+      const h=roll?Number(!roll.passed):attackRoll(die,p.prime+p.pb,t.e.m.ac,edge,20,a,t.e);
+      if(h&&name==='Ray of Frost')t.speedUntil=i;
+      const type={'Ray of Frost':'cold','Sacred Flame':'radiant','Eldritch Blast':'force'}[name];
+      return {target:t.id,range,edge:sacred?null:edge,save:roll,hit:!!h,critical:h===2,
+        damage:h?enemyDamage(t,[part(type,die.sum(h,name==='Eldritch Blast'?10:8),true)]):null};
+    });
+  }
+  function whack(i,d,join){
+    const id=ids[i],reach=gap(pc[i],vent);
+    need(openedAt===null&&reach<=5+1e-8&&equipment.canWhack(id,d.item),'no held qualifying weapon/tool at the crystal');
+    own(i,id,'Shatter Fire Crystal',ref('crystal'),()=>{
+      const spawned=rows.filter(r=>r.e.dormant);for(const r of spawned)r.e.dormant=false;
+      const hatchOrder=join();openedAt=frame.now;onClear(frame.now);
+      return {tool:d.item,reach,weaponOrTool:ref(d.item),actionRule:ref('utilize'),point:pc[i],crystal:vent,
+        ...(d.item==='Shortbow'&&{improvisedWhackRule:ref('improvised')}),
+        initiative:hatchOrder,hatched:spawned.map(r=>({id:r.id,initiative:r.e.order,sourceRef:r.e.m.sourceRef}))};
+    },[obs('vent','obstruction','cleared'),obs('vent','crystal','shattered'),obs('cave','air','clear'),obs('b6','light','bright-sunlight')]);
   }
   function pcTurn(_,i,round,foes,join){
     const id=ids[i],a=day.party[i];
-    if(frame.down&&a.hp>0){
-      note({action:'native-death-save',sourceRef:ref('death save'),actorId:id,before:frame.down,after:health(a)});
-      frame.down=null;
-    }
+    if(frame.down&&a.hp>0){note({action:'native-death-save',sourceRef:ref('death save'),actorId:id,before:frame.down,after:health(a)});frame.down=null;}
     if(!able(a))return true;
-    let movement=a.p.speed;
-    // Regaining HP (including a natural 20) ends Unconscious, not Prone.
-    // This fixed native tactic stands at the start of an able own turn.
-    if(a.prone&&movement>0){
-      const spent=Math.floor(movement/2);a.prone=false;movement-=spent;
-      note({action:'Stand Up',actorId:id,sourceRef:ref('prone'),movementSpent:spent,speed:a.p.speed,remainingMovement:movement});
+    frame.movement=a.p.speed;
+    for(let count=0;count<12;count++){
+      const view=turnView(i),candidates=fungiCandidates(view),decision=chooseFungiAction(view);
+      for(const q of candidates.filter(q=>q.status==='unbound'))candidateGaps.add(q.reason);
+      note({action:'pc-decision',actorId:id,observation:view,decision});
+      if(decision.kind==='wait')break;
+      if(decision.kind==='stand'){
+        const spent=Math.floor(a.p.speed/2);need(a.prone&&frame.movement>=spent,'cannot stand');a.prone=false;frame.movement-=spent;
+        note({action:'Stand Up',actorId:id,sourceRef:ref('prone'),movementSpent:spent,speed:a.p.speed,remainingMovement:frame.movement});
+      }else if(decision.kind==='move'){
+        const q=moveOffer(view,decision.to);need(q?.status==='ready'&&gap(q.to,decision.to)<1e-6,'unsupported or changed movement');
+        const old=pc[i],cost=movementCost(view,decision.to);need(cost<=frame.movement+1e-7,'overspent movement');
+        frame.movement=Math.max(0,frame.movement-cost);if(frame.movement<1e-6)frame.movement=0;pc[i]=[...decision.to];
+        const arrived=near(pc[i],vent)&&!atVent.has(id),effects=[];
+        if(arrived){effects.push(transfer(B6,VENT,id,projected),obs('vent','approach','safe'));atVent.add(id);}
+        emit(effects,{action:'approach',actorId:id,from:old,to:pc[i],feet:gap(old,pc[i]),movementCost:cost,speed:a.p.speed,
+          movementAvailable:view.movement,remainingMovement:frame.movement,arrived});
+      }else if(['draw','stow','take','give'].includes(decision.kind))manipulate(i,decision);
+      else if(decision.kind==='whack')whack(i,decision,join);
+      else if(decision.kind==='cast')executeCast(i,decision);
+      else if(decision.kind==='attack')attack(i,decision);
+      else throw Error('unbound player decision');
+      if(count===11)throw Error('non-progressing own-turn policy');
     }
-    const pending=openedAt===null&&id===operator&&(policy==='rush'||!active().length);
-    if(pending){
-      const old=pc[i],limit=movement,next=step(old,work,limit);
-      const inPath=active().some(r=>Math.abs(r.xy[1])<=5&&r.xy[0]>=old[0]-5&&r.xy[0]<=next[0]+5);
-      if(!closeHostiles(old)&&!inPath&&gap(old,next)>0){
-        pc[i]=next;
-        const arrived=near(next,vent)&&near(next,work,0);
-        frame.events.push(world(arrived?[transfer(B6,VENT,id,frame.positions),obs('vent','approach','safe')]:[],
-          {action:'approach',actorId:id,from:old,to:next,feet:gap(old,next),speed:a.p.speed,movementAvailable:limit,arrived}));
-      }
-      const reach=gap(pc[i],vent),tool=position('crowbar');
-      if(reach>5+1e-8||tool?.holder!==id){
-        note({action:'crystal-refused',actorId:id,reach,blocked:inPath||closeHostiles(old),reason:reach>5+1e-8?'out-of-reach':'tool-not-held'});
-      }else{
-        own(i,id,'Shatter Fire Crystal',ref('crystal'),()=>{
-          const spawned=rows.filter(r=>r.e.dormant);
-          for(const r of spawned)r.e.dormant=false;
-          const hatchOrder=join();
-          openedAt=frame.now;onClear(frame.now);
-          return {tool:'crowbar',reach,weaponOrTool:ref('crowbar'),actionRule:ref('utilize'),
-            point:pc[i],crystal:vent,initiative:hatchOrder,
-            hatched:spawned.map(r=>({id:r.id,initiative:r.e.order,sourceRef:r.e.m.sourceRef}))};
-        },[obs('vent','obstruction','cleared'),obs('vent','crystal','shattered'),obs('cave','air','clear'),obs('b6','light','bright-sunlight')]);
-        return true;
-      }
-    }
-    fight(i);return true;
+    return true;
   }
   function open(id,zone,now,positions){
     need(id==='seagrow-b6'&&zone===B6&&!started&&ids.every(i=>positions.some(p=>p.id===i&&p.at===B6)),
@@ -290,18 +356,21 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
       sightRef:ref('B6'),canSeeAttacker:({attacker,defenderId})=>foeBy.has(attacker)&&ids.includes(defenderId),
       certify:({positions:p})=>rows.every(r=>p.some(q=>q.id===r.id&&q.at===B6))};
     return {arena,foes:rows.map(r=>r.e),options:{rounds:24,reach:30},
-      partyPosition:(id,p)=>p.find(x=>x.id===id)?.at===(near(pc[ids.indexOf(id)],work,0)?VENT:B6),
+      partyPosition:(id,p)=>p.find(x=>x.id===id)?.at===(atVent.has(id)?VENT:B6),
       dispatch:{sceneInitiative:true,onTurn:pcTurn,enemyAction:enemyTurn,
         finished:()=>{
           const unsettled=day.party.some(a=>a.hp<=0&&!a.stable&&!a.dead);
           if(unsettled)return false;
-          if(!day.party.some(able)||!active().length&&(openedAt!==null||!able(day.party[3]))){
+          if(!day.party.some(able)||!active().length&&openedAt!==null){
             verifiedFinish=true;return true;
           }
           return false;
         }},
       before(boundary,now,positions){
-        frame={boundary,now,positions,events:[],paid:false,down:null};
+        projected=structuredClone(positions);
+        for(const id of ids)for(const item of equipment.hands(id))need(position(item)?.holder===id,'held-item custody did not commit');
+        frame={boundary,now,positions:projected,events:[],paid:false,objectUsed:false,attackObjectUsed:false,down:null,movement:0};
+        for(const [i,a] of day.party.entries())if(a.hp<=0){a.prone=true;dropHands(i);}
         if(boundary.kind==='encounter')frame.events.push(world([obs('vent','obstruction','intact'),
           obs('cave','air','smoky'),obs('b6','light','smoky-orange')],{initial:active().map(r=>r.id)}));
         if(boundary.kind==='turn'){
@@ -309,8 +378,6 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
           const a=day.party[boundary.index];
           if(a&&a.hp<=0)a.prone=true;
           if(a&&a.hp<=0&&!a.dead&&!a.stable)frame.down=health(a);
-          if(boundary.index===3&&day.party[3].hp<=0&&openedAt===null)
-            note({action:'operator-down-at-turn-start',actorId:operator,round:boundary.round,reach:gap(pc[3],vent)});
           if(boundary.index<ids.length)for(const r of rows)if(r.speedUntil===boundary.index)r.speedUntil=null;
         }
       },after(){
@@ -324,13 +391,18 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,o
         const events=frame.events;frame=null;return events;
       }};
   }
-  return Object.freeze({actors:rows.map(r=>r.actor),adapters,open,started:()=>started,
+  return Object.freeze({position,
+    setInitialArrows(n){need(!started&&Number.isInteger(n)&&n>=0&&n<=20,'only a prior ammunition boundary fixture');stock.arrows=n;fixtureNotes.push({arrows:n,sourceRef:'test:prior-ammunition-balance'});},
+    setHiddenNpcHp(id,hp){need(!started&&Number.isInteger(hp)&&hp>0,'only a prior private wound fixture');const r=rows.find(r=>r.id===id);need(r&&hp<=r.e.m.hp,'invalid private wound');r.e.hp=hp;fixtureNotes.push({id,hp,sourceRef:'test:private-prior-wound'});},
+    point:id=>[...pc[ids.indexOf(id)]],
+    coverage:()=>({testingOnly:fixtureNotes.length>0,fixtureNotes:[...fixtureNotes],candidateGaps:[...candidateGaps],unimplemented:['Command effects','Eldritch Blast object-break adjudication','unresolved invocation/focus grants','shield/armor handling and unbound control/opportunity routes']}),
+    actors:rows.map(r=>r.actor),adapters,open,started:()=>started,
     returnToEntrance(id){
       const i=ids.indexOf(id);
-      need(i>=0&&verifiedFinish&&!active().length&&near(pc[i],work,0),'unbound completed vent return');
-      pc[i]=[0,0];
+      need(i>=0&&verifiedFinish&&!active().length&&atVent.has(id),'unbound completed vent return');
+      pc[i]=[0,0];atVent.delete(id);
     },
-    read:id=>({light:openedAt===null?'smoky-orange':'bright-sunlight',crystal:openedAt===null?'intact':'shattered',
+    read:id=>({observation:turnView(ids.indexOf(id),false),light:openedAt===null?'smoky-orange':'bright-sunlight',crystal:openedAt===null?'intact':'shattered',
       ventDistance:gap(pc[ids.indexOf(id)],vent),point:[...pc[ids.indexOf(id)]],foes:active().map(r=>({id:r.id,name:r.name,point:[...r.xy]}))}),
     exitFeet:id=>Math.ceil(gap(pc[ids.indexOf(id)],[0,0])),
     state:()=>({started,openedAt,rounds:lastRound,verifiedFinish,active:active().map(r=>r.id),npcs:rows.map(r=>r.actor.io.snapshot().state)})});

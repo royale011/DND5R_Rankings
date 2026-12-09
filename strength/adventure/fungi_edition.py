@@ -67,6 +67,67 @@ for name, index, digest in [
 ]:
     RECORDS[name] = ('spells/spells-xphb.json', f'/spell/{index}', digest)
 
+RECORDS.update({'interaction': ('book/book-xphb.json',
+                 '/bookData/0/data/1/entries/16/entries/2/entries/3/entries/3',
+                 '5c388ab354ffc39105f19f24bd1e65696a360dbb5342b0bb4345605864b5a75b'),
+ 'attack': ('actions.json', '/action/2', 'ecdf60c2911abc3f12a76af7977b8696cb87cedb01fcdee53a75821af4d8d58a'),
+ 'improvised': ('variantrules.json',
+                '/variantrule/134',
+                '77a0fe3660204e38315e4a829dbd1ce1a2cea5b3e5b0e22b842dc5afd25af40d'),
+ 'components': ('book/book-xphb.json',
+                '/bookData/0/data/7/entries/3/entries/6',
+                '81bb378336a9b1c43a42d1772ef457958b9ac7e201b342634fb38c82e6d3675f'),
+ 'Command': ('spells/spells-xphb.json',
+             '/spell/56',
+             'e1296abb4ec2e64e32cb80cb4527a9a61689f1263cfb71491a53ca63087b3230'),
+ 'Mage Hand': ('spells/spells-xphb.json',
+               '/spell/217',
+               '4fbd882a1a83e36c5ccfaa579f86841bf380603ee358a84d20bc2134bf313c24'),
+ 'Minor Illusion': ('spells/spells-xphb.json',
+                    '/spell/237',
+                    '02f52fb375bd42addec50e2dcdaa188adada03d3d12777489cbcb321c53caa34'),
+ 'Cure Wounds': ('spells/spells-xphb.json',
+                 '/spell/86',
+                 'd4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba'),
+ 'Guidance': ('spells/spells-xphb.json',
+              '/spell/171',
+              '0bc91bb41b340340221573d6cb4e76971acfc766d760e1656d161626b4d90d03'),
+ 'Light': ('spells/spells-xphb.json',
+           '/spell/209',
+           'c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060'),
+ 'Bless': ('spells/spells-xphb.json',
+           '/spell/35',
+           'a3e491b4af93c1f5e79733d5f6eb40762896e588dbc09a2a136deae2cfd3ede8'),
+ 'Shield of Faith': ('spells/spells-xphb.json',
+                     '/spell/305',
+                     '4a7b1beb467e78c29f78b4773240be280a78dbe4a630451d21eb3b1013a91f10'),
+ 'Armor of Agathys': ('spells/spells-xphb.json',
+                      '/spell/16',
+                      'cfd979c6603a4bb18951ca2db8c4513b0facdb82e088604a148bbb3a90d6bb63'),
+ 'Hex': ('spells/spells-xphb.json',
+         '/spell/185',
+         '90b1d90f709092ffa8b17c89c80c4bb412d195bd0d752d13c8e6b2836f66d063'),
+ 'spell:Shield': ('spells/spells-xphb.json',
+                  '/spell/304',
+                  '181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f'),
+ 'Feather Fall': ('spells/spells-xphb.json',
+                  '/spell/133',
+                  '22191f595891dc1a5337cdc725c03cb5efba93a9b4bece695463b0477bee39dc'),
+ 'Burning Hands': ('spells/spells-xphb.json',
+                   '/spell/41',
+                   'e2408e4898659c008f7c0687805a01b7734734aac1f447574c6b17a2efbb78af'),
+ 'Detect Magic': ('spells/spells-xphb.json',
+                  '/spell/96',
+                  '8d2dc342103b5a1ff9feca40a7cd54b09b5e7985cd17330c5b1701330b237415'),
+ 'Find Familiar': ('spells/spells-xphb.json',
+                   '/spell/135',
+                   'f00c4664c5e37c142b404cecd085b33dcf0ec78b6a06bb29e9fbffb6b84ce3bb'),
+ 'Mage Armor': ('spells/spells-xphb.json',
+                '/spell/216',
+                '2f279cbeb120b134c4a29ad92ccc97a127cf933dd1cef433423d4b9503d85bab')})
+
+RECORDS['shield-handling'] = ('book/book-xphb.json', '/bookData/0/data/6/entries/4', '4549f7770d231a454ac4c5836de02fcb742a6f0da0af9cd8fa763d1e39a33546')
+
 # Exact reviewed runtime input profiles, including the class-cantrip choices.
 PROFILES = {
     'Wizard': ('53f93b9601c51fcfe7890575d94d05c3249da2bb62417926f2da1c1b262e813b', '57325e8cd2ee0601a920ebc2604cdfef050615ac9128d9b62d9a18d748c98319'),
@@ -77,7 +138,7 @@ PROFILES = {
 
 
 def sources():
-    docs, refs, monsters, gear = {}, {}, {}, {}
+    docs, refs, monsters, gear, spells = {}, {}, {}, {}, {}
     for key, (path, pointer, digest) in RECORDS.items():
         path = '5etools-src/data/' + path
         if path not in docs:
@@ -88,6 +149,10 @@ def sources():
         if sha(encode(row)) != digest:
             raise ValueError(f'unreviewed Seagrow source: {path}#{pointer}')
         refs[key] = dict(ref=path+'#'+pointer, sha256=digest)
+        if path.startswith('5etools-src/data/spells/'):
+            spells[row['name']] = dict(level=row['level'], components=row['components'], sourceRef=refs[key]['ref'],
+                range=row['range'].get('distance', {}).get('amount', 5),
+                channel={'action':'main','bonus':'bonus','reaction':'reaction'}.get(row['time'][0]['unit'],'exclusive'))
         if key in {'crowbar', 'Shortbow', 'Rapier', 'Arrows (20)', 'Component Pouch',
                    'Breastplate', 'Chain Shirt', 'Leather Armor', 'Shield'}:
             gear[key] = dict(sourceRef=refs[key]['ref'], cp=row['value'], ac=row.get('ac'))
@@ -105,7 +170,7 @@ def sources():
                 if not match:
                     raise ValueError('unreviewed Fume Drake recharge tag')
                 monsters[key]['recharge'] = int(match[1] or 6)
-    return dict(refs=refs, monsters=monsters, gear=gear)
+    return dict(refs=refs, monsters=monsters, gear=gear, spells=spells)
 
 
 def qualify(packet, data, picks):
@@ -160,7 +225,7 @@ def combat_port(combat):
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('fungi.mjs', 'fungi_turns.mjs'):
+    for name in ('fungi.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs'):
         shutil.copyfile(HERE/name, adv/name)
     combat = dest/packet['combatPath']
     combat.write_bytes(combat_port(combat.read_bytes()))
