@@ -145,68 +145,72 @@ async function dependency(){
   const {native,picks,prints}=JSON.parse(read('obstacle.json'));
   check(/^[a-f0-9]{64}$/.test(native),'invalid party address');
   const lib=n=>import(new URL(`../${native}/adventure/${n}.mjs`,root));
-  const [{loadEdition},{openParty},{Dice},{createInformationState,createInformationResolver}]=await Promise.all(['native_source','party_source','native','information'].map(lib));
+  const [{loadEdition},{openParty},{Actor,Dice},{createInformationState,createInformationResolver}]=await Promise.all(['native_source','party_source','native','information'].map(lib));
   const E=loadEdition();check(E.address===native,'different party dependency');
   for(const [n,p] of Object.entries(prints))check(equal(E.index.print(n),p.ref),'different native printing: '+n);
-  return loaded={edition,picks,prints,openParty,Dice,createInformationState,createInformationResolver};
+  return loaded={edition,native,picks,prints,openParty,Actor,Dice,createInformationState,createInformationResolver};
 }
 
-/** This entire handle is authority/test-side. The broker is the ONLY entry to
- * start(): its scheduled events go into this very Session's world queue. A
- * timer carries the causing action ID, so a failed/interrupted cast cannot
- * close somebody else's passage. No polling on observation, no second clock. */
-export async function openObstacles({scene=exampleScene(),members,seed=924}={}){
-  const {edition,picks,prints,openParty,Dice,createInformationState,createInformationResolver}=await dependency();
-  scene=structuredClone(scene);
-  members=structuredClone(members??picks.map((pick,i)=>({id:'member-'+(i+1),pick,zone:scene.zones[0],materials:['soft clay','a pinch of sesame seeds'],book:true})));
-  const geo=geometry(scene),get=id=>geo.barriers.get(id),gaps=new Set(),restEvents=new Map();
-  let session;
-  const clock=()=>session?.now??0, equipment=[], inventories=new Map();
+// Prepare initial gear rows and component/readability queries, not a parallel
+// inventory ledger. After construction, all holder checks read Session custody.
+export function obstacleEquipment(members,session){
+  const equipment=[], inventories=new Map();
   for(const m of members){
     const items=[];
     for(const form of [...m.materials??[],...(m.book?['spellbook']:[])]){
       const lot={id:JSON.stringify(['gear',m.id,items.length]),kind:'item',holder:m.id};
       equipment.push(lot);items.push({...lot,form});
     }
-    function read(){const held=items.filter(l=>(session?session.position(l.id).holder:l.holder)===m.id).map(({id,form})=>({id,form}));
-      return {revision:JSON.stringify(held),held,canSpeak:m.canSpeak??true,freeHand:m.freeHand??true};}
+    function read(){const s=session(),held=items.filter(l=>(s?s.position(l.id).holder:l.holder)===m.id).map(({id,form})=>({id,form}));
+      return {revision:JSON.stringify(held),held,canSpeak:m.canSpeak??true,freeHand:m.freeHand??true,
+        ...(m.wearingArmor!==undefined && {wearingArmor:m.wearingArmor,usingShield:false})};}
     inventories.set(m.id,{read,readableBook:()=>read().held.some(l=>l.form==='spellbook'),allows:(_n,c)=>{
       const inv=read();return (!c.verbal||inv.canSpeak)&&(!c.somatic||inv.freeHand)&&c.materials.every(r=>inv.freeHand && !r.consumed && !r.minCp &&
         inv.held.some(l=>l.form===r.text || r.focusOrPouchAllowed && l.form==='component pouch'));}});
   }
-  const party=openParty({members:members.map(m=>({...m,inventory:inventories.get(m.id),lastLongRestFinished:m.lastLongRestFinished??null})),clock,dice:new Dice(seed),
-    createInformationState,bindInformation:state=>createInformationResolver({state,adapters:{now:clock}})});
+  return {equipment,inventories};
+}
+
+// The asynchronous step verifies the sibling and parent; the returned binder
+// can run synchronously before the caller constructs the one Session.
+export async function loadObstacleBinding(){
+  const dep=await dependency();
+  return options=>bindObstacles(dep,options);
+}
+
+function bindObstacles({edition,native,prints,Actor},{party,scene,members,inventories}){
+  check(party?.edition===native && party.actors.length===members.length && party.actors.every((m,i)=>
+    m.actor instanceof Actor && m.id===members[i].id && m.actor.p.adventureActorId===m.id && inventories.has(m.id)),
+    'need the bound native obstacle party');
+  scene=structuredClone(scene);
+  const geo=geometry(scene),get=id=>geo.barriers.get(id),gaps=new Set();
   const actors=new Map(party.actors.map(a=>[a.id,a]));
   const method=(id,sourceRef,methods)=>({id,sourceRef,edition,testRefs,propose:()=>[],begin:()=>({ok:true}),...methods});
   const rows=a=>a.sourceInventory.filter(r=>r.grantId && effectOf.has(r.resource) && r.families?.length && equal(r.printRef,prints[r.resource].ref));
-  function bridge(a){
-    const bindings=rows(a),{io,id}=a;
-    const live=(req,snap)=>io.enumerate(req,snap).filter(q=>q.cost.duration===6 && q.cost.channel==='main' && !(snap.state.slotTurn && q.cost.slotRank!==null));
-    let cached;
-    function snapshot(){
-      const s=io.snapshot();if(cached?.version===s.version)return cached;
-      const paths=[],study=[],access=a.access();
-      for(const b of bindings){
-        const spell=b.resource,grantId=b.grantId,effect=effectOf.get(spell);
-        if(!access.prepared.includes(spell) && (b.basis==='class-list' || b.basis==='spellbook' && inventories.get(id).readableBook()))study.push({spell,effect,basis:b.basis});
-        for(const q of live({actorId:id,claim:{spell,grantId}},s)){
-          const {cost:c}=q;paths.push({spell,grantId,effect,route:c.route,rank:c.rank,slotRank:c.slotRank,sourceRef:c.printRef.sourceId});
-        }
+  const owned=new Map(party.actors.map(a=>[a.id,rows(a)]));
+  // Augment observations privately for proposal logic only. The Session always
+  // keeps the original IO, so version, commitment and native enrolment agree.
+  function discovery(o,{prices=false}={}){
+    const id=o.actorId,a=actors.get(id),s=a.io.snapshot(),paths=[],study=[],access=a.access();
+    for(const b of owned.get(id)){
+      const spell=b.resource,grantId=b.grantId,effect=effectOf.get(spell);
+      if(!access.prepared.includes(spell) && (b.basis==='class-list' || b.basis==='spellbook' && inventories.get(id).readableBook()))study.push({spell,effect,basis:b.basis});
+      if(prices)for(const {cost:c} of a.io.enumerate({actorId:id,claim:{spell,grantId}},s)){
+        if(c.duration===6 && c.channel==='main' && !(s.state.slotTurn && c.slotRank!==null))
+          paths.push({spell,grantId,effect,route:c.route,rank:c.rank});
       }
-      return cached={version:s.version,state:{...s.state,paths,study,ordinaryPrepared:access.ordinaryPrepared}};
     }
-    return {snapshot,enumerate:live,commit(req,t){const s=io.snapshot();if(s.version!==t.expectedVersion)return false;
-      const q=live(req,s).find(p=>p.path===t.path && equal(p.cost,t.cost));return !!q && io.commit(req,{...t,cost:q.cost});},
-      finishRest(req){check(req.actorId===id && req.expectedVersion===io.snapshot().version,'stale rest');
-        const r=party.rests.apply(party.rests.finish(id).recovery);check(r.status==='applied','no actual recovery');restEvents.set(req.actionId,r.event);
-        return {ok:true,recovery:r.event.recoveryEvidence,completionEvent:r.event};}};
+    return {...o,own:{state:{...o.own.state,paths,study}}};
   }
+  const study=o=>studyOptions(discovery(o));
   function spells(n){
     const print=prints[n],sourceRef=print.ref.sourceId,effect=effectOf.get(n),id='obstacle:'+n;
-    return method(id,sourceRef,{propose:o=>proposals(o,n),precheck(o,d){
-      check(d.spell===n && validDesign(effect,d.design) && proposals(o,n).some(p=>p.target===d.target && p.grantId===d.grantId && p.route===d.route && p.rank===d.rank && p.design?.kind===d.design?.kind),'no observed compatible target or legal payment/design');
-      return {channel:'main',duration:6,payment:{timing:'start',claim:{spell:n,grantId:d.grantId,route:d.route,rank:d.rank}}};},
+    const propose=o=>proposals(discovery(o,{prices:true}),n);
+    return method(id,sourceRef,{propose,precheck(o,d){
+      check(d.spell===n && validDesign(effect,d.design) && propose(o).some(p=>p.target===d.target && p.grantId===d.grantId && p.route===d.route && p.rank===d.rank && p.design?.kind===d.design?.kind),'no observed compatible target or legal payment/design');
+      return actors.get(o.actorId).io.plan(o,d);},
       resolve(ctx){const b=get(ctx.attempt.target),site=b.sites[ctx.positions.find(p=>p.id===ctx.actorId).at];
+        check(ctx.paid,'obstacle spell without native payment');
         const d=resolveObstacle({effect,b,site,design:ctx.attempt.design,now:ctx.now,actionId:ctx.actionId,
           duration:effect==='bore'?print.row.duration[0].duration.amount*3600:null});
         // A missing mechanism is NOT a ResolutionRefused. Session retains the
@@ -222,13 +226,6 @@ export async function openObstacles({scene=exampleScene(),members,seed=924}={}){
         if(effect==='release' && b.locks.some(l=>l.until===ctx.now))return {ok:true,apply:true,patch:{locks:b.locks.map(l=>l.until===ctx.now?{...l,until:0}:l)}};
         return {ok:true};}});
   }
-  const canRest=id=>{const state=party.rests.state(id);return !state.active && !state.paused && (state.lastLongRestFinished??-Infinity)+57600<=clock();};
-  const rest=method('rest','r1/variantrule/XPHB/Long%20Rest',{
-    propose:o=>studyOptions(o).length && canRest(o.actorId)?[{kind:'long'}]:[],
-    precheck(o,d){check(d.kind==='long' && canRest(o.actorId),'no reviewed rest window');
-      return {channel:'exclusive',duration:28800,rest:'long',onInterrupt:true,payment:null};},begin:()=>({ok:true,apply:true}),
-    resolve:()=>({ok:true}),interrupt:()=>({ok:true,apply:true}),apply(ctx){if(ctx.phase==='begin')party.rests.begin(ctx.actorId,'long');else party.rests.abandon(ctx.actorId);}});
-  const turn=method('turn',scene.sourceRef,{world:()=>({ok:true,apply:true}),apply:ctx=>{actors.get(ctx.attempt.member).actor.slotTurn=false;}});
   const shut=method('shut',scene.sourceRef,{world:()=>({ok:true,apply:true}),apply:ctx=>{get(ctx.attempt.target).open=false;}});
   const operate=method('open-object',scene.sourceRef,{
     propose:o=>o.visible.barriers.filter(b=>b.form==='door' && !b.open && b.touch).map(b=>({target:b.id})),
@@ -246,26 +243,52 @@ export async function openObstacles({scene=exampleScene(),members,seed=924}={}){
       if((m.width??3)>p.width || (m.height??5)>p.height || p.depth+(b.sites[b.front]?.feet??0)>ctx.own.state.speed)return no('does not fit or reach');
       const loads=loadsOf(m.id,ctx.positions);
       return {ok:true,effects:[{kind:'transfer',mode:'movement',edgeId:edgeId(b.id,from,to),from,to,ids:[m.id],loads,capacity:loads.length}]};}});
-  const events=scene.events.map(e=>{check(e.kind==='shut' && get(e.target)?.form==='door' && named(e.sourceRef),'unsupported closing event');return {...e,adapterId:shut.id};});
-  session=new AdventureSession({sourceSnapshot:party.sourceSnapshot,actors:party.actors.map(a=>({id:a.id,identity:a.identity,io:bridge(a),zone:members.find(m=>m.id===a.id).zone})),
-    entities:[...equipment,...scene.entities],zones:scene.zones.map(id=>({id,sourceRef:scene.sourceRef})),edges:geo.edges,worldEvents:events,
-    adapters:[...effectOf.keys()].map(spells).concat([rest,turn,shut,operate,walk]),geometry:geo,
-    knowledgeView:id=>session.audit().filter(e=>['completion','failure'].includes(e.type)).flatMap(e=>e.information.filter(i=>i.heardBy?.includes(id)).map(({heardBy,...f})=>({...f,at:e.at}))) });
-  function start(id,d){
-    const [q]=session.quotes(id,d);check(q,'no legal path');const cast=session.start(q),end=session.now+q.duration;
-    if(effectOf.has(d.spell) && d.adapterId==='obstacle:'+d.spell){
-      session.schedule({at:end,adapterId:turn.id,sourceRef:scene.sourceRef,member:id});
-      const delay=d.spell==='Passwall'?prints.Passwall.row.duration[0].duration.amount*3600:d.spell==='Knock'?600:null;
-      if(delay)session.schedule({at:end+delay,adapterId:d.adapterId,sourceRef:prints[d.spell].ref.sourceId,target:d.target,cast});
-    }
-    return {actionId:cast,end};
+  const worldEvents=scene.events.map(e=>{check(e.kind==='shut' && get(e.target)?.form==='door' && named(e.sourceRef),'unsupported closing event');return {...e,adapterId:shut.id};});
+  function scheduleExpiry(session,d,cast,end,deadline=Infinity){
+    if(d.adapterId!=='obstacle:'+d.spell || !effectOf.has(d.spell))return;
+    const delay=d.spell==='Passwall'?prints.Passwall.row.duration[0].duration.amount*3600:d.spell==='Knock'?600:null;
+    if(delay && end+delay<deadline)session.schedule({at:end+delay,adapterId:d.adapterId,sourceRef:prints[d.spell].ref.sourceId,target:d.target,cast});
   }
-  function prepare(id,restAction,occupations){const e=restEvents.get(restAction);check(session.preparationToken(restAction)?.id===e?.id && e?.actorId===id,'not a completed rest');actors.get(id).prepare(e,occupations);}
   for(const a of party.actors){for(const r of a.sourceInventory){if(a.identity==='Wizard' && effectOf.has(r.resource) && r.basis==='elective' && !a.access().longBook.includes(r.resource))
     gaps.add(`${a.id}: elective ${r.resource} is not represented acquisition`);}}
-  return Object.freeze({view:id=>session.view(id),study:id=>studyOptions(session.view(id).observation),start,prepare,
+  return Object.freeze({adapters:[...effectOf.keys()].map(spells).concat([shut,operate,walk]),edges:geo.edges,
+    sense:geo.sense,worldEvents,scheduleExpiry,study,barrier:id=>structuredClone(get(id)),gaps:()=>[...gaps],
+    facts:(session,id)=>session.audit().filter(e=>['completion','failure'].includes(e.type)).flatMap(e=>
+      e.information.filter(i=>i.heardBy?.includes(id)).map(({heardBy,...f})=>({...f,at:e.at})))});
+}
+
+/** Standalone workshop API. Only its Session-specific rest callback needs a
+ * forwarding IO. Composed bindings leave both rest and turns to their owner. */
+export async function openObstacles({scene=exampleScene(),members,seed=924}={}){
+  const dep=await dependency(),{edition,picks,openParty,Dice,createInformationState,createInformationResolver}=dep;
+  members=structuredClone(members??picks.map((pick,i)=>({id:'member-'+(i+1),pick,zone:scene.zones[0],materials:['soft clay','a pinch of sesame seeds'],book:true})));
+  let session;
+  const clock=()=>session?.now??0,restEvents=new Map(),{equipment,inventories}=obstacleEquipment(members,()=>session);
+  const party=openParty({members:members.map(m=>({...m,inventory:inventories.get(m.id),lastLongRestFinished:m.lastLongRestFinished??null})),clock,dice:new Dice(seed),
+    createInformationState,bindInformation:state=>createInformationResolver({state,adapters:{now:clock}})});
+  const binding=bindObstacles(dep,{party,scene,members,inventories});
+  const canRest=id=>{const state=party.rests.state(id);return !state.active && !state.paused && (state.lastLongRestFinished??-Infinity)+57600<=clock();};
+  const rest={id:'rest',sourceRef:'r1/variantrule/XPHB/Long%20Rest',edition,testRefs,
+    propose:o=>binding.study(o).length && canRest(o.actorId)?[{kind:'long'}]:[],
+    precheck(o,d){check(d.kind==='long' && canRest(o.actorId),'no reviewed rest window');
+      return {channel:'exclusive',duration:28800,rest:'long',onInterrupt:true,payment:null};},begin:()=>({ok:true,apply:true}),
+    resolve:()=>({ok:true}),interrupt:()=>({ok:true,apply:true}),apply(ctx){if(ctx.phase==='begin')party.rests.begin(ctx.actorId,'long');else party.rests.abandon(ctx.actorId);}};
+  session=new AdventureSession({sourceSnapshot:party.sourceSnapshot,actors:party.actors.map(a=>({id:a.id,identity:a.identity,
+    zone:members.find(m=>m.id===a.id).zone,io:{...a.io,finishRest(req){
+      check(req.actorId===a.id && req.expectedVersion===a.io.snapshot().version,'stale rest');
+      const r=party.rests.apply(party.rests.finish(a.id).recovery);check(r.status==='applied','no actual recovery');restEvents.set(req.actionId,r.event);
+      return {ok:true,recovery:r.event.recoveryEvidence,completionEvent:r.event};}}})),
+    entities:[...equipment,...scene.entities],zones:scene.zones.map(id=>({id,sourceRef:scene.sourceRef})),edges:binding.edges,
+    worldEvents:binding.worldEvents,adapters:[...binding.adapters,rest],geometry:{sense:binding.sense},knowledgeView:id=>binding.facts(session,id)});
+  function start(id,d){
+    const [q]=session.quotes(id,d);check(q,'no legal path');const cast=session.start(q),end=session.now+q.duration;
+    binding.scheduleExpiry(session,d,cast,end);
+    return {actionId:cast,end};
+  }
+  function prepare(id,restAction,occupations){const e=restEvents.get(restAction);check(session.preparationToken(restAction)?.id===e?.id && e?.actorId===id,'not a completed rest');party.actors.find(m=>m.id===id).prepare(e,occupations);}
+  return Object.freeze({view:id=>session.view(id),study:id=>binding.study(session.view(id).observation),start,prepare,
     advanceTo:t=>session.advanceTo(t),interrupt:(id,reason)=>session.interrupt(id,reason,scene.sourceRef),
     // The following inspection surface (including raw quotes) is authority only.
-    quotes:(id,d)=>session.quotes(id,d),party,now:clock,position:id=>session.position(id),barrier:id=>structuredClone(get(id)),
-    audit:()=>session.audit(),assessment:()=>session.assessment(),gaps:()=>[...gaps,...party.gaps,...session.assessment().executionFaults.map(f=>f.reason)]});
+    quotes:(id,d)=>session.quotes(id,d),party,now:clock,position:id=>session.position(id),barrier:binding.barrier,
+    audit:()=>session.audit(),assessment:()=>session.assessment(),gaps:()=>[...binding.gaps(),...party.gaps,...session.assessment().executionFaults.map(f=>f.reason)]});
 }

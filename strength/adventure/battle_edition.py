@@ -14,9 +14,11 @@ from pathlib import Path
 from . import native_edition as parent
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once
+from .reaction_rules import transform as reaction_rules
 from .skill_check_rules import transform as skill_checks
 
 EDITION = 'adventure-native-battle-steps-v1'
+REACTION_EVIDENCE = 'adventure/reaction-rules.json'
 
 
 def combat_steps(source: bytes) -> bytes:
@@ -67,6 +69,11 @@ export function* battleSteps(day,names,options={},commonClock=false){
     return prefix + sync + body + end + suffix
 
 
+def write_reaction_evidence(dest, combat, evidence):
+    write(dest/REACTION_EVIDENCE, encode(dict(evidence, combatPath=combat.relative_to(dest).as_posix(),
+                                             installedCombatSha256=sha(combat.read_bytes()))))
+
+
 def observed_actor(source: bytes) -> bytes:
     source = source.replace(b"\r\n", b"\n")
     decl = b'  pay(n,payment) {\n    if(!payment)return false;'
@@ -110,15 +117,20 @@ def build(work, picks, *, variant='same', paid=False):
         combat = actors.with_name('combat.mjs')
         trial = combat.parent
         original = combat.read_bytes()
+        combat_path = combat.relative_to(dest).as_posix()
+        if sha(original) != json.loads((base/'manifest.json').read_bytes())[combat_path]:
+            raise ValueError('changed parent combat module')
+        corrected, reaction_evidence = reaction_rules(original)
         adv = dest/'adventure'
         actions = trial/'actions.mjs'
         actions_bytes, skill_evidence = skill_checks(actions.read_bytes())
         actions.write_bytes(actions_bytes)
         write(adv/'skill-check-rules.json', encode(skill_evidence))
-        combat.write_bytes(combat_steps(original))
+        combat.write_bytes(combat_steps(corrected))
+        write_reaction_evidence(dest, combat, reaction_evidence)
         actors.write_bytes(observed_actor(actors.read_bytes()))
         shutil.copyfile(HERE/'battle-observations.mjs', trial/'battle-observations.mjs')
-        for name in ('battle_clock.mjs', 'battle_operations.mjs'):
+        for name in ('battle_clock.mjs', 'battle_operations.mjs', 'visible_arena.mjs'):
             shutil.copyfile(HERE/name, adv/name)
         # Bind the operation to this exact rule record, not an unverified label.
         rules = list(parent.source_rows('5etools-src/data/actions.json', 'action', lambda r: r['name']=='Study'))
@@ -135,7 +147,7 @@ def build(work, picks, *, variant='same', paid=False):
                    ('battle,battleSteps,enemy,readyCombat', 'combat'), ('observeDuring', 'battle-observations')]
         write(adv/'native-battle.mjs', ''.join(f'export {{{names}}} from "{rel}/{module}.mjs";\n' for names,module in modules).encode())
         packet.update(edition=EDITION, paymentEdition=base.name, originalCombat=sha(original),
-                      combatPath=combat.relative_to(dest).as_posix(), battleProducer=sha(Path(__file__).read_bytes()))
+                      combatPath=combat_path, battleProducer=sha(Path(__file__).read_bytes()), reactionRules=REACTION_EVIDENCE)
         (dest/'packet.json').write_bytes(encode(packet))
         refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))

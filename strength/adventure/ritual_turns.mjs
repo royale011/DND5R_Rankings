@@ -2,11 +2,13 @@
 // roster or ritual threshold is accepted from the scenario controller.
 import {readFileSync} from 'node:fs';
 import {enemy,control,offense,reduceHP} from './native-battle.mjs';
+import {ordinaryArenaSight} from './visible_arena.mjs';
 
 const {profiles,refs}=JSON.parse(readFileSync(new URL('./ritual-binding.json',import.meta.url)));
 export const REF='project:3E-warrens-to-temple-v1';
 export const ENTRY=96, CUTOFF=ENTRY+120; // allied breach withdrawal after two minutes; no further battle observation
 const testRefs=['tests/adventure_ritual.mjs'];
+const corridorLight='5etools-src/data/adventure/adventure-rot.json#/adventureData/0/data/8/entries/5/entries/7/entries/0/entries/1/entries/0';
 const requireThat=(v,m)=>{if(!v)throw Error(m);return v;};
 const stamp='3e-native-reading';
 export const obs=(subject,field,value)=>({kind:'observed',subject,field,value});
@@ -104,7 +106,18 @@ export function ritualRegistry(day,roster,{variant,edition,...rest}){
     const group=(temple?stations.map(s=>s.id):guardIds).map(id=>rows.get(id));
     const foes=group.map(r=>r.e);
     let chants=new Set(), unknown=false;
-    const arena={sourceRef:temple?refs.layout.ref:refs.pens.ref,testRefs,turnOffset:b=>Math.floor(6*b.ordinal/b.count),
+    // The "pens" escort contact is the 5-ft approach to the *departing*
+    // escort at the lit lava-tube corridor mouth, not combat in dark cells.
+    // In the temple only the declared floor-level black-to-red chapel line
+    // has incoming attacks here: open interior, visible figures in dim light.
+    // No sight ruling through the central whorl or up to the sanctuary/spires.
+    const sight=ordinaryArenaSight(temple?refs.layout.ref:corridorLight,({attacker,defenderId,positions:p})=>{
+      const r=byFoe.get(attacker);
+      return group.includes(r)&&p.some(x=>x.id===defenderId&&x.at===zone)&&
+        p.some(x=>x.id===r.id&&x.at===foothold(r))&&
+        (temple?r.id==='rath'&&r.altitude===0&&gap(r)===40:guardIds.includes(r.id)&&gap(r)===5);
+    });
+    const arena={sourceRef:temple?refs.layout.ref:refs.pens.ref,testRefs,...sight,turnOffset:b=>Math.floor(6*b.ordinal/b.count),
       certify:({positions:p})=>group.every(r=>p.some(x=>x.id===r.id&&x.at===foothold(r)))};
     function playerTurn(_,i,r){
       const a=day.party[i];

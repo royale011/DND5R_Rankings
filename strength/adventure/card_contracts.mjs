@@ -27,9 +27,12 @@ const exit=id=>safeArr(id,'shelter');
 card('1A',9,'pabtso','Goblin Ambush','Independent cargoes/routes and crossing times; incapacitated is not dead; rescue without return.',
   part('cargo',75,both(i=>safeArr('cart'+i,'past-junction',S('cart'+i,'cargo','intact')))),
   part('guide',25,safeArr('guide','village',n('living','guide'))));
-card('1B',21,'dosi','Interacting with Myconids','Legal rest and next-morning entry are source mechanics. A guard elsewhere is not a worker; healing is not handover.',
+// Work/payment/reach belong to the actual obstruction mechanism. A proven
+// alternative may clear it remotely or in fewer actions; an action count is
+// neither proof of clearance nor a universal restriction on lawful methods.
+card('1B',21,'dosi','Interacting with Myconids','Actual open vent and clear air, legal rest, changed tides and next-morning gift timing. Healing is not handover.',
   part('vent-access',35,someParty(safeArr(M,'vent',S('vent','approach','safe')))),
-  part('smoke',[65,2],all(n('twice',all(main,partyAction,at(A,'vent'),R('vent','obstruction','debris-removed'))),S('cave','air','clear'))),
+  part('smoke',[65,2],all(S('vent','obstruction','cleared'),S('cave','air','clear'))),
   part('supplies',[65,2],someParty(transfer('supplies',M,gave('supplies','myconid'),before('supply-window')))));
 card('1C',33,'kftgv','The Clock Is Ticking','Moving receiver, changed exit, downed carrier, missed midnight/hatch. Test detention of every companion, not their location.',
   part('handoff',75,transfer('egg','receiver',before('midnight'),S('egg','shell','unhatched-intact'))),

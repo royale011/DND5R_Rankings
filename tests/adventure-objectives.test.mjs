@@ -64,12 +64,24 @@ test('1A: first cart cannot stand for second; guide must arrive alive (not neces
   for(const [dead,expected] of [[false,true],[true,false]])check(run('1A',{...opts,states:{guide:{hp:0,incapacitated:true,dead}}}),'guide',expected);
   const unknown=run('1A',{...opts,states:{guide:{hp:8}}});assert.equal(unknown.value,null);assert.match(row(unknown,'guide').reasons.join(),/unknown dead state/);
 });
-test('1B: two actions at the rock, not one there and one remote. Myconid stock is not a handoff.',()=>{
+test('1B: actual clearance, not a prescribed action count; separate access and actual timely handoff',()=>{
   const opts={actors:['worker','guard'],entities:[person('myconid'),{id:'supplies',kind:'item',holder:'myconid'}],zones:['vent'],times:{'supply-window':10},
-    steps:[world(1,move('start','vent','worker'),read('vent','approach','safe')),act(2,'worker',read('vent','obstruction','debris-removed')),
+    steps:[world(0,read('vent','obstruction','blocked'),read('cave','air','foul')),
+      world(1,move('start','vent','worker'),read('vent','approach','safe')),act(2,'worker',read('vent','obstruction','debris-removed')),
       act(3,'guard',read('vent','obstruction','debris-removed'),read('cave','air','clear'))]};
   const r=run('1B',opts);check(r,'vent-access',true);check(r,'smoke',false);check(r,'supplies',false);
-  opts.steps.push(act(4,'worker',read('vent','obstruction','debris-removed')),world(5,give('supplies','start','myconid','guard')));assert.equal(run('1B',opts).value,1);
+  opts.steps.push(act(4,'worker',read('vent','obstruction','cleared'),read('cave','air','clear')),
+    world(5,give('supplies','start','myconid','guard')));assert.equal(run('1B',opts).value,1);
+  // Authority fixtures represent already executed, source-qualified mechanisms.
+  // A one-action remote solution earns clearance, not unperformed vent arrival.
+  const remote={...opts,steps:[act(1,'guard',read('vent','approach','unsafe'),read('vent','obstruction','cleared'),read('cave','air','clear'))]};
+  check(run('1B',remote),'smoke',true);check(run('1B',remote),'vent-access',false);check(run('1B',remote),'supplies',false);
+  remote.steps.push(world(2,read('vent','obstruction','blocked'),read('cave','air','foul')));
+  check(run('1B',remote),'smoke',false);
+  // Sinensa's source gift the next morning cannot satisfy an earlier authored
+  // supply deadline merely because the vent was repaired on the first day.
+  const later={...opts,steps:opts.steps.slice(0,-1).concat(world(11,give('supplies','start','myconid','guard')))};
+  check(run('1B',later),'supplies',false);check(run('1B',later),'smoke',true);
 });
 test('1C: recipient custody before midnight, detention independent of being inside or outside',()=>{
   const opts={actors:['carrier','slow'],entities:[item('egg'),person('receiver')],zones:['outside'],times:{midnight:6},steps:[world(0,

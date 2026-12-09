@@ -72,6 +72,18 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed,o
       for(const key of ['position','windowReachable'])if(arena[key]!==undefined){
         must(typeof arena[key]==='function','invalid arena geometry');o[key]=arena[key].bind(arena);
       }
+      const sightRef=arena.sightRef??arena.sourceRef,canSee=arena.canSeeAttacker?.bind?.(arena);
+      must(named(sightRef)&&(arena.canSeeAttacker===undefined||typeof arena.canSeeAttacker==='function'),'invalid arena sight binding');
+      let hitFrame=null;
+      // Installed only after validating input options. The native reaction
+      // calls this only on eligible hits after rerolls and other hit vetoes.
+      const uncannyDodgeVisibility=({defender,attacker})=>{
+        const member=roster.find(m=>m.actor===defender);
+        must(hitFrame?.boundary.kind==='turn'&&member&&attacker?.m,'Uncanny Dodge hit outside native turn');
+        const visible=canSee?.({...hitFrame,day,zone,defender,defenderId:member.id,attacker});
+        must(typeof visible==='boolean',`Uncanny Dodge visibility unknown: ${member.id} vs ${attacker.m.name} [${sightRef}]`);
+        return visible;
+      };
       let edge=Object.freeze({kind:'encounter',round:0}), due=start, closed=false, receipt=null;
       function certify(now,positions){
         sameParty();must(day.hours===hours,'native hours advanced outside the session clock');
@@ -80,15 +92,18 @@ export function nativeDayClock({day,members,edition,sourceRef,payRef,onElapsed,o
         operation?.certifyTask(now);
       }
       certify(start,positions);
-      const it=battleSteps(day,foes,npc?{...o,...npc.dispatch}:
-        operation?{...o,operate:(_,i,r)=>operation.operate(i,r,seconds,row=>{receipt=row;})}:o,true);
+      const dispatch=npc?{...o,...npc.dispatch}:
+        operation?{...o,operate:(_,i,r)=>operation.operate(i,r,seconds,row=>{receipt=row;})}:o;
+      const it=battleSteps(day,foes,{...dispatch,uncannyDodgeVisibility},true);
       return Object.freeze({timingRef:arena.sourceRef,get due(){return due;},
         step(now,positions){
           must(!closed&&now===due&&now===seconds,'out-of-order native commit');certify(now,positions);
           const boundary=edge,payments=[];
           receipt=null;
           npc?.before(boundary,now,positions);
-          const q=observeDuring(roster,payments,()=>it.next());
+          let q;
+          hitFrame={now,positions,boundary};
+          try{q=observeDuring(roster,payments,()=>it.next());}finally{hitFrame=null;}
           const npcEvents=npc?.after();
           let result=null;
           if(q.done){

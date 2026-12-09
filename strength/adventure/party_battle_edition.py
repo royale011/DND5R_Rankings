@@ -58,7 +58,7 @@ FEATURE_GAPS = {
         'Weapon Mastery': 'No choice or mastery rider binding for native weapons.',
         'Cunning Action': 'No geometry-aware Dash, Disengage or Hide in the own-turn dispatcher.',
         'Steady Aim': 'Legacy ranged bonus-action approximation only; no full movement, next-attack or speed-zero binding.',
-        'Uncanny Dodge': 'Legacy automatic physical-damage reaction is not a verified visible-hit trigger or player reaction choice.',
+        'Uncanny Dodge': 'Verified for native attack-roll hits only with arena-adjudicated sight; no general sight model or player reaction choice.',
         'Cunning Strike': 'No forgoing Sneak Attack dice for target-specific strike effects.',
         'Evasion': 'Native evasion in the breath path only; not a general Dexterity-save or incapacitation binding.',
         'Reliable Talent': 'Native trained-check floor; no claim that arbitrary scene tools are proficient.',
@@ -224,7 +224,25 @@ def common_session():
     return once(b,b'      this.#clockTo(to);',b'      to=Math.min(to,this.#deadline?.at??Infinity);this.#clockTo(to);')
 
 
-def build(work, picks, *, variant='same', paid=False):
+def scene_binding(b):
+    # Authority composition after enrollment and before the one Session. The
+    # existing constructor still owns the roster, native IO, clock and snapshot.
+    b = once(b, b'seed,scene,operations=[]', b'seed,scene,bindScene=null,operations=[]')
+    b = once(b, b'  check(scene && ', b'''  check(bindScene===null || (!scene && typeof bindScene==='function'),'choose one scene binding');
+  check((scene || bindScene) && ''')
+    b = once(b, b'Object.hasOwn(scene,k)', b'Object.hasOwn(scene??{},k)')
+    b = once(b, b'  session=new AdventureSession({...scene', b'''  let facts;
+  if(bindScene){
+    ({scene,facts}=bindScene({party,day,session:()=>session}));
+    check(scene && !['actors','sourceSnapshot','nativeClock','knowledgeView'].some(k=>Object.hasOwn(scene,k)) &&
+      (facts===undefined || typeof facts==='function'),'competing session or invalid fact projection');
+  }
+  session=new AdventureSession({...scene''')
+    return once(b,b'knowledgeView:id=>party.information.projectDecision(id).facts,',
+                b'knowledgeView:id=>[...party.information.projectDecision(id).facts,...(facts?.(id)??[])],')
+
+
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None):
     work = Path(work).resolve()
     if work.is_relative_to(ROOT):
         raise ValueError('external work directory required')
@@ -232,7 +250,8 @@ def build(work, picks, *, variant='same', paid=False):
         cls, level, window, stock, _, _ = pick.split(':')
         if cls not in BASE or level not in {str(l) for l in range(1, 21)} or (window, stock) != ('0', '0'):
             raise ValueError('only levels 1–20, zero-window, zero-stock base selections reviewed')
-    base = party.build(work, picks, variant=variant, paid=paid)
+    base = party.build(work, picks, variant=variant, paid=paid, growth_choices=growth_choices,
+                       cantrip_choices=cantrip_choices)
     frozen = tree(base)
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         dest = Path(tmp)/'edition'
@@ -255,7 +274,8 @@ def build(work, picks, *, variant='same', paid=False):
         setup = reviewed(combat,b'export function setup',b'const elemental','21d040716e3e0ea0136a20f38c227be91acd057d3fd5f95733bcb214763280b4')
         packet.update(edition=EDITION, partyEdition=base.name, dayPath=actions.relative_to(dest).as_posix(),
                       combatPath=combat.relative_to(dest).as_posix(), originalDay=sha(actions.read_bytes()),
-                      originalCombat=sha(combat.read_bytes()), bridgeProducer=sha(Path(__file__).read_bytes()))
+                      originalCombat=sha(combat.read_bytes()), bridgeProducer=sha(Path(__file__).read_bytes()),
+                      reactionRules=battle.REACTION_EVIDENCE)
         # A bundle may contain several levels of selections; each enrolled Day
         # must have exactly four actors of one level.
         write(adv/'battle-levels.json', encode(level_rules(packet)))
@@ -263,13 +283,15 @@ def build(work, picks, *, variant='same', paid=False):
         actions.write_bytes(actions_bytes)
         write(adv/'skill-check-rules.json', encode(skill_evidence))
         actors.write_bytes(guarded_actor(actors.read_bytes(),bridge))
-        b = battle.combat_steps(combat.read_bytes())
+        corrected, reaction_evidence = battle.reaction_rules(combat.read_bytes())
+        b = battle.combat_steps(corrected)
         b = once(b, setup, b"export function setup(){throw Error('legacy setup cannot debit enrolled Actors');}\n")
         # Generic cantrips keep the explicitly bounded native formula. The
         # component check creates neither a grant nor a native payment.
         anchor = b"  if(e.m.name==='Vecna the Archlich'&&e.reactions&&e.sight&&!e.reacted)"
         b = once(b,anchor,b'  checkGenericComponents(a);\n'+anchor)
         combat.write_bytes(b + f'import {{checkGenericComponents}} from {json.dumps(bridge)};\n'.encode())
+        battle.write_reaction_evidence(dest, combat, reaction_evidence)
         obs = (HERE/'battle-observations.mjs').read_bytes() + b'\nexport const inDispatch=a=>listeners.has(a);\n'
         write(trial/'battle-observations.mjs',obs)
         b = once((adv/'party_source.mjs').read_bytes(),party.EDITION.encode(),EDITION.encode())
@@ -285,7 +307,8 @@ def build(work, picks, *, variant='same', paid=False):
         b = once(b, b'        sameParty();must(day.hours', b'        certifyParty(day,now);sameParty();must(day.hours')
         write(adv/'battle_clock.mjs', b + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
         write(adv/'session.mjs',common_session())
-        for n in ('party_battle','battle_operations'):
+        write(adv/'party_battle.mjs', scene_binding((HERE/'party_battle.mjs').read_bytes()))
+        for n in ('battle_operations','visible_arena'):
             shutil.copyfile(HERE/(n+'.mjs'),adv/(n+'.mjs'))
         write(adv/'operation_rules.mjs',rules())
         modules = [('Actor,Dice','actors'),('Day','actions'),('advanceBarbs','barbs'),('battleSteps,readyCombat','combat'),('observeDuring,inDispatch','battle-observations')]

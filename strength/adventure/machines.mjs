@@ -17,6 +17,7 @@ for(const [n,h] of Object.entries(JSON.parse(manifest)))need(hash(read(n))===h,'
 const binding=JSON.parse(read('binding.json'));
 need(/^[a-f0-9]{64}$/.test(binding.native)&&hash(read(`../${binding.native}/manifest.json`))===binding.native,'changed party dependency');
 const {openPartyBattle}=await import(new URL(`../${binding.native}/adventure/party_battle.mjs`,root));
+const {ordinaryArenaSight}=await import(new URL(`../${binding.native}/adventure/visible_arena.mjs`,root));
 const contract=cardContract('2B'),REF='project:2B-service-board-v2',BOOK='KftGV:Tockworth#';
 const testRefs=['tests/adventure_machines.mjs','tests/test_adventure_machines.py'];
 const end=4200,windows=[12,24,36],nums=[1,2,3],ids=binding.picks.map((_,i)=>'member-'+(i+1));
@@ -36,7 +37,7 @@ const rules={
   clock:'6s rounds. Depart at 7/19/31s if the approach is isolated or its clockworks are down; 15 ft in 4s to shelter. Otherwise hold behind cover and miss the departure. Exclusive deadlines 12/24/36. World wins ties. Control work horizon 4200s.',
   courier:'After an audible patrol report the runner collects the key at its post in round three (+12s), goes along a separate service stair (+18s), deposits at the other stop (+24s). The safe and dispatch drawer are possible stops. Screened service hatches; the runner knows the word. No picking the moving runner’s pocket.',
   procedure:'Warehouse speaking hatch in earshot of Ignus in his drill (Common). Petition DC14; he knows an imaginary friend’s name, not a password. Try an actually heard name within 5 ft of the safe. Listening to its combination takes a minute, DC16. A non-word opening alerts Tixie. The drawer can be searched in one action.',
-  arena:'Watch and relief are separate posted Clockwork Defenders. Contact in a clear 15-ft engagement bay requires all four present and no simultaneous task. The three screened resident alleys and runner stair do not share the initiative floor. No continuation from a live/control-only enemy or cross-room engagement.',
+  arena:'Watch and relief are separate posted Clockwork Defenders. Contact in a clear, lit 15-ft engagement bay requires all four present and no simultaneous task. The warehouse has the drill’s lights; the compressed switch-bank bay retains ordinary lighting, with no L6 power cut on this board. The three screened resident alleys and runner stair do not share the initiative floor. No continuation from a live/control-only enemy or cross-room engagement.',
   symbol:'Step from landing to the floor design and turn the inserted key clockwise, ending the design and Crown of Madness. Turn counterclockwise to latch the indefinite fail-safe. Someone waiting at the landing IS within 5 ft of the box; the switch bank is 20 ft away and the loft is on a different floor. Failed save with a nearby creature needs target/turn adjudication.',
   rest:'Bar both warehouse doors for one short rest. The second patrol goes to the switch bank. Outside time never stops.'
 };
@@ -163,7 +164,15 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
     const zone=at(foes[0]);
     if(!ids.every(id=>at(id)===zone&&s.permitsRest(id))||!foes.every(id=>at(id)===zone)||resting){gapAt('split or simultaneous party/guard geometry not bound');return;}
     if(h.party.actors.some(m=>m.actor.con||m.actor.hp<=0)){gapAt('ongoing effect or downed party at new contact');return;}
-    const arena={sourceRef:REF+'#isolated-watch-bay',testRefs,turnOffset:b=>Math.floor(6*b.ordinal/b.count),certify:({positions,options})=>
+    const bayRef=REF+'#isolated-watch-bay';
+    // Same bay only: light from the drill in printed L11, or the authored
+    // lit switch-bank bay. No sight through a shutter or screen.
+    const sight=ordinaryArenaSight(bayRef,({day,attacker,defenderId,boundary,positions})=>{
+      const guard=foes[boundary.index-16];
+      return guard&&[store,bank].includes(zone)&&day.combatReach===15&&attacker.m===day.w.monsters['Clockwork Defender']&&
+        row(positions,guard).at===zone&&row(positions,defenderId).at===zone;
+    });
+    const arena={sourceRef:bayRef,testRefs,...sight,turnOffset:b=>Math.floor(6*b.ordinal/b.count),certify:({positions,options})=>
       [store,bank].includes(zone)&&options.reach===15&&foes.every(id=>row(positions,id).at===zone)&&
       ['patrol','relief'].every(id=>foes.includes(id)||destroyed.has(id)||row(positions,id).at!==zone)};
     contact={index:s.audit().length,foes,zone,started:clock()};s.startNative({zone,names:foes.map(()=> 'Clockwork Defender'),arena,options:{rounds:3,reach:15,needKill:true}});

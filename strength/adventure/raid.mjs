@@ -17,6 +17,7 @@ for(const [n,h] of Object.entries(JSON.parse(manifest)))need(hash(read(n))===h,'
 const binding=JSON.parse(read('binding.json'));
 need(/^[a-f0-9]{64}$/.test(binding.native)&&hash(read(`../${binding.native}/manifest.json`))===binding.native,'changed party dependency');
 const {openPartyBattle}=await import(new URL(`../${binding.native}/adventure/party_battle.mjs`,root));
+const {ordinaryArenaSight}=await import(new URL(`../${binding.native}/adventure/visible_arena.mjs`,root));
 const REF='project:1D-sanctuary-route-v1', BOOK='HotDQ:Sanctuary#082', contract=cardContract('1D');
 const testRefs=['tests/test_adventure_raid.py','tests/adventure_raid.mjs'];
 const ids=binding.picks.map((_,i)=>'member-'+(i+1)),batches=['batch1','batch2'];
@@ -31,7 +32,7 @@ const rules={
   groups:'Two distinct batches of ten ambulatory villagers. The priest relays the plan and starts them six seconds apart. Each batch moves at its slowest member speed and takes its own Dash action each six seconds; no PC movement check teleports them. No transport spell or PC carrier is implied.',
   diversion:'The old project Deception DC13 becomes an actual six-second spoken lure. The rear straw crew investigates out of the corridor for 30 s; a separately heard interior feint pauses the ram crew for 18 s. A crew does not believe the same rejected or expired ploy again. These durations/reactions are authored encounter conditions, not universal social rules.',
   priest:'The calm priest Eadyan willingly helps. Calling him to unbar the rear door takes one action; briefing him inside takes another. It needs no Persuasion success; the source DC15 alternative commands panicked villagers directly and remains a separate unbound route.',
-  battle:'Only an assembled whole-party rear engagement is currently bound, against the actual Group C of four cultists and four kobolds. Live/control-only enemy continuation, front fighting while villagers are present and split initiative remain gaps, not fabricated victories.',
+  battle:'Only an assembled whole-party rear engagement is currently bound, against the actual Group C of four cultists and four kobolds. The declared encounter is at the rear door, in the visible band (at most 15 ft through lightly obscuring smoke); no farther lines or changed lighting are bound. Live/control-only enemy continuation, front fighting while villagers are present and split initiative remain gaps, not fabricated victories.',
   report:'A member must reach the keep and spend an action reporting to a garrison still available to deploy. Departure may be learned at the keep; it is not revealed through remote action prices.'
 };
 
@@ -127,8 +128,14 @@ export function openRaid({seed=1,batchSpeeds=[30,30],secondDelay=6,rearBlockAt=3
       if(blocked){missing('rear blockade and straw crew require joint enemy positioning');return;}
       if(!ids.every(id=>at(id)==='rear'&&s.permitsRest(id))){missing('rear contact involves split party or concurrent task');return;}
       if(h.party.actors.some(m=>m.actor.hp<=0||m.actor.con)){missing('new rear engagement needs ongoing effect/downed continuation');return;}
-      contact={at:clock(),index:s.audit().length};s.startNative({zone:'rear',names:[...Array(4).fill('Cultist'),...Array(4).fill('Kobold')],
-        arena:{sourceRef:BOOK+'#083-rear-only',testRefs,turnOffset:b=>Math.floor(6*b.ordinal/b.count),certify:({options})=>options.reach===15&&!blocked},
+      const names=[...Array(4).fill('Cultist'),...Array(4).fill('Kobold')];
+      // Group C is clustered at this door. The printed smoke is heavy only
+      // through more than 15 ft; the compressed rear cell, not the speaking
+      // position or road, places both sides within that band.
+      const sight=ordinaryArenaSight(REF+'#rear-door-smoke-band / HotDQ:Sanctuary',({day,attacker,defenderId,positions,boundary})=>
+        !blocked&&day.combatReach===15&&attacker.m===day.w.monsters[names[boundary.index-16]]&&row(positions,defenderId).at==='rear');
+      contact={at:clock(),index:s.audit().length};s.startNative({zone:'rear',names,
+        arena:{sourceRef:BOOK+'#083-rear-only',testRefs,...sight,turnOffset:b=>Math.floor(6*b.ordinal/b.count),certify:({options})=>options.reach===15&&!blocked},
         options:{rounds:8,reach:15,needKill:true}});
     }
   }
