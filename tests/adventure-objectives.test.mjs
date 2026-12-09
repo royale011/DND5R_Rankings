@@ -179,6 +179,8 @@ test('4C: 1,000 separate main-column identities: no credit for nominal capacity,
     steps:[world(1,move('start','intake',ids[0],ids[1]),move('start','safe-destination','vanguard'),read('vanguard','transit','safe'),read('rearguard','transit','waiting')),
       world(2,move('intake','reception',ids[0])),world(3,move('reception','intake',ids[0])),world(4,move('intake','reception',ids[0])),world(86400,move('intake','reception',ids[1]))]};
   const r=run('4C',opts);check(r,'guards',.5);check(r,'main',.001);
+  // A later return out of the receiving area does not remain an evacuation.
+  check(run('4C',{...opts,steps:[...opts.steps,world(86400,move('reception','intake',ids[0]))]}),'main',0);
   opts.groups={'main-column':['vanguard',...ids.slice(1)]};assert.equal(row(run('4C',opts),'main').value,null);
 });
 test('4D: ordinary golem still blocks last actor, mage woke in 11c even though workshop lost its caster',()=>{

@@ -90,7 +90,7 @@ card('4B',198,'aud',"A Coward's Proposal",'Actual authorities, full agreed scope
   part('truce',50,all(truce,ever(all(truce,from('next-day'),R('protected-area','inspection','safe-agreed-scope'))),S('protected-area','inspection','safe-agreed-scope'))));
 card('4C',210,'tofw','Portal to Xaos','Lead/rear units are separate from 1,000 distinct main passengers. Capacity, return trips and admission matter, not nominal spell capacity.',
   part('guards',55,mean(...['vanguard','rearguard'].map(id=>safeArr(id,'safe-destination',S(id,'transit','safe'))))),
-  {...part('main',45,members('mean','main-column',safeArr(M,'reception',n('withinDay','evacuation-start')),1000)),
+  {...part('main',45,members('mean','main-column',all(safeArr(M,'reception',n('withinDay','evacuation-start')),at(M,'reception')),1000)),
     roster:{group:'main-column',kind:'passenger',exclude:['vanguard','rearguard']}});
 card('4D',222,'wdmm','13. The Metal Mage','Five-round workshop window, surviving ordinary golem, blocked last member, and awakened body in 11c independently.',
   part('workshop',[85,2],ever(all(before('withdrawal-end'),R('room13','golem','no-spellcasting-golem')))),
