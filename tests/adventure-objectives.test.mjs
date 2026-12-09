@@ -113,10 +113,29 @@ test('2B: permanent shutdown cannot repair a missed lane window',()=>{
     steps:[world(4,read('town-controller','mode','permanent-control'),...ids.flatMap(i=>[read('lane'+i,'hazard','safe'),move('start','past-lane'+i,'residents'+i)]))]});
   check(r,'lanes',2/3);check(r,'control',true);
 });
-test('2C: hearing received two items, only one verifiable record survived fog; publication without acceptance',()=>{
-  const r=run('2C',{entities:[person('hearing'),item('record1'),item('record2')],steps:[world(0,...[1,2].flatMap(i=>[read('record'+i,'provenance','verifiable-history'+i),read('record'+i,'medium','durable-record')])),
-    world(5,read('record2','medium','fog-erased')),world(6,give('record1','start',null,'hearing'),give('record2','start',null,'hearing'),read('public-record','history','corrected'),read('spirit','response','refused'))]});
-  check(r,'witnesses',.5);check(r,'correction',false);
+test('2C: two receipts need qualified evidence; the source fog does not erase a written record',()=>{
+  const opts={entities:[person('hearing'),item('record1'),item('record2')],zones:['hearing'],steps:[
+    world(0,read('hearing','testimony','none'),...[1,2].flatMap(i=>[read('record'+i,'provenance','verifiable-history'+i),read('record'+i,'medium','durable-record')])),
+    world(6,give('record1','start',null,'hearing'),give('record2','start',null,'hearing'),read('public-record','history','corrected'),read('spirit','response','refused'))]};
+  check(run('2C',opts),'witnesses',1);check(run('2C',opts),'correction',false);
+  opts.steps.splice(1,0,world(5,read('record2','medium','unverified-recollection')));
+  check(run('2C',opts),'witnesses',.5);
+});
+test('2C: qualified retained/restored testimony counts after speech reaches a present receiver',()=>{
+  const opts={npcs:['witness1','witness2'],entities:[person('hearing'),item('record1'),item('record2')],zones:['hearing'],steps:[
+    world(0,read('hearing','testimony','none'),read('public-record','history','uncorrected'),read('spirit','response','waiting'),
+      ...[1,2].flatMap(i=>[read('record'+i,'provenance','verifiable-history'+i),read('record'+i,'medium',i===1?'verified-testimony':'forgotten')])),
+    world(1,move('start','hearing','witness1','hearing')),
+    act(2,'witness1',read('hearing','testimony','verifiable-history1')),
+    act(3,'witness2',read('hearing','testimony','verifiable-history2'))]};
+  check(run('2C',opts),'witnesses',.5,'no remote or forgotten report');
+  opts.steps.push(world(4,read('record2','medium','verified-testimony')),
+    act(5,'witness2',read('hearing','testimony','verifiable-history2')));
+  check(run('2C',opts),'witnesses',.5,'restoration alone does not communicate');
+  opts.steps.push(world(6,move('start','hearing','witness2')),act(7,'witness2',read('hearing','testimony','verifiable-history2')));
+  check(run('2C',opts),'witnesses',1);
+  // These are objective semantics only. Real source-effect/knowledge handlers
+  // must prove which testimony is retained/restored and verify its provenance.
 });
 test('2D: three different rescues under one collapse; carrying both gems to town is not joint installation',()=>{
   const victims=['pinned','unconscious','kitchen'],gems=['B6-gem','B13-gem'];const opts={entities:[...victims.map(person),...gems.map(item)],zones:['fire-safe','vane'],times:{collapse:3,nightfall:20},

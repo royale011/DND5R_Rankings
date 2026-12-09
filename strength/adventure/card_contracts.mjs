@@ -53,9 +53,15 @@ card('2A',68,'skt','Attack on Triboar','Carrier departs in round five; recovery 
 card('2B',80,'kftgv','Planning the Heist','Moved key and damaged controller. Later shutdown cannot retroactively admit residents who missed their lane.',
   part('lanes',55,mean(...[1,2,3].map(i=>safeArr('residents'+i,'past-lane'+i,S('lane'+i,'hazard','safe'),before('lane'+i+'-window'))))),
   part('control',45,S('town-controller','mode','permanent-control')));
-const record=i=>transfer('record'+i,'hearing',S('record'+i,'provenance','verifiable-history'+i),
-  any(S('record'+i,'medium','artifact'),S('record'+i,'medium','durable-record')));
-card('2C',92,'jttrc','Gwishin of Dae Won-Ha','Visits, oral recollections and fog-lost notes are not two distinct verifiable returns. Backups must survive until delivery.',
+// The source curse removes selected memories, not written objects. A lawful
+// source binding can certify retained/restored testimony. Actual co-located
+// speech and receiver acceptance remain separate from owning that knowledge.
+const record=i=>any(
+  transfer('record'+i,'hearing',S('record'+i,'provenance','verifiable-history'+i),
+    any(S('record'+i,'medium','artifact'),S('record'+i,'medium','durable-record'))),
+  ever(all(main,at(A,'hearing'),at('hearing','hearing'),R('hearing','testimony','verifiable-history'+i),
+    S('record'+i,'provenance','verifiable-history'+i),S('record'+i,'medium','verified-testimony'))));
+card('2C',92,'jttrc','Gwishin of Dae Won-Ha','Visits or unverified recollections are not delivered proof. The fog targets selected memories, not writing; protected or lawfully restored testimony can count after actual qualified delivery.',
   part('witnesses',50,both(record)),part('correction',50,ever(all(R('spirit','response','accepted-correction'),S('public-record','history','corrected')))));
 card('2D',102,'drde-bts','Rescue the Villagers','One fire, distinct victims, actual positions and initiative; variable collapse. Both gems acquired is not installation.',
   part('rescues',65,mean(...['pinned','unconscious','kitchen'].map(p=>safeArr(p,'fire-safe',before('collapse'),S(p,'vitality','alive'))))),

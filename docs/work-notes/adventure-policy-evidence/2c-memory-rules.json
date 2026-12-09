@@ -1,0 +1,33 @@
+{
+  "scope": "source review, not executed memory-effect validation",
+  "rules": [
+    {
+      "name": "Spirit Fog",
+      "path": "5etools-src/data/adventure/adventure-jttrc.json",
+      "pointer": "/adventureData/0/data/6/entries/3/entries/2/entries/2/entries/2",
+      "rowSha256": "7f12d036698aa0aa4c6998f82cc06228bfd8afa523c85a4918378632347ddbf7",
+      "sha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e"
+    },
+    {
+      "name": "Faded Memories",
+      "path": "5etools-src/data/adventure/adventure-jttrc.json",
+      "pointer": "/adventureData/0/data/6/entries/3/entries/2/entries/2/entries/3",
+      "rowSha256": "cb3da3fa2be516354ef8d180c6da6a5eefb72f416b43c3a25a1723a9bbb2ff71",
+      "sha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e"
+    },
+    {
+      "name": "Fading Mists",
+      "path": "5etools-src/data/adventure/adventure-jttrc.json",
+      "pointer": "/adventureData/0/data/6/entries/4/entries/5/entries/2",
+      "rowSha256": "4696ec80a912c31d1c20c4ffa0bcc62e0b9140d3e7ba144f04600c557e86d17a",
+      "sha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e"
+    },
+    {
+      "name": "Memories of Dae Won-Ha",
+      "path": "5etools-src/data/adventure/adventure-jttrc.json",
+      "pointer": "/adventureData/0/data/6/entries/7/entries/5",
+      "rowSha256": "805f4a9e4b0e4b701d3e9280a8a804da90badc7b357e2af9628349cbccc6a22f",
+      "sha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e"
+    }
+  ]
+}
