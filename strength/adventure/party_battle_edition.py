@@ -11,7 +11,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from . import battle_edition as battle, party_edition as party, turn_rules
+from . import battle_edition as battle, party_edition as party, turn_rules, combat_horizon
 from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once, source_rows
 from .skill_check_rules import transform as skill_checks
@@ -276,7 +276,13 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         packet.update(edition=EDITION, partyEdition=base.name, dayPath=actions.relative_to(dest).as_posix(),
                       combatPath=combat.relative_to(dest).as_posix(), originalDay=sha(actions.read_bytes()),
                       originalCombat=sha(combat.read_bytes()), bridgeProducer=sha(Path(__file__).read_bytes()),
-                      reactionRules=battle.REACTION_EVIDENCE)
+                      reactionRules=battle.REACTION_EVIDENCE, combatHorizon=combat_horizon.EVIDENCE)
+        horizon_paths = {name: combat if name == 'combat.mjs' else trial.parent.parent/'published-coverage'/name
+                         for name in combat_horizon.MODULES}
+        horizon_bytes, horizon_evidence = combat_horizon.transform({name: path.read_bytes()
+                                                                   for name, path in horizon_paths.items()})
+        for name, path in horizon_paths.items():
+            path.write_bytes(horizon_bytes[name])
         # A bundle may contain several levels of selections; each enrolled Day
         # must have exactly four actors of one level.
         write(adv/'battle-levels.json', encode(level_rules(packet)))
@@ -294,6 +300,11 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         anchor = b"  if(e.m.name==='Vecna the Archlich'&&e.reactions&&e.sight&&!e.reacted)"
         b = once(b,anchor,b'  checkGenericComponents(a);\n'+anchor)
         combat.write_bytes(b + f'import {{checkGenericComponents}} from {json.dumps(bridge)};\n'.encode())
+        horizon_evidence['installationScope'] = 'party_battle_edition before downstream scene-specific ports'
+        horizon_evidence['installedFiles'] = {name: dict(path=path.relative_to(dest).as_posix(),
+                                                        sha256=sha(path.read_bytes()))
+                                             for name, path in horizon_paths.items()}
+        write(dest/combat_horizon.EVIDENCE, encode(horizon_evidence))
         battle.write_reaction_evidence(dest, combat, reaction_evidence)
         obs = (HERE/'battle-observations.mjs').read_bytes() + b'\nexport const inDispatch=a=>listeners.has(a);\n'
         write(trial/'battle-observations.mjs',obs)
