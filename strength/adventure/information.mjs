@@ -53,7 +53,7 @@ export const INTERFACES = copy({
   components: 'Check actual V/S ability, item identity, per-item value/count, substitutions and legal exemptions for this route. Return {ok, ...componentAuthority}; do not consume.',
   quote: 'Use the existing Actor.can ledger, including known/acquired/prepared permission and actual casting route. Return {ok, token, castingGrant?}; nonordinary routes need source-qualified authority grants. Quote against nominal requirements first; final effective component checks follow before reservation. Revalidate those and all action costs on payment; no expenditure while quoting.',
   pay: 'Use the existing Actor.pay ledger with quote token, original request and reservation. Atomically revalidate and spend once. Return {ok, costs} on success (costs is a JSON array of actual expenditures). Must not spend on rejection.',
-  time: 'time(request, charge): reserve the actual action/turn/time or travel; synchronously call charge(reservation) once at the legal expenditure point, then finish execution. Return {status: completed|denied|interrupted}. Never complete a denied charge. Own interruption, longer-cast concentration, turn economy, and rest legality. For a finished legal long rest also return completedLongRest:true. Release uncommitted reservations. No deferred charge calls.',
+  time: 'time(request, charge): reserve actual action/turn/time or travel; call charge once at its legal expenditure point. Return {status: completed|denied|interrupted}. Own interruption, casting concentration, turn economy and rest legality. A longRest command needs the genuine recoveryEvent accepted by the shared state\'s verifyLongRest authority, not a completed boolean. Release uncommitted reservations. No deferred charge calls.',
   geometry: 'By op: return {ok, scope} for actual route/access/placement/observation; extra measurements are checked by the resolver. scope is an opaque bounded perception context, not facts. Apply world targeting rules, travel, occlusion, lighting, cover, lead, path, speech/hearing location, and actual sensor position as requested. A hypothetical route is not a traversed route.',
   perceive: 'Given only the authorized scope, observer and senses, return {observations:[{sense, subject,predicate,value,validUntil?,confidence?}]}. Certify every observation is perceptible by that body or sensor; identity facts must use actor-known, non-secret references. No omniscient inference.',
   skill: 'Source-reviewed skill adjudication, including whether a check is needed, dice/DC if applicable, and permitted outcome. Return {ok, source} (actual rule citation). A successful Influence attempt cannot override contact or knowledge limits.',
@@ -145,7 +145,7 @@ export class KnowledgeLedger {
 function record(ledger, actor, claims, event, provenance) {
   if (!claims.length) return [];
   const offset = (stores.get(ledger).get(actor) ?? []).length;
-  const rows = claims.map((claim, index) => copy({ ...claim, id: `${event.id}:${actor}:${offset + index + 1}`, sourceEvent: event.id,
+  const rows = claims.map((claim, index) => copy({ ...claim, id: `knowledge-${encodeURIComponent(actor)}-${offset + index + 1}`, sourceEvent: event.id,
     observedBy: [actor], at: event.at, provenance: { sourceId: event.trace.sourceId, recipients: [actor], ...provenance } }));
   const store = stores.get(ledger);
   store.set(actor, [...(store.get(actor) ?? []), ...rows]);
@@ -165,22 +165,42 @@ const ownMind = (hasLanguage, telepathic) => hasLanguage || telepathic;
 const listedForms = ['Bat', 'Cat', 'Frog', 'Hawk', 'Lizard', 'Octopus', 'Owl', 'Rat', 'Raven', 'Spider', 'Weasel'];
 const targetActions = new Set(['interview', 'animalInterview', 'report', 'familiarReport', 'thoughtRead', 'Legend Lore', 'Scrying', 'Speak with Dead']);
 
+// One opaque state per actual world/lifetime; all trusted source handlers in
+// that world reuse it. A new independent trial explicitly starts a fresh state.
+const informationStates = new WeakMap();
+export function createInformationState({verifyLongRest=null}={}) {
+  if(verifyLongRest!==null&&typeof verifyLongRest!=='function')throw new TypeError('missing recovery verifier');
+  const state=Object.freeze({});
+  informationStates.set(state,{ledger:new KnowledgeLedger(),repeat:new Map(),scryLock:new Map(),deadLock:new Map(),
+    events:new Map(),handles:new Map(),castsAt:new Map(),restEvents:new WeakSet(),transfers:new WeakMap(),
+    lastTime:-Infinity,verifyLongRest});
+  return state;
+}
+function serial(map,actor){const n=(map.get(actor)??0)+1;map.set(actor,n);return n;}
+function decisionFact(f) {
+  // Source receipts stay in the audit ledger. Technical event identifiers may
+  // depend on another actor's private activity and are not character knowledge.
+  const {sourceEvent,provenance,...visible}=f;
+  const {priorEvent,...reported}=provenance;
+  return {...visible,provenance:reported};
+}
+
 // The session object is trusted. Hand a player only projectDecision(actor),
 // with actor bound by the host; never hand out resolve, ledger, or receipts.
-export function createInformationResolver({ adapters, opportunities = [] }) {
-  const ledger = new KnowledgeLedger();
+export function createInformationResolver({ adapters, opportunities = [], state = createInformationState() }) {
+  const shared=informationStates.get(state);
+  if(!shared)throw new TypeError('foreign information state');
+  const {ledger,repeat,scryLock,deadLock,transfers}=shared;
   const menu = opportunities.map(o => new InformationOpportunity(o));
   const byId = new Map(menu.map(o => [o.id, o]));
   if (byId.size !== menu.length) throw new TypeError('Duplicate public opportunity ID');
-  const transfers = new WeakMap();
   const pendingActions = new WeakMap();
-  const repeat = new Map(), scryLock = new Map(), deadLock = new Map();
-  let lastTime = -Infinity, busy = false, eventCount = 0, handleCount = 0;
+  let busy = false;
   function now() {
     if (typeof adapters.now !== 'function') throw new Gap('callback:now');
     const value = adapters.now();
-    if (!number(value) || value < lastTime) throw new Gap('now: monotonic session seconds');
-    lastTime = value;
+    if (!number(value) || value < shared.lastTime) throw new Gap('now: monotonic shared-world seconds');
+    shared.lastTime = value;
     return value;
   }
   function call(name, request) {
@@ -192,7 +212,7 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
   }
   function known(actor, at) { return ledger.factsFor(actor).filter(f => fresh(f, at)); }
   function projectDecision(actor) {
-    const facts = known(actor, now());
+    const facts = known(actor, now()).map(decisionFact);
     const ids = new Set(facts.filter(f => f.predicate === 'identity' && f.value === true).map(f => f.subject));
     const thoughtIds = new Set(facts.filter(f => f.predicate === 'thoughtPresence' && f.value === true).map(f => f.subject));
     return copy({ facts, opportunities: menu.map(o => ({ id: o.id, label: o.label, method: o.method,
@@ -246,6 +266,26 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
     return copy({ status: 'received', facts: rows });
   }
 
+  function acceptRest(event,requiredActor=null) {
+    const at=now();
+    if(!obj(event)||event.kind!=='long-rest'||event.completed!==true||!text(event.actorId)||
+      !text(event.id)||event.at!==at||event.recoveryEvidence===undefined||
+      (requiredActor!==null&&event.actorId!==requiredActor)||!shared.verifyLongRest)
+      return copy({status:'rejected',reason:'actual completed recovery authority required'});
+    if(shared.restEvents.has(event))return copy({status:'rejected',reason:'recovery already observed'});
+    if((shared.castsAt.get(event.actorId)??-Infinity)>=event.at)
+      return copy({status:'rejected',reason:'recovery notification followed a later cast'});
+    try { if(shared.verifyLongRest(event)!==true)return copy({status:'rejected',reason:'foreign recovery'}); }
+    catch { return copy({status:'rejected',reason:'foreign or consumed recovery'}); }
+    shared.restEvents.add(event);repeat.delete(event.actorId);
+    // Scrying's 24-hour block and a corpse's 10-day block survive long rests.
+    return copy({status:'accepted',actor:event.actorId,eventId:event.id,at});
+  }
+  function acceptRecovery(event) {
+    if(busy)throw new Error('reentrant recovery notification');
+    return acceptRest(event);
+  }
+
   // Authority-only transaction API. Preparing quotes but neither advances time
   // nor spends. The common scheduler owns the opaque handle until it finishes.
   function prepare(command) {
@@ -296,7 +336,8 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
 
   function* execute(command) {
     let at = null, c, costs = [], delivery = null, claims = [], skillSources = [], payment = 'none', timer = 'none', effective=null;
-    const id = `information-${++eventCount}`;
+    const who=typeof command?.actor==='string'?command.actor:null;
+    const id = `information-${JSON.stringify([who,serial(shared.events,who)])}`;
     function finish(status, detail = {}) {
       const e = copy({ id, actor: c?.actor ?? null, method: c?.method ?? null, at, status, ...detail,
         trace: { sourceId: c?.d?.sourceId ?? null, skillSources, timing: effective?.timing??c?.d?.timing??null,
@@ -414,6 +455,7 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
       if (timer !== 'completed') return finish(timer);
       if (payment !== 'paid') throw new Gap('time:completion without accepted payment');
       if (at - began < (effective.timing.minimumSeconds ?? 0)) throw new Gap('time:completed before cast duration');
+      if(rules)shared.castsAt.set(actor,at);
       if (followKey) {
         const latest = get(followKey, method === 'thoughtResist');
         if (!latest || latest.castEvent !== active.castEvent || !legalThoughtTurn(latest)) return finish('failed');
@@ -454,7 +496,7 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
           data.sensed = [];
           for (const row of field(r, 'candidates', Array.isArray, where)) {
             if (distance(row, where) > 30 || field(row, 'blocked', bool, where) || !ownMind(field(row, 'hasLanguage', bool, where), field(row, 'telepathic', bool, where))) continue;
-            const handle = `sensed-${actor}-${++handleCount}`;
+            const handle = `sensed-${encodeURIComponent(actor)}-${serial(shared.handles,actor)}`;
             data.sensed.push({ handle, target: field(row, 'target', text, where) });
             add(handle, 'thoughtPresence', true, { validUntil: e.expiresAt });
           }
@@ -490,8 +532,7 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
       function perform() {
         switch (method) {
           case 'longRest':
-            if (execution.completedLongRest !== true) throw new Gap('time:verified completed long rest');
-            repeat.delete(actor);
+            if (acceptRest(execution.recoveryEvent,actor).status!=='accepted') throw new Gap('time:verified applied long-rest receipt');
             return 'resolved';
           case 'observe': case 'investigate': case 'scout': case 'familiarScout': {
             const l = method === 'familiarScout' ? link('body') : null;
@@ -695,5 +736,5 @@ export function createInformationResolver({ adapters, opportunities = [] }) {
       throw e;
     }
   }
-  return Object.freeze({ ledger, projectDecision, validate, prepare, charge, finish:finishAction, resolve, receive });
+  return Object.freeze({ ledger, projectDecision, validate, prepare, charge, finish:finishAction, resolve, receive, acceptRecovery });
 }

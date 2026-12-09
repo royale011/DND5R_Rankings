@@ -9,7 +9,7 @@ import {AdventureSession} from './session.mjs';
 import {RestAuthority} from './rest.mjs';
 import {createCapabilityCatalog,discoverCapabilities} from './capabilities.mjs';
 import {createPreparationPlanner} from './preparation.mjs';
-import {createInformationResolver,describeAction} from './information.mjs';
+import {createInformationResolver,createInformationState,describeAction} from './information.mjs';
 import {chooseDispatch,investigationPrior} from './dispatch_policy.mjs';
 
 const root = new URL('../',import.meta.url), hash = b => createHash('sha256').update(b).digest('hex');
@@ -88,7 +88,8 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
   // Synchronous authority seam: resolve -> time(req,charge) -> real session reservation.
   // Only the session advances seconds. Only pay(), called INSIDE charge by the resolver,
   // calls the native commit. Session completion here means the interval elapsed, NOT that facts were obtained.
-  const info=createInformationResolver({opportunities,adapters:{
+  const informationState=createInformationState({verifyLongRest:event=>restAuthority.consume(event,'information')===event});
+  const info=createInformationResolver({state:informationState,opportunities,adapters:{
     now:()=>session.now,
     components(){const p=pending,g=planner.access.grants.find(g=>g.resource===p.method);return {ok:!!g && inventory[p.id].allows(p.method,p.desc.components,g)};},
     quote(){const p=pending, q=ready(p)[0]; if(!q) return {ok:false};
@@ -167,6 +168,7 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
       if(result.status!=='finished')return {ok:false,reason:'actual rest period unfinished'};
       const applied=restAuthority.apply(result.recovery);
       if(applied.status!=='applied')return {ok:false,reason:'actual recovery refused'};
+      check(info.acceptRecovery(applied.event).status==='accepted','information did not observe the actual recovery');
       const event=restAuthority.consume(applied.event,'preparation');
       return {ok:true,recovery:event.recoveryEvidence,completionEvent:event};
     },

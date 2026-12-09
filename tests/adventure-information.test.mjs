@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createInformationResolver, describeAction, SPELLS } from '../strength/adventure/information.mjs';
+import { createInformationResolver, createInformationState, describeAction, SPELLS } from '../strength/adventure/information.mjs';
+import {RestAuthority} from '../strength/adventure/rest.mjs';
 
 // Synthetic world/Actor-ledger fixtures. They supply adjudication inputs and
 // stub transactions, not spell outcomes, probability thresholds, or modifiers.
-function fixture(overrides = {}) {
+function fixture(overrides = {}, state) {
   let clock = 0;
   const effects = new Map(), calls = [];
   const key = (owner, spell) => JSON.stringify([owner, spell]);
@@ -32,7 +33,7 @@ function fixture(overrides = {}) {
     return fn(...xs);
   }]));
   function session(methods, publicLists = {}) {
-    return createInformationResolver({ adapters: traced, opportunities: methods.map(method => ({ id: method, method, label: method,
+    return createInformationResolver({ state, adapters: traced, opportunities: methods.map(method => ({ id: method, method, label: method,
       ...(publicLists[method] ? { targets: publicLists[method] } : {}) })) });
   }
   return { adapters, calls, session, advance: seconds => { clock += seconds; } };
@@ -86,7 +87,8 @@ test('paid investigation observes only permitted senses; transfer needs actual d
   assert.deepEqual(e.trace.skillSources, ['fixture:investigation procedure']);
   const fact = s.projectDecision('scout').facts.find(x => x.predicate === 'seamPresent');
   assert.equal(fact.value, true);
-  assert.equal(fact.sourceEvent, e.id);
+  assert.equal(fact.sourceEvent,undefined);
+  assert.equal(s.ledger.factsFor('scout').find(f=>f.id===fact.id).sourceEvent,e.id);
   assert.deepEqual(fact.observedBy, ['scout']);
   assert.ok(!s.ledger.factsFor('scout').some(x => x.subject === 'private fixture'));
   for (const state of ['separated', 'delayed']) {
@@ -177,18 +179,23 @@ test('a corpse supplies lifetime information only; hostile answers are reports; 
 });
 
 test('repeated divinations roll the cumulative d100 thresholds; only a completed long rest resets them', () => {
-  let rest = false, w;
+  let rest = false, w,authority,revision=0;
+  const state=createInformationState({verifyLongRest:e=>authority.consume(e,'information')===e});
   const rolls = [25, 51, 75, 100, 25];
   w = fixture({
     time: (req, charge) => {
       if (req.method === 'longRest' && !rest) return { status: 'denied' };
       if (!charge('fixture reservation')) return { status: 'denied' };
+      if(req.method==='longRest')authority.begin('caster','long');
       w.advance(req.method === 'longRest' ? 28800 : req.timing.minimumSeconds);
-      return { status: 'completed', ...(req.method === 'longRest' ? { completedLongRest: true } : {}) };
+      const recoveryEvent=req.method==='longRest'?authority.apply(authority.finish('caster').recovery).event:null;
+      return { status: 'completed', ...(recoveryEvent?{recoveryEvent}:{}) };
     },
     dice: () => ({ roll: rolls.shift() }),
     oracle: ({ op }) => op === 'validate' ? { ok: true } : { answer: 'The watch changes at dusk.' }
-  });
+  },state);
+  authority=new RestAuthority({clock:w.adapters.now,health:()=>({hp:1,dead:false}),revision:()=>revision,
+    actors:[{id:'caster',lastLongRestFinished:-57600}],recover:()=>({ok:true,evidence:{revision:++revision}})});
   const s = w.session(['Divination', 'longRest']);
   const ask = () => cast(s, 'caster', 'Divination', { question: 'When does the watch change?', about: 'the watch change', when: w.adapters.now() + 60 });
   assert.equal(ask().status, 'resolved');
@@ -204,6 +211,61 @@ test('repeated divinations roll the cumulative d100 thresholds; only a completed
   assert.equal(ask().status, 'resolved');
   assert.equal(ask().status, 'no-answer');
   assert.deepEqual(w.calls.filter(x => x.name === 'dice').map(x => [x.request.sides, x.request.chancePercent]), [[100, 25], [100, 50], [100, 75], [100, 100], [100, 25]]);
+});
+
+test('shared handlers preserve knowledge without exposing another actor private event sequence',()=>{
+  function world(extra){
+    const state=createInformationState(),w=fixture({geometry:()=>access,
+      perceive:({observer})=>({observations:observer==='other'?[{sense:'sight',subject:'private',predicate:'answer',value:42}]:
+        [identity('prep'),{sense:'sight',subject:'gate',predicate:'open',value:true}]}),communication:()=>({ok:true})},state);
+    const first=w.session(['observe','report']);
+    if(extra)action(first,'other','observe');
+    const observed=action(first,'scout','observe'),view=first.projectDecision('scout');
+    const second=w.session(['observe','report']);
+    assert.deepEqual(second.projectDecision('scout'),view);
+    assert.deepEqual(second.projectDecision('prep').facts,[]);
+    const gate=view.facts.find(f=>f.predicate==='open');
+    const report=action(second,'scout','report',{to:'prep',factIds:[gate.id]});
+    assert.equal(report.status,'resolved');assert.equal(first.receive(report).status,'received');
+    assert.equal(second.projectDecision('prep').facts[0].value,true);
+    assert.equal(first.receive(report).status,'rejected');
+    return {observed,view};
+  }
+  assert.deepEqual(world(false),world(true));
+});
+
+test('genuine recovery resets only divination repeats, across resolver instances',()=>{
+  let authority,revision=0;
+  const state=createInformationState({verifyLongRest:e=>authority.consume(e,'information')===e});
+  const w=fixture({
+    geometry:({op})=>op==='scryProfile'?{ok:true,samePlane:true,key:'canonical-person',acquaintance:'firsthand',connection:'none'}:access,
+    perceive:()=>({observations:[identity('person'),identity('corpse')]}),save:()=>({success:true}),
+    corpse:()=>({ok:true,key:'canonical-corpse',distanceFt:5,hasMouth:true,undeadAtDeath:false,diedAt:-1}),
+    oracle:({op})=>op==='validate'?{ok:true}:{answer:'The watch changes at dusk.'},dice:()=>({roll:100})
+  },state);
+  authority=new RestAuthority({clock:w.adapters.now,health:()=>({hp:1,dead:false}),revision:()=>revision,
+    actors:[{id:'caster',lastLongRestFinished:-57600}],recover:()=>({ok:true,evidence:{revision:++revision}})});
+  const fresh=()=>w.session(['observe','Scrying','Speak with Dead','Divination','longRest']);
+  const ask=s=>cast(s,'caster','Divination',{question:'When does the watch change?',about:'the watch',when:w.adapters.now()+60});
+  let s=fresh();action(s,'caster','observe');ask(s);
+  s=fresh();ask(s);assert.equal(w.calls.filter(c=>c.name==='dice').at(-1).request.chancePercent,25);
+  assert.equal(cast(s,'caster','Scrying',{target:'person',mode:'creature'}).status,'no-answer');
+  assert.equal(cast(s,'caster','Speak with Dead',{target:'corpse'}).status,'resolved');
+  const counterfeit=action(s,'caster','longRest');
+  assert.equal(counterfeit.status,'unsupported'); // bare completedLongRest:true cannot reset
+  authority.begin('caster','long');w.advance(28800);
+  const event=authority.apply(authority.finish('caster').recovery).event;
+  assert.equal(s.acceptRecovery({...event}).status,'rejected');
+  s=fresh();assert.equal(s.acceptRecovery(event).status,'accepted');
+  const rolls=w.calls.filter(c=>c.name==='dice').length;ask(s);
+  assert.equal(w.calls.filter(c=>c.name==='dice').length,rolls);
+  assert.equal(s.acceptRecovery(event).status,'rejected');
+  assert.equal(cast(fresh(),'caster','Scrying',{target:'person',mode:'creature'}).status,'invalid');
+  assert.equal(cast(fresh(),'caster','Speak with Dead',{target:'corpse'}).status,'no-answer');
+  authority.begin('caster','short');w.advance(3600);
+  const short=authority.apply(authority.finish('caster').recovery).event;
+  assert.equal(s.acceptRecovery(short).status,'rejected');ask(s);
+  assert.equal(w.calls.filter(c=>c.name==='dice').at(-1).request.chancePercent,25);
 });
 
 test('Commune distinguishes a correct negative, unclear, and cast-level no answer', () => {

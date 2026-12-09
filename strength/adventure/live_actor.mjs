@@ -21,13 +21,14 @@ export function nativeBridge({actor:a, dice, access, descriptor, inventory, gaps
   const id = a.p.adventureActorId;
   function snapshot() {
     const inv = inventory.read();
+    const {revision:inventoryRevision,...visibleInventory}=inv;
     // Allowlist, not object spread: no profile, world, scenario, plan cache or effect DB.
     const state = canonical({hp:a.hp, dead:a.dead, incapacitated:a.hp <= 0, temp:a.temp, hd:a.hd,
       slots:a.slots, maxSlots:a.p.slots, prepared:names(a.prepared), arcanum:names(a.arcanum), used:names(a.used), con:a.con,
       channel:a.channel, spent:a.spent, slotTurn:!!a.slotTurn, rageOn:a.rageOn, bonus:a.bonus, reaction:a.react,
       surge:a.surge, dawn:a.dawn, exhaust:a.exhaust, mod:a.p.mod, stat:a.p.stat,
-      advantage:a.p.adv,checkFloor:a.p.floor,inventory:inv});
-    return {version:digest([id,access()?.revision ?? 0,state,inv.revision]),state};
+      advantage:a.p.adv,checkFloor:a.p.floor,inventory:visibleInventory});
+    return {version:digest([id,access()?.revision ?? 0,state,inventoryRevision]),state};
   }
   function enumerate({claim}, s) {
     if (s.version !== snapshot().version || !claim || a.hp <= 0 || a.dead) return [];

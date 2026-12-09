@@ -23,6 +23,9 @@ class LivePilotTests(unittest.TestCase):
         cls.bundle=Path(out.strip().splitlines()[-1]);cls.cases={}
         cls.manifest=json.loads((cls.bundle/'manifest.json').read_bytes())
         assert hashlib.sha256((cls.bundle/'manifest.json').read_bytes()).hexdigest()==cls.bundle.name
+        for path in cls.bundle.rglob('function-engine.json'):
+            inner=json.loads(path.read_bytes())
+            assert all(hashlib.sha256((path.parent/name).read_bytes()).hexdigest()==value for name,value in inner.items())
 
     @classmethod
     def tearDownClass(cls):

@@ -3,7 +3,7 @@ import {pathToFileURL} from 'node:url';
 const [dir,which]=process.argv.slice(2),mod=n=>import(pathToFileURL(dir+'/adventure/'+n+'.mjs'));
 const {loadEdition,openSelected}=await mod('native_source'),{Dice,Actor}=await mod('native');
 const E=loadEdition(),I=E.index;
-const [cls,level]={plane:['Cleric',17],commune:['Cleric',10],grand:['Cleric',20],book:['Wizard',9],arcanum:['Warlock',17],wish:['Wizard',17]}[which];
+const [cls,level]={plane:['Cleric',17],commune:['Cleric',10],grand:['Cleric',20],'grand-cooling':['Cleric',20],book:['Wizard',9],arcanum:['Warlock',17],wish:['Wizard',17]}[which];
 const pick=`${cls}:${level}:0:0:0:0`,sel=E.packet.selections[pick],p=sel.profile;
 const grants=[],dice=new Dice(834),id='traveller',source=I.feature(cls,cls==='Warlock'?'Pact Magic':'Spellcasting',1);
 function grant(n,route,ref,acquisition,extra={}){
@@ -17,7 +17,7 @@ let target,g,bookHeld=true,fork=false,speech=true,freeHand=true,revision=0,now=0
 const direct=(n,ref)=>grant(n,'direct',ref,'acquired');
 if(which==='plane'){target='Plane Shift';assert.ok(represented.has(target));g=ordinary(target);}
 if(which==='commune'){target='Commune';ordinary(target);g=direct(target,I.feature(cls,'Divine Intervention',10));}
-if(which==='grand'){target='Plane Shift';g=direct(target,I.feature(cls,'Greater Divine Intervention',20));}
+if(which.startsWith('grand')){target='Plane Shift';g=direct(target,I.feature(cls,'Greater Divine Intervention',20));}
 if(which==='book'){
   const candidates=[...represented].filter(n=>I.describe(I.print(n),'ritual')?.rules.ritual && sel.world.spells[n].ritual);
   target=candidates.find(n=>!p.known.includes(n))??candidates[0];assert.ok(target,'source selection needs a represented ritual');
@@ -47,7 +47,7 @@ const inventory={read:()=>({revision,canSpeak:speech,freeHand,materialStock,held
     return true;
   }};
 const H=openSelected({edition:E,pick,actorId:id,grants,inventory,clock:()=>now,dice,lastLongRestFinished:null,
-  interventionHistory:which==='grand'?{remainingLongRests:0,evidence:'fixture:initially-unspent-feature'}:null});
+  interventionHistory:which.startsWith('grand')?{remainingLongRests:which==='grand-cooling'?2:0,evidence:'fixture:explicit-initial-history'}:null});
 assert.ok(H.actor instanceof Actor);assert.deepEqual(H.actor.slots,p.slots);
 const io=H.io,req=(route,gg=g)=>({claim:{spell:gg.resource,grantId:gg.id,route}});
 function quotes(r){const before=io.snapshot(),offers=io.enumerate(r,before);assert.deepEqual(io.snapshot(),before,'quote mutated live state');return offers;}
@@ -76,6 +76,10 @@ if(which==='plane'){
   // Native default precedence with material available is slot, not DI.
   assert.equal(H.actor.can(target,5,{material:true})[0],'slot');pay(r,q);assert.deepEqual(H.actor.slots,slots);assert.equal(H.actor.di,false);
   assert.deepEqual(quotes(r),[]);rest('short');assert.deepEqual(quotes(r),[]);rest('long');assert.equal(quotes(r).length,1);
+}else if(which==='grand-cooling'){
+  const r=req('grand');assert.deepEqual(quotes(r),[]);assert.equal(H.actor.di,false);
+  rest('long');assert.equal(io.snapshot().state.diLongRests,1);assert.equal(H.actor.di,false);
+  rest('long');assert.equal(io.snapshot().state.diLongRests,0);assert.equal(H.actor.di,true);assert.equal(quotes(r).length,1);
 }else if(which==='grand'){
   const r=req('grand'),rs=H.actor.slots.slice(),[q]=quotes(r);assert.ok(q);assert.equal(q.cost.cast.components.verbal,true);assert.deepEqual(q.cost.cast.components.materials,[]);
   pay(r,q);const count=io.snapshot().state.diLongRests;assert.ok(count>=2&&count<=8);assert.deepEqual(H.actor.slots,rs);

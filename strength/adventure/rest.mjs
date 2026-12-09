@@ -7,7 +7,7 @@ function frozen(x){return Object.freeze(structuredClone(x));}
 
 export class RestAuthority {
   #clock;#health;#recover;#revision;#lastTime=0;#actors=new Map();#pending=new WeakMap();#completed=new WeakSet();#consumed=new WeakMap();#events=[];#seq=0;
-  constructor({clock,health,recover,revision,actors,consumers=['preparation','recovery-observers']}){
+  constructor({clock,health,recover,revision,actors,consumers=['preparation','recovery-observers','information']}){
     for(const f of [clock,health,recover,revision])check(typeof f==='function','rest authority requires real clock, health, revision and recovery IO');
     this.#clock=clock;this.#health=health;this.#recover=recover;this.#revision=revision;
     this.consumers=Object.freeze([...consumers]);

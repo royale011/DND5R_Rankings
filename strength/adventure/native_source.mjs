@@ -65,7 +65,7 @@ export function openSelected({edition:E,pick,actorId:id,grants,inventory,clock,d
     check(cls==='Cleric'&&p.level>=10&&Number.isSafeInteger(interventionHistory.remainingLongRests)&&
       interventionHistory.remainingLongRests>=0&&interventionHistory.remainingLongRests<=8&&
       typeof interventionHistory.evidence==='string'&&interventionHistory.evidence,'missing qualified intervention history');
-    p.readyDI=interventionHistory.remainingLongRests===0;
+    p.readyDI=true; // daily capacity; the actual remaining cooldown lives outside reconstruction
     profileCorrections.push({field:'readyDI',meaning:'explicit initial resource history',...interventionHistory});
   }
   check(p.level===sel.level,'source selection level mismatch');
@@ -112,6 +112,7 @@ export function openSelected({edition:E,pick,actorId:id,grants,inventory,clock,d
   world.clericSet=new Set([...(Array.isArray(world.clericSet)?world.clericSet:[]),...admitted.filter(g=>cls==='Cleric' && isOrdinary(g)).map(g=>g.resource)]);
   world.adventurePrepared=Object.create(null);world.adventurePrepared[id]={prepared:[...s.prepared],arcanum:[...s.arcanum]};
   const actor=new Actor(p,world,0,0,'original');
+  if(interventionHistory?.remainingLongRests>0)actor.di=false;
   let rests;
   const cooldowns=new RestCooldowns({acceptLongRest:event=>rests.consume(event,'recovery-observers')===event});
   if(interventionHistory?.remainingLongRests>0)cooldowns.start(id,'Divine Intervention',interventionHistory.remainingLongRests,

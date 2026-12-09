@@ -32,6 +32,14 @@ def tree(root):
     return {p.relative_to(root).as_posix(): sha(p.read_bytes()) for p in sorted(root.rglob('*')) if p.is_file()}
 
 
+def refresh_runtime_manifests(root):
+    """A copied, modified runtime needs its OWN truthful inner manifest."""
+    for path in Path(root).rglob('function-engine.json'):
+        files={p.relative_to(path.parent).as_posix():sha(p.read_bytes())
+               for p in sorted(path.parent.rglob('*')) if p.is_file() and p!=path}
+        path.write_bytes(encode(files))
+
+
 def ref(path, section, name):
     b = (ROOT / path).read_bytes()
     rows = json.loads(b)[section]
@@ -92,6 +100,7 @@ def build(work):
                   'legacy_tree_sha256':sha(encode(legacy)),'legacy_actor_sha256':sha(b),'actor_path':kernel.relative_to(bundle).as_posix(),
                   'information_source':info.relative_to(ROOT).as_posix()}
         write(bundle/'packet.json',encode(packet))
+        refresh_runtime_manifests(bundle)
         manifest = tree(bundle); address = sha(encode(manifest)); write(bundle/'manifest.json',encode(manifest))
         if tree(original)!=legacy: raise RuntimeError('original executable changed')
         dest = work/address

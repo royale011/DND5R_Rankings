@@ -20,7 +20,7 @@ class NativeEditionTests(unittest.TestCase):
         cls.edition=Path(out.strip().splitlines()[-1])
         assert cls.edition.parent==Path(cls.temp.name)
     def test_source_payments(self):
-        for case in ['plane','commune','grand','book','arcanum','wish']:
+        for case in ['plane','commune','grand','grand-cooling','book','arcanum','wish']:
             with self.subTest(case=case):
                 subprocess.run(['node',str(ROOT/'tests/adventure_native_payments.mjs'),str(self.edition),case],cwd=ROOT,check=True)
 

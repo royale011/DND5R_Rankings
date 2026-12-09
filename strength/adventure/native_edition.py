@@ -11,7 +11,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from .live_pilot import ROOT, HERE, OLD, NEW, materialize, encode, sha, tree, write
+from .live_pilot import ROOT, HERE, OLD, NEW, materialize, encode, sha, tree, write, refresh_runtime_manifests
 
 EDITION = 'adventure-native-payments-v1'
 
@@ -111,6 +111,7 @@ def build(work, picks, *, variant, paid):
         write(dest/'packet.json', encode(dict(edition=EDITION, selections=selections, index=index(), nativePath=path,
                                             producerSha256=sha(Path(__file__).read_bytes()), originalNative=legacy[path],
                                             legacyTree=sha(encode(legacy)))))
+        refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         address = sha(manifest)
         write(dest/'manifest.json', manifest)

@@ -12,7 +12,7 @@ import tempfile
 from pathlib import Path
 
 from . import native_edition as parent
-from .live_pilot import HERE, ROOT, encode, sha, tree, write
+from .live_pilot import HERE, ROOT, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import once
 
 EDITION = 'adventure-native-battle-steps-v1'
@@ -122,6 +122,7 @@ def build(work, picks, *, variant='same', paid=False):
         packet.update(edition=EDITION, paymentEdition=base.name, originalCombat=sha(original),
                       combatPath=combat.relative_to(dest).as_posix(), battleProducer=sha(Path(__file__).read_bytes()))
         (dest/'packet.json').write_bytes(encode(packet))
+        refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         address = sha(manifest)
         write(dest/'manifest.json', manifest)
