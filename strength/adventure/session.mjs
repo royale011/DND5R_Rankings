@@ -70,6 +70,7 @@ export class AdventureSession {
   #knowledge;
   #geometry;
   #deadline;
+  #verification = null;
   #closed = false;
   #busy = false;
   #opportunities = new Map();
@@ -88,7 +89,7 @@ export class AdventureSession {
 
   constructor({actors, entities = [], zones, edges = [], predicates = [], objectives = [],
     briefing = null, sourceSnapshot, adapters, knowledgeView, geometry, deadline = null,
-    opportunities = [], worldEvents = []}) {
+    verification = null, opportunities = [], worldEvents = []}) {
     this.#briefing = data(briefing);
     this.#knowledge = {knowledgeView};
     this.#geometry = geometry;
@@ -109,15 +110,29 @@ export class AdventureSession {
       this.#place(this.#ledger, e.id);
     }
     // Copy the reviewed method table, without cloning its closures.
-    this.#adapters = index(adapters.map(a => Object.freeze({...a, testRefs: data(a.testRefs)})), 'adapter');
-    const stamps = [...this.#adapters.values()].map(({id, sourceRef, testRefs, edition}) => {
+    this.#adapters = index(adapters.map(a => Object.freeze({...a, testRefs: data(a.testRefs), observes: data(a.observes ?? [])})), 'adapter');
+    const stamps = [...this.#adapters.values()].map(({id, sourceRef, testRefs, edition, observes}) => {
       requireThat(name(sourceRef) && name(edition) && Array.isArray(testRefs) && testRefs.length &&
         testRefs.every(name), 'adapter needs source, edition and test references');
-      return {id, sourceRef, testRefs, edition};
+      requireThat(Array.isArray(observes) && observes.every(name), 'invalid observation channels');
+      return {id, sourceRef, testRefs, edition, ...(observes.length ? {observes} : {})};
     });
     this.#manifest = data({sourceSnapshot, adapters: stamps});
     this.#deadline = data(deadline);
     requireThat(deadline === null || (seconds(deadline.at) && name(deadline.sourceRef)), 'invalid deadline');
+    // Optional authority-only evidence header. Static roster roles and authored clock
+    // landmarks, not a second mutable inventory, actor model or ticking clock.
+    if (verification !== null) {
+      const {groups = {}, times = {}, sourceRef} = data(verification);
+      const party = actors.filter(a => a.role !== 'npc').map(a => a.id);
+      const npc = actors.filter(a => a.role === 'npc').map(a => a.id);
+      requireThat(name(sourceRef) && !Object.hasOwn(groups, 'party') && !Object.hasOwn(groups, 'npc'), 'invalid verification header');
+      for (const ids of Object.values(groups)) requireThat(Array.isArray(ids) && ids.length > 0 && ids.length <= 1024 &&
+        new Set(ids).size === ids.length && ids.every(id => this.#ledger.has(id)), 'invalid verification roster');
+      for (const at of Object.values(times)) requireThat(seconds(at), 'invalid verification time');
+      this.#verification = data({groups:{...groups, party, npc}, times, sourceRef, zones:[...this.#zones.keys()],
+        deadline:this.#deadline, positions:this.#positions(), actors:this.#all()});
+    }
     this.#predicates = index(data(predicates), 'predicate');
     this.#objectives = index(data(objectives), 'objective');
     for (const p of this.#predicates.values()) {
@@ -142,6 +157,7 @@ export class AdventureSession {
   get now() { return this.#now; }
   manifest() { return this.#manifest; }
   audit() { return Object.freeze([...this.#events]); }
+  verificationHeader() { return this.#verification; }
   trace(limit = 20) {
     requireThat(seconds(limit), 'invalid trace limit');
     return Object.freeze(limit ? this.#events.slice(-limit) : []);
@@ -289,7 +305,8 @@ export class AdventureSession {
       requireThat(this.#able(own), 'actor dead or incapacitated');
       requireThat(own.version === q.version, 'stale quote version');
       requireThat(!this.#occupiedBy(q.actorId, q.plan.channel), 'actor occupied in this action channel');
-      requireThat(same(q.plan, this.#plan(q.actorId, q.adapter, q.attempt, own)), 'stale declaration');
+      const rechecked = this.#plan(q.actorId, q.adapter, q.attempt, own);
+      requireThat(same(q.plan, rechecked), 'stale declaration');
       const begin = callback(q.adapter, 'begin');
       callback(q.adapter, 'resolve');
       if (q.plan.onInterrupt) callback(q.adapter, 'interrupt');
@@ -388,7 +405,7 @@ export class AdventureSession {
       this.#accepted(d);
       requireThat(!d.interruptActors.length, 'only world events can request interruptions');
       requireThat(!a.plan.rest || (!d.apply && !d.effects.length), 'rest recovery must use finishRest only');
-      const next = this.#stage(d.effects);
+      const next = this.#stage(d.effects, a.adapter);
       if (d.apply) callback(a.adapter, 'apply');
       if (a.plan.payment?.timing === 'success') this.#charge(a, 'success');
       this.#apply(a, Object.freeze({...ctx, own: this.#snapshot(a.actorId), paid: a.paid}), d);
@@ -469,7 +486,7 @@ export class AdventureSession {
       this.#accepted(d);
       requireThat(d.interruptActors.every(id => this.#actors.has(id)) &&
         new Set(d.interruptActors).size === d.interruptActors.length, 'invalid world interruption targets');
-      const next = this.#stage(d.effects);
+      const next = this.#stage(d.effects, w.adapter);
       this.#apply(w, ctx, d);
       this.#record('world', w, before, {...this.#install(next), effects: d.effects, information});
       for (const id of d.interruptActors) {
@@ -521,11 +538,19 @@ export class AdventureSession {
   // not. The reviewed handler attests to duration, reach and capacity units. Loads
   // account for each moved identity, including followers (0 units if the rule says
   // so). No implicit return trip, interchange of passengers, or handoff on arrival.
-  #stage(effects) {
+  #stage(effects, adapter) {
     if (!effects.length) return this.#ledger;
     const next = new Map(this.#ledger);
+    const samples = new Set();
     for (const e of effects) {
-      if (e.kind === 'custody') {
+      if (e.kind === 'observed') {
+        // A reviewed mechanism reports its concrete reading, never the outcome
+        // of an objective. Messages, declarations and apply payloads aren't readings.
+        const pair = JSON.stringify([e.subject,e.field]);
+        requireThat(this.#verification && adapter.observes.includes(e.field) && name(e.subject) && name(e.value) &&
+          Object.keys(e).length === 4 && !samples.has(pair), 'unbound, duplicate or malformed world observation');
+        samples.add(pair);
+      } else if (e.kind === 'custody') {
         const item = next.get(e.entityId);
         requireThat(item && item.kind !== 'actor' && item.holder === e.fromHolder && e.fromHolder !== e.toHolder &&
           this.#place(next, e.entityId) === e.at && (e.toHolder === null || this.#place(next, e.toHolder) === e.at),
@@ -561,6 +586,7 @@ export class AdventureSession {
   #install(next) {
     const delivered = new Set();
     const predicates = [];
+    const changes = [];
     if (next !== this.#ledger) {
       for (const p of this.#predicates.values()) {
         if (this.#now < (p.before ?? Infinity) && this.#now < (this.#deadline?.at ?? Infinity) &&
@@ -570,9 +596,13 @@ export class AdventureSession {
           delivered.add(p.entityId);
         }
       }
+      if (this.#verification) for (const [id, row] of next) {
+        const at = this.#place(next, id), from = this.#place(this.#ledger, id), oldHolder = this.#ledger.get(id).holder;
+        if (from !== at || oldHolder !== row.holder) changes.push({id, from, at, oldHolder, holder:row.holder});
+      }
       this.#ledger = next;
     }
-    return {delivered: [...delivered], predicates};
+    return {delivered: [...delivered], predicates, ...(this.#verification ? {changes} : {})};
   }
   #emit(type, fields) {
     const event = data({id: `e${this.#events.length + 1}`, type, at: this.#now, ...fields});
@@ -586,6 +616,7 @@ export class AdventureSession {
       occupancy: a.plan.occupancy ?? null, quotedVersion: a.version ?? null, adapterId: a.adapter.id,
       edition: a.adapter.edition, sourceRef: a.sourceRef ?? a.adapter.sourceRef, adapterSourceRef: a.adapter.sourceRef,
       opportunity: a.opportunity ?? null, payment: a.plan.payment ? {path: a.path, cost: a.cost,
+        ...(this.#verification ? {claim:a.plan.payment.claim} : {}),
         timing: a.plan.payment.timing, paid: a.paid} : null, before, after: this.#all(),
       delivered: [], information: a.plan.information, ...extra});
   }

@@ -1,6 +1,10 @@
 """Build a party casting edition in a fresh process, outside the repository.
 
 python -m strength.adventure.party_edition --work /tmp/party --pick Wizard:17:0:0:0:0 --pick Cleric:17:0:0:0:0
+
+Optional --growth-choices FILE: JSON object keyed by exact --pick strings. Each
+value has ONLY growth (ordered arrays of Name|Source UIDs, one per Wizard
+level) and prepared (ordinary spell names). Unspecified picks stay fixed.
 """
 from __future__ import annotations
 
@@ -12,6 +16,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
+from strength.function.core import packed
 from . import inputs, source_access
 from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import isolate, source_rows
@@ -235,9 +240,36 @@ def qualify(sel, spells, features):
     sel.update(classFeatures=[r['ref'] for r in owned], rules=rules, direct=direct, bindingGaps=missing)
 
 
-def build(work, picks, *, variant='same', paid=False):
+def _initial_growth(pick, inp, projection, original, choices):
+    """Replay only on the joined parent. No caller-supplied grant, profile or hash."""
+    from .wizard_growth import select_base, EDITION as growth_edition
+    derive = select_base(inp, original['family'], original['alternative'])
+    result = derive(**choices)
+    child, a = result['sourcePacket'], result['access']
+    parent = child['parent']
+    require(parent['pick'] == pick and all(parent[k] == v for k, v in original.items() if k not in ('access', 'profile'))
+            and parent['accessSha256'] == source_access.stamp(original['access'])
+            and parent['profileSha256'] == source_access.stamp(original['profile']), 'growth parent differs from original join')
+    h = source_access.stamp(child)
+    require(child['edition'] == growth_edition and child['phase'] == 'initial-build-before-briefing' and
+            h == result['sourcePacketSha256'] == a['input_sha256'] and result['accessSha256'] == source_access.stamp(a) and
+            a['profile_sha256'] == source_access.stamp(child['profile']) and child['familyWeight'] == original['familyWeight'],
+            'inconsistent derived initial build')
+    # The child source packet points to /profile; its projection is a single
+    # alternative at the root (empty JSON pointer), NOT at the parent pointer.
+    selection = dict(original, sourceId=f'{growth_edition}:{h}#/profile', inputSha256=h, pointer='/profile',
+                     accessPointer='', projectionSha256=result['accessSha256'], producerSha256=child['producer']['sha256'],
+                     sourcePacket=child, parentProducers=projection['producers'], profile=child['profile'], access=a)
+    return selection, result['sources']
+
+
+def build(work, picks, *, variant='same', paid=False, growth_choices=None):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
+    growth_choices = {} if growth_choices is None else growth_choices
+    require(isinstance(growth_choices, dict) and growth_choices.keys() <= set(picks), 'growth choices must map exact selected picks')
+    for choice in growth_choices.values():
+        require(isinstance(choice, dict) and choice.keys() == {'growth', 'prepared'}, 'expected only growth and prepared')
     os.environ['DND5R_SOURCE_ONLY_ROSTER'] = '1'
     from strength.function.cold_context import Cold
     work.mkdir(parents=True, exist_ok=True)
@@ -254,6 +286,9 @@ def build(work, picks, *, variant='same', paid=False):
             cache[key] = (inputs.produce(cls, key[1], **opts), source_access.build(cls, key[1], **opts))
         inp, access = cache[key]
         sel = join(pick, inp, access)
+        growth_sources = []
+        if pick in growth_choices:
+            sel, growth_sources = _initial_growth(pick, inp, access, sel, growth_choices[pick])
         qualify(sel, spells, features)
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
@@ -261,7 +296,7 @@ def build(work, picks, *, variant='same', paid=False):
         # Only export the public manifest. Membership witnesses can be pointers
         # into generated lists; a sourceId is never parsed as a rule.
         extra = [sel['toolsRequired']['groupRef']] if 'toolsRequired' in sel else []
-        for ref in [*access['sources'], *extra]:
+        for ref in [*access['sources'], *growth_sources, *extra]:
             require(ref.get('visibility', 'public') == 'public', 'nonpublic source')
             read_ref(ref)
             ref = dict(ref, visibility='public')
@@ -282,9 +317,12 @@ def build(work, picks, *, variant='same', paid=False):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()
-        write(dest/'packet.json', encode(dict(edition=EDITION, world=world, selections=selections, sources=list(sources.values()),
-            index=dict(spells=spells, features=features), producerSha256=sha(Path(__file__).read_bytes()),
-            nativePath=path, originalNative=legacy[path], legacyTree=sha(encode(legacy)))))
+        packet = dict(edition=EDITION, world=world, selections=selections, sources=list(sources.values()),
+                      index=dict(spells=spells, features=features), producerSha256=sha(Path(__file__).read_bytes()),
+                      nativePath=path, originalNative=legacy[path], legacyTree=sha(encode(legacy)))
+        # source_access.stamp uses producer key order. Keep the embedded child
+        # packet and projection independently re-hashable after deserialization.
+        write(dest/'packet.json', packed(packet).encode() if growth_choices else encode(packet))
         refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         out = work/sha(manifest)
@@ -297,11 +335,23 @@ def build(work, picks, *, variant='same', paid=False):
         return out
 
 
+def growth_file(path):
+    def unique(pairs):
+        obj = dict(pairs)
+        require(len(obj) == len(pairs), 'duplicate growth choices JSON key')
+        return obj
+    obj = json.loads(Path(path).read_text(encoding='utf8'), object_pairs_hook=unique)
+    require(isinstance(obj, dict), 'growth choices file must contain an object keyed by pick')
+    return obj
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--work', required=True, type=Path)
     p.add_argument('--pick', required=True, action='append')
     p.add_argument('--variant', default='same', choices=['same', 'related', 'selective'])
     p.add_argument('--paid', action='store_true')
+    p.add_argument('--growth-choices', metavar='FILE', type=growth_file,
+                   help='initial build JSON: {"exact --pick": {"growth": [["Name|Source", ...], ...], "prepared": ["Name", ...]}}')
     args = p.parse_args()
-    print(build(args.work, args.pick, variant=args.variant, paid=args.paid))
+    print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices))

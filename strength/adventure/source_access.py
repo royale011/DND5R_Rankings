@@ -14,6 +14,7 @@ from pathlib import Path
 
 from .access_evidence import pathref, sha
 from .card_evidence import AccessSources, CardWitnesses, book_fields, owned_base_book
+from . import mapped_access
 
 EDITION = 'adventure-source-access-v1'
 DAILY = {'Cleric', 'Druid', 'Paladin', 'Ranger'}
@@ -55,12 +56,25 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     build = dict(profile_sha256=key, family=family, alternative=alternative)
     s = modules[0].get(ident)
     base_card = ident == cls and cls in CORE24 | {'Artificer'} and not p.get('short') and not p.get('publication')
-    subject = public.class_entry(cls, 'EFA' if cls=='Artificer' else 'XPHB') if base_card else public.subject(s) if s and s.cls == cls else None
+    mapping = None
+    if s and s.mapped:
+        mapping = mapped_access.bind(public, s, modules[0]) if cls == 'Wizard' else None
+        if not mapping:
+            return {**build, 'status':'unsupported', 'planner':None,
+                    'gaps':[dict(basis='mapping', reason='cannot bind the selected public domain, copy lineage and original UA') ]}
+        build['mapping'] = mapping
+        # All class fields come from the Wizard. The subject rule is a signed
+        # markdown section, not that class, the Cleric domain, or the old UA.
+        subject = public.class_entry('Wizard','XPHB')
+    else:
+        subject = public.class_entry(cls, 'EFA' if cls=='Artificer' else 'XPHB') if base_card else public.subject(s) if s and s.cls == cls else None
     if not subject:
         return {**build, 'status':'unsupported', 'planner':None,
                 'gaps':[{'basis':'subject', 'reason':'selected class/subclass object cannot be bound uniquely to a public source object; no build data exported (use --index for public mirrors)'}]}
     obj, subject_ref = subject
-    base = (obj, subject_ref) if base_card or s.base else public.subject(cb.base_subject(cls))
+    base = subject if mapping or base_card or s.base else public.subject(cb.base_subject(cls))
+    if mapping:
+        subject_ref = mapping['ruleRef']
     if base is None:
         return {**build, 'status':'unsupported', 'planner':None, 'subjectRef':subject_ref,
                 'gaps':[{'basis':'class', 'reason':'base class of this subclass has no unique verified public record'}]}
@@ -116,6 +130,14 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     once = set(sheet['onceSlot']) if sheet else unlocked['onceSlot'] & known
     expanded = set(sheet['expanded']) if sheet else unlocked['list']
     cans = set(sheet['cantrips']) if sheet else set()
+    if mapping:
+        mapped_access.effect_gaps(public, mapping, lv, gap)
+        for n in sorted(always | free | once | expanded | cans):
+            gap('mapped-grant','sheet label alone does not establish an independent mapped feature grant',n)
+        always,free,once,expanded,cans = set(),set(),set(),set(),set()
+        if sheet:
+            for n in sheet['unresolved']:
+                gap('normalization','typed position did not reconcile with the final returned preparation/book',n)
     intrinsic_always={}
     if base_card:
         for owner,spell,feature,minimum in [('Druid','Speak with Animals','Druidic',1),
@@ -133,6 +155,8 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         if n not in spell_cache:
             rec = records.get(n)
             spell_cache[n] = public.spell(rec) if rec and rec.get('name') == n and rec.get('source') else None
+            if mapping and not spell_cache[n] and rec and rec.get('source') == s.book:
+                spell_cache[n] = public.locate(rec,'spell',mapping['domainRef']['path'],exact=True)
         hit = spell_cache[n]
         if not hit:
             gap(basis, 'no unique public spell printing for producer key sha256:'+sha(n.encode()))
@@ -216,13 +240,19 @@ def project(packet, p, family, alternative, modules, public, witnesses):
               'class-list' if ordinary else 'elective', ref)
 
     book = set()
+    paid_refs = {}
     feature_refs = {}
     if wizard:
         for feature in ('Spellcasting','Ritual Adept','Memorize Spell','Spell Mastery','Signature Spells'):
             ref = public.class_feature(base_obj, feature, lv)
             if ref:
                 feature_refs[feature] = ref
-        if sheet:
+        if mapping and sheet:
+            book, journal = mapped_access.acquired(public, mapping, modules[0][s.mapped], sheet,
+                                                   inventory, printed, model, lv, ident, gap)
+            build['mappedBookEvidence'] = journal
+            paid_refs = {r['resource']:mapping['initiateRef'] for r in journal['replacements']}
+        elif sheet:
             book = set(sheet['book'])
         elif base_card:
             book = owned_base_book(p, card)
@@ -253,7 +283,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     if wizard and lv >= 5:
         short_book.update(book)
     for n in sorted(book):
-        grant(n,'prepared','acquired','spellbook',feature_refs.get('Spellcasting',class_ref))
+        grant(n,'prepared','acquired','spellbook',paid_refs.get(n,feature_refs.get('Spellcasting',class_ref)))
         if spell_cache[n][0].get('meta',{}).get('ritual'):
             grant(n,'book-ritual','acquired','wizard-ritual',feature_refs.get('Ritual Adept',class_ref),'longBook')
     if base_card and cls == 'Warlock':
@@ -301,8 +331,9 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     formula_names = set(formula['shelf']) if formula else arc
     original_always = set(always)
     adept_always, adept_ref = set(), None
-    feat_levels=card.get('featAtAlternatives',[card['featAt']]) if card else []
-    if card and any(feat_levels) and p.get('evocation'):
+    feat_card = sheet if mapping else card
+    feat_levels=feat_card.get('featAtAlternatives',[feat_card['featAt']]) if feat_card else []
+    if feat_card and any(feat_levels) and p.get('evocation'):
         hits = public.rows('5etools-src/data/feats.json','feat').get(('Evocation Adept','AU'),())
         if len(hits)!=1 or not all(type(x) is int and 4<=x<=lv for x in feat_levels) or not source_rank:
             gap('evocation-adept','paid feat prerequisite or exact source is missing')
@@ -316,7 +347,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
                     if int(rank[1])<=source_rank:
                         for uid in uids:
                             n,src=uid.split('|');unlocked[n.casefold()]=src.casefold()
-            for n in sorted(known.intersection(card['featNames'])):
+            for n in sorted(known.intersection(feat_card['featNames'])):
                 if in_rank(n,'evocation-adept') and unlocked.get(n.casefold())==prints[n]['source'].casefold():
                     adept_always.add(n)
                 else:gap('evocation-adept','producer access does not match the unlocked feat printing',n)
@@ -338,7 +369,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
         grant(n,'prepared','acquired','always',ref)
     for n in sorted(adept_always):
         gid=grant(n,'prepared','acquired','evocation-adept-always',adept_ref)
-        feature_evidence[gid]=dict(mode=card['featMode'],featAt=card['featAt'],featAtAlternatives=feat_levels,producer=card['accessProducer'],
+        feature_evidence[gid]=dict(mode=feat_card['featMode'],featAt=feat_card['featAt'],featAtAlternatives=feat_levels,producer=feat_card['accessProducer'],
                                    featRef=adept_ref,classRef=class_ref,spellRef=prints[n]['sourceRef'])
 
     ordinary, fixed, learned_slots = set(), set(), []
@@ -398,9 +429,10 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     # printed always-prepared rule exempts known overlaps. A later legal window
     # may fill these proved vacancies; unknown omitted positions stay locked.
     vacancies=0;vacancy_ref=None
-    if (base_card and (x24 or cls=='Artificer' and class_source=='EFA') and card and (full_list or wizard) and
-            type(reported) is int and reported==prep_cap==len(selected) and
-            card['fields']==book_fields(p) and selected<=ordinary|always):
+    bound_positions = (base_card and card and card['fields']==book_fields(p) or
+                       mapping and sheet and not sheet['unresolved'] and selected==releasable)
+    if (bound_positions and (x24 or cls=='Artificer' and class_source=='EFA') and (full_list or wizard) and
+            type(reported) is int and reported==prep_cap==len(selected) and selected<=ordinary|always):
         vacancies=len(selected & always)
         if vacancies:vacancy_ref=public.always_prepared_rule()
     profile = dict(cls=cls, level=lv, known=sorted(ordinary|fixed), releasable=sorted(ordinary),
@@ -434,7 +466,8 @@ def build(identity, level, *, index=None, window=0, stock=0, variant='same', pai
     from . import inputs, card_evidence
     from strength.resources import Catalog
     with inputs.full_vocabulary() as modules:
-        wi = CardWitnesses(identity, modules)
+        s = modules[0].get(identity)
+        wi = (mapped_access.MappedWitnesses if s and s.mapped else CardWitnesses)(identity, modules)
     packet = wi.produce(inputs.produce, identity, level, window=window, stock=stock, variant=variant, paid=paid)
     with (Catalog(index) if index else nullcontext()) as catalog, inputs.full_vocabulary() as modules:
         public = AccessSources(catalog)
@@ -445,6 +478,9 @@ def build(identity, level, *, index=None, window=0, stock=0, variant='same', pai
         from dpr.resource_matrix import model
         producers = [pathref(m.__file__, 'module') for m in
                      (inputs,cold_cards,casting_book,character_spells,recon_cards,spell_growth,cards,modules[2].inputs,model)]
+        if s and s.mapped:
+            import barbs_profiles
+            producers.extend(pathref(m.__file__, 'module') for m in (mapped_access, modules[2], barbs_profiles))
         return dict(edition=EDITION, input_edition=packet['input_edition'], identity=identity, level=level,
                     window=window,stock=stock,variant=variant,paid=paid,cohort=packet['cohort'],
                     input_sha256=stamp(packet), producer_sha256=packet['producer_sha256'], producers=producers,
