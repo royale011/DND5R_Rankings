@@ -11,7 +11,7 @@
   "frozen_at": "2026-12-10T09:22:12.406384+00:00",
   "baseline_manifest_sha256": "300769366cff511471f2115bac3f49a073a2af699d03a4e59bddca8ee0a3cbbd",
   "files": {
-    "README.md": "1d832e693f54b5411112d6d8404042adbe9b0099a022d56e4fd5df3c72f9bd32",
+    "README.md": "041a54bceb1286473d407b8e9cd54714bf0428b95ad37c404e3d8bfbc9e13d3d",
     "baseline.json": "3b9c887d76ffc9aae58a85317a1d1350299252adf7fdbc0621c18ad9aa5afc68",
     "catalog.json": "45bf961c545eaeb0b8ace470965f09788cacb22af5cb1bdd88b491b257057efd",
     "coverage.json": "f5f6022b101e39264eb01ed9aa4753a874a0e440e6c570e93eda955f9d523e18",
@@ -32,8 +32,8 @@
     "rules-table.csv": "acf854a833c6da13640915f8914d7caa1390dc921f266928752c23d0258e6d19",
     "source-file-pins.json": "a40fe6a86080aa10c0d4cef2bc62ad3736d4aca8fb1684ff46edc42b211e0f69",
     "source-records.json": "1df2b1684f9e0fb758451c91583a8e3b5e0957f3e81fcd75f39684aac29cbce8",
-    "test_validate.py": "bf8473735722a72aa2e3efc13f45ea612a1fc07325082568541364b3867d3ab6",
-    "validate.py": "80ccb4f1e06fcac1060a57048db4bdd32cf919cee8dad4e2aece710b6a7c0780",
+    "test_validate.py": "155ed758fb0240a3c0197e6f7635f5489d0e5ab8b8c4ea3a8f6a28cbd9fc0e29",
+    "validate.py": "7bc5eb9c926b5f5cae55589e6f30a6557f93b33b5381e9e784e0179c19191ce2",
     "validation-models.json": "199bae5d8c2517616800962ef52d916cd098f80bf14787197108ffbb45875389",
     "validation-report.json": "aadc4db3c2ddaac374f06da24eac21464224a96845601004d17785780fdd28a5",
     "validation-tests.log": "7d2f0a1dfa0cae24019b25f6dc95572dad21bc563a729827136dbc61c59df60a",
@@ -121,5 +121,12 @@
     "Source records retain locators/fingerprints only; validator hydrates checked original objects without changing rule data or decision semantics"
   ],
   "deltaCompression": "gzip",
-  "source_storage": "reference-only, checked at load time"
+  "source_storage": "reference-only, checked at load time",
+  "publication_date_followup": {
+    "beforeValidatorSha256": "80ccb4f1e06fcac1060a57048db4bdd32cf919cee8dad4e2aece710b6a7c0780",
+    "afterValidatorSha256": "7bc5eb9c926b5f5cae55589e6f30a6557f93b33b5381e9e784e0179c19191ce2",
+    "scope": "general publication metadata alone cannot reject historical access; unsupported early-access evaluation returns Unknown",
+    "nativeAuthority": false,
+    "sourceRulesUnchanged": true
+  }
 }

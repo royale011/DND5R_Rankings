@@ -148,3 +148,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 `wizard_scribing.py/.mjs`接入基础XPHB法师的普通卷轴抄录：实际书／卷轴／金币共用唯一库存和Session，按原IO延续消耗；入书后仍须合法换备，仪式须能读到书。检定读取完成时的实际力竭。源码测试含27项机制边界，初始物品是明列测试条件，不代表市场或模组取得。其他场景检定修正、他人书和中断费用继续保留缺口；[回执](../../docs/work-notes/adventure-policy-evidence/wizard-scroll-execution.json)不用于排名。
+
+
+`wizard_selection/`保存来源固定的法师联合选法候选与声明验证。1–17级规则、六份十级条件方案、已知供应、信息与换备分别复核；已知提前访问不被一般发行日误挡，未知路径不伪装成规则非法。它不是Actor/IO适配器，不赋予施法权，也没有携带率或默认方案权重；见[候选与限制](wizard_selection/README.md)。

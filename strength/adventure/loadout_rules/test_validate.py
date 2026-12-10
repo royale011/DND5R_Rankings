@@ -176,8 +176,9 @@ class SourceRules(unittest.TestCase):
         with self.assertRaises(Invalid):legacy_origin(sage,extra_origin_claimed=True,old_species_boost_claimed=True)
 
     def test_explicit_books_date_and_unknown_not_zero(self):
-        for p in [{'allowed_books':[],'sample_date':'2026-12-10'},{'allowed_books':['XPHB'],'sample_date':'2023-01-01'}]:
-            with self.assertRaises(Invalid):self.r.spell('Shield|XPHB',p)
+        with self.assertRaises(Invalid):self.r.spell('Shield|XPHB',{'allowed_books':[],'sample_date':'2026-12-10'})
+        for sample in ['2023-01-01','2024-09-03']:
+            with self.assertRaises(Unknown):self.r.spell('Shield|XPHB',{'allowed_books':['XPHB'],'sample_date':sample})
         with self.assertRaises(Unknown):self.r.spell('Shield|XPHB',{})
         with self.assertRaises(Unknown):self.r.model('Unknown Published Caster',10)
         with self.assertRaises(Invalid):self.r.model('Bard',21)

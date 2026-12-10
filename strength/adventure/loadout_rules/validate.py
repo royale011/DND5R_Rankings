@@ -113,8 +113,8 @@ class Rules:
         published = self.models_data['publication_dates'].get(publication,{}).get('date')
         if not published:
             raise Unknown('publication date not bound for '+publication)
-        require(date.fromisoformat(published) <= date.fromisoformat(policy['sample_date']),
-                'printing postdates sample; an independently reviewed early-access exception would be needed')
+        if date.fromisoformat(policy['sample_date']) < date.fromisoformat(published):
+            raise Unknown('sample predates the recorded general release; this shared directory has no independently bound early-access evaluation, not proof of rules illegality')
 
     def spell(self, uid, policy):
         require(isinstance(uid,str), 'spell UID must be a Name|Source string')
