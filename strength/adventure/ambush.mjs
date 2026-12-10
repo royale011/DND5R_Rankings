@@ -8,6 +8,7 @@ import {isDeepStrictEqual as equal} from 'node:util';
 import {openPartyBattle} from './party_battle.mjs';
 import {evaluateObjectives} from './objectives.mjs';
 import {cardContracts} from './card_contracts.mjs';
+import {ableView,chooseAction,chooseRecovery} from './ambush_policy.mjs';
 import {REF,TEST,need,able,obs,picks,selected,item,ref,transfer,health} from './ambush_turns.mjs';
 const root=new URL('../',import.meta.url),edition=basename(fileURLToPath(root));
 const read=n=>readFileSync(new URL(n,root)),sha=b=>createHash('sha256').update(b).digest('hex');
@@ -230,7 +231,7 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
         const patients=ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)&&actor(id).hp<actor(id).p.hp&&!actor(id).dead);
         if(z==='h6'&&npc.status().h6.started&&source==='verified'&&npc.guide.hp<npc.guide.p.hp&&!npc.guide.dead)patients.push('guide');
         return {at:z,roadSafe:roadClear(),prone:npc.prone.has(actorId),knocked:ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)&&npc.knockout(id)),looseWeapons:npc.pickups(actorId,z),carts:carts.map(c=>({id:c.id,state:c.state,at:positions.find(p=>p.id===c.id).at})),patients,
-          light:light>(s?.now??0),...(z==='h6'&&npc.status().h6.started&&source==='verified'&&{guide:{...health(npc.guide),bound:npc.guide.bound},enemies:npc.status().active,h6Safe:roomCleared()})};
+          light:light>(s?.now??0),...(z==='h6'&&npc.status().h6.started&&source==='verified'&&{guide:{...health(npc.guide),bound:npc.guide.bound,transport:npc.guide.transport},enemies:npc.status().active,h6Safe:roomCleared()})};
       }}}};
   }});
   s=h.session;
@@ -255,6 +256,7 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
   }
   const view=id=>{need(ids.includes(id),'party observations only');const v=s.view(id);
     return {...v,attempts:s.nativeActive||travel||h.party.rests.state(id).active?[]:v.attempts};};
+  const lastActions=new Map();
   function start(id,d){
     need(view(id).attempts.some(q=>equal(q,d)),'not an observed 1A declaration');
     if(pendingRoom)missing('Action before pending hostile initiative lacks continuing-enemy adjudication',pendingRoom.room==='road'?'*':'guide',ref(pendingRoom.room));
@@ -262,7 +264,13 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
       const at=s.nextOwnTurnAt(id);s.scheduleOwnTurn({actorId:id,at,sourceRef:REF});wait(at);
     }
     need(view(id).attempts.some(q=>equal(q,d)),'1A declaration changed before own turn');
-    const [q]=s.quotes(id,d);need(q,'no legal payment/action window');s.start(q);return q.duration;
+    const [q]=s.quotes(id,d);need(q,'no legal payment/action window');lastActions.set(id,s.start(q));return q.duration;
+  }
+  function lastAction(id){
+    need(ids.includes(id),'party action receipts only');const actionId=lastActions.get(id);
+    if(actionId===undefined)return null;
+    const e=s.audit().findLast(e=>e.actionId===actionId&&['completion','failure','interruption'].includes(e.type));
+    return e?Object.freeze({actionId,actorId:id,adapterId:e.adapterId,status:e.type,at:e.at,reason:e.reason??null,modelError:e.modelError??false}):null;
   }
   function enter(which){
     need(which==='road'||which==='h6','unknown scene');
@@ -276,6 +284,13 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     for(const id of ids)h.party.rests.begin(id,'short');rested=true;
   }
   function restFinish(){return ids.map(id=>{const r=h.party.rests.finish(id);return r.status==='finished'?h.party.rests.apply(r.recovery):r;});}
+  function unresolvedMobility(){
+    // Coverage only; this cannot move a body, erase a condition or mint a cure.
+    // The controller supplies no cause, expiry, health or success assertion.
+    need(!s.nativeActive,'mobility adjudication during initiative');
+    const stranded=ids.filter(id=>{const a=actor(id);return a.hp>0&&!a.dead&&!able(a)&&!npc.knockout(id);});
+    if(stranded.length)missing('Non-KO incapacitated PC has no bound condition-removal/carry route: '+stranded.join(', '),'guide',ref('life'));
+  }
   function result(){
     const b=npc.status(),material=[...gaps];
     if(source!=='verified')material.push({part:'*',reason:'PaBTSO source not certified',sourceRef:ref('road')});
@@ -295,36 +310,105 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
         material,sourceSnapshot:h.enrollment.sourceSnapshot,bounds:REF,limits}};
   }
   wait(0);
-  return Object.freeze({player:Object.freeze({ids,now:()=>s.now,inCombat:()=>s.nativeActive,view,start,wait,enter,restStart,restFinish}),result,session:s,party:h.party,day:h.day,
+  return Object.freeze({player:Object.freeze({ids,now:()=>s.now,inCombat:()=>s.nativeActive,view,start,lastAction,wait,enter,restStart,restFinish,unresolvedMobility}),result,session:s,party:h.party,day:h.day,
     referee:Object.freeze({registry:npc})});
 }
 
 export function playAmbush(t,{returnGuide=true,finish=true,rest=true}={}){
-  const p=t.player,opt=(id,adapter,match=()=>true)=>p.view(id).attempts.find(a=>a.adapterId===adapter&&match(a));
-  function act(id,adapter,match){const d=opt(id,adapter,match);if(!d)return false;const n=p.start(id,d);p.wait(p.now()+n);return true;}
-  const go=to=>act('rogue','travel-party',d=>d.to===to);
-  const battle=room=>{if(!p.enter(room))return false;while(p.inCombat())p.wait(Math.min(times.horizon,p.now()+1));
-    const v=p.view(p.ids.find(id=>!p.view(id).observation.own.state.incapacitated)??p.ids[0]).observation.visible;
-    return room==='road'?v.roadSafe:v.h6Safe;};
-  function route(){
-    if(!go('junction')||!act('rogue','inspect-road')||!battle('road'))return;
-    while(opt('rogue','retrieve-weapon'))act('rogue','retrieve-weapon');
-    act('rogue','send-cart',d=>d.cart==='cart1');act('rogue','send-cart',d=>d.cart==='cart2');
-    act('rogue','inspect-trail');
-    if(!p.ids.every(id=>p.view(id).observation.own.state.hp>0&&!p.view(id).observation.own.state.incapacitated))return;
-    if(rest){p.restStart();p.wait(p.now()+H);p.restFinish();}
-    if(!go('threshold')||!act('cleric','light')||!go('h6')||!battle('h6'))return;
-    const rescuer=p.ids.find(id=>p.view(id).observation.own.state.hp>0&&!p.view(id).observation.own.state.incapacitated);
-    if(!rescuer)return;
-    act(rescuer,'approach-guide');act(rescuer,'unbind-guide');
-    if(!returnGuide)return;
-    if(!act(rescuer,'load-litter'))return;
-    // Stable PCs recover on the same clock; no guessed PC carrying capacity.
-    while(p.ids.some(id=>p.view(id).observation.own.state.hp===0&&!p.view(id).observation.own.state.dead)){
-      if(p.now()+60>=times.horizon)return;
-      p.wait(p.now()+60); // check again after a minute, without reading the private 1d4 recovery roll
+  const p=t.player,refused=new Map(),key=(id,d)=>JSON.stringify([id,d]);
+  const signature=v=>JSON.stringify([v.observation.own.state,v.observation.visible.at,
+    v.observation.visible.knocked,v.observation.visible.patients,v.observation.visible.guide]);
+  const views=()=>p.ids.map(id=>{const v={id,...p.view(id)},sig=signature(v);
+    return {...v,attempts:v.attempts.filter(d=>refused.get(key(id,d))!==sig)};});
+  let stopped=null;
+  const stop=reason=>{stopped=reason;return false;};
+  function execute(choice){
+    if(!choice)return false;
+    let n;
+    try{n=p.start(choice.actorId,choice.declaration);}catch(error){
+      // Advancing to this actor's real turn can change the public declaration
+      // (for example natural recovery). Re-observe; do not turn that into an
+      // invented paid treatment. Other execution faults still surface.
+      if(!/not an observed 1A declaration|1A declaration changed before own turn/.test(String(error)))throw error;
+      return false;
     }
-    if(!go('threshold')||!go('junction'))return;go('village');
+    p.wait(Math.min(times.horizon,p.now()+n));
+    const receipt=p.lastAction?.(choice.actorId);
+    if(receipt&&receipt.status!=='completion'){
+      if(receipt.modelError)throw Error('1A execution gap: '+receipt.reason);
+      refused.set(key(choice.actorId,choice.declaration),signature({id:choice.actorId,...p.view(choice.actorId)}));return false;
+    }
+    return true;
   }
-  route();if(finish)p.wait(times.horizon);return t.result();
+  const act=(adapter,match)=>execute(chooseAction(views(),adapter,match));
+  const go=to=>act('travel-party',d=>d.to===to);
+  const battle=room=>{if(!p.enter(room))return false;while(p.inCombat())p.wait(Math.min(times.horizon,p.now()+1));
+    const all=views(),v=(all.find(ableView)??all[0]).observation.visible;
+    return room==='road'?v.roadSafe:v.h6Safe;};
+  function recoverParty(){
+    for(;;){
+      const all=views();if(all.every(ableView))return true;
+      if(all.some(v=>v.observation.own.state.dead))return stop('dead-party-member');
+      if(!all.some(ableView))return stop('no-able-operator');
+      const recovery=chooseRecovery(all);
+      if(recovery){execute(recovery);continue;}
+      const knocked=new Set(all.filter(ableView).flatMap(v=>v.observation.visible.knocked??[]));
+      const blocked=all.filter(v=>!ableView(v));
+      if(blocked.some(v=>v.observation.own.state.hp>0&&!knocked.has(v.id))){
+        p.unresolvedMobility?.();return stop('unbound-non-KO-incapacitation');
+      }
+      // Existing life authority continues death saves / stable recovery / KO
+      // rest. Poll public state; never read lifeDue, a rolled 1d4 or KO.until.
+      if(p.now()+60>=times.horizon)return stop('observation-window-ended');
+      p.wait(p.now()+60);
+    }
+  }
+  function retrieve(waitForNext=true){
+    let waitedFor=null;
+    for(;;){
+      if(act('retrieve-weapon')){waitedFor=null;continue;}
+      const remaining=views().filter(ableView).flatMap(v=>(v.observation.visible.looseWeapons??[]).map(w=>[v.id,w]));
+      if(!waitForNext||!remaining.length)return;
+      const key=JSON.stringify(remaining);if(key===waitedFor||p.now()+6>=times.horizon)return;
+      // One free object interaction per genuine exploration turn. The declared
+      // local cadence is six seconds; never silently return both dropped items.
+      waitedFor=key;p.wait(p.now()+6);
+    }
+  }
+  function secureGuide(){
+    let all=views(),g=all.find(ableView)?.observation.visible.guide;
+    if(!g||g.dead)return stop('no-living-visible-guide');
+    while(g.hp===0&&!g.stable){
+      const choice=chooseAction(all,'heal',d=>d.target==='guide')??chooseAction(all,'stabilize-guide',d=>d.method==='kit')??
+        chooseAction(all,'stabilize-guide')??chooseAction(all,'approach-guide');
+      if(!choice)return stop('no-bound-guide-care');execute(choice);
+      all=views();g=all.find(ableView)?.observation.visible.guide;
+      if(!g||g.dead)return stop('guide-died');
+    }
+    if(g.bound){
+      if(!act('unbind-guide')&&(!act('approach-guide')||!act('unbind-guide')))return stop('no-guide-release');
+    }
+    return true;
+  }
+  function route(){
+    let all=views();
+    if(all.every(v=>v.observation.visible.at==='approach')){
+      if(!go('junction')||!act('inspect-road')||!battle('road'))return stop('road-not-cleared');
+    }else if(!all.every(v=>v.observation.visible.at==='junction')||!all.some(v=>v.observation.visible.roadSafe))return stop('unsupported-resume-state');
+    // Sending real drivers does not require the injured weapon owner to act.
+    act('send-cart',d=>d.cart==='cart1');act('send-cart',d=>d.cart==='cart2');act('inspect-trail');
+    if(!recoverParty())return;
+    retrieve(!rest);
+    if(rest){p.restStart();p.wait(p.now()+H);p.restFinish();retrieve();}
+    if(!go('threshold')||!act('light')||!go('h6')||!battle('h6'))return stop('H6-not-cleared');
+    if(!secureGuide())return;
+    if(!returnGuide)return;
+    if(!act('load-litter'))return stop('guide-transport-unresolved');
+    const g=views().find(ableView)?.observation.visible.guide;
+    if(g&&Object.hasOwn(g,'transport')&&g.transport!=='litter')return stop('guide-transport-unresolved');
+    if(!recoverParty())return;
+    retrieve();
+    if(!go('threshold')||!go('junction')||!go('village'))return stop('return-incomplete');
+  }
+  route();if(finish)p.wait(times.horizon);return {...t.result(),controller:{stopped}};
 }

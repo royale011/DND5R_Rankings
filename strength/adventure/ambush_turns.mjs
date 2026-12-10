@@ -2,13 +2,14 @@
 // persist through both encounters. Fixed tactics are a route, not a class census.
 import {readFileSync} from 'node:fs';
 import {Actor,attackRoll,healAmount} from './native-battle.mjs';
+import {healingWordTarget} from './ambush_policy.mjs';
 const data=JSON.parse(readFileSync(new URL('./ambush-binding.json',import.meta.url)));
 export const ref=k=>data.refs[k].ref;
 export const picks=data.picks;
 export const selected=p=>structuredClone(data.qualified[p]);
 export const item=k=>structuredClone(data.gear[k]);
 export const REF='project:1A-cleared-trail-road-H6-return-v1';
-export const TEST=['tests/adventure_ambush.mjs'];
+export const TEST=['tests/adventure_ambush.mjs','tests/adventure_ambush_policy.mjs'];
 export const need=(ok,m)=>{if(!ok)throw Error(m);return ok;};
 export const able=a=>a.hp>0&&!a.dead&&!a.incapacitated&&!a.special?.incapacitated;
 export const obs=(subject,field,value)=>({kind:'observed',subject,field,value});
@@ -256,7 +257,12 @@ export function ambushRegistry(day,roster,{edition,stock,sourceStatus,lightUntil
     }
     if(i===1){
       const patients=[...day.party.map((t,j)=>({t,id:ids[j],xy:pc[j]})),...(current==='h6'?[{t:guide,id:'guide',xy:guide.xy}]:[])];
-      const patient=patients.filter(({t,id,xy})=>!t.dead&&t.hp===0&&near(pc[i],xy,60)).sort((x,y)=>Number(y.id==='guide')-Number(x.id==='guide'))[0];
+      // Project only the source-observable ally casualty state. Road KO is the
+      // witnessed, tagged melee knockout, not any positive-HP incapacitation.
+      // No knockout expiry or stable-recovery roll is part of this policy input.
+      const target=healingWordTarget(patients.map(({t,id,xy})=>({id,visible:true,alive:!t.dead,canRegainHP:t.hp<t.p.hp,
+        down:t.hp===0,knockedOut:knocked.has(id),feet:dist(pc[i],xy)})));
+      const patient=patients.find(r=>r.id===target);
       if(patient&&a.bonus){
         const rank=cast(i,'Healing Word',1);
         if(rank){const points=d.sum(rank*2,4)+p.prime,before=health(patient.t),healed=heal(patient.id,points,frame.now);

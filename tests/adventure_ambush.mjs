@@ -184,7 +184,9 @@ test('Sildar can actually die after the push; a dead hostage never becomes a vil
 });
 
 test('road defeat leaves unconscious characters, and unimplemented robbery/recovery is a gap',()=>{
-  const t=openAmbush({level:1,seed:2});playAmbush(t,{finish:false});
+  // The newly legal combat KO healing changes seed2. Seed24 is a natural
+  // current-source defeat; no damage, DC or resource is changed to create it.
+  const t=openAmbush({level:1,seed:24});playAmbush(t,{finish:false});
   assert(t.result().battle.road.lost);assert(t.day.party.every(a=>a.hp===1&&!a.dead&&a.incapacitated));
   const r=finish(t);assert(t.day.party.every(a=>a.hp===1&&!a.dead&&!a.incapacitated));
   assert.equal(r.score.value,null);assert(r.coverage.material.some(g=>/Post-defeat robbery/.test(g.reason)));
@@ -205,30 +207,43 @@ test('Lv2 seed 7 uses the real kit, carries Sildar at 0 HP, and recovers during 
 });
 
 function knockedRogue(){
-  const t=openAmbush({level:2,seed:4});road(t);
+  const t=openAmbush({level:1,seed:12});road(t);
   const a=t.day.party[3];assert.equal(a.hp,1);assert(state(t,'rogue').incapacitated);
   assert(t.referee.registry.knockout('rogue'));assert(t.referee.registry.prone.has('rogue'));
   assert.equal(t.session.position('Rapier').holder,null);assert.equal(at(t,'Rapier'),'junction');return t;
 }
+function knockedWarlock(){
+  const t=openAmbush({level:1,seed:7});road(t);
+  assert.equal(t.day.party[2].hp,1);assert(state(t,'warlock').incapacitated);
+  assert(t.referee.registry.knockout('warlock'));assert(t.referee.registry.prone.has('warlock'));
+  assert(opt(t,'cleric','heal',d=>d.target==='warlock'));return t;
+}
 
 test('paid HP healing ends only road KO; temporary/zero healing, Prone and equipment stay distinct',()=>{
-  const t=knockedRogue(),p=t.player,a=t.day.party[3],slots=t.day.party[1].slots[0],npc=t.referee.registry;
-  a.temp=30;p.wait(p.now()+1);assert(state(t,'rogue').incapacitated);assert(npc.knockout('rogue'));
+  const t=knockedWarlock(),p=t.player,a=t.day.party[2],slots=t.day.party[1].slots[0],npc=t.referee.registry;
+  a.temp=30;p.wait(p.now()+1);assert(state(t,'warlock').incapacitated);assert(npc.knockout('warlock'));
   // Referee-side zero-restoration probe: no spell or payment is claimed.
-  assert.equal(npc.heal('rogue',0,p.now()),0);assert(npc.knockout('rogue'));
-  act(t,'cleric','heal',d=>d.target==='rogue');
+  assert.equal(npc.heal('warlock',0,p.now()),0);assert(npc.knockout('warlock'));
+  act(t,'cleric','heal',d=>d.target==='warlock');
   assert(a.hp>1);assert.equal(a.temp,30);assert.equal(t.day.party[1].slots[0],slots-1);
-  assert.equal(state(t,'rogue').incapacitated,false);assert.equal(npc.knockout('rogue'),false);
-  assert(npc.prone.has('rogue'));assert.equal(t.session.position('Rapier').holder,null);assert.equal(at(t,'Rapier'),'junction');
+  assert.equal(state(t,'warlock').incapacitated,false);assert.equal(npc.knockout('warlock'),false);
+  assert(npc.prone.has('warlock'));
   assert.deepEqual(t.result().coverage.executionFaults,[]);
   for(const field of ['direct','special']){
-    const q=knockedRogue(),b=q.day.party[3],r=q.referee.registry;
+    const q=knockedWarlock(),b=q.day.party[2],r=q.referee.registry;
     if(field==='direct')b.incapacitated=true;else b.special.incapacitated=true;
-    act(q,'cleric','heal',d=>d.target==='rogue');assert.equal(r.knockout('rogue'),false);assert(state(q,'rogue').incapacitated);
-    q.player.wait(4000);assert(state(q,'rogue').incapacitated,'stale KO expiry cannot remove independent control');
+    act(q,'cleric','heal',d=>d.target==='warlock');assert.equal(r.knockout('warlock'),false);assert(state(q,'warlock').incapacitated);
+    q.player.wait(4000);assert(state(q,'warlock').incapacitated,'stale KO expiry cannot remove independent control');
     if(field==='direct')b.incapacitated=false;else b.special.incapacitated=false;
-    assert.equal(state(q,'rogue').incapacitated,false);assert(r.prone.has('rogue'));assert.equal(q.session.position('Rapier').holder,null);
+    assert.equal(state(q,'warlock').incapacitated,false);assert(r.prone.has('warlock'));
   }
+  // The Rogue now gets this heal during the natural level-2 seed4 fight.
+  // Inspect the actual payment step, before its later own turn can retrieve.
+  const q=openAmbush({level:2,seed:4});road(q);
+  const heal=ev(q,'Healing Word').find(e=>e.detail.target==='rogue'&&e.detail.before.hp===1);assert(heal);
+  const step=A(q).find(e=>e.id===heal.nativeStep);assert(step.payments.some(p=>p.kind==='Actor.pay'&&p.spell==='Healing Word'));
+  assert.equal(step.before.rogue.state.incapacitated,true);assert.equal(step.after.rogue.state.incapacitated,false);
+  assert(!step.after.rogue.state.inventory.held.includes('Rapier'),'HP healing did not return a dropped weapon');
 });
 
 test('KO first aid pays an action and DC10; natural expiry also preserves independent conditions',()=>{

@@ -150,7 +150,7 @@ def sources():
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('ambush.mjs', 'ambush_turns.mjs', 'objectives.mjs', 'card_contracts.mjs'):
+    for name in ('ambush.mjs', 'ambush_turns.mjs', 'ambush_policy.mjs', 'objectives.mjs', 'card_contracts.mjs'):
         shutil.copyfile(HERE/name, adv/name)
     path = dest/packet['combatPath']
     b = ritual.port(path.read_bytes())

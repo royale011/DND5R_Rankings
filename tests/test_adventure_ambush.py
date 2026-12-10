@@ -48,6 +48,8 @@ class Ambush(unittest.TestCase):
             self.assertTrue((edition.parent/binding['base']/'manifest.json').is_file())
             subprocess.run(['node', 'tests/adventure_ambush.mjs', str(edition)],
                            cwd=ROOT, env=env, check=True, timeout=90)
+            subprocess.run(['node', 'tests/adventure_ambush_policy.mjs', str(edition)],
+                           cwd=ROOT, env=env, check=True, timeout=90)
 
 
 if __name__ == '__main__':
