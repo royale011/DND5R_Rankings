@@ -10,6 +10,7 @@ import {bindPactTome} from './pact_tome.mjs';
 import {createWizardScribingAuthority} from './wizard_scribing.mjs';
 import {createWizardHighAuthority} from './wizard_high_features.mjs';
 import {bindRmi} from './rmi.mjs';
+import {bindWarlockCunning} from './warlock_cunning.mjs';
 import {bindCastingActor,bindCastingIO} from './casting_inventory.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
 import {createPreparationPlanner,normalizeAccess} from './preparation.mjs';
@@ -162,7 +163,10 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
           event.completed===true&&!rests.state(id).active,'not this actor\'s actual current RMI Long Rest finish');
         rests.consume(event,'rmi-creation');r.rmiWindow=null;
       }});
-    const io=rmi?.io??baseIO;if(rmi)rmiWorlds.set(rmi.world.key,rmi.world);r.rmiBinding=rmi;
+    const cunning=bindWarlockCunning({sel,actor,baseIO:rmi?.io??baseIO,history:m.cunningHistory,clock,
+      restState:()=>rests.state(id),consumeRecovery:e=>rests.consume(e,'magical-cunning-recovery'),gaps});
+    const io=cunning?.io??rmi?.io??baseIO;r.cunning=cunning;
+    if(rmi)rmiWorlds.set(rmi.world.key,rmi.world);r.rmiBinding=rmi;
     const publicIO=Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan});
     bindCastingIO(m.inventory,actor,publicIO);
     tome?.setCommit(io.bindCommitted);
@@ -192,6 +196,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       ...(scribing&&{scribing:Object.freeze({adapters:scribing.adapters,view:scribing.view})}),
       ...(high&&{wizardHigh:Object.freeze({replaceMastery:high.replaceMastery,view:high.view})}),
       ...(rmi&&{rmi:rmi.public}),
+      ...(cunning&&{magicalCunning:cunning.public}),
       ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight}),
       ...(sel.subclass&&{baseClass:cls,subclass:sel.subclass,familyWeight:sel.familyWeight})}));
   }
@@ -199,7 +204,8 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
   // same path. Observers see the actual event identity, not a history copy.
   function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.tomeWindow=null;r.masteryWindow=null;r.rmiWindow=null;r.finished=null;}
   function requireRestBoundary(id){const r=rows.get(id);check(!r?.sel.martial || !currentTurn?.(r.actor),'cannot rest on an active martial turn');
-    check(!r?.scribing?.busy(),'dedicated copy work/rest overlap or unresolved interrupted costs need another source binding');}
+    check(!r?.scribing?.busy(),'dedicated copy work/rest overlap or unresolved interrupted costs need another source binding');
+    check(!r?.cunning?.busy(),'execution gap: rite/rest activity overlap needs another source binding');}
   class PartyRests extends RestAuthority{
     begin(id,...args){requireRestBoundary(id);const result=super.begin(id,...args);closeWindows(id);return result;}
     resume(id,...args){requireRestBoundary(id);const result=super.resume(id,...args);closeWindows(id);return result;}
@@ -212,6 +218,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
         check(resolver.acceptRecovery(e)?.status==='accepted','information recovery was not accepted');
       }else this.consume(e,'recovery-observers');
       r.high?.afterRecovery(e);
+      r.cunning?.afterRecovery(e);
       // A same-tick new period between finish and apply closes the old window too.
       r.cantripWindow=e.kind==='long-rest' && r.finished===handle?e:null;
       r.tomeWindow=r.sel.tome&&e.origin==='physical-period'&&r.finished===handle?e:null;
@@ -221,7 +228,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       r.window=r.sel.martial?null:e;return result;
     }
   }
-  rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','pact-tome','spell-mastery','wizard-signature-recovery','rmi-creation','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
+  rests=new PartyRests({clock,actors,consumers:['preparation','class-cantrip','pact-tome','spell-mastery','wizard-signature-recovery','rmi-creation','magical-cunning-recovery','recovery-observers','information'],health:id=>{const a=rows.get(id).actor;return {hp:a.hp,dead:a.dead};},
     revision:id=>rows.get(id).io.snapshot().version,recover:req=>rows.get(req.actorId).io.recover(req)});
   const informationState=createInformationState({verifyLongRest:e=>e?.kind==='long-rest' && rests.consume(e,'information')===e});
   resolver=bindInformation(informationState);check(typeof resolver?.acceptRecovery==='function','need actual information recovery observer');

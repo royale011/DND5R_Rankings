@@ -84,7 +84,19 @@ function rest(h,ms,kind){
   s.advanceTo(start+time-1);
   for(const [i,m] of ms.entries()){
     assert.equal(r.finish(m.id).status,'unfinished');
-    assert.deepEqual(m.io.snapshot().state,balances[i].state);
+    const current=m.io.snapshot().state,previous=balances[i].state;
+    // Actual rest changes the feature's context, not its pool/use history.
+    // Preserve the full state comparison except these two documented view
+    // fields, and explicitly require the resting context to be unavailable.
+    if(current.magicalCunning){
+      assert.equal(current.magicalCunning.available,false);
+      assert(current.magicalCunning.contextGaps.some(reason=>reason.startsWith('Rite/rest activity compatibility')));
+      const observed=structuredClone(current),initial=structuredClone(previous);
+      for(const state of [observed,initial]){
+        delete state.magicalCunning.available;delete state.magicalCunning.contextGaps;
+      }
+      assert.deepEqual(observed,initial,'all resources, use history and other state remain unchanged before rest completion');
+    }else assert.deepEqual(current,previous);
   }
   s.advanceTo(start+time);
   for(const m of ms){const {event,status}=r.apply(r.finish(m.id).recovery);assert.equal(status,'applied');
@@ -108,7 +120,11 @@ for(const level of Array.from({length:20},(_,i)=>i+1)){
   assert.equal(has(c.id,'Divine Intervention',10),level>=10);assert.equal(has(c.id,'Greater Divine Intervention',20),level===20);
   assert.equal(has(k.id,'Magical Cunning',2),level>=2);assert.equal(has(k.id,'Mystic Arcanum',17),level>=17);
   assert.equal(has(w.id,'Spell Mastery',18),level>=18);assert.equal(has(w.id,'Signature Spells',20),level===20);
-  assert.equal(has(k.id,'Eldritch Master',20),level===20);
+  assert.equal(has(k.id,'Eldritch Master',20),false,'the same source rite now binds this capacity upgrade');
+  if(level===20){
+    assert.equal(k.magicalCunning.view().masterRef.name,'Eldritch Master');
+    assert.equal(k.magicalCunning.view().recoveryMaximum,4);
+  }
   checkpoints(h,refs);
   assert.equal(c.actor.di,level>=10 && level<20);assert.equal(c.actor.greater,level===20);
   if(level===20){

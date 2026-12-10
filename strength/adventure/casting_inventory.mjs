@@ -5,10 +5,11 @@ import {check} from './live_actor.mjs';
 const services=new WeakMap(),sessionCustody=new WeakMap(),actorCustody=new WeakMap(),freeze=x=>{if(x&&typeof x==='object'&&!Object.isFrozen(x)){Object.values(x).forEach(freeze);Object.freeze(x);}return x;};
 const copy=x=>freeze(structuredClone(x)),text=x=>typeof x==='string'&&x.length>0;
 
-export function createCastingInventory({actors,items=[],clock,locate,withinReach,accepts}){
+export function createCastingInventory({actors,items=[],clock,locate,withinReach,accepts,canSpeakAt=null}){
   check(typeof clock==='function'&&typeof locate==='function'&&typeof withinReach==='function'&&typeof accepts==='function','physical inventory needs world clock, location and reach authorities');
+  check(canSpeakAt===null||typeof canSpeakAt==='function','verbal context needs a trusted pure callback');
   const people=new Map(),bodies=new Map(),stock=new Map(),creators=new Map(),views=new Map(),events=[];
-  const wizardBooks=new Map(),bookOwners=new Set(),reservations=new Map();
+  const wizardBooks=new Map(),bookOwners=new Set(),reservations=new Map(),evidenceTokens=new Map();
   const custodyOwner=Object.freeze({});
   let revision=0,serial=0,session=null;
   const now=()=>{const at=clock();check(!session||session.now===at,'competing inventory clock');return at;};
@@ -64,15 +65,25 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     const old=current(c.id);if(!old?.alive)return null;
     old.alive=false;old.holder=null;old.zone=null;old.held=false;old.endedAt=now();old.endReason=reason;c.bookId=null;return old.id;
   }
+  // Environmental speech permission comes from the scene's actual same-clock
+  // effects/geometry. It cannot grant voice or substitute Incapacitated for
+  // Silence. No callback means the old explicit initial voice condition.
+  function canSpeak(id){
+    if(!people.get(id).canSpeak||!able(id))return false;
+    if(canSpeakAt===null)return true;
+    now();const permitted=canSpeakAt(id);
+    check(typeof permitted==='boolean','execution gap: current verbal environment is unbound');
+    return permitted;
+  }
   function projection(id){
     now();
-    return {revision,canSpeak:people.get(id).canSpeak&&able(id),freeHand:free(id)>0,wearingArmor:people.get(id).wearingArmor===true,
+    return {revision,canSpeak:canSpeak(id),freeHand:free(id)>0,wearingArmor:people.get(id).wearingArmor===true,
       usingShield:held(id).some(x=>x.shield===true),
       held:held(id).map(x=>({id:x.id,kind:x.kind,quantity:x.quantity,valueCp:x.valueCp})),
       onPerson:[...stock.values()].filter(x=>x.alive&&x.holder===id).map(x=>({id:x.id,kind:x.kind,held:x.held,quantity:x.quantity,valueCp:x.valueCp}))};
   }
   function components(id,spell,c,grant){
-    if(!able(id)||c.verbal&&!people.get(id).canSpeak)return null;
+    if(!able(id)||c.verbal&&!canSpeak(id))return null;
     const available=[...stock.values()].filter(x=>x.alive&&x.holder===id),hasFree=free(id)>0;
     const focus=current(id),ownBook=wizardBooks.get(id),book=ownBook&&stock.get(ownBook.bookId);
     const holdsWizardBook=!!book?.alive&&book.owner===id&&book.holder===id&&book.held&&ownBook.allowsFocus?.(spell,grant)===true;
@@ -269,6 +280,19 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
         notify(kind,{actionId:ctx.actionId,actorId:ctx.actorId,itemId:x.id,holder:x.holder,held:x.held,zone:x.zone,sourceRef});}
     }));
   }
+  // A capability for this exact item identity, never a copied custody row.
+  // It may be enrolled before bindSession, but observations using it require
+  // this inventory's actual, unique Actor/IO/Session binding. The closure also
+  // rejects JSON, spread copies, changed IDs and another inventory/episode.
+  function evidenceIdentity(id){
+    const item=stock.get(id);check(item,'unknown inventory evidence item: '+id);
+    if(evidenceTokens.has(id))return evidenceTokens.get(id);
+    const token=Object.freeze({id:item.id,sourceRef:item.sourceRef,
+      verify(host,claim,bound){return claim===token&&stock.get(id)===item&&
+        !!host&&typeof host.position==='function'&&typeof host.ownsActorIO==='function'&&
+        (session===null||session===host)&&(!bound||session===host);}});
+    evidenceTokens.set(id,token);return token;
+  }
   function bindSession(host){
     check(session===null&&host&&typeof host.position==='function'&&typeof host.ownsActorIO==='function'&&host.now===clock(),'one actual Session clock and enrolled IO identity required');
     for(const id of people.keys()){
@@ -283,8 +307,8 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     sessionCustody.set(host,claims);
     session=host;
   }
-  return Object.freeze({forActor,adapters,bindSession,inspect:id=>stock.has(id)?copy(stock.get(id)):null,history:()=>copy(events),
-    scope:'Sole custody/material state for this casting inventory; Session schedules actions and owns actor positions. Do not also enroll these items as Session entities or use a copied item JSON as a card-delivery ledger. Initial voice conditions, cooperative acceptance and timing are explicit scene inputs; dynamic Silence, forced theft, item transport capacity and general spell effects need their own source bindings.'});
+  return Object.freeze({forActor,adapters,bindSession,evidenceIdentity,inspect:id=>stock.has(id)?copy(stock.get(id)):null,history:()=>copy(events),
+    scope:'Sole custody/material state for this casting inventory; Session schedules actions and owns actor positions. Do not also enroll these items as Session entities or use a copied item JSON as a card-delivery ledger. Initial voice and optional pure same-clock canSpeakAt permission, cooperative acceptance and timing are explicit scene inputs. Actual Silence geometry/duration, forced theft, transport capacity and general spell effects need their own source bindings.'});
 }
 
 // Internal integration endpoint. A copied JSON object or a boolean book flag

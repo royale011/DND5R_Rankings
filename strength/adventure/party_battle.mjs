@@ -218,7 +218,7 @@ export function openPartyBattle({members,seed,scene,operations=[],information={}
     return native.open(spec,...args);
   }});
   session=new AdventureSession({...scene,actors:party.actors.map((m,i)=>({id:m.id,identity:m.identity,zone:members[i].zone,io:m.io})),
-    nativeClock,adapters:[armorAdapter(party),...(scene.adapters??[])],knowledgeView:id=>party.information.projectDecision(id).facts,
+    nativeClock,adapters:[armorAdapter(party),...(scene.adapters??[])].concat(party.actors.flatMap(m=>m.magicalCunning?.adapters??[])),knowledgeView:id=>party.information.projectDecision(id).facts,
     sourceSnapshot:party.sourceSnapshot});
   // Rest periods are taken through the same party authority on session seconds.
   // No implicit rest/initiative overlap or default interrupted-rest adjudication.

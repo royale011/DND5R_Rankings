@@ -157,3 +157,8 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 `wizard_growth.py`和`wizard_high_features.py/.mjs`支持经过来源认证的基础法师1–20级初始分支及高阶特性：法术精通的真实长休换选、招牌法术的独立次数与恢复，均保留当前书目、普通准备和材料条件。`rmi_source.py`／`rmi_edition.py`运行六级EFA的限定真实造物工作台；它不把声明账本当运行权限，不改旧Card。共享混队回归纳入常规测试；范围、实际回执和缺口见[校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md#十八至二十级与共享物品链)。
+
+
+`bard_selection/`保存三条经原生成器认证的完整诗人成长候选；它不赋人口概率，不提供现场升级或免费重选。`warlock_cunning.py/.mjs`按实际来源绑定秘法回流，`cunning_edition.py`及`cunning_scene.mjs`提供同一人物、真实一分钟和休息回执的机制入口。成员的`cunningHistory`可明确初始使用状况；未给出时保留Unknown，自己的真实长休可以刷新。共同`party_battle`会登记已认证的能力适配器，完整战斗中的持续执行仍另核。
+
+物件目标可用`inventory.evidenceIdentity(id)`与`Session.evidenceIdentities`引用唯一库存里的原实例；仍须把库存绑定到同一Session。该引用不建立Session位置／保管，不证明内容或收件，也不是任意场景代码的全局签发认证。`createCastingInventory`的可选纯`canSpeakAt(actorId)`回调把同钟环境限制同时接到状态投影和V成分付款；它不授予原本没有的发声能力，不替场景实现沉默术。具体测试范围见[当前校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md#唯一物件与发声环境)。

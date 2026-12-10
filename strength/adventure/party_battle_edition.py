@@ -88,8 +88,19 @@ def level_rules(packet):
         row = party.read_ref(ref)
         party.require((row['name'], row['source']) == (cls, 'XPHB'), 'unverified battle class source')
         features = [(f, party.read_ref(f)) for f in sel['classFeatures']]
-        gaps = [dict(resource=f['name'], sourceRef=f, atLevel=r['level'], reason=FEATURE_GAPS[cls][f['name']])
-                for f, r in features if f['name'] in FEATURE_GAPS[cls]]
+        reasons = dict(FEATURE_GAPS[cls])
+        if sel.get('wizardHigh'):
+            reasons['Spell Mastery'] = ('Certified choices, Long Rest replacement and transactions are bound; '
+                'general spell effects and complete automatic native selection remain unbound.')
+            reasons['Signature Spells'] = ('Certified independent free uses and real SR/LR recovery are bound; '
+                'reaction triggers, long-cast effects and complete automatic native selection remain unbound.')
+        if sel.get('warlockCunning'):
+            reasons['Magical Cunning'] = ('The source one-minute rite and real Long Rest recovery are bound. '
+                'Native-combat execution, conscious incapacitation and rest-overlap need separate bindings; '
+                'initial use history may be unknown and interrupted-use cost remains unresolved.')
+            reasons.pop('Eldritch Master', None)  # the same bound rite restores the full Pact pool at 20
+        gaps = [dict(resource=f['name'], sourceRef=f, atLevel=r['level'], reason=reasons[f['name']])
+                for f, r in features if f['name'] in reasons]
         if p.get('evocation'):
             gaps.append(dict(profileField='evocation', resource='evocation build flag', sourceRef=sel['sourceId'],
                              reason='Only independently qualified feat spell grants count; no automatic evocation effect.'))

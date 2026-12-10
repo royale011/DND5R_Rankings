@@ -513,6 +513,8 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         branch_sources.extend(qualify_scribing(sel, spells, inp['world']))
         from .wizard_high_features import qualify as qualify_high
         branch_sources.extend(qualify_high(sel, spells, inp['world']))
+        from .warlock_cunning import qualify as qualify_cunning
+        branch_sources.extend(qualify_cunning(sel))
         tome_sources = pact_tome.qualify(pick, sel, spells, inp['world'], access['producers'], invocation_choices.get(pick))
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
@@ -543,7 +545,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'wizard_scribing', 'wizard_high_features', 'rmi', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'wizard_scribing', 'wizard_high_features', 'warlock_cunning', 'rmi', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         # Derived battle editions create their own session.mjs exclusively.
         # Keep a separately named immutable host for transaction-only clients.

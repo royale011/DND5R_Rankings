@@ -71,6 +71,7 @@ export class AdventureSession {
   #geometry;
   #deadline;
   #verification = null;
+  #evidenceIdentities = new Map();
   #closed = false;
   #busy = false;
   #opportunities = new Map();
@@ -87,7 +88,7 @@ export class AdventureSession {
   #worldIds = 0;
   #faults = [];
 
-  constructor({actors, entities = [], zones, edges = [], predicates = [], objectives = [],
+  constructor({actors, entities = [], zones, edges = [], predicates = [], objectives = [], evidenceIdentities = [],
     briefing = null, sourceSnapshot, adapters, knowledgeView, geometry, deadline = null,
     verification = null, opportunities = [], worldEvents = []}) {
     this.#briefing = data(briefing);
@@ -109,6 +110,17 @@ export class AdventureSession {
       requireThat(e.holder === null ? this.#zones.has(e.zone) : e.zone === null, 'invalid initial position');
       this.#place(this.#ledger, e.id);
     }
+    // Authority-only identities from a separate, sole physical inventory.
+    // They have no Session position, custody, actor IO or movement capability.
+    requireThat(Array.isArray(evidenceIdentities) && evidenceIdentities.length <= 1024 &&
+      (!evidenceIdentities.length || verification !== null), 'invalid external evidence identity list');
+    for (const identity of evidenceIdentities) {
+      requireThat(identity && Object.isFrozen(identity) && name(identity.id) && name(identity.sourceRef) &&
+        Object.keys(identity).length === 3 && typeof identity.verify === 'function' &&
+        !this.#ledger.has(identity.id) && !this.#evidenceIdentities.has(identity.id) &&
+        identity.verify(this, identity, false) === true, 'unbound, copied or duplicate evidence identity');
+      this.#evidenceIdentities.set(identity.id, identity);
+    }
     // Copy the reviewed method table, without cloning its closures.
     this.#adapters = index(adapters.map(a => Object.freeze({...a, testRefs: data(a.testRefs), observes: data(a.observes ?? [])})), 'adapter');
     const stamps = [...this.#adapters.values()].map(({id, sourceRef, testRefs, edition, observes}) => {
@@ -128,10 +140,11 @@ export class AdventureSession {
       const npc = actors.filter(a => a.role === 'npc').map(a => a.id);
       requireThat(name(sourceRef) && !Object.hasOwn(groups, 'party') && !Object.hasOwn(groups, 'npc'), 'invalid verification header');
       for (const ids of Object.values(groups)) requireThat(Array.isArray(ids) && ids.length > 0 && ids.length <= 1024 &&
-        new Set(ids).size === ids.length && ids.every(id => this.#ledger.has(id)), 'invalid verification roster');
+        new Set(ids).size === ids.length && ids.every(id => this.#ledger.has(id) || this.#evidenceIdentities.has(id)), 'invalid verification roster');
       for (const at of Object.values(times)) requireThat(seconds(at), 'invalid verification time');
       this.#verification = data({groups:{...groups, party, npc}, times, sourceRef, zones:[...this.#zones.keys()],
-        deadline:this.#deadline, positions:this.#positions(), actors:this.#all()});
+        deadline:this.#deadline, positions:this.#positions(), actors:this.#all(),
+        ...(this.#evidenceIdentities.size ? {externalEvidence:[...this.#evidenceIdentities.values()].map(({id,sourceRef})=>({id,sourceRef}))} : {})});
     }
     this.#predicates = index(data(predicates), 'predicate');
     this.#objectives = index(data(objectives), 'objective');
@@ -555,6 +568,8 @@ export class AdventureSession {
         const pair = JSON.stringify([e.subject,e.field]);
         requireThat(this.#verification && adapter.observes.includes(e.field) && name(e.subject) && name(e.value) &&
           Object.keys(e).length === 4 && !samples.has(pair), 'unbound, duplicate or malformed world observation');
+        const identity = this.#evidenceIdentities.get(e.subject);
+        requireThat(!identity || identity.verify(this, identity, true) === true, 'external evidence inventory is not bound to this Session');
         samples.add(pair);
       } else if (e.kind === 'custody') {
         const item = next.get(e.entityId);
