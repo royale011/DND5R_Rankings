@@ -29,7 +29,7 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     check(!registered||registered===custodyOwner,'duplicate custody authority: item registered by another casting inventory: '+id);
   }
   function insert(raw){
-    check(text(raw.id)&&!raw.id.startsWith('book-of-shadows:')&&!stock.has(raw.id)&&
+    check(text(raw.id)&&!raw.id.startsWith('book-of-shadows:')&&!raw.id.startsWith('rmi:')&&!Object.hasOwn(raw,'rmi')&&!stock.has(raw.id)&&
       ['plain','material','component-pouch','spellbook','spell-scroll','gold'].includes(raw.kind)&&text(raw.sourceRef),'invalid initial physical item');
     const item={quantity:1,valueCp:0,hands:1,held:false,holder:null,zone:null,...structuredClone(raw),alive:true};
     check(Number.isInteger(item.quantity)&&item.quantity>0&&Number.isInteger(item.valueCp)&&item.valueCp>=0&&Number.isInteger(item.hands)&&item.hands>0&&
@@ -45,8 +45,18 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   const place=x=>x.holder===null?x.zone:atActor(x.holder);
   function notify(kind,detail){
     revision++;events.push(copy({at:now(),kind,...detail}));
+    if(detail.itemId&&stock.has(detail.itemId))stock.get(detail.itemId).stateRevision=revision;
     if(['give','drop','take'].includes(kind))for(const r of reservations.values())
       if([r.bookId,r.scrollId,r.goldId].includes(detail.itemId))r.disturbed=true;
+    if(['give','drop','take'].includes(kind)){
+      const x=stock.get(detail.itemId);
+      if(x?.rmi){
+        x.rmi.custodyRevision++;
+        if(x.holder!==null&&x.holder!==x.rmi.creatorId)x.rmi.foreignCustody=true;
+        const k=x.rmi.knowledge?.[x.rmi.creatorId];
+        if(k&&!x.rmi.foreignCustody)k.custodyRevision=x.rmi.custodyRevision;
+      }
+    }
     for(const c of creators.values())c.changed();
   }
   function current(id){const c=creators.get(id);return c?.bookId?stock.get(c.bookId):null;}
@@ -66,10 +76,14 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     const available=[...stock.values()].filter(x=>x.alive&&x.holder===id),hasFree=free(id)>0;
     const focus=current(id),ownBook=wizardBooks.get(id),book=ownBook&&stock.get(ownBook.bookId);
     const holdsWizardBook=!!book?.alive&&book.owner===id&&book.holder===id&&book.held&&ownBook.allowsFocus?.(spell,grant)===true;
-    const holdsFocus=!!focus?.alive&&focus.holder===id&&focus.held||holdsWizardBook;
+    const holdsArtificerFocus=c.materials.some(m=>m.text==='Artificer spellcasting tool in hand')&&!!artificerFocus(id);
+    const holdsFocus=!!focus?.alive&&focus.holder===id&&focus.held||holdsWizardBook||holdsArtificerFocus;
     const pouch=available.some(x=>x.kind==='component-pouch');
     const used=new Map(),consume=new Map();let materialHand=false;
     for(const m of c.materials){
+      if(m.text==='Artificer spellcasting tool in hand'&&!m.consumed&&!m.minCp){
+        if(!artificerFocus(id))return null;materialHand=true;continue;
+      }
       if(m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&(holdsFocus||pouch&&hasFree)){
         materialHand=true;continue;
       }
@@ -84,6 +98,13 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     if(c.somatic&&!hasFree&&!(c.materials.length&&materialHand))return null;
     return consume;
   }
+  function artificerFocus(id){
+    if(bodies.get(id)?.p.cls!=='Artificer')return null;
+    const item=held(id).find(x=>["Tinker's Tools|XPHB","Thieves' Tools|XPHB"].includes(x.uid));
+    if(item)return {id:item.id,uid:item.uid,held:true};
+    const wand=held(id).find(x=>x.rmi?.creatorId===id&&x.rmi.focus===true);
+    return wand?{id:wand.id,uid:wand.uid,held:true,rmi:{creatorId:id,featureRef:wand.rmi.featureRef}}:null;
+  }
   const service={
     bindActor(id,actor){
       check(actor instanceof Actor&&actor.p.adventureActorId===id&&!bodies.has(id),'inventory actor must be the same unique native Actor');
@@ -92,6 +113,34 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
       // is the actual Actor object, never a character name or episode ID.
       check(!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
       actorCustody.set(actor,{inventory:views.get(id),io:null});bodies.set(id,actor);
+    },
+    rmiBridge(id,actor){
+      check(bodies.get(id)===actor,'RMI inventory requires the original bound Actor');
+      return Object.freeze({key:custodyOwner,id,actor,
+        now,hasSession:()=>session!==null,
+        position:()=>atActor(id),
+        toolsHeld:()=>held(id).some(x=>x.uid==="Tinker's Tools|XPHB"),
+        toolWitness:()=>{const x=held(id).find(x=>x.uid==="Tinker's Tools|XPHB");return x?{id:x.id,revision:x.stateRevision??0}:null;},
+        items:()=>[...stock.values()].filter(x=>x.rmi),
+        item:itemId=>stock.get(itemId),
+        held:itemId=>{const x=stock.get(itemId);return !!x?.alive&&x.holder===id&&x.held&&!!x.rmi;},
+        touching(itemId){const x=stock.get(itemId);return !!x?.alive&&!!x.rmi&&
+          (x.holder===id||withinReach({actorId:id,itemId,at:place(x)})===true);},
+        create(item){
+          check(session&&item.id.startsWith('rmi:')&&!stock.has(item.id)&&item.rmi?.creatorId===id,
+            'RMI item needs a fresh source-created identity');exclusiveItem(item.id);
+          const x={...structuredClone(item),kind:'rmi-item',quantity:1,valueCp:null,hands:1,held:false,
+            holder:null,zone:atActor(id),alive:true};
+          stock.set(x.id,x);sessionCustody.get(session).set(x.id,custodyOwner);
+          notify('rmi-created',{actorId:id,itemId:x.id,uid:x.uid,sourceRef:x.sourceRef});return x;
+        },
+        retire(itemId,reason){
+          const x=stock.get(itemId);check(x?.alive&&x.rmi,'only a live RMI instance can retire');
+          const zone=place(x);x.alive=false;x.held=false;x.holder=null;x.zone=zone;
+          notify('rmi-retired',{actorId:id,itemId,reason,sourceRef:x.sourceRef});
+        },
+        changed(kind,detail){notify(kind,{actorId:id,...detail});}
+      });
     },
     bindWizard(id,actor,bookId,contains,allowsFocus){
       const b=stock.get(bookId);
@@ -176,6 +225,7 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   function forActor(id){
     check(people.has(id),'unknown inventory actor');if(views.has(id))return views.get(id);
     const view=Object.freeze({read:()=>copy(projection(id)),allows:(spell,c,g)=>components(id,spell,c,g)!==null,
+      artificerFocus:()=>copy(artificerFocus(id)),
       readableBook(owner,g){
         const w=wizardBooks.get(id),b=w&&stock.get(w.bookId);
         return owner===id&&!!w&&!!b?.alive&&b.owner===id&&b.holder===id&&(b.held||free(id)>0)&&w.contains(g.resource);
@@ -260,6 +310,12 @@ export function bindCastingIO(inventory,actor,io){
     ['snapshot','enumerate','commit'].every(k=>typeof io[k]==='function'),
     'casting inventory requires its original, unique Party IO facade');
   binding.io=io;
+}
+// Authority-only bridge. It returns references to this one physical stock;
+// never hand it to a controller or create a second holder/position ledger.
+export function bindRmiInventory(inventory,actor){
+  const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'RMI needs the actual shared casting inventory');
+  return b.service.rmiBridge(b.id,actor);
 }
 export function bindWizardBookCustody({inventory,actor,bookId,contains,allowsFocus}){
   const bound=services.get(inventory);check(bound&&bound.id===actor.p.adventureActorId,'Wizard book needs the unique actual casting inventory');

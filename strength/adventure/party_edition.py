@@ -358,6 +358,15 @@ def qualify(sel, spells, features, world):
                 source = feature(*inherent[cls,n])
                 if same(ref, source) or same(ref, a['classRef']):
                     payment = source
+        elif cls == 'Wizard' and a.get('wizardHigh') and basis in ('wizard-mastery-always', 'wizard-signature-always'):
+            kind = 'mastery' if basis == 'wizard-mastery-always' else 'signature'
+            feature_ref = feature('Spell Mastery', 18) if kind == 'mastery' else feature('Signature Spells', 20)
+            if n in plan['alwaysPrepared'] and n in a['representedSpellbook'] and same(ref, feature_ref) and any(c['resource']==n for c in a['wizardHigh']['choices'][kind]):
+                payment = feature_ref
+        elif cls == 'Wizard' and a.get('wizardHigh') and basis == 'signature-spells' and native['level'] == 3:
+            source = feature('Signature Spells', 20)
+            if same(ref, source) and n in a['representedSpellbook'] and n in plan['alwaysPrepared'] and any(c['resource']==n for c in a['wizardHigh']['choices']['signature']):
+                payment, families = source, ['free']
         elif cls == 'Wizard' and basis == 'spell-mastery' and same(ref, feature('Spell Mastery', 18)) and n in plan['alwaysPrepared'] and n in a['representedSpellbook'] and native['level'] in (1, 2) and native['time'] == [dict(number=1, unit='action')]:
             payment, families = feature('Spell Mastery', 18), ['mastery']
         elif cls == 'Warlock' and basis == 'fixed-arcanum' and same(ref, a['classRef']) and n in base_profile['arcanum'] and 6 <= native['level'] <= 9 and lv >= 2*native['level']-1:
@@ -448,17 +457,26 @@ def _subclass_payments(b, selections):
                 b'!same(rule.ruleRef,subclass?.castingSource??index.feature(s.cls,preparedSource(s.cls),1))')
 
 
-def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None):
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None, rmi_choices=None):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
     growth_choices = {} if growth_choices is None else growth_choices
     require(isinstance(growth_choices, dict) and growth_choices.keys() <= set(picks), 'growth choices must map exact selected picks')
-    for choice in growth_choices.values():
-        require(isinstance(choice, dict) and choice.keys() == {'growth', 'prepared'}, 'expected only growth and prepared')
+    for pick, choice in growth_choices.items():
+        parts = pick.split(':')
+        expected = {'growth', 'prepared'}
+        if parts[0] == 'Wizard' and int(parts[1]) >= 18:
+            expected.add('mastery')
+            if int(parts[1]) >= 20:
+                expected.add('signature')
+        require(isinstance(choice, dict) and choice.keys() == expected,
+                'expected only growth and prepared' if len(expected)==2 else 'expected growth/prepared and exact level-appropriate Mastery/Signature choices')
     cantrip_choices = {} if cantrip_choices is None else cantrip_choices
     require(isinstance(cantrip_choices, dict) and cantrip_choices.keys() <= set(picks), 'cantrip choices must map exact selected picks')
     invocation_choices = {} if invocation_choices is None else invocation_choices
     require(isinstance(invocation_choices, dict) and invocation_choices.keys() <= set(picks), 'invocation choices must map exact selected picks')
+    rmi_choices = {} if rmi_choices is None else rmi_choices
+    require(isinstance(rmi_choices, dict) and rmi_choices.keys() <= set(picks), 'RMI choices must map exact selected picks')
     os.environ['DND5R_SOURCE_ONLY_ROSTER'] = '1'
     from strength.function.cold_context import Cold
     work.mkdir(parents=True, exist_ok=True)
@@ -481,13 +499,20 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         branch_sources = []
         if pick in growth_choices:
             sel, branch_sources = _initial_growth(pick, inp, access, sel, growth_choices[pick])
+        if pick in rmi_choices:
+            from .rmi_source import derive
+            require(pick not in growth_choices, 'different initial-growth lanes cannot rewrite each other')
+            sel, refs = derive(pick, sel, rmi_choices[pick]);branch_sources.extend(refs)
         if pick in cantrip_choices:
             from .cantrip_choices import _derive
             sel, refs = _derive(pick, sel, inp, access, cantrip_choices[pick])
             branch_sources.extend(refs)
         qualify(sel, spells, features, inp['world'])
+        if 'rmi' in sel:sel['rmi']['sourceId']=sel['sourceId']
         from .wizard_scribing import qualify as qualify_scribing
         branch_sources.extend(qualify_scribing(sel, spells, inp['world']))
+        from .wizard_high_features import qualify as qualify_high
+        branch_sources.extend(qualify_high(sel, spells, inp['world']))
         tome_sources = pact_tome.qualify(pick, sel, spells, inp['world'], access['producers'], invocation_choices.get(pick))
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
@@ -518,7 +543,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'wizard_scribing', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'wizard_scribing', 'wizard_high_features', 'rmi', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
         # Derived battle editions create their own session.mjs exclusively.
         # Keep a separately named immutable host for transaction-only clients.
@@ -535,7 +560,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             packet['subclassProducerSha256'] = sha(Path(subclass_casting.__file__).read_bytes())
         # source_access.stamp uses producer key order. Keep the embedded child
         # packet and projection independently re-hashable after deserialization.
-        write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices or has_subclasses else encode(packet))
+        write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices or rmi_choices or has_subclasses else encode(packet))
         refresh_runtime_manifests(dest)
         manifest = encode(tree(dest))
         out = work/sha(manifest)
@@ -565,11 +590,12 @@ if __name__ == '__main__':
     p.add_argument('--variant', default='same', choices=['same', 'related', 'selective'])
     p.add_argument('--paid', action='store_true')
     p.add_argument('--growth-choices', metavar='FILE', type=growth_file,
-                   help='initial build JSON: {"exact --pick": {"growth": [["Name|Source", ...], ...], "prepared": ["Name", ...]}}')
+                   help='initial build JSON per exact pick: growth journal and prepared names; Wizard18+ also mastery UIDs, Wizard20 also signature UIDs')
     p.add_argument('--cantrip-choices', metavar='FILE', type=growth_file,
                    help='whole initial class selection: {"exact --pick": ["Name|Source", ...]}')
     p.add_argument('--invocation-choices', metavar='FILE', type=growth_file,
                    help='explicit initial invocation journal keyed by exact pick; unknown historical slots stay unresolved when omitted')
+    p.add_argument('--rmi-choices', metavar='FILE', type=growth_file,help='explicit EFA6 initial plan history and initialItems:[] condition')
     args = p.parse_args()
     print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices,
-                cantrip_choices=args.cantrip_choices, invocation_choices=args.invocation_choices))
+                cantrip_choices=args.cantrip_choices, invocation_choices=args.invocation_choices, rmi_choices=args.rmi_choices))

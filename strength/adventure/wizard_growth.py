@@ -1,4 +1,4 @@
-"""Initial build choices for one *actual* XPHB base Wizard (levels 1..17).
+"""Initial build choices for one *actual* XPHB base Wizard (levels 1..20).
 
     packet = inputs.produce('Wizard', 9)
     branch = select_base(packet, family=0, alternative=0)
@@ -33,15 +33,22 @@ from .access_evidence import ROOT, pathref
 from .card_evidence import AccessSources
 from .source_access import stamp
 
-EDITION = 'adventure-initial-wizard-growth-v1'
+EDITION = 'adventure-initial-wizard-growth-v2'
 # Reviewed public feature objects. Fail closed if the prose underpinning the
 # machine-readable level tables, book ritual or short-rest rule changes.
 FEATURE_HASHES = {
     'Spellcasting': 'a94e2ad0ef9d9e9eef36c0ce3a5e47b2cf172eb2c3e27086fedaf2d35a35093b',
     'Ritual Adept': '63cd48613f4873e388465ef09038315f36c022471e3b8e0364e6f0bed95b48e2',
     'Memorize Spell': '8f33b9ade924e4f3f336e18e97667da81b68f6ca95ec0c9b1aa2af2db9d201c5',
+    'Spell Mastery': '0c446c946fc576c69930e1b9905006d95cb2a671acb270199490d196441e4a03',
+    'Signature Spells': '1893ad50ca64ad30396bf1eb7713fb7db1d7d7bd00fbe7cebdebeda5b265e480',
 }
 BOOK_BASES = {'spellbook', 'wizard-ritual'}
+ALWAYS_HASH = '5c97973432ebeedd3014e461953efe451aa3bb3201f14e2033054e7524f3b217'
+
+
+def high_grant_id(kind, route, uid):
+    return packed(['wizard-high', kind, route, uid])
 
 
 def require(ok, message):
@@ -68,7 +75,7 @@ def _rules(a, p, public):
     require(a['classRef'] == a['subjectRef'] == ref and a['cardWitness'], 'not a bound base Wizard Card')
     features = a['classFeatures']
     for name, expected in FEATURE_HASHES.items():
-        if name == 'Memorize Spell' and p['level'] < 5:
+        if p['level'] < {'Memorize Spell': 5, 'Spell Mastery': 18, 'Signature Spells': 20}.get(name, 1):
             continue
         feature = public.class_feature(cls, name, p['level'])
         require(feature and feature == features.get(name) and
@@ -97,6 +104,8 @@ def _rules(a, p, public):
                  preparationRef=field(f'preparedSpellsProgression/{lv-1}'))
     if a['planner']['alwaysPrepared']:
         rules['alwaysPreparedRef'] = public.always_prepared_rule()
+        require(stamp(public.at(rules['alwaysPreparedRef']['path'], rules['alwaysPreparedRef']['pointer'])[0]) == ALWAYS_HASH,
+                'review changed always-prepared counting rule')
     return count, slots, limit, rules
 
 
@@ -145,10 +154,69 @@ def _preparations(prepared, book, always, limit):
     return names
 
 
-def _project(p, a, book, rituals, ordinary, window):
+def _high_parent(p, a):
+    """Identify only source-witnessed old high-feature positions, not all always grants."""
+    features, bases = a['classFeatures'], a['grantBasis']
+    old_mastery, old_signature, retired = set(), set(), set()
+    for grant in a['planner']['grants']:
+        name, basis, ref = grant['resource'], bases[grant['id']], grant['sourceRef']
+        if basis in ('always', 'spell-mastery') and ref == features.get('Spell Mastery'):
+            old_mastery.add(name); retired.add(grant['id'])
+        if basis == 'always' and ref == features.get('Signature Spells'):
+            old_signature.add(name); retired.add(grant['id'])
+    for grant in a['planner']['grants']:
+        if bases[grant['id']] == 'free-use' and grant['resource'] in old_signature and grant['sourceRef'] == a['classRef']:
+            retired.add(grant['id'])
+    # The old Card can omit a Signature native free flag when another source
+    # already prepares that spell. Its witnessed feature origins, not a missing
+    # flag, identify which old positions this new initial branch replaces.
+    require(set(p['mastery']) == old_mastery and set(p['free']) <= old_signature, 'unwitnessed native high-feature positions')
+    independent = set(a['planner']['alwaysPrepared']) - old_mastery - old_signature
+    independent.update(g['resource'] for g in a['planner']['grants'] if g['id'] not in retired and
+                       bases[g['id']] in ('always', 'evocation-adept-always'))
+    return dict(retired=retired, oldMastery=old_mastery, oldSignature=old_signature, independentAlways=independent)
+
+
+def _high_choices(level, mastery, signature, journal):
+    chosen = {}
+    for kind, values, at_level, ranks in [('mastery', mastery, 18, [1, 2]), ('signature', signature, 20, [3, 3])]:
+        if level < at_level:
+            require(values is None, f'{kind} is not acquired before Wizard {at_level}')
+            chosen[kind] = []
+            continue
+        require(isinstance(values, (list, tuple)) and len(values) == 2 and all(isinstance(x, str) for x in values) and len(set(values)) == 2,
+                f'{kind} needs exactly two distinct exact spell UIDs')
+        acquired = {sp['uid']: (row['wizardLevel'], sp) for row in journal[:at_level] for sp in row['spells']}
+        entries = []
+        for uid in values:
+            require(isinstance(uid, str) and uid in acquired, f'{kind} spell must be in the actual book by Wizard {at_level}')
+            got_at, sp = acquired[uid]
+            name = uid.split('|')[0]
+            raw = party_edition.read_ref(sp['membershipEvidence']['spellRef'])
+            if kind == 'mastery':
+                require(raw.get('time') == [dict(number=1, unit='action')], 'Spell Mastery requires an Action casting time')
+            entries.append(dict(uid=uid, resource=name, rank=raw['level'], acquiredAt=at_level, bookAcquiredAt=got_at,
+                                spellRef=sp['membershipEvidence']['spellRef'], membershipEvidence=sp['membershipEvidence'], time=raw['time']))
+        require(sorted(x['rank'] for x in entries) == ranks, f'wrong spell ranks for {kind}')
+        chosen[kind] = sorted(entries, key=lambda x:(x['rank'], x['uid']))
+    return chosen
+
+
+def _project(p, a, book, rituals, ordinary, window, high=None, parent_high=None):
     """Replace only the book-dependent lanes; preserve independent grant IDs and evidence."""
     p, a = deepcopy(p), deepcopy(a)
     plan = a['planner']
+    if high is not None:
+        prior = parent_high
+        selected_mastery = {x['resource'] for x in high['mastery']}
+        selected_signature = {x['resource'] for x in high['signature']}
+        other_free = set(p['free']) - prior['oldSignature']
+        p['known'] = sorted(set(p['known']) - prior['oldMastery'] - prior['oldSignature'])
+        p['mastery'] = sorted(selected_mastery)
+        p['free'] = sorted(other_free | selected_signature)
+        plan['alwaysPrepared'] = sorted(prior['independentAlways'] | selected_mastery | selected_signature)
+        plan['grants'] = [g for g in plan['grants'] if g['id'] not in prior['retired']]
+        a['grantBasis'] = {key:value for key,value in a['grantBasis'].items() if key not in prior['retired']}
     always = set(plan['alwaysPrepared'])
     known = (set(p['known']) - set(p['releasable'])) | always | ordinary
     short = 'Memorize Spell' in a['classFeatures']
@@ -173,6 +241,16 @@ def _project(p, a, book, rituals, ordinary, window):
                 grant['book'] = 'longBook'
             grants.append(grant)
             bases[gid] = basis
+    if high is not None:
+        for kind, feature in [('mastery', 'Spell Mastery'), ('signature', 'Signature Spells')]:
+            for choice in high[kind]:
+                for route, basis in [('prepared', 'wizard-'+kind+'-always'), ('direct', 'spell-mastery' if kind == 'mastery' else 'signature-spells')]:
+                    gid = high_grant_id(kind, route, choice['uid'])
+                    grants.append(dict(id=gid, resource=choice['resource'], route=route, acquisition='acquired', sourceRef=a['classFeatures'][feature]))
+                    bases[gid] = basis
+        a['wizardHigh'] = dict(choices=high, independentAlways=sorted(parent_high['independentAlways']),
+            nativeFreeOther=sorted(other_free),
+            masteryRef=a['classFeatures']['Spell Mastery'], signatureRef=a['classFeatures'].get('Signature Spells'))
     plan['grants'] = grants
     plan['profile'].update(known=sorted(ordinary), releasable=sorted(ordinary), prepCapacity=len(ordinary),
                            longBook=sorted(book), shortBook=sorted(book) if short else [])
@@ -187,7 +265,7 @@ def select_base(packet, family, alternative):
     require(isinstance(packet, dict) and packet.get('identity') == 'Wizard', 'requires the actual BASE Wizard packet')
     packet = json.loads(packed(packet))  # detach the world, selected profile and every nested choice
     level = packet.get('level')
-    require(type(level) is int and 1 <= level <= 17, 'only levels 1..17; Mastery/Signature choices are unsupported')
+    require(type(level) is int and 1 <= level <= 20, 'only Wizard levels 1..20')
     require(all(type(k) is int and k >= 0 for k in (family, alternative)), 'expected nonnegative selection indices')
     opts = {k: packet[k] for k in ('window', 'stock', 'variant', 'paid')}
     require(opts['variant'] == 'same' and opts['paid'] is False and
@@ -198,8 +276,10 @@ def select_base(packet, family, alternative):
     pick = f"Wizard:{level}:{opts['window']}:{opts['stock']}:{family}:{alternative}"
     sel = party_edition.join(pick, packet, projection)
     p, a = sel.pop('profile'), sel.pop('access')
+    parent_high = _high_parent(p, a) if level >= 18 else None
+    remaining_bases = {basis for gid,basis in a['grantBasis'].items() if not parent_high or gid not in parent_high['retired']}
     require(all(g['basis'] == 'class-list' for g in a['gaps']) and not a['learnedSlots'] and
-            set(a['grantBasis'].values()) <= BOOK_BASES | {'elective', 'evocation-adept-always', 'selected-cantrip'},
+            remaining_bases <= BOOK_BASES | {'elective', 'evocation-adept-always', 'selected-cantrip'},
             'unreviewed or unresolved base Card grant')
     public = AccessSources()
     counts, slots, limit, rules = _rules(a, p, public)
@@ -211,15 +291,20 @@ def select_base(packet, family, alternative):
                   cardEvidenceSha256=projection['card_evidence_sha256'])
     producer = pathref(__file__, 'select_base')
 
-    def branch(*, growth, prepared):
+    def branch(*, growth, prepared, mastery=None, signature=None):
         book, rituals, journal = _acquire(growth, level, counts, slots, a, packet['world'])
-        ordinary = _preparations(prepared, book, set(a['planner']['alwaysPrepared']), limit)
-        profile, access = _project(p, a, book, rituals, ordinary, opts['window'])
+        high = _high_choices(level, mastery, signature, journal)
+        always = set(a['planner']['alwaysPrepared']) if parent_high is None else parent_high['independentAlways'] | {c['resource'] for rows in high.values() for c in rows}
+        ordinary = _preparations(prepared, book, always, limit)
+        profile, access = _project(p, a, book, rituals, ordinary, opts['window'], high if parent_high else None, parent_high)
         child = dict(edition=EDITION, phase='initial-build-before-briefing', parent=parent, producer=producer,
                      familyWeight=sel['familyWeight'], profile=profile, rules=rules, journal=journal,
                      ordinaryPrepared=sorted(ordinary), acquisition_search_complete=False,
                      scribing=dict(status='unsupported', ruleRef=rules['features']['Spellcasting'],
                                    requires='found accessible level 1+ Wizard spell of preparable rank, 2 hours and 50 GP per spell level'))
+        if parent_high is not None:
+            child['highFeatures'] = deepcopy(access['wizardHigh'])
+            child['highFeatures']['selectionScope'] = 'Mastery selected from chronological book at 18; Signature at 20. No invented past Long Rest replacements.'
         access['input_sha256'] = stamp(child)
         return deepcopy(dict(edition=EDITION, sourcePacket=child, sourcePacketSha256=access['input_sha256'],
                              access=access, accessSha256=stamp(access), sources=list(sources.values())))

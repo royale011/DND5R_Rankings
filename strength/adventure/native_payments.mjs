@@ -103,6 +103,13 @@ export function nativePayments({actor:a, access, catalog, index, inventory, dice
         if(!qualified || !s.alwaysPrepared.includes(spell) || !s.longBook.includes(spell) || !a.prepared.has(spell))continue;
         authority={route,authorized:true,source:qualified(g).ruleRef,requirements:'as-written'};
       }
+      if(route==='free'){
+        const rule=qualified?.(g);
+        if(s.cls!=='Wizard'||s.level<20||g.route!=='direct'||g.acquisition!=='acquired'||rule?.basis!=='signature-spells'||rank!==3||
+          !s.alwaysPrepared.includes(spell)||!s.longBook.includes(spell)||!a.prepared.has(spell)||!a.p.free.has(spell)||
+          !same(rule.ruleRef,index.feature('Wizard','Signature Spells',20)))continue;
+        authority={route,authorized:true,source:rule.ruleRef,requirements:'as-written'};
+      }
       if(special.has(route)){
         if(g.route!=='direct'||g.acquisition!=='acquired')continue;
         const intervention=index.feature('Cleric',diResource,10),greater=index.feature('Cleric','Greater Divine Intervention',20),wish=index.print('Wish');

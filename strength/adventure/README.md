@@ -142,7 +142,7 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `bard_growth.py`为已认证的基础XPHB诗人提供初始逐级选择，沿用`party_edition.py --growth-choices`。每级独立核新增名额及最多一次旧普通位置替换，十级才开放其他三表，新增格也可选低环；最终准备必须等于该历史的最终普通列表。它生成独立的出发前构筑，不修改现有Actor历史或授予休息换备。原属性、费用和独立赠予保留；创生圣言另列始终准备，尚未绑定的付款与效果继续报告。
 
 
-`module_loot_review.py`复核71条模组供应条件与318个来源指纹；`python -m strength.adventure.module_loot_review --out /tmp/module-loot-review.json`可重跑。开场、后续奖励、随机表与未重建历史分别记录，重复文字不增发物件。源审结果不签发库存或取得概率。
+`module_loot_review.py`复核73条模组供应条件与328个来源指纹；`python -m strength.adventure.module_loot_review --out /tmp/module-loot-review.json`可重跑。开场、后续奖励、随机表与未重建历史分别记录，重复文字不增发物件。源审结果不签发库存或取得概率。
 
 `item_rules.py`和`item_inventory.py`是来源目录及声明账本，始终保留`execution_bound=false`。它们核职业计划、外部奖励、物件保管、同调、充能、失效与制作预算，不替代真实人物、场景、休息或付款。未接入的状态与事件返回缺口，不能据此断定RAW禁止或贡献为零；规则解释和采用的项目条件见[配置校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md)。
 
@@ -154,3 +154,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 共享`casting_inventory.mjs`还接受经Wizard源规则认证的本人手持法术书作法器。普通材料、昂贵／消耗材料与纯姿势成分分别处理；是否写入书中只影响书内阅读路径，不额外限制已认证的本职戏法使用法器。当前grant身份实时核对，书的收起／转交也会使旧票失效；其他独立来源不自动继承这个许可。
+
+
+`wizard_growth.py`和`wizard_high_features.py/.mjs`支持经过来源认证的基础法师1–20级初始分支及高阶特性：法术精通的真实长休换选、招牌法术的独立次数与恢复，均保留当前书目、普通准备和材料条件。`rmi_source.py`／`rmi_edition.py`运行六级EFA的限定真实造物工作台；它不把声明账本当运行权限，不改旧Card。共享混队回归纳入常规测试；范围、实际回执和缺口见[校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md#十八至二十级与共享物品链)。

@@ -1,6 +1,6 @@
 # 模组法术文本供给源审（2026-12-10）
 
-本轮补完既有 44 个词法候选、13 个 bare-scroll 区块的逐条分类，并核对所选章节的物品表引用与模组/章节开场资源。结果是 **71 条供给或排除记录、23 个开场/阶段说明、318 个源对象指纹**，覆盖 20 题的 23 个来源分支。它们只是供给证据与候选，没有给角色发放物品，没有计算取得频率、成功率或评分。
+初版补完既有 44 个词法候选、13 个 bare-scroll 区块的逐条分类，并核对所选章节的物品表引用与模组/章节开场资源，得到 71 条记录和 318 个源对象指纹。2026-12-11 有限补核 3A 普通资源与地图后，现为 **73 条供给或排除记录、23 个开场/阶段说明、328 个源对象指纹**，覆盖 20 题的 23 个来源分支。它们只是供给证据与候选，没有给角色发放物品，没有计算取得频率、成功率或评分。
 
 项目基线为 `2c653b1855ae749b25608cd1ff5315df86d1d25c`；公开源 gitlink 为 `59e39dfbedd660ddaa044eed05972fe52c1b1f0c`。没有读取或修改私人 homebrew，没有修改人物物种、正式评级、权重、DPR、共享执行器或既有发行包。既有 `module_loot_index.py` 保留；新增 `module_loot_review.py` 是其后的源审校验层。
 
@@ -16,12 +16,18 @@
 | 2A | Goldenfields 的 Zira 人情卷轴与 Triboar 后 Darathra/Everlund 的六卷分开；五条随机表奖励/藏品路径按城镇、旅行、交付区分。 |
 | 2B | Kavoda 接受护送时献出 Magic Weapon 卷轴，不能改成护送完成才发。Ignus 已用 Arcane Lock 不当现存卷轴。 |
 | 2E | 十个区块逐条列出；固定 NPC 库存、随机 Red Wizard 库存与可选回程卷轴分开。Tome of the Stilled Tongue 的空白页不是完整 Wizard 法术表；Lahnis 的特殊仪式也不是普通法术卷。 |
-| 3A | 九个词法区块全在后续 Frost/Fire。保护卷、诅咒卷、普通战令和地图均独立分类。单卷七个 cleric 法术保留为一件；三环/四环 Cure Wounds 保留升环，不拆件、不自动改印本。 |
+| 3A | 九个词法区块全在后续 Frost/Fire。Hill 的开场普通供给、四张用途不同的地图与军令另列；见下文有限补核。单卷七个 cleric 法术保留为一件；三环/四环 Cure Wounds 保留升环，不拆件、不自动改印本。 |
 | 3C / 4B | Thrul 的每 PC 一卷 True Seeing 是 Veiled Tower 任务帮助，不能自动前置给 Pirates。NPC 通讯施卷与卧室库存可能涉及同一实例，仍留时点缺口。Scarlet Spellbook 没有给出已有法术清单。F14 改装 Disintegrate、后续屏障使用与奖励提议不重复计数。 |
 | 4D | Room 2 解谜后显现的一本书只计一次；24 的夺书历史不证明现存库存，二十剂 Time Stop 药液是另一类资源；33 的九本只覆盖原 PHB 的 Wizard 1–9 环表，扩展需 DM 实际添加。前 22 层未重建。 |
 | 4E-19 | Y5 两卷 Glyph of Warding 保留俘虏换命路线；F3 尸体上一卷 Seeming，不要求先杀在别处也可能出现的 Kas。其他级分支不自动继承这些物品。 |
 
 ## 词法检索之外的供给
+
+**3A 的普通开场资源有直接依据。** 赞助人提供所需标准荒野／地城探索装备，每名队员一匹最好可得的马，有向导可提供帮助，另给当前 Steading 精确位置图；角色已到附近隐蔽营洞，携数周补给。品名和数量未列全，不等于没有装备，也不自动涵盖昂贵／消耗施法材料、金币或任意魔法品。马种、装备、向导身份／是否随行／实际知识仍需确定。营洞的相对安全要求防止明显踪迹与被跟踪，不自动完成休息或刷新资源。
+
+2026-12-11 补核区分四张图：开场 Steading 位置图、Upper 10 兽皮地区袭击图、Upper 10A 封口骨管中的本层平面图、Dungeon 33 幻象后防水桶中的 Frost Rift 位置图。Upper 10 的 DC20 是发现隐藏门，不能搬给壁上地图；10A 随意查看木堆可作 DC15 检定，实际搜索木堆则直接发现骨管。军令签名与本层平面图不自动提供下一据点坐标。新增两条普通地图记录，完善既有 `bare:6` 和 3A 开场说明，共增加 10 个唯一源对象指纹；没有重复计数原图或发放物件。
+
+用户确认的新 3A 以可靠的下一据点定位线索结算 10%，本例目标为 Frost Rift；原书只负责证明图的内容，项目解释及实际收件条件见[现行任务复核](../2026-12-09-adventure-task-review.md#3a-定位线索的有限修订2026-12-11)。Dungeon 33 的图可作为候选，实际接近、幻象、陷阱、保管、可读性和交回仍未由目录执行。黑链正文给的是按条件送往裂谷，不因此获得返营权限。其他可靠定位记录或真正知情向导也须有独立依据及真实传达，开场“向导可帮忙”不能替代这份知识。
 
 **3A Hill 的地下 23 区确实有随机供给。** 三人搜索三十分钟后，按 CR5–10 宝藏表掷骰；当地腐尸虫与每十分钟增援风险仍是实际探索条件。因此“九个卷轴词法块都在后续章节”不能推成 Hill 无卷轴候选。数据保留宝藏表到 A/B/C/D/F/G/H 的条件引用，没有把每个结果都变成卷轴。
 
@@ -43,7 +49,7 @@ Golden Vault 另有两项普通物品选择奖励：1C 在限时成功交付后�
 
 WDMM 前 22 层、其他连续战役前章战利品、Moonstar 兑换资格、献祭物、已经抄录或用掉的卷轴没有完整重建；字段是 `not-reconstructed`，不是零库存。Obaya 是购买玩家物品的买家，不足以证明她向玩家出售卷轴。未匹配到文字的题卡也不据此生成“无物品”结论。
 
-`publicationMetadata` 的日期来自本次固定源库的冒险索引；`reviewedOn` 是本次亲读日期；`communitySampleDate` 为空。本轮没有社区配置样本或通常获取频率证据，不把出版日期、讨论热度和实际可用书目混为一层。
+`publicationMetadata` 的日期来自本次固定源库的冒险索引；`reviewedOn` 保留初版亲读日期，`reviewAmendments` 另记 3A 有限补核的日期与范围；`communitySampleDate` 为空。本轮没有社区配置样本或通常获取频率证据，不把出版日期、讨论热度和实际可用书目混为一层。
 
 下一步接线应先冻结每条题卡的实际战役历史/独立开场条件，再按取得路径生成有身份、位置、持有者和付款记录的物件实例。随机表可保存掷骰，DM/玩家选择可保存选择收据；仍未知的内容留空。之后才核卷轴可读资格、使用/复制的销毁与成本、入书后的准备规则。本文记录不能直接充当这些执行收据。
 
@@ -53,11 +59,13 @@ WDMM 前 22 层、其他连续战役前章战利品、Moonstar 兑换资格、�
 
 CPU affinity `[12]`，OPENBLAS/OMP/MKL/NUMEXPR 均为 `1`。实际执行 `python tests/test_module_loot_review.py -v`，**17 项通过**；随后实际运行生产校验器成功生成 receipt，总计 1.493 秒。检查包括冷源全量指纹、44/18 发现覆盖、漏条拒绝、改指纹拒绝、重复物件/循环别名拒绝、证据不得升级成库存或概率、单卷七法术/升环、Hill 与后续区域、开场与任务后选择、恢复人物不等于改写法术书、以及来源越界拒绝。
 
+2026-12-11 在独立 `/tmp/native-steading-criteria/repo`、基线 `77ffa266c84c13d46e57561c24dbb107e340f36b` 和同一公开源提交上，用 CPU13／线程池 1 重验：**19 项目录检查通过**，生产校验覆盖 73 条记录、23 个开场说明、328 个源对象及 21 个源文件。另亲核初审与独审的坐标、指纹及 Upper 10 补充，未重写原始源。重新执行 `module-scroll-table-check.py` 后，仅输出的 `catalogueSha256` 随目录改变；条件分布、概率、表来源、生产器指纹及其他结果字段全部逐项相同。这不是新增获取概率模型。
+
 集成后可运行：
 
 ```bash
-taskset -c 12 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python tests/test_module_loot_review.py -v
-taskset -c 12 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python strength/adventure/module_loot_review.py --out /tmp/module-loot-review-receipt.json
+taskset -c 13 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python tests/test_module_loot_review.py -v
+taskset -c 13 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python strength/adventure/module_loot_review.py --out /tmp/module-loot-review-receipt.json
 ```
 
 这些检查验证源审产物和边界，不是完整战役执行、物品市场模拟或成功率试验。

@@ -11,8 +11,11 @@ export function artificerComponents(sel,inventory,id){
   check(sel.identity==='Artificer' && tools,'missing EFA Tools Required source');
   return cast=>{
     const tool=inventory.artificerFocus?.(id);
+    const rmi=sel.rmi?.rules.replicate.ref;
+    const ownRmiFocus=tool?.rmi?.creatorId===id&&rmi&&
+      ['path','pointer','sha256','sourceId'].every(k=>tool.rmi.featureRef?.[k]===rmi[k]);
     if(tool?.held!==true || !(tool.uid==="Thieves' Tools|XPHB" || tool.uid==="Tinker's Tools|XPHB" ||
-        (tool.proficient===true && tools.artisanUids.includes(tool.uid))))return false;
+        ownRmiFocus || (tool.proficient===true && tools.artisanUids.includes(tool.uid))))return false;
     cast.components.materials.push({text:'Artificer spellcasting tool in hand',minCp:0,consumed:false,focusOrPouchAllowed:false});
     cast.castingSourceRefs.push(tools.ruleRef,tools.groupRef);
     return true;
@@ -40,7 +43,10 @@ export function prepareAtRest({r,planner,specs,clock,rests,ordinaryPrepared,even
   if(one)check(ordinaryPrepared.length===old.length && added.length<=1,'window replaces at most one spell');
   if(book)for(const n of added)check(inventory.readableBook?.(id,{resource:n,route:'preparation'})===true,'cannot study actual book');
   const occ=sel.access.occupancy;
-  if(ordinaryPrepared.length>old.length)check(occ.confirmedVacancies>0 && occ.vacancyRuleRef,'no proved vacancies');
+  if(ordinaryPrepared.length>old.length){
+    const freed=state.preparationVacancySource?state.preparationVacancies:0;
+    check((occ.vacancyRuleRef?occ.confirmedVacancies:0)+freed>=ordinaryPrepared.length-old.length,'no proved vacancies');
+  }
   rests.consume(event,'preparation');r.window=null;
   const grant=planner.registerWindowGrant({id:'prep:'+event.id,actorId:id,sourceRef:rule,eventId:event.id,windowKind:event.kind,
     accessRoute:route,cls,minLevel:short?5:1,eligiblePool:pool,remainingChanges:one?1:capacity,capacity,mode:one?'replace':'refill'});

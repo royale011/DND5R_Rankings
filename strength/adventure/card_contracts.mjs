@@ -73,9 +73,29 @@ card('2D',102,'drde-bts','Rescue the Villagers','One fire, distinct victims, act
 const reusable=S('passage','access','reusable');
 card('2E',114,'tftyp-dit','Alert Level','Wrong key holder and patrol changes. Disabled nodes do not prove an open exit or delivery to the follow-up party.',
   part('nodes',90,both(i=>S('node'+i,'power','disabled'))),part('follow-up',10,all(reusable,ever(all(R('follow-up','received','usable-route'),reusable)))));
-card('3A',127,'tftyp-atg','Steading of the Hill Giant Chief','Independent departures (quiet/alarmed) and pursuit windows. A barricade must actually stop each force.',
+// Current, user-confirmed 3A interpretation (2026-12-11): the next stronghold
+// in this case is the Frost Rift. The legacy card/source text stays unchanged.
+// Bind locator-evidence to actual maps, records or knowledgeable creatures.
+// target + evidence certify reliable locating content, not a place name or a
+// guide's self-report. A receipt must name that SAME evidence instance and
+// certify usable information accepted by the actual authorized recipient.
+// Both receipt readings are fresh in one committed event. Acquiring/arriving,
+// speaking, declaring success or merely having reliable evidence elsewhere
+// cannot substitute for it. A real mechanism proves acquisition/knowledge,
+// readability, custody or communication, range, time and recipient access.
+// No fixed action channel or base-zone requirement is added to legal remote
+// delivery. These outcome semantics do not implement that delivery mechanism.
+const receivedLocator=members('any','locator-evidence',ever(all(
+  S(M,'locator-target','frost-rift'),S(M,'locator-evidence','reliable-location'),
+  n('readMember','locator-recipient','accepted-locator-source',M),
+  R('locator-recipient','locator-receipt','accepted-usable-location'))));
+card('3A',127,'tftyp-atg','Steading of the Hill Giant Chief','Independent departures (quiet/alarmed) and pursuit windows. A barricade must actually stop each force. Ordinary orders, the Steading location/floor/raid maps, a self-reported guide and acquisition without accepted usable delivery do not prove a Frost Rift locator.',
   part('stopped',90,both(i=>all(S('force'+i,'march','halted'),ever(all(R('force'+i,'march','halted'),before('force'+i+'-last-intercept')))))),
-  part('locator',10,any(...['orders','guide'].map(id=>safeArr(id,'base',S(id,'locator','upper-stronghold'))))));
+  part('locator',10,receivedLocator));
+cards['3A'].criteriaRevision={id:'3A-reliable-next-locator-v1',confirmedOn:'2026-12-11',
+  nextStronghold:'frost-rift',authority:'user-confirmed project interpretation',
+  sourceBoundary:'Dungeon 33 locates the Frost Rift; it does not add a locator to the ordinary raid orders.',
+  executionBound:false};
 const checkedSpread=all(from('next-day'),R('region','spread','ceased'),S('source','reservoir','severed'));
 card('3B',139,'cm',"Xanthoria's Defeat",'Production is not a delivered supply line. Guard suppression is not extraction. Consent, actual performance, next-day spread and later recurrence are different.',
   part('guardian',[65,2],ever(R('source-guard','threat','safely-suppressed'))),part('extraction',[65,2],safeArr('investigators','out-of-contact')),

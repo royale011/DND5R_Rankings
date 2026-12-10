@@ -61,5 +61,6 @@ export function bindCantripLane(preparation,sel,p){
   }
   return frozen({get access(){return refresh();},registerWindowGrant:preparation.registerWindowGrant,
     openWindow:preparation.openWindow,commitPrep,replaceCantrip,
-    acquireBook(proof){preparation.acquireBook(proof);return refresh();}});
+    acquireBook(proof){preparation.acquireBook(proof);return refresh();},
+    replaceWizardMastery(proof){preparation.replaceWizardMastery(proof);return refresh();}});
 }

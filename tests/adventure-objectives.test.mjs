@@ -187,10 +187,108 @@ test('2E: lost access at end despite two disabled nodes and earlier route handov
   const r=run('2E',{steps:[world(1,read('node1','power','disabled'),read('node2','power','disabled'),read('follow-up','received','usable-route'),read('passage','access','reusable')),
     world(5,read('passage','access','sealed'))]});check(r,'nodes',1);check(r,'follow-up',false);
 });
-test('3A: missed second pursuit; locator acquired but not brought back',()=>{
-  const r=run('3A',{entities:[item('orders'),person('guide')],zones:['base'],times:{'force1-last-intercept':6,'force2-last-intercept':9},
-    steps:[world(2,read('force1','march','halted'),read('orders','locator','upper-stronghold'),read('guide','locator','unknown'),give('orders','start',null,'hero')),
-      world(10,read('force2','march','halted'))]});check(r,'stopped',.5);check(r,'locator',false);
+// Locator fixtures certify already executed mechanisms, not source acquisition
+// or a newly implemented Sending/guide/transport effect. One evidence ID keeps
+// the reliable content and the actual recipient's accepted receipt together.
+const locatorIds=['opening-map','raid-map','floor-map','orders','rift-map','copied-route','guide'];
+const locatorReading=(id,target,evidence)=>[read(id,'locator-target',target),read(id,'locator-evidence',evidence)];
+const locatorReceipt=(id,recipient='locator-recipient',status='accepted-usable-location')=>[
+  read(recipient,'accepted-locator-source',id),read(recipient,'locator-receipt',status)];
+function locatorCase(){
+  return {entities:[...locatorIds.filter(id=>id!=='guide').map(item),person('guide'),person('locator-recipient')],
+    zones:['base','annex'],groups:{'locator-evidence':locatorIds},
+    times:{'force1-last-intercept':6,'force2-last-intercept':9},steps:[
+      world(0,read('force1','march','departed'),read('force2','march','departed'),
+        ...locatorReceipt('none','locator-recipient','none'),
+        ...locatorIds.flatMap(id=>locatorReading(id,'unknown','unverified'))),
+      world(2,read('force1','march','halted')),world(8,read('force2','march','halted'))]};
+}
+test('3A: unchanged departure deadlines and 90/10; acquisition or arrival is not accepted delivery',()=>{
+  const contract=cardContract('3A');assert.deepEqual(contract.parts.map(p=>p.weight),[[90,1],[10,1]]);
+  assert.equal(contract.criteriaRevision.nextStronghold,'frost-rift');assert.equal(contract.criteriaRevision.executionBound,false);
+  const opts=locatorCase();opts.steps[2].at=10;
+  opts.steps.push(world(11,...locatorReading('rift-map','frost-rift','reliable-location'),give('rift-map','start',null,'hero')));
+  let r=run('3A',opts);check(r,'stopped',.5);check(r,'locator',false);
+  opts.steps.push(world(12,{...move('start','base','hero'),capacity:2,loads:['hero','rift-map'].map(id=>({id,units:1}))}));
+  check(run('3A',opts),'locator',false);
+  // Exact deadline is still too late, as it was before the locator amendment.
+  const late=locatorCase();late.steps[2].at=9;check(run('3A',late),'stopped',.5);
+});
+test('3A: a reliable map alone or another reliable locating record actually received is sufficient',()=>{
+  for(const id of ['rift-map','copied-route']){
+    const opts=locatorCase();opts.steps.push(world(10,...locatorReading(id,'frost-rift','reliable-location'),give(id,'start',null,'hero')),
+      world(11,{...move('start','base','hero','locator-recipient'),capacity:3,loads:['hero','locator-recipient',id].map(x=>({id:x,units:1}))}),
+      act(12,'hero',give(id,'base','hero','locator-recipient'),...locatorReceipt(id)));
+    const {s}=scene(opts);assert.equal(s.position(id).holder,'locator-recipient');
+    check(evaluateObjectives(s,cardContract('3A')),'locator',true);
+    // Merely handing it over unreadable or without accepting usable location
+    // does not meet this goal; no arbitrary extra action count is imposed.
+    const unusable=structuredClone(opts);unusable.steps.at(-1).effects.at(-1).value='unreadable';
+    check(run('3A',unusable),'locator',false);
+  }
+});
+test('3A: the other three printed maps and ordinary raid orders do not locate the next stronghold',()=>{
+  for(const [id,target] of [['opening-map','steading'],['raid-map','regional-raids'],['floor-map','steading-floor'],['orders','next-raid']]){
+    const opts=locatorCase();opts.steps.push(world(10,...locatorReading(id,target,'reliable-location'),...locatorReceipt(id)));
+    check(run('3A',opts),'locator',false);
+  }
+  const nameOnly=locatorCase();nameOnly.steps.push(world(10,...locatorReading('orders','frost-rift','name-only'),...locatorReceipt('orders')));
+  check(run('3A',nameOnly),'locator',false);
+});
+test('3A: a guide must really know and actually convey usable location; arrival or self-report is insufficient',()=>{
+  const opts=locatorCase();opts.steps.push(world(10,move('start','base','guide','locator-recipient'),
+    ...locatorReading('guide','frost-rift','self-report')));
+  check(run('3A',opts),'locator',false);
+  opts.steps.push(world(11,...locatorReceipt('guide')));check(run('3A',opts),'locator',false);
+  opts.steps.push(world(12,...locatorReading('guide','frost-rift','reliable-location')));
+  check(run('3A',opts),'locator',false); // later knowledge cannot repair the earlier receipt
+  opts.steps.push(act(13,'hero',...locatorReceipt('guide')));check(run('3A',opts),'locator',true);
+  // A reviewed interview adapter may have the party ask and certify the
+  // knowledgeable guide's reply. This is not free speech for an unable guide.
+});
+test('3A: accepted remote delivery and a moved recipient need no sender arrival or fixed action channel',()=>{
+  for(const channel of ['main','exclusive']){
+    const opts=locatorCase();opts.steps.push(world(10,...locatorReading('copied-route','frost-rift','reliable-location'),
+      move('start','annex','locator-recipient')),
+      {...act(11,'hero',...locatorReceipt('copied-route')),channel,duration:6});
+    const {s}=scene(opts);assert.equal(s.position('hero').at,'start');assert.equal(s.position('locator-recipient').at,'annex');
+    check(evaluateObjectives(s,cardContract('3A')),'locator',true);
+    const wrong=structuredClone(opts);wrong.entities.push(person('other-recipient'));
+    wrong.steps.at(-1).effects=locatorReceipt('copied-route','other-recipient');
+    check(run('3A',wrong),'locator',false);
+  }
+});
+test('3A: reliable evidence elsewhere cannot qualify another instance or an earlier/later partial receipt',()=>{
+  const opts=locatorCase();opts.steps.push(world(10,...locatorReading('rift-map','frost-rift','reliable-location'),...locatorReceipt('orders')));
+  check(run('3A',opts),'locator',false);
+  opts.steps.push(world(11,read('locator-recipient','accepted-locator-source','rift-map')));
+  check(run('3A',opts),'locator',false);
+  opts.steps.push(world(12,read('locator-recipient','locator-receipt','accepted-usable-location')));
+  check(run('3A',opts),'locator',false);
+  opts.steps.push(world(13,...locatorReceipt('rift-map')));check(run('3A',opts),'locator',true);
+});
+test('3A: blocked, rejected, absent, interrupted or declared-only delivery gives no receipt',()=>{
+  for(const status of ['blocked','rejected','recipient-absent']){
+    const opts=locatorCase();opts.steps.push(world(10,...locatorReading('rift-map','frost-rift','reliable-location')),
+      act(11,'hero',...locatorReceipt('rift-map','locator-recipient',status)));
+    check(run('3A',opts),'locator',false);
+  }
+  const opts=locatorCase();opts.steps.push(world(10,...locatorReading('rift-map','frost-rift','reliable-location')),
+    {...act(11,'hero',read('hero','speech','spoken')),declaration:{received:true,effects:locatorReceipt('rift-map')},
+      information:locatorReceipt('rift-map').map(r=>({...r,sourceRef:src}))});
+  check(run('3A',opts),'locator',false);
+  const interrupted=locatorCase();interrupted.end=16;
+  interrupted.steps.push(world(10,...locatorReading('rift-map','frost-rift','reliable-location')),
+    {...act(11,'hero',...locatorReceipt('rift-map')),duration:6,channel:'exclusive'});
+  const {s}=scene(interrupted);assert.ok(s.audit().some(e=>e.type==='interruption'));
+  check(evaluateObjectives(s,cardContract('3A')),'locator',false);
+});
+test('3A: changed evidence before delivery is rechecked; missing mechanism evidence is a gap',()=>{
+  const opts=locatorCase();opts.steps.push(world(10,...locatorReading('rift-map','frost-rift','reliable-location')),
+    world(11,read('rift-map','locator-evidence','unusable')),act(12,'hero',...locatorReceipt('rift-map')));
+  check(run('3A',opts),'locator',false);
+  opts.steps[0].effects=opts.steps[0].effects.filter(r=>r.subject!=='guide');
+  const gap=row(run('3A',opts),'locator');assert.equal(gap.value,null);assert.match(gap.reasons.join(),/no reading: guide/);
 });
 test('3B: stock without shipment, suppression without extraction, renewed spread despite a promise',()=>{
   const r=run('3B',{entities:[...['medicine','provisions'].map(item),person('investigators')],zones:['front','out-of-contact'],times:{'medicine-window':10,'provisions-window':12,'next-day':20,'recurrence-check':40},

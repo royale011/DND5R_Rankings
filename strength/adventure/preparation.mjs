@@ -81,7 +81,7 @@ export function normalizeAccess({catalog, actorId, profile, grants = [], alwaysP
   return Object.freeze({edition: catalog.edition, actorId, cls, level, revision: 0, prepCapacity,
     fullLongPreparation: Boolean(fullLongPreparation), longBook, shortBook, formulaBook, arcanum,
     prepared: distinct([...known, ...always, ...formulaPrepared]), ordinaryPrepared, fixedPrepared,
-    alwaysPrepared: always, formulaPrepared, grants: actorGrants,
+    alwaysPrepared: always, formulaPrepared, grants: actorGrants, preparationVacancies: 0, preparationVacancySource: null,
     classListPrepared: frozen([...ordinaryPrepared, ...fixedPrepared, ...always].filter(name => classList.has(name)))});
 }
 
@@ -181,7 +181,7 @@ function observationWeights(observation, priorWeights) {
  * permits two lanes, open them sequentially. Retain the authority for the
  * actor's session. Tokens are opaque by identity, not transferable JSON.
  */
-export function createPreparationPlanner({catalog, actorId, profile, grants = [], alwaysPrepared = [], bookAcquisition = null}) {
+export function createPreparationPlanner({catalog, actorId, profile, grants = [], alwaysPrepared = [], bookAcquisition = null, wizardHighAuthority = null}) {
   let state = normalizeAccess({catalog, actorId, profile, grants, alwaysPrepared});
   const windowGrants = new Map(), issued = new Map();
   let active = null;
@@ -211,6 +211,38 @@ export function createPreparationPlanner({catalog, actorId, profile, grants = []
     state=next;
     for(const g of found)grantIndex.get(JSON.stringify([g.route,g.resource])).add('acquired');
     return state; // no ordinary preparation, slot, HP or rest mutation
+  }
+
+  function replaceWizardMastery(proof) {
+    const entry=wizardHighAuthority?.inspect(proof);
+    requireThat(state.cls==='Wizard' && state.level>=18 && active===null && entry?.actorId===actorId,
+      'no authenticated current Wizard Mastery change');
+    const oldIds=new Set(entry.oldGrantIds),newIds=new Set(entry.newGrantIds);
+    const old=state.grants.filter(g=>oldIds.has(g.id)),next=state.grants.filter(g=>newIds.has(g.id));
+    const sameSource=ref=>ref.path===entry.sourceRef.path&&ref.pointer===entry.sourceRef.pointer&&ref.sha256===entry.sourceRef.sha256;
+    const pair=(rows,name,acquisition)=>rows.length===2&&new Set(rows.map(g=>g.route)).size===2&&
+      rows.every(g=>g.resource===name&&['prepared','direct'].includes(g.route)&&g.acquisition===acquisition&&sameSource(g.sourceRef));
+    requireThat(oldIds.size===2&&newIds.size===2&&entry.oldResource!==entry.newResource&&
+      pair(old,entry.oldResource,'acquired')&&pair(next,entry.newResource,'eligible')&&
+      state.alwaysPrepared.includes(entry.oldResource)&&state.longBook.includes(entry.newResource),
+      'Mastery source positions or acquired book do not match');
+    const countRef=catalog.verifySource(entry.countRuleRef);
+    const always=distinct([...state.alwaysPrepared.filter(n=>n!==entry.oldResource||entry.keepOldAlways),entry.newResource]);
+    const ordinary=frozen(state.ordinaryPrepared.filter(n=>n!==entry.newResource));
+    const released=state.ordinaryPrepared.length-ordinary.length;
+    const updated=frozen(state.grants.map(g=>oldIds.has(g.id)?Object.freeze({...g,acquisition:'eligible'}):
+      newIds.has(g.id)?Object.freeze({...g,acquisition:'acquired'}):g));
+    const result=Object.freeze({...state,revision:state.revision+1,grants:updated,alwaysPrepared:always,ordinaryPrepared:ordinary,
+      prepared:distinct([...ordinary,...state.fixedPrepared,...always,...state.formulaPrepared]),
+      preparationVacancies:state.preparationVacancies+released,
+      preparationVacancySource:released?countRef:state.preparationVacancySource});
+    wizardHighAuthority.consume(proof);
+    state=result;
+    // Replace the complete live index: an old acquired high-feature grant must
+    // not remain a phantom permission after its source position was replaced.
+    grantIndex.clear();
+    for(const g of state.grants){const key=JSON.stringify([g.route,g.resource]);if(!grantIndex.has(key))grantIndex.set(key,new Set());grantIndex.get(key).add(g.acquisition);}
+    return state;
   }
 
   function registerWindowGrant(input) {
@@ -384,12 +416,13 @@ export function createPreparationPlanner({catalog, actorId, profile, grants = []
         result.formulaPrepared.map(name => [name, token.sameRank[name]])))}) : state.formulaBook;
       state = Object.freeze({...state, revision: integer(state.revision + 1, 'preparation revision'), formulaBook,
         prepared: result.prepared, ordinaryPrepared: result.ordinaryPrepared, formulaPrepared: result.formulaPrepared,
-        classListPrepared: result.classListPrepared, arcanum: result.arcanum});
+        classListPrepared: result.classListPrepared, arcanum: result.arcanum,
+        preparationVacancies:formula?state.preparationVacancies:Math.max(0,state.preparationVacancies-(next.length-current.length))});
     }
     active = null;
     return state;
   }
 
   return Object.freeze({get access() { return state; }, registerWindowGrant, openWindow, closeWindow,
-    listLegalPreparationAlternatives, choosePreparedLoadout, commitPrep, acquireBook});
+    listLegalPreparationAlternatives, choosePreparedLoadout, commitPrep, acquireBook, replaceWizardMastery});
 }

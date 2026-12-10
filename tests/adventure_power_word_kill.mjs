@@ -89,7 +89,7 @@ test('real Wizard acquisition and source V-only payment precede the 100/101 priv
   assert.deepEqual(low.declaration.declaration,high.declaration.declaration);assert.deepEqual(low.paid,high.paid);
   assert.deepEqual(low.paid,[{spell:'Power Word Kill',rank:9,family:'slot'}]);
   const member=low.h.party.actors[0];assert(member.access().longBook.includes('Power Word Kill'));assert(member.actor.prepared.has('Power Word Kill'));
-  assert.match(low.declaration.input.own.sourceRef,/adventure-initial-wizard-growth-v1:/);
+  assert.match(low.declaration.input.own.sourceRef,/adventure-initial-wizard-growth-v2:/);
   assert(low.declaration.declaration.grantId===member.sourceInventory.find(g=>g.resource==='Power Word Kill'&&g.basis==='spellbook').grantId);
   assert.deepEqual(low.execution.cost.cast.components,{verbal:true,somatic:false,materials:[]});
   assert.equal(low.effect.status,'instant-death');assert.equal(low.ref.dead,true);assert.equal(low.ref.hp,0);assert.equal(low.effect.actualDamage,0);

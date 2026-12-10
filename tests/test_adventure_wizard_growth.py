@@ -191,9 +191,6 @@ assert(!s.classListPrepared.length && !s.fullLongPreparation);
         self.assertNotIn('Memorize Spell', child['sourcePacket']['rules']['features'])
 
     def test_reject_other_chassis_and_special_selections(self):
-        for level in (18, 20):
-            with self.assertRaisesRegex(ValueError, 'Mastery/Signature'):
-                select_base(inputs.produce('Wizard', level), 0, 0)
         with self.assertRaisesRegex(ValueError, 'BASE Wizard'):
             select_base(inputs.produce('Cleric', 9), 0, 0)
         with self.assertRaisesRegex(ValueError, 'indices'):

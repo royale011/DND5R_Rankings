@@ -2059,11 +2059,15 @@
       "classification": "ordinary-military-orders-and-map",
       "stageRelation": "hill-current-region",
       "objects": [],
-      "printedAcquisitionConditions": "Hill 10A 骨管：一封 Eclavdra 签名的下次袭击命令及本层地图；余管空，发现法为看出 DC15 或搜索木堆",
-      "uncertainties": [],
+      "printedAcquisitionConditions": "Hill 10A 西北凹室木堆下的骨管。随意查看可用 DC15 Perception 发现，搜索木堆直接发现；一支封口三角-Y 管含 Giant 文袭击命令与本层平面图，余管空。此为印本发现方法，不排除真实可行替代方法。",
+      "uncertainties": [
+        "Eclavdra 签名的下次袭击命令没有给出下一据点 Frost Rift 的位置；同管地图仅是本层平面图，不能仅凭军令或这张图完成现行定位线索交付。结合另有可靠来源形成的定位证据仍须独立核实及收件。"
+      ],
       "sourceRefs": [
         "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12",
-        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/0"
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/0",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/1",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/2"
       ],
       "quantityAccountedBy": null,
       "relatedRecords": [],
@@ -2644,6 +2648,69 @@
       "acquired": null,
       "executionBound": false,
       "rankingEligible": false
+    },
+    {
+      "id": "map:atg-hill-10-raids",
+      "card": "3A",
+      "characterLevel": null,
+      "location": "Hill Upper 10. Small Dining Room",
+      "classification": "ordinary-map",
+      "stageRelation": "hill-current-region",
+      "objects": [
+        {
+          "kind": "ordinary-map",
+          "physicalCount": 1,
+          "content": "兽皮地区图，标过去及计划袭击"
+        }
+      ],
+      "printedAcquisitionConditions": "地图挂在壁炉对面墙上；实际观察/取得要按视线、距离、可达性和保管处理，不增设搜索检定或自动赠送。",
+      "uncertainties": [
+        "具体袭击坐标、出征队伍及时间未在该段给出；不是地下 33 的裂谷定位图。"
+      ],
+      "sourceRefs": [
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/11",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/11/entries/0"
+      ],
+      "quantityAccountedBy": null,
+      "relatedRecords": [
+        "bare:6"
+      ],
+      "acquired": null,
+      "executionBound": false,
+      "rankingEligible": false
+    },
+    {
+      "id": "map:atg-hill-33-rift",
+      "card": "3A",
+      "characterLevel": null,
+      "location": "Hill Dungeon 33. Chief's Secret Treasure Room",
+      "classification": "ordinary-map",
+      "stageRelation": "hill-current-region",
+      "objects": [
+        {
+          "kind": "ordinary-map",
+          "physicalCount": 1,
+          "content": "霜巨人冰川裂谷位置"
+        }
+      ],
+      "printedAcquisitionConditions": "东南角貌似破桶的幻象后，防水木桶内有裂谷位置图与黑曜石盒。房间入口另有隐藏坑陷；合法发现、取得和替代路径须真实结算。",
+      "uncertainties": [
+        "原文明确图示霜巨人冰川裂谷位置。2026-12-11 用户确认的现行 3A 将 Frost Rift 作为下一据点，接受单独地图或其他可靠定位线索；这是项目目标解释，不替原文追加军令坐标，也不证明实际取得或受理。",
+        "盒内黑链按印本条件可送往裂谷；该段未给返营或任意目的地权限。合法使用仍须实际配置、容量、持图与目的地；不把它猜成可返营或只有一次使用。"
+      ],
+      "sourceRefs": [
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/1",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/4",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/5"
+      ],
+      "quantityAccountedBy": null,
+      "relatedRecords": [
+        "bare:6"
+      ],
+      "acquired": null,
+      "executionBound": false,
+      "rankingEligible": false
     }
   ],
   "openingResourceReview": [
@@ -2795,17 +2862,23 @@
     {
       "card": "3A",
       "characterLevel": null,
-      "finding": "11级系列明确建议有魔法品但不列数量；Hill 起始隐藏洞营地、携数周补给。Frost/Fire 九个词法条目不能预支；Hill 宝藏表另列。",
+      "finding": "原书开场明供标准荒野/地城探索装备、每名队员一匹最好可得的马、可用向导和 Steading 精确位置图；已安全抵达附近隐蔽洞穴，携数周补给。魔法物品另为无件数/名单的建议；Frost/Fire 资源不得预支。",
       "explicitResources": [
-        "隐藏营地与数周补给是书中起始条件，不等于不限量物品。"
+        "赞助人已提供所需标准荒野和地城探索物资；原文未枚举品名/数量，运行时须公开具体清单与保管，不把未枚举解释为无装备。",
+        "每名队伍成员已获一匹当地最好可得的马；具体马种、数据印本、训练、鞍具和负载仍需确定，不能据此自行取得任意坐骑。",
+        "有向导可提供帮助；是否雇用/随行、人数、身份、可知路线和参战能力未指定。",
+        "队伍已有一份准确标出 Steading 所在位置的地图；不含由此未证明的内部布局或上级据点坐标。",
+        "附近隐蔽小洞可安置坐骑和装备，且携有足够数周停留的补给；不是无条件安全休息或无限可调用物资。"
       ],
       "sourceRefs": [
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/2/entries/0",
+        "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/2/entries/1",
         "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/3/entries/0",
         "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/5/entries/1/entries/0",
         "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/5/entries/1/entries/1"
       ],
       "priorInventoryStatus": "not-reconstructed",
-      "boundary": "完整先前战役/人物已有库存未重建；未知不是零。",
+      "boundary": "普通物资与马有明确开场供给依据；具体实例/数量、可用帮助与先前消耗尚须绑定。魔法品件数/名单、昂贵或消耗施法材料是否包含、金币和过去库存未知，既不自动授予也不当作零。营洞相对安全须防明显踪迹或被跟踪；这不取代题卡时钟和实际休息。",
       "acquired": null
     },
     {
@@ -3631,6 +3704,21 @@
     }
   ],
   "reviewedOn": "2026-12-10",
+  "reviewAmendments": [
+    {
+      "reviewedOn": "2026-12-11",
+      "scope": "3A opening standard resources, distinct maps and current project locator interpretation only",
+      "baselineProjectCommit": "77ffa266c84c13d46e57561c24dbb107e340f36b",
+      "reviewRef": "docs/work-notes/2026-12-09-adventure-task-review.md#3a-定位线索的有限修订2026-12-11",
+      "records": [
+        "bare:6",
+        "map:atg-hill-10-raids",
+        "map:atg-hill-33-rift"
+      ],
+      "executionBound": false,
+      "rankingEligible": false
+    }
+  ],
   "communitySampleDate": null,
   "characterRestorationBoundaries": [
     {
@@ -6430,6 +6518,66 @@
       "pointer": "/adventureData/0/data/0/entries/5/entries/6",
       "documentSha256": "df5931c5b922af8edb057466980e796060fb4f5a8890186efd852f95dbeb1a0d",
       "objectSha256": "b0fcbb179afa6119917de154350812bd5c800e62ef2b7550afb59b64bad2a09c"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/2/entries/0": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/2/entries/0",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "df7c208482f70061884e2fd1cee63680529e8917d6bd4946a7137448a08dae70"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/2/entries/1": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/2/entries/1",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "d7f99f77f65c73f691c7d07cef718ed5e0f36ca13794c03c77701df10741d141"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/11": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/7/entries/11",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "3febf67b18174cade374ade3ae759dbfb08fdc66f4ef91a3fd13475dd0fbce23"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/11/entries/0": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/7/entries/11/entries/0",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "17b6160bb78816683d659790b7d9aa1bd966e3c31e7597a9217eb4db7da77d3e"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/1": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/7/entries/12/entries/1",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "91b744f8346f85e2020f3bd6eff0f9ae1b039646cc597fb3f6a1175df1e9609e"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/7/entries/12/entries/2": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/7/entries/12/entries/2",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "47d0a7e30859d1ae9abb53e00d31e6cc8c4784babf7697648a37b78298cf2d97"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/26",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "3a273a601f7f8c46f9fd711c4b80da68cbe06e7445cfe91a99ed21840a407b36"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/1": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/26/entries/1",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "b48bebc4abd6761b2ebc272d4878ea230a02337aacaa0ab8578a1a69707b4f65"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/4": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/4",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "6d043f147d9b896bc4c450f0e625e9df386c13de35f989bd026942b61b5fa715"
+    },
+    "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/5": {
+      "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/26/entries/2/entries/0/entries/5",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "objectSha256": "ef6e6c37c9190d5af18636de6e3c559b3b6d111b3c8c05d0690c2ad6cbce0c46"
     }
   },
   "unbound": [

@@ -27,8 +27,9 @@ class ModuleLootReviewTests(unittest.TestCase):
     def test_committed_cold_source_complete_discovery(self):
         count = self.receipt['counts']
         self.assertEqual((count['cards'], count['cases'], count['lexicalBlocks'], count['bareTexts']), (20, 23, 44, 18))
-        self.assertEqual((count['records'], count['openingReviews']), (71, 23))
+        self.assertEqual((count['records'], count['openingReviews']), (73, 23))
         self.assertEqual(count['sourceObjects'], len(self.catalogue['sourceRefs']))
+        self.assertEqual(count['sourceObjects'], 328)
         self.assertEqual(count['sourceDocuments'], 21)
 
     def test_changed_source_object_is_rejected(self):
@@ -108,6 +109,45 @@ class ModuleLootReviewTests(unittest.TestCase):
         fire = self.records['table:atg-fire-chest3']['objects'][0]
         self.assertIn('without reroll', fire['filter'])
         self.assertEqual(fire['rolls'], {'A': 4, 'B': 2, 'C': 2, 'D': 1, 'E': 1})
+
+    def test_hill_opening_resources_are_printed_supply_not_completed_runtime_grants(self):
+        row = next(r for r in self.catalogue['openingResourceReview'] if r['card'] == '3A')
+        resources = '\n'.join(row['explicitResources'])
+        for term in ('标准荒野', '每名队伍成员', '向导', 'Steading', '数周'):
+            self.assertIn(term, resources)
+        self.assertIn('昂贵或消耗施法材料', row['boundary'])
+        self.assertIn('明显踪迹', row['boundary'])
+        self.assertIsNone(row['acquired'])
+        self.assertEqual(row['priorInventoryStatus'], 'not-reconstructed')
+        pointers = {self.catalogue['sourceRefs'][ref]['pointer'] for ref in row['sourceRefs']}
+        prefix = '/adventureData/0/data/1/entries'
+        self.assertTrue({prefix + suffix for suffix in
+                         ('/2/entries/0', '/3/entries/0', '/5/entries/1/entries/1')} <= pointers)
+
+    def test_four_hill_maps_and_orders_keep_distinct_contents_and_acquisition_conditions(self):
+        raids = self.records['map:atg-hill-10-raids']
+        rift = self.records['map:atg-hill-33-rift']
+        orders = self.records['bare:6']
+        self.assertIn('过去及计划袭击', raids['objects'][0]['content'])
+        self.assertIn('壁炉对面', raids['printedAcquisitionConditions'])
+        self.assertNotIn('DC20', raids['printedAcquisitionConditions'])  # belongs to the hidden door
+        self.assertIn('本层平面图', orders['printedAcquisitionConditions'])
+        self.assertIn('DC15', orders['printedAcquisitionConditions'])
+        self.assertIn('搜索木堆直接发现', orders['printedAcquisitionConditions'])
+        self.assertIn('霜巨人冰川裂谷位置', rift['objects'][0]['content'])
+        self.assertIn('幻象', rift['printedAcquisitionConditions'])
+        self.assertIn('坑陷', rift['printedAcquisitionConditions'])
+        self.assertIn('项目目标解释', rift['uncertainties'][0])
+        for record in (raids, rift, orders):
+            self.assertEqual(record['stageRelation'], 'hill-current-region')
+            self.assertIsNone(record['acquired'])
+            self.assertFalse(record['executionBound'])
+        for record in (raids, rift):
+            self.assertEqual(record['objects'][0]['physicalCount'], 1)
+        # The opening Steading-location map is already supplied by a different
+        # source clause; it is not a duplicate acquisition of any room map.
+        opening = next(r for r in self.catalogue['openingResourceReview'] if r['card'] == '3A')
+        self.assertTrue(any('Steading' in text and '地图' in text for text in opening['explicitResources']))
 
     def test_tables_and_intro_markets_are_discovered_without_roll_substring(self):
         ids = {(r['card'], r['pointer']) for r in self.receipt['tableReferenceDiscovery']}
