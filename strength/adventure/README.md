@@ -125,3 +125,6 @@ python tools/build_review_skill_bundles.py --check
 ```bash
 python -m strength.adventure.source_census --out /tmp/adventure-sources --workers 12 --index data/strength/local/v2.41.4-strength-1d3c266b34a63cca
 ```
+
+
+`mountain_edition.py`运行1E正门至西厅的全员进入与撤出局部链。原NPC逐人传警、移动、关门、断绳和耗用武器库存；同伴到达必须由本人经历或实际观察获知。源门洞、身体占位、掩护、借机攻击和本人回合的闪避共同核验。题卡与原书时间线、借装和地图条件分开，三轮普通撤路不限制更快的合法移动；桥东、其他入口与未绑定资源仍为缺口，局部通过不产生正式排名。
