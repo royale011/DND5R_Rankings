@@ -303,7 +303,6 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         combat.write_bytes(b + f'import {{checkGenericComponents}} from {json.dumps(bridge)};\n'.encode())
         packet['damageSelection'] = damage_selection.EVIDENCE
         damage_evidence['installedCombat'] = dict(path=packet['combatPath'], sha256=sha(combat.read_bytes()))
-        write(dest/damage_selection.EVIDENCE, encode(damage_evidence))
         damage_selection.assets(dest, adv, packet)
         horizon_evidence['installationScope'] = 'party_battle_edition before downstream scene-specific ports'
         horizon_evidence['installedFiles'] = {name: dict(path=path.relative_to(dest).as_posix(),
@@ -325,7 +324,11 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
   let attached=false,''')
         b = once(b, b'        sameParty();must(day.hours', b'        certifyParty(day,now);sameParty();must(day.hours')
         write(adv/'battle_clock.mjs', damage_selection.clock(turn_rules.battle_clock(b)) + b"\nconst clocked=new WeakSet();\nimport {certifyParty} from './party_battle.mjs';\n")
-        write(adv/'session.mjs',common_session())
+        session_bytes, session_evidence = damage_selection.session(common_session())
+        write(adv/'session.mjs',session_bytes)
+        damage_evidence['session'] = session_evidence
+        damage_evidence['installedSession'] = dict(path='adventure/session.mjs',sha256=sha(session_bytes))
+        write(dest/damage_selection.EVIDENCE, encode(damage_evidence))
         write(adv/'party_battle.mjs', damage_selection.party(scene_binding(turn_rules.battle_entry((HERE/'party_battle.mjs').read_bytes()))))
         for n in ('battle_operations','visible_arena'):
             shutil.copyfile(HERE/(n+'.mjs'),adv/(n+'.mjs'))

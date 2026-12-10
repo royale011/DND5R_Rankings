@@ -1,13 +1,15 @@
 // Authority broker. The pure selector receives only frozenData packets. Actual
 // foes stay in the private identity map and are used only to execute a choice.
 import {readFileSync} from 'node:fs';
-import {selectDamage,DAMAGE_PRIOR,frozenData} from './damage_policy.mjs';
+import {selectDamage,DAMAGE_PRIOR,POWER_WORD_POLICY,frozenData} from './damage_policy.mjs';
+import {resolvePowerWordKill} from './damage_power_word.mjs';
 const rules=JSON.parse(readFileSync(new URL('./damage-spells.json',import.meta.url)));
 const actors=new WeakMap(),tickets=new WeakMap();
 const need=(v,m)=>{if(!v)throw Error(m);};
 const normalRoutes=new Set(['slot','cantrip','arcanum','free','mastery']);
 const remaining=Object.freeze([
-  'Control selection, physical/attack-cantrip fallback, Holy Nova, Spirit Guardians, Power Word Kill and parity/class-specific alternatives remain legacy truth-aware or separately bounded.',
+  'Control selection, physical/attack-cantrip fallback, Holy Nova, Spirit Guardians and parity/class-specific alternatives remain legacy truth-aware or separately bounded.',
+  'Observed Power Word Kill uses the declared urgent-single-target strategy and actual source IO. Current-body effects are bound only for reviewed sources with actual current referee effect/interruption state; unresolved death protection, interruption or reformation is a paid execution gap, never a casting ban or a victory.',
   'Spell-specific conditional damage-type choices in legacy effects are not a general observation-bound effect model.',
   'Owned six-second damage resources outside the locked typed formula set are listed as effect-unbound, not scored as zero. DI/Wish replacement-effect routes remain unbound as before.',
   'Typed damage effects and native fallback formulas remain legacy approximations. Forecasts are not damage measurements or ranking evidence.',
@@ -45,8 +47,12 @@ export function bindDamageSelection({party,day,ioCall}){
           need(source&&source.rangeFt!==null,'unbound printed damage range: '+spell);
           const rank=q.cost.rank,id=JSON.stringify([g.grantId,route,rank]);if(choices.has(id))continue;
           need(q.cost.printRef?.sourceId===source.ref.sourceId,'damage candidate print differs from actual source IO');
+          if(spell==='Power Word Kill'&&source.ref.sourceId!==rules.powerWordKill.spell.sourceId){
+            unmodeled.push({spell,grantId:g.grantId,route,rank,sourceRef:source.ref.sourceId,status:'effect-unbound'});continue;
+          }
           const dice=rule[1]+(rule[3]??0)*Math.floor((rank-rule[0])/(rule[10]??1));
           candidates.push({id,spell,grantId:g.grantId,route,rank,sourceRef:source.ref.sourceId,rangeFt:source.rangeFt,
+            effect:spell==='Power Word Kill'?'power-word-kill':'typed-damage',
             dice,faces:rule[2],flat:rule[4],test:rule[5]==='auto'?'auto':rule[5]==='attack'?'attack':'save',
             saveAbility:['auto','attack'].includes(rule[5])?null:rule[5],damageType:rule[6],half:!!rule[7],cap:rule[8]});
           choices.set(id,{req,q,rule,spell,rank,route,version:snap.version});
@@ -69,7 +75,7 @@ export function bindDamageSelection({party,day,ioCall}){
       }
     }
     const input=frozenData({actorId:m.id,at:party.clock(),own:{level:p.level,slots:[...a.slots],prepared:[...a.prepared].sort(),sourceRef:m.selection,spellAttack:p.prime+p.pb,saveDC:p.dc},
-      targets:row.observation?.targets??[],facts:facts(m.id),candidates,unmodeled,prior:DAMAGE_PRIOR,
+      targets:row.observation?.targets??[],facts:facts(m.id),candidates,unmodeled,prior:DAMAGE_PRIOR,powerWordPolicy:POWER_WORD_POLICY,
       urgent:context.urgent,fallback:ownFallback(a,context.near)});
     return {input,choices};
   }
@@ -127,7 +133,18 @@ export function bindDamageSelection({party,day,ioCall}){
     history.push(frozenData({kind:'damage-execution',at:frame.now,declaration:t.declaration,paid,
       cost:{sourceRef:t.selected.q.cost.printRef,cast:t.selected.q.cost.cast,rank:t.selected.rank,route:t.selected.route,duration:6,channel:'main'},
       status:!paid?'payment-denied':targets.length?'paid-for-resolution':'paid-no-valid-target'}));
-    return {paid,targets};
+    t.execution={paid,targets};
+    return t.execution;
+  }
+  function powerWordKill(row,choice,{roll,damage}){
+    const t=tickets.get(choice);
+    need(t&&t.owner===api&&t.row===row&&t.frame===frame&&t.selected.spell==='Power Word Kill'&&t.execution?.paid&&!t.effectUsed,
+      'unpaid, foreign, replayed or off-turn Power Word Kill effect');
+    t.effectUsed=true;
+    const result=resolvePowerWordKill({rules:rules.powerWordKill,target:t.execution.targets[0],handle:t.declaration.targetHandles[0],
+      at:frame.now,arena:frame.arena,roll,damage});
+    const rowResult=frozenData({kind:'power-word-kill-effect',at:frame.now,declaration:t.declaration,...result});
+    history.push(rowResult);return rowResult;
   }
   const api=Object.freeze({
     configure(config){need(!configured,'damage policy already configured');configured=true;
@@ -136,15 +153,18 @@ export function bindDamageSelection({party,day,ioCall}){
       need(onDeclaration===null||typeof onDeclaration==='function','invalid declaration observer');},
     checkArena(arena){if(enabled)need(typeof arena?.observeDamage==='function','unbound damage target observation: arena.observeDamage');},
     dispatch(ctx,fn){need(!frame,'nested damage execution scope');frame=ctx;try{return fn();}finally{frame=null;}},
-    view(id){const row=rows.get(id);return row?frozenData({mode:mode(),observed:enabled&&row.observation!==null,prior:enabled?DAMAGE_PRIOR:null,observation:enabled?row.observation:null}):null;},
+    view(id){const row=rows.get(id);return row?frozenData({mode:mode(),observed:enabled&&row.observation!==null,prior:enabled?DAMAGE_PRIOR:null,
+      powerWordPolicy:enabled?POWER_WORD_POLICY:null,observation:enabled?row.observation:null}):null;},
     preview(id){const row=rows.get(id);need(row&&enabled,'observed damage policy is not enabled');
       const {input}=inputFor(row,row.context??{near:false,urgent:false});return frozenData({input,forecast:selectDamage(input)});},
     audit:()=>frozenData(history),count:()=>history.length,since:n=>frozenData(history.slice(n)),
-    bounds:()=>[enabled?'Observed default damage selection is enabled; execution requires source-certified arena.observeDamage. Missing binding is a gap, not an isolated result.':'Default chooseSpell remains legacy-truth-aware: this scene has not opted into its observation binding.',...remaining],
-    choose,execute,
+    bounds:()=>[enabled?'Observed default damage selection is enabled; execution requires source-certified arena.observeDamage. Missing binding is a gap, not an isolated result.':'Default chooseSpell and the separate Power Word Kill branch remain legacy-truth-aware: this scene has not opted into their observation binding.',...remaining],
+    choose,execute,powerWordKill,enabled:()=>enabled,
   });
   for(const row of rows.values())actors.get(row.m.actor).owner=api;
   return api;
 }
 export function chooseObservedDamage(a,foes,near,urgent,reach){const b=actors.get(a);need(b,'damage Actor is not enrolled in this source party');return b.owner.choose(b.row,foes,{near:!!near,urgent:!!urgent,reach});}
 export function executeObservedDamage(a,choice,foes){const b=actors.get(a);return b?b.owner.execute(b.row,choice,foes):null;}
+export function observedDamageEnabled(a){return actors.get(a)?.owner.enabled()===true;}
+export function resolveObservedPowerWordKill(a,choice,callbacks){const b=actors.get(a);need(b,'Power Word Kill Actor is not enrolled');return b.owner.powerWordKill(b.row,choice,callbacks);}
