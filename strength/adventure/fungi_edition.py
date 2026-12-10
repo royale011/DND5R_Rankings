@@ -196,17 +196,25 @@ def qualify(packet, data, picks):
                 bonus = data['gear']['Shield']['ac'] if shield else 0
                 if data['gear'][armor]['ac'] + dex + bonus != p['ac']:
                     raise ValueError(f'Seagrow loan AC differs from selection: {pick}')
-            wizard_focus = [gid for gid, rule in sel['rules'].items() if cls == 'Wizard' and
-                            rule.get('basis') in ('spellbook', 'wizard-ritual', 'class-cantrip')]
-            if cls == 'Wizard' and not any(f['sourceId'] == 'XPHB:'+data['refs']['wizard-spellcasting']['ref']
-                                           for f in sel['classFeatures']):
-                raise ValueError('unbound Wizard spellbook focus origin')
-            qualified[pick] = dict(wizardFocusGrants=wizard_focus, profileRef=sel['sourceId'], profileSha256=PROFILES[cls][lv-1], armor=armor,
+            qualified[pick] = dict(profileRef=sel['sourceId'], profileSha256=PROFILES[cls][lv-1], armor=armor,
                                    shield=shield, bookRef=next((f['sourceId'] for f in sel['classFeatures']
                                        if cls == 'Wizard' and f['name'] == 'Spellcasting'), None),
                                    originRefs=[data['refs'][k]['ref'] for k in ('Human', 'Skilled')],
                                    classRefs=[f['sourceId'] for f in sel['classFeatures']],
                                    types=['fire', 'poison', 'piercing', 'bludgeoning'], modifiers=[])
+    return qualified
+
+
+def bind_fungi_focus(packet, data, qualified):
+    """Scene-specific material authority; shared chassis qualification stays reusable."""
+    for pick, profile in qualified.items():
+        sel = packet['selections'][pick]
+        wizard = sel['identity'] == 'Wizard'
+        if wizard and not any(f['sourceId'] == 'XPHB:'+data['refs']['wizard-spellcasting']['ref']
+                              for f in sel['classFeatures']):
+            raise ValueError('unbound Wizard spellbook focus origin')
+        profile['wizardFocusGrants'] = [gid for gid, rule in sel['rules'].items() if wizard and
+                                        rule.get('basis') in ('spellbook', 'wizard-ritual', 'class-cantrip')]
     return qualified
 
 
@@ -273,7 +281,7 @@ def build(work):
                        for p in all_picks if p.split(':')[0] in CHOICES})
     frozen = tree(base)
     packet = json.loads((base/'packet.json').read_bytes())
-    data.update(picks=picks, qualified=qualify(packet, data, picks), base=base.name, producer=sha(Path(__file__).read_bytes()))
+    data.update(picks=picks, qualified=bind_fungi_focus(packet, data, qualify(packet, data, picks)), base=base.name, producer=sha(Path(__file__).read_bytes()))
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         dest = Path(tmp)/'edition'
         shutil.copytree(base, dest)

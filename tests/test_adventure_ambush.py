@@ -41,6 +41,10 @@ class Ambush(unittest.TestCase):
             self.assertRegex(edition.name, r'^[a-f0-9]{64}$')
             binding = json.loads((edition/'adventure/ambush-binding.json').read_bytes())
             self.assertEqual(set(binding['picks']), {'1', '2'})
+            self.assertNotIn('wizard-spellcasting', binding['refs'])
+            for profile in binding['qualified'].values():
+                self.assertNotIn('wizardFocusGrants', profile,
+                                 'a shared chassis proof must not import another scene material authority')
             self.assertTrue((edition.parent/binding['base']/'manifest.json').is_file())
             subprocess.run(['node', 'tests/adventure_ambush.mjs', str(edition)],
                            cwd=ROOT, env=env, check=True, timeout=90)
