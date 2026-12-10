@@ -1,0 +1,228 @@
+{
+  "scope": "Actual source casting transaction and real rest guards, not a spell effect, whole day, population distribution or score",
+  "edition": "a56c3c6c981b30611cc0db2a1a2b35dbe4b3db23d0a7fdb8446ede3f6be7e01e",
+  "pick": "Bard:10:0:0:1:0",
+  "atSeconds": 32406,
+  "ordinaryGrowthAt10": {
+    "bardLevel": 10,
+    "newAllowance": 1,
+    "replacementAllowance": 1,
+    "slots": [
+      4,
+      3,
+      3,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "before": [
+      "Comprehend Languages|XPHB",
+      "Detect Magic|XPHB",
+      "Dimension Door|XPHB",
+      "Dispel Magic|XPHB",
+      "Dissonant Whispers|XPHB",
+      "Faerie Fire|XPHB",
+      "Greater Restoration|XPHB",
+      "Healing Word|XPHB",
+      "Hypnotic Pattern|XPHB",
+      "Invisibility|XPHB",
+      "Leomund's Tiny Hut|XPHB",
+      "Polymorph|XPHB",
+      "Suggestion|XPHB",
+      "Synaptic Static|XPHB"
+    ],
+    "added": [
+      {
+        "uid": "Wall of Force|XPHB",
+        "name": "Wall of Force",
+        "rank": 5,
+        "membershipEvidence": {
+          "rule": "exact",
+          "owner": "Wizard",
+          "ownerSource": "XPHB",
+          "listClassRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/class/1",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "sourceId": "5etools-src/data/class/class-wizard.json#/class/1",
+            "visibility": "public"
+          },
+          "membershipRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Wall of Force/class/0",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Wall of Force/class/0",
+            "visibility": "public"
+          },
+          "classRef": {
+            "path": "5etools-src/data/class/class-bard.json",
+            "pointer": "/class/1",
+            "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+            "sourceId": "5etools-src/data/class/class-bard.json#/class/1",
+            "visibility": "public"
+          },
+          "spellRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/373",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/373",
+            "visibility": "public"
+          }
+        },
+        "selectionRule": "Magical Secrets"
+      }
+    ],
+    "replaced": [
+      {
+        "removed": {
+          "uid": "Comprehend Languages|XPHB",
+          "name": "Comprehend Languages",
+          "rank": 1,
+          "membershipEvidence": {
+            "rule": "exact",
+            "owner": "Bard",
+            "ownerSource": "XPHB",
+            "listClassRef": {
+              "path": "5etools-src/data/class/class-bard.json",
+              "pointer": "/class/1",
+              "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+              "sourceId": "5etools-src/data/class/class-bard.json#/class/1",
+              "visibility": "public"
+            },
+            "membershipRef": {
+              "path": "5etools-src/data/spells/sources.json",
+              "pointer": "/XPHB/Comprehend Languages/class/0",
+              "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+              "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Comprehend Languages/class/0",
+              "visibility": "public"
+            },
+            "classRef": {
+              "path": "5etools-src/data/class/class-bard.json",
+              "pointer": "/class/1",
+              "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+              "sourceId": "5etools-src/data/class/class-bard.json#/class/1",
+              "visibility": "public"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/60",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/60",
+              "visibility": "public"
+            }
+          },
+          "selectionRule": "Spellcasting"
+        },
+        "chosen": {
+          "uid": "Bless|XPHB",
+          "name": "Bless",
+          "rank": 1,
+          "membershipEvidence": {
+            "rule": "exact",
+            "owner": "Cleric",
+            "ownerSource": "XPHB",
+            "listClassRef": {
+              "path": "5etools-src/data/class/class-cleric.json",
+              "pointer": "/class/1",
+              "sha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+              "sourceId": "5etools-src/data/class/class-cleric.json#/class/1",
+              "visibility": "public"
+            },
+            "membershipRef": {
+              "path": "5etools-src/data/spells/sources.json",
+              "pointer": "/XPHB/Bless/class/0",
+              "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+              "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Bless/class/0",
+              "visibility": "public"
+            },
+            "classRef": {
+              "path": "5etools-src/data/class/class-bard.json",
+              "pointer": "/class/1",
+              "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+              "sourceId": "5etools-src/data/class/class-bard.json#/class/1",
+              "visibility": "public"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/35",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "sourceId": "5etools-src/data/spells/spells-xphb.json#/spell/35",
+              "visibility": "public"
+            }
+          },
+          "selectionRule": "Magical Secrets"
+        }
+      }
+    ],
+    "after": [
+      "Bless|XPHB",
+      "Detect Magic|XPHB",
+      "Dimension Door|XPHB",
+      "Dispel Magic|XPHB",
+      "Dissonant Whispers|XPHB",
+      "Faerie Fire|XPHB",
+      "Greater Restoration|XPHB",
+      "Healing Word|XPHB",
+      "Hypnotic Pattern|XPHB",
+      "Invisibility|XPHB",
+      "Leomund's Tiny Hut|XPHB",
+      "Polymorph|XPHB",
+      "Suggestion|XPHB",
+      "Synaptic Static|XPHB",
+      "Wall of Force|XPHB"
+    ]
+  },
+  "levelsUnchanged": {
+    "class": "Bard",
+    "level": 10
+  },
+  "firstLevelSlots": {
+    "initial": 4,
+    "afterPayment": 3,
+    "afterShortRest": 3,
+    "afterLongRest": 4
+  },
+  "materialCondition": "Declared pre-existing held holy symbol worth5GP; no purchase execution asserted",
+  "actualPaymentRule": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/39",
+    "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "visibility": "public",
+    "sourceId": "XPHB:5etools-src/data/class/class-bard.json#/classFeature/39",
+    "name": "Magical Secrets"
+  },
+  "level20Independent": [
+    {
+      "resource": "Power Word Heal",
+      "sourceRef": {
+        "path": "5etools-src/data/class/class-bard.json",
+        "pointer": "/classFeature/45",
+        "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+        "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+        "visibility": "public"
+      },
+      "alwaysPrepared": true,
+      "ordinaryPositionSpent": false,
+      "payment": "unbound",
+      "effect": "unbound"
+    },
+    {
+      "resource": "Power Word Kill",
+      "sourceRef": {
+        "path": "5etools-src/data/class/class-bard.json",
+        "pointer": "/classFeature/45",
+        "sha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+        "sourceId": "5etools-src/data/class/class-bard.json#/classFeature/45",
+        "visibility": "public"
+      },
+      "alwaysPrepared": true,
+      "ordinaryPositionSpent": false,
+      "payment": "unbound",
+      "effect": "unbound"
+    }
+  ],
+  "effectsExecuted": false
+}

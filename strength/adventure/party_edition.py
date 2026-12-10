@@ -3,8 +3,10 @@
 python -m strength.adventure.party_edition --work /tmp/party --pick Wizard:17:0:0:0:0 --pick Cleric:17:0:0:0:0
 
 Optional --growth-choices FILE: JSON object keyed by exact --pick strings. Each
-value has ONLY growth (ordered arrays of Name|Source UIDs, one per Wizard
-level) and prepared (ordinary spell names). Optional --cantrip-choices FILE:
+value has ONLY growth (Wizard: ordered UID arrays; Bard: ordered
+{bardLevel,add,replace} rows) and prepared (final ordinary spell names).
+Both are independent initial choices, never live rest/history edits.
+Optional --cantrip-choices FILE:
 map an exact pick to its complete initial array of class cantrip Name|Source
 UIDs. Both branches may apply to one pick. Unspecified picks stay fixed.
 Optional --invocation-choices FILE supplies an explicit initial L1/L2 Warlock
@@ -392,7 +394,10 @@ def qualify(sel, spells, features, world):
 
 def _initial_growth(pick, inp, projection, original, choices):
     """Replay only on the joined parent. No caller-supplied grant, profile or hash."""
-    from .wizard_growth import select_base, EDITION as growth_edition
+    if original['identity'] == 'Bard':
+        from .bard_growth import select_base, EDITION as growth_edition
+    else:
+        from .wizard_growth import select_base, EDITION as growth_edition
     derive = select_base(inp, original['family'], original['alternative'])
     result = derive(**choices)
     child, a = result['sourcePacket'], result['access']

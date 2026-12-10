@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bard10-ordinary",
+    "coverage": "checked",
+    "evidence": "Original tests + independent raw-source history: two low-rank external selections accepted, third rejected.",
+    "runtime_authority": false
+  },
+  {
+    "id": "bard12-flat-capacity",
+    "coverage": "checked",
+    "evidence": "Zero new position, one replacement; added selection rejected.",
+    "runtime_authority": false
+  },
+  {
+    "id": "wizard5-free-book-history",
+    "coverage": "checked",
+    "evidence": "Source ceiling14/2 rank3 and full growth witness checks; early rank3 rejected.",
+    "runtime_authority": false
+  },
+  {
+    "id": "wizard10-free-book-history",
+    "coverage": "checked",
+    "evidence": "Independent full history with24 book choices and4 rank5 accepted; rank5 at Wizard8 rejected.",
+    "runtime_authority": false
+  },
+  {
+    "id": "wizard5-short-rest",
+    "coverage": "quota-only",
+    "evidence": "One declared source window and replay rejection; actual study/custody and chosen book membership not bound here.",
+    "runtime_authority": false
+  },
+  {
+    "id": "paladin-ranger-long-rest",
+    "coverage": "quota-only",
+    "evidence": "LR quota1 and independent actor claims at same group ID checked; outgoing fixed-grant provenance needs external state.",
+    "runtime_authority": false
+  },
+  {
+    "id": "druid-cantrip",
+    "coverage": "window-only",
+    "evidence": "Class-level trigger accepted, rest/foreign class rejected; cross-grant cantrip scope remains unknown.",
+    "runtime_authority": false
+  },
+  {
+    "id": "magic-initiate-instance",
+    "coverage": "bounded-checks",
+    "evidence": "Per-instance quota/replay, same rank/list/ability change constraints; two separately declared legitimate instances retain independent quota. Actual acquisition/ownership not certified.",
+    "runtime_authority": false
+  },
+  {
+    "id": "tome-known-cantrip",
+    "coverage": "checked-under-declarations",
+    "evidence": "Canonical five choices/3+2, other-prepared exclusion, closure/creation flags checked; unbound other printing is Unknown, actual book creation/custody external.",
+    "runtime_authority": false
+  },
+  {
+    "id": "arcanum-versus-character-level",
+    "coverage": "window-only",
+    "evidence": "Warlock level window versus character/other-class/LR rejection; current arcanum membership and same-rank actual replacement not applied by this ledger.",
+    "runtime_authority": false
+  },
+  {
+    "id": "ritual-caster-late-acquisition",
+    "coverage": "checked-under-declarations",
+    "evidence": "Current PB choice count, canonical identity, progression, replay and integer1..20 bounds checked; feat acquisition and actual stat/ASI history external.",
+    "runtime_authority": false
+  },
+  {
+    "id": "always-prepared-provenance",
+    "coverage": "data-only",
+    "evidence": "Source relationship annotations checked; no executable Mastery/Signature book ownership or grant operation is supplied.",
+    "runtime_authority": false
+  },
+  {
+    "id": "origin-joint-state",
+    "coverage": "bounded-checks",
+    "evidence": "Actual pinned Sage package boost/feat/species checks; complete point buy, feat prerequisites across history and equipment are not certified.",
+    "runtime_authority": false
+  },
+  {
+    "id": "legacy-background-no-extra-feat",
+    "coverage": "bounded-checks",
+    "evidence": "Three declared reviewed older packages only; duplicate fallback Origin and old species ASI rejected.",
+    "runtime_authority": false
+  },
+  {
+    "id": "sample-book-time",
+    "coverage": "bounded-checks",
+    "evidence": "Explicit allowed-book set and bound general-publication dates; missing/unknown source remains Unknown. No probability or early-access evaluator.",
+    "runtime_authority": false
+  }
+]

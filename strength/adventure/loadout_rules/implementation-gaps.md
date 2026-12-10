@@ -1,0 +1,17 @@
+# 当前实现与目录的边界
+
+源码审查基线为903cfa97f8794854558681cb8186aaaf412944be。方法规范另以实际读到的a0cede269f8dea5862a20b6d3fe3f81134ddc282cad455028b77ea5038f8440a快照为准；后续Root提交不被假称已经复验。
+
+已有窄执行入口：class_casting.mjs::prepareAtRest核真实本人的完成回执、当前时刻和书本可读性；Paladin/Ranger长休至多1、Wizard5短休至多1、Wizard/Cleric/Druid/Artificer合法长休准备均已区分。party_source.mjs分别保存普通准备、class-cantrip与Tome窗口并以不同consumer消费，同一次休息可各依其来源完成，不能因同一个event ID就互相吞掉合法独立名额。Tome生命周期/库存/源IO已有此前已验实现；其当前执行范围不等于所有印本、替代授予或魔法休息收益都已绑定。
+
+Wizard初始growth_choices已有逐级书目结构与来源核验；cantrip_choices也保留独立选择。其余固定本职选择仍主要由原生成输入/来源投影见证和当前容量核验连接，party_edition.py的当前容量/名录检查不等于一般化的逐级学习见证。新目录没有重写已有构筑；若旧记录缺成长过程，应记录unproven并追生成见证，不能先判没有选择、自动造历史或补满高环。
+
+原生登记支持的本职/精确子职集合与本目录更广的规则范围不同；subclass_casting目前只有明确列入的少数精确子职。目录中有来源，不代表对应普通/额外来源的升级替换、非本职赠予或高等级初始化已接入生产入口。未读来源仍unknown，不从名称、preparedSpellsChange字段或职业大类推断。
+
+本地Druid元数据把Find Familiar列为prepared，但Wild Companion正文是特定Magic action施法许可。当前source_access.intrinsic_always和party_edition.inherent白名单没有无条件授予这一普通准备；没有据此确认一个免费普通施法漏洞。应补的是该来源资格/付款/效果的具体绑定，不能把来源覆盖缺口记0。
+
+此次验证器只验证来源字节、声明历史的数量/名单/时点约束和部分联合起源条件。它不生成真正的RestAuthority回执，不验证真实book custody或滚动Scene时间，不支付Actor资源，不执行NPC对话/法术，也不构成完整抽样器。其正例仅为在明列来源与事件假设下合法的初始选择见证；不能拿来事后替换同一人物的历史。书本实际取得、Identify可读范围、抄录与卷轴复制的时间/金币/检定/毁损仍须接真实库存和时钟，不能把费用规划对象当成已付款。
+
+卷轴阅读另依官方SAE的Bard限制：Magical Secrets的四表候选池不自动成为全池卷轴可读列表；该路径只把当前通过MS准备的外表法术视作Bard法术。其他明确来源单独核验。相关原文：[官方 Sage Advice Compendium](https://www.dndbeyond.com/sources/dnd/sae/sage-advice-compendium)，Class Features→Bard，访问2026-12-10；短引文与指纹见official-rulings.json。
+
+后续接入建议优先级：先以exact pick和已付选择位置生成初始成长/来源账本；再注册真实升级事件的独立换法额度与原始能力/法表选择；再接联合背景/专长/属性技能与明确书目策略；最后把外部找到的卷轴/法术书接真实取得、可读、抄录、失败和库存撤销。每步保留原状态，不改旧成绩；实际效益须经过真实场景与机会成本后重算。
