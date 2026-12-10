@@ -14,7 +14,7 @@ from .live_pilot import ROOT, sha
 EDITION = 'adventure-native-combat-horizon-v1'
 EVIDENCE = 'adventure/combat-horizon.json'
 POLICY = '.codex/skills/official-dnd-ranking-review/references/adventure-strategies.md'
-POLICY_SHA256 = '5a69e1765a5c03e7a9ccb0b82063f6f2026ad5fefde340090b2f15a4a0c19571'
+POLICY_SHA256 = 'a0cede269f8dea5862a20b6d3fe3f81134ddc282cad455028b77ea5038f8440a'
 MODULES = {
     'combat.mjs': 'f4db3bf7f350b0bddd4b1c06188a29129f46231884a25dd4352399679c8d7964',
     'parity_actions.mjs': '83c5444aa9e6166f35de57c65f70529c160346e24b059e3bf011772db66b8817',
