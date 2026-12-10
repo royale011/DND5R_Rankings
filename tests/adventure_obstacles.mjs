@@ -1,10 +1,10 @@
 // Native transactions in the addressed edition built by the Python test.
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {readFileSync} from 'node:fs';
+import {readFileSync,writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 const root=pathToFileURL(process.env.OBSTACLE_EDITION+'/');
-const {openObstacles,exampleScene}=await import(new URL('obstacles.mjs',root));
+const {openObstacles,exampleScene,loadObstacleBinding}=await import(new URL('obstacles.mjs',root));
 const {native,picks:[book,list,greater],prints}=JSON.parse(readFileSync(new URL('obstacle.json',root)));
 const {Actor}=await import(new URL(`../${native}/adventure/native.mjs`,root));
 const wizard={id:'A',pick:book,zone:'gallery',book:true};
@@ -20,6 +20,69 @@ function use(h,id,d,type='completion'){
 const rest=(h,id)=>use(h,id,{adapterId:'rest',kind:'long'}).actionId;
 const swap=(a,n)=>[...a.access().ordinaryPrepared.slice(1),n];
 const payments=(h,id)=>h.audit().filter(e=>e.type==='payment' && e.actorId===id && e.accepted);
+
+test('real Passwall copying updates current acquisition gaps while retaining initial elective history and physical study access',async()=>{
+  const lib=n=>import(new URL(`../${native}/adventure/${n}.mjs`,root));
+  const [{openParty},{Dice},{createCastingInventory},{createInformationState,createInformationResolver},{AdventureSession}]=
+    await Promise.all(['party_source','native','casting_inventory','information','session_core'].map(lib));
+  let session;
+  const clock=()=>session?.now??0,zone=id=>session?session.position(id).at:'gallery';
+  const inventory=createCastingInventory({actors:[{id:'A',hands:2,canSpeak:true,sourceRef:'fixture:physical-wizard'}],clock,locate:zone,
+    withinReach:({actorId,at})=>zone(actorId)===at,accepts:()=>true,items:[
+      {id:'book',kind:'spellbook',owner:'A',holder:'A',sourceRef:'fixture:initial-own-book'},
+      {id:'gold',kind:'gold',quantity:500,valueCp:100,holder:'A',sourceRef:'fixture:initial-coins'},
+      {id:'scroll',kind:'spell-scroll',uid:'Spell Scroll (Level 5)|XDMG',scrollLevel:5,spellUid:'Passwall|XPHB',holder:'A',sourceRef:'fixture:initial-passwall-scroll'}]});
+  const members=[{id:'A',pick:book,zone:'gallery',inventory:inventory.forActor('A'),lastLongRestFinished:null,
+    scribing:{bookId:'book',workZone:'gallery',sourceRef:'fixture:dedicated-writing-bench'}}];
+  const dice=new Dice(2),party=openParty({members,clock,dice,createInformationState,
+    bindInformation:s=>createInformationResolver({state:s,adapters:{now:clock}})}),a=party.actors[0],originalActor=a.actor;
+  const bind=await loadObstacleBinding();
+  // Signature bridge reads the one real owned book. It is not a second
+  // custody/hand ledger or a declaration that arbitrary book:true is enough.
+  const bookView={readableBook:()=>inventory.forActor('A').readableBook('A',{resource:'Knock'})};
+  const binding=bind({party,scene:exampleScene(),members,inventories:new Map([['A',bookView]])});
+  session=new AdventureSession({sourceSnapshot:party.sourceSnapshot,actors:[{id:'A',identity:a.identity,io:a.io,zone:'gallery'}],
+    zones:exampleScene().zones.map(id=>({id,sourceRef:'fixture:workshop'})),edges:binding.edges,knowledgeView:()=>[],geometry:{sense:binding.sense},
+    adapters:[...binding.adapters,...a.scribing.adapters(),...inventory.adapters({edition:party.edition,
+      sourceRef:'fixture:item-interaction',testRefs:['tests/adventure_obstacles.mjs'],timing:()=>({channel:'main',duration:6})})]});
+  inventory.bindSession(session);
+  const study=()=>binding.study(session.view('A').observation).map(x=>x.spell);
+  const current=()=>binding.gaps().filter(g=>g.includes('elective Passwall'));
+  const history=()=>binding.acquisitionHistory();
+  const state=()=>({now:clock(),dice:dice.x,io:a.io.snapshot(),inventory:inventory.history(),book:a.access().longBook});
+  const initialHistory=history(),initialState=state(),prepared=[...a.access().prepared],slots=a.actor.slots.slice();
+  assert.deepEqual(study(),['Knock']);assert.equal(current().length,1);
+  const pending=a.sourceInventory.find(g=>g.resource==='Passwall'&&g.basis==='spellbook');
+  assert(pending?.grantId);assert.equal(a.access().grants.find(g=>g.id===pending.grantId).acquisition,'eligible');
+  assert(!a.access().longBook.includes('Passwall')); // same-name prospective grant does not close the gap
+  assert(a.access().longBook.includes('Knock')); // an acquired different spell does not close it either
+  for(let i=0;i<12;i++){study();current();history();session.view('A');}
+  assert.deepEqual(state(),initialState);
+  const before={study:study(),current:current(),history:history(),book:a.access().longBook};
+  const [q]=session.quotes('A',{adapterId:'wizard:copy-scroll:A',scrollId:'scroll',goldId:'gold'});
+  session.start(q);session.advanceTo(q.duration);
+  const copied=a.scribing.view().history.at(-1);
+  assert.equal(clock(),36000);assert.equal(copied.status,'copied');assert.deepEqual(copied.roll.faces,[15]);
+  assert.equal(copied.roll.modifier,9);assert.equal(copied.roll.total,24);assert.equal(copied.roll.dc,15);
+  assert.equal(inventory.inspect('gold').quantity,250);assert.equal(inventory.inspect('scroll').alive,false);
+  assert.equal(a.actor,originalActor);assert.deepEqual(a.actor.slots,slots);assert.deepEqual(a.access().prepared,prepared);
+  assert(a.access().longBook.includes('Passwall'));
+  assert.equal(a.access().grants.find(g=>g.id===pending.grantId).acquisition,'acquired');
+  assert.deepEqual(study(),['Knock','Passwall']);assert.deepEqual(current(),[]);
+  assert.deepEqual(history(),initialHistory);assert(history().some(g=>g.kind==='initial-unverified-elective'&&g.resource==='Passwall'));
+  const after={study:study(),current:current(),history:history(),book:a.access().longBook};
+  const stable=state();for(let i=0;i<12;i++){study();current();history();session.view('A');}assert.deepEqual(state(),stable);
+  const moveBook=kind=>{const [ticket]=session.quotes('A',{adapterId:'inventory:'+kind,itemId:'book'});session.start(ticket);session.advanceTo(clock()+ticket.duration);};
+  moveBook('drop');assert.deepEqual(study(),[]);assert.deepEqual(current(),[]);assert.deepEqual(history(),initialHistory);
+  const dropped={study:study(),current:current(),history:history()};
+  moveBook('take');assert.deepEqual(study(),['Knock','Passwall']);assert.deepEqual(current(),[]);
+  assert.deepEqual(history(),initialHistory);assert.equal(session.assessment().scorable,true);
+  assert.equal(clock(),36012);assert.equal(inventory.inspect('gold').quantity,250);
+  if(process.env.OBSTACLE_ACQUISITION_TRACE)writeFileSync(process.env.OBSTACLE_ACQUISITION_TRACE,JSON.stringify({
+    scope:'real same-Actor inventory/copy/study chain; initial fixtures, no module acquisition or spell target effect',
+    before,copied,after,dropped,returned:{study:study(),current:current(),history:history()},
+    now:clock(),gold:inventory.inspect('gold').quantity,assessment:session.assessment()},null,2)+'\n');
+});
 
 test('owned Wizard book: one paid Knock unlocks and suppresses on a mixed door; actual noise, manual open, authored close and ten-minute expiry',async()=>{
   const scene=exampleScene();scene.events.push({kind:'shut',target:'leaf',at:29000,sourceRef:'authored:closer#leaf'});

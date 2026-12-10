@@ -183,11 +183,18 @@ function bindObstacles({edition,native,prints,Actor},{party,scene,members,invent
     m.actor instanceof Actor && m.id===members[i].id && m.actor.p.adventureActorId===m.id && inventories.has(m.id)),
     'need the bound native obstacle party');
   scene=structuredClone(scene);
-  const geo=geometry(scene),get=id=>geo.barriers.get(id),gaps=new Set();
+  const geo=geometry(scene),get=id=>geo.barriers.get(id);
   const actors=new Map(party.actors.map(a=>[a.id,a]));
   const method=(id,sourceRef,methods)=>({id,sourceRef,edition,testRefs,propose:()=>[],begin:()=>({ok:true}),...methods});
   const rows=a=>a.sourceInventory.filter(r=>r.grantId && effectOf.has(r.resource) && r.families?.length && equal(r.printRef,prints[r.resource].ref));
   const owned=new Map(party.actors.map(a=>[a.id,rows(a)]));
+  const acquiredBookRow=(access,b)=>b.basis==='spellbook' && access.longBook.includes(b.resource) &&
+    access.grants.some(g=>g.id===b.grantId && g.resource===b.resource && g.acquisition==='acquired');
+  const hasAcquiredBook=(a,spell)=>{
+    const access=a.access();
+    return a.sourceInventory.some(b=>b.resource===spell && b.grantId &&
+      equal(b.printRef,prints[spell].ref) && acquiredBookRow(access,b));
+  };
   // Augment observations privately for proposal logic only. The Session always
   // keeps the original IO, so version, commitment and native enrolment agree.
   function discovery(o,{prices=false}={}){
@@ -196,8 +203,7 @@ function bindObstacles({edition,native,prints,Actor},{party,scene,members,invent
       const spell=b.resource,grantId=b.grantId,effect=effectOf.get(spell);
       // Prospective copying grants describe possible future acquisition. A
       // rest can study only the current, actually acquired book contents.
-      const inBook=b.basis==='spellbook' && access.longBook.includes(spell) &&
-        access.grants.some(g=>g.id===grantId && g.acquisition==='acquired') && inventories.get(id).readableBook();
+      const inBook=acquiredBookRow(access,b) && inventories.get(id).readableBook();
       if(!access.prepared.includes(spell) && (b.basis==='class-list' || inBook))study.push({spell,effect,basis:b.basis});
       if(prices)for(const {cost:c} of a.io.enumerate({actorId:id,claim:{spell,grantId}},s)){
         if(c.duration===6 && c.channel==='main' && !(s.state.slotTurn && c.slotRank!==null))
@@ -253,10 +259,20 @@ function bindObstacles({edition,native,prints,Actor},{party,scene,members,invent
     const delay=d.spell==='Passwall'?prints.Passwall.row.duration[0].duration.amount*3600:d.spell==='Knock'?600:null;
     if(delay && end+delay<deadline)session.schedule({at:end+delay,adapterId:d.adapterId,sourceRef:prints[d.spell].ref.sourceId,target:d.target,cast});
   }
-  for(const a of party.actors){for(const r of a.sourceInventory){if(a.identity==='Wizard' && effectOf.has(r.resource) && r.basis==='elective' && !a.access().longBook.includes(r.resource))
-    gaps.add(`${a.id}: elective ${r.resource} is not represented acquisition`);}}
+  // Keep the initial elective-source diagnostic as history. A later real book
+  // grant satisfies current acquisition, without certifying the old elective
+  // source or making physical access to a dropped book available.
+  const acquisitionNeeds=new Map(),initialAcquisitionDiagnostics=[];
+  for(const a of party.actors){for(const r of a.sourceInventory){if(a.identity==='Wizard' && effectOf.has(r.resource) && r.basis==='elective'){
+    const message=`${a.id}: elective ${r.resource} is not represented acquisition`;
+    acquisitionNeeds.set(JSON.stringify([a.id,r.resource]),{actor:a,spell:r.resource,message});
+    if(!hasAcquiredBook(a,r.resource))initialAcquisitionDiagnostics.push({kind:'initial-unverified-elective',
+      at:party.clock(),actorId:a.id,resource:r.resource,sourceRef:structuredClone(r.sourceRef),grantId:r.grantId??null,message});
+  }}}
   return Object.freeze({adapters:[...effectOf.keys()].map(spells).concat([shut,operate,walk]),edges:geo.edges,
-    sense:geo.sense,worldEvents,scheduleExpiry,study,barrier:id=>structuredClone(get(id)),gaps:()=>[...gaps],
+    sense:geo.sense,worldEvents,scheduleExpiry,study,barrier:id=>structuredClone(get(id)),
+    gaps:()=>[...acquisitionNeeds.values()].filter(r=>!hasAcquiredBook(r.actor,r.spell)).map(r=>r.message),
+    acquisitionHistory:()=>structuredClone(initialAcquisitionDiagnostics),
     facts:(session,id)=>session.audit().filter(e=>['completion','failure'].includes(e.type)).flatMap(e=>
       e.information.filter(i=>i.heardBy?.includes(id)).map(({heardBy,...f})=>({...f,at:e.at})))});
 }
@@ -294,5 +310,6 @@ export async function openObstacles({scene=exampleScene(),members,seed=924}={}){
     advanceTo:t=>session.advanceTo(t),interrupt:(id,reason)=>session.interrupt(id,reason,scene.sourceRef),
     // The following inspection surface (including raw quotes) is authority only.
     quotes:(id,d)=>session.quotes(id,d),party,now:clock,position:id=>session.position(id),barrier:binding.barrier,
+    acquisitionHistory:()=>binding.acquisitionHistory(),
     audit:()=>session.audit(),assessment:()=>session.assessment(),gaps:()=>[...binding.gaps(),...party.gaps,...session.assessment().executionFaults.map(f=>f.reason)]});
 }
