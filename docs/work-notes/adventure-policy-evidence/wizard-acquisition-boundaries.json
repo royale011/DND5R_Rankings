@@ -105,6 +105,13 @@
       "pointer": "/item/2202",
       "objectSha256": "1c03bc2682a174ef4c3373af997030380311005ec3b2db46fab2292c55563c3e",
       "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Identify",
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/194",
+      "objectSha256": "3af5091ead5596a9319260f5e3b9431ae22228e898adcfa829e1e3999a0d4e92",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7"
     }
   ],
   "scrollCosts": [
@@ -242,8 +249,36 @@
     }
   ],
   "ordinaryWizardGrowth": "6 level-1 starting spells + 2 per later Wizard level, each legal at acquisition; subclass/other grants separate",
-  "copying": "Only level1+ Wizard spells of a level the Wizard can prepare; scroll copy success adds the spell and any outcome destroys that scroll. Other-book copying is not automatically assigned scroll destruction or the scroll-only Arcana check. Other-book readability/Identify boundary still under review.",
+  "copying": "Only level1+ Wizard spells of a level the Wizard can prepare; scroll copy success adds the spell and any outcome destroys that scroll. Other-book copying is not automatically assigned scroll destruction or the scroll-only Arcana check. Default XPHB other-Wizard spellbook readability requires Identify; the duration and scope of one identification for subsequent reading/copying remain an explicit interpretation gap.",
   "market": "Guideline value does not establish a specific seller, actual stock, desired spell or automatic ability to purchase. Original module and current stage take priority.",
   "acquisitionFrequency": null,
-  "uncertainty": "No universal empirical frequency inferred from selected community reports."
+  "uncertainty": "No universal empirical frequency inferred from selected community reports.",
+  "readability": {
+    "scope": "ordinary XPHB Wizard spellbook; special sources need their own rule",
+    "source": "XPHB Wizard Spellcasting / Spellbook",
+    "identifySpell": "Identify|XPHB",
+    "ordinaryCastingSeconds": 60,
+    "ritualCastingSeconds": 660,
+    "ordinaryPearlGP": 100,
+    "pearlConsumed": false,
+    "identifiedReaderScopeAndLifetime": "unknown; no automatic permanent token or continuous unlimited recasting requirement",
+    "alternativeCastingSources": "Apply actual source components/payment; an Identify scroll does not require the pearl."
+  },
+  "onlineClarificationChecks": [
+    {
+      "url": "https://www.dndbeyond.com/posts/1753-2024-wizard-vs-2014-wizard-whats-new",
+      "accessed": "2026-12-10",
+      "kind": "official overview confirms changed readability"
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/sage-advice-compendium",
+      "accessed": "2026-12-10",
+      "kind": "official clarification; reviewed relevant sections, no identified-reader lifetime ruling located"
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/players-handbook",
+      "accessed": "2026-12-10",
+      "kind": "official errata; reviewed current v2, no identified-reader lifetime ruling located"
+    }
+  ]
 }

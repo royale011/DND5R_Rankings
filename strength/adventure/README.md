@@ -134,3 +134,5 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `doomvault_edition.py`与`keyed_gates.mjs`验证2E的限定钥印、门、情报和交付链：源钥持有人付动作，实际接触的两钥复制授权；联络石、门场、原开门者和后续持钥者各自保留状态。九／十级源人物真实支付治疗与解除魔法。默认入口报告守卫战斗缺口，`controlled-fixture`须明列通路、交涉和知识分配条件，不能据此生成整题成绩。源规则与采用的解释保存在运行包中。
 
 `giants_edition.py`执行2A原书十次挖掘加一次拔出的局部链，实际追踪千磅遗物、31名袭击者、特殊NPC与逐人撤离。移动只以可知现场规划，再逐步支付真实地形成本；新见占位不回填事前知识。原书81HP撤退、真实移动和题卡第五轮离场分开。完整火势、地图、搬运、坐骑失控及更多策略仍有缺口，正式分数为null。
+
+`module_loot_index.py`按题卡及明确的分级章节定位卷轴、法术书等原文候选，核子模块和对象指纹。输出用于后续源审，不发放物品、不证明没有其他资源，也不推导获得概率。可用`python -m strength.adventure.module_loot_index --out /tmp/module-loot-index.json`复跑；初期分支、不同城镇与后续章节不能因为同书或同章就合并成开场库存。
