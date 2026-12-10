@@ -8,7 +8,7 @@ import {isDeepStrictEqual as equal} from 'node:util';
 import {openPartyBattle} from './party_battle.mjs';
 import {evaluateObjectives} from './objectives.mjs';
 import {cardContracts} from './card_contracts.mjs';
-import {ableView,chooseAction,chooseRecovery} from './ambush_policy.mjs';
+import {ableView,chooseAction,chooseHealing,chooseRecovery} from './ambush_policy.mjs';
 import {REF,TEST,need,able,obs,picks,selected,item,ref,transfer,health} from './ambush_turns.mjs';
 const root=new URL('../',import.meta.url),edition=basename(fileURLToPath(root));
 const read=n=>readFileSync(new URL(n,root)),sha=b=>createHash('sha256').update(b).digest('hex');
@@ -81,19 +81,45 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
       const [q]=m.io.enumerate({actorId:m.id,claim},m.io.snapshot());if(q)return {...claim,rank:q.cost.rank};
     }return null;
   }
-  const planSpell=(o,name)=>{const m=h.party.actors.find(m=>m.id===o.actorId),claim=need(spell(o,name),'no source payment');
-    const [q]=m.io.enumerate({actorId:m.id,claim},m.io.snapshot());need(q&&q.cost.duration===6,'unbound cast duration');
-    return {channel:q.cost.channel,duration:q.cost.duration,payment:{timing:'start',claim}};};
+  function deferredHealing(o,name){
+    // A concrete, source-owned intention for the next actual exploration turn.
+    // Neither observing it nor requesting a quote resets an Actor. Payment is
+    // still refused until start() schedules and executes that legal own turn.
+    if(!['Cure Wounds','Healing Word'].includes(name)||s.currentTurn(o.actorId))return null;
+    const m=h.party.actors.find(m=>m.id===o.actorId),st=o.own.state,a=m.access();
+    if(m.identity!=='Cleric'||![1,2].includes(st.level)||st.hp<=0||st.dead||st.incapacitated||st.rageOn||
+      !(st.slotTurn||name==='Healing Word'&&!st.bonus)||st.inventory.canSpeak!==true||
+      name==='Cure Wounds'&&st.inventory.freeHand!==true||!equal(new Set(st.prepared),new Set(a.prepared))||
+      !a.classListPrepared.includes(name))return null;
+    const rank=st.slots.findIndex(n=>n>0)+1;if(!rank)return null;
+    const g=m.sourceInventory.find(g=>g.resource===name&&g.handler==='native-casting-transaction'&&g.basis==='class-list'&&
+      g.families.includes('slot')&&a.grants.some(x=>x.id===g.grantId&&x.route==='prepared'&&x.acquisition==='class-list'));
+    return g?{spell:name,route:'slot',grantId:g.grantId,rank}:null;
+  }
+  const planSpell=(o,name)=>{const m=h.party.actors.find(m=>m.id===o.actorId),now=spell(o,name),claim=need(now??deferredHealing(o,name),'no source payment');
+    const [q]=m.io.enumerate({actorId:m.id,claim},m.io.snapshot());
+    if(q){need(q.cost.duration===6,'unbound cast duration');return {channel:q.cost.channel,duration:q.cost.duration,payment:{timing:'start',claim}};}
+    need(!now&&['Cure Wounds','Healing Word'].includes(name),'unexpected payment change while forming plan');
+    // An unfunded plan can be inspected, but Session.quotes returns no ticket:
+    // the real IO and own-turn authority must both permit it before execution.
+    return {channel:name==='Healing Word'?'bonus':'main',duration:6,payment:{timing:'start',claim}};
+  };
   action('light','Light',o=>yes(spell(o,'Light')&&!travel),ctx=>ctx.paid?apply([],null,[{sourceRef:ref('Light'),target:'cleric-pouch',until:ctx.now+H}]):no('unpaid light'),
     {payment:o=>planSpell(o,'Light'),onApply:ctx=>{light=ctx.now+H;}});
-  action('heal','Healing Word',o=>spell(o,'Healing Word')?o.visible.patients.map(target=>({target})):[],ctx=>{
-    const target=ctx.attempt.target==='guide'?npc.guide:actor(ctx.attempt.target);
-    if(!target||target.dead||at(ctx.attempt.target)!==at(ctx.actorId))return no('patient no longer visible/in range');
-    return apply([], {target:ctx.attempt.target},[{sourceRef:ref('Healing Word'),range:60}]);
-  },{payment:o=>planSpell(o,'Healing Word'),onApply:(ctx,{payload})=>{
-    need(ctx.paid,'unpaid heal');const m=h.party.actors.find(m=>m.id===ctx.actorId),target=payload.target==='guide'?npc.guide:actor(payload.target);
-    npc.heal(payload.target,h.day.rd[ids.indexOf(ctx.actorId)].sum(2*ctx.plan.payment.claim.rank,4)+m.actor.p.prime,ctx.now);npc.trackLife(ctx.now);
-  }});
+  for(const [id,name,sides,touch] of [['heal','Healing Word',4,false],['cure-wounds','Cure Wounds',8,true]]){
+    action(id,name,o=>spell(o,name)||deferredHealing(o,name)?o.visible.patients.filter(target=>!touch||npc.adjacent(o.actorId,target)).map(target=>({target})):[],ctx=>{
+      const target=ctx.attempt.target==='guide'?npc.guide:actor(ctx.attempt.target);
+      if(!target||target.dead||at(ctx.attempt.target)!==at(ctx.actorId)||touch&&!npc.adjacent(ctx.actorId,ctx.attempt.target))
+        return no(touch?'patient no longer within actual touch':'patient no longer visible/in range');
+      need(ctx.paid,'unpaid heal');const m=h.party.actors.find(m=>m.id===ctx.actorId),rank=ctx.plan.payment.claim.rank;
+      const faces=Array.from({length:2*rank},()=>h.day.rd[ids.indexOf(ctx.actorId)].die(sides));
+      const points=faces.reduce((a,b)=>a+b,0)+m.actor.p.prime;
+      return apply([], {target:ctx.attempt.target,points},[{sourceRef:ref(name),spell:name,rank,faces,sides,modifier:m.actor.p.prime,points,
+        range:touch?'touch':60,...(touch&&{reach:5})}]);
+    },{payment:o=>planSpell(o,name),onApply:(ctx,{payload})=>{
+      npc.heal(payload.target,payload.points,ctx.now);npc.trackLife(ctx.now);
+    }});
+  }
   action('first-aid','life',o=>o.visible.knocked.filter(id=>id!==o.actorId&&npc.adjacent(o.actorId,id)).map(target=>({target})),ctx=>{
     const target=ctx.attempt.target;
     if(!npc.knockout(target)||actor(target).dead||at(target)!==at(ctx.actorId)||!npc.adjacent(ctx.actorId,target))return no('KO patient no longer reachable');
@@ -217,11 +243,15 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
       [{sourceRef:ref('capacity'),feet:npc.bearerApproachFeet(),elapsed:ctx.now-ctx.startedAt,litterLb:15,bodyLb:guideWeight,split:'rigid litter: equal load, two Commoners'}]);
   },{channel:'exclusive',duration:()=>Math.ceil(npc.bearerApproachFeet()/5)+16,onApply:()=>{npc.loadLitter();}});
   const members=picks[level].map((pick,i)=>{const id=ids[i],kit=kits.get(id),has=k=>kit[k]&&held(kit[k])===id;
-    return {id,pick,zone:'approach',lastLongRestFinished:null,inventory:{read:()=>{
+    // This reviewed loan setup leaves each caster one hand free (the Cleric
+    // wears a shield and carries no weapon). No handoff/equip route changes it.
+    const readInventory=()=>{
       const inv={canSpeak:true,freeHand:true,wearingArmor:!!has('armor'),usingShield:!!has('shield'),componentPouch:!!has('pouch'),
-        held:entities.filter(e=>held(e.id)===id).map(e=>e.id),...(i===3&&{arrows:stock.arrows,kitUses:stock.kit})};return {revision:JSON.stringify(inv),...inv};},
+        held:entities.filter(e=>held(e.id)===id).map(e=>e.id),...(i===3&&{arrows:stock.arrows,kitUses:stock.kit})};return {revision:JSON.stringify(inv),...inv};};
+    return {id,pick,zone:'approach',lastLongRestFinished:null,inventory:{read:readInventory,
       readableBook:()=>i===0&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
-      allows:(_n,c)=>i!==3&&c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&has('pouch'))}};});
+      allows:(_n,c)=>{const inv=readInventory();return i!==3&&(!c.verbal||inv.canSpeak)&&(!c.somatic||inv.freeHand)&&
+        c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&has('pouch'));}}};});
   h=openPartyBattle({members,seed,ambush:{edition,stock,held,position,sourceStatus:()=>source==='verified',lightUntil:()=>light,policy},bindScene({npcRegistry}){
     npc=npcRegistry;return {scene:{zones:[...new Set(edges.flatMap(e=>[e.from,e.to]))].map(id=>({id,sourceRef:REF})),edges,entities,adapters,
       deadline:{at:END,sourceRef:REF},verification:{sourceRef:REF,times},briefing:{request:'护送两车通过官道路口；获知向导去向后，将活着的向导带回村。',
@@ -379,7 +409,7 @@ export function playAmbush(t,{returnGuide=true,finish=true,rest=true}={}){
     let all=views(),g=all.find(ableView)?.observation.visible.guide;
     if(!g||g.dead)return stop('no-living-visible-guide');
     while(g.hp===0&&!g.stable){
-      const choice=chooseAction(all,'heal',d=>d.target==='guide')??chooseAction(all,'stabilize-guide',d=>d.method==='kit')??
+      const choice=chooseHealing(all,d=>d.target==='guide')??chooseAction(all,'stabilize-guide',d=>d.method==='kit')??
         chooseAction(all,'stabilize-guide')??chooseAction(all,'approach-guide');
       if(!choice)return stop('no-bound-guide-care');execute(choice);
       all=views();g=all.find(ableView)?.observation.visible.guide;

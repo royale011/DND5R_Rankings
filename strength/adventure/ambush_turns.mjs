@@ -9,7 +9,7 @@ export const picks=data.picks;
 export const selected=p=>structuredClone(data.qualified[p]);
 export const item=k=>structuredClone(data.gear[k]);
 export const REF='project:1A-cleared-trail-road-H6-return-v1';
-export const TEST=['tests/adventure_ambush.mjs','tests/adventure_ambush_policy.mjs'];
+export const TEST=['tests/adventure_ambush.mjs','tests/adventure_ambush_policy.mjs','tests/adventure_ambush_healing.mjs'];
 export const need=(ok,m)=>{if(!ok)throw Error(m);return ok;};
 export const able=a=>a.hp>0&&!a.dead&&!a.incapacitated&&!a.special?.incapacitated;
 export const obs=(subject,field,value)=>({kind:'observed',subject,field,value});
@@ -363,7 +363,7 @@ export function ambushRegistry(day,roster,{edition,stock,sourceStatus,lightUntil
   return Object.freeze({actors:[...all.map(r=>r.actor),...extraActors],adapters:[adapter],open,
     guide,support,prone,health,trackLife,recover,lifeDue:()=>Math.min(Infinity,...life.values(),...[...knocked.values()].map(k=>k.until),...deathTurns.values()),
     knockout:id=>knocked.has(id),endKnockout,heal,
-    adjacent:(from,to)=>near(pc[ids.indexOf(from)],pc[ids.indexOf(to)]),
+    adjacent:(from,to)=>{const a=pc[ids.indexOf(from)],b=to==='guide'?guide.xy:pc[ids.indexOf(to)];return !!a&&!!b&&near(a,b);},
     pickups:(id,zone)=>[...dropped].filter(([name,d])=>d.owner===id&&d.zone===zone&&position(name)?.at===zone&&position(name)?.holder===null&&near(pc[ids.indexOf(id)],d.point)).map(([name])=>name),
     lifeFingerprint:()=>JSON.stringify(bodies().map(([id,a])=>[id,health(a)])),
     lifeReadings:()=>({recoveries:[...life],deathTurns:[...deathTurns]}),

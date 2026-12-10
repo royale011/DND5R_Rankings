@@ -50,6 +50,8 @@ class Ambush(unittest.TestCase):
                            cwd=ROOT, env=env, check=True, timeout=90)
             subprocess.run(['node', 'tests/adventure_ambush_policy.mjs', str(edition)],
                            cwd=ROOT, env=env, check=True, timeout=90)
+            subprocess.run(['node', 'tests/adventure_ambush_healing.mjs', str(edition)],
+                           cwd=ROOT, env=env, check=True, timeout=90)
 
 
 if __name__ == '__main__':

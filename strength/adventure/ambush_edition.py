@@ -117,6 +117,7 @@ RECORDS.update({'Healing Word': ('spells/spells-xphb.json',
 RECORDS['hirelings'] = (PHB, '/bookData/0/data/6/entries/8/entries/5', 'bb2eb88fdc0d0d830ac499d74d8fb4f7efaacc7c4c3152ea8468f66d80be0711')
 
 RECORDS['turn'] = (PHB, '/bookData/0/data/1/entries/16/entries/2/entries/3', '6a1b6865160ad0a0cc00a4dfd506353b03ec046347c255f44a1ced8610406040')
+RECORDS['Cure Wounds'] = ('spells/spells-xphb.json', '/spell/86', 'd4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba')
 
 
 def sources():
