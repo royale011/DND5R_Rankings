@@ -22,21 +22,31 @@ export function bindCantripLane(preparation,sel,p){
   function project(base,classCantrips,grants,cantripChanges){
     return frozen({...base,classCantrips,grants,cantripChanges,revision:base.revision+cantripChanges.length});
   }
-  let access=project(preparation.access,initial,preparation.access.grants,frozen([]));
+  let baseSeen=preparation.access,selection=initial,changes=frozen([]),overrides=new Map();
+  let access=project(baseSeen,selection,baseSeen.grants,changes);
+  function refresh(){
+    const base=preparation.access;
+    if(base!==baseSeen){
+      baseSeen=base;
+      access=project(base,selection,frozen(base.grants.map(g=>overrides.has(g.id)?
+        frozen({...g,acquisition:overrides.get(g.id)}):g)),changes);
+    }
+    return access;
+  }
   function commitPrep(token,loadout){
-    const base=preparation.commitPrep(token,loadout);
-    access=project(base,access.classCantrips,access.grants,access.cantripChanges);
-    return access; // bindCommitted receives the same canonical state as IO
+    preparation.commitPrep(token,loadout);
+    return refresh(); // includes newly acquired book grants, not cached originals
   }
   function replaceCantrip(event,dropped,chosen,consume){
+    refresh();
     const old=options.get(dropped),next=options.get(chosen),current=access.classCantrips;
     check(window && old && next && current.includes(old.resource) && !current.includes(next.resource),
       'replace one current class selection with another represented class cantrip UID');
-    const selection=frozen(current.map(n=>n===old.resource?next.resource:n));
+    const selected=frozen(current.map(n=>n===old.resource?next.resource:n));
     const grants=frozen(access.grants.map(g=>g.id===old.id?frozen({...g,acquisition:'eligible'}):
       g.id===next.id?frozen({...g,acquisition:'acquired'}):g));
     const change=frozen({eventId:event.id,actorId:id,at:event.at,ruleRef:window.ruleRef,dropped,chosen});
-    const updated=project(preparation.access,selection,grants,frozen([...access.cantripChanges,change]));
+    const updated=project(preparation.access,selected,grants,frozen([...access.cantripChanges,change]));
     // Only the verified independent-origin map survives the loss of a class
     // position. Never seed knowledge from legacy task flags or list membership.
     const keep=Object.hasOwn(child.independentOrigins,old.resource);
@@ -44,9 +54,12 @@ export function bindCantripLane(preparation,sel,p){
     if(!keep)p.known.delete(old.resource);
     p.known.add(next.resource);
     for(const n of [old.resource,next.resource])if(n==='Guidance'||n==='Mending')p.taskPermissions[n.toLowerCase()]=p.known.has(n);
+    selection=selected;changes=updated.cantripChanges;
+    overrides.set(old.id,'eligible');overrides.set(next.id,'acquired');
     access=updated; // synchronous; native IO versions already include access.revision
     return change;
   }
-  return frozen({get access(){return access;},registerWindowGrant:preparation.registerWindowGrant,
-    openWindow:preparation.openWindow,commitPrep,replaceCantrip});
+  return frozen({get access(){return refresh();},registerWindowGrant:preparation.registerWindowGrant,
+    openWindow:preparation.openWindow,commitPrep,replaceCantrip,
+    acquireBook(proof){preparation.acquireBook(proof);return refresh();}});
 }

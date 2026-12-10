@@ -155,6 +155,12 @@ export class AdventureSession {
   }
 
   get now() { return this.#now; }
+  // Authority integrations can compare the actual enrolled IO by identity.
+  // No IO object, Actor data or callback execution escapes through this query.
+  ownsActorIO(actorId, io) {
+    const enrolled = this.#actors.get(actorId);
+    return enrolled !== undefined && enrolled.io === io;
+  }
   manifest() { return this.#manifest; }
   audit() { return Object.freeze([...this.#events]); }
   verificationHeader() { return this.#verification; }

@@ -145,3 +145,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `module_loot_review.py`复核71条模组供应条件与318个来源指纹；`python -m strength.adventure.module_loot_review --out /tmp/module-loot-review.json`可重跑。开场、后续奖励、随机表与未重建历史分别记录，重复文字不增发物件。源审结果不签发库存或取得概率。
 
 `item_rules.py`和`item_inventory.py`是来源目录及声明账本，始终保留`execution_bound=false`。它们核职业计划、外部奖励、物件保管、同调、充能、失效与制作预算，不替代真实人物、场景、休息或付款。未接入的状态与事件返回缺口，不能据此断定RAW禁止或贡献为零；规则解释和采用的项目条件见[配置校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md)。
+
+
+`wizard_scribing.py/.mjs`接入基础XPHB法师的普通卷轴抄录：实际书／卷轴／金币共用唯一库存和Session，按原IO延续消耗；入书后仍须合法换备，仪式须能读到书。检定读取完成时的实际力竭。源码测试含27项机制边界，初始物品是明列测试条件，不代表市场或模组取得。其他场景检定修正、他人书和中断费用继续保留缺口；[回执](../../docs/work-notes/adventure-policy-evidence/wizard-scroll-execution.json)不用于排名。

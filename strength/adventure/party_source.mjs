@@ -7,7 +7,8 @@ import {bindMartialResources} from './martial_resources.mjs';
 import {artificerComponents,prepareAtRest} from './class_casting.mjs';
 import {bindCantripLane} from './cantrip_replacement.mjs';
 import {bindPactTome} from './pact_tome.mjs';
-import {bindCastingActor} from './casting_inventory.mjs';
+import {createWizardScribingAuthority} from './wizard_scribing.mjs';
+import {bindCastingActor,bindCastingIO} from './casting_inventory.mjs';
 import {createCapabilityCatalog} from './capabilities.mjs';
 import {createPreparationPlanner,normalizeAccess} from './preparation.mjs';
 import {RestAuthority} from './rest.mjs';
@@ -68,7 +69,7 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
       inventoryRow(feature.sourceRef,feature.name,null,{acquisition:feature});
       missing('recorded invocation choice; effect not implemented by the Tome transaction binding',feature.name,feature.sourceRef);
     }
-    for(const g of [...a.planner.grants,...sel.direct,...(sel.tome?.grants??[])]){
+    for(const g of [...a.planner.grants,...sel.direct,...(sel.tome?.grants??[]),...(sel.wizardScribing?.grants??[])]){
       const gid=key(id,sel.sourceId,g.id),spec=sel.rules[g.id],payable=spec?.families.length;
       grants.push({...g,id:gid});
       if(spec){
@@ -116,7 +117,8 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     const {member:m,sel,grants,sourceInventory}=r,a=sel.transactionAccess??sel.access;
     const raw=structuredClone(sel.profile);
     const [p]=prepareProfiles([{...raw,adventureActorId:id}],world);
-    const args={catalog,actorId:id,...a.planner,grants};
+    const scribingAuthority=sel.wizardScribing?createWizardScribingAuthority(sel):null;
+    const args={catalog,actorId:id,...a.planner,grants,bookAcquisition:scribingAuthority};
     const planner=sel.martial?null:bindCantripLane(createPreparationPlanner(args),sel.subclass?{...sel,access:a}:sel,p);
     const s=planner?planner.access:normalizeAccess(args),{cls,level}=s;
     check(p.cls===cls && p.level===level && (sel.subclass?p.short===sel.profile.short:!p.short) && !p.publication && !p.named,'unreviewed actor');
@@ -149,7 +151,13 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
     const binding=sel.martial?bindMartialResources({actor,sel,index,catalog,inventory:m.inventory,dice,rests:()=>rests,currentTurn}):null;
     const io=binding?.io??nativePayments({actor,access,catalog,index,inventory:m.inventory,dice,cooldowns,profileRef:sel.sourceId,gaps,
       toolComponents:cls==='Artificer'?artificerComponents(sel,m.inventory,id):null,qualified:g=>specs.get(g.id),pactBook:tome});
+    const publicIO=Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan});
+    bindCastingIO(m.inventory,actor,publicIO);
     tome?.setCommit(io.bindCommitted);
+    check(!m.scribing||scribingAuthority,'scribing requires a source-qualified base Wizard');
+    const scribing=m.scribing?scribingAuthority.bind({actor,inventory:m.inventory,configuration:m.scribing,
+      planner,clock,dice,catalog,restState:()=>rests.state(id),closeWindows:()=>closeWindows(id),gaps}):null;
+    scribing?.setCommit(io.bindCommitted);r.scribing=scribing;
     r.actor=actor;r.io=io;r.window=null;r.cantripWindow=null;r.tomeWindow=null;
     const prepare=(event,ordinaryPrepared)=>{
       check(planner,'no spell preparation for this selection');
@@ -160,16 +168,18 @@ export function openParty({members,clock,dice,createInformationState,bindInforma
         rests.now()===event.at,'not at this actor\'s class cantrip replacement window');
       return planner.replaceCantrip(event,dropped,chosen,()=>rests.consume(event,'class-cantrip'));
     };
-    actors.push(Object.freeze({id,identity:sel.identity,actor,io:Object.freeze({snapshot:io.snapshot,enumerate:io.enumerate,commit:io.commit,plan:io.plan}),
+    actors.push(Object.freeze({id,identity:sel.identity,actor,io:publicIO,
       access,sourceInventory,selection:sel.sourceId,occupancy:a.occupancy,prepare,replaceCantrip,lastLongRestFinished:m.lastLongRestFinished,
       ...(sel.tome&&{tome:tome?Object.freeze({conjure:tome.conjure,view:tome.view}):null,tomeEvidence:sel.tome}),
+      ...(scribing&&{scribing:Object.freeze({adapters:scribing.adapters,view:scribing.view})}),
       ...(binding&&{martial:binding.martial,familyWeight:sel.familyWeight}),
       ...(sel.subclass&&{baseClass:cls,subclass:sel.subclass,familyWeight:sel.familyWeight})}));
   }
   // Even a scheduler applying an interrupted-long-rest receipt takes this
   // same path. Observers see the actual event identity, not a history copy.
   function closeWindows(id){const r=rows.get(id);r.window=null;r.cantripWindow=null;r.tomeWindow=null;r.finished=null;}
-  function requireRestBoundary(id){const r=rows.get(id);check(!r?.sel.martial || !currentTurn?.(r.actor),'cannot rest on an active martial turn');}
+  function requireRestBoundary(id){const r=rows.get(id);check(!r?.sel.martial || !currentTurn?.(r.actor),'cannot rest on an active martial turn');
+    check(!r?.scribing?.busy(),'dedicated copy work/rest overlap or unresolved interrupted costs need another source binding');}
   class PartyRests extends RestAuthority{
     begin(id,...args){requireRestBoundary(id);const result=super.begin(id,...args);closeWindows(id);return result;}
     resume(id,...args){requireRestBoundary(id);const result=super.resume(id,...args);closeWindows(id);return result;}

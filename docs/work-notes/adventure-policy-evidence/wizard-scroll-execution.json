@@ -1,0 +1,1103 @@
+{
+  "scope": "Local mechanism receipts, not acquisition rates or adventure rankings",
+  "rankEligible": false,
+  "frozenManifestSha256": "02ae3440f02d77e2a9dbad1b8be99e2a79469c170ec890ee017c51f3a9c21b04",
+  "originalNativeSha256": "58a7dc05e53dd5d57e31b0109eb26bfa850da2f3271b088457ad9de4ce7ef3c7",
+  "rawTracesSha256": "98ec18e9453a2df1b8165899dc65fa8355d50d9ab98bbcda93a3e3511a36b301",
+  "fixtures": [
+    "Initial book, scrolls, GP, study place and cooperative recipient are explicit test conditions, not module loot or shopping.",
+    "Exhaustion changes in the boundary probes assign the existing native field; no hazard or spell inflicting it is claimed.",
+    "Actual long/short rests and original Actor/IO payments are executed; casting receipts do not certify target effects."
+  ],
+  "cases": [
+    {
+      "label": "rank2-success-continuity",
+      "fixture": {
+        "level": 5,
+        "seed": 2,
+        "gold": 500,
+        "spell": "Shatter",
+        "rank": 2,
+        "retryScroll": false
+      },
+      "seconds": 14406,
+      "copyHistory": [
+        {
+          "actionId": "a2",
+          "at": 6,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a2",
+          "at": 14406,
+          "status": "copied",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 22,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 12,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              15
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 22
+          },
+          "goldSpent": 100,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shatter",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 400,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Feather Fall",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        3,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "rank3-natural-failure",
+      "fixture": {
+        "level": 5,
+        "seed": 1,
+        "gold": 500,
+        "spell": "Glyph of Warding",
+        "rank": 3,
+        "retryScroll": false
+      },
+      "seconds": 21600,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Glyph of Warding|XPHB",
+          "goldReserved": 150,
+          "seconds": 21600,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 21600,
+          "status": "check-failed",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Glyph of Warding|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 10,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 13,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              3
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 10
+          },
+          "goldSpent": 150,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 350,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Feather Fall",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "seed28-live-exhaustion-failure",
+      "fixture": {
+        "level": 5,
+        "seed": 28,
+        "gold": 500,
+        "spell": "Shatter",
+        "rank": 2,
+        "retryScroll": false
+      },
+      "seconds": 14400,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 14400,
+          "status": "check-failed",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 12,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 12,
+            "exhaustion": 1,
+            "exhaustionPenalty": 2,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              5
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 10
+          },
+          "goldSpent": 100,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 400,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Feather Fall",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "real-rest-removes-exhaustion-before-next-scroll",
+      "fixture": {
+        "level": 5,
+        "seed": 28,
+        "gold": 500,
+        "spell": "Shatter",
+        "rank": 2,
+        "retryScroll": true
+      },
+      "seconds": 57600,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 14400,
+          "status": "check-failed",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 12,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 12,
+            "exhaustion": 1,
+            "exhaustionPenalty": 2,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              5
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 10
+          },
+          "goldSpent": 100,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        },
+        {
+          "actionId": "a2",
+          "at": 43200,
+          "status": "started",
+          "scrollId": "retry-scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a2",
+          "at": 57600,
+          "status": "copied",
+          "scrollId": "retry-scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 16,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 12,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              9
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 16
+          },
+          "goldSpent": 100,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shatter",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "retry-scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 300,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Feather Fall",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "invalid-exhaustion-during-work-remains-gap",
+      "fixture": {
+        "level": 5,
+        "seed": 2,
+        "gold": 500,
+        "spell": "Shatter",
+        "rank": 2,
+        "retryScroll": false
+      },
+      "seconds": 14400,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 14400,
+          "status": "execution-gap",
+          "reason": "Unbound actual Exhaustion state for copying: expected native integer levels 0–5; missing, invalid or lethal/inconsistent state cannot use an ordinary check",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "goldReserved": 100,
+          "spentGold": null,
+          "progress": null
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": "Unbound actual Exhaustion state for copying: expected native integer levels 0–5; missing, invalid or lethal/inconsistent state cannot use an ordinary check",
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 500,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Feather Fall",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [
+          {
+            "actionId": "a1",
+            "adapterId": "wizard:copy-scroll:w",
+            "at": 14400,
+            "reason": "execution gap: Unbound actual Exhaustion state for copying: expected native integer levels 0–5; missing, invalid or lethal/inconsistent state cannot use an ordinary check",
+            "sourceRef": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/16"
+          }
+        ],
+        "scorable": false
+      }
+    },
+    {
+      "label": "real-short-rest-prepare-payment",
+      "fixture": {
+        "level": 5,
+        "seed": 2,
+        "gold": 500,
+        "spell": "Shatter",
+        "rank": 2,
+        "retryScroll": false
+      },
+      "seconds": 18006,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "goldReserved": 100,
+          "seconds": 14400,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 14400,
+          "status": "copied",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Shatter|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:cd98cd336d953a4963172888678d72eeecdb7c34eac8dcd41be99849a4e14d78#/profile",
+            "advantage": false,
+            "baseTotal": 22,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 12,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              15
+            ],
+            "floor": 1,
+            "modifier": 7,
+            "total": 22
+          },
+          "goldSpent": 100,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Burning Hands",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shatter",
+        "Shield",
+        "Web"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 400,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Fireball",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shatter",
+        "Shield",
+        "Web"
+      ],
+      "remainingSlots": [
+        4,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "real-long-rest-prepare-payment",
+      "fixture": {
+        "level": 1,
+        "seed": 2,
+        "gold": 500,
+        "spell": "Thunderwave",
+        "rank": 1,
+        "retryScroll": false
+      },
+      "seconds": 39606,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Thunderwave|XPHB",
+          "goldReserved": 50,
+          "seconds": 7200,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 7200,
+          "status": "copied",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Thunderwave|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:a6cb7e379fc261827072625c01587c716860906e02b842e93744c9ed6f9295de#/profile",
+            "advantage": false,
+            "baseTotal": 20,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 11,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              15
+            ],
+            "floor": 1,
+            "modifier": 5,
+            "total": 20
+          },
+          "goldSpent": 50,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Comprehend Languages",
+        "Detect Magic",
+        "Find Familiar",
+        "Mage Armor",
+        "Magic Missile",
+        "Shield",
+        "Thunderwave"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 450,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Mage Armor",
+        "Magic Missile",
+        "Shield",
+        "Thunderwave"
+      ],
+      "remainingSlots": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "ritual-read-custody",
+      "fixture": {
+        "level": 1,
+        "seed": 2,
+        "gold": 500,
+        "spell": "Alarm",
+        "rank": 1,
+        "retryScroll": false
+      },
+      "seconds": 7872,
+      "copyHistory": [
+        {
+          "actionId": "a1",
+          "at": 0,
+          "status": "started",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Alarm|XPHB",
+          "goldReserved": 50,
+          "seconds": 7200,
+          "workZone": "study",
+          "workSourceRef": "fixture:dedicated-study-bench"
+        },
+        {
+          "actionId": "a1",
+          "at": 7200,
+          "status": "copied",
+          "scrollId": "scroll",
+          "bookId": "book",
+          "uid": "Alarm|XPHB",
+          "roll": {
+            "actorSource": "adventure-initial-class-cantrips-v1:a6cb7e379fc261827072625c01587c716860906e02b842e93744c9ed6f9295de#/profile",
+            "advantage": false,
+            "baseTotal": 20,
+            "checkSource": {
+              "name": "Ability Check",
+              "path": "5etools-src/data/variantrules.json",
+              "pointer": "/variantrule/0",
+              "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+              "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+              "visibility": "public"
+            },
+            "dc": 11,
+            "exhaustion": 0,
+            "exhaustionPenalty": 0,
+            "exhaustionSource": {
+              "name": "Exhaustion",
+              "path": "5etools-src/data/conditionsdiseases.json",
+              "pointer": "/condition/7",
+              "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+              "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+              "visibility": "public"
+            },
+            "faces": [
+              15
+            ],
+            "floor": 1,
+            "modifier": 5,
+            "total": 20
+          },
+          "goldSpent": 50,
+          "scrollDestroyed": true,
+          "ordinaryPreparationChanged": false
+        }
+      ],
+      "bookContains": [
+        "Alarm",
+        "Comprehend Languages",
+        "Detect Magic",
+        "Find Familiar",
+        "Mage Armor",
+        "Magic Missile",
+        "Shield"
+      ],
+      "executionGap": null,
+      "physicalEndState": [
+        {
+          "id": "scroll",
+          "kind": "spell-scroll",
+          "quantity": 1,
+          "holder": null,
+          "alive": false
+        },
+        {
+          "id": "book",
+          "kind": "spellbook",
+          "quantity": 1,
+          "holder": "w",
+          "alive": true
+        },
+        {
+          "id": "gold",
+          "kind": "gold",
+          "quantity": 450,
+          "holder": "w",
+          "alive": true
+        }
+      ],
+      "ordinaryPrepared": [
+        "Find Familiar",
+        "Mage Armor",
+        "Magic Missile",
+        "Shield"
+      ],
+      "remainingSlots": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    }
+  ],
+  "remaining": [
+    "Market and module acquisition",
+    "Other Wizards books and Identify interpretation",
+    "Interrupted copy material costs and partial progress",
+    "Work and rest overlap",
+    "Scene Poisoned and other transient ability-check modifiers",
+    "Complete strategy coverage and formal recomputation"
+  ]
+}

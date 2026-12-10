@@ -486,6 +486,8 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             sel, refs = _derive(pick, sel, inp, access, cantrip_choices[pick])
             branch_sources.extend(refs)
         qualify(sel, spells, features, inp['world'])
+        from .wizard_scribing import qualify as qualify_scribing
+        branch_sources.extend(qualify_scribing(sel, spells, inp['world']))
         tome_sources = pact_tome.qualify(pick, sel, spells, inp['world'], access['producers'], invocation_choices.get(pick))
         require(world is None or world == inp['world'], 'party selections require the same source world')
         world = inp['world']
@@ -516,8 +518,11 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         kernel.write_bytes(isolate(kernel.read_bytes()))
         adv = dest/'adventure'
         adv.mkdir()
-        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
+        for n in ('party_source', 'martial_resources', 'class_casting', 'cantrip_replacement', 'pact_tome', 'wizard_scribing', 'casting_inventory', 'native_source', 'native_payments', 'live_actor', 'casting', 'rest', 'capabilities', 'preparation', 'information'):
             shutil.copyfile(HERE/(n+'.mjs'), adv/(n+'.mjs'))
+        # Derived battle editions create their own session.mjs exclusively.
+        # Keep a separately named immutable host for transaction-only clients.
+        shutil.copyfile(HERE/'session.mjs', adv/'session_core.mjs')
         if has_subclasses:
             io = adv/'native_payments.mjs'
             io.write_bytes(_subclass_payments(io.read_bytes(), selections))

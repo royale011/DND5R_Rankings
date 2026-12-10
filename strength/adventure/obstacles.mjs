@@ -194,7 +194,11 @@ function bindObstacles({edition,native,prints,Actor},{party,scene,members,invent
     const id=o.actorId,a=actors.get(id),s=a.io.snapshot(),paths=[],study=[],access=a.access();
     for(const b of owned.get(id)){
       const spell=b.resource,grantId=b.grantId,effect=effectOf.get(spell);
-      if(!access.prepared.includes(spell) && (b.basis==='class-list' || b.basis==='spellbook' && inventories.get(id).readableBook()))study.push({spell,effect,basis:b.basis});
+      // Prospective copying grants describe possible future acquisition. A
+      // rest can study only the current, actually acquired book contents.
+      const inBook=b.basis==='spellbook' && access.longBook.includes(spell) &&
+        access.grants.some(g=>g.id===grantId && g.acquisition==='acquired') && inventories.get(id).readableBook();
+      if(!access.prepared.includes(spell) && (b.basis==='class-list' || inBook))study.push({spell,effect,basis:b.basis});
       if(prices)for(const {cost:c} of a.io.enumerate({actorId:id,claim:{spell,grantId}},s)){
         if(c.duration===6 && c.channel==='main' && !(s.state.slotTurn && c.slotRank!==null))
           paths.push({spell,grantId,effect,route:c.route,rank:c.rank});

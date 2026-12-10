@@ -31,7 +31,8 @@ export function prepareAtRest({r,planner,specs,clock,rests,ordinaryPrepared,even
   const rule=sel.classFeatures.find(f=>f.name===(short?'Memorize Spell':'Spellcasting'));
   check(rule,'missing active preparation feature');
   const locked=new Set([...state.alwaysPrepared,...state.fixedPrepared,...state.arcanum]);
-  const pool=[...new Set(grants.filter(g=>specs.get(g.id)?.basis===(book?'spellbook':'class-list') && !locked.has(g.resource)).map(g=>g.resource))];
+  const pool=[...new Set(state.grants.filter(g=>specs.get(g.id)?.basis===(book?'spellbook':'class-list') &&
+    (!book||g.acquisition==='acquired') && !locked.has(g.resource)).map(g=>g.resource))];
   const old=state.ordinaryPrepared;
   check(Array.isArray(ordinaryPrepared) && ordinaryPrepared.length<=capacity && ordinaryPrepared.length>=old.length &&
     new Set(ordinaryPrepared).size===ordinaryPrepared.length && ordinaryPrepared.every(n=>old.includes(n)||pool.includes(n)), 'invalid represented occupations');

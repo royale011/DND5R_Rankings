@@ -181,11 +181,11 @@ function observationWeights(observation, priorWeights) {
  * permits two lanes, open them sequentially. Retain the authority for the
  * actor's session. Tokens are opaque by identity, not transferable JSON.
  */
-export function createPreparationPlanner({catalog, actorId, profile, grants = [], alwaysPrepared = []}) {
+export function createPreparationPlanner({catalog, actorId, profile, grants = [], alwaysPrepared = [], bookAcquisition = null}) {
   let state = normalizeAccess({catalog, actorId, profile, grants, alwaysPrepared});
   const windowGrants = new Map(), issued = new Map();
   let active = null;
-  // Spell acquisition is fixed for this planner; class-list readiness lives in state.
+  // Prospective grants remain ineligible until an authority-owned book receipt.
   const grantIndex = new Map();
   for (const grant of state.grants) {
     const key = JSON.stringify([grant.route, grant.resource]);
@@ -193,6 +193,25 @@ export function createPreparationPlanner({catalog, actorId, profile, grants = []
     grantIndex.get(key).add(grant.acquisition);
   }
   const accessFor = (route, name) => grantIndex.get(JSON.stringify([route, name]));
+
+  function acquireBook(proof) {
+    const entry=bookAcquisition?.inspect(proof);
+    requireThat(state.cls==='Wizard' && active===null && entry?.actorId===actorId &&
+      typeof entry.resource==='string' && !state.longBook.includes(entry.resource), 'no fresh authenticated book acquisition');
+    const ids=new Set(entry.grantIds),found=state.grants.filter(g=>ids.has(g.id));
+    requireThat(ids.size===entry.grantIds.length && found.length===ids.size &&
+      found.filter(g=>g.route==='prepared').length===1 && found.every(g=>g.resource===entry.resource &&
+      g.acquisition==='eligible' && (g.route==='prepared'||g.route==='book-ritual'&&g.book==='longBook')),
+      'book acquisition does not match prospective source grants');
+    const updated=frozen(state.grants.map(g=>ids.has(g.id)?Object.freeze({...g,acquisition:'acquired'}):g));
+    const next=Object.freeze({...state,grants:updated,revision:state.revision+1,
+      longBook:distinct([...state.longBook,entry.resource]),
+      shortBook:state.level>=5?distinct([...state.shortBook,entry.resource]):state.shortBook});
+    bookAcquisition.consume(proof); // one-use identity; validation above made no changes
+    state=next;
+    for(const g of found)grantIndex.get(JSON.stringify([g.route,g.resource])).add('acquired');
+    return state; // no ordinary preparation, slot, HP or rest mutation
+  }
 
   function registerWindowGrant(input) {
     const {id, sourceRef, actorId: owner, eventId, windowKind, accessRoute, cls, minLevel, maxLevel,
@@ -372,5 +391,5 @@ export function createPreparationPlanner({catalog, actorId, profile, grants = []
   }
 
   return Object.freeze({get access() { return state; }, registerWindowGrant, openWindow, closeWindow,
-    listLegalPreparationAlternatives, choosePreparedLoadout, commitPrep});
+    listLegalPreparationAlternatives, choosePreparedLoadout, commitPrep, acquireBook});
 }

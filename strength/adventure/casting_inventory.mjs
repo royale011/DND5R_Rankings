@@ -2,12 +2,14 @@
 // projection and Session declarations, never this service or a Tome issuer.
 import {Actor} from './native.mjs';
 import {check} from './live_actor.mjs';
-const services=new WeakMap(),freeze=x=>{if(x&&typeof x==='object'&&!Object.isFrozen(x)){Object.values(x).forEach(freeze);Object.freeze(x);}return x;};
+const services=new WeakMap(),sessionCustody=new WeakMap(),actorCustody=new WeakMap(),freeze=x=>{if(x&&typeof x==='object'&&!Object.isFrozen(x)){Object.values(x).forEach(freeze);Object.freeze(x);}return x;};
 const copy=x=>freeze(structuredClone(x)),text=x=>typeof x==='string'&&x.length>0;
 
 export function createCastingInventory({actors,items=[],clock,locate,withinReach,accepts}){
   check(typeof clock==='function'&&typeof locate==='function'&&typeof withinReach==='function'&&typeof accepts==='function','physical inventory needs world clock, location and reach authorities');
   const people=new Map(),bodies=new Map(),stock=new Map(),creators=new Map(),views=new Map(),events=[];
+  const wizardBooks=new Map(),bookOwners=new Set(),reservations=new Map();
+  const custodyOwner=Object.freeze({});
   let revision=0,serial=0,session=null;
   const now=()=>{const at=clock();check(!session||session.now===at,'competing inventory clock');return at;};
   const atActor=id=>session?session.position(id).at:locate(id);
@@ -23,19 +25,28 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     let mirrored=false;
     try{host.position(id);mirrored=true;}catch(error){if(error.message!=='unknown entity: '+id)throw error;}
     check(!mirrored,'duplicate custody authority: casting inventory item is also a Session entity: '+id);
+    const registered=sessionCustody.get(host)?.get(id);
+    check(!registered||registered===custodyOwner,'duplicate custody authority: item registered by another casting inventory: '+id);
   }
   function insert(raw){
-    check(text(raw.id)&&!raw.id.startsWith('book-of-shadows:')&&!stock.has(raw.id)&&['plain','material','component-pouch'].includes(raw.kind)&&text(raw.sourceRef),'invalid initial physical item');
+    check(text(raw.id)&&!raw.id.startsWith('book-of-shadows:')&&!stock.has(raw.id)&&
+      ['plain','material','component-pouch','spellbook','spell-scroll','gold'].includes(raw.kind)&&text(raw.sourceRef),'invalid initial physical item');
     const item={quantity:1,valueCp:0,hands:1,held:false,holder:null,zone:null,...structuredClone(raw),alive:true};
     check(Number.isInteger(item.quantity)&&item.quantity>0&&Number.isInteger(item.valueCp)&&item.valueCp>=0&&Number.isInteger(item.hands)&&item.hands>0&&
       (item.holder===null?text(item.zone):people.has(item.holder)&&item.zone===null)&&(!item.held||item.holder!==null)&&
       (item.kind!=='material'||text(item.componentText)),'invalid item custody or component bundle');
+    check(item.kind!=='spellbook'||people.has(item.owner)&&item.quantity===1,'spellbook needs its actual author');
+    check(item.kind!=='spell-scroll'||text(item.spellUid)&&Number.isInteger(item.scrollLevel)&&item.scrollLevel>=1&&item.scrollLevel<=9&&
+      item.uid===`Spell Scroll (Level ${item.scrollLevel})|XDMG`&&item.quantity===1,'one exact ordinary scroll per instance');
+    check(item.kind!=='gold'||item.valueCp===100&&Number.isSafeInteger(item.quantity),'this physical coin lane is safe integer GP only');
     stock.set(item.id,item);
   }
   items.forEach(insert);for(const id of people.keys())check(free(id)>=0,'initial held items exceed actual hands');
   const place=x=>x.holder===null?x.zone:atActor(x.holder);
   function notify(kind,detail){
     revision++;events.push(copy({at:now(),kind,...detail}));
+    if(['give','drop','take'].includes(kind))for(const r of reservations.values())
+      if([r.bookId,r.scrollId,r.goldId].includes(detail.itemId))r.disturbed=true;
     for(const c of creators.values())c.changed();
   }
   function current(id){const c=creators.get(id);return c?.bookId?stock.get(c.bookId):null;}
@@ -72,7 +83,66 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     return consume;
   }
   const service={
-    bindActor(id,actor){check(actor instanceof Actor&&actor.p.adventureActorId===id&&!bodies.has(id),'inventory actor must be the same unique native Actor');bodies.set(id,actor);},
+    bindActor(id,actor){
+      check(actor instanceof Actor&&actor.p.adventureActorId===id&&!bodies.has(id),'inventory actor must be the same unique native Actor');
+      // A second service with different item IDs would otherwise create a
+      // second hand/voice/custody state for this very same creature. Identity
+      // is the actual Actor object, never a character name or episode ID.
+      check(!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
+      actorCustody.set(actor,{inventory:views.get(id),io:null});bodies.set(id,actor);
+    },
+    bindWizard(id,actor,bookId,contains){
+      const b=stock.get(bookId);
+      check(bodies.get(id)===actor&&actor.p.cls==='Wizard'&&!wizardBooks.has(id)&&!bookOwners.has(bookId)&&
+        b?.alive&&b.kind==='spellbook'&&b.owner===id&&typeof contains==='function','one real personal Wizard book required');
+      wizardBooks.set(id,{bookId,contains});bookOwners.add(bookId);
+      const owned=x=>x?.alive&&x.holder===id;
+      const available=x=>x?.kind==='gold'?x.quantity-[...reservations.values()].filter(r=>r.goldId===x.id).reduce((n,r)=>n+r.gold,0):0;
+      const inspect=()=>({bookId,zone:atActor(id),onPerson:owned(b),readable:owned(b)&&(b.held||free(id)>0),
+        scrolls:[...stock.values()].filter(x=>owned(x)&&x.kind==='spell-scroll').map(x=>copy(x)),
+        gold:[...stock.values()].filter(x=>owned(x)&&x.kind==='gold').map(x=>({id:x.id,available:available(x),quantity:x.quantity}))});
+      function legal(scrollId,goldId,gold){
+        exclusiveItem(bookId);
+        const s=stock.get(scrollId),g=stock.get(goldId);
+        return able(id)&&owned(b)&&owned(s)&&s.kind==='spell-scroll'&&owned(g)&&g.kind==='gold'&&
+          free(id)>0&&available(g)>=gold&&! [...reservations.values()].some(r=>r.scrollId===scrollId||r.bookId===bookId);
+      }
+      const handles=new WeakMap();
+      return Object.freeze({inspect:()=>copy(inspect()),
+        canStart:(s,g,n)=>Number.isSafeInteger(n)&&n>0&&legal(s,g,n),
+        reserve(scrollId,goldId,gold,actionId){
+          check(legal(scrollId,goldId,gold),'physical scroll/book/gold no longer available');
+          const token=Object.freeze({}),r={actorId:id,bookId,scrollId,goldId,gold,actionId,started:now(),zone:atActor(id),
+            auditStart:session.audit().length,disturbed:false};
+          reservations.set(token,r);handles.set(token,r);
+          notify('copy-reserved',{...r,auditStart:undefined});return token;
+        },
+        continuous(token){
+          const r=handles.get(token),s=r&&stock.get(r.scrollId),g=r&&stock.get(r.goldId);
+          return !!r&&reservations.has(token)&&!r.disturbed&&able(id)&&free(id)>0&&owned(b)&&owned(s)&&owned(g)&&g.quantity>=r.gold&&
+            atActor(id)===r.zone&&!session.audit().slice(r.auditStart).some(e=>
+              e.after?.[id]?.state.incapacitated||e.after?.[id]?.state.dead||e.after?.[id]?.state.hp<=0||
+              e.effects?.some(x=>x.kind==='transfer'&&x.ids.includes(id)));
+        },
+        complete(token,commitContent){
+          check(this.continuous(token),'copy materials/custody changed during dedicated work');
+          const r=handles.get(token),s=stock.get(r.scrollId),g=stock.get(r.goldId);
+          // All physical checks precede the synchronous content transaction.
+          // commitContent accepts only the already-decided opaque source proof.
+          commitContent();
+          g.quantity-=r.gold;if(!g.quantity){g.alive=false;g.holder=null;g.held=false;}
+          s.alive=false;s.holder=null;s.zone=null;s.held=false;
+          reservations.delete(token);handles.delete(token);
+          notify('scroll-copy-paid',{actorId:id,bookId,scrollId:s.id,goldId:g.id,gold:r.gold,actionId:r.actionId});
+        },
+        unresolved(token,reason){
+          const r=handles.get(token);check(r&&reservations.has(token),'no unfinished copy reservation');
+          r.disturbed=true;r.reason=reason;
+          notify('scroll-copy-unresolved',{actorId:id,bookId,scrollId:r.scrollId,goldId:r.goldId,goldReserved:r.gold,
+            actionId:r.actionId,reason});
+        }
+      });
+    },
     bind(id,actor,featureRef,changed){
       check(bodies.get(id)===actor&&actor.p.cls==='Warlock'&&!creators.has(id)&&
         featureRef?.name==='Pact of the Tome'&&typeof changed==='function','unbound or duplicate Tome creator');
@@ -94,6 +164,7 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
           const b={id:idNew,kind:'book-of-shadows',creator:id,generation:serial,choices:structuredClone(choices),restEventId:event.id,
             holder:id,zone:null,held:true,hands:1,quantity:1,valueCp:0,alive:true,sourceRef:featureRef.sourceId};
           stock.set(idNew,b);c.bookId=idNew;
+          sessionCustody.get(session).set(idNew,custodyOwner);
           notify('conjured-book',{creator:id,bookId:idNew,oldId,restEventId:event.id,sourceRef:featureRef.sourceId});return copy(b);
         }
       });
@@ -102,6 +173,10 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   function forActor(id){
     check(people.has(id),'unknown inventory actor');if(views.has(id))return views.get(id);
     const view=Object.freeze({read:()=>copy(projection(id)),allows:(spell,c)=>components(id,spell,c)!==null,
+      readableBook(owner,g){
+        const w=wizardBooks.get(id),b=w&&stock.get(w.bookId);
+        return owner===id&&!!w&&!!b?.alive&&b.owner===id&&b.holder===id&&(b.held||free(id)>0)&&w.contains(g.resource);
+      },
       spend(req,pay){
         if(req.actorId!==id||req.expectedRevision!==revision)return false;
         const costs=components(id,req.spell,req.components);if(costs===null||!pay())return false;
@@ -142,9 +217,17 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     }));
   }
   function bindSession(host){
-    check(session===null&&host&&typeof host.position==='function'&&host.now===clock(),'one actual Session clock required');
-    for(const id of people.keys())check(bodies.has(id)&&host.position(id).kind==='actor'&&host.position(id).at===locate(id),'unbound physical actor or competing location authority');
+    check(session===null&&host&&typeof host.position==='function'&&typeof host.ownsActorIO==='function'&&host.now===clock(),'one actual Session clock and enrolled IO identity required');
+    for(const id of people.keys()){
+      const actor=bodies.get(id),binding=actor&&actorCustody.get(actor);
+      check(actor&&host.position(id).kind==='actor'&&host.position(id).at===locate(id),'unbound physical actor or competing location authority');
+      check(binding?.inventory===views.get(id)&&binding.io&&host.ownsActorIO(id,binding.io),
+        'physical inventory Actor/IO is not the Session enrolled subject');
+    }
     for(const id of stock.keys())exclusiveItem(id,host);
+    const claims=sessionCustody.get(host)??new Map();
+    for(const id of stock.keys())claims.set(id,custodyOwner);
+    sessionCustody.set(host,claims);
     session=host;
   }
   return Object.freeze({forActor,adapters,bindSession,inspect:id=>stock.has(id)?copy(stock.get(id)):null,history:()=>copy(events),
@@ -158,4 +241,24 @@ export function bindTomeCustody({inventory,actor,featureRef,changed}){
   return bound.service.bind(bound.id,actor,featureRef,changed);
 }
 export const hasCastingInventory=inventory=>services.has(inventory);
-export function bindCastingActor(inventory,actor){const bound=services.get(inventory);if(bound)bound.service.bindActor(bound.id,actor);}
+export function bindCastingActor(inventory,actor){
+  const bound=services.get(inventory);
+  if(bound)bound.service.bindActor(bound.id,actor);
+  else{
+    // The Party's existing plain component adapter is also its chosen IO
+    // inventory. It cannot later be silently replaced by a physical service.
+    check(actor instanceof Actor&&!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
+    actorCustody.set(actor,{inventory,io:null});
+  }
+}
+export function bindCastingIO(inventory,actor,io){
+  const binding=actorCustody.get(actor);
+  check(binding?.inventory===inventory&&binding.io===null&&Object.isFrozen(io)&&
+    ['snapshot','enumerate','commit'].every(k=>typeof io[k]==='function'),
+    'casting inventory requires its original, unique Party IO facade');
+  binding.io=io;
+}
+export function bindWizardBookCustody({inventory,actor,bookId,contains}){
+  const bound=services.get(inventory);check(bound&&bound.id===actor.p.adventureActorId,'Wizard book needs the unique actual casting inventory');
+  return bound.service.bindWizard(bound.id,actor,bookId,contains);
+}

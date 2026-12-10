@@ -27,6 +27,13 @@ test('owned Wizard book: one paid Knock unlocks and suppresses on a mixed door; 
   const a=actor(h,'A'),access=a.access();assert.ok(a.actor instanceof Actor);assert.ok(access.longBook.includes('Knock'));
   assert.ok(!access.longBook.includes('Passwall'));assert.ok(h.gaps().some(g=>g.includes('elective Passwall')));
   assert.deepEqual(paths(h,'A','Knock','slot','leaf'),[]);assert.deepEqual(h.study('A').map(p=>p.spell),['Knock']);
+  for(const spell of ['Passwall','Stone Shape']){
+    const pending=a.sourceInventory.find(g=>g.resource===spell && g.basis==='spellbook');
+    assert(pending?.grantId,'keep possible future copying in the source inventory');
+    assert.equal(access.grants.find(g=>g.id===pending.grantId).acquisition,'eligible');
+    assert(!access.longBook.includes(spell),'a prospective scroll is not an acquired book entry');
+    assert(!h.study('A').some(p=>p.spell===spell));
+  }
   assert.throws(()=>h.prepare('A','missing',swap(a,'Knock')));
   const token=use(h,'A',h.view('A').attempts.find(d=>d.adapterId==='rest')).actionId;assert.equal(h.now(),28800);
   assert.throws(()=>h.prepare('A',token,swap(a,'Passwall')));h.prepare('A',token,swap(a,'Knock'));assert.equal(a.actor.prepared.has('Knock'),true);
