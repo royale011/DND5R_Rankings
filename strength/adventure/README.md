@@ -140,3 +140,8 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 [逐来源选法规则目录](loadout_rules/README.md)保存85条核心规则与43条已读扩展，核当版数量、更换事件、额外授予、成长与书目范围。其声明验证器区分非法与尚未支持；大小写不产生第二道法术，未绑定印本不按同名合并。当前通过24项声明回归、17项独立边界及8个原反例，但目录不签发Actor授予、休息回执或施法付款，全部559身份的执行覆盖仍不完整。
 
 `bard_growth.py`为已认证的基础XPHB诗人提供初始逐级选择，沿用`party_edition.py --growth-choices`。每级独立核新增名额及最多一次旧普通位置替换，十级才开放其他三表，新增格也可选低环；最终准备必须等于该历史的最终普通列表。它生成独立的出发前构筑，不修改现有Actor历史或授予休息换备。原属性、费用和独立赠予保留；创生圣言另列始终准备，尚未绑定的付款与效果继续报告。
+
+
+`module_loot_review.py`复核71条模组供应条件与318个来源指纹；`python -m strength.adventure.module_loot_review --out /tmp/module-loot-review.json`可重跑。开场、后续奖励、随机表与未重建历史分别记录，重复文字不增发物件。源审结果不签发库存或取得概率。
+
+`item_rules.py`和`item_inventory.py`是来源目录及声明账本，始终保留`execution_bound=false`。它们核职业计划、外部奖励、物件保管、同调、充能、失效与制作预算，不替代真实人物、场景、休息或付款。未接入的状态与事件返回缺口，不能据此断定RAW禁止或贡献为零；规则解释和采用的项目条件见[配置校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md)。
