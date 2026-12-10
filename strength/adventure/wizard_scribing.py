@@ -13,6 +13,8 @@ PINS = {
     'spellcasting': ('class/class-wizard.json', '/classFeature/16', '438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7'),
     'ritual': ('class/class-wizard.json', '/classFeature/15', '1ad8ef442842f8c15b5bc3a43ba28e1926703bd5957caec9c7f82a9c0dc5a63f'),
     'memorize': ('class/class-wizard.json', '/classFeature/20', '756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0'),
+    'masteryFocus': ('class/class-wizard.json', '/classFeature/27', '4ee3480812f31c0b384ad98659646be7692d5ececd01e276d9d7b109fed74aaf'),
+    'signatureFocus': ('class/class-wizard.json', '/classFeature/29', 'dce32ac5b4867dd34767ada9592f55b812d47ecbc6572306e52f316ccca834d7'),
     'check': ('variantrules.json', '/variantrule/0', 'c3700d651673f668a72541710b7c549cf33957329396f96d7873888a28a96f7e'),
     'exhaustion': ('conditionsdiseases.json', '/condition/7', '8f0c39fe8ea53634c2f6d39f47b55b05a81f1b5f0c0cb6f95dc7adc02d42a3ae'),
 }

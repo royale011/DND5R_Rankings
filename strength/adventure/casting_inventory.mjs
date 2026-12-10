@@ -61,10 +61,12 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
       held:held(id).map(x=>({id:x.id,kind:x.kind,quantity:x.quantity,valueCp:x.valueCp})),
       onPerson:[...stock.values()].filter(x=>x.alive&&x.holder===id).map(x=>({id:x.id,kind:x.kind,held:x.held,quantity:x.quantity,valueCp:x.valueCp}))};
   }
-  function components(id,spell,c){
+  function components(id,spell,c,grant){
     if(!able(id)||c.verbal&&!people.get(id).canSpeak)return null;
     const available=[...stock.values()].filter(x=>x.alive&&x.holder===id),hasFree=free(id)>0;
-    const focus=current(id),holdsFocus=!!focus?.alive&&focus.holder===id&&focus.held;
+    const focus=current(id),ownBook=wizardBooks.get(id),book=ownBook&&stock.get(ownBook.bookId);
+    const holdsWizardBook=!!book?.alive&&book.owner===id&&book.holder===id&&book.held&&ownBook.allowsFocus?.(spell,grant)===true;
+    const holdsFocus=!!focus?.alive&&focus.holder===id&&focus.held||holdsWizardBook;
     const pouch=available.some(x=>x.kind==='component-pouch');
     const used=new Map(),consume=new Map();let materialHand=false;
     for(const m of c.materials){
@@ -91,11 +93,12 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
       check(!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
       actorCustody.set(actor,{inventory:views.get(id),io:null});bodies.set(id,actor);
     },
-    bindWizard(id,actor,bookId,contains){
+    bindWizard(id,actor,bookId,contains,allowsFocus){
       const b=stock.get(bookId);
       check(bodies.get(id)===actor&&actor.p.cls==='Wizard'&&!wizardBooks.has(id)&&!bookOwners.has(bookId)&&
         b?.alive&&b.kind==='spellbook'&&b.owner===id&&typeof contains==='function','one real personal Wizard book required');
-      wizardBooks.set(id,{bookId,contains});bookOwners.add(bookId);
+      check(allowsFocus===undefined||typeof allowsFocus==='function','source-owned Wizard focus permission required');
+      wizardBooks.set(id,{bookId,contains,allowsFocus});bookOwners.add(bookId);
       const owned=x=>x?.alive&&x.holder===id;
       const available=x=>x?.kind==='gold'?x.quantity-[...reservations.values()].filter(r=>r.goldId===x.id).reduce((n,r)=>n+r.gold,0):0;
       const inspect=()=>({bookId,zone:atActor(id),onPerson:owned(b),readable:owned(b)&&(b.held||free(id)>0),
@@ -172,14 +175,14 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   };
   function forActor(id){
     check(people.has(id),'unknown inventory actor');if(views.has(id))return views.get(id);
-    const view=Object.freeze({read:()=>copy(projection(id)),allows:(spell,c)=>components(id,spell,c)!==null,
+    const view=Object.freeze({read:()=>copy(projection(id)),allows:(spell,c,g)=>components(id,spell,c,g)!==null,
       readableBook(owner,g){
         const w=wizardBooks.get(id),b=w&&stock.get(w.bookId);
         return owner===id&&!!w&&!!b?.alive&&b.owner===id&&b.holder===id&&(b.held||free(id)>0)&&w.contains(g.resource);
       },
       spend(req,pay){
         if(req.actorId!==id||req.expectedRevision!==revision)return false;
-        const costs=components(id,req.spell,req.components);if(costs===null||!pay())return false;
+        const costs=components(id,req.spell,req.components,req.grant);if(costs===null||!pay())return false;
         for(const [itemId,n] of costs){const x=stock.get(itemId);x.quantity-=n;if(!x.quantity){x.alive=false;x.holder=null;x.zone=null;x.held=false;}}
         if(costs.size)notify('consumed-materials',{actorId:id,spell:req.spell,items:[...costs].map(([itemId,quantity])=>({itemId,quantity}))});
         return true;
@@ -258,7 +261,7 @@ export function bindCastingIO(inventory,actor,io){
     'casting inventory requires its original, unique Party IO facade');
   binding.io=io;
 }
-export function bindWizardBookCustody({inventory,actor,bookId,contains}){
+export function bindWizardBookCustody({inventory,actor,bookId,contains,allowsFocus}){
   const bound=services.get(inventory);check(bound&&bound.id===actor.p.adventureActorId,'Wizard book needs the unique actual casting inventory');
-  return bound.service.bindWizard(bound.id,actor,bookId,contains);
+  return bound.service.bindWizard(bound.id,actor,bookId,contains,allowsFocus);
 }

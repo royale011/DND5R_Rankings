@@ -21,7 +21,17 @@ export function createWizardScribingAuthority(sel){
       for(const r of Object.values(e.rules))catalog.verifySource(r.ref);
       for(const r of Object.values(e.scrolls))catalog.verifySource(r.ref);
       const contents=new Set(e.initialBook),history=[];
-      const custody=bindWizardBookCustody({inventory,actor,bookId:configuration.bookId,contains:n=>contents.has(n)});
+      const sameSource=(a,b)=>['path','pointer','sha256'].every(k=>a?.[k]===b?.[k]);
+      const extraFocusSources=[e.rules.masteryFocus.ref,e.rules.signatureFocus.ref]
+        .filter(ref=>sel.classFeatures.some(owned=>sameSource(owned,ref)));
+      const focusSources=[e.rules.spellcasting.ref,e.rules.ritual.ref,...extraFocusSources];
+      const custody=bindWizardBookCustody({inventory,actor,bookId:configuration.bookId,contains:n=>contents.has(n),
+        allowsFocus(spell,grant){
+          // The IO passes its actual current grant, not a copied declaration.
+          // Extra feat/other-class origins need their own source interpretation.
+          return !!grant&&grant.resource===spell&&grant.acquisition==='acquired'&&planner.access.grants.includes(grant)&&
+            focusSources.some(ref=>sameSource(grant.sourceRef,ref));
+        }});
       let work=null,blocked=null,commit=null;
       const same=(a,b)=>a&&b&&JSON.stringify([...a].sort())===JSON.stringify([...b].sort());
       const qualifies=()=>{

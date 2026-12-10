@@ -151,3 +151,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 `wizard_selection/`保存来源固定的法师联合选法候选与声明验证。1–17级规则、六份十级条件方案、已知供应、信息与换备分别复核；已知提前访问不被一般发行日误挡，未知路径不伪装成规则非法。它不是Actor/IO适配器，不赋予施法权，也没有携带率或默认方案权重；见[候选与限制](wizard_selection/README.md)。
+
+
+共享`casting_inventory.mjs`还接受经Wizard源规则认证的本人手持法术书作法器。普通材料、昂贵／消耗材料与纯姿势成分分别处理；是否写入书中只影响书内阅读路径，不额外限制已认证的本职戏法使用法器。当前grant身份实时核对，书的收起／转交也会使旧票失效；其他独立来源不自动继承这个许可。

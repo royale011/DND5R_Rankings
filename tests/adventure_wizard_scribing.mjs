@@ -10,7 +10,7 @@ const [dir,evidencePath]=process.argv.slice(2),load=n=>import(pathToFileURL(`${d
 const [{openParty},{Actor,Dice},{createCastingInventory,bindCastingActor},{createInformationState,createInformationResolver},{AdventureSession}]=await Promise.all(
   ['party_source','native','casting_inventory','information','session_core'].map(load));
 const traces=[];
-function fixture({level=5,seed=2,gold=500,spell='Shatter',rank=2,scrollHolder='w',bookHolder='w',pouch=true,bindInventory=true,retryScroll=false}={}){
+function fixture({level=5,seed=2,gold=500,spell='Shatter',rank=2,scrollHolder='w',bookHolder='w',pouch=true,bindInventory=true,retryScroll=false,handLoad=false}={}){
   let session;
   const clock=()=>session?.now??0;
   const zone=id=>session?session.position(id).at:'study';
@@ -19,6 +19,7 @@ function fixture({level=5,seed=2,gold=500,spell='Shatter',rank=2,scrollHolder='w
     {id:'scroll',kind:'spell-scroll',uid:`Spell Scroll (Level ${rank})|XDMG`,scrollLevel:rank,spellUid:spell+'|XPHB',
       holder:scrollHolder,sourceRef:'fixture:existing-scroll'}];
   if(pouch)items.push({id:'pouch',kind:'component-pouch',holder:'w',sourceRef:'fixture:existing-pouch'});
+  if(handLoad)items.push({id:'hand-load',kind:'plain',holder:'w',held:true,sourceRef:'fixture:ordinary-hand-load'});
   if(retryScroll)items.push({id:'retry-scroll',kind:'spell-scroll',uid:`Spell Scroll (Level ${rank})|XDMG`,scrollLevel:rank,
     spellUid:spell+'|XPHB',holder:'w',sourceRef:'fixture:separate-existing-retry-scroll'});
   const inventory=createCastingInventory({actors:['w','friend'].map(id=>({id,hands:2,canSpeak:true,sourceRef:'fixture:physical-person'})),
@@ -367,6 +368,48 @@ test('a foreign real Actor with the same ID cannot bind before or after the Sess
     assert.throws(()=>second.bindSession(h.session),/not the Session enrolled subject/);
     h.capture('same-id-foreign-actor-rejected-original-first-'+originalFirst);
   }
+});
+
+test('authenticated held own Wizard book pays an unprepared Alarm ritual with no pouch',()=>{
+  const h=fixture({level:1,spell:'Alarm',rank:1,pouch:false});h.perform(h.copy());
+  const claim=h.claim('Alarm','wizard-ritual','ritual',1);assert.deepEqual(h.quotes(claim),[],'unheld book is not a focus');
+  h.item('w','hold','book');const before=h.w.io.snapshot(),at=h.clock(),dice=h.dice.x,book=h.w.scribing.view();
+  const q=h.quotes(claim)[0];assert(q);assert.equal(q.cost.duration,660);
+  for(let i=0;i<8;i++)assert(h.quotes(claim).length);
+  assert.deepEqual(h.w.io.snapshot(),before);assert.equal(h.clock(),at);assert.equal(h.dice.x,dice);assert.deepEqual(h.w.scribing.view(),book);
+  h.castNow(claim);assert.deepEqual(h.w.actor.slots,before.state.slots);assert.equal(h.clock(),at+660);
+  assert(!h.w.access().prepared.includes('Alarm'));h.capture('held-authenticated-own-book-focus');
+});
+
+test('Wizard book focus supports a selected M cantrip outside the book and S+M with full hands, not S-only',()=>{
+  const h=fixture({level:1,spell:'Alarm',rank:1,pouch:false,handLoad:true});h.perform(h.copy());h.item('w','hold','book');
+  assert.equal(h.inventory.forActor('w').read().freeHand,false);
+  assert(!h.w.access().longBook.includes('Light'));assert(h.w.access().classCantrips.includes('Light'));
+  assert.deepEqual(h.quotes(h.claim('Magic Missile','spellbook','slot',1)),[]);
+  assert(h.quotes(h.claim('Alarm','wizard-ritual','ritual',1)).length,'S and M may use the book hand');
+  const light=h.claim('Light','class-cantrip','cantrip',0),slots=h.w.actor.slots.slice();
+  assert(h.quotes(light).length);h.castNow(light);assert.deepEqual(h.w.actor.slots,slots);
+  assert(!h.w.access().longBook.includes('Light'));h.capture('class-cantrip-held-book-focus');
+});
+
+test('book focus does not waive expensive or consumed materials',()=>{
+  const identify=fixture({level:1,spell:'Identify',rank:1,pouch:false});identify.perform(identify.copy());identify.item('w','hold','book');
+  assert.deepEqual(identify.quotes(identify.claim('Identify','wizard-ritual','ritual',1)),[],'100 GP pearl is still required');
+  const glyph=fixture({spell:'Glyph of Warding',rank:3,pouch:false});glyph.perform(glyph.copy());glyph.item('w','hold','book');
+  const e=glyph.rest('short');glyph.w.prepare(e,glyph.w.access().ordinaryPrepared.map((n,i)=>i===0?'Glyph of Warding':n));
+  assert.deepEqual(glyph.quotes(glyph.claim('Glyph of Warding','spellbook','slot',3)),[],'200 GP consumed diamond is still required');
+});
+
+test('stowing or giving the actual book invalidates old focus tickets and does not authorize its recipient',()=>{
+  const h=fixture({level:1,spell:'Alarm',rank:1,pouch:false});h.perform(h.copy());h.item('w','hold','book');
+  const c=h.claim('Alarm','wizard-ritual','ritual',1),s=h.w.io.snapshot(),q=h.quotes(c)[0];assert(q);
+  h.item('w','stow','book');assert.deepEqual(h.quotes(c),[]);assert.equal(h.w.io.commit({claim:c},{...q,expectedVersion:s.version}),false);
+  h.item('w','hold','book');const s2=h.w.io.snapshot(),q2=h.quotes(c)[0];assert(q2);
+  h.item('w','give','book','friend');assert.deepEqual(h.quotes(c),[]);
+  assert.equal(h.w.io.commit({claim:c},{...q2,expectedVersion:s2.version}),false);
+  const g=h.friend.sourceInventory.find(g=>g.resource==='Light'&&g.basis==='class-cantrip');assert(g);
+  assert.deepEqual(h.friend.io.enumerate({claim:{spell:'Light',grantId:g.grantId,route:'cantrip',rank:0}},h.friend.io.snapshot()),[]);
+  assert.equal(h.inventory.inspect('book').owner,'w');assert.equal(h.inventory.inspect('book').holder,'friend');
 });
 
 process.on('exit',()=>{if(evidencePath)writeFileSync(evidencePath,JSON.stringify(traces,null,2)+'\n');});
