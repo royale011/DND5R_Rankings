@@ -74,6 +74,12 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
     (x.contents.reservedBy??null)===reservation&&(x.contents.expiresAt===null||x.contents.expiresAt>at);
   function usable(x,at=clock()){return mealPortion(x,at)&&!x.contents.infected;}
   function mealDays(x){return mealPortion(x)?x.contents.amount*(SPEC[x.contents.uid]?.foodDays??0):0;}
+  function mealAvailable({subject,foodId,foodUid,foodUnits,waterIds,reservation}){
+    const food=inventory.inspect(foodId),waters=waterIds.map(id=>inventory.inspect(id));
+    const reachable=x=>mealPortion(x,clock(),reservation)&&within(subject,x.id,5);
+    return reachable(food)&&food.contents.uid===foodUid&&food.contents.amount>=foodUnits&&
+      waters.every(x=>reachable(x)&&x.contents.uid===SUPPLY.water)&&waters.reduce((n,x)=>n+x.contents.amount,0)>=8;
+  }
   function consume(ctx,itemId,amount,reason){
     const x=requireContent(itemId),c=x.contents;need(Number.isSafeInteger(amount)&&amount>0&&c.amount>=amount,'insufficient actual contents');
     mutate(ctx,reason,[{id:itemId,contents:{...c,amount:c.amount-amount}}]);
@@ -94,15 +100,12 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
       need(Number.isSafeInteger(foodUnits)&&values[0].contents.amount>=foodUnits&&values.slice(1).every(x=>x.contents.uid===SUPPLY.water)&&
         values.slice(1).reduce((n,x)=>n+x.contents.amount,0)>=8,'insufficient actual meal or water');
       mutate(ctx,'meal-reserved',values.map(x=>({id:x.id,contents:{...x.contents,reservedBy:ctx.actionId}})));
-      return {subject,foodId,waterIds:waterIds.slice(),foodUnits,reservation:ctx.actionId};
+      return {subject,foodId,foodUid:values[0].contents.uid,waterIds:waterIds.slice(),foodUnits,reservation:ctx.actionId,startedAt:clock()};
     },
+    mealAvailable,
     meal(ctx,receipt){
-      const {subject,foodId,waterIds,foodUnits,reservation}=receipt;
-      const food=requireContent(foodId),waters=waterIds.map(requireContent);
-      const reachable=x=>within(subject,x.id,5)&&mealPortion(x,clock(),reservation);
-      need(reachable(food)&&SPEC[food.contents.uid].foodDays&&food.contents.amount>=foodUnits&&
-        new Set(waterIds).size===waterIds.length&&waters.every(x=>reachable(x)&&x.contents.uid===SUPPLY.water)&&
-        waters.reduce((n,x)=>n+x.contents.amount,0)>=8,'actual uninterrupted meal supplies changed');
+      need(mealAvailable(receipt),'actual uninterrupted meal supplies changed');
+      const {foodId,waterIds,foodUnits}=receipt,food=requireContent(foodId),waters=waterIds.map(requireContent);
       let remaining=8;const updates=[{id:food.id,contents:{...food.contents,amount:food.contents.amount-foodUnits,reservedBy:null}}];
       for(const x of waters){const n=Math.min(remaining,x.contents.amount);remaining-=n;
         updates.push({id:x.id,contents:{...x.contents,amount:x.contents.amount-n,reservedBy:null}});}

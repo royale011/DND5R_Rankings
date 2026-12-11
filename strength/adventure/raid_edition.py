@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 
-from . import party_battle_edition
+from . import party_battle_edition, life_edition
 from .live_pilot import ROOT, HERE, encode, sha
 
 CARD = 'docs/work-notes/tier-adventure-days/cards.md'
@@ -17,7 +17,7 @@ def build(work, picks=None):
     picks = list(DEFAULT if picks is None else picks)
     if len(picks) != 4 or len({p.split(':')[1] for p in picks}) != 1 or not 1 <= int(picks[0].split(':')[1]) <= 4:
         raise ValueError('four actual same-level T1 selections required')
-    native = party_battle_edition.build(work, list(dict.fromkeys(picks)))
+    native = life_edition.build(work, list(dict.fromkeys(picks)))
     packet = json.loads((native/'packet.json').read_bytes())
     scenes = (native/packet['dayPath']).with_name('scenes.mjs')
     old = party_battle_edition.reviewed(scenes, b'function raid(', b'function mountain(',

@@ -16,7 +16,69 @@ function ward(mode){
 const step=(h,point)=>h.act(C,{adapterId:'plague:step',point});
 const cast=(h,spell,payment={})=>({adapterId:'plague:cast',...h.claim(C,spell,payment),target,mode:spell===gr?'exhaustion':'plague'});
 const clean=h=>{assert.deepEqual(h.report().executionGaps,[]);assert.deepEqual(h.session.assessment().executionFaults,[]);};
-if(process.argv[3]!=='--v2'){
+if(process.argv[3]==='--meals'){
+  const W='Wizard',meal=(foodId,waterIds)=>({adapterId:'plague:meal',foodId,waterIds});
+  const waters=id=>[1,2].map(n=>`water:${id}:${n}`);
+  const amounts=(h,d)=>[d.foodId,...d.waterIds].map(id=>h.inventory.inspect(id).contents.amount);
+  const trace=(h,id)=>h.session.audit().filter(e=>e.actionId===id);
+  const base=()=>{const h=openPlague({...options,contaminatedFood:true});reachPlagueBase(h);step(h,[0,0]);return h;};
+  const move=point=>({adapterId:'plague:step',point});
+  const stopped=(h,id,at,elapsed)=>{
+    const e=trace(h,id).at(-1);assert.deepEqual([e.type,e.at,e.elapsed,e.error],['interruption',at,elapsed,null]);
+    const gaps=h.report().executionGaps.filter(g=>g.actionId===id);assert.equal(gaps.length,1);
+    assert.equal(gaps[0].elapsed,elapsed);assert.match(gaps[0].reason,/unresolved partial consumption/);
+  };
+  test('first unreachable second ends the reserved dinner; returning cannot resume it or shorten a fresh dinner',()=>{
+    const h=base(),s=h.session,d=meal('food:Wizard',waters(C)),fresh=meal('food:Cleric',waters(W));
+    const before=h.publicView(C).ownMeal,[stale]=s.quotes(C,d),id=s.start(s.quotes(C,d)[0]);
+    assert.equal(s.now,45001);assert.deepEqual(h.position(d.foodId).point,[-5,0]);
+    const walk=h.start(W,move([-20,0]));s.advanceTo(45002);
+    assert.deepEqual(h.position(d.foodId).point,[-10,0]);assert.equal(h.inventory.inspect(d.foodId).holder,W);stopped(h,id,45002,1);
+    s.advanceTo(walk.due);assert.equal(s.now,45004);s.advanceTo(46197);
+    assert.equal(h.act(W,move([-5,0])).status,'completion');assert.equal(s.now,46200);
+    assert.throws(()=>s.start(stale),/stale/);assert.throws(()=>h.start(C,d),/insufficient reachable meal/);
+    const retry=h.start(C,fresh);assert.notEqual(retry.actionId,id);assert.equal(retry.due,47400);
+    for(const at of [46201,retry.due-1]){
+      s.advanceTo(at);stopped(h,id,45002,1);assert.deepEqual(h.publicView(C).ownMeal,before);
+      assert.deepEqual(amounts(h,d),[480,4,4]);assert.deepEqual(amounts(h,fresh),[480,4,4]);
+      for(const item of [d.foodId,...d.waterIds])assert.equal(h.inventory.inspect(item).contents.reservedBy,id);
+      assert.equal(h.disease.actual(C).infection,null);
+    }
+    s.advanceTo(retry.due);assert.equal(trace(h,retry.actionId).at(-1).type,'completion');
+    assert.deepEqual(amounts(h,fresh),[464,0,0]);assert.deepEqual(amounts(h,d),[480,4,4]);
+    const n=h.publicView(C).ownMeal;assert.deepEqual([n.food-before.food,n.water-before.water],[1,8]);
+    assert.deepEqual(h.records.filter(e=>e.kind==='ingested-infected-food').map(e=>[e.actionId,e.itemId,e.at]),[[retry.actionId,fresh.foodId,47400]]);
+    assert.deepEqual(h.disease.history().filter(e=>e.kind==='exposure-save'&&e.subject===C&&e.origin.startsWith('food:')).map(e=>e.at),[47400]);
+    assert.deepEqual(s.assessment().executionFaults,[]);
+  });
+  test('a real carrier path wholly within reach permits uninterrupted eating from that same pack',()=>{
+    const h=base(),s=h.session,d=meal('food:Wizard',waters(C)),job=h.start(C,d),walk=h.start(W,move([0,5]));
+    s.advanceTo(walk.due-1);assert.deepEqual(h.position(d.foodId).point,[-2.5,2.5]);
+    s.advanceTo(walk.due);assert.deepEqual(h.position(d.foodId).point,[0,5]);assert.equal(h.inventory.inspect(d.foodId).holder,W);
+    s.advanceTo(job.due-1);assert.deepEqual(amounts(h,d),[480,4,4]);s.advanceTo(job.due);
+    assert.deepEqual(amounts(h,d),[464,0,0]);assert.equal(trace(h,job.actionId).at(-1).type,'completion');clean(h);
+  });
+  test('a single reserved waterskin on a departing road interrupts even with no local contact ticks',()=>{
+    const h=base(),s=h.session,d=meal('food:Cleric',['water:Cleric:1','water:Wizard:2']),job=h.start(C,d);
+    h.start(W,{adapterId:'plague:travel',to:'archive',pace:'normal'});s.advanceTo(job.due);
+    stopped(h,job.actionId,45002,1);assert.deepEqual(amounts(h,d),[480,4,4]);assert.deepEqual(s.assessment().executionFaults,[]);
+  });
+  test('an injured eater cannot complete after losing consciousness',()=>{
+    const h=base(),s=h.session,d=meal('food:Cleric',waters(C)),job=h.start(C,d),a=h.body(C);
+    s.advanceTo(job.due-10);a.hit(a.hp,h.dice);assert.equal(a.hp,0);s.advanceTo(job.due);
+    stopped(h,job.actionId,job.due-10,1190);assert.deepEqual(amounts(h,d),[480,4,4]);assert.deepEqual(s.assessment().executionFaults,[]);
+  });
+  test('NPC timer cannot consume its interrupted care portion after the carrier returns',()=>{
+    const h=base(),s=h.session,npc='clinic-intake',d=meal('care-food:'+npc,['care-water:'+npc]);
+    h.act(W,{adapterId:'plague:travel',to:'clinic',pace:'normal'});h.act(W,{adapterId:'inventory:take',itemId:d.foodId});
+    assert.equal(h.inventory.inspect(d.foodId).holder,W);s.advanceTo(57600);
+    const reserve=h.inventory.inspect(d.foodId).contents.reservedBy;assert(reserve);
+    h.act(W,move([10540,0]));h.act(W,move([10555,0]));s.advanceTo(58800);
+    assert.deepEqual(amounts(h,d),[32,16]);assert.equal(h.inventory.inspect(d.foodId).contents.reservedBy,reserve);
+    const gaps=h.report().executionGaps;assert.deepEqual(gaps.map(g=>[g.actionId,g.at,g.elapsed]),[[reserve,57601,1]]);
+    assert(!h.records.some(e=>e.kind==='actual-meal'&&e.actorId===npc));assert.deepEqual(s.assessment().executionFaults,[]);
+  });
+} else if(process.argv[3]!=='--v2'){
 for(const [spell,moved] of [[gr,false],[gr,true],[lr,true]])test(`${spell}, movement first: ${moved}`,()=>{
   const h=ward(),s=h.session,a=h.body(C),m=h.party.actors.find(x=>x.id===C),rank=spell===gr?5:2;
   const d=cast(h,spell,{rank}),turn=s.currentTurn(C),[old]=s.quotes(C,d),slots=a.slots.slice();

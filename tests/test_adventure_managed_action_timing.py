@@ -20,7 +20,7 @@ class ManagedActionTiming(unittest.TestCase):
             cmd = ['node', '--v8-pool-size=1', 'tests/adventure_managed_action_timing.mjs', str(cold)]
             subprocess.run(cmd, cwd=ROOT, check=True, timeout=90)
             self.assertEqual(tree(cold), expected)
-            # Separate TAP suite for the v2 contracts. The original eight and
-            # their reporter summary remain independently replayable.
-            subprocess.run(['node', '--test-reporter=tap', *cmd[1:], '--v2'], cwd=ROOT, check=True, timeout=90)
-            self.assertEqual(tree(cold), expected)
+            # Keep the original eight, v2 six and continuous-meal cases separately countable.
+            for suite in ['--v2', '--meals']:
+                subprocess.run(['node', '--test-reporter=tap', *cmd[1:], suite], cwd=ROOT, check=True, timeout=90)
+                self.assertEqual(tree(cold), expected)

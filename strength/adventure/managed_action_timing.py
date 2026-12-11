@@ -85,4 +85,29 @@ def session(host):
     for anchor, plan in [(b'sourceRef: adapter.sourceRef});\n      this.#quotes.set', b'plan'),
                          (b'occupancy: a.plan.occupancy ?? null, quotedVersion:', b'a.plan')]:
         host = once(host, anchor, b'...('+plan+b'.actionPoint ? {actionPoint:'+plan+b'.actionPoint} : {}), '+anchor)
+    # Only the installed meal adapter owns these receipts. Inventory-only hosts
+    # using this edition have no meal work. Use normal elapsed-time cancellation.
+    anchor = b'  #soon() {'
+    host = once(host, anchor, b'''  #checkMeals(){
+    const meal=this.#adapters.get('plague:meal');
+    meal?.checkMeals((id,reason)=>{
+      const a=this.#active.get(id);
+      requireThat(a?.adapter===meal,'missing live dedicated meal');
+      this.#cancel(a,reason,'P2:dedicated-meal');
+    });
+  }
+''' + anchor)
+    # Local paths already have integral-second contact events; a road has no
+    # such heartbeat. Only sample extra seconds while reserved stock is moving.
+    anchor = b'    for (const w of this.#world) t = Math.min(t, w.at);'
+    host = once(host, anchor, b"    if(this.#adapters.get('plague:meal')?.movingStock())t=Math.min(t,this.#now+1);\n" + anchor)
+    host = once(host, b'this.#flushMechanisms(); return fn();',
+                b'this.#flushMechanisms(); this.#checkMeals(); const result=fn(); this.#checkMeals(); return result;')
+    # Check the reached position, then each committed effect, not just the end
+    # of a batch (a same-instant later effect could restore a lost condition).
+    host = once(host, b'        for (const w of due) this.#runWorld(w);',
+                b'        this.#checkMeals();\n        for (const w of due) {this.#runWorld(w); this.#checkMeals();}')
+    host = once(host, b'if (a.due === t) this.#complete(a);',
+                b'if (a.due === t) {this.#complete(a); this.#checkMeals();}')
+    host = once(host, b'        this.#runOwnTurns(t);', b'        this.#runOwnTurns(t);\n        this.#checkMeals();')
     return host

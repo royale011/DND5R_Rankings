@@ -7,3 +7,5 @@
 原生 `healAmount` 和本人 `deathSave` 使用相同字段；本版将普通 PC 三次成功取得稳定时的两项计数清零，不强迫稳定者掷骰。`routes.dexHalf` 在豁免骰、重掷和闪避之前读取当刻已绑定的 0 HP 昏迷，返回失败伤害；效果仍先掷自己的伤害骰。仅有 Incapacitated 不会自动失败。这里没有通用的正 HP 昏迷状态源，也没有以 STR 事件实测 DEX 的替身。
 
 验证：`python tests/test_adventure_life.py -v`（冷构建和 Node 在同一 worker；每组独立临时目录，CPU 2、池 1）。测试包含默认敌方攻击自然 20 经 `reaction` 到真实 `Actor.hit` 的暴击标志，以及 Session 本人回合在稳定时跳过、受伤后恢复掷骰的见证。实测地址、输入输出和后续迁移清单见[冒险日执行记录](../../docs/work-notes/2026-12-09-adventure-policy-completeness.md)。2A 的局部替换只是临时对照包；3A、4A 均未迁移。未改公共组件检查、DPR、权重、旧发行或正式成绩。
+
+1D的`raid_edition.build`已在正常默认路径采用这个生命父包，不需额外开关。原路线回归与同一场景人物的定向生命入口均已验证；后者不是Sanctuary默认范围攻击。其他消费者仍逐项迁移，2A／3A／4A的本地生命所有者保持原样。

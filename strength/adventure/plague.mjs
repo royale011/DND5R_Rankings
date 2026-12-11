@@ -515,9 +515,11 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
       note('potion-administered',{actionId:ctx.actionId,target:p.target,cured:result.cured});
     });}}));
 
+  const eaterReady=id=>able(id)&&!moving.has(id)&&(npc.has(id)||
+    (['light',undefined].includes(party.rests.state(id).active?.activity)&&inventory.forActor(id).read().freeHand));
   function mealReady(id,d){
     const r=party.rests.state(id).active;
-    need(able(id)&&!moving.has(id)&&(!r||r.activity==='light')&&!occupations.has(id)&&inventory.forActor(id).read().freeHand,
+    need(eaterReady(id)&&!occupations.has(id),
       'ordinary eating needs the actual awake, stationary person and a free hand');
     if(r)need(r.kind==='short'||r.light+clock()-r.at+1200<=2*HOUR,'this dedicated meal would exceed the actual long-rest light allowance');
     need(typeof d.foodId==='string'&&Array.isArray(d.waterIds)&&d.waterIds.length&&new Set(d.waterIds).size===d.waterIds.length,
@@ -536,14 +538,31 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
       if(result.status==='infected')queue({at:clock(),kind:'contacts'});
     }
   }
+  function stopMeal(r,cause){
+    meals.delete(r.reservation); // terminal job; do NOT clear the physical reservation or estimate the leftovers
+    markGap('Interrupted dedicated meal has unresolved partial consumption; its real reserved contents remain unavailable.',
+      {actorId:r.subject,actionId:r.reservation,elapsed:clock()-r.startedAt,foodId:r.foodId,waterIds:r.waterIds,cause});
+  }
   adapters.push(adapter('plague:meal',REFKEY('XPHB:Malnutrition'),{
+    movingStock(){
+      for(const r of meals.values())if([r.foodId,...r.waterIds].some(id=>moving.has(inventory.inspect(id)?.holder)))return true;
+      return false;
+    },
+    checkMeals(cancel){
+      for(const r of meals.values()){
+        const cause=!eaterReady(r.subject)?'eater cannot continue':!stock.mealAvailable(r)?'reserved supplies no longer available within reach':null;
+        if(!cause)continue;
+        if(npc.has(r.subject))stopMeal(r,cause); // NPC start/finish are world events rather than Session actions
+        else cancel(r.reservation,cause);
+      }
+    },
     precheck(o,d){mealReady(o.actorId,d);return {channel:'exclusive',duration:1200,payment:null,onInterrupt:true};},
     begin:()=>({ok:true,apply:true}),resolve:()=>({ok:true,apply:true}),interrupt:()=>({ok:true,apply:true}),
     apply(ctx){effect(ctx,()=>{
       if(ctx.phase==='begin'){const r=stock.reserveMeal(ctx,ctx.actorId,ctx.attempt.foodId,ctx.attempt.waterIds);
         meals.set(ctx.actionId,r);occupations.set(ctx.actorId,{kind:'meal',actionId:ctx.actionId});return;}
       occupations.delete(ctx.actorId);const r=meals.get(ctx.actionId);need(r,'missing actual meal reservation');
-      if(ctx.phase==='interrupt'){markGap('Interrupted dedicated meal has unresolved partial consumption; its real reserved contents remain unavailable.',{actorId:ctx.actorId,actionId:ctx.actionId});return;}
+      if(ctx.phase==='interrupt')return stopMeal(r,ctx.reason);
       const result=stock.meal(ctx,r);meals.delete(ctx.actionId);recordMeal(ctx,ctx.actorId,result);
       if(party.rests.state(ctx.actorId).active)party.rests.sync(ctx.actorId);
     });}}));
@@ -639,8 +658,8 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
         }
         queue({at:clock()+DAY,kind:'npc-meal-start',subject:w.subject});
       }else if(w.kind==='npc-meal-finish'){
-        const r=meals.get(w.reservationId);need(r,'no actual NPC meal start');
-        if(!able(w.subject)){markGap('NPC meal interrupted; partial consumption remains unresolved.',{subject:w.subject});return;}
+        const r=meals.get(w.reservationId);
+        if(!r)return; // an interrupted NPC job is terminal; its reserved stock is not a live receipt
         const result=stock.meal(ctx,r);meals.delete(w.reservationId);recordMeal(ctx,w.subject,result);
       }
       else if(w.kind==='disease-symptoms'||w.kind==='disease-agency'){
