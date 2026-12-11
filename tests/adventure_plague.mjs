@@ -44,10 +44,10 @@ test('original seed-1 reserve itinerary: real read, sleep, preparation, four PCs
 for(const approach of ['ranged-heal','touch-lesser'])test('original seed-1 current-patients: '+approach,()=>{
   const h=openPlague(patients),before=h.body('Cleric').slots.slice();runLogisticsReference(h,{purifyCargo:false,medicalApproach:approach});ok(h);
   const r=h.report(),touch=approach==='touch-lesser',paid=events(h,'spell-paid');
-  assert.equal(r.now,touch?48660:48618);assert.equal(r.partial.medicineReserve,false);assert.equal(r.partial.medicineReserveUnits,0);
+  assert.equal(r.now,touch?48640:48612);assert.equal(r.partial.medicineReserve,false);assert.equal(r.partial.medicineReserveUnits,0);
   assert(r.partial.currentPatientsTreated&&r.partial.provisions);assert.equal(r.medicalCures.length,2);
-  assert.deepEqual(r.medicalCures.map(e=>[e.subject,e.token,e.at,e.method]),['patient-a','patient-b'].map((id,i)=>[id,'infection-'+(i+1),(touch?47424:47406)+6*i,touch?'Lesser Restoration':'Heal']));
-  assert.deepEqual(paid.map(e=>[e.at,e.claim.rank]),touch?[[47418,2],[47424,2],[47430,2]]:[[47400,6],[47406,7]]);
+  assert.deepEqual(r.medicalCures.map(e=>[e.subject,e.token,e.at,e.method]),['patient-a','patient-b'].map((id,i)=>[id,'infection-'+(i+1),(touch?47412:47400)+6*i,touch?'Lesser Restoration':'Heal']));
+  assert.deepEqual(paid.map(e=>[e.at,e.claim.rank]),touch?[[47412,2],[47418,2],[47424,2]]:[[47400,6],[47406,7]]);
   for(const {claim} of paid)before[claim.rank-1]--;assert.deepEqual(h.body('Cleric').slots,before);
   for(const id of ['patient-a','patient-b']){assert.equal(h.body(id).hp,touch?2:4);assert.equal(h.body(id).exhaust,1);assert.equal(h.disease.actual(id).infection,null);}
   if(touch){assert.equal(events(h,'lesser-restoration').at(-1).target,'Cleric');assert(r.disease.some(e=>e.subject==='Cleric'&&e.kind==='exposure-save'));
@@ -104,13 +104,18 @@ test('exact close is too late at BOTH counters, though NPC receives the actual l
   assert(h.report().receipts.every(e=>!e.inTime));assert(!h.report().partial.supplyLine);
 });
 test('no invisible rest or refresh from repeated views/quotes; actual moving touch target lost after real payment',()=>{
-  const h=openPlague();reachPlagueBase(h);step(h,'Wizard',[0,0]);h.ownTurn('Cleric');
+  // Under elapsed work the same target can leave between payment and resolution.
+  for(const actionTiming of ['elapsed-work','turn-point']){
+  const h=openPlague({actionTiming});reachPlagueBase(h);step(h,'Wizard',[0,0]);h.ownTurn('Cleric');
   const d={adapterId:'plague:cast',...h.claim('Cleric','Lesser Restoration'),target:'Wizard',mode:'plague'};
   const state=()=>[h.session.now,h.body('Cleric').slots.slice(),h.session.currentTurn('Cleric'),who(h,'Cleric').io.snapshot().version,h.report().records.length,h.inventory.history().length];
   const initial=state();for(let i=0;i<3;i++){assert(h.session.quotes('Cleric',d).length);h.publicView('Wizard');h.report();}assert.deepEqual(state(),initial);
   const r=h.start('Cleric',d),w=h.start('Wizard',{adapterId:'plague:travel',to:'granary',pace:'normal'});h.session.advanceTo(r.due);ok(h);
-  assert.equal(h.body('Cleric').slots[1],initial[1][1]-1);assert.equal(events(h,'spell-target-lost')[0].actionId,r.actionId);assert.equal(h.report().medicalCures.length,0);
+  assert.equal(h.body('Cleric').slots[1],initial[1][1]-1);assert.equal(h.report().medicalCures.length,0);
+  if(actionTiming==='elapsed-work')assert.equal(events(h,'spell-target-lost')[0].actionId,r.actionId);
+  else{assert.equal(r.due,initial[0]);assert.equal(events(h,'lesser-restoration')[0].actionId,r.actionId);assert.deepEqual(events(h,'spell-target-lost'),[]);}
   h.session.advanceTo(w.due);assert.equal(h.position('Wizard').zone,'granary');
+  }
 });
 test('optional fifth source in its own world: ten real berries, consumption, finite food/water, receipt before expiry survives later loss',()=>{
   const h=openPlague({includeNutritionWitness:true});assert.deepEqual(h.party.actors.map(m=>m.id),[...ids,'Druid']);reachPlagueBase(h);
@@ -135,16 +140,20 @@ test('timely cures of the two original cases persist through actual new exposure
   const h=openPlague({...patients,seed:2});reachPlagueBase(h);travel(h,['Cleric','Wizard'],'clinic');
   walk(h,'Wizard','clinic-mid');walk(h,'Wizard','ward');walk(h,'Wizard','clinic-mid');
   assert(h.disease.actual('Wizard').infection);
-  for(const target of ['patient-a','patient-b'])cast(h,'Cleric','Heal',{target});assert(h.report().partial.currentPatientsTreated);
+  for(const target of ['patient-a','patient-b']){cast(h,'Cleric','Heal',{target});h.settle('Cleric');}assert(h.report().partial.currentPatientsTreated);
   const first=h.report().medicalCures;h.session.advanceTo(48600);walk(h,'Wizard','ward');
   for(const e of first){const i=h.disease.actual(e.subject).infection;assert(i);assert.notEqual(i.token,e.token);assert(i.exposedAt>=48600);}
   assert(h.report().partial.currentPatientsTreated);cast(h,'Cleric','Heal',{target:'patient-a'});assert.equal(h.report().medicalCures.length,3);
   assert.deepEqual(h.report().medicalCures.slice(0,2),first);assert(h.report().partial.currentPatientsTreated);assert(!h.report().partial.medicineReserve);ok(h);
 });
 test('cure at closure does not backfill earlier need even when everyone is now alive and uninfected',()=>{
-  const h=openPlague(patients);reachPlagueBase(h);travel(h,['Cleric'],'clinic');cast(h,'Cleric','Heal',{target:'patient-a'});
-  h.session.advanceTo(48594);cast(h,'Cleric','Heal',{target:'patient-b'});assert.equal(h.report().medicalCures[1].at,48600);
-  assert.equal(h.disease.actual('patient-b').infection,null);assert(!h.report().partial.currentPatientsTreated);ok(h);
+  for(const [mode,at,done] of [['elapsed-work',48594,48600],['turn-point',48594,48594],['turn-point',48600,48600]]){
+    const h=openPlague({...patients,actionTiming:mode});reachPlagueBase(h);travel(h,['Cleric'],'clinic');cast(h,'Cleric','Heal',{target:'patient-a'});
+    h.session.advanceTo(at);cast(h,'Cleric','Heal',{target:'patient-b'});assert.equal(h.report().medicalCures[1].at,done);
+    if(done===48600)assert(h.records.indexOf(eventsAt('supply-window-closed'))<h.records.indexOf(eventsAt('individual-cure')));
+    function eventsAt(k){const e=h.records.find(e=>e.at===done&&e.kind===k);assert(e);return e;}
+    assert.equal(h.disease.actual('patient-b').infection,null);assert.equal(h.report().partial.currentPatientsTreated,done<48600);ok(h);
+  }
 });
 test('untreated progression: rolled symptoms, 24h agency gap and next physical exhaustion, no fictional travel or regional cure',()=>{
   const h=openPlague(patients),i=h.disease.actual('patient-a').infection;assert(i.firstSymptomsAt>=3600&&i.firstSymptomsAt<=14400);
@@ -168,7 +177,7 @@ test('actual held Elixir consumed on same inventory; cannot be both administered
 const {openParty}=await load('party_source'),{Dice}=await load('native');
 test('touch itinerary also pays for self care on a failed private save; no decision on the roll',()=>{
   const h=openPlague({...patients,seed:2});runLogisticsReference(h,{purifyCargo:false,medicalApproach:'touch-lesser'});ok(h);
-  assert.deepEqual(events(h,'spell-paid').map(e=>[e.at,e.claim.rank]),[[47418,2],[47424,2],[47430,2]]);
+  assert.deepEqual(events(h,'spell-paid').map(e=>[e.at,e.claim.rank]),[[47412,2],[47418,2],[47424,2]]);
   assert.deepEqual(h.report().medicalCures.map(e=>e.subject),['patient-a','patient-b','Cleric']);
   assert.equal(h.report().medicalCures.at(-1).token,h.disease.history().find(e=>e.kind==='infected'&&e.subject==='Cleric').token);
 });
@@ -176,7 +185,7 @@ test('native wound healing and material-paid exhaustion treatment are not infect
   const h=openPlague(patients);reachPlagueBase(h);travel(h,['Cleric'],'clinic');walk(h,'Cleric','clinic-mid');walk(h,'Cleric','ward');
   const target='patient-a',token=h.disease.actual(target).infection.token,dust=h.inventory.inspect('diamond-dust').quantity;
   cast(h,'Cleric','Cure Wounds',{target});assert.equal(h.body(target).hp,4);assert.equal(h.body(target).exhaust,1);assert.equal(h.disease.actual(target).infection.token,token);
-  const before=h.body('Cleric').slots[4];assert.equal(dust,4);
+  const before=h.body('Cleric').slots[4];assert.equal(dust,4);h.settle('Cleric');
   cast(h,'Cleric','Greater Restoration',{target,mode:'exhaustion'});assert.equal(h.inventory.inspect('diamond-dust').quantity,dust-1);
   assert.equal(h.body('Cleric').slots[4],before-1);assert.equal(events(h,'spell-paid').at(-1).at,47418);
   assert.equal(h.body(target).exhaust,0);assert.equal(h.disease.actual(target).infection.token,token);assert(!h.report().partial.currentPatientsTreated);ok(h);
@@ -247,11 +256,12 @@ test('a berry is eaten only on the eater’s Bonus Action; HP and nutrition reso
   const n=h.publicView(id).ownMeal.food,full=a.p.hp;a.hp=full-1; // staged wound on actual Actor, not damage evidence
   assert.throws(()=>h.start(id,{adapterId:'plague:meal',foodId:itemId,waterIds:['water:Druid:1','water:Druid:2']}),/Bonus Action/);
   assert.throws(()=>h.start(id,{...bite,target:'Rogue'}),/eater/);
-  const r=h.start(id,bite);assert.equal(r.duration,6);assert(!a.bonus);assert.equal(count(),10);
-  assert.throws(()=>h.start(id,bite));h.session.advanceTo(r.due);
+  const turn=h.session.currentTurn(id),r=h.start(id,bite);assert.equal(r.duration,0);assert(!a.bonus);assert.equal(count(),10);
+  assert.equal(turn,h.session.currentTurn(id));assert.equal(turn.at,h.session.now);
+  h.session.advanceTo(r.due);assert.throws(()=>h.start(id,bite));assert.equal(h.session.currentTurn(id),turn);
   assert.equal(a.hp,full);assert.equal(count(),9);assert.equal(h.publicView(id).ownMeal.food,n+1);
-  h.act(id,bite);assert.equal(a.hp,full);assert.equal(count(),8);assert.equal(events(h,'berry-eaten').at(-1).healed,0);
-  const stopped=h.start(id,bite);a.incapacitated=true;h.session.advanceTo(stopped.due);
+  h.settle(id);h.act(id,bite);assert.equal(a.hp,full);assert.equal(count(),8);assert.equal(events(h,'berry-eaten').at(-1).healed,0);
+  h.settle(id);const stopped=h.start(id,bite);a.incapacitated=true;h.session.advanceTo(stopped.due);
   assert.equal(count(),8);assert.equal(h.publicView(id).ownMeal.food,n+2);a.incapacitated=false;a.hp=0;a.dead=true;
   assert.throws(()=>h.start(id,bite));assert.equal(count(),8);assert.equal(a.hp,0);ok(h);
 });

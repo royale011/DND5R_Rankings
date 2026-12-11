@@ -1,4 +1,4 @@
-"""Run both scene and unmodified independent contracts on the same fresh Cold."""
+"""Run the scene and independent boundary contracts on one fresh, verified Cold."""
 import json
 import subprocess
 import tempfile
@@ -16,7 +16,7 @@ class PlagueCold(unittest.TestCase):
             self.assertEqual(sha(manifest), edition.name)
             expected = {**json.loads(manifest), 'manifest.json': edition.name}
             self.assertEqual(tree(edition), expected)
-            for name in (*plague_edition.MODULES, 'casting_inventory.mjs'):
+            for name in (*plague_edition.MODULES, 'casting_inventory.mjs', 'turn_authority.mjs', 'native_payments.mjs'):
                 self.assertEqual((edition/'adventure'/name).read_bytes(), (HERE/name).read_bytes())
             rules = json.loads((edition/'adventure/plague-rules.json').read_bytes())
             self.assertEqual(rules, plague_rules.evidence())

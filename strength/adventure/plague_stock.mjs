@@ -3,18 +3,18 @@
 import {bindSupplyInventory} from './casting_inventory.mjs';
 const need=(x,m)=>{if(!x)throw Error(m);},copy=x=>structuredClone(x);
 export const SUPPLY={ration:'Rations|XPHB',elixir:'Elixir of Health|XDMG',water:'Fresh Water|XPHB',
- food:'Create Food and Water:food|XPHB',berry:'Goodberry:berries|XPHB'};
+  food:'Create Food and Water:food|XPHB',berry:'Goodberry:berries|XPHB'};
 const SPEC={
- [SUPPLY.ration]:{unit:'ounce',unitWeightLb:1/16,foodDays:1/16},
- [SUPPLY.elixir]:{unit:'dose',unitWeightLb:0.0625,medicalDoses:1},
- [SUPPLY.water]:{unit:'pint',unitWeightLb:1,waterPints:1},
- [SUPPLY.food]:{unit:'ounce',unitWeightLb:1/16,foodDays:1/16},
- // Berry mass is not printed. This fixture explicitly adopts 0.01 lb each;
- // the printed one-creature/day nourishment, not that mass, is what qualifies.
- [SUPPLY.berry]:{unit:'berry',unitWeightLb:0.01,foodDays:1}
+  [SUPPLY.ration]:{unit:'ounce',unitWeightLb:1/16,foodDays:1/16},
+  [SUPPLY.elixir]:{unit:'dose',unitWeightLb:0.0625,medicalDoses:1},
+  [SUPPLY.water]:{unit:'pint',unitWeightLb:1,waterPints:1},
+  [SUPPLY.food]:{unit:'ounce',unitWeightLb:1/16,foodDays:1/16},
+  // Berry mass is not printed. This fixture explicitly adopts 0.01 lb each;
+  // the printed one-creature/day nourishment, not that mass, is what qualifies.
+  [SUPPLY.berry]:{unit:'berry',unitWeightLb:0.01,foodDays:1}
 };
 const content=(uid,amount,sourceRef,extra={})=>({uid,amount,unit:SPEC[uid].unit,unitWeightLb:SPEC[uid].unitWeightLb,
- sourceRef,state:'fresh',infected:false,expiresAt:null,...extra});
+  sourceRef,state:'fresh',infected:false,expiresAt:null,...extra});
 
 export function initialSupplyItems(ids,ref,{foodPounds=120,medicineDoses=2}={}){
   need(Number.isSafeInteger(foodPounds)&&foodPounds>=0&&foodPounds%2===0&&foodPounds<=240&&
@@ -69,16 +69,18 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
     }finally{proofs.delete(proof);}
   }
   function requireContent(itemId){const x=inventory.inspect(itemId);need(x?.alive&&SPEC[x.contents?.uid],'no actual supply contents');return x;}
-  function usable(x,at=clock()){
-    const c=x?.contents;return !!c&&c.amount>0&&c.state==='fresh'&&!c.infected&&!c.reservedBy&&(c.expiresAt===null||c.expiresAt>at);
-  }
+  // Physical fitness for an attempt is distinct from certified safe delivery.
+  const mealPortion=(x,at=clock(),reservation=null)=>x?.alive&&x.contents?.amount>0&&x.contents.state==='fresh'&&
+    (x.contents.reservedBy??null)===reservation&&(x.contents.expiresAt===null||x.contents.expiresAt>at);
+  function usable(x,at=clock()){return mealPortion(x,at)&&!x.contents.infected;}
+  function mealDays(x){return mealPortion(x)?x.contents.amount*(SPEC[x.contents.uid]?.foodDays??0):0;}
   function consume(ctx,itemId,amount,reason){
     const x=requireContent(itemId),c=x.contents;need(Number.isSafeInteger(amount)&&amount>0&&c.amount>=amount,'insufficient actual contents');
     mutate(ctx,reason,[{id:itemId,contents:{...c,amount:c.amount-amount}}]);
     return {uid:c.uid,amount,infected:c.infected,foodDays:(SPEC[c.uid].foodDays??0)*amount,waterPints:(SPEC[c.uid].waterPints??0)*amount};
   }
   return Object.freeze({
-    all,inspect:id=>inventory.inspect(id),history:()=>copy(journal),usable,
+    all,inspect:id=>inventory.inspect(id),history:()=>copy(journal),usable,mealDays,mealPortion,
     registerInitial(){for(const x of all())ids.add(x.id);},
     weightFor(id){return all().filter(x=>x.holder===id).reduce((n,x)=>n+(x.emptyWeightLb??0)+x.contents.amount*x.contents.unitWeightLb,0);},
     nutrition(x,at=clock()){return usable(x,at)?x.contents.amount*(SPEC[x.contents.uid]?.foodDays??0):0;},
@@ -86,7 +88,7 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
     consume,
     reserveMeal(ctx,subject,foodId,waterIds){
       const values=[requireContent(foodId),...waterIds.map(requireContent)];
-      need(new Set(values.map(x=>x.id)).size===values.length&&values.every(x=>usable(x)&&within(subject,x.id,5)),
+      need(new Set(values.map(x=>x.id)).size===values.length&&values.every(x=>mealPortion(x)&&within(subject,x.id,5)),
         'actual unreserved meal supplies must be within reach');
       const foodUnits=Math.ceil(1/(SPEC[values[0].contents.uid].foodDays??0));
       need(Number.isSafeInteger(foodUnits)&&values[0].contents.amount>=foodUnits&&values.slice(1).every(x=>x.contents.uid===SUPPLY.water)&&
@@ -97,8 +99,7 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
     meal(ctx,receipt){
       const {subject,foodId,waterIds,foodUnits,reservation}=receipt;
       const food=requireContent(foodId),waters=waterIds.map(requireContent);
-      const reachable=x=>within(subject,x.id,5)&&x.contents.reservedBy===reservation&&x.contents.state==='fresh'&&!x.contents.infected&&
-        (x.contents.expiresAt===null||x.contents.expiresAt>clock());
+      const reachable=x=>within(subject,x.id,5)&&mealPortion(x,clock(),reservation);
       need(reachable(food)&&SPEC[food.contents.uid].foodDays&&food.contents.amount>=foodUnits&&
         new Set(waterIds).size===waterIds.length&&waters.every(x=>reachable(x)&&x.contents.uid===SUPPLY.water)&&
         waters.reduce((n,x)=>n+x.contents.amount,0)>=8,'actual uninterrupted meal supplies changed');
@@ -106,12 +107,12 @@ export function bindPlagueSupplies({inventory,initialIds=[],members,session,cata
       for(const x of waters){const n=Math.min(remaining,x.contents.amount);remaining-=n;
         updates.push({id:x.id,contents:{...x.contents,amount:x.contents.amount-n,reservedBy:null}});}
       mutate(ctx,'meal',updates);
-      return {foodDays:SPEC[food.contents.uid].foodDays*foodUnits,waterPints:8};
+      return {foodDays:SPEC[food.contents.uid].foodDays*foodUnits,waterPints:8,infectedFood:food.contents.infected?food.id:null};
     },
     fill(ctx,itemId){
       const x=requireContent(itemId),base=requireContent('base-water'),missing=x.capacityPints-x.contents.amount;
       need(x.holder===ctx.actorId&&position(ctx.actorId).zone==='base'&&within(ctx.actorId,'base-water',5)&&
-        x.contents.uid===SUPPLY.water&&Number.isSafeInteger(missing)&&missing>0&&base.contents.amount>=missing,'no actual finite reachable refill');
+        x.contents.uid===SUPPLY.water&&Number.isSafeInteger(missing)&&missing>0&&base.contents.amount>=missing,'no actual refill at the finite base water');
       mutate(ctx,'refill:'+itemId,[{id:itemId,contents:{...x.contents,amount:x.capacityPints}},
         {id:base.id,contents:{...base.contents,amount:base.contents.amount-missing}}]);
     },

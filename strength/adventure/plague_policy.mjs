@@ -41,6 +41,14 @@ export function runLogisticsReference(h,{purifyCargo=true,medicalApproach='range
     parallel(h,ids,id=>({adapterId:'inventory:stow',itemId:carry(id)}));
   }
   travel(h,ids,'clinic');
+  // Execution only. A used slot/channel needs a real next turn. Never wait
+  // just because the actor moved, or because a view was requested.
+  const treat=(spell,target,details={})=>{
+    const id='Cleric',d={adapterId:'plague:cast',...h.claim(id,spell),target,...details};
+    h.ownTurn(id);
+    if(h.publicView(id).own.state.slotTurn||!h.session.quotes(id,d).length)h.settle(id);
+    return h.act(id,d);
+  };
   const medical=h.publicView('Cleric').briefing.medicalDemand;
   if(medical==='reserve'){
     const view=h.publicView('Cleric'),point=counter('Cleric');
@@ -50,20 +58,28 @@ export function runLogisticsReference(h,{purifyCargo=true,medicalApproach='range
   }else if(medicalApproach==='ranged-heal'){
     for(const target of ['patient-a','patient-b']){
       need(h.publicView('Cleric').visibleBodies.some(x=>x.id===target),'the actual patient is not visible');
-      h.act('Cleric',{adapterId:'plague:cast',...h.claim('Cleric','Heal'),target});
+      treat('Heal',target);
     }
   }else{
-    h.act('Cleric',{adapterId:'plague:walk',to:'clinic-mid'});h.settle('Cleric');
-    h.act('Cleric',{adapterId:'plague:walk',to:'ward'});h.settle('Cleric');
-    const view=h.publicView('Cleric'),entry=view.position.point,point=view.visibleBodies.find(x=>x.id==='patient-a').point;
-    h.act('Cleric',{adapterId:'plague:step',point:[point[0]+5,point[1]]});
-    // The step spent two seconds. Advance the world out of that window before
-    // requesting a six-second casting occupancy, not a free action refresh.
-    h.settle('Cleric');
-    for(const target of ['patient-a','patient-b','Cleric'])h.act('Cleric',{adapterId:'plague:cast',...h.claim('Cleric','Lesser Restoration'),target,mode:'plague'});
-    h.act('Cleric',{adapterId:'plague:step',point:entry});h.settle('Cleric');
-    h.act('Cleric',{adapterId:'plague:walk',to:'clinic-mid'});h.settle('Cleric');
-    h.act('Cleric',{adapterId:'plague:walk',to:'clinic'});h.settle('Cleric');
+    // Preserve the historical waypoint stops only in the P2 comparison. For
+    // the managed itinerary use the same points, attempting each actual leg in
+    // the current window; retry a movement budget refusal once, not other gaps.
+    const id='Cleric',elapsed=h.scope.actionTiming==='elapsed-work';
+    const local=(d,oldStop)=>{
+      if(!elapsed&&h.session.currentTurn(id)){
+        try{h.session.quotes(id,d);}catch(e){
+          if(e.code!=='PLAGUE_LOCAL_WINDOW')throw e;
+          h.settle(id);
+        }
+      }
+      h.act(id,d);if(elapsed&&oldStop)h.settle(id);
+    };
+    const walk=to=>local({adapterId:'plague:walk',to},true);
+    walk('clinic-mid');walk('ward');
+    const view=h.publicView(id),entry=view.position.point,point=view.visibleBodies.find(x=>x.id==='patient-a').point;
+    local({adapterId:'plague:step',point:[point[0]+5,point[1]]},false);
+    for(const target of ['patient-a','patient-b',id])treat('Lesser Restoration',target,{mode:'plague'});
+    local({adapterId:'plague:step',point:entry},true);walk('clinic-mid');walk('clinic');
   }
   travel(h,ids,'granary');
   const point=counter('Cleric');for(const id of ids)drop(id,carry(id),point);

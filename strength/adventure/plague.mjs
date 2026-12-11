@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {openParty} from './party_source.mjs';
 import {Actor,Dice} from './native.mjs';
 import {AdventureSession} from './plague-session.mjs';
+import {bindActionTiming,withCastingMagic} from './managed_action_timing.mjs';
 import {registerOwnTurns} from './plague-own-turns.mjs';
 import {healAmount} from './plague-native.mjs';
 import {createCastingInventory} from './casting_inventory.mjs';
@@ -23,7 +24,7 @@ const SPELLS=new Set(['Heal','Lesser Restoration','Greater Restoration','Cure Wo
 const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 
 export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',foodPounds=120,medicineDoses=2,
-  contaminatedFood=false,includeNutritionWitness=false,voice=true}={}){
+  contaminatedFood=false,includeNutritionWitness=false,voice=true,actionTiming='turn-point'}={}){
   need(['near-line','split-line'].includes(layout)&&['reserve','patients'].includes(medicalDemand)&&
     typeof contaminatedFood==='boolean'&&typeof includeNutritionWitness==='boolean','unreviewed project variant');
   const ids=[...ORIGINAL,...(includeNutritionWitness?['Druid']:[])],dice=new Dice(seed);
@@ -155,7 +156,9 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
       level=next;
     }});
   }
-  const turns=registerOwnTurns(party);for(const id of ids)turns.manage(id);
+  const turns=withCastingMagic(registerOwnTurns(party),id=>!body(id).con);
+  for(const id of ids)turns.manage(id);
+  const timing=bindActionTiming(actionTiming,turns,id=>!moving.has(id)&&!occupations.has(id));
   const permit=ctx=>activeEffect===ctx;
   const effect=(ctx,fn)=>{need(!activeEffect,'nested source effect');activeEffect=ctx;try{return fn();}finally{activeEffect=null;}};
   const observe=(ctx,id,facts)=>{
@@ -312,7 +315,11 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
     need([...ids,...npc.keys()].every(other=>{const p=actorPosition(other);return other===id||body(other).dead||!p.known||
       Math.abs(p.point[0]-toPoint[0])>=5||Math.abs(p.point[1]-toPoint[1])>=5;}),'cannot finish in another living creature space');
     const feet=distance(fromPoint,toPoint),cost=feet*(prone.has(id)?2:1),turn=session.currentTurn(id),duration=Math.ceil(cost/speed(id)*6);
-    need(feet>0&&turn&&movementRemaining(id)>=cost&&clock()+duration<=turn.at+6,'insufficient actual own-turn movement or time; split the path');
+    need(feet>0&&turn,'positive local movement needs an actual own turn');
+    if(movementRemaining(id)<cost||clock()+duration>turn.at+6){
+      const message=movementRemaining(id)<cost?'insufficient actual own-turn movement':'timing gap: this integral-second movement segment does not fit before window close';
+      throw Object.assign(Error(message),{code:'PLAGUE_LOCAL_WINDOW'});
+    }
     return {from,to,fromPoint,toPoint,feet,cost,turn:turn.id,duration};
   }
   const localPrecheck=(o,d)=>({channel:'movement',duration:localPath(o.actorId,d).duration,payment:null,onInterrupt:true});
@@ -360,10 +367,18 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
     })}));
 
   function claimOf(d){return {spell:d.spell,grantId:d.grantId,route:d.route,...(d.rank===undefined?{}:{rank:d.rank})};}
-  function currentCast(id,d){
+  function castPrices(id,d){
     const m=member(id);need(m&&ordinary(id),'actual caster cannot act in this context');
     need(SPELLS.has(d.spell),'execution gap: this legally selectable spell has no bound effect in the logistics slice');
-    const claim=claimOf(d),q=m.io.enumerate({actorId:id,claim},m.io.snapshot())[0];need(q,'no current source casting payment');
+    const prices=m.io.enumerate({actorId:id,claim:claimOf(d)},m.io.snapshot());
+    need(prices.length,'no current source casting payment');return prices;
+  }
+  const exactClaim=({cost:{spell,grantId,route,rank}})=>({spell,grantId,route,rank});
+  function currentCast(id,d){
+    need(d.route!=null,'choose a concrete casting route');
+    // A specified family without a rank defaults to the first payable rank.
+    // The plan passed back to Session always has *both* selectors filled in.
+    const [q]=castPrices(id,d);
     if(['Heal','Lesser Restoration','Greater Restoration','Cure Wounds','Healing Word','Mage Armor'].includes(d.spell)){
       need(body(d.target)&&!body(d.target).dead,'target is not a current living creature');
       const range=['Heal','Healing Word'].includes(d.spell)?60:5;
@@ -377,17 +392,19 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
     if(d.spell==='Create Food and Water')need(places[d.at]&&!d.at.startsWith('road:')&&Array.isArray(d.point)&&d.point.length===2&&d.point.every(Number.isFinite)&&
       distance(actorPosition(id).point,d.point)<=30&&distance(places[d.at].center,d.point)<=30,
       'execution gap: food must be placed on the actual nearby authored open ground');
-    return {claim:{...claim,rank:q.cost.rank},cost:q.cost};
+    return {claim:exactClaim(q),cost:q.cost};
   }
   adapters.push(adapter('plague:cast',REFKEY('individual-cures'),{
-    precheck(o,d){const c=currentCast(o.actorId,d);return {channel:c.cost.channel,duration:c.cost.duration,
-      payment:{timing:'start',claim:c.claim},onInterrupt:true};},
+    castClaims:(id,d)=>castPrices(id,d).map(exactClaim),
+    castingContinues:(id,actionId)=>able(id)&&sourceCasts.get(actionId)?.marker===body(id).con,
+    precheck(o,d){const c=currentCast(o.actorId,d);return timing.cast(o.actorId,c.cost,{channel:c.cost.channel,duration:c.cost.duration,
+      payment:{timing:'start',claim:c.claim},onInterrupt:true});},
     begin:()=>({ok:true,apply:true}),resolve:()=>({ok:true,apply:true}),interrupt:()=>({ok:true,apply:true}),
     apply(ctx){effect(ctx,()=>{
       const m=member(ctx.actorId),a=m.actor,d=ctx.attempt;
       if(ctx.phase==='begin'){
         need(ctx.paid,'unpaid source spell');
-        const marker=ctx.plan.duration>6?{kind:'plague-casting',actionId:ctx.actionId}:null;
+        const marker=ctx.plan.castingMagic?{kind:'plague-casting',actionId:ctx.actionId}:null;
         if(marker){need(!a.con,'execution gap: replacing an existing unbound concentration effect');a.con=marker;
           occupations.set(m.id,{kind:'casting',actionId:ctx.actionId});}
         sourceCasts.set(ctx.actionId,{actorId:m.id,marker,claim:ctx.plan.payment.claim});
@@ -486,7 +503,8 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
   adapters.push(adapter('plague:administer',REFKEY('XDMG:Using a Potion'),{
     precheck(o,d){const x=inventory.inspect(d.itemId);need(ordinary(o.actorId)&&body(o.actorId).bonus&&x?.alive&&x.holder===o.actorId&&
       x.held&&stock.usable(x)&&x.contents.uid===SUPPLY.elixir&&body(d.target)&&!body(d.target).dead&&within(o.actorId,d.target,5),
-      'no actual held curative dose, target contact or Bonus Action');return {channel:'bonus',duration:6,payment:null,onInterrupt:true};},
+      'no actual held curative dose, target contact or Bonus Action');return timing.item(o.actorId,'plague:administer',
+        {channel:'bonus',duration:6,payment:null,onInterrupt:true});},
     begin:()=>({ok:true,apply:true}),resolve:()=>({ok:true,apply:true}),interrupt:()=>({ok:true,apply:true}),apply(ctx){effect(ctx,()=>{
       if(ctx.phase==='begin'){body(ctx.actorId).bonus=false;stock.consume(ctx,ctx.attempt.itemId,1,'administer-dose');
         sourceCasts.set(ctx.actionId,{item:true,actorId:ctx.actorId,target:ctx.attempt.target});return;}
@@ -506,12 +524,18 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
       'name actual food and water objects');
     const food=inventory.inspect(d.foodId),water=d.waterIds.map(x=>inventory.inspect(x));
     need(food?.contents?.uid!==SUPPLY.berry,'use the actual Bonus Action to eat a Goodberry, not the ordinary meal');
-    need(stock.usable(food)&&stock.nutrition(food)>=1&&within(id,d.foodId,5)&&water.every(x=>stock.usable(x)&&x.contents.uid===SUPPLY.water&&within(id,x.id,5))&&
+    need(stock.mealDays(food)>=1&&within(id,d.foodId,5)&&water.every(x=>stock.mealPortion(x)&&x.contents.uid===SUPPLY.water&&within(id,x.id,5))&&
       water.reduce((n,x)=>n+x.contents.amount,0)>=8,'insufficient reachable meal and water');
   }
   function recordMeal(ctx,id,r){const n=nutrition.get(id);need(n,'unbound source nutrition subject');
     n.food+=r.foodDays;n.water+=r.waterPints;if(n.food>=1)n.foodLocked=0;if(n.water>=8)n.waterLocked=0;
-    note('actual-meal',{actorId:id,actionId:ctx.actionId,foodDays:r.foodDays,waterPints:r.waterPints,day:n.day});}
+    note('actual-meal',{actorId:id,actionId:ctx.actionId,foodDays:r.foodDays,waterPints:r.waterPints,day:n.day});
+    if(r.infectedFood){
+      const origin='food:'+r.infectedFood,result=disease.expose(ctx,id,origin);
+      note('ingested-infected-food',{actorId:id,actionId:ctx.actionId,itemId:r.infectedFood,result,sourceRef:REFKEY('food-decay')});
+      if(result.status==='infected')queue({at:clock(),kind:'contacts'});
+    }
+  }
   adapters.push(adapter('plague:meal',REFKEY('XPHB:Malnutrition'),{
     precheck(o,d){mealReady(o.actorId,d);return {channel:'exclusive',duration:1200,payment:null,onInterrupt:true};},
     begin:()=>({ok:true,apply:true}),resolve:()=>({ok:true,apply:true}),interrupt:()=>({ok:true,apply:true}),
@@ -531,7 +555,7 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
   adapters.push(adapter('plague:eat-berry',REFKEY('XPHB:Goodberry'),{
     precheck(o,d){const x=inventory.inspect(d.itemId);need((d.target===undefined||d.target===o.actorId)&&ordinary(o.actorId)&&body(o.actorId).bonus&&x?.holder===o.actorId&&
       x.held&&x.contents?.uid===SUPPLY.berry&&stock.usable(x),'only the able eater can eat their own held usable berry with a Bonus Action');
-      return {channel:'bonus',duration:6,payment:null,onInterrupt:true};},begin:()=>({ok:true,apply:true}),
+      return timing.item(o.actorId,'plague:eat-berry',{channel:'bonus',duration:6,payment:null,onInterrupt:true});},begin:()=>({ok:true,apply:true}),
     resolve:()=>({ok:true,apply:true}),interrupt:()=>({ok:true,apply:true}),apply:ctx=>effect(ctx,()=>{
       if(ctx.phase==='begin'){body(ctx.actorId).bonus=false;return;}
       const x=inventory.inspect(ctx.attempt.itemId);
@@ -766,7 +790,7 @@ export function openPlague({seed=1,layout='near-line',medicalDemand='reserve',fo
   }
   return Object.freeze({party,session,inventory,dice,stock,disease,body,position,records,ownTurn,settle,claim,start,act,prepare,
     lastRestEvent:id=>lastRestEvents.get(id)??null,publicView,report,choices:copy(CHOICES),
-    scope:{sourceRules:RULES,rankEligible:false,complete:false,
+    scope:{sourceRules:RULES,actionTiming,rankEligible:false,complete:false,
       timeResolutionSeconds:1,localMovement:'actual integral-second path positions; six-second own action windows, not general out-of-combat turns',
       berryWeightLb:0.01,tomeWeightLb:3,cargoContainer:'Actual 30-lb-capacity Backpacks (5 lb each), an explicit ordinary-loan correction from the design sacks; no floating unheld sack assumption.',
       foodExposure:'Optional P2 spores in the actual 20-ft base receiving court at fixed t45000, using current physical points, not last Session waypoint labels.',

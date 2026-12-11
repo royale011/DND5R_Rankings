@@ -49,6 +49,7 @@ test('four real GR packets: hands, chosen rank, one slotted cast per turn, fifth
     const r=h.start(C,gr({rank}));before[rank-1]--;assert.deepEqual(a.slots,before);assert.equal(stock().quantity,--n);
     assert.throws(()=>h.start(C,attempt(h,'Healing Word',{target:C})),/payment|executable/);
     h.session.advanceTo(r.due);assert.equal(last(h,'exhaustion-treated').actionId,r.actionId);
+    h.settle(C); // the next ranked test is another main and another slot
   }
   assert.throws(()=>h.start(C,gr({rank:5})),/payment|executable/);assert.deepEqual(a.slots,before);
   const di=gr({route:'intervention'});assert.equal(h.act(C,di).status,'completion');assert.deepEqual(a.slots,before);assert.equal(stock().quantity,0);

@@ -1,11 +1,11 @@
 """Cold source 3B logistics/individual-contagion slice; not the whole scored card."""
 from pathlib import Path
 import json,os,shutil,tempfile
-from . import party_edition,plague_choices,plague_rules,turn_rules,custody_events
+from . import party_edition,plague_choices,plague_rules,turn_rules,custody_events,managed_action_timing
 from .rmi_edition import mechanism_session
 from .live_pilot import ROOT,HERE,encode,sha,tree,write,refresh_runtime_manifests
 
-MODULES=('plague.mjs','plague_stock.mjs','plague_disease.mjs','plague_policy.mjs')
+MODULES=('plague.mjs','plague_stock.mjs','plague_disease.mjs','plague_policy.mjs','managed_action_timing.mjs')
 
 def build(work):
     work=Path(work).resolve();party_edition.require(not work.is_relative_to(ROOT),'external plague work required')
@@ -37,7 +37,10 @@ def build(work):
         write(adv/'plague-own-turns.mjs',turn_rules.binding(rel(packet['nativePath']),rel(turns['healing']['path']),turns))
         write(adv/'plague-native.mjs',('export {healAmount} from '+json.dumps(rel(turns['healing']['path']))+';\n').encode())
         shutil.copyfile(HERE/'turn_authority.mjs',adv/'turn_authority.mjs')
-        session,proof=mechanism_session();proof['scope']='Only this derived plague Session: deferred actual world events and native own turns, no query flush.'
+        session,proof=mechanism_session()
+        session=managed_action_timing.session(session)
+        proof.update(scope='Only 3B: order managed points with due world events/completions; no query flush or extra turns.',installedSha256=sha(session))
+        write(adv/'managed-action-timing.json',encode(managed_action_timing.evidence(rules)))
         write(adv/'plague-session.mjs',session);write(adv/'plague-host-evidence.json',encode(proof))
         for name in MODULES:shutil.copyfile(HERE/name,adv/name)
         shutil.copyfile(HERE/'custody_events.mjs',adv/'custody_events.mjs')
@@ -48,6 +51,7 @@ def build(work):
             'scope':'Explicit new initial source choices; real preparation/conjuration still require actual rest events.'}))
         write(adv/'plague-build-evidence.json',encode({'baseFiles':original,'producer':sha(Path(__file__).read_bytes()),
             'rulesProducer':sha((HERE/'plague_rules.py').read_bytes()),'choicesProducer':sha((HERE/'plague_choices.py').read_bytes()),
+            'timingProducer':sha((HERE/'managed_action_timing.py').read_bytes()),
             'sharedInventory':sha((HERE/'casting_inventory.mjs').read_bytes()),
             'dependencyInvocations':sha((HERE/'warlock_invocation_choices.py').read_bytes()),
             'scope':'No old ranking/DPR/weights or original runtime package is overwritten; rankEligible=false.'}))
