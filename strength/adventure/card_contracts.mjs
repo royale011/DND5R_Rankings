@@ -105,10 +105,21 @@ card('3B',139,'cm',"Xanthoria's Defeat",'Production is not a delivered supply li
 card('3C',151,'aud','Recruit the Pirates','Meeting/permission without dispatch or a working route; different sailing windows and occupied shared transport.',
   part('route',50,ever(R('allied-transit','passage','opened-for-party'))),part('ships',50,both(i=>ever(all(R('transport'+i,'voyage','intercepted'),before('ship'+i+'-window'))))));
 const opening=R('rift','passage','opened'), protectedOpen=all(opening,R('opener','ritual','completed-under-protection'));
-const returned=n('since',opening,members('all','danger-team',all(safeArr(M,'home-side',S('rift','passage','opened')),at(M,'home-side'))));
+// Register each actual entrant (including an authenticated initial danger-side
+// snapshot), and reset only that member on real re-entry. Opening another route
+// does not send safe companions back into danger or invalidate their return.
+// The source handler certifies the route/carry/arrival; it need not use this rift.
+const returned=members('all','danger-team',all(
+  n('since',R(M,'evacuation','entered-danger'),safeArr(M,'home-side')),at(M,'home-side')));
 card('3D',161,'jttrc','The Portal Ritual','Finding a route does not open it. Invalid materials or interrupted rite, last member still across, closure too early or within last return round.',
   part('opener',[55,2],ever(protectedOpen)),part('extraction',[55,2],returned),part('origin',[45,2],ever(R('investigation','identified','erosion-source'))),
   part('seal',[45,2],all(S('rift','passage','sealed'),n('lastWhen',R('rift','passage','sealed'),n('previousRound','ritual-origin',returned)))));
+cards['3D'].criteriaRevision={id:'3D-member-danger-entry-v1',confirmedOn:'2026-12-11',executionBound:false,
+  historyAnchor:'Each fixed danger-team member: evacuation/entered-danger from actual entry or an authenticated initial danger-side snapshot.',
+  returnReceipt:'Actual source-qualified arrival by any lawful route, after that member\'s latest danger entry, and currently at home-side.',
+  preservedTiming:'Three-round protected ritual; actual final closure in a later real round than the last return.',
+  sourceBoundary:'The scene must prove full identity roster, action/material/cooldown/route/carry and a genuine open-to-closed completion before its actual deadline. Queries, declarations and a repeated closed-state report grant no receipt.',
+  unresolvedMapping:'Which rift is the transport door versus the regional incursion remains a scene-source question. No Sleeping Stone restoration requirement or regional-cure claim is added.'};
 card('3E',173,'rot','Performing the Ritual','Ten effective rounds, five different actual NPCs spending their own actions per round, reset after two insufficient rounds. The Session deadline must be the authored cutoff, not a simulation iteration limit.',
   part('prisoners',30,members('all','prisoners',safeArr(M,'safe',n('ritualPending')))),part('stop',60,n('ritualStopped')),
   part('reinforcement',10,ever(all(R('allies','engagement','reinforcements'),past(ever(all(before('assault'),R('allies','received','intelligence'))))))));

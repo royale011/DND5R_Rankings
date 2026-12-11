@@ -300,15 +300,83 @@ test('3C: claims in information and declaration do not operate the fleet; separa
     {...act(5,'hero'),declaration:{success:true,effects:[read('allied-transit','passage','opened-for-party')]},information:[{...read('allied-transit','passage','opened-for-party'),sourceRef:src}]},world(6,read('transport2','voyage','intercepted'))]});
   check(r,'route',false);check(r,'ships',.5);
 });
-test('3D: require opening, each dangerous-side evacuee and seal in a later round',()=>{
-  const opts={entities:['first','last'].map(person),zones:['home-side'],groups:{'danger-team':['first','last']},times:{'ritual-origin':0},steps:[world(0,read('investigation','identified','erosion-source'),read('rift','passage','interrupted'),read('opener','ritual','incomplete')),
-    world(6,read('rift','passage','opened'),read('opener','ritual','completed-under-protection')),world(7,move('start','home-side','first')),world(13,move('start','home-side','last')),
-    world(14,read('rift','passage','sealed'))]};
+// Fixed actual identities. Initial entry readings certify these entities'
+// declared danger-side snapshot; they are not player actions or extra checks.
+const breachRoster=Object.freeze(['first','middle1','middle2','last']);
+const dangerEntry=id=>read(id,'evacuation','entered-danger');
+function breachFixture({steps=[],initialZone='danger-side',extra=[]}={}){
+  const entities=[...breachRoster,...extra].map(id=>({id,kind:'passenger',zone:initialZone}));
+  return {entities,zones:['danger-side','home-side','other-safe'],groups:{'danger-team':[...breachRoster]},times:{'ritual-origin':0},end:4000,
+    steps:[world(0,read('rift','passage','opened'),read('opener','ritual','completed-under-protection'),read('investigation','identified','erosion-source'),
+      ...breachRoster.map(id=>read(id,'evacuation',entities.find(x=>x.id===id).zone==='danger-side'?'entered-danger':'not-entered'))),...steps]};
+}
+const breachHome=()=>breachRoster.map((id,i)=>world([7,9,11,17][i],move('danger-side','home-side',id)));
+const breachEarly=()=>[world(6,read('rift','passage','sealed')),...breachHome()];
+// A genuine source-qualified reopening after an assumed elapsed 1h cooldown
+// and before this fixture's deadline. This does not grant such a real window,
+// reset resources, or execute a Hammock/alternate-return mechanism.
+const breachReopen=()=>world(3600,read('rift','passage','opened'));
+const breachReenter=()=>world(3601,move('home-side','danger-side','last'),dangerEntry('last'));
+const breachBack=()=>world(3607,move('danger-side','home-side','last'));
+const breachClose=at=>world(at,read('rift','passage','sealed'));
+test('3D: criteria revision keeps the original weights and declares the source boundary',()=>{
+  const c=cardContract('3D');assert.equal(c.criteriaRevision.id,'3D-member-danger-entry-v1');assert.equal(c.criteriaRevision.executionBound,false);
+  assert.deepEqual(c.parts.map(p=>p.weight),[[55,2],[55,2],[45,2],[45,2]]);
+  assert.match(c.criteriaRevision.preservedTiming,/Three-round/);assert.match(c.criteriaRevision.preservedTiming,/later real round/);
+  assert.match(c.criteriaRevision.unresolvedMapping,/No Sleeping Stone restoration requirement/);
+});
+test('3D: require actual opening, every initial dangerous-side member and later-round closure',()=>{
+  const opts=breachFixture({steps:[world(6,read('rift','passage','opened'),read('opener','ritual','completed-under-protection')),
+    ...breachHome(),breachClose(18)]});
+  opts.steps[0].effects=opts.steps[0].effects.map(x=>x.subject==='rift'?read('rift','passage','interrupted'):
+    x.subject==='opener'?read('opener','ritual','incomplete'):x);
   check(run('3D',{...opts,steps:opts.steps.slice(0,1)}),'opener',false);
-  check(run('3D',{...opts,steps:opts.steps.filter((_,i)=>i!==3)}),'extraction',false);
-  let r=run('3D',opts);check(r,'extraction',true);check(r,'seal',false);
-  opts.steps.at(-1).at=18;r=run('3D',opts);check(r,'seal',true);
-  opts.steps.push(world(24,read('rift','passage','opened')),world(25,read('rift','passage','sealed')));check(run('3D',opts),'seal',false);
+  check(run('3D',{...opts,steps:opts.steps.filter(x=>x.at!==17)}),'extraction',false);
+  const r=run('3D',opts);check(r,'opener',true);check(r,'extraction',true);check(r,'seal',true);
+});
+test('3D: lawful alternate return after an early closure gives extraction, not a retroactive safe closure',()=>{
+  const r=run('3D',breachFixture({steps:breachEarly()}));check(r,'extraction',true);check(r,'seal',false);
+});
+test('3D: early closure can be repaired by actual lawful return, reopening and a later real closure',()=>{
+  const r=run('3D',breachFixture({steps:[...breachEarly(),breachReopen(),breachClose(3606)]}));
+  check(r,'extraction',true);check(r,'seal',true);
+});
+test('3D: a fixed member actually re-entering and not returning still blocks extraction and safe closure',()=>{
+  const r=run('3D',breachFixture({steps:[...breachEarly(),breachReopen(),breachReenter(),breachClose(3606)]}));
+  check(r,'extraction',false);check(r,'seal',false);
+});
+test('3D: a re-entrant returned in the closing round has not satisfied the next-round condition',()=>{
+  const r=run('3D',breachFixture({steps:[...breachEarly(),breachReopen(),breachReenter(),breachBack(),breachClose(3608)]}));
+  check(r,'extraction',true);check(r,'seal',false);
+});
+test('3D: only the real re-entrant must return again; safe companions need no repeated dangerous trip',()=>{
+  const r=run('3D',breachFixture({steps:[...breachEarly(),breachReopen(),breachReenter(),breachBack(),breachClose(3612)]}));
+  check(r,'extraction',true);check(r,'seal',true);
+});
+test('3D: reopening without any new entrant preserves the completed evacuation',()=>{
+  const r=run('3D',breachFixture({steps:[...breachHome(),breachClose(18),breachReopen(),breachClose(3606)]}));
+  check(r,'extraction',true);check(r,'seal',true);
+});
+test('3D: current extraction becomes false on later independent re-entry; an already valid closure stays closed',()=>{
+  const r=run('3D',breachFixture({steps:[...breachHome(),breachClose(18),world(20,move('home-side','danger-side','last'),dangerEntry('last'))]}));
+  check(r,'extraction',false);check(r,'seal',true);
+});
+test('3D: a returned alias cannot replace the original missing member in the fixed roster',()=>{
+  const r=run('3D',breachFixture({extra:['last-alias'],steps:[world(7,move('danger-side','home-side','first','middle1','middle2','last-alias')),breachClose(18)]}));
+  check(r,'extraction',false);check(r,'seal',false);
+});
+test('3D: visiting home before ever entering danger is not an evacuation',()=>{
+  const r=run('3D',breachFixture({initialZone:'other-safe',steps:[world(7,move('other-safe','home-side',...breachRoster)),breachClose(18)]}));
+  check(r,'extraction',false);check(r,'seal',false);
+});
+test('3D: declarations and messages cannot forge entry or a real closed-portal receipt',()=>{
+  const claimedEntries=breachRoster.map(dangerEntry);
+  const entry=breachFixture({initialZone:'other-safe',steps:[{...act(1,'hero'),declaration:{success:true,effects:claimedEntries},
+    information:claimedEntries.map(x=>({...x,sourceRef:src}))},world(7,move('other-safe','home-side',...breachRoster)),breachClose(18)]});
+  check(run('3D',entry),'extraction',false);
+  const closed=read('rift','passage','sealed'),closure=breachFixture({steps:[...breachHome(),{...act(18,'hero'),
+    declaration:{success:true,effects:[closed]},information:[{...closed,sourceRef:src}]}]});
+  const r=run('3D',closure);check(r,'extraction',true);check(r,'seal',false);
 });
 function ritual(rounds,{omitOther=false,worldChant=false}={}){
   const npcs=Array.from({length:5},(_,i)=>'npc'+i),steps=[world(0,read('summoning','site','intact'))];
