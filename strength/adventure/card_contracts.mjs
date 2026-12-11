@@ -135,10 +135,15 @@ const truce=all(...['trade-authority','hostage-authority'].map(id=>n('issued',id
 // permission still needs the matching actual outcome, in its own time window.
 const authorized=(authority,permission)=>any(n('actorIs',authority),
   n('issued',A,permission,'agreed-scope-in-force',authority));
-card('4B',198,'aud',"A Coward's Proposal",'Actual authorities or their currently authorized delegates must perform the full agreed result before its window. Delegation is per actor, task and scope; promises, impersonation, expired/revoked authority and partial execution do not count. Both ceasefires and next-day performance remain required.',
+card('4B',198,'aud',"A Coward's Proposal",'Trade requires full, timely performance by the actual authority or its currently authorized delegate. Hostages must actually leave custody before their window; direct rescue needs no faction authorization. Mere access, promises, illusions, claims and partial release do not count. Both actual ceasefires and next-day agreed-scope safety remain required.',
   part('trade',25,ever(all(authorized('trade-authority','trade-authorization'),R('trade-road','access','agreed-scope'),before('trade-window')))),
-  part('hostage',25,ever(all(authorized('hostage-authority','hostage-authorization'),R('hostage','custody','released'),before('hostage-window')))),
+  part('hostage',25,ever(all(R('hostage','custody','released'),before('hostage-window')))),
   part('truce',50,all(truce,ever(all(truce,from('next-day'),R('protected-area','inspection','safe-agreed-scope'))),S('protected-area','inspection','safe-agreed-scope'))));
+cards['4B'].criteriaRevision={id:'4B-actual-hostage-release-v1',confirmedOn:'2026-12-11',
+  authority:'user-confirmed project interpretation',executionBound:false,
+  hostageOutcome:'A committed hostage/custody/released reading before hostage-window certifies actual release of the full agreed scope, whether by direct rescue or release by the faction or its delegate.',
+  sourceBoundary:'The scene mechanism must verify actual identities, the full agreed hostage roster, and actual escape from custody, including relevant locks, guards and transport. Access alone, declarations and ordinary or undelivered messages cannot produce this reading.',
+  independentTruce:'Hostage release does not prove either faction actually kept the ceasefire or the agreed area was safe the next day.'};
 card('4C',210,'tofw','Portal to Xaos','Lead/rear units are separate from 1,000 distinct main passengers. Capacity, return trips and admission matter, not nominal spell capacity.',
   part('guards',55,mean(...['vanguard','rearguard'].map(id=>safeArr(id,'safe-destination',S(id,'transit','safe'))))),
   {...part('main',45,members('mean','main-column',all(safeArr(M,'reception',n('withinDay','evacuation-start')),at(M,'reception')),1000)),

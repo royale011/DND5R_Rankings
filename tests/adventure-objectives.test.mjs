@@ -425,12 +425,25 @@ function delegatedCase({tradeIssuer='trade-authority',hostageIssuer='hostage-aut
     {...act(13,hostagePerformer,read('hostage','custody',hostageResult)),duration:6,channel:'exclusive'},
     world(50,read('protected-area','inspection','safe-agreed-scope')),...updates].sort((a,b)=>a.at-b.at)};
 }
-test('4B: actual authorities and currently authorized delegates receive equal result credit',()=>{
+test('4B: direct rescue, faction release and authorized delegate release earn the same 25%',()=>{
+  const c=cardContract('4B');assert.deepEqual(c.parts.map(p=>[p.id,p.weight]),[['trade',[25,1]],['hostage',[25,1]],['truce',[50,1]]]);
+  assert.equal(c.criteriaRevision.confirmedOn,'2026-12-11');assert.equal(c.criteriaRevision.executionBound,false);
+  for(const hostagePerformer of ['hero','hostage-authority','hostage-guard']){
+    const opts=delegatedCase({hostagePerformer,tradeResult:'closed'});
+    // The fixture certifies actual release, not how a PC infiltrates or extracts.
+    // Even a safe next-day inspection does not prove either faction kept a truce.
+    for(const step of opts.steps.filter(s=>[1,2].includes(s.at)))step.effects[0].value='promised';
+    if(hostagePerformer==='hero')opts.steps=opts.steps.filter(s=>s.at!==4);
+    const r=run('4B',opts);check(r,'trade',false);check(r,'hostage',true);check(r,'truce',false);
+    assert.equal(r.value,.25);
+  }
+});
+test('4B: actual trade authority and currently authorized trade delegate receive equal credit',()=>{
   for(const opts of [delegatedCase(),delegatedCase({tradePerformer:'trade-authority',hostagePerformer:'hostage-authority'})]){
     const r=run('4B',opts);check(r,'trade',true);check(r,'hostage',true);check(r,'truce',true);
   }
 });
-test('4B: grants bind actual issuer, performer, task, scope and validity at completion',()=>{
+test('4B: trade grants bind issuer, performer, task, scope and validity; hostage release is independent',()=>{
   const invalid=[
     {tradeIssuer:'hero',hostageIssuer:'hero'},
     {tradeGrantee:'other-helper',hostageGrantee:'other-helper'},
@@ -443,7 +456,7 @@ test('4B: grants bind actual issuer, performer, task, scope and validity at comp
       world(16,read('hostage-guard','hostage-authorization','expired')),
       act(17,'hero',read('hostage-guard','hostage-authorization','agreed-scope-in-force'))]}
   ];
-  for(const opts of invalid){const r=run('4B',delegatedCase(opts));check(r,'trade',false);check(r,'hostage',false);check(r,'truce',true);}
+  for(const opts of invalid){const r=run('4B',delegatedCase(opts));check(r,'trade',false);check(r,'hostage',true);check(r,'truce',true);}
 });
 test('4B: permission alone, partial fulfillment and missed windows are not actual agreed results',()=>{
   for(const opts of [
@@ -452,16 +465,47 @@ test('4B: permission alone, partial fulfillment and missed windows are not actua
     {times:{'trade-window':12,'hostage-window':19}}
   ]){const r=run('4B',delegatedCase(opts));check(r,'trade',false);check(r,'hostage',false);check(r,'truce',true);}
 });
-test('4B: declaration or information cannot forge a delegate authorization; missing authority remains unproven',()=>{
+test('4B: declarations, ordinary information and undelivered messages cannot certify release',()=>{
+  const claimed=read('hostage','custody','released');
+  for(const claim of [
+    {declaration:{success:true,effects:[claimed]}},
+    {information:[{...claimed,sourceRef:src}]},
+    {effects:[read('messenger','delivery','not-received')]},
+    {effects:[read('illusion','custody','released')]}
+  ]){
+    const opts=delegatedCase({hostagePerformer:'hero',hostageResult:'detained'});
+    opts.steps[0].effects.push(read('hostage','custody','detained'));
+    const step=opts.steps.find(s=>s.at===13);step.effects=[];Object.assign(step,claim);
+    const r=run('4B',opts);check(r,'hostage',false);assert.equal(r.value,.75);
+  }
+});
+test('4B: arriving and unlocking the cell without ending custody do not earn release credit',()=>{
+  const opts=delegatedCase({hostagePerformer:'hero',hostageResult:'detained'});
+  opts.zones=['cell'];opts.steps[0].effects.push(read('hostage','custody','detained'));
+  opts.steps.splice(5,0,act(5,'hero',move('start','cell','hero')));
+  check(run('4B',opts),'hostage',false);
+  opts.steps.find(s=>s.at===13).effects.push(read('cell-lock','mechanism','unlocked'));
+  check(run('4B',opts),'hostage',false);
+});
+test('4B: direct rescue must finish strictly before the same hostage window',()=>{
+  for(const [cutoff,expected] of [[20,true],[19,false],[18,false]]){
+    const opts=delegatedCase({hostagePerformer:'hero',times:{'hostage-window':cutoff}});
+    const {s}=scene(opts);
+    assert.ok(s.audit().some(e=>e.type==='completion' && e.actorId==='hero' && e.at===19 &&
+      e.effects.some(o=>o.subject==='hostage' && o.field==='custody' && o.value==='released')));
+    check(evaluateObjectives(s,cardContract('4B')),'hostage',expected);
+  }
+});
+test('4B: declaration or information cannot forge trade authorization; missing trade authority remains unproven',()=>{
   const opts=delegatedCase();
   for(const step of opts.steps.filter(s=>[3,4].includes(s.at))){
     step.declaration={effects:step.effects,authorized:true};step.information=step.effects.map(e=>({...e,sourceRef:src}));step.effects=[];
   }
-  const denied=run('4B',opts);check(denied,'trade',false);check(denied,'hostage',false);
-  // No read proving either permission or its absence is an implementation gap,
+  const denied=run('4B',opts);check(denied,'trade',false);check(denied,'hostage',true);
+  // No read proving trade permission or its absence is an implementation gap,
   // not a fabricated denial or an awarded delegation.
   opts.steps[0].effects=[];const unknown=run('4B',opts);
-  assert.equal(row(unknown,'trade').value,null);assert.equal(row(unknown,'hostage').value,null);
+  assert.equal(row(unknown,'trade').value,null);check(unknown,'hostage',true);
   assert.equal(unknown.scorable,false);assert.equal(unknown.value,null);
 });
 test('4C: 1,000 separate main-column identities: no credit for nominal capacity, waiting at intake, or repeat arrival',()=>{

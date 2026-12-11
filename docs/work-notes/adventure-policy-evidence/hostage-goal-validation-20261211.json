@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "8504a403eda8e860bcaa2c3a1c488e7cbde39760",
+  "criteriaRevision": "4B-actual-hostage-release-v1",
+  "userDecision": "Actual lawful PC rescue also earns hostage25%; bilateral ceasefire50% unchanged.",
+  "executionBound": false,
+  "rankingEligible": false,
+  "files": [
+    {
+      "path": "strength/adventure/card_contracts.mjs",
+      "beforeSha256": "b0d72aed969211842c05ff8a76b51257f62133e8ef26e9093c97c067314a0652",
+      "afterSha256": "8ef177b843319433c9ba6a93e0fb8f846a2d1c9c7f06d78562dbb0a401ad76d7"
+    },
+    {
+      "path": "tests/adventure-objectives.test.mjs",
+      "beforeSha256": "56d7e67889ffbbb0d472833c51fd1955d125dbf1ed725c537d0618e3ffee5500",
+      "afterSha256": "e4c23a53cffe4df425496142eca5b9d386663f5546a089c5935950b936d063c1"
+    },
+    {
+      "path": "docs/work-notes/2026-12-09-adventure-task-review.md",
+      "beforeSha256": "af3fcaf77406065576a867600dfa01f6838922ecf8944365e79e22d842ba8f16",
+      "afterSha256": "e3d9b84a4c2e556f081b8802c5a6e7b7466fe77975cfef0a1e6b3350e1acbb1b"
+    }
+  ],
+  "rootTests": [
+    {
+      "file": "tests/adventure-objectives.test.mjs",
+      "exitCode": 0,
+      "pass": [
+        "54"
+      ],
+      "fail": [
+        "0"
+      ]
+    },
+    {
+      "file": "tests/adventure-session.test.mjs",
+      "exitCode": 0,
+      "pass": [
+        "13"
+      ],
+      "fail": [
+        "0"
+      ]
+    }
+  ],
+  "comparison": {
+    "unchangedOtherCards": 19,
+    "unchanged4ELevels": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "allWeightsIdentical": true,
+    "tradeAndTruceExpressionsUnchanged": true,
+    "only4BRegionChanged": true,
+    "revision": "4B-actual-hostage-release-v1"
+  },
+  "scope": "Synthetic authenticated outcome events only; not full faction, stealth, rescue, transport, spell execution or new rankings."
+}
