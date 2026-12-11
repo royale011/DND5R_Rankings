@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "c75597ced8978a230142276b83dbf8bf64b8db5d",
+  "rankEligible": false,
+  "complete": false,
+  "formalScore": null,
+  "weights": {
+    "dragon": 45,
+    "threat": 45,
+    "handoff": 10
+  },
+  "scope": "Fixed four19-level actors and seven-entity F2 slice; no F1 or complete enemy policy, threat resolution or crystal handoff",
+  "files": [
+    {
+      "path": "strength/adventure/icecrown_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "b380c7d4d62c0df83e5e680184daa8462efaccf3e6d038f5994feb83eca7bed9"
+    },
+    {
+      "path": "strength/adventure/icecrown_rules.py",
+      "beforeSha256": null,
+      "afterSha256": "723b95341dcd2f53fc568b4ede203ceddc2373f5659075395a1267d88c83023a"
+    },
+    {
+      "path": "strength/adventure/icecrown.mjs",
+      "beforeSha256": null,
+      "afterSha256": "310eb0745419721f9bb87179a0d28be209168d682ad72e96df447083d8756455"
+    },
+    {
+      "path": "strength/adventure/icecrown_npcs.mjs",
+      "beforeSha256": null,
+      "afterSha256": "7669358cf5c431fe567ccbcad380e99341e21904c11a14a9ff2c95e2afb13ea1"
+    },
+    {
+      "path": "strength/adventure/icecrown_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "a8cb1d323f674d88dcb38cca03e9e93f919b6bc3797920a4d9e9b2c660e4e0eb"
+    },
+    {
+      "path": "strength/adventure/icecrown_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "7deb6b87da88d1d50e7f8d33cbeafa6c7e684e1186c8c2d5deab5116b147fc21"
+    },
+    {
+      "path": "strength/adventure/icecrown.md",
+      "beforeSha256": null,
+      "afterSha256": "c5a6f5b5335ecd65751eb68cc9b93a23b9ae3461d7ef8342c350e4f8f6140072"
+    },
+    {
+      "path": "tests/test_adventure_icecrown.py",
+      "beforeSha256": null,
+      "afterSha256": "9ef0326a6160fee026ad54288efd22a28b6ec79488a089884bebc2d4f8b1bb24"
+    },
+    {
+      "path": "tests/adventure_icecrown.mjs",
+      "beforeSha256": null,
+      "afterSha256": "7538db8edd958cfc9e8cef010a3b22cfc08481e80a7712ecdc26f88b6c114aa9"
+    },
+    {
+      "path": "strength/adventure/icecrown_sources.json",
+      "beforeSha256": null,
+      "afterSha256": "83b794067c7b3906c08387b5737f3fbb396adea6b8bae1abc619e8e9b25c4888"
+    },
+    {
+      "path": "tests/adventure_icecrown_boundaries.mjs",
+      "beforeSha256": null,
+      "afterSha256": "45624c2b46f652601e6967ce0ec3059657262011f8ae2ce69763fc6ece03ea4b"
+    },
+    {
+      "path": "tests/test_adventure_icecrown_boundaries.py",
+      "beforeSha256": null,
+      "afterSha256": "69c9edd4871a6a51208962961ddddcd858b1bd9286a857939e4cced3872a30ee"
+    },
+    {
+      "path": "tools/audit_icecrown.py",
+      "beforeSha256": null,
+      "afterSha256": "66fbac42ad6fbe35c930a508bfc23d8c4b4e93fb7abc6f9345fef551e5166892"
+    },
+    {
+      "path": "tests/adventure_icecrown_audit.mjs",
+      "beforeSha256": null,
+      "afterSha256": "7dbef14f5cbb00f74144096d654f83b7abe944b2ff1bfff9e57053f60c31e848"
+    }
+  ],
+  "validation": {
+    "cpu": 0,
+    "pool": 1,
+    "englishJson": 544,
+    "inputs": {
+      "strength/adventure/icecrown.md": "c5a6f5b5335ecd65751eb68cc9b93a23b9ae3461d7ef8342c350e4f8f6140072",
+      "strength/adventure/icecrown.mjs": "310eb0745419721f9bb87179a0d28be209168d682ad72e96df447083d8756455",
+      "strength/adventure/icecrown_edition.py": "b380c7d4d62c0df83e5e680184daa8462efaccf3e6d038f5994feb83eca7bed9",
+      "strength/adventure/icecrown_geometry.mjs": "a8cb1d323f674d88dcb38cca03e9e93f919b6bc3797920a4d9e9b2c660e4e0eb",
+      "strength/adventure/icecrown_npcs.mjs": "7669358cf5c431fe567ccbcad380e99341e21904c11a14a9ff2c95e2afb13ea1",
+      "strength/adventure/icecrown_policy.mjs": "7deb6b87da88d1d50e7f8d33cbeafa6c7e684e1186c8c2d5deab5116b147fc21",
+      "strength/adventure/icecrown_rules.py": "723b95341dcd2f53fc568b4ede203ceddc2373f5659075395a1267d88c83023a",
+      "strength/adventure/icecrown_sources.json": "83b794067c7b3906c08387b5737f3fbb396adea6b8bae1abc619e8e9b25c4888",
+      "tests/test_adventure_icecrown.py": "9ef0326a6160fee026ad54288efd22a28b6ec79488a089884bebc2d4f8b1bb24",
+      "tests/test_adventure_icecrown_boundaries.py": "69c9edd4871a6a51208962961ddddcd858b1bd9286a857939e4cced3872a30ee",
+      "tests/adventure_icecrown.mjs": "7538db8edd958cfc9e8cef010a3b22cfc08481e80a7712ecdc26f88b6c114aa9",
+      "tests/adventure_icecrown_boundaries.mjs": "45624c2b46f652601e6967ce0ec3059657262011f8ae2ce69763fc6ece03ea4b"
+    },
+    "auditInputs": {
+      "tools/audit_icecrown.py": "66fbac42ad6fbe35c930a508bfc23d8c4b4e93fb7abc6f9345fef551e5166892",
+      "tests/adventure_icecrown_audit.mjs": "7dbef14f5cbb00f74144096d654f83b7abe944b2ff1bfff9e57053f60c31e848",
+      "strength/adventure/icecrown.md": "c5a6f5b5335ecd65751eb68cc9b93a23b9ae3461d7ef8342c350e4f8f6140072"
+    },
+    "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "documents": 16,
+    "objects": 74,
+    "adventure_icecrown": {
+      "checks": 9,
+      "edition": "5953c142ecc579a352bfa2ae1176a9da286c9ea6ce4af29373340ea0c4d3d4d6",
+      "parent": "0096c3555951a8248775d4271b04708bf1bbcf5a49102c9dc05b51f64373707f",
+      "rankEligible": false,
+      "massHp": [
+        88,
+        69,
+        222,
+        188,
+        156,
+        126,
+        93,
+        62
+      ]
+    },
+    "adventure_icecrown_boundaries": {
+      "boundaryChecks": 10,
+      "rankEligible": false
+    },
+    "adventure_icecrown_audit": {
+      "groups": {
+        "damage": {
+          "zero": [
+            0,
+            100,
+            true,
+            0,
+            0,
+            false
+          ],
+          "bolts": [
+            [
+              47,
+              true,
+              0,
+              77,
+              false,
+              0,
+              1,
+              false
+            ],
+            [
+              41,
+              true,
+              0,
+              57,
+              false,
+              0,
+              2,
+              false
+            ]
+          ],
+          "below": [
+            0,
+            147,
+            false,
+            0,
+            2,
+            false
+          ],
+          "atMassive": [
+            0,
+            307,
+            false,
+            0,
+            1,
+            true
+          ]
+        },
+        "conditions": {
+          "saves": [
+            {
+              "mode": "awake",
+              "str": false,
+              "view": true,
+              "raw": 47,
+              "passed": false,
+              "lost": 23
+            },
+            {
+              "mode": "incapacitated",
+              "str": false,
+              "view": true,
+              "raw": 47,
+              "passed": false,
+              "lost": 47
+            },
+            {
+              "mode": "unconscious",
+              "str": true,
+              "view": false,
+              "raw": 47,
+              "passed": false,
+              "lost": 47
+            }
+          ],
+          "rends": {
+            "incapacitated": [
+              [
+                "Valithria",
+                12,
+                27,
+                5
+              ],
+              [
+                "Valithria",
+                11,
+                25,
+                5
+              ],
+              [
+                "Valithria",
+                3,
+                0,
+                5
+              ],
+              [
+                "Wizard",
+                9,
+                27,
+                5
+              ],
+              [
+                "Rogue",
+                11,
+                18,
+                5
+              ],
+              [
+                "lich-west",
+                10,
+                21,
+                5
+              ]
+            ],
+            "unconscious": [
+              [
+                "Valithria",
+                13,
+                43,
+                5
+              ],
+              [
+                "Valithria",
+                9,
+                39,
+                5
+              ],
+              [
+                "Valithria",
+                10,
+                42,
+                5
+              ],
+              [
+                "Wizard",
+                10,
+                50,
+                5
+              ],
+              [
+                "Rogue",
+                18,
+                46,
+                5
+              ],
+              [
+                "lich-west",
+                20,
+                41,
+                5
+              ]
+            ]
+          }
+        },
+        "casting": {
+          "materialHeld": [
+            "Wizard-pouch",
+            "leather"
+          ],
+          "materialPaid": 1,
+          "silentWest": [
+            [
+              "Wizard",
+              3
+            ]
+          ],
+          "trueSightDistance": 45,
+          "dreamCleric": "Dream"
+        },
+        "turns": {
+          "steps": 21,
+          "reactions": 8,
+          "ledger": [
+            [
+              1,
+              "lich-west",
+              [
+                "Wizard",
+                3
+              ]
+            ],
+            [
+              1,
+              "Cleric",
+              [
+                "Cleric",
+                9
+              ]
+            ],
+            [
+              2,
+              "lich-west",
+              [
+                "Wizard",
+                3
+              ],
+              [
+                "Warlock",
+                5
+              ]
+            ]
+          ]
+        },
+        "resume": {
+          "parts": [
+            [
+              8,
+              1,
+              8,
+              3
+            ],
+            [
+              1,
+              1,
+              1,
+              8,
+              8,
+              1
+            ]
+          ],
+          "steps": 140,
+          "semanticHash": "ff33cf4313efa8123d231ec364e9d9b4bb379c27b359169203bc09a8711dce09",
+          "clock": 119,
+          "returns": 19,
+          "return49": true,
+          "clearDue": [
+            [
+              "Wizard",
+              2
+            ],
+            [
+              "Cleric",
+              2
+            ],
+            [
+              "Warlock",
+              2
+            ]
+          ],
+          "clear": [
+            [
+              6,
+              "Wizard"
+            ],
+            [
+              10,
+              "Cleric"
+            ],
+            [
+              11,
+              "Warlock"
+            ]
+          ],
+          "deadReturns": [
+            [
+              10,
+              "Warlock"
+            ],
+            [
+              11,
+              "Cleric"
+            ]
+          ]
+        }
+      },
+      "findings": []
+    },
+    "sourceRejection": "uncommitted public source: 5etools-src/data/class/class-priest.json",
+    "seconds": 8.917
+  },
+  "validationScope": "Original9, permanent10 and five independent groups in a clean offline Cold checkout; not success-rate sampling or a full adventure score",
+  "originalProbeUnmodifiedSha256": "7dbef14f5cbb00f74144096d654f83b7abe944b2ff1bfff9e57053f60c31e848",
+  "priorFailuresPreserved": [
+    "source evidence omitted from private-only builder",
+    "stable zeroHP ignores damage",
+    "invisible or missingS permits Counterspell",
+    "technical budget changes policy",
+    "Incapacitated incorrectly removes perception",
+    "adjacent Unconscious Rend uses ordinary attack"
+  ],
+  "publicAuditCommand": "python tools/audit_icecrown.py --out /tmp/icecrown-audit.json"
+}
