@@ -11,7 +11,7 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   const people=new Map(),bodies=new Map(),stock=new Map(),creators=new Map(),views=new Map(),events=[];
   const wizardBooks=new Map(),bookOwners=new Set(),reservations=new Map(),evidenceTokens=new Map();
   const custodyOwner=Object.freeze({});
-  let revision=0,serial=0,session=null;
+  let revision=0,serial=0,quantitySerial=0,session=null;
   const now=()=>{const at=clock();check(!session||session.now===at,'competing inventory clock');return at;};
   const atActor=id=>session?session.position(id).at:locate(id);
   for(const raw of actors){
@@ -125,6 +125,116 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
       check(!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
       actorCustody.set(actor,{inventory:views.get(id),io:null});bodies.set(id,actor);
     },
+    quantityPayments(id,actor,host,definition){
+      const identity=()=>{
+        const bound=actorCustody.get(actor);
+        check(actor instanceof Actor&&bodies.get(id)===actor&&actor.p.adventureActorId===id&&
+          session===host&&bound?.inventory===views.get(id)&&host.ownsActorIO(id,bound.io)&&
+          host.position(id).kind==='actor','quantity payment needs the original Actor/IO and the same bound Session');
+        return bound.io;
+      };
+      identity();
+      check(definition&&text(definition.unit)&&Array.isArray(definition.uids)&&definition.uids.length>0&&definition.uids.every(text)&&
+        Array.isArray(definition.sourceRefs)&&definition.sourceRefs.length>0&&definition.sourceRefs.every(text),
+        'ordinary quantity needs an explicit source/unit definition');
+      const def=copy(definition),tickets=new WeakMap();
+      const reject=(reason,extra={})=>copy({status:'rejected',reason,...extra});
+      const recognized=x=>x?.kind==='plain'&&def.uids.includes(x.uid);
+      function available(itemId,quantity){
+        if(!Number.isSafeInteger(quantity)||quantity<=0)return {status:'invalid',reason:'positive-safe-integer-quantity-required'};
+        const x=stock.get(itemId);
+        if(!x)return {status:'unavailable',reason:'no-current-stock',available:0};
+        exclusiveItem(itemId);
+        if(!recognized(x)||x.quantityUnit!==def.unit)return {status:'gap',reason:'ordinary-item-unit-or-source-unbound'};
+        if(!Number.isSafeInteger(x.quantity)||x.quantity<0)return {status:'gap',reason:'current-quantity-unbound'};
+        if(x.quantity===0)return {status:'unavailable',reason:'insufficient-quantity',available:0};
+        if(!x.alive||x.holder!==id)return {status:'unavailable',reason:'not-in-current-personal-custody',available:0};
+        if(x.quantity<quantity)return {status:'unavailable',reason:'insufficient-quantity',available:x.quantity};
+        return {status:'available',available:x.quantity};
+      }
+      return Object.freeze({
+        view(){
+          identity();const at=now(),own=[...stock.values()].filter(x=>x.alive&&x.holder===id&&recognized(x));
+          const stacks=own.map(x=>({itemId:x.id,quantity:x.quantity,quantityUnit:x.quantityUnit??null,held:x.held}));
+          if(own.some(x=>x.quantityUnit!==def.unit||!Number.isSafeInteger(x.quantity)||x.quantity<0))
+            return copy({status:'gap',actorId:id,at,unit:def.unit,reason:'current-ordinary-unit-quantity-unbound',stacks});
+          const quantity=own.reduce((n,x)=>n+x.quantity,0);
+          if(!Number.isSafeInteger(quantity))return copy({status:'gap',actorId:id,at,unit:def.unit,reason:'aggregate-quantity-unbound',stacks});
+          return copy({status:'known',actorId:id,at,unit:def.unit,quantity,stacks,
+            scope:'Ready personal stock only; no weapon, action, target or item-effect permission.'});
+        },
+        quote({itemId,quantity}={}){
+          const io=identity(),at=now(),a=available(itemId,quantity);
+          if(a.status!=='available')return copy(a);
+          const version=io.snapshot().version;
+          const ticket=Object.freeze({actorId:id,itemId,quantity,unit:def.unit,at});
+          tickets.set(ticket,{itemId,quantity,at,revision,version,used:false});
+          return Object.freeze({status:'quoted',ticket});
+        },
+        commit(ticket){
+          const io=identity(),q=ticket&&typeof ticket==='object'?tickets.get(ticket):null;
+          if(!q)return reject('unknown-quantity-ticket');
+          if(q.used)return reject('quantity-ticket-already-used');
+          if(now()!==q.at)return reject('stale-quantity-clock');
+          if(revision!==q.revision)return reject('stale-inventory-version');
+          if(io.snapshot().version!==q.version)return reject('stale-actor-io-version');
+          const a=available(q.itemId,q.quantity);
+          if(a.status!=='available')return reject(a.reason,{availability:a.status});
+          // Every refusal is above this point. This is a resource transaction,
+          // not an action or attack. The private scene validates its own action
+          // first, then synchronously commits it only after this payment succeeds.
+          const x=stock.get(q.itemId),before=x.quantity,zone=atActor(id);
+          const receipt={id:`quantity:${++quantitySerial}`,actorId:id,itemId:x.id,uid:x.uid,unit:def.unit,
+            quantity:q.quantity,before,after:before-q.quantity,at:q.at,originZone:zone,
+            revisionBefore:revision,revisionAfter:revision+1,sourceRefs:def.sourceRefs,
+            scope:'Expended from ready personal stock only; no attack/effect or permanent destruction is certified.'};
+          x.quantity-=q.quantity;
+          if(x.quantity===0){x.alive=false;x.holder=null;x.zone=null;x.held=false;x.readyStockExhausted=true;}
+          q.used=true;
+          notify('quantity-expended',{...receipt,itemId:x.id,sourceRef:def.sourceRefs[0]});
+          return copy({status:'paid',receipt});
+        },
+        receipts(){identity();now();return copy(events.filter(e=>e.kind==='quantity-expended'&&e.actorId===id&&e.unit===def.unit));}
+      });
+    },
+    custodyEvents(id,actor,host,assess){
+      const identity=()=>{
+        const bound=actorCustody.get(actor);
+        check(actor instanceof Actor&&bodies.get(id)===actor&&actor.p.adventureActorId===id&&
+          session===host&&bound?.inventory===views.get(id)&&host.ownsActorIO(id,bound.io)&&
+          host.position(id).kind==='actor','custody event needs the original Actor/IO and the same bound Session');
+      };
+      identity();check(typeof assess==='function','private source custody assessment required');
+      return Object.freeze({apply(...args){
+        check(args.length===0,'custody event takes no player declaration or certified booleans');identity();
+        const lifeState=()=>[actor.hp,actor.dead,actor.exhaust,actor.p.hp,actor.incapacitated,actor.special?.incapacitated];
+        const at=now(),zone=atActor(id),before=revision,objects=held(id),life=lifeState();
+        objects.forEach(x=>exclusiveItem(x.id));
+        const context=Object.freeze({actor,session:host,actorId:id,at,zone,hands:people.get(id).hands,
+          held:copy(objects.map(x=>({id:x.id,kind:x.kind,uid:x.uid??null,shield:x.shield===true,hands:x.hands,sourceRef:x.sourceRef})))});
+        const decision=assess(context);
+        identity();check(now()===at&&atActor(id)===zone&&revision===before&&lifeState().every((v,i)=>Object.is(v,life[i])),
+          'custody providers must read the current state without changing it');
+        check(decision&&['drop','unchanged','gap'].includes(decision.status),'invalid source custody decision');
+        if(decision.status!=='drop')return copy({...decision,actorId:id,at,zone,ids:[]});
+        const {ids,retainedIds,cause,sourceRefs}=decision;
+        check(Array.isArray(ids)&&Array.isArray(retainedIds)&&text(cause)&&Array.isArray(sourceRefs)&&sourceRefs.length>0&&sourceRefs.every(text)&&
+          ids.length+retainedIds.length===objects.length&&new Set([...ids,...retainedIds]).size===objects.length&&
+          objects.every(x=>ids.includes(x.id)||retainedIds.includes(x.id))&&
+          retainedIds.every(id=>objects.some(x=>x.id===id&&x.shield===true)),
+          'every actual held item must be classified before automatic drops');
+        check(held(id).length===objects.length&&objects.every(x=>stock.get(x.id)===x&&x.alive&&x.holder===id&&x.held),
+          'held collection changed before custody event');
+        // Mutate the complete classified set before notifying source grants.
+        // An unknown shield or body was rejected above with no partial drop.
+        for(const itemId of ids){const x=stock.get(itemId);x.holder=null;x.zone=zone;x.held=false;}
+        for(const itemId of ids)notify('drop',{actorId:id,itemId,holder:null,held:false,zone,
+          automatic:true,cause,sourceRef:sourceRefs[0],sourceRefs});
+        return copy({status:'dropped',actorId:id,at,zone,ids,retainedIds,cause,sourceRefs,
+          revisionBefore:before,revisionAfter:revision,
+          scope:'Actual zone only; the scene still owns exact coordinates, falling/catching and hazards. No armor removal or AC change.'});
+      }});
+    },
     rmiBridge(id,actor){
       check(bodies.get(id)===actor,'RMI inventory requires the original bound Actor');
       return Object.freeze({key:custodyOwner,id,actor,
@@ -237,6 +347,11 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
     check(people.has(id),'unknown inventory actor');if(views.has(id))return views.get(id);
     const view=Object.freeze({read:()=>copy(projection(id)),allows:(spell,c,g)=>components(id,spell,c,g)!==null,
       artificerFocus:()=>copy(artificerFocus(id)),
+      armorHistory(actorId=id){
+        check(actorId===id,'armor history belongs to this actual inventory actor');
+        return copy({actorId:id,donCount:0,since:'this inventory authority was constructed',initialSourceRef:people.get(id).sourceRef,
+          scope:'Ordinary armor is fixed by the initial actor input; this service has no ordinary armor don/doff operation. Any future such operation must update this actual counter.'});
+      },
       readableBook(owner,g){
         const w=wizardBooks.get(id),b=w&&stock.get(w.bookId);
         return owner===id&&!!w&&!!b?.alive&&b.owner===id&&b.holder===id&&(b.held||free(id)>0)&&w.contains(g.resource);
@@ -340,6 +455,18 @@ export function bindCastingIO(inventory,actor,io){
 export function bindRmiInventory(inventory,actor){
   const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'RMI needs the actual shared casting inventory');
   return b.service.rmiBridge(b.id,actor);
+}
+// Authority-only ordinary-unit capability. No raw stock references, no
+// materials/charges/kit uses/RMI access, and no controller or action authority.
+export function bindQuantityInventory({inventory,actor,session,definition}){
+  const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'quantity payment needs the actual inventory view');
+  return b.service.quantityPayments(b.id,actor,session,definition);
+}
+// Authority-only endpoint. Do not give the assessment callback or returned
+// capability to a player/controller, and never mirror these objects in Session.
+export function bindCustodyEventInventory({inventory,actor,session,assess}){
+  const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'custody event needs the actual inventory view');
+  return b.service.custodyEvents(b.id,actor,session,assess);
 }
 export function bindWizardBookCustody({inventory,actor,bookId,contains,allowsFocus}){
   const bound=services.get(inventory);check(bound&&bound.id===actor.p.adventureActorId,'Wizard book needs the unique actual casting inventory');

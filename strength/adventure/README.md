@@ -162,3 +162,8 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `bard_selection/`保存三条经原生成器认证的完整诗人成长候选；它不赋人口概率，不提供现场升级或免费重选。`warlock_cunning.py/.mjs`按实际来源绑定秘法回流，`cunning_edition.py`及`cunning_scene.mjs`提供同一人物、真实一分钟和休息回执的机制入口。成员的`cunningHistory`可明确初始使用状况；未给出时保留Unknown，自己的真实长休可以刷新。共同`party_battle`会登记已认证的能力适配器，完整战斗中的持续执行仍另核。
 
 物件目标可用`inventory.evidenceIdentity(id)`与`Session.evidenceIdentities`引用唯一库存里的原实例；仍须把库存绑定到同一Session。该引用不建立Session位置／保管，不证明内容或收件，也不是任意场景代码的全局签发认证。`createCastingInventory`的可选纯`canSpeakAt(actorId)`回调把同钟环境限制同时接到状态投影和V成分付款；它不授予原本没有的发声能力，不替场景实现沉默术。具体测试范围见[当前校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md#唯一物件与发声环境)。
+
+
+`custody_events.install(work, base)`向同源发行加入松持物掉落的规则与私有场景接口；它不创建第二库存。`physicalState`/`unconsciousState`必须来自当前真实状态，装备盾还须证明不依赖握力的固定条件。共同库存的`armorHistory`只覆盖固定初始普通护甲范围，解决其他物件变动误报法师穿甲的问题。见[字段合同](custody_events.md)。
+
+`ammunition.install(work, base)`加入普通箭支按支计的数量付款，沿同Actor/IO/时钟并保留消耗收据。它不替攻击提交主动作，也不执行战后回收；实际场景必须正确处理最后一支箭、无箭候选和真实回收。见[数量接口](ammunition.md)。两机验证仅覆盖各自明列的机制，不升级为整题或正式评分。
