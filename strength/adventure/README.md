@@ -176,3 +176,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 `allies_edition.py`与`allies_transit.mjs`执行3C的两条限定通行路径：准备好的五名法师实际工作十分钟，或五人已死时每名队员各自按笔记施作。后者检定成败都传送，伤害不同；同一人物、物件和时钟继续。Source/本地位置/中断和未接船线见[片段说明](allies.md)。这不是完整3C或新版成绩。
+
+
+`plague_edition.py`执行3B的读书、真实夜宿换备、有限物资、两处收件与个体病程/治疗。食物、药品、寿命和消耗留在唯一库存；实际治疗与既有力竭、地区灾源分开。限定范围及仍待调整的探索计时见[片段说明](plague.md)。默认四人，独立魔莓用例不增加免费助手，仍不产生完整3B或正式分数。

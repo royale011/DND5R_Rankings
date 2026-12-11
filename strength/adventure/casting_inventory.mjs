@@ -10,7 +10,7 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
   check(canSpeakAt===null||typeof canSpeakAt==='function','verbal context needs a trusted pure callback');
   const people=new Map(),bodies=new Map(),stock=new Map(),creators=new Map(),views=new Map(),events=[];
   const wizardBooks=new Map(),bookOwners=new Set(),reservations=new Map(),evidenceTokens=new Map();
-  const custodyOwner=Object.freeze({});
+  const custodyOwner=Object.freeze({});let supplyAuthority=null;
   let revision=0,serial=0,quantitySerial=0,session=null;
   const now=()=>{const at=clock();check(!session||session.now===at,'competing inventory clock');return at;};
   const atActor=id=>session?session.position(id).at:locate(id);
@@ -124,6 +124,74 @@ export function createCastingInventory({actors,items=[],clock,locate,withinReach
       // is the actual Actor object, never a character name or episode ID.
       check(!actorCustody.has(actor),'actual Actor already has a physical inventory; migration is unbound');
       actorCustody.set(actor,{inventory:views.get(id),io:null});bodies.set(id,actor);
+    },
+    supplyTransactions(id,actor,host,{authority,uids,sourceRefs,authorize}){
+      // The source provider owns content meaning and one opaque proof per
+      // actual effect. This inventory alone owns content quantity and custody.
+      const identity=()=>{
+        const b=actorCustody.get(actor);
+        check(actor instanceof Actor&&bodies.get(id)===actor&&actor.p.adventureActorId===id&&
+          session===host&&b?.inventory===views.get(id)&&host.ownsActorIO(id,b.io),
+          'supply transaction needs the original Actor/IO and bound Session');
+      };
+      identity();check(authority&&Object.isFrozen(authority)&&Array.isArray(uids)&&uids.length&&uids.every(text)&&
+        new Set(uids).size===uids.length&&Array.isArray(sourceRefs)&&sourceRefs.length&&sourceRefs.every(text)&&typeof authorize==='function',
+        'source-qualified supply definitions and private authority required');
+      check(supplyAuthority===null||supplyAuthority===authority,'this physical inventory already has a different supply-content authority');
+      supplyAuthority=authority;
+      const allowed=new Set(uids),refs=sourceRefs.slice(),tickets=new WeakMap();
+      const contents=c=>c&&allowed.has(c.uid)&&Number.isSafeInteger(c.amount)&&c.amount>=0&&text(c.unit)&&
+        Number.isFinite(c.unitWeightLb)&&c.unitWeightLb>=0&&refs.includes(c.sourceRef);
+      function valid(change){
+        if(!change||!Array.isArray(change.updates)||!Array.isArray(change.create)||
+          !text(change.actionId)||!text(change.reason))return false;
+        const ids=new Set();
+        for(const c of change.updates){
+          if(!c||!text(c.id)||ids.has(c.id)||!contents(c.contents))return false;
+          ids.add(c.id);const x=stock.get(c.id);
+          if(!x?.alive||x.kind!=='plain'||!contents(x.contents))return false;
+          exclusiveItem(x.id);
+        }
+        for(const x of change.create){
+          if(!x||!text(x.id)||!x.id.startsWith('supply:')||ids.has(x.id)||stock.has(x.id)||x.kind!=='plain'||
+            x.quantity!==1||!contents(x.contents)||!refs.includes(x.sourceRef)||
+            !Number.isFinite(x.emptyWeightLb)||x.emptyWeightLb<0||!Number.isSafeInteger(x.hands)||x.hands<1||typeof x.held!=='boolean'||x.held&&x.holder!==id||
+            !(x.holder===id&&x.zone===null||x.holder===null&&text(x.zone)))return false;
+          exclusiveItem(x.id);ids.add(x.id);
+        }
+        return change.create.filter(x=>x.held).reduce((n,x)=>n+x.hands,0)<=free(id);
+      }
+      function approved(proof,change){
+        const before=revision,at=now(),v=actorCustody.get(actor).io.snapshot().version;
+        const result=authorize(proof,copy(change),Object.freeze({actor,session:host,actorId:id,at,revision}));
+        check(revision===before&&now()===at&&actorCustody.get(actor).io.snapshot().version===v,
+          'supply authorization must not mutate the actual state');
+        return result===true;
+      }
+      return Object.freeze({
+        prepare(proof,change){
+          identity();const c=copy(change);
+          if(!valid(c)||!approved(proof,c))return null;
+          const t=Object.freeze({});tickets.set(t,{proof,change:c,at:now(),revision,
+            version:actorCustody.get(actor).io.snapshot().version,used:false});return t;
+        },
+        commit(ticket){
+          identity();const q=tickets.get(ticket);
+          if(!q||q.used||q.at!==now()||q.revision!==revision||
+            q.version!==actorCustody.get(actor).io.snapshot().version||!valid(q.change)||!approved(q.proof,q.change))return false;
+          q.used=true;const changes=[];
+          for(const c of q.change.updates){const x=stock.get(c.id),before=copy(x.contents);x.contents=structuredClone(c.contents);
+            changes.push({itemId:x.id,before,after:copy(x.contents)});}
+          for(const raw of q.change.create){const x={...structuredClone(raw),valueCp:0,alive:true};
+            stock.set(x.id,x);sessionCustody.get(session).set(x.id,custodyOwner);}
+          // Empty bottles/containers remain physical objects. Their contents
+          // have reached zero; the container was not silently destroyed.
+          notify('supply-transaction',{actorId:id,actionId:q.change.actionId,reason:q.change.reason,
+            changes,created:q.change.create.map(x=>({itemId:x.id,contents:copy(x.contents)})),sourceRefs:refs});
+          for(const id of [...q.change.updates.map(x=>x.id),...q.change.create.map(x=>x.id)])stock.get(id).stateRevision=revision;
+          return true;
+        }
+      });
     },
     quantityPayments(id,actor,host,definition){
       const identity=()=>{
@@ -461,6 +529,13 @@ export function bindRmiInventory(inventory,actor){
 export function bindQuantityInventory({inventory,actor,session,definition}){
   const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'quantity payment needs the actual inventory view');
   return b.service.quantityPayments(b.id,actor,session,definition);
+}
+// Effect-provider-only supply lifetime lane. The provider must authenticate
+// its actual paid/completed action with an opaque proof; never expose the
+// capability or authorize callback to a controller. No custody is mirrored.
+export function bindSupplyInventory({inventory,actor,session,definition}){
+  const b=services.get(inventory);check(b&&b.id===actor.p.adventureActorId,'supply transaction needs the actual inventory view');
+  return b.service.supplyTransactions(b.id,actor,session,definition);
 }
 // Authority-only endpoint. Do not give the assessment callback or returned
 // capability to a player/controller, and never mirror these objects in Session.

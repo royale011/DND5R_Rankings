@@ -15,7 +15,7 @@ PICKS = [c + ':15:0:0:0:0' for c in ('Wizard', 'Cleric', 'Warlock', 'Rogue')]
 SHARED = {
     'party_edition.py': '2dedee1ec96012e311fdbcc336b519b755f34fae3edeeb1baa47d23b49d73a8f',
     'party_source.mjs': '7eafdfbcc510104d2832a8ab0c1695e5f3081352bee2d0adca3a1a3d9312d152',
-    'casting_inventory.mjs': 'aab3cf373e8e3c518cf80bf20bdab44141dbfcc663119360908b4a3205fd17a4',
+    'casting_inventory.mjs': '0327c35e487d4c0d5285687166b811c6f0eb43aebdbcb9821330632923f46a2f',
     'native_payments.mjs': '69cfa3d9c3b5db7fe57bae8cc7e3f34b4808f094e98a14813219ff92a6d29fc0',
     'session.mjs': '8b3cfe771bf89ea118e7fdbf0fb6cb43f2637f7b73e3e87d46f800416fcc7cc7',
     'turn_rules.py': '99dd5d8673265102e7e6774f1565b02abae7c8fa7ec4c12015b9d163f43247d6',
