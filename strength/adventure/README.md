@@ -173,3 +173,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 3D的新版目标已按用户确认区分旅行与地区灾患：安全撤回后真正关闭旅行通路满足原封口子项；查明侵蚀源仍单独计，权重不变。恢复Sleeping Stone、终止地区灾患另列P2变体。当前说明见[逐题复查](../../docs/work-notes/2026-12-09-adventure-task-review.md#3d-按成员登记撤出历史2026-12-11)及`card_contracts.mjs`的`goalMapping`；旧发行题卡的相关措辞不作为新版额外条件。
+
+
+`allies_edition.py`与`allies_transit.mjs`执行3C的两条限定通行路径：准备好的五名法师实际工作十分钟，或五人已死时每名队员各自按笔记施作。后者检定成败都传送，伤害不同；同一人物、物件和时钟继续。Source/本地位置/中断和未接船线见[片段说明](allies.md)。这不是完整3C或新版成绩。
