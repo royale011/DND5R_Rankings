@@ -254,7 +254,7 @@ def scene_binding(b):
                 b'knowledgeView:id=>[...party.information.projectDecision(id).facts,...(facts?.(id)??[])],')
 
 
-def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None):
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None):
     work = Path(work).resolve()
     if work.is_relative_to(ROOT):
         raise ValueError('external work directory required')
@@ -263,7 +263,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         if cls not in BASE or level not in {str(l) for l in range(1, 21)} or (window, stock) != ('0', '0'):
             raise ValueError('only levels 1–20, zero-window, zero-stock base selections reviewed')
     base = party.build(work, picks, variant=variant, paid=paid, growth_choices=growth_choices,
-                       cantrip_choices=cantrip_choices)
+                       cantrip_choices=cantrip_choices, invocation_choices=invocation_choices)
     frozen = tree(base)
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         dest = Path(tmp)/'edition'

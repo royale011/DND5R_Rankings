@@ -167,3 +167,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `custody_events.install(work, base)`向同源发行加入松持物掉落的规则与私有场景接口；它不创建第二库存。`physicalState`/`unconsciousState`必须来自当前真实状态，装备盾还须证明不依赖握力的固定条件。共同库存的`armorHistory`只覆盖固定初始普通护甲范围，解决其他物件变动误报法师穿甲的问题。见[字段合同](custody_events.md)。
 
 `ammunition.install(work, base)`加入普通箭支按支计的数量付款，沿同Actor/IO/时钟并保留消耗收据。它不替攻击提交主动作，也不执行战后回收；实际场景必须正确处理最后一支箭、无箭候选和真实回收。见[数量接口](ammunition.md)。两机验证仅覆盖各自明列的机制，不升级为整题或正式评分。
+
+
+`warlock_invocation_choices.py`核对完整的初始祈唤及普通戏法历史，`party_battle_edition.build`现原样转发`invocation_choices`。这与默认/旧低等级路径并存，不提供现场升级或未实现的替换过程；有序同级取得与跨来源准备边界见[接口说明](warlock_invocation_choices.md)。

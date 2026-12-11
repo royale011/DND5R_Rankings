@@ -56,6 +56,11 @@ export function bindPactTome({sel,actor,inventory,baseAccess,grants,specs,catalo
     check(new Set(chosen).size===5&&chosen.every(uid=>entries.has(uid)),'duplicate or unsupported Tome spell printing');
     check(cantrips.every(uid=>entries.get(uid).level===0)&&rituals.every(uid=>entries.get(uid).level===1&&entries.get(uid).ritual),'wrong Tome spell levels or ritual tag');
     check(chosen.every(uid=>!blocked.has(entries.get(uid).resource)),'another effective source already prepares a chosen spell');
+    // Chain says 'learn' while Tome excludes already-prepared spells. The
+    // unimplemented Chain lane is not evidence of absent preparation. Keep
+    // only this overlap unresolved, before spending the rest or replacing a book.
+    check(!(chosen.includes('Find Familiar|XPHB')&&evidence.invocations.known.some(x=>x.name==='Pact of the Chain')),
+      'execution gap: Pact of the Chain / Tome Find Familiar preparation overlap needs its own source interpretation');
     check(book.canConjure(),'book must appear in a living creator\'s available hand');
     // Replacement removes the old book before the new choices grant spells.
     // Eligibility above therefore excludes the old Tome lane, but no other

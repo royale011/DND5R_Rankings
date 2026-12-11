@@ -1,8 +1,9 @@
 """Source-qualified early Pact of the Tome, separate from the legacy projection.
 
-Current witnesses establish the invocation for the represented L1/L2 base
-Warlock. They do not establish the other L2 choices, a past book conjuration,
-or all three book cantrips. Real rest/custody creates executable authorization.
+Default witnesses establish the invocation for represented L1/L2 base Warlocks.
+An explicit separate initial journal can qualify levels3–20 through the reviewed
+source choice module. Neither branch invents a past book conjuration or recovers
+unrecorded historical choices. Real rest/custody creates executable authorization.
 """
 from __future__ import annotations
 import json
@@ -102,7 +103,8 @@ def _initial_invocations(choice,sel,rule,table):
 
 def qualify(pick,sel,spells,world,producers,initial_choices=None):
     """Append a separate executable lane, never rewrite the paid source profile."""
-    if sel['identity']!='Warlock' or sel['level'] not in (1,2):
+    extended=sel['identity']=='Warlock' and 3<=sel['level']<=20 and initial_choices is not None
+    if sel['identity']!='Warlock' or sel['level'] not in (1,2) and not extended:
         if initial_choices is not None:raise ValueError('unreviewed initial invocation choice scope')
         return []
     a=sel['access'];legacy=[g for g in a['planner']['grants'] if a['grantBasis'][g['id']]=='pact-book']
@@ -123,10 +125,16 @@ def qualify(pick,sel,spells,world,producers,initial_choices=None):
     gi,table=groups[0];level=sel['level'];capacity=table['rows'][level-1][0]
     capacity_ref=_read(base_ref['path'],f"{base_ref['pointer']}/classTableGroups/{gi}/rows/{level-1}/0",'Invocations capacity')[1]
     feature=rule['tome']['ref'];grants=[];options=[];refs=[v['ref'] for v in rule.values()]+[capacity_ref]
-    known=_initial_invocations(initial_choices,sel,rule,table) if initial_choices is not None else [dict(name='Pact of the Tome',sourceRef=feature,
+    initial_evidence=None
+    if extended:
+        from .warlock_invocation_choices import qualify as qualify_initial
+        initial_evidence=qualify_initial(initial_choices,sel,table,rule['invocations'])
+        refs.extend(initial_evidence['refs'])
+    known=initial_evidence['known'] if extended else _initial_invocations(initial_choices,sel,rule,table) if initial_choices is not None else [dict(name='Pact of the Tome',sourceRef=feature,
         usesPositions=1,witnessedAtLevel=level,acquiredAt=1 if level==1 else None)]
     record=dict(exactPick=pick,parentSourceId=sel['sourceId'],parentProfileSha256=sha(encode(sel['profile'])),
                 kind='explicit-new-initial-choices' if initial_choices is not None else 'recovered-current-generation-witness',choices=initial_choices)
+    if initial_evidence:record['sourceChoiceEvidence']={k:v for k,v in initial_evidence.items() if k!='refs'}
     record_id=EDITION+':'+sha(encode(record))+'#/invocations'
     membership_path='5etools-src/data/spells/sources.json'
     memberships=json.loads((ROOT/membership_path).read_bytes())['XPHB']
