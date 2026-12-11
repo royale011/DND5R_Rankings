@@ -119,7 +119,8 @@ cards['3D'].criteriaRevision={id:'3D-member-danger-entry-v1',confirmedOn:'2026-1
   returnReceipt:'Actual source-qualified arrival by any lawful route, after that member\'s latest danger entry, and currently at home-side.',
   preservedTiming:'Three-round protected ritual; actual final closure in a later real round than the last return.',
   sourceBoundary:'The scene must prove full identity roster, action/material/cooldown/route/carry and a genuine open-to-closed completion before its actual deadline. Queries, declarations and a repeated closed-state report grant no receipt.',
-  unresolvedMapping:'Which rift is the transport door versus the regional incursion remains a scene-source question. No Sleeping Stone restoration requirement or regional-cure claim is added.'};
+  goalMapping:{userConfirmedOn:'2026-12-11',main:'travel-passage-closure-after-safe-extraction',regionalCure:'P2-variant-only',
+    sourceDistinction:'Closing the travel passage does not restore the Sleeping Stone or end the regional calamity. Investigation of the erosion source remains its own existing objective.'}};
 card('3E',173,'rot','Performing the Ritual','Ten effective rounds, five different actual NPCs spending their own actions per round, reset after two insufficient rounds. The Session deadline must be the authored cutoff, not a simulation iteration limit.',
   part('prisoners',30,members('all','prisoners',safeArr(M,'safe',n('ritualPending')))),part('stop',60,n('ritualStopped')),
   part('reinforcement',10,ever(all(R('allies','engagement','reinforcements'),past(ever(all(before('assault'),R('allies','received','intelligence'))))))));

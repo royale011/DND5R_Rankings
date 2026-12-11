@@ -170,3 +170,6 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 
 `warlock_invocation_choices.py`核对完整的初始祈唤及普通戏法历史，`party_battle_edition.build`现原样转发`invocation_choices`。这与默认/旧低等级路径并存，不提供现场升级或未实现的替换过程；有序同级取得与跨来源准备边界见[接口说明](warlock_invocation_choices.md)。
+
+
+3D的新版目标已按用户确认区分旅行与地区灾患：安全撤回后真正关闭旅行通路满足原封口子项；查明侵蚀源仍单独计，权重不变。恢复Sleeping Stone、终止地区灾患另列P2变体。当前说明见[逐题复查](../../docs/work-notes/2026-12-09-adventure-task-review.md#3d-按成员登记撤出历史2026-12-11)及`card_contracts.mjs`的`goalMapping`；旧发行题卡的相关措辞不作为新版额外条件。

@@ -323,7 +323,9 @@ test('3D: criteria revision keeps the original weights and declares the source b
   const c=cardContract('3D');assert.equal(c.criteriaRevision.id,'3D-member-danger-entry-v1');assert.equal(c.criteriaRevision.executionBound,false);
   assert.deepEqual(c.parts.map(p=>p.weight),[[55,2],[55,2],[45,2],[45,2]]);
   assert.match(c.criteriaRevision.preservedTiming,/Three-round/);assert.match(c.criteriaRevision.preservedTiming,/later real round/);
-  assert.match(c.criteriaRevision.unresolvedMapping,/No Sleeping Stone restoration requirement/);
+  assert.equal(c.criteriaRevision.goalMapping.main,'travel-passage-closure-after-safe-extraction');
+  assert.equal(c.criteriaRevision.goalMapping.regionalCure,'P2-variant-only');
+  assert.match(c.criteriaRevision.goalMapping.sourceDistinction,/does not restore the Sleeping Stone/);
 });
 test('3D: require actual opening, every initial dangerous-side member and later-round closure',()=>{
   const opts=breachFixture({steps:[world(6,read('rift','passage','opened'),read('opener','ritual','completed-under-protection')),
