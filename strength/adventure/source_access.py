@@ -158,6 +158,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     prints = {}
 
     def printed(n, basis):
+        # Registers prints, public references and gaps; visit name sets in stable order.
         if n not in spell_cache:
             rec = records.get(n)
             spell_cache[n] = public.spell(rec) if rec and rec.get('name') == n and rec.get('source') else None
@@ -312,7 +313,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             return False
         return True
 
-    book = {n for n in book if in_rank(n,'book')}
+    book = {n for n in sorted(book) if in_rank(n,'book')}
     long_book, short_book = set(book), set()
     if wizard and lv >= 5:
         short_book.update(book)
@@ -355,7 +356,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
                     grant(n,'formula','acquired','formula-book',class_ref)
             else:
                 gap('formulaBook','selected formulas do not reconcile to the final arcanum lane')
-    arc = {n for n in arc if printed(n,'arcanum')}
+    arc = {n for n in sorted(arc) if printed(n,'arcanum')}
     if not formula:
         for n in sorted(arc):
             if base_card and cls == 'Warlock' and n in {v for l,v in recon.ARCANA.items() if l<=lv}:
@@ -386,7 +387,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
                     adept_always.add(n)
                 else:gap('evocation-adept','producer access does not match the unlocked feat printing',n)
             always.update(adept_always)
-    always = {n for n in always if printed(n,'always')}
+    always = {n for n in sorted(always) if printed(n,'always')}
     overlap = always & formula_names
     if overlap:
         return {**build, 'status':'unsupported','planner':None,'subjectRef':subject_ref,
