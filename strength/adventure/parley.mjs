@@ -59,7 +59,7 @@ export function openParley(input={}){
   const entities=[...roster.map(id=>({kind:'passenger',id,zone:'cell'})),...Object.values(bonds).map(id=>({kind:'item',id,zone:'camp'})),{kind:'item',id:'cell-key',holder:G}];
   const all=[...ids,...Object.keys(origins)], occupied=new Map(), transit=new Set(), reservations=new Set(), wakes=new Set();
   const adapters=[],initialEvents=[],pending=[],jobs=[];
-  const stamp={sourceRef:PROJECT,edition:'4B-parley-v1',testRefs:['tests/adventure_parley.mjs']};
+  const stamp={sourceRef:PROJECT,edition:'4B-parley-v2',testRefs:['tests/adventure_parley.mjs']};
   function action(id,body,sourceRef=PROJECT){adapters.push({...stamp,sourceRef,id,propose:()=>[],begin:yes,...body});}
   function event(at,adapterId,details={}){if(at<times.end)(session?pending:initialEvents).push({at,adapterId,sourceRef:PROJECT,...details});}
   function job(id,op,d={},at=now()){if(at<times.end)jobs.push({id,op,d,at});}
@@ -142,9 +142,11 @@ export function openParley(input={}){
       const g=member(id)?.sourceInventory.find(g=>g.resource==='Knock'&&g.families?.includes('slot'));
       need(g,'no source-qualified grant');return plan(6,{payment:{timing:'start',claim:{spell:'Knock',route:'slot',grantId:g.grantId}}});}
     need(accessible(id)&&(d.method==='key'?holder('cell-key')===id:d.method==='tools'&&inventory.inspect('tools').held&&inventory.inspect('tools').holder===id),'guard, key or tools missing');return plan();},
-    resolve(ctx){const {actorId:id,attempt:{method}}=ctx;if(!locked||method!=='knock'&&!accessible(id))return yes();
+    resolve(ctx){const {actorId:id,attempt:{method}}=ctx;
+      if(!locked||method!=='knock'&&!accessible(id))
+        return {ok:true,apply:true,payload:{check:null,unlocked:false,skipped:locked?'blocked':'already-unlocked'}};
       const roll=method==='tools'?check(id,'Sleight of Hand',15):null;return {ok:true,apply:true,payload:{check:roll,unlocked:roll?.passed??true}};},
-    apply(ctx,{payload:p}){note('lock',{id:ctx.actorId,method:ctx.attempt.method,...p});if(p.unlocked)locked=false;
+    apply(ctx,{payload:p}){note('lock',{id:ctx.actorId,method:ctx.attempt.method,ticket:ctx.actionId,...p});if(p.unlocked)locked=false;
       if(ctx.attempt.method==='knock')note('knock-sound',{rangeFt:300,source:ref('knock')});}},ref('lock'));
   action('open-door',{precheck(o,d){fields(d,'adapterId');need(accessible(o.actorId)&&!locked&&!door,'locked, guarded or already open');return plan();},
     resolve:ctx=>accessible(ctx.actorId)&&!locked?mutate():yes(),apply(){door=true;}},ref('utilize'));
@@ -208,11 +210,29 @@ export function openParley(input={}){
   action('countermand',{precheck:()=>plan(),resolve:ctx=>releaseReceived(ctx.attempt.serial)&&here(H,G)?mutate():yes(),apply(){
     note('countermand',{by:H,receivedBy:G});received.delete(G+':release');guardDuty=true;}});
   action('stand-aside',{precheck:()=>plan(),resolve:ctx=>releaseReceived(ctx.attempt.serial)?mutate():yes(),apply(){
-    guardDuty=false;if(locked)job(G,'unlock',{method:'key'});if(!door)job(G,'open-door');
-    for(const person of roster){if(pos(person)==='refuge')continue;
-      if(pos(person)==='cell'){job(G,'walk',{to:'cell'});job(G,'walk',{to:'yard',person});}
-      job(G,'walk',{to:'refuge',person});job(G,'walk',{to:'yard'});}
+    guardDuty=false;
   }});
+  // A received order survives a competing errand. Recheck each leg on site,
+  // including any rescue already in progress. Never use a prequeued empty
+  // return leg to skip the stay at the infirmary.
+  function nextEscort(){
+    if(guardDuty||!received.has(G+':release')||occupied.has(G))return;
+    const at=pos(G);
+    if(at==='infirmary')return; // its own timed return is already scheduled
+    const waiting=z=>roster.find(p=>pos(p)===z&&!reservations.has(p));
+    if(at==='refuge')return {op:'walk',d:{to:'yard'}};
+    if(at==='cell'){
+      const person=waiting('cell');
+      return {op:'walk',d:{to:'yard',...(person?{person}:{})}};
+    }
+    if(at!=='yard')return;
+    const person=waiting('yard');
+    if(person)return {op:'walk',d:{to:'refuge',person}};
+    if(!waiting('cell'))return;
+    if(locked)return {op:'unlock',d:{method:'key'}};
+    if(!door)return {op:'open-door',d:{}};
+    return {op:'walk',d:{to:'cell'}};
+  }
   action('patrol-hour',{world:mutate,apply(){for(const [id,watch] of Object.entries(posts))if(armed.has(watch)&&pos(watch)==='outside')job(watch,'walk',{to:sites[id]});
     if(cfg.border!=='clear')job('intruder','walk',{to:cfg.border==='incursion'?'yard':'infirmary'});}});
   action('inspect',{observes:['inspection'],precheck:o=>{need(o.actorId==='inspector'&&now()>=times['next-day'],'wrong inspection');return plan();},
@@ -239,7 +259,7 @@ export function openParley(input={}){
 
   const publicOps=new Set(['consult','ask-terms','take-bond','offer-bond','urge','walk','unlock','open-door','short-rest','long-rest']);
   function visible(id){const z=pos(id);return {zone:z,exits:edges.filter(e=>e.from===z).map(e=>e.to),
-    people:[...Object.keys(origins),...roster].filter(k=>here(id,k)),items:Object.values(bonds).filter(k=>pos(k)===z).map(k=>({id:k,holder:holder(k)})),
+    people:[...Object.keys(origins),...roster].filter(k=>here(id,k)&&!reservations.has(k)),items:Object.values(bonds).filter(k=>pos(k)===z).map(k=>({id:k,holder:holder(k)})),
     ...(z==='yard'||z==='cell'?{locked,doorOpen:door,guardOnDuty:guarded()}:{}),...(z==='market'?{openGates:[...barriers]}:{})};}
   session=new AdventureSession({actors:[...party.actors.map(({id,io,identity})=>({id,identity,io,zone:'camp'})),...npcs],entities,adapters,edges,
     zones:[...new Set(edges.map(e=>e.from))].map(id=>({id,sourceRef:PROJECT})),sourceSnapshot:party.sourceSnapshot,verification:{sourceRef:PROJECT,times,groups:{captives:roster}},
@@ -250,11 +270,20 @@ export function openParley(input={}){
   function pump(){
     for(const [id,at] of occupied)if(at<=now())occupied.delete(id);
     for(const w of pending.splice(0)){session.schedule(w);wakes.add(w.at);}
-    for(let i=0;i<jobs.length;){const j=jobs[i];if(j.at>now()||occupied.has(j.id)){i++;continue;}jobs.splice(i,1);
+    function dispatch(j){
       if((j.op==='walk'&&(!edge(pos(j.id),j.d.to)||!passage(j.id,j.d.to,j.d.person)||reservations.has(j.d.person)))||
-        (j.op==='open-door'&&(!accessible(j.id)||locked||door))||(j.op==='unlock'&&(!accessible(j.id)||!locked))){note('obsolete-task',j);continue;}
+        (j.op==='open-door'&&(!accessible(j.id)||locked||door))||(j.op==='unlock'&&(!accessible(j.id)||!locked))){note('obsolete-task',j);return;}
       const [q]=session.quotes(j.id,{adapterId:j.op,...j.d});start(j.id,q);
     }
+    for(let i=0;i<jobs.length;){
+      const j=jobs[i];
+      if(j.at>now()||occupied.has(j.id)){i++;continue;}
+      jobs.splice(i,1);
+      dispatch(j);
+    }
+    // Previously promised errands get their turn first.
+    const escort=nextEscort();
+    if(escort)dispatch({id:G,at:now(),...escort});
     need(!session.assessment().executionFaults.length,'episode fault: '+JSON.stringify(session.assessment()));
   }
   for(const w of initialEvents)wakes.add(w.at);
@@ -271,7 +300,7 @@ export function openParley(input={}){
       const [q]=session.quotes(id,d);need(q,'no currently payable path');tickets.add(q);return q;},start(q){need(tickets.has(q),'foreign or copied ticket');tickets.delete(q);return start(id,q);},
       prepare(names){m.prepare(windows.get(id),names);windows.delete(id);note('prepared',{id,names});},abandonRest(){const s=party.rests.state(id);need(s.active||s.paused,'no rest to abandon');
         if(s.active){session.interrupt(id,'abandon',PROJECT);occupied.delete(id);}else party.rests.abandon(id);windows.delete(id);}})];}));
-  function report(){const objectives=evaluateObjectives(session,contract);return {edition:'4B-parley-v1',criteria:contract.criteriaRevision.id,rankEligible:false,objectives,
+  function report(){const objectives=evaluateObjectives(session,contract);return {edition:'4B-parley-v2',criteria:contract.criteriaRevision.id,rankEligible:false,objectives,
     outcomes:objectives.parts.map(({id,value,witness,reasons})=>({id,status:value===null?'UNRESOLVED':'RECORDED',value,witness,reasons})),
     positions:Object.fromEntries([...all,...roster].map(id=>[id,pos(id)])),notes:structuredClone(notes),rests:party.rests.history(),
     unbound:['其他法术与强制手段、非步行转移、战斗及后续战役；不作失败记录。']};}

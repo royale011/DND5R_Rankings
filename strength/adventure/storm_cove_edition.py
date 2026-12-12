@@ -11,6 +11,8 @@ PARENT_STORM_SHA = '978ac0c77f0e472c83f2bc83cebf6ca5ca39f7947d50dbcdf74ef210f43d
 CHAPTER = 'adventure/adventure-drde-bts.json'
 COVE = '/adventureData/0/data/1/entries/7/entries/'
 PINS = {
+    'spellbook': ('class/class-wizard.json','/classFeature/16','438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7'),
+    'memorize': ('class/class-wizard.json','/classFeature/20','756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0'),
     'map': (CHAPTER, COVE+'0/images/0', '04607395420f1669b8804444c8b0b47dcfc6aacf8bfe3b7e28e371d099214e1b'),
     'Corsairs': (CHAPTER, COVE+'4', 'b93e2a8da4c0adc7fbcbc22247d063f94e84bfcca7fba5fb97684ecd78526d4c'),
     'features': (CHAPTER, COVE+'5', '438502681ccb03015026d9733c44ce4953e3e89b4b5432a9fd8f15b8367f43cf'),
@@ -64,6 +66,22 @@ def extend(raw):
         text = text.replace(old, new)
 
     splice("fireLayout='open-hall',acoustics='fixture'}={})", "fireLayout='open-hall',acoustics='fixture',extension=null}={})")
+    splice("  const holder=id=>", """  if(extension){
+    const book=extension.book==='carried'?{holder:'wizard'}:{zone:'lodging'};
+    equipment.push({id:'wizard-book',kind:'item',...book});
+    physical['wizard-book']={name:'personal spellbook',lb:3};
+  }
+  const canReadBook=id=>id==='wizard'&&(holder('wizard-book')===id||
+    (at(id)==='lodging'&&at('wizard-book')==='lodging'));
+  const holder=id=>""")
+    splice("    read:()=>({revision:invRevision", """    readableBook:canReadBook,
+    read:()=>({revision:invRevision""")
+    splice("    if(prepareWater){const cleric=", """    day?.study(restReceipts.find(e=>e.actorId==='wizard'&&e.kind==='long-rest'));
+    if(prepareWater){const cleric=""")
+    splice('session.advanceTo(clock()+3600);return result();', """session.advanceTo(clock()+3600);
+    const window=restReceipts.find(e=>e.actorId==='wizard'&&e.kind==='short-rest'&&e.at===clock());
+    if(window)day?.study(window);
+    return result();""")
     splice('  let session,party,turns,info,', '  let day;\n  let session,party,turns,info,')
     splice('  const links=paths.flatMap', '  extension?.map(coords,paths);\n  const links=paths.flatMap')
     splice('const load=id=>items(id).reduce((n,k)=>n+(physical[k]?.lb??0),0);',
@@ -91,13 +109,19 @@ def extend(raw):
     splice('  apply(ctx){if(ctx.attempt.to===\'rest-stop\'', '  apply(ctx){day?.moved(ctx.actorId);if(ctx.attempt.to===\'rest-stop\'')
     splice("&&fireOut&&able(target)", "&&(day?day.ready():fireOut)&&able(target)")
     splice("propose:o=>fireDone&&fireOut&&at(o.actorId)==='fire-safe'", "propose:o=>fireDone&&(day?day.ready():fireOut)&&at(o.actorId)==='fire-safe'")
-    splice('  const entities=[', '''  day=extension?.bind({action,operation,observed,clean,ref,rule:k=>rules[k].row,clock,at,member,leaseFor,
+    # Alternative geometry: only opening the actual door removes the screen.
+    splice("    const cover=zone.startsWith('B6-')", """    const exposed=extension?.sideDoor==='exposed'&&doorOpen&&['B6-door','B6-room'].includes(zone);
+    const cover=exposed?'none':zone.startsWith('B6-')""")
+    splice("(checkDC===null&&cover!=='total'?", "((exposed||checkDC===null)&&cover!=='total'?")
+    splice("  const entities=[", '''  day=extension?.bind({action,operation,observed,clean,ref,rule:k=>rules[k].row,clock,at,member,leaseFor,
     channelFree,objectChannels,physicalChecks,physical,held,load,strength,holder,able,known,hidden,pcIds,
     moveEffect,dice,flames:{all:flames.all,isOut:id=>flames.all().some(p=>p.id===id&&p.out)},
     fireState:()=>({fireDone,waterActive}),ownTurn,nightAt,contactLog,missing,arrivalNotice:notice,
     halt:()=>{alarm=true;},unbound:()=>{sensingGap=true;},
+    toolSkills:id=>growth[members.find(m=>m.id===id).pick],canReadBook,sideLocked:()=>!unlocked,unlockSide:()=>{unlocked=true;},
     refreshInventory:()=>{invRevision++;},acoustics});
   const activeAssumptions=day?{...assumptions,
+    book:'The Wizard owns the same 3 lb spellbook. The personal kit excludes it. Study requires access at the actual end of a rest.',
     cove:'Project Cove day route, encounters and surveyed Dimension Door; see storm_cove.md, not full map 7.2.',
     helpers:'Actual post-collapse bucket work at accessible debris and houses under project water/geometry conditions.'}:assumptions;
   const entities=[''')
@@ -110,6 +134,8 @@ def extend(raw):
            "alternativeEffects:[day?'Dimension Door: only the surveyed points and consenting player companions are bound; other arrivals, distances and NPC rescue are not.':'Prepared Wizard/Warlock Dimension Door: reuse relocation target/clearPath/willing/landing and NPC Force-damage bindings; not connected here',")
     splice("'Other spell/class effects and passive bystander hearing are not exhaustively bound'",
            "'Other spell/class effects and passive bystander hearing are not exhaustively bound',...(day?['Other Cove routes, encounter combat, and breaking an Elemental Gem are not executed']:[])")
+    splice("'Knock: source eligibility remains, but unstuck/unlocked is not opened; kitchen jammed/open and B6 locked/open transitions require an effect binding'",
+           "'Knock: B5 and B6 require their own paid casts. Alarm resolution and the kitchen jam are unbound.'")
     splice('execution:session.assessment()},assumptions', 'execution:session.assessment()},assumptions:activeAssumptions')
     splice('    contacts:()=>plain(contactLog),', '    ...(day?{workAftermath:()=>{day.work();return result();}}:{}),\n    contacts:()=>plain(contactLog),')
     splice('dialogues:()=>plain(dialogues),binding,assumptions', 'dialogues:()=>plain(dialogues),binding,assumptions:activeAssumptions')
@@ -122,7 +148,7 @@ def build(work):
     before = tree(parent)
     files = {p.name:p.read_bytes() for p in parent.iterdir() if p.name != 'manifest.json'}
     files['storm.mjs'] = extend(files['storm.mjs'])
-    files.update({name:(HERE/name).read_bytes() for name in ['storm_cove.mjs', 'storm_cove_policy.mjs']})
+    files.update({name:(HERE/name).read_bytes() for name in ['storm_cove.mjs', 'storm_cove_policy.mjs', 'cove_scout.mjs']})
     files['storm_cove.json'] = encode(dict(parent=parent.name, parentStormSha256=PARENT_STORM_SHA,
                                         rules=verified, producer=sha(Path(__file__).read_bytes())))
     # storm.mjs checks the address and every member, including the new source binding.

@@ -206,4 +206,83 @@ for(const ctl of [{takeSecond:false},{install:false},{returnDelay:15000}]){
   assert.equal(part(r,'vane'),true);assert.equal(r.cardAssessment.scorable,false);
   assert.equal(s.workAftermath,undefined);noFault(s);
 }
+
+// All the way from the morning slot choice to two separate, paid casts.
+// Neither a survey without the spellbook nor a book without the survey is a
+// retroactive swap. A second competent actor can take over the round trip.
+for(const [book,survey,rest,caster,expected] of [
+  ['carried',true,true,'wizard','wizard'], ['carried',false,true,'available',null],
+  ['lodging',true,true,'wizard',null], ['lodging',true,true,'available','warlock'],
+  ['carried',true,false,'wizard',null]
+]){
+  const s=openStormCove({field:{book,opening:'locks',study:'survey'},survey});
+  const r=playCove(s,{rest,caster}), plan=r.coveDay.scout;
+  assert.deepEqual(plan.periods[0].choice,['Dimension Door','Knock']);
+  assert.equal(plan.periods[0].survey,false);
+  assert.equal(plan.periods.length,1+Number(rest));
+  if(rest){
+    assert.equal(plan.periods[1].readable,book==='carried');
+    assert.deepEqual(plan.periods[1].choice,expected==='wizard'?['Knock','Dimension Door']:null);
+    assert.ok(actions(s,'mayor').find(e=>e.actorId==='wizard').at<plan.periods[1].at);
+  }
+  assert.deepEqual(actions(s,DD).map(e=>[e.actorId,e.payment.cost.slotRank]),
+    expected?Array(2).fill([expected,expected==='wizard'?4:5]):[]);
+  assert.equal(actions(s,'install').length,expected?2:0);
+  assert.equal(part(r,'vane'),!!expected);noFault(s);
+}
+
+// A view of B5 does not reveal B6. No tool, no prepared Knock and a late
+// arrival are different from being interrupted by an unresolved reaction.
+for(const [scouting,tools,rest,study] of [
+  ['report',true,true,true], ['report',true,false,false],
+  ['silent',false,true,false], ['report',false,true,true],
+]){
+  const s=openStormCove({tools,field:{study:'report'}});
+  const r=playCove(s,{scouting,rest,caster:'available'}), facts=r.coveDay.scout;
+  assert.equal(facts.observation.lock,'B5');
+  assert.equal(!!facts.report,scouting==='report');
+  if(facts.report){
+    assert.equal(facts.report.source,facts.observation.actionId);
+    assert.ok(facts.observation.at<facts.report.at);
+    assert.equal(s.view('cleric').observation.visible.coveDay.scout.heard,null);
+  }
+  assert.equal(!!facts.periods[1]?.choice,study);
+  if(study)assert.deepEqual(facts.periods[1].choice,['Invisibility','Knock']);
+  if(tools){
+    assert.equal(actions(s,'take').length,2);
+    assert.equal(actions(s,'install').length,rest?0:2);
+    assert.equal(facts.sounds.length,0);
+  }else if(study){
+    assert.equal(facts.sounds.length,1);
+    assert.equal(facts.sounds[0].rangeFt,300);
+    assert.equal(r.coveDay.passage,'unlocked');
+    assert.equal(actions(s,'open-passage').length,0);
+    assert.equal(actions(s,'cast:Knock')[0].payment.cost.slotRank,2);
+    assert.equal(r.cardAssessment.parts[1].value,null);
+  }else{
+    assert.equal(facts.sounds.length,0);
+    assert.equal(r.coveDay.passage,'locked');
+    assert.equal(actions(s,'cast:Knock').length,0);
+  }
+  noFault(s);
+}
+{
+  const s=openStormCove({sideDoor:'exposed'}),r=playCove(s);
+  const [open]=actions(s,'open-door');
+  assert.ok(open&&s.contacts().find(e=>e.seen&&e.zone==='B6-door'&&e.at>=open.at));
+  assert.equal(actions(s,'take').length,0);assert.equal(r.cardAssessment.parts[1].value,null);
+  noFault(s);
+}
+
+{
+  const s=openStormCove({survey:false});
+  const result=playCove(s,{explore:true});
+  assert.equal(where(s,'rogue'),'B4');
+  assert.equal(s.session.position('B6-gem').holder,'rogue');
+  assert.equal(result.coveDay.briefings.some(b=>b.itinerary),false);
+  assert.equal(actions(s,DD).length,0);
+  assert.equal(result.cardAssessment.parts[1].value,null);
+  assert(result.coverage.gaps.some(g=>g.reason.includes('B4')));
+  noFault(s);
+}
 console.log('2D Cove child: whole day, source contacts, paid alternatives and deterministic counterexamples passed');

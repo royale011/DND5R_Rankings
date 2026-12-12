@@ -1,0 +1,400 @@
+{
+  "count": 768,
+  "groups": {
+    "book": {
+      "batches": [
+        {
+          "complete": 47,
+          "lower": "101/128",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 17,
+              "yes": 47
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 48,
+          "lower": "103/128",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 9,
+              "yes": 55
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 16,
+              "yes": 48
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 95,
+      "lower": "51/64",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 19,
+          "yes": 109
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 33,
+          "yes": 95
+        }
+      },
+      "upper": "1"
+    },
+    "card": {
+      "batches": [
+        {
+          "complete": 34,
+          "lower": "11/16",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 30,
+              "yes": 34
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 38,
+          "lower": "23/32",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 26,
+              "yes": 38
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 72,
+      "lower": "45/64",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 20,
+          "yes": 108
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 56,
+          "yes": 72
+        }
+      },
+      "upper": "1"
+    },
+    "early": {
+      "batches": [
+        {
+          "complete": 23,
+          "lower": "35/64",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 17,
+              "yes": 47
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 41,
+              "yes": 23
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 25,
+          "lower": "75/128",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 14,
+              "yes": 50
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 39,
+              "yes": 25
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 48,
+      "lower": "145/256",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 31,
+          "yes": 97
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 80,
+          "yes": 48
+        }
+      },
+      "upper": "1"
+    },
+    "heavy": {
+      "batches": [
+        {
+          "complete": 36,
+          "lower": "23/32",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 8,
+              "yes": 56
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 28,
+              "yes": 36
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 39,
+          "lower": "93/128",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 25,
+              "yes": 39
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 75,
+      "lower": "185/256",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 18,
+          "yes": 110
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 53,
+          "yes": 75
+        }
+      },
+      "upper": "1"
+    },
+    "light": {
+      "batches": [
+        {
+          "complete": 34,
+          "lower": "11/16",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 30,
+              "yes": 34
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 38,
+          "lower": "23/32",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 10,
+              "yes": 54
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 26,
+              "yes": 38
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 72,
+      "lower": "45/64",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 20,
+          "yes": 108
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 56,
+          "yes": 72
+        }
+      },
+      "upper": "1"
+    },
+    "ordinary": {
+      "batches": [
+        {
+          "complete": 53,
+          "lower": "57/64",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 3,
+              "yes": 61
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 11,
+              "yes": 53
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 55,
+          "lower": "57/64",
+          "n": 64,
+          "parts": {
+            "entrance": {
+              "no": 0,
+              "unknown": 5,
+              "yes": 59
+            },
+            "withdrawal": {
+              "no": 0,
+              "unknown": 9,
+              "yes": 55
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 108,
+      "lower": "57/64",
+      "n": 128,
+      "parts": {
+        "entrance": {
+          "no": 0,
+          "unknown": 8,
+          "yes": 120
+        },
+        "withdrawal": {
+          "no": 0,
+          "unknown": 20,
+          "yes": 108
+        }
+      },
+      "upper": "1"
+    }
+  },
+  "observations": "68c9ce71e94f9d39ab49f39f97bc283a798a4a52d57c13c27c3dc842eb05d5cc",
+  "plan": {
+    "card": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "conditions": {
+      "book": {
+        "pace": "fast",
+        "returnFixture": "expedition",
+        "variant": "book"
+      },
+      "card": {
+        "pace": "fast",
+        "returnFixture": "expedition",
+        "variant": "card"
+      },
+      "early": {
+        "pace": "fast",
+        "returnFixture": "expedition",
+        "variant": "early"
+      },
+      "heavy": {
+        "pace": "fast",
+        "returnFixture": "heavy",
+        "variant": "card"
+      },
+      "light": {
+        "pace": "fast",
+        "returnFixture": "light",
+        "variant": "card"
+      },
+      "ordinary": {
+        "pace": "ordinary",
+        "returnFixture": "expedition",
+        "variant": "card"
+      }
+    },
+    "day": "1E",
+    "each": 64,
+    "edition": "a57541f6a8f69f1f070b725126c25a16cff96b30a99662687e7fcfc9efba6773",
+    "first": [
+      946721,
+      978461
+    ],
+    "printed": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+    "program": {
+      "day_evidence.py": "ceef1eaf024074d4b43d2174afd3bf6e8e3ac8cfb4c6648a3705a9b7da668483",
+      "mission_mountain.mjs": "77f2c1e39e1b9f1c2d0188306dcbe64a02c8dea18c4148b968d41f54478c17c5",
+      "mission_outcomes.py": "10ea14120ab4d07fed9a15259745b96d8c29dc64bb105df82513abe0c019f7d8",
+      "mission_plan.py": "c2b3c6ac14560c3dd8c6c5738e38c3efd2d5944d8d48d1fea0076491dea31a67",
+      "mission_replay.py": "3c95739e33a3fe79eaf75919fc0cd9f90ae555490f170c7a140746fb25230a19",
+      "steading_reassessment.py": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2"
+    },
+    "rankEligible": false,
+    "weights": {
+      "entrance": 50,
+      "withdrawal": 50
+    }
+  },
+  "rankEligible": false,
+  "scope": "fixed native encounters only"
+}

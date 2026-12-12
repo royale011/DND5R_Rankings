@@ -1,0 +1,339 @@
+{
+  "count": 32,
+  "groups": {
+    "default-foot": {
+      "batches": [
+        {
+          "complete": 3,
+          "lower": "37/40",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "locator": {
+              "no": 2,
+              "unknown": 1,
+              "yes": 1
+            }
+          },
+          "upper": "19/20"
+        },
+        {
+          "complete": 3,
+          "lower": "63/80",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 0,
+              "unknown": 1,
+              "yes": 3
+            },
+            "locator": {
+              "no": 3,
+              "unknown": 1,
+              "yes": 0
+            }
+          },
+          "upper": "37/40"
+        }
+      ],
+      "complete": 6,
+      "lower": "137/160",
+      "n": 8,
+      "parts": {
+        "force1": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 8
+        },
+        "force2": {
+          "no": 0,
+          "unknown": 1,
+          "yes": 7
+        },
+        "locator": {
+          "no": 5,
+          "unknown": 2,
+          "yes": 1
+        }
+      },
+      "upper": "15/16"
+    },
+    "default-hand": {
+      "batches": [
+        {
+          "complete": 4,
+          "lower": "1",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "locator": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 3,
+          "lower": "69/80",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 0,
+              "unknown": 1,
+              "yes": 3
+            },
+            "locator": {
+              "no": 0,
+              "unknown": 1,
+              "yes": 3
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 7,
+      "lower": "149/160",
+      "n": 8,
+      "parts": {
+        "force1": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 8
+        },
+        "force2": {
+          "no": 0,
+          "unknown": 1,
+          "yes": 7
+        },
+        "locator": {
+          "no": 0,
+          "unknown": 1,
+          "yes": 7
+        }
+      },
+      "upper": "1"
+    },
+    "split-foot": {
+      "batches": [
+        {
+          "complete": 4,
+          "lower": "1/2",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 4,
+              "unknown": 0,
+              "yes": 0
+            },
+            "locator": {
+              "no": 2,
+              "unknown": 0,
+              "yes": 2
+            }
+          },
+          "upper": "1/2"
+        },
+        {
+          "complete": 3,
+          "lower": "19/40",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 4,
+              "unknown": 0,
+              "yes": 0
+            },
+            "locator": {
+              "no": 2,
+              "unknown": 1,
+              "yes": 1
+            }
+          },
+          "upper": "1/2"
+        }
+      ],
+      "complete": 7,
+      "lower": "39/80",
+      "n": 8,
+      "parts": {
+        "force1": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 8
+        },
+        "force2": {
+          "no": 8,
+          "unknown": 0,
+          "yes": 0
+        },
+        "locator": {
+          "no": 4,
+          "unknown": 1,
+          "yes": 3
+        }
+      },
+      "upper": "1/2"
+    },
+    "split-hand": {
+      "batches": [
+        {
+          "complete": 4,
+          "lower": "11/20",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 4,
+              "unknown": 0,
+              "yes": 0
+            },
+            "locator": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            }
+          },
+          "upper": "11/20"
+        },
+        {
+          "complete": 4,
+          "lower": "11/20",
+          "n": 4,
+          "parts": {
+            "force1": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            },
+            "force2": {
+              "no": 4,
+              "unknown": 0,
+              "yes": 0
+            },
+            "locator": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 4
+            }
+          },
+          "upper": "11/20"
+        }
+      ],
+      "complete": 8,
+      "lower": "11/20",
+      "n": 8,
+      "parts": {
+        "force1": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 8
+        },
+        "force2": {
+          "no": 8,
+          "unknown": 0,
+          "yes": 0
+        },
+        "locator": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 8
+        }
+      },
+      "upper": "11/20"
+    }
+  },
+  "observations": "ab947865ee085b40c5e4b8e122a9bb7086a4e0ea68987b7f028d61a2fbd205b4",
+  "plan": {
+    "card": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "conditions": {
+      "default-foot": {
+        "access": "foot",
+        "arrowCount": 13,
+        "variant": "default"
+      },
+      "default-hand": {
+        "access": "hand",
+        "arrowCount": 13,
+        "variant": "default"
+      },
+      "split-foot": {
+        "access": "foot",
+        "arrowCount": 13,
+        "variant": "split"
+      },
+      "split-hand": {
+        "access": "hand",
+        "arrowCount": 13,
+        "variant": "split"
+      }
+    },
+    "day": "3A",
+    "each": 4,
+    "edition": "0dbc624b12620f40228569d630972971d7447f763f0d301d8202032de13ca789",
+    "first": [
+      946721,
+      978461
+    ],
+    "printed": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+    "program": {
+      "day_evidence.py": "ceef1eaf024074d4b43d2174afd3bf6e8e3ac8cfb4c6648a3705a9b7da668483",
+      "mission_outcomes.py": "10ea14120ab4d07fed9a15259745b96d8c29dc64bb105df82513abe0c019f7d8",
+      "mission_plan.py": "c2b3c6ac14560c3dd8c6c5738e38c3efd2d5944d8d48d1fea0076491dea31a67",
+      "mission_replay.py": "3c95739e33a3fe79eaf75919fc0cd9f90ae555490f170c7a140746fb25230a19",
+      "steading_reassessment.mjs": "dad670db5cf8c95c8c8ed48fae52a986e383d147e7cb5be3f9092f1a8c004b1d",
+      "steading_reassessment.py": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2"
+    },
+    "rankEligible": false,
+    "weights": {
+      "force1": 45,
+      "force2": 45,
+      "locator": 10
+    }
+  },
+  "rankEligible": false,
+  "scope": "fixed native encounters only"
+}

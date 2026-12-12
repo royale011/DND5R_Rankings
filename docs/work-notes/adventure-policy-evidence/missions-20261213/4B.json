@@ -1,0 +1,1067 @@
+{
+  "count": 768,
+  "groups": {
+    "both-bonds": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "exchange-wizard": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        },
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        }
+      ],
+      "complete": 64,
+      "lower": "3/4",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "3/4"
+    },
+    "honored": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "incursion": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        },
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        }
+      ],
+      "complete": 64,
+      "lower": "1/2",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        }
+      },
+      "upper": "1/2"
+    },
+    "lock-wizard": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "no-bonds-friendly": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "127/128",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 1,
+              "unknown": 0,
+              "yes": 31
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "127/128"
+        },
+        {
+          "complete": 32,
+          "lower": "125/128",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 1,
+              "unknown": 0,
+              "yes": 31
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 1,
+              "unknown": 0,
+              "yes": 31
+            }
+          },
+          "upper": "125/128"
+        }
+      ],
+      "complete": 64,
+      "lower": "63/64",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 2,
+          "unknown": 0,
+          "yes": 62
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 1,
+          "unknown": 0,
+          "yes": 63
+        }
+      },
+      "upper": "63/64"
+    },
+    "no-bonds-hostile": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "13/16",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 6,
+              "unknown": 0,
+              "yes": 26
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 9,
+              "unknown": 0,
+              "yes": 23
+            }
+          },
+          "upper": "13/16"
+        },
+        {
+          "complete": 32,
+          "lower": "11/16",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 10,
+              "unknown": 0,
+              "yes": 22
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 15,
+              "unknown": 0,
+              "yes": 17
+            }
+          },
+          "upper": "11/16"
+        }
+      ],
+      "complete": 64,
+      "lower": "3/4",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 16,
+          "unknown": 0,
+          "yes": 48
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 24,
+          "unknown": 0,
+          "yes": 40
+        }
+      },
+      "upper": "3/4"
+    },
+    "no-bonds-indifferent": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "121/128",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 3,
+              "unknown": 0,
+              "yes": 29
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 2,
+              "unknown": 0,
+              "yes": 30
+            }
+          },
+          "upper": "121/128"
+        },
+        {
+          "complete": 32,
+          "lower": "107/128",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 3,
+              "unknown": 0,
+              "yes": 29
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 9,
+              "unknown": 0,
+              "yes": 23
+            }
+          },
+          "upper": "107/128"
+        }
+      ],
+      "complete": 64,
+      "lower": "57/64",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 6,
+          "unknown": 0,
+          "yes": 58
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 11,
+          "unknown": 0,
+          "yes": 53
+        }
+      },
+      "upper": "57/64"
+    },
+    "reneged": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        },
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        }
+      ],
+      "complete": 64,
+      "lower": "3/4",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "3/4"
+    },
+    "revoked": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        },
+        {
+          "complete": 32,
+          "lower": "3/4",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "3/4"
+        }
+      ],
+      "complete": 64,
+      "lower": "3/4",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "3/4"
+    },
+    "tools": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        },
+        {
+          "complete": 32,
+          "lower": "1",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            }
+          },
+          "upper": "1"
+        }
+      ],
+      "complete": 64,
+      "lower": "1",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        }
+      },
+      "upper": "1"
+    },
+    "withdrawn": {
+      "batches": [
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        },
+        {
+          "complete": 32,
+          "lower": "1/2",
+          "n": 32,
+          "parts": {
+            "hostage": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "trade": {
+              "no": 0,
+              "unknown": 0,
+              "yes": 32
+            },
+            "truce": {
+              "no": 32,
+              "unknown": 0,
+              "yes": 0
+            }
+          },
+          "upper": "1/2"
+        }
+      ],
+      "complete": 64,
+      "lower": "1/2",
+      "n": 64,
+      "parts": {
+        "hostage": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "trade": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 64
+        },
+        "truce": {
+          "no": 64,
+          "unknown": 0,
+          "yes": 0
+        }
+      },
+      "upper": "1/2"
+    }
+  },
+  "observations": "6c92a63e4f85d1bd566e813e0d5d190f5002d8d4aeb0d2803773c866bd51a48a",
+  "plan": {
+    "card": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "conditions": {
+      "both-bonds": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "indifferent",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "honor",
+          "tradeTruce": "keep"
+        }
+      },
+      "exchange-wizard": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Wizard",
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "exchange",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "honored": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "honor",
+          "tradeTruce": "keep"
+        }
+      },
+      "incursion": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Rogue",
+        "world": {
+          "attitude": "hostile",
+          "border": "incursion",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "lock-wizard": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Wizard",
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "no-bonds-friendly": {
+        "bringBonds": false,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "friendly",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "honor",
+          "tradeTruce": "keep"
+        }
+      },
+      "no-bonds-hostile": {
+        "bringBonds": false,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "honor",
+          "tradeTruce": "keep"
+        }
+      },
+      "no-bonds-indifferent": {
+        "bringBonds": false,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "indifferent",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "honor",
+          "tradeTruce": "keep"
+        }
+      },
+      "reneged": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": null,
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "revoked": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Rogue",
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "revoked",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "tools": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Rogue",
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "keep",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      },
+      "withdrawn": {
+        "bringBonds": true,
+        "horizon": "end",
+        "visitor": "Rogue",
+        "world": {
+          "attitude": "hostile",
+          "border": "outside",
+          "brief": "lock",
+          "hostageTruce": "withdraw",
+          "night": "alarm",
+          "office": "delegate",
+          "release": "renege",
+          "tradeTruce": "keep"
+        }
+      }
+    },
+    "day": "4B",
+    "each": 32,
+    "edition": "c497f25ef6e62ae2198cd338b39754c3242c5d0cda46d05d248ba4463addd754",
+    "first": [
+      946721,
+      978461
+    ],
+    "printed": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+    "program": {
+      "day_evidence.mjs": "3bd6495cc2bfed9bf1b23eb73c8f1f6d31c2a3ab63bf439a5765a583cfd0743c",
+      "day_evidence.py": "ceef1eaf024074d4b43d2174afd3bf6e8e3ac8cfb4c6648a3705a9b7da668483",
+      "mission_outcomes.py": "10ea14120ab4d07fed9a15259745b96d8c29dc64bb105df82513abe0c019f7d8",
+      "mission_plan.py": "c2b3c6ac14560c3dd8c6c5738e38c3efd2d5944d8d48d1fea0076491dea31a67",
+      "mission_replay.py": "3c95739e33a3fe79eaf75919fc0cd9f90ae555490f170c7a140746fb25230a19",
+      "steading_reassessment.py": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2"
+    },
+    "rankEligible": false,
+    "weights": {
+      "hostage": 25,
+      "trade": 25,
+      "truce": 50
+    }
+  },
+  "rankEligible": false,
+  "scope": "fixed native encounters only"
+}

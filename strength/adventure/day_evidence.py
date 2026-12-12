@@ -17,12 +17,12 @@ CARD_PATH = 'docs/work-notes/tier-adventure-days/cards.json'
 CARD_SHA = 'cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565'
 PRINT_PATH = 'docs/work-notes/tier-adventure-days/cards.md'
 PRINT_SHA = '2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2'
-# Unmodified edition builds from ddcc0e75. A changed edition needs review, not
+# The original 3D and the 4B escort revision. A changed edition needs review, not
 # a new hash taken from an arbitrary build that happened to run.
 DAYS = {
     '3D': (breach_edition, 'f237b4e0f39a4f05af7d58fd3ae4893eaf393823ca1e5e9e67921e3f302dbf34',
            13, 161, '8941134c6ab53877959b618af3e8763ba89625bdff8c5ae35d34e55ad24209f6'),
-    '4B': (parley_edition, 'b89b7c52da55161024069992afd32597ba2a780e07f3584a69ee83bb1c683fea',
+    '4B': (parley_edition, 'c497f25ef6e62ae2198cd338b39754c3242c5d0cda46d05d248ba4463addd754',
            16, 198, 'ef4152cb463b547eef63a83f10260a3625386f4da9c5eea19e35f452899e223c'),
 }
 GOALS = {
@@ -142,6 +142,41 @@ def check_trace(day, row):
     return committed, deadlines[0] if closed else None
 
 
+def cloth_custody(cloth, events):
+    """A loss of grip has a physical cause, but no voluntary action ticket."""
+    history, dropped = [], []
+    holder = 'Dawn Mother'
+    for item in cloth:
+        actor = item['actorId']
+        require(item['itemId']=='worlds-cloth' and item['held'] is (item['holder'] is not None),
+                'wrong cloth or grip')
+        if item.get('automatic'):
+            require('actionId' not in item and item['kind']=='drop' and actor==holder=='Melecio'
+                    and not item['held'] and item['zone']=='home-side' and item['cause']=='ordinary-zero-hp',
+                    'unbound loss of the cloth')
+            hits = [e for e in events if e['at']==item['at'] and e['type']=='completion' and
+                    e['adapterId']=='swipe' and e['actorId']=='orchard whistler' and
+                    e['information'][0]['target']==actor and e['information'][0]['hit'] is True and
+                    e['information'][0]['damage'] >= e['before'][actor]['state']['hp'] > 0 and
+                    e['after'][actor]['state']['hp']==0 and e['after'][actor]['state']['incapacitated']]
+            require(len(hits)==1, 'unwitnessed automatic drop')
+            dropped.append(hits[0]['id'])
+        else:
+            matches = [e for e in events if e['type']=='completion' and
+                       (e['actionId'],e['actorId'],e['at'])==(item.get('actionId'),actor,item['at'])]
+            require(len(matches)==1, 'missing cloth action')
+            e, = matches
+            require((item['kind']=='give' and actor==holder and item['holder'] is not None and
+                     e['declaration']==dict(adapterId='give',itemId='worlds-cloth',to=item['holder'])) or
+                    (item['kind']=='drop' and actor==holder=='Melecio' and not item['held'] and
+                     e['adapterId']=='dance' and readings(e,'rift','passage','opened')) or
+                    (item['kind']=='take' and holder is None and actor==item['holder']=='Melecio' and
+                     e['adapterId']=='fold' and readings(e,'rift','passage','sealed')), 'wrong cloth action')
+            history.append(e['actionId'])
+        holder = item['holder']
+    return history, dropped
+
+
 def verify_breach(row, events, deadline):
     party = [m['id'] for m in row['roster']]
     require(row['header']['groups']['danger-team'] == row['header']['groups']['party'] == party,
@@ -166,6 +201,7 @@ def verify_breach(row, events, deadline):
     require(passage['id'] == 'worlds-cloth' and len(opening) == passage['openings'] <= 1 and len(fold) <= 1,
             'unexpected traversal topology')
     cloth = [i for i in row['inventory'] if i['itemId'] == passage['id']]
+    custody, drops = cloth_custody(cloth, events)
     if opening:
         o = opening[0]
         require(o['adapterId'] == 'dance' and o['actorId'] == 'Melecio' and o['channel'] == 'main' and
@@ -222,7 +258,7 @@ def verify_breach(row, events, deadline):
     measures.update(enteredD1=[id for id,xs in crossings.items() if xs], returnedD1=list(returned),
                     extractionDenominator=len(party), returns={id:e['id'] for id,e in returned.items()},
                     strikes=refs(attacks), truePhysicalClosure=bool(fold), portalOpenAtHorizon=passage['portal'] is not None,
-                    custodyEvents=[i['actionId'] for i in cloth])
+                    custodyEvents=custody, automaticDrops=drops)
     return values, measures
 
 
@@ -313,11 +349,25 @@ def verify_parley(row, events, deadline):
                 'Knock' in e['before']['Wizard']['state']['prepared'] and
                 any(c['at'] < e['startedAt'] for c in preparations), 'unpaid or unprepared Knock')
         paid_casts.append(e)
+    unlocked = False
     for e in locks:
-        if e['declaration']['method'] == 'tools':
-            require(e['actorId'] == 'Rogue' and any(n['kind'] == 'lock' and n['id'] == 'Rogue' and
-                    n['at'] == e['at'] and n['check']['skill'] == 'Sleight of Hand' and n['check']['dc'] == 15
-                    for n in notes), 'missing Rogue lock check')
+        matches = [n for n in notes if n['kind']=='lock' and n.get('ticket')==e['actionId'] and
+                   n['id']==e['actorId'] and n['at']==e['at'] and n['method']==e['declaration']['method']]
+        require(len(matches)==1, 'missing lock attempt receipt')
+        note, = matches
+        if note.get('skipped'):
+            require(note['check'] is None and not note['unlocked'] and
+                    note['skipped']==('already-unlocked' if unlocked else 'blocked'), 'invented lock check')
+            continue
+        require(not unlocked, 'repeated opening of one lock')
+        if note['method']=='tools':
+            check = note['check']
+            require(e['actorId']=='Rogue' and check and check['skill']=='Sleight of Hand' and
+                    check['dc']==15 and check['passed']==note['unlocked'], 'missing Rogue lock check')
+        else:
+            require(note['method'] in ('key','knock') and note['check'] is None and note['unlocked'],
+                    'missing key or spell effect')
+        unlocked = note['unlocked']
 
     values = dict(trade=(bool(eligible), refs(gates)), hostage=(hostel, refs([*exits.values(),*arrivals.values()])),
                   truce=(bilateral and safe if deadline else None,

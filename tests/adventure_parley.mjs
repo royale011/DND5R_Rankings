@@ -186,3 +186,63 @@ test('a guard returning during the last escort blocks that arrival, without undo
   h.advance(returns-10);walk(h,R,'refuge','Fen');assert.equal(view(h,R).visible.guardOnDuty,true);
   const r=finish(h,[false,false,false]);assert.deepEqual([r.positions.Iri,r.positions.Fen],['refuge','yard']);
 });
+
+test('a concurrent errand cannot silently discard the release or shorten the actual absence',()=>{
+  for(const [remaining,release,rescue,credit] of [
+    [1800,'honor',false,true], [920,'honor',false,false],
+    [1800,'renege',false,false], [1800,'honor',true,true],
+  ]){
+    const h=openParley({release});
+    bonded(h,B,H);
+    h.advance(times.dawn);yard(h,B);yard(h,R);
+    h.advance(times.second);act(h,B,'offer-bond',{target:H});
+    const u=cut-remaining;
+    h.advance(u);
+    start(h,B,'urge',{target:H,request:'release',approach:'persuade'});
+    h.advance(u+14);urge(h,R,G,'fetch-medicine');
+    h.advance(u+144);
+    assert.equal(h.report().positions.warden,'infirmary');
+    if(rescue){rescueDoor(h);escort(h,R,'Iri');}
+    h.advance(u+863);
+    assert.equal(h.report().positions.warden,'infirmary');
+    assert.equal(h.report().positions.Fen,'cell');
+    h.advance(u+864);
+    assert.equal(h.report().positions.warden,'yard');
+    const r=finish(h,[false,credit,false]);
+    const arrivals=h.audit().filter(e=>e.type==='completion'&&e.changes?.some(c=>['Fen','Iri'].includes(c.id)&&c.at==='refuge'));
+    const accepted=release==='honor';
+    assert.deepEqual(arrivals.map(e=>e.actorId),accepted?[rescue?R:G,G]:[]);
+    if(accepted&&!rescue)assert.equal(arrivals[1].at,u+920);
+    assert.equal(r.positions.Fen,accepted?'refuge':'cell');
+    assert(!r.notes.some(n=>n.kind==='obsolete-task'));
+  }
+});
+
+test('concurrent unlocking and a handoff do not reroll, duplicate a passenger or erase payment',()=>{
+  for(const magicFirst of [true,false]){
+    const h=openParley({brief:'lock'});
+    act(h,W,'consult');act(h,W,'long-rest');h.seat(W).prepare(choose(view(h,W)).prepare);
+    h.advance(times.dawn);yard(h,W);yard(h,R);divert(h);
+    const first=magicFirst?W:R,second=magicFirst?R:W;
+    const unlock=id=>start(h,id,'unlock',{method:id===W?'knock':'tools'});
+    const {due}=unlock(first);h.advance(due-5);const later=unlock(second);
+    h.advance(later.due);
+    const attempts=h.report().notes.filter(n=>n.kind==='lock');
+    assert.equal(attempts.length,2);
+    assert.ok(attempts[0].unlocked);
+    assert.equal(attempts[1].skipped,'already-unlocked');
+    assert.equal(attempts[1].check,null);
+    assert.equal(h.audit().filter(e=>e.type==='payment'&&e.accepted&&e.payment.cost.spell==='Knock').length,1);
+    assert.equal(h.report().notes.filter(n=>n.kind==='knock-sound').length,1);
+    act(h,R,'open-door');walk(h,R,'cell');walk(h,W,'cell');
+    const move=start(h,R,'walk',{to:'yard',person:'Iri'});
+    assert(!view(h,W).visible.people.includes('Iri'));
+    assert.throws(()=>start(h,W,'walk',{to:'yard',person:'Iri'}),/unavailable/);
+    h.advance(move.due);walk(h,W,'yard');
+    start(h,W,'walk',{to:'refuge',person:'Iri'});
+    walk(h,R,'cell');escort(h,R,'Fen');
+    const r=finish(h,[false,true,false]);
+    assert.deepEqual([r.positions.Iri,r.positions.Fen],['refuge','refuge']);
+    assert.equal(readings(h.audit(),'hostage','custody').filter(x=>x.value==='released').length,1);
+  }
+});

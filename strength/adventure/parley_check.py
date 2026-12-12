@@ -11,7 +11,7 @@ from .live_pilot import ROOT,sha
 from .validation import verify_bundle, encode, digest
 
 
-FROZEN='b89b7c52da55161024069992afd32597ba2a780e07f3584a69ee83bb1c683fea'
+FROZEN='c497f25ef6e62ae2198cd338b39754c3242c5d0cda46d05d248ba4463addd754'
 NODE=Path(__file__).with_suffix('.mjs')
 # First possible observation is deliberately a conservative lower bound.
 AXES=dict(visitor=('Wizard','Rogue'),brief=('lock','exchange'),office=('principal','revoked'),

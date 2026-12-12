@@ -37,6 +37,7 @@ function breachDriver({openBreach, openRestoration}, {runProtectedTrip}) {
         // Withhold just the named optional action; all other decisions still
         // come from runProtectedTrip and its separate seat observations.
         if ((c.policy === 'without-screen' && id === 'Fighter' && d.adapterId === 'screen') ||
+            (c.policy === 'without-fourth' && id === 'Rogue' && d.adapterId === 'cross') ||
             (c.policy === 'without-fold' && id === 'Melecio' && d.adapterId === 'fold')) {
           calls.push({at, id, action:d, withheld:true});
           return null;
@@ -89,7 +90,7 @@ function parleyDriver({openParley, times}, {runParleyPlan}) {
         }});
     }});
     let decisions = null;
-    try { decisions = runParleyPlan(hPolicy, times, {visitor:c.visitor}); }
+    try { decisions = runParleyPlan(hPolicy, times, {visitor:c.visitor,bringBonds:c.bringBonds}); }
     catch (error) { if (error !== cut) throw error; }
     return {roster, calls, decisions, times, observedThrough:h.now(),
       observations:observations(h, roster), report:h.report(), audit:h.audit(),

@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {isDeepStrictEqual as equal} from 'node:util';
 import {openStorm} from './storm.mjs';
+import {bindScout,fieldChoices} from './cove_scout.mjs';
 import {playCove} from './storm_cove_policy.mjs';
 
 const {rules}=JSON.parse(readFileSync(new URL('storm_cove.json',import.meta.url)));
@@ -43,7 +44,7 @@ function map(coords,paths){
   paths.push(...passages);
 }
 
-function extension({entrance,survey,landing,declines}){
+function extension({entrance,survey,landing,declines,field,sideDoor}){
   function bind(h){
     const {action,operation,observed,clean,clock,at,member,leaseFor,channelFree,objectChannels,physicalChecks,
       physical,held,load,strength,holder,able,known,hidden,pcIds,moveEffect,dice,flames,fireState,
@@ -54,6 +55,11 @@ function extension({entrance,survey,landing,declines}){
     const briefings=new Map(), agreements=new Map();
     let mayorBusy=false,padlockPicked=false,passageOpen=false,watchAt=null,b2Alert=null;
     const received=id=>briefings.has(id);
+    const scout=bindScout(h,field,{
+      source,survey:id=>briefings.get(id)?.itinerary,
+      engaged:which=>which==='B5'?!padlockPicked:h.sideLocked(),
+      unlock(which){if(which==='B5')padlockPicked=true;else h.unlockSide();}
+    });
     const remaining=t=>flames.isOut(t.id)?0:Math.max(0,1-t.delivered);
     const inaccessible=()=>flames.all().filter(p=>!p.out&&!targets.has(p.id));
     const ready=()=>fireState().fireDone&&inaccessible().length===0&&[...targets.values()].every(t=>remaining(t)===0);
@@ -69,7 +75,7 @@ function extension({entrance,survey,landing,declines}){
     function journey(id,e){
       if(e.from==='lodging')return e.to==='fire-safe';
       if(e.from==='fire-safe')return ready()&&e.to==='square';
-      if(e.from==='square')return received(id)&&e.to==='rest-stop';
+      if(e.from==='square')return received(id)&&['cove','rest-stop'].includes(e.to);
       if(e.from==='rest-stop')return received(id)&&['square','cove'].includes(e.to);
       return e.from==='cove'&&e.to==='square'&&received(id);
     }
@@ -166,7 +172,8 @@ function extension({entrance,survey,landing,declines}){
 
     const pickPassage=action('pick-passage',source('B5'),o=>o.visible.at==='B5-lock'&&received(o.actorId)&&
       channelFree(o.actorId,'main')&&!padlockPicked&&held.get(o.actorId)?.includes('rogue-tools')?[{}]:[],ctx=>{
-      const roll=physicalChecks(ctx.actorId,'Tools',20,true);
+      const g=h.toolSkills(ctx.actorId);
+      const roll=physicalChecks(ctx.actorId,'Tools',20,g.toolsProficient&&g.sleightProficient);
       return {ok:true,apply:true,payload:{passed:roll.passed},information:[{sourceRef:source('B5'),roll}]};
     },(_ctx,{payload})=>{if(payload.passed)padlockPicked=true;});
     const openPassage=action('open-passage',source('B5'),o=>o.visible.at==='B5-lock'&&received(o.actorId)&&padlockPicked&&!passageOpen?
@@ -228,24 +235,24 @@ function extension({entrance,survey,landing,declines}){
       }
     });
     return {
-      adapters:[meet,quench,pickPassage,openPassage,pair,door],moved,work,ready,edge,walk,journey,notice,canTake,canLoad,
+      adapters:[meet,quench,pickPassage,openPassage,pair,door,...scout.adapters],study:scout.study,moved,work,ready,edge,walk,journey,notice,canTake,canLoad,
       cover:z=>covered.has(z)&&!(z==='B1'&&entrance==='exposed'||z==='B2'&&b2Alert!==null)?'total':undefined,
-      view:id=>({waterWork:fireState().fireDone&&shore.includes(at(id))?
+      view:id=>({scout:scout.view(id),waterWork:fireState().fireDone&&shore.includes(at(id))?
         [...targets.values()].filter(t=>t.zone===at(id)).map(t=>({id:t.id,remaining:remaining(t)})):[],
       pathReceived:received(id),survey:briefings.get(id)?.itinerary??null}),
-      report:()=>structuredClone({ready:ready(),briefings:[...briefings.values()],water:[...targets.values()].map(t=>({...t,remaining:remaining(t)})),
-        inaccessible:inaccessible().map(t=>t.id),passage:passageOpen?'open':padlockPicked?'unlocked':'locked',b2Alert}),
+      report:()=>structuredClone({scout:scout.report(),ready:ready(),briefings:[...briefings.values()],water:[...targets.values()].map(t=>({...t,remaining:remaining(t)})),
+        sideLock:h.sideLocked(),inaccessible:inaccessible().map(t=>t.id),passage:passageOpen?'open':padlockPicked?'unlocked':'locked',b2Alert}),
       gaps:()=>fireState().fireDone&&!ready()?[{part:'vane',sourceRef:source('ashes'),reason:'Remaining houses/tavern fire has not been put out by accessible, completed work'}]:[]
     };
   }
-  return {map,bind};
+  return {map,bind,book:field.book,sideDoor};
 }
 
-export function openStormCove({entrance='ledge',survey=true,landing='clear',declines=null,...opts}={}){
+export function openStormCove({entrance='ledge',survey=true,landing='clear',declines=null,field={},sideDoor='screened',...opts}={}){
   check(['ledge','exposed'].includes(entrance)&&typeof survey==='boolean'&&['clear','rockfall'].includes(landing)&&
-    [null,'wizard','cleric','warlock','rogue'].includes(declines)&&!Object.hasOwn(opts,'extension')&&!Object.hasOwn(opts,'layout'),
+    ['screened','exposed'].includes(sideDoor)&&[null,'wizard','cleric','warlock','rogue'].includes(declines)&&!Object.hasOwn(opts,'extension')&&!Object.hasOwn(opts,'layout'),
     'unsupported Cove day condition');
-  return openStorm({...opts,extension:extension({entrance,survey,landing,declines})});
+  return openStorm({...opts,extension:extension({entrance,survey,landing,declines,sideDoor,field:fieldChoices(field)})});
 }
 
 export {playCove};

@@ -4,13 +4,15 @@
 
 ### 从一个问题开始复查
 
+- [任务交付与同级候选](mission_checks.md)核对五道日程、实地侦察和换备。另有[7、8 级逐人对照](../../docs/work-notes/adventure-policy-evidence/missions-20261213/people.csv)。
+
 - [新版队友与任务分工](companion_roles.md)按谁能完成目标选择主要读数，另行复核原日程的队伍差异。
 
 - [官模检定与分工](field_challenges.md)用同一批构筑比较换人、现场分工、失败后果和资源使用。
 
-最新的[全员送件与来源复查](../../docs/work-notes/2026-12-12-adventure-coverage.md)区分全体角色都能参加的共同任务和已验证专用能力的场景。[执行说明](coverage.md)列出逐级入书、专长与祈唤核对、候选选择和实测命令。
+[全员送件与来源复查](../../docs/work-notes/2026-12-12-adventure-coverage.md)区分全体角色都能参加的共同任务和已验证专用能力的场景。[执行说明](coverage.md)列出逐级入书、专长与祈唤核对、候选选择和实测命令。
 
-先看[本轮重评](../../docs/work-notes/2026-12-12-adventure-reassessment.md)。[复算说明](reassessment.md)列出怎样配对同一人物的前后结果、怎样分别查行动和交付，以及哪些缺口仍会影响正式成绩。
+另见[前期重评](../../docs/work-notes/2026-12-12-adventure-reassessment.md)。[复算说明](reassessment.md)列出怎样配对同一人物的前后结果、怎样分别查行动和交付，以及哪些缺口仍会影响正式成绩。
 
 | 想查什么 | 先看哪里 |
 |---|---|

@@ -1,6 +1,6 @@
 // 只消费本人能看到的简报、随身物、回话、法术书与休息窗口。
 // 返回 null 表示等候；prepare 是休息结算接口，不是另一次休息。
-export function nextParleyAction(v){
+export function nextParleyAction(v,{bringBonds=true}={}){
   const {actorId:id,now,briefing:{times,sites,bonds},visible:z,facts}=v;
   if(v.busy||v.rest.active)return null;
   const at=z.zone,walk=to=>({adapterId:'walk',to});
@@ -12,7 +12,7 @@ export function nextParleyAction(v){
   const bond=bonds[target];
   if(now<times.dawn){
     if(id==='Wizard'&&!answer('clerk','account'))return {adapterId:'consult'};
-    if(bond&&z.items.some(i=>i.id===bond&&i.holder===null))return {adapterId:'take-bond',item:bond};
+    if(bringBonds&&bond&&z.items.some(i=>i.id===bond&&i.holder===null))return {adapterId:'take-bond',item:bond};
     if(!v.rest.paused&&v.rest.lastLongRestFinished===null&&now+28800<=times.dawn)return {adapterId:'long-rest'};
     return null;
   }
@@ -59,7 +59,8 @@ function checkCaptives(v){
   return walk('cell');
 }
 
-export function runParleyPlan(h,times,{visitor=null}={}){
+export function runParleyPlan(h,times,{visitor=null,bringBonds=true}={}){
+  if(typeof bringBonds!=='boolean')throw Error('unknown surety plan');
   if(![null,'Rogue','Wizard'].includes(visitor))throw Error('unknown visitor');
   const calendar=new Set(Object.values(times)),choices=[];
   if(visitor)calendar.add(times.second+300);
@@ -79,7 +80,7 @@ export function runParleyPlan(h,times,{visitor=null}={}){
           choices.push([h.now(),id,{abandoned:true}]);
         }
       }
-      choice??=nextParleyAction(seat.view());
+      choice??=nextParleyAction(seat.view(),{bringBonds});
       if(!choice&&visitor===id)choice=checkCaptives(seat.view());
       if(!choice)continue;
       choices.push([h.now(),id,choice]);
