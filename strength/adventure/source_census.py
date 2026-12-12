@@ -44,11 +44,16 @@ def selected(index=None):
     return subjects
 
 
-def one(identity,level,index=None):
+def one(identity,level,index=None,*,lineage=False):
     os.environ['DND5R_SOURCE_ONLY_ROSTER']='1'
     row=dict(identity=identity,level=level,scope='source-projection-only',ranking_eligible=False)
     try:
-        p=source_access.build(identity,level,index=index)
+        if lineage:
+            from . import source_review
+            p=source_review.build(identity,level,index=index)
+            row['review']=p['edition']
+        else:
+            p=source_access.build(identity,level,index=index)
         alternatives=[]
         for family in p['profiles']:
             for a in family['alternatives']:
@@ -59,6 +64,8 @@ def one(identity,level,index=None):
                     grants=len(plan['grants']) if plan else None,
                     grant_bases=dict(Counter(a.get('grantBasis',{}).values())),
                     occupancy=a.get('occupancy'),gaps=a['gaps']))
+                if lineage:
+                    alternatives[-1]['review']=source_review.evidence(a)
         row.update(status='projected',input_sha256=p['input_sha256'],projection_sha256=stamp(p),
                    producers=p['producers'],projection_code=p['projection_sha256'],
                    evidence_code=p['evidence_sha256'],card_evidence_code=p['card_evidence_sha256'],
@@ -87,12 +94,14 @@ def main():
     parser.add_argument('--workers',type=int)
     parser.add_argument('--per-identity',action='store_true',
                         help='one isolated process per subject, regenerate each level separately')
+    parser.add_argument('--lineage',action='store_true',
+                        help='reconcile the actual preparation records; keep gameplay grants separate')
     parser.add_argument('--group',help=argparse.SUPPRESS)
     parser.add_argument('--case',nargs=2,help=argparse.SUPPRESS)
     a=parser.parse_args();out=a.out.resolve()
     if out.is_relative_to(ROOT):raise ValueError('audit output must be outside the source tree')
     if a.case:
-        write(out,one(a.case[0],int(a.case[1]),a.index));return
+        write(out,one(a.case[0],int(a.case[1]),a.index,lineage=a.lineage));return
     if len(set(a.levels))!=len(a.levels) or any(not 1<=v<=20 for v in a.levels):raise ValueError('distinct actual levels 1..20 required')
     if a.group:
         for level in a.levels:
@@ -100,7 +109,7 @@ def main():
             target=out/(key+'.json')
             if target.exists():
                 raise ValueError('refusing to overwrite an existing projection')
-            write(target,one(a.group,level,a.index))
+            write(target,one(a.group,level,a.index,lineage=a.lineage))
         return
     if out.exists():raise ValueError('use a new audit directory; do not combine evidence from different runs')
     subjects=selected(a.index);names=a.identity or list(subjects)
@@ -119,18 +128,24 @@ def main():
               source_census_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
     if a.per_identity:
         plan['process_scope']='one-identity'
+    if a.lineage:
+        from . import source_review
+        plan['review']=source_review.EDITION
+        plan['review_producers']=source_review.producer_hashes()
     write(out/'plan.json',plan)
     jobs=[]
     batches=partitions(cases,a.per_identity)
     for key,batch in batches:
         c=batch[0]
         argv=[sys.executable,'-m','strength.adventure.source_census']
+        if a.lineage:argv.append('--lineage')
         if a.per_identity:
             argv+=['--group',c['identity'],'--levels',*[str(r['level']) for r in batch],'--out',str(out/'cases')]
         else:
             argv+=['--case',c['identity'],str(c['level']),'--out',str(out/'cases'/(key+'.json'))]
         if a.index:argv+=['--index',str(a.index.resolve())]
-        jobs.append(Job(key,argv,cwd=ROOT,timeout=180,env={'PYTHONDONTWRITEBYTECODE':'1','DND5R_SOURCE_ONLY_ROSTER':'1'}))
+        jobs.append(Job(key,argv,cwd=ROOT,timeout=600 if a.lineage and a.per_identity else 180,
+                        env={'PYTHONDONTWRITEBYTECODE':'1','DND5R_SOURCE_ONLY_ROSTER':'1'}))
     results=run_jobs(jobs,workers=a.workers);summary=Counter();groups={};errors=[];execution=[];fingerprints={};changes=[]
     completed={}
     for (key,batch),result in zip(batches,results,strict=True):
@@ -156,6 +171,8 @@ def main():
             raise ValueError('worker returned another subject or level')
         summary[row['status']]+=1
         if row['status']!='projected':errors.append({**c,**row['error']});continue
+        if row.get('review')!=plan.get('review'):
+            raise ValueError('mixed projection editions')
         for f in row['producers']+row['sources']:
             old=fingerprints.setdefault(f['path'],f['sha256'])
             if old!=f['sha256']:changes.append(f['path'])
@@ -163,6 +180,9 @@ def main():
             summary['alternatives:'+alt['status']]+=1
             for gap in alt['gaps']:
                 k=gap['basis']+': '+gap['reason'];groups[k]=groups.get(k,0)+1
+    if a.lineage and (plan['review_producers']!=source_review.producer_hashes() or
+                      any(fingerprints.get(k)!=v for k,v in plan['review_producers'].items())):
+        raise ValueError('changed review sources')
     report=dict(plan_sha256=stamp(plan),scope=plan['scope'],ranking_eligible=False,source_complete=False,
                 cases=len(cases),status_counts=dict(summary),gap_counts=groups,producer_errors=errors,
                 changed_inputs=sorted(set(changes)),source_file_hashes=fingerprints,execution=execution)

@@ -39,8 +39,8 @@ def summarize(root, independent=None):
     expected={stamp(c) for c in plan['cases']}
     if independent:
         check,_ = verify(independent)
-        for k in ('resource_index','source_census_sha256','variant','window','stock','paid'):
-            if check[k]!=plan[k]:
+        for k in ('resource_index','source_census_sha256','variant','window','stock','paid','review','review_producers'):
+            if check.get(k)!=plan.get(k):
                 raise ValueError('independent run used different inputs')
         if check.get('process_scope')=='one-identity':
             raise ValueError('expected independent single-case replays')
@@ -58,6 +58,9 @@ def summarize(root, independent=None):
         r=json.loads(data)
         if any(r.get(k)!=v for k,v in c.items()) or r.get('status')!='projected' or r.get('ranking_eligible') is not False:
             raise ValueError('invalid source result')
+        if (r.get('review')!=plan.get('review') or
+                any(('review' in alt)!=('review' in plan) for alt in r['alternatives'])):
+            raise ValueError('mixed review evidence')
         for source in r['producers']+r['sources']:
             if report['source_file_hashes'].get(source['path'])!=source['sha256']:
                 raise ValueError('inconsistent producer')
@@ -74,7 +77,8 @@ def summarize(root, independent=None):
     recomputed={'projected':sum(levels.values()),**{'alternatives:'+k:v for k,v in statuses.items()}}
     if recomputed!=report['status_counts'] or gaps!=report['gap_counts']:
         raise ValueError('inconsistent aggregate evidence')
-    return dict(scope=plan['scope'],rankingEligible=False,allEffectsCovered=False,planSha256=stamp(plan),
+    return dict(**({'review':plan['review']} if 'review' in plan else {}),
+                scope=plan['scope'],rankingEligible=False,allEffectsCovered=False,planSha256=stamp(plan),
                 censusCode=plan['source_census_sha256'],orderedCaseDigests=proof.hexdigest(),
                 index=plan['resource_index'],sourceFileCount=len(report['source_file_hashes']),
                 sourceRevisions=stamp(report['source_file_hashes']),subjects=len(plan['subjects']),

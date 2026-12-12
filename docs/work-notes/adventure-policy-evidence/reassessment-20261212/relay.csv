@@ -1,0 +1,345 @@
+lead,level,subject,condition,arm,received,completedRest,changes,added,dropped,appointment,ritualTurns,detectSlots,injuryFree,handlingLoss,vials,openingSlots,remainingSlots
+,3,Bard,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,6,3
+,3,Bard,early-long,baseline,True,True,0,,,none,0,2,3,0,2,6,3
+,3,Bard,early-short,baseline,True,True,0,,,none,0,2,3,0,2,6,3
+,3,Bard,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,6,3
+,3,Bard,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,6,3
+,3,Bard,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,6,3
+,3,Cleric,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Cleric,early-long,baseline,True,True,1,Detect Magic,Shield of Faith,none,0,2,3,0,2,6,3
+,3,Cleric,early-short,baseline,True,True,0,,,none,0,0,2,3,2,6,5
+,3,Cleric,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Cleric,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,6,5
+,3,Cleric,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Druid,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Druid,early-long,baseline,True,True,1,Detect Magic,Pass without Trace,none,0,2,3,0,2,6,3
+,3,Druid,early-short,baseline,True,True,0,,,none,0,0,2,3,2,6,5
+,3,Druid,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Druid,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,6,5
+,3,Druid,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,6,5
+,3,Paladin,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Paladin,early-long,baseline,True,True,1,Detect Magic,Shield of Faith,none,0,2,3,0,2,3,0
+,3,Paladin,early-short,baseline,True,True,0,,,none,0,0,2,3,2,3,2
+,3,Paladin,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Paladin,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,3,2
+,3,Paladin,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Ranger,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Ranger,early-long,baseline,True,True,1,Detect Magic,Longstrider,none,0,2,3,0,2,3,0
+,3,Ranger,early-short,baseline,True,True,0,,,none,0,0,2,3,2,3,2
+,3,Ranger,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Ranger,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,3,2
+,3,Ranger,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,3,2
+,3,Sorcerer,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+,3,Sorcerer,early-long,baseline,True,True,0,,,none,0,0,2,3,2,6,6
+,3,Sorcerer,early-short,baseline,True,True,0,,,none,0,0,2,3,2,6,5
+,3,Sorcerer,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+,3,Sorcerer,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,6,5
+,3,Sorcerer,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+,3,Warlock,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock,early-long,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock,early-short,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,2,1
+,3,Warlock,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Wizard,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+,3,Wizard,early-long,baseline,True,True,1,Detect Magic,Web,none,0,2,3,0,2,6,4
+,3,Wizard,early-short,baseline,True,True,0,,,none,0,0,2,3,2,6,6
+,3,Wizard,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+,3,Wizard,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,6,5
+,3,Wizard,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,6,6
+606,3,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,6,4
+606,3,Wizard,early-long,book-ritual,True,True,0,,,completed,101,0,2,3,2,6,6
+606,3,Wizard,early-short,slot-control,True,True,0,,,slot-control,0,0,2,3,2,6,6
+606,3,Wizard,early-short,book-ritual,True,True,0,,,completed,101,0,2,3,2,6,6
+606,3,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,2,3,2,6,5
+606,3,Wizard,interrupted,book-ritual,True,False,0,,,completed,101,0,2,3,2,6,5
+606,3,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,6,6
+606,3,Wizard,early-long,ritual-interrupted,True,True,0,,,casting-interrupted,100,0,2,3,2,6,6
+606,3,Wizard,early-long,book-unavailable,True,True,0,,,book-unavailable,0,0,2,3,2,6,6
+,3,Artificer,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,3,0
+,3,Artificer,early-long,baseline,True,True,0,,,none,0,2,3,0,2,3,0
+,3,Artificer,early-short,baseline,True,True,0,,,none,0,2,3,0,2,3,0
+,3,Artificer,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,3,0
+,3,Artificer,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,3,0
+,3,Artificer,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,3,0
+,3,Warlock/Fiend Patron/XPHB,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock/Fiend Patron/XPHB,early-long,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock/Fiend Patron/XPHB,early-short,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock/Fiend Patron/XPHB,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Warlock/Fiend Patron/XPHB,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,2,1
+,3,Warlock/Fiend Patron/XPHB,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,early-long,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,early-short,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,2,2
+,3,Rogue/Arcane Trickster/XPHB,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Bard,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,11,8
+,7,Bard,early-long,baseline,True,True,0,,,none,0,2,3,0,2,11,8
+,7,Bard,early-short,baseline,True,True,0,,,none,0,2,3,0,2,11,8
+,7,Bard,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,11,8
+,7,Bard,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,11,8
+,7,Bard,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,11,8
+,7,Cleric,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Cleric,early-long,baseline,True,True,1,Detect Magic,Spirit Guardians,none,0,2,3,0,2,11,8
+,7,Cleric,early-short,baseline,True,True,0,,,none,0,0,3,0,2,11,10
+,7,Cleric,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Cleric,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,11,10
+,7,Cleric,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Druid,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Druid,early-long,baseline,True,True,1,Detect Magic,Polymorph,none,0,2,3,0,2,11,8
+,7,Druid,early-short,baseline,True,True,0,,,none,0,0,3,0,2,11,10
+,7,Druid,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Druid,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,11,10
+,7,Druid,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,11,10
+,7,Paladin,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,7,6
+,7,Paladin,early-long,baseline,True,True,1,Detect Magic,Warding Bond,none,0,2,3,0,2,7,4
+,7,Paladin,early-short,baseline,True,True,0,,,none,0,0,2,3,2,7,6
+,7,Paladin,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,7,6
+,7,Paladin,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,7,6
+,7,Paladin,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,7,6
+,7,Ranger,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,7,6
+,7,Ranger,early-long,baseline,True,True,1,Detect Magic,Spike Growth,none,0,2,3,0,2,7,4
+,7,Ranger,early-short,baseline,True,True,0,,,none,0,0,3,0,2,7,6
+,7,Ranger,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,7,6
+,7,Ranger,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,7,6
+,7,Ranger,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,7,6
+,7,Sorcerer,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+,7,Sorcerer,early-long,baseline,True,True,0,,,none,0,0,2,3,2,11,11
+,7,Sorcerer,early-short,baseline,True,True,0,,,none,0,0,2,3,2,11,10
+,7,Sorcerer,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+,7,Sorcerer,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,11,10
+,7,Sorcerer,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+,7,Warlock,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock,early-long,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock,early-short,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,2,1
+,7,Warlock,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Wizard,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+,7,Wizard,early-long,baseline,True,True,1,Detect Magic,Web,none,0,2,3,0,2,11,9
+,7,Wizard,early-short,baseline,True,True,1,Detect Magic,Web,none,0,2,3,0,2,11,9
+,7,Wizard,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+,7,Wizard,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,11,10
+,7,Wizard,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,11,11
+606,7,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,11,9
+606,7,Wizard,early-long,book-ritual,True,True,0,,,completed,101,0,2,3,2,11,11
+606,7,Wizard,early-short,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,11,9
+606,7,Wizard,early-short,book-ritual,True,True,0,,,completed,101,0,2,3,2,11,11
+606,7,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,2,3,2,11,10
+606,7,Wizard,interrupted,book-ritual,True,False,0,,,completed,101,0,2,3,2,11,10
+606,7,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,11,11
+606,7,Wizard,early-long,ritual-interrupted,True,True,0,,,casting-interrupted,100,0,2,3,2,11,11
+606,7,Wizard,early-long,book-unavailable,True,True,0,,,book-unavailable,0,0,2,3,2,11,11
+,7,Artificer,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,7,4
+,7,Artificer,early-long,baseline,True,True,0,,,none,0,2,3,0,2,7,4
+,7,Artificer,early-short,baseline,True,True,0,,,none,0,2,3,0,2,7,4
+,7,Artificer,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,7,4
+,7,Artificer,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,7,4
+,7,Artificer,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,7,4
+,7,Warlock/Fiend Patron/XPHB,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock/Fiend Patron/XPHB,early-long,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock/Fiend Patron/XPHB,early-short,baseline,True,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock/Fiend Patron/XPHB,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Warlock/Fiend Patron/XPHB,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,2,1
+,7,Warlock/Fiend Patron/XPHB,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,2,2
+,7,Rogue/Arcane Trickster/XPHB,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,6,6
+,7,Rogue/Arcane Trickster/XPHB,early-long,baseline,True,True,0,,,none,0,0,3,0,2,6,6
+,7,Rogue/Arcane Trickster/XPHB,early-short,baseline,True,True,0,,,none,0,0,3,0,2,6,5
+,7,Rogue/Arcane Trickster/XPHB,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,6,6
+,7,Rogue/Arcane Trickster/XPHB,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,6,5
+,7,Rogue/Arcane Trickster/XPHB,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,6,6
+,11,Bard,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,16,13
+,11,Bard,early-long,baseline,True,True,0,,,none,0,2,3,0,2,16,13
+,11,Bard,early-short,baseline,True,True,0,,,none,0,2,3,0,2,16,13
+,11,Bard,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,16,13
+,11,Bard,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,16,13
+,11,Bard,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,16,13
+,11,Cleric,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Cleric,early-long,baseline,True,True,1,Detect Magic,Spirit Guardians,none,0,2,3,0,2,16,13
+,11,Cleric,early-short,baseline,True,True,0,,,none,0,0,3,0,2,16,15
+,11,Cleric,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Cleric,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,16,15
+,11,Cleric,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Druid,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Druid,early-long,baseline,True,True,1,Detect Magic,Wall of Stone,none,0,2,3,0,2,16,13
+,11,Druid,early-short,baseline,True,True,0,,,none,0,0,3,0,2,16,15
+,11,Druid,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Druid,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,16,15
+,11,Druid,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,16,15
+,11,Paladin,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,10,9
+,11,Paladin,early-long,baseline,True,True,1,Detect Magic,Warding Bond,none,0,2,3,0,2,10,7
+,11,Paladin,early-short,baseline,True,True,0,,,none,0,0,2,3,2,10,9
+,11,Paladin,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,10,9
+,11,Paladin,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,10,9
+,11,Paladin,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,10,9
+,11,Ranger,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,10,9
+,11,Ranger,early-long,baseline,True,True,1,Detect Magic,Spike Growth,none,0,2,3,0,2,10,7
+,11,Ranger,early-short,baseline,True,True,0,,,none,0,0,3,0,2,10,9
+,11,Ranger,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,10,9
+,11,Ranger,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,10,9
+,11,Ranger,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,10,9
+,11,Sorcerer,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+,11,Sorcerer,early-long,baseline,True,True,0,,,none,0,0,2,3,2,16,16
+,11,Sorcerer,early-short,baseline,True,True,0,,,none,0,0,2,3,2,16,15
+,11,Sorcerer,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+,11,Sorcerer,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,16,15
+,11,Sorcerer,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+,11,Warlock,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock,early-long,baseline,True,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock,early-short,baseline,True,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,3,2
+,11,Warlock,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Wizard,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+,11,Wizard,early-long,baseline,True,True,1,Detect Magic,Web,none,0,2,3,0,2,16,14
+,11,Wizard,early-short,baseline,True,True,1,Detect Magic,Web,none,0,2,3,0,2,16,14
+,11,Wizard,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+,11,Wizard,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,16,15
+,11,Wizard,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,16,16
+606,11,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,16,14
+606,11,Wizard,early-long,book-ritual,True,True,0,,,completed,101,0,2,3,2,16,16
+606,11,Wizard,early-short,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,16,14
+606,11,Wizard,early-short,book-ritual,True,True,0,,,completed,101,0,2,3,2,16,16
+606,11,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,2,3,2,16,15
+606,11,Wizard,interrupted,book-ritual,True,False,0,,,completed,101,0,2,3,2,16,15
+606,11,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,2,3,2,16,16
+606,11,Wizard,early-long,ritual-interrupted,True,True,0,,,casting-interrupted,100,0,2,3,2,16,16
+606,11,Wizard,early-long,book-unavailable,True,True,0,,,book-unavailable,0,0,2,3,2,16,16
+,11,Artificer,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,10,7
+,11,Artificer,early-long,baseline,True,True,0,,,none,0,2,3,0,2,10,7
+,11,Artificer,early-short,baseline,True,True,0,,,none,0,2,3,0,2,10,7
+,11,Artificer,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,10,7
+,11,Artificer,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,10,7
+,11,Artificer,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,10,7
+,11,Warlock/Fiend Patron/XPHB,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock/Fiend Patron/XPHB,early-long,baseline,True,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock/Fiend Patron/XPHB,early-short,baseline,True,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock/Fiend Patron/XPHB,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Warlock/Fiend Patron/XPHB,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,3,2
+,11,Warlock/Fiend Patron/XPHB,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,3,3
+,11,Rogue/Arcane Trickster/XPHB,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,7,7
+,11,Rogue/Arcane Trickster/XPHB,early-long,baseline,True,True,0,,,none,0,0,3,0,2,7,7
+,11,Rogue/Arcane Trickster/XPHB,early-short,baseline,True,True,0,,,none,0,0,3,0,2,7,6
+,11,Rogue/Arcane Trickster/XPHB,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,7,7
+,11,Rogue/Arcane Trickster/XPHB,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,7,6
+,11,Rogue/Arcane Trickster/XPHB,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,7,7
+,17,Bard,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,19,16
+,17,Bard,early-long,baseline,True,True,0,,,none,0,2,3,0,2,19,16
+,17,Bard,early-short,baseline,True,True,0,,,none,0,2,3,0,2,19,16
+,17,Bard,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,19,16
+,17,Bard,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,19,16
+,17,Bard,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,19,16
+,17,Cleric,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Cleric,early-long,baseline,True,True,1,Detect Magic,Spirit Guardians,none,0,2,3,0,2,19,16
+,17,Cleric,early-short,baseline,True,True,0,,,none,0,0,3,0,2,19,18
+,17,Cleric,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Cleric,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,19,18
+,17,Cleric,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Druid,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Druid,early-long,baseline,True,True,1,Detect Magic,Wall of Stone,none,0,2,3,0,2,19,16
+,17,Druid,early-short,baseline,True,True,0,,,none,0,0,3,0,2,19,18
+,17,Druid,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Druid,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,19,18
+,17,Druid,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,19,18
+,17,Paladin,blind-long,baseline,False,True,0,,,none,0,0,2,3,2,14,13
+,17,Paladin,early-long,baseline,True,True,1,Detect Magic,Warding Bond,none,0,2,3,0,2,14,11
+,17,Paladin,early-short,baseline,True,True,0,,,none,0,0,2,3,2,14,13
+,17,Paladin,missed-long,baseline,False,True,0,,,none,0,0,2,3,2,14,13
+,17,Paladin,interrupted,baseline,True,False,0,,,none,0,0,2,3,2,14,13
+,17,Paladin,failed-study,baseline,False,True,0,,,none,0,0,2,3,2,14,13
+,17,Ranger,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,14,13
+,17,Ranger,early-long,baseline,True,True,1,Detect Magic,Swift Quiver,none,0,2,3,0,2,14,11
+,17,Ranger,early-short,baseline,True,True,0,,,none,0,0,3,0,2,14,13
+,17,Ranger,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,14,13
+,17,Ranger,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,14,13
+,17,Ranger,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,14,13
+,17,Sorcerer,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+,17,Sorcerer,early-long,baseline,True,True,0,,,none,0,0,3,0,2,19,19
+,17,Sorcerer,early-short,baseline,True,True,0,,,none,0,0,3,0,2,19,18
+,17,Sorcerer,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+,17,Sorcerer,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,19,18
+,17,Sorcerer,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+,17,Warlock,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock,early-long,baseline,True,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock,early-short,baseline,True,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,4,3
+,17,Warlock,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Wizard,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+,17,Wizard,early-long,baseline,True,True,1,Detect Magic,Wish,none,0,2,3,0,2,19,17
+,17,Wizard,early-short,baseline,True,True,1,Detect Magic,Wish,none,0,2,3,0,2,19,17
+,17,Wizard,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+,17,Wizard,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,19,18
+,17,Wizard,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,19,19
+606,17,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+606,17,Wizard,early-long,book-ritual,True,True,0,,,completed,101,0,2,3,2,19,19
+606,17,Wizard,early-short,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+606,17,Wizard,early-short,book-ritual,True,True,0,,,completed,101,0,2,3,2,19,19
+606,17,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,3,0,2,19,18
+606,17,Wizard,interrupted,book-ritual,True,False,0,,,completed,101,0,2,3,2,19,18
+606,17,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+606,17,Wizard,early-long,ritual-interrupted,True,True,0,,,casting-interrupted,100,0,3,0,2,19,19
+606,17,Wizard,early-long,book-unavailable,True,True,0,,,book-unavailable,0,0,3,0,2,19,19
+,17,Artificer,blind-long,baseline,False,True,0,,,none,0,2,3,0,2,14,11
+,17,Artificer,early-long,baseline,True,True,0,,,none,0,2,3,0,2,14,11
+,17,Artificer,early-short,baseline,True,True,0,,,none,0,2,3,0,2,14,11
+,17,Artificer,missed-long,baseline,False,True,0,,,none,0,2,3,0,2,14,11
+,17,Artificer,interrupted,baseline,True,False,0,,,none,0,2,3,0,2,14,11
+,17,Artificer,failed-study,baseline,False,True,0,,,none,0,2,3,0,2,14,11
+,17,Warlock/Fiend Patron/XPHB,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock/Fiend Patron/XPHB,early-long,baseline,True,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock/Fiend Patron/XPHB,early-short,baseline,True,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock/Fiend Patron/XPHB,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Warlock/Fiend Patron/XPHB,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,4,3
+,17,Warlock/Fiend Patron/XPHB,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,4,4
+,17,Rogue/Arcane Trickster/XPHB,blind-long,baseline,False,True,0,,,none,0,0,3,0,2,10,10
+,17,Rogue/Arcane Trickster/XPHB,early-long,baseline,True,True,0,,,none,0,0,3,0,2,10,10
+,17,Rogue/Arcane Trickster/XPHB,early-short,baseline,True,True,0,,,none,0,0,3,0,2,10,9
+,17,Rogue/Arcane Trickster/XPHB,missed-long,baseline,False,True,0,,,none,0,0,3,0,2,10,10
+,17,Rogue/Arcane Trickster/XPHB,interrupted,baseline,True,False,0,,,none,0,0,3,0,2,10,9
+,17,Rogue/Arcane Trickster/XPHB,failed-study,baseline,False,True,0,,,none,0,0,3,0,2,10,10
+605,17,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+605,17,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+605,17,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+605,17,Wizard,early-long,book-ritual,True,True,1,Detect Magic,Web,insufficient-lead,0,2,3,0,2,19,17
+605,17,Wizard,early-short,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+605,17,Wizard,early-short,book-ritual,True,True,1,Detect Magic,Web,insufficient-lead,0,2,3,0,2,19,17
+605,17,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+605,17,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+605,17,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,3,0,2,19,18
+605,17,Wizard,interrupted,book-ritual,True,False,0,,,insufficient-lead,0,0,3,0,2,19,18
+605,17,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+605,17,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,blind-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,blind-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,early-long,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+0,17,Wizard,early-long,book-ritual,True,True,1,Detect Magic,Web,insufficient-lead,0,2,3,0,2,19,17
+0,17,Wizard,early-short,slot-control,True,True,1,Detect Magic,Web,slot-control,0,2,3,0,2,19,17
+0,17,Wizard,early-short,book-ritual,True,True,1,Detect Magic,Web,insufficient-lead,0,2,3,0,2,19,17
+0,17,Wizard,missed-long,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,missed-long,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,interrupted,slot-control,True,False,0,,,slot-control,0,0,3,0,2,19,18
+0,17,Wizard,interrupted,book-ritual,True,False,0,,,insufficient-lead,0,0,3,0,2,19,18
+0,17,Wizard,failed-study,slot-control,False,True,0,,,no-notice,0,0,3,0,2,19,19
+0,17,Wizard,failed-study,book-ritual,False,True,0,,,no-notice,0,0,3,0,2,19,19

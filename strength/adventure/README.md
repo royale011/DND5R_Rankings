@@ -4,8 +4,13 @@
 
 ### 从一个问题开始复查
 
+先看[本轮重评](../../docs/work-notes/2026-12-12-adventure-reassessment.md)。[复算说明](reassessment.md)列出怎样配对同一人物的前后结果、怎样分别查行动和交付，以及哪些缺口仍会影响正式成绩。
+
 | 想查什么 | 先看哪里 |
 |---|---|
+| 角色的选法能否追溯，为什么有些准备法术在法术书里找不到 | [人物卡的七栏](sheet_lineage.md)与[三个法师子职的反例](book_exceptions.md) |
+| 为什么同一人改变策略后能赶上关站时间 | [送回签件](matched_party.md)与[收到报告后的准备](spell_day.md) |
+| 角色怎么知道该用几环解除魔法 | [选槽与实际判定](reassessment.md#解除魔法的选择) |
 | 角色事先知道多少，休息后为什么能换或不能换 | [十级换备比较](preparation_study.md)和[夜间警报、履约与救人](parley.md) |
 | 为什么十级后还有人不断换入低环法术 | [诗人从九级到二十级的三条成长记录](bard_study.md) |
 | 子职有没有多给位置，同名法术有没有重复占位 | [十二个 XPHB 子职](subclass_grants.md)、[鬼才奇械师](maverick.md)和[短休换备](maverick_rest.md) |
