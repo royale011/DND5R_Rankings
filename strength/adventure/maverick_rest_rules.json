@@ -1,0 +1,23 @@
+{
+  "rest": {
+    "path": "5etools-src/data/variantrules.json",
+    "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+    "short": "/variantrule/195",
+    "long": "/variantrule/147"
+  },
+  "lists": {
+    "path": "5etools-src/data/spells/sources.json",
+    "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+    "current": "/XPHB"
+  },
+  "prints": {
+    "path": "5etools-src/data/spells/spells-xphb.json",
+    "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "rows": "/spell"
+  },
+  "inheritedSections": {
+    "tools": "/entries/1/entries/0",
+    "cantrips": "/entries/1/entries/1",
+    "longChange": "/entries/1/entries/4"
+  }
+}

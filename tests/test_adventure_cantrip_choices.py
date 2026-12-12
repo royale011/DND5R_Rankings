@@ -72,9 +72,10 @@ class CantripChoices(unittest.TestCase):
         pick = 'Bard:10:0:0:0:0'
         sel = party.join(pick, inp, proj)
         choices = uids('Vicious Mockery', 'Message', 'Mage Hand', 'Dancing Lights')
-        # Magical Secrets is not the class cantrip column, even if source_access
-        # has inventory evidence on one of the extra lists at this level.
-        self.assertIn('Fire Bolt', sel['access']['membershipEvidence'])
+        # Magical Secrets cannot even admit a foreign cantrip into this
+        # list. The independent paid cantrips below still have their source.
+        self.assertNotIn('Fire Bolt', sel['access']['membershipEvidence'])
+        self.assertIn('Vicious Mockery', sel['access']['membershipEvidence'])
         with self.assertRaisesRegex(ValueError, 'base class membership'):
             cantrip_choices._derive(pick, sel, inp, proj, [*choices[:3], 'Fire Bolt|XPHB'])
         s,_ = cantrip_choices._derive(pick, sel, inp, proj, choices)

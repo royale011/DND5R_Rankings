@@ -12,6 +12,7 @@ from functools import lru_cache
 import json
 import re
 
+from . import source_extensions
 from .access_evidence import DATA, PublicSources, SheetWitnesses, pathref
 
 
@@ -194,6 +195,10 @@ class AccessSources(PublicSources):
 
     def list_member(self, rec, cls, class_source, model_entry):
         src, name = rec['source'], rec['name']
+        if src == source_extensions.DROPS:
+            # Only this reviewed public collection has a spell-local join.
+            # A failed join must not fall back to owner names or older lists.
+            return source_extensions.membership(self, rec, cls, class_source, model_entry)
         direct = self.membership(src, name, cls, class_source)
         if direct:
             return direct, dict(rule='exact', owner=cls, ownerSource=class_source)

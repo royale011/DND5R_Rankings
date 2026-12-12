@@ -169,8 +169,9 @@ def _project(profile, access, ordinary, rules):
         for name in ['Power Word Heal','Power Word Kill']:
             require(name in old_known, 'original Bard20 lacks the expected Words of Creation declaration')
             gid=packed(['bard-words-of-creation','prepared',name])
-            grants.append(dict(id=gid,resource=name,route='prepared',acquisition='acquired',sourceRef=ref))
-            bases[gid]='bard-words-of-creation'
+            expected=dict(id=gid,resource=name,route='prepared',acquisition='acquired',sourceRef=ref)
+            require([g for g in grants if g['id']==gid] == [expected] and bases.get(gid)=='bard-words-of-creation',
+                    'missing or duplicate authenticated Words of Creation')
             independent_fixed.append(dict(resource=name,sourceRef=ref,alwaysPrepared=True,
                 ordinaryPositionSpent=name in ordinary,payment='unbound',effect='unbound'))
             a['gaps'].append(dict(basis='bard-words-of-creation',resource=name,sourceRef=ref,

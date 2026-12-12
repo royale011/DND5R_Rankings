@@ -1,4 +1,4 @@
-"""Authority-side joins for four exact XPHB registry subjects.
+"""Authority-side joins for exact XPHB subclass subjects.
 
 The projection is retained verbatim. The transaction view only binds lanes for
 which the selected profile, actual printing and granting feature can be joined.
@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 
 from .source_access import stamp
+from . import subclass_grants
 
 SUBJECTS = {
     'Wizard/Evoker/XPHB': ('Wizard', 'Evoker', 'Evoker'),
@@ -16,6 +17,14 @@ SUBJECTS = {
     'Warlock/Fiend Patron/XPHB': ('Warlock', 'Fiend Patron', 'Fiend'),
     'Rogue/Arcane Trickster/XPHB': ('Rogue', 'Arcane Trickster', 'Arcane Trickster'),
 }
+
+
+def subject(identity, registry=False):
+    if registry and identity in subclass_grants.SUBJECTS:
+        spec = subclass_grants.SUBJECTS[identity]
+        return spec.cls, spec.name, spec.short
+    return SUBJECTS.get(identity)
+
 
 # Reviewed operative text, independent of projection and build labels.
 RULES = {
@@ -29,6 +38,7 @@ RULES = {
     ('Warlock', 'Contact Patron'): '19a5a473be57a9c39ffc09954797030d2bff39b7b5629ef34db45897b782f29a',
     ('Warlock', 'Mystic Arcanum'): '3e98fc55abca8eefa4d7486a3ca8f9283d1e8fe82a3f9186ae9045ed08c15056',
     ('Rogue', 'Spellcasting'): 'b362131c5db33d8c6c9884cb09198a6374ff9942f2de86871537e844425c3a31',
+    ('Sorcerer', 'Spellcasting'): 'c1563a096150bbda1252564e9c3d2918885c579c3852be783c325c1009b71cf7',
 }
 BOOK = '5etools-src/data/book/book-xphb.json'
 RITUAL = '/bookData/0/data/7/entries/3/entries/1/entries/2/entries/1/items/1'
@@ -53,7 +63,7 @@ def _entries(node):
 def ancestry(sel):
     api = _api()
     require = api.require
-    cls, name, short = SUBJECTS[sel['identity']]
+    cls, name, short = subject(sel['identity'], registry=True)
     a, p, lv = sel['access'], sel['profile'], sel['level']
     path = f'5etools-src/data/class/class-{cls.lower()}.json'
     d = api.document(path)[1]
@@ -74,6 +84,8 @@ def ancestry(sel):
             'projection is not the verified XPHB subclass of '+cls)
     # Keep the canonical manifest identities after matching actual source bytes.
     bref, sref = a['classRef'], a['subjectRef']
+    if sel['identity'] in subclass_grants.SUBJECTS:
+        subclass_grants.check_subject(sel['identity'], sref)
     markers = {int(row['classFeature'].split('|')[3]):row['classFeature'] for row in base['classFeatures']
                if isinstance(row, dict) and row.get('gainSubclassFeature') is True}
     acquired = min(markers)
@@ -113,6 +125,7 @@ def compile_access(sel, idx, feature, inherited):
     require, same, read = api.require, api.same, api.read_ref
     a, p, lv, sub = sel['access'], sel['profile'], sel['level'], sel['subclass']
     cls = p['cls']
+    registry = sel['identity'] in subclass_grants.SUBJECTS
 
     def verified(ref, name):
         require(ref and stamp(read(ref)['entries']) == RULES[cls, name], 'changed operative XPHB text: '+name)
@@ -146,8 +159,8 @@ def compile_access(sel, idx, feature, inherited):
 
     slots_ref = limit_ref = cantrip_ref = None
     slots, limit, choice_cantrips = [], 0, 0
-    progression = {'Wizard':'full', 'Cleric':'full', 'Warlock':'pact', 'Rogue':'1/3'}[cls] if casting else None
-    ability = {'Wizard':'int', 'Cleric':'wis', 'Warlock':'cha', 'Rogue':'int'}[cls] if casting else None
+    progression = {'Wizard':'full', 'Cleric':'full', 'Warlock':'pact', 'Rogue':'1/3', 'Sorcerer':'full'}[cls] if casting else None
+    ability = {'Wizard':'int', 'Cleric':'wis', 'Warlock':'cha', 'Rogue':'int', 'Sorcerer':'cha'}[cls] if casting else None
     if casting:
         require((caster['casterProgression'], caster['spellcastingAbility']) == (progression, ability), 'wrong casting progression/ability')
         if progression == 'pact':
@@ -181,8 +194,8 @@ def compile_access(sel, idx, feature, inherited):
     grants, bases, rules, gaps, evidence = [], {}, {}, [], {}
     ritual_ref = None
 
-    def gap(reason, n, ref):
-        gaps.append(dict(reason=reason, resource=n, sourceRef=ref, grant=None))
+    def gap(reason, n, ref, witness=None):
+        gaps.append(dict(reason=reason, resource=n, sourceRef=ref, grant=None, **(dict(evidence=witness) if witness else {})))
 
     def printing(n):
         native, pr = idx.get(n), a['prints'].get(n)
@@ -193,6 +206,7 @@ def compile_access(sel, idx, feature, inherited):
     def grant(n, basis, ref, *, route='prepared', families=('slot', 'ritual'), acquisition='acquired', witness=None):
         nonlocal ritual_ref
         gid = api.packed([basis, route, n])
+        api.require(gid not in bases, 'duplicate transaction grant: '+gid)
         g = dict(id=gid, resource=n, route=route, acquisition=acquisition, sourceRef=ref)
         if route == 'book-ritual':
             g['book'] = 'longBook'
@@ -222,14 +236,48 @@ def compile_access(sel, idx, feature, inherited):
         return coordinate(path, f'/XPHB/{escaped}/class/{hits[0]}', owner+' list membership')
 
     always, ordinary, fixed, book, learned, arc, cantrips = set(), set(), set(), set(), set(), set(), set()
-    projected = {(a['grantBasis'][g['id']], g['resource']):g for g in a['planner']['grants']}
+    blocked_slots = set()
+    projected = {}
+    for g in a['planner']['grants']:
+        key = (a['grantBasis'][g['id']], g['resource'])
+        require(not registry or key not in projected, 'duplicate projected authorization')
+        projected[key] = g
 
     def projected_grant(basis, n, route, acquisition, ref):
         g = projected.get((basis, n))
         return g and (g['route'], g['acquisition']) == (route, acquisition) and same(g['sourceRef'], ref)
 
     domain_rule = {'Cleric':'Life Domain Spells', 'Warlock':'Fiend Spells'}.get(cls)
-    if sub['active'] and domain_rule:
+    if registry:
+        canon = {n.casefold():n for n in idx}
+        require(len(canon) == len(idx), 'ambiguous spell name in XPHB')
+        for entry in subclass_grants.compile_registry(sel['identity'], sub, lv):
+            ref = entry.feature_ref
+            n = canon.get(entry.key)
+            witness = dict(unlockedAt=entry.level, castingRef=casting, subjectRef=sub['subjectRef'],
+                           textRef=coordinate(ref['path'], entry.text_pointer, 'Granting rule text'),
+                           uidRef=coordinate(ref['path'], entry.uid_pointer, 'Typed spell UID'))
+            basis = entry.projected_basis
+            route = 'prepared' if basis == 'always' else 'direct'
+            joined = (n in p['known'] and projected_grant(basis, n, route, 'acquired', a['subjectRef']) and
+                      (basis != 'always' or n in a['planner']['alwaysPrepared']) and printing(n) and
+                      (idx[n]['level'] == 0 if entry.cantrip else 0 < idx[n]['level'] <= top))
+            if entry.blocked:
+                gap(entry.blocked, n, ref, witness)
+                if ref['name'] == 'Spell Breaker' and n is not None:
+                    blocked_slots.add(n)
+            if not joined:
+                gap('registry position lacks a joined selected history or exact printing', n, ref, witness)
+                continue
+            if entry.blocked:
+                grant(n, 'subclass-unresolved', ref, acquisition='eligible', families=None, witness=witness)
+            elif entry.cantrip:
+                cantrips.add(n)
+                grant(n, 'subclass-cantrip', ref, route='direct', families=('cantrip',), witness=witness)
+            else:
+                always.add(n)
+                grant(n, 'subclass-always', ref, witness=witness)
+    elif sub['active'] and domain_rule:
         ref = owned(domain_rule)
         [table] = [e for e in read(ref)['entries'] if isinstance(e, dict) and e.get('type') == 'table']
         [additional] = read(sub['subjectRef'])['additionalSpells']
@@ -269,17 +317,22 @@ def compile_access(sel, idx, feature, inherited):
                 continue
             # Keep list evidence for DI, but don't claim ordinary slot access
             # from the list when this spell is prepared only by the domain.
-            gid = grant(n, 'class-list', ref, families=() if n in always else ('slot', 'ritual'), acquisition='class-list',
-                        witness=a['membershipEvidence'][n])
+            paid = n in selected and (registry or n not in always)
+            gid = grant(n, 'class-list', ref, families=('slot', 'ritual') if paid or n not in always else (),
+                        acquisition='class-list', witness=a['membershipEvidence'][n])
             rules[gid]['ruleRef'] = casting
-            if n in selected and n not in always:
+            if paid:
                 ordinary.add(n)
+                if n in always:
+                    rules[gid]['ordinaryOnly'] = True
         else:
             grant(n, 'elective', ref, route='prepared' if rank else 'direct', families=None, acquisition='eligible')
-        if cls == 'Warlock' and n in selected and rank and n in a['learnedSlots']:
-            if projected_grant('paid-selection', n, 'prepared', 'acquired', a['subjectRef']):
+        if cls in ('Warlock', 'Sorcerer') and n in selected and rank and n in a['learnedSlots']:
+            # A paid overlap may lack a projected paid grant precisely because
+            # the projection collapses always-prepared and paid preparation.
+            if projected_grant('paid-selection', n, 'prepared', 'acquired', a['subjectRef']) or (registry and n in always):
                 learned.add(n)
-                if n not in always:
+                if registry or n not in always:
                     fixed.add(n)
                     grant(n, 'paid-selection', casting, witness=a['membershipEvidence'][n])
 
@@ -295,9 +348,11 @@ def compile_access(sel, idx, feature, inherited):
             if native and 0 < native['level'] <= top and api.membership_rule(a, n, native, casting, None):
                 book.add(n)
                 witness = dict(a['membershipEvidence'][n], profileFields=[k for k, names in fields.items() if n in names])
-                grant(n, 'spellbook', casting, witness=witness)
+                gid = grant(n, 'spellbook', casting, families=() if n in blocked_slots else ('slot', 'ritual'), witness=witness)
                 if n in selected:
                     ordinary.add(n)
+                if registry and n in always:
+                    rules[gid]['ordinaryOnly'] = True
                 if native.get('meta', {}).get('ritual'):
                     grant(n, 'wizard-ritual', ritual, route='book-ritual', families=('ritual',), witness=witness)
             else:
@@ -343,15 +398,18 @@ def compile_access(sel, idx, feature, inherited):
             else:
                 gap('arcanum lacks verified selected Warlock printing/rank', n, arcanum)
 
-    for n in sorted(selected - ordinary - learned - always):
+    for n in sorted(selected - ordinary - learned - (set() if registry else always)):
         gap('selected position lacks a transaction-qualified printing or applicable list', n, casting or sub['subjectRef'])
     if choice_cantrips:
         gap(f'no witnessed selection for {choice_cantrips} chosen cantrips; no replacements or defaults inferred', None, casting)
     profile = dict(cls=cls, level=lv, known=sorted(ordinary | fixed), releasable=sorted(ordinary), prepCapacity=len(ordinary),
                    longBook=sorted(book), shortBook=sorted(book) if lv >= 5 else [],
                    fullLongPreparation=cls == 'Cleric', arcanum=sorted(arc), formulaBook=None)
+    overlap = always & (ordinary | fixed)
+    if registry and overlap:
+        profile['paidOverlap'] = sorted(overlap)
     occ = dict(rulePreparationLimit=limit, reportedLimit=p['prepCapacity'], namedInterchangeable=len(ordinary),
-               paidLearned=len(selected) if cls in ('Warlock', 'Rogue') else 0, selectedPositions=sorted(selected),
+               paidLearned=len(selected) if cls in ('Warlock', 'Rogue', 'Sorcerer') else 0, selectedPositions=sorted(selected),
                confirmedVacancies=0, vacancyRuleRef=None, unrepresented=limit-len(selected))
     # Keep the original projection and its gaps intact for replay; don't report
     # resolved positions as failures in the *derived* transaction view.

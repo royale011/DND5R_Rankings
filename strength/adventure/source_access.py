@@ -14,7 +14,7 @@ from pathlib import Path
 
 from .access_evidence import pathref, sha
 from .card_evidence import AccessSources, CardWitnesses, book_fields, owned_base_book
-from . import mapped_access, source_inheritance
+from . import mapped_access, maverick, source_inheritance
 from .source_inheritance import BindingGap, Record
 
 EDITION = 'adventure-source-access-v1'
@@ -203,13 +203,29 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     full_list = full_list and not wizard
 
     inventory, membership_evidence = {}, {}
-    list_owners = [(cls,class_source)]
-    if base_card and cls == 'Bard' and lv >= 10:
-        list_owners += [(other,'XPHB') for other in ('Cleric','Druid','Wizard')]
+    native_owner = [(cls,class_source)]
+    list_owners = native_owner
+    secrets = None
+    if cls == 'Bard' and x24 and lv >= 10:
+        # Magical Secrets expands new or replaced leveled preparations. The
+        # separate Cantrips progression continues to name the Bard list.
+        secrets = public.class_feature(base_obj, 'Magical Secrets', lv)
+        if (not secrets or secrets['pointer'] != '/classFeature/39' or
+                stamp(public.at(secrets['path'],secrets['pointer'])[0]) !=
+                '1c8e20655419010bd7ff40704aa4bd8691123ca48f32faaf09bfdd13fa3432e2'):
+            raise ValueError('review changed XPHB Magical Secrets')
+        list_owners = native_owner + [(other,'XPHB') for other in ('Cleric','Druid','Wizard')]
     if base_card:
-        legal = {n for n in records if any(cards.native(owner,n) for owner,_ in list_owners)}
+        legal = {n for n in records if cards.native(cls,n)}
     else:
         legal = cb.legal_list(ident, mode, related) if s and (sheet or cls != 'Spellcaster Sidekick') else set()
+    if secrets:
+        # Stay on the character's actual shelf. This is only a candidate set;
+        # list_member still has to prove the selected printing and class.
+        additional = tuple(owner for owner,_ in list_owners[1:])
+        legal = legal | {n for n,r in records.items() if r.get('level', 0) > 0 and
+                         (any(cards.native(owner,n) for owner in additional) if base_card
+                          else n in model and any(owner in model[n][1] for owner in additional))}
     if not base_card and cls == 'Spellcaster Sidekick' and not sheet:
         gap('class-list', 'sidekick spell list depends on the selected mode')
     explicit = {}
@@ -234,15 +250,19 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             qualifier = owner.ref_at(public,field,index)
             detail = dict(rule=field)
         else:
-            for owner, src in list_owners:
+            owners = list_owners if r['level'] > 0 else native_owner
+            for owner, src in owners:
                 qualifier, detail = public.list_member(r, n_cls := owner, src, model.get(n))
                 if qualifier:
                     entry = public.class_entry(n_cls,src)
                     detail['listClassRef'] = entry[1] if entry else class_ref
+                    if secrets and owner != cls:
+                        detail['selectionRef'] = secrets
                     break
         if not qualifier:
             gap('class-list', 'selected public printing lacks a verified applicable class membership', n,
-                spellRef=prints[n]['sourceRef'], classRef=class_ref, sought=[list(k) for k in list_owners])
+                spellRef=prints[n]['sourceRef'], classRef=class_ref,
+                sought=[list(k) for k in (list_owners if r['level'] > 0 else native_owner)])
             continue
         inventory[n] = qualifier
         membership_evidence[n] = dict(**detail, membershipRef=qualifier, classRef=class_ref,
@@ -259,6 +279,22 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             grants.append(row)
             bases[gid] = basis
         return gid
+
+    bonus_picks = {}
+    if ident == maverick.IDENTITY and lv >= 3:
+        try:
+            proof = maverick.preparations(public, subject_ref, class_ref, p, sheet, inventory, printed, model)
+        except BindingGap as exc:
+            gap('maverick-spells', str(exc))
+            return {**build, 'subjectRef':subject_ref, 'status':'unsupported', 'planner':None, 'gaps':gaps}
+        build['maverickPreparations'] = proof
+        bonus_picks = proof['bonusSelections']
+        # The planner has one interchangeable pool. Expose only the bound picks,
+        # not three unrestricted class lists. EFA members already have a route.
+        for n in sorted(bonus_picks.keys() - inventory.keys()):
+            gid = grant(n, 'prepared', 'class-list', 'maverick-spells', proof['featureRef'])
+            feature_evidence[gid] = dict(**bonus_picks[n], featureRef=proof['featureRef'], spellRef=prints[n]['sourceRef'])
+        gap('maverick-cantrip', 'no separate subclass cantrip selection identified by the preparation producer')
 
     for n, ref in inventory.items():
         ordinary = full_list and prints[n]['rank'] > 0
@@ -364,7 +400,52 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             else:
                 gap('arcanum','no verified non-formula arcanum grant for this class, level and selection',n)
     formula_names = set(formula['shelf']) if formula else arc
+    discoveries = {}
+    if ident == 'Bard/College of Lore/XPHB' and lv >= 6:
+        # This table selected two spells at level six. The feature also permits
+        # cantrips, but those would need their own selection history.
+        import actor, registry, specialist_rules
+        picks = registry.EXTRA_SPELLS.get(ident)
+        sub, source = public.at('5etools-src/data/class/class-bard.json', '/subclass/18')
+        rule, ref = public.at(source['path'], '/subclassFeature/73')
+        if (source != subject_ref or not x24 or cls != 'Bard' or p.get('short')!='Lore'
+                or source['sha256'] != '6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27'
+                or rule['name']!='Magical Discoveries' or rule['level']!=6
+                or 'Magical Discoveries|Bard|XPHB|Lore|XPHB|6' not in sub['subclassFeatures']
+                or picks!=((6,'Counterspell','always'),(6,'Revivify','always'))
+                or actor.extra_access(ident,lv,0,'常规')[0]!=frozenset(x[1] for x in picks)):
+            raise ValueError('review changed College of Lore selection or granting feature')
+        for _, n, _ in picks:
+            r=printed(n,'magical-discoveries')
+            if not r or r['source']!='XPHB' or not 1 <= r['level'] <= 3 or n not in known or n in releasable:
+                gap('magical-discoveries','missing separately elected sixth-level preparation',n)
+                continue
+            for owner in ('Cleric','Druid','Wizard'):
+                membership,_=public.list_member(r,owner,'XPHB',model.get(n))
+                if membership:
+                    always.add(n)
+                    additional_refs['always',n]=ref
+                    discoveries[n]=dict(unlockedAt=6, featureRef=ref, listOwner=owner,
+                        membershipRef=membership, spellRef=prints[n]['sourceRef'],
+                        selectionRef=pathref(specialist_rules.__file__, 'register:Bard/Lore'))
+                    break
+            else:
+                gap('magical-discoveries','no verified sixth-level list membership',n)
+    creation_words = {}
+    if cls == 'Bard' and x24 and lv == 20:
+        words = public.class_feature(base_obj,'Words of Creation',lv)
+        if (not words or words['pointer'] != '/classFeature/45' or
+                stamp(public.at(words['path'],words['pointer'])[0]) !=
+                '9301c0809b6196c0e2f5379472287c85334672ef77a581f1ca6a732e4ba81634'):
+            raise ValueError('review changed XPHB Words of Creation')
+        for n in ('Power Word Heal','Power Word Kill'):
+            raw=printed(n,'bard-words-of-creation')
+            if not raw or raw['source']!='XPHB' or n not in known:
+                gap('bard-words-of-creation','fixed grant is absent from this build or printing',n)
+                continue
+            creation_words[n]=words
     original_always = set(always)
+    always.update(creation_words)
     adept_always, adept_ref = set(), None
     feat_card = sheet if mapping else card
     feat_levels=feat_card.get('featAtAlternatives',[feat_card['featAt']]) if feat_card else []
@@ -401,11 +482,16 @@ def project(packet, p, family, alternative, modules, public, witnesses):
                 ref = feature_refs.get('Signature Spells',ref)
             elif n in card['mastery']:
                 ref = feature_refs.get('Spell Mastery',ref)
-        grant(n,'prepared','acquired','always',ref)
+        gid=grant(n,'prepared','acquired','always',ref)
+        if n in discoveries:
+            feature_evidence[gid]=discoveries[n]
     for n in sorted(adept_always):
         gid=grant(n,'prepared','acquired','evocation-adept-always',adept_ref)
         feature_evidence[gid]=dict(mode=feat_card['featMode'],featAt=feat_card['featAt'],featAtAlternatives=feat_levels,producer=feat_card['accessProducer'],
                                    featRef=adept_ref,classRef=class_ref,spellRef=prints[n]['sourceRef'])
+    for n,ref in creation_words.items():
+        gid=grant(n,'prepared','acquired','bard-words-of-creation',ref)
+        feature_evidence[gid]=dict(unlockedAt=20,featureRef=ref,spellRef=prints[n]['sourceRef'])
 
     ordinary, fixed, learned_slots = set(), set(), []
     for n in sorted(selected):
@@ -415,7 +501,7 @@ def project(packet, p, family, alternative, modules, public, witnesses):
             learned_slots.append(n)
         if n not in known or n in always or n in formula_names:
             continue
-        if wizard and n in book or full_list and n in inventory:
+        if wizard and n in book or full_list and (n in inventory or n in bonus_picks):
             ordinary.add(n)
         elif learned and (n in inventory or not copied and sheet and n in sheet['chosen']):
             fixed.add(n)
@@ -452,6 +538,9 @@ def project(packet, p, family, alternative, modules, public, witnesses):
     prep_cap = progression(obj,'preparedSpellsProgression',lv)
     if prep_cap is None:
         prep_cap = progression(base_obj,'preparedSpellsProgression',lv)
+    if 'maverickPreparations' in build:
+        proof = build['maverickPreparations']
+        prep_cap = proof['baseLimit'] + proof['bonusLimit']
     applicable = prep_cap
     reported = p.get('prepCapacity')
     # Matching a producer count is build evidence, not a printed exception to
@@ -503,11 +592,14 @@ def project(packet, p, family, alternative, modules, public, witnesses):
 
 
 def build(identity, level, *, index=None, window=0, stock=0, variant='same', paid=False):
-    from . import inputs, card_evidence
+    from . import inputs, card_evidence, source_extensions
     from strength.resources import Catalog
     with inputs.full_vocabulary() as modules:
         s = modules[0].get(identity)
-        wi = (mapped_access.MappedWitnesses if s and s.mapped else CardWitnesses)(identity, modules)
+        witness_type = mapped_access.MappedWitnesses if s and s.mapped else CardWitnesses
+        if identity == maverick.IDENTITY and level >= 3:
+            witness_type = maverick.Witnesses
+        wi = witness_type(identity, modules)
     packet = wi.produce(inputs.produce, identity, level, window=window, stock=stock, variant=variant, paid=paid)
     with (Catalog(index) if index else nullcontext()) as catalog, inputs.full_vocabulary() as modules:
         public = AccessSources(catalog)
@@ -519,6 +611,18 @@ def build(identity, level, *, index=None, window=0, stock=0, variant='same', pai
         producers = [pathref(m.__file__, 'module') for m in
                      (inputs,cold_cards,casting_book,character_spells,recon_cards,spell_growth,cards,modules[2].inputs,model,
                       library,source_inheritance)]
+        # The supplemental-list join also influences *rejected* positions.
+        # Fingerprint it even when this particular member gets no new grant.
+        producers.extend([pathref(source_extensions.__file__, 'membership'),
+                          pathref(Path(source_extensions.__file__).with_suffix('.json'), '')])
+        if identity=='Bard/College of Lore/XPHB' and level>=6:
+            import actor, registry, specialist_rules
+            producers.extend([pathref(actor.__file__,'extra_access'),pathref(registry.__file__,'declare'),
+                              pathref(specialist_rules.__file__,'register:Bard/Lore')])
+        if witness_type is maverick.Witnesses:
+            producers.extend([pathref(maverick.__file__, 'module'), wi.delta_ref, wi.raw_ref,
+                              pathref(wi.sheet.co_filename, 'PublishedCard.sheet_data'),
+                              pathref(Path(maverick.__file__).with_name('maverick_sources.json'), '')])
         if s and s.mapped:
             import barbs_profiles
             producers.extend(pathref(m.__file__, 'module') for m in (mapped_access, modules[2], barbs_profiles))

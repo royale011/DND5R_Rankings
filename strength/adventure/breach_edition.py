@@ -9,7 +9,9 @@ from .live_pilot import ROOT, HERE, encode, sha, tree, write, refresh_runtime_ma
 
 PICKS = tuple(f'{c}:14:0:0:0:0' for c in ('Wizard', 'Fighter', 'Bard', 'Rogue'))
 FILES = ('breach.mjs', 'breach_geometry.mjs', 'breach_policy.mjs', 'objectives.mjs', 'card_contracts.mjs')
-PARENT = '5d751119beac63adbd08381b957c1ddeaf5a3cebca182237bb31d007079fea0b'
+# Same four initial profiles and payments. Magical Secrets no longer adds
+# foreign cantrips to the Bard's list of potential spells.
+PARENT = 'adcb0fce0d2a50f905120dfc716fd87379ccaf50befc2176dbfd6aced589ca1a'
 
 
 def build(work):

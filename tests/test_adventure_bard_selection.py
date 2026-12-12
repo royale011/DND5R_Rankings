@@ -48,7 +48,16 @@ class BardSelection(unittest.TestCase):
             self.assertEqual(new['familyWeight'],old['familyWeight'])
             self.assertEqual(row['result']['access']['featureEvidence'],old['access']['featureEvidence'])
         feat=self.results['adept_at8_coverage']
-        self.assertTrue(all(e['featAt']==8 and e['featAtAlternatives']==[8] for e in feat['original']['access']['featureEvidence'].values()))
+        access=feat['original']['access']
+        grants=selection.verified_feat_grants(access,20)
+        self.assertEqual(len(grants),5)
+        self.assertTrue(all(e['featAt']==8 and e['featAtAlternatives']==[8] for e in grants))
+        self.assertEqual(len(access['featureEvidence']),7)
+        with self.assertRaisesRegex(selection.CandidateGap,'Words of Creation'):
+            selection.verified_feat_grants(access,19)
+        no_words={k:e for k,e in access['featureEvidence'].items() if 'featAt' in e}
+        with self.assertRaisesRegex(selection.CandidateGap,'missing Words of Creation'):
+            selection.verified_feat_grants({**access,'featureEvidence':no_words},20)
         self.assertNotIn('Wall of Force',feat['result']['sourcePacket']['ordinaryPrepared'])
         self.assertIn('Wall of Force',feat['result']['access']['planner']['alwaysPrepared'])
         self.assertEqual(feat['result']['access']['occupancy']['confirmedVacancies'],0)

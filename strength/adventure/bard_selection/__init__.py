@@ -92,6 +92,34 @@ def _conditions(row, allowed_books, as_of):
         raise CandidateGap('earlier source access is not authenticated by this candidate slice')
 
 
+def verified_feat_grants(access, level):
+    """Authenticate this base Bard's original feat separately from the capstone."""
+    feats, words = [], set()
+    assigned = {g['id']: g for g in access['planner']['grants'] if g['acquisition']=='acquired'}
+    for gid, evidence in access['featureEvidence'].items():
+        basis = access['grantBasis'].get(gid)
+        grant = assigned.get(gid)
+        if not grant:
+            raise CandidateGap('evidence without an original grant')
+        if basis=='evocation-adept-always':
+            feats.append(evidence)
+        elif basis=='bard-words-of-creation':
+            if (level!=20 or evidence.get('unlockedAt')!=20 or
+                    evidence.get('featureRef')!=grant['sourceRef'] or
+                    party_edition.read_ref(grant['sourceRef']).get('name')!='Words of Creation' or
+                    grant['resource'] in words):
+                raise CandidateGap('invalid Words of Creation evidence')
+            words.add(grant['resource'])
+        else:
+            raise CandidateGap('unreviewed independent original grant')
+    if words!=({'Power Word Heal','Power Word Kill'} if level==20 else set()):
+        raise CandidateGap('missing Words of Creation grant')
+    if any(access['grantBasis'][gid] in ('evocation-adept-always','bard-words-of-creation')
+           and gid not in access['featureEvidence'] for gid in assigned):
+        raise CandidateGap('missing independent original evidence')
+    return feats
+
+
 def certify(identity, level=20, *, allowed_books, as_of=AS_OF):
     row = candidate(identity)
     _conditions(row, allowed_books, as_of)
@@ -99,7 +127,7 @@ def certify(identity, level=20, *, allowed_books, as_of=AS_OF):
     family = int(pick.split(':')[4])
     packet, access = inputs.produce('Bard', level), source_access.build('Bard', level)
     original = party_edition.join(pick, packet, access)
-    evidence = list(original['access']['featureEvidence'].values())
+    evidence = verified_feat_grants(original['access'],level)
     if row['family'] == 'evocation-adept-at8' and level >= 8:
         if not evidence or any(e.get('featAt') != 8 or e.get('featAtAlternatives') != [8] or
                                party_edition.read_ref(e['featRef']).get('source') != 'AU' for e in evidence):

@@ -12,7 +12,8 @@ UIDs. Both branches may apply to one pick. Unspecified picks stay fixed.
 Optional --invocation-choices FILE supplies an explicit initial L1/L2 Warlock
 invocation journal; absent entries retain unresolved historical positions.
 Exact reviewed XPHB subclass identities use Class/Subclass/Source as the pick
-prefix and currently use fixed represented builds only.
+prefix and currently use fixed represented builds only. --subclass-registry
+admits the additional pinned subjects without changing the default cohort.
 """
 from __future__ import annotations
 
@@ -25,7 +26,7 @@ import shutil
 import tempfile
 
 from strength.function.core import packed
-from . import inputs, source_access, subclass_casting, pact_tome
+from . import inputs, source_access, subclass_casting, subclass_grants, pact_tome
 from .live_pilot import ROOT, HERE, OLD, materialize, encode, sha, tree, write, refresh_runtime_manifests
 from .native_edition import isolate, once, source_rows
 
@@ -92,10 +93,10 @@ def tools_rule(feature):
     return dict(ruleRef=feature, groupRef=source_ref(path, f'/itemGroup/{i}', group), artisanUids=group['items'])
 
 
-def join(pick, inp, projection):
+def join(pick, inp, projection, *, subclass_registry=False):
     name, *indices = pick.split(':')
     lv, win, stock, family, alt = map(int, indices)
-    registered = subclass_casting.SUBJECTS.get(name)
+    registered = subclass_casting.subject(name, registry=subclass_registry)
     require((name in REVIEWED or registered) and min(map(int, indices)) >= 0, 'unreviewed identity or negative selection')
     for k, v in dict(identity=name, level=lv, window=win, stock=stock).items():
         require(inp[k] == projection[k] == v, 'wrong selected ' + k)
@@ -280,8 +281,11 @@ def qualify(sel, spells, features, world):
     a, cls, lv = sel['access'], sel['profile']['cls'], sel['level']
     base = read_ref(a['classRef'])
     src = CLASS_SOURCE[cls]
-    if sel['identity'] in subclass_casting.SUBJECTS:
+    if subclass_casting.subject(sel['identity'], registry=True):
         require(sel.get('subclass') == subclass_casting.ancestry(sel), 'unverified subclass ancestry')
+        if sel['identity'] in subclass_grants.SUBJECTS:
+            require(sel['accessSha256'] == source_access.stamp(a) and
+                    a['profile_sha256'] == source_access.stamp(sel['profile']), 'changed joined registry selection')
     else:
         require(sel['identity'] == cls and same(a['classRef'], a['subjectRef']) and
                 (base['name'], base['source']) == (cls, src), 'not the reviewed base class')
@@ -457,9 +461,33 @@ def _subclass_payments(b, selections):
                 b'!same(rule.ruleRef,subclass?.castingSource??index.feature(s.cls,preparedSource(s.cls),1))')
 
 
-def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None, rmi_choices=None):
+def _registry_runtime(adv):
+    """Opt-in seams on the materialized copy only; keep legacy/default semantics."""
+    file = adv/'native_payments.mjs'
+    b = once(file.read_bytes(), b'&& ready(s,g) && ordinary(s,g.resource)',
+             b"&& ready(s,g) && (qualified?.(g)?.ordinaryOnly?s.ordinaryPrepared.includes(g.resource):ordinary(s,g.resource))")
+    b = once(b, b"        }else if(rule?.basis!=='class-cantrip'", b'''        }else if(rule?.basis==='subclass-cantrip'){
+          if(!subclass?.active || g.route!=='direct' || !a.p.known.has(spell) || !same(rule.ruleRef,g.sourceRef))continue;
+          catalog.verifySource(rule.ruleRef);
+        }else if(rule?.basis!=='class-cantrip' ''')
+    file.write_bytes(b)
+    file = adv/'preparation.mjs'
+    b = once(file.read_bytes(), b'  const ordinaryPrepared = frozen(known.filter', b'''  // Only the authority-derived selected profile can identify paid overlaps.
+  const overlap = new Set(stringList(p.paidOverlap ?? [], 'paid always-prepared overlap'));
+  requireThat([...overlap].every(name => known.includes(name) && alwaysSet.has(name)), 'unwitnessed paid overlap');
+  const separatePaid = name => !alwaysSet.has(name) || overlap.has(name);
+  const ordinaryPrepared = frozen(known.filter''')
+    require(b.count(b'&& !alwaysSet.has(name) && !arcanumSet.has(name)') == 2, 'changed preparation lanes')
+    b = b.replace(b'&& !alwaysSet.has(name) && !arcanumSet.has(name)', b'&& separatePaid(name) && !arcanumSet.has(name)')
+    b = once(b, b'classListPrepared: frozen([...ordinaryPrepared, ...fixedPrepared, ...always].filter',
+             b'classListPrepared: distinct([...ordinaryPrepared, ...fixedPrepared, ...always].filter')
+    file.write_bytes(b)
+
+
+def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantrip_choices=None, invocation_choices=None, rmi_choices=None, subclass_registry=False):
     work = Path(work).resolve()
     require(not work.is_relative_to(ROOT) and picks and len(set(picks)) == len(picks), 'need external work and distinct explicit picks')
+    require(type(subclass_registry) is bool, 'subclass registry must be explicitly enabled')
     growth_choices = {} if growth_choices is None else growth_choices
     require(isinstance(growth_choices, dict) and growth_choices.keys() <= set(picks), 'growth choices must map exact selected picks')
     for pick, choice in growth_choices.items():
@@ -486,16 +514,17 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
     features = [row for cls in sorted(REVIEWED) for row in feature_rows(cls)]
     for pick in picks:
         identity, level, win, stock, _, _ = pick.split(':')
-        require(identity in REVIEWED or identity in subclass_casting.SUBJECTS,
+        registered = subclass_casting.subject(identity, registry=subclass_registry)
+        require(identity in REVIEWED or registered,
                 'unreviewed subject (including legacy, private, mapped or publication): '+identity)
-        if identity in subclass_casting.SUBJECTS:
+        if registered:
             require(pick not in growth_choices and pick not in cantrip_choices, 'subclass build edits are not supported')
         key = identity, int(level), int(win), int(stock)
         if key not in cache:
             opts = dict(window=key[2], stock=key[3], variant=variant, paid=paid)
             cache[key] = (inputs.produce(identity, key[1], **opts), source_access.build(identity, key[1], **opts))
         inp, access = cache[key]
-        sel = join(pick, inp, access)
+        sel = join(pick, inp, access, subclass_registry=subclass_registry)
         branch_sources = []
         if pick in growth_choices:
             sel, branch_sources = _initial_growth(pick, inp, access, sel, growth_choices[pick])
@@ -535,6 +564,7 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
             require(k not in sources or sources[k] == ref, 'inconsistent source alias')
             sources[k] = ref
     has_subclasses = any('subclass' in sel for sel in selections.values())
+    has_registry = any(sel['identity'] in subclass_grants.SUBJECTS for sel in selections.values())
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         original, dest = Path(tmp)/'legacy', Path(tmp)/'party'
         with Cold(Path(tmp)/'cold') as cold:
@@ -553,6 +583,8 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
         if has_subclasses:
             io = adv/'native_payments.mjs'
             io.write_bytes(_subclass_payments(io.read_bytes(), selections))
+        if has_registry:
+            _registry_runtime(adv)
         write(adv/'native.mjs', ('export {Actor,Dice,prepareProfiles} from '+json.dumps(os.path.relpath(kernel, adv).replace(os.sep, '/'))+';\n').encode())
         path = kernel.relative_to(dest).as_posix()
         packet = dict(edition=EDITION, world=world, selections=selections, sources=list(sources.values()),
@@ -560,6 +592,8 @@ def build(work, picks, *, variant='same', paid=False, growth_choices=None, cantr
                       nativePath=path, originalNative=legacy[path], legacyTree=sha(encode(legacy)))
         if has_subclasses:
             packet['subclassProducerSha256'] = sha(Path(subclass_casting.__file__).read_bytes())
+        if has_registry:
+            packet['subclassRegistrySha256'] = sha(Path(subclass_grants.__file__).read_bytes())
         # source_access.stamp uses producer key order. Keep the embedded child
         # packet and projection independently re-hashable after deserialization.
         write(dest/'packet.json', packed(packet).encode() if growth_choices or cantrip_choices or rmi_choices or has_subclasses else encode(packet))
@@ -598,6 +632,8 @@ if __name__ == '__main__':
     p.add_argument('--invocation-choices', metavar='FILE', type=growth_file,
                    help='explicit initial invocation journal keyed by exact pick; unknown historical slots stay unresolved when omitted')
     p.add_argument('--rmi-choices', metavar='FILE', type=growth_file,help='explicit EFA6 initial plan history and initialItems:[] condition')
+    p.add_argument('--subclass-registry', action='store_true', help='enable the additional verified XPHB subclass registry')
     args = p.parse_args()
     print(build(args.work, args.pick, variant=args.variant, paid=args.paid, growth_choices=args.growth_choices,
-                cantrip_choices=args.cantrip_choices, invocation_choices=args.invocation_choices, rmi_choices=args.rmi_choices))
+                cantrip_choices=args.cantrip_choices, invocation_choices=args.invocation_choices, rmi_choices=args.rmi_choices,
+                subclass_registry=args.subclass_registry))
