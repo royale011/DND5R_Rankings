@@ -12,7 +12,7 @@ export function investigationPrior(own,dc){
   const single=Array.from({length:20},(_,i)=>Number(Math.max(floor,i+1)+mod>=dc)).reduce((a,b)=>a+b)/20;
   return own.advantage.Investigation?1-(1-single)**2:single;
 }
-export function chooseDispatch({views,catalog,pool,restCompleted,restPermitted,castActive,wordRejected,prior,deadline,nodeBudget=4000}) {
+export function chooseDispatch({views,catalog,pool,restCompleted,restPermitted,castActive,wordRejected,unanswered=false,prior,deadline,nodeBudget=4000}) {
   const c=views.Cleric.observation,r=views.Rogue.observation;
   const known=(o,p)=>o.facts.some(f=>f.predicate===p);
   const route=catalog.adapters.find(a=>a.effectTags.includes('testimony-from-corpse')&&pool.includes(a.resource));
@@ -20,7 +20,7 @@ export function chooseDispatch({views,catalog,pool,restCompleted,restPermitted,c
   const prepared=c.own.state.prepared.includes(route.resource);
   const at={...location(null,C,c.visible.at),...location(null,R,r.visible.at)};
   const facts={...at,Rclue:known(r,'corpseLocation'),Cclue:known(c,'corpseLocation'),
-    prepared,restCompleted,castActive,Cword:known(c,'wordInLife'),wordRejected,
+    prepared,restCompleted,castActive,Cword:known(c,'wordInLife'),wordRejected,unanswered,
     open:c.visible.gateOpen===true,hasDispatch:c.own.state.inventory.held.includes('dispatch'),delivered:false};
   const rank=prior.spellLevel,slots=c.own.state.slots;
   const resourceKeys=slots.map((_,i)=>'slot:'+String(i+1));
@@ -31,6 +31,7 @@ export function chooseDispatch({views,catalog,pool,restCompleted,restPermitted,c
     require:{facts:required},outcomes:[{probability:1,effect:{facts:effect}}],...extra});
   add('rogue:site',R,prior.travelSeconds,{[R+':camp']:true,Rclue:false},location(null,R,'site'));
   add('rogue:search',R,prior.searchSeconds,{[R+':site']:true,Rclue:false},{},{
+    require:{facts:{[R+':site']:true,Rclue:false},before:Math.max(0,(prior.clueExpiresAt??deadline)-prior.searchSeconds)},
     outcomes:[{probability:prior.clueProbability,effect:{facts:{Rclue:true}}},
       {probability:1-prior.clueProbability,effect:{facts:{}}}].filter(o=>o.probability>0)});
   add('rogue:return',R,prior.travelSeconds,{[R+':site']:true,Rclue:true},location(null,R,'camp'));
@@ -42,7 +43,7 @@ export function chooseDispatch({views,catalog,pool,restCompleted,restPermitted,c
     add('cleric:cast:'+String(i+1),C,prior.actionSeconds,{[C+':site']:true,Cclue:true,prepared:true,castActive:false,Cword:false},{castActive:true},
       {sourceRef:route.sourceRef.sourceId,cost:{['slot:'+String(i+1)]:1}});
   }
-  add('cleric:question',C,prior.speechSeconds,{[C+':site']:true,castActive:true,Cword:false},{Cword:true});
+  add('cleric:question',C,prior.speechSeconds,{[C+':site']:true,castActive:true,Cword:false,unanswered:false},{Cword:true});
   add('cleric:word',C,prior.speechSeconds,{[C+':site']:true,Cword:true,wordRejected:false,open:false},{},{
     outcomes:[{probability:prior.unchangedWordProbability,effect:{facts:{open:true}}},
       {probability:1-prior.unchangedWordProbability,effect:{facts:{wordRejected:true}}}]});

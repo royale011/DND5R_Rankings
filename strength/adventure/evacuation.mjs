@@ -55,10 +55,13 @@ function startingLots(set,id){
  * may prepare at a separately timed, uninterrupted pre-mission long rest.
  */
 export function openEvacuation({forks='both',receiver='open',seed=924,reentryDrill=false,horizon=86400}={}){
-  check(['open','refusing','five-places'].includes(receiver),'unknown receiver');
+  check(['open','refusing','five-places','late-diversion'].includes(receiver),'unknown receiver');
   check(Number.isSafeInteger(seed),'invalid seed');
   check(Number.isSafeInteger(horizon)&&horizon>0,'invalid mission seconds');
-  const room={open:card.demand,refusing:0,'five-places':5}[receiver]; // private until intake
+  // Authored stress case. A different column takes all but three remaining
+  // places between the first and second arrivals. Nobody at launch knows it.
+  const capacity=()=>receiver==='late-diversion'?(reports.length?reports[0].accepted.length+3:card.demand):
+    {open:card.demand,refusing:0,'five-places':5}[receiver];
   const {id,pick}=card.member, expected=Array.from({length:card.demand},(_,i)=>'evacuee-'+String(i+1).padStart(4,'0'));
   const people=new Set(expected), lots=startingLots(forks,id);
   let session,formation=[],departed=0,notice=null,drilled=false,prepReceipt=null;
@@ -165,7 +168,7 @@ export function openEvacuation({forks='both',receiver='open',seed=924,reentryDri
     resolve(ctx){
       const ns=ctx.attempt.passengers;check(ns.every(n=>ctx.positions.some(p=>p.id===n && p.at===away && p.kind==='passenger')),'missing arrival');
       const occupied=ctx.positions.filter(p=>p.at===shelter && people.has(p.id)).length;
-      const accepted=ns.slice(0,Math.max(0,room-occupied));
+      const room=capacity(),accepted=ns.slice(0,Math.max(0,room-occupied));
       const receipt={sourceRef:authored,accepted,refused:ns.slice(accepted.length),free:room-occupied-accepted.length};
       return {ok:true,apply:true,information:[receipt],effects:accepted.length?[move(accepted,away,shelter)]:[]};
     },apply(ctx,d){[notice]=d.information;reports.push({at:ctx.now,...notice});for(const n of notice.accepted)admitted.add(n);for(const n of ctx.attempt.passengers)processed.add(n);}
@@ -230,6 +233,16 @@ export function openEvacuation({forks='both',receiver='open',seed=924,reentryDri
 export function run(options){const h=openEvacuation(options);
   for(;;){if(h.session.now>=h.result().deadlineAt)break;const {declaration}=decide(h.view());if(!declaration)break;h.complete(declaration);}
   return h.result();
+}
+export function summarizeRun(result){
+  const {delivered,total,value,unit}=result.actual;
+  check(total===1000 && new Set(delivered).size===delivered.length &&
+    value===delivered.length/total && result.publishable===false,'invalid shuttle receipt');
+  const scorable=result.assessment.scorable===true;
+  return {status:scorable?'complete':'unscorable',
+    measurement:{unit,scope:result.scope,value:scorable?value:null,scorable,ranking_eligible:false},
+    admitted:delivered.length,elapsedSeconds:result.elapsed,coverageGaps:result.gaps,
+    crossings:result.actions.filter(row=>row.method==='spell:Plane Shift'&&row.paid).length};
 }
 if(process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const opts={};for(let i=2;i<process.argv.length;i+=2){const key=process.argv[i].slice(2),value=process.argv[i+1];check(['receiver','forks','seed'].includes(key)&&value!==undefined,'expected --receiver/--forks/--seed value');opts[key]=key==='seed'?Number(value):value;}

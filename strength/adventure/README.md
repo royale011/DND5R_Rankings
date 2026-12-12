@@ -112,6 +112,20 @@ node "$evacuation_bundle/evacuation.mjs" --forks outward-only --receiver open
 
 `validation.py` 固定运行包、策略与世界条件，分别运行开发组和确认组。只换种子或病例名不算新的结构条件；执行错误或实现缺口也不算角色得零分。每次试验保存原始记录与指纹，按物理核心分配进程。高均值触发复核，不触发自动扣分。
 
+`paired_conditions.py` 提供两组可复查的条件对照。调查组每次耗时一分钟，追踪线索消失的时刻、证人生前所知和交付结果。接力组记录每次过门实际付款和每批接收人数。开发组先跑，确认组逐次核对前一组的输入和结果，最后从原始记录生成不含本机路径的摘要。命令须用新的外部目录。
+
+```bash
+work=$(mktemp -d)
+dispatch=$(python -m strength.adventure.live_pilot --work "$work/bundles")
+shuttle=$(python -m strength.adventure.evacuation_edition --work "$work/bundles")
+for stage in development confirmation review; do
+  python -m strength.adventure.paired_conditions dispatch "$stage" --edition "$dispatch" --out "$work/results" || exit 1
+  python -m strength.adventure.paired_conditions shuttle "$stage" --edition "$shuttle" --out "$work/results" || exit 1
+done
+```
+
+两组各用自己的执行包。新增入口先在 `validation.check_parameters` 登记实际读取的世界条件与策略参数，并实现 `run` 和 `summarizeRun`。只改种子、标签、搜索预算或未读取的字段不能证明换了题。核对程序能发现文件不一致；它不能证明测试设计者此前从未见过某一条件。
+
 `revision.py` 在隔离版本修复了禁止长休后仍获低难度寻路重试，以及带附加指标的多日结果被固定列宽读错的问题。旧版仍可按原样复算。这些修复不代表旧的四策略控制器和全部场景简化已经替换。
 
 ```bash

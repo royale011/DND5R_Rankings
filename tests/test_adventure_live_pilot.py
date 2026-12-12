@@ -86,6 +86,28 @@ class LivePilotTests(unittest.TestCase):
         self.assertFalse(r['search']['truncated'])
         self.assertEqual(len(self.payments(r)),1)
 
+    def test_absent_answer_is_learned_only_after_paying_and_asking(self):
+        ordinary=self.case(controller='search')
+        unknown=self.case(controller='search',witnessKnowsWord=False)
+        prefix=unknown['search']['decisions'][:-1]
+        self.assertEqual(prefix[-1]['actionId'],'cleric:question')
+        self.assertEqual(prefix,ordinary['search']['decisions'][:len(prefix)])
+        self.assertEqual(unknown['receipts'][-1]['result']['status'],'no-answer')
+        self.assertEqual(len(self.payments(unknown)),1)
+        self.assertEqual(unknown['end']['actors']['Cleric']['state']['slots'][2],1)
+        self.assertFalse(unknown['end']['handoff'])
+
+    def test_search_cost_can_outlast_physical_evidence(self):
+        once=self.case(controller='search',seed=0,clueExpiresAt=73)
+        self.assertEqual([c['at'] for c in once['checks']],[72])
+        self.assertFalse(once['end']['handoff'])
+        self.assertFalse(self.payments(once))
+        same=self.case(controller='search',clueExpiresAt=72)
+        self.assertFalse(same['checks'])
+        early=self.case(controller='search',clueExpiresAt=73)
+        self.assertTrue(early['end']['handoff'])
+        self.assertGreater(early['end']['at'],73)
+
     def test_search_cannot_read_hidden_variant_or_equip_before_communicated_clue(self):
         a=self.case(controller='search',nodeBudget=1500)
         b=self.case(controller='search',nodeBudget=1500,changed=True)

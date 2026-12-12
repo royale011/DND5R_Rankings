@@ -1,4 +1,4 @@
-// One authored regression path, not a search or a combat controller. Run the BUNDLED entry point.
+// A selected route and an observation-driven search over the same dispatch mission.
 import {readFileSync} from 'node:fs';
 import {basename,dirname} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -31,7 +31,10 @@ function edition() {
   for(const [path,h] of Object.entries(files)) check(hash(readFileSync(new URL(path,root)))===h,`changed bundle file: ${path}`);
   return {P:JSON.parse(readFileSync(new URL('packet.json',root))),bundle,files};
 }
-export function run({seed=1,changed=false,report='return',rest='complete',boundary=null,controller='selected',nodeBudget=4000,checkDC=12}={}) {
+export function run({seed=1,changed=false,report='return',rest='complete',boundary=null,controller='selected',nodeBudget=4000,checkDC=12,
+  witnessKnowsWord=true,clueExpiresAt=30000}={}) {
+  check(typeof witnessKnowsWord==='boolean','invalid witness history');
+  check(Number.isSafeInteger(clueExpiresAt)&&clueExpiresAt>=60&&clueExpiresAt<=assumptions.deadline,'invalid search window');
   check(Number.isSafeInteger(seed)&&seed>=0&&seed<=0xffffffff && typeof changed==='boolean' && ['return','remote'].includes(report) && ['complete','none','incomplete'].includes(rest) && [null,'depleted-fork'].includes(boundary) && ['selected','search'].includes(controller) && Number.isInteger(nodeBudget)&&nodeBudget>=100 && Number.isInteger(checkDC)&&checkDC>=5&&checkDC<=30,'invalid probe inputs');
   check(controller!=='search'||(report==='return'&&boundary===null),'search and selected-path boundary controls are separate');
   const {P,bundle,files}=edition(), world=P.world, dice=new Dice(seed), gaps=new Set();
@@ -113,16 +116,20 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
       const a=actors[R], rolls=[dice.die(20)]; if(a.p.adv.Investigation) rolls.push(dice.die(20));
       const mod=a.p.mod.Investigation, floor=a.p.floor.Investigation; check(Number.isFinite(mod)&&Number.isFinite(floor),'missing Investigation profile');
       const total=Math.max(floor,...rolls)+mod, dc=checkDC;
-      p.check={rolls,mod,floor,total,dc,at:session.now}; checks.push(p.check); return {ok:total>=dc,source:'materialized profile:SK.Investigation; authored DC12'};},
+      // The trail, not the body, is lost at the specified time. The
+      // investigator must finish before that instant. A prior report survives.
+      const trailIntact=session.now<clueExpiresAt;
+      p.check={rolls,mod,floor,total,dc,at:session.now,trailIntact}; checks.push(p.check);
+      return {ok:trailIntact&&total>=dc,source:'materialized profile:SK.Investigation; authored DC'+dc};},
     perceive(){const p=pending, here=loc(p.id), see=(subject,predicate,value)=>({sense:'sight',subject,predicate,value});
       if(p.method==='observe' && here==='camp') return {observations:[see(C,'identity',true)]};
-      if(p.method==='investigate' && here==='site' && p.check?.total>=p.check?.dc) return {observations:[see(body,'identity',true),see(body,'corpseLocation',here)]};
+      if(p.method==='investigate' && here==='site' && p.check?.trailIntact && p.check.total>=p.check.dc) return {observations:[see(body,'identity',true),see(body,'corpseLocation',here)]};
       return {observations:[]};},
     communication({op}){const {id,args,method}=pending;
       return {ok:op==='executeSpeech' && method==='report' && id===R && args.to===C && loc(id)===loc(C) && inventory[id].read().canSpeak && actors[C].hp>0};},
     corpse({op}){const p=pending, present=p.id===C && loc(C)===captain.at;
       if(op==='inspect') return {ok:present && p.args.target===body,key:body,distanceFt:present?0:30,hasMouth:true,undeadAtDeath:false,diedAt:captain.diedAt};
-      if(op==='reply') return {communicates:present,hostile:false,claims:present && p.args.question==='Which word did you use at this gate in life?'?
+      if(op==='reply') return {communicates:present,hostile:false,claims:present && witnessKnowsWord && p.args.question==='Which word did you use at this gate in life?'?
         [{subject:body,predicate:'wordInLife',value:captain.word,knownInLife:true,knownAt:-2,aboutUntil:captain.diedAt}]:[]};
       return {unsupported:'unreviewed corpse operation'};},
     effect(req){ // One reviewed spell instance in this selected-path probe.
@@ -178,7 +185,8 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
       p.reservation=t; try {p.charge({actionId:t.actionId,actor:id,at:session.now,channel:p.channel,seconds:p.duration});return p.didPay===true;} finally {p.reservation=null;}
     }};}
   session=new AdventureSession({actors:[C,R].map(id=>({id,io:sessionIO(id),identity:{cls:id,level:5},zone:'camp'})),entities,
-    zones:positions.map(id=>({id,sourceRef:src})),edges,adapters,briefing:assumptions.briefing,knowledgeView:facts,
+    zones:positions.map(id=>({id,sourceRef:src})),edges,adapters,
+    briefing:assumptions.briefing+' The tracks disappear at second '+clueExpiresAt+'.',knowledgeView:facts,
     geometry:{sense:({actorId,positions})=>{const at=positions.find(e=>e.id===actorId).at;return {at,near:positions.filter(e=>e.at===at).map(e=>e.id),...(at==='site'?{gateOpen:gate.open}:{})};}},
     sourceSnapshot:bundle,deadline:{at:assumptions.deadline,sourceRef:src},predicates:[{id:'received',kind:'delivery',entityId:'dispatch',recipient:'courier',zone:'camp',before:assumptions.deadline,sourceRef:src}],
     objectives:[{id:'dispatch-received',kind:'all',predicates:['received'],sourceRef:src}]});
@@ -237,16 +245,16 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
     prepareNow();
   }else{
     const decisions=[];
-    let wordRejected=false,interruptedRest=false;
+    let wordRejected=false,interruptedRest=false,unanswered=false;
     // Fixed PUBLIC prior, separate from checkDC and the hidden gate state. A
     // scenario variant never writes its true answer or DC into the controller.
-    const prior={travelSeconds:6,searchSeconds:60,speechSeconds:6,actionSeconds:6,restSeconds:28800,
+    const prior={travelSeconds:6,searchSeconds:60,clueExpiresAt,speechSeconds:6,actionSeconds:6,restSeconds:28800,
       spellLevel:3,clueProbability:investigationPrior(observation(R).own.state,12),unchangedWordProbability:.75};
     for(let step=0;step<128;step++){
       const ownEffect=effects.get(`${C}:${targetSpell}`);
       const plan=chooseDispatch({views:{Cleric:session.view(C),Rogue:session.view(R)},catalog,pool,
         restCompleted:!!restEvent,restPermitted:rest!=='none'&&!interruptedRest,
-        castActive:!!ownEffect&&session.now<ownEffect.expiresAt,wordRejected,prior,
+        castActive:!!ownEffect&&session.now<ownEffect.expiresAt,wordRejected,unanswered,prior,
         deadline:assumptions.deadline,nodeBudget});
       decisions.push({step,at:session.now,actionId:plan.actionId,predictedValue:plan.predictedValue??null,
         observationKey:plan.observationKey??null,diagnostics:plan.diagnostics??null});
@@ -266,7 +274,12 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
         const destination=observation(C).facts.find(f=>f.predicate==='corpseLocation');
         check(destination,'controller selected an unknown target');
         inform(C,plan.resource,{route:'slot',rank:Number(id.split(':')[2]),target:destination.subject});
-      }else if(id==='cleric:question')inform(C,'deadQuestion',{question:'Which word did you use at this gate in life?'});
+      }else if(id==='cleric:question'){
+        inform(C,'deadQuestion',{question:'Which word did you use at this gate in life?'});
+        // This controller has one question about the password. An unsuccessful
+        // answer rules out repeating that plan, not other questions or spells.
+        unanswered=receipts.at(-1).result.status==='no-answer';
+      }
       else if(id==='cleric:word'){
         const past=observation(C).facts.find(f=>f.predicate==='wordInLife');
         check(past,'controller selected an unknown word');
@@ -304,7 +317,10 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
       if(observation(C).visible.gateOpen){walk(C,'vault');doAction(C,'take');walk(C,'site');walk(C,'camp');doAction(C,'handoff');}}
   }
   return {scope:controller==='selected'?'synthetic selected path only':'synthetic mission with observation-driven search',
-    seed,changed,rest,report,controller,search,checkDC,assumptions,
+    seed,changed,rest,report,controller,search,checkDC,witnessKnowsWord,
+    assumptions:{...assumptions,investigationDC:checkDC,clueExpiresAt,
+      witness:witnessKnowsWord?assumptions.witness:'cooperative deceased captain with intact mouth who never knew the password',
+      restSite:rest==='complete'?assumptions.restSite:rest==='none'?'no rest window':'initiative interrupts before completion'},
     provenance:{bundle,edition:P.edition,controller:P.controller_sha256,producer:P.producer_sha256,selection:P.selection,packet:files['packet.json'],legacy:P.legacy_tree_sha256,
       native:files[P.actor_path],originalNative:P.legacy_actor_sha256,sourceRefs:[P.grant,P.spell]},initial,received,checks,preparation,restEvent,receipts,fork,
     legalCandidates:discovery.legalCandidates.map(x=>({resource:x.grant.resource,quotes:x.quotes})),

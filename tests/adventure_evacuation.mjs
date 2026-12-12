@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 const dir=pathToFileURL(process.argv[2]+'/'),load=n=>import(new URL(n+'.mjs',dir));
-const {openEvacuation}=await load('evacuation'),{decide}=await load('evacuation_policy');
+const {openEvacuation,summarizeRun}=await load('evacuation'),{decide}=await load('evacuation_policy');
 const card=JSON.parse(readFileSync(new URL('card.json',dir))),{Actor}=await load('../'+card.native+'/adventure/native');
 const crossings=r=>r.actions.filter(a=>a.method==='spell:Plane Shift');
 function play(h){const actor=h.member.actor;assert.ok(actor instanceof Actor);
@@ -68,6 +68,22 @@ for(const [h,n] of [[variants[1],0],[variants[2],5]]){
   for(const id of result.receipts[0].refused)assert.equal(h.session.position(id).at,'haven-circle');
   for(const id of result.actual.delivered)assert.equal(h.session.position(id).at,'receiving-hall');
 }
+// The second intake, not a forecast or the initial stock, reveals the loss.
+const normal=openEvacuation(),diverted=openEvacuation({receiver:'late-diversion'});
+while(diverted.result().receipts.length<2){
+  assert.deepEqual(diverted.view(),normal.view());
+  const choice=decide(normal.view());
+  assert.deepEqual(choice,decide(diverted.view()));
+  for(const h of [diverted,normal])h.complete(choice.declaration);
+}
+const received=play(diverted);
+assert.deepEqual(received.receipts.map(b=>b.accepted.length),[8,3]);
+assert.equal(summarizeRun(received).crossings,3);
+assert.equal(summarizeRun(received).measurement.value,11/1000);
+assert.equal(summarizeRun({...received,assessment:{scorable:false}}).measurement.value,null);
+assert.equal(play(openEvacuation({horizon:18})).actual.value,0);
+assert.equal(play(openEvacuation({horizon:19})).actual.value,8/1000);
+
 const repeat=openEvacuation({receiver:'five-places',reentryDrill:true});
 while(!repeat.view().attempts.some(a=>a.adapterId==='recheck'))repeat.complete(decide(repeat.view()).declaration);
 const drill=repeat.view().attempts.find(a=>a.adapterId==='recheck'),[again]=drill.passengers;
