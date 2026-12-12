@@ -5,7 +5,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from . import field_rules, party_edition
+from . import field_rules, field_supply, party_edition
 from .live_pilot import ROOT, HERE, sha, tree, encode, write, refresh_runtime_manifests
 from .native_edition import once
 
@@ -52,6 +52,18 @@ const fieldParties=new WeakMap();
 // Referee only, never part of a role view.
 export function fieldPartyBinding(party){const b=fieldParties.get(party);check(b,'not an enrolled child party');return b;}
 ''')
+    # Opt in to actual gold stacks in the existing quantity transaction lane.
+    # Do not maintain a field-only purse, infer GP from item tags, or change
+    # ordinary stock (potions etc.) in the party ancestor.
+    p = stage/'adventure/casting_inventory.mjs'
+    b = once(p.read_bytes(), b"const recognized=x=>x?.kind==='plain'&&def.uids.includes(x.uid);", b'''const coin=def.kind==='gold';
+       check(!coin||def.unit==='gp'&&def.uids.length===1&&def.uids[0]==='GP','exact GP definition required');
+       const recognized=x=>coin?x?.kind==='gold'&&x.valueCp===100:x?.kind==='plain'&&def.uids.includes(x.uid);
+       const unit=x=>coin?'gp':x.quantityUnit;''')
+    b = once(b, b'x.quantityUnit!==def.unit)return', b'unit(x)!==def.unit)return')
+    b = once(b, b'quantityUnit:x.quantityUnit??null,held:x.held', b'quantityUnit:unit(x)??null,held:x.held')
+    b = once(b, b'own.some(x=>x.quantityUnit!==def.unit', b'own.some(x=>unit(x)!==def.unit')
+    p.write_bytes(once(b, b'itemId:x.id,uid:x.uid,unit:def.unit,', b"itemId:x.id,uid:coin?'GP':x.uid,unit:def.unit,"))
 
 
 def build(work, picks=DEFAULT, **initial_choices):
@@ -61,6 +73,7 @@ def build(work, picks=DEFAULT, **initial_choices):
     if any(p.split(':')[2] != '0' for p in picks):
         raise ValueError('select the pre-briefing baseline, not a duty window')
     data = field_rules.evidence()
+    civil = field_supply.evidence()
     parent = party_edition.build(work, picks, **initial_choices)
     verify(parent)
     with tempfile.TemporaryDirectory(dir=work) as tmp:
@@ -68,11 +81,12 @@ def build(work, picks=DEFAULT, **initial_choices):
         shutil.copytree(parent, stage)
         (stage/'manifest.json').unlink()
         install(stage)
-        for name in ('field_bridge.mjs', 'field_policy.mjs'):
+        for name in ('field_bridge.mjs', 'field_policy.mjs', 'field_supply.mjs'):
             write(stage/'adventure'/name, (HERE/name).read_bytes())
-        write(stage/'adventure/field.json', encode(dict(**data, edition='solo-field-v1', parent=parent.name,
+        write(stage/'adventure/field.json', encode(dict(**data, edition='solo-field-v2', parent=parent.name,
               cold=COLD, rankEligible=False, producer=sha(Path(__file__).read_bytes()),
-              evidenceProducer=sha(Path(field_rules.__file__).read_bytes()))))
+              evidenceProducer=sha(Path(field_rules.__file__).read_bytes()),
+              civilRules=civil, civilEvidenceProducer=sha(Path(field_supply.__file__).read_bytes()))))
         refresh_runtime_manifests(stage)
         manifest = encode(tree(stage))
         out = work/sha(manifest)

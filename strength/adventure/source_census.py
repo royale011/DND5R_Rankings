@@ -69,6 +69,15 @@ def one(identity,level,index=None):
     return row
 
 
+def partitions(cases, by_identity):
+    """Share only source-loading work, never profiles, across levels."""
+    grouped = {}
+    for c in cases:
+        key = c['identity'] if by_identity else stamp(c)
+        grouped.setdefault(key, []).append(c)
+    return [(stamp(group) if by_identity else stamp(group[0]),group) for group in grouped.values()]
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',required=True,type=Path)
@@ -76,19 +85,30 @@ def main():
     parser.add_argument('--identity',action='append')
     parser.add_argument('--levels',type=int,nargs='+',default=[4,10,16,20])
     parser.add_argument('--workers',type=int)
+    parser.add_argument('--per-identity',action='store_true',
+                        help='one isolated process per subject, regenerate each level separately')
+    parser.add_argument('--group',help=argparse.SUPPRESS)
     parser.add_argument('--case',nargs=2,help=argparse.SUPPRESS)
     a=parser.parse_args();out=a.out.resolve()
     if out.is_relative_to(ROOT):raise ValueError('audit output must be outside the source tree')
     if a.case:
         write(out,one(a.case[0],int(a.case[1]),a.index));return
-    if out.exists():raise ValueError('use a new audit directory; do not combine evidence from different runs')
     if len(set(a.levels))!=len(a.levels) or any(not 1<=v<=20 for v in a.levels):raise ValueError('distinct actual levels 1..20 required')
+    if a.group:
+        for level in a.levels:
+            key=stamp(dict(identity=a.group,level=level))
+            target=out/(key+'.json')
+            if target.exists():
+                raise ValueError('refusing to overwrite an existing projection')
+            write(target,one(a.group,level,a.index))
+        return
+    if out.exists():raise ValueError('use a new audit directory; do not combine evidence from different runs')
     subjects=selected(a.index);names=a.identity or list(subjects)
     if len(set(names))!=len(names) or any(n not in subjects for n in names):raise ValueError('unknown/duplicate public identity')
     requested=[dict(identity=n,level=lv) for n in names for lv in a.levels]
     cases=[c for c in requested if c['level']<=subjects[c['identity']]['limit_level']]
     excluded=[{**c,'status':'outside-published-career','limit_level':subjects[c['identity']]['limit_level']}
-              for c in requested if c not in cases]
+              for c in requested if c['level']>subjects[c['identity']]['limit_level']]
     index_record=None
     if a.index:
         index_record={n:hashlib.sha256((a.index/n).read_bytes()).hexdigest()
@@ -97,27 +117,44 @@ def main():
               population='admitted-cold-input-intersection' if a.index else 'cold-input-registry',
               resource_index=index_record,subjects={n:subjects[n] for n in names},cases=cases,excluded=excluded,
               source_census_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+    if a.per_identity:
+        plan['process_scope']='one-identity'
     write(out/'plan.json',plan)
     jobs=[]
-    for c in cases:
-        key=stamp(c);argv=[sys.executable,'-m','strength.adventure.source_census','--case',c['identity'],str(c['level']),'--out',str(out/'cases'/(key+'.json'))]
+    batches=partitions(cases,a.per_identity)
+    for key,batch in batches:
+        c=batch[0]
+        argv=[sys.executable,'-m','strength.adventure.source_census']
+        if a.per_identity:
+            argv+=['--group',c['identity'],'--levels',*[str(r['level']) for r in batch],'--out',str(out/'cases')]
+        else:
+            argv+=['--case',c['identity'],str(c['level']),'--out',str(out/'cases'/(key+'.json'))]
         if a.index:argv+=['--index',str(a.index.resolve())]
         jobs.append(Job(key,argv,cwd=ROOT,timeout=180,env={'PYTHONDONTWRITEBYTECODE':'1','DND5R_SOURCE_ONLY_ROSTER':'1'}))
     results=run_jobs(jobs,workers=a.workers);summary=Counter();groups={};errors=[];execution=[];fingerprints={};changes=[]
-    for c,result in zip(cases,results,strict=True):
+    completed={}
+    for (key,batch),result in zip(batches,results,strict=True):
         # run_jobs reports in input order; enforce its key contract as well.
-        key=stamp(c)
         if result.key!=key:raise RuntimeError('changed job/result ordering')
         record=asdict(result)
+        if a.per_identity:record['case_keys']=[stamp(r) for r in batch]
         for stream in ('stdout','stderr'):
             data=record.pop(stream)
             if data:
                 path=out/'logs'/f'{key}.{stream}.txt';path.parent.mkdir(exist_ok=True);path.write_bytes(data)
         execution.append(record)
+        for c in batch:
+            completed[stamp(c)]=result
+    for c in cases:
+        key=stamp(c)
+        result=completed[key]
         path=out/'cases'/(key+'.json')
         if result.exitcode!=0 or result.error or result.timed_out or not path.exists():
             errors.append({**c,'reason':'worker did not produce a complete receipt','job':key});continue
-        row=json.loads(path.read_bytes());summary[row['status']]+=1
+        row=json.loads(path.read_bytes())
+        if any(row.get(k)!=v for k,v in c.items()):
+            raise ValueError('worker returned another subject or level')
+        summary[row['status']]+=1
         if row['status']!='projected':errors.append({**c,**row['error']});continue
         for f in row['producers']+row['sources']:
             old=fingerprints.setdefault(f['path'],f['sha256'])
@@ -134,6 +171,7 @@ def main():
     write(out/'report.json',report)
     print(json.dumps({k:report[k] for k in ('cases','status_counts','changed_inputs')},ensure_ascii=False))
     if changes:raise SystemExit('source changed during census; do not combine these results')
+    if errors:raise SystemExit('one or more source projections unavailable; see report')
 
 
 if __name__=='__main__':main()

@@ -12,3 +12,9 @@ assert.deepEqual(decide({...seed,facts:[claim('barrier'),claim('conceal')]}),see
 assert.deepEqual(decide({...seed,facts:[claim('sun')],budget:0}),seed.ordinary);
 assert.deepEqual(seed.ordinary,['Sleep','Web']);
 assert.equal(new Set(cases.map(c=>c.id)).size,cases.length);
+const pool=[...seed.pool,'Greater Invisibility','Prayer of Healing','See Invisibility'];
+assert.deepEqual(decide({...seed,pool}),seed.ordinary);
+assert.deepEqual(decide({...seed,pool,facts:[claim('spot')]}),seed.ordinary);
+assert.deepEqual(decide({...seed,pool,facts:[claim('recovery'),claim('activeConceal')]}),['Greater Invisibility','Prayer of Healing']);
+assert.deepEqual(decide({...seed,pool,prepared:[...seed.prepared,'Prayer of Healing'],facts:[claim('recovery')]}),seed.ordinary);
+assert.deepEqual(decide({...seed,pool:[],facts:[claim('activeConceal')]}),seed.ordinary);

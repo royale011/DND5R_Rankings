@@ -3,7 +3,6 @@ import argparse
 import json
 import subprocess
 import tempfile
-from pathlib import Path
 
 from . import bard_selection, party_edition, turn_rules
 from .live_pilot import HERE, ROOT
@@ -32,7 +31,7 @@ CLASS = {
 }
 SPELLS = {'Arcane Lock': 14, 'Cure Wounds': 86, 'Darkvision': 89, 'Daylight': 90, 'Dispel Magic': 103,
           'Greater Invisibility': 167, 'Healing Word': 180, 'Invisibility': 200, 'Knock': 203,
-          'Mass Healing Word': 226, 'Prayer of Healing': 269, 'Wall of Force': 373}
+          'Mass Healing Word': 226, 'Prayer of Healing': 269, 'See Invisibility': 298, 'Wall of Force': 373}
 
 
 def require(ok, message):
@@ -59,9 +58,18 @@ def rules():
 
     register('XPHB spells', 'spells/spells-xphb.json', '4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7',
              {n: f'/spell/{i}' for n, i in SPELLS.items()})
-    register('XPHB actions', 'actions.json', '691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5', {'Study': '/action/41'})
+    register('XPHB actions', 'actions.json', '691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5',
+             {'Attack': '/action/2', 'Magic': '/action/28', 'Study': '/action/41'})
     register('XPHB rules', 'variantrules.json', '497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c',
-             {'Long Rest': '/variantrule/147', 'Short Rest': '/variantrule/195'})
+             {'Long Rest': '/variantrule/147', 'Short Rest': '/variantrule/195', 'Hit Point Dice': '/variantrule/126'})
+    register('XPHB conditions and statuses', 'conditionsdiseases.json', 'c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3',
+             {'Concentration': '/status/2', 'Incapacitated': '/condition/13', 'Invisible': '/condition/15'})
+    register('XPHB casting chapter', 'book/book-xphb.json', '68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba',
+             {'Longer Casting Times': '/bookData/0/data/7/entries/3/entries/4/entries/3',
+              'Targeting Yourself': '/bookData/0/data/7/entries/3/entries/8/entries/1/entries/2'})
+    for cls, feature, i in [('Bard', 'Font of Inspiration', 34), ('Cleric', 'Channel Divinity', 28),
+                            ('Paladin', 'Channel Divinity', 29), ('Wizard', 'Arcane Recovery', 14)]:
+        register(f'XPHB {cls} recovery', f'class/class-{cls.lower()}.json', CLASS[cls][1], {feature: f'/classFeature/{i}'})
     register('TftYP-DiT', 'adventure/adventure-tftyp-dit.json', '31d30138014761ffc0d1949f07ed12c49353960b6eccde9b7e22f4f2af8f5a24',
              {'general rumor vs local detail': '/adventureData/0/data/1/entries/5/entries/9/entries/1/entries/0'})
     return pins
@@ -177,14 +185,15 @@ def study(subjects=SUBJECTS, cases=None, reader=READER):
     require(reader in READERS and subjects and len(set(subjects)) == len(subjects), 'expected distinct subjects and reviewed reader')
     with tempfile.TemporaryDirectory(prefix='prep-study-') as work:
         rows = [run_subject(work, s, cases, reader) for s in subjects]
-    return dict(edition='preparation-study-v1', rankingEligible=False, populationWeights=None, formalScore=None,
+    return dict(edition='preparation-study-v2', rankingEligible=False, populationWeights=None, formalScore=None,
                 scope=dict(level=LEVEL, unit='one base-class service seat and separate source-selected reader',
                            acquisition='conditional initial histories, not frequency samples',
                            effects='listed local prepared-slot services only; no credit inferred for other methods',
                            restAndInformationExecuted=True, completeCharacter=False, completeAdventure=False,
-                           unboundEffects=['Greater Invisibility', 'Prayer of Healing'],
+                           unboundEffects=['See Invisibility'],
                            omitted=['other casting routes, equipment and class features', 'other actors, sites and combat']),
-                program={k: sha((HERE/f'preparation_study.{k}').read_bytes()) for k in ('py', 'mjs')},
+                program={k: sha((HERE/v).read_bytes()) for k, v in {'py': 'preparation_study.py',
+                         'mjs': 'preparation_study.mjs', 'services': 'preparation_services.mjs'}.items()},
                 sources=pins, readerPick=reader, firstShiftRequestsMet=paired_readings(rows), subjects=rows)
 
 

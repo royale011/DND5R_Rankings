@@ -25,7 +25,6 @@ const end=180,obs=(subject,field,value)=>({kind:'observed',subject,field,value})
 const row=(ps,id)=>need(ps.find(p=>p.id===id),'missing position '+id);
 const yes=()=>({ok:true}),no=reason=>({ok:false,reason});
 const pairs=[['approach','rear',15],['rear','temple',5],['rear','road30',30],['road30','road60',30],['road60','gate',30],['gate','shelter',5]];
-const edges=pairs.flatMap(([a,b,feet])=>[[a,b],[b,a]].map(([from,to])=>({id:from+'>'+to,from,to,feet,sourceRef:REF})));
 const rules={
   map:'Project compressed board: smoke-screened speaking position 15 ft from rear door, 5 ft inside to the priest, rear door to keep gate 90 ft in three 30-ft stretches, then 5 ft to the admitted side. The scene opens with the straw crew attending to a challenge from that position; approaching it unseen is outside this route. This is not the complete published town map.',
   clock:'Six-second action cadence. Front doors breach at 24 s unless the ram group is actually diverted; a separate rear blockade arrives at 36 s. The blockade covers the rear junction, not the entire road or people already beyond it. Outcome horizon 180 s, not an iteration cutoff.',
@@ -36,55 +35,68 @@ const rules={
   report:'A member must reach the keep and spend an action reporting to a garrison still available to deploy. Departure may be learned at the keep; it is not revealed through remote action prices.'
 };
 
-export function openRaid({seed=1,batchSpeeds=[30,30],secondDelay=6,rearBlockAt=36,garrisonLeavesAt=null,rearCredulous=true,...extra}={}){
+// A reviewed sibling board may attach authority-side adapters to the same
+// Session. It does not replace the roster, IO, scoring, or default route.
+export function openRaid({seed=1,batchSpeeds=[30,30],secondDelay=6,rearBlockAt=36,garrisonLeavesAt=null,rearCredulous=true,...extra}={},extend=null){
   need(!Object.keys(extra).length&&batchSpeeds.length===2&&batchSpeeds.every(x=>[15,30].includes(x))&&
     Number.isSafeInteger(secondDelay)&&secondDelay>=6&&secondDelay<=60&&Number.isSafeInteger(rearBlockAt)&&rearBlockAt>=6&&rearBlockAt<end&&
     (garrisonLeavesAt===null||Number.isSafeInteger(garrisonLeavesAt)&&garrisonLeavesAt>=0&&garrisonLeavesAt<end)&&typeof rearCredulous==='boolean','invalid rescue board');
   let h,s,door=false,orders=false,rearUntil=0,frontUntil=0,breached=false,blocked=false,departed=false,reported=false,gap=null,contact=null,rearKilled=false;
-  const attempts=new Set(),checks=[],deferred=[],fights=[],arrivals=[],due=new Map(),departures=new Map(),npcDash=new Map(),agenda=new Set();
+  const attempts=new Set(),checks=[],deferred=[],fights=[],arrivals=[],due=new Map(),npcDash=new Map(),agenda=new Set();
   const at=id=>s.position(id).at,clock=()=>s.now,member=id=>h.party.actors.find(m=>m.id===id);
-  const missing=reason=>{gap??={at:clock(),sourceRef:REF,reason};};
-  const stamp={sourceRef:REF,edition,testRefs,observes:['received','deployment','door','threat','action','orders']},adapters=[],events=[];
+  const boardRef=extend?.sourceRef??REF;
+  const missing=reason=>{gap??={at:clock(),sourceRef:boardRef,reason};};
+  const stamp={sourceRef:REF,edition,testRefs,observes:['received','deployment','door','threat','action','orders']},adapters=[],events=[],edges=[];
   const schedule=(when,adapterId,detail={})=>({at:when,adapterId,sourceRef:REF,...detail});
-  function later(when,id,detail={}){if(when<end)deferred.push(schedule(when,id,detail));}
+  function later(when,id,detail={}){if(when<end)deferred.push(schedule(when,id,{sourceRef:boardRef,...detail}));}
   function move(ps,id,to){const p=row(ps,id),e=need(edges.find(e=>e.from===p.at&&e.to===to),'no route');
     return {kind:'transfer',mode:'movement',from:e.from,to,edgeId:e.id,ids:[id],capacity:batches.includes(id)?10:1,
       loads:ps.filter(q=>q.id===id||q.holder===id).map(q=>({id:q.id,units:q.kind==='item'?0:batches.includes(q.id)?10:1}))};}
-  function action(id,offers,timing,resolve,apply,sourceRef=REF){adapters.push({...stamp,id,sourceRef,propose:offers,
-    precheck(o,d){const {adapterId,...rest}=d;need(offers(o).some(x=>equal(x,rest)),'not personally declarable');return {...timing(o,d),payment:null};},begin:yes,resolve,...(apply&&{apply})});}
-  function world(id,resolve,apply){adapters.push({...stamp,id,propose:()=>[],world:resolve,...(apply&&{apply})});}
+  function action(id,offers,timing,resolve,apply,sourceRef=REF){
+    const propose=o=>offers(o).filter(d=>board?.permits(id,o,d)??true);
+    adapters.push({...stamp,id,sourceRef,propose,
+      precheck(o,d){const {adapterId,...rest}=d;need(propose(o).some(x=>equal(x,rest)),'not personally declarable');return {...timing(o,d),...board?.timing,payment:null};},
+      begin:()=>extend?{ok:true,apply:true}:yes(),resolve,
+      ...(extend||apply?{apply(ctx,d){if(ctx.phase==='begin')board.spend(id,ctx);else apply?.(ctx,d);}}:{})});}
+  function world(id,resolve,apply){adapters.push({...stamp,id,sourceRef:id.startsWith('retreat-')?boardRef:REF,propose:()=>[],world:resolve,...(apply&&{apply})});}
   const six=()=>({channel:'main',duration:6}),offer=x=>x?[{}]:[];
+  const board=extend?.({ids,batches,end,at,clock,member,missing,move,action,world,later,six,obs,edges,rearBlockAt,
+    session:()=>s,day:()=>h.day,drain,doors:()=>({door,breached}),rearUntil:()=>rearUntil});
+  edges.push(...[...pairs,...(board?.pairs??[])].flatMap(([a,b,feet])=>[[a,b],[b,a]].map(([from,to])=>({id:from+'>'+to,from,to,feet,sourceRef:boardRef}))));
   function skill(id,name,dc){const a=member(id).actor,p=a.p,die=h.day.rd[a.sccIndex];
     need(Number.isFinite(p.mod[name]),'unbound skill');const faces=[die.die(20)];if(p.adv[name])faces.push(die.die(20));
     const total=Math.max(...faces,p.floor[name]??1)+p.mod[name]-2*a.exhaust;
     const r={sourceRef:member(id).selection,at:clock(),actorId:id,skill:name,dc,faces,total,success:total>=dc};checks.push(r);return r;}
-  const rearQuiet=()=>rearKilled||clock()<rearUntil;
+  const rearQuiet=()=>board?.rearQuiet()??(rearKilled||clock()<rearUntil);
   world('initial',()=>({ok:true,effects:[obs('garrison','deployment','available'),obs('garrison','received','none'),obs('front','door','intact'),obs('rear','door','barred')]}));events.push(schedule(0,'initial'));
   world('garrison-departs',()=>({ok:true,apply:true,effects:[obs('garrison','deployment','departed')]}),()=>{departed=true;});
   if(garrisonLeavesAt!==null)events.push(schedule(garrisonLeavesAt,'garrison-departs'));
-  world('rear-blockade',()=>({ok:true,apply:true,effects:[obs('rear-route','threat','blocked')]}),()=>{blocked=true;});events.push(schedule(rearBlockAt,'rear-blockade'));
+  if(!board){world('rear-blockade',()=>({ok:true,apply:true,effects:[obs('rear-route','threat','blocked')]}),()=>{blocked=true;});events.push(schedule(rearBlockAt,'rear-blockade'));}
   world('front-breach',ctx=>{
     if(ctx.now<frontUntil)return {ok:true,apply:true,payload:{delayed:true}};
     return {ok:true,apply:true,payload:{delayed:false},effects:[obs('front','door','breached')]};
   },(ctx,d)=>{if(d.payload.delayed)later(frontUntil,'front-breach');else{breached=true;
+    if(board)return;
     if(batches.some(id=>at(id)==='temple'))missing('front raiders meet unarmed villagers: individual attacks/interference not yet bound');
     if(ids.some(id=>at(id)==='temple'))missing('front contact needs a separate native arena and civilian targeting');}});events.push(schedule(24,'front-breach'));
   world('depart-batch',ctx=>{
-    const id=ctx.attempt.batch;if(at(id)!=='temple')return yes();
-    if(!door||!rearQuiet()||blocked)return {ok:true,apply:true,payload:{waiting:true,id}};
+    const id=ctx.attempt.batch;if(at(id)!=='temple'||board?.empty(id))return yes();
+    if(!door||(board?!board.batchCanStep(id,'temple','rear'):!rearQuiet()||blocked))return {ok:true,apply:true,payload:{waiting:true,id}};
     return {ok:true,apply:true,payload:{waiting:false,id},effects:[obs(id,'action','Dash')]};
   },(ctx,d)=>{if(d.payload.waiting){later(ctx.now+1,'depart-batch',{batch:d.payload.id});return;}
-    const id=d.payload.id;departures.set(id,ctx.now);npcDash.set(id,ctx.now);later(ctx.now+1,'batch-step',{batch:id,to:'rear'});later(ctx.now+6,'batch-dash',{batch:id});});
-  world('batch-dash',ctx=>({ok:true,apply:true,effects:at(ctx.attempt.batch)==='shelter'?[]:[obs(ctx.attempt.batch,'action','Dash')]}),ctx=>{
-    if(at(ctx.attempt.batch)!=='shelter'){npcDash.set(ctx.attempt.batch,ctx.now);later(ctx.now+6,'batch-dash',{batch:ctx.attempt.batch});}});
+    const id=d.payload.id;npcDash.set(id,ctx.now);later(ctx.now+1,'batch-step',{batch:id,to:'rear'});later(ctx.now+6,'batch-dash',{batch:id});});
+  const travelling=id=>at(id)!=='shelter'&&!board?.empty(id);
+  world('batch-dash',ctx=>({ok:true,apply:true,effects:travelling(ctx.attempt.batch)?[obs(ctx.attempt.batch,'action','Dash')]:[]}),ctx=>{
+    if(travelling(ctx.attempt.batch)){npcDash.set(ctx.attempt.batch,ctx.now);later(ctx.now+6,'batch-dash',{batch:ctx.attempt.batch});}});
   world('batch-step',ctx=>{
     const id=ctx.attempt.batch,z=at(id),to=ctx.attempt.to;
-    if(z==='rear'&&(!rearQuiet()||blocked))return {ok:true,apply:true,payload:{id,to,waiting:true}};
-    if(z==='temple'&&(!door||breached))return {ok:true,apply:true,payload:{id,to,waiting:true}};
+    if(board?.empty(id))return yes();
+    const closed=board?!board.batchCanStep(id,z,to):z==='rear'&&(!rearQuiet()||blocked)||z==='temple'&&(!door||breached);
+    if(closed)return {ok:true,apply:true,payload:{id,to,waiting:true}};
     need(npcDash.has(id)&&ctx.now-npcDash.get(id)<=6,'missing own Dash cadence');
     return {ok:true,apply:true,payload:{id,to,waiting:false},effects:[move(ctx.positions,id,to)]};
   },(ctx,d)=>{const {id,to,waiting}=d.payload;if(waiting){later(ctx.now+1,'batch-step',{batch:id,to});return;}
-    if(to==='shelter'){arrivals.push({id,at:ctx.now,speed:batchSpeeds[batches.indexOf(id)]});return;}
+    if(to==='shelter'){arrivals.push({id,at:ctx.now,speed:batchSpeeds[batches.indexOf(id)],...board?.receipt(id)});return;}
     const next={rear:'road30',road30:'road60',road60:'gate',gate:'shelter'}[to],feet=to==='gate'?5:30;
     later(ctx.now+Math.ceil(6*feet/(2*batchSpeeds[batches.indexOf(id)])),'batch-step',{batch:id,to:next});});
   action('rear-diversion',o=>offer(o.visible.at==='approach'&&!o.visible.diversionTried),six,ctx=>{
@@ -98,29 +110,31 @@ export function openRaid({seed=1,batchSpeeds=[30,30],secondDelay=6,rearBlockAt=3
   action('front-diversion',o=>offer(o.visible.at==='temple'&&!o.visible.frontDiversionTried),six,ctx=>{
     const r=skill(ctx.actorId,'Deception',13);return {ok:true,apply:true,payload:{success:r.success},information:[r],effects:[obs('ram-crew','threat',r.success?'distracted':'battering')]};
   },(ctx,d)=>{attempts.add('front');if(d.payload.success)frontUntil=ctx.now+18;});
-  function exits(o){return edges.filter(e=>e.from===o.visible.at&&(e.to!=='temple'||o.visible.rearDoorOpen)).map(e=>({to:e.to}));}
-  action('walk',exits,(o,d)=>({channel:'movement',duration:Math.ceil(6*edges.find(e=>e.from===o.visible.at&&e.to===d.to).feet/o.own.state.speed)}),ctx=>{
-    const z=at(ctx.actorId),to=ctx.attempt.to;if((z==='temple'||to==='temple')&&!door)return no('rear door remains barred');
-    if(z==='rear'&&to==='road30'&&blocked)return no('rear patrol blocks this edge');
-    return {ok:true,effects:[move(ctx.positions,ctx.actorId,to)]};});
+  if(!board){
+    function exits(o){return edges.filter(e=>e.from===o.visible.at&&(e.to!=='temple'||o.visible.rearDoorOpen)).map(e=>({to:e.to}));}
+    action('walk',exits,(o,d)=>({channel:'movement',duration:Math.ceil(6*edges.find(e=>e.from===o.visible.at&&e.to===d.to).feet/o.own.state.speed)}),ctx=>{
+      const z=at(ctx.actorId),to=ctx.attempt.to;if((z==='temple'||to==='temple')&&!door)return no('rear door remains barred');
+      if(z==='rear'&&to==='road30'&&blocked)return no('rear patrol blocks this edge');
+      return {ok:true,effects:[move(ctx.positions,ctx.actorId,to)]};});
+  }
   action('report',o=>offer(o.visible.at==='shelter'&&!o.visible.reported),six,()=>departed?no('garrison already deployed elsewhere'):
     {ok:true,apply:true,effects:[obs('garrison','received','appeal')]},()=>{reported=true;});
   function sense({actorId}){const z=at(actorId);return {at:z,diversionTried:attempts.has('rear'),
     ...(['approach','rear'].includes(z)&&{rearQuiet:rearQuiet(),rearDoorOpen:door}),
     ...(z==='temple'&&{rearDoorOpen:door,orders,frontDiversionTried:attempts.has('front'),frontDistracted:clock()<frontUntil}),
     ...(z==='rear'&&{orders,villagersOut:batches.every(id=>at(id)!=='temple'),villagersPast:batches.every(id=>!['temple','rear'].includes(at(id)))}),
-    ...(z==='shelter'&&{reported,garrison:departed?'departed':'available'})};}
+    ...(z==='shelter'&&{reported,garrison:departed?'departed':'available'}),...board?.sense(actorId,z)};}
   const roles=Object.fromEntries(ids.map((id,i)=>[id,['diverter','leader','escort','messenger'][i]]));
   const members=binding.picks.map((pick,i)=>({id:ids[i],pick,zone:'approach',lastLongRestFinished:null,
     inventory:{read:()=>({revision:'unchanged',held:[],canSpeak:true,freeHand:true,wearingArmor:pick.startsWith('Rogue:')||pick.startsWith('Cleric:'),usingShield:false,componentPouch:true}),
       readableBook:()=>false,armorHistory:()=>({actorId:ids[i],donCount:0}),allows:(_n,c)=>c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp)}}));
-  h=openPartyBattle({members,seed,scene:{entities:batches.map(id=>({id,kind:'passenger',zone:'temple'})),edges,
-    zones:[...new Set(edges.map(e=>e.from))].map(id=>({id,sourceRef:REF})),briefing:{rules,roles,horizon:end},geometry:{sense},
+  h=openPartyBattle({members,seed,scene:{entities:[...batches.map(id=>({id,kind:'passenger',zone:'temple'})),...(board?.entities??[])],edges,
+    zones:[...new Set(edges.map(e=>e.from))].map(id=>({id,sourceRef:boardRef})),briefing:{rules:{...rules,...board?.rules},roles,horizon:end},geometry:{sense},
     deadline:{at:end,sourceRef:REF},verification:{sourceRef:REF},adapters,worldEvents:events}});s=h.session;
   for(const e of events)agenda.add(e.at);
   function settle(){
     for(const e of deferred.splice(0)){s.schedule(e);agenda.add(e.at);}
-    if(gap||!s.assessment().scorable)return;
+    if(board||gap||!s.assessment().scorable)return;
     if(contact){if(s.nativeActive)return;const e=s.audit().slice(contact.index).find(e=>e.type==='native-step'&&e.done),r=e?.result;
       if(!r||r.killed!==8||r.hp>0){missing('living rear crew: native continuation/withdrawal not bound');return;}
       rearKilled=true;fights.push({started:contact.at,at:clock(),result:r,sourceEvent:e.id});contact=null;}
@@ -139,22 +153,24 @@ export function openRaid({seed=1,batchSpeeds=[30,30],secondDelay=6,rearBlockAt=3
         options:{rounds:8,reach:15,needKill:true}});
     }
   }
+  function drain(){
+    do{settle();s.advanceTo(clock());}while(deferred.some(e=>e.at===clock()));
+    settle();
+  }
   s.advanceTo(0);settle();const stopped=()=>!!gap||!s.assessment().scorable||clock()>=end;
   function wait(to){need(Number.isSafeInteger(to)&&to>=clock()&&to<=end,'invalid wait');
     while(clock()<to&&!stopped()){
       const future=[...agenda,...due.values()].filter(t=>t>clock());
       // Timed rear return also requires a contact check even without an action.
       if(rearUntil>clock())future.push(rearUntil);
-      const next=contact?clock()+1:Math.min(to,...future);s.advanceTo(next);settle();
-      // A completion may schedule an NPC departure at this very instant.
-      if(deferred.length)settle();s.advanceTo(clock());settle();
+      const next=contact?clock()+1:Math.min(to,...future);s.advanceTo(next);drain();
     }return clock();}
   function view(id){const v=s.view(id);return {...v,attempts:stopped()||contact||(due.get(id)??0)>clock()?[]:v.attempts};}
   function start(id,d){need(view(id).attempts.some(x=>equal(x,d)),'not a personal declaration');const [q]=s.quotes(id,d);need(q,'no actual price');s.start(q);due.set(id,clock()+q.duration);return q.duration;}
   const player=Object.freeze({ids:Object.freeze([...ids]),view,start,wait,now:clock,stopped});
-  const result=()=>({at:clock(),assessment:evaluateObjectives(s,contract,{missing:gap?[{part:'*',sourceRef:REF,reason:gap.reason}]:[]}),gap,arrivals:[...arrivals],checks:[...checks],fights:[...fights],
-    state:{door,orders,breached,blocked,reported},coverage:{rankEligible:false,sources:binding.sources,sourceSnapshot:h.party.sourceSnapshot,
-      limits:[...h.coverage.limits,'Only ambulatory batches and declared mundane route verified; spells, direct persuasion, individual casualties, alternative frontage and full benchmark roster still need bindings.']}});
+  const result=()=>({at:clock(),assessment:evaluateObjectives(s,contract,{missing:gap?[{part:'*',sourceRef:gap.sourceRef,reason:gap.reason}]:[]}),gap,arrivals:[...arrivals],checks:[...checks],fights:[...fights],
+    state:{door,orders,breached,blocked:board?.blocked()??blocked,reported},coverage:{rankEligible:false,sources:binding.sources,sourceSnapshot:h.party.sourceSnapshot,
+      limits:[...h.coverage.limits,...(board?.limits??['Only ambulatory batches and declared mundane route verified; spells, direct persuasion, individual casualties, alternative frontage and full benchmark roster still need bindings.'])]}});
   return {player,result,session:s,party:h.party,day:h.day};
 }
 export function playRaid(trial){const p=trial.player;

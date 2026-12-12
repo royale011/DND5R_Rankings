@@ -1,0 +1,25 @@
+[
+  ["adventure/adventure-veor.json", "VEoR", "cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40", "/adventureData/0/data/11/entries/", {
+    "running":"2", "briefing":"3", "glow":"4/entries/1/entries/2/entries/1", "dismantling":"4/entries/1/entries/3",
+    "lighting-grasp":"4/entries/2/entries/2", "link":"4/entries/2/entries/3", "hub":"4/entries/3/entries/2", "tunnels":"4/entries/3/entries/3",
+    "kas":"5/entries/10", "sun":"5", "bailey":"5/entries/9/entries/2", "receiving":"5/entries/9/entries/4", "kas-room":"5/entries/9/entries/6",
+    "neverwinter":"6", "crown":"6/entries/10", "dead-gods":"7", "feather":"7/entries/7", "detritus":"7/entries/9",
+    "cave":"8", "walls":"8/entries/1/entries/1", "doors":"8/entries/1/entries/2", "light":"8/entries/1/entries/3", "ward":"8/entries/1/entries/4", "secrets-kept":"8/entries/1/entries/5",
+    "pit":"8/entries/2/entries/2", "threshold":"8/entries/2/entries/3", "ruby":"8/entries/2/entries/3/entries/3", "hum":"8/entries/2/entries/4/entries/2", "maze":"8/entries/2/entries/4/entries/3", "confrontation":"8/entries/2/entries/4/entries/4"
+  }],
+  ["items.json", "VEoR", "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155", "/item/", {"rod":"1933", "chime":"444"}],
+  ["bestiary/bestiary-veor.json", "VEoR", "9c8a82266d704104876f6776a62f1c484a84a8c8293536b7e9bbc091882d4e99", "/monster/", {"vecna":"63", "shade":"35"}],
+  ["bestiary/bestiary-mpmm.json", "MPMM", "98120fe788bde02b16d9db7f80e7111ddc1254b757e26217afd12a7d4ef228d7", "/monster/", {"arekanz":"14"}],
+  ["bestiary/bestiary-bam.json", "BAM", "c759e4e6ebfd3076aa743320b17a893df172cd7a73a5571a099d15eb8cfe9015", "/monster/", {"eye-monger":"20"}],
+  ["bestiary/bestiary-mm.json", "MM", "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8", "/monster/", {"death-knight":"99"}],
+  ["spells/spells-xphb.json", "XPHB", "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7", "/spell/", {"banishment":"26", "pattern":"191", "missile":"220", "fire-bolt":"140"}],
+  ["conditionsdiseases.json", "XPHB", "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3", "/status/", {"concentration":"2"}],
+  ["conditionsdiseases.json", "XPHB", "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3", "/condition/", {"incapacitated":"13"}],
+  ["actions.json", "XPHB", "691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5", "/action/", {"attack":"2", "magic":"28", "utilize":"46"}],
+  ["variantrules.json", "XPHB", "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c", "/variantrule/", {"attunement":"16", "cover":"32", "critical":"38", "initiative":"136", "resistance":"182", "short-rest":"195"}],
+  ["items-base.json", "XPHB", "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e", "/baseitem/", {"staff":"155", "leather":"106", "plate":"151"}],
+  ["class/class-paladin.json", "XPHB", "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f", "/classFeature/", {"extra-attack":"33", "aura":"35", "radiant-strikes":"40", "aura-expansion":"45"}],
+  ["book/book-xdmg.json", "XDMG", "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701", "/bookData/0/data/6/entries/8/entries/", {"item-spell":"5/entries/3", "next-dawn":"6"}],
+  ["book/book-xge.json", "XGE", "6e8fee4d82cbdba1fbc7b3c32aa2b7b50328338d85cd7bdb272802b48f605863", "/bookData/0/data/", {"perceiving-casting":"2/entries/9/entries/1"}],
+  ["book/book-xphb.json", "XPHB", "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba", "/bookData/0/data/", {"attune-rest":"6/entries/9/entries/2", "spell-slots":"7/entries/3/entries/1/entries/1"}]
+]

@@ -38,8 +38,9 @@ export function proposeField({id, own, observed, casts, vials, inspire, locked})
   return rows;
 }
 
-// A limited strategy for an observed station, not an oracle for all solutions.
+// Prefer a visible handoff/work opportunity to walking. The scene does not
+// tell this policy which of several reports is correct or which exit to take.
 export function chooseField({attempts}) {
   return attempts.find(a => a.kind === 'administer') ?? attempts.find(a => a.spell === 'Cure Wounds') ??
-    attempts.find(a => a.spell === 'Healing Word') ?? attempts[0] ?? null;
+    attempts.find(a => a.spell === 'Healing Word') ?? attempts.find(a => a.kind !== 'field-walk') ?? attempts[0] ?? null;
 }

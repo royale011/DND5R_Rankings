@@ -16,9 +16,17 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    # Several cold builds and long native journeys run serially. Keep all
+    # checks enabled and print the active case if a worker times out.
+    timeout-minutes: 90
     env:
       PYTHONUTF8: "1"
+      UV_THREADPOOL_SIZE: "1"
+      NODE_OPTIONS: "--v8-pool-size=1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
       GIT_TERMINAL_PROMPT: "0"
     steps:
       - name: 取当前提交和父提交
@@ -36,7 +44,7 @@ jobs:
       - name: 单元测试及浏览器计分和 Python 的等值性
         run: |
           node --version
-          python -m unittest discover -s tests -p 'test_*.py'
+          python -m unittest discover -s tests -p 'test_*.py' -v
       - name: 冒险日策略、情报、准备和连续状态
         run: |
           for test in tests/adventure-*.test.mjs; do node "$test"; done
