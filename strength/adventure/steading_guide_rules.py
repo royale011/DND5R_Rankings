@@ -12,6 +12,8 @@ PINS = {
     'pit-and-cask': (ATG, '/adventureData/0/data/1/entries/9/entries/26', '3a273a601f7f8c46f9fd711c4b80da68cbe06e7445cfe91a99ed21840a407b36'),
     'Iron Spike': ('items.json', '/item/1177', 'f59890f33009f5e6511ec283c220bc28adf814f1efa4a68eba28b988cef4b27c'),
     'falling': ('trapshazards.json', '/hazard/22', 'e6b1728f7cf8f4a24d5c3893d521383d8378562fa99b52ab62f9c960e8154bb1'),
+    'Dimension Door': ('spells/spells-xphb.json', '/spell/99', '15b4889caf4d9360e662431bfd36698fec60222841fa7048c153fe62e309eb8a'),
+    'teleportation': ('variantrules.json', '/variantrule/220', 'a95a2c24218c6bd5996edb75cbfb2d5c7054befef0b495ecd5184a39c6cb5927'),
 }
 
 

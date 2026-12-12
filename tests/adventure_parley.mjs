@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 const load=n=>import(pathToFileURL(`${process.argv[2]}/adventure/${n}.mjs`));
-const {openParley,times}=await load('parley'),{nextParleyAction:choose}=await load('parley_policy');
+const {openParley,times}=await load('parley'),{nextParleyAction:choose,runParleyPlan}=await load('parley_policy');
 const {cardContract}=await load('card_contracts');
 const ids=['Wizard','Bard','Rogue','Sorcerer'], [W,B,R,S]=ids;
 const T='trade-authority',H='hostage-authority',G='warden',cut=times['hostage-window'];
@@ -32,6 +32,34 @@ function divert(h,id=R){urge(h,id,G,'fetch-medicine');h.advance(h.now()+120);ass
 function rescueDoor(h){act(h,R,'unlock',{method:'tools'});act(h,R,'open-door');walk(h,R,'cell');}
 function escort(h,id,who){walk(h,id,'yard',who);walk(h,id,'refuge',who);}
 function bonded(h,id,target){act(h,id,'take-bond',{item:target===T?'toll-bond':'asylum-writ'});}
+
+test('the night alarm interrupts actual plans without permitting overlapping rests',()=>{
+  const h=openParley({night:'alarm',release:'renege'});
+  const decisions=runParleyPlan(h,times);
+  const r=finish(h,[true,false,true]);
+  assert.deepEqual(decisions.filter(([t,id,d])=>t===600&&d.abandoned).map(x=>x[1]),[B]);
+  assert.deepEqual(decisions.filter(([t,id,d])=>t===600&&d.adapterId==='long-rest').map(x=>x[1]),[W,R,S]);
+  assert.equal(r.notes.find(e=>e.kind==='prepared').at,32406);
+  assert.equal(r.rests.filter(e=>e.type==='period-finished').length,3);
+  const late=openParley({night:'alarm'});runSeats(late);finish(late,[true,true,true]);
+  assert.equal(late.report().rests.filter(e=>e.type==='period-finished').length,0);
+});
+
+test('a scheduled actor checks the yard before attempting a separate rescue',()=>{
+  for(const [visitor,brief,release,rescued,by] of [
+    [R,'exchange','honor',true,G],[R,'exchange','renege',true,R],
+    [W,'lock','renege',true,W],[W,'exchange','renege',false,null]]){
+    const h=openParley({night:'alarm',office:'expires',brief,release});
+    runParleyPlan(h,times,{visitor});
+    const result=finish(h,[false,rescued,true]);
+    const released=readings(h.audit(),'hostage','custody').filter(r=>r.value==='released');
+    assert.equal(released.length,Number(rescued));
+    if(by)assert.equal(released[0].by,by);
+    const paid=h.audit().filter(e=>e.type==='payment'&&e.accepted&&e.payment.cost.spell==='Knock');
+    assert.equal(paid.length,Number(by===W));
+    if(by===G)assert(!result.notes.some(n=>n.kind==='reply'&&n.target===G));
+  }
+});
 
 test('one source party from evening through inspection; two original deadlines and one-hour intermission',()=>{
   const h=openParley(),instances=h.party.actors.map(m=>[m.id,m.actor,m.io]);assert.equal(h.report().objectives.status,'incomplete');

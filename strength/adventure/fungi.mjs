@@ -6,6 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {isDeepStrictEqual as equal} from 'node:util';
 import {openPartyBattle} from './party_battle.mjs';
 import {able,need,obs,picks,ref,selected,loanItem,REF,TEST,transfer} from './fungi_turns.mjs';
+import {bindMorel} from './fungi_gift.mjs';
 
 const root=new URL('../',import.meta.url),edition=basename(fileURLToPath(root));
 const read=n=>readFileSync(new URL(n,root)),sha=b=>createHash('sha256').update(b).digest('hex');
@@ -39,21 +40,29 @@ const limits=Object.freeze([
   'Low-tide foot lane only. High-tide rowing/swimming, alternate entrances and interruptions beyond the sheltered sites are unbound. Friendly B5 is an additional sheltered rest site in this binding.',
   'NPC average HP; 2 initial Drakes at level 1, 3 + 2 hatch reinforcements at level 2; MM (2014) Fire Snake. Surface cone/area, bounded movement, attacks, recharge, mixed damage, death burst, Heated Body and source defenses. No vertical/reaction play or full class options.',
   'Exact base level-1/2 projections, 1B mundane loan kit and no additional passive or ongoing damage defenses. Human/Skilled is the scenario damage qualifier, not a full species/origin simulation or change to the selected profile. Owned native spell payments with no free defense or slot substitution.',
-  'One RAW strong whack, not the ordinary two-action project variant. Authored midnight closes only the same-day window. Source warrants a gift on presence at waking; late receipt or receipt implicating sleep, capacity or ongoing rest is unbound.',
+  'Book waking gift and one strong whack are distinct from the deferred offer and two-action project fixtures. Midnight closes only the same-day window.',
   'Shared loan weapons/tools are initially in accessible carrying places; only the Rogue initially wields the Rapier. A worn shield occupies a hand and is not automatically doffed on unconsciousness. Noncombat handling occurs in declared assembly positions; native handling uses the actual B6 points.',
   'Ordinary free object interaction and Utilize are separate budgets. Shortbow attacks require two hands, with one weapon equip/unequip bound to the actual Attack. Shield doffing, contested taking, other focus/invocation grants and opportunity-attack movement need additional bindings.',
   'Non-ambulatory evacuation, further attempts after a 24-round incomplete observation and brewing after Tarak accepts the morel require additional bindings.',
   'Prone persists after HP recovery. Native own turns stand using half Speed; local travel can stand and walk, or crawl at doubled movement cost. Extended overland crawling needs a separate pace binding.',
 ]);
 
-export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',command='none',...extra}={}){
+export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',command='none',
+  blockage='book',gift='book',longRest='available',...extra}={}){
   need(!Object.keys(extra).length&&[1,2].includes(level)&&['near','deep'].includes(geometry)&&
-    ['none','Halt','Drop'].includes(command)&&['sweep','rush'].includes(policy)&&['verified','unseen'].includes(source),'unbound Seagrow options');
-  const ventFeet=geometry==='near'?35:65,stock={arrows:20},poison=new Set(),gaps=[];
-  let h,s,registry,openedAt=null,awakeAt=null,giftAt=null,tarakAt=null,missedAt=null,nextTide=0,giftStatus='pending';
+    ['none','Halt','Drop'].includes(command)&&['sweep','rush'].includes(policy)&&['verified','unseen'].includes(source)&&
+    ['book','project'].includes(blockage)&&['book','deferred'].includes(gift)&&['available','unavailable'].includes(longRest),'unbound Seagrow options');
+  const ventFeet=geometry==='near'?35:65,stock={arrows:20},poison=new Set(),gaps=[],overnight=[];
+  let h,s,registry,openedAt=null,tarakAt=null,missedAt=null,nextTide=0;
   const rests=new Map(),restRisks=new Map(),report=new Map(ids.map(i=>[i,[]])),link=new Map();
   const at=id=>s.position(id).at, actor=id=>h.party.actors.find(m=>m.id===id).actor;
   const clock=()=>s.now, group=z=>ids.every(id=>at(id)===z), nowAble=id=>able(actor(id));
+  const rest=id=>h.party.rests.state(id);
+  const restAllowed=(id,kind)=>{
+    need(kind!=='long'||longRest==='available','no lawful long-rest opportunity in this project condition');
+    const z=at(id);
+    need(['threshold','camp','dragons-rest'].includes(z)||z==='b5'&&openedAt!==null,'rest location is outside the bound route');
+  };
   const path=[['threshold','b6',10,'B6'],['b6','threshold',10,'B6'],['vent','b6',ventFeet-5,'B6'],
     ['threshold','camp',90,'tide'],['camp','threshold',90,'tide'],
     ['threshold','b5',45,'B5'],['b5','threshold',45,'B5'],['camp','dragons-rest',7*5280,'travel'],
@@ -225,12 +234,14 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
   },ctx=>{
     const {to,topic}=ctx.attempt,from=ctx.actorId;
     const f=report.get(from).find(x=>x.subject===topic&&x.predicate==='origin');
-    if(!f||from===to||at(from)!==at(to)||at(from)!=='threshold'||!nowAble(to)||h.party.rests.state(to).active)
+    if(!f||from===to||at(from)!==at(to)||at(from)!=='threshold'||!nowAble(to)||rest(to).active)
       return refused('recipient cannot hear this report');
     const facts=record(to,from,[[f.subject,f.predicate,f.value]],f.sourceRef,ctx);
     return apply([],{to,facts},facts);
   },{onApply:addFacts});
 
+  const morel=bindMorel({deferred:gift==='deferred',ids,at,held,hands,nowAble,moving,freeHands,rest,
+    unoccupied:id=>s.permitsRest(id),ref,obs,give,yes,apply,accepted,refused,world,action,gap});
   const localWalks=o=>edges.filter(e=>o.own.state.speed>0&&e.from===o.visible.at&&e.id!=='b6>vent'&&
     (e.to!=='b6'||e.from==='vent'||!o.visible.b6Visited&&(o.visible.canFollowOdor||o.facts.some(f=>f.subject==='odor')))&&
     (e.to!=='b5'||o.visible.cooperation==='friendly')&&
@@ -259,37 +270,31 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       posture:crawl?'crawl':'walk',standingCost:standing?standCost(id,ctx.own.state.speed):0,
       ...(crawl||standing?{postureSourceRef:ref(crawl?'crawl':'prone')}:{})}];
     const payload={standing,b6Entrance:from==='vent'&&to==='b6'};
-    if(to==='b5'&&awakeAt!==null&&giftAt===null){
-      return apply(effects,{...payload,late:true},[...details,{sourceRef:ref('ending'),receipt:'late-receipt-unbound',awakeAt}]);
+    if(gift==='book'&&to==='b5'&&morel.awakeAt!==null&&morel.giftAt===null){
+      return apply(effects,{...payload,late:true},[...details,{sourceRef:ref('ending'),receipt:'late-receipt-unbound',awakeAt:morel.awakeAt}]);
     }
     return standing||payload.b6Entrance?apply(effects,payload,details):accepted(effects,details);
   },{channel:'exclusive',duration:(o,d)=>travelTime(edges.find(e=>e.from===o.visible.at&&e.to===d.to),o.actorId,o.own.state.speed,d.posture),
     onApply(ctx,{payload}){
       if(payload.standing)actor(ctx.actorId).prone=false;
       if(payload.b6Entrance)registry.returnToEntrance(ctx.actorId);
-      if(payload.late){giftStatus='late-receipt-unbound';gap('Late receipt of Sinensa’s gift is not adjudicated by the waking event',ref('ending'));}
+      if(payload.late)morel.lateArrival();
     }});
 
   world('tide-shift','tide',ctx=>accepted([obs('B1','tide',tide(ctx.now))]),undefined,['tide']);
   world('supply-window-closes','ending',ctx=>{
     need(ctx.now===WINDOW,'wrong original same-day window');
-    return apply([obs('supplies','same-day',giftAt!==null&&giftAt<WINDOW?'received':'missed')]);
-  },ctx=>{if(giftAt===null||giftAt>=WINDOW)missedAt=ctx.now;},['same-day']);
-  world('sinensa-wakes','ending',ctx=>{
-    if(openedAt===null||awakeAt!==null||dawn(openedAt)!==ctx.now)return accepted();
-    const present=ids.filter(id=>at(id)==='b5');
-    // Presence and ability to execute this specific custody transfer are not
-    // the same predicate. Do not silently wake a sleeper or interrupt rest.
-    const receiver=present.find(id=>nowAble(id)&&!moving(id)&&freeHands(id)>0&&!h.party.rests.state(id).active)??null;
-    const effects=[obs('Sinensa','consciousness','awake')];
-    if(receiver){need(held('supplies')==='Sinensa','missing Sinensa morel custody');effects.push(give('supplies','Sinensa',receiver,'b5'));}
-    const status=receiver?'received':present.length?'present-receipt-unbound':'absent-at-waking';
-    return apply(effects,{receiver,status},[{sourceRef:ref('ending'),item:'ruby morel',present,receiver,status}]);
-  },(ctx,{payload})=>{
-    awakeAt=ctx.now;giftStatus=payload.status;
-    if(payload.receiver){giftAt=ctx.now;hands.get(payload.receiver).add('supplies');}
-    if(payload.status==='present-receipt-unbound')gap('Present at waking; receipt involving sleep, an active rest or incapacitation needs adjudication',ref('ending'));
-  },['consciousness']);
+    return apply([obs('supplies','same-day',morel.giftAt!==null&&morel.giftAt<WINDOW?'received':'missed')]);
+  },ctx=>{if(morel.giftAt===null||morel.giftAt>=WINDOW)missedAt=ctx.now;},['same-day']);
+  world('overnight-check','overnight-check',ctx=>{
+    const footLane=tide(ctx.now)==='low'?'open':'flooded';
+    const recovered=h.party.rests.history().filter(e=>e.type==='recovery-applied'&&e.event.kind==='long-rest'&&e.at>ctx.now-DAY)
+      .map(e=>({actorId:e.actorId,restId:e.event.id,at:e.at}));
+    const detail={sourceRef:ref('overnight-check'),tideRef:ref('tide'),restRef:ref('rest'),at:ctx.now,footLane,longRest,recovered,
+      inProgress:ids.filter(id=>rest(id).active?.kind==='long')};
+    return apply([obs('B1','foot-lane',footLane)],detail,[detail]);
+  },(_,{payload})=>overnight.push(payload),['foot-lane']);
+  morel.bind(now=>openedAt!==null&&dawn(openedAt)===now);
   action('deliver-morel','ending',o=>yes(o.visible.at==='dragons-rest'&&o.visible.morel==='in-hand'),ctx=>{
     if(at(ctx.actorId)!=='dragons-rest'||held('supplies')!==ctx.actorId||at('Tarak')!=='dragons-rest')return refused('no morel at Tarak');
     return apply([give('supplies',ctx.actorId,'Tarak','dragons-rest')]);
@@ -329,13 +334,15 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       readableBook:()=>id==='wizard'&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
       allows:components}};
   });
-  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,command,stock,equipment,sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
+  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,command,stock,equipment,blockage,restAllowed,
+    sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
     bindScene({npcRegistry}){
       registry=npcRegistry;
       return {scene:{zones,edges,entities,adapters,verification:{sourceRef:REF,times},
         briefing:{request:'Tarak asked about rare fungi; the party reached the escorted cave threshold at noon.',
           route:'Dry stairs/low-tide foot lane; prior B1/B2 clearance and escort are outside this run.',
-          prior:{lowTideEveryHours:12,highTideAfterHours:6,firstDawn:DAWN,daySeconds:DAY,sharedKit:'party members consent to taking accessible stowed expedition loans; held items require their giver'}},
+          prior:{lowTideEveryHours:12,highTideAfterHours:6,firstDawn:DAWN,daySeconds:DAY,longRest,longRestRef:ref('rest-opportunity'),
+            sharedKit:'party members consent to taking accessible stowed expedition loans; held items require their giver'}},
         geometry:{sense({actorId,now,positions}){
           const z=positions.find(x=>x.id===actorId).at,interior=!['camp','dragons-rest'].includes(z),inB6=z==='b6'||z==='vent';
           const local=inB6&&registry.started()&&source==='verified'?registry.read(actorId):null;
@@ -344,7 +351,7 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
             contacts:z==='threshold'?contact.filter(peer=>connected(actorId,peer,now)):[],
             companions:ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)),
             morel:held('supplies')===actorId?(hands.get(actorId).has('supplies')?'in-hand':'carried'):null,
-            ...(z==='b5'&&{sinensa:awakeAt===null?'unconscious':'awake'}),
+            ...(z==='b5'&&morel.visible(actorId)),
             ...(local&&{b6:local,leaveB6:registry.state().verifiedFinish&&registry.state().active.length===0})};
         }}},facts:id=>report.get(id)};
     }});
@@ -356,19 +363,22 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     need(Number.isSafeInteger(to)&&to>=clock(),'invalid Seagrow wait');
     while(nextTide<=to){
       schedule('tide-shift',nextTide,'tide');
-      if(nextTide>=DAWN&&(nextTide-DAWN)%DAY===0)schedule('sinensa-wakes',nextTide,'ending');
+      if(nextTide>=DAWN&&(nextTide-DAWN)%DAY===0){
+        schedule('overnight-check',nextTide,'overnight-check');
+        schedule('sinensa-wakes',nextTide,'ending');
+      }
       nextTide+=SIX;
     }
     return s.advanceTo(to);
   }
   const view=id=>{need(ids.includes(id),'only party decision observations');const v=s.view(id);
-    return {...v,attempts:s.nativeActive||h.party.rests.state(id).active?[]:v.attempts};};
+    return {...v,attempts:s.nativeActive||rest(id).active?[]:v.attempts};};
   function start(id,d){
     need(view(id).attempts.some(a=>equal(a,d)),'not an observed Seagrow declaration');
     if(d.adapterId==='walk'&&d.to==='b6'&&at(id)==='threshold'){
       const enterAt=Math.max(s.now,...ids.map(who=>s.nextOwnTurnAt(who)));if(enterAt>s.now)wait(enterAt);
     }
-    if(!['walk','stand'].includes(d.adapterId)&&!s.currentTurn(id)){
+    if(!['walk','stand','receive-morel'].includes(d.adapterId)&&!s.currentTurn(id)){
       const at=s.nextOwnTurnAt(id);s.scheduleOwnTurn({actorId:id,at,sourceRef:ref('interaction')});wait(at);
     }
     const [q]=s.quotes(id,d);const actionId=s.start(need(q,'no Seagrow action quote'));if(d.adapterId==='walk')travelActions.set(id,actionId);return q.duration;
@@ -380,8 +390,8 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
   }
   function restStart(id,kind){
     need(ids.includes(id),'only party rest actors');
+    restAllowed(id,kind);
     const place=at(id);
-    need(['threshold','camp','dragons-rest'].includes(place)||place==='b5'&&openedAt!==null,'rest location is outside the bound route');
     // The expedition puts handheld gear back in its accessible carrying
     // places before rest, paying real interactions and elapsed own windows.
     for(const item of [...hands.get(id)]){
@@ -404,12 +414,13 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     return result;
   }
   function result(){
-    const b=registry.state(),missing=[...gaps],assessment=s.assessment();
+    const b=registry.state(),missing=[...gaps,...morel.pendingGaps()],assessment=s.assessment();
     if(!b.started)missing.push({reason:'No verified B6 initiative',sourceRef:ref('B6')});
     else if(!s.nativeActive&&!b.verifiedFinish)missing.push({reason:'B6 stopped before authored observation resolved',sourceRef:ref('B6')});
     else if(b.verifiedFinish&&openedAt!==null&&ids.some(i=>!nowAble(i)))missing.push({reason:'Non-ambulatory evacuation not bound',sourceRef:REF});
+    const {awakeAt,giftAt,giftStatus}=morel;
     return {at:clock(),battle:b,openedAt,awakeAt,giftAt,giftStatus,tarakAt,morel:s.position('supplies'),poisoned:[...poison],loans:loans(),
-      sameDay:{window:WINDOW,received:giftAt!==null&&giftAt<WINDOW,missed:missedAt!==null,missedAt},
+      overnight:structuredClone(overnight),sameDay:{window:WINDOW,received:giftAt!==null&&giftAt<WINDOW,missed:missedAt!==null,missedAt},
       coverage:{...registry.coverage(),rankEligible:false,complete:false,routeVerified:tarakAt!==null&&b.verifiedFinish&&!missing.length&&assessment.scorable&&!registry.coverage().testingOnly,
         executionFaults:assessment.executionFaults,material:missing,sourceSnapshot:h.enrollment.sourceSnapshot,limits,bounds:REF}};
   }
@@ -439,19 +450,24 @@ export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
   if(!p.ids.every(id=>p.view(id).observation.own.state.hp>0)||p.view(w).observation.visible.b6?.crystal!=='shattered')return trial.result();
   const atVent=p.ids.filter(id=>p.view(id).observation.visible.at==='vent');
   if(atVent.length&&!groupWalk('b6',atVent)||!groupWalk('threshold'))return trial.result();
+  const prior=p.view(w).observation.briefing.prior;
   if(camp){
     if(!groupWalk('camp'))return trial.result();
-    for(const id of p.ids)p.restStart(id,'long');
-    p.wait(p.now()+8*HOUR);
-    for(const id of p.ids)p.restFinish(id);
+    if(prior.longRest==='available'){
+      for(const id of p.ids)p.restStart(id,'long');
+      p.wait(p.now()+8*HOUR);
+      for(const id of p.ids)p.restFinish(id);
+    }
     if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
     if(attend&&!groupWalk('threshold'))return trial.result();
   }
-  const prior=p.view(w).observation.briefing.prior;
   const rise=prior.firstDawn+prior.daySeconds*Math.ceil((p.now()-prior.firstDawn)/prior.daySeconds);
-  if(attend&&!groupWalk('b5'))return trial.result();
+  if(attend===true&&!groupWalk('b5'))return trial.result();
   p.wait(Math.max(p.now(),rise));
   if(!attend)return trial.result();
+  if(attend==='late'&&!groupWalk('b5'))return trial.result();
+  const receiver=p.ids.find(id=>opt(id,'receive-morel'));
+  if(receiver)doOne(receiver,opt(receiver,'receive-morel'));
   if(!groupWalk('threshold'))return trial.result();
   if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
   if(!groupWalk('camp')||!groupWalk('dragons-rest'))return trial.result();

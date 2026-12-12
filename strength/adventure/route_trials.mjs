@@ -30,6 +30,32 @@ async function setup(){
     };
   }
   if(study==='3A'){
+    if(partition==='crossed'){
+      const {openSteadingGuide}=await load('steading_guide');
+      const {EPOCH}=await load('steading_turns');
+      return settings=>{
+        const t=openSteadingGuide(settings), p=t.player;
+        p.prepare();p.enter();
+        let ordered=false;
+        const deadline=EPOCH+10800, depart=EPOCH+6600;
+        while(p.active()&&p.now()<deadline){
+          p.wait(Math.min(deadline,p.now()+6));
+          // The same public fallback time in every world. No knowledge of
+          // the second force's actual route or the referee's interception log.
+          if(p.active()&&!ordered&&(p.now()>=depart||
+              p.view('wizard').observation.visible.local.knowledge.haltedForces.length===2)){
+            p.order('wizard',{goal:'explore'});ordered=true;
+          }
+        }
+        const r=t.result(),[a,b]=r.objectives.forces,receipt=r.objectives.locator;
+        const gaps=r.coverage.material.map(g=>g.reason);
+        if(![a,b].every(f=>f.halted||f.passed.length))gaps.push('interception still open');
+        if(!receipt&&r.at<deadline&&r.state.stopReason!=='party-dead')gaps.push('no terminal locator observation');
+        return {time:r.at,faults:r.coverage.executionFaults,gaps,
+          observed:{first:a.halted,second:b.halted,mapDelivered:receipt?.reliable===true},
+          witnesses:{passed:[a.passed.length,b.passed.length],receipt:receipt?.at??null,stop:r.state.stopReason}};
+      };
+    }
     const {openSteading,playSteading}=await load('steading');
     return settings=>{
       const r=playSteading(openSteading(settings)),[a,b]=r.objectives.forces;
@@ -43,23 +69,16 @@ async function setup(){
   }
   if(study==='4B'){
     const {openParley,times}=await load('parley');
-    const {nextParleyAction}=await load('parley_policy');
-    return settings=>{
-      const h=openParley(settings),calendar=new Set(Object.values(times)),choices=[];
-      while(h.now()<times.end){
-        for(const id of ['Wizard','Bard','Rogue','Sorcerer']){
-          const seat=h.seat(id),choice=nextParleyAction(seat.view());
-          if(!choice)continue;
-          choices.push([h.now(),id,choice]);
-          if(choice.prepare)seat.prepare(choice.prepare);
-          else calendar.add(seat.start(seat.quote(choice)).due);
-        }
-        h.advance(Math.min(...[...calendar].filter(t=>t>h.now())));
-      }
-      const {objectives:o}=h.report();
+    const {runParleyPlan}=await load('parley_policy');
+    return ({visitor=null,...settings})=>{
+      const h=openParley(settings), choices=runParleyPlan(h,times,{visitor});
+      const {objectives:o,notes}=h.report();
       return {time:h.now(),faults:o.executionFaults,gaps:o.status==='verified'?[]:[o.status],
         observed:Object.fromEntries(o.parts.map(p=>[p.id,p.value])),
-        witnesses:{decisions:sha(JSON.stringify(choices)),events:o.parts.map(p=>p.witness)}};
+        witnesses:{decisions:sha(JSON.stringify(choices)),events:o.parts.map(p=>p.witness),
+          preparedAt:notes.find(n=>n.kind==='prepared')?.at??null,
+          lock:notes.filter(n=>n.kind==='lock').map(({id,method,at})=>({id,method,at})),
+          payments:h.audit().filter(e=>e.type==='payment'&&e.accepted).map(e=>e.payment.cost.spell).filter(Boolean)}};
     };
   }
   throw Error('unreviewed study');
@@ -76,9 +95,10 @@ const worlds={
                       {office:'revoked',release:'honor',border:'outside',tradeTruce:'withdraw'}]}
 };
 const run=await setup();
-if(!['development','confirmation'].includes(partition)||!Number.isSafeInteger(+first)||+first<0||
+if(!['development','confirmation','crossed'].includes(partition)||!Number.isSafeInteger(+first)||+first<0||
    !Number.isSafeInteger(+count)||+count<1||+first+(+count)>2**32)throw Error('invalid partition or seed interval');
-for(const world of worlds[study][partition]){
+const selected=partition==='crossed'?JSON.parse(process.argv[7]):worlds[study][partition];
+for(const world of selected){
   for(let seed=+first;seed<+first+(+count);seed++){
     const receipt=run({...world,seed});
     if(receipt.faults.length)throw Error(JSON.stringify(receipt.faults));

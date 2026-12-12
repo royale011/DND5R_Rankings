@@ -239,3 +239,108 @@ test('an out-of-stock guard holds position, pays Dodge, and receives no free rep
     assert(!r.coverage.material.some(e=>e.reason.includes('projectile stock exhausted')));
   }
 });
+
+test('103718: a visible closer pays for a physical shove, but does not close through the body',()=>{
+  for(const hold of [false,true]){
+    const t=openMountain({seed:103718,variant:'early',pace:'fast'});start(t);
+    runTo(t,60,()=>events(t,'doorway shove').length>0);
+    const [shove]=events(t,'doorway shove');assert(shove);
+    const {target,actorId,at}=shove;
+    const blocked=events(t,'door-blocked').find(e=>e.at===at&&e.actorId===actorId);
+    assert(blocked.open&&!blocked.barred);
+    assert.deepEqual(blocked.blockers,[{id:target,point:shove.from}]);
+    assert.deepEqual(blocked.opening,[90,-4,4]);
+    assert.deepEqual(shove.from,[90,0,0]);assert.deepEqual(shove.point,[85,0,0]);
+    assert.deepEqual(shove.path,Array.from({length:10},(_,i)=>[89.5-i/2,0,0]));
+    assert.equal(shove.feet,5);assert.equal(shove.reach,5);
+    assert(shove.automaticFailure);assert.equal(shove.mode,'forced-movement');
+    const casualty=actor(t,target);assert(casualty.hp===0&&!casualty.dead&&casualty.prone);
+    assert.equal(takes(t,target),'ramp');assert.equal(t.session.position(target).holder,null);
+    assert(t.result().state.door.open);assert.equal(events(t,'close-and-bar').length,0);
+    assert(!events(t,'withdrew').some(e=>e.id===target));
+    assert(!events(t,'injury').some(e=>e.at===at&&e.actorId===target&&e.source===actorId));
+    const audit=t.session.audit(),paid=audit.find(e=>e.detail?.action==='doorway shove');
+    assert.equal(paid.actorId,actorId);assert.equal(paid.boundary.kind,'turn');
+    assert.equal(paid.payment.path,shove.sourceRef);assert(paid.payment.paid);
+    assert.deepEqual(paid.payment.cost,{main:1});
+    assert(audit.some(e=>e.at===at&&e.boundary.index===paid.boundary.index&&e.effects?.some(x=>
+      x.kind==='transfer'&&x.from==='fort'&&x.to==='ramp'&&x.ids.includes(target))));
+    assert(!audit.some(e=>e.at===at&&e.boundary.index===paid.boundary.index&&e.detail?.action==='Opportunity Attack'));
+    assert(local(t,'wizard').foes.some(e=>e.id===actorId));
+    if(hold){
+      // Change a PC declaration only; the surviving closer still needs its next action.
+      t.player.order('wizard',{goal:'hold',main:'wait'});runTo(t,at+6);
+      const [close]=events(t,'close-and-bar');assert(close.at>at);
+      assert.equal(close.actorId,actorId);assert.equal(close.freeInteraction,'close door');
+      assert(t.result().state.door.barred);
+      assert(t.session.audit().some(e=>e.at===close.at&&e.actorId===actorId&&
+        e.detail?.action==='close-and-bar'&&e.payment?.paid&&e.payment.cost.main===1));
+    }else{
+      const r=runTo(t,110);assert.deepEqual(r.coverage.material,[]);assert.equal(r.at,110);
+      assert(events(t,'Magic Missile').some(e=>e.target===actorId&&e.at>at));
+      assert(events(t,'npc-damage').some(e=>e.id===actorId&&e.after===0&&e.at>at));
+      assert.equal(events(t,'close-and-bar').length,0);
+      assert.equal(r.objectives.withdrawal.met,false);assert.equal(r.finishedAt,null);
+    }
+  }
+});
+
+test('103712: all three timings have real owner-turn saves and keep observing instead of adjudicating defeat',()=>{
+  const arrival={};
+  for(const variant of ['early','card','book']){
+    const t=openMountain({seed:103712,variant,pace:'fast'});
+    const r=playMountain(t,{until:110});clean(t);
+    assert.deepEqual(r.coverage.material,[]);
+    assert.equal(r.at,110);assert.equal(r.observation.nativeThrough,110);
+    assert.equal(r.observation.scope,'through-observation');
+    assert.equal(r.runState,'observing-no-active-party');assert(t.player.inCombat());
+    assert.equal(r.state.stopReason,null);assert.equal(r.finishedAt,null);assert.equal(r.score,null);
+    assert.equal(r.objectives.withdrawal.met,false);
+    assert(r.state.npcs.filter(n=>n.hp>0).length>0);
+    const wake=events(t,'death-save').find(e=>e.id==='rogue'&&e.after.hp===1);assert(wake);
+    assert(wake.before.hp===0&&!wake.before.stable&&!wake.before.dead);
+    assert(events(t,'pc-decision').some(e=>e.at===wake.at&&e.id===wake.id&&e.view.own.hp===1&&e.view.own.prone));
+    assert(events(t,'stand').some(e=>e.at===wake.at&&e.id===wake.id&&e.spent===15));
+    assert(t.session.audit().some(e=>e.at===wake.at&&e.detail?.action==='death-save'&&
+      e.detail.id===wake.id&&e.boundary.kind==='turn'&&e.boundary.index===ids.indexOf(wake.id)));
+    assert(r.state.inactiveParty.members.every(m=>m.state==='dead'&&m.wakeDue===null));
+    assert.deepEqual(r.state.inactiveParty.alliedArrival.scheduled,[]);
+    assert(!payments(t).some(p=>p.spell==='Revivify'));
+    arrival[variant]=events(t,'reinforcement-arrived').find(e=>e.id==='Yarrack').at;
+  }
+  assert(arrival.early<arrival.card&&arrival.card<arrival.book);
+});
+
+test('a wholly stable party has a bounded observation and later really wakes on the same clock',()=>{
+  const t=openMountain({seed:1});
+  // Controlled initial life-state probe in the sheltered exterior, not spell or damage evidence.
+  for(const id of ids){
+    t.player.order(id,{goal:'hold',main:'wait'});
+    Object.assign(actor(t,id),{hp:0,stable:true,prone:true});
+  }
+  const r=playMountain(t,{prepare:false,until:110});clean(t);
+  assert.deepEqual(r.coverage.material,[]);assert.equal(r.observation.nativeThrough,110);
+  assert.equal(r.runState,'observing-no-active-party');assert.equal(r.finishedAt,null);
+  const {members,alliedArrival}=r.state.inactiveParty;
+  assert.equal(members.length,4);assert.deepEqual(alliedArrival.scheduled,[]);
+  assert(events(t,'death-save').length===0&&events(t,'stable-recovery').length===0);
+  for(const m of members){
+    assert.equal(m.state,'stable');
+    const timer=events(t,'stable-recovery-scheduled').find(e=>e.id===m.id);
+    assert.equal(m.wakeDue,timer.at+timer.hours*3600);assert(m.wakeDue>110);
+    assert(timer.hours>=1&&timer.hours<=4);
+    const view=local(t,m.id);assert.equal(view.own.able,false);
+    assert(!Object.hasOwn(view,'inactiveParty')&&!Object.hasOwn(view,'recoveryDue'));
+  }
+  const firstDue=Math.min(...members.map(m=>m.wakeDue));
+  t.player.wait(firstDue-1);assert(t.day.party.every(a=>a.hp===0&&a.stable));
+  t.player.wait(firstDue);clean(t);
+  const woke=events(t,'stable-recovery');assert(woke.length);
+  for(const e of woke){
+    assert(e.at===e.due&&e.due===firstDue&&e.before.stable&&e.after.hp===1&&e.after.prone);
+    assert.equal(actor(t,e.id).hp,1);
+  }
+  const later=t.result();assert.equal(later.state.inactiveParty,null);
+  assert(later.coverage.material.some(e=>e.reason.includes('80-round observation horizon')));
+  assert.equal(later.objectives.withdrawal.met,null);assert.equal(later.score,null);
+});

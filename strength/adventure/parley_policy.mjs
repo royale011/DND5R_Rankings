@@ -21,7 +21,7 @@ export function nextParleyAction(v){
   if(now>=(trade?times['trade-window']:times['hostage-window']))return null;
   if(at==='camp')return walk('market');
   if(!trade&&now<times.second){
-    if(at==='market'&&now>=times['trade-window']&&now+3600<=times.second)return {adapterId:'short-rest'};
+    if(!v.rest.paused&&at==='market'&&now>=times['trade-window']&&now+3600<=times.second)return {adapterId:'short-rest'};
     return null;
   }
   if(at!==sites[target])return walk('yard');
@@ -29,4 +29,65 @@ export function nextParleyAction(v){
   if(z.items.some(i=>i.id===bond&&i.holder===id))return {adapterId:'offer-bond',target};
   for(const r of [request,'ceasefire'])if(!answer(target,r))return {adapterId:'urge',target,request:r,approach:'persuade'};
   return null;
+}
+
+// A scheduled visit, not a response to an invisible order or its cancellation.
+// The visiting seat must discover whether the warden is still on duty.
+function checkCaptives(v){
+  const {visible:z,briefing:{roster,times},now,actorId:id}=v;
+  const walk=(to,person)=>({adapterId:'walk',to,...(person?{person}:{})});
+  if(now<times.second+300||now>=times['hostage-window']-6)return null;
+  if(z.zone==='camp')return walk('market');
+  if(z.zone==='market'||z.zone==='refuge')return walk('yard');
+  const companion=roster.find(who=>z.people.includes(who));
+  if(z.zone==='cell')return companion&&!z.guardOnDuty?walk('yard',companion):null;
+  if(z.zone!=='yard')return null;
+  if(z.guardOnDuty){
+    const asked=v.facts.some(f=>f.subject==='warden'&&f.predicate==='fetch-medicine');
+    if(!asked&&z.people.includes('warden'))
+      return {adapterId:'urge',target:'warden',request:'fetch-medicine',approach:'persuade'};
+    return asked?{reviewAt:now+6}:null;
+  }
+  if(companion)return walk('refuge',companion);
+  if(z.locked){
+    if(id==='Rogue')return {adapterId:'unlock',method:'tools'};
+    if(id==='Wizard'&&v.own.state.prepared.includes('Knock')&&v.own.state.slots.slice(1).some(n=>n>0))
+      return {adapterId:'unlock',method:'knock'};
+    return null;
+  }
+  if(!z.doorOpen)return {adapterId:'open-door'};
+  return walk('cell');
+}
+
+export function runParleyPlan(h,times,{visitor=null}={}){
+  if(![null,'Rogue','Wizard'].includes(visitor))throw Error('unknown visitor');
+  const calendar=new Set(Object.values(times)),choices=[];
+  if(visitor)calendar.add(times.second+300);
+  while(h.now()<times.end){
+    for(const id of ['Wizard','Bard','Rogue','Sorcerer']){
+      const seat=h.seat(id), v=seat.view();
+      if(v.busy||v.rest.active)continue;
+      let choice;
+      if(v.rest.paused){
+        const r=v.rest.paused;
+        const due=h.now()+Math.max(28800+3600*r.interruptions-r.rested,21600-r.slept);
+        // The first envoy must still be at the earlier meeting. Everyone
+        // else can finish later if their own journey still fits.
+        if(due+120<=(id==='Bard'?times.dawn:times.second))choice={adapterId:'long-rest'};
+        else {
+          seat.abandonRest();
+          choices.push([h.now(),id,{abandoned:true}]);
+        }
+      }
+      choice??=nextParleyAction(seat.view());
+      if(!choice&&visitor===id)choice=checkCaptives(seat.view());
+      if(!choice)continue;
+      choices.push([h.now(),id,choice]);
+      if(choice.prepare)seat.prepare(choice.prepare);
+      else if(choice.reviewAt)calendar.add(choice.reviewAt);
+      else calendar.add(seat.start(seat.quote(choice)).due);
+    }
+    h.advance(Math.min(...[...calendar].filter(t=>t>h.now())),true);
+  }
+  return choices;
 }

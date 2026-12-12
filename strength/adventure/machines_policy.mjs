@@ -22,7 +22,8 @@ export function choose({observation:o,attempts}) {
     if(lead)return walk('landing');
   }
   if(v.at==='landing'&&lead){
-    if(v.carrier===o.actorId)return get('disarm-symbol');
+    if(v.runeOff&&v.socketOccupied&&!v.stopped)return walk('symbol');
+    if(v.carrier===o.actorId)return v.workshopGuard?null:get('disarm-symbol');
     return walk(v.sawEmptySafe?'switch-bank':'loft');
   }
   if(v.at==='loft'&&lead){

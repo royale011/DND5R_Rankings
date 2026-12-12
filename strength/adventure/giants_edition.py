@@ -7,11 +7,12 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from . import party_battle_edition as party, ritual_edition as ritual, command_rules
+from . import party_battle_edition as party, ritual_edition as ritual, command_rules, giants_riders_rules as riders
 from .live_pilot import ROOT, HERE, encode, sha, tree, refresh_runtime_manifests
 from .native_edition import once
-from .giants_sources import RECORDS
+from .giants_sources import RECORDS as BASE_RECORDS
 
+RECORDS = {**BASE_RECORDS, **riders.RIDER_RECORDS}
 CLASSES=('Wizard','Cleric','Warlock','Rogue')
 PROFILE={'Cleric':'6318c81ff8d388ba58ea79d6a1e7422e97ff31ee76ab6d6867b6d5dcd3f52f73','Rogue':'e917cfa2b2d6b671e2673566ee3ba4d9c101c9d50771ebe33403a8fe4191946a','Warlock':'c6d9972159b8c7fb51638c3859e1303d5e83c371ea1642006e569d246387061d','Wizard':'7641e653112b0c872ed13b0531eab556c224eb23d185a5833146c71d389b7c7b'}
 CHOICES={'Wizard':('Ray of Frost','Mage Hand','Minor Illusion','Prestidigitation'),
@@ -76,13 +77,16 @@ def qualify(packet,data,picks):
 
 def install(dest,packet):
     adv=dest/'adventure'
-    for n in ('giants.mjs','giants_turns.mjs','giants_geometry.mjs','giants_policy.mjs','command_effects.mjs'):
+    for n in ('giants_geometry.mjs','giants_policy.mjs','giants_riders.mjs','command_effects.mjs'):
         shutil.copyfile(HERE/n,adv/n)
+    for n,bind in (('giants.mjs',riders.entry),('giants_turns.mjs',riders.turns)):
+        (adv/n).write_bytes(bind((HERE/n).read_bytes()))
     p=dest/packet['combatPath'];b=ritual.port(p.read_bytes())
     # The source NPC follows its PC immediately, including equal initiative
     # values. A controlled mount is an entity but has no extra independent turn.
     b=once(b,b'const e=foes[i];if(first){',b'''const e=foes[i];if(o.sceneInitiative&&e.controlledBy!==undefined){e.order=foes[e.controlledBy].order;continue;}if(first){
         if(o.sceneInitiative&&e.ownerPC!==undefined)e.order=initiatives.get(e.ownerPC);else {''')
+    b=riders.initiative(b)
     b=once(b,b"e.order=init+(e.m.init??0)+(e.m.name==='Kas the Betrayer'?dice.die(10):0);",b"e.order=init+(e.m.init??0)+(e.m.name==='Kas the Betrayer'?dice.die(10):0);}")
     b=once(b,b'order.sort((a,b)=>b[1]-a[1]||a[0]-b[0]);',b'''const tie=i=>i<4?i*2:i>=16&&foes[i-16].ownerPC!==undefined?foes[i-16].ownerPC*2+1:32+i;
     order.sort((a,b)=>b[1]-a[1]||tie(a[0])-tie(b[0]));''')

@@ -8,6 +8,64 @@ const row=(key,opts={})=>run({tasks:[`control.${key}`],...opts}).receipts[0].out
 const events=(arm,kind)=>arm.events.filter(e=>e.kind===kind);
 const pays=(arm,spell)=>events(arm,'payment').filter(e=>e.spell===spell);
 
+test('ordinary diamonds do not replace consumed dust, and expiration is not treatment',()=>{
+  for(const kit of [false,true]){
+    const [r]=row('1.2',{level:11,subject:'Cleric',kit});
+    assert.equal(r.observed,kit);
+    assert.equal(pays(r,'Greater Restoration').length,Number(kit));
+    assert.equal(events(r,'condition-expired').length,Number(!kit));
+    assert.equal(events(r,'condition-removed').length,Number(kit));
+    const before=r.entry.actors.Cleric, after=r.exit.actors.Cleric;
+    assert.equal(before.materials.some(x=>x.id==='exp:diamond-dust'),kit);
+    assert.equal(after.materials.some(x=>x.id==='exp:diamond-dust'),false);
+    assert.equal(after.materials.some(x=>x.id==='diamond'),true);
+    assert.equal(before.slots[4]-after.slots[4],Number(kit));
+  }
+});
+
+test('a single Command consumes one slot, with one save per legal target',()=>{
+  for(const [level,targets] of [[1,1],[7,3],[11,3],[17,4]]){
+    const [a]=row('2.1',{subject:'Cleric',level});
+    const payments=pays(a,'Command'), saves=events(a,'enemy-save');
+    assert.equal(payments.length,1);
+    assert.equal(payments[0].rank,targets);
+    assert.equal(new Set(payments[0].targets).size,targets);
+    assert.deepEqual(saves.map(s=>s.target),payments[0].targets);
+    const delivered=events(a,'enemy-delivery')[0].delivered;
+    assert.deepEqual(delivered.slice(0,targets),saves.map(s=>!s.halt));
+    if(level===1)assert.equal(delivered[1],true);
+  }
+});
+
+test('initiative advantage requires a prior paid effect on the actual ally',()=>{
+  for(const [variant,count] of [['reference',3],['structural',2]]){
+    const [cold,warm]=row('4.2',{level:7,variant});
+    const a=events(cold,'initiative')[0],b=events(warm,'initiative')[0];
+    assert.equal(a.changed.length,0);
+    assert.equal(a.order.filter(o=>o.second!==null).length,0);
+    assert.equal(pays(warm,'Invisibility')[0].rank,count+1);
+    assert.equal(b.order.filter(o=>o.second!==null).length,count);
+    assert.equal(events(warm,'end-concentration').length,1);
+    assert.equal(warm.exit.actors.Wizard.concentrating,null);
+  }
+});
+
+test('time to reach a passenger and a previously surveyed landing change the available routes',()=>{
+  const [cold,warm]=row('5.2',{level:7});
+  assert.equal(pays(cold,'Dimension Door').length,0);
+  assert.equal(pays(warm,'Dimension Door').length,1);
+  assert.equal(warm.observed,true);
+  const [onFoot,door]=row('8.1',{level:7});
+  const [,unsurveyed]=row('8.1',{level:7,variant:'structural'});
+  assert.equal(events(onFoot,'check').length,4);
+  assert.equal(events(door,'check').length,2);
+  assert.equal(events(door,'passage')[0].bypass.length,2);
+  assert.equal(pays(door,'Dimension Door').length,1);
+  assert.equal(door.observed,events(door,'check').every(e=>e.ok));
+  assert.equal(events(unsurveyed,'check').length,4);
+  assert.equal(pays(unsurveyed,'Dimension Door').length,0);
+});
+
 test('iterate 176 unique real task routes without awarding incomplete results',()=>{
   const keys=[];
   for(const level of [1,7,11,17]){

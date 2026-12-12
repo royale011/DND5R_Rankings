@@ -41,8 +41,8 @@ def install(adv):
         # Project forward watch: the second force physically prepares in the
         # foyer. It still awaits the clock or an audible warning.
         ("  r.held=['greatclub'];r.items=", """  if(extension?.localWatch&&r.force===2){
-   r.xy=[-20-r.formation*20,-40,0];r.node='gateIn';r.area='foyer';r.forwardWatch=true;}
-  r.held=['greatclub'];r.items="""),
+    r.xy=[-20-r.formation*20,-40,0];r.node='gateIn';r.area='foyer';r.forwardWatch=true;}
+   r.held=['greatclub'];r.items="""),
         ('r.alarmAt??EPOCH+5880;', 'r.alarmAt??(r.forwardWatch?EPOCH+480:EPOCH+5880);'),
         ("r.path=r.load?['service','store']", "r.path=r.forwardWatch?[]:r.load?['service','store']"),
         ("'junction2','exit2']:['gateIn','gateOut','road','bridgeW','bridgeE','junction','exit'];note({action:'dispatch-authorized'", "'junction2','exit2']:[...(r.forwardWatch?[[-15,-40,0]]:[]),'gateIn','gateOut','road','bridgeW','bridgeE','junction','exit'];note({action:'dispatch-authorized'"),
@@ -69,12 +69,15 @@ def install(adv):
      if(access.present(r))moveBody(r,[r.xy[0]-5,r.xy[1],r.xy[2]],budget,{area:'camp'});
     }else if(stock.inventory.inspect('d33-rift-map')?.holder===r.id){"""),
         ("  if(['explore','return'].includes(v.order.goal)&&(v.own.invisible", """  if(access&&v.order.main==='wait')return true;
-  const handling=access&&v.order.mapHandling&&v.exploration.find(q=>q.kind.startsWith('paper-'));
-  if(handling){mapAction(r,handling,budget);return true;}
-  if(['explore','return'].includes(v.order.goal)&&(v.own.invisible"""),
+   const handling=access&&v.order.mapHandling&&v.exploration.find(q=>q.kind.startsWith('paper-'));
+   if(handling){mapAction(r,handling,budget);return true;}
+   if(access?.recover(r,orders[r.id]))return true;
+   if(['explore','return'].includes(v.order.goal)&&(v.own.invisible"""),
         (" const adapter={id:'steading-source'", """ const access=extension?.create({stock,clock,geometry,knowledge,interrupted,item,own,check,
-   navigate,ground,near,visible,illuminated,classify,moveBody,note,missing,day,save,damage,byId,blockedSound,silenceAt});
- const adapter={id:'steading-source'"""),
+    navigate,ground,near,visible,illuminated,classify,moveBody,note,day,save,damage,byId,blockedSound,silenceAt,
+    cast,effects,bodies,doors});
+  const adapter={id:'steading-source'"""),
+        ('material:[...gaps.values()]', 'material:[...gaps.values(),...(access?.pitGaps()??[])]'),
         ("if(status().forces.some(f=>f.passed.length))", "if(!access&&status().forces.some(f=>f.passed.length))"),
         ("if(mapReceipt&&status().forces.every(f=>f.halted)){done=true;stopReason='local-chain-complete';return true;}", """if(mapReceipt&&status().forces.every(f=>f.halted||access&&f.passed.length)){
      done=status().forces.every(f=>f.halted);stopReason=done?'local-chain-complete':'locator-received-after-missed-intercept';return true;}"""),
@@ -101,10 +104,13 @@ def build(work):
         (dest/'manifest.json').unlink()
         adv = dest/'adventure'
         install(adv)
-        for file in ('steading_guide.mjs','steading_guide_policy.mjs','card_contracts.mjs','objectives.mjs'):
+        for file in ('steading_guide.mjs','steading_pit.mjs','steading_guide_policy.mjs','card_contracts.mjs','objectives.mjs'):
             shutil.copyfile(HERE/file,adv/file)
         binding_file = adv/'steading-binding.json'
         binding = json.loads(binding_file.read_bytes())
+        spell = rules['Dimension Door']
+        if binding['refs']['spells-xphb:Dimension Door']['objectSha256'] != spell['ref']['objectSha256']:
+            raise ValueError('D33 Dimension Door differs from the native payment source')
         spike = rules['Iron Spike']
         binding['refs']['d33:Iron Spike'] = spike['ref']
         binding['raw']['d33:Iron Spike'] = spike['raw']

@@ -38,7 +38,10 @@ def worker(mode):
         (dest/'manifest.json').unlink()
         path = dest/'adventure/giants_turns.mjs'
         b = path.read_bytes()
-        assert sha(b) == '30800eaa4ad747f7e7b6bca28e6d3c4e43031c0efc6709447ed610b1c7e7288c'
+        # The rider hooks live in the derived module. Keep both ancestors
+        # pinned before modifying just the local zero-HP handler in scratch.
+        assert sha((HERE/'giants_turns.mjs').read_bytes()) == '30800eaa4ad747f7e7b6bca28e6d3c4e43031c0efc6709447ed610b1c7e7288c'
+        assert sha(b) == 'd375e83b7304c96d2bcdf6e3c80ba2953c3981e224ae84a76003f9b48c485062'
         b = once(b, b'   if(a.hp===0){\n    // Accepted XPHB',
                  b'   if(target.pc!==undefined&&a.hp===0)injureAtZero(a,n,critical);\n   else if(a.hp===0){\n    // Accepted XPHB')
         path.write_bytes(b"import {injureAtZero} from './life_runtime.mjs';\n" + b)

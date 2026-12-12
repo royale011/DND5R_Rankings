@@ -10,6 +10,7 @@ import {evaluateObjectives} from './objectives.mjs';
 import {cardContracts} from './card_contracts.mjs';
 import {ableView,chooseAction,chooseHealing,chooseRecovery} from './ambush_policy.mjs';
 import {REF,TEST,need,able,obs,picks,selected,item,ref,transfer,health} from './ambush_turns.mjs';
+import {bearerIds,bearerCount,checkLitter,litterLb,litterCp,wageCp} from './ambush_transport.mjs';
 const root=new URL('../',import.meta.url),edition=basename(fileURLToPath(root));
 const read=n=>readFileSync(new URL(n,root)),sha=b=>createHash('sha256').update(b).digest('hex');
 const manifest=read('manifest.json');need(sha(manifest)===edition,'wrong 1A address');
@@ -23,28 +24,30 @@ const no=reason=>({ok:false,reason});
 const limits=Object.freeze([
   'PaBTSO road four MM (2014) Goblins and H6 five MM Goblins + two MM Goblin Bosses. The living road fugitive actually reaches H6; no replacement by XMM or LMoP.',
   'The five-mile trail traps and H1-H5 have been secured by a separate local escort. H8 is not visited: its Bugbear, two Goblins, Wolf, cover, fire pit and chimney are not executed. This conditional route does not clear the chapter.',
-  'Two cargo wagons are the project task, not the printed one-wagon hook. Separate loan wagons, Draft Horses (not printed oxen), Commoner drivers and two Commoner litter bearers are additional scenario resources with a disclosed budget.',
+  'Two cargo wagons are the project task, not the printed one-wagon hook. Separate loan wagons, Draft Horses (not printed oxen), Commoner drivers and optional Commoner litter bearers are scenario resources with a disclosed budget.',
   'Authored flat road and stepped H6 geometry, visible melee approaches, no outside interference on the cleared return corridor. Road surprise uses XPHB disadvantage on initiative. This opening has the ambushers reveal themselves as initiative starts; their melee approaches and attacks still use their own turns.',
   'Each Boss has two carried Javelins in this authored setup and then uses its Scimitar; the stat block does not prescribe ammunition count. Yeemik judges the party to be winning after two den Goblins fall, an explicit referee tactic, not a printed threshold.',
   'Bound native four-class level-1 or level-2 T1 team. Level 2 is a conditional T1 variant, not the printed level-1 start or an automatic level gained mid-run. Optional mastery, invocation and other unchosen tactics are not a complete strategy census.',
   'The demonstrated H6 route refuses the hostage threat, continues the actual battle, and uses actual healing or kit stabilization. Negotiation, Klarg-head delivery, ransom and alternative control/distraction tactics remain outside this route.',
-  'Sildar is an unarmored, unarmed PaBTSO NPC; the referee applies character death saves and 1d4-hour stable recovery to him. Consciousness is not a condition for delivery. Two paid bearers share an authored rigid litter load; PC Strength scores are never reconstructed from modifiers.',
+  'Character death saves and stable recovery apply to Sildar by referee choice. The rigid litter divides its load between two actual bearers. The optional escort route needs a willing, ambulatory Sildar, not PC Strength inferred from modifiers.',
   'One protected short rest and at most eight hours of foot travel. A 24-hour result horizon is a project observation window, not a printed deadline. Regression seeds are mechanism examples, not success-rate evidence.',
 ]);
 
 export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secondSeconds=90,bearers=true,
-  guideWeight=175,policy='refuse',...extra}={}){
+  guideWeight=175,policy='refuse',returnMode='litter',...extra}={}){
   need(!Object.keys(extra).length&&[1,2].includes(level)&&['verified','unseen'].includes(source)&&
     Number.isSafeInteger(secondDelay)&&secondDelay>=0&&Number.isSafeInteger(secondSeconds)&&secondSeconds>=60&&
-    typeof bearers==='boolean'&&Number.isSafeInteger(guideWeight)&&guideWeight>0&&['refuse','parley'].includes(policy),'unbound 1A options');
-  let h,s,npc,light=0,travel=null,inspected=false,tracked=false,rested=false,serial=0,pendingRoom=null;
-  const stock={arrows:20,kit:10},gaps=[],queue=[],queued=new Set(),arrivals={},visited=new Set();
+    [true,false,'injured'].includes(bearers)&&['litter','adaptive'].includes(returnMode)&&
+    Number.isSafeInteger(guideWeight)&&guideWeight>0&&['refuse','parley'].includes(policy),'unbound 1A options');
+  const adaptive=returnMode==='adaptive',hired=bearerCount(bearers);
+  let h,s,npc,light=0,travel=null,inspected=false,tracked=false,rested=false,serial=0,pendingRoom=null,unresolvedPosition=false;
+  const stock={arrows:20,kit:10},gaps=[],queue=[],queued=new Set();
   const carts=[1,2].map(i=>({id:'cart'+i,driver:'driver'+i,horse:'horse'+i,state:'waiting',depart:null,due:null,arrived:null,
     seconds:i===1?60:secondSeconds,delay:i===1?0:secondDelay,cargo:'intact'}));
   const entities=carts.flatMap(c=>[{id:c.id,kind:'passenger',zone:'approach'},{id:c.id+'-cargo',kind:'item',holder:c.id}]);
-  const loans=[],kits=new Map(),weights=new Map();
+  const loans=[],kits=new Map();
   const lend=(id,name,entityId=name)=>{const q=item(name);entities.push({id:entityId,kind:'item',holder:id});
-    loans.push({entityId,holder:id,name,sourceRef:q.sourceRef,replacementCp:q.cp,lb:q.lb});weights.set(entityId,q.lb);return entityId;};
+    loans.push({entityId,holder:id,name,sourceRef:q.sourceRef,replacementCp:q.cp,lb:q.lb});return entityId;};
   for(const [i,pick] of picks[level].entries()){
     const q=selected(pick),id=ids[i],kit={};
     if(q.armor)kit.armor=lend(id,q.armor,id+'-armor');
@@ -54,7 +57,7 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     if(i===3)for(const name of ['Shortbow','Rapier','Arrows (20)',"Healer's Kit"])lend(id,name);
     kits.set(id,kit);
   }
-  entities.push({id:'litter',kind:'item',holder:'bearer1'});
+  if(hired)entities.push({id:'litter',kind:'item',holder:bearerIds[0]});
   const held=id=>s?s.position(id).holder:entities.find(x=>x.id===id)?.holder;
   const position=id=>s?.position(id);
   const at=id=>s.position(id).at,actor=id=>h.party.actors.find(m=>m.id===id)?.actor;
@@ -68,7 +71,8 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     adapters.push({...meta(id,k),propose,precheck(o,d){const {adapterId,...args}=d;
       need(propose(o).some(x=>equal(x,args)),'not a locally known 1A action');
       return payment?payment(o,d):{channel,duration:duration(o,d),payment:null,onInterrupt:!!begin};},
-      begin:begin??(()=>ok()),resolve,...(onApply&&{apply:onApply}),...(begin&&{interrupt:()=>apply([], {endTravel:true})})});
+      begin:begin??(()=>ok()),resolve,...(onApply&&{apply:onApply}),
+      ...(begin&&{interrupt:ctx=>apply([], {endTravel:true,interrupted:ctx.now>ctx.startedAt})})});
   }
   function world(id,k,resolve,onApply,observes=[]){
     adapters.push({...meta(id,k,observes),world(ctx){const q=pending.get(ctx.attempt.key);
@@ -170,53 +174,72 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     ['junction','threshold',5*5280],['threshold','h6',40],['h6','threshold',40],['threshold','junction',5*5280],['junction','village',12*5280]]
     .map(([from,to,feet])=>({id:from+'>'+to,from,to,feet,sourceRef:REF}));
   function destinations(o){const z=o.visible.at;
-    if(travel)return [];
+    if(travel||unresolvedPosition)return [];
     if(z==='approach')return [{to:'junction'}];
     if(z==='junction')return [...(tracked&&!npc.status().h6.started?[{to:'threshold'}]:[]),...(npc.guide.rescuedAt!==null?[{to:'village'}]:[])];
     if(z==='threshold')return [...(!npc.status().h6.started&&light>s.now?[{to:'h6'}]:[]),...(npc.guide.rescuedAt!==null?[{to:'junction'}]:[])];
     return z==='h6'&&roomCleared()&&npc.guide.rescuedAt!==null?[{to:'threshold'}]:[];
   }
-  function localLegs(from,to){
-    if(to==='h6')return ids.map(id=>({id,feet:npc.entryFeet(id)}));
-    if(from==='h6')return [...ids,'guide','bearer1','bearer2'].map(id=>({id,feet:npc.exitFeet(id)}));
-    return [];
+  const porters=()=>npc.support.filter(a=>bearerIds.includes(a.id));
+  const litterCheck=zone=>checkLitter(porters(),guideWeight,{able,at,held,zone});
+  const canWalk=g=>able(g)&&!g.bound;
+  const walkingSpeed=()=>npc.guide.m.speed;
+  function journey(from,to){
+    const mode=npc.guide.rescuedAt===null?null:npc.guide.transport;
+    const followers=to==='h6'?[]:porters().filter(a=>at(a.id)===from&&able(a));
+    const roster=[...ids,...followers.map(a=>a.id),...(mode?['guide']:[])];
+    const legs=to==='h6'?ids.map(id=>({id,feet:npc.entryFeet(id)})):
+      from==='h6'?roster.map(id=>({id,feet:npc.exitFeet(id)})):[];
+    const feet=legs.length?Math.max(...legs.map(l=>l.feet)):edges.find(e=>e.from===from&&e.to===to).feet;
+    const speed=Math.min(...ids.map(id=>actor(id).p.speed),...followers.map(a=>a.m.speed),
+      ...(mode==='escort'?[walkingSpeed()]:[]));
+    const seconds=to==='village'?4*H:feet===5*5280?6000:Math.ceil(6*feet/speed);
+    return {from,to,mode,roster,legs,feet,speed,seconds:seconds+npc.standingDelay(ids)};
   }
-  const duration=(from,to)=>npc.standingDelay(ids)+(from==='junction'&&to==='threshold'||from==='threshold'&&to==='junction'?6000:
-    to==='village'?4*H:from==='approach'?6:Math.ceil(Math.max(...localLegs(from,to).map(l=>l.feet))/5));
-  function carryReady(){
-    if(!bearers){missing('No actual bearer authority; PC exact Strength and carrying load are unbound');return false;}
-    const each=(guideWeight+15)/2+5;
-    const people=npc.support.filter(a=>a.id.startsWith('bearer'));
-    if(people.some(a=>!able(a))){missing('A litter bearer is incapacitated; replacement or dragging needs a binding');return false;}
-    if(people.some(a=>each>a.m.strength*15)){missing('Litter exceeds actual bearer carrying capacity; alternate transport is unbound');return false;}
-    return true;
+  function transportCheck(from,mode){
+    if(npc.guide.dead)return {reason:'guide died before arrival'};
+    if(at('guide')!==from||npc.guide.transport!==mode||npc.guide.bound)return {reason:'no living guide on this route'};
+    if(mode==='escort')return canWalk(npc.guide)&&!npc.guide.prone?{}:{reason:'guide cannot walk'};
+    if(mode==='litter')return litterCheck(from);
+    return {reason:'no living loaded or ambulatory guide'};
   }
+  function lostPosition(reason){unresolvedPosition=true;missing(reason+'; intermediate position needs a binding');}
   action('travel-party','pace',destinations,ctx=>{
-    const {from,to,roster}=travel??{};
-    if(!travel||ctx.now-ctx.startedAt!==duration(from,to)||roster.some(id=>at(id)!==from))return no('journey interrupted or roots changed');
-    if(ids.some(id=>!able(actor(id)))){missing('Non-ambulatory PC route needs exact load/carry authority');return no('party cannot complete self-powered travel');}
-    const returning=npc.guide.rescuedAt!==null;
-    if(returning&&npc.guide.dead)return no('guide died before arrival');
-    if(returning&&!carryReady())return no('guide transport no longer legal');
-    const weight=id=>id==='guide'?guideWeight:id==='litter'?15:0;
-    const cap=returning?npc.support.filter(a=>a.id.startsWith('bearer')).reduce((n,a)=>n+a.m.strength*15-5,0):0;
-    return apply([transfer(from,to,roster,ctx.positions,weight,returning?cap:15)],{endTravel:true,to},
-      [{sourceRef:ref('pace'),from,to,feet:localLegs(from,to).length?Math.max(...localLegs(from,to).map(l=>l.feet)):edges.find(e=>e.from===from&&e.to===to).feet,legs:localLegs(from,to),elapsed:ctx.now-ctx.startedAt,
-        carried:returning?['guide']:[],loadLb:returning?guideWeight+15:0,capacityLb:returning?cap:0,
-        ...(returning&&{bearerLoads:npc.support.filter(a=>a.id.startsWith('bearer')).map(a=>({id:a.id,strength:a.m.strength,lb:(guideWeight+15)/2+5,capacity:a.m.strength*15}))})}]);
-  },{channel:'exclusive',duration:(o,d)=>duration(o.visible.at,d.to),begin:ctx=>{
+    const {from,to,mode,roster,legs,feet,speed,seconds}=travel??{};
+    if(!travel||ctx.now-ctx.startedAt!==seconds||roster.some(id=>at(id)!==from))return no('journey interrupted or roots changed');
+    if(ids.some(id=>!able(actor(id)))){lostPosition('Non-ambulatory PC route needs exact load/carry authority');return no('party cannot complete self-powered travel');}
+    const check=mode?transportCheck(from,mode):{};
+    if(check.reason){
+      if(!npc.guide.dead)lostPosition('Guide lost transport en route');
+      return no(check.reason);
+    }
+    if(porters().some(a=>roster.includes(a.id)&&!able(a))){
+      lostPosition('A moving bearer stopped en route');return no('bearer cannot complete self-powered travel');
+    }
+    const carried=mode==='litter',weight=id=>id==='guide'&&carried?guideWeight:id==='litter'?litterLb:0;
+    const capacity=carried?check.capacity:roster.includes(bearerIds[0])&&held('litter')===bearerIds[0]?litterLb:0;
+    return apply([transfer(from,to,roster,ctx.positions,weight,capacity)],{endTravel:true,to},
+      [{sourceRef:ref('pace'),from,to,feet,legs,elapsed:seconds,speed,mode,
+        carried:carried?['guide']:[],walking:mode==='escort'?['guide']:[],loadLb:carried?guideWeight+litterLb:0,capacityLb:carried?capacity:0,
+        ...(carried&&{bearerLoads:check.loads,capacitySourceRef:ref('capacity')})}]);
+  },{channel:'exclusive',duration:(o,d)=>journey(o.visible.at,d.to).seconds,begin:ctx=>{
     const from=at(ctx.actorId),to=ctx.attempt.to;
     if(ids.some(id=>at(id)!==from||!able(actor(id))))return no('split/incapacitated party cannot travel');
+    if(ids.some(id=>h.party.rests.state(id).active||id!==ctx.actorId&&lastActions.has(id)&&!lastAction(id)))return no('party still occupied at departure');
     if(from==='h6'&&!roomCleared())return no('persistent H6 enemies block withdrawal');
-    const helpers=bearers?['bearer1','bearer2']:[];
-    // Bearers accompany the cleared trail, wait outside battle, then approach
-    // only once the H6 room has actually been secured.
-    let roster=[...ids,...helpers.filter(id=>at(id)===from)];
-    if(to==='h6')roster=[...ids];
-    if(npc.guide.rescuedAt!==null){if(npc.guide.dead||!carryReady()||npc.guide.transport!=='litter')return no('no living loaded guide');roster.push('guide');}
-    return apply([], {startTravel:{from,to,roster,actionId:ctx.actionId}});
+    const leg=journey(from,to);
+    if(npc.guide.rescuedAt!==null){
+      const check=transportCheck(from,leg.mode);
+      if(check.reason)return no(check.reason);
+    }
+    if(from==='h6'&&leg.mode==='escort'&&light<=ctx.now+leg.seconds)return no('escorted cave exit needs a lit route');
+    return apply([], {startTravel:{...leg,actionId:ctx.actionId}});
   },onApply:(ctx,{payload})=>{if(payload?.startTravel)travel=payload.startTravel;
-    if(payload?.endTravel){if(payload.to){npc.relocated(payload.to,travel.roster);visited.add(payload.to);if(payload.to==='h6')pendingRoom={room:'h6',at:ctx.now};}travel=null;}}});
+    if(payload?.endTravel){
+      if(payload.to){npc.relocated(payload.to,travel.roster);if(payload.to==='h6')pendingRoom={room:'h6',at:ctx.now};}
+      if(payload.interrupted&&travel?.mode)lostPosition('Guide journey interrupted after departure');
+      travel=null;
+    }}});
   action('approach-guide','h6',o=>yes(o.visible.at==='h6'&&roomCleared()&&!npc.atGuide(ids.indexOf(o.actorId))),()=>apply(),
     {channel:'exclusive',duration:o=>Math.max(1,Math.ceil(6*npc.guideFeet(ids.indexOf(o.actorId))/o.own.state.speed))+npc.standingDelay([o.actorId]),
       onApply:ctx=>npc.approachGuide(ids.indexOf(ctx.actorId))});
@@ -237,11 +260,23 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     if(npc.guide.dead)return no('guide is dead');return apply();
   },{onApply:ctx=>npc.setRescued(ctx.now)});
   action('load-litter','capacity',o=>yes(o.visible.at==='h6'&&roomCleared()&&!npc.guide.bound&&!npc.guide.dead&&npc.guide.transport===null),ctx=>{
-    if(!carryReady())return no('unbound transport load');
-    if(['bearer1','bearer2'].some(id=>at(id)!=='threshold'))return no('bearers not at protected threshold');
-    return apply([transfer('threshold','h6',['bearer1','bearer2'],ctx.positions,id=>id==='litter'?15:0,300)],null,
-      [{sourceRef:ref('capacity'),feet:npc.bearerApproachFeet(),elapsed:ctx.now-ctx.startedAt,litterLb:15,bodyLb:guideWeight,split:'rigid litter: equal load, two Commoners'}]);
+    if(npc.guide.dead||npc.guide.bound||npc.guide.transport!==null)return no('guide no longer available for loading');
+    const check=litterCheck('threshold');
+    if(check.reason){if(!adaptive)missing(check.reason+'; replacement transport is unbound in this opening');return no(check.reason);}
+    return apply([transfer('threshold','h6',bearerIds,ctx.positions,id=>id==='litter'?litterLb:0,check.capacity)],null,
+      [{sourceRef:ref('capacity'),feet:npc.bearerApproachFeet(),elapsed:ctx.now-ctx.startedAt,litterLb,bodyLb:guideWeight,
+        bearerLoads:check.loads,split:'rigid litter: equal load, two Commoners'}]);
   },{channel:'exclusive',duration:()=>Math.ceil(npc.bearerApproachFeet()/5)+16,onApply:()=>{npc.loadLitter();}});
+  // H6 establishes where Sildar wants to go. Standing uses his movement, not the PC's.
+  action('escort-guide','h6',o=>{
+    const g=o.visible.guide;
+    return yes(adaptive&&o.visible.h6Safe&&g?.transport===null&&g.hp>0&&!g.bound&&!g.dead&&npc.atGuide(ids.indexOf(o.actorId)));
+  },ctx=>{
+    const g=npc.guide;
+    if(g.transport!==null||!canWalk(g)||!walkingSpeed()||at('guide')!=='h6'||!npc.atGuide(ids.indexOf(ctx.actorId)))return no('guide cannot start walking here');
+    const standFeet=g.prone?Math.floor(walkingSpeed()/2):0;
+    return apply([],null,[{sourceRef:ref('h6'),guideRef:ref('guide'),standingRef:ref('Prone'),speed:walkingSpeed(),standFeet}]);
+  },{channel:'exclusive',duration:()=>6+(npc.guide.prone?3:0),onApply:()=>{npc.guide.prone=false;npc.guide.transport='escort';}});
   const members=picks[level].map((pick,i)=>{const id=ids[i],kit=kits.get(id),has=k=>kit[k]&&held(kit[k])===id;
     // This reviewed loan setup leaves each caster one hand free (the Cleric
     // wears a shield and carries no weapon). No handoff/equip route changes it.
@@ -252,16 +287,18 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
       readableBook:()=>i===0&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
       allows:(_n,c)=>{const inv=readInventory();return i!==3&&(!c.verbal||inv.canSpeak)&&(!c.somatic||inv.freeHand)&&
         c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp&&has('pouch'));}}};});
-  h=openPartyBattle({members,seed,ambush:{edition,stock,held,position,sourceStatus:()=>source==='verified',lightUntil:()=>light,policy},bindScene({npcRegistry}){
+  h=openPartyBattle({members,seed,ambush:{edition,stock,held,position,bearers,sourceStatus:()=>source==='verified',lightUntil:()=>light,policy},bindScene({npcRegistry}){
     npc=npcRegistry;return {scene:{zones:[...new Set(edges.flatMap(e=>[e.from,e.to]))].map(id=>({id,sourceRef:REF})),edges,entities,adapters,
       deadline:{at:END,sourceRef:REF},verification:{sourceRef:REF,times},briefing:{request:'护送两车通过官道路口；获知向导去向后，将活着的向导带回村。',
-        condition:'当地人已清通小路陷阱与 H1–H5。两名车夫、两名搬运者和列账借用装备在场；不计作角色免费取得。'},
+        condition:'当地人已清通小路陷阱与 H1–H5。两名车夫、列账借用装备在场。'+
+          (bearers===false?'未雇担架搬运者。':bearers==='injured'?'已雇两名搬运者；第二人因伤无法行走，留在安全路口。':'两名搬运者和担架在路口待命。')},
       geometry:{sense({actorId,positions}){
         const z=positions.find(p=>p.id===actorId).at;
         const patients=ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)&&actor(id).hp<actor(id).p.hp&&!actor(id).dead);
         if(z==='h6'&&npc.status().h6.started&&source==='verified'&&npc.guide.hp<npc.guide.p.hp&&!npc.guide.dead)patients.push('guide');
-        return {at:z,roadSafe:roadClear(),prone:npc.prone.has(actorId),knocked:ids.filter(id=>positions.some(p=>p.id===id&&p.at===z)&&npc.knockout(id)),looseWeapons:npc.pickups(actorId,z),carts:carts.map(c=>({id:c.id,state:c.state,at:positions.find(p=>p.id===c.id).at})),patients,
-          light:light>(s?.now??0),...(z==='h6'&&npc.status().h6.started&&source==='verified'&&{guide:{...health(npc.guide),bound:npc.guide.bound,transport:npc.guide.transport},enemies:npc.status().active,h6Safe:roomCleared()})};
+        return {at:z,roadSafe:roadClear(),prone:npc.prone.has(actorId),knocked:ids.filter(id=>positions.some(p=>p.id===id&&p.at===z&&npc.knockout(id))),looseWeapons:npc.pickups(actorId,z),carts:carts.map(c=>({id:c.id,state:c.state,at:positions.find(p=>p.id===c.id).at})),patients,
+          light:light>(s?.now??0),...(z==='h6'&&npc.status().h6.started&&source==='verified'&&{guide:{...health(npc.guide),bound:npc.guide.bound,transport:npc.guide.transport},
+            guideEscort:adaptive,enemies:npc.status().active,h6Safe:roomCleared()})};
       }}}};
   }});
   s=h.session;
@@ -285,7 +322,7 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     }throw Error('1A clock did not converge');
   }
   const view=id=>{need(ids.includes(id),'party observations only');const v=s.view(id);
-    return {...v,attempts:s.nativeActive||travel||h.party.rests.state(id).active?[]:v.attempts};};
+    return {...v,attempts:s.nativeActive||travel||unresolvedPosition||h.party.rests.state(id).active?[]:v.attempts};};
   const lastActions=new Map();
   function start(id,d){
     need(view(id).attempts.some(q=>equal(q,d)),'not an observed 1A declaration');
@@ -330,11 +367,12 @@ export function openAmbush({level=1,seed=1,source='verified',secondDelay=0,secon
     if(b.h6.lost&&b.active.length)material.push({part:'guide',reason:'Post-defeat H6 custody and continuing enemy presence need a separate binding',sourceRef:ref('h6')});
     if(b.road.lost)material.push({part:'*',reason:'Post-defeat robbery and new equipment route require a separate binding',sourceRef:ref('road')});
     const score=evaluateObjectives(s,cardContracts['1A'],{missing:material});
+    const wages=(2+hired)*wageCp,litterCost=hired?litterCp:0;
     return {at:s.now,score,battle:b,carts:structuredClone(carts),guide:{...b.guide,at:at('guide')},
       loans:{provider:'authored prepaid expedition loan',items:structuredClone(loans),equipmentCp:loans.reduce((n,q)=>n+q.replacementCp,0),
-        vehiclesCp:2*(item('wagon').cp+item('horse price').cp),hirelingsCp:80,hirelingSourceRef:ref('hirelings'),litterCp:100,
-        budgetCp:loans.reduce((n,q)=>n+q.replacementCp,0)+2*(item('wagon').cp+item('horse price').cp)+180,
-        sourceRef:REF,conditions:{cargoLbEach:200,driverLbEach:180,bearers:2,guideLb:guideWeight,litterLb:15,wageCpPerDay:20},
+        vehiclesCp:2*(item('wagon').cp+item('horse price').cp),hirelingsCp:wages,hirelingSourceRef:ref('hirelings'),litterCp:litterCost,
+        budgetCp:loans.reduce((n,q)=>n+q.replacementCp,0)+2*(item('wagon').cp+item('horse price').cp)+wages+litterCost,
+        sourceRef:REF,conditions:{cargoLbEach:200,driverLbEach:180,bearers:hired,guideLb:guideWeight,litterLb:hired?litterLb:0,wageCpPerDay:wageCp,returnMode},
         spellbook:{holder:held('spellbook'),sourceRef:selected(picks[level][0]).bookRef}},
       coverage:{rankEligible:false,complete:false,routeVerified:score.scorable&&score.value===1,executionFaults:s.assessment().executionFaults,
         material,sourceSnapshot:h.enrollment.sourceSnapshot,bounds:REF,limits}};
@@ -420,6 +458,20 @@ export function playAmbush(t,{returnGuide=true,finish=true,rest=true}={}){
     }
     return true;
   }
+  function arrangeTransport(){
+    if(act('load-litter'))return true;
+    for(;;){
+      const all=views(),v=all.find(ableView)?.observation.visible,g=v?.guide;
+      if(!v?.guideEscort)return stop('guide-transport-unresolved');
+      if(!g||g.dead)return stop('guide-died');
+      if(g.transport==='escort'||act('escort-guide'))return true;
+      const choice=(g.hp===0?chooseHealing(all,d=>d.target==='guide'):null)??chooseAction(all,'approach-guide');
+      if(choice){execute(choice);continue;}
+      if(g.hp!==0||!g.stable)return stop('guide-not-ambulatory');
+      if(p.now()+60>=times.horizon)return stop('observation-window-ended');
+      p.wait(p.now()+60);
+    }
+  }
   function route(){
     let all=views();
     if(all.every(v=>v.observation.visible.at==='approach')){
@@ -431,13 +483,10 @@ export function playAmbush(t,{returnGuide=true,finish=true,rest=true}={}){
     retrieve(!rest);
     if(rest){p.restStart();p.wait(p.now()+H);p.restFinish();retrieve();}
     if(!go('threshold')||!act('light')||!go('h6')||!battle('h6'))return stop('H6-not-cleared');
-    if(!secureGuide())return;
-    if(!returnGuide)return;
-    if(!act('load-litter'))return stop('guide-transport-unresolved');
-    const g=views().find(ableView)?.observation.visible.guide;
-    if(g&&Object.hasOwn(g,'transport')&&g.transport!=='litter')return stop('guide-transport-unresolved');
-    if(!recoverParty())return;
+    if(!secureGuide()||!returnGuide||!arrangeTransport()||!recoverParty())return;
     retrieve();
+    const v=views().find(ableView)?.observation.visible;
+    if(v?.guide?.transport==='escort'&&!v.light&&!act('light'))return stop('no-light-for-escort');
     if(!go('threshold')||!go('junction')||!go('village'))return stop('return-incomplete');
   }
   route();if(finish)p.wait(times.horizon);return {...t.result(),controller:{stopped}};

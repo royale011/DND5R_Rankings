@@ -7,6 +7,7 @@ import {isDeepStrictEqual as equal} from 'node:util';
 import {cardContract} from './card_contracts.mjs';
 import {evaluateObjectives} from './objectives.mjs';
 import {choose} from './machines_policy.mjs';
+import {workshopGuard,sentry,post} from './machines_charm.mjs';
 
 const need=(v,m)=>{if(!v)throw Error(m);return v;};
 const root=new URL('./',import.meta.url),read=n=>readFileSync(new URL(n,root));
@@ -14,12 +15,12 @@ const hash=b=>createHash('sha256').update(b).digest('hex');
 const edition=basename(fileURLToPath(root)),manifest=read('manifest.json');
 need(hash(manifest)===edition,'not an addressed machines edition');
 for(const [n,h] of Object.entries(JSON.parse(manifest)))need(hash(read(n))===h,'changed task file '+n);
-const binding=JSON.parse(read('binding.json'));
+const binding=JSON.parse(read('binding.json')),crown=JSON.parse(read('crown.json'));
 need(/^[a-f0-9]{64}$/.test(binding.native)&&hash(read(`../${binding.native}/manifest.json`))===binding.native,'changed party dependency');
 const {openPartyBattle}=await import(new URL(`../${binding.native}/adventure/party_battle.mjs`,root));
 const {ordinaryArenaSight}=await import(new URL(`../${binding.native}/adventure/visible_arena.mjs`,root));
 const contract=cardContract('2B'),REF='project:2B-service-board-v2',BOOK='KftGV:Tockworth#';
-const testRefs=['tests/adventure_machines.mjs','tests/test_adventure_machines.py'];
+const testRefs=['tests/adventure_machines.mjs','tests/test_adventure_machines.py','tests/adventure_machines_charm.mjs'];
 const end=4200,windows=[12,24,36],nums=[1,2,3],ids=binding.picks.map((_,i)=>'member-'+(i+1));
 const entry='entry',bank='switch-bank',store='warehouse',pad='landing',loft='loft',rune='symbol';
 const key='security-key',map='mayor-map',cart='key-runner',socket='floor-box';
@@ -38,36 +39,34 @@ const rules={
   courier:'After an audible patrol report the runner collects the key at its post in round three (+12s), goes along a separate service stair (+18s), deposits at the other stop (+24s). The safe and dispatch drawer are possible stops. Screened service hatches; the runner knows the word. No picking the moving runner’s pocket.',
   procedure:'Warehouse speaking hatch in earshot of Ignus in his drill (Common). Petition DC14; he knows an imaginary friend’s name, not a password. Try an actually heard name within 5 ft of the safe. Listening to its combination takes a minute, DC16. A non-word opening alerts Tixie. The drawer can be searched in one action.',
   arena:'Watch and relief are separate posted Clockwork Defenders. Contact in a clear, lit 15-ft engagement bay requires all four present and no simultaneous task. The warehouse has the drill’s lights; the compressed switch-bank bay retains ordinary lighting, with no L6 power cut on this board. The three screened resident alleys and runner stair do not share the initiative floor. No continuation from a live/control-only enemy or cross-room engagement.',
-  symbol:'Step from landing to the floor design and turn the inserted key clockwise, ending the design and Crown of Madness. Turn counterclockwise to latch the indefinite fail-safe. Someone waiting at the landing IS within 5 ft of the box; the switch bank is 20 ft away and the loft is on a different floor. Failed save with a nearby creature needs target/turn adjudication.',
+  symbol:'Step from landing to the floor design and turn the inserted key clockwise, ending the design and Crown of Madness. Turn counterclockwise to latch the indefinite fail-safe. Someone waiting at the landing IS within 5 ft of the box; the switch bank is 20 ft away and the loft is on a different floor.',
   rest:'Bar both warehouse doors for one short rest. The second patrol goes to the switch bank. Outside time never stops.'
 };
 const gaps={alternatives:['Full benchmark roster and source skill/feature/gear/printing alternatives not verified.',
   'No general stealth, lure, Knock, demolition/repair, drill travel, Dash/extra actions, healing or split-team initiative planner. Not failed attempts.',
+  'Workshop guard has local turns only; PC Crown with a creature in reach and general counterplay are not bound.',
   'Class-based cantrip/weapon dispatch and monster traits are bounded. Re-engagement with ongoing effects or living guards needs more turn/lifetime geometry.'],
   outside:['Jail, infirmary, mines, wandering monsters, Overlook mounts and L8 chase are off this corridor. A mental alarm actually summoning Tixie is NOT irrelevant.',
   'L6 station power affects lights, bridges and Slagline; it is not the L9a permanent automaton fail-safe.']};
 const edgePairs=[[entry,store,15],[store,bank,15],[bank,pad,15],[pad,loft,20],[pad,rune,5],['watch',store,15],['watch',bank,15],['reserve',bank,15],[loft,'runner-stair',15],[store,'runner-stair',15]];
 for(const i of nums)edgePairs.push(['shelter'+i,'crossing'+i,1],['crossing'+i,'past-lane'+i,15]);
-const edges=edgePairs.flatMap(([a,b,feet])=>[[a,b],[b,a]].map(([from,to])=>({from,to,feet,id:eid(from,to),sourceRef:REF})));
-function move(ps,id,to){const from=row(ps,id).at,e=need(edges.find(e=>e.from===from&&e.to===to),'no authored path');
-  const loads=ps.filter(p=>p.id===id||p.holder===id).map(p=>({id:p.id,units:p.kind==='item'?0:1}));
-  return {kind:'transfer',mode:'movement',edgeId:e.id,from,to,ids:[id],capacity:1,loads};}
+const edgesFor=pairs=>pairs.flatMap(([a,b,feet])=>[[a,b],[b,a]].map(([from,to])=>({from,to,feet,id:eid(from,to),sourceRef:REF})));
 
-export function openMachines({seed=821,presecured=false,staged=false,jammed=false,reportAt=null,damaged=false,...extra}={}){
-  need(!Object.keys(extra).length && [presecured,staged,jammed,damaged].every(x=>typeof x==='boolean') &&
+export function openMachines({seed=821,presecured=false,staged=false,jammed=false,reportAt=null,damaged=false,postedGuard=false,...extra}={}){
+  need(!Object.keys(extra).length && [presecured,staged,jammed,damaged,postedGuard].every(x=>typeof x==='boolean') &&
     (reportAt===null || Number.isSafeInteger(reportAt)&&reportAt>=0&&reportAt<end-24),'invalid board');
   const startZone=presecured?bank:entry,startKey=staged?store:loft;
   let h,s,alarm=null,mode=damaged?'broken':live,inner=presecured,outer=presecured,drawer=false,safe=false,runeOff=false,installed=false;
   let barred=false,restUsed=false,gap=null,contact=null,resting=false,approaching=false;
   const raised=[false,false,false],groups=nums.map(()=> 'waiting'),destroyed=new Set(),heard=new Map(ids.map(id=>[id,[]]));
   const adapters=[],events=[],deferred=[],checks=[],due=new Map(),mainUntil=new Map(),fights=[],emptySafe=new Set(),tried=new Map(ids.map(id=>[id,[]]));
-  const stamp={sourceRef:REF,edition,testRefs},fields=['hazard','mode','status','position','alarm','symbol','bolt','engagement'];
+  const stamp={sourceRef:REF,edition,testRefs},fields=['hazard','mode','status','position','alarm','symbol','bolt','engagement','charm','guard-action'];
   const at=id=>s.position(id).at,holder=id=>s.position(id).holder,clock=()=>s.now;
   const member=id=>h.party.actors.find(m=>m.id===id),gapAt=reason=>{gap??={at:clock(),reason,sourceRef:REF};};
   function action(id,offers,timing,resolve,apply,sourceRef=REF){adapters.push({...stamp,id,sourceRef,observes:fields,propose:offers,
     precheck(o,d){const {adapterId,...p}=d;need(offers(o).some(q=>equal(p,q)),'not currently declarable: '+id);return {...timing(o,d),payment:null};},
     begin:yes,resolve,...(apply&&{apply})});}
-  function world(id,decide,apply){adapters.push({...stamp,id,propose:()=>[],observes:fields,world:decide,...(apply&&{apply})});}
+  function world(id,decide,apply,sourceRef=REF){adapters.push({...stamp,id,sourceRef,propose:()=>[],observes:fields,world:decide,...(apply&&{apply})});}
   const schedule=(at,adapterId,detail={})=>({at,adapterId,sourceRef:REF,...detail});
   const hazard=i=>mode===stop||raised[i-1]?'safe':'exposed';
   const hazardReading=i=>obs('lane'+i,'hazard',hazard(i));
@@ -78,9 +77,15 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
     need(Number.isInteger(mod)&&Number.isInteger(floor),'unrepresented '+field);
     const dice=h.day.rd[a.sccIndex],faces=[dice.die(20)];if(adv)faces.push(dice.die(20));
     const total=Math.max(floor,...faces)+mod;
-    const r={at:clock(),id,sourceRef:member(id).selection,field,dc,faces,mod,floor,total,success:total>=dc};checks.push(r);return r;}
+    const r={at:clock(),id,sourceRef:save?crown.sources.design.ref:member(id).selection,field,dc,faces,mod,floor,total,success:total>=dc};checks.push(r);return r;}
   function report(now){if(alarm!==null)return;alarm=now;h.day.alarm++;
     for(const [dt,id] of [[12,'collect'],[18,'carry'],[24,'deposit']])if(now+dt<end)deferred.push(schedule(now+dt,id));}
+  const guard=postedGuard?workshopGuard({rules:crown,world,at,obs,move,report,gapAt,pad,rune,end,
+    enqueue:(at,id,sourceRef)=>deferred.push(schedule(at,id,{sourceRef})),actors:()=>h.party.actors,dice:()=>h.day.r}):null;
+  const edges=edgesFor([...edgePairs,...(guard?.edges??[])]);
+  function move(ps,id,to){const from=row(ps,id).at,e=need(edges.find(e=>e.from===from&&e.to===to),'no authored path');
+    const loads=ps.filter(p=>p.id===id||p.holder===id).map(p=>({id:p.id,units:p.kind==='item'?0:1}));
+    return {kind:'transfer',mode:'movement',edgeId:e.id,from,to,ids:[id],capacity:1,loads};}
   world('brief',()=>({ok:true,effects:[custody(map,startZone,'mayor',ids[0]),obs('town-controller','mode',mode),...nums.map(hazardReading)]}));events.push(schedule(0,'brief'));
   world('patrol-report',ctx=>({ok:true,apply:true,effects:[obs('watch','alarm','reported'),...(at('patrol')==='watch'&&!approaching&&mode!==stop?[move(ctx.positions,'patrol',bank)]:[])]}),ctx=>report(ctx.now));
   if(reportAt!==null)events.push(schedule(reportAt,'patrol-report'));
@@ -98,7 +103,7 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
   action('raise',o=>local(o,bank)?nums.filter(i=>!o.visible.raised[i-1]).map(bridge=>({bridge})):[],switching,
     ctx=>({ok:true,apply:true,effects:[obs('bridge'+ctx.attempt.bridge,'position','raised'),obs('lane'+ctx.attempt.bridge,'hazard','safe')]}),ctx=>{raised[ctx.attempt.bridge-1]=true;},BOOK+'1c0');
   function exits(o){const v=o.visible,z=v.at;
-    const dest=z===entry?[store]:z===store?[entry,...(v.innerOpen?[bank]:[])]:z===bank?[...(v.innerOpen?[store]:[]),pad]:z===pad?[bank,loft]:z===loft?[pad]:[];
+    const dest=z===entry?[store]:z===store?[entry,...(v.innerOpen?[bank]:[])]:z===bank?[...(v.innerOpen?[store]:[]),pad]:z===pad?[bank,loft,...(v.runeOff?[rune]:[])]:z===loft||z===rune?[pad]:[];
     return dest.filter(to=>!(v.barred&&[to,z].includes(store))).map(to=>({to}));}
   action('walk',exits,(o,d)=>({channel:'movement',duration:Math.ceil(6*edges.find(e=>e.from===o.visible.at&&e.to===d.to).feet/o.own.state.speed)}),ctx=>{
     const z=at(ctx.actorId),to=ctx.attempt.to;if([z,to].includes(store)&&(barred||[z,to].includes(bank)&&!inner))return no('shutter closed');
@@ -122,22 +127,23 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
   action('pass-key',o=>o.visible.carrier===o.actorId?o.visible.people.filter(to=>to!==o.actorId).map(to=>({to})):[],act,ctx=>{
     const z=at(ctx.actorId),to=ctx.attempt.to;return holder(key)===ctx.actorId&&at(to)===z&&member(to).actor.hp>0?{ok:true,effects:[custody(key,z,ctx.actorId,to)]}:no('handoff requires both parties');});
   action('disarm-symbol',o=>offer(local(o,pad)&&o.visible.carrier===o.actorId&&o.own.state.speed>=5),()=>({channel:'exclusive',duration:6}),ctx=>{
-    if(holder(key)!==ctx.actorId||at(ctx.actorId)!==pad)return no('missing key at landing');
-    const r=roll(ctx.actorId,'Wisdom save',15,true),near=ctx.positions.filter(p=>p.id!==ctx.actorId&&p.kind==='actor'&&[rune,pad].includes(p.at));
-    const reason=!r.success&&near.length?'failed Crown save: creature in reach, forced action/ongoing charm unresolved':mode==='broken'?'broken receiver; no bound reconstruction':null;
-    return {ok:true,apply:true,information:[r],payload:{reason},effects:[move(ctx.positions,ctx.actorId,rune),...(reason?[]:[custody(key,rune,ctx.actorId,null),obs(socket,'engagement','key-inserted'),obs('floor-design','symbol','deactivated')])]};
-  },(_,d)=>{if(d.payload.reason)gapAt(d.payload.reason);else installed=runeOff=true;},BOOK+'1d1-1d2');
+    if(holder(key)!==ctx.actorId||at(ctx.actorId)!==pad||runeOff)return no('missing key at active landing');
+    const r=roll(ctx.actorId,'Wisdom save',crown.dc,true),near=ctx.positions.some(p=>p.id!==ctx.actorId&&p.kind==='actor'&&[rune,pad].includes(p.at))||guard?.inReachOfBox();
+    const reason=!r.success&&near?'failed Crown save: creature in reach, forced action/ongoing charm unresolved':mode==='broken'?'broken receiver; no bound reconstruction':null;
+    return {ok:true,apply:true,information:[r],payload:{reason},effects:[move(ctx.positions,ctx.actorId,rune),...(reason?[]:[
+      custody(key,rune,ctx.actorId,null),obs(socket,'engagement','key-inserted'),obs('floor-design','symbol','deactivated'),...(guard?.deactivate(ctx.now)??[])])]};
+  },(_,d)=>{if(d.payload.reason)gapAt(d.payload.reason);else {installed=runeOff=true;guard?.disable();}},crown.sources.device.ref);
   action('turn-left',o=>offer(local(o,rune)&&o.visible.runeOff&&o.visible.socketOccupied&&!o.visible.stopped),act,ctx=>{
     if(!installed||!runeOff||holder(key)!==null||at(key)!==at(socket)||at(ctx.actorId)!==at(socket)||mode!==live)return no('no engaged intact mechanism');
-    return {ok:true,apply:true,effects:[obs('town-controller','mode',stop),...nums.map(i=>obs('lane'+i,'hazard','safe'))]};},()=>{mode=stop;},BOOK+'1d2');
+    return {ok:true,apply:true,effects:[obs('town-controller','mode',stop),...nums.map(i=>obs('lane'+i,'hazard','safe'))]};},()=>{mode=stop;},crown.sources.device.ref);
   action('bar-warehouse',o=>offer(local(o,store)&&!o.visible.barred&&o.visible.people.length===4&&!o.visible.restUsed),act,
     ()=>ids.every(id=>at(id)===store)?{ok:true,apply:true,effects:[obs('inner','bolt','barred'),obs('outer','bolt','barred')]}:no('party not sheltered'),()=>{inner=outer=false;barred=true;});
   action('unbar',o=>offer(local(o,store)&&o.visible.barred),act,()=>({ok:true,apply:true,effects:[obs('outer','bolt','released'),obs('inner','bolt','closed')]}),()=>{barred=false;});
 
-  function sense({actorId,positions:ps}){const z=row(ps,actorId).at,people=ids.filter(id=>row(ps,id).at===z),k=row(ps,key),testimony=heard.get(actorId);
+  function sense({actorId,positions:ps,now}){const z=row(ps,actorId).at,people=ids.filter(id=>row(ps,id).at===z),k=row(ps,key),testimony=heard.get(actorId),seen=guard?.visible(z,now);
     return {at:z,people,carrier:people.includes(k.holder)?k.holder:null,looseKey:(z===loft?safe:z===store&&drawer)&&k.at===z&&k.holder===null,
       names:[...new Set(['Tixie',...testimony.map(t=>t.name)])],testimony,tried:tried.get(actorId),bellAt:alarm,sawEmptySafe:emptySafe.has(actorId),
-      ...(z===bank&&{raised}),...([store,bank].includes(z)&&{innerOpen:inner}),...(z===store&&{drawerOpen:drawer,approaching,restUsed}),
+      ...(seen&&{workshopGuard:seen}),...(z===bank&&{raised}),...([store,bank].includes(z)&&{innerOpen:inner}),...(z===store&&{drawerOpen:drawer,approaching,restUsed}),
       ...([store,entry,bank].includes(z)&&{barred}),...(z===entry&&{outerOpen:outer}),...(z===loft&&{safeOpen:safe}),
       ...([pad,rune].includes(z)&&{runeOff,socketOccupied:installed&&k.at===rune&&k.holder===null,stopped:mode===stop}),
       guards:['patrol','relief'].filter(id=>row(ps,id).at===z&&!destroyed.has(id)&&mode!==stop)};}
@@ -147,13 +153,14 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
     return {id,pick,zone:startZone,lastLongRestFinished:null,inventory:{read,readableBook:()=>false,armorHistory:()=>({actorId:id,donCount:0}),
       allows:(_n,c)=>c.materials.every(m=>m.focusOrPouchAllowed&&!m.consumed&&!m.minCp)}};});
   const entities=[person('mayor',startZone),{kind:'item',id:map,holder:'mayor'},item(key,startKey),person(cart,startKey),item(socket,rune),
-    person('patrol','watch'),person('relief','reserve'),...nums.map(i=>person('residents'+i,'shelter'+i))];
+    person('patrol','watch'),person('relief','reserve'),...nums.map(i=>person('residents'+i,'shelter'+i)),...(guard?[person(sentry,post)]:[])];
   const briefing={rules,startZone,lead:ids[0],stations:[ids[2],ids[1],ids[0]],latchOperator:ids[1],spokesperson:ids[3],windows,horizon:end};
   h=openPartyBattle({members,seed,scene:{entities,edges,zones:[...new Set(edges.map(e=>e.from))].map(id=>({id,sourceRef:REF})),
     verification:{sourceRef:REF,times:Object.fromEntries(nums.map(i=>['lane'+i+'-window',windows[i-1]]))},deadline:{at:end,sourceRef:REF},
     briefing,geometry:{sense},adapters,worldEvents:events}});s=h.session;
   const agenda=new Set(events.map(e=>e.at));
   function settle(){if(!s.assessment().scorable||gap)return;
+    guard?.notice(clock());
     for(const e of deferred.splice(0)){s.schedule(e);agenda.add(e.at);}
     if(contact){if(s.nativeActive)return;
       const step=s.audit().slice(contact.index).find(e=>e.type==='native-step'&&e.done),r=step?.result;
@@ -189,7 +196,7 @@ export function openMachines({seed=821,presecured=false,staged=false,jammed=fals
     if(stopped())return;for(const id of ids){const p=h.party.rests.finish(id);need(p.status==='finished'&&h.party.rests.apply(p.recovery).status==='applied','no rest receipt');}resting=false;}
   const player=Object.freeze({view,start,wait,shortRest,now:clock,ids:Object.freeze([...ids]),stopped});
   function result(){return {assessment:evaluateObjectives(s,contract,{missing:gap?[{part:'*',sourceRef:REF,reason:gap.reason}]:[]}),at:clock(),mode,groups:[...groups],alarm,
-    key:s.position(key),map:s.position(map),installed,checks:[...checks],fights:[...fights],gap,coverage:{rankEligible:false,fullRosterVerified:false,
+    key:s.position(key),map:s.position(map),installed,checks:[...checks],fights:[...fights],gap,...(guard&&{workshopGuard:guard.result(clock())}),coverage:{rankEligible:false,fullRosterVerified:false,
       sourceSnapshot:h.party.sourceSnapshot,sources:binding.sources,attest:h.party.attestSources(),nativeLimits:h.coverage.limits,sourceGaps:[...h.party.gaps].map(x=>JSON.parse(x)),...gaps}};}
   return {player,result,session:s,party:h.party,day:h.day}; // except player: authority only
 }

@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {openSteading} from './steading.mjs';
 import {EPOCH} from './steading_turns.mjs';
 import {distance, EPS} from './steading_geometry.mjs';
+import {makePitEscape} from './steading_pit.mjs';
 
 const evidence = JSON.parse(readFileSync(new URL('./steading-guide-binding.json', import.meta.url)));
 export const MAP = 'd33-rift-map';
@@ -11,10 +12,11 @@ const action = (kind, label) => ({kind, label});
 const same = (a,b) => a && b && distance(a,b) <= EPS;
 
 // Instantiated once in the existing registry, not a second map/actor/clock.
-function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item, own,
-                     check, navigate, ground, near, visible, illuminated,
-                     classify, moveBody, note, missing, day, save, damage, byId,
-                     blockedSound, silenceAt}) {
+function makeAccess(ctx) {
+  const {mode, stock, clock, geometry, knowledge, interrupted, item, own,
+    check, navigate, ground, near, visible, illuminated, classify, moveBody,
+    note, day, save, damage, byId, blockedSound, silenceAt, doors} = ctx;
+  const escape = makePitEscape(ctx,evidence.sources);
   let placed = null, presentation = null;
   const inv = () => stock.inventory;
   const map = () => inv().inspect(MAP);
@@ -34,14 +36,17 @@ function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item,
     if (handling === 'take' && canTake(r,mapOpened)) return [action('paper-take','拾起够得着的原图')];
     if (map()?.holder === r.id && ['drop','stow','hold'].includes(handling))
       return [action('paper-'+handling,'整理实际携带的原图')];
+    if (node === 'd33-pit-floor') return ['explore','return'].includes(goal)
+      ? [action('pit-recovery','若能施放任意门则退到走过的近岸，否则留在坑底')]
+      : [];
     if (goal === 'return' && ['cask','treasure','pitEast'].includes(node)) {
       const to = {cask:'treasure',treasure:'pitEast',pitEast:'pitWest'}[node];
       return [{kind:'foot-route',to}];
     }
     if (mode !== 'foot' || goal !== 'explore') return null;
     if (node === 'pitWest' && seen(r).has('pit')) {
-      if (liveShim()) return [{kind:'foot-route',to:'pitEast'}];
-      return inv().inspect(SPIKE)?.holder === r.id
+      if (doors.get('pit-cover').open && liveShim()) return [{kind:'foot-route',to:'pitEast'}];
+      return doors.get('pit-cover').open && inv().inspect(SPIKE)?.holder === r.id
         ? [action('shim','在查出的翻板边缝放入铁楔')]
         : [action('wait-for-shim','没有可在这道翻板上使用的铁楔；可撤回')];
     }
@@ -63,7 +68,7 @@ function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item,
       return true;
     }
     if (choice.kind === 'shim') {
-      if (liveShim() || !seen(r).has('pit') || !same(r.xy,geometry.points.pitWest)) return true;
+      if (!doors.get('pit-cover').open || liveShim() || !seen(r).has('pit') || !same(r.xy,geometry.points.pitWest)) return true;
       item(r,'drop',SPIKE,null,{main:true, source:book, after:()=>{
         const roll = check(r,'Strength',15);
         // A bad shim fails when tread upon, not during a free preview roll.
@@ -81,13 +86,16 @@ function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item,
     return ['wait-for-shim','look-for-paper'].includes(choice.kind);
   }
   function pit(r, edge, point, budget, rate) {
-    if (!liveShim()) return false;
+    if (!doors.get('pit-cover').open || !liveShim()) return false;
     if (placed.secure && budget + EPS < distance(r.xy,point)*rate) return false;
     if (placed.secure) return true; // Existing movement charges the full edge.
     const trigger = r.xy.map((v,i)=>v+(point[i]-v)*(.5/distance(r.xy,point)));
     if (moveBody(r,trigger,budget,{edge,rate}) >= .5-EPS) {
       const fall = trigger.map((v,i)=>i===2?v-30:v);
       r.xy = fall; r.area = 'pit'; r.node = 'd33-pit-floor'; r.segment = null; r.actor.prone=true;
+      doors.get('pit-cover').open = false;
+      placed = null;
+      escape.trap(r);
       const falling=day.rd[r.pc].sum(3,6), spikes=day.rd[r.pc].sum(2,10);
       const resist=save(r,2,15), poison=day.rd[r.pc].sum(4,10);
       note({action:'D33 shim gives way',id:r.id,from:trigger,to:fall,falling,spikes,resist,poison,
@@ -95,7 +103,6 @@ function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item,
       damage(r,falling,{type:'bludgeoning',cause:'D33 fall'});
       damage(r,spikes,{type:'piercing',cause:'D33 spikes'});
       damage(r,resist.passed?Math.floor(poison/2):poison,{type:'poison',cause:'D33 spikes'});
-      missing('D33: fall resolved without optional Feather Fall; escape from the closed 30-foot pit and further rescue are not bound.');
     }
     return false;
   }
@@ -128,7 +135,7 @@ function makeAccess({mode, stock, clock, geometry, knowledge, interrupted, item,
       {kind:'observed',subject:r.id,field:'locator-receipt',value:'accepted-usable-location'},
     ]);
   }
-  return {menu, act, pit, present, accept};
+  return {menu, act, pit, recover:escape.recover, pitGaps:escape.gaps, present, accept};
 }
 
 export function openSteadingGuide({access='foot',localWatch=false,...options}={}) {

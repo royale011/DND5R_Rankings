@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 import tempfile
 
-from . import life_edition, party_battle_edition
+from . import life_edition, machines_charm_rules, party_battle_edition
 from .live_pilot import ROOT, HERE, encode, sha
 from .module_loot_review import at
 
@@ -35,9 +35,14 @@ def build(work, picks=None):
         raise ValueError('unreviewed workshop, adviser or switch rules')
     if sha((native/'manifest.json').read_bytes()) != native.name:
         raise ValueError('changed party dependency')
-    files = {n: (HERE/n).read_bytes() for n in ('machines.mjs', 'machines_policy.mjs', 'objectives.mjs', 'card_contracts.mjs')}
-    files['binding.json'] = encode(dict(native=native.name, picks=picks, producer=sha(Path(__file__).read_bytes()),
-        sources={CARD:sha(card), BOOK+'#'+pointer:sha(encode(chapter)), scenes.relative_to(native).as_posix()+'#machines':sha(machines)}))
+    crown = machines_charm_rules.evidence()
+    files = {n: (HERE/n).read_bytes() for n in ('machines.mjs', 'machines_policy.mjs', 'machines_charm.mjs',
+                                               'objectives.mjs', 'card_contracts.mjs')}
+    files['crown.json'] = encode(crown)
+    sources = {CARD: sha(card), BOOK+'#'+pointer: sha(encode(chapter)),
+               scenes.relative_to(native).as_posix()+'#machines': sha(machines)}
+    sources.update((s['ref'], s['sha256']) for s in crown['sources'].values())
+    files['binding.json'] = encode(dict(native=native.name, picks=picks, producer=sha(Path(__file__).read_bytes()), sources=sources))
     manifest = encode({n: sha(b) for n,b in files.items()})
     files['manifest.json'] = manifest
     out = work/sha(manifest)

@@ -2,6 +2,18 @@
 
 这里保存 P1／P2 改造的可运行代码。现行榜单、权重和旧执行包保持原版；本目录尚不能代替全部冒险日、岗位和受控题的正式复算。[工作记录](../../docs/work-notes/2026-12-09-adventure-policy-completeness.md)说明进度，[逐题复核](../../docs/work-notes/2026-12-09-adventure-task-review.md)列出仍需迁移的实际目标。
 
+### 从一个问题开始复查
+
+| 想查什么 | 先看哪里 |
+|---|---|
+| 角色事先知道多少，休息后为什么能换或不能换 | [十级换备比较](preparation_study.md)和[夜间警报、履约与救人](parley.md) |
+| 为什么十级后还有人不断换入低环法术 | [诗人从九级到二十级的三条成长记录](bard_study.md) |
+| 子职有没有多给位置，同名法术有没有重复占位 | [十二个 XPHB 子职](subclass_grants.md)、[鬼才奇械师](maverick.md)和[短休换备](maverick_rest.md) |
+| 补充书里的法术能不能选 | [逐印本核准职业法表](source_extensions.md) |
+| 拿到药水、施放治疗、伤员撤出各算到哪一步 | [伤员的实际回合](fieldcare.md)和[物品的取得与消耗](adventure_loot.md) |
+| 队员能否赶在对手前面，祝福术是否来得及 | [先攻和豁免岗位](fieldorder.md) |
+| 所有题都通过或都没通过，要先查什么 | [受控题逐项对照](controlled.md)和[实测结果](../../docs/work-notes/2026-12-09-adventure-task-review.md#怎样读新的对照) |
+
 ## 来源和角色状态
 
 通常准备、逐级学习、真实情报后的合法换备与物品来源按[本轮校准记录](../../docs/work-notes/2026-12-10-loadout-and-item-calibration.md)分别核查。社区推荐和名额上限都不是实际携带率；准备灵活性最终通过连续执行测量，不预设职业加减分。
@@ -238,6 +250,8 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 
 ## 其余路线与检查方法
 
+- [1A 向导送回村](ambush_transport.md)检查没有担架或搬运者受伤时的替代办法。[1B 菌洞](fungi_gift.md)比较原书清障与题卡工时，另看谁在次晨接到赠礼。
+- [2A 骑乘](giants_riders.md)把下坐骑后的回合接回原战斗。[2B 疯狂冠冕](machines_charm.md)给工坊增加一名可受影响的守卫，开关、钥匙和守卫各按自己的位置与时机结算。
 - [1C 博物馆巡逻](museum_watch.md)、[1D 圣所后门](raid_retreat.md)、[1E 山堡撤离](mountain_return.md)分别检查接应地点、守军与村民的行动顺序、最后一名同伴能否出来。
 - [2C 证据与听证](memory_hearing.md)、[2D 海湾](storm_cove.md)、[2E 地城进路](doomvault_approach.md)分别跟踪真实见闻、两件实物和后队通行。2E 可看尚在变化的分项，截止前不出整题值。
 - [3A 亲自取图](steading_guide.md)保留原图与接收人；[3E 营救囚犯](ritual_escape.md)把绞盘、增援、仪式和十名囚犯放到同一时钟。
@@ -247,6 +261,12 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 ### 复查报警和交付
 
 运行 `python -m strength.adventure.route_trials 1E --work /tmp/route-1e --first 92321 --count 16`。也能指定 `3A`、`4B`，各用一个全新的输出目录。程序先固定当前包和策略指纹，再以同一组种子对照不同布置。3A 的每条路线耗时较长，单次核查可用 `--count 1`。两阶段保留原始 JSONL，结果中的 `gaps` 表示缺少判据的试验数；出现缺口便不报告整组比例。1E 只看第110秒前原四人是否已撤离，第110秒不是任务失败时刻。
+
+另加 `--crossed` 可运行交叉对照。1E 比较三套增援时间和三种负载。3A 比较分路与同路，以及法师之手和亲手取图。即使拦截失败，到约定时刻也会继续让法师去找地图。4B 先定是否派人查验释放、派谁，再改变本人能获得的简报、夜间休息和次日警戒范围。一次演练只说明当前人物和当前决策的后果。
+
+本轮复算分别用 `--first 786539`，以及 1E 的 `--count 32`、3A 的 `--count 1` 和 4B 的 `--count 16`。重新复查时看 `plan.json` 的题目条件和运行包、`crossed.jsonl` 的实际事件摘要及 `report.json` 的同种子对照。若某条路线有缺口，整组比例为空。此时仍可查各项已经发生的事件。
+
+用 `python -m strength.adventure.field_checks --work /tmp/field-conditions` 复算岗位对照。治疗岗位与先攻／豁免岗位使用各自的队伍和等级，不能把它们串成同一支队伍的一天。
 
 ### 按实际等级核对身份和能力来源
 

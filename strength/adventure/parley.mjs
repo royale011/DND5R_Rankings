@@ -232,7 +232,8 @@ export function openParley(input={}){
     apply(ctx){const id=ctx.actorId;if(ctx.phase==='begin'){if(ctx.plan.resume)party.rests.resume(id);else party.rests.begin(id,kind);}
       else if(ctx.phase==='interrupt'){if(ctx.reason==='initiative')applyRecovery(id,party.rests.interrupt(id,{kind:'initiative',sourceRef:PROJECT}));else party.rests.abandon(id);}
       else {const r=party.rests.finish(id);need(r.status==='finished','rest incomplete');applyRecovery(id,r.recovery);}}},ref(kind));
-  action('alarm',{world:()=>({ok:true,apply:true,interruptActors:ids,reason:'initiative'}),apply(){for(const id of ids){
+  let lastAlarm=null;
+  action('alarm',{world:()=>({ok:true,apply:true,interruptActors:ids,reason:'initiative'}),apply(){lastAlarm=now();for(const id of ids){
     occupied.delete(id);note('initiative',{id,face:dice.die(20),modifier:member(id).actor.p.stat[1]});}}});
   if(cfg.night==='alarm')event(600,'alarm');
 
@@ -257,8 +258,11 @@ export function openParley(input={}){
     need(!session.assessment().executionFaults.length,'episode fault: '+JSON.stringify(session.assessment()));
   }
   for(const w of initialEvents)wakes.add(w.at);
-  function advance(to){need(Number.isSafeInteger(to)&&now()<=to&&to<=times.end,'invalid episode time');
-    do{const next=Math.min(to,...wakes,...jobs.map(j=>j.at).filter(at=>at>now()));session.advanceTo(next);wakes.delete(next);if(next<times.end)pump();}while(now()<to);
+  function advance(to,stopOnAlarm=false){need(Number.isSafeInteger(to)&&now()<=to&&to<=times.end,'invalid episode time');
+    const priorAlarm=lastAlarm;
+    do{const next=Math.min(to,...wakes,...jobs.map(j=>j.at).filter(at=>at>now()));session.advanceTo(next);wakes.delete(next);if(next<times.end)pump();
+      if(stopOnAlarm&&lastAlarm!==priorAlarm)break;
+    }while(now()<to);
     return now();}
   advance(0);
   const seats=new Map(ids.map(id=>{const tickets=new WeakSet(),m=member(id);

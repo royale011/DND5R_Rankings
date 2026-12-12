@@ -66,8 +66,8 @@ RECORDS.update({'Healing Word': ('spells/spells-xphb.json',
                    '/baseitem/106',
                    '1a72047d2c9becd5358cb0422edc5f887f6a0bcf0a67248b1fa03ba4c7c67ebd'),
  'Shield': ('items-base.json',
-            '/baseitem/175',
-            '06f3c5a68434728fca40671cdace8b18504d40df97c94b6d466eb7f17e9cf0df'),
+             '/baseitem/175',
+             '06f3c5a68434728fca40671cdace8b18504d40df97c94b6d466eb7f17e9cf0df'),
  'Component Pouch': ('items.json',
                      '/item/507',
                      '9c6d8c73774f1376306e00bcc29c622306fafc0eb18dc7f1c362b8ffc0cd10e3'),
@@ -80,8 +80,8 @@ RECORDS.update({'Healing Word': ('spells/spells-xphb.json',
                 '/variantrule/127',
                 '972f129895ae4f5acf82e043872164d875bb14fddab5dafcf5f99f13c5aaf165'),
  'temporary hp': ('variantrules.json',
-                  '/variantrule/221',
-                  '55cf642e4a5abd0a34b240e3ef7bea23e92a66ee9af64102ff6b1c7285bd40de'),
+                 '/variantrule/221',
+                 '55cf642e4a5abd0a34b240e3ef7bea23e92a66ee9af64102ff6b1c7285bd40de'),
  'death save': ('variantrules.json',
                 '/variantrule/51',
                 '96ad215af82efc0897e5126ee5fa0929955979e5156a266ade6438ccbb76cc55'),
@@ -107,9 +107,7 @@ RECORDS.update({'Healing Word': ('spells/spells-xphb.json',
                  '/item/646',
                  '7c7cbc4e9d8175340fa0add1b6c1c94409545e9c8f31a681a6de89beb6808191'),
  'Dash': ('actions.json', '/action/6', '321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc'),
- 'Disengage': ('actions.json',
-               '/action/9',
-               'db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589'),
+ 'Disengage': ('actions.json', '/action/9', 'db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589'),
  'Help': ('actions.json', '/action/21', 'de4ece3fff7adf4f0b08a4ee6f16168d3c563c1344c17e76ca622567e82e5c88'),
  'Prone': ('conditionsdiseases.json',
            '/condition/23',
@@ -140,7 +138,7 @@ def sources():
         ac = m['ac'][0]
         monsters[k] = dict(name=m['name'], source=m['source'], hp=m['hp']['average'],
                            ac=10 if k == 'guide' else ac if isinstance(ac, int) else ac['ac'],
-                           init=(m['dex']-10)//2, speed=m['speed']['walk'], strength=m['str'],
+                           init=(m['dex']-10)//2, speed=m['speed']['walk'], strength=m['str'], size=m['size'][0],
                            dex=(m['dex']-10)//2, sourceRef=refs[k]['ref'], type=m['type']['type'] if isinstance(m['type'], dict) else m['type'],
                            cr=float(Fraction(m['cr'])),
                            save=[int(m.get('save', {}).get(a, (m[a]-10)//2)) for a in ('str','dex','con','int','wis','cha')])
@@ -151,8 +149,18 @@ def sources():
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('ambush.mjs', 'ambush_turns.mjs', 'ambush_policy.mjs', 'objectives.mjs', 'card_contracts.mjs'):
+    for name in ('ambush.mjs', 'ambush_turns.mjs', 'ambush_policy.mjs', 'ambush_transport.mjs',
+                 'objectives.mjs', 'card_contracts.mjs'):
         shutil.copyfile(HERE/name, adv/name)
+    path = adv/'ambush_turns.mjs'
+    b = once(path.read_bytes(), b'sourceStatus,lightUntil,policy,held,position}',
+             b'sourceStatus,lightUntil,policy,held,position,bearers}')
+    b = once(b, b"'horse1','horse2'].map(id=>{", b"'horse1','horse2'].filter(id=>bearers!==false||!id.startsWith('bearer')).map(id=>{")
+    b = once(b, b'    return {id,m,...fullHealth(m.hp),p:{hp:m.hp,cls:',
+             b"    const injured=bearers==='injured'&&id==='bearer2';\n"
+             b'    return {id,m,...fullHealth(injured?1:m.hp),incapacitated:injured,p:{hp:m.hp,cls:')
+    path.write_bytes(once(b, b"'tests/adventure_ambush_healing.mjs'];",
+                          b"'tests/adventure_ambush_healing.mjs','tests/adventure_ambush_transport.mjs'];"))
     path = dest/packet['combatPath']
     b = ritual.port(path.read_bytes())
     b = once(b, b'?1:0);\n    const alert=', b'?1:(o.surprised?.(i)?-1:0));\n    const alert=')

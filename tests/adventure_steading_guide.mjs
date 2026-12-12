@@ -90,15 +90,17 @@ function complete() {
 }
 function fall() {
   const t=openSteadingGuide({seed:1}); enter(t); sendScout(t);
-  until(t,()=>!t.player.active());
-  const h=history(t), slip=h.find(e=>e.action==='D33 shim gives way');
+  const h=history(t);
+  until(t,()=>h.some(e=>e.action==='D33 shim gives way'));
+  const slip=h.find(e=>e.action==='D33 shim gives way');
   assert(slip && slip.to[2]===slip.from[2]-30 && slip.lid==='snapped-shut');
   assert(h.some(e=>e.placementCheck && !e.placementCheck.passed && e.at<slip.at));
   for (const type of ['bludgeoning','piercing','poison']) assert(h.some(e=>e.type===type && e.at===slip.at && e.action==='damage'));
   assert(state(t).forces.every(x=>x.halted));
   assert.equal(stock(t).inspect(MAP).holder,null);
   assert.equal(state(t).mapReceipt,null);
-  assert(state(t).material.some(x=>x.reason.includes('escape from the closed 30-foot pit')));
+  assert(state(t).material.some(x=>x.reason.includes('remains in the closed 30-foot pit')));
+  assert(!t.referee.registry.doors.get('pit-cover').open);
   clean(t);
 }
 function variants() {

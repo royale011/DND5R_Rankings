@@ -10,6 +10,7 @@ from . import party_battle_edition as party, ritual_edition as ritual
 from .live_pilot import HERE, ROOT, encode, refresh_runtime_manifests, sha, tree
 from .native_edition import once
 from .command_rules import command_source
+from .fungi_gift_rules import PROJECT_REFS
 
 CLASSES = ('Wizard', 'Cleric', 'Warlock', 'Rogue')
 CHOICES = {'Wizard': ('Ray of Frost', 'Mage Hand', 'Minor Illusion'),
@@ -125,11 +126,11 @@ RECORDS.update({'interaction': ('book/book-xphb.json',
                   '/spell/96',
                   '8d2dc342103b5a1ff9feca40a7cd54b09b5e7985cd17330c5b1701330b237415'),
  'Find Familiar': ('spells/spells-xphb.json',
-                   '/spell/135',
-                   'f00c4664c5e37c142b404cecd085b33dcf0ec78b6a06bb29e9fbffb6b84ce3bb'),
+                  '/spell/135',
+                  'f00c4664c5e37c142b404cecd085b33dcf0ec78b6a06bb29e9fbffb6b84ce3bb'),
  'Mage Armor': ('spells/spells-xphb.json',
-                '/spell/216',
-                '2f279cbeb120b134c4a29ad92ccc97a127cf933dd1cef433423d4b9503d85bab')})
+                 '/spell/216',
+                 '2f279cbeb120b134c4a29ad92ccc97a127cf933dd1cef433423d4b9503d85bab')})
 
 RECORDS['shield-handling'] = ('book/book-xphb.json', '/bookData/0/data/6/entries/4', '4549f7770d231a454ac4c5836de02fcb742a6f0da0af9cd8fa763d1e39a33546')
 
@@ -159,7 +160,7 @@ def sources():
                 range=row['range'].get('distance', {}).get('amount', 5),
                 channel={'action':'main','bonus':'bonus','reaction':'reaction'}.get(row['time'][0]['unit'],'exclusive'))
         if key in {'crowbar', 'Shortbow', 'Rapier', 'Arrows (20)', 'Component Pouch',
-                   'Breastplate', 'Chain Shirt', 'Leather Armor', 'Shield'}:
+                    'Breastplate', 'Chain Shirt', 'Leather Armor', 'Shield'}:
             gear[key] = dict(sourceRef=refs[key]['ref'], cp=row['value'], ac=row.get('ac'))
         if key in ('Fume Drake', 'Fire Snake'):
             ac = row['ac'][0]
@@ -175,7 +176,7 @@ def sources():
                 if not match:
                     raise ValueError('unreviewed Fume Drake recharge tag')
                 monsters[key]['recharge'] = int(match[1] or 6)
-    return dict(refs=refs, monsters=monsters, gear=gear, spells=spells, commandSource=command_source())
+    return dict(refs=refs, projectRefs=PROJECT_REFS, monsters=monsters, gear=gear, spells=spells, commandSource=command_source())
 
 
 def qualify(packet, data, picks):
@@ -197,11 +198,11 @@ def qualify(packet, data, picks):
                 if data['gear'][armor]['ac'] + dex + bonus != p['ac']:
                     raise ValueError(f'Seagrow loan AC differs from selection: {pick}')
             qualified[pick] = dict(profileRef=sel['sourceId'], profileSha256=PROFILES[cls][lv-1], armor=armor,
-                                   shield=shield, bookRef=next((f['sourceId'] for f in sel['classFeatures']
-                                       if cls == 'Wizard' and f['name'] == 'Spellcasting'), None),
-                                   originRefs=[data['refs'][k]['ref'] for k in ('Human', 'Skilled')],
-                                   classRefs=[f['sourceId'] for f in sel['classFeatures']],
-                                   types=['fire', 'poison', 'piercing', 'bludgeoning'], modifiers=[])
+                                    shield=shield, bookRef=next((f['sourceId'] for f in sel['classFeatures']
+                                        if cls == 'Wizard' and f['name'] == 'Spellcasting'), None),
+                                    originRefs=[data['refs'][k]['ref'] for k in ('Human', 'Skilled')],
+                                    classRefs=[f['sourceId'] for f in sel['classFeatures']],
+                                    types=['fire', 'poison', 'piercing', 'bludgeoning'], modifiers=[])
     return qualified
 
 
@@ -214,7 +215,7 @@ def bind_fungi_focus(packet, data, qualified):
                               for f in sel['classFeatures']):
             raise ValueError('unbound Wizard spellbook focus origin')
         profile['wizardFocusGrants'] = [gid for gid, rule in sel['rules'].items() if wizard and
-                                        rule.get('basis') in ('spellbook', 'wizard-ritual', 'class-cantrip')]
+                                         rule.get('basis') in ('spellbook', 'wizard-ritual', 'class-cantrip')]
     return qualified
 
 
@@ -243,7 +244,7 @@ def combat_port(combat):
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('fungi.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs', 'command_effects.mjs'):
+    for name in ('fungi.mjs', 'fungi_gift.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs', 'command_effects.mjs'):
         shutil.copyfile(HERE/name, adv/name)
     combat = dest/packet['combatPath']
     combat.write_bytes(combat_port(combat.read_bytes()))
@@ -260,14 +261,18 @@ def install(dest, packet):
     b = once(b, b'actors:party.actors.map((m,i)=>({id:m.id,identity:m.identity,zone:members[i].zone,io:m.io})),',
              b'actors:[...party.actors.map((m,i)=>({id:m.id,identity:m.identity,zone:members[i].zone,io:m.io})),...(npcRegistry?.actors??[])],')
     b = once(b, b'[armorAdapter(party),...(scene.adapters??[])]', b'[armorAdapter(party),...(npcRegistry?.adapters??[]),...(scene.adapters??[])]')
+    b = once(b, b"'rest overlaps an occupied channel');return original(...args);",
+             b"""'rest overlaps an occupied channel');
+      if(method!=='apply')fungi?.restAllowed(args[0],method==='begin'?args[1]:'long');
+      return original(...args);""")
     n.write_bytes(b+b"\nimport {fungiRegistry} from './fungi_turns.mjs';\n")
     n = adv/'session.mjs'
     n.write_bytes(once(n.read_bytes(), b'this.#verification.groups.npc.includes(actorId) &&',
-                       b'''(this.#verification.groups.npc.includes(actorId) ||
+                        b'''(this.#verification.groups.npc.includes(actorId) ||
         this.#verification.groups.party[q.boundary.index] === actorId && payment?.timing==='native-own-turn') &&'''))
     n = adv/'battle_clock.mjs'
     n.write_bytes(once(n.read_bytes(), b'positions.find(p=>p.id===m.id)?.at===zone',
-                       b'(npc?.partyPosition ? npc.partyPosition(m.id,positions) : positions.find(p=>p.id===m.id)?.at===zone)'))
+                        b'(npc?.partyPosition ? npc.partyPosition(m.id,positions) : positions.find(p=>p.id===m.id)?.at===zone)'))
     n = adv/'native_payments.mjs'
     n.write_bytes(once(n.read_bytes(), b'hp:a.hp,maxHp:a.p.hp,', b'hp:a.hp,maxHp:a.p.hp,prone:!!a.prone,'))
 
@@ -278,7 +283,7 @@ def build(work):
     all_picks = sum(picks.values(), [])
     data = sources()
     base = party.build(work, all_picks, cantrip_choices={p: [n+'|XPHB' for n in CHOICES[p.split(':')[0]]]
-                       for p in all_picks if p.split(':')[0] in CHOICES})
+                        for p in all_picks if p.split(':')[0] in CHOICES})
     frozen = tree(base)
     packet = json.loads((base/'packet.json').read_bytes())
     data.update(picks=picks, qualified=bind_fungi_focus(packet, data, qualify(packet, data, picks)), base=base.name, producer=sha(Path(__file__).read_bytes()))

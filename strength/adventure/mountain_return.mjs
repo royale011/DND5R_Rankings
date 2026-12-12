@@ -93,6 +93,27 @@ export function bindReturn(c) {
       }
     }
   }
+  // The printed Orc has a reason to clear the aperture: close and bar the
+  // door. Use the Attack action's Shove, not a pick-up, damage roll, or move
+  // by the patient. Bind only a straight, unobstructed push along this door's
+  // central passage; no diagonal placements or dragging corpses are assumed.
+  function doorwayShove(r,i) {
+    const a=day.party[i],from=pcPoint(i),reach=distance(r.point,from);
+    if(!door.open||a.dead||a.hp!==0||!a.prone||hasLoad(i)||carrier(i)!==undefined||
+       reach>5+1e-8||from[0]>=r.point[0]||from[1]!==0||r.point[1]!==0||r.point[2]!==0)return null;
+    const path=Array.from({length:10},(_,step)=>point(from[0]-(step+1)/2,0));
+    if(path.some(p=>ids.some((_,j)=>j!==i&&pcOverlaps(j,p,pcHeight(i)))||
+      rows.some(o=>o.e.hp>0&&['ramp','fort','secret-route'].includes(o.zone)&&c.npcOverlaps(o,p,pcHeight(i)))))return null;
+    return ()=>{
+      // Unconscious automatically fails Strength/Dexterity saves. Both
+      // combatants are Medium; a shove does not require a free hand.
+      lane[i]=0;
+      for(const p of path)c.relocate(i,pc[i],p[0]);
+      return {target:ids[i],from,point:pcPoint(i),path,feet:5,reach,mode:'forced-movement',
+        save:'Strength',automaticFailure:true,conditionRef:ref('Unconscious'),attackRef:ref('Attack'),
+        purpose:'clear aperture to close and bar',doorRef:ref('door')};
+    };
+  }
   // Declared local geometry: the area-5 firing line has no intervening door
   // once the actual reserves reach the mouth. No shooting through solid stone.
   const exposedReserve=r=>r.zone==='cave5'&&['reserve14','reserve11'].includes(r.role);
@@ -106,5 +127,5 @@ export function bindReturn(c) {
     const {i}=targets[0];
     guardAction(r,i,'reinforcement attack',r.e.m.name);
   }
-  return {carrier,hasLoad,passengers,followers,speed,moveRate,observeOwn,observeAlly,drop,checkLoads,support,sync,returned,exposedReserve,reserveAttack};
+  return {carrier,hasLoad,passengers,followers,speed,moveRate,observeOwn,observeAlly,drop,checkLoads,support,sync,returned,doorwayShove,exposedReserve,reserveAttack};
 }

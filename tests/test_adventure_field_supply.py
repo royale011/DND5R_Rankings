@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -20,7 +21,7 @@ class FieldSupply(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             script = ('from strength.adventure.field_edition import build; import sys; '
                       'print(build(sys.argv[1],sys.argv[2:]))')
-            out = Path(subprocess.check_output(['python', '-B', '-c', script, work, *picks],
+            out = Path(subprocess.check_output([sys.executable, '-B', '-c', script, work, *picks],
                                               cwd=ROOT, env=env, text=True, timeout=150).strip().splitlines()[-1])
             data = json.loads((out/'adventure/field.json').read_bytes())
             self.assertEqual(data['civilRules'], field_supply.evidence())

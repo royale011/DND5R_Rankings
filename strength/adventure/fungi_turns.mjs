@@ -6,20 +6,20 @@ import {attackRoll,healAmount} from './native-battle.mjs';
 import {chooseFungiAction,fungiCandidates,moveOffer,movementCost} from './fungi_policy.mjs';
 
 const binding=JSON.parse(readFileSync(new URL('./fungi-binding.json',import.meta.url)));
-export const ref=k=>binding.refs[k].ref;
+export const ref=k=>binding.refs[k]?.ref??binding.projectRefs[k];
 export const picks=binding.picks;
 export const selected=pick=>structuredClone(binding.qualified[pick]);
 export const loanItem=name=>structuredClone(binding.gear[name]);
-export const TEST=['tests/adventure_fungi.mjs','tests/adventure_command.mjs'];
+export const TEST=['tests/adventure_fungi.mjs','tests/adventure_fungi_gift.mjs','tests/adventure_command.mjs'];
 export const REF='project:1B-escorted-threshold-B6-v1';
 export const obs=(subject,field,value)=>({kind:'observed',subject,field,value});
 export const need=(x,m)=>{if(!x)throw Error(m);return x;};
 export const able=a=>!a.dead&&a.hp>0&&!a.incapacitated&&!a.special.incapacitated;
 const startPoints=[[0,-10],[5,-5],[0,10],[0,0]];
 const gap=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
-const step=(from,to,d)=>{const r=gap(from,to);return r<=d?to:from.map((x,i)=>x+(to[i]-x)*d/r);};
+const step=(a,b,d)=>{const r=gap(a,b);return r<=d?b:a.map((x,i)=>x+(b[i]-x)*d/r);};
 const near=(a,b,feet=5)=>gap(a,b)<=feet+1e-8;
-const B6='b6', VENT='vent', ROOM='b6-source', CLEAR='shatter-fire-crystal';
+const B6='b6', VENT='vent', ROOM='b6-source', CLEAR='shatter-fire-crystal', WORK='work-vent-blockage';
 const health=a=>({hp:a.hp,temp:a.temp,stable:a.stable,successes:a.successes,failures:a.failures,dead:a.dead,prone:!!a.prone});
 const part=(type,rolled,magical=false)=>({type,rolled,magical});
 
@@ -63,15 +63,17 @@ function pcInjury(m,dice,parts,critical){
       ruleRefs:['hit points','temporary hp','death save','unconscious','prone'].map(ref)}};
 }
 
-export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,command,equipment,onClear,sourceStatus}){
-  const ids=roster.map(m=>m.id),vent=[ventFeet,0];
+export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,command,equipment,onClear,sourceStatus,blockage}){
+  const ids=roster.map(m=>m.id),vent=[ventFeet,0],project=blockage==='project';
   const pc=startPoints.map(p=>[...p]), fume=day.lv===1?2:3;
   for(const m of roster)m.actor.prone=!!m.actor.prone;
-  let frame=null,projected=null,started=false,openedAt=null,lastRound=0,verifiedFinish=false;
+  let frame=null,projected=null,started=false,openedAt=null,lastRound=0,verifiedFinish=false,workDone=0;
+  const workName='Work Vent Blockage',clearName='Shatter Fire Crystal';
   const atVent=new Set(),candidateGaps=new Set(),fixtureNotes=[];
   const adapter=(id,sourceRef,observes)=>Object.freeze({id,edition,sourceRef,testRefs:TEST,observes,propose:()=>[]});
   const adapters=[adapter(ROOM,ref('B6'),['approach','air','light','obstruction','presence']),
     adapter(CLEAR,ref('crystal'),['obstruction','air','light','crystal']),
+    ...(project?[adapter(WORK,ref('two-action-blockage'),['work','obstruction','air','light','crystal'])]:[]),
     ...['Fume Drake','Fire Snake'].map(n=>adapter(n,ref(n),[]))];
   const world=(effects,detail,adapterId=ROOM)=>({adapterId,effects,detail});
   const entries=[...Array.from({length:fume},(_,i)=>['Fume Drake',`drake-${i+1}`,[15+i*5,[-10,5,15][i]],false]),
@@ -111,7 +113,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
     if(!equipment.hands(ids[i]).length)return;
     const q=equipment.drop(ids[i]);emit(q.effects,q.detail);
   }
-  const closeHostiles=(point,range=5)=>active().some(r=>near(r.xy,point,range));
+  const closeHostiles=(point,range=5)=>active().some(r=>near(point,r.xy,range));
   function note(detail,adapterId=ROOM){frame.events.push(world([],detail,adapterId));}
   function save(t,ability,dc){
     const modifier=t.e?t.e.m.save[ability]:day.party[t.i].p.save[ability];
@@ -134,7 +136,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
       const rule=e.m.immune.includes(p.type)?'immune':
         e.m.resist.includes('mundane')&&!p.magical&&['piercing','bludgeoning','slashing'].includes(p.type)?'resistant':
         e.m.vulnerable.includes(p.type)?'vulnerable':null;
-      return {...p,rule,applied:rule==='immune'?0:rule==='resistant'?Math.floor(p.rolled/2):rule==='vulnerable'?2*p.rolled:p.rolled};
+      return {...p,rule,applied:rule==='immune'?0:rule==='resistant'?Math.floor(p.rolled/2):rule==='vulnerable'?p.rolled*2:p.rolled};
     });
     const amount=applied.reduce((s,p)=>s+p.applied,0);
     e.hp=Math.max(0,hp-amount);
@@ -151,7 +153,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
     need(frame.boundary.kind==='turn'&&frame.boundary.index===index&&!frame.paid,'unbound or spent 1B own main');
     frame.paid=true;
     const detail=effect();
-    frame.events.push({adapterId:action==='Shatter Fire Crystal'?CLEAR:rows[index-16]?.name??ROOM,actorId:id,
+    frame.events.push({adapterId:action===clearName?CLEAR:action===workName?WORK:rows[index-16]?.name??ROOM,actorId:id,
       payment:{paid:true,claim:action,path,timing:'native-own-turn',cost:{main:1}},effects:observations,detail:{action,sourceRef:path,...detail}});
   }
   function enemyMove(r,t,distance){
@@ -159,13 +161,13 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
     const want=Math.min(limit,Math.max(0,gap(old,t.xy)-distance));
     if(want<=0||victims().some(p=>p.i!==undefined&&near(old,p.xy)))return;
     r.xy=step(old,t.xy,want);
-    note({action:'movement',actorId:r.id,from:old,to:r.xy,feet:want,limit});
+    note({action:'movement',actorId:r.id,from:old,to:r.xy,feet:gap(old,r.xy),limit});
   }
   function cone(apex,aim,point){
-    const d=gap(apex,aim);if(d===0)return false;
-    const ux=(aim[0]-apex[0])/d,uy=(aim[1]-apex[1])/d;
-    const x=point[0]-apex[0],y=point[1]-apex[1],long=x*ux+y*uy;
-    return long>0&&long<=15+1e-8&&Math.abs(x*uy-y*ux)<=long/2+1e-8;
+    const dx=aim[0]-apex[0],dy=aim[1]-apex[1],n=Math.hypot(dx,dy);
+    if(n===0)return false;
+    const x=point[0]-apex[0],y=point[1]-apex[1],long=(x*dx+y*dy)/n;
+    return long>0&&long<=15+1e-8&&Math.abs(x*dy-y*dx)/n<=long/2+1e-8;
   }
   function enemyTurn(_,e,round){
     const r=foeBy.get(e),index=16+rows.indexOf(r);
@@ -206,7 +208,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
           if(day.party[t.i].dead)break;
           const a=day.party[t.i],face=day.r.die(20),bonus=drake?4:3,ac=a.p.ac;
           const edge=a.hp<=0||a.prone?1:0,second=edge?day.r.die(20):null;
-          const final=edge?Math.max(face,second):face;
+          const final=second===null?face:Math.max(face,second);
           const hit=final===20||final!==1&&final+bonus>=ac,crit=hit&&(final===20||a.hp<=0),n=crit?2:1;
           const damage=hit?[part(type,day.r.sum(n,4)+(drake?2:1)),...(drake?[]:[part('fire',day.r.sum(n,6))])]:[];
           attacks.push({label,face:final,rolls:second===null?[face]:[face,second],edge,bonus,ac,hit,crit,...injury(t,damage,{critical:crit})});
@@ -252,7 +254,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
       speed:a.p.speed,movement:forTurn?frame.movement:0,main:forTurn&&!frame.paid,bonus:a.bonus,objectUsed:forTurn?frame.objectUsed:true,prone:!!a.prone,
       hands:equipment.hands(id),freeHands:equipment.freeHands(id),
       own:{hp:a.hp,slots:[...a.slots],slotTurn:!!a.slotTurn},
-      vent:{point:vent,condition:openedAt===null?'intact':'shattered'},
+      vent:{point:vent,condition:openedAt===null?'intact':'shattered',...(project&&{work:{done:workDone,required:2}})},
       allies:roster.map((m,j)=>({id:m.id,point:pc[j],canAct:able(m.actor),down:m.actor.hp<=0,dead:m.actor.dead,
         hands:equipment.hands(m.id),freeHands:equipment.freeHands(m.id)})),
       foes:active().map(r=>({id:r.id,name:r.name,point:r.xy})),items:equipment.items(id),spells:spellOptions(i),
@@ -320,16 +322,23 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
         damage:h?enemyDamage(t,[part(type,die.sum(h,name==='Eldritch Blast'?10:8),true)]):null};
     });
   }
-  function whack(i,d,join){
+  function workVent(i,d,join){
     const id=ids[i],reach=gap(pc[i],vent);
     need(openedAt===null&&reach<=5+1e-8&&equipment.canWhack(id,d.item),'no held qualifying weapon/tool at the crystal');
-    own(i,id,'Shatter Fire Crystal',ref('crystal'),()=>{
+    const finished=!project||workDone===1;
+    const effects=project?[obs('vent','work',finished?'second-action':'first-action')]:[];
+    if(finished)effects.push(obs('vent','obstruction','cleared'),obs('vent','crystal','shattered'),
+      obs('cave','air','clear'),obs('b6','light','bright-sunlight'));
+    own(i,id,project?workName:clearName,ref(project?'two-action-blockage':'crystal'),()=>{
+      const detail={tool:d.item,reach,weaponOrTool:ref(d.item),actionRule:ref('utilize'),point:pc[i],crystal:vent,
+        ...(d.item==='Shortbow'&&{improvisedWhackRule:ref('improvised')}),
+        ...(project&&{work:{done:++workDone,required:2}})};
+      if(!finished)return detail;
       const spawned=rows.filter(r=>r.e.dormant);for(const r of spawned)r.e.dormant=false;
       const hatchOrder=join();openedAt=frame.now;onClear(frame.now);
-      return {tool:d.item,reach,weaponOrTool:ref(d.item),actionRule:ref('utilize'),point:pc[i],crystal:vent,
-        ...(d.item==='Shortbow'&&{improvisedWhackRule:ref('improvised')}),
-        initiative:hatchOrder,hatched:spawned.map(r=>({id:r.id,initiative:r.e.order,sourceRef:r.e.m.sourceRef}))};
-    },[obs('vent','obstruction','cleared'),obs('vent','crystal','shattered'),obs('cave','air','clear'),obs('b6','light','bright-sunlight')]);
+      return {...detail,...(project&&{clearanceEffectsRef:ref('crystal')}),initiative:hatchOrder,
+        hatched:spawned.map(r=>({id:r.id,initiative:r.e.order,sourceRef:r.e.m.sourceRef}))};
+    },effects);
   }
   function pcTurn(_,i,round,foes,join){
     const id=ids[i],a=day.party[i];
@@ -353,7 +362,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
         emit(effects,{action:'approach',actorId:id,from:old,to:pc[i],feet:gap(old,pc[i]),movementCost:cost,spaceRuleRef:ref('creature-space'),speed:a.p.speed,
           movementAvailable:view.movement,remainingMovement:frame.movement,arrived});
       }else if(['draw','stow','take','give'].includes(decision.kind))manipulate(i,decision);
-      else if(decision.kind==='whack')whack(i,decision,join);
+      else if(decision.kind==='whack')workVent(i,decision,join);
       else if(decision.kind==='cast')executeCast(i,decision);
       else if(decision.kind==='attack')attack(i,decision);
       else throw Error('unbound player decision');
@@ -400,8 +409,7 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
           const i=frame.boundary.index,a=day.party[i];
           if(a.stable){a.successes=0;a.failures=0;}
           const after=health(a);
-          if(JSON.stringify(frame.down)!==JSON.stringify(after))note({action:'native-death-save',sourceRef:ref('death save'),
-            actorId:ids[i],before:frame.down,after});
+          if(JSON.stringify(frame.down)!==JSON.stringify(after))note({action:'native-death-save',sourceRef:ref('death save'),actorId:ids[i],before:frame.down,after});
         }
         const events=frame.events;frame=null;return events;
       }};

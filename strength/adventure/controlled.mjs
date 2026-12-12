@@ -30,7 +30,7 @@ const gaps={
   '0.1':'没有覆盖半伤题的所有防御来源',
   '0.3':'真实专注失效后不再生成虚构检定；单次救济物品和其他底盘未绑定',
   '1.1':'没有绑定所有保护血线和转移组合',
-  '1.2':'只执行实际备有 Heal 的解毒路径；麻痹、魅惑、震慑及其解除未接',
+  '1.2':'只核指定席本回合用法术解除中毒或魅惑；麻痹、震慑与其他手段未接',
   '1.3':'局部六伤位为同两名 PC 的三次实际医疗，不是原独立六人场和全道具池',
   '2.0':'只执行有路线或原地操作的 Halt；完整地形控制和替代动作未接',
   '2.1':'只执行多目标过隘；射手与物理隔断未接',
@@ -38,7 +38,7 @@ const gaps={
   '2.3':'间隔与已有专注已执行；并未覆盖持续地形、再部署和全部控制',
   '3.3':'已核单次受伤与实在专注；其他武器及戏法的逐击路径未接',
   '4.0':'已执行下一次攻击；额外攻击和触发补打来源未接',
-  '4.2':'没有三名同伴先攻增益／换位的完整绑定',
+  '4.2':'仅核隐形术、个人敏捷和实际掷骰；没有穷举预见术、先攻交换及其他来源',
   '5.2':'任意门不能从远端捞人；全队跨水、飞行及其他合法运送未接',
   '6.1':'缺证人／遥视的实际知识来源', '6.2':'缺译读、问询或回望的信息链',
   '7.2':'暗示之后的履约与证词核实未绑定', '7.3':'没有双向心灵交流与译文申报',
@@ -330,7 +330,7 @@ function open({level,subject,mode,seed,variant,quarter,holySymbol}) {
     hit(id,amount,cause);
   }
   if(quarter)for(const id of acting)inject(id,actor(id).p.hp-Math.ceil(actor(id).p.hp/4),'initial quarter-HP fixture');
-  return {roster,before,log,party,at:()=>now,actor,s,able,dice,emit,save,hit,pulse,round,elapsed,ac,cast,buff,warn,treat,
+  return {roster,before,log,party,at:()=>now,actor,s,able,dice,emit,save,hit,heal,pulse,round,elapsed,ac,cast,buff,warn,treat,
     react,focusBuff,strike,rollCheck,useMain,station,approach,distance,inject,acting,subject,mode,variant};
 }
 
@@ -344,12 +344,21 @@ function perform(w,task,option){
   const ok=(value,detail)=>reason(detail,value);
   const checkTurn=(person,action,skill,attr,DC,tag,options)=>w.useMain(person,action,{tag})&&w.rollCheck(person,skill,attr,DC,tag,options);
   const enemy=(x,lr=0)=>({x,lr,hp:[10,30,45,60][index],halt:false,hold:true});
-  function halt(e){
-    w.cast(care,'Command',{range:Math.abs(e.x-s(care).x),preserve:true,apply(){
-      const face=dice.die(20), resisted=face+[1,2,4,6][index]>=8+actor(care).p.pb+actor(care).p.prime;
-      if(!resisted&&e.lr){e.lr--;emit('legendary-resistance',{remaining:e.lr});}
-      else if(!resisted)e.halt=true;
-      emit('enemy-save',{spell:'Command',face,resisted,halt:e.halt});
+  function halt(...enemies){
+    const visible=enemies.filter(e=>Math.abs(e.x-s(care).x)<=rule('Command').row.range.distance.amount);
+    if(!visible.length)return;
+    const ranks=w.options(care,'Command','slot').map(q=>q.ticket.cost.rank);
+    const rank=ranks.find(n=>n>=visible.length)??ranks.at(-1);
+    if(!rank)return;
+    const chosen=visible.slice(0,rank),targets=chosen.map(e=>'opponent-'+enemies.indexOf(e));
+    w.cast(care,'Command',{targets,rank,range:Math.max(...chosen.map(e=>Math.abs(e.x-s(care).x))),preserve:true,apply(paid){
+      check(paid>=chosen.length,'insufficient Command rank');
+      for(const [i,e] of chosen.entries()){
+        const face=dice.die(20), resisted=face+[1,2,4,6][index]>=8+actor(care).p.pb+actor(care).p.prime;
+        if(!resisted&&e.lr){e.lr--;emit('legendary-resistance',{remaining:e.lr});}
+        else if(!resisted)e.halt=true;
+        emit('enemy-save',{spell:'Command',face,resisted,halt:e.halt,target:targets[i]});
+      }
     }});
   }
   function enemyCast(target,{components=true,x=origin()+30,spell='Magic Missile',after=()=>{}}={}){
@@ -428,10 +437,26 @@ function perform(w,task,option){
       return ok(patients.every(able),'同一次危险后两名原成员均可行动；未代办转移');
     }
     case '1.2': {
-      if(t!==1)return reason(gaps[scenario]);
-      s(patient).poisoned=true;
-      w.round({[care]:()=>w.treat(care,patient,false)});
-      return ok(!s(patient).poisoned,'是否实际解除中毒');
+      if(t!==1&&t!==3)return reason(gaps[scenario]);
+      if(!able(patient))return reason('该队员已经失能，本片段未处理复合状态');
+      const condition=t===1?'Poisoned':'Charmed', key=t===1?'poisoned':'charmed';
+      // One externally imposed, observable round. No hostile action or
+      // check against the source of Charm occurs in this window.
+      s(patient)[key]=true;
+      emit('condition-start',{patient,condition,source:rule(condition).ref});
+      w.round({[care]:()=>{
+        const methods=t===1?['Lesser Restoration','Heal']:['Greater Restoration'];
+        for(const spell of methods){
+          if(w.cast(care,spell,{target:patient,range:w.distance(care,patient),apply(rank){
+            if(spell==='Heal')w.heal(patient,70+10*(rank-6),spell);
+            s(patient)[key]=false;
+            emit('condition-removed',{patient,condition,spell});
+          }}))break;
+        }
+      }});
+      const removed=!s(patient)[key];
+      if(!removed){emit('condition-expired',{patient,condition});s(patient)[key]=false;}
+      return ok(removed,'在一轮症状自行消退前实际解除；没有花费的自然结束单独记录');
     }
     case '1.3': {
       const other=IDs.find(j=>j!==care&&j!==patient), cases=[];
@@ -447,7 +472,7 @@ function perform(w,task,option){
       const passes=branch===3?3:1, count=branch===1?[2,3,3,4][index]:1, deliveries=[];
       for(let j=0;j<passes;j++){
         const enemies=Array.from({length:count},(_,k)=>enemy(origin()+20+k*5));
-        w.round({[care]:()=>{for(const e of enemies)halt(e);}},()=>{
+        w.round({[care]:()=>halt(...enemies)},()=>{
           for(const e of enemies){if(!e.halt&&!alt)e.x+=30;e.delivered=!e.halt&&(alt||e.x>=origin()+50);}
           emit('enemy-delivery',{operation:alt?'stationary lever':'cross gate',positions:enemies.map(e=>e.x),delivered:enemies.map(e=>e.delivered)});
         });
@@ -518,6 +543,36 @@ function perform(w,task,option){
       }
       return ok(results.every(Boolean),'同一波压力下的真实联合结果，不乘各人边际率');
     }
+    case '4.2': {
+      const allies=IDs.filter(j=>j!==id);
+      if(structural&&w.mode==='independent')s(allies[2]).x=origin()+25;
+      if(alt)w.round({[id]:()=>{
+        const near=allies.filter(j=>able(j)&&w.distance(id,j)<=5);
+        const ranks=w.options(id,'Invisibility','slot').map(q=>q.ticket.cost.rank);
+        const rank=ranks.find(n=>n>near.length)??ranks.at(-1);
+        if(!near.length||!rank||actor(id).con)return;
+        const targets=near.slice(0,rank-1);
+        w.cast(id,'Invisibility',{targets,rank,range:Math.max(...targets.map(j=>w.distance(id,j))),preserve:true,
+          apply(paid){
+            check(paid>targets.length,'insufficient Invisibility rank');
+            actor(id).con='Invisibility';w.fillFocus(id,'Invisibility',targets,3600);
+          }});
+      }});
+      // Same first die in the paired reading. Do not reroll on a poor
+      // outcome. This fixture gives the opposing creature a tie.
+      const first=IDs.map(j=>({id:j,face:dice.die(20)})), opposition=dice.die(20)+2;
+      const order=first.map(({id:j,face})=>{
+        const a=actor(j), mod=a.p.stat[1]-2*a.exhaust, edge=w.focusBuff(j,'Invisibility');
+        const second=edge?dice.die(20):null;
+        return {id:j,able:able(j),face,second,mod,before:face+mod,total:Math.max(face,second??face)+mod};
+      });
+      const changed=order.filter(o=>o.id!==id&&o.able&&o.before<=opposition&&o.total>opposition).map(o=>o.id);
+      emit('initiative',{order,opposition,changed,source:rule('Initiative').ref,advantage:rule('Invisible').ref});
+      if(actor(id).con==='Invisibility'){
+        actor(id).con='';s(id).focus=null;emit('end-concentration',{id,spell:'Invisibility'});
+      }
+      return ok(changed.length>0,'同伴中有几人由后手变为先手；同骰子核对，先攻后自愿结束本次隐形术');
+    }
     case '4.3': {
       const ally=IDs.find(j=>j!==care), outcomes=[];
       for(let i=0;i<3;i++)w.round({[care]:()=>w.buff(care,'Guidance',[ally],'Investigation')},()=>{
@@ -536,6 +591,13 @@ function perform(w,task,option){
     case '5.1': case '5.2': {
       const ally=IDs.find(j=>j!==id), x=origin()+[35,50,80,100][index];
       if(w.mode==='independent'&&branch===2)s(ally).x=origin()+60;
+      if(branch===2&&alt)w.round({[id]:()=>{
+        const terrain=structural?2:1;
+        if(!w.walk(id,s(ally).x,terrain)&&w.useMain(id,'Dash')){
+          s(id).move+=Math.max(0,actor(id).p.speed-5*actor(id).exhaust);
+          w.walk(id,s(ally).x,terrain);
+        }
+      }});
       w.round({[id]:()=>w.cast(id,'Dimension Door',{target:ally,range:Math.abs(x-origin()),
         valid:able(ally)&&w.distance(id,ally)<=5,apply(){
           s(id).x=s(ally).x=x;emit('arrival',{ids:[id,ally],x,spell:'Dimension Door'});
@@ -564,9 +626,21 @@ function perform(w,task,option){
       return ok(accepted.length===count,'逐位当事人接受，不代作第二人的同意');
     }
     case '8.0': case '8.1': {
-      // Local audible passage, NOT the Hide action or automatic Invisible.
-      const successes=IDs.filter(by=>w.rollCheck(by,'Stealth',1,dc,'pass shared corridor'));
-      emit('passage',{successes});return ok(successes.length>=(branch===1?4:2),'四名实有人物，各自通过听觉警戒');
+      // The caster starts beyond audible range. The declared landing zone
+      // has room for two. No roll is waived for a person left at the entry.
+      const bypass=new Set(), destination=origin()+180;
+      if(alt)w.round({[id]:()=>{
+        const ally=IDs.find(j=>j!==id&&able(j)&&w.distance(id,j)<=5);
+        const knownLanding=structural?null:destination;
+        emit('prior-survey',{id,knownLanding});
+        if(!ally||knownLanding===null)return;
+        w.cast(id,'Dimension Door',{target:ally,targets:[id,ally],range:180,apply(){
+          for(const j of [id,ally]){s(j).x=destination;bypass.add(j);}
+          emit('arrival',{ids:[id,ally],x:destination,spell:'Dimension Door'});
+        }});
+      }});
+      const successes=IDs.filter(by=>bypass.has(by)||w.rollCheck(by,'Stealth',1,dc,'pass shared corridor'));
+      emit('passage',{successes,bypass:[...bypass]});return ok(successes.length>=(branch===1?4:2),'实际绕过听哨的人另计，剩余队员逐人检定');
     }
     case '8.3': case '9.0': case '9.3': {
       let done=false;
@@ -606,7 +680,7 @@ export function runControlled({level=1,subject='Wizard',mode='independent',seed=
   const joint=mode==='joint'?open({...opts,quarter:true}):null;
   const receipts=wanted.map(task=>{
     const scenario=`${task.axis}.${task.branch}`, options=arm==='both'&&mode==='independent'&&
-      ['0.0','0.1','0.2','1.0','2.0','2.1','2.2','2.3','3.0','4.0','4.1','5.0','5.3','7.0','10.2'].includes(scenario)
+      ['0.0','0.1','0.2','1.0','2.0','2.1','2.2','2.3','3.0','4.0','4.1','4.2','5.0','5.2','8.0','8.1','5.3','7.0','10.2'].includes(scenario)
       ?['primary','alternate']:[arm==='alternate'?'alternate':'primary'];
     const outcomes=options.map(option=>{
       const w=joint??open({...opts,quarter:['0.0','0.1'].includes(scenario)}), start=w.log.length;
