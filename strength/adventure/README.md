@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+- [九个法师子职的法术书与普通准备](school_books.md)追查已选法术、学派赠送与重复占用的名额。
+
 - [任务交付与同级候选](mission_checks.md)核对五道日程、实地侦察和换备。另有[7、8 级逐人对照](../../docs/work-notes/adventure-policy-evidence/missions-20261213/people.csv)。
 
 - [新版队友与任务分工](companion_roles.md)按谁能完成目标选择主要读数，另行复核原日程的队伍差异。

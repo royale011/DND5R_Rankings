@@ -1,10 +1,4 @@
 {
-  "scope": "Local offline regression of the public source copy. No rating release.",
-  "rankingEligible": false,
-  "totals": {
-    "standaloneNode": 139,
-    "python": 751
-  },
   "tests": {
     "tests/adventure-casting.test.mjs": {
       "tests": 4,
@@ -538,6 +532,14 @@
       "tests": 2,
       "sha256": "69494dbb3a5cc803a1b05953ec8e94ef7c168a81c525417e9d9d6bb49d796a4f"
     },
+    "tests/test_adventure_school_capacity.py": {
+      "tests": 3,
+      "sha256": "297a27942a28e108b21cdb6c2c277d033814a11047b6be2003bc011934d20f10"
+    },
+    "tests/test_adventure_school_growth.py": {
+      "tests": 7,
+      "sha256": "b5fdc2304c20ce99b288e7380071118e7c4964e8f897fd1bd9eed0afd2258981"
+    },
     "tests/test_adventure_sheet_lineage.py": {
       "tests": 5,
       "sha256": "15a20bc4ed89e64563546df32f74b52b50f769c1079ac9b4abba2f81672c6814"
@@ -815,5 +817,11 @@
       "sha256": "fe4e1465f9a4616d83a077cddd5af2bb27eb0a09ba161e8b6a0af6f26f8e47c5"
     }
   },
+  "totals": {
+    "standaloneNode": 139,
+    "python": 761
+  },
+  "scope": "Public offline regression plus the three capacity tests. No changes to ratings.",
+  "rankingEligible": false,
   "skillBundles": 4
 }
