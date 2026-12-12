@@ -1,0 +1,28 @@
+{
+  "extraChapter": [
+    ["hopeless", "/adventureData/0/data/3/entries/1/entries/7/entries/1", "fb609170a6324a9608552c081c632055318b38b9467abb8e99199f706170370d"],
+    ["sigil", "/adventureData/0/data/3/entries/1/entries/7/entries/2", "4d47151269601cc1dd69d979182f373c32049d4051f8e087b02d6a20f036b1eb"],
+    ["remarkable", "/adventureData/0/data/3/entries/1/entries/7/entries/4", "68a5778976e5f1c75d88d9e327bd55f0fa1b9fb5b4381837ba64fb90545c616a"],
+    ["sacrifice", "/adventureData/0/data/3/entries/1/entries/7/entries/5", "10d3bd391017171399fe52ad709b692142d118783ad7196d98351e93f16952bd"]
+  ],
+  "documents": {
+    "5etools-src/data/spells/spells-xphb.json": {
+      "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+      "pins": [
+        ["shift", "/spell/261", "5f022c21f84327f20f22460924e1a5242e4db16364ad6c6c2c213f7892fcfbc9"],
+        ["wish", "/spell/384", "e4ec2d1164e5b6d5d0d049ecd2ac2c2977c8dc9b8134ce83ca4c31bb380b8d61"],
+        ["gate", "/spell/157", "28d99f69572c29ed55c8ae0e85dd8c7fcb21dc1484e9b3c8b09a7246f7b8ef4a"],
+        ["teleport", "/spell/350", "97247c2523e710db51eed7ee2d7b964cf242d6d48506cc05c12cee175e45e1bc"]
+      ]
+    },
+    "5etools-src/data/book/book-xphb.json": {
+      "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+      "pins": [
+        ["communicating", "/bookData/0/data/1/entries/16/entries/2/entries/3/entries/2", "e012cd5ac51554498b2d79f43d28096c2baec18a6ada7fefd14adb8dad45349a"],
+        ["movement", "/bookData/0/data/1/entries/16/entries/3", "b0799c41b6b10736715e93e7bbb64fee5eaddeb027c5e9589b357886613f26b1"],
+        ["difficultTerrain", "/bookData/0/data/1/entries/16/entries/3/entries/5", "5419f3aa903c6a4529d59073a776a3bb76d685ea12567abd119ceda1fc86c158"],
+        ["components", "/bookData/0/data/7/entries/3/entries/6", "81bb378336a9b1c43a42d1772ef457958b9ac7e201b342634fb38c82e6d3675f"]
+      ]
+    }
+  }
+}

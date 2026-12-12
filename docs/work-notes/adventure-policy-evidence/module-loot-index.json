@@ -1,0 +1,1258 @@
+{
+  "schema": 1,
+  "producerSha256": "f345aa65ac07186319633532c76dceb40e2c37c5f44ba13788f41a96795acbda",
+  "scope": "source-discovery-only",
+  "executionBound": false,
+  "rankingEligible": false,
+  "cards": {
+    "path": "docs/work-notes/tier-adventure-days/cards.json",
+    "sha256": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "version": "tier-days-design-1"
+  },
+  "searchTerms": "spell\\s*books?|spell\\s*scrolls?|scrolls?\\s+(?:of|containing)|grimoire|copy.{0,50}spell|spells?.{0,50}cop(?:y|ied)",
+  "cases": [
+    {
+      "card": "1A",
+      "characterLevel": null,
+      "book": "pabtso",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-pabtso.json",
+      "documentSha256": "4972561af69c0de580eead6c4dda6fc8e4ba1253fdb54fcfcfd1217ca58f82ee",
+      "chapter": 1,
+      "chapterName": "Chapter 1: A Dangerous Journey",
+      "anchor": "Goblin Ambush",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/6/entries/4",
+          "ancestors": [
+            "Chapter 1: A Dangerous Journey",
+            "The Road to Phandalin",
+            "Goblin Ambush"
+          ],
+          "objectSha256": "b79f240c8df5db15627c3350c627d9f2f76f6e0ef01d8d0c58c6545eb2aa12d2"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "1B",
+      "characterLevel": null,
+      "book": "dosi",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-dosi.json",
+      "documentSha256": "ce2ca753646762c9caca9428c2b0cafc095a9dca9582d1c16db588f714297246",
+      "chapter": 2,
+      "chapterName": "Chapter 2: Seagrow Caves",
+      "anchor": "Interacting with Myconids",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/2/entries/3/entries/5",
+          "ancestors": [
+            "Chapter 2: Seagrow Caves",
+            "Running This Chapter",
+            "Interacting with Myconids"
+          ],
+          "objectSha256": "d018c662f2d90117fbc248c59b075234710d80ca25d7718c2902bd392d62449e"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "1C",
+      "characterLevel": null,
+      "book": "kftgv",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-kftgv.json",
+      "documentSha256": "5e2bbe57fc22f0bd6153b4050748d03d8c14a4731688b68a645ae2f8f233ecc8",
+      "chapter": 1,
+      "chapterName": "The Murkmire Malevolence",
+      "anchor": "The Clock Is Ticking",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/5/entries/5",
+          "ancestors": [
+            "The Murkmire Malevolence",
+            "A Cry for Help",
+            "The Clock Is Ticking"
+          ],
+          "objectSha256": "698694c2fceefec08825a19127f0c01cc2df7fb5dd507e12b13f8cd3bc8bcec7"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "1D",
+      "characterLevel": null,
+      "book": "hotdq",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-hotdq.json",
+      "documentSha256": "a7f21ce0f862a1588c8e57774243007833b76d0e77ee33f83383dabcc1e84baa",
+      "chapter": 1,
+      "chapterName": "Chapter 1: Greenest in Flames",
+      "anchor": "Sanctuary",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/8/entries/9",
+          "ancestors": [
+            "Chapter 1: Greenest in Flames",
+            "Missions",
+            "Sanctuary"
+          ],
+          "objectSha256": "0e7522f893d22caf62dfa0d7fbe4dfee12babbffb9cbe08f4ad2c5fda584ce61"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "1E",
+      "characterLevel": null,
+      "book": "tftyp-tfof",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-tfof.json",
+      "documentSha256": "7b30ac4074b7028c011a2ac46fa9dda1ea3d66f8a10cc7a9ebcaf41590cda87c",
+      "chapter": 1,
+      "chapterName": "The Forge of Fury",
+      "anchor": "The Mountain Door",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/7",
+          "ancestors": [
+            "The Forge of Fury",
+            "The Mountain Door"
+          ],
+          "objectSha256": "4a81f70bc9122df637d78aec4df576bc83dd2c34f503657cab36540529cce696"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/10/entries/14/entries/3/entries/1",
+          "ancestors": [
+            "The Forge of Fury",
+            "The Foundry",
+            "42. Desecrated Shrine",
+            "Treasure"
+          ],
+          "objectSha256": "e2deb984cf0389cc68126f35cfc049acb7ee28c6ea17ab8e6383e5963d893615",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/10/entries/14/entries/3/entries/1/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/10/entries/21/entries/2/entries/2",
+          "ancestors": [
+            "The Forge of Fury",
+            "The Foundry",
+            "49. Idalla's Den",
+            "Treasure"
+          ],
+          "objectSha256": "6a6d7772988801ca5cd1ee3f28bc2c9917d1635303c8cce5fd7c43f7491f892e",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/10/entries/21/entries/2/entries/2/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "2A",
+      "characterLevel": null,
+      "book": "skt",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-skt.json",
+      "documentSha256": "e611a27241452328236a6067f8c7ded674abf7e3ec6f699fa188168e72bc54dd",
+      "chapter": 2,
+      "chapterName": "Chapter 2: Rumblings",
+      "anchor": "Attack on Triboar",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/2/entries/5/entries/5",
+          "ancestors": [
+            "Chapter 2: Rumblings",
+            "Triboar",
+            "Attack on Triboar"
+          ],
+          "objectSha256": "1655317e52e9182b5411595e855e027514209b60d74fdea5ff0a9f6a703bb694"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/2/entries/4/entries/9/entries/1/entries/7",
+          "ancestors": [
+            "Chapter 2: Rumblings",
+            "Goldenfields",
+            "Goldenfields Quests",
+            "Shalvus Martholio's Quest",
+            "Treasure"
+          ],
+          "objectSha256": "44ec2928639a8bd05ffb09c70589926b316c415bc9eceeb3b14244b36f343c20",
+          "textPointers": [
+            "/adventureData/0/data/2/entries/4/entries/9/entries/1/entries/7/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/2/entries/5/entries/6/entries/1/entries/3",
+          "ancestors": [
+            "Chapter 2: Rumblings",
+            "Triboar",
+            "Triboar Quests",
+            "Darathra Shendrel's Quest",
+            "Treasure"
+          ],
+          "objectSha256": "9587ac1deb45a492b3e0bcdabcb9ac6c8828854cb1d482ab9105219d8e253231",
+          "textPointers": [
+            "/adventureData/0/data/2/entries/5/entries/6/entries/1/entries/3/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "2B",
+      "characterLevel": null,
+      "book": "kftgv",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-kftgv.json",
+      "documentSha256": "5e2bbe57fc22f0bd6153b4050748d03d8c14a4731688b68a645ae2f8f233ecc8",
+      "chapter": 5,
+      "chapterName": "Tockworth's Clockworks",
+      "anchor": "Planning the Heist",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/5/entries/8",
+          "ancestors": [
+            "Tockworth's Clockworks",
+            "Planning the Heist"
+          ],
+          "objectSha256": "74a9bb4830a3266b4d2f5d967c2c84c9e77c7908f8b3a7a621404ac8542fe938"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/5/entries/10/entries/3/entries/1/entries/4",
+          "ancestors": [
+            "Tockworth's Clockworks",
+            "Little Lockford Locations",
+            "Halfway Isle (Area L3)",
+            "L3. Abbey of the Deep Brother",
+            "Abbot Kavoda"
+          ],
+          "objectSha256": "cdfd55c7d1aaf3b98321aea2521db76759742af17d7a81928c0a9d4db47dcd35",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/10/entries/3/entries/1/entries/4/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/10/entries/6/entries/6/entries/5",
+          "ancestors": [
+            "Tockworth's Clockworks",
+            "Little Lockford Locations",
+            "Cavemouth (Areas L10–L11)",
+            "L11: Warehouse 6",
+            "Ignus Flint"
+          ],
+          "objectSha256": "33252a8caf0bee7574f7dd887bc49800029cb8e24e41cc98aafbf8e356f532e5",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/10/entries/6/entries/6/entries/5/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "2C",
+      "characterLevel": null,
+      "book": "jttrc",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-jttrc.json",
+      "documentSha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e",
+      "chapter": 6,
+      "chapterName": "Sins of Our Elders",
+      "anchor": "Gwishin of Dae Won-Ha",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/6/entries/3/entries/2/entries/2",
+          "ancestors": [
+            "Sins of Our Elders",
+            "Cycle of Dread",
+            "Gwishin",
+            "Gwishin of Dae Won-Ha"
+          ],
+          "objectSha256": "f4879c0c225a3b829da5ee146f0276495d8649fbd7ac2e8d53f2524e948da06d"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "2D",
+      "characterLevel": null,
+      "book": "drde-bts",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-drde-bts.json",
+      "documentSha256": "4563cbe64763337da14ddfbf48b2ae1a2ce96eb93680bd4b10ffad3f40e048e2",
+      "chapter": 1,
+      "chapterName": "Before the Storm",
+      "anchor": "Rescue the Villagers",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/5/entries/4",
+          "ancestors": [
+            "Before the Storm",
+            "Beginning the Adventure",
+            "Rescue the Villagers"
+          ],
+          "objectSha256": "48be8ec781b1152f73b8742dc37f6330516449709696837c9edaffe6efb5ba9a"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "2E",
+      "characterLevel": null,
+      "book": "tftyp-dit",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-dit.json",
+      "documentSha256": "31d30138014761ffc0d1949f07ed12c49353960b6eccde9b7e22f4f2af8f5a24",
+      "chapter": 1,
+      "chapterName": "Dead in Thay",
+      "anchor": "Alert Level",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/5/entries/6/entries/3",
+          "ancestors": [
+            "Dead in Thay",
+            "The Doomvault",
+            "Resting",
+            "Alert Level"
+          ],
+          "objectSha256": "a9384d704d60ba8a22ef93a44f1d12d7b464478d26b9e812f8f5aa2d1f003a98"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/5/entries/6",
+          "ancestors": [
+            "Dead in Thay",
+            "The Doomvault",
+            "Resting"
+          ],
+          "objectSha256": "7ffb736d6c5111c560bc4a569b029e9ce0d309074dea8ca3b85bf067ba4a7abe",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/5/entries/6/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/5/entries/7/entries/10/entries/3",
+          "ancestors": [
+            "Dead in Thay",
+            "The Doomvault",
+            "Random Encounters",
+            "Treasure",
+            "Red Wizards"
+          ],
+          "objectSha256": "30beb9cfab60d366a15deb849a53ec6e6710caba00c89539edb090c9794a39b4",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/5/entries/7/entries/10/entries/3/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/7/entries/4/entries/3/entries/5",
+          "ancestors": [
+            "Dead in Thay",
+            "Abyssal Prisons",
+            "Fiendish Arena",
+            "3. Issem's Vault",
+            "Treasure"
+          ],
+          "objectSha256": "f7422584d35ee4c051a282163a51ce8d1b441a12f8dfadce8ca8a273088bdc2e",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/7/entries/4/entries/3/entries/5/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/8/entries/6/entries/3/entries/6",
+          "ancestors": [
+            "Dead in Thay",
+            "Blood Pens",
+            "Dark Gardens",
+            "25. Dreaming Garden",
+            "Treasure"
+          ],
+          "objectSha256": "4f7bee1b0f3d264fdb46dd8ac04977df3281ae84c199feb0c4897796dfd255d6",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/8/entries/6/entries/3/entries/6/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/1/entries/8",
+          "ancestors": [
+            "Dead in Thay",
+            "Masters' Domain",
+            "Hall of Necromancy",
+            "31. Undying Laboratory",
+            "Treasure"
+          ],
+          "objectSha256": "ebe8ea8c9f62222ad91bccc833ce4fb3973a933fdc9e6e821476e2ede9628d8d",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/9/entries/5/entries/1/entries/8/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/2/entries/3",
+          "ancestors": [
+            "Dead in Thay",
+            "Masters' Domain",
+            "Hall of Necromancy",
+            "32. Wizards' Court",
+            "Cells"
+          ],
+          "objectSha256": "a6535bf5e1472f5cd9a2d9344e4034c140207a2be123e860a0f59a7b2e4c461e",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/9/entries/5/entries/2/entries/3/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/12/entries/4/entries/3/entries/6",
+          "ancestors": [
+            "Dead in Thay",
+            "Ooze Grottos",
+            "Augmentation Chambers",
+            "63. Spawn Vats",
+            "Treasure"
+          ],
+          "objectSha256": "e94680e6e7febdcef12d41c4708907c29c9a488dde2c969baf3f232a33d719c5",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/12/entries/4/entries/3/entries/6/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/13/entries/4/entries/3/entries/6",
+          "ancestors": [
+            "Dead in Thay",
+            "Predator Pools",
+            "Pools of Devotion",
+            "76. Naga's Den",
+            "Treasure"
+          ],
+          "objectSha256": "e782e7ca622d87f30664b2f354b0c332152a0b5f6693e9d8fd92f77bf0d116e2",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/13/entries/4/entries/3/entries/6/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/13/entries/6/entries/4/entries/6",
+          "ancestors": [
+            "Dead in Thay",
+            "Predator Pools",
+            "Spawn Pools",
+            "82. Sea Hag Lair",
+            "Treasure"
+          ],
+          "objectSha256": "f3ae3692b528a601397681f9133e81af61fb26e09ea5a5392ac7df60d3629ebf",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/13/entries/6/entries/4/entries/6/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/15/entries/7/entries/1/entries/5",
+          "ancestors": [
+            "Dead in Thay",
+            "Temples of Extraction",
+            "Temples of Nature",
+            "105. Temple of Plague",
+            "Treasure"
+          ],
+          "objectSha256": "b064419efbe7376036dcc7accf45fe4550280511ed30d1d2463109ad5ec30a74",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/15/entries/7/entries/1/entries/5/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "3A",
+      "characterLevel": null,
+      "book": "tftyp-atg",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+      "documentSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+      "chapter": 1,
+      "chapterName": "Against the Giants",
+      "anchor": "Steading of the Hill Giant Chief",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/2",
+          "ancestors": [
+            "Against the Giants",
+            "Steading of the Hill Giant Chief"
+          ],
+          "objectSha256": "9466e95d10ff99a7008fb17c46bd9f0964274cfb3ae2874019d483509743ff19"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/1/entries/12/entries/5/entries/2/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Upper Level Locations",
+            "5. Ice Caverns",
+            "Treasure"
+          ],
+          "objectSha256": "ff1760ba84d200f3891a61732db2d96c8df648dfcd5a262a139cf96e62886dcc",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/12/entries/5/entries/2/entries/0/entries/1/items/3"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/12/entries/6/entries/1/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Upper Level Locations",
+            "6. Provisions",
+            "Treasure"
+          ],
+          "objectSha256": "eab5ce18a6eaba93bcc5c67abcd957a0f4cf8df2510d7f30f61a4d018f91d6ef",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/12/entries/6/entries/1/entries/0/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/14/entries/23/entries/1/entries/3",
+          "ancestors": [
+            "Against the Giants",
+            "Lower Level Locations",
+            "21. Jarl Grugnur's Private Cavern",
+            "Treasure"
+          ],
+          "objectSha256": "77505cb22ff791e914d18c6558a44ee4c1c49fd17d6c94076445b9dbbee656e5",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/14/entries/23/entries/1/entries/3/entries/1/items/3",
+            "/adventureData/0/data/1/entries/14/entries/23/entries/1/entries/3/entries/1/items/4",
+            "/adventureData/0/data/1/entries/14/entries/23/entries/1/entries/3/entries/1/items/5"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/17/entries/6/entries/5/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Entrance Level Locations",
+            "5. Queen's Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "b771f2b1a5cf6f73928143ce4199d13330966afcaee1dc6c3a8ca67ac20bbfa6",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/17/entries/6/entries/5/entries/0/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/17/entries/22/entries/2/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Entrance Level Locations",
+            "17. Guest Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "a9cda49280a4dc1e3e95f3e01ba1cc145ffded5ba0423d0933ee4f5089242b0c",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/17/entries/22/entries/2/entries/0/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/19/entries/9/entries/3/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Second Level Locations",
+            "8. Secret Room",
+            "Treasure"
+          ],
+          "objectSha256": "69f569032bfb7aabcb281e173dc3032fd80125af36c28028ec1ad534fdf64d15",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/19/entries/9/entries/3/entries/0/entries/1",
+            "/adventureData/0/data/1/entries/19/entries/9/entries/3/entries/0/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/19/entries/11/entries/4/entries/2",
+          "ancestors": [
+            "Against the Giants",
+            "Second Level Locations",
+            "12. Drow Clerics' Area",
+            "Outer Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "36204b49c7233d9387b63e2aaa9e37b0145e5823d935d7d2c52b8b65e46e917e",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/19/entries/11/entries/4/entries/2/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/19/entries/11/entries/5/entries/4",
+          "ancestors": [
+            "Against the Giants",
+            "Second Level Locations",
+            "12. Drow Clerics' Area",
+            "Inner Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "3ababe51e39ec572f89e9cec79b33ec5287fdcd36597dc350521843d9c1c0bcf",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/19/entries/11/entries/5/entries/4/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/1/entries/21/entries/7/entries/4/entries/0",
+          "ancestors": [
+            "Against the Giants",
+            "Third Level Locations",
+            "7. Treasure Trove Cave",
+            "Treasure"
+          ],
+          "objectSha256": "2e6c405000f1eac05286f3f4721c0a665f86cd558d6cd0471ca16a49db4d46d5",
+          "textPointers": [
+            "/adventureData/0/data/1/entries/21/entries/7/entries/4/entries/0/entries/1/items/14"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "3B",
+      "characterLevel": null,
+      "book": "cm",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-cm.json",
+      "documentSha256": "3820d40bec794d24d78b9794ed457b2c1964cb2c647b79286d2f57f2ed822cec",
+      "chapter": 18,
+      "chapterName": "Xanthoria",
+      "anchor": "Xanthoria's Defeat",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/18/entries/6",
+          "ancestors": [
+            "Xanthoria",
+            "Xanthoria's Defeat"
+          ],
+          "objectSha256": "351d6f129355827decbe058d9d9841b02a067822bbc261db799eade953b3c1ad"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "3C",
+      "characterLevel": null,
+      "book": "aud",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-aud.json",
+      "documentSha256": "27e22f865d5a3c36b31a5069de62c082520bfce56fe9f7e313233d714d283aba",
+      "chapter": 5,
+      "chapterName": "Chapter 5: Rebel Alliances",
+      "anchor": "Recruit the Pirates",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/5/entries/3/entries/1/items/1",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Key Plot Points",
+            "Recruit the Pirates"
+          ],
+          "objectSha256": "19e525fca8229f39c87073b8afae4c6167e3ceb7d2355e23d2af7c42916ee7e0"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/5/entries/8/entries/2",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Veiled Tower",
+            "Finding the Tower"
+          ],
+          "objectSha256": "37fd7d9cdc80f900b4734e0d43d512a59a26fec07b099cc2134278e9024d7bac",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/8/entries/2/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/8/entries/4/entries/2/entries/2",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Veiled Tower",
+            "Tower Locations",
+            "V1: Visitor Reception",
+            "Door Knocker"
+          ],
+          "objectSha256": "90ddf5628fc8f5aff5e3bce3444449bed1c84f2ea0705f34ccbd6d3d7c6482ee",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/8/entries/4/entries/2/entries/2/entries/3"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/8/entries/4/entries/2/entries/3",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Veiled Tower",
+            "Tower Locations",
+            "V1: Visitor Reception",
+            "Gaining an Audience"
+          ],
+          "objectSha256": "822ce3ac57d0a2633b14523e3b7dda699522906b5e02973a7fa7b26e6a1de8b5",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/8/entries/4/entries/2/entries/3/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/8/entries/4/entries/6/entries/5",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Veiled Tower",
+            "Tower Locations",
+            "V5a-e: Bedrooms",
+            "V5d: Dau's Bedroom"
+          ],
+          "objectSha256": "165e62ac08f37ec724efda11b041d31e0ae333f61801d2d004865b22cb5197eb",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/8/entries/4/entries/6/entries/5/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/8/entries/4/entries/6/entries/6",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Veiled Tower",
+            "Tower Locations",
+            "V5a-e: Bedrooms",
+            "V5e: Yev's Bedroom"
+          ],
+          "objectSha256": "fde02a357694f3bb383f6c10dd1978cb7166c20c79e6eb987a079a01565effdc",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/8/entries/4/entries/6/entries/6/entries/2"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/5/entries/12/entries/6/entries/10/entries/4",
+          "ancestors": [
+            "Chapter 5: Rebel Alliances",
+            "Blackrock Cove",
+            "Cove Locations",
+            "B9: Zultan's Grove",
+            "Treasure"
+          ],
+          "objectSha256": "c8c6a0f62785416384ee44c259a38c03a29d3408b0fe8517da1b075b731f9233",
+          "textPointers": [
+            "/adventureData/0/data/5/entries/12/entries/6/entries/10/entries/4/entries/2/items/3"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "3D",
+      "characterLevel": null,
+      "book": "jttrc",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-jttrc.json",
+      "documentSha256": "e614b653dab812bb2d89a6b9bf193c6e25971d4662f4a2acfd3bb87f67de455e",
+      "chapter": 14,
+      "chapterName": "Orchids of the Invisible Mountain",
+      "anchor": "The Portal Ritual",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/14/entries/9/entries/6",
+          "ancestors": [
+            "Orchids of the Invisible Mountain",
+            "Silver Tapir Monastery",
+            "The Portal Ritual"
+          ],
+          "objectSha256": "83528430306dc0fca4b659903f9ea863c07d0abcf926ec60c22ba3206418a08e"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "3E",
+      "characterLevel": null,
+      "book": "rot",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-rot.json",
+      "documentSha256": "a226d82abe8989f39c0eb0bccc1ee0b77934dcd43ac761a7f35efcf660f4449c",
+      "chapter": 8,
+      "chapterName": "Chapter 17: Tiamat's Return",
+      "anchor": "Performing the Ritual",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/8/entries/6/entries/4",
+          "ancestors": [
+            "Chapter 17: Tiamat's Return",
+            "Tiamat's Temple",
+            "Performing the Ritual"
+          ],
+          "objectSha256": "fe5d2ffc536f82edbd74399752a26d81155746494c14c5bd8694e30b92c107e3"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "4A",
+      "characterLevel": null,
+      "book": "icc",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-icc.json",
+      "documentSha256": "653b2d91daae279aec2d63a3e4eeb4f924a6d777873addc6281eca913d94c3f5",
+      "chapter": 4,
+      "chapterName": "Chapter 4: Frostwing Hall",
+      "anchor": "F2: Frostwing Hall",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/4/entries/4/entries/2/entries/2",
+          "ancestors": [
+            "Chapter 4: Frostwing Hall",
+            "Frostwing Hall",
+            "Frostwing Hall Locations",
+            "F2: Frostwing Hall"
+          ],
+          "objectSha256": "9c1efbf8caca202bf06ba7ff7a243e5ec4902b80ba99d88cc8fb7baed5c63f3d"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "4B",
+      "characterLevel": null,
+      "book": "aud",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-aud.json",
+      "documentSha256": "27e22f865d5a3c36b31a5069de62c082520bfce56fe9f7e313233d714d283aba",
+      "chapter": 6,
+      "chapterName": "Chapter 6: Precipice of Oblivion",
+      "anchor": "A Coward's Proposal",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/6/entries/9/entries/2/entries/3/entries/1/items/1",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Reaching Thaymount",
+            "The Mavericks Assist",
+            "Speaking with Yev",
+            "A Coward's Proposal"
+          ],
+          "objectSha256": "7cdb556793eeb5177d5dcf99ee0bbb8d1404c34f10b3ae0597a1f6ca0bdf1bd8"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/6/entries/10/entries/2/entries/6",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Central Thaymount",
+            "Mouth of Despair",
+            "Saraphine's Plea"
+          ],
+          "objectSha256": "bfb712d97f6c221834177d5f9f331fe75d8089d5a38a2e744ca4d1308c4c8132",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/10/entries/2/entries/6/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/11/entries/7/entries/6/entries/3",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Fortress of Opposition",
+            "Fortress Locations",
+            "F5: North Bedchamber",
+            "Treasure"
+          ],
+          "objectSha256": "e7885b20b045a970c7cd0119fee4298f008bf8a6192d98013bc66c4809acd139",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/11/entries/7/entries/6/entries/3/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/11/entries/7/entries/9/entries/2",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Fortress of Opposition",
+            "Fortress Locations",
+            "F8: Library",
+            "Treasure"
+          ],
+          "objectSha256": "c6d8930771dd5f87e3af9bdaa55b76fb873e960ad6a328ec6ae4df06c38f15e2",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/11/entries/7/entries/9/entries/2/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/5",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Fortress of Opposition",
+            "Fortress Locations",
+            "F14: Magical Lab",
+            "Development"
+          ],
+          "objectSha256": "9591ec17ed60a0aeaa3aac4eb35481ab5f2ea414930b893ff821d45cd423b6a4",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/5/entries/2",
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/5/entries/3"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/6",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Fortress of Opposition",
+            "Fortress Locations",
+            "F14: Magical Lab",
+            "Treasure"
+          ],
+          "objectSha256": "edb0f152260c11885db5b3824173dacc21ccbbf64835f7232037cf7a8233421b",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/6/entries/1/items/3",
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/6/entries/1/items/4",
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/6/entries/1/items/5",
+            "/adventureData/0/data/6/entries/11/entries/7/entries/15/entries/6/entries/1/items/6"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/12/entries/1/entries/2/entries/2",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Castle Thrul",
+            "Lich's Strike Force",
+            "Keeping the Characters Out",
+            "False Zulkir"
+          ],
+          "objectSha256": "f9c792b00fa05804417b00addb9c2f3c868bae8327c087bc49f8d2d231cfe0e0",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/12/entries/1/entries/2/entries/2/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/6/entries/12/entries/3/entries/1",
+          "ancestors": [
+            "Chapter 6: Precipice of Oblivion",
+            "Castle Thrul",
+            "Castle Features",
+            "Abyssal Barrier"
+          ],
+          "objectSha256": "5040438b469059bb60848006c549ebabfd578173cca28913fd5b647191824cc3",
+          "textPointers": [
+            "/adventureData/0/data/6/entries/12/entries/3/entries/1/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "4C",
+      "characterLevel": null,
+      "book": "tofw",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-tofw.json",
+      "documentSha256": "df5931c5b922af8edb057466980e796060fb4f5a8890186efd852f95dbeb1a0d",
+      "chapter": 3,
+      "chapterName": "Part 3: Secret Realities",
+      "anchor": "Portal to Xaos",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/3/entries/1/entries/7/entries/3",
+          "ancestors": [
+            "Part 3: Secret Realities",
+            "Chapter 15: Echoes of Delusion",
+            "Escaping Tyrant's Spiral",
+            "Portal to Xaos"
+          ],
+          "objectSha256": "54e88f71d7c3baaf40c0eb032f7d05cad9204e52f81422c029b9829b20a2ebb1"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "4D",
+      "characterLevel": null,
+      "book": "wdmm",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-wdmm.json",
+      "documentSha256": "b25d1aca0737fff25c8922e6a45c49c83bdb18b8f04009c32a5c567f7d9e3f83",
+      "chapter": 23,
+      "chapterName": "Level 23: Mad Wizard's Lair",
+      "anchor": "13. The Metal Mage",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/23/entries/3/entries/14",
+          "ancestors": [
+            "Level 23: Mad Wizard's Lair",
+            "The Dungeon",
+            "13. The Metal Mage"
+          ],
+          "objectSha256": "40fdc4f5d3f8e84a62f8d8762876e85ecf35b74397d594962ddb122e2d3f5447"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/23/entries/3/entries/3",
+          "ancestors": [
+            "Level 23: Mad Wizard's Lair",
+            "The Dungeon",
+            "2. Reversed Library"
+          ],
+          "objectSha256": "5159dfeae12f72752ebba361e0a3349daf1a29f0931987646fcb4ea501bc00ce",
+          "textPointers": [
+            "/adventureData/0/data/23/entries/3/entries/3/entries/4"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/23/entries/3/entries/3/entries/5",
+          "ancestors": [
+            "Level 23: Mad Wizard's Lair",
+            "The Dungeon",
+            "2. Reversed Library",
+            "Treasure"
+          ],
+          "objectSha256": "d560d01f4f2c593b5b6f786c98d02a4cdd1964c15025abc1fb38ebb790257a2c",
+          "textPointers": [
+            "/adventureData/0/data/23/entries/3/entries/3/entries/5/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/23/entries/4/entries/4",
+          "ancestors": [
+            "Level 23: Mad Wizard's Lair",
+            "Halaster's Tower",
+            "24. Potion Brewery"
+          ],
+          "objectSha256": "95a0ea39d8e50bdd9c071aef7d090485ee82b093c0fd342f252ce9f646152b95",
+          "textPointers": [
+            "/adventureData/0/data/23/entries/4/entries/4/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/23/entries/4/entries/13/entries/9",
+          "ancestors": [
+            "Level 23: Mad Wizard's Lair",
+            "Halaster's Tower",
+            "33. Mad Mage Showdown",
+            "Treasure"
+          ],
+          "objectSha256": "37a01330160f49e165d8ae56317ee8e76d11a367745a00b79ef8ddf80170dafe",
+          "textPointers": [
+            "/adventureData/0/data/23/entries/4/entries/13/entries/9/entries/1"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "4E",
+      "characterLevel": 17,
+      "book": "veor",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-veor.json",
+      "documentSha256": "cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40",
+      "chapter": 8,
+      "chapterName": "Chapter 8: The Dragon Queen's Pride",
+      "anchor": "True Treasure Revealed",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/8/entries/4/entries/5/entries/6/entries/0",
+          "ancestors": [
+            "Chapter 8: The Dragon Queen's Pride",
+            "Descending into Avernus",
+            "Goristro Raid",
+            "True Treasure Revealed"
+          ],
+          "objectSha256": "6a6b0c493710ea0bcc6593cd940bcc6745295c99afe7259f4badf8bc37879d67"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "4E",
+      "characterLevel": 18,
+      "book": "veor",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-veor.json",
+      "documentSha256": "cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40",
+      "chapter": 9,
+      "chapterName": "Chapter 9: The Betrayer Revealed",
+      "anchor": "Tracking Kas",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/9/entries/6/entries/4",
+          "ancestors": [
+            "Chapter 9: The Betrayer Revealed",
+            "Pandesmos Outlook",
+            "Tracking Kas"
+          ],
+          "objectSha256": "b7cfe43cfea70a7caa397f7e85757ff70876e8429561e43fc449dcc6edf2150c"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "card": "4E",
+      "characterLevel": 19,
+      "book": "veor",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-veor.json",
+      "documentSha256": "cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40",
+      "chapter": 10,
+      "chapterName": "Chapter 10: The War of Pandesmos",
+      "anchor": "Sealing Miska Away",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/10/entries/6/entries/5/entries/8/entries/7",
+          "ancestors": [
+            "Chapter 10: The War of Pandesmos",
+            "Ruinous Citadel",
+            "Ruinous Citadel Locations",
+            "Y7: Miska's Prison-Hall",
+            "Sealing Miska Away"
+          ],
+          "objectSha256": "89981e67acca9e44f00dbd49ef5c7ee75af01e14c92fc04a4cc47e751d64d70b"
+        }
+      ],
+      "candidates": [
+        {
+          "pointer": "/adventureData/0/data/10/entries/6/entries/5/entries/6/entries/3",
+          "ancestors": [
+            "Chapter 10: The War of Pandesmos",
+            "Ruinous Citadel",
+            "Ruinous Citadel Locations",
+            "Y5: Planning Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "ef78a57d71c75c0d9819aa1450e10b0f4245de0f4ad518ad39ae6d2f3ba3d13a",
+          "textPointers": [
+            "/adventureData/0/data/10/entries/6/entries/5/entries/6/entries/3/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        },
+        {
+          "pointer": "/adventureData/0/data/10/entries/7/entries/4/entries/4/entries/3",
+          "ancestors": [
+            "Chapter 10: The War of Pandesmos",
+            "Cliffside Redoubt",
+            "Cliffside Redoubt Locations",
+            "F3: Central Chamber",
+            "Treasure"
+          ],
+          "objectSha256": "13f743e09275dde6ddeb8e621b6118c54442800f006a79a4673060d388eb5c8b",
+          "textPointers": [
+            "/adventureData/0/data/10/entries/7/entries/4/entries/4/entries/3/entries/0"
+          ],
+          "status": "unreviewed lexical candidate",
+          "acquired": null
+        }
+      ]
+    },
+    {
+      "card": "4E",
+      "characterLevel": 20,
+      "book": "veor",
+      "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+      "sourcePath": "5etools-src/data/adventure/adventure-veor.json",
+      "documentSha256": "cbaa5a706ac4035b74f0cc7b2df97dbbea8f3d6247c95c4bacc6714904ac5d40",
+      "chapter": 11,
+      "chapterName": "Chapter 11: Eve of Ruin",
+      "anchor": "Confronting Vecna",
+      "anchorRefs": [
+        {
+          "pointer": "/adventureData/0/data/11/entries/8/entries/2/entries/4/entries/4",
+          "ancestors": [
+            "Chapter 11: Eve of Ruin",
+            "Cave of Shattered Reflection",
+            "Cave Locations",
+            "R3: Ritual Chamber",
+            "Confronting Vecna"
+          ],
+          "objectSha256": "da5b877338d3a37f4edae96ba273ed9e3eed031d6defbdcce426889d695cb60f"
+        }
+      ],
+      "candidates": []
+    }
+  ],
+  "limitations": [
+    "Matching text is not an item, a grant, a reachable route, or a supply probability.",
+    "Zero matches do not prove that no spell texts can be acquired.",
+    "Selected chapters may contain later rooms, mutually exclusive towns, or other stories; source membership does not imply availability before the task.",
+    "Global introductions, initial equipment, earlier campaign acquisitions, merchants, exchanges, and special sources require separate review.",
+    "Do not automatically carry earlier anthology adventures into this party history.",
+    "Review actual item identity, legal custody, readable content, timing, copying costs and subsequent preparation before execution."
+  ]
+}

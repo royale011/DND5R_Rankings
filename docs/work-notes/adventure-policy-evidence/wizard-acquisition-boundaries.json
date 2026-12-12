@@ -1,0 +1,284 @@
+{
+  "scope": "source facts and calibration boundaries only; not runtime enforcement or empirical acquisition frequency",
+  "sources": [
+    {
+      "label": "Ritual Adept",
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/15",
+      "objectSha256": "1ad8ef442842f8c15b5bc3a43ba28e1926703bd5957caec9c7f82a9c0dc5a63f",
+      "documentSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70"
+    },
+    {
+      "label": "Spellcasting",
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/16",
+      "objectSha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7",
+      "documentSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70"
+    },
+    {
+      "label": "Memorize Spell",
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/20",
+      "objectSha256": "756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0",
+      "documentSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70"
+    },
+    {
+      "label": "Scribing Spell Scrolls",
+      "path": "5etools-src/data/book/book-xphb.json",
+      "pointer": "/bookData/0/data/6/entries/10/entries/3",
+      "objectSha256": "99a42a44110eeede69507acb2c4dd0816358e376075ff0af6838e18f41c8e80f",
+      "documentSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba"
+    },
+    {
+      "label": "Magic Item Rarity / purchase guidance",
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/3",
+      "objectSha256": "28a87e180e73df979238cb81d46b49d3c595e657f1eb63d1363f10809797ab93",
+      "documentSha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701"
+    },
+    {
+      "label": "Spell Scroll (Cantrip)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2193",
+      "objectSha256": "3af1e5a25e8ce37db567ca5f3c42d457abf6ccc503fd74ff6f0a43bbef42789e",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 1)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2194",
+      "objectSha256": "f423f7059fc2b815975a5af7f61a664a807619a1e131e0f1977692fce7abfe76",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 2)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2195",
+      "objectSha256": "95ceaf57a1f7a97c222c8028a996609e30a8c8070d495fce80667b809d86ae56",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 3)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2196",
+      "objectSha256": "931ddae7ef75898b3807c4da41b165c9972cf1a321dbe3ccaaf00083051aa3ee",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 4)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2197",
+      "objectSha256": "3b51e360ceb7aaf919ed626bd4e0155be7569c939e47ff54bcdc4e26f35818ec",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 5)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2198",
+      "objectSha256": "f2bafb16756e470daa5e558110bd193b7c96f8dd027efa34ea3ddab090388c5d",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 6)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2199",
+      "objectSha256": "7a6c61145c0cd668db2ae1d60fd76105af3d9178125662ec636cbddb124df90b",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 7)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2200",
+      "objectSha256": "93eee17ea509a223ba70734a9619ae9ceae2900cf80d4f9e276bbc705c673571",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 8)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2201",
+      "objectSha256": "54f05a65a82248457383b7cb7ca4c9ba302fb0f3b854bf051d917a25eeca0af1",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Spell Scroll (Level 9)",
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2202",
+      "objectSha256": "1c03bc2682a174ef4c3373af997030380311005ec3b2db46fab2292c55563c3e",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "label": "Identify",
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/194",
+      "objectSha256": "3af5091ead5596a9319260f5e3b9431ae22228e898adcfa829e1e3999a0d4e92",
+      "documentSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7"
+    }
+  ],
+  "scrollCosts": [
+    {
+      "spellLevel": 0,
+      "scribeGP": 15,
+      "scribeHours": 8,
+      "guidelineScrollValueGP": 30,
+      "copyIntoWizardBookGP": null,
+      "copyIntoWizardBookHours": null,
+      "scrollCopyArcanaDC": null
+    },
+    {
+      "spellLevel": 1,
+      "scribeGP": 25,
+      "scribeHours": 8,
+      "guidelineScrollValueGP": 50,
+      "copyIntoWizardBookGP": 50,
+      "copyIntoWizardBookHours": 2,
+      "scrollCopyArcanaDC": 11
+    },
+    {
+      "spellLevel": 2,
+      "scribeGP": 100,
+      "scribeHours": 24,
+      "guidelineScrollValueGP": 200,
+      "copyIntoWizardBookGP": 100,
+      "copyIntoWizardBookHours": 4,
+      "scrollCopyArcanaDC": 12
+    },
+    {
+      "spellLevel": 3,
+      "scribeGP": 150,
+      "scribeHours": 40,
+      "guidelineScrollValueGP": 300,
+      "copyIntoWizardBookGP": 150,
+      "copyIntoWizardBookHours": 6,
+      "scrollCopyArcanaDC": 13
+    },
+    {
+      "spellLevel": 4,
+      "scribeGP": 1000,
+      "scribeHours": 80,
+      "guidelineScrollValueGP": 2000,
+      "copyIntoWizardBookGP": 200,
+      "copyIntoWizardBookHours": 8,
+      "scrollCopyArcanaDC": 14
+    },
+    {
+      "spellLevel": 5,
+      "scribeGP": 1500,
+      "scribeHours": 200,
+      "guidelineScrollValueGP": 3000,
+      "copyIntoWizardBookGP": 250,
+      "copyIntoWizardBookHours": 10,
+      "scrollCopyArcanaDC": 15
+    },
+    {
+      "spellLevel": 6,
+      "scribeGP": 10000,
+      "scribeHours": 320,
+      "guidelineScrollValueGP": 20000,
+      "copyIntoWizardBookGP": 300,
+      "copyIntoWizardBookHours": 12,
+      "scrollCopyArcanaDC": 16
+    },
+    {
+      "spellLevel": 7,
+      "scribeGP": 12500,
+      "scribeHours": 400,
+      "guidelineScrollValueGP": 25000,
+      "copyIntoWizardBookGP": 350,
+      "copyIntoWizardBookHours": 14,
+      "scrollCopyArcanaDC": 17
+    },
+    {
+      "spellLevel": 8,
+      "scribeGP": 15000,
+      "scribeHours": 480,
+      "guidelineScrollValueGP": 30000,
+      "copyIntoWizardBookGP": 400,
+      "copyIntoWizardBookHours": 16,
+      "scrollCopyArcanaDC": 18
+    },
+    {
+      "spellLevel": 9,
+      "scribeGP": 50000,
+      "scribeHours": 960,
+      "guidelineScrollValueGP": 100000,
+      "copyIntoWizardBookGP": 450,
+      "copyIntoWizardBookHours": 18,
+      "scrollCopyArcanaDC": 19
+    }
+  ],
+  "rarities": [
+    {
+      "spellLevel": 0,
+      "rarity": "common"
+    },
+    {
+      "spellLevel": 1,
+      "rarity": "common"
+    },
+    {
+      "spellLevel": 2,
+      "rarity": "uncommon"
+    },
+    {
+      "spellLevel": 3,
+      "rarity": "uncommon"
+    },
+    {
+      "spellLevel": 4,
+      "rarity": "rare"
+    },
+    {
+      "spellLevel": 5,
+      "rarity": "rare"
+    },
+    {
+      "spellLevel": 6,
+      "rarity": "very rare"
+    },
+    {
+      "spellLevel": 7,
+      "rarity": "very rare"
+    },
+    {
+      "spellLevel": 8,
+      "rarity": "very rare"
+    },
+    {
+      "spellLevel": 9,
+      "rarity": "legendary"
+    }
+  ],
+  "ordinaryWizardGrowth": "6 level-1 starting spells + 2 per later Wizard level, each legal at acquisition; subclass/other grants separate",
+  "copying": "Only level1+ Wizard spells of a level the Wizard can prepare; scroll copy success adds the spell and any outcome destroys that scroll. Other-book copying is not automatically assigned scroll destruction or the scroll-only Arcana check. Default XPHB other-Wizard spellbook readability requires Identify; the duration and scope of one identification for subsequent reading/copying remain an explicit interpretation gap.",
+  "market": "Guideline value does not establish a specific seller, actual stock, desired spell or automatic ability to purchase. Original module and current stage take priority.",
+  "acquisitionFrequency": null,
+  "uncertainty": "No universal empirical frequency inferred from selected community reports.",
+  "readability": {
+    "scope": "ordinary XPHB Wizard spellbook; special sources need their own rule",
+    "source": "XPHB Wizard Spellcasting / Spellbook",
+    "identifySpell": "Identify|XPHB",
+    "ordinaryCastingSeconds": 60,
+    "ritualCastingSeconds": 660,
+    "ordinaryPearlGP": 100,
+    "pearlConsumed": false,
+    "identifiedReaderScopeAndLifetime": "unknown; no automatic permanent token or continuous unlimited recasting requirement",
+    "alternativeCastingSources": "Apply actual source components/payment; an Identify scroll does not require the pearl."
+  },
+  "onlineClarificationChecks": [
+    {
+      "url": "https://www.dndbeyond.com/posts/1753-2024-wizard-vs-2014-wizard-whats-new",
+      "accessed": "2026-12-10",
+      "kind": "official overview confirms changed readability"
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/sage-advice-compendium",
+      "accessed": "2026-12-10",
+      "kind": "official clarification; reviewed relevant sections, no identified-reader lifetime ruling located"
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/players-handbook",
+      "accessed": "2026-12-10",
+      "kind": "official errata; reviewed current v2, no identified-reader lifetime ruling located"
+    }
+  ]
+}

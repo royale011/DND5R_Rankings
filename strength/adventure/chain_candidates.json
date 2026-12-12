@@ -1,0 +1,904 @@
+[
+  {
+    "id": "rhyme",
+    "level": 4,
+    "book": "CM",
+    "title": "Shemshime's Bedtime Rhyme",
+    "chapter": 6,
+    "goal": "隔离期间找出诅咒来源并设法终止",
+    "pressure": "调查与时限",
+    "caution": "剧情自行进入下一幕时，查清玩家究竟改变了什么。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/6/entries/1/items/0",
+      "260684293075fd56579c367f19b24de058703f6bc10d007e2cac961ffac660fa"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/6/entries/3",
+        "dc8b0a2e4bac23df077e6f6f559c1c21fd9e071fd43dc9bd26c6563a1a9c7178"
+      ],
+      [
+        "/adventureData/0/data/6/entries/8",
+        "017bde4f6bbb7a89062558ca35bef56c13b2184b7cf9135f7c2400caf1a10ff1"
+      ],
+      [
+        "/adventureData/0/data/6/entries/9",
+        "8b451e97ad4c2da693863e77328d057eb55af2c0f27a25edd75a656a02baf86b"
+      ]
+    ]
+  },
+  {
+    "id": "temple",
+    "level": 4,
+    "book": "DrDe-TWoO",
+    "title": "The Will of Orcus",
+    "chapter": 1,
+    "goal": "庙中威胁是否解除，再清点归还的财物",
+    "pressure": "清除威胁",
+    "caution": "支付报酬不能证明庙内已经安全。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/1/entries/0/items/0",
+      "81bdde4858434746de649bd267a9fa7d2722d34e4a859c2078d185d69bf6e346"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/1/entries/2",
+        "78b0ef55012f9c9054902487735bc427ce1d8ed8babce8b177828d62bc4a0862"
+      ],
+      [
+        "/adventureData/0/data/1/entries/7",
+        "1d183711df865d4870af2d42670a273740a7a302b255c83e93c0679ab72b20d6"
+      ],
+      [
+        "/adventureData/0/data/1/entries/8",
+        "171eefe20b7113fd4a93eb9f0299b1a90ebdfa6f87b0de757c8ee5de4b3937a6"
+      ]
+    ]
+  },
+  {
+    "id": "salvage",
+    "level": 4,
+    "book": "GoS",
+    "title": "Chapter 4: Salvage Operation",
+    "chapter": 4,
+    "goal": "船沉前将箱子运离险区，交还给委托人",
+    "pressure": "负重与撤离",
+    "caution": "分开追踪每个搬运者、箱子和接应船。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/2",
+      "b124472d18d664c803f3b83ea79f59b9e053b774f4c1bbc74c7ca2388207b3a1"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/8",
+        "6f40a538c541988deaa4cab9bdd6ab18d16a01ba39c4c9de05f628ddad935ded"
+      ],
+      [
+        "/adventureData/0/data/4/entries/9",
+        "939e0b2785f8478bacb518b980d585fa8dcd335113f16673c4e4a2f7e20e5040"
+      ],
+      [
+        "/adventureData/0/data/4/entries/10",
+        "2d68c17cfdc3599d80d4e10abf91d96096be240f77bd792812fbfade9d3a6f5c"
+      ]
+    ]
+  },
+  {
+    "id": "hollow",
+    "level": 4,
+    "book": "JttRC",
+    "title": "The Fiend of Hollow Mine",
+    "chapter": 4,
+    "goal": "带 Serapio 活着见到母亲",
+    "pressure": "保护特定人物",
+    "caution": "另记附身是否解除，不能拿团聚代替。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/0",
+      "b016ab745335c6ab491ab970696937bbcb5b820fc22120d8b6f6f51ac419d880"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/8",
+        "8f5b31de5abbf12b4741aaf1e332b1349ea50976662b825992a3b9d2afb131bc"
+      ],
+      [
+        "/adventureData/0/data/4/entries/9",
+        "baeb326e1de7879a22f7f406a557d97a12fd0b30cff3970f2c7bfa729015dcf8"
+      ],
+      [
+        "/adventureData/0/data/4/entries/10",
+        "b9b8faa00760a7947ed870ea203ac0f0ff8a7cf396d5e332cf6c4220e9d332b4"
+      ]
+    ]
+  },
+  {
+    "id": "prison",
+    "level": 4,
+    "book": "KftGV",
+    "title": "Prisoner 13",
+    "chapter": 4,
+    "goal": "潜入监狱并把指定文身交给委托人",
+    "pressure": "潜入与交付",
+    "caution": "看过钥匙不等于交出钥匙。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/0",
+      "b016ab745335c6ab491ab970696937bbcb5b820fc22120d8b6f6f51ac419d880"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/6",
+        "f84553c3a97a169988abd149877bca8d465897153487b9898095dfbc4a363ef8"
+      ],
+      [
+        "/adventureData/0/data/4/entries/8",
+        "18359ce54ddb651806198f0c0998ab73a524d7332d01d62066814fdd05b7531e"
+      ],
+      [
+        "/adventureData/0/data/4/entries/9",
+        "71ef81cd35d6f142899d450bf7ed92b19502ab0858a1e4f0515bf2be10e26316"
+      ]
+    ]
+  },
+  {
+    "id": "sarah",
+    "level": 7,
+    "book": "CM",
+    "title": "Sarah of Yellowcrest Manor",
+    "chapter": 9,
+    "goal": "查清宅邸与教团的关系，核实受害者下落",
+    "pressure": "追查与营救",
+    "caution": "分开记录知情者、留存的证物与教团威胁。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/9/entries/1/items/0",
+      "319f2d10dcfb8d4b8c7e5e2e7d6345f11309fcba58300d6fa8f5e484ba545ce9"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/9/entries/6",
+        "c355b2e9260fed38d98c790711012cc919b6a3add2b4eaa874c35cda16a32269"
+      ],
+      [
+        "/adventureData/0/data/9/entries/9",
+        "287c40e9e86f602072e5aff143b6dceae8fa99c655b632e209c8be78276a9536"
+      ],
+      [
+        "/adventureData/0/data/9/entries/10",
+        "bd1355443b8dfd957f7d1e59c9a42a3cc7d1383a924017cc7f7e54b94bb82117"
+      ]
+    ]
+  },
+  {
+    "id": "najkir",
+    "level": 7,
+    "book": "DrDe-TDoN",
+    "title": "The Dragon of Najkir",
+    "chapter": 1,
+    "goal": "分开记录船况、落水者和 Devi 能否回家",
+    "pressure": "防护与人员安全",
+    "caution": "船沉后船长放弃钱箱，原来的交涉机会不再成立。漂流上岛仍能推进后面的任务。",
+    "stage": "优先",
+    "levelSource": [
+      "/adventureData/0/data/1/entries/0/items/0",
+      "df6a981df1a221b264775527e9931ab8caffb1069e551a9dd3cbe16f57d820de"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/1/entries/6",
+        "1d0bcf1ea23e2674972842e53e1db447a60acf6388898383c8f8913b85889975"
+      ],
+      [
+        "/adventureData/0/data/1/entries/7/entries/3",
+        "126300de5a79f0d87ddeab92e954459a183fff8a0dc7767c9a2fea9db7c4f711"
+      ],
+      [
+        "/adventureData/0/data/1/entries/8/entries/5",
+        "0fd575a7f8e4a5d8153ac48695c333e6c901cf36b0201c6e3905cef8b4078492"
+      ],
+      [
+        "/adventureData/0/data/1/entries/9",
+        "519796d49086400513d49ed8cd3c8f7c09684b4c6378906fe0ea9fc0687b3cd2"
+      ]
+    ]
+  },
+  {
+    "id": "gold",
+    "level": 7,
+    "book": "JttRC",
+    "title": "Gold for Fools and Princes",
+    "chapter": 7,
+    "goal": "核实矿场事件，跟踪指控是否引发正式查证",
+    "pressure": "调查与采信",
+    "caution": "区分发现线索、公开指控和后续行动。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/7/entries/0",
+      "d1cf10cae9b002e8e5ab23c04443a4949940e9d98a8d0c0d63961705f9519dcb"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/7/entries/4",
+        "010db2b18d251970256369bf7c33ea22a0baf4aa9da423e70aeeccff919c8759"
+      ],
+      [
+        "/adventureData/0/data/7/entries/7/entries/2",
+        "207faeb9409921d3c09bb9ba0e94768230f384621ded2fd36ae9e43af8b8d97e"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8",
+        "6d041f3b10b941743f412368a04b748e2bba378e9e9b293f975233816a042495"
+      ]
+    ]
+  },
+  {
+    "id": "diadem",
+    "level": 7,
+    "book": "KftGV",
+    "title": "Vidorant's Vault",
+    "chapter": 8,
+    "goal": "拿到冠饰，处理正主返回后的交涉，完成事先约定的交付",
+    "pressure": "潜入与交付",
+    "caution": "明确受托方和可接受的改约条件。警报和取物只记经过。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/8/entries/0",
+      "d1cf10cae9b002e8e5ab23c04443a4949940e9d98a8d0c0d63961705f9519dcb"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/8/entries/5",
+        "4c84e5a9982702eafc04d093768b0f433a8c5fe4b9e9dea25ade42277e29cc4f"
+      ],
+      [
+        "/adventureData/0/data/8/entries/7",
+        "dd5e84353a16b05cf9de5b291d029df57099304a9705bfe8f303c675bdff64bd"
+      ],
+      [
+        "/adventureData/0/data/8/entries/8",
+        "65500a9effd7352201cad75b0bab4de2774839be7c14f29ad9199e17ba8ec0de"
+      ],
+      [
+        "/adventureData/0/data/8/entries/9",
+        "fe46011f87d6b8edd7d300f6f1038ba87b287dd6b19d0a050b9c22c2478dcdbc"
+      ]
+    ]
+  },
+  {
+    "id": "miners",
+    "level": 7,
+    "book": "PaBTSO",
+    "title": "Chapter 6: The Shattered Obelisk",
+    "chapter": 6,
+    "goal": "从矿洞带出三名被困矿工",
+    "pressure": "营救与撤离",
+    "caution": "第四人已经回镇。上一章已发现的地点不能因为幸存者又指认一次而重复获益。",
+    "stage": "优先",
+    "levelSource": [
+      "/adventureData/0/data/6/entries/4/entries/1/entries/0",
+      "960ce2a0ef5a5bb7118cbdd6c096449d6b9db24040ef4dbae1d71edd24cf66fd"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/6/entries/4/entries/1",
+        "129ae7d2fe3263ac4004a9c941e8c15a4d6fdc85cf19dc5df27dd4dce309a988"
+      ],
+      [
+        "/adventureData/0/data/6/entries/5/entries/6/entries/3",
+        "979fbfed8fb24b0c0cc4ff5713ea192b5cbfec1a6201a90d1315bda472fa1f4d"
+      ]
+    ]
+  },
+  {
+    "id": "pharaoh",
+    "level": 7,
+    "book": "QftIS",
+    "title": "Chapter 5: Pharaoh",
+    "chapter": 5,
+    "goal": "把两件指定物品一起带出墓室",
+    "pressure": "负重与撤离",
+    "caution": "每件分别核对持有人及离场时间。任务可能跨天，先分清补给和休息。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/5/entries/1",
+      "d9fe3662b7a5dfcd1d91b0a06163a6c0196ae00a67546f552799bed407c5f742"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/5/entries/4",
+        "1ff5577a2ea8809348a496fad92d0696dd1bfdd04c108be27ba1701635ab2243"
+      ],
+      [
+        "/adventureData/0/data/5/entries/6",
+        "63370a49b5af81f7625539822bf2620987ce6a8426967d981361b6be4cfebcca"
+      ],
+      [
+        "/adventureData/0/data/5/entries/7",
+        "b0067504afd681055eb8d4a0541a3bad1b4dcaa795804c815d4bd0eb913fc8a3"
+      ]
+    ]
+  },
+  {
+    "id": "azrok",
+    "level": 7,
+    "book": "WDMM",
+    "title": "Level 3: Sargauth Level",
+    "chapter": 3,
+    "goal": "追踪窃贼去向，核实是否找回失物",
+    "pressure": "跨层追查",
+    "caution": "任务在地城第三层接到，追查会到第六层。不能整段都按 7 级。",
+    "stage": "待定",
+    "levelSource": [
+      "/adventureData/0/data/3/entries/1",
+      "5d5f39ecf43a71c9ff4ac2e2ead3bc1255fea9b3ee6e877b0b30721e00c1204b"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/3/entries/2/entries/2/entries/5",
+        "bed4ece75335d949d2778bea4e731d4ce0ab84413e7dfec39c4c1dfd4fc136f7"
+      ],
+      [
+        "/adventureData/0/data/3/entries/4",
+        "0761e2ef21541a581a6145c5945cabd60313ae5659574b57b0b3855c4b4191e8"
+      ]
+    ]
+  },
+  {
+    "id": "lurue",
+    "level": 8,
+    "book": "CM",
+    "title": "Lore of Lurue",
+    "chapter": 10,
+    "goal": "只检查水池危机中能被玩家改变的损失",
+    "pressure": "结局对照",
+    "caution": "书的终幕固定。单看是否进入终幕会让每支队伍都成功。",
+    "stage": "反例",
+    "levelSource": [
+      "/adventureData/0/data/10/entries/1/items/0",
+      "5717321af31e16e36eb398528dcb5f5faacfaa2eef1dc95fd8652ad53f0e8a0b"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/10/entries/7",
+        "02dc411e527c3b7142665156c5fe8fcf73d2007fdece558bcc0d20d67bc97f8b"
+      ],
+      [
+        "/adventureData/0/data/10/entries/8",
+        "e49cb7fd66d6fbec857b948bbaa86de0833a0c4bb46b82b32383a6afc4c6feaf"
+      ]
+    ]
+  },
+  {
+    "id": "memories",
+    "level": 8,
+    "book": "DSotDQ",
+    "title": "Chapter 6: City of Lost Names",
+    "chapter": 6,
+    "goal": "通过记忆之路，记录从 Demelin 实际取得的情报",
+    "pressure": "穿越与交涉",
+    "caution": "进入城市后会升级。对方无论问不问都会说出的内容不计作交涉增益。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/6/entries/2/entries/2/entries/1/items/0",
+      "df362ea6084a352a65f4f68fe7c4ac5c16ca7ef0ce4693b577a3ce9d5ea07724"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/6/entries/2/entries/2",
+        "c405920b6138a623539d8ce7b34dd013686dc95750ea845b8d0b873c59894a93"
+      ],
+      [
+        "/adventureData/0/data/6/entries/4/entries/6",
+        "49c45f6db1697da41a293cba88b203d595b36859fd6bb555bdb85049e11d56c0"
+      ],
+      [
+        "/adventureData/0/data/6/entries/4/entries/7",
+        "3c2000cdcf3d908c6f497b925838dcbba75ebba3de63055c73aa78ad45f4b189"
+      ]
+    ]
+  },
+  {
+    "id": "tletepec",
+    "level": 8,
+    "book": "JttRC",
+    "title": "Trail of Destruction",
+    "chapter": 8,
+    "goal": "在天文台救人、脱困，再查清神殿危机是否解除",
+    "pressure": "灾害与救援",
+    "caution": "普通行程超过一天。救人、复活和本地人指路各有条件。平息危机可走不同路线。",
+    "stage": "优先",
+    "levelSource": [
+      "/adventureData/0/data/8/entries/0",
+      "fa739b5ebef6e1e188480fa2c811f06eb312aa1a387ac6a81c70a42c89805815"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/8/entries/5",
+        "49c63ae5cab39d7fb23468157844ff6519cd9c3740a0f924d21cdb8ae8d29bfa"
+      ],
+      [
+        "/adventureData/0/data/8/entries/6/entries/3",
+        "cafc21dd375870c114c344de30289dadeed9becee78cde147a6af25f8e0a81ba"
+      ],
+      [
+        "/adventureData/0/data/8/entries/6/entries/4",
+        "e6d2acf37d802b61af259de49b616ce554f9baf520fa3d2b2e1e033d8375e424"
+      ],
+      [
+        "/adventureData/0/data/8/entries/6/entries/5",
+        "6fa4d134893f70fb04383aff5907813ca344ca74da5b9cd01c1f33754be44b92"
+      ],
+      [
+        "/adventureData/0/data/8/entries/7",
+        "cca13709e7f81d5b23d45760ee9d0456151909c5f388a89b75a4f00fd21c68c0"
+      ],
+      [
+        "/adventureData/0/data/8/entries/8",
+        "0ae2d70da4f9a110728703a1eab740a842a0b551b2554a9c67643014e90980d1"
+      ],
+      [
+        "/adventureData/0/data/8/entries/9",
+        "6de58f99341ec05ac29c1106d14c0c3cbc8fd3b56a797a2e4cd920e90b8dc57d"
+      ]
+    ]
+  },
+  {
+    "id": "shard",
+    "level": 8,
+    "book": "KftGV",
+    "title": "Shard of the Accursed",
+    "chapter": 9,
+    "goal": "修复 Xeluan 的心脏并确认震动停止",
+    "pressure": "修复与止灾",
+    "caution": "拿到碎片之后还要追踪使用结果。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/9/entries/0",
+      "fa739b5ebef6e1e188480fa2c811f06eb312aa1a387ac6a81c70a42c89805815"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/9/entries/9",
+        "bdb3030912c15abafae54702e4b6298cf5715e420e6071f21c0cba5a2378b1f3"
+      ],
+      [
+        "/adventureData/0/data/9/entries/10",
+        "fe9054970fa87b1843113554ac87aae440a0fb688e52c28d7e865475b2bf1cf4"
+      ],
+      [
+        "/adventureData/0/data/9/entries/11",
+        "e41930af16ec2e2ef854751dced3548ed2e42be73fbb8aedc5773fdf847f5444"
+      ]
+    ]
+  },
+  {
+    "id": "ashes",
+    "level": 8,
+    "book": "KftGV",
+    "title": "Heart of Ashes",
+    "chapter": 10,
+    "goal": "把 Jhaeros 仍在跳动的心脏交给城外的 Naevys",
+    "pressure": "潜入与交付",
+    "caution": "追踪运送中途状态与交付对象。与同书修复任务分别核对。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/10/entries/0",
+      "fa739b5ebef6e1e188480fa2c811f06eb312aa1a387ac6a81c70a42c89805815"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/10/entries/5",
+        "8ecf1159a3e80b09d582650e824fe74e53f41ab5d08b9e4870a0ede5ffb77d16"
+      ],
+      [
+        "/adventureData/0/data/10/entries/6",
+        "d0d9b5e0f00395f20cc72332fb62b3194b9b785f6d98cdf93cbc7e95bc13eab0"
+      ],
+      [
+        "/adventureData/0/data/10/entries/8",
+        "6b1d949dca52f886729949069a27a26d4ceed026609acceb88d0d25eaa073df7"
+      ],
+      [
+        "/adventureData/0/data/10/entries/9",
+        "045db24018caa3bb79f68fca74945728535393a0b5278778b3e429fe6904e199"
+      ]
+    ]
+  },
+  {
+    "id": "plume",
+    "level": 8,
+    "book": "TftYP-WPM",
+    "title": "White Plume Mountain",
+    "chapter": 1,
+    "goal": "带着委托物离开白羽山",
+    "pressure": "负重与撤离",
+    "caution": "按回收物数量核对出口的变化，保留不同离场方式。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/1/entries/6/entries/0",
+      "fa8fb72d707a7aad5f590e4345e62324a658a681b657db8f2a4fe660ecfd2e6e"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/1/entries/6",
+        "e189e8ddfe6a87bda1b74a791dd5e99e78a8024c5aca0cdcfbf261f382ecb593"
+      ],
+      [
+        "/adventureData/0/data/1/entries/7",
+        "e022ee5ab06f5a60e1306793df9053b20a2a6ceebba36fbc909d3c947b3e6758"
+      ],
+      [
+        "/adventureData/0/data/1/entries/8",
+        "93453e556f9c24e7d1db1dd57fc3a355026b4d2c37516a4afc4f0f66218e5129"
+      ]
+    ]
+  },
+  {
+    "id": "caverns",
+    "level": 8,
+    "book": "WDMM",
+    "title": "Level 4: Twisted Caverns",
+    "chapter": 4,
+    "goal": "观察湖区控制权和居民处境",
+    "pressure": "势力与后果",
+    "caution": "局部胜利可能只维持很短时间，需先设定观察期限。",
+    "stage": "待定",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/1",
+      "d8fcffd60d53a978380d0cf586563cf35ffe0296a338f7034546b44e46c5017b"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/2/entries/1",
+        "8fd83ff8c7ab8e05e34afdfbf45a7d4efdd9e3c44af23a4edafe4eb2b04523fa"
+      ],
+      [
+        "/adventureData/0/data/4/entries/2/entries/3",
+        "27cf4c8f9f0cbfdf20bf25bfad4c5b8db7153308be8f3fcaac78ceecaf811c80"
+      ],
+      [
+        "/adventureData/0/data/4/entries/4",
+        "9e18f3c6296a59c0c7c5407344669c7c07becbc279c35bdd01adafeb4d93eff3"
+      ]
+    ]
+  },
+  {
+    "id": "wyllow",
+    "level": 8,
+    "book": "WDMM",
+    "title": "Level 5: Wyllowwood",
+    "chapter": 5,
+    "goal": "观察当地势力、环境和通行情况的后续变化",
+    "pressure": "势力与后果",
+    "caution": "需先约定委托。击败当地领袖可能导致长期损害，不能默认有利。",
+    "stage": "待定",
+    "levelSource": [
+      "/adventureData/0/data/5/entries/1",
+      "9e257eaccb899665536cab23d7d134418609b8fd9074de695620cff9436884c5"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/5/entries/3",
+        "3dae594044829d3d2a7f378f747e50c941ddc6056f73b72660bc88bf084123b8"
+      ],
+      [
+        "/adventureData/0/data/5/entries/4",
+        "5be8f156691dad0fd7224432c5e8e0b20baed805c85b87153829abd1be838687"
+      ],
+      [
+        "/adventureData/0/data/5/entries/6",
+        "b3c81b51d06db84d0a2ad5d44236592593db15c6af35c1e54e53052b88f73ab0"
+      ]
+    ]
+  },
+  {
+    "id": "pages",
+    "level": 12,
+    "book": "CM",
+    "title": "The Book of Inner Alchemy",
+    "chapter": 14,
+    "goal": "追回失窃书页",
+    "pressure": "追查与取回",
+    "caution": "击败敌人后另核书页是否在手。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/14/entries/1/items/0",
+      "c3daf173483cdd807ed6db469f37c220da7db7ca863d7582d4894b69c2511647"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/14/entries/5",
+        "452e575aa0d80508a5a79bf103fc41f95ec2cf1e96ba056541eedc97d8304fe8"
+      ],
+      [
+        "/adventureData/0/data/14/entries/8",
+        "f97edd4acd04cdccd133b2f294db14634f726e2e331e08377b30b1a2e717aff2"
+      ],
+      [
+        "/adventureData/0/data/14/entries/9",
+        "91a1ed8ae2e648097d8f78432795d5f7c4b6cb1fdcc9a02892dcf61ace726856"
+      ]
+    ]
+  },
+  {
+    "id": "song",
+    "level": 12,
+    "book": "DrDe-ACfaS",
+    "title": "A Copper for a Song",
+    "chapter": 1,
+    "goal": "取回遗失的歌词，按委托完成交付",
+    "pressure": "交涉与交付",
+    "caution": "核对接受者和最终去向，单独记其他有效结局。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/1/entries/0/items/0",
+      "fea2b5dadea1af28c3590a7ee16ebc520348eaa20c9f21b2ee3c57b08b4e4758"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/1/entries/7",
+        "a9ac1181037d9433cd8f1cb4a62f94393f178ca11d3729687c500fb26274b985"
+      ],
+      [
+        "/adventureData/0/data/1/entries/10",
+        "cb8cf783782173783a287a4882b73be2ba618e16cf0c59a778a20ad0679fec3a"
+      ],
+      [
+        "/adventureData/0/data/1/entries/11",
+        "c320a727e739b17b3d8de7828475d549ae6586b4e91fd57c802ae500d1abc3ec"
+      ]
+    ]
+  },
+  {
+    "id": "nightsea",
+    "level": 12,
+    "book": "JttRC",
+    "title": "The Nightsea's Succor",
+    "chapter": 12,
+    "goal": "完成深海探访，查明书的去向并安全返程",
+    "pressure": "跨环境行动",
+    "caution": "目的地和受领者可选，预先约定要保护谁的利益。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/12/entries/0",
+      "c553a1ed7c060cb3fb232a4e698e0b2ffb8b77e43fbcebafa46f0380a164e847"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/12/entries/8",
+        "3fea332530ba82850ba8b74fcb8b24ec6d55a5cebb9c180cd7cbdddb64033c74"
+      ],
+      [
+        "/adventureData/0/data/12/entries/10",
+        "877f3d065a4a434d7135c5f71de8ea439a77b12115e217b7fdcd5b017d8bef9f"
+      ],
+      [
+        "/adventureData/0/data/12/entries/11",
+        "8c692a8413edeafb192883a0993d16f5748fc747134e62dfa3288d8828c7fbfd"
+      ]
+    ]
+  },
+  {
+    "id": "zenith",
+    "level": 12,
+    "book": "VEoR",
+    "title": "Chapter 3: The Lambent Zenith's Last Voyage",
+    "chapter": 3,
+    "goal": "取回第二块碎片并返回传送门",
+    "pressure": "跨环境行动",
+    "caution": "本章入口等级适用到升级点。升级后的返程另记。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/3/entries/3/entries/2/entries/0",
+      "1b7645a60eb8867f02010f13a9f7e4c908dc2bef8cc4323ef77feccf1daac220"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/3/entries/3",
+        "35d27bf46a30ff97c70720c8b78add9a369f8fa99a62e8a1bfd8bc4409967b14"
+      ],
+      [
+        "/adventureData/0/data/3/entries/6",
+        "94a1a1dafd4d695825728543f1eb311e3e8fa8375af4b36680ebdb5a5dc48857"
+      ],
+      [
+        "/adventureData/0/data/3/entries/7",
+        "293ddeb6e8d0f908ae850d4732dab62e4f43dc0f2cfa96902b2199fd8150db36"
+      ],
+      [
+        "/adventureData/0/data/3/entries/8",
+        "42b927c1f9f63b9e3ef61aa14ed11741f632a914bb26a01c13706a6816e6c5d7"
+      ]
+    ]
+  },
+  {
+    "id": "maze",
+    "level": 12,
+    "book": "WDMM",
+    "title": "Level 12: Maze Level",
+    "chapter": 12,
+    "goal": "核对当地势力能否阻止后续威胁",
+    "pressure": "势力与后果",
+    "caution": "先约定委托和后续观察期限，再决定取哪条分支。",
+    "stage": "待定",
+    "levelSource": [
+      "/adventureData/0/data/12/entries/1",
+      "94ca74546da5f1be1a3cec8491ac51865af1724d5c3c0f4cf35cc08752f80961"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/12/entries/2",
+        "73417db117a8df9f075fd506ba47df63d11eb27d83cf5a7921d9603d5e5c56b8"
+      ],
+      [
+        "/adventureData/0/data/12/entries/3",
+        "d5da2f5c4ac83071cc981d1fd63c949a31147123833a14f4b6852f07118d28ee"
+      ],
+      [
+        "/adventureData/0/data/12/entries/4",
+        "919a9f71ed96d2e34ffbdc9a2df35211597b3bb4fbbc979e20a42b1957506b78"
+      ]
+    ]
+  },
+  {
+    "id": "pyarados",
+    "level": 13,
+    "book": "AUD",
+    "title": "Chapter 4: Peril in Pyarados",
+    "chapter": 4,
+    "goal": "协助民团并追踪香炉是否取得",
+    "pressure": "防护与交付",
+    "caution": "只核对从 13 级开始的任务。换任务前另查升级。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/1/entries/0/items/0",
+      "acf03ce1d04eb377f48767ae45d711a25626d956c2aeb5f344a480ca961fe0d7"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/3",
+        "aa05f9edf10e087f731db8f4cb6247da188bda458cc90842ef64e7750002afab"
+      ],
+      [
+        "/adventureData/0/data/4/entries/9",
+        "c38b00fc7d9f34f2a4e0aad8deb898e19cf1adcb7070b41865ea32d99cea2105"
+      ],
+      [
+        "/adventureData/0/data/4/entries/10",
+        "d6f1b15bf41f3c284b5a4b8e045d0e2400bbf156bb8cf02af9bf233e60d694d8"
+      ],
+      [
+        "/adventureData/0/data/4/entries/13",
+        "2b6af2c211681af43f55ec2152a6d8231a621ea4e6a2a1aa1c47589cc4ec73a7"
+      ]
+    ]
+  },
+  {
+    "id": "canopic",
+    "level": 13,
+    "book": "CM",
+    "title": "The Canopic Being",
+    "chapter": 15,
+    "goal": "阻止 Valin 重生，核实 Alessia 是否获救",
+    "pressure": "保护特定人物",
+    "caution": "复原 Mayastan 涉及主持人裁定，分开检查。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/15/entries/1/items/0",
+      "1cbe82e93f57da2cb555760e6c7bd8cef236efe6675f3e0692ec62c66ed2810a"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/15/entries/7",
+        "7c24e72a494a2e83cd51e7f47427570035e273dd94ba767892c0377322b0679b"
+      ],
+      [
+        "/adventureData/0/data/15/entries/8",
+        "d2cc3f4a46e960955c221bf4d36a84067eef25c3c41728ca55f8ddf270e663c1"
+      ],
+      [
+        "/adventureData/0/data/15/entries/9",
+        "15d4c28da167b05ac6b1786bfc29c786bf0c2d21013e53f14e946af7c3b73a07"
+      ]
+    ]
+  },
+  {
+    "id": "dynasty",
+    "level": 13,
+    "book": "JttRC",
+    "title": "Buried Dynasty",
+    "chapter": 13,
+    "goal": "查清阴谋，核实证据是否获采信",
+    "pressure": "调查与采信",
+    "caution": "获准面见、说服听者和最终奖惩分开。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/13/entries/0",
+      "320b8c4b3a453689bc55ffd9fbaaa3da61c318d96340267882db84ae47306c3e"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/13/entries/4",
+        "d6a7773919422ce1482453656b8a6e9addfd7d1a656699dc92316f7f29c3278a"
+      ],
+      [
+        "/adventureData/0/data/13/entries/5",
+        "b6258834fc6261e01668a9691e97aed00aebf6faf9171898672501ba1408d657"
+      ],
+      [
+        "/adventureData/0/data/13/entries/6",
+        "1c5e8ac9192e716de29717d450c0cd06055a9a22df3b71c28c563bfd0f2a49a2"
+      ],
+      [
+        "/adventureData/0/data/13/entries/7",
+        "65bd3e227aab8d0f62adf1edc471f483ce83511764b7f58a5d519743210d9d87"
+      ]
+    ]
+  },
+  {
+    "id": "colossus",
+    "level": 13,
+    "book": "VEoR",
+    "title": "Chapter 4: The Ruined Colossus",
+    "chapter": 4,
+    "goal": "取回第三块碎片并返回入口",
+    "pressure": "跨环境行动",
+    "caution": "区分前章已经获得的线索和本次新收获，按升级点划分。",
+    "stage": "候选",
+    "levelSource": [
+      "/adventureData/0/data/4/entries/3/entries/3/entries/0",
+      "e1738dd64ab9804307deae69acd40a7cdbc31ee6587f25cb044d361a7e6d4230"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/4/entries/3",
+        "913f01a7fb9464b74f2125dd9b0ff4f80c705b046054a4b447de63dd61dc6c17"
+      ],
+      [
+        "/adventureData/0/data/4/entries/7",
+        "1fc6780c3c3519e4ef419448735f7af02053f497e4b293aa98acef5c59985de0"
+      ],
+      [
+        "/adventureData/0/data/4/entries/8",
+        "02fb324c34ea8dde30825395274a938390b8764c492f84de094b6ba50f3e25bc"
+      ],
+      [
+        "/adventureData/0/data/4/entries/9",
+        "223bdf47f07630ce12c9efdf27b7c160aa7f1259473cf8164ac6eac3146d04c8"
+      ]
+    ]
+  },
+  {
+    "id": "obstacle",
+    "level": 13,
+    "book": "WDMM",
+    "title": "Level 15: Obstacle Course",
+    "chapter": 15,
+    "goal": "在障碍层中追踪队伍穿越及撤离情况",
+    "pressure": "复杂地形",
+    "caution": "先确定终点和委托，不把进入一个房间当成整日目标。",
+    "stage": "待定",
+    "levelSource": [
+      "/adventureData/0/data/15/entries/1",
+      "a62f780c4055a17bf1d8f2410ced17656f5e681676432c618acf1d5bc7559aae"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/15/entries/2",
+        "43877aac2ea623dab9046660e1f4a25a30f2afc9f2225ef52f196fac7a588964"
+      ],
+      [
+        "/adventureData/0/data/15/entries/3",
+        "7a128b37ebf2ac81eb58ca7be8b93ec89a4db1695454d1997e0b60a1cd833e0f"
+      ],
+      [
+        "/adventureData/0/data/15/entries/4",
+        "1abd6d527daa0762551a93376f629217718759a29262fa9a855fa0619b7859ca"
+      ]
+    ]
+  }
+]

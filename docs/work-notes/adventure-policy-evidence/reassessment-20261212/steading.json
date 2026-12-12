@@ -1,0 +1,644 @@
+{
+  "cases": [
+    {
+      "actions": 54834,
+      "assessed": {
+        "executionFaults": [],
+        "id": "3A",
+        "parts": [
+          {
+            "id": "stopped",
+            "reasons": [],
+            "value": 1,
+            "weight": [
+              90,
+              1
+            ],
+            "witness": "e48001"
+          },
+          {
+            "id": "locator",
+            "reasons": [],
+            "value": true,
+            "weight": [
+              10,
+              1
+            ],
+            "witness": "e54829"
+          }
+        ],
+        "progress": [],
+        "ranking_eligible": false,
+        "scope": "task-outcome-only",
+        "scorable": true,
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L127",
+        "status": "verified",
+        "value": 1
+      },
+      "at": 10590,
+      "atClose": {
+        "alive": true,
+        "authorized": [
+          "d33-rift-map"
+        ],
+        "changes": [
+          [
+            "take",
+            10095,
+            "steading-hand:wizard:1078"
+          ],
+          [
+            "drop",
+            10581,
+            "steading-item:wizard:1159:free"
+          ]
+        ],
+        "holder": null,
+        "opened": true,
+        "point": [
+          600,
+          -900,
+          0
+        ],
+        "startPoint": [
+          -75,
+          245,
+          -30
+        ]
+      },
+      "bound": {
+        "fixtureResult": "1",
+        "fixtureUpper": "1",
+        "known": "1",
+        "pending": "0",
+        "unopenedAtDeadline": false,
+        "upper": "1"
+      },
+      "closed": true,
+      "eventsSha256": "c7cd69156608697f34c8996230d6be35b5c9d585b1ff6ea9fd31502fb6fa89a7",
+      "forces": [
+        {
+          "halted": true,
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-ogre-01",
+            "u11-hill-02",
+            "u11-ogre-02"
+          ],
+          "passed": []
+        },
+        {
+          "halted": true,
+          "id": "force2",
+          "members": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ],
+          "passed": []
+        }
+      ],
+      "limit": 14430,
+      "material": [],
+      "receipt": {
+        "at": 10586,
+        "from": "wizard",
+        "itemId": "d33-rift-map",
+        "point": [
+          600,
+          -900,
+          0
+        ],
+        "recipient": "camp-guide-01",
+        "reliable": true,
+        "sourceRef": "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26"
+      },
+      "recorded": [
+        {
+          "at": 4341,
+          "event": "e6233",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force1",
+          "value": "halted"
+        },
+        {
+          "at": 9742,
+          "event": "e48001",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force2",
+          "value": "halted"
+        },
+        {
+          "at": 10586,
+          "event": "e54829",
+          "field": "locator-target",
+          "kind": "observed",
+          "subject": "d33-rift-map",
+          "value": "frost-rift"
+        },
+        {
+          "at": 10586,
+          "event": "e54829",
+          "field": "locator-evidence",
+          "kind": "observed",
+          "subject": "d33-rift-map",
+          "value": "reliable-location"
+        },
+        {
+          "at": 10586,
+          "event": "e54829",
+          "field": "accepted-locator-source",
+          "kind": "observed",
+          "subject": "camp-guide-01",
+          "value": "d33-rift-map"
+        },
+        {
+          "at": 10586,
+          "event": "e54829",
+          "field": "locator-receipt",
+          "kind": "observed",
+          "subject": "camp-guide-01",
+          "value": "accepted-usable-location"
+        }
+      ],
+      "sentAt": 9744,
+      "settings": {
+        "access": "hand",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "default"
+      },
+      "stop": "local-chain-complete"
+    },
+    {
+      "actions": 84947,
+      "assessed": {
+        "executionFaults": [],
+        "id": "3A",
+        "parts": [
+          {
+            "id": "stopped",
+            "reasons": [],
+            "value": 1,
+            "weight": [
+              90,
+              1
+            ],
+            "witness": "e48001"
+          },
+          {
+            "id": "locator",
+            "reasons": [
+              "no reading: d33-rift-map.locator-target",
+              "no reading: d33-rift-map.locator-evidence",
+              "no reading: camp-guide-01.accepted-locator-source",
+              "no reading: camp-guide-01.locator-receipt"
+            ],
+            "value": null,
+            "weight": [
+              10,
+              1
+            ],
+            "witness": "e14"
+          }
+        ],
+        "progress": [],
+        "ranking_eligible": false,
+        "scope": "task-outcome-only",
+        "scorable": false,
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L127",
+        "status": "incomplete",
+        "value": null
+      },
+      "at": 14430,
+      "atClose": {
+        "alive": true,
+        "authorized": [
+          "d33-rift-map"
+        ],
+        "changes": [],
+        "holder": null,
+        "opened": false,
+        "point": [
+          -75,
+          245,
+          -30
+        ],
+        "startPoint": [
+          -75,
+          245,
+          -30
+        ]
+      },
+      "bound": {
+        "fixtureResult": "9/10",
+        "fixtureUpper": "9/10",
+        "known": "9/10",
+        "pending": "1/10",
+        "unopenedAtDeadline": true,
+        "upper": "1"
+      },
+      "closed": true,
+      "eventsSha256": "76ad87e6962851b7bd257194483a394029d9c4696099b4f28c1f104d7995a3cc",
+      "forces": [
+        {
+          "halted": true,
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-ogre-01",
+            "u11-hill-02",
+            "u11-ogre-02"
+          ],
+          "passed": []
+        },
+        {
+          "halted": true,
+          "id": "force2",
+          "members": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ],
+          "passed": []
+        }
+      ],
+      "limit": 14430,
+      "material": [],
+      "receipt": null,
+      "recorded": [
+        {
+          "at": 4341,
+          "event": "e6233",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force1",
+          "value": "halted"
+        },
+        {
+          "at": 9742,
+          "event": "e48001",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force2",
+          "value": "halted"
+        }
+      ],
+      "sentAt": 9744,
+      "settings": {
+        "access": "foot",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "default"
+      },
+      "stop": null
+    },
+    {
+      "actions": 58379,
+      "assessed": {
+        "executionFaults": [],
+        "id": "3A",
+        "parts": [
+          {
+            "id": "stopped",
+            "reasons": [],
+            "value": 0.5,
+            "weight": [
+              90,
+              1
+            ],
+            "witness": "e6233"
+          },
+          {
+            "id": "locator",
+            "reasons": [],
+            "value": true,
+            "weight": [
+              10,
+              1
+            ],
+            "witness": "e58374"
+          }
+        ],
+        "progress": [],
+        "ranking_eligible": false,
+        "scope": "task-outcome-only",
+        "scorable": true,
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L127",
+        "status": "verified",
+        "value": 0.55
+      },
+      "at": 11064,
+      "atClose": {
+        "alive": true,
+        "authorized": [
+          "d33-rift-map"
+        ],
+        "changes": [
+          [
+            "take",
+            10569,
+            "steading-hand:wizard:1157"
+          ],
+          [
+            "drop",
+            11055,
+            "steading-item:wizard:1238:free"
+          ]
+        ],
+        "holder": null,
+        "opened": true,
+        "point": [
+          600,
+          -900,
+          0
+        ],
+        "startPoint": [
+          -75,
+          245,
+          -30
+        ]
+      },
+      "bound": {
+        "fixtureResult": "11/20",
+        "fixtureUpper": "11/20",
+        "known": "11/20",
+        "pending": "0",
+        "unopenedAtDeadline": false,
+        "upper": "11/20"
+      },
+      "closed": true,
+      "eventsSha256": "9ed4b5c5ee15db5846aacfe5040ce6e7a88bd65e98e78c196f04221706ea90ba",
+      "forces": [
+        {
+          "halted": true,
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-ogre-01",
+            "u11-hill-02",
+            "u11-ogre-02"
+          ],
+          "passed": []
+        },
+        {
+          "halted": false,
+          "id": "force2",
+          "members": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ],
+          "passed": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ]
+        }
+      ],
+      "limit": 14430,
+      "material": [],
+      "receipt": {
+        "at": 11060,
+        "from": "wizard",
+        "itemId": "d33-rift-map",
+        "point": [
+          600,
+          -900,
+          0
+        ],
+        "recipient": "camp-guide-01",
+        "reliable": true,
+        "sourceRef": "5etools-src/data/adventure/adventure-tftyp-atg.json#/adventureData/0/data/1/entries/9/entries/26"
+      },
+      "recorded": [
+        {
+          "at": 4341,
+          "event": "e6233",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force1",
+          "value": "halted"
+        },
+        {
+          "at": 9733,
+          "event": "e47832",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force2",
+          "value": "passed"
+        },
+        {
+          "at": 11060,
+          "event": "e58374",
+          "field": "locator-target",
+          "kind": "observed",
+          "subject": "d33-rift-map",
+          "value": "frost-rift"
+        },
+        {
+          "at": 11060,
+          "event": "e58374",
+          "field": "locator-evidence",
+          "kind": "observed",
+          "subject": "d33-rift-map",
+          "value": "reliable-location"
+        },
+        {
+          "at": 11060,
+          "event": "e58374",
+          "field": "accepted-locator-source",
+          "kind": "observed",
+          "subject": "camp-guide-01",
+          "value": "d33-rift-map"
+        },
+        {
+          "at": 11060,
+          "event": "e58374",
+          "field": "locator-receipt",
+          "kind": "observed",
+          "subject": "camp-guide-01",
+          "value": "accepted-usable-location"
+        }
+      ],
+      "sentAt": 10230,
+      "settings": {
+        "access": "hand",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "split"
+      },
+      "stop": "locator-received-after-missed-intercept"
+    },
+    {
+      "actions": 84770,
+      "assessed": {
+        "executionFaults": [],
+        "id": "3A",
+        "parts": [
+          {
+            "id": "stopped",
+            "reasons": [],
+            "value": 0.5,
+            "weight": [
+              90,
+              1
+            ],
+            "witness": "e6233"
+          },
+          {
+            "id": "locator",
+            "reasons": [
+              "no reading: d33-rift-map.locator-target",
+              "no reading: d33-rift-map.locator-evidence",
+              "no reading: camp-guide-01.accepted-locator-source",
+              "no reading: camp-guide-01.locator-receipt"
+            ],
+            "value": null,
+            "weight": [
+              10,
+              1
+            ],
+            "witness": "e14"
+          }
+        ],
+        "progress": [],
+        "ranking_eligible": false,
+        "scope": "task-outcome-only",
+        "scorable": false,
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L127",
+        "status": "incomplete",
+        "value": null
+      },
+      "at": 14430,
+      "atClose": {
+        "alive": true,
+        "authorized": [
+          "d33-rift-map"
+        ],
+        "changes": [],
+        "holder": null,
+        "opened": false,
+        "point": [
+          -75,
+          245,
+          -30
+        ],
+        "startPoint": [
+          -75,
+          245,
+          -30
+        ]
+      },
+      "bound": {
+        "fixtureResult": "9/20",
+        "fixtureUpper": "9/20",
+        "known": "9/20",
+        "pending": "1/10",
+        "unopenedAtDeadline": true,
+        "upper": "11/20"
+      },
+      "closed": true,
+      "eventsSha256": "cde59d162366632a2efaafd1e8071b605c1e0db90789aada60b0bb4dcf2785ca",
+      "forces": [
+        {
+          "halted": true,
+          "id": "force1",
+          "members": [
+            "u11-hill-01",
+            "u11-ogre-01",
+            "u11-hill-02",
+            "u11-ogre-02"
+          ],
+          "passed": []
+        },
+        {
+          "halted": false,
+          "id": "force2",
+          "members": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ],
+          "passed": [
+            "u11-hill-03",
+            "u11-ogre-03",
+            "u11-hill-04",
+            "u11-ogre-04"
+          ]
+        }
+      ],
+      "limit": 14430,
+      "material": [],
+      "receipt": null,
+      "recorded": [
+        {
+          "at": 4341,
+          "event": "e6233",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force1",
+          "value": "halted"
+        },
+        {
+          "at": 9733,
+          "event": "e47832",
+          "field": "march",
+          "kind": "observed",
+          "subject": "force2",
+          "value": "passed"
+        }
+      ],
+      "sentAt": 10230,
+      "settings": {
+        "access": "foot",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "split"
+      },
+      "stop": null
+    }
+  ],
+  "plan": {
+    "assessor": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2",
+    "baseline": "6292b467811a5c85ed225eca6d93583fb47c6af0c96fcf86e316aef136c14919",
+    "cases": [
+      {
+        "access": "hand",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "default"
+      },
+      {
+        "access": "foot",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "default"
+      },
+      {
+        "access": "hand",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "split"
+      },
+      {
+        "access": "foot",
+        "arrowCount": 13,
+        "seed": 786539,
+        "variant": "split"
+      }
+    ],
+    "edition": "0dbc624b12620f40228569d630972971d7447f763f0d301d8202032de13ca789",
+    "program": "dad670db5cf8c95c8c8ed48fae52a986e383d147e7cb5be3f9092f1a8c004b1d"
+  },
+  "rankEligible": false,
+  "scope": "one seed; fixed local 3A encounters"
+}

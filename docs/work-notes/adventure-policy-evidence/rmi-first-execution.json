@@ -1,0 +1,2080 @@
+{
+  "scope": "Controlled source EFA6 workshop; initial fixtures and selected interpretations, not loot/market/complete combat",
+  "rankEligible": false,
+  "rawTraceSha256": "44141ec0687fa3e4b0eb89217e36cebc67430fc2a439ad2e4688a87389098a9f",
+  "cases": [
+    {
+      "label": "real-paid-darts",
+      "seconds": 28818,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 18,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 51,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 57,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 41,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": true,
+          "holder": "Artificer",
+          "held": true,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 4,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28812,
+          "held": true,
+          "ac": 18,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 28812,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28818,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            },
+            {
+              "id": "Fighter",
+              "face": 2
+            },
+            {
+              "id": "Barbarian",
+              "face": 2
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 7,
+              "after": 51,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 8,
+              "after": 57,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "charge-actual-slot-and-ba",
+      "seconds": 28818,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 18,
+          "slots": [
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 51,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 57,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 41,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": true,
+          "holder": "Artificer",
+          "held": true,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 5,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28812,
+          "held": true,
+          "ac": 18,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 28812,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28818,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            },
+            {
+              "id": "Fighter",
+              "face": 2
+            },
+            {
+              "id": "Barbarian",
+              "face": 2
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 7,
+              "after": 51,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 8,
+              "after": 57,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "damage-interrupts-and-real-nine-hour-rest",
+      "seconds": 61212,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 18,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 58,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 60,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 41,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": true,
+          "holder": "Artificer",
+          "held": true,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 6,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28812,
+          "held": true,
+          "ac": 18,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 28812,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 1,
+            "rank": 1,
+            "darts": 3,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28818,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 4,
+              "after": 54,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 5,
+              "after": 60,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "rest-interrupted-by-damage",
+          "actorId": "Fighter",
+          "actionId": "a6",
+          "at": 28818,
+          "damage": 4,
+          "restKind": "long",
+          "activity": "sleep",
+          "state": {
+            "lastLongRestFinished": null,
+            "active": null,
+            "paused": {
+              "kind": "long",
+              "startedAt": 28812,
+              "at": 28818,
+              "activity": "sleep",
+              "rested": 6,
+              "slept": 6,
+              "light": 0,
+              "exertion": 0,
+              "segmentRested": 0,
+              "interruptions": 1
+            }
+          },
+          "sourceRef": {
+            "path": "5etools-src/data/variantrules.json",
+            "pointer": "/variantrule/147",
+            "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/147",
+            "name": "Long Rest"
+          }
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "held-resume-gap-then-real-stow-and-rest",
+      "seconds": 61218,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 16,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 58,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 60,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 41,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": true,
+          "holder": "Artificer",
+          "held": true,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 6,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 50412,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 1,
+            "rank": 1,
+            "darts": 3,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 50418,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 4,
+              "after": 54,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 5,
+              "after": 60,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "rest-interrupted-by-damage",
+          "actorId": "Fighter",
+          "actionId": "a6",
+          "at": 50418,
+          "damage": 4,
+          "restKind": "long",
+          "activity": "light",
+          "state": {
+            "lastLongRestFinished": null,
+            "active": null,
+            "paused": {
+              "kind": "long",
+              "startedAt": 28812,
+              "at": 50418,
+              "activity": "light",
+              "rested": 21606,
+              "slept": 21600,
+              "light": 6,
+              "exertion": 0,
+              "segmentRested": 0,
+              "interruptions": 1
+            }
+          },
+          "sourceRef": {
+            "path": "5etools-src/data/variantrules.json",
+            "pointer": "/variantrule/147",
+            "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/147",
+            "name": "Long Rest"
+          }
+        },
+        {
+          "kind": "interrupted-rest-recovery",
+          "actorId": "Fighter",
+          "actionId": "a6",
+          "at": 50418,
+          "status": "applied",
+          "event": {
+            "id": "rest-event-7",
+            "actorId": "Fighter",
+            "kind": "short-rest",
+            "completed": true,
+            "at": 50418,
+            "sourceRef": "r1/variantrule/XPHB/Short%20Rest",
+            "origin": "interrupted-long-rest",
+            "recoveryEvidence": {
+              "method": "in-place source martial recovery",
+              "kind": "short",
+              "period": "rest-event-7",
+              "profileRef": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+              "ruleRef": {
+                "path": "5etools-src/data/variantrules.json",
+                "pointer": "/variantrule/195",
+                "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+                "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/195",
+                "visibility": "public",
+                "name": "Short Rest"
+              },
+              "resources": [
+                {
+                  "resource": "Second Wind",
+                  "sourceRef": {
+                    "path": "5etools-src/data/class/class-fighter.json",
+                    "pointer": "/classFeature/24",
+                    "sha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+                    "visibility": "public",
+                    "sourceId": "XPHB:5etools-src/data/class/class-fighter.json#/classFeature/24",
+                    "name": "Second Wind"
+                  },
+                  "before": 3,
+                  "after": 3
+                },
+                {
+                  "resource": "Action Surge",
+                  "sourceRef": {
+                    "path": "5etools-src/data/class/class-fighter.json",
+                    "pointer": "/classFeature/26",
+                    "sha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+                    "visibility": "public",
+                    "sourceId": "XPHB:5etools-src/data/class/class-fighter.json#/classFeature/26",
+                    "name": "Action Surge"
+                  },
+                  "before": 1,
+                  "after": 1
+                }
+              ],
+              "hitDiceSpent": 0
+            }
+          },
+          "hpBefore": 54,
+          "hpAfter": 54,
+          "hitDiceBefore": 6,
+          "hitDiceAfter": 6
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "actual-lr-does-not-recharge-wand",
+      "seconds": 115206,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 16,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 43,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 46,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 37,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": true,
+          "holder": "Artificer",
+          "held": false,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 2,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28812,
+          "held": true,
+          "ac": 18,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 28812,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28818,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 1
+            },
+            {
+              "id": "Barbarian",
+              "face": 3
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            },
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 6,
+              "after": 52,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 9,
+              "after": 56,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a7",
+          "at": 28818,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28824,
+          "actorId": "Artificer",
+          "actionId": "a7",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 2
+            },
+            {
+              "id": "Barbarian",
+              "face": 2
+            },
+            {
+              "id": "Rogue",
+              "face": 1
+            },
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 3
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 52,
+              "damage": 7,
+              "after": 45,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 56,
+              "damage": 7,
+              "after": 49,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 41,
+              "damage": 2,
+              "after": 39,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a8",
+          "at": 28824,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 1,
+            "rank": 1,
+            "darts": 3,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28830,
+          "actorId": "Artificer",
+          "actionId": "a8",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 1
+            },
+            {
+              "id": "Barbarian",
+              "face": 2
+            },
+            {
+              "id": "Rogue",
+              "face": 1
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 45,
+              "damage": 2,
+              "after": 43,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 49,
+              "damage": 3,
+              "after": 46,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 39,
+              "damage": 2,
+              "after": 37,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28836,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "real-last-charge-destruction",
+      "seconds": 28830,
+      "actors": [
+        {
+          "id": "Artificer",
+          "selection": "adventure-initial-class-cantrips-v1:89293ff3053e2825b33bea4f877d8092610e1e2826e9d832a94e05b4a2730903#/profile",
+          "hp": 51,
+          "ac": 18,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "exhaust": 0,
+          "prepared": [
+            "Aid",
+            "Cure Wounds",
+            "Detect Magic",
+            "Faerie Fire",
+            "Longstrider",
+            "Web"
+          ],
+          "gear": []
+        },
+        {
+          "id": "Fighter",
+          "selection": "adventure-source-input-v1:b973ee2b93f48a4787d4e038a1cd9de9bce2e89e6d2c7e379fc4822a99f72d47#/profiles/0/alternatives/0",
+          "hp": 36,
+          "ac": 17,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Barbarian",
+          "selection": "adventure-source-input-v1:f87d502c980aa155a54fb4a0901ab9806d4d4027e3ec7b0c5321d915146410c7#/profiles/0/alternatives/0",
+          "hp": 48,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        },
+        {
+          "id": "Rogue",
+          "selection": "adventure-source-input-v1:093f7ba161729ebd0161c381cb5b2f9ba0d57eb7b2647fd76ed91886e75dbb77#/profiles/0/alternatives/0",
+          "hp": 34,
+          "ac": 16,
+          "slots": [],
+          "exhaust": 0,
+          "prepared": [],
+          "gear": []
+        }
+      ],
+      "items": [
+        {
+          "id": "rmi:Artificer:1",
+          "uid": "Wand of Magic Missiles|XDMG",
+          "alive": false,
+          "holder": null,
+          "held": false,
+          "rmi": {
+            "creatorId": "Artificer",
+            "createdAt": 28806,
+            "charges": 0,
+            "maximum": 7,
+            "expiresAt": null
+          }
+        }
+      ],
+      "actions": [
+        {
+          "kind": "shield-state",
+          "at": 6,
+          "held": false,
+          "ac": 16,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "shield-state",
+          "at": 28812,
+          "held": true,
+          "ac": 18,
+          "sourceRef": {
+            "path": "5etools-src/data/items-base.json",
+            "pointer": "/baseitem/175",
+            "sha256": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/items-base.json#/baseitem/175",
+            "name": "Shield"
+          },
+          "timingRef": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/4/entries/4/rows/15/0",
+            "name": "shieldTiming"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "at": 28812,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28818,
+          "actorId": "Artificer",
+          "actionId": "a6",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 3
+            },
+            {
+              "id": "Barbarian",
+              "face": 2
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            },
+            {
+              "id": "Fighter",
+              "face": 4
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 58,
+              "damage": 9,
+              "after": 49,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 65,
+              "damage": 8,
+              "after": 57,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 45,
+              "damage": 4,
+              "after": 41,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a7",
+          "at": 28818,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 3,
+            "rank": 3,
+            "darts": 5,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28824,
+          "actorId": "Artificer",
+          "actionId": "a7",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 4
+            },
+            {
+              "id": "Barbarian",
+              "face": 1
+            },
+            {
+              "id": "Rogue",
+              "face": 2
+            },
+            {
+              "id": "Fighter",
+              "face": 2
+            },
+            {
+              "id": "Barbarian",
+              "face": 1
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 49,
+              "damage": 8,
+              "after": 41,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 57,
+              "damage": 4,
+              "after": 53,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 41,
+              "damage": 3,
+              "after": 38,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        },
+        {
+          "kind": "paid",
+          "actorId": "Artificer",
+          "actionId": "a8",
+          "at": 28824,
+          "cost": {
+            "kind": "rmi-cast",
+            "itemId": "rmi:Artificer:1",
+            "spell": "Magic Missile",
+            "charges": 1,
+            "rank": 1,
+            "darts": 3,
+            "channel": "main",
+            "duration": 6,
+            "components": {
+              "verbal": false,
+              "somatic": false,
+              "materials": []
+            },
+            "slotRank": null,
+            "sourceRef": {
+              "path": "5etools-src/data/items.json",
+              "pointer": "/item/2500",
+              "sha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/items.json#/item/2500",
+              "name": "Wand of Magic Missiles"
+            },
+            "castingRef": {
+              "path": "5etools-src/data/book/book-xdmg.json",
+              "pointer": "/bookData/0/data/6/entries/8/entries/5",
+              "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+              "visibility": "public",
+              "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+              "name": "Activating a Magic Item"
+            },
+            "spellRef": {
+              "path": "5etools-src/data/spells/spells-xphb.json",
+              "pointer": "/spell/220",
+              "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+              "visibility": "public",
+              "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+              "name": "Magic Missile"
+            }
+          }
+        },
+        {
+          "kind": "magic-missile",
+          "at": 28830,
+          "actorId": "Artificer",
+          "actionId": "a8",
+          "hits": [
+            {
+              "id": "Fighter",
+              "face": 4
+            },
+            {
+              "id": "Barbarian",
+              "face": 4
+            },
+            {
+              "id": "Rogue",
+              "face": 3
+            }
+          ],
+          "changes": [
+            {
+              "id": "Fighter",
+              "before": 41,
+              "damage": 5,
+              "after": 36,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Barbarian",
+              "before": 53,
+              "damage": 5,
+              "after": 48,
+              "method": "Actor.hit"
+            },
+            {
+              "id": "Rogue",
+              "before": 38,
+              "damage": 4,
+              "after": 34,
+              "method": "Actor.hit"
+            }
+          ],
+          "sourceRef": {
+            "path": "5etools-src/data/spells/spells-xphb.json",
+            "pointer": "/spell/220",
+            "sha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/220",
+            "name": "Magic Missile"
+          },
+          "damageRule": {
+            "path": "5etools-src/data/book/book-xphb.json",
+            "pointer": "/bookData/0/data/1/entries/17/entries/2",
+            "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/2",
+            "name": "Damage Rolls"
+          },
+          "eachDartRoll": true,
+          "componentsWaivedBy": {
+            "path": "5etools-src/data/book/book-xdmg.json",
+            "pointer": "/bookData/0/data/6/entries/8/entries/5",
+            "sha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+            "visibility": "public",
+            "sourceId": "XDMG:5etools-src/data/book/book-xdmg.json#/bookData/0/data/6/entries/8/entries/5",
+            "name": "Activating a Magic Item"
+          }
+        }
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    }
+  ],
+  "boundaries": [
+    "Only WMM use/Charge and limited physical instances; other item effects and features remain unbound.",
+    "Independent dart rolls are an explicit case interpretation; only nonzero-surviving controlled targets with no unbound defenses are aggregated through Actor.hit.",
+    "Cross-zero damage retains paid cost/dice as an execution gap; no synthetic death or zero contribution.",
+    "Sleep with held items requires a currently unbound automatic drop, so that transition reports Gap; actual stow/drop can proceed."
+  ]
+}

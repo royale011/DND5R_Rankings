@@ -1,0 +1,2141 @@
+{
+  "schema": "origin-coupling/1",
+  "status": "reviewed-core-packages-with-explicit-gaps",
+  "runtime_actor_builder": false,
+  "sampling_percentages": null,
+  "fixed_species": {
+    "resampling_allowed": false,
+    "extra_grants": "Only independently witnessed traits of the already fixed species; no assumed free Origin feat",
+    "legacy_species_ability_increases": "ignored under the XPHB older-background/species conversion"
+  },
+  "backgrounds": [
+    {
+      "id": "Acolyte|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/2",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "insight": true,
+          "religion": true
+        }
+      ],
+      "tools": [
+        {
+          "calligrapher's supplies": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "magic initiate; cleric|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "book|xphb",
+              "displayName": "Book (Prayers)"
+            },
+            {
+              "item": "calligrapher's supplies|xphb"
+            },
+            {
+              "item": "holy symbol|xphb"
+            },
+            {
+              "item": "parchment|xphb",
+              "quantity": 10
+            },
+            {
+              "item": "robe|xphb"
+            },
+            {
+              "value": 800
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "int",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Artisan|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/7",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "investigation": true,
+          "persuasion": true
+        }
+      ],
+      "tools": [
+        {
+          "anyArtisansTool": 1
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "crafter|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "equipmentType": "toolArtisan"
+            },
+            {
+              "item": "pouch|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 3200
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "int"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "int"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Charlatan|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/30",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "deception": true,
+          "sleight of hand": true
+        }
+      ],
+      "tools": [
+        {
+          "forgery kit": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "skilled|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "forgery kit|xphb"
+            },
+            {
+              "item": "costume|xphb"
+            },
+            {
+              "item": "fine clothes|xphb"
+            },
+            {
+              "value": 1500
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Criminal|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/40",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "sleight of hand": true,
+          "stealth": true
+        }
+      ],
+      "tools": [
+        {
+          "thieves' tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "alert|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "dagger|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "thieves' tools|xphb"
+            },
+            {
+              "item": "crowbar|xphb"
+            },
+            {
+              "item": "pouch|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1600
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "int"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "int"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Entertainer|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/49",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "acrobatics": true,
+          "performance": true
+        }
+      ],
+      "tools": [
+        {
+          "anyMusicalInstrument": 1
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "musician|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "equipmentType": "instrumentMusical"
+            },
+            {
+              "item": "costume|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "mirror|xphb"
+            },
+            {
+              "item": "perfume|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1100
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Farmer|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/56",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "animal handling": true,
+          "nature": true
+        }
+      ],
+      "tools": [
+        {
+          "carpenter's tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "tough|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "sickle|xphb"
+            },
+            {
+              "item": "carpenter's tools|xphb"
+            },
+            {
+              "item": "healer's kit|xphb"
+            },
+            {
+              "item": "iron pot|xphb"
+            },
+            {
+              "item": "shovel|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 3000
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "con",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "con",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Guard|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/68",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "athletics": true,
+          "perception": true
+        }
+      ],
+      "tools": [
+        {
+          "anyGamingSet": 1
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "alert|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "spear|xphb"
+            },
+            {
+              "item": "light crossbow|xphb"
+            },
+            {
+              "item": "bolts (20)|xphb"
+            },
+            {
+              "equipmentType": "setGaming"
+            },
+            {
+              "item": "hooded lantern|xphb"
+            },
+            {
+              "item": "manacles|xphb"
+            },
+            {
+              "item": "quiver|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1200
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Guide|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/69",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "stealth": true,
+          "survival": true
+        }
+      ],
+      "tools": [
+        {
+          "cartographer's tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "magic initiate; druid|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "shortbow|xphb"
+            },
+            {
+              "item": "arrows (20)|xphb"
+            },
+            {
+              "item": "cartographer's tools|xphb"
+            },
+            {
+              "item": "bedroll|xphb"
+            },
+            {
+              "item": "quiver|xphb"
+            },
+            {
+              "item": "tent|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 300
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "con",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Hermit|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/75",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "medicine": true,
+          "religion": true
+        }
+      ],
+      "tools": [
+        {
+          "herbalism kit": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "healer|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "quarterstaff|xphb"
+            },
+            {
+              "item": "herbalism kit|xphb"
+            },
+            {
+              "item": "bedroll|xphb"
+            },
+            {
+              "item": "book|xphb"
+            },
+            {
+              "item": "lamp|xphb"
+            },
+            {
+              "item": "oil|xphb",
+              "quantity": 3
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1600
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Izzet Engineer|GGR",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/100",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "arcana": true,
+          "investigation": true
+        }
+      ],
+      "tools": [
+        {
+          "anyArtisansTool": 1
+        }
+      ],
+      "languages": [
+        {
+          "choose": {
+            "from": [
+              "draconic",
+              "goblin",
+              "other"
+            ]
+          }
+        }
+      ],
+      "feat_grants": [],
+      "equipment_options": [
+        {
+          "_": [
+            {
+              "special": "Izzet insignia"
+            },
+            {
+              "equipmentType": "toolArtisan"
+            },
+            {
+              "special": "the charred and twisted remains of a failed experiment"
+            },
+            "hammer|phb",
+            "block and tackle|phb",
+            "common clothes|phb",
+            {
+              "item": "pouch|phb",
+              "containsValue": 500
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": "XPHB older-background conversion: +2/+1 distinct or+1 to three; max20; no old-species ASI",
+      "legacy_extra_origin_allowed": true,
+      "legacy_print_requires_explicit_admission": true,
+      "spell_list_expansion": "Printed Izzet table for actual Spellcasting/Pact Magic class lists; no automatic known/prepared/book entries",
+      "information_feature": "Locating/accessing blueprints is an opportunity, not already knowing all building facts"
+    },
+    {
+      "id": "Lorehold Student|SCC",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/105",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "history": true,
+          "religion": true
+        }
+      ],
+      "tools": [],
+      "languages": [
+        {
+          "anyStandard": 2
+        }
+      ],
+      "feat_grants": [
+        {
+          "strixhaven initiate|scc": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "_": [
+            "ink (1-ounce bottle)|phb",
+            "ink pen|phb",
+            "hammer|phb",
+            "hooded lantern|phb",
+            "tinderbox|phb",
+            {
+              "special": "tome of history"
+            },
+            {
+              "special": "school uniform"
+            },
+            {
+              "item": "pouch|phb",
+              "containsValue": 1500
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": "XPHB older-background conversion: +2/+1 distinct or+1 to three; max20; no old-species ASI",
+      "legacy_extra_origin_allowed": false,
+      "legacy_print_requires_explicit_admission": true,
+      "fixed_feat_branch": "Lorehold",
+      "spell_list_expansion": "Printed Lorehold table for actual Spellcasting/Pact Magic class lists; no automatic known/prepared/book entries"
+    },
+    {
+      "id": "Merchant|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/111",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "animal handling": true,
+          "persuasion": true
+        }
+      ],
+      "tools": [
+        {
+          "navigator's tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "lucky|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "navigator's tools|xphb"
+            },
+            {
+              "item": "pouch|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 2200
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "int",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "int",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Noble|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/119",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "history": true,
+          "persuasion": true
+        }
+      ],
+      "tools": [
+        {
+          "anyGamingSet": 1
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "Skilled|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "equipmentType": "setGaming"
+            },
+            {
+              "item": "fine clothes|xphb"
+            },
+            {
+              "item": "perfume|xphb"
+            },
+            {
+              "value": 2900
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "int",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "int",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Sage|PHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/136",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "arcana": true,
+          "history": true
+        }
+      ],
+      "tools": [],
+      "languages": [
+        {
+          "anyStandard": 2
+        }
+      ],
+      "feat_grants": [],
+      "equipment_options": [
+        {
+          "_": [
+            "ink (1-ounce bottle)|phb",
+            {
+              "special": "quill"
+            },
+            {
+              "special": "small knife"
+            },
+            {
+              "special": "letter from a dead colleague posing a question you have not yet been able to answer"
+            },
+            "common clothes|phb",
+            {
+              "item": "pouch|phb",
+              "containsValue": 1000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": "XPHB older-background conversion: +2/+1 distinct or+1 to three; max20; no old-species ASI",
+      "legacy_extra_origin_allowed": true,
+      "legacy_print_requires_explicit_admission": true,
+      "information_feature": "Researcher can identify where/from whom lore might be obtained; not automatic possession of its contents"
+    },
+    {
+      "id": "Sage|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/137",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "arcana": true,
+          "history": true
+        }
+      ],
+      "tools": [
+        {
+          "calligrapher's supplies": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "magic initiate; wizard|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "quarterstaff|xphb"
+            },
+            {
+              "item": "calligrapher's supplies|xphb"
+            },
+            {
+              "item": "book|xphb"
+            },
+            {
+              "item": "parchment|xphb",
+              "quantity": 8
+            },
+            {
+              "item": "robe|xphb"
+            },
+            {
+              "value": 800
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "con",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Sailor|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/139",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "acrobatics": true,
+          "perception": true
+        }
+      ],
+      "tools": [
+        {
+          "navigator's tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "tavern brawler|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "dagger|xphb"
+            },
+            {
+              "item": "navigator's tools|xphb"
+            },
+            {
+              "item": "rope|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 2000
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Scribe|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/140",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "investigation": true,
+          "perception": true
+        }
+      ],
+      "tools": [
+        {
+          "calligrapher's supplies": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "skilled|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "calligrapher's supplies|xphb"
+            },
+            {
+              "item": "fine clothes|xphb"
+            },
+            {
+              "item": "lamp|xphb"
+            },
+            {
+              "item": "oil|xphb"
+            },
+            {
+              "item": "parchment|xphb"
+            },
+            {
+              "value": 2300
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "int",
+                "wis"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false,
+      "equipment_source_note": "Prose says Oil3 flasks and Parchment12 sheets, while compact metadata omits those quantities; prose controls any actual item instantiation"
+    },
+    {
+      "id": "Soldier|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/150",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "athletics": true,
+          "intimidation": true
+        }
+      ],
+      "tools": [
+        {
+          "anyGamingSet": 1
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "savage attacker|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "spear|xphb"
+            },
+            {
+              "item": "shortbow|xphb"
+            },
+            {
+              "item": "arrows (20)|xphb"
+            },
+            {
+              "equipmentType": "setGaming"
+            },
+            {
+              "item": "healer's kit|xphb"
+            },
+            {
+              "item": "quiver|xphb"
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1400
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "con"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "str",
+                "dex",
+                "con"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    },
+    {
+      "id": "Wayfarer|XPHB",
+      "source_ref": "5etools-src/data/backgrounds.json#/background/170",
+      "status": "source-reviewed",
+      "species_must_remain_fixed": true,
+      "skills": [
+        {
+          "insight": true,
+          "stealth": true
+        }
+      ],
+      "tools": [
+        {
+          "thieves' tools": true
+        }
+      ],
+      "languages": [],
+      "feat_grants": [
+        {
+          "lucky|xphb": true
+        }
+      ],
+      "equipment_options": [
+        {
+          "A": [
+            {
+              "item": "dagger|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "thieves' tools|xphb"
+            },
+            {
+              "equipmentType": "setGaming"
+            },
+            {
+              "item": "bedroll|xphb"
+            },
+            {
+              "item": "pouch|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "traveler's clothes|xphb"
+            },
+            {
+              "value": 1600
+            }
+          ],
+          "B": [
+            {
+              "value": 5000
+            }
+          ]
+        }
+      ],
+      "all_fields_are_one_selected_package": true,
+      "ability_choices": [
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                2,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "choose": {
+            "weighted": {
+              "from": [
+                "dex",
+                "wis",
+                "cha"
+              ],
+              "weights": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "legacy_extra_origin_allowed": false
+    }
+  ],
+  "class_feat_slots": {
+    "Cleric|XPHB": {
+      "class": "Cleric",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-cleric.json#/classFeature/32",
+        "5etools-src/data/class/class-cleric.json#/classFeature/38",
+        "5etools-src/data/class/class-cleric.json#/classFeature/40",
+        "5etools-src/data/class/class-cleric.json#/classFeature/42",
+        "5etools-src/data/class/class-cleric.json#/classFeature/44"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Bard|XPHB": {
+      "class": "Bard",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-bard.json#/classFeature/33",
+        "5etools-src/data/class/class-bard.json#/classFeature/37",
+        "5etools-src/data/class/class-bard.json#/classFeature/40",
+        "5etools-src/data/class/class-bard.json#/classFeature/42",
+        "5etools-src/data/class/class-bard.json#/classFeature/44"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Druid|XPHB": {
+      "class": "Druid",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-druid.json#/classFeature/27",
+        "5etools-src/data/class/class-druid.json#/classFeature/33",
+        "5etools-src/data/class/class-druid.json#/classFeature/35",
+        "5etools-src/data/class/class-druid.json#/classFeature/38",
+        "5etools-src/data/class/class-druid.json#/classFeature/40"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Sorcerer|XPHB": {
+      "class": "Sorcerer",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-sorcerer.json#/classFeature/26",
+        "5etools-src/data/class/class-sorcerer.json#/classFeature/30",
+        "5etools-src/data/class/class-sorcerer.json#/classFeature/32",
+        "5etools-src/data/class/class-sorcerer.json#/classFeature/34",
+        "5etools-src/data/class/class-sorcerer.json#/classFeature/37"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Warlock|XPHB": {
+      "class": "Warlock",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-warlock.json#/classFeature/23",
+        "5etools-src/data/class/class-warlock.json#/classFeature/25",
+        "5etools-src/data/class/class-warlock.json#/classFeature/29",
+        "5etools-src/data/class/class-warlock.json#/classFeature/33",
+        "5etools-src/data/class/class-warlock.json#/classFeature/35"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Wizard|XPHB": {
+      "class": "Wizard",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-wizard.json#/classFeature/19",
+        "5etools-src/data/class/class-wizard.json#/classFeature/22",
+        "5etools-src/data/class/class-wizard.json#/classFeature/24",
+        "5etools-src/data/class/class-wizard.json#/classFeature/26",
+        "5etools-src/data/class/class-wizard.json#/classFeature/28"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Paladin|XPHB": {
+      "class": "Paladin",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-paladin.json#/classFeature/32",
+        "5etools-src/data/class/class-paladin.json#/classFeature/37",
+        "5etools-src/data/class/class-paladin.json#/classFeature/41",
+        "5etools-src/data/class/class-paladin.json#/classFeature/44",
+        "5etools-src/data/class/class-paladin.json#/classFeature/46"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Ranger|XPHB": {
+      "class": "Ranger",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-ranger.json#/classFeature/37",
+        "5etools-src/data/class/class-ranger.json#/classFeature/42",
+        "5etools-src/data/class/class-ranger.json#/classFeature/46",
+        "5etools-src/data/class/class-ranger.json#/classFeature/50",
+        "5etools-src/data/class/class-ranger.json#/classFeature/53"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Fighter|XPHB": {
+      "class": "Fighter",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        6,
+        8,
+        12,
+        14,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-fighter.json#/classFeature/29",
+        "5etools-src/data/class/class-fighter.json#/classFeature/32",
+        "5etools-src/data/class/class-fighter.json#/classFeature/34",
+        "5etools-src/data/class/class-fighter.json#/classFeature/39",
+        "5etools-src/data/class/class-fighter.json#/classFeature/42",
+        "5etools-src/data/class/class-fighter.json#/classFeature/44",
+        "5etools-src/data/class/class-fighter.json#/classFeature/48"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Rogue|XPHB": {
+      "class": "Rogue",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        10,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-rogue.json#/classFeature/30",
+        "5etools-src/data/class/class-rogue.json#/classFeature/39",
+        "5etools-src/data/class/class-rogue.json#/classFeature/41",
+        "5etools-src/data/class/class-rogue.json#/classFeature/43",
+        "5etools-src/data/class/class-rogue.json#/classFeature/50",
+        "5etools-src/data/class/class-rogue.json#/classFeature/53"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Barbarian|XPHB": {
+      "class": "Barbarian",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-barbarian.json#/classFeature/33",
+        "5etools-src/data/class/class-barbarian.json#/classFeature/39",
+        "5etools-src/data/class/class-barbarian.json#/classFeature/43",
+        "5etools-src/data/class/class-barbarian.json#/classFeature/47",
+        "5etools-src/data/class/class-barbarian.json#/classFeature/50"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Monk|XPHB": {
+      "class": "Monk",
+      "source": "XPHB",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-monk.json#/classFeature/47",
+        "5etools-src/data/class/class-monk.json#/classFeature/54",
+        "5etools-src/data/class/class-monk.json#/classFeature/59",
+        "5etools-src/data/class/class-monk.json#/classFeature/63",
+        "5etools-src/data/class/class-monk.json#/classFeature/66"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    },
+    "Artificer|EFA": {
+      "class": "Artificer",
+      "source": "EFA",
+      "ordinary_ASI_class_levels": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "epic_boon_class_levels": [
+        19
+      ],
+      "evidence": [
+        "5etools-src/data/class/class-artificer.json#/classFeature/4",
+        "5etools-src/data/class/class-artificer.json#/classFeature/8",
+        "5etools-src/data/class/class-artificer.json#/classFeature/12",
+        "5etools-src/data/class/class-artificer.json#/classFeature/15",
+        "5etools-src/data/class/class-artificer.json#/classFeature/17"
+      ],
+      "each_listed_feature_grants_one_feat": true,
+      "ASI_or_feat_not_both": true,
+      "level19_epic_not_extra_ASI": true,
+      "prerequisites_checked_at_actual_acquisition": true
+    }
+  },
+  "additional_feat_proficiencies": [
+    {
+      "id": "Ability Score Improvement|XPHB",
+      "source_ref": "5etools-src/data/feats.json#/feat/3",
+      "status": "source-reviewed",
+      "literal_entries": [
+        "Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20.",
+        {
+          "type": "entries",
+          "name": "Repeatable",
+          "entries": [
+            "You can take this feat more than once."
+          ]
+        }
+      ],
+      "raw_choice_constraints": {
+        "category": "G",
+        "prerequisite": [
+          {
+            "level": 4
+          }
+        ],
+        "repeatable": true,
+        "ability": [
+          {
+            "choose": {
+              "from": [
+                "str",
+                "dex",
+                "con",
+                "int",
+                "wis",
+                "cha"
+              ],
+              "amount": 2
+            },
+            "hidden": true
+          },
+          {
+            "choose": {
+              "from": [
+                "str",
+                "dex",
+                "con",
+                "int",
+                "wis",
+                "cha"
+              ],
+              "count": 2
+            },
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Crafter|XPHB",
+      "source_ref": "5etools-src/data/feats.json#/feat/76",
+      "status": "source-reviewed",
+      "literal_entries": [
+        "You gain the following benefits.",
+        {
+          "type": "entries",
+          "name": "Tool Proficiency",
+          "entries": [
+            "You gain proficiency with three different {@item Artisan's Tools|XPHB} of your choice from the Fast Crafting table."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Discount",
+          "entries": [
+            "Whenever you buy a nonmagical item, you receive a 20 percent discount on it."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Fast Crafting",
+          "entries": [
+            "When you finish a {@variantrule Long Rest|XPHB}, you can craft one piece of gear from the Fast Crafting table, provided you have the {@item Artisan's Tools|XPHB} associated with that item and have proficiency with those tools. The item lasts until you finish another {@variantrule Long Rest|XPHB}, at which point the item falls apart.",
+            {
+              "type": "table",
+              "caption": "Fast Crafting",
+              "colLabels": [
+                "Artisan's Tools",
+                "Crafted Gear"
+              ],
+              "colStyles": [
+                "col-3",
+                "col-9"
+              ],
+              "rows": [
+                [
+                  "{@item Carpenter's Tools|XPHB}",
+                  "{@item Ladder|XPHB}, {@item Torch|XPHB}"
+                ],
+                [
+                  "{@item Leatherworker's Tools|XPHB}",
+                  "{@item Crossbow Bolt Case|XPHB}, {@item Map or Scroll Case|XPHB}, {@item Pouch|XPHB}"
+                ],
+                [
+                  "{@item Mason's Tools|XPHB}",
+                  "{@item Block and Tackle|XPHB}"
+                ],
+                [
+                  "{@item Potter's Tools|XPHB}",
+                  "{@item Jug|XPHB}, {@item Lamp|XPHB}"
+                ],
+                [
+                  "{@item Smith's Tools|XPHB}",
+                  "{@item Ball Bearings|XPHB}, {@item Bucket|XPHB}, {@item Caltrops|XPHB}, {@item Grappling Hook|XPHB}, {@item Iron Pot|XPHB}"
+                ],
+                [
+                  "{@item Tinker's Tools|XPHB}",
+                  "{@item Bell|XPHB}, {@item Shovel|XPHB}, {@item Tinderbox|XPHB}"
+                ],
+                [
+                  "{@item Weaver's Tools|XPHB}",
+                  "{@item Basket|XPHB}, {@item Rope|XPHB}, {@item Net|XPHB}, {@item Tent|XPHB}"
+                ],
+                [
+                  "{@item Woodcarver's Tools|XPHB}",
+                  "{@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "raw_choice_constraints": {
+        "category": "O",
+        "toolProficiencies": [
+          {
+            "choose": {
+              "from": [
+                "carpenter's tools",
+                "leatherworker's tools",
+                "mason's tools",
+                "potter's tools",
+                "smith's tools",
+                "tinker's tools",
+                "weaver's tools",
+                "woodcarver's tools"
+              ],
+              "count": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "Musician|XPHB",
+      "source_ref": "5etools-src/data/feats.json#/feat/209",
+      "status": "source-reviewed",
+      "literal_entries": [
+        "You gain the following benefits.",
+        {
+          "type": "entries",
+          "name": "Instrument Training",
+          "entries": [
+            "You gain proficiency with three Musical Instruments of your choice."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Encouraging Song",
+          "entries": [
+            "As you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, you can play a song on a {@item Musical Instrument|XPHB} with which you have proficiency and give {@variantrule Heroic Inspiration|XPHB} to allies who hear the song. The number of allies you can affect in this way equals your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
+          ]
+        }
+      ],
+      "raw_choice_constraints": {
+        "category": "O",
+        "toolProficiencies": [
+          {
+            "anyMusicalInstrument": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "Skilled|XPHB",
+      "source_ref": "5etools-src/data/feats.json#/feat/260",
+      "status": "source-reviewed",
+      "literal_entries": [
+        "You gain proficiency in any combination of three {@table Skill List; Skills|XPHB|skills} or {@filter tools|items|type=tool;artisan's tools;instrument;gaming set} of your choice.",
+        {
+          "type": "entries",
+          "name": "Repeatable",
+          "entries": [
+            "You can take this feat more than once."
+          ]
+        }
+      ],
+      "raw_choice_constraints": {
+        "category": "O",
+        "repeatable": true,
+        "skillToolLanguageProficiencies": [
+          {
+            "choose": [
+              {
+                "from": [
+                  "anySkill",
+                  "anyTool"
+                ],
+                "count": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "general_source_refs": [
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/4/entries/2",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/1/entries/1",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/1/entries/3",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/3",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/3/entries/2",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/4/entries/5/entries/4/entries/1",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1/entries/1/entries/1",
+    "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1/entries/1/entries/3",
+    "5etools-src/data/book/book-xdmg.json#/bookData/0/data/2/entries/4"
+  ],
+  "constraints": [
+    "Declare one background printing, do not combine one background ability range with another feat/skills",
+    "Background choice is not an independent free choice of every component unless an actual DM-created background is selected",
+    "A background that already supplies a feat gets no additional Origin feat from the older-background fallback",
+    "Legacy spell-list expansion is eligibility only; actual learned/prepared/book positions still need their own class/feature windows",
+    "Each feat needs an actual source slot, category, prerequisites and repeatability; class ASIs depend on class levels, not universal character multiples of4",
+    "Check actual spell-list variant and casting ability selected for Magic Initiate; the background may fix only the list",
+    "Standard-array/point-buy/rolled or explicit DM-assigned base scores must be declared before background and feat adjustments",
+    "Do not add proficiency bonuses twice or convert overlapping proficiencies to expertise; any replacement proficiency needs its applicable source rule",
+    "Choose only one equipment option; source-text quantities and original-module inventory allocation must be reconciled, not duplicated",
+    "A plain history/prayer book is not automatically the Wizard spellbook or a Book of Shadows"
+  ],
+  "unknowns": [
+    "Unreviewed non-XPHB background/feat packages remain unknown; no pattern match authorizes their effects",
+    "Fixed species traits and their extra-grant budgets require the actual existing species record; this directory does not create a new species choice",
+    "General feat effects/prerequisites outside the reviewed records are not fully validated by the initial tool",
+    "Proficiency substitution scope across 2014/2024 printings requires an explicitly selected rule; no new 2024 broad substitution is inferred from the older PHB text",
+    "DM-created backgrounds require explicit availability/permission; the DMG construction recipe is not automatic player carte blanche",
+    "Magic-item acquisition/phase stock and Artificer replication budgets belong to the separate reviewed item layer; no drop/buy/carry probability is supplied here"
+  ]
+}

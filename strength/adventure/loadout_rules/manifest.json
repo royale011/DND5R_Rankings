@@ -1,0 +1,132 @@
+{
+  "core_rules": 85,
+  "local_source_objects": 256,
+  "method_sha256": "a0cede269f8dea5862a20b6d3fe3f81134ddc282cad455028b77ea5038f8440a",
+  "reviewed_appendix_rules": 43,
+  "runtime_authority": false,
+  "scores_changed": false,
+  "source_baseline": "903cfa97f8794854558681cb8186aaaf412944be",
+  "source_files": 33,
+  "schema": "spell-loadout-rules-package/2",
+  "frozen_at": "2026-12-10T09:22:12.406384+00:00",
+  "baseline_manifest_sha256": "300769366cff511471f2115bac3f49a073a2af699d03a4e59bddca8ee0a3cbbd",
+  "files": {
+    "README.md": "041a54bceb1286473d407b8e9cd54714bf0428b95ad37c404e3d8bfbc9e13d3d",
+    "baseline.json": "3b9c887d76ffc9aae58a85317a1d1350299252adf7fdbc0621c18ad9aa5afc68",
+    "catalog.json": "45bf961c545eaeb0b8ace470965f09788cacb22af5cb1bdd88b491b257057efd",
+    "coverage.json": "f5f6022b101e39264eb01ed9aa4753a874a0e440e6c570e93eda955f9d523e18",
+    "evidence/before-independent-probes.json": "173968aadb83ca2e166b51af40d1681952ad9bd9fa38fd82881381eea26d65aa",
+    "evidence/delivery-manifest.json": "4bb74dae67a56dbd58c84a00dbe87ff0ce8b7df7f0587436ccb30166d9588144",
+    "evidence/independent-boundaries.json": "3cfe37b631e602bd4bdc6478927746ceab990d2920bb6b0cb01151280962bec3",
+    "evidence/independent-boundaries.py": "78ee2fc7a63bc001ce99bf9bd92e967f6b1c8d7e1f3c4f458a97438fd7468e45",
+    "evidence/independent-probes.json": "092a7588b2c61ecdc8247b6d00beee4243376bebbe3fd094c2e9ae45a4ce3e97",
+    "evidence/independent-probes.py": "70c81fca22f717ce74f6d475699cf0a218520c23df3fb245c2711608fa4842f2",
+    "fifteen-boundary-coverage.json": "02b99845d933bb32559f9f0d7b3005c5f874efb3bc5f9b02db96e57804e28ac0",
+    "implementation-gaps.md": "6510c62052037d2d129d1bc69406b86728127071aa50d7915fb03efe1dab3814",
+    "mapping-notes.md": "1eb68e651fa5c2e58e7a8da34e9f2086c1a2679da60a36cac082c2491b32a58c",
+    "methodology/adventure-strategies.md": "a0cede269f8dea5862a20b6d3fe3f81134ddc282cad455028b77ea5038f8440a",
+    "official-rulings.json": "4e08b0142829a1d21553eb074640aa48624dc4932d5053bd5fe7c1ecf35938a8",
+    "origin-constraints.json": "e46d25a866f2ae812da82d9322143b3868614625336adbadbf96e45714baafac",
+    "review-summary.md": "a081f5926b6a1fe611542eb98edb0742f376da77e8f62fd1ee124a868f91b7f1",
+    "review-v2.md": "5dc2cc7fdd20b745b2d20f03db382084b1a87e83539937d8ceba2e460d1749f0",
+    "rules-table.csv": "acf854a833c6da13640915f8914d7caa1390dc921f266928752c23d0258e6d19",
+    "source-file-pins.json": "a40fe6a86080aa10c0d4cef2bc62ad3736d4aca8fb1684ff46edc42b211e0f69",
+    "source-records.json": "1df2b1684f9e0fb758451c91583a8e3b5e0957f3e81fcd75f39684aac29cbce8",
+    "test_validate.py": "155ed758fb0240a3c0197e6f7635f5489d0e5ab8b8c4ea3a8f6a28cbd9fc0e29",
+    "validate.py": "7bc5eb9c926b5f5cae55589e6f30a6557f93b33b5381e9e784e0179c19191ce2",
+    "validation-models.json": "199bae5d8c2517616800962ef52d916cd098f80bf14787197108ffbb45875389",
+    "validation-report.json": "aadc4db3c2ddaac374f06da24eac21464224a96845601004d17785780fdd28a5",
+    "validation-tests.log": "7d2f0a1dfa0cae24019b25f6dc95572dad21bc563a729827136dbc61c59df60a",
+    "evidence/v1-to-v2.patch.gz": "d68b6aaa17dc9cf92ee07ba4af32a74f020e509bfe9bd693f7e433c9d36ba524"
+  },
+  "delta": "evidence/v1-to-v2.patch.gz",
+  "deltaSha256": "9a194d13a015e157691d38b3657377616e7ea3617f4cd68cd4352179bd5ab34e",
+  "changed": [
+    {
+      "path": "README.md",
+      "before": "3daafdcf64ff7b995c98ea5ffbf94f64f0020e6c39ff815b01d9ac964e4ae516",
+      "after": "629713659756173dd9ca60731edb4c5907d515db997f33bba9326c9c149b02a0"
+    },
+    {
+      "path": "test_validate.py",
+      "before": "79da69fb4648749ae94557751b4f3d9d2d249d0d885c242a1ab5cb91dd503f4d",
+      "after": "bf8473735722a72aa2e3efc13f45ea612a1fc07325082568541364b3867d3ab6"
+    },
+    {
+      "path": "validate.py",
+      "before": "d5259861509eeaf56cc4f7e1386f46167cac44c4a9ace585055e41be8228bdff",
+      "after": "3632f2aa5eb1301805b656bde44a3cd1bdff30822ed3179f13fb7278539e6a0b"
+    },
+    {
+      "path": "validation-report.json",
+      "before": "5ebe1bc58c5353b4b58932e1a1259c0f7ecfcef9b0c920b773a4bb26981e54ff",
+      "after": "dd64456252269ae314111b128f4756357e63e21c0e552eeeaf424ac34a413edb"
+    },
+    {
+      "path": "validation-tests.log",
+      "before": "af4f7730cbf59bf4ca79a95c30274781b28ae7a776b6e526e070cc7374d4857e",
+      "after": "7d2f0a1dfa0cae24019b25f6dc95572dad21bc563a729827136dbc61c59df60a"
+    },
+    {
+      "path": "evidence/before-independent-probes.json",
+      "before": null,
+      "after": "173968aadb83ca2e166b51af40d1681952ad9bd9fa38fd82881381eea26d65aa"
+    },
+    {
+      "path": "evidence/independent-boundaries.json",
+      "before": null,
+      "after": "3cfe37b631e602bd4bdc6478927746ceab990d2920bb6b0cb01151280962bec3"
+    },
+    {
+      "path": "evidence/independent-boundaries.py",
+      "before": null,
+      "after": "78ee2fc7a63bc001ce99bf9bd92e967f6b1c8d7e1f3c4f458a97438fd7468e45"
+    },
+    {
+      "path": "evidence/independent-probes.json",
+      "before": null,
+      "after": "092a7588b2c61ecdc8247b6d00beee4243376bebbe3fd094c2e9ae45a4ce3e97"
+    },
+    {
+      "path": "evidence/independent-probes.py",
+      "before": null,
+      "after": "70c81fca22f717ce74f6d475699cf0a218520c23df3fb245c2711608fa4842f2"
+    },
+    {
+      "path": "fifteen-boundary-coverage.json",
+      "before": null,
+      "after": "02b99845d933bb32559f9f0d7b3005c5f874efb3bc5f9b02db96e57804e28ac0"
+    },
+    {
+      "path": "review-v2.md",
+      "before": null,
+      "after": "5dc2cc7fdd20b745b2d20f03db382084b1a87e83539937d8ceba2e460d1749f0"
+    }
+  ],
+  "validation": {
+    "declared_regressions": 24,
+    "independent_cases": 17,
+    "replayed_original_probe_cases": 8,
+    "cpuAffinity": [
+      14
+    ],
+    "threadPools": 1
+  },
+  "catalogUnchanged": true,
+  "appendixWindowEvaluator": "Unknown, not automatically inherited",
+  "delivery_manifest_sha256": "4bb74dae67a56dbd58c84a00dbe87ff0ce8b7df7f0587436ccb30166d9588144",
+  "packaging_changes": [
+    "README commands made repository-relative; no validator, catalog or source-record changes",
+    "Historical unified diff stored as deterministic gzip; uncompressed deltaSha256 remains unchanged",
+    "Source records retain locators/fingerprints only; validator hydrates checked original objects without changing rule data or decision semantics"
+  ],
+  "deltaCompression": "gzip",
+  "source_storage": "reference-only, checked at load time",
+  "publication_date_followup": {
+    "beforeValidatorSha256": "80ccb4f1e06fcac1060a57048db4bdd32cf919cee8dad4e2aece710b6a7c0780",
+    "afterValidatorSha256": "7bc5eb9c926b5f5cae55589e6f30a6557f93b33b5381e9e784e0179c19191ce2",
+    "scope": "general publication metadata alone cannot reject historical access; unsupported early-access evaluation returns Unknown",
+    "nativeAuthority": false,
+    "sourceRulesUnchanged": true
+  }
+}

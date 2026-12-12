@@ -1,0 +1,48 @@
+{
+  "rankingEligible": false,
+  "edition": "a35ee514e330cc472e820e4354a3f978862f2e0f579f0c1146231652c81ff76a",
+  "node": "26.15.0",
+  "scope": "same public execution inputs replayed on Linux and Windows",
+  "cases": [
+    {
+      "id": "replay0",
+      "cells": 272,
+      "matchingTrace": "0fe66d7a1708269a2ac0087f05b62efc73ef6abb4174ec33b0191ef939dcfed1"
+    },
+    {
+      "id": "replay1",
+      "cells": 272,
+      "matchingTrace": "da5dc7c6c8f6b3acf5e46a57b692fda553ce7bed1f00b3fd0ad7adef3cbc06b0"
+    },
+    {
+      "id": "replay2",
+      "cells": 272,
+      "matchingTrace": "35206d8a5270b06bdc40a1c4c6ce44ff91611468b21912769e51ceb067b0e44a"
+    },
+    {
+      "id": "replay3",
+      "cells": 272,
+      "matchingTrace": "8a5979042ec209b821c4bf4128b005c3bf2ffb2786fd1680eb109bb7ef2555e2"
+    },
+    {
+      "id": "replay4",
+      "cells": 272,
+      "matchingTrace": "90e1a503b84528da60c64dd9f0746ff41891c15b0bac967c40d6697c863489d3"
+    },
+    {
+      "id": "replay5",
+      "cells": 272,
+      "matchingTrace": "5cb25f86c96b409733ce3627bd1c23831879a728d5b317a6403f8f3adadab0fc"
+    },
+    {
+      "id": "replay6",
+      "cells": 176,
+      "matchingTrace": "b2e21eadea5886756ad51680c87bab7dae8de41d3a05459eca7b9b93cf8e959a"
+    },
+    {
+      "id": "replay7",
+      "cells": 176,
+      "matchingTrace": "d593429b302b651a18342af9d59cdecbfb95add30fb9ee7be1fd279170b56d75"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "book/book-xphb.json": ["68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba", [
+    ["move", "/bookData/0/data/1/entries/16/entries/3", "b0799c41b6b10736715e93e7bbb64fee5eaddeb027c5e9589b357886613f26b1"],
+    ["ranged", "/bookData/0/data/1/entries/16/entries/6/entries/2", "a2d8027bd279fe70c9c7f842fef06f8ab8ddeb2afcfb596273955d27d94c4823"],
+    ["area", "/bookData/0/data/7/entries/3/entries/8/entries/1/entries/3", "5979c978649c6c729b8a1ba5911243d76e068b4c722a3da47a370f6f59da515a"]
+  ]],
+  "class/class-rogue.json": ["a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb", [
+    ["rogue", "/class/1", "7694ca88a1c2c71c9bbcb3c79b1a96d266765cb4a2229fd07aa2df6a76d5a078"],
+    ["sneak", "/classFeature/24", "409139985f008cc1dfc0ad9dbc8f567eb6b473742085035e8906313f54f33ff7"],
+    ["aim", "/classFeature/29", "333ce603ff07f93b5ca911d297be4f56f7444a3788877f6ad6355ccd8118d047"],
+    ["uncanny", "/classFeature/34", "b811b7a53cf5d48d4969331a6d20061eed83f0009e6c09dcd3e30a41e7543bc9"]
+  ]],
+  "items-base.json": ["73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e", [
+    ["bow", "/baseitem/177", "b24452deecf7c5a3da9d44e1fc16a4e6f76f749ee33ded7861871ecb3496dd4b"],
+    ["arrow", "/baseitem/5", "40067eb6c2e299279ef5096de20124c0b466573b65aca198bec63425b27dad63"]
+  ]],
+  "spells/spells-xphb.json": ["4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7", [
+    ["disintegrate", "/spell/101", "baecf6ea037d31ce5b06f01c5bc103a92737045f9317f7eb079f03ceec64407a"],
+    ["fireball", "/spell/143", "8248a0bdf1778b059e3d5fa625538a2dabf1c531d38731db7c9c05b31e90c0e2"],
+    ["missile", "/spell/220", "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d"],
+    ["chain-lightning-pc-unused", "/spell/44", "932561380967d961b82a29c48c58819608dd1ebd749a1d13380cb923a9696286"]
+  ]],
+  "variantrules.json": ["497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c", [
+    ["critical", "/variantrule/38", "f56973351721fa5ae7cbfe49c3b59e076d8086ab29d38c757a5b1c06288fb27d"],
+    ["resistance", "/variantrule/182", "4c41246facae249d5cc50d7be93bfdf1862be5a5190226f3f3e20bdd1373f2fa"]
+  ]],
+  "actions.json": ["691dc03cdf01d79d58d5881c134b1be01a668ced5f400828b9b39fd66941b5e5", [
+    ["dodge", "/action/11", "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"],
+    ["dash", "/action/6", "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc"]
+  ]]
+}

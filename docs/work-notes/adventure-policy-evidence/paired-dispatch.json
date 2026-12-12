@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "purpose": "regression-scope",
+  "ranking_eligible": false,
+  "private_scope": false,
+  "bundle_sha256": "b39e6132b017dbfeb95e0d4cfac421ca7ca0643c03b2d5a7853ac1b6048efa3d",
+  "entry": "adventure/live_pilot.mjs",
+  "runner_sha256": "fcd845e7dd7b813ffd837f98a718ebfc581c084e01b6e31d83df213dc6b70d4f",
+  "world_defaults": {
+    "changed": false,
+    "rest": "complete",
+    "witnessKnowsWord": true,
+    "checkDC": 12,
+    "clueExpiresAt": 30000
+  },
+  "policy": {
+    "controller": "search",
+    "nodeBudget": 4000
+  },
+  "first_seed": 62021,
+  "trials": 24,
+  "cases": [
+    {
+      "id": "regular",
+      "stage": "development",
+      "world": {},
+      "sourceRef": "authored:paired-dispatch-v1#regular",
+      "mean": 1.0,
+      "high": true,
+      "trials": 24,
+      "rawSeriesSha256": "075ba27dbcfebd1eeec3cd5a9e78ec5b3465469bd593641272af5b6040fb7359",
+      "delivered": 24,
+      "investigationAttempts": {
+        "1": 21,
+        "2": 3
+      },
+      "prepared": 24,
+      "cast": 24,
+      "forecastFullySearched": 0
+    },
+    {
+      "id": "interrupted",
+      "stage": "development",
+      "world": {
+        "rest": "incomplete"
+      },
+      "sourceRef": "authored:paired-dispatch-v1#interrupted",
+      "mean": 0.0,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "c48c0ffbd08e8be832438b9d60efef9069b003c2ba705d9b4d342ab16618a08d",
+      "delivered": 0,
+      "investigationAttempts": {
+        "1": 21,
+        "2": 3
+      },
+      "prepared": 0,
+      "cast": 0,
+      "forecastFullySearched": 0,
+      "identicalDecisionsThrough": "cleric:prepare"
+    },
+    {
+      "id": "unknown-to-witness",
+      "stage": "confirmation",
+      "world": {
+        "witnessKnowsWord": false
+      },
+      "sourceRef": "authored:paired-dispatch-v1#unknown-to-witness",
+      "mean": 0.0,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "87f7833c6cfdded4289255f0152c4b694b9940fcc8e3b9ea7050838bac320d02",
+      "delivered": 0,
+      "investigationAttempts": {
+        "1": 21,
+        "2": 3
+      },
+      "prepared": 24,
+      "cast": 24,
+      "forecastFullySearched": 0,
+      "identicalDecisionsThrough": "cleric:question"
+    },
+    {
+      "id": "obsolete-word",
+      "stage": "confirmation",
+      "world": {
+        "changed": true
+      },
+      "sourceRef": "authored:paired-dispatch-v1#obsolete-word",
+      "mean": 0.0,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "f92f5a840dd859481616484c5d4e07f6217132b9aad62a159abae58a89467641",
+      "delivered": 0,
+      "investigationAttempts": {
+        "1": 21,
+        "2": 3
+      },
+      "prepared": 24,
+      "cast": 24,
+      "forecastFullySearched": 0,
+      "identicalDecisionsThrough": "cleric:word"
+    },
+    {
+      "id": "harder-search",
+      "stage": "confirmation",
+      "world": {
+        "checkDC": 19
+      },
+      "sourceRef": "authored:paired-dispatch-v1#harder-search",
+      "mean": 1.0,
+      "high": true,
+      "trials": 24,
+      "rawSeriesSha256": "5b0095da378f58901d0c694bf17b4fc1a15b285a8eb42ae9fa48e028359e7ba9",
+      "delivered": 24,
+      "investigationAttempts": {
+        "1": 15,
+        "2": 5,
+        "3": 3,
+        "6": 1
+      },
+      "prepared": 24,
+      "cast": 24,
+      "forecastFullySearched": 0,
+      "identicalDecisionsThrough": "rogue:search"
+    },
+    {
+      "id": "tracks-lost",
+      "stage": "confirmation",
+      "world": {
+        "clueExpiresAt": 73
+      },
+      "sourceRef": "authored:paired-dispatch-v1#tracks-lost",
+      "mean": 0.875,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "9ae55f477ea41d0a921e7ab749fc76d219cf677d783e5d2b35f445e80c6f4aed",
+      "delivered": 21,
+      "investigationAttempts": {
+        "1": 24
+      },
+      "prepared": 21,
+      "cast": 21,
+      "forecastFullySearched": 24
+    },
+    {
+      "id": "tracks-lost-harder",
+      "stage": "confirmation",
+      "world": {
+        "clueExpiresAt": 73,
+        "checkDC": 19
+      },
+      "sourceRef": "authored:paired-dispatch-v1#tracks-lost-harder",
+      "mean": 0.625,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "6b9fdd39462a773a429498c4f4e7e78328a2d11b04ddb0220272c10384e3627d",
+      "delivered": 15,
+      "investigationAttempts": {
+        "1": 24
+      },
+      "prepared": 15,
+      "cast": 15,
+      "forecastFullySearched": 24
+    },
+    {
+      "id": "two-searches",
+      "stage": "confirmation",
+      "world": {
+        "clueExpiresAt": 133,
+        "checkDC": 19
+      },
+      "sourceRef": "authored:paired-dispatch-v1#two-searches",
+      "mean": 0.8333333333333334,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "1a4e0c20f92dd6f62c49dccf12b880d5e9631985ecd4594c83a2b42a100aa38c",
+      "delivered": 20,
+      "investigationAttempts": {
+        "1": 15,
+        "2": 9
+      },
+      "prepared": 20,
+      "cast": 20,
+      "forecastFullySearched": 24
+    },
+    {
+      "id": "no-window",
+      "stage": "confirmation",
+      "world": {
+        "rest": "none"
+      },
+      "sourceRef": "authored:paired-dispatch-v1#no-window",
+      "mean": 0.0,
+      "high": false,
+      "trials": 24,
+      "rawSeriesSha256": "422ff4b4408c876f7499aa0da2f099d9848e10f54edeb2589b471f2b693cd965",
+      "delivered": 0,
+      "investigationAttempts": {
+        "1": 21,
+        "2": 3
+      },
+      "prepared": 0,
+      "cast": 0,
+      "forecastFullySearched": 0
+    }
+  ]
+}

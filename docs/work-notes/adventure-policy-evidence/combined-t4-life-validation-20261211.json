@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "42aa7ab9704a5a9c84a814714ee681baba7ec911",
+  "rankEligible": false,
+  "complete": false,
+  "filesTested": [
+    {
+      "path": "strength/adventure/evacuation_t5_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "ca6793455761ab1d320118ee94064b413a1085712fc851ec324bd417f07d2499",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/evacuation_t5.mjs",
+      "beforeSha256": null,
+      "afterSha256": "02310f67fcc0adc679fa4df333b1859683f00f8619a1cf37a47f5a2befcf1b96",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/evacuation_t5_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f11640193b70df567be1aadfa8a77966988a6fb21ecc253869ff26bb136c8ead",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/evacuation_t5_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f364ed9076d5646cd7e9bee918564c3a8557ba39fbd37f83878a4bb422fa2f56",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/evacuation_t5_sources.json",
+      "beforeSha256": null,
+      "afterSha256": "b107db626950b5f6aeb9681de5ab1980101ab335257e719e636923264aa6338a",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/evacuation_t5.md",
+      "beforeSha256": null,
+      "afterSha256": "fab1cbeed411ac70cbde717c6d744877619ff06f5e82acf281a635a834d2661e",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "tests/test_adventure_evacuation_t5.py",
+      "beforeSha256": null,
+      "afterSha256": "bb7c042a9031d3b05e489055af9eda79949772f09e23f5f1e3b274b4f8a1c5a9",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "tests/adventure_evacuation_t5.mjs",
+      "beforeSha256": null,
+      "afterSha256": "efaee793ec30ae50348f28719e8c3c284f12dc370d4b4137341be38f015e9ec9",
+      "worker": "evacuation-t5-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "690c1162c0a3c602ba7ee924997aa838caf831cac6288df062e43544594842a2",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_rules.py",
+      "beforeSha256": null,
+      "afterSha256": "70f35f8d4a5dbd9aa60bf60d2c068309631124f75b0c0f0aa8c2462affd66439",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_sources.json",
+      "beforeSha256": null,
+      "afterSha256": "ebd40dc8516958d7831db8a0b0d25a5a7ca5096a43bcdfee8a4ee6a5e9ee842e",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop.mjs",
+      "beforeSha256": null,
+      "afterSha256": "5018fb6e755cfb7a42fad6a2164251d3b54498f50a795e6c72c1ba221a2decd4",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_actors.mjs",
+      "beforeSha256": null,
+      "afterSha256": "a3911da5ee80f68900a2e456db4b1a12f90658cf5f239a7bcf69129397707b1a",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "e1cb7912501622ad5d2121cf1a78cf14e4b5ef27e33be47528d2e1650fe6d09a",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "747f9acddad40bfb179855ec355ddc49af053898f2de7a6fa1f7c6a7e5ef67d1",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/workshop.md",
+      "beforeSha256": null,
+      "afterSha256": "63b142472b10f2247b647c9358b255e57d5a24e0108f315133e16797da313434",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "tests/test_adventure_workshop.py",
+      "beforeSha256": null,
+      "afterSha256": "79cef3f437975f084b90cb68ce6895de6e41199480368cb6df72fdf130fe232b",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "tests/adventure_workshop.mjs",
+      "beforeSha256": null,
+      "afterSha256": "8756f211979aa1683b3365bec7593b17004d2a5d3d3aed9d26ad64b100f29f79",
+      "worker": "workshop-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook_rules.py",
+      "beforeSha256": null,
+      "afterSha256": "8ffb99717a200f84d8a93713da75c0670826e75c55f3be51d744f9bd952aec8b",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "980e5b818929439ee356075669bcc28d899395c84cd67317eaf0fa45a5d26ed9",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook_sources.json",
+      "beforeSha256": null,
+      "afterSha256": "e53a8c44e192e00005df087eabb90b4f9655d40a87e1e776decb3afbfd825605",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook.mjs",
+      "beforeSha256": null,
+      "afterSha256": "df802a42560c1eee218692d70ad6121eec5e2c731bffcb33821fb94af0061967",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook_policy.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f007d51e94d2e6db671ff534a2f94604dabb811e311480ee3471417f473405fa",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook_geometry.mjs",
+      "beforeSha256": null,
+      "afterSha256": "055b4cdb8c81573d907255aec3b9330cf54d9dbe8a4af55f71dacdd9da2e13e8",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/outlook.md",
+      "beforeSha256": null,
+      "afterSha256": "9ccbe8ac6a6b00a4253314c6fd78b78a32d0bd7b0bd5038d0aaf2e50e28d0236",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "tests/test_adventure_outlook.py",
+      "beforeSha256": null,
+      "afterSha256": "4fc344f3082b6d7f94eebf8484ec8240a6a25b910d5e29e7b7b2f88b2f501903",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "tests/adventure_outlook.mjs",
+      "beforeSha256": null,
+      "afterSha256": "e40c8e4f236d6097d40b0e7c13c441ad84de4a09f0639521c4a49a713058f879",
+      "worker": "outlook-repair-20261211-v2"
+    },
+    {
+      "path": "strength/adventure/life_rules.py",
+      "beforeSha256": null,
+      "afterSha256": "1527d3594375d1a52363a1db750d5da9ef2e099d9970a63c46fdad9420687af5",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "strength/adventure/life_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "ad1a4967eb6799225b1517f678c5e9b60185985ee343e9078419e965a7757ab9",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "strength/adventure/life_runtime.mjs",
+      "beforeSha256": null,
+      "afterSha256": "d13d35ece218f740f9dd1a32ad764ad52d2ed459c3b8950736c670816b4ee93a",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "strength/adventure/life_rules.json",
+      "beforeSha256": null,
+      "afterSha256": "0e271c8ee1fa2c155d3a853e1bea8493cf35366aa10947e1a6c0ef07bed9f1f1",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "strength/adventure/life.md",
+      "beforeSha256": null,
+      "afterSha256": "3a72f870e0462693e6c610a15aba20ea3caaefa61db64ad8c5d8518bcf33507b",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "tests/test_adventure_life.py",
+      "beforeSha256": null,
+      "afterSha256": "32783e94f213b41080e3ca2baa25c3a5be4cbb23dc34692c9e4374534ff87c17",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "tests/adventure_life.mjs",
+      "beforeSha256": null,
+      "afterSha256": "80fb3d9690ab16ba6be62ced49bd3c3dfe8d8ee9e53c1b3451ccbe08c8108bad",
+      "worker": "native-life-repair-20261211-v1"
+    },
+    {
+      "path": "strength/adventure/source_access.py",
+      "beforeSha256": "df433e5d174949bde9b53f917231390f505e4989b62aeb652bfabbb833a7d160",
+      "afterSha256": "d5dd28232d53e55d3c7c4c49b153123e0fec2dfb16e01387cf7cee5623ae3fea",
+      "worker": "source-order-repair-20261211-v1"
+    },
+    {
+      "path": "tests/test_adventure_source_order.py",
+      "beforeSha256": null,
+      "afterSha256": "360fe86c204fb47e1a6050f9bd21a297b41670d14e9c454862071dc6586711a5",
+      "worker": "source-order-repair-20261211-v1"
+    },
+    {
+      "path": "tests/adventure_life_giants_witness.mjs",
+      "beforeSha256": null,
+      "afterSha256": "0a61c019bc1cd913fb34279a2be22421fa0b1f082f47e82dea923a25e41e311e",
+      "worker": "parent-public-witness"
+    }
+  ],
+  "targeted": {
+    "sourceAndAccessPython": 10,
+    "scenesAndLifeColdPython": 5,
+    "T5Node": 18,
+    "workshopNode": 16,
+    "outlookNode": 11,
+    "lifePython": 2
+  },
+  "full": {
+    "discoveredPythonCases": 462,
+    "firstRunTests": 446,
+    "firstRunErrors": 17,
+    "firstRunSeconds": 827.498,
+    "driverSeconds": 836.3096618680283,
+    "standaloneNodePassed": 137,
+    "skillBundles": 4,
+    "failures": [
+      {
+        "test": "ERROR: setUpClass (test_batch_review.BatchPositionTests)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-p9imksy9'"
+      },
+      {
+        "test": "ERROR: test_all_tier_layouts_match_the_published_weight_budget (test_current_score_policy.CurrentScorePolicy.test_all_tier_layouts_match_the_published_weight_budget)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-2wljfthg'"
+      },
+      {
+        "test": "ERROR: test_approved_band_fit_and_batch_scope (test_current_score_policy.CurrentScorePolicy.test_approved_band_fit_and_batch_scope)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-yhaw32aa'"
+      },
+      {
+        "test": "ERROR: test_formal_score_format_and_letter_compatibility_are_separate (test_current_score_policy.CurrentScorePolicy.test_formal_score_format_and_letter_compatibility_are_separate)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-fsovfd3h'"
+      },
+      {
+        "test": "ERROR: test_frozen_policy_to_scores_examples (test_current_score_policy.CurrentScorePolicy.test_frozen_policy_to_scores_examples)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-602518e4ec911ddb/.local-state.json-a4yf81vm'"
+      },
+      {
+        "test": "ERROR: test_held_out_batches_recreate_both_teams_and_the_published_scores (test_current_score_policy.CurrentScorePolicy.test_held_out_batches_recreate_both_teams_and_the_published_scores)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-0uiqcucd'"
+      },
+      {
+        "test": "ERROR: test_page_influence_matches_signed_and_changed_groups (test_independent_confirmation.InfluenceTests.test_page_influence_matches_signed_and_changed_groups)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-ectx5xcm'"
+      },
+      {
+        "test": "ERROR: setUpClass (test_linear_scoring.SchemeETest)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-pys2k12z'"
+      },
+      {
+        "test": "ERROR: test_tree_filter_can_verify_the_path_without_downloading_its_blob (test_public_ci_sources.CITreesTests.test_tree_filter_can_verify_the_path_without_downloading_its_blob)",
+        "error": "subprocess.CalledProcessError: Command '['git', '-C', '/tmp/tmpjx2759j2/fresh/rules', '-c', 'credential.helper=', '-c', 'protocol.version=2', 'ls-remote', 'origin', 'HEAD']' returned non-zero exit status 128."
+      },
+      {
+        "test": "ERROR: test_archer_five_early_levels_use_the_original_fighter_card (test_published_board_navigation.PublishedBoardNavigationTests.test_archer_five_early_levels_use_the_original_fighter_card)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-8wmnowl6'"
+      },
+      {
+        "test": "ERROR: setUpClass (test_reader_dimensions.ReaderDimensionsTests)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-fthjd6xw'"
+      },
+      {
+        "test": "ERROR: setUpClass (test_reader_guides.PublishedReaderGuideTests)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-e8vmp2ry'"
+      },
+      {
+        "test": "ERROR: test_reader_comparison_uses_true_contributions_and_coverage (test_readme_scoring_guide.ReaderGuideTests.test_reader_comparison_uses_true_contributions_and_coverage)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-turubkqr'"
+      },
+      {
+        "test": "ERROR: test_all_displayed_scores_and_reference_ties_follow_python (test_weight_preview.WeightPreviewTests.test_all_displayed_scores_and_reference_ties_follow_python)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-uey4mi5r'"
+      },
+      {
+        "test": "ERROR: test_download_uses_current_signed_coefficients_and_current_page (test_weight_preview.WeightPreviewTests.test_download_uses_current_signed_coefficients_and_current_page)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-xnwe6muq'"
+      },
+      {
+        "test": "ERROR: test_dynamic_boundaries_ties_clipping_and_custom_example (test_weight_preview.WeightPreviewTests.test_dynamic_boundaries_ties_clipping_and_custom_example)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-99whn1r_'"
+      },
+      {
+        "test": "ERROR: test_shared_slots_and_combat_filter_preserve_active_weights (test_weight_preview.WeightPreviewTests.test_shared_slots_and_combat_filter_preserve_active_weights)",
+        "error": "OSError: [Errno 30] Read-only file system: '/work/data/strength/local/v2.41.4-strength-1d3c266b34a63cca/.local-state.json-pd79g8a8'"
+      }
+    ],
+    "jobResults": [
+      {
+        "key": "adventure-casting.test",
+        "cpu": 0,
+        "host": "NERO-FLOW",
+        "elapsed": 0.0971054409747012,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-gate-geometry.test",
+        "cpu": 1,
+        "host": "NERO-FLOW",
+        "elapsed": 0.08657170902006328,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-information.test",
+        "cpu": 2,
+        "host": "NERO-FLOW",
+        "elapsed": 0.10694853396853432,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-metrics.test",
+        "cpu": 3,
+        "host": "NERO-FLOW",
+        "elapsed": 0.08602411800529808,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-objectives.test",
+        "cpu": 4,
+        "host": "NERO-FLOW",
+        "elapsed": 0.2987553519778885,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-obstacle-rules.test",
+        "cpu": 5,
+        "host": "NERO-FLOW",
+        "elapsed": 0.09584038099274039,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-policy.test",
+        "cpu": 6,
+        "host": "NERO-FLOW",
+        "elapsed": 0.10599964903667569,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-preparation.test",
+        "cpu": 7,
+        "host": "NERO-FLOW",
+        "elapsed": 0.10588253801688552,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-rest.test",
+        "cpu": 8,
+        "host": "NERO-FLOW",
+        "elapsed": 0.08485682297032326,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-session.test",
+        "cpu": 10,
+        "host": "NERO-FLOW",
+        "elapsed": 0.12591625901404768,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "adventure-transport.test",
+        "cpu": 12,
+        "host": "NERO-FLOW",
+        "elapsed": 0.10535215103300288,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      },
+      {
+        "key": "python-full",
+        "cpu": 13,
+        "host": "NERO-FLOW",
+        "elapsed": 836.2339274369879,
+        "exitcode": 1,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": "exit status 1"
+      },
+      {
+        "key": "skill-bundles",
+        "cpu": 14,
+        "host": "NERO-FLOW",
+        "elapsed": 0.1558794459560886,
+        "exitcode": 0,
+        "stdout_truncated": false,
+        "stderr_truncated": false,
+        "timed_out": false,
+        "error": null
+      }
+    ]
+  },
+  "environmentRetry": {
+    "exitCode": 0,
+    "seconds": 10.59158932097489,
+    "targets": [
+      "test_batch_review.BatchPositionTests",
+      "test_current_score_policy.CurrentScorePolicy.test_all_tier_layouts_match_the_published_weight_budget",
+      "test_current_score_policy.CurrentScorePolicy.test_approved_band_fit_and_batch_scope",
+      "test_current_score_policy.CurrentScorePolicy.test_formal_score_format_and_letter_compatibility_are_separate",
+      "test_current_score_policy.CurrentScorePolicy.test_frozen_policy_to_scores_examples",
+      "test_current_score_policy.CurrentScorePolicy.test_held_out_batches_recreate_both_teams_and_the_published_scores",
+      "test_independent_confirmation.InfluenceTests.test_page_influence_matches_signed_and_changed_groups",
+      "test_linear_scoring.SchemeETest",
+      "test_public_ci_sources.CITreesTests.test_tree_filter_can_verify_the_path_without_downloading_its_blob",
+      "test_published_board_navigation.PublishedBoardNavigationTests.test_archer_five_early_levels_use_the_original_fighter_card",
+      "test_reader_dimensions.ReaderDimensionsTests",
+      "test_reader_guides.PublishedReaderGuideTests",
+      "test_readme_scoring_guide.ReaderGuideTests.test_reader_comparison_uses_true_contributions_and_coverage",
+      "test_weight_preview.WeightPreviewTests.test_all_displayed_scores_and_reference_ties_follow_python",
+      "test_weight_preview.WeightPreviewTests.test_download_uses_current_signed_coefficients_and_current_page",
+      "test_weight_preview.WeightPreviewTests.test_dynamic_boundaries_ties_clipping_and_custom_example",
+      "test_weight_preview.WeightPreviewTests.test_shared_slots_and_combat_filter_preserve_active_weights"
+    ],
+    "physicalCPU": 4,
+    "threadPools": 1,
+    "sourceAndOriginalCachesUnchanged": true,
+    "environmentChanges": [
+      "private byte-verified copies of public materialization caches are writable",
+      "/bin provided read-only for Git local upload-pack shell"
+    ],
+    "cacheFilesVerified": 26
+  },
+  "retryResult": {
+    "targetEntries": 17,
+    "actualTests": 29,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "sourceInputsUnchangedDuringVerification": true,
+  "documentationOnlyFinalUpdates": [
+    "outlook final11/11",
+    "T5 shared source ordering status"
+  ],
+  "limits": [
+    "no formal new scores",
+    "life opt-in, existing scene migration still needed",
+    "T5 not whole army/guards",
+    "workshop use-Counterspell and full enemy/retreat unbound",
+    "Outlook arrival is not Ridge pursuit",
+    "separate meal-continuity defect remains under repair"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "courierDefinitions": {
+    "aware": [
+      120,
+      true
+    ],
+    "short": [
+      120,
+      false
+    ],
+    "standard": [
+      180,
+      false
+    ]
+  },
+  "couriers": 116,
+  "rankingEligible": false,
+  "relayConditions": 344,
+  "reportProgram": "8fe610857f6c350337bf26abe2aa31ec36d95c2b244583dd9cc90549e9e98650",
+  "sourceReceipts": {
+    "aware-11.json": "2c1281b959ee47c82b3d34b64db8b0ef99a55f8910cd1fd00ed1f62116b0f31e",
+    "aware-17.json": "136b0a9f1e648622a7b187d4962598e5ac8f814b52e7c0e43a201195c2a2fa90",
+    "aware-3.json": "714381ee11f5d2884adbffa0229674e2cf515e972ba472f43c85b465ceb61eed",
+    "aware-7.json": "ab4ec65e16b95b40ce6850f07b4dbfdb31052603f85da02953f1f12d466cd9f0",
+    "short-11.json": "b1b5351e70f7f2dcb5eaef3357596f608895df5dd1701e4d3e3202332fb96f85",
+    "short-17.json": "2d91d52e407e72b2ab3e21b5f9dd43123de60cca7441844426cf39e440cebbdd",
+    "short-3.json": "97aea9e0078b1fb5736edcd5b33ceb6d6a5c4827a163a0fe9fb329636ef0bc4e",
+    "short-7.json": "6561a6fac0c162d70b61539850881764165903d0771e9d3c0f86df346157effe",
+    "spell-replay.json": "dbf7430a86982937c5c68143b5d5bb49ca5a09a0692d8afde04c3c6d95019170",
+    "spell-short.json": "10f561e3069ed002e7268bfd806faf358001ab32752af375a4a162e65d27c0ce",
+    "spell-zero.json": "9934fd80e30eae189dd936ed55f405f8497031c0a1b1fd519ac0b3132f5763e0",
+    "standard-11.json": "a1d057ad83513b8b7bf1cddc285f2297ff679fba407919edc64d55400f450f8b",
+    "standard-17.json": "9e2eda5b553b8ea8d038361c7c7de143d31d70483978791dce30c70417a2be2c",
+    "standard-3.json": "773c6b7cf24729aefc78bde731a6fb70f435abccdadcc144eb872f478c797caf",
+    "standard-7.json": "2a980318aabf1680cc9ae48ccbb0a084ce5c3bb0bdb0ef84982b1a7c80e4320e"
+  },
+  "tables": {
+    "courier": "7c035ae8d9b6baa54ee23207c4766a39d21125d228bfe805f77aa15c6243b0d5",
+    "relay": "d4023360f2607d10a2097b74f2cd511fd7fdf0e43cd4393e71acad847e47e9cc"
+  }
+}

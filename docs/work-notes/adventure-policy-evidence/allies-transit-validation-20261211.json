@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "baseHead": "fd1697ab19df7eb9721565587cc3438daa79d90d",
+  "scope": "Bounded 3C assisted ritual and dead-mage notes, not entire card/chapter/ship execution",
+  "rankEligible": false,
+  "rootFiles": [
+    {
+      "path": "strength/adventure/allies_edition.py",
+      "beforeSha256": null,
+      "afterSha256": "d12a06435cd9add82bd6ebd19fc5d2298026a0971bb3886ac683719fa3fa97cf"
+    },
+    {
+      "path": "strength/adventure/allies_transit.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f3a617d28200ecdb86c3cff749ff6d4a101b6e0acc2379e2b3e3c1c0f2b30b41"
+    },
+    {
+      "path": "strength/adventure/allies.mjs",
+      "beforeSha256": null,
+      "afterSha256": "038a59c42cb92a5fc30134a1a18654e55686cdf01ac98c0a063b8681bfc84cc9"
+    },
+    {
+      "path": "strength/adventure/allies.md",
+      "beforeSha256": null,
+      "afterSha256": "c84c7b2e5c4986086b42414d07e6d234f73d289ceb07066b55a5ae63a04b5cf9"
+    },
+    {
+      "path": "tests/test_adventure_allies.py",
+      "beforeSha256": null,
+      "afterSha256": "e15f7744cef7b7c74a83da3ac4568afb3a06f09ff259042cd68bcf537edbb8b0"
+    },
+    {
+      "path": "tests/adventure_allies.mjs",
+      "beforeSha256": null,
+      "afterSha256": "98447bf6c153146413b8511c46e846e6befcdfabc1b5ae81f5c840cbb70010bd"
+    }
+  ],
+  "rootValidation": {
+    "coldPython": 1,
+    "mechanismNode": 18,
+    "seconds": 5.429,
+    "compatPython": 4,
+    "compatNode": 49,
+    "sourceParent": "dd645fc9e23afbc35dc2bb696d2bca920db9eef1aeec7cba7139b182a81a135e",
+    "episode": "4315ce677cca4accab51cff98b372366839f94d313b125d88d5fa7077800fbb2",
+    "sourceGitlink": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "sourceGuard": "Actual parent gitlink, vendor HEAD, committed whole-file bytes and canonical object pins",
+    "threadPools": 1,
+    "physicalCPU": 15
+  },
+  "closedFindings": [
+    "Unconscious or dead observers gain no fresh vision; positive-HP incapacity alone is not blindness.",
+    "Actual damage Concentration saving throws include current Exhaustion.",
+    "Unrelated off-room ordinary custody does not invalidate Study or disclose global receipt sequence.",
+    "Actual departure invalidates unused old handle; re-quote after return preserves legal remaining action.",
+    "Incomplete NPC event rejected before admission; valid zero-damage incapacity interrupts work."
+  ],
+  "parentCorrections": [
+    "Permanent test now references only delivered tests/source, not private API evidence.",
+    "Producer uses original committed-source guard and rejects file drift during collection.",
+    "Public README links to project work note."
+  ],
+  "firstParentAttempt": "Missing private audit input caused setup error before mechanism execution; corrected without removing mechanism assertions.",
+  "weightsUnchanged": true,
+  "formalScoresChanged": false
+}
