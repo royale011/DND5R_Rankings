@@ -5,7 +5,7 @@ from pathlib import Path
 import shutil
 import tempfile
 
-from . import party_battle_edition as party
+from . import life_edition, party_battle_edition as party
 from .live_pilot import ROOT, HERE, encode, sha, tree, refresh_runtime_manifests
 from .native_edition import once
 
@@ -114,7 +114,7 @@ def build(work, picks=None):
     if len(picks)!=4 or len({p.split(':')[1] for p in picks})!=1 or not 11 <= int(picks[0].split(':')[1]) <= 16:
         raise ValueError('3E benchmark requires four actual same-level T3 profiles (11–16); the book recommends 14–15')
     data = sources()
-    base = party.build(work, list(dict.fromkeys(picks)))
+    base = life_edition.build(work, list(dict.fromkeys(picks)))
     frozen = tree(base)
     packet = json.loads((base/'packet.json').read_bytes())
     card = party.reviewed(ROOT/CARD,b'### 3E',b'### 4A','7bcdfef5c0d9c9ded0311fa85976f4eb3ec0c355d63010a50c2a15bfaa42b7bb')
@@ -129,9 +129,13 @@ def build(work, picks=None):
         adv = dest/'adventure'
         for name in ('ritual.mjs','ritual_turns.mjs','objectives.mjs','card_contracts.mjs'):
             shutil.copyfile(HERE/name,adv/name)
-        (adv/'ritual-binding.json').write_bytes(encode(data))
         combat = dest/packet['combatPath']
-        combat.write_bytes(port(combat.read_bytes()))
+        before = combat.read_bytes()
+        after = port(before)
+        combat.write_bytes(after)
+        # Keep the inherited life binding as evidence of the parent install.
+        data['combatPort'] = dict(path=packet['combatPath'], before=sha(before), after=sha(after))
+        (adv/'ritual-binding.json').write_bytes(encode(data))
         n = adv/'native-battle.mjs'
         n.write_bytes(once(n.read_bytes(),b'battleSteps,readyCombat',b'battleSteps,readyCombat,enemy,offense,control,reduceHP'))
         n = adv/'party_battle.mjs'

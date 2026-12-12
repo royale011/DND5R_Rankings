@@ -22,7 +22,8 @@ const contract=cardContract('4E',18),missing=[{part:'pursuit',reason:'No descent
 const keys=(o,allowed)=>need(Object.keys(o).every(k=>allowed.includes(k)),'unbound field; cannot supply a result or other actor');
 const torchUid='Torch|PHB', maxBurn=3600; // PHB p.153; seconds on the Session clock.
 
-export function openOutlook(options={}){
+// The second argument is for a trusted child edition, not a player declaration.
+export function openOutlook(options={}, extend=null){
   keys(options,['entry','extraSeconds','replySeconds','silent','deaf','unsharedLanguage','litTorch','torches','continualFlameOnPouch','seed']);
   const {entry='after-theft',extraSeconds=0,replySeconds=12,silent=[],deaf=[],unsharedLanguage=[],litTorch=null,continualFlameOnPouch=null,seed=1}=options;
   need(entry==='after-theft','gap: entry requires the already stolen assembled rod');
@@ -33,7 +34,7 @@ export function openOutlook(options={}){
   need(!Object.hasOwn(options,'torches')||Array.isArray(options.torches)&&!litTorch,'choose one torch entry condition');
   const muted=new Set(silent),cannotHear=new Set(deaf),other=new Set(unsharedLanguage);
   const dialect=id=>other.has(id)?'Elvish':'Common'; // Public project condition for local ordinary speech.
-  let session,party,permit=null,info,reply=null,question=null,milestone=null,firstDeparture=null,entered=false;
+  let session,party,permit=null,info,reply=null,question=null,milestone=null,firstDeparture=null,entered=false,branch=null;
   const clock=()=>session?.now??0, cell=new Map(Object.entries(copy(starts))), into=new Map(), moving=new Map();
   const notes=[],pending=[],dueAt=new Set(),utterances=new Map(),windows=new Map();
   const note=(kind,detail)=>notes.push({kind,at:clock(),...copy(detail)});
@@ -47,7 +48,7 @@ export function openOutlook(options={}){
     }
     return cell.get(id)??null;
   };
-  const position=id=>({zone:pos(id),cell:coords(id),...(pos(id)===shelf?{elevationFt:150}:{}),
+  const position=id=>branch?.position(id)??({zone:pos(id),cell:coords(id),...(pos(id)===shelf?{elevationFt:150}:{}),
     ...(pos(id)===threshold?{emergingInto:into.get(id)}:{})});
   const items=ids.map(id=>({id:`pouch:${id}`,kind:'component-pouch',holder:id,sourceRef:project,
     ...(id===continualFlameOnPouch?{entryLight:ref('continual-flame')}:{})}));
@@ -88,8 +89,12 @@ export function openOutlook(options={}){
   const able=id=>id===mal||member(id)?.io.snapshot().state.incapacitated===false;
   const speaks=id=>id===mal||inventory.forActor(id).read().canSpeak;
   const hear=(speaker,id,yell)=>{
-    if(zone(speaker)!==zone(id)||zone(id)===threshold||!able(id)||cannotHear.has(id)||!speaks(speaker)||dialect(speaker)!==dialect(id))return false;
-    const a=coords(speaker),b=coords(id);return !!(a&&b&&(zone(id)!==shelf||yell)&&distance(a,b)<=10);
+    const z=zone(id);
+    if(zone(speaker)!==z||![room,shelf].includes(z)||!able(id)||cannotHear.has(id)||!speaks(speaker)||dialect(speaker)!==dialect(id))return false;
+    // Neither a moving climber nor a traveller still assigned to the old zone
+    // is on the local floor whose acoustics have been bound.
+    if(branch&&[speaker,id].some(k=>k!==mal&&branch.position(k)?.feet))return false;
+    const a=coords(speaker),b=coords(id);return !!(a&&b&&(z!==shelf||yell)&&distance(a,b)<=10);
   };
   const isAccount=f=>f.subject===secret&&f.predicate==='account';
   // Shared information receipts remain distinct. Project the same account once per seat,
@@ -112,7 +117,8 @@ export function openOutlook(options={}){
       need(r.status==='resolved'&&info.receive(r).status==='received','actual speech delivery not installed');
     }finally{permit=null;}
   };
-  party=openParty({clock,dice:new Dice(seed),members:ids.map(id=>({id,pick:`${id}:18:0:0:0:0`,inventory:inventory.forActor(id),
+  const dice=new Dice(seed);
+  party=openParty({clock,dice,members:ids.map(id=>({id,pick:`${id}:18:0:0:0:0`,inventory:inventory.forActor(id),
     lastLongRestFinished:null,...(id==='Wizard'?{scribing:{bookId:'personal-spellbook',workZone:room,sourceRef:project}}:{})})),
     createInformationState,bindInformation:state=>info=createInformationResolver({state,
       opportunities:[{id:'observe',method:'observe',label:'Local perception'},{id:'report',method:'report',label:'Report what you heard',targets:ids}],
@@ -127,7 +133,7 @@ export function openOutlook(options={}){
     if(id==='Wizard')a.used.add('recovery');if(id==='Bard'){need(a.inspire>0,'changed Bard');a.inspire--;}}
   const snapshot=()=>Object.fromEntries(ids.map(id=>[id,{position:position(id),state:member(id).io.snapshot().state,
     knowledge:facts(id),rest:party.rests.state(id)}]));
-  const vacant=(z,p,except)=>!ids.some(id=>id!==except&&(pos(id)===z&&same(cell.get(id),p)||
+  const vacant=(z,p,except)=>!branch?.reserves(z,p,except)&&!ids.some(id=>id!==except&&(pos(id)===z&&same(cell.get(id),p)||
     moving.get(id)?.z===z&&same(moving.get(id)?.to,p)||pos(id)===threshold&&into.get(id)===z&&gate(p)));
   // Check the endpoints of each linear motion and each side transition during an
   // utterance. Distance to a stationary speaker is convex on a straight segment.
@@ -209,22 +215,31 @@ export function openOutlook(options={}){
       if(!cannotHear.has(id)&&dialect(id)==='Common'&&sofa.some(p=>distance(coords(id),p)<=10))initialFacts.push(
         {subject:'witnesses',predicate:'account',value:'Kas took the rod through the portal. He said it ends in Pandesmos; the exact ritual site is unknown.',sense:'hearing'});
       observe(id,initialFacts,ctx.actionId);}}});
+  branch=extend?.({ids:[...ids],ref,clock,pos,coords,member,dice,observe,note,need,keys,plan,transfer,observed,
+    able,canHear:id=>!cannotHear.has(id),flames,placeCell:(id,p)=>cell.set(id,p),schedule:event=>pending.push(event)})??null;
   const edges=[[room,threshold],[threshold,shelf],[shelf,threshold],[threshold,room]].map(([from,to])=>({id:from+'>'+to,from,to,sourceRef:ref('479')}));
   const fuelChecks=items.filter(i=>i.uid===torchUid&&i.initialBurn.lit&&i.initialBurn.remainingSeconds!==null)
     .map(i=>({at:i.initialBurn.at+i.initialBurn.remainingSeconds,adapterId:'check-torch-fuel',item:i.id,sourceRef:ref('torch')}));
-  session=new AdventureSession({actors:party.actors.map(({id,io,identity})=>({id,io,identity,zone:room})),adapters,
-    sourceSnapshot:party.sourceSnapshot,zones:[room,shelf,threshold].map(id=>({id,sourceRef:id===room?project:ref('47a')})),edges,
-    verification:{sourceRef:project},briefing:'The theft has already occurred. The sanctum portal is open.',
-    knowledgeView:facts,geometry:{sense:({actorId:id})=>({position:position(id),nearby:ids.filter(k=>k!==id&&pos(k)===pos(id)).map(k=>({id:k,cell:coords(k)})),
+  const zones=[room,shelf,threshold].map(id=>({id,sourceRef:id===room?project:ref('47a')}));
+  session=new AdventureSession({actors:party.actors.map(({id,io,identity})=>({id,io,identity,zone:room})),adapters:[...adapters,...(branch?.adapters??[])],
+    sourceSnapshot:party.sourceSnapshot,zones:[...zones,...(branch?.zones??[])],edges:[...edges,...(branch?.edges??[])],
+    deadline:branch?.deadline??null,verification:{sourceRef:project},briefing:'The theft has already occurred. The sanctum portal is open.',
+    knowledgeView:facts,geometry:{sense:({actorId:id})=>({position:position(id),nearby:ids.filter(k=>k!==id&&pos(k)===pos(id))
+      .map(k=>({id:k,...(branch?.position(k)??{cell:coords(k)})})),
       ...(pos(id)===room?{Malaina:{cell:malaina,appearance:'particularly solemn',speaking:!!reply,addressed:!!question},wizards:'Injured, sipping potions on the sofa; supplies keep them safe.',doorFace:[0,0]}:
-        pos(id)===shelf?{light:'dim',door:'invisible in cliff at your entry square',entryCell:[0,0]}:{})})},
-    worldEvents:[{at:0,adapterId:'entry',sourceRef:ref('46d')},...fuelChecks]});inventory.bindSession(session);session.advanceTo(0);
+        pos(id)===shelf?{light:'dim',door:'invisible in cliff at your entry square',entryCell:[0,0]}:{}),...branch?.visible(id)})},
+    worldEvents:[{at:0,adapterId:'entry',sourceRef:ref('46d')},...fuelChecks,...(branch?.worldEvents??[])]});inventory.bindSession(session);session.advanceTo(0);
   const initial=snapshot(),windowUsed=()=>Math.min(firstDeparture??clock(),extraSeconds);let cursor=0;
   function after(){sample();const audit=session.audit();for(const e of audit.slice(cursor)){
     if(!milestone&&e.type==='completion'&&e.changes?.some(p=>p.at===shelf&&p.from===threshold))
       milestone=copy({id:e.actorId,eventId:e.id,at:e.at,party:snapshot(),windowUsed:windowUsed(),flames:flames()});
-  }cursor=audit.length;for(const w of pending.splice(0)){dueAt.add(w.at);session.schedule(w);}}
+    branch?.committed(e);
+  }cursor=audit.length;for(const w of pending.splice(0)){
+    if(branch?.deadline && w.at>=branch.deadline.at)continue;
+    dueAt.add(w.at);session.schedule(w);
+  }}
   function advance(to){need(Number.isSafeInteger(to)&&to>=clock(),'invalid world time');
+    if(branch?.deadline)need(to<=branch.deadline.at,'beyond observation horizon');
     // Drain each whole instant before enrolling any reply produced at it. The
     // set contains wakeups, not a second advancing clock or future knowledge.
     do{const next=Math.min(to,...dueAt);session.advanceTo(next);dueAt.delete(next);after();
@@ -232,18 +247,20 @@ export function openOutlook(options={}){
     }while(clock()<to);return clock();}
   after();
   function view(id){const o=session.view(id).observation,p=coords(id),z=pos(id);return {...o,
-    legalSteps:z===threshold||moving.has(id)?[]:neighbors(p).filter(n=>bound(z,n)&&vacant(z,n,id)),
+    legalSteps:![room,shelf].includes(z)||moving.has(id)||o.visible.position.feet?[]:neighbors(p).filter(n=>bound(z,n)&&vacant(z,n,id)),
     ownLanguage:dialect(id),voice:speaks(id),rest:party.rests.state(id),extraSeconds,ordinaryPrepared:member(id).access().ordinaryPrepared};}
   const seats=new Map();for(const id of ids){const owned=new WeakSet();const seat=Object.freeze({view:()=>view(id),quote(d){
-    need(['step','cross','land','ask','tell','assist','short-rest'].includes(d.adapterId),'gap: unbound declaration');
-    const [q]=session.quotes(id,d);owned.add(q);return q;},start(q){need(owned.has(q),'foreign operator or JSON ticket');
-    const key=session.start(q);owned.delete(q);const due=clock()+q.duration;dueAt.add(due);after();return {key,due};},
+    need(['step','cross','land','ask','tell','assist','short-rest'].includes(d.adapterId)||branch?.canDeclare(d.adapterId),'gap: unbound declaration');
+    branch?.guard(id);const [q]=session.quotes(id,d);owned.add(q);return q;},start(q){need(owned.has(q),'foreign operator or JSON ticket');
+    branch?.guard(id);const key=session.start(q);owned.delete(q);const due=clock()+q.duration;dueAt.add(due);after();return {key,due};},
     stopRest(){need(party.rests.state(id).active,'not resting');session.interrupt(id,'left restful activity',project);after();},
     prepare(names){member(id).prepare(windows.get(id),names);note('preparation',{id,names});}});seats.set(id,seat);}
-  return Object.freeze({party,inventory,seat:id=>{need(seats.has(id),'unknown operator');return seats.get(id);},advance,
-    now:clock,audit:()=>session.audit(),ownsIO:(id,io)=>session.ownsActorIO(id,io),report:()=>copy({condition:entryCondition(ref),initial,now:clock(),extraSeconds,windowUsed:windowUsed(),firstDeparture,
+  function report(){const gaps=branch?.missing()??missing;
+    return copy({condition:entryCondition(ref),initial,now:clock(),extraSeconds,windowUsed:windowUsed(),firstDeparture,
       costs:session.audit().filter(e=>['completion','interruption'].includes(e.type)).map(e=>({actor:e.actorId,action:e.adapterId,startedAt:e.startedAt,endedAt:e.at,seconds:e.elapsed,payment:e.payment})),
-      party:snapshot(),milestone,notes,flames:flames(),torchFuel:torchTokens.map(torchState),secrets:ids.some(known)?[secret]:[],rests:party.rests.history(),missing,
-      resourceGaps:[...party.gaps],unbound:['campaign history','torch lighting/relighting','additional resources and care','cross-plane sound','cliff descent, geysers, demon notice/combat, tracking'],
-      objectives:evaluateObjectives(session,contract,{missing}),rankEligible:false})});
+      party:snapshot(),milestone,notes,flames:flames(),torchFuel:torchTokens.map(torchState),secrets:ids.some(known)?[secret]:[],rests:party.rests.history(),missing:gaps,
+      resourceGaps:[...party.gaps],unbound:['campaign history','torch lighting/relighting','additional resources and care','cross-plane sound',...(branch?.unbound??['cliff descent, geysers, demon notice/combat, tracking'])],
+      ...branch?.report(),objectives:evaluateObjectives(session,contract,{missing:gaps}),rankEligible:false});}
+  return Object.freeze({party,inventory,seat:id=>{need(seats.has(id),'unknown operator');return seats.get(id);},advance,
+    now:clock,audit:()=>session.audit(),ownsIO:(id,io)=>session.ownsActorIO(id,io),report});
 }

@@ -29,21 +29,24 @@ const testRefs=['tests/adventure_evacuation_t5.mjs'];
 const main={channel:'main',duration:6,payment:null};
 const eq=(a,b)=>Object.keys(a).length===Object.keys(b).length&&Object.keys(a).every(k=>a[k]===b[k]);
 
-// These are WORLD inputs, not inputs to view(), decide() or execute().
-export function openT5({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,opens=true,suppresses=true,
+export function openT5(options){return openT5Episode(options,null);}
+
+// Authority-only opt-in for an addressed child. The child can bind a different
+// route to the same opening, enrolled actors, inventory, and Session clock.
+export function openT5Episode({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,opens=true,suppresses=true,
   surveyed=true,silent=[],deaf=[],eyestalkSight=true,restAtHalf=[],blockedLandings=[],deadline=88000,
-  handsBound=[],deskHearingFeet=25,deskSightUntil=null,deskUnderstandsGesture=true}={}){
+  handsBound=[],deskHearingFeet=25,deskSightUntil=null,deskUnderstandsGesture=true}={},extension){
   check(Number.isSafeInteger(seed)&&nat(capacity)&&capacity<=1000&&nat(doorSeconds)&&doorSeconds<=86400&&
     [opens,suppresses,surveyed,eyestalkSight,deskUnderstandsGesture].every(v=>typeof v==='boolean')&&['dragon','none'].includes(mealPolicy)&&
-    [silent,deaf,handsBound].every(a=>Array.isArray(a)&&a.every(id=>ids.includes(id)))&&[restAtHalf,blockedLandings].every(a=>Array.isArray(a)&&a.every(id=>squads.flat().includes(id)))&&
+    [silent,deaf,handsBound].every(a=>Array.isArray(a)&&a.every(id=>ids.includes(id)))&&[restAtHalf,blockedLandings].every(a=>Array.isArray(a)&&a.every(id=>(extension?expected:squads.flat()).includes(id)))&&
     nat(deskHearingFeet)&&(deskSightUntil===null||nat(deskSightUntil))&&nat(deadline)&&deadline>0,'invalid T5 scenario');
   const bound=new Set(handsBound),unheard=new Set(deaf),mute=new Set(silent),rests=new Set(restAtHalf),blocked=new Set(blockedLandings),dice=new Dice(seed);
-  let session,party,permit;
+  let session,party,permit,route;
   const clock=()=>session?.now??0,at=id=>session?session.position(id).at:BANK;
   const member=id=>party.actors.find(m=>m.id===id);
   const able=id=>{const a=member(id).actor;return a.hp>0&&!a.dead&&!a.incapacitated&&!a.special.incapacitated&&!a.away;};
   const inventory=createCastingInventory({clock,locate:at,withinReach:({actorId,at:z})=>at(actorId)===z,accepts:()=>false,
-    actors:ids.map(id=>({id,hands:2,canSpeak:!mute.has(id),sourceRef})),items:[{id:'book',kind:'spellbook',owner:'wizard',holder:'wizard',sourceRef}]});
+    actors:ids.map(id=>({id,hands:2,canSpeak:!mute.has(id),sourceRef})),items:[{id:'book',kind:'spellbook',owner:'wizard',holder:'wizard',sourceRef},...(extension?.items??[])]});
   party=openParty({clock,dice,currentTurn:a=>session?.currentTurn(a.p.adventureActorId)??null,
     members:ids.map((id,i)=>({id,pick:task.picks[i],inventory:inventory.forActor(id),lastLongRestFinished:null,
       ...(id==='cleric'?{interventionHistory:{remainingLongRests:1,evidence:sourceRef}}:{}),
@@ -54,8 +57,7 @@ export function openT5({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,
       geometry:({actor})=>({ok:actor===permit?.id&&able(actor)&&permit.audible.includes(at(actor)),scope:at(actor),senses:['hearing']}),
       perceive:()=>({observations:[permit.fact]})}})});
   check(party.edition===task.base,'wrong party');
-  // Conditional opening snapshot, NOT a cast/payment receipt. No preparation
-  // or rest is performed on entry. The original objects remain enrolled.
+  // Conditional opening snapshot, NOT a cast/payment receipt.
   for(const {id,actor:a} of party.actors){a.hp-=3;if(['cleric','wizard'].includes(id)){check(a.slots[0]>0,'missing historical slot');a.slots[0]--;}}
   const lineZones=tracks.map(i=>cell(i,'line'));
   const heard=(zone,ctx,subject,predicate,value)=>{const audible=lineZones.includes(zone)?lineZones:[zone];for(const id of ids){
@@ -94,56 +96,30 @@ export function openT5({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,
     return ok([],[{sourceRef:ref('213'),skill:'Charisma (Persuasion)',dc:20,modifier,minimum,faces,exhaustion:a.exhaust,total,success:total>=20}]);
   },(ctx,d)=>{tried=true;if(d.information[0].success)price=250;heard(BANK,ctx,'Gzemnid','price',price);});
   speech('decline',heardPrice,()=>ok(),ctx=>{phase='declined';heard(BANK,ctx,'column','terms','declined');});
-  for(const kind of ['accept-price','promise-dragon'])speech(kind,heardPrice,()=>ok(),ctx=>{
+  const actsAt=t=>t+(extension?.responseDelay??1);
+  for(const kind of ['accept-price','promise-dragon'])speech(kind,o=>heardPrice(o)&&(!extension||extension.authorizes(o.actorId,kind)),()=>ok(),ctx=>{
     phase='considering';speaker=ctx.actorId;wake(ctx.now+1,'god-reply',{kind});});
   world('god-reply','213',ctx=>phase==='considering'?ok([],[observe(ref('213'),'response',ctx.attempt.kind==='accept-price'||mealPolicy==='dragon'?'accepted':'refused')]):fail('no outstanding offer'),(ctx,d)=>{
     if(d.information[0].value==='refused'){phase='quoted';heard(BANK,ctx,'Gzemnid','promise','refused');return;}
     agreement={at:ctx.now,debtor:speaker,creditor:'Gzemnid',godPromises:'open passage and suppress the rift',terms:ctx.attempt.kind,price:ctx.attempt.kind==='accept-price'?price:null};
     heard(BANK,ctx,'Gzemnid','terms','accepted');
-    if(ctx.attempt.kind==='promise-dragon'){debt={...agreement,meal:'a dragon',outstanding:true};phase='settled';wake(ctx.now+1,'god-acts');}
+    if(ctx.attempt.kind==='promise-dragon'){debt={...agreement,meal:'a dragon',outstanding:true};phase='settled';wake(actsAt(ctx.now),'god-acts');}
     else{phase='feeding';wake(ctx.now+6,'feed');}
   });
   world('feed','213',()=>{
     if(phase!=='feeding')return fail('no sacrifice agreement');
     const row=expected.slice(8+eaten.length,8+Math.min(price,eaten.length+25));
     return row.length&&row.every(id=>at(id)===PEN)?ok(transfer(PEN,EATEN,row,25)):fail('rank not present');
-  },(ctx,d)=>{eaten.push(...d.effects[0].ids);if(eaten.length===price){phase='settled';wake(ctx.now+1,'god-acts');}else wake(ctx.now+6,'feed');});
+  },(ctx,d)=>{eaten.push(...d.effects[0].ids);if(eaten.length===price){phase='settled';wake(actsAt(ctx.now),'god-acts');}else wake(ctx.now+6,'feed');});
   world('god-acts','201',()=>phase==='settled'&&agreement&&(debt||eaten.length===agreement.price)?ok([],[{sourceRef:ref('201'),opens,suppresses,seconds:doorSeconds}]):fail('terms unfulfilled'),ctx=>{
     open=opens&&doorSeconds>0;suppressed=suppresses&&doorSeconds>0;until=ctx.now+doorSeconds;phase=open&&suppressed?'performed':'responded';
     if(open)openedAt=ctx.now;if(doorSeconds)wake(until,'close');heard(BANK,ctx,'Gzemnid','safe-edge',open&&suppressed);
+    route?.openingChanged();
   });
   world('close','201',()=>ok(),ctx=>{open=false;suppressed=false;heard(BANK,ctx,'Gzemnid','safe-edge',false);});
   const safe=()=>phase==='performed'&&open&&suppressed&&clock()<until;
-  const trackOf=id=>groups.findIndex(g=>g?.guide===id);
   const speed=id=>member(id).actor.p.speed-5*member(id).actor.exhaust;
-  const inZone=(i,station)=>squads[i].filter(id=>at(id)===cell(i,station));
-  const assigned=(i,movers)=>movers.map(id=>fileFor(i,id,squads[i],groups[i]?.guide??movers.at(-1)));
-  const moversAt=(i,station)=>[...inZone(i,station),...(at(groups[i].guide)===cell(i,station)?[groups[i].guide]:[])];
-  const motion=(i,from,to,movers)=>transfer(cell(i,from),cell(i,to),movers,SITE.passengerFiles+1);
-  function stationTracks(id,station){const i=trackOf(id);return i>=0&&at(id)===cell(i,station)?[i]:[];}
-  action('descend','1fd',o=>surveyed&&o.visible.zone===BANK?tracks.filter(i=>!groups[i]&&squads[i].every(id=>at(id)===BANK)).map(track=>({track})):[],
-    o=>({channel:'exclusive',duration:0,occupancy:travel(speed(o.actorId),descentLength),payment:null}),ctx=>{
-      const i=ctx.attempt.track,movers=[...squads[i],ctx.actorId];return ok(transfer(BANK,cell(i,'descending'),movers,5),[{sourceRef,feet:descentLength,files:assigned(i,movers)}]);
-    },ctx=>{const i=ctx.attempt.track;groups[i]={guide:ctx.actorId,start:ctx.now,arrive:ctx.now+ctx.plan.occupancy,speed:speed(ctx.actorId)};
-      if(squads[i].some(id=>rests.has(id)))wake(ctx.now+travel(speed(ctx.actorId),halfway),'fall-behind',{track:i});wake(groups[i].arrive,'reach-sill',{track:i});});
-  world('fall-behind','1fd',ctx=>{const i=ctx.attempt.track,movers=inZone(i,'descending').filter(id=>rests.has(id));return {ok:true,
-    effects:motion(i,'descending','rest-landing',movers),information:[{sourceRef,feet:halfway,stopped:movers}]};});
-  world('reach-sill','201',ctx=>{const i=ctx.attempt.track,movers=moversAt(i,'descending');return surveyed&&groups[i].arrive===ctx.now&&able(groups[i].guide)?
-    {ok:true,effects:motion(i,'descending','sill',movers),information:[{sourceRef,files:assigned(i,movers),depth:SITE.depth}]}:fail('descent interrupted');});
-  action('cross','201',o=>stationTracks(o.actorId,'sill').map(track=>({track})),()=>main,ctx=>{
-    const i=ctx.attempt.track,movers=moversAt(i,'sill');
-    if(!safe()||openedAt>ctx.startedAt||!surveyed||!movers.includes(ctx.actorId))return fail('hold at lip: closed or destructive rift');
-    return ok(motion(i,'sill','over',movers),[{sourceRef:ref('201'),open,suppressed,until,crossFeet:SITE.crossFeet,files:assigned(i,movers)}]);
-  },ctx=>wake(ctx.now+1,'install-landing',{track:ctx.attempt.track}),{begin(ctx){return {ok:true,information:[{sourceRef:ref('201'),open,suppressed,files:assigned(ctx.attempt.track,moversAt(ctx.attempt.track,'sill'))}]};}});
-  world('install-landing','201',ctx=>{const i=ctx.attempt.track,movers=moversAt(i,'over'),land=movers.filter(id=>!blocked.has(id));
-    // Those with a blocked landing cell hold on the supported exit sill. No
-    // replacement ID, implicit second crossing, or mapping of raw coordinates.
-    return movers.length?{ok:true,effects:motion(i,'over','landing',land),information:[{sourceRef,files:assigned(i,land),blocked:movers.filter(id=>blocked.has(id))}]}:fail('no landing bodies');});
-  action('walk-to-line','201',o=>stationTracks(o.actorId,'landing').map(track=>({track})),o=>({channel:'exclusive',duration:travel(speed(o.actorId),SITE.walkToLineFeet),payment:null}),ctx=>{
-    const i=ctx.attempt.track;return {ok:true,effects:motion(i,'landing','line',moversAt(i,'landing')),information:[{sourceRef,feet:SITE.walkToLineFeet}]};});
-  const atCamp=()=>squads.flat().filter(id=>at(id)===CAMP).length;
-  // Reception belongs to the local desk, not to the guide who led a file.
-  // Each receiver stands 5 ft ahead of its guide bay. Both bays can signal.
+  // Both editions use the same reception communication checks.
   function methods(id,track,inv){
     const lane=lineZones.indexOf(at(id));
     if(lane<0||!able(id))return [];
@@ -151,54 +127,87 @@ export function openT5({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,
     return [...(inv.canSpeak&&feet<=deskHearingFeet?['speech']:[]),
       ...(inv.freeHand&&!bound.has(id)&&(deskSightUntil===null||clock()<deskSightUntil)?['gesture']:[])];
   }
-  function deskAction(kind,applicants,resolve){
-    action(kind,'201',o=>{
-      const i=lineZones.indexOf(at(o.actorId));
-      return i<0?[]:[i,1-i].flatMap(track=>methods(o.actorId,track,o.own.state.inventory)
-        .flatMap(method=>applicants(track).map(detail=>({track,method,...detail}))));
-    },()=>main,ctx=>{
-      const {track,method,target}=ctx.attempt;
-      if(!methods(ctx.actorId,track,ctx.own.state.inventory).includes(method))return fail('request channel lost');
-      if(!applicants(track).some(d=>d.target===target))return fail('applicants no longer in place');
-      // Perception is not comprehension. Only resolve the latter after the paid attempt.
-      const reply=(response,effects=[],detail={})=>ok(effects,[{sourceRef,receiver:'ravine-camp',method,response,...detail}]);
-      if(method==='gesture'&&!deskUnderstandsGesture)return reply('refused',[],{reason:'unrecognized gesture'});
-      return resolve(track,target,reply);
-    },(ctx,d)=>{const r=d.information[0];for(const id of r.denied??[])refusals.add(id);
-      heard(at(ctx.actorId),ctx,'camp','response',r.response);});
-  }
-  deskAction('request-entry',i=>inZone(i,'line').length?[{}]:[],(i,_,reply)=>{
-    const arrivals=inZone(i,'line'),free=capacity-atCamp(),admitted=arrivals.slice(0,free),denied=arrivals.slice(free);
-    return reply(denied.length?'refused':'admitted',transfer(cell(i,'line'),CAMP,admitted,4),{admitted,denied});
-  });
-  for(const [kind,leaving] of [['leave-camp',true],['request-reentry',false]])deskAction(kind,i=>squads[i].filter(id=>
-    leaving?at(id)===CAMP:at(id)===cell(i,'line')&&visits.has(id)).map(target=>({target})),(i,target,reply)=>{
-    if(!leaving&&atCamp()>=capacity)return fail('camp full');
-    const line=cell(i,'line');return reply(leaving?'departed':'readmitted',transfer(leaving?CAMP:line,leaving?line:CAMP,[target],1));
-  });
   world('order','210',ctx=>ok([],[observe(ref('210'),'evacuation-start','reactivated X01 orders withdrawal')]),ctx=>heard(BANK,ctx,'X01','order','withdraw'));
   const actorRows=party.actors.map(m=>({id:m.id,io:m.io,identity:m.identity,zone:BANK}));
-  session=new AdventureSession({actors:actorRows,entities:expected.map((id,i)=>({id,kind:'passenger',zone:i<8?BANK:PEN})),
-    zones:zones.map(id=>({id,sourceRef})),edges:links.map(([from,to])=>({from,to,id:edge(from,to),sourceRef})),
-    deadline:{at:deadline,sourceRef},verification:{sourceRef,groups:{'main-column':expected},times:{'evacuation-start':0}},
-    adapters,sourceSnapshot:party.sourceSnapshot,turnAuthority:turn,briefing:{scope:'two tracks of four ambulatory passengers; not a whole evacuation',demand:1000},
-    knowledgeView:id=>party.information.projectDecision(id).facts,geometry:{sense({actorId:id}){const i=trackOf(id),zone=at(id);return {zone,canAddressGod:canTalk(id),
+  const entities=expected.map((id,i)=>({id,kind:'passenger',zone:i<8?BANK:PEN}));
+  let briefing={scope:'two tracks of four ambulatory passengers; not a whole evacuation',demand:1000},sense;
+  if(extension){
+    route=extension.bind({address,sourceRef,ref,adapters,party,inventory,expected,tracks,entities,clock,at,able,speed,wake,heard,methods,
+      main,ok,fail,capacity,blocked,rests,surveyed,deadline,deskUnderstandsGesture,bound,
+      passage:()=>({phase,open,suppressed,openedAt,until,safe:safe()})});
+    ({briefing,sense}=route);
+  }else{
+    const trackOf=id=>groups.findIndex(g=>g?.guide===id);
+    const inZone=(i,station)=>squads[i].filter(id=>at(id)===cell(i,station));
+    const assigned=(i,movers)=>movers.map(id=>fileFor(i,id,squads[i],groups[i]?.guide??movers.at(-1)));
+    const moversAt=(i,station)=>[...inZone(i,station),...(at(groups[i].guide)===cell(i,station)?[groups[i].guide]:[])];
+    const motion=(i,from,to,movers)=>transfer(cell(i,from),cell(i,to),movers,SITE.passengerFiles+1);
+    function stationTracks(id,station){const i=trackOf(id);return i>=0&&at(id)===cell(i,station)?[i]:[];}
+    action('descend','1fd',o=>surveyed&&o.visible.zone===BANK?tracks.filter(i=>!groups[i]&&squads[i].every(id=>at(id)===BANK)).map(track=>({track})):[],
+      o=>({channel:'exclusive',duration:0,occupancy:travel(speed(o.actorId),descentLength),payment:null}),ctx=>{
+        const i=ctx.attempt.track,movers=[...squads[i],ctx.actorId];return ok(transfer(BANK,cell(i,'descending'),movers,5),[{sourceRef,feet:descentLength,files:assigned(i,movers)}]);
+      },ctx=>{const i=ctx.attempt.track;groups[i]={guide:ctx.actorId,start:ctx.now,arrive:ctx.now+ctx.plan.occupancy,speed:speed(ctx.actorId)};
+        if(squads[i].some(id=>rests.has(id)))wake(ctx.now+travel(speed(ctx.actorId),halfway),'fall-behind',{track:i});wake(groups[i].arrive,'reach-sill',{track:i});});
+    world('fall-behind','1fd',ctx=>{const i=ctx.attempt.track,movers=inZone(i,'descending').filter(id=>rests.has(id));return {ok:true,
+      effects:motion(i,'descending','rest-landing',movers),information:[{sourceRef,feet:halfway,stopped:movers}]};});
+    world('reach-sill','201',ctx=>{const i=ctx.attempt.track,movers=moversAt(i,'descending');return surveyed&&groups[i].arrive===ctx.now&&able(groups[i].guide)?
+      {ok:true,effects:motion(i,'descending','sill',movers),information:[{sourceRef,files:assigned(i,movers),depth:SITE.depth}]}:fail('descent interrupted');});
+    action('cross','201',o=>stationTracks(o.actorId,'sill').map(track=>({track})),()=>main,ctx=>{
+      const i=ctx.attempt.track,movers=moversAt(i,'sill');
+      if(!safe()||openedAt>ctx.startedAt||!surveyed||!movers.includes(ctx.actorId))return fail('hold at lip: closed or destructive rift');
+      return ok(motion(i,'sill','over',movers),[{sourceRef:ref('201'),open,suppressed,until,crossFeet:SITE.crossFeet,files:assigned(i,movers)}]);
+    },ctx=>wake(ctx.now+1,'install-landing',{track:ctx.attempt.track}),{begin(ctx){return {ok:true,information:[{sourceRef:ref('201'),open,suppressed,files:assigned(ctx.attempt.track,moversAt(ctx.attempt.track,'sill'))}]};}});
+    world('install-landing','201',ctx=>{const i=ctx.attempt.track,movers=moversAt(i,'over'),land=movers.filter(id=>!blocked.has(id));
+      return movers.length?{ok:true,effects:motion(i,'over','landing',land),information:[{sourceRef,files:assigned(i,land),blocked:movers.filter(id=>blocked.has(id))}]}:fail('no landing bodies');});
+    action('walk-to-line','201',o=>stationTracks(o.actorId,'landing').map(track=>({track})),o=>({channel:'exclusive',duration:travel(speed(o.actorId),SITE.walkToLineFeet),payment:null}),ctx=>{
+      const i=ctx.attempt.track;return {ok:true,effects:motion(i,'landing','line',moversAt(i,'landing')),information:[{sourceRef,feet:SITE.walkToLineFeet}]};});
+    const atCamp=()=>squads.flat().filter(id=>at(id)===CAMP).length;
+    function deskAction(kind,applicants,resolve){
+      action(kind,'201',o=>{
+        const i=lineZones.indexOf(at(o.actorId));
+        return i<0?[]:[i,1-i].flatMap(track=>methods(o.actorId,track,o.own.state.inventory)
+          .flatMap(method=>applicants(track).map(detail=>({track,method,...detail}))));
+      },()=>main,ctx=>{
+        const {track,method,target}=ctx.attempt;
+        if(!methods(ctx.actorId,track,ctx.own.state.inventory).includes(method))return fail('request channel lost');
+        if(!applicants(track).some(d=>d.target===target))return fail('applicants no longer in place');
+        const reply=(response,effects=[],detail={})=>ok(effects,[{sourceRef,receiver:'ravine-camp',method,response,...detail}]);
+        if(method==='gesture'&&!deskUnderstandsGesture)return reply('refused',[],{reason:'unrecognized gesture'});
+        return resolve(track,target,reply);
+      },(ctx,d)=>{const r=d.information[0];for(const id of r.denied??[])refusals.add(id);
+        heard(at(ctx.actorId),ctx,'camp','response',r.response);});
+    }
+    deskAction('request-entry',i=>inZone(i,'line').length?[{}]:[],(i,_,reply)=>{
+      const arrivals=inZone(i,'line'),free=capacity-atCamp(),admitted=arrivals.slice(0,free),denied=arrivals.slice(free);
+      return reply(denied.length?'refused':'admitted',transfer(cell(i,'line'),CAMP,admitted,4),{admitted,denied});
+    });
+    for(const [kind,leaving] of [['leave-camp',true],['request-reentry',false]])deskAction(kind,i=>squads[i].filter(id=>
+      leaving?at(id)===CAMP:at(id)===cell(i,'line')&&visits.has(id)).map(target=>({target})),(i,target,reply)=>{
+      if(!leaving&&atCamp()>=capacity)return fail('camp full');
+      const line=cell(i,'line');return reply(leaving?'departed':'readmitted',transfer(leaving?CAMP:line,leaving?line:CAMP,[target],1));
+    });
+    sense=({actorId:id})=>{const i=trackOf(id),zone=at(id);return {zone,canAddressGod:canTalk(id),
       ...(zone===BANK?{surveyed,staged:squads.flat().filter(n=>at(n)===BANK)}:{}),...(i>=0&&zone===cell(i,'sill')?{open,suppressed,waiting:inZone(i,'sill')}:{}) ,
       ...(lineZones.includes(zone)?{applicants:tracks.flatMap(j=>inZone(j,'line'))}:{}),
-      ...(i>=0&&zone===cell(i,'descending')?{walkedFeet:stepsWalked(groups[i].speed,clock()-groups[i].start,descentLength)}:{})};}}});
+      ...(i>=0&&zone===cell(i,'descending')?{walkedFeet:stepsWalked(groups[i].speed,clock()-groups[i].start,descentLength)}:{})};};
+  }
+  session=new AdventureSession({actors:actorRows,entities,
+    zones:[...zones,...(route?.zones??[])].map(id=>({id,sourceRef})),edges:[...links,...(route?.links??[])].map(([from,to])=>({from,to,id:edge(from,to),sourceRef})),
+    deadline:{at:deadline,sourceRef},verification:{sourceRef,groups:{'main-column':expected,...route?.groups},times:{'evacuation-start':0}},
+    adapters,sourceSnapshot:party.sourceSnapshot,turnAuthority:turn,briefing,
+    knowledgeView:id=>party.information.projectDecision(id).facts,geometry:{sense}});
   inventory.bindSession(session);
-  // Drain each instant before advancing beyond it. Responses generated during
-  // apply are scheduled AFTER the Session transaction, never reentrantly.
   let cursor=0;
   function flush(){while(queue.length){const w=queue.shift();session.schedule(w);stops.add(w.at);}}
   function advance(t){check(nat(t)&&clock()<=t&&t<=deadline,'bad observation horizon');flush();
     do{const next=Math.min(t,...[...stops].filter(at=>at<=t));stops.delete(next);session.advanceTo(next);
-      for(const e of session.audit().slice(cursor)){cursor++;if(['completion','world'].includes(e.type))for(const c of e.changes??[])
-        if(c.at===CAMP&&!visits.has(c.id))visits.set(c.id,e.at);}
+      if(!route){const count=session.totals().events;
+        for(const e of session.trace(count-cursor))if(['completion','world'].includes(e.type))for(const c of e.changes??[])
+          if(c.at===CAMP&&!visits.has(c.id))visits.set(c.id,e.at);
+        cursor=count;}
       flush();if(clock()===t&&!stops.has(t))break;
     }while(true);
     check(session.assessment().scorable,'T5 execution fault: '+JSON.stringify(session.assessment()));}
-  // Trusted exploration windows, never generated by reading views/quotes.
   function window(){check(clock()<deadline,'episode closed');for(const id of ids)if(!session.currentTurn(id)&&session.nextOwnTurnAt(id)<=clock())
     session.scheduleOwnTurn({actorId:id,at:clock(),sourceRef});advance(clock());}
   wake(0,'order');advance(0);window();
@@ -209,9 +218,11 @@ export function openT5({seed=924,capacity=5,mealPolicy='dragon',doorSeconds=600,
     execute(h){const row=handles.get(h);check(row?.id===id,'foreign, copied or used handle');handles.delete(h);
       const actionId=session.start(row.q);stops.add(clock()+row.q.duration);advance(clock());return {actionId,due:clock()+row.q.duration};}
   });}
-  function inspect(){const positions=expected.map(id=>session.position(id));const accepted=reception({expected,positions,receives:p=>p.at===CAMP&&visits.has(p.id)&&visits.get(p.id)<86400});
-    return structuredClone({now:clock(),phase,price,tried,agreement,debt,eaten,open,suppressed,openedAt,until,position:positions.map(p=>({id:p.id,at:p.at,alive:p.at!==EATEN})),
-      refused:[...refusals],firstAdmissions:[...visits],accepted,rankEligible:false});}
-  const contract=()=>evaluateObjectives(session,cardContract('4C',17),{missing:[{part:'guards',sourceRef,reason:'two safety rosters and pursuit not executed'},...(!surveyed?[{part:'main',sourceRef,reason:'necessary path to veil and landing not surveyed'}]:[])]});
+  function inspect(){const positions=expected.map(id=>session.position(id));
+    const data={now:clock(),phase,price,tried,agreement,debt,eaten,open,suppressed,openedAt,until,rankEligible:false};
+    if(route)return structuredClone({...data,...route.inspect(session,positions)});
+    const accepted=reception({expected,positions,receives:p=>p.at===CAMP&&visits.has(p.id)&&visits.get(p.id)<86400});
+    return structuredClone({...data,position:positions.map(p=>({id:p.id,at:p.at,alive:p.at!==EATEN})),refused:[...refusals],firstAdmissions:[...visits],accepted});}
+  const contract=()=>route?route.contract(session,cardContract('4C',17)):evaluateObjectives(session,cardContract('4C',17),{missing:[{part:'guards',sourceRef,reason:'two safety rosters and pursuit not executed'},...(!surveyed?[{part:'main',sourceRef,reason:'necessary path to veil and landing not surveyed'}]:[])]});
   return Object.freeze({control,authority:Object.freeze({advance,window,inspect,contract,party,inventory,session})});
 }
