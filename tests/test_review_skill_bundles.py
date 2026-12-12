@@ -59,6 +59,36 @@ class ReviewSkillBundlesTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "unbundled skill reference"):
                 build(root)
 
+    def test_new_core_link_checked_before_writing_generated_entries(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.copy_skills(root)
+            core = root / CORE
+            original = core.read_text(encoding="utf-8")
+            core.write_text(original + "\n[新条款](missing-rule.md)\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "missing skill reference"):
+                build(root)
+            self.assertFalse((root / "docs/skill-bundles").exists())
+
+    def test_directory_uses_live_headings_and_keeps_source_anchors(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.copy_skills(root)
+            topic = SKILLS / OFFICIAL / "references/source-evidence.md"
+            ref = root / topic
+            _, body = ref.read_text(encoding="utf-8").split("\n", 1)
+            ref.write_text("# 证据核对试例\n" + body, encoding="utf-8")
+            outputs = build(root)
+            for profile in PROFILES:
+                text = outputs[Path("docs/skill-bundles") / f"{profile}.md"]
+                with self.subTest(profile=profile):
+                    line = next(s for s in text.splitlines() if s.startswith("- [证据核对试例]"))
+                    self.assertIn(topic.as_posix(), line)
+                    anchor = line.split("(#", 1)[1].split(")", 1)[0]
+                    section = text.split(f'<a id="{anchor}"></a>', 1)[1].split('<a id="source-', 1)[0]
+                    self.assertIn(topic.as_posix(), section)
+                    self.assertIn("# 证据核对试例", section)
+
     def test_private_and_historical_content_is_not_swept_into_bundle(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

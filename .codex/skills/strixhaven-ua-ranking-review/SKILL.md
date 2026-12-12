@@ -5,6 +5,8 @@ description: "评审 5E UA 斯翠海文五学院跨职业子职，核对适用�
 
 # 斯翠海文 UA 跨职业映射
 
+先确定学院与所评职业，核对[该职业实际获得子职特性的等级](references/college-mapping.md#compatible-classes)。达到特性门槛不等于多得一个槽位。逐级列出实际选择与放弃项，再按下文和官方入口评审。
+
 <!-- review-core:start -->
 ## 评审必守约束
 

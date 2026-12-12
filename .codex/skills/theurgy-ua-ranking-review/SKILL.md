@@ -5,6 +5,8 @@ description: "评审 5E UA 法师神圣奇术及其非自制牧师领域映射�
 
 # 神圣奇术的领域映射
 
+先读[项目生效规则与领域原文的要求](references/domain-mapping.md#effective-source)，再打开下文指定的两份正文。原始 UA 只用于核出处与版本史。逐项区分法师本职、神圣奇术和所选领域的收益。
+
 <!-- review-core:start -->
 ## 评审必守约束
 
