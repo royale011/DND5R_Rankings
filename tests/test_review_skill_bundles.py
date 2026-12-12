@@ -13,6 +13,14 @@ from tools.build_review_skill_bundles import CORE, OFFICIAL, PROFILES, ROOT, SKI
 
 
 class ReviewSkillBundlesTests(unittest.TestCase):
+    def test_adventure_guidance_matches_the_reviewed_combat_policy(self) -> None:
+        # Updating a reference can leave all four bundles consistent but break
+        # every native battle that authenticates this text before building.
+        from strength.adventure import combat_horizon
+
+        path = ROOT / combat_horizon.POLICY
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), combat_horizon.POLICY_SHA256)
+
     def copy_skills(self, root: Path) -> None:
         for profile in PROFILES:
             shutil.copytree(ROOT / SKILLS / profile, root / SKILLS / profile)
