@@ -1,0 +1,51 @@
+{
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "reviewSha256": "673989687d68fb532949c4537a5225118e1e57ccf73855c34657dd2a37e2b674",
+  "indexSha256": "f7213c1ea465b8933deea4e90c0f480f6fbe172078d5feffa3dd8511b8d38890",
+  "objects": {
+    "class/class-wizard.json": {
+      "arcane-recovery": ["/classFeature/14", "0b9cff301ae387423ae6703ba4e6abe08be2a242538e9c5bf2cce468c0cc56dc", "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70"]
+    },
+    "book/book-xdmg.json": {
+      "award": ["/bookData/0/data/6/entries/8/entries/4", "63d1b4dae914e4d043272c9d93e1ad1899f2a7962e516b4872c5cf5d6952e156"],
+      "earned": ["/bookData/0/data/6/entries/8/entries/4/entries/2/entries/3/entries/1", "9ca4f6858c1961eb4cae516811bb2ce9f3fac0337088fa3a9cc8b53b6ba95ee3"],
+      "tracker": ["/bookData/0/data/6/entries/8/entries/4/entries/3", "7529b34387ae9d7fd90115062b62a89bacb5ce3c0347b8404ffbf3bcecccc5d5"],
+      "activation": ["/bookData/0/data/6/entries/8/entries/5", "a0255f53001c7321fb3c9aa2da8cf5c2fae0f698dab51160e72473e11a52f033"]
+    },
+    "book/book-xphb.json": {
+      "initial": ["/bookData/0/data/2/entries/5/entries/2/entries/2", "db0f00f46cb8c48abea57e6e58593e4c88477a2c2b1400eeb7dd149de1deb572"],
+      "attunement": ["/bookData/0/data/6/entries/9/entries/2", "b8407945b0282600f16feeede0fe0c1003d64601b838e2e8f2ff5d403ba85ad6"]
+    },
+    "book/book-dmg.json": {
+      "legacy-potions": ["/bookData/0/data/7/entries/6/entries/6/entries/2", "962439ddfb0857a99f55365c87b7ccee1907e710b5359054dc105c939d88eb4c"],
+      "legacy-activation": ["/bookData/0/data/7/entries/6/entries/8/entries/4", "6cfa904f86acdf5fe9a2ee455dcb4329e038d58dcf0dc2a873df95629b713f05"]
+    },
+    "items.json": {
+      "legacy-healing": ["/item/1671", "3b44e27cefc7bf179cdcfdd1d747ccdf239ac4c1304278512acf215dfe80d7d0"],
+      "healing": ["/item/1672", "426c06e17bc3bc0e71d06c94c104d9100e26f0573e5f41cd092f430fa7ff6046"],
+      "legacy-wand": ["/item/2499", "e9e4d140bedd0e0f984fae98a234da6d69c32b73e831881757073e4acd18c696"],
+      "wand": ["/item/2500", "b268e2a2446dc7e68e83016ae5ca9e3f018dd284cd3e49d306f8292d69a1568d"],
+      "pearl": ["/item/1552", "0c6c47b3eaa76ce43f479aa43f59935b8c7af010ac763873fea8f54f0447a0d1"],
+      "scroll2": ["/item/2195", "95ceaf57a1f7a97c222c8028a996609e30a8c8070d495fce80667b809d86ae56"],
+      "legacy-scroll1": ["/item/2183", "a6f18fc7e9f68b84fd4c665e82f9bc1d2076b347ba4afb07466b5893420f0eb6"],
+      "legacy-scroll2": ["/item/2184", "9ff38def6e91370b6e9031fc04ec4428e715faa2ecff3b51a07f7072fe829705"]
+    },
+    "adventure/adventure-tftyp-tfof.json": {
+      "prisoners": ["/adventureData/0/data/1/entries/7/entries/9/entries/2/entries/1/entries/0", "fa55687f152c9012c3d4de6cbae9e1628df111c68706f4fa4eb94b10dcc9ccc2"],
+      "nightscale": ["/adventureData/0/data/1/entries/11/entries/8/entries/3/entries/0/entries/0", "948c9af1961045bf54ff5b8d3a6008941aa29f206eba6b8f4fdfb2745d504de7"]
+    },
+    "spells/spells-xphb.json": {
+      "missile": ["/spell/220", "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d"],
+      "web": ["/spell/380", "f125c518b094483ef237e8fa26db77a96d0e0ad394c8321e5bfbb7cb47895503"]
+    },
+    "spells/spells-phb.json": {
+      "legacy-missile": ["/spell/213", "93daa545436f46ebafd261f5ed7deb4e2d86244dd8affd487b48c9edb1a1824a"],
+      "legacy-web": ["/spell/352", "3ea967c1764b3bfd600c5ddf505f597f7b65b21393f6b80671024942c6a44068"],
+      "legacy-spider": ["/spell/308", "9fdd218187859402188c11027eb03ad7d61089235db9418848e2fc521bf6356b"],
+      "legacy-alarm": ["/spell/2", "8c7741dcc85f8951f431dba41f70053f18580e975d179e1d3cdaf5d6dee71154"],
+      "legacy-disguise": ["/spell/98", "52231d173b0ff7d37303766bd7dc4a141a62ed4e6c33fd2b5f4344bdb0d5c86e"],
+      "legacy-enlarge": ["/spell/116", "95493858172881185a816232d160585c8117cd420585732c8c14983470838b80"],
+      "legacy-shield": ["/spell/294", "f9cd9fbd12d4878978a3277a1414272ec7c6ee549a9d39306b9f8fc317a6b35d"]
+    }
+  }
+}
