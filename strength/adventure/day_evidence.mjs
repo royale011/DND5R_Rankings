@@ -9,7 +9,7 @@ const [day, bundle] = process.argv.slice(2);
 const plan = JSON.parse(readFileSync(0, 'utf8'));
 assert.equal(day, plan.day);
 const load = name => import(pathToFileURL(resolve(bundle, 'adventure', name + '.mjs')));
-const {cardContract} = await load('card_contracts');
+const {cardContract} = await load(day==='3D'?'breach_contract':'card_contracts');
 const contract = cardContract(day);
 
 function enrolled(h) {

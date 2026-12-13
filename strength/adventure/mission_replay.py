@@ -62,6 +62,7 @@ def judge(day, cases, data):
         need(
             contract["id"] == day
             and contract["criteriaRevision"]["executionBound"] is False
+            and (day != "3D" or contract["criteriaRevision"]["id"] == days.printed(day)[0]["criteria"])
             and [(p["id"], Fraction(*p["weight"])) for p in contract["parts"]]
             == [(k, Fraction(w)) for k, w in plan.WEIGHTS[day].items()],
             "different outcome contract",

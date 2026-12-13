@@ -7,12 +7,12 @@ import {registerOwnTurns} from './own-turn-binding.mjs';
 import {createCastingInventory,bindCastingActor,bindCastingIO,bindCustodyEventInventory} from './casting_inventory.mjs';
 import {createInformationState,createInformationResolver} from './information.mjs';
 import {evaluateObjectives} from './objectives.mjs';
-import {cardContract} from './card_contracts.mjs';
+import {cardContract,windowSeconds} from './breach_contract.mjs';
 import {PCs,doctor,mother,witness,foe,C6,basket,home,danger,tepui,hammock,spare,shard,dusk,toBasket,toMonastery,
   startCell,startZone,bays,landing,distance,diameter,inBounds,same,transfer,edge,face,visibleMouth} from './breach_geometry.mjs';
 
 const binding=JSON.parse(readFileSync(new URL('./breach-binding.json',import.meta.url)));
-const ref=k=>binding.rules[k].ref.sourceId, fixture='project:3D-silver-tapir-v1';
+const ref=k=>binding.rules[k].ref.sourceId, fixture='project:3D-silver-tapir-v2';
 const testRefs=['tests/adventure_breach.mjs'], contract=cardContract('3D');
 const need=(v,msg)=>{if(!v)throw Error(msg);};
 const keys=(o,list)=>need(o&&Object.keys(o).every(k=>list.includes(k)),'unbound declaration field');
@@ -40,6 +40,7 @@ export const openBreach=(options={})=>episode(options,false);
 // the D5 fragment actually returned. Never entered by closing a travel mouth.
 export const openRestoration=(options={})=>episode(options,true);
 function episode(options,p2){
+  need(binding.criteria===contract.criteriaRevision.id,'inconsistent opening criterion');
   keys(options,p2?['seed']:['seed','deaf','solid','doctorHp','persistentThreat','alternateWell','extendedWindow','wideMember','doctorHandsFull']);
   const {seed=2026,deaf=[],solid=true,doctorHp=binding.profiles.mage.hp,persistentThreat=false,
     alternateWell=false,extendedWindow=false,wideMember=null,doctorHandsFull=false}=options;
@@ -141,7 +142,7 @@ function episode(options,p2){
     c.base=face(item,from);c.portal={from,to,opened:time()};c.next=time()+hours*3600;c.openings++;
     if(item===hammock)memory.get(ctx.actorId).hasOpened=true;
   }
-  const inRiteWindow=()=>time()>=dusk&&time()<dusk+36;
+  const inRiteWindow=()=>time()>=dusk&&time()<dusk+windowSeconds;
   const threatHere=()=>inRiteWindow()&&able(foe)&&near(foe,doctor,10);
   add('screen',fixture,[],id=>{need(PCs.includes(id)&&near(id,doctor)&&near(id,foe,10)&&threatHere(),'no local threat to draw');return main;},
     {resolve:mutate,apply:({actorId:id})=>{screen={id,round:round()};}});
@@ -222,7 +223,7 @@ function episode(options,p2){
     zones:[C6,basket,home,danger,tepui].map(id=>({id,sourceRef:ref(id===danger?'D1':'chapter')})),
     edges:[[C6,basket],[basket,home]].map(([from,to])=>({id:edge(from,to),from,to,sourceRef:ref('road')})),
     briefing:{purpose:p2?'Restore the recovered shard at C6.':'Aid threatened Atagua; obtain the cloth, escort a visit and return together.',dusk,roster:PCs},
-    verification:{sourceRef:fixture,groups:{'danger-team':PCs},times:{'ritual-origin':dusk}},deadline:{at:deadline,sourceRef:fixture},
+    verification:{sourceRef:fixture,groups:{'danger-team':PCs},times:{'ritual-origin':dusk,'opening-cutoff':dusk+windowSeconds+1}},deadline:{at:deadline,sourceRef:fixture},
     worldEvents:[{at:0,adapterId:'entry',sourceRef:fixture}]});
   inventory.bindSession(session);
   for(const {id,actor} of actors.values())drops.set(id,bindCustodyEventInventory({actor,session,inventory:inventory.forActor(id),assess(c){

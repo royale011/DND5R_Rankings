@@ -20,13 +20,13 @@ PRINT_SHA = '2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2'
 # The original 3D and the 4B escort revision. A changed edition needs review, not
 # a new hash taken from an arbitrary build that happened to run.
 DAYS = {
-    '3D': (breach_edition, 'f237b4e0f39a4f05af7d58fd3ae4893eaf393823ca1e5e9e67921e3f302dbf34',
+    '3D': (breach_edition, '93ebf18d0f8bb04f7900d685b0660649b40e153b45ac775d17aecf3b5ca080e4',
            13, 161, '8941134c6ab53877959b618af3e8763ba89625bdff8c5ae35d34e55ad24209f6'),
     '4B': (parley_edition, 'c497f25ef6e62ae2198cd338b39754c3242c5d0cda46d05d248ba4463addd754',
            16, 198, 'ef4152cb463b547eef63a83f10260a3625386f4da9c5eea19e35f452899e223c'),
 }
 GOALS = {
-    '3D': {'opener': '连续三轮实际护持，梅莱西奥用世界吊床开启 D1 通路',
+    '3D': {'opener': '有效窗口内实际开启 D1 通路，护持、伤害、中断与耗时另记',
            'extraction': '四名原队员各自实际进入 D1 后回到且留在安全侧',
            'origin': '至少一名队员实际听到亚拉纳关于侵蚀源的证言',
            'seal': '最后一次全员返回后的后续轮，实际折布关闭同一条通路'},
@@ -58,7 +58,9 @@ def printed(day):
     # civil_delivery, not derived from the native contract or result numbers.
     parts = ((combat/2, combat/2, civil/2, civil/2) if day == '3D'
              else (civil/4, civil/4, civil/2))
-    return dict(path=CARD_PATH, pointer=f'/cards/{index}', sha256=CARD_SHA,
+    revision = {'criteria':'3D-open-in-window-v2','criteriaSource':'strength/adventure/breach.md',
+                'goal':GOALS['3D']['opener']} if day=='3D' else {}
+    return dict(**revision,path=CARD_PATH, pointer=f'/cards/{index}', sha256=CARD_SHA,
                 objectSha256=fingerprint, printPath=PRINT_PATH, printLine=line,
                 printSha256=PRINT_SHA, row=row), dict(zip(GOALS[day], parts, strict=True))
 
@@ -195,6 +197,9 @@ def verify_breach(row, events, deadline):
         require(report['objectives'] is None and not report['passages'][0]['openings'], 'P2 is not a trip')
         return None, measures
     require(not restored and not report['regionalCure'], 'trip cannot award a regional cure')
+    # Three six-second actions must finish within six rounds of dusk.
+    # The named exclusive cutoff is one tick after the last valid completion.
+    require(row['header']['times']['opening-cutoff'] == origin_round + 37, 'changed opening window')
     opening = [e for e in events if readings(e,'rift','passage','opened')]
     fold = [e for e in events if readings(e,'rift','passage','sealed')]
     passage, = report['passages']
@@ -218,19 +223,34 @@ def verify_breach(row, events, deadline):
     require((passage['portal'] is not None) == bool(opening and not fold), 'mouth not in reported state')
 
     attacks = [e for e in events if e['adapterId'] == 'swipe']
-    guarded = []
+    screens = [e for e in events if e['type']=='completion' and e['adapterId']=='screen']
+    elapsed = opening[0]['at'] - origin_round if opening else None
+    opened_in_window = elapsed is not None and 0 <= elapsed <= 36
+    # This native scenario only covers the D1 cloth. User-approved protection
+    # statistics are evidence of what happened, never additional prerequisites.
+    protection = []
+    for event in attacks:
+        target = event['information'][0]['target']
+        if target == 'Melecio':
+            continue
+        matching = [s for s in screens if s['actorId'] == target and s['at']==event['at']-3]
+        require(target in party and len(matching)==1, 'no committed protection action')
+        protection.append(dict(actor=target,guard=matching[0]['id'],strike=event['id'],at=event['at']))
+    final_guards = []
     if opening:
         op_at = opening[0]['at']
-        guarded = [e for e in attacks if op_at-18 <= e['at'] < op_at and
-                   e['information'][0]['target'] == 'Fighter']
-        if len(guarded) == 3:
-            for e in guarded:
-                require(any(s['adapterId'] == 'screen' and s['actorId'] == 'Fighter' and s['at'] == e['at']-3
-                            for s in events), 'no committed protection action')
-            dances = [e for e in events if e['adapterId'] == 'dance' and op_at-18 < e['at'] <= op_at]
-            require([e['at'] for e in dances] == [op_at-12, op_at-6, op_at] and
-                    all(e['elapsed'] == 6 and e['channel'] == 'main' and e['actorId'] == 'Melecio' for e in dances),
-                    'no three completed consecutive ritual rounds')
+        dances = [e for e in events if e['adapterId']=='dance' and op_at-18 < e['at'] <= op_at]
+        require([e['at'] for e in dances] == [op_at-12, op_at-6, op_at] and
+                all(e['elapsed']==6 and e['channel']=='main' and e['actorId']=='Melecio'
+                    and e['type']=='completion' and e['declaration']['to']=='danger-side' for e in dances),
+                'no three completed consecutive ritual rounds')
+        final_guards = [r for r in protection if op_at-18 <= r['at'] < op_at]
+    interruptions = [e for e in row['audit'] if e['type']=='interruption' and e['adapterId']=='dance']
+    # Same 36-second observation window for every arm, including after opening.
+    injury = sum(e['information'][0]['damage'] for e in attacks if origin_round <= e['at'] < origin_round+36
+                 and e['information'][0]['target']=='Melecio')
+    measures.update(openingSeconds=elapsed, actualProtection=protection, lastRiteProtection=final_guards,
+                    screenCompletions=refs(screens), interruptionEvents=refs(interruptions), openerDamage=injury)
     crossings = {id:[] for id in party}
     for e in events:
         if e['adapterId'] == 'cross':
@@ -252,7 +272,7 @@ def verify_breach(row, events, deadline):
     require({e['actorId'] for e in heard} == {id for id,o in row['observations'].items() if
             any(f['subject'] == 'Yarana' and f['predicate'] == 'erosion-account' for f in o['facts'])},
             'testimony did not reach the listed seats')
-    values = dict(opener=(len(guarded) == 3, refs(guarded + opening)),
+    values = dict(opener=(opened_in_window, refs(opening)),
                   extraction=(extracted, refs([e for xs in crossings.values() for _,_,e in xs])),
                   origin=(bool(heard), refs(heard)), seal=(sealed, refs(fold)))
     measures.update(enteredD1=[id for id,xs in crossings.items() if xs], returnedD1=list(returned),
@@ -372,12 +392,13 @@ def verify_parley(row, events, deadline):
     values = dict(trade=(bool(eligible), refs(gates)), hostage=(hostel, refs([*exits.values(),*arrivals.values()])),
                   truce=(bilateral and safe if deadline else None,
                          [v[2] for v in orders.values()] + refs([*stand_down,*inspections])))
-    # Only the two monotone, truly completed pre-cutoff components carry over.
-    # Declines or absence of evidence in an interrupted record do not earn zero.
+    # At this specific cutoff the complete trace covers both earlier deadlines.
+    # Failure there is observable, while the next-day inspection is still unknown.
     if deadline is None:
         require(row['observedThrough'] >= max(trade_at,hostage_at) and
                 row['observedThrough'] < times['next-day'], 'unexpected partial horizon')
-        values = {id:(v if v is True else None,w) for id,(v,w) in values.items()}
+        require(all(row['observedThrough'] == seat['now'] for seat in row['observations'].values()),
+                'early observation cannot settle outcomes')
     replies = [n for n in notes if n['kind'] == 'reply']
     return values, dict(willingness=replies, releaseOrderDeliveries=[n for n in notes if n['kind'] == 'delivery' and n['task'] == 'release'],
                         countermand=[n for n in notes if n['kind'] == 'countermand'],
@@ -413,13 +434,14 @@ def task_result(day, weights, row, evidence, deadline):
                     'independent committed evidence disagrees with native '+id)
         else:
             require(n['value'] is None and n['reasons'] == ['unfinished horizon'], 'unexpected native gap')
-            if v is True:
-                require(witnesses and id in ('trade','hostage'), 'unbound partial credit')
+            if v is not None:
+                require(id in ('trade','hostage') and (not v or witnesses) and
+                        row['observedThrough'] >= row['times'][id+'-window'], 'unbound partial credit')
         if v is not None:
             known += w
             earned += int(v)*w
         parts[id] = dict(goal=GOALS[day][id], weightPercent=exact(w), value=v,
-                         status='verified' if deadline else 'verified-closed-component' if v is True else 'unobserved',
+                         status='verified' if deadline else 'verified-closed-component' if v is not None else 'unobserved',
                          nativeWitness=n['witness'], eventWitnesses=witnesses, nativeReasons=n['reasons'],
                          horizonWitness=deadline['id'] if deadline else None)
     missing = 100-known
@@ -447,6 +469,8 @@ def adjudicate(plan, records):
             contract['sourceRef'] == f"{PRINT_PATH}:L{card['printLine']}" and
             [(p['id'],Fraction(*p['weight'])) for p in contract['parts']] == list(weights.items()),
             'contract does not match printed weights and criteria')
+    if day == '3D':
+        require(contract['criteriaRevision']['id']==card['criteria'],'wrong opening criterion')
     rows, summaries = {}, {}
     for c, row in zip(cases,records[:-1],strict=True):
         require(c == row['case'] and row['report']['rankEligible'] is False, 'wrong row or ranking scope')

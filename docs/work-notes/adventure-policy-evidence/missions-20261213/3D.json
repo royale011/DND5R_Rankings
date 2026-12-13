@@ -463,7 +463,7 @@
         },
         {
           "complete": 32,
-          "lower": "41/160",
+          "lower": "35/128",
           "n": 32,
           "parts": {
             "extraction": {
@@ -472,9 +472,9 @@
               "yes": 2
             },
             "opener": {
-              "no": 32,
+              "no": 30,
               "unknown": 0,
-              "yes": 0
+              "yes": 2
             },
             "origin": {
               "no": 0,
@@ -487,11 +487,11 @@
               "yes": 2
             }
           },
-          "upper": "41/160"
+          "upper": "35/128"
         }
       ],
       "complete": 64,
-      "lower": "77/320",
+      "lower": "319/1280",
       "n": 64,
       "parts": {
         "extraction": {
@@ -500,9 +500,9 @@
           "yes": 2
         },
         "opener": {
-          "no": 64,
+          "no": 62,
           "unknown": 0,
-          "yes": 0
+          "yes": 2
         },
         "origin": {
           "no": 0,
@@ -515,10 +515,10 @@
           "yes": 2
         }
       },
-      "upper": "77/320"
+      "upper": "319/1280"
     }
   },
-  "observations": "220990d4cce46b86c18685b84f9d2454926408ed3b04c863ea3764f1dbb93e6e",
+  "observations": "cc16456654fb24dd705046d1686a80f30da511f18b19ffd4bbf458549deb60cd",
   "plan": {
     "card": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
     "conditions": {
@@ -558,18 +558,18 @@
     },
     "day": "3D",
     "each": 32,
-    "edition": "f237b4e0f39a4f05af7d58fd3ae4893eaf393823ca1e5e9e67921e3f302dbf34",
+    "edition": "93ebf18d0f8bb04f7900d685b0660649b40e153b45ac775d17aecf3b5ca080e4",
     "first": [
       946721,
       978461
     ],
     "printed": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
     "program": {
-      "day_evidence.mjs": "3bd6495cc2bfed9bf1b23eb73c8f1f6d31c2a3ab63bf439a5765a583cfd0743c",
-      "day_evidence.py": "ceef1eaf024074d4b43d2174afd3bf6e8e3ac8cfb4c6648a3705a9b7da668483",
-      "mission_outcomes.py": "10ea14120ab4d07fed9a15259745b96d8c29dc64bb105df82513abe0c019f7d8",
+      "day_evidence.mjs": "d58dfe6dfd212d7bf4b43abfedc280918e19eb43b205f2a662b52e1d03ffa082",
+      "day_evidence.py": "16064477a3b868f4d0161570de6b272bb6ea2340ff08efd217d2fab1fc747d1a",
+      "mission_outcomes.py": "4bde76fda933c0f5459bd44d8aec78b16085ba8d9aac531c50dafdefa86fc42a",
       "mission_plan.py": "c2b3c6ac14560c3dd8c6c5738e38c3efd2d5944d8d48d1fea0076491dea31a67",
-      "mission_replay.py": "3c95739e33a3fe79eaf75919fc0cd9f90ae555490f170c7a140746fb25230a19",
+      "mission_replay.py": "52de9fc237e9717c9dc99a214eaae1bbf3f57fb08aef495a771b6b64ddc5b0c6",
       "steading_reassessment.py": "2d0c8269bf8d07cf1fe22b0b835d580f105b181a11597f56e9c91702cd1d7ae2"
     },
     "rankEligible": false,

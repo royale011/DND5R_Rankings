@@ -37,6 +37,7 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
   check(Number.isSafeInteger(clueExpiresAt)&&clueExpiresAt>=60&&clueExpiresAt<=assumptions.deadline,'invalid search window');
   check(Number.isSafeInteger(seed)&&seed>=0&&seed<=0xffffffff && typeof changed==='boolean' && ['return','remote'].includes(report) && ['complete','none','incomplete'].includes(rest) && [null,'depleted-fork'].includes(boundary) && ['selected','search'].includes(controller) && Number.isInteger(nodeBudget)&&nodeBudget>=100 && Number.isInteger(checkDC)&&checkDC>=5&&checkDC<=30,'invalid probe inputs');
   check(controller!=='search'||(report==='return'&&boundary===null),'search and selected-path boundary controls are separate');
+  const restWindow=rest!=='none'; // Announced at the outset. Interruptions are not.
   const {P,bundle,files}=edition(), world=P.world, dice=new Dice(seed), gaps=new Set();
   const receipts=[], checks=[], effects=new Map(), positions=['camp','site','vault'];
   const captain={id:body,at:'site',diedAt:-1,word:'reed'};
@@ -186,7 +187,7 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
     }};}
   session=new AdventureSession({actors:[C,R].map(id=>({id,io:sessionIO(id),identity:{cls:id,level:5},zone:'camp'})),entities,
     zones:positions.map(id=>({id,sourceRef:src})),edges,adapters,
-    briefing:assumptions.briefing+' The tracks disappear at second '+clueExpiresAt+'.',knowledgeView:facts,
+    briefing:assumptions.briefing+(restWindow?' A rest window is available.':' No rest window is available.')+' The tracks disappear at second '+clueExpiresAt+'.',knowledgeView:facts,
     geometry:{sense:({actorId,positions})=>{const at=positions.find(e=>e.id===actorId).at;return {at,near:positions.filter(e=>e.at===at).map(e=>e.id),...(at==='site'?{gateOpen:gate.open}:{})};}},
     sourceSnapshot:bundle,deadline:{at:assumptions.deadline,sourceRef:src},predicates:[{id:'received',kind:'delivery',entityId:'dispatch',recipient:'courier',zone:'camp',before:assumptions.deadline,sourceRef:src}],
     objectives:[{id:'dispatch-received',kind:'all',predicates:['received'],sourceRef:src}]});
@@ -245,7 +246,7 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
     prepareNow();
   }else{
     const decisions=[];
-    let wordRejected=false,interruptedRest=false,unanswered=false;
+    let wordRejected=false,interruptedRest=false,unanswered=false,halted=false;
     // Fixed PUBLIC prior, separate from checkDC and the hidden gate state. A
     // scenario variant never writes its true answer or DC into the controller.
     const prior={travelSeconds:6,searchSeconds:60,clueExpiresAt,speechSeconds:6,actionSeconds:6,restSeconds:28800,
@@ -253,12 +254,13 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
     for(let step=0;step<128;step++){
       const ownEffect=effects.get(`${C}:${targetSpell}`);
       const plan=chooseDispatch({views:{Cleric:session.view(C),Rogue:session.view(R)},catalog,pool,
-        restCompleted:!!restEvent,restPermitted:rest!=='none'&&!interruptedRest,
+        restCompleted:!!restEvent,restPermitted:restWindow&&!interruptedRest,
         castActive:!!ownEffect&&session.now<ownEffect.expiresAt,wordRejected,unanswered,prior,
         deadline:assumptions.deadline,nodeBudget});
       decisions.push({step,at:session.now,actionId:plan.actionId,predictedValue:plan.predictedValue??null,
+        lowerBound:plan.lowerBound??null,upperBound:plan.upperBound??null,planDigest:plan.plan?digest(plan.plan):null,
         observationKey:plan.observationKey??null,diagnostics:plan.diagnostics??null});
-      if(!plan.actionId)break;
+      if(!plan.actionId){halted=true;break;}
       const id=plan.actionId;
       if(id==='rogue:site')walk(R,'site');
       else if(id==='rogue:search')inform(R,'investigate');
@@ -291,10 +293,10 @@ export function run({seed=1,changed=false,report='return',rest='complete',bounda
       else if(id==='cleric:return')walk(C,'camp');
       else if(id==='cleric:handoff'){
         const actionId=doAction(C,'handoff');
-        if(session.audit().some(e=>e.actionId===actionId&&e.delivered?.includes('dispatch')))break;
+        if(session.audit().some(e=>e.actionId===actionId&&e.delivered?.includes('dispatch'))){halted=true;break;}
       }else throw new Error('unbound discovered declaration: '+id);
     }
-    search={prior,decisions,truncated:decisions.length===128,nodeBudget,
+    search={prior,decisions,truncated:!halted,nodeBudget,
       completeForecastSearch:decisions.every(d=>d.diagnostics?.complete===true)};
   }
   const discovery=discoverCapabilities({catalog,access:planner.access,quotePayments:({grant})=>{

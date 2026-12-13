@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [换个分工，队伍能多做成什么](2026-12-13-decisions.md)对照两种决策习惯，复核 3D 开门和 4B 到期结果，另列[同级逐人对照](adventure-policy-evidence/decisions-20261213/people.csv)与秘法眼侦察。
+
 - [队伍能不能把事办完](2026-12-13-mission-checks.md)核对五道日程的实际交付、侦察与换备，另列 7、8 级分工检定、同级候选章节和[九个法师子职的入书与准备](../../strength/adventure/school_books.md)。
 
 - [谁来过检定，队伍能多做成什么](2026-12-13-companion-roles.md)按原作的任务分工重测角色，另用二十个旧日程比较更换固定队友前后的变化。

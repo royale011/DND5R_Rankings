@@ -6,6 +6,7 @@
 
 - [九个法师子职的法术书与普通准备](school_books.md)追查已选法术、学派赠送与重复占用的名额。
 
+- [谁来做，什么时候改用备用办法](decisions.md)说明搜索预算、玩家经验和两种队伍如何分别核对。
 - [任务交付与同级候选](mission_checks.md)核对五道日程、实地侦察和换备。另有[7、8 级逐人对照](../../docs/work-notes/adventure-policy-evidence/missions-20261213/people.csv)。
 
 - [新版队友与任务分工](companion_roles.md)按谁能完成目标选择主要读数，另行复核原日程的队伍差异。
@@ -213,7 +214,7 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 `warlock_invocation_choices.py`核对完整的初始祈唤及普通戏法历史，`party_battle_edition.build`现原样转发`invocation_choices`。这与默认/旧低等级路径并存，不提供现场升级或未实现的替换过程；有序同级取得与跨来源准备边界见[接口说明](warlock_invocation_choices.md)。
 
 
-3D的新版目标已按用户确认区分旅行与地区灾患：安全撤回后真正关闭旅行通路满足原封口子项；查明侵蚀源仍单独计，权重不变。恢复Sleeping Stone、终止地区灾患另列P2变体。当前说明见[逐题复查](../../docs/work-notes/2026-12-09-adventure-task-review.md#3d-按成员登记撤出历史2026-12-11)及`card_contracts.mjs`的`goalMapping`；旧发行题卡的相关措辞不作为新版额外条件。
+3D 的开门目标以[当前十四级判据](breach_contract.mjs)和[场景说明](breach.md)为准。有效窗口内实际开门即得该项分，护持、伤害、中断和耗时单列。封口仍区分旅行与地区灾患：安全撤回后真正关闭旅行通路满足原封口子项；查明侵蚀源仍单独计，权重不变。恢复Sleeping Stone、终止地区灾患另列P2变体。当前说明见[逐题复查](../../docs/work-notes/2026-12-09-adventure-task-review.md#3d-按成员登记撤出历史2026-12-11)及`card_contracts.mjs`的`goalMapping`；旧发行题卡的相关措辞不作为新版额外条件。
 
 
 `allies_edition.py`与`allies_transit.mjs`执行3C的两条限定通行路径：准备好的五名法师实际工作十分钟，或五人已死时每名队员各自按笔记施作。后者检定成败都传送，伤害不同；同一人物、物件和时钟继续。Source/本地位置/中断和未接船线见[片段说明](allies.md)。这不是完整3C或新版成绩。
@@ -247,7 +248,7 @@ python -m strength.adventure.source_census --out /tmp/adventure-sources --worker
 | [2B、3E 的伤势与死亡豁免](life.md) | 实际参与停机或仪式的角色在失去意识后怎样受到伤害，谁来结算 |
 | [3B 灾源](plague_cavern.md) | 补给有没有交到，调查者有没有脱离，次日是否继续传播，复生时限到了又怎样 |
 | [3C 船队](allies_fleet.md) | 会面、租船、送令、两次截停和五人仪式能否赶上各自的窗口 |
-| [3D 位面裂口](breach.md) | 开门的人有没有得到保护，谁确实去了又回来，最后何时关闭同一条通路 |
+| [3D 位面裂口](breach.md) | 是否按时开通、谁确实去了又回来、最后何时关闭同一条通路，另列实际护持 |
 | [4A 冰冠](icecrown_finish.md) | 救龙、迎敌、领取生命水晶和交给下一位执行者；另查前室追兵 |
 | [4B 履约](parley.md) | 商道实际放行、人质脱离拘押、次日仍有停战令且约定范围安全 |
 | [4C 军团](evacuation_column.md) | 一千名主队成员逐人结算，先头和殿后另查；成交时的牺牲与仍欠的债分开 |

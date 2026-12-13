@@ -296,6 +296,12 @@ def encounter(day, row):
     proof = {"events": {k: v[1] for k, v in evidence.items()}, "roster": digest(row["roster"])}
     if day == "3D":
         proof.update(
+            openingSeconds=details["openingSeconds"],
+            protection=details["actualProtection"],
+            finalGuards=details["lastRiteProtection"],
+            completedScreens=details["screenCompletions"],
+            interruptions=details["interruptionEvents"],
+            openerDamage=details["openerDamage"],
             entered=len(details["enteredD1"]),
             returned=len(details["returnedD1"]),
             alive=details["survived"],

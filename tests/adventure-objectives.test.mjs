@@ -556,3 +556,21 @@ test('unknown binding, empty run, incomplete horizon, forbidden opcode: never si
   assert.throws(()=>evaluateObjectives(s,{...c,parts:[{id:'x',weight:[100,1],test:['javascript','return true']}] }),/unsupported objective operator/);
   assert.throws(()=>scene({groups:{fake:['hero','hero']}}),/roster/);
 });
+
+test('active 3D requires the real opening inside the window, irrespective of three screens', async()=>{
+  const active=(await import('../strength/adventure/breach_contract.mjs')).cardContract('3D');
+  const old=cardContract('3D');
+  assert.equal(active.criteriaRevision.supersedes,old.criteriaRevision.id);
+  assert.deepEqual(active.parts.slice(1),old.parts.slice(1));
+  assert.deepEqual(active.parts.map(p=>p.weight),old.parts.map(p=>p.weight));
+  for(const [at,opened,protectedRite,credit] of [
+    [6,true,true,false],[30,true,false,true],[48,true,false,true],[49,true,true,false],
+    [30,false,true,false],[30,false,false,false]
+  ]){
+    const steps=[world(0,read('rift','passage','folded-unused'),read('opener','ritual','not-started')),
+      world(at,read('rift','passage',opened?'opened':'closed'),
+        read('opener','ritual',protectedRite?'completed-under-protection':'not-started'))];
+    const opts={...breachFixture({steps:[]}),times:{'ritual-origin':12,'opening-cutoff':49},steps};
+    check(evaluateObjectives(scene(opts).s,active),'opener',credit);
+  }
+});

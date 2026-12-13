@@ -79,6 +79,26 @@ class NativeDayEvidence(unittest.TestCase):
         self.assertTrue(rows['conditional-C6']['measures']['regionalCure'])
         self.assertTrue(rows['conditional-C6']['measures']['restorationWitnesses'])
 
+    def test_before_inspection_can_prove_a_missed_earlier_deadline(self):
+        from strength.adventure import decision_days as days, day_evidence as de
+        bundle=self.work/'4B'/de.DAYS['4B'][1]
+        for office,low in [('delegate',Fraction(1,4)), ('revoked',Fraction(0))]:
+            with self.subTest(office=office):
+                case={**days.plan.request('4B','reneged',622392),'horizon':'before-inspection'}
+                case['world']['office']=office
+                row,_=days.execute([de.WORKER,'4B',bundle],dict(day='4B',cases=[case]))
+                events,deadline=de.check_trace('4B',row)
+                self.assertIsNone(deadline)
+                result,_=de.verify_parley(row,events,deadline)
+                weights={k:Fraction(v) for k,v in days.plan.WEIGHTS['4B'].items()}
+                scored=de.task_result('4B',weights,row,result,deadline)
+                self.assertIs(result['hostage'][0],False)
+                self.assertEqual(scored['parts']['hostage']['status'],'verified-closed-component')
+                self.assertIsNone(result['truce'][0])
+                self.assertEqual(list(map(fraction,scored['conservativeInterval'])),[low,low+Fraction(1,2)])
+                row['observedThrough']=row['times']['hostage-window']-1
+                with self.assertRaises(ValueError):de.verify_parley(row,events,deadline)
+
     def test_parley_same_roster_lawful_routes_and_no_unpaid_wizard(self):
         rows = self.days['4B']['cases']
         trace = self.trace['4B']

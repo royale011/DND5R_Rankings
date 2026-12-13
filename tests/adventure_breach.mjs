@@ -7,7 +7,7 @@ const load=file=>import(pathToFileURL(resolve(process.argv[2],'adventure',file+'
 const {openBreach,openRestoration}=await load('breach');
 const {Actor}=await load('native');
 const {chooseBreach,runProtectedTrip}=await load('breach_policy');
-const {cardContract}=await load('card_contracts');
+const {cardContract}=await load('breach_contract');
 const {PCs,doctor,mother,foe,hammock,spare,shard,dusk,toBasket,toMonastery,danger,home,basket,tepui,bays}=await load('breach_geometry');
 const A='Bard', F='Fighter', R='Rogue', W='Wizard';
 const act=(h,id,adapterId,args={})=>h.seat(id).act({adapterId,...args});
@@ -37,6 +37,7 @@ function finish(h,values){h.advance(h.deadline);const r=h.report();assert.equal(
 
 test('playable protected trip: party identity, physical provenance, contested turns, D1 and later Magic action',()=>{
   const h=openBreach(),token=h.inventory.evidenceIdentity(hammock);
+  assert.equal(cardContract('3D').criteriaRevision.id,'3D-open-in-window-v2');
   assert.equal(cardContract('3D').criteriaRevision.executionBound,false);
   assert.deepEqual(h.authority.session.verificationHeader().groups['danger-team'],PCs);
   assert.deepEqual(h.authority.session.verificationHeader().groups.party,PCs);
@@ -69,7 +70,9 @@ test('guard omitted in round two: real hit interrupts BEFORE deployment. Retake 
 });
 test('a missed swipe is neither damage nor a party protection action',()=>{
   const h=assemble(openBreach());dance(h,0);dance(h,1,false);dance(h,2);clock(h,3);
-  assert.equal(actions(h,'swipe')[1].information[0].damage,0);assert(mouth(h).portal);finish(h,[false,false,true,false]);
+  assert.equal(actions(h,'swipe')[1].information[0].damage,0);assert(mouth(h).portal);
+  assert.equal(actions(h,'screen').length,2);
+  finish(h,[true,false,true,false]);
 });
 test('no surrogate holder/skill/sash, no opening on unsuitable ground, no action with occupied hands',()=>{
   const h=openBreach();h.advance(6);for(const id of PCs)act(h,id,'journey',{to:basket});h.advance(arrived);
@@ -143,4 +146,12 @@ test('P2: physical fragment, C6 contact, damage and separate regional outcome',(
   step(h,R,bays[R]);act(h,R,'restore-fragment');assert(state(h,R).hp<before);assert.equal(h.inventory.inspect(shard).zone,'C6');
   assert.equal(h.report().regionalCure,true);h.advance(6);assert.throws(()=>act(h,R,'restore-fragment'));assert.equal(actions(h,'restore-fragment').length,1);
   const normal=openBreach();assert.equal(normal.inventory.inspect(shard),null);assert.throws(()=>act(normal,R,'restore-fragment'));
+});
+
+test('the last permitted round can finish the opening at the boundary',()=>{
+  const h=assemble(openBreach());
+  for(let i=3;i<6;i++)dance(h,i);
+  clock(h,6);
+  assert.equal(mouth(h).portal.opened,dusk+36);
+  finish(h,[true,false,true,false]);
 });

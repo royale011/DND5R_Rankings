@@ -8,7 +8,7 @@ from . import party_edition, breach_rules, turn_rules
 from .live_pilot import ROOT, HERE, encode, sha, tree, write, refresh_runtime_manifests
 
 PICKS = tuple(f'{c}:14:0:0:0:0' for c in ('Wizard', 'Fighter', 'Bard', 'Rogue'))
-FILES = ('breach.mjs', 'breach_geometry.mjs', 'breach_policy.mjs', 'objectives.mjs', 'card_contracts.mjs')
+FILES = ('breach.mjs', 'breach_geometry.mjs', 'breach_policy.mjs', 'objectives.mjs', 'card_contracts.mjs', 'breach_contract.mjs')
 # Same four initial profiles and payments. Magical Secrets no longer adds
 # foreign cantrips to the Bard's list of potential spells.
 PARENT = 'adcb0fce0d2a50f905120dfc716fd87379ccaf50befc2176dbfd6aced589ca1a'
@@ -37,8 +37,8 @@ def build(work):
         write(adv / 'session.mjs', turn_rules.session((adv / 'session_core.mjs').read_bytes(), standalone=True))
         for name in FILES:
             shutil.copyfile(HERE / name, adv / name)
-        write(adv / 'breach-binding.json', encode(dict(**evidence, edition='3D-silver-tapir-v1',
-            criteria='3D-member-danger-entry-v1', parent=base.name, picks=PICKS, turns=turns,
+        write(adv / 'breach-binding.json', encode(dict(**evidence, edition='3D-silver-tapir-v2',
+            criteria='3D-open-in-window-v2', parent=base.name, picks=PICKS, turns=turns,
             producers={p: sha((HERE / p).read_bytes()) for p in ('breach_edition.py', 'breach_rules.py', 'breach_sources.json')},
             rankingEligible=False)))
         refresh_runtime_manifests(dest)
