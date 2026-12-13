@@ -31,7 +31,9 @@ python -B -m strength.adventure.respite_trials /tmp/respite-check --workers 1
 python -B -m unittest discover -s tests -p 'test_adventure_respite*.py'
 ```
 
-## 按新口径复核后的结果
+## 按救援口径复核后的结果
+
+以下保留首次调整救援目标时的读数。主评后来增加了本人失败反馈与现场重试。最新的 2D 执行请看[检定反馈与队友接应](feedback.md)。其中施法次数、守卫接触和部分路线的用时有变化。
 
 [32 个条件的两批汇总](../../docs/work-notes/adventure-policy-evidence/horizon-20261213/respite.json) · [每次救援、消费和安装的记录](../../docs/work-notes/adventure-policy-evidence/horizon-20261213/respite.jsonl)
 

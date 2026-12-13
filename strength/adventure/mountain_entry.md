@@ -1,5 +1,7 @@
 # 1E　同一队伍进入山门守备区，再保住退路
 
+[更新后的入口转移、实跑和撤离范围](../../docs/work-notes/2026-12-13-regroup.md)修复了恰在门线开始或结束移动时的区域记录。执行新版时继续运行文末的复核程序。以下保留前一版的判据与原始对照。
+
 这版使用 `1E-mountain-door-interior-v2`。进入守备区和全员撤出仍各占 50%。沿用[原山堡程序](mountain_return.md)的行动、视线、生命、背负、门和守卫状态。原有的西厅集合点与各批记录保留，便于复查目标变化。
 
 ## 先确认每个人实际去了哪里
@@ -48,3 +50,21 @@ python -B -m unittest discover -s tests -p test_adventure_entry_routes.py
 ```
 
 `exit.jsonl` 的 `start` 是原来记录，`end` 是让路对照，`interior` 是同一条轨迹测得的新入区时刻。`feedback.jsonl` 的 `parts` 来自改过现场目标的重放。只有 `repeat` 覆盖所有行。比较四种决定须限制到同一批实际推过门的记录。`chimney.csv` 每行同一身份、成长路线与固定队伍，`Party` 和 `Reference` 是同条件角色队与替补队。个人首次攀爬用 `first`，四人首次均通过用 `all`，至少一人需要豁免用 `anySave`。不得相加。
+
+
+## 精确门线与重新集结
+
+[当前版本](mountain_positions.py)对同组控制器统一应用[走过的区域](doorway_steps.mjs)。20 尺属于门外，90 尺属于堡内。恰好到达一条分界线和从线上离开分开计算。经过每个相邻区域时仍须交给原有会话检查移动和乘客。实际进入的条件仍然是全身通过，并非中心刚好到达门线。
+
+在上面的 `door_feedback` 生成 `$work/active` 以后执行。各次调用使用内容指纹锁定的输入，旧运行包不变。`--workers` 可按可用的物理核数增加。新试验也有生成过的记录可以直接复核。
+
+```sh
+python -B -m strength.adventure.doorway_recheck "$work/active" "$work/recheck" --workers 1
+python -B -m strength.adventure.retreat_risk "$work/active" "$work/retreat" --workers 1
+python -B -m strength.adventure.return_bounds "$work/retreat" "$work/active/regroup.mjs" --workers 1
+python -B -m strength.adventure.regroup_state "$work/retreat" "$work/active/regroup.mjs" --workers 1
+python -B -m strength.adventure.feedback_verify
+node tests/adventure-doorway-steps.test.mjs
+```
+
+`retreat.json` 保留有未知后续时的原范围。`bounded.json` 限定在本队和本次行动中没有其他有效复活路径，逐场判断还有哪些结果可能实现。`open.json` 保存仍待判定的时刻、位置、生命、死亡和稳定状态。不要把观察截止当作任务结束。
