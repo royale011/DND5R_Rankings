@@ -1,5 +1,7 @@
 # 怎样核对冒险日的任务和分工
 
+1E 的新目标和行动重放见[守备区入场](mountain_entry.md)。本页保留当时的西厅集合点作为历史对照。
+
 [读本轮结果](../../docs/work-notes/2026-12-13-mission-checks.md) · [查同级候选](../../docs/work-notes/adventure-policy-evidence/missions-20261213/chapters.csv) · [原有冒险日题卡](../../docs/work-notes/tier-adventure-days/cards.md)
 
 从两类问题入手。第一类是这支队伍做成了什么。用现场执行记录，沿途保留同一组人物、体力、法术位、物品和时钟。第二类是换一名队员会有什么不同。只有同等级、同一题、相同初始条件下的角色队和替补队都跑过，才谈得上差值。本轮五道日程只做第一类检查。7、8 级另有可以逐名比较的局部检定。

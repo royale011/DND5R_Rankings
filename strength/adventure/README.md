@@ -6,6 +6,7 @@
 
 - [九个法师子职的法术书与普通准备](school_books.md)追查已选法术、学派赠送与重复占用的名额。
 
+- [1E 进入守备区](mountain_entry.md)核对不同入场路线、让路与同伴响应。
 - [谁来做，什么时候改用备用办法](decisions.md)说明搜索预算、玩家经验和两种队伍如何分别核对。
 - [任务交付与同级候选](mission_checks.md)核对五道日程、实地侦察和换备。另有[7、8 级逐人对照](../../docs/work-notes/adventure-policy-evidence/missions-20261213/people.csv)。
 
