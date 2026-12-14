@@ -14,6 +14,22 @@ from .validation import digest, encode
 SUMMARY = "0f15798c35df483cd49a085f93f0bd46dd5b7cbcf7c5e34c075f82595e9a0057"
 
 
+def historical_bytes(name):
+    """Verify the original dated release even after the current task card changed.
+
+    Rebind the old path only. No changes to the sealed program's other bytes
+    or the archived card are allowed.
+    """
+    if name == "respite-card.md":
+        return days.edition.CARD.read_bytes()
+    data = (HERE / name).read_bytes()
+    if name == "respite_edition.py":
+        line = b'CARD = HERE / "respite-card-20261213.md"'
+        require(data.count(line) == 1, "unexpected historical binding")
+        return data.replace(line, b'CARD = HERE / "respite-card.md"')
+    return data
+
+
 def verify_day(path=ARCHIVE):
     data = (path / "respite.json").read_bytes()
     require(sha(data) == SUMMARY, "unreviewed day")
@@ -21,7 +37,7 @@ def verify_day(path=ARCHIVE):
     plan = expected["plan"]
     require(
         all(
-            sha((HERE / key).read_bytes()) == stamp
+            sha(historical_bytes(key)) == stamp
             for key, stamp in plan["program"].items()
         ),
         "rescue program changed",

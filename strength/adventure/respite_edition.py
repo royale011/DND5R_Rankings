@@ -10,7 +10,7 @@ from .live_pilot import HERE, ROOT, write, sha
 from .field_profiles import require
 from .validation import encode, verify_bundle
 
-CARD = HERE / "respite-card.md"
+CARD = HERE / "respite-card-20261213.md"
 SOURCE = "strength/adventure/respite-card.md"
 
 
