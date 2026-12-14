@@ -116,7 +116,7 @@ def check_start(r, q):
         )
 
 
-def check_payment(r):
+def check_payment(r, *, relief=None):
     b = r["battle"]
     used = set()
     balances = {t[0]: t[4].copy() for t in r["slots"]}
@@ -157,13 +157,14 @@ def check_payment(r):
         "unbalanced stock",
     )
     tickets = [(at, p, k) for at, p, name, k, _, _ in r["paid"] if name == DD]
-    require(
-        tickets == [(e[0], e[1], e[4]) for e in r["travel"]], "transit without payment"
-    )
+    requested = [(e[0], e[1], e[4]) for e in r["travel"]]
+    if relief:
+        requested.extend((j["at"], j["ids"][0], j["rank"]) for j in relief["jumps"])
+    require(sorted(tickets) == sorted(requested), "transit without payment")
     return True
 
 
-def check_trip(r, mode):
+def check_trip(r, mode, *, relief=None):
     b = r["battle"]
     there = set()
     for i, (at, actor, friend, to, rank, feet, delta) in enumerate(r["travel"]):
@@ -211,6 +212,17 @@ def check_trip(r, mode):
             there.remove(actor)
             if friend:
                 there.remove(friend)
+    if relief:
+        for j in relief["jumps"]:
+            if j["obstructed"]:
+                continue
+            actors = set(j["ids"])
+            if j["to"] == "cove":
+                require(actors <= there, "missing return passenger")
+                there -= actors
+            else:
+                require(not actors & there, "second arrival while still inside")
+                there.update(actors)
     require(
         (
             there
@@ -258,7 +270,7 @@ def check_trip(r, mode):
         )
 
 
-def check_items(r):
+def check_items(r, *, relief=None):
     b = r["battle"]
     port = r["port"]
     require(
@@ -286,7 +298,13 @@ def check_items(r):
                 require(
                     owner is None
                     and taken is None
-                    and p in ("rogue", b["replacement"])
+                    and (
+                        p in ("rogue", b["replacement"])
+                        or relief
+                        and i == 1
+                        and p == relief["pile"]
+                        and where == HOARD
+                    )
                     and p
                     and t < NIGHT,
                     "unearned pickup",
@@ -302,6 +320,26 @@ def check_items(r):
                     else:
                         require(where == HOARD, "incorrect pickup area")
                 taken = t
+            elif action == "split-transfer":
+                require(
+                    relief
+                    and (t, owner, p, i) in relief["handoffs"]
+                    and where == ENTRY,
+                    "unproved emergency transfer",
+                )
+            elif action == "split-jump":
+                require(
+                    relief
+                    and owner == p
+                    and any(
+                        t == j["at"]
+                        and p in j["ids"]
+                        and not j["obstructed"]
+                        and where == j["to"]
+                        for j in relief["jumps"]
+                    ),
+                    "unpaid recovery transfer",
+                )
             elif action == "recover-cargo":
                 require(
                     i == 0
@@ -378,7 +416,8 @@ def check_items(r):
     complete = all(
         t["mounted"] is not None and t["departure"] < NIGHT for t in port["items"]
     )
-    if r["gap"]:
+    independent = bool(relief and relief["delivered"])
+    if r["gap"] and not independent:
         require(r["vane"] is None, "unresolved delivery credited")
     else:
         require(r["vane"] is complete, "unproved repair")
@@ -387,7 +426,7 @@ def check_items(r):
         or all(
             v[2] > 0 and v[-1] in ("vane", "square")
             for v in r["slots"]
-            if v[0] in living
+            if v[0] in living and (not independent or v[0] in relief["couriers"])
         ),
         "unsupported village return",
     )
@@ -444,7 +483,7 @@ def check_flight(meta, point, mode):
     return path[-1]
 
 
-def check_fight(r, mode):
+def check_fight(r, mode, *, relief=None):
     b = r["battle"]
     c = b["combat"]
     contact = r["reach"]["alert"]
@@ -479,6 +518,9 @@ def check_fight(r, mode):
     def range_of(left, right):
         return min(distance(x, y, mode) for x in cells(left) for y in cells(right))
 
+    jumps = list(relief["jumps"]) if relief else []
+    reentered = None
+    collisions = set()
     gone = set()
     dead = set()
     blows = []
@@ -508,7 +550,37 @@ def check_fight(r, mode):
             legend = 4
             last = turn
             previous = False
-        if kind == "action":
+        if kind == "split":
+            require(jumps, "unfunded travel")
+            j = jumps.pop(0)
+            require(
+                args == [j["to"], j["ids"], j["obstructed"]]
+                and who == j["ids"][0]
+                and j["at"] == b["started"]["at"] + 6 * (n - 1),
+                "unmatched return clock",
+            )
+            if j["to"] != "cove":
+                require(who in gone and len(j["ids"]) == 1, "invalid repeated entry")
+                actor_positions = {v[0]: v[1] for v in j["occupants"]}
+                for k, position in places.items():
+                    if health[k] > 0 and k not in gone:
+                        consistent(
+                            actor_positions.get(k) == position,
+                            "missing active occupant",
+                        )
+                    if k in gone:
+                        consistent(k not in actor_positions, "phantom occupant")
+                if j["obstructed"]:
+                    collisions.add((n, who, sum(j["rolls"])))
+                else:
+                    reentered = who
+        elif kind == "rejoined":
+            require(reentered == who == args[0] and who in gone, "unconfirmed arrival")
+            consistent(tuple(args[1]) == tuple(relief["point"]), "wrong return point")
+            places[who] = args[1]
+            gone.remove(who)
+            reentered = None
+        elif kind == "action":
             actor, name, target, level = args
             require(
                 actor == who and health[actor] > 0 and actor not in gone,
@@ -597,6 +669,7 @@ def check_fight(r, mode):
             shields.append([b["started"]["at"] + 6 * (n - 1), args[0]])
         elif kind == "breath":
             ray, victims, rolls = args
+            consistent(not gone.intersection(victims), "off-field target inside line")
             require(
                 who == DRAGON
                 and len(victims) == len(set(victims)) > 0
@@ -647,9 +720,13 @@ def check_fight(r, mode):
                 places[creature] = [x, y, z]
         elif kind == "hit":
             key, _source, points, x, y, a, z = args
+            if _source == "occupied":
+                require((n, key, points) in collisions, "unproved collision")
+                collisions.remove((n, key, points))
+            else:
+                consistent(key not in gone, "encounter hit after leaving")
             require(
-                key not in gone
-                and x == health[key] > 0
+                x == health[key] > 0
                 and a == temp[key]
                 and points >= 0
                 and y == max(0, x - max(0, points - a))
@@ -685,15 +762,27 @@ def check_fight(r, mode):
                 require(
                     uid not in gone
                     and health[uid] > 0
-                    and any(
-                        uid in x[1:3]
-                        and x[3] == "cove"
-                        and x[0] == b["started"]["at"] + 6 * (n - 1)
-                        for x in r["travel"]
+                    and (
+                        any(
+                            uid in x[1:3]
+                            and x[3] == "cove"
+                            and x[0] == b["started"]["at"] + 6 * (n - 1)
+                            for x in r["travel"]
+                        )
+                        or relief
+                        and any(
+                            j["to"] == "cove"
+                            and uid in j["ids"]
+                            and j["at"] == b["started"]["at"] + 6 * (n - 1)
+                            for j in relief["jumps"]
+                        )
                     ),
                     "unearned departure",
                 )
                 gone.add(uid)
+    require(
+        not jumps and reentered is None and not collisions, "incomplete travel history"
+    )
     require(
         turn == c["round"] and shields == [v[:2] for v in b["shields"]], "shield ledger"
     )

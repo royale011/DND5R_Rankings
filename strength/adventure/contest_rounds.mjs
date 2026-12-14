@@ -21,6 +21,11 @@ export function stream(seed) {
   };
 }
 
+// A traveller who has left B13 retains the last local point for the
+// movement log. Exclude that point before checking any area or HP.
+export function onField(u) {
+  return !u.escaped && (u.hp > 0 || (u.pc && !u.actor.dead));
+}
 export const bossName = 'Sablewing';
 export const dragonDead = (units) => units.find((u) => u.id === bossName).hp === 0;
 export const won = (units) => units.length === 4 && dragonDead(units) && units.every((u) => u.hp === 0);
@@ -157,6 +162,7 @@ export function contest({ seed, rule, crew, entry, focus, offTurn, heal }) {
     for (const u of heroes) if (breathing(u)) u.air = 0;
   }
   function harm(u, points, source) {
+    assert.ok(!u.escaped || source === 'occupied', 'off-field encounter damage');
     assert.ok(Number.isInteger(points) && points >= 0);
     if (!u.hp) {
       assert.ok(u.pc && !u.actor.dead);
@@ -283,7 +289,7 @@ export function contest({ seed, rule, crew, entry, focus, offTurn, heal }) {
       const ray = geometry.ray(boss, target, 60);
       const targets = units.filter(
         (u) =>
-          (u.hp > 0 || (u.pc && !u.actor.dead && !u.escaped)) &&
+          onField(u) &&
           u !== boss &&
           !screens(boss, u) &&
           geometry.lineHits(ray, u),

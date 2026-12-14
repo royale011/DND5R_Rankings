@@ -2,6 +2,8 @@
 
 [读结果](../../docs/work-notes/2026-12-14-contest.md) · [接触前的施法与知情](reach.md) · [逐格量距和回退](grid.md) · [证据目录](../../docs/work-notes/adventure-policy-evidence/contest-20261214/)
 
+旧记录中的“巢内无人站立”只描述当时还在龙巢的人。另见[分队续算](split.md)，其中 88 场已有两名队员撤到海湾入口。
+
 ## 怎样给分
 
 [原章](https://www.dndbeyond.com/sources/dnd/drde/chapter-7-before-the-storm)第 137 页说明黑龙和三只暗幕魔兽的态度，第 138 页分别处理宝石、风向标和海盗团。保留[原题](respite-card.md)的 65/35。另以 100 分表示原章明确写出的平息海盗威胁，单独报告相对普通替补的净增。两项分数各自比较，不改总榜权重。
