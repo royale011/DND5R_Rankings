@@ -1,0 +1,102 @@
+{
+  "days": {
+    "2A": {
+      "comparisons": 448,
+      "geometry": {
+        "alternating": {
+          "ranges": 43476832,
+          "steps": 596176
+        },
+        "square": {
+          "ranges": 51879393,
+          "steps": 906182
+        }
+      },
+      "ruling": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "runs": 512
+    },
+    "4A": {
+      "comparisons": 768,
+      "geometry": {
+        "alternating": {
+          "ranges": 18335085,
+          "steps": 4178
+        },
+        "square": {
+          "ranges": 9988746,
+          "steps": 3789
+        }
+      },
+      "ruling": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "runs": 896
+    },
+    "4D": {
+      "comparisons": 1280,
+      "geometry": {},
+      "ruling": {
+        "primary": "straight",
+        "quarantined": {}
+      },
+      "runs": 1408
+    }
+  },
+  "files": {
+    "2A-assistance.csv": "a7760fe6c41e9f31f7daf5a274f2327ff3480990f69a2c648fa939b585466e9b",
+    "2A-cases.csv": "9af0d905a71bd42d9c919bb42ebf23f5f6a12c21fa3cb9e3edf45db000ebe447",
+    "2A-events.jsonl": "98b4b4e2b2f8ab35dc1cb76beeb79c9fcc4702ba64fa1e7191e8f77c2ea3fb89",
+    "2A-groups.csv": "2239f49a3cf3213b0aad5cd720e6dea54e43bc4ce02d239d99a6643de42172c8",
+    "2A-input.json": "770cd025108f20466e8aa48432c795f33d423245f251f3d34cc30793e34c1a32",
+    "2A-net.csv": "2ab89c774d21dccfc8ed51118025ecc22d486687e73488ba4787b978b8530e96",
+    "2A-paired.csv": "48bbe3b943474b2a9820a503a86214defa6f662ac71c82e531c10d6dc97a7622",
+    "2A-trials.jsonl": "421ce26d0ae34815f394e425ca3ded75a9a081ac852ccfe8ef2c1ed08ac30f9d",
+    "4A-assistance.csv": "b507aa79e888302da93e9a618654c010c64127df6002eef03422db31c348c708",
+    "4A-cases.csv": "15217126b7dd0446da7a37bfe9816a68cb28ded692e42ab62de2a6dde74919b8",
+    "4A-events.jsonl": "cf9db929621bb66c1f66f1fbaa7a5f600c8fcc0b957db2a17e971e31c586a231",
+    "4A-groups.csv": "f625eb456236f7b202f3d3341b9615c18f50784fa2566947160f9dd6b110dda3",
+    "4A-input.json": "d39ef0949a8b596191ed113ae981916eb35c43856e7f465aeca42c61cab0d90e",
+    "4A-net.csv": "5f6f5f207bbb969296d40f6cc922da061d1a1ba2edd8e8f36f851fb1e52de53c",
+    "4A-paired.csv": "3f4bc039b8bc9226f8195c4da4c23d299b6a9f125550511ea7f11bb5bfdaf2f7",
+    "4A-trials.jsonl": "85fdba03da41566d6918f8d8751ba94587519be9d2c7b76f66eb9a3433af9a87",
+    "4D-assistance.csv": "58d35c5c6a604e434c2217eb08033c425af35fb8e5c091ba87fd3f844dad6739",
+    "4D-cases.csv": "ae58129db6a8d7b4d89d666e732e8463c41441ff28c95c14272641f63b0abd77",
+    "4D-events.jsonl": "2414ef98bcd9169fb944ad7c01d2aae02a0f725f753ef344fe6907394de2681d",
+    "4D-groups.csv": "54bd6d710aa15a8da29fe7e27e8c4e9e0e3781cda899c2a39997442fdd109bd6",
+    "4D-input.json": "14027e8ccd66730f7da4b74a342855beeaa7c6680aaa145186475c9f8f6452c2",
+    "4D-net.csv": "7d6c529763b6aab865e5e0f3162849f2aa05f1118526aafeeb0aa4ad32f99de0",
+    "4D-paired.csv": "134c3b2716c25391a584875962b394c1dd2963e77cb36414995de947d1bf71dd",
+    "4D-trials.jsonl": "43d6d4df24f34bc46f1ba16c0c26ae27776ada4e9cec1c010012afc3c0207392",
+    "prior-observations.csv": "5d9e631b5b4b281e3154e04604676ecd57c4555c8c4c410a1843bb64bc8c8726"
+  },
+  "priorObservations": "b6615390e0fe0aaa177b7ca83fbdb9080c3e34ccdf314c9e88ff83483201266f",
+  "programs": {
+    "aftermath_aid.mjs": "86a7f05c5996b168589669f02fc512f13bb56607965188f7147c36473dc758c7",
+    "aftermath_audit.py": "1ce35b2c3d53b2bc3b485cec77e2dd52168ce025335ab70ca874a4cea4f44df5",
+    "aftermath_cover.mjs": "34093bf3f447f55fd7dc68a80057f6421f4626f603ae6f5045adb18f3706d0c6",
+    "aftermath_crown.mjs": "f84ba618bbc9708d0a8e2b53a6b662df4938b03240fc2f4e13bd7fdf816ee83e",
+    "aftermath_crown_probe.mjs": "926bc12e8f014355acb91d13ab952710b5a42efcbde97ec466cf44101f69cff1",
+    "aftermath_distance.mjs": "b272db373c8475055bf00c134412dbfbc1726d2a175fd13decbad9f3cdb038a1",
+    "aftermath_edition.py": "0b08ce34cb30feecfedcc25528031c045cc759d5203a9920e030a5b9e9fcecf2",
+    "aftermath_evidence.py": "aacc42358c0a93fea51057fab1fbb7cb525fd89448b78b5b263beb9d4cc1efdf",
+    "aftermath_follow.py": "7e208713f3eed3b328fb06da320de2536c9c28d6f0b49b441678293e674309c6",
+    "aftermath_ice.py": "7839ff0c8f8ad5cf70b9a7802b382339b3dcec0a51cc15adec5f39951585fbf1",
+    "aftermath_probe.mjs": "2e94fb575291395f4b41934ea87ad471b03ab0e2dc9a9873296a2a223c4c02ef",
+    "aftermath_report.py": "239eaadffd480dd71722ebe1e468bd0828d21119c9194dc0ab0f672220e98ac3",
+    "aftermath_scores.py": "0732103c3f73d546b90e1d4f4f3511d461d97142311a0cb6abe011063a81c3b8",
+    "aftermath_shop.mjs": "bc70b850593bba0b7845f4d15603b7e5fea798d30b5b84c9f051e7cf1eee2bf1",
+    "aftermath_shop.py": "7bf553823c2dc10b1ce2b00e8afcf371048eab262985ae83904d1e3a1046607f",
+    "aftermath_shop_probe.mjs": "7c93e69f60aeef161a637d0bdba7cbaba0040f00cb3200729506d376fdf71941",
+    "aftermath_street.mjs": "98a40daf4754b8cad397c5551463a034a868a0e4eba4267da47618dd0a0cc26d",
+    "aftermath_town.py": "bb70ab3f57a2433b9a7d0d0b7177e022959d2742c9d50486c10086834d0facb1",
+    "aftermath_trials.py": "d6eef76fa5e9a513d31075e21bedad36706a88ef5a2c0828bf3afcc5dd695c14",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "ordinary_seat.mjs": "6970df8ec4e8b5aa404acc2e5ba1b06b3aeaf139c0cdc1b943f4298b50ddc092",
+    "survival_score.py": "3fbbf29122d48dd40bc57ba840d2d85a1d5946b189dbf2e35f8ca93ce2071505"
+  },
+  "rankEligible": false
+}
