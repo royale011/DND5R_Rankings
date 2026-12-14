@@ -182,3 +182,69 @@ class Split(unittest.TestCase):
                 self.assertFalse(
                     any(r["before"] == "True" and r["restored"] != "True" for r in rows)
                 )
+
+
+class RecoveryWindow(unittest.TestCase):
+    def test_at_most_one_new_door_and_only_with_access(self):
+        from strength.adventure.split_rest import after
+
+        basis = [4, 3, 3, 0, 1]
+        limit = [4, 3, 3, 3, 2]
+        ctx = {"book": True, "used": False, "hp": 1, "uninterrupted": True}
+        self.assertEqual(after(basis, limit, **ctx), 2)
+        self.assertEqual(after(limit, limit, **ctx), 5)
+        for k, v in (
+            ("book", False),
+            ("hp", 0),
+            ("used", True),
+            ("uninterrupted", False),
+        ):
+            self.assertEqual(after(basis, limit, **{**ctx, k: v}), 1)
+        self.assertEqual(basis, [4, 3, 3, 0, 1])
+
+    def test_only_the_hypothetical_hour_changes_slots(self):
+        from strength.adventure.split_rest import PUBLIC
+
+        with PUBLIC.open(encoding="utf-8-sig") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows), 104)
+        keys = {(r["rule"], r["cohort"], r["seed"]) for r in rows}
+        self.assertEqual(len(keys), len(rows))
+        with (report.PUBLIC / "cases.csv").open(encoding="utf-8-sig") as f:
+            eligible = {
+                (r["rule"], r["cohort"], r["seed"]): r
+                for r in csv.DictReader(f)
+                if r["watch"] == "True"
+                and r["policy"] == "courier"
+                and r["splitBefore"] == "True"
+                and r["caster"] == "wizard"
+            }
+        self.assertEqual(keys, set(eligible))
+        for r in rows:
+            first = eligible[r["rule"], r["cohort"], r["seed"]]
+            self.assertEqual((r["firstAt"], r["now"]), (first["first"], first["slots"]))
+            self.assertEqual(
+                [
+                    r[k]
+                    for k in (
+                        "book",
+                        "recoveryUnused",
+                        "liveRestOffered",
+                        "previousShortRests",
+                    )
+                ],
+                ["True", "True", "False", "1"],
+            )
+            self.assertEqual(r["now"], r["ifInterrupted"])
+            self.assertEqual(int(r["now"]) + 1, int(r["ifFullHour"]))
+            self.assertEqual(
+                int(r["earliestFinishFromCheck"]), int(r["checkedAt"]) + 3600
+            )
+            self.assertLess(int(r["earliestFinishFromCheck"]), audit.raid.NIGHT)
+        for mode in grid_policy.MODES:
+            self.assertEqual(
+                Counter(
+                    r["cohort"] for r in rows if r["rule"] == mode and r["now"] == "1"
+                ),
+                {"replication": 19, "fresh": 4},
+            )

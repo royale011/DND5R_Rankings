@@ -27,6 +27,14 @@
 - 项目假设队员预先同意在自己倒地时让人接手任务物品，仍要能看见、够得着、有手和负重，并且每次花一个动作。搭乘回程另要求清醒的乘客现场表态，模型保守地为此占用他的动作。启程时再次检查五尺、状态与同行条件。表态本身不算救回。两项都是本次对照的裁定。
 - [完整性检查](split_audit.py)复核到场顺序、每次传送、治疗、物品保管和交付。量距规则按[整批判定](grid.md)。两种量法都发生同一个空间错误时，停止出数，修复后把两边从头再跑。合法的差异照实保留。
 
+## 一小时后是否还有办法
+
+[短休对照](split_rest.py)从只送件的开场中取出法师与护卫在入口、另外两人仍在巢内的记录。原组 37 场，新组 15 场，分别按两套量距重放，共 104 条。[检查程序](split_rest.mjs)在原停表点核对法术书的实际持有人、法术是否准备、角色等级、生命值、法术位、已经短休几次、是否用过奥术回想，以及入口能否发起短休。程序不替角色选择未来的行动。
+
+[法师的奥术回想](https://www.dndbeyond.com/sources/dnd/br-2024/character-classes#Level1ArcaneRecovery)在满足读书和完成短休的条件时恢复法术位。十级法师能恢复的环阶合计上限是五，所以四环和五环的空位至多补一个。这里保留原来的任意门准备。用角色自身的短休程序验证一次完整休息后的余额，只取法术位读数，随后丢弃这份副本。未假设换备或恢复多少生命。[短休被打断](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#ShortRest)时没有恢复收益。原记录的时间、余额和得分均不变。
+
+[逐场余量](../../docs/work-notes/adventure-policy-evidence/split-rest-20261214.csv)中的 `checkedAt` 是观察者复核时刻，不会向入口传递战况。`now` 和 `ifFullHour` 分别是原本和假定完整休息后，能付给任意门的法术位数。`liveRestOffered` 只回答当前程序在此处是否提供短休动作。原作没有承诺这里一定安全，也没有据此禁止小队寻找其他休息机会。
+
 ## 无人能行动时
 
 在假定守军暂时停止攻击的对照中，继续死亡豁免，恢复意识就恢复战斗。满十二轮尚不能确定的结果仍待判。对于四人都留在巢内且稳定或死亡的记录，[另一张表](split_boundary.py)只问一个问题。假设没有继续受伤或被移动，能出声，原来的目的地也空着，谁还有机会自行传送？
@@ -53,6 +61,7 @@ python -B -m strength.adventure.contest_recovery "$days" "$work/base/extra" --wo
 python -B -m strength.adventure.contest_reference "$days" "$work/base/reference" --workers 8
 python -B -m strength.adventure.split_trials "$work/base" "$work/run" --workers 8
 python -B -m strength.adventure.split_report --generate "$work/run" "$work/out"
+python -B -m strength.adventure.split_rest "$work/run" --workers 8
 for f in "$work/out"/*
 do
     cmp "$f" "docs/work-notes/adventure-policy-evidence/split-20261214/${f##*/}"
