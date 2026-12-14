@@ -1,0 +1,116 @@
+{
+  "authorization": "d668f23d885956c505e2492e16bf9402551786e21835476dc7166ee1dcdeafdb",
+  "contrasts": {
+    "B6-pending -> B6-pending": 128,
+    "expired -> expired": 2,
+    "first-withdrawal -> first-withdrawal": 8,
+    "first-withdrawal -> installed": 16,
+    "first-withdrawal -> separated": 14,
+    "installed -> installed": 135,
+    "intervention -> installed": 67,
+    "intervention -> intervention": 54,
+    "intervention -> separated": 28,
+    "no-passage -> no-passage": 280,
+    "search-pending -> search-pending": 4,
+    "separated -> separated": 8,
+    "unknown-response -> unknown-response": 2,
+    "warning -> warning": 2
+  },
+  "coverage": {
+    "acquired": 4,
+    "bindingGaps": 33,
+    "eligible": 99,
+    "unrepresented": 46
+  },
+  "inputs": "618310601bf58cb05ea99fa24b3d983bf8d5ff959d808a9431a00edf8c8cbc23",
+  "outcomes": {
+    "alternating": {
+      "B6-pending": 128,
+      "expired": 2,
+      "first-withdrawal": 8,
+      "installed": 218,
+      "intervention": 54,
+      "no-passage": 280,
+      "search-pending": 4,
+      "separated": 50,
+      "unknown-response": 2,
+      "warning": 2
+    },
+    "square": {
+      "B6-pending": 128,
+      "expired": 2,
+      "first-withdrawal": 38,
+      "installed": 135,
+      "intervention": 149,
+      "no-passage": 280,
+      "search-pending": 4,
+      "separated": 8,
+      "unknown-response": 2,
+      "warning": 2
+    }
+  },
+  "pilotFirst": {
+    "2": {
+      "first": 11490,
+      "outOf": 160000
+    },
+    "3": {
+      "first": 15290,
+      "outOf": 160000
+    }
+  },
+  "plays": 1496,
+  "programs": {
+    "reach_audit.py": "15d376e34345f452b5e2ce62f427a35c75a8c7f8c9c8585d16784b759730d54a",
+    "reach_contact.mjs": "29a222d486bdf5a7e1e2b8f55e34fc491d50a609b207c618140e4f25bc888720",
+    "reach_edition.py": "dc316d4fd8c91ffac331a534dc9f7766d610859730a162b9a7d504d991fd4c0c",
+    "reach_install.py": "c433b6675dd3904d72a13aa613cd38354221b6d6f2f16d8014c0baf88040db30",
+    "reach_policy.mjs": "d1054242be18a3f95ec435c90befb4376083ffdb5e0909414281b10ed8e577fa",
+    "reach_report.py": "b84b81b6d0878fb4d5dd19d10c1bb35b2e55221c7a179c638d785eeed95aa2b8",
+    "reach_scene.mjs": "9690f7e7e978678636ad87573cf56ac33fbe96e59fa34c686108f850f51d2199",
+    "reach_trials.py": "7dff3ec5fc513ea63bcb2f304dbc00e369cf3828cf2f0ca800d375e3a28235f3",
+    "reach_witness.mjs": "724e4548cd0bd9b705bed9ef7cfb72729b0281399a140a143d61ae2d61289720"
+  },
+  "rankEligible": false,
+  "rules": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "sourceChecks": [
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/16/entries/2/entries/2",
+      "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/7/entries/3/entries/6/entries/2",
+      "0d5f1d582b36513eb12e9df7f914f695ff3de0b30f612098ea178e5c0bffa1e5"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/7/entries/3/entries/8/entries/1/entries/1",
+      "0a129867279a3d10b1b981827273fd565ad3904a9cf3cbad4200caed76c59c67"
+    ],
+    [
+      "book/book-xmm.json",
+      "/bookData/0/data/0/entries/6/entries/6",
+      "d148a8b4c7aa98586e86a759584e9fbcf1c23cc00db79024035f8ba4e7798c58"
+    ],
+    [
+      "book/book-xmm.json",
+      "/bookData/0/data/0/entries/6/entries/25",
+      "cf0040a39767c2d53a9cb30199e6e271bceee58ccaa71e7c70af306a9dcf5de4"
+    ],
+    [
+      "adventure/adventure-drde-bts.json",
+      "/adventureData/0/data/1/entries/7/entries/6/entries/13",
+      "068e8b64132985db7d04a2f692e2bb3047daa353a1d985b68133184037622a48"
+    ],
+    [
+      "adventure/adventure-drde-bts.json",
+      "/adventureData/0/data/1/entries/7/entries/6/entries/6",
+      "eca571feae8d5fd1f006e84ca3c8ae3613feef99a3235f88e381af3b1e2d0964"
+    ]
+  ]
+}
