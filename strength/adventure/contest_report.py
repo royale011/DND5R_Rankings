@@ -3,6 +3,7 @@
 import argparse
 import json
 from collections import Counter, defaultdict
+from copy import deepcopy
 from pathlib import Path
 
 from . import contest_audit as audit
@@ -82,7 +83,8 @@ def restore(folder):
 
     def lookup(i):
         require(type(i) is int and 0 <= i < len(entries), "invalid ledger key")
-        return entries[i]
+        # Reuse bytes on disk, never a mutable object across trials.
+        return deepcopy(entries[i])
 
     rows = defaultdict(list)
     for g, n, core, base, runs, port, checks, reach, slots, paid in read(

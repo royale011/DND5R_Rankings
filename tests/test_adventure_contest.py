@@ -156,6 +156,32 @@ class Contest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "victory"):
             audit.check_fight(r, "square")
 
+    def test_equal_flights_do_not_share_mutable_cells(self):
+        # Get the actual decoded values without the protective copy in case().
+        seen = {}
+        for _, r in self.rows["square"].values():
+            c = r["battle"]["combat"]
+            if not c:
+                continue
+            flight = next((step[4] for step in c["tape"] if step[2] == "flight"), None)
+            if flight is None:
+                continue
+            key = json.dumps(flight, sort_keys=True)
+            if key not in seen:
+                seen[key] = flight
+                continue
+            other = seen[key]
+            self.assertIsNot(flight, other)
+            self.assertIsNot(flight["cells"][0], other["cells"][0])
+            before = other["cells"][0][0]
+            try:
+                flight["cells"][0][0] += 5
+                self.assertEqual(other["cells"][0][0], before)
+            finally:
+                flight["cells"][0][0] = before
+            return
+        self.fail("no repeated flight")
+
     def test_flight_switches_whole_batch(self):
         def inspect(mode, key, row):
             audit.check_trip(row, mode)
