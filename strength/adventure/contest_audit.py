@@ -483,7 +483,7 @@ def check_flight(meta, point, mode):
     return path[-1]
 
 
-def check_fight(r, mode, *, relief=None):
+def check_fight(r, mode, *, relief=None, horizon=12, examinations=None):
     b = r["battle"]
     c = b["combat"]
     contact = r["reach"]["alert"]
@@ -493,7 +493,8 @@ def check_fight(r, mode, *, relief=None):
     )
     if not c:
         return
-    require(c["order"] == first_order(r) and c["round"] in range(1, 13), "wrong order")
+    require(type(horizon) is int and horizon in (12, 30), "unknown observation window")
+    require(c["order"] == first_order(r) and c["round"] in range(1, horizon + 1), "wrong order")
     health = {t[0]: t[1] for t in c["initial"]}
     temp = {t[0]: t[2] for t in c["initial"]}
     places = {t[0]: t[6] for t in c["initial"]}
@@ -806,10 +807,21 @@ def check_fight(r, mode, *, relief=None):
     rest = {}
     for at, kind, *data in b["aid"]:
         if kind == "medicine":
-            _helper, patient, die, mod, ok, _ = data
-            require(
-                ok == (die + mod >= 10) and patient not in dead, "wrong stabilization"
-            )
+            helper, patient, die, mod, ok, action = data
+            require(ok == (die + mod >= 10), "wrong stabilization")
+            if patient in dead:
+                # The terminal state cannot establish whether an earlier
+                # attempt was legal. Require live evidence and a later death.
+                proof = (examinations or {}).get(action)
+                require(
+                    not ok and proof and proof["actor"] == helper
+                    and proof["patient"] == patient and proof["at"] == at
+                    and proof["prior"] == [0, False, False] and proof["helperHP"] > 0
+                    and 0 <= proof["index"] < len(c["tape"])
+                    and any(e[2] == "death" and e[3] == patient and e[8]
+                            for e in c["tape"][proof["index"]:]),
+                    "treatment without a living patient",
+                )
         if kind == "stable":
             target, hours, until = data
             require(

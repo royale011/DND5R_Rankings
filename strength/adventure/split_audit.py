@@ -399,7 +399,7 @@ def validate(row, request):
     return evidence
 
 
-def inspect(mode, key, state):
+def inspect(mode, key, state, *, horizon=12, examinations=None):
     row, evidence = state
     for i, j in enumerate(evidence["jumps"]):
         pt = evidence["point"]
@@ -420,7 +420,7 @@ def inspect(mode, key, state):
             "incorrect passenger distance",
         )
     raid.check_trip(row, mode, relief=evidence)
-    raid.check_fight(row, mode, relief=evidence)
+    raid.check_fight(row, mode, relief=evidence, horizon=horizon, examinations=examinations)
 
 
 def measure(row):
