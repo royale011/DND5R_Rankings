@@ -50,7 +50,7 @@ def cells(name, pos):
     return [[x + i, y + j, z] for i in shift for j in shift]
 
 
-def inspect(mode, r, proof, *, collapse=False, gesture=False):
+def inspect(mode, r, proof, *, collapse=False, gesture=False, casualty=None):
     """Only the isolated Wizard arm needs this variant of the occupancy rules.
     Shared payment, initiative, flight and cargo checks run on unmodified facts.
     """
@@ -90,8 +90,26 @@ def inspect(mode, r, proof, *, collapse=False, gesture=False):
         require(k not in channels, "action reused")
         channels.add(k)
 
+    def reconcile(until):
+        # Only a separately audited shore sequence may update somebody who
+        # has actually left B13. Its events cannot change an earlier turn.
+        if casualty is None or casualty.name not in away:
+            return
+        hp, lost = casualty.health_at(until)
+        health[casualty.name] = hp
+        if lost:
+            dead.add(casualty.name)
+
+    def may_leave(who, at):
+        if who in away or who in dead:
+            return False
+        if health[who] > 0:
+            return True
+        return casualty is not None and who == casualty.name and casualty.at == at
+
     for index, (n, owner, kind, *args) in enumerate(fight["tape"]):
         if kind == "round":
+            reconcile(b["started"]["at"] + 6 * (n - 1))
             number, before = args
             require(
                 n == number == turn + 1
@@ -140,8 +158,7 @@ def inspect(mode, r, proof, *, collapse=False, gesture=False):
             elif len(ids) > 1:
                 friend = ids[1]
                 consistent(
-                    friend not in away
-                    and health[friend] > 0
+                    may_leave(friend, at)
                     and j["distance"] == distance(WIZ, friend) <= 5,
                     "invalid passenger",
                 )
@@ -155,8 +172,7 @@ def inspect(mode, r, proof, *, collapse=False, gesture=False):
         elif kind == "left":
             for person in args[0]:
                 require(
-                    person not in away
-                    and health[person] > 0
+                    may_leave(person, at)
                     and (
                         any(
                             t == at and to == "cove" and person in [caster, friend]
@@ -403,6 +419,7 @@ def inspect(mode, r, proof, *, collapse=False, gesture=False):
         and [x[:2] for x in b["shields"]] == shields,
         "different costs",
     )
+    reconcile(r["worldAt"] + 1)
     final = fight["final"]
     require(
         {t[0] for t in final} == set(health)

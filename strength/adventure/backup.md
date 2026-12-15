@@ -1,5 +1,7 @@
 # 海湾的接应与分项结算
 
+> 新一轮的主评条件见[伤员同行](shore.md)。此处保留当时的清醒同行对照。
+
 [读结果](../../docs/work-notes/2026-12-15-backup.md) · [任务和接应记录](../../docs/work-notes/adventure-policy-evidence/backup-20261215/) · [改变信号](../../docs/work-notes/adventure-policy-evidence/backup-signal-20261215/) · [诗人尝试侦察](../../docs/work-notes/adventure-policy-evidence/backup-paths-20261215/)
 
 ## 先定分工，再由各人行动
