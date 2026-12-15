@@ -1,5 +1,7 @@
 # 向导已经藏好了，能走过明亮的洞厅吗
 
+> [后续西门回放](2026-12-15-cove-watch.md)已检查注意力、隐形、激励与锁具声。后续发现黑龙区域效果还会影响视力与旅行耗时，早期条件不据此自动变成新成绩。
+
 [西门、厨房与海湾地图](2026-12-15-cove-routes.md) · [分批撤离](2026-12-15-shuttle.md) · [全部骰面](adventure-policy-evidence/cove-detection-20261215/faces.csv) · [条件对照](adventure-policy-evidence/cove-detection-20261215/conditions.csv)
 
 ## 上次的样本遗漏了谁

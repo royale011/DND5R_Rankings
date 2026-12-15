@@ -1,5 +1,7 @@
 # 从海湾走到龙巢，先要过哪道门
 
+> [后续西门回放](2026-12-15-cove-watch.md)已检查注意力、隐形、激励与锁具声。后续发现黑龙区域效果还会影响视力与旅行耗时，早期条件不据此自动变成新成绩。
+
 [公开地图](https://www.dndbeyond.com/attachments/12/98/cobblehook-cove-full-map.jpg) · [原章第 134 至 137 页](https://www.dndbeyond.com/sources/dnd/drde/chapter-7-before-the-storm) · [逐格检查](../../strength/adventure/cove_routes.py) · [结果表](adventure-policy-evidence/cove-routes-20261215/)
 
 **2D 旧路线在两种量距下都停用。** 旧程序算对了所给路径的步数，但画出的线穿过了墙和岩石。换用交替规则也会穿过同样的位置。需要两队分别重跑抵达过程，才能讨论全天得分。这一次没有把缺少的成绩记为零。原来的火场可以单独检查。[分批撤离的 18 场](2026-12-15-shuttle.md)仍回答法师已经到过龙巢、已带回第一人、并且还有两个五环位时能做什么。不能用这批开场估计玩家有多少机会走到这一步。
