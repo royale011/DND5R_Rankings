@@ -57,3 +57,17 @@ day attempt_stability --generate "$lab/blocks" "$lab/panels"
 diff -qr "$lab/report" docs/work-notes/adventure-policy-evidence/attempt-20261215
 diff -qr "$lab/panels" docs/work-notes/adventure-policy-evidence/attempt-panels-20261215
 ```
+
+## 镇长额外提供落点的对照
+
+[复核脚本](attempt_briefing.py)从同一批只送件的开场生成两组新请求。`same` 只改 `survey`，两边的镇长都在受助后提供已测量的落点。`pair` 还将进巢人选固定为诗人和向导，不给护卫变形，不派第二对。都使用原来的物品、守敌、三十轮观察窗口与真实施法授权。两组分别查每个参与者、实际支付、返程同意、落点、战斗记录与安装。人数不同时，不能把巢内人员的状态扩写成全队的状态。因此这里只列实际交付与未决边界。队员当时没有使用的手段仍可另行检查。
+
+[队伍检查](attempt_reserve.py)另从没有镇长坐标的原组读取替补队已准备的法术、法术位与实际行动。对约定三轮后折返取物、未确认交付且入口仍有施法者的开场，在副本中复核完整短休能恢复多少。中断时不恢复。没有从副本拿走资源或把下一轮的敌我位置送给队伍。
+
+以下命令接续上面的 `lab` 目录。`bounds.csv` 的上下界保留双方未知的部分，不能将其中一个端点当作平均成绩。
+
+```bash
+python -B -m strength.adventure.attempt_briefing
+python -B -m strength.adventure.attempt_briefing --generate "$lab/extend" "$lab/survey" "$lab/extra" --workers 8
+diff -qr "$lab/extra" docs/work-notes/adventure-policy-evidence/attempt-briefing-20261215
+```
