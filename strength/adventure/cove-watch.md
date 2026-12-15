@@ -1,5 +1,7 @@
 # 海湾西门的观察与应对
 
+> [后续复核](treasury.md)发现旧西门线经过 B3 宿舍和台阶。下文保留当时的设定，不能沿用旧线推算完成率。新线从北侧木板下穿过，已重跑两套量距、两队和第二次听到响动后的行动。
+
 [读结果](../../docs/work-notes/2026-12-15-cove-watch.md) · [地图和通行限制](../../docs/work-notes/2026-12-15-cove-routes.md) · [首骰筛选](../../docs/work-notes/2026-12-15-cove-detection.md) · [输入和逐场结果](../../docs/work-notes/adventure-policy-evidence/cove-watch-20261215/)
 
 ## 运行到哪里

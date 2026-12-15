@@ -1,5 +1,7 @@
 # 从海湾走到龙巢，先要过哪道门
 
+> [后续复核](2026-12-15-treasury.md)发现旧西门线经过 B3 宿舍和台阶。下文保留当时的设定，不能沿用旧线推算完成率。新线从北侧木板下穿过，已重跑两套量距、两队和第二次听到响动后的行动。
+
 > [后续西门回放](2026-12-15-cove-watch.md)已检查注意力、隐形、激励与锁具声。后续发现黑龙区域效果还会影响视力与旅行耗时，早期条件不据此自动变成新成绩。
 
 [公开地图](https://www.dndbeyond.com/attachments/12/98/cobblehook-cove-full-map.jpg) · [原章第 134 至 137 页](https://www.dndbeyond.com/sources/dnd/drde/chapter-7-before-the-storm) · [逐格检查](../../strength/adventure/cove_routes.py) · [结果表](adventure-policy-evidence/cove-routes-20261215/)
