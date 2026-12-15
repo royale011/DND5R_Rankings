@@ -1,0 +1,13 @@
+﻿grid,origin,x,y,nominal,minNear,maxNear,within,hasMap,usableLanding
+square,cove,160,90,380,375,385,True,,
+square,cove,165,85,385,380,390,True,,
+square,kitchen,160,90,270,265,275,True,,
+square,kitchen,165,85,275,270,280,True,,
+square,west-door,160,90,155,150,160,True,,
+square,west-door,165,85,160,155,165,True,,
+alternating,cove,160,90,485,480,495,True,,
+alternating,cove,165,85,490,480,495,True,,
+alternating,kitchen,160,90,310,305,320,True,,
+alternating,kitchen,165,85,315,305,320,True,,
+alternating,west-door,160,90,195,185,200,True,,
+alternating,west-door,165,85,195,190,205,True,,

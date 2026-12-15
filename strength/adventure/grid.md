@@ -1,5 +1,7 @@
 # 方格量距和回退
 
+> 2D 旧入口现已停用。见[海湾通道复核](../../docs/work-notes/2026-12-15-cove-routes.md)。原路线的复算命令保留用于核查当时的条件。
+
 新方格试跑采用同一条规则。**每格 5 尺，斜走也算 5 尺。** 同一个开场另跑一遍斜格 5、10 尺交替的对照。对照不参与加权，不能选对某一角色更有利的那一遍。
 
 [《玩家手册》2024 第 25 页](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game#PlayingonaGrid)给出进入相邻格、墙角和最短距离的规则。[《城主指南》2024 第 45 页](https://www.dndbeyond.com/sources/dnd/dmg-2024/running-the-game#DiagonalMovement)给出交替算法。沿途直走几格照样续数。例如先斜一步、直走三步、再斜一步，主条件共走 25 尺，对照共走 30 尺。

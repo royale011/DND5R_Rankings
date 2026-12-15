@@ -1,0 +1,9 @@
+﻿grid,path,steps,uninterruptedFeet,kitchen,passageLock,chestRoomLock,occupied,entered,delivered
+square,shore-kitchen-vault,97,485,True,True,True,1,,
+square,shore-kitchen-north,140,700,True,True,False,1,,
+square,shore-west-vault,81,405,False,False,True,0,,
+square,shore-west-north,124,620,False,False,False,0,,
+alternating,shore-kitchen-vault,97,565,True,True,True,1,,
+alternating,shore-kitchen-north,140,835,True,True,False,1,,
+alternating,shore-west-vault,81,480,False,False,True,0,,
+alternating,shore-west-north,124,750,False,False,False,0,,

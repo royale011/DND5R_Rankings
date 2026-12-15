@@ -1,5 +1,7 @@
 # 海湾的第二趟任意门
 
+> 2D 旧入口现已停用。见[海湾通道复核](../../docs/work-notes/2026-12-15-cove-routes.md)。原路线的复算命令保留用于核查当时的条件。
+
 [读结果](../../docs/work-notes/2026-12-15-shuttle.md) · [首次撤离和交接](shore.md) · [证据目录](../../docs/work-notes/adventure-policy-evidence/shuttle-20261215/)
 
 ## 决策发生在什么时候
