@@ -110,12 +110,15 @@ def compact(data):
 
 
 def page(data):
+    from .table_preview import dataset as table_observations
     raw=compact(data)
     packed=gzip.compress(raw,compresslevel=9,mtime=0)
     # The gzip OS byte differs between Python/zlib platforms but does not describe the data.
     packed=packed[:9]+b'\xff'+packed[10:]
     out=(ASSETS/'page.html').read_text('utf8')
     for token,value in (
+        ('@@COVEJSON@@',compact(table_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),
         ('@@ENGINE@@',(ASSETS/'engine.js').read_text('utf8')),
         ('@@UI@@',(ASSETS/'ui.js').read_text('utf8')),
         ('@@DATA@@',base64.b64encode(packed).decode('ascii'))):

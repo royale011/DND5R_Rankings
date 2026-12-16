@@ -112,6 +112,25 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 .class-card li{margin:5px 0}.class-card a{overflow-wrap:anywhere}
 #overview-scope{display:block;margin:12px 0 4px}
 @media(max-width:620px){#classlist{grid-template-columns:1fr}.capability-note{max-width:none}}
+.cove-more{display:none}@media(max-width:820px){.cove-more{display:block}}
+#cove summary{font-size:1.05rem}
+.cove-scope{font-size:.82rem;display:inline-block;margin-left:12px;font-weight:400;color:var(--muted)}
+.cove-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:15px 0 5px}
+.cove-controls label{font-size:.84rem;font-weight:600;color:var(--muted)}
+.cove-controls select{display:block;width:100%;min-width:0;font-size:.93rem;margin-top:4px;padding:.6em}
+.cove-picks{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 10px}
+.cove-picks button{font-size:.91rem}
+.cove-report{background:var(--tint);padding:15px 18px;border-radius:8px;margin-bottom:14px}
+#cove .cove-report p{margin:5px 0 0;font-size:.93rem}
+#cove-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+#cove-stats span{font-size:.84rem}
+#cove-stats b{display:block;color:var(--accent);font-size:1.42rem}
+#cove-compare tbody th{font-weight:500;background:none}
+#cove-compare tbody tr[data-active]{background:var(--tint)}
+#cove-compare tbody tr[data-active] th{box-shadow:inset 3px 0 var(--accent);color:var(--accent);font-weight:700}
+#cove-compare th.name{min-width:7em}
+@media(max-width:850px){.cove-controls{grid-template-columns:repeat(2,minmax(0,1fr))}#cove-compare tbody th.name{background:var(--paper)}#cove-compare tbody tr[data-active] th.name{background:var(--tint)}}
+@media(max-width:540px){.cove-scope{display:block;margin:4px 0 0 20px}.cove-report{padding:12px}#cove-stats{gap:6px}#cove-stats b{font-size:1.21rem}.cove-picks{display:grid;grid-template-columns:repeat(2,1fr)}.cove-controls select{font-size:.87rem;padding:.5em .25em}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -139,6 +158,32 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>表现类别</th><th>占总分</th><th>对分差的贡献</th><th>去掉这一类后<br>交换先后 / 变为同分</th></tr></thead>
 <tbody id="impactrows"></tbody></table>
 <p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
+</details>
+</section>
+<section class="panel" id="cove-panel">
+<details id="cove">
+<summary>团风试验 · 失联后，谁能把队友接回来？<span class="cove-scope">10 级 · 海湾 2D · 六种做法</span></summary>
+<p>同一批 64 个开场，换一种桌上约定，看出动次数、伤亡和任务结果怎么变。这张表独立于调权榜，选择只在本题生效。</p>
+<div class="cove-controls">
+<label>同行队伍<select id="cove-team"><option value="fixed">固定诗人队</option><option value="mixed">混合队</option></select></label>
+<label>评测席<select id="cove-role"><option value="druid">德鲁伊</option><option value="moon">月亮结社</option></select></label>
+<label>准备方案<select id="cove-plan"><option value="direct">直接侦察</option><option value="aura">使用行动无踪</option></select></label>
+<label>开场<select id="cove-sample"><option value="check">新开场复核</option><option value="prior">原有开场</option></select></label>
+<label>斜格<select id="cove-grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+</div>
+<p id="cove-mission" class="fine"></p>
+<div class="cove-picks" role="group" aria-label="选择一种团风与基准比较" id="cove-picks"></div>
+<div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
+<strong id="cove-selection"></strong><p id="cove-meaning"></p>
+<div id="cove-stats"></div><p id="cove-effect"></p><p id="cove-change"></p>
+</div>
+<p class="cove-more fine">左右滑动表格查看出动次数、伤亡和消耗。</p>
+<div class="roll" tabindex="0" role="region" aria-label="横向查看全部团风结果">
+<table id="cove-compare"><thead><tr><th class="name" scope="col">团风</th><th id="cove-goal" scope="col">装回</th><th scope="col">替补队</th><th scope="col">净增</th><th scope="col">出动</th><th scope="col">未回岸</th><th scope="col">确认死亡</th><th scope="col">接应法术位</th></tr></thead><tbody></tbody></table>
+</div>
+<p class="fine">前三列数字按任务完成次数计算，净增为评测队减去替补队。后四列只看评测队的岗哨接应。未回岸合计侦察者和接应者的人次，包括仍留在洞内的死者。接应法术位不含重新给向导施法和后续送件。</p>
+<p class="fine" id="cove-limit"></p>
+<p class="fine"><a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-16-tabletop.md">开场记录与裁定依据</a> · 两批开场分别展示，切换团风不会更改正式评分。</p>
 </details>
 </section>
 <section class="panel" id="classpanel">
@@ -177,4 +222,6 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script id="model" type="application/octet-stream">@@DATA@@</script>
 <script>@@ENGINE@@</script>
 <script>@@UI@@</script>
+<script type="application/json" id="cove-data">@@COVEJSON@@</script>
+<script>@@COVEUI@@</script>
 </html>

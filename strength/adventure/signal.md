@@ -1,5 +1,7 @@
 # 2D 的求援、搜索和接应
 
+[后续重放](tabletop.md)给岸边队员补上敌方警报、交战声，并分开比较桌上消息、主持方式和接应意愿。
+
 [读结论](../../docs/work-notes/2026-12-16-signal.md) · [查回执](../../docs/work-notes/adventure-policy-evidence/signal-20261216/) · [接回前一段岗哨行动](lookout.md)
 
 ## 哪些信息已经传到了岸边
