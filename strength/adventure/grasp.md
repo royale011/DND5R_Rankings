@@ -1,5 +1,7 @@
 # 持有物争夺、预备和回程
 
+> [步行后续与落点对照](dens.md)已把入口后的伏击、追击、撤离、安装与留在巢内的人分开核对。
+
 [两批结果和裁定理由](../../docs/work-notes/2026-12-16-grasp.md) · [原有守宝规则](vigil.md) · [逐次记录](../../docs/work-notes/adventure-policy-evidence/grasp-20261216/)
 
 ## 怎么取得机会

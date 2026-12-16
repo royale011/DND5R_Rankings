@@ -1,0 +1,13 @@
+﻿grid,seat,rider,side,plan,cases,firstInstalled,second,choice,walked,installed,openDrop,safe,dead,inside
+square,Barbarian,guest,east,stay,64,12,27,19,0,4,0,61,20,27
+square,Barbarian,guest,east,separate,64,12,27,19,19,2,1,62,24,22
+square,Barbarian,guest,east,confirmed,64,12,27,19,6,5,0,63,21,24
+square,Ref,guard,east,stay,64,12,27,13,0,2,0,61,17,30
+square,Ref,guard,east,separate,64,12,27,13,13,0,0,61,18,29
+square,Ref,guard,east,confirmed,64,12,27,13,6,2,0,62,18,28
+alternating,Barbarian,guest,east,stay,64,21,19,0,0,0,0,42,14,20
+alternating,Barbarian,guest,east,separate,64,21,19,0,0,0,0,42,14,20
+alternating,Barbarian,guest,east,confirmed,64,21,19,0,0,0,0,42,14,20
+alternating,Ref,guard,east,stay,64,21,19,0,0,1,0,46,12,18
+alternating,Ref,guard,east,separate,64,21,19,0,0,1,0,46,12,18
+alternating,Ref,guard,east,confirmed,64,21,19,0,0,1,0,46,12,18
