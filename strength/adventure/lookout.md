@@ -1,5 +1,7 @@
 # 2D 复算：守卫看到异常以后
 
+[继续到实际搜索与接应](signal.md)。本页末尾的声音距离只代表有机会听见。
+
 [读结果](../../docs/work-notes/2026-12-16-lookout.md) · [逐场回执](../../docs/work-notes/adventure-policy-evidence/lookout-20261216/) · [前次侦察](bearing.md) · [诗人的个人记忆](wing.md)
 
 ## 哪些信息能用
