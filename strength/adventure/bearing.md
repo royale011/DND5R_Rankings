@@ -1,5 +1,7 @@
 # 2D 侦察中的方位、拦截和失能
 
+[后续核验](lookout.md)已按观察者自己的行动回合接上岗哨反应。本文保留先前的拦截和放行对照。
+
 [结果与判断](../../docs/work-notes/2026-12-16-bearing.md) · [公开回执](../../docs/work-notes/adventure-policy-evidence/bearing-20261216/) · [前置队伍与实物锚点](wing.md) · [地图与守卫](dens.md)
 
 ## 三次核对

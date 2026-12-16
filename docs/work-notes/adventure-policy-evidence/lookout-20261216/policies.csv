@@ -1,0 +1,197 @@
+﻿grid,arm,seat,plan,n,alert,scoutDown,installed,reference,change,gain,loss,both,safeDiff,deadDiff
+square,usual,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,usual,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,usual,Druid,survey,64,5,9,7,1,6,6,0,9,2,0
+square,usual,Druid,quiet,64,1,7,10,1,9,9,0,9,2,0
+square,usual,Druid/Circle of the Moon/XPHB,survey,64,5,3,7,1,6,6,0,9,2,0
+square,usual,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,usual,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,approach,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+square,approach,Wizard,owl,64,0,0,1,1,0,0,0,12,-2,1
+square,approach,Druid,survey,64,2,6,7,1,6,6,0,10,2,0
+square,approach,Druid,quiet,64,1,7,10,1,9,9,0,10,2,0
+square,approach,Druid/Circle of the Moon/XPHB,survey,64,2,2,7,1,6,6,0,10,2,0
+square,approach,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,11,4,-2
+square,approach,Wizard/Transmuter/AU,survey,64,0,0,19,1,18,18,0,12,6,-5
+square,departure,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,departure,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,departure,Druid,survey,64,4,8,7,1,6,6,0,10,4,-2
+square,departure,Druid,quiet,64,0,6,10,1,9,9,0,10,4,-2
+square,departure,Druid/Circle of the Moon/XPHB,survey,64,4,2,7,1,6,6,0,10,4,-2
+square,departure,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,departure,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,pace,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+square,pace,Wizard,owl,64,0,0,1,1,0,0,0,12,-2,1
+square,pace,Druid,survey,64,1,5,7,1,6,6,0,11,4,-2
+square,pace,Druid,quiet,64,0,6,10,1,9,9,0,11,4,-2
+square,pace,Druid/Circle of the Moon/XPHB,survey,64,1,1,7,1,6,6,0,11,4,-2
+square,pace,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,11,4,-2
+square,pace,Wizard/Transmuter/AU,survey,64,0,0,19,1,18,18,0,12,6,-5
+square,pace-search,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+square,pace-search,Wizard,owl,64,0,0,1,1,0,0,0,12,-2,1
+square,pace-search,Druid,survey,64,5,9,6,1,5,6,1,9,2,0
+square,pace-search,Druid,quiet,64,6,11,8,1,7,8,1,9,2,0
+square,pace-search,Druid/Circle of the Moon/XPHB,survey,64,5,3,6,1,5,6,1,10,4,-2
+square,pace-search,Druid/Circle of the Moon/XPHB,quiet,64,2,0,11,1,10,10,0,11,4,-2
+square,pace-search,Wizard/Transmuter/AU,survey,64,0,0,19,1,18,18,0,12,6,-5
+square,remain,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,remain,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,remain,Druid,survey,64,3,7,8,1,7,7,0,10,4,-2
+square,remain,Druid,quiet,64,0,6,10,1,9,9,0,10,4,-2
+square,remain,Druid/Circle of the Moon/XPHB,survey,64,3,1,8,1,7,7,0,10,4,-2
+square,remain,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,remain,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,early,Ref,owl,64,4,2,1,1,0,0,0,10,0,0
+square,early,Wizard,owl,64,4,2,1,1,0,0,0,10,-2,1
+square,early,Druid,survey,64,6,10,6,1,5,5,0,9,2,0
+square,early,Druid,quiet,64,3,8,10,1,9,9,0,8,0,1
+square,early,Druid/Circle of the Moon/XPHB,survey,64,6,4,6,1,5,5,0,9,2,0
+square,early,Druid/Circle of the Moon/XPHB,quiet,64,2,1,10,1,9,9,0,9,2,-1
+square,early,Wizard/Transmuter/AU,survey,64,4,1,17,1,16,16,0,10,4,-3
+square,unprepared,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+square,unprepared,Wizard,owl,64,0,0,1,1,0,0,0,12,-2,1
+square,unprepared,Druid,survey,64,1,5,7,1,6,6,0,11,4,-2
+square,unprepared,Druid,quiet,64,0,6,10,1,9,9,0,11,4,-2
+square,unprepared,Druid/Circle of the Moon/XPHB,survey,64,1,1,7,1,6,6,0,11,4,-2
+square,unprepared,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,11,4,-2
+square,unprepared,Wizard/Transmuter/AU,survey,64,0,0,19,1,18,18,0,12,6,-5
+square,narrow,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,narrow,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,narrow,Druid,survey,64,1,5,7,1,6,6,0,10,4,-2
+square,narrow,Druid,quiet,64,0,6,10,1,9,9,0,10,4,-2
+square,narrow,Druid/Circle of the Moon/XPHB,survey,64,1,1,7,1,6,6,0,10,4,-2
+square,narrow,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,narrow,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,search,Ref,owl,64,7,3,1,1,0,0,0,10,0,0
+square,search,Wizard,owl,64,7,3,1,1,0,0,0,10,-2,1
+square,search,Druid,survey,64,11,14,5,1,4,5,1,8,2,0
+square,search,Druid,quiet,64,9,12,8,1,7,8,1,7,0,1
+square,search,Druid/Circle of the Moon/XPHB,survey,64,11,4,5,1,4,5,1,8,2,0
+square,search,Druid/Circle of the Moon/XPHB,quiet,64,5,1,10,1,9,9,0,9,2,-1
+square,search,Wizard/Transmuter/AU,survey,64,7,0,18,1,17,17,0,10,4,-3
+square,at-post,Ref,owl,64,7,3,1,1,0,0,0,10,0,0
+square,at-post,Wizard,owl,64,7,3,1,1,0,0,0,10,-2,1
+square,at-post,Druid,survey,64,7,10,6,1,5,5,0,10,4,-2
+square,at-post,Druid,quiet,64,3,7,10,1,9,9,0,9,2,-1
+square,at-post,Druid/Circle of the Moon/XPHB,survey,64,7,1,6,1,5,5,0,10,4,-2
+square,at-post,Druid/Circle of the Moon/XPHB,quiet,64,3,1,10,1,9,9,0,9,2,-1
+square,at-post,Wizard/Transmuter/AU,survey,64,7,0,18,1,17,17,0,10,4,-3
+square,local,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,local,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,local,Druid,survey,64,5,5,8,1,7,7,0,10,4,-2
+square,local,Druid,quiet,64,1,6,10,1,9,9,0,10,4,-2
+square,local,Druid/Circle of the Moon/XPHB,survey,64,5,0,8,1,7,7,0,10,4,-2
+square,local,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,local,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,voice,Ref,owl,64,3,1,1,1,0,0,0,10,0,0
+square,voice,Wizard,owl,64,3,1,1,1,0,0,0,10,-2,1
+square,voice,Druid,survey,64,5,5,8,1,7,7,0,10,4,-2
+square,voice,Druid,quiet,64,1,6,10,1,9,9,0,10,4,-2
+square,voice,Druid/Circle of the Moon/XPHB,survey,64,5,0,8,1,7,7,0,10,4,-2
+square,voice,Druid/Circle of the Moon/XPHB,quiet,64,0,0,11,1,10,10,0,10,4,-2
+square,voice,Wizard/Transmuter/AU,survey,64,3,0,18,1,17,17,0,10,4,-3
+square,local-search,Ref,owl,64,7,3,1,1,0,0,0,10,0,0
+square,local-search,Wizard,owl,64,7,3,1,1,0,0,0,10,-2,1
+square,local-search,Druid,survey,64,11,6,6,1,5,5,0,10,4,-2
+square,local-search,Druid,quiet,64,9,4,10,1,9,9,0,9,2,-1
+square,local-search,Druid/Circle of the Moon/XPHB,survey,64,11,0,6,1,5,5,0,10,4,-2
+square,local-search,Druid/Circle of the Moon/XPHB,quiet,64,5,0,10,1,9,9,0,9,2,-1
+square,local-search,Wizard/Transmuter/AU,survey,64,7,0,18,1,17,17,0,10,4,-3
+alternating,usual,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,usual,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,usual,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,usual,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,usual,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,usual,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,usual,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,approach,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,approach,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,approach,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,approach,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,approach,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,approach,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,approach,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,departure,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,departure,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,departure,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,departure,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,departure,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,departure,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,departure,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,pace,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,pace,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,pace,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,pace,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,pace,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,pace,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,pace,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,pace-search,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,pace-search,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,pace-search,Druid,survey,64,3,8,5,1,4,5,1,9,-4,4
+alternating,pace-search,Druid,quiet,64,2,8,10,1,9,9,0,11,-2,2
+alternating,pace-search,Druid/Circle of the Moon/XPHB,survey,64,5,3,8,1,7,7,0,11,-2,2
+alternating,pace-search,Druid/Circle of the Moon/XPHB,quiet,64,4,2,14,1,13,13,0,11,-2,2
+alternating,pace-search,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,remain,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,remain,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,remain,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,remain,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,remain,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,remain,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,remain,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,early,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,early,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,early,Druid,survey,64,2,7,6,1,5,5,0,10,-4,4
+alternating,early,Druid,quiet,64,1,7,11,1,10,10,0,11,-2,2
+alternating,early,Druid/Circle of the Moon/XPHB,survey,64,2,1,8,1,7,7,0,11,-2,2
+alternating,early,Druid/Circle of the Moon/XPHB,quiet,64,1,0,14,1,13,13,0,11,-2,2
+alternating,early,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,unprepared,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,unprepared,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,unprepared,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,unprepared,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,unprepared,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,unprepared,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,unprepared,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,narrow,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,narrow,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,narrow,Druid,survey,64,1,6,6,1,5,5,0,11,-2,2
+alternating,narrow,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,narrow,Druid/Circle of the Moon/XPHB,survey,64,1,1,8,1,7,7,0,11,-2,2
+alternating,narrow,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,narrow,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,search,Ref,owl,64,7,2,1,1,0,0,0,10,0,0
+alternating,search,Wizard,owl,64,7,2,1,1,0,0,0,10,-3,3
+alternating,search,Druid,survey,64,9,14,4,1,3,4,1,8,-2,3
+alternating,search,Druid,quiet,64,5,11,9,1,8,8,0,9,-2,2
+alternating,search,Druid/Circle of the Moon/XPHB,survey,64,11,1,7,1,6,6,0,10,0,1
+alternating,search,Druid/Circle of the Moon/XPHB,quiet,64,7,1,13,1,12,12,0,9,-2,2
+alternating,search,Wizard/Transmuter/AU,survey,64,7,0,21,1,20,20,0,10,0,1
+alternating,at-post,Ref,owl,64,7,2,1,1,0,0,0,10,0,0
+alternating,at-post,Wizard,owl,64,7,2,1,1,0,0,0,10,-3,3
+alternating,at-post,Druid,survey,64,9,14,4,1,3,4,1,8,-2,3
+alternating,at-post,Druid,quiet,64,5,11,9,1,8,8,0,9,-2,2
+alternating,at-post,Druid/Circle of the Moon/XPHB,survey,64,11,1,7,1,6,6,0,10,0,1
+alternating,at-post,Druid/Circle of the Moon/XPHB,quiet,64,7,1,13,1,12,12,0,9,-2,2
+alternating,at-post,Wizard/Transmuter/AU,survey,64,7,0,21,1,20,20,0,10,0,1
+alternating,local,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,local,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,local,Druid,survey,64,1,5,7,1,6,6,0,11,-2,2
+alternating,local,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,local,Druid/Circle of the Moon/XPHB,survey,64,1,0,9,1,8,8,0,11,-2,2
+alternating,local,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,local,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,voice,Ref,owl,64,0,0,1,1,0,0,0,12,0,0
+alternating,voice,Wizard,owl,64,0,0,1,1,0,0,0,12,-3,3
+alternating,voice,Druid,survey,64,1,5,7,1,6,6,0,11,-2,2
+alternating,voice,Druid,quiet,64,0,6,11,1,10,10,0,11,-2,2
+alternating,voice,Druid/Circle of the Moon/XPHB,survey,64,1,0,9,1,8,8,0,11,-2,2
+alternating,voice,Druid/Circle of the Moon/XPHB,quiet,64,0,0,14,1,13,13,0,11,-2,2
+alternating,voice,Wizard/Transmuter/AU,survey,64,0,0,20,1,19,19,0,12,0,0
+alternating,local-search,Ref,owl,64,7,2,1,1,0,0,0,10,0,0
+alternating,local-search,Wizard,owl,64,7,2,1,1,0,0,0,10,-3,3
+alternating,local-search,Druid,survey,64,9,6,5,1,4,4,0,10,0,1
+alternating,local-search,Druid,quiet,64,5,6,10,1,9,9,0,9,-2,2
+alternating,local-search,Druid/Circle of the Moon/XPHB,survey,64,11,0,7,1,6,6,0,10,0,1
+alternating,local-search,Druid/Circle of the Moon/XPHB,quiet,64,7,0,13,1,12,12,0,9,-2,2
+alternating,local-search,Wizard/Transmuter/AU,survey,64,7,0,21,1,20,20,0,10,0,1
