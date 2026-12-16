@@ -1,5 +1,7 @@
 # 从龙巢接触点继续结算
 
+空手撤回后的实际争夺、伤亡和交付见[第二次入场](vigil.md)。
+
 [读结果](../../docs/work-notes/2026-12-16-perch.md) · [前段和位移](treasury.md) · [逐场输入与结局](../../docs/work-notes/adventure-policy-evidence/perch-20261216/) · [撤回后还剩的机会](../../docs/work-notes/adventure-policy-evidence/perch-window-20261216/)
 
 ## 数据怎样接起来
