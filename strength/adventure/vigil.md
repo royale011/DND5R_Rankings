@@ -1,5 +1,7 @@
 # 黑龙的情报和第二次入场
 
+黑翼取得宝石后的实际尝试见[持有物争夺](grasp.md)。
+
 [结果与裁定依据](../../docs/work-notes/2026-12-16-vigil.md) · [上一次撤回](perch.md) · [逐场结果](../../docs/work-notes/adventure-policy-evidence/vigil-20261216/cases.csv) · [当时准备的法术](../../docs/work-notes/adventure-policy-evidence/vigil-access-20261216/)
 
 ## 起点
