@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -36,6 +36,64 @@
     el('picks').append(b);
     return b;
   });
+  function displayStats(id, values) {
+    el(id).replaceChildren(
+      ...values.map(([label, value]) => {
+        const box = document.createElement('span');
+        const n = document.createElement('b');
+        n.textContent = value;
+        box.append(label, n);
+        return box;
+      }),
+    );
+  }
+  function showScout(key, fixed) {
+    const r = scout[key];
+    displayStats('outcomes', [
+      ['进到 B12', r.entered + ' / 64'],
+      ['在深处倒下', r.down + ' 次'],
+      ['带回方位', r.reported + ' / 64'],
+    ]);
+    put(
+      'calls',
+      '侦察者额外变形 ' +
+        r.refresh +
+        ' 次，呼救 ' +
+        r.called +
+        ' 次。岸上听到 ' +
+        r.heard +
+        ' 次，另有 ' +
+        r.vaultOnly +
+        ' 次传到 B6 岗哨却没传到岸上。队友提前出发 ' +
+        r.early +
+        ' 次。',
+    );
+    put(
+      'quiet',
+      '只把洞内呼救改成保持安静，岗哨遇警从 ' +
+        r.alert +
+        ' 次变为 ' +
+        r.quietAlert +
+        ' 次，带回方位 ' +
+        r.quietReport +
+        ' 次' +
+        (fixed ? '，装回两颗 ' + r.quiet + ' 次。' : '。'),
+    );
+    put(
+      'result',
+      fixed
+        ? '最终装回两颗宝石 ' +
+            r.ordinary +
+            ' 次，替补队 ' +
+            r.reference +
+            ' 次，净增 ' +
+            sign(r.net) +
+            ' 次。按相同量距保留原侦察策略时，评测队能装回 ' +
+            r.corrected +
+            ' 次。'
+        : '混合队的第二颗宝石仍在核对送件路线，目前只报告侦察结果。',
+    );
+  }
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
     const group = groups[[grid, sample, team, role, plan].join('/')];
@@ -49,6 +107,10 @@
         ? '固定队有诗人接应。换成普通替补后，由诗人亲自侦察、护卫接应。比较两颗宝石装回风向标的次数。'
         : '混合队缺少诗人的任意门，只比较第一颗宝石回岸。这个目标在岗哨接应前已结算，后续变化请看出动与伤亡。第二颗的送件尚未测完。',
     );
+    showScout([grid, sample, team, role, plan].join('/'), fixed);
+    el('archive').hidden = grid !== 'square';
+    el('revision').hidden = grid === 'square';
+    if (el('archive').hidden) return;
     put('selection', choices[active][0] + ' · ' + (sample === 'check' ? '新开场复核' : '原有开场'));
     put('meaning', choices[active][1]);
     const values = [
@@ -56,15 +118,7 @@
       ['与替补相比', sign(row.net) + ' 次'],
       ['净增变化', sign(row.shift) + ' 次'],
     ];
-    el('stats').replaceChildren(
-      ...values.map(([label, value]) => {
-        const box = document.createElement('span');
-        const n = document.createElement('b');
-        n.textContent = value;
-        box.append(label, n);
-        return box;
-      }),
-    );
+    displayStats('stats', values);
     put(
       'change',
       '评测队在岗哨遇警 ' +

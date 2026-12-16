@@ -87,4 +87,121 @@ def dataset(root=PANEL):
         len(data) == 32 and all(set(v) == set(PROFILES) for v in data.values()),
         "missing panel",
     )
-    return {"groups": data, "primary": header["grid"]["primary"]}
+    return {
+        "groups": data,
+        "primary": header["grid"]["primary"],
+        "scout": scout_results(data, root.with_name("cavern-20261217")),
+    }
+
+
+def scout_results(groups, folder):
+    """Expose only the fixed B12 orders. The six post policies are a separate run."""
+    header = json.loads((folder / "summary.json").read_bytes())
+    require(
+        header["rankEligible"] is False and not header["grid"]["quarantined"],
+        "unverified observation grid",
+    )
+
+    def read(name):
+        content = (folder / name).read_bytes()
+        require(sha(content) == header["files"][name], "changed cave summary")
+        yield from csv.DictReader(io.StringIO(content.decode("utf-8-sig")))
+
+    net = {}
+    for row in read("net.csv"):
+        key = tuple(row[k] for k in ("grid", "batch", "seat", "plan"))
+        require(key not in net and int(row["n"]) == 64, "unpaired delivery")
+        net[key] = row
+    output = {}
+    totals = list(read("totals.csv"))
+    quiet = {}
+    for row in totals:
+        if row["arm"] != "quiet":
+            continue
+        key = tuple(row[n] for n in ("grid", "batch", "team", "seat", "plan"))
+        require(
+            key not in quiet and row["called"] == "0" and row["n"] == "64",
+            "unpaired signal",
+        )
+        quiet[key] = row
+    for r in totals:
+        if r["arm"] != "ordinary":
+            continue
+        g, b, t, s, p = (r[k] for k in ("grid", "batch", "team", "seat", "plan"))
+        role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[s]
+        plan = {"survey": "direct", "plain": "direct", "quiet": "aura", "aura": "aura"}[
+            p
+        ]
+        idx = f"{g}/{b}/{t}/{role}/{plan}"
+        prior = groups[idx]["standard"]
+        silent = quiet.pop((g, b, t, s, p))
+        require(
+            all(r[c] == silent[c] for c in ("entered", "refresh", "down", "retreat")),
+            "different exposure",
+        )
+        rec = {
+            k: int(r[k])
+            for k in (
+                "n",
+                "entered",
+                "retreat",
+                "refresh",
+                "called",
+                "heard",
+                "vaultOnly",
+                "reported",
+                "down",
+                "slots",
+                "early",
+                "earlyDoor",
+                "alert",
+            )
+        }
+        require(
+            idx not in output
+            and rec["n"] == 64
+            and all(value >= 0 for value in rec.values())
+            and rec["heard"] + rec["vaultOnly"] <= rec["called"] <= rec["entered"] <= 64
+            and rec["down"] + rec["reported"] <= rec["entered"]
+            and rec["earlyDoor"] <= rec["early"] <= rec["heard"],
+            "invalid scout timing",
+        )
+        rec["quietReport"] = int(silent["reported"])
+        rec["quietAlert"] = int(silent["alert"])
+        require(
+            0 <= rec["quietReport"] <= rec["entered"] and 0 <= rec["quietAlert"] <= 64,
+            "unknown check",
+        )
+        if t == "fixed":
+            a = net.pop((g, b, s, p))
+            for k in (
+                "reference",
+                "original",
+                "corrected",
+                "quiet",
+                "ordinary",
+                "net",
+                "motionChange",
+                "decisionChange",
+            ):
+                rec[k] = int(a[k])
+            require(
+                prior["reference"] == rec["reference"]
+                and prior["own"] == rec["original"]
+                and rec["ordinary"]
+                == int(r["installed"])
+                == rec["reference"] + rec["net"]
+                and rec["original"] + rec["motionChange"] == rec["corrected"]
+                and rec["corrected"] + rec["decisionChange"] == rec["ordinary"]
+                and 0 <= rec["ordinary"] <= rec["reported"]
+                and rec["quiet"] == int(silent["installed"]) <= rec["quietReport"],
+                "cove outcome mismatch",
+            )
+        else:
+            require(r["installed"] == silent["installed"] == "", "unmeasured transport")
+        output[idx] = rec
+    require(
+        not net and not quiet and groups.keys() == output.keys(),
+        "partial scouting report",
+    )
+    return output

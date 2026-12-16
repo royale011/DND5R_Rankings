@@ -1,5 +1,7 @@
 # 2D 的团风对照与复算
 
+> 12 月 17 日更新见[洞内侦察](cavern.md)。下文的交替量距记录有一处回合衔接错误，仅供复核旧结果。固定五尺组没有漏走这段路。
+
 [读结果](../../docs/work-notes/2026-12-16-tabletop.md) · [上一轮接应](signal.md) · [程序入口](tabletop_report.py) · [公开输入和结果](../../docs/work-notes/adventure-policy-evidence/tabletop-20261216/)
 
 ## 哪些选择可以合在一起

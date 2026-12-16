@@ -1,0 +1,721 @@
+﻿grid,batch,team,seat,plan,metric,change,n,entered,more,less,total,magnitude
+alternating,check,fixed,Druid,quiet,alert,call,64,40,3,0,3,3
+alternating,check,fixed,Druid,quiet,alert,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,alert,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,down,call,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,down,movement,64,40,3,6,-3,9
+alternating,check,fixed,Druid,quiet,down,protection,64,40,0,4,-4,4
+alternating,check,fixed,Druid,quiet,earlyDoor,call,64,40,2,0,2,2
+alternating,check,fixed,Druid,quiet,earlyDoor,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,earlyDoor,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,installed,call,64,40,0,1,-1,1
+alternating,check,fixed,Druid,quiet,installed,movement,64,40,1,3,-2,4
+alternating,check,fixed,Druid,quiet,installed,protection,64,40,4,0,4,4
+alternating,check,fixed,Druid,quiet,lostAtPost,call,64,40,3,0,3,3
+alternating,check,fixed,Druid,quiet,lostAtPost,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,lostAtPost,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,postDeaths,call,64,40,2,0,2,2
+alternating,check,fixed,Druid,quiet,postDeaths,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,postDeaths,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,reported,call,64,40,0,3,-3,3
+alternating,check,fixed,Druid,quiet,reported,movement,64,40,4,3,1,7
+alternating,check,fixed,Druid,quiet,reported,protection,64,40,4,0,4,4
+alternating,check,fixed,Druid,quiet,slots,call,64,40,4,0,8,8
+alternating,check,fixed,Druid,quiet,slots,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid,quiet,slots,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid,survey,alert,call,64,30,1,0,1,1
+alternating,check,fixed,Druid,survey,alert,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,alert,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,down,call,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,down,movement,64,30,2,3,-1,5
+alternating,check,fixed,Druid,survey,down,protection,64,30,0,3,-3,3
+alternating,check,fixed,Druid,survey,earlyDoor,call,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,earlyDoor,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,earlyDoor,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,installed,call,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,installed,movement,64,30,0,2,-2,2
+alternating,check,fixed,Druid,survey,installed,protection,64,30,3,0,3,3
+alternating,check,fixed,Druid,survey,lostAtPost,call,64,30,1,0,1,1
+alternating,check,fixed,Druid,survey,lostAtPost,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,lostAtPost,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,postDeaths,call,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,postDeaths,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,postDeaths,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,reported,call,64,30,0,1,-1,1
+alternating,check,fixed,Druid,survey,reported,movement,64,30,3,2,1,5
+alternating,check,fixed,Druid,survey,reported,protection,64,30,3,0,3,3
+alternating,check,fixed,Druid,survey,slots,call,64,30,1,0,3,3
+alternating,check,fixed,Druid,survey,slots,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid,survey,slots,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,call,64,40,2,0,2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,movement,64,40,2,0,2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,protection,64,40,0,2,-2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,call,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,movement,64,40,0,3,-3,3
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,protection,64,40,2,0,2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,call,64,40,2,0,8,8
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,movement,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,protection,64,40,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,call,64,30,1,0,1,1
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,movement,64,30,2,0,2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,protection,64,30,0,2,-2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,protection,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,call,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,movement,64,30,0,2,-2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,protection,64,30,2,0,2,2
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,call,64,30,1,0,4,4
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,movement,64,30,0,0,0,0
+alternating,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,protection,64,30,0,0,0,0
+alternating,check,mixed,Druid,aura,alert,call,64,62,3,0,3,3
+alternating,check,mixed,Druid,aura,alert,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,alert,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,down,call,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,down,movement,64,62,7,6,1,13
+alternating,check,mixed,Druid,aura,down,protection,64,62,0,8,-8,8
+alternating,check,mixed,Druid,aura,earlyDoor,call,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,earlyDoor,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,earlyDoor,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,lostAtPost,call,64,62,3,0,6,6
+alternating,check,mixed,Druid,aura,lostAtPost,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,lostAtPost,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,postDeaths,call,64,62,2,0,2,2
+alternating,check,mixed,Druid,aura,postDeaths,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,postDeaths,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,reported,call,64,62,0,3,-3,3
+alternating,check,mixed,Druid,aura,reported,movement,64,62,4,7,-3,11
+alternating,check,mixed,Druid,aura,reported,protection,64,62,6,0,6,6
+alternating,check,mixed,Druid,aura,slots,call,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,slots,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid,aura,slots,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid,plain,alert,call,64,28,1,0,1,1
+alternating,check,mixed,Druid,plain,alert,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,alert,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,down,call,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,down,movement,64,28,2,3,-1,5
+alternating,check,mixed,Druid,plain,down,protection,64,28,0,3,-3,3
+alternating,check,mixed,Druid,plain,earlyDoor,call,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,earlyDoor,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,earlyDoor,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,lostAtPost,call,64,28,1,0,2,2
+alternating,check,mixed,Druid,plain,lostAtPost,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,lostAtPost,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,postDeaths,call,64,28,1,0,1,1
+alternating,check,mixed,Druid,plain,postDeaths,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,postDeaths,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,reported,call,64,28,0,1,-1,1
+alternating,check,mixed,Druid,plain,reported,movement,64,28,3,2,1,5
+alternating,check,mixed,Druid,plain,reported,protection,64,28,3,0,3,3
+alternating,check,mixed,Druid,plain,slots,call,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,slots,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid,plain,slots,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,call,64,62,2,0,2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,call,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,movement,64,62,2,0,2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,protection,64,62,0,2,-2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,call,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,call,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,call,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,call,64,62,0,1,-1,1
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,movement,64,62,0,5,-5,5
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,protection,64,62,2,0,2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,call,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,movement,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,protection,64,62,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,call,64,28,1,0,1,1
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,movement,64,28,2,0,2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,protection,64,28,0,2,-2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,protection,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,movement,64,28,0,2,-2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,protection,64,28,2,0,2,2
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,call,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,movement,64,28,0,0,0,0
+alternating,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,protection,64,28,0,0,0,0
+alternating,prior,fixed,Druid,quiet,alert,call,64,45,2,0,2,2
+alternating,prior,fixed,Druid,quiet,alert,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,alert,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,down,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,down,movement,64,45,6,3,3,9
+alternating,prior,fixed,Druid,quiet,down,protection,64,45,0,4,-4,4
+alternating,prior,fixed,Druid,quiet,earlyDoor,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,earlyDoor,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,earlyDoor,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,installed,call,64,45,0,1,-1,1
+alternating,prior,fixed,Druid,quiet,installed,movement,64,45,1,1,0,2
+alternating,prior,fixed,Druid,quiet,installed,protection,64,45,2,0,2,2
+alternating,prior,fixed,Druid,quiet,lostAtPost,call,64,45,2,0,2,2
+alternating,prior,fixed,Druid,quiet,lostAtPost,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,lostAtPost,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,postDeaths,call,64,45,1,0,1,1
+alternating,prior,fixed,Druid,quiet,postDeaths,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,postDeaths,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,reported,call,64,45,0,2,-2,2
+alternating,prior,fixed,Druid,quiet,reported,movement,64,45,2,6,-4,8
+alternating,prior,fixed,Druid,quiet,reported,protection,64,45,3,0,3,3
+alternating,prior,fixed,Druid,quiet,slots,call,64,45,2,0,4,4
+alternating,prior,fixed,Druid,quiet,slots,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid,quiet,slots,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid,survey,alert,call,64,34,1,0,1,1
+alternating,prior,fixed,Druid,survey,alert,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,alert,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,down,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,down,movement,64,34,5,3,2,8
+alternating,prior,fixed,Druid,survey,down,protection,64,34,0,3,-3,3
+alternating,prior,fixed,Druid,survey,earlyDoor,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,earlyDoor,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,earlyDoor,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,installed,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,installed,movement,64,34,1,1,0,2
+alternating,prior,fixed,Druid,survey,installed,protection,64,34,2,1,1,3
+alternating,prior,fixed,Druid,survey,lostAtPost,call,64,34,1,0,1,1
+alternating,prior,fixed,Druid,survey,lostAtPost,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,lostAtPost,protection,64,34,1,0,1,1
+alternating,prior,fixed,Druid,survey,postDeaths,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,postDeaths,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,postDeaths,protection,64,34,1,0,1,1
+alternating,prior,fixed,Druid,survey,reported,call,64,34,0,1,-1,1
+alternating,prior,fixed,Druid,survey,reported,movement,64,34,2,4,-2,6
+alternating,prior,fixed,Druid,survey,reported,protection,64,34,3,1,2,4
+alternating,prior,fixed,Druid,survey,slots,call,64,34,1,0,2,2
+alternating,prior,fixed,Druid,survey,slots,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid,survey,slots,protection,64,34,1,0,2,2
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,call,64,45,1,0,1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,movement,64,45,1,0,1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,protection,64,45,0,1,-1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,movement,64,45,1,2,-1,3
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,protection,64,45,1,0,1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,call,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,movement,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,protection,64,45,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,movement,64,34,1,0,1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,protection,64,34,0,1,-1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,protection,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,movement,64,34,0,1,-1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,protection,64,34,1,0,1,1
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,call,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,movement,64,34,0,0,0,0
+alternating,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,protection,64,34,0,0,0,0
+alternating,prior,mixed,Druid,aura,alert,call,64,57,2,0,2,2
+alternating,prior,mixed,Druid,aura,alert,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,alert,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,down,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,down,movement,64,57,9,3,6,12
+alternating,prior,mixed,Druid,aura,down,protection,64,57,0,7,-7,7
+alternating,prior,mixed,Druid,aura,earlyDoor,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,earlyDoor,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,earlyDoor,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,lostAtPost,call,64,57,2,0,4,4
+alternating,prior,mixed,Druid,aura,lostAtPost,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,lostAtPost,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,postDeaths,call,64,57,1,0,1,1
+alternating,prior,mixed,Druid,aura,postDeaths,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,postDeaths,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,reported,call,64,57,0,2,-2,2
+alternating,prior,mixed,Druid,aura,reported,movement,64,57,2,7,-5,9
+alternating,prior,mixed,Druid,aura,reported,protection,64,57,4,0,4,4
+alternating,prior,mixed,Druid,aura,slots,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,slots,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid,aura,slots,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid,plain,alert,call,64,32,1,0,1,1
+alternating,prior,mixed,Druid,plain,alert,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,alert,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,down,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,down,movement,64,32,5,3,2,8
+alternating,prior,mixed,Druid,plain,down,protection,64,32,0,3,-3,3
+alternating,prior,mixed,Druid,plain,earlyDoor,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,earlyDoor,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,earlyDoor,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,lostAtPost,call,64,32,1,0,2,2
+alternating,prior,mixed,Druid,plain,lostAtPost,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,lostAtPost,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,postDeaths,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,postDeaths,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,postDeaths,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,reported,call,64,32,0,1,-1,1
+alternating,prior,mixed,Druid,plain,reported,movement,64,32,2,4,-2,6
+alternating,prior,mixed,Druid,plain,reported,protection,64,32,3,0,3,3
+alternating,prior,mixed,Druid,plain,slots,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,slots,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid,plain,slots,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,call,64,57,1,0,1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,movement,64,57,1,0,1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,protection,64,57,0,1,-1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,movement,64,57,1,2,-1,3
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,protection,64,57,1,0,1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,call,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,movement,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,protection,64,57,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,movement,64,32,1,0,1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,protection,64,32,0,1,-1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,protection,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,movement,64,32,0,1,-1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,protection,64,32,1,0,1,1
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,call,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,movement,64,32,0,0,0,0
+alternating,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,protection,64,32,0,0,0,0
+square,check,fixed,Druid,quiet,alert,call,64,39,3,0,3,3
+square,check,fixed,Druid,quiet,alert,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,alert,protection,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,down,call,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,down,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,down,protection,64,39,0,5,-5,5
+square,check,fixed,Druid,quiet,earlyDoor,call,64,39,6,0,6,6
+square,check,fixed,Druid,quiet,earlyDoor,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,earlyDoor,protection,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,installed,call,64,39,0,2,-2,2
+square,check,fixed,Druid,quiet,installed,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,installed,protection,64,39,2,0,2,2
+square,check,fixed,Druid,quiet,lostAtPost,call,64,39,3,0,3,3
+square,check,fixed,Druid,quiet,lostAtPost,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,lostAtPost,protection,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,postDeaths,call,64,39,2,0,2,2
+square,check,fixed,Druid,quiet,postDeaths,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,postDeaths,protection,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,reported,call,64,39,0,3,-3,3
+square,check,fixed,Druid,quiet,reported,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,reported,protection,64,39,5,0,5,5
+square,check,fixed,Druid,quiet,slots,call,64,39,8,1,11,15
+square,check,fixed,Druid,quiet,slots,movement,64,39,0,0,0,0
+square,check,fixed,Druid,quiet,slots,protection,64,39,0,0,0,0
+square,check,fixed,Druid,survey,alert,call,64,29,2,0,2,2
+square,check,fixed,Druid,survey,alert,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,alert,protection,64,29,0,0,0,0
+square,check,fixed,Druid,survey,down,call,64,29,0,0,0,0
+square,check,fixed,Druid,survey,down,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,down,protection,64,29,0,4,-4,4
+square,check,fixed,Druid,survey,earlyDoor,call,64,29,3,0,3,3
+square,check,fixed,Druid,survey,earlyDoor,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,earlyDoor,protection,64,29,0,0,0,0
+square,check,fixed,Druid,survey,installed,call,64,29,0,1,-1,1
+square,check,fixed,Druid,survey,installed,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,installed,protection,64,29,2,0,2,2
+square,check,fixed,Druid,survey,lostAtPost,call,64,29,2,0,2,2
+square,check,fixed,Druid,survey,lostAtPost,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,lostAtPost,protection,64,29,0,0,0,0
+square,check,fixed,Druid,survey,postDeaths,call,64,29,1,0,1,1
+square,check,fixed,Druid,survey,postDeaths,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,postDeaths,protection,64,29,0,0,0,0
+square,check,fixed,Druid,survey,reported,call,64,29,0,2,-2,2
+square,check,fixed,Druid,survey,reported,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,reported,protection,64,29,4,0,4,4
+square,check,fixed,Druid,survey,slots,call,64,29,5,0,8,8
+square,check,fixed,Druid,survey,slots,movement,64,29,0,0,0,0
+square,check,fixed,Druid,survey,slots,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,call,64,39,1,0,1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,protection,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,call,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,down,protection,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,call,64,39,1,0,1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,protection,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,call,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,protection,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,call,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,protection,64,39,0,1,-1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,call,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,protection,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,call,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,protection,64,39,1,0,1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,call,64,39,2,0,3,3
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,movement,64,39,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,protection,64,39,0,1,-2,2
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,call,64,29,1,0,1,1
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,alert,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,down,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,installed,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,call,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,reported,protection,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,call,64,29,1,0,2,2
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,movement,64,29,0,0,0,0
+square,check,fixed,Druid/Circle of the Moon/XPHB,survey,slots,protection,64,29,0,0,0,0
+square,check,mixed,Druid,aura,alert,call,64,49,3,0,3,3
+square,check,mixed,Druid,aura,alert,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,alert,protection,64,49,0,0,0,0
+square,check,mixed,Druid,aura,down,call,64,49,0,0,0,0
+square,check,mixed,Druid,aura,down,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,down,protection,64,49,0,4,-4,4
+square,check,mixed,Druid,aura,earlyDoor,call,64,49,0,0,0,0
+square,check,mixed,Druid,aura,earlyDoor,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,earlyDoor,protection,64,49,0,0,0,0
+square,check,mixed,Druid,aura,lostAtPost,call,64,49,3,1,5,7
+square,check,mixed,Druid,aura,lostAtPost,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,lostAtPost,protection,64,49,0,0,0,0
+square,check,mixed,Druid,aura,postDeaths,call,64,49,1,0,1,1
+square,check,mixed,Druid,aura,postDeaths,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,postDeaths,protection,64,49,0,0,0,0
+square,check,mixed,Druid,aura,reported,call,64,49,0,3,-3,3
+square,check,mixed,Druid,aura,reported,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,reported,protection,64,49,3,0,3,3
+square,check,mixed,Druid,aura,slots,call,64,49,0,0,0,0
+square,check,mixed,Druid,aura,slots,movement,64,49,0,0,0,0
+square,check,mixed,Druid,aura,slots,protection,64,49,0,0,0,0
+square,check,mixed,Druid,plain,alert,call,64,24,2,0,2,2
+square,check,mixed,Druid,plain,alert,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,alert,protection,64,24,0,0,0,0
+square,check,mixed,Druid,plain,down,call,64,24,0,0,0,0
+square,check,mixed,Druid,plain,down,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,down,protection,64,24,0,2,-2,2
+square,check,mixed,Druid,plain,earlyDoor,call,64,24,0,0,0,0
+square,check,mixed,Druid,plain,earlyDoor,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,earlyDoor,protection,64,24,0,0,0,0
+square,check,mixed,Druid,plain,lostAtPost,call,64,24,2,0,4,4
+square,check,mixed,Druid,plain,lostAtPost,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,lostAtPost,protection,64,24,0,0,0,0
+square,check,mixed,Druid,plain,postDeaths,call,64,24,1,0,1,1
+square,check,mixed,Druid,plain,postDeaths,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,postDeaths,protection,64,24,0,0,0,0
+square,check,mixed,Druid,plain,reported,call,64,24,0,2,-2,2
+square,check,mixed,Druid,plain,reported,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,reported,protection,64,24,2,0,2,2
+square,check,mixed,Druid,plain,slots,call,64,24,0,0,0,0
+square,check,mixed,Druid,plain,slots,movement,64,24,0,0,0,0
+square,check,mixed,Druid,plain,slots,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,call,64,49,1,0,1,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,alert,protection,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,down,protection,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,protection,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,protection,64,49,0,1,-2,2
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,protection,64,49,0,1,-1,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,reported,protection,64,49,1,0,1,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,call,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,movement,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,aura,slots,protection,64,49,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,call,64,24,1,0,1,1
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,alert,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,down,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,reported,protection,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,call,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,movement,64,24,0,0,0,0
+square,check,mixed,Druid/Circle of the Moon/XPHB,plain,slots,protection,64,24,0,0,0,0
+square,prior,fixed,Druid,quiet,alert,call,64,42,4,0,4,4
+square,prior,fixed,Druid,quiet,alert,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,alert,protection,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,down,call,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,down,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,down,protection,64,42,0,4,-4,4
+square,prior,fixed,Druid,quiet,earlyDoor,call,64,42,2,0,2,2
+square,prior,fixed,Druid,quiet,earlyDoor,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,earlyDoor,protection,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,installed,call,64,42,0,1,-1,1
+square,prior,fixed,Druid,quiet,installed,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,installed,protection,64,42,1,0,1,1
+square,prior,fixed,Druid,quiet,lostAtPost,call,64,42,2,0,2,2
+square,prior,fixed,Druid,quiet,lostAtPost,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,lostAtPost,protection,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,postDeaths,call,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,postDeaths,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,postDeaths,protection,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,reported,call,64,42,0,2,-2,2
+square,prior,fixed,Druid,quiet,reported,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,reported,protection,64,42,3,0,3,3
+square,prior,fixed,Druid,quiet,slots,call,64,42,5,0,9,9
+square,prior,fixed,Druid,quiet,slots,movement,64,42,0,0,0,0
+square,prior,fixed,Druid,quiet,slots,protection,64,42,0,0,0,0
+square,prior,fixed,Druid,survey,alert,call,64,29,2,0,2,2
+square,prior,fixed,Druid,survey,alert,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,alert,protection,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,down,call,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,down,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,down,protection,64,29,0,2,-2,2
+square,prior,fixed,Druid,survey,earlyDoor,call,64,29,1,0,1,1
+square,prior,fixed,Druid,survey,earlyDoor,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,earlyDoor,protection,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,installed,call,64,29,0,1,-1,1
+square,prior,fixed,Druid,survey,installed,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,installed,protection,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,lostAtPost,call,64,29,2,0,2,2
+square,prior,fixed,Druid,survey,lostAtPost,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,lostAtPost,protection,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,postDeaths,call,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,postDeaths,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,postDeaths,protection,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,reported,call,64,29,0,2,-2,2
+square,prior,fixed,Druid,survey,reported,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,reported,protection,64,29,1,0,1,1
+square,prior,fixed,Druid,survey,slots,call,64,29,3,0,6,6
+square,prior,fixed,Druid,survey,slots,movement,64,29,0,0,0,0
+square,prior,fixed,Druid,survey,slots,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,call,64,42,1,0,1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,alert,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,call,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,down,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,call,64,42,1,0,1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,earlyDoor,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,call,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,installed,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,call,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,lostAtPost,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,call,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,postDeaths,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,call,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,reported,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,call,64,42,1,0,1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,movement,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,slots,protection,64,42,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,call,64,29,1,0,1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,alert,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,call,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,down,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,call,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,earlyDoor,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,call,64,29,0,1,-1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,installed,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,call,64,29,1,0,1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,lostAtPost,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,call,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,postDeaths,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,call,64,29,0,1,-1,1
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,reported,protection,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,call,64,29,1,0,3,3
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,movement,64,29,0,0,0,0
+square,prior,fixed,Druid/Circle of the Moon/XPHB,survey,slots,protection,64,29,0,0,0,0
+square,prior,mixed,Druid,aura,alert,call,64,49,4,0,4,4
+square,prior,mixed,Druid,aura,alert,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,alert,protection,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,down,call,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,down,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,down,protection,64,49,0,4,-4,4
+square,prior,mixed,Druid,aura,earlyDoor,call,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,earlyDoor,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,earlyDoor,protection,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,lostAtPost,call,64,49,3,0,6,6
+square,prior,mixed,Druid,aura,lostAtPost,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,lostAtPost,protection,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,postDeaths,call,64,49,1,0,1,1
+square,prior,mixed,Druid,aura,postDeaths,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,postDeaths,protection,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,reported,call,64,49,0,3,-3,3
+square,prior,mixed,Druid,aura,reported,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,reported,protection,64,49,3,0,3,3
+square,prior,mixed,Druid,aura,slots,call,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,slots,movement,64,49,0,0,0,0
+square,prior,mixed,Druid,aura,slots,protection,64,49,0,0,0,0
+square,prior,mixed,Druid,plain,alert,call,64,24,2,0,2,2
+square,prior,mixed,Druid,plain,alert,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,alert,protection,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,down,call,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,down,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,down,protection,64,24,0,1,-1,1
+square,prior,mixed,Druid,plain,earlyDoor,call,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,earlyDoor,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,earlyDoor,protection,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,lostAtPost,call,64,24,2,0,4,4
+square,prior,mixed,Druid,plain,lostAtPost,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,lostAtPost,protection,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,postDeaths,call,64,24,1,0,1,1
+square,prior,mixed,Druid,plain,postDeaths,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,postDeaths,protection,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,reported,call,64,24,0,2,-2,2
+square,prior,mixed,Druid,plain,reported,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,reported,protection,64,24,1,0,1,1
+square,prior,mixed,Druid,plain,slots,call,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,slots,movement,64,24,0,0,0,0
+square,prior,mixed,Druid,plain,slots,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,call,64,49,2,0,2,2
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,alert,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,call,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,down,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,call,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,earlyDoor,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,call,64,49,1,0,2,2
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,lostAtPost,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,call,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,postDeaths,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,call,64,49,0,1,-1,1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,reported,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,call,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,movement,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,slots,protection,64,49,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,call,64,24,1,0,1,1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,alert,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,call,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,down,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,call,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,earlyDoor,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,call,64,24,1,0,2,2
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,lostAtPost,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,call,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,postDeaths,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,call,64,24,0,1,-1,1
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,reported,protection,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,call,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,movement,64,24,0,0,0,0
+square,prior,mixed,Druid/Circle of the Moon/XPHB,plain,slots,protection,64,24,0,0,0,0
