@@ -1,5 +1,7 @@
 # 海湾的侦察、伏击与步行撤离
 
+> 后续见[本人回去与队友报告](wing.md)。这里保留未接续前的原记录。
+
 [读结果与开场差异](../../docs/work-notes/2026-12-16-dens.md) · [证据目录](../../docs/work-notes/adventure-policy-evidence/dens-20261216/) · [上一段争夺](grasp.md) · [量距与回退](grid.md)
 
 ## 哪些条件由项目补充
