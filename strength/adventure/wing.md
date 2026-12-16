@@ -1,5 +1,7 @@
 # 看见入口、测出位移和实际交付
 
+本页是此前的复算依据。[实测方位与守卫反应](bearing.md)已把测距、失能和岗哨接触后的实际结果接回来。
+
 [问题与结果](../../docs/work-notes/2026-12-16-wing.md) · [原始记录](../../docs/work-notes/adventure-policy-evidence/wing-20261216/) · [B12 的位置和量距](dens.md) · [2D 题卡](respite-card.md)
 
 ## 人物从哪里来
