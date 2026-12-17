@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary, scout, courier, recognition, threshold } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout, courier, recognition, threshold, placement } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -203,6 +203,38 @@
       panel.append(item);
     }
   }
+  function showPlacement(key, fixed) {
+    el('spot').hidden = fixed;
+    const panel = el('positions');
+    panel.replaceChildren();
+    if (fixed) return;
+    const cases = placement[key];
+    const first = cases.center;
+    put('look', '同样的 64 个开场，有 ' + first.arrived + ' 次到达入口前。' +
+      (key.startsWith('square/') ? '余下 45 尺，直接前进，到能看清处再比对。' :
+        '余下 25 尺，先花动作查看。没看清也要用掉动作，下回合再靠近比对。') +
+      '格心是主要条件。角色事前不知道宝石在格子里的位置。');
+    put('cutoff', first.limited
+      ? '去程已有 ' + first.limited + ' 次因两次没藏好就停止观察。这些开场仍在分母里。实际还有没有机会，需要从出发时再查。'
+      : '这批开场没有在去程触及两次躲藏的观察上限。');
+    for (const [id, title] of [['center','格心'], ['edge','靠近能看见的一角'], ['in','格心 · 月光飞步到宝堆'], ['out','格心 · 取到后用月光飞步']]) {
+      const x = cases[id];
+      if (!x) continue;
+      const card = document.createElement('article');
+      const count = x.jump ? '用月光飞步 ' + x.jump + ' 次。' : '';
+      for (const [tag, copy] of [
+        ['b', title],
+        ['strong', '装回两颗 ' + x.timed + ' / 64'],
+        ['p', '提前查看 ' + x.early + ' 次，没看清 ' + x.miss + ' 次。' + count + '返程两次没藏好的有 ' + x.outside + ' 次。'],
+        ['p', '哨兵发现猫头鹰 ' + x.noticed + ' 次。若看清爪中物就报警，装回 ' + x.watched + ' 次，倒地从 ' + x.timedDown + ' 次变为 ' + x.watchedDown + ' 次。'],
+      ]) {
+        const node = document.createElement(tag);
+        node.textContent = copy;
+        card.append(node);
+      }
+      panel.append(card);
+    }
+  }
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
     const group = groups[[grid, sample, team, role, plan].join('/')];
@@ -219,6 +251,7 @@
     const path = [grid, sample, team, role, plan].join('/');
     showScout(path, fixed);
     showPlans(path, fixed);
+    showPlacement(path, fixed);
     showThreshold(path, fixed);
     el('archive').hidden = grid !== 'square';
     el('revision').hidden = grid === 'square';

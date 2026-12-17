@@ -99,6 +99,7 @@ def dataset(root=PANEL):
         "courier": relay,
         "recognition": routes,
         "threshold": threshold(root.with_name("threshold-20261217"), routes),
+        "placement": placement(root.with_name("placement-20261217"), routes),
     }
 
 
@@ -475,5 +476,106 @@ def threshold(folder, previous):
                 for v in rows.values()
             ),
             "different timing basis",
+        )
+    return out
+
+
+def placement(folder, previous):
+    """Location and reaction controls matched to the mixed team's actual openings."""
+    report = json.loads((folder / "summary.json").read_bytes())
+    raw = (folder / "groups.csv").read_bytes()
+    require(
+        report["rankEligible"] is False
+        and report["grid"] == {"primary": "square", "quarantined": {}}
+        and sha(raw) == report["files"]["groups.csv"],
+        "unconfirmed positions",
+    )
+
+    def identify(row):
+        role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[row["seat"]]
+        plan = {"plain": "direct", "aura": "aura"}[row["plan"]]
+        return "/".join((row["grid"], row["batch"], row["team"], role, plan))
+
+    episodes = (folder / "episodes.csv").read_bytes()
+    require(
+        sha(episodes) == report["files"]["episodes.csv"], "missing opening receipts"
+    )
+    openings = {}
+    for row in csv.DictReader(io.StringIO(episodes.decode("utf-8-sig"))):
+        if row["site"] != "center":
+            continue
+        block = openings.setdefault(identify(row), {})
+        require(row["seed"] not in block, "duplicate opening in placement preview")
+        block[row["seed"]] = row["end"]
+    out = {}
+    for row in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+        key = identify(row)
+        arm = row["site"]
+        table = out.setdefault(key, {})
+        require(
+            key in previous
+            and "/mixed/" in key
+            and arm not in table
+            and row["n"] == "64",
+            "unexpected opening",
+        )
+        a = {
+            k: int(row[k])
+            for k in (
+                "arrived",
+                "miss",
+                "early",
+                "paid",
+                "jump",
+                "installed",
+                "outside",
+                "timed",
+                "noticed",
+                "watched",
+                "timedDown",
+                "watchedDown",
+                "sightGain",
+                "sightLoss",
+            )
+        }
+        require(
+            a["arrived"] == previous[key]["aware"]["arrived"]
+            and 0
+            <= a["installed"]
+            <= a["timed"]
+            <= a["installed"] + a["outside"]
+            <= a["arrived"]
+            <= 64
+            and 0
+            <= a["watched"]
+            == a["timed"] + a["sightGain"] - a["sightLoss"]
+            <= a["arrived"]
+            and 0 <= a["sightGain"] + a["sightLoss"] <= a["noticed"] <= a["arrived"]
+            and 0 <= a["miss"] <= a["early"] <= a["arrived"]
+            and a["paid"] == a["arrived"] + a["miss"]
+            and a["jump"] == (a["arrived"] if arm in ("in", "out") else 0)
+            and all(0 <= a[n] <= 64 for n in ("timedDown", "watchedDown")),
+            "unmatched cargo",
+        )
+        require(len(openings[key]) == 64, "incomplete opening comparison")
+        a["limited"] = sum(
+            v in {"first-hide-window", "declined"} for v in openings[key].values()
+        )
+        require(a["limited"] + a["arrived"] <= 64, "overlapping early stops")
+        table[arm] = a
+    require(
+        set(openings) == set(out) == {k for k in previous if "/mixed/" in k},
+        "missing comparison",
+    )
+    for key, items in out.items():
+        require(
+            set(items)
+            == (
+                {"center", "edge", "in", "out"}
+                if "/moon/" in key
+                else {"center", "edge"}
+            )
+            and len({v["early"] for v in items.values()}) == 1,
+            "missing or informed decision",
         )
     return out
