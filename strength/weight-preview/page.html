@@ -173,8 +173,8 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 </section>
 <section class="panel" id="cove-panel">
 <details id="cove">
-<summary>团风试验 · 失联后，谁能把队友接回来？<span class="cove-scope">10 级 · 海湾 2D</span></summary>
-<p>每组保留同一批 64 个开场。先看侦察与接应。选择混合队，还能比较直接取物的结果。这里的选项不改动正式榜单。</p>
+<summary>海湾试验 · 谁能接回队友，谁能带回宝石？<span class="cove-scope">10 级 · 2D</span></summary>
+<p>每组保留同一批 64 个开场。先看侦察与接应。下方再看队员进了龙巢怎样取物。这里的选项不改动正式榜单。</p>
 <div class="cove-controls">
 <label>同行队伍<select id="cove-team"><option value="fixed">固定诗人队</option><option value="mixed">混合队</option></select></label>
 <label>评测席<select id="cove-role"><option value="druid">德鲁伊</option><option value="moon">月亮结社</option></select></label>
@@ -195,6 +195,12 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine">第一颗留在岸上。德鲁伊用猫头鹰的爪子带走一颗松放的蓝宝石。替补队分别派向导或护卫步行，两边按同样的辨认条件比较。下面是另一条路线，不能同时拿到上方的侦察收益。</p>
 <div class="cove-modes" id="cove-scene" aria-live="polite"></div>
 <p class="fine">未装回包括中途停止、遇警和失去行动能力。这里没有让队友接着尝试其他路线，不能据此断定队伍一定失败。</p>
+</section>
+<section aria-labelledby="cove-observation">
+<h3 class="cove-batch" id="cove-observation"></h3>
+<p class="fine" id="cove-condition"></p>
+<div class="cove-modes" id="cove-plans" aria-live="polite"></div>
+<p class="fine">每种做法都从同一批 64 个开场开始，没能抵达的也算在内。不能把同一个开场里不同路线的好结果相加。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-recognition.md">查看取物与撤离记录</a></p>
 </section>
 <p id="cove-revision" hidden>以下旧记录曾漏算交替量距的剩余移动，所以这里只显示修正后的试验。</p>
 <details id="cove-archive">

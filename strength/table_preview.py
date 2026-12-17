@@ -96,6 +96,9 @@ def dataset(root=PANEL):
         "primary": header["grid"]["primary"],
         "scout": active,
         "courier": relay,
+        "recognition": recognition(
+            root.with_name("recognition-20261217"), active, relay
+        ),
     }
 
 
@@ -301,4 +304,98 @@ def latest(scout, harbour, transport):
         ),
         "different exposure",
     )
+    return result
+
+
+def recognition(folder, scout, courier):
+    """Whole routes for this room only. The table has no per-roll optimizer."""
+    meta = json.loads((folder / "summary.json").read_bytes())
+    require(
+        meta["rankEligible"] is False
+        and meta["grid"] == {"primary": "square", "quarantined": {}},
+        "unresolved trial",
+    )
+
+    def read(name):
+        raw = (folder / name).read_bytes()
+        require(sha(raw) == meta["files"][name], "altered trial")
+        for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+            role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[
+                r["seat"]
+            ]
+            plan = {
+                "survey": "direct",
+                "plain": "direct",
+                "quiet": "aura",
+                "aura": "aura",
+            }[r["plan"]]
+            require(r["n"] == "64", "different sample")
+            yield "/".join([r["grid"], r["batch"], r["team"], role, plan]), r
+
+    result = {}
+    for key, r in read("fixed-groups.csv"):
+        route = r["route"]
+        trial = result.setdefault(key, {})
+        tag = route + "-" + r["appearance"]
+        require(tag not in trial and "/fixed/" in key, "duplicate fixed trial")
+        a = {
+            k: int(r[k])
+            for k in ("entered", "referenceEntered", "installed", "reference", "net")
+        }
+        require(
+            0 <= a["installed"] <= a["entered"] <= 64
+            and 0 <= a["reference"] <= a["referenceEntered"] <= 64
+            and a["installed"] - a["reference"] == a["net"],
+            "unknown reference",
+        )
+        if tag == "hand-compare":
+            require(
+                a["installed"] == scout[key]["ordinary"]
+                and a["reference"] == scout[key]["reference"],
+                "baseline changed",
+            )
+        trial[tag] = a
+    require(
+        len(result) == 16
+        and all(
+            set(rows)
+            == {
+                way + "-" + method
+                for way in ("hand", "walk")
+                for method in ("compare", "obvious")
+            }
+            for rows in result.values()
+        ),
+        "unmatched routes",
+    )
+    for key, r in read("hands-groups.csv"):
+        require(key not in result and key in courier, "wrong courier")
+        prior = courier[key]["search"]
+        require(
+            int(r["first"]) == prior["first"]
+            and int(r["owl_installed"]) == prior["installed"],
+            "different launch",
+        )
+        result[key] = {}
+        for label, prefix in (("hands", ""), ("aware", "aware_")):
+            a = {
+                n: int(r[prefix + n])
+                for n in (
+                    "arrived",
+                    "took",
+                    "atCove",
+                    "installed",
+                    "shapeUses",
+                    "gained",
+                    "lost",
+                )
+            }
+            require(
+                a["arrived"] == prior["arrived"]
+                and a["arrived"] >= a["took"] >= a["atCove"] >= a["installed"] >= 0
+                and a["installed"] == prior["installed"] + a["gained"] - a["lost"],
+                "different outcome",
+            )
+            result[key][label] = a
+    require(result.keys() == scout.keys(), "unpaired room")
     return result

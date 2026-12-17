@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary, scout, courier } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout, courier, recognition } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -131,6 +131,49 @@
       el('scene').append(panel);
     }
   }
+  function showPlans(key, fixed) {
+    const rows = recognition[key];
+    const section = el('plans');
+    section.replaceChildren();
+    function card(title, row, detail, compared) {
+      const article = document.createElement('article');
+      for (const [tag, text] of [
+        ['b', title],
+        ['strong', '装回两颗 ' + row.installed + ' / 64'],
+        ['p', detail],
+        ['p', compared],
+      ]) {
+        const item = document.createElement(tag);
+        item.textContent = text;
+        article.append(item);
+      }
+      section.append(article);
+    }
+    if (fixed) {
+      put('observation', '固定队 · 让法师之手拿，还是让向导走过去？');
+      put('condition', '第一颗已经见过。下面先让诗人花一个动作比对宝石。若一眼就能认出，另列同一路线的结果。');
+      for (const [route, title] of [['hand', '诗人施放法师之手'], ['walk', '隐形的向导步行取物']]) {
+        const x = rows[route + '-compare'];
+        const quick = rows[route + '-obvious'];
+        card(title, x,
+          '抵达龙巢 ' + x.entered + ' 次。替补队装回 ' + x.reference + ' 次，净增 ' + sign(x.net) + ' 次。',
+          '直接认出时，本队装回 ' + quick.installed + ' 次，替补队 ' + quick.reference + ' 次。');
+      }
+      return;
+    }
+    put('observation', '混合队 · 在龙巢受伤以后，怎样把宝石带回去？');
+    put('condition', '两条路线都花一个动作辨认。和上方花动作后直接用爪子取物的同一批开场对照。');
+    const prior = courier[key].search;
+    for (const [id, title] of [['aware', '爪取，按实际伤势决定是否再变形'], ['hands', '落地变回人形，收好再起飞']]) {
+      const x = rows[id];
+      const change = x.gained || x.lost
+        ? '原先没装回、这次装回的有 ' + x.gained + ' 次，反过来有 ' + x.lost + ' 次。'
+        : '每个开场的交付结果都和原来相同。';
+      card(title, x,
+        '拿到第二颗 ' + x.took + ' 次，带回岸上 ' + x.atCove + ' 次。共用掉 ' + x.shapeUses + ' 次荒野形态。' + change,
+        '替补队派向导装回 ' + prior.guide + ' 次，派护卫装回 ' + prior.guard + ' 次。');
+    }
+  }
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
     const group = groups[[grid, sample, team, role, plan].join('/')];
@@ -144,7 +187,9 @@
         ? '固定队有诗人接应。换成普通替补后，由诗人亲自侦察、护卫接应。比较两颗宝石装回风向标的次数。'
         : '混合队由护卫接应。换成普通替补后，全队没有任意门。接应、直接取物分别测量。',
     );
-    showScout([grid, sample, team, role, plan].join('/'), fixed);
+    const path = [grid, sample, team, role, plan].join('/');
+    showScout(path, fixed);
+    showPlans(path, fixed);
     el('archive').hidden = grid !== 'square';
     el('revision').hidden = grid === 'square';
     if (el('archive').hidden) return;

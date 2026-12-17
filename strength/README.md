@@ -61,6 +61,8 @@ python -m strength.holdout_report tmp/confirm-a tmp/confirm-b --output tmp/confi
 
 ## 离线调权预览
 
+[辨认、取物和受伤后的选择](adventure/recognition.md)在离线页按开场对比。固定队可以比较向导与法师之手。混合队可以比较爪取和恢复人形取物，保留同条件的替补记录。
+
 [海湾接应与亲自取物](adventure/rendezvous.md)在同一页面分开看。旧版六种岗哨比较未核厨房遮挡，只保留在历史记录里。
 
 10 级海湾用同一批开场分别看[洞内受伤后的选择](adventure/cavern.md)和[六种岗哨接应方式](adventure/tabletop.md)。前者比较两套量距，后者目前只展示固定五尺。页面从独立验收的汇总取数，不改变已有评分输入。整体测量尚未完成，不能把局部结果直接换算成全榜档位。
