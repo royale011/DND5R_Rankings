@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary, scout, courier, recognition } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout, courier, recognition, threshold } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -174,6 +174,35 @@
         '替补队派向导装回 ' + prior.guide + ' 次，派护卫装回 ' + prior.guard + ' 次。');
     }
   }
+  function showThreshold(key, fixed) {
+    el('timing').hidden = fixed;
+    const panel = el('pace');
+    panel.replaceChildren();
+    if (fixed) return;
+    const set = threshold[key];
+    const base = set.through;
+    const ft = key.startsWith('square/') ? 40 : 15;
+    put('crossing', '同样的 64 个开场，有 ' + base.arrived + ' 次抵达龙巢。直接飞进去时还剩 ' + ft +
+      ' 尺移动，装回两颗宝石 ' + base.installed + ' 次。在入口前停一格，等到自己下回合再进，还剩 55 尺。');
+    for (const [id, name] of [['wait', '停一轮，进去后比对'], ['edge', '等候时先比对露出的宝石']]) {
+      const regular = set[id];
+      const paired = set['paired-' + id];
+      const item = document.createElement('article');
+      for (const [tag, value] of [
+        ['b', name],
+        ['strong', '装回两颗 ' + regular.installed + ' / 64'],
+        ['p', '进门当回合拿到 ' + regular.firstWindow + ' 次，其中赶在敌人回应前带回入口 ' +
+              regular.reachedBeforeReply + ' 次。'],
+        ['p', '额外一轮单独掷骰时，装回 ' + paired.installed + ' 次。'],
+        ['p', '同样选择进门时机，替补队派向导装回 ' + regular.guide + ' 次，派护卫装回 ' + regular.guard + ' 次。'],
+      ]) {
+        const node = document.createElement(tag);
+        node.textContent = value;
+        item.append(node);
+      }
+      panel.append(item);
+    }
+  }
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
     const group = groups[[grid, sample, team, role, plan].join('/')];
@@ -190,6 +219,7 @@
     const path = [grid, sample, team, role, plan].join('/');
     showScout(path, fixed);
     showPlans(path, fixed);
+    showThreshold(path, fixed);
     el('archive').hidden = grid !== 'square';
     el('revision').hidden = grid === 'square';
     if (el('archive').hidden) return;

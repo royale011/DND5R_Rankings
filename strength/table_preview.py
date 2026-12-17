@@ -91,14 +91,14 @@ def dataset(root=PANEL):
     relay = latest(
         active, root.with_name("harbour-20261217"), root.with_name("courier-20261217")
     )
+    routes = recognition(root.with_name("recognition-20261217"), active, relay)
     return {
         "groups": data,
         "primary": header["grid"]["primary"],
         "scout": active,
         "courier": relay,
-        "recognition": recognition(
-            root.with_name("recognition-20261217"), active, relay
-        ),
+        "recognition": routes,
+        "threshold": threshold(root.with_name("threshold-20261217"), routes),
     }
 
 
@@ -399,3 +399,81 @@ def recognition(folder, scout, courier):
             result[key][label] = a
     require(result.keys() == scout.keys(), "unpaired room")
     return result
+
+
+def threshold(folder, previous):
+    """Read the movement trials without giving any variant a ranking weight."""
+    header = json.loads((folder / "summary.json").read_bytes())
+    raw = (folder / "groups.csv").read_bytes()
+    require(
+        header["rankEligible"] is False
+        and header["grid"] == {"primary": "square", "quarantined": {}}
+        and sha(raw) == header["files"]["groups.csv"],
+        "unconfirmed waiting trial",
+    )
+    out = {}
+    for r in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+        if r["order"] in ("evade", "idle", "assess", "middle-pass", "middle-wait"):
+            require(r["n"] == "8", "bad alarm cohort")
+            continue
+        role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[r["seat"]]
+        plan = {"plain": "direct", "aura": "aura"}[r["plan"]]
+        k = "/".join([r["grid"], r["batch"], r["team"], role, plan])
+        rows = out.setdefault(k, {})
+        require(
+            r["n"] == "64"
+            and k in previous
+            and "/mixed/" in k
+            and r["order"] not in rows,
+            "unpaired waiting group",
+        )
+        v = {
+            s: int(r[s])
+            for s in (
+                "arrived",
+                "firstWindow",
+                "reachedBeforeReply",
+                "installed",
+                "down",
+                "shapeUses",
+                "gain",
+                "loss",
+            )
+        }
+        require(
+            0 <= v["installed"] <= v["arrived"] <= 64
+            and 0 <= v["reachedBeforeReply"] <= v["firstWindow"] <= v["arrived"],
+            "unexplained exit",
+        )
+        if r["order"] in ("through", "wait", "dodge", "edge"):
+            for label in ("guide", "guard"):
+                v[label] = int(r[label])
+                require(
+                    0 <= v[label] <= 64
+                    and int(r["net" + label.title()]) == v["installed"] - v[label],
+                    "wrong walking comparison",
+                )
+        rows[r["order"]] = v
+    require(
+        set(out) == {k for k in previous if "/mixed/" in k}, "missing waiting trial"
+    )
+    for k, rows in out.items():
+        base = previous[k]["aware"]
+        require(
+            set(rows)
+            == {"through", "wait", "dodge", "edge", "paired-wait", "paired-edge"}
+            and rows["through"]["installed"] == base["installed"]
+            and rows["through"]["shapeUses"] == base["shapeUses"]
+            and all(
+                value == rows["dodge"][name]
+                for name, value in rows["wait"].items()
+                if name not in ("guide", "guard")
+            )
+            and all(
+                v["installed"] == base["installed"] + v["gain"] - v["loss"]
+                and v["arrived"] == base["arrived"]
+                for v in rows.values()
+            ),
+            "different timing basis",
+        )
+    return out

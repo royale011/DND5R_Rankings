@@ -61,6 +61,8 @@ python -m strength.holdout_report tmp/confirm-a tmp/confirm-b --output tmp/confi
 
 ## 离线调权预览
 
+[提前停步和回避](adventure/threshold.md)在海湾混合队中另列。等候和敌方行动照常计时。两种掷骰对照均不改变榜单。
+
 [辨认、取物和受伤后的选择](adventure/recognition.md)在离线页按开场对比。固定队可以比较向导与法师之手。混合队可以比较爪取和恢复人形取物，保留同条件的替补记录。
 
 [海湾接应与亲自取物](adventure/rendezvous.md)在同一页面分开看。旧版六种岗哨比较未核厨房遮挡，只保留在历史记录里。
