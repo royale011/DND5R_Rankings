@@ -61,6 +61,8 @@ python -m strength.holdout_report tmp/confirm-a tmp/confirm-b --output tmp/confi
 
 ## 离线调权预览
 
+[哪些失败可以再试](adventure/retry.md)把当事人的反馈、时限、代价和程序停止点分开，补充海湾与工坊的离线比较。
+
 [宝石位置和护送](adventure/placement.md)按格心和可见边角分开展示，混合队从入洞到交付沿用同一批开场。
 
 [提前停步和回避](adventure/threshold.md)在海湾混合队中另列。等候和敌方行动照常计时。两种掷骰对照均不改变榜单。

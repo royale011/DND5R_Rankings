@@ -100,6 +100,7 @@ def dataset(root=PANEL):
         "recognition": routes,
         "threshold": threshold(root.with_name("threshold-20261217"), routes),
         "placement": placement(root.with_name("placement-20261217"), routes),
+        "retry": retry_results(root.with_name("retry-20261217"), data),
     }
 
 
@@ -579,3 +580,117 @@ def placement(folder, previous):
             "missing or informed decision",
         )
     return out
+
+
+def retry_results(folder, groups):
+    """Expose only matched rows. Neither encounter is a scoring input."""
+    meta = json.loads((folder / "summary.json").read_bytes())
+    require(
+        meta["rankEligible"] is False
+        and meta["grid"] == {"primary": "square", "quarantined": {}},
+        "unresolved retry policy",
+    )
+
+    def table(name):
+        b = (folder / name).read_bytes()
+        require(sha(b) == meta["files"][name], "unverified retry group")
+        return csv.DictReader(io.StringIO(b.decode("utf-8-sig")))
+
+    out = {}
+    reference = {}
+    for row in table("groups.csv"):
+        m, b, team, arm, mode = (
+            row[x] for x in ("grid", "batch", "team", "kind", "mode")
+        )
+        require(row["n"] == "64" and mode in ("short", "usual"), "mixed observations")
+        v = {
+            n: int(row[n])
+            for n in ("first", "reached", "fork", "afterRelay", "relay", "extraSeconds")
+        }
+        require(
+            0 <= v["relay"] <= v["afterRelay"] <= v["reached"] <= v["first"] <= 64
+            and 0 <= v["fork"] <= 64,
+            "unearned delivery",
+        )
+        if row["seat"] == "Ref":
+            k = m, b, team, row["plan"], mode
+            require(k not in reference, "duplicate substitute")
+            reference[k] = v
+            continue
+        role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[row["seat"]]
+        plan = {"plain": "direct", "aura": "aura", "survey": "direct", "quiet": "aura"}[
+            row["plan"]
+        ]
+        key = f"{m}/{b}/{team}/{role}/{plan}"
+        family = {"air": "base", "scout": "base", "moon": "step"}[arm]
+        choices = out.setdefault(key, {}).setdefault(family, {})
+        require(key in groups and mode not in choices, "unmatched group")
+        choices[mode] = v
+    require(
+        out.keys() == groups.keys() and len(reference) == 24,
+        "missing retry comparisons",
+    )
+    for k, item in out.items():
+        m, b, team, role, _ = k.split("/")
+        require(
+            set(item)
+            == ({"base", "step"} if team == "mixed" and role == "moon" else {"base"}),
+            "borrowed jump",
+        )
+        for arm, choices in item.items():
+            require(
+                set(choices) == {"usual", "short"}
+                and choices["usual"]["fork"] == choices["short"]["fork"],
+                "unmatched short patience",
+            )
+            for mode, v in choices.items():
+                v["ref"] = [
+                    reference[m, b, team, p, mode]["afterRelay"]
+                    for p in (("owl",) if team == "fixed" else ("rogue", "cleric"))
+                ]
+    results = {}
+    seen = set()
+    for row in table("workshop.csv"):
+        if row["policy"] == "short":
+            continue
+        name, layout, team = (
+            row["policy"],
+            row["layout"],
+            {"True": "ref", "False": "cleric"}[row["control"]],
+        )
+        k = (row["seed"], team, layout, row["plan"], name)
+        require(k not in seen, "duplicate workshop")
+        seen.add(k)
+        for room in (layout, "all"):
+            v = (
+                results.setdefault(name, {})
+                .setdefault(room, {})
+                .setdefault(team, {"n": 0})
+            )
+            v["n"] += 1
+            for n in ("disabled", "moved", "proof", "mage", "dead", "slots"):
+                v[n] = v.get(n, 0) + int(row[n])
+            expected = 42.5 * (
+                int(row["disabled"]) + int(row["moved"]) + int(row["proof"])
+            ) + 15 * int(row["mage"])
+            require(
+                expected == float(row["verified"]) and 0 <= expected <= 100,
+                "invalid workshop credit",
+            )
+            v["points"] = v.get("points", 0) + expected
+    require(
+        set(results)
+        == {"move-wounded", "move-usual", "move-short", "move-third", "usual"},
+        "missing workshop plan",
+    )
+    for profiles in results.values():
+        require(set(profiles) == {"all", "near", "apart"}, "missing position")
+        for room, teams in profiles.items():
+            require(
+                set(teams) == {"ref", "cleric"}
+                and all(
+                    v["n"] == (384 if room == "all" else 192) for v in teams.values()
+                ),
+                "incomplete teams",
+            )
+    return {"cove": out, "shop": results}

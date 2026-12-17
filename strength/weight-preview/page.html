@@ -131,7 +131,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #cove-compare th.name{min-width:7em}
 @media(max-width:850px){.cove-controls{grid-template-columns:repeat(2,minmax(0,1fr))}#cove-compare tbody th.name{background:var(--paper)}#cove-compare tbody tr[data-active] th.name{background:var(--tint)}}
 @media(max-width:540px){.cove-scope{display:block;margin:4px 0 0 20px}.cove-report{padding:12px}#cove-stats,#cove-outcomes{gap:6px}#cove-stats b,#cove-outcomes b{font-size:1.21rem}.cove-picks{display:grid;grid-template-columns:repeat(2,1fr)}.cove-controls select{font-size:.87rem;padding:.5em .25em}}
-#cove .cove-batch{font-size:1rem;margin:18px 0 8px}
+#cove .cove-batch,#retry-work .cove-batch{font-size:1rem;margin:18px 0 8px}
 #cove-archive[hidden],#cove-revision[hidden]{display:none}
 #cove-revision{padding:.8em 1em;border-left:3px solid var(--accent);background:var(--tint)}
 @media(max-width:540px){#cove-outcomes{grid-template-columns:1fr}#cove-outcomes b{display:inline;font-size:1.1rem;margin-left:.7em}}
@@ -174,7 +174,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <section class="panel" id="cove-panel">
 <details id="cove">
 <summary>海湾试验 · 谁能接回队友，谁能带回宝石？<span class="cove-scope">10 级 · 2D</span></summary>
-<p>每组保留同一批 64 个开场。先看侦察与接应。下方再看队员进了龙巢怎样取物。这里的选项不改动正式榜单。</p>
+<p>每组使用同一批 64 个开场，包含没有到达龙巢的队伍。先看可否继续尝试，再看先前的分段对照。这里的选项不改动正式榜单。</p>
 <div class="cove-controls">
 <label>同行队伍<select id="cove-team"><option value="fixed">固定诗人队</option><option value="mixed">混合队</option></select></label>
 <label>评测席<select id="cove-role"><option value="druid">德鲁伊</option><option value="moon">月亮结社</option></select></label>
@@ -183,7 +183,14 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <label>斜格<select id="cove-grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
 </div>
 <p id="cove-mission" class="fine"></p>
-<h3 class="cove-batch">B12 遇袭后，侦察者还能把方位带回来吗？</h3>
+<section aria-labelledby="cove-patience-title">
+<h3 class="cove-batch" id="cove-patience-title">出发前没藏好，再试一次有用吗？</h3>
+<p class="fine">两次都没藏好时，短耐心组停止这次潜入。常规组只在知道自己失败、机会还在且来得及时再试，第一次藏好就走。每次都花动作。两组返程按同一会合时限处理。</p>
+<div id="cove-patience" class="cove-modes" aria-live="polite"></div>
+<p id="cove-standin" class="fine"></p>
+<p class="fine">次数只代表已确认装回两颗宝石。未完成的其他救援路线仍待核对。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-retry.md">查看逐场核验和另六道题</a></p>
+</section>
+<h3 class="cove-batch">先前的单项对照 · B12 遇袭后，能把方位带回来吗？</h3>
 <div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
 <strong>常规合作 · 受伤后按已知情况决定是否再次变形、求援或撤回</strong>
 <div id="cove-outcomes"></div>
@@ -203,7 +210,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine">每种做法都从同一批 64 个开场开始，没能抵达的也算在内。不能把同一个开场里不同路线的好结果相加。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-recognition.md">查看取物与撤离记录</a></p>
 </section>
 <section id="cove-spot" hidden aria-labelledby="cove-position-title">
-<h3 class="cove-batch" id="cove-position-title">混合队 · 看得见宝堆，认得出宝石吗？</h3>
+<h3 class="cove-batch" id="cove-position-title">先前的单项对照 · 看得见宝堆，认得出宝石吗？</h3>
 <p id="cove-look" class="fine"></p>
 <p class="fine" id="cove-cutoff"></p>
 <div id="cove-positions" class="cove-modes" aria-live="polite"></div>
@@ -233,6 +240,28 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine" id="cove-limit"></p>
 <p class="fine"><a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-16-tabletop.md">开场记录与裁定依据</a> · 两批开场分别展示，切换团风不会更改正式评分。</p>
 </details>
+</details>
+</section>
+<section class="panel" id="retry-work">
+<details id="workshop">
+<summary>魔像工坊 · 继续施法还是撤离？<span class="cove-scope">17 级 · 4D</span></summary>
+<p>五轮内，停掉一根法柱和打通全队退路各占 42.5 分，限制本体行动占 15 分。选一种事先约定的做法，两队各用自己的行动和法术位。生还另列，不改榜单。</p>
+<div class="row">
+<label>重试办法 <select id="work-limit">
+<option value="move-wounded">生命值过半才再试</option>
+<option value="move-short">每人最多两次</option>
+<option value="move-third">每人最多三次</option>
+<option value="move-usual">允许试到第四轮</option>
+<option value="usual">允许试到第四轮，停柱后稍晚走</option>
+</select></label>
+<label>牧师或替补的位置 <select id="work-room">
+<option value="all">两种站位合看</option><option value="near">13 室 · 与法柱同室</option><option value="apart">11c 室 · 与本体同室</option>
+</select></label>
+</div>
+<p id="work-plan" class="fine"></p>
+<div id="work-teams" class="cove-modes" aria-live="polite"></div>
+<p id="work-diff" class="cove-report"></p>
+<p class="fine">96 个开场分别运行两种救助顺序。两处房间不能直接共享战况。额外证明的退路只在同一时刻确实能带齐四人、保留其他任务成果时计一次，不能用来改写实际伤亡或消耗。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/retry.md">试验条件和复算步骤</a></p>
 </details>
 </section>
 <section class="panel" id="classpanel">

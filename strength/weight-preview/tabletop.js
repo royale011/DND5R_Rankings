@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary, scout, courier, recognition, threshold, placement } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout, courier, recognition, threshold, placement, retry } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -215,7 +215,7 @@
         '余下 25 尺，先花动作查看。没看清也要用掉动作，下回合再靠近比对。') +
       '格心是主要条件。角色事前不知道宝石在格子里的位置。');
     put('cutoff', first.limited
-      ? '去程已有 ' + first.limited + ' 次因两次没藏好就停止观察。这些开场仍在分母里。实际还有没有机会，需要从出发时再查。'
+      ? '旧对照在去程两次没藏好后停止观察，共 ' + first.limited + ' 次。继续尝试的结果见上方。'
       : '这批开场没有在去程触及两次躲藏的观察上限。');
     for (const [id, title] of [['center','格心'], ['edge','靠近能看见的一角'], ['in','格心 · 月光飞步到宝堆'], ['out','格心 · 取到后用月光飞步']]) {
       const x = cases[id];
@@ -235,6 +235,56 @@
       panel.append(card);
     }
   }
+  function reportCard(panel, title, result, ...lines) {
+    const item=document.createElement('article');
+    for (const [tag, text] of [['b', title], ['strong', result], ...lines.map(s=>['p',s])]) {
+      const node=document.createElement(tag);
+      node.textContent=text;
+      item.append(node);
+    }
+    panel.append(item);
+  }
+  function showRetry(path, fixed) {
+    const sets=retry.cove[path];
+    const board=el('patience');
+    board.replaceChildren();
+    for (const [label,title] of [['usual','有时间就继续'],['short','最多试两次']]) {
+      const x=sets.base[label];
+      const parts=['带回第一颗 '+x.first+' 次，进入龙巢 '+x.reached+' 次。'];
+      if(sets.step) parts.push('允许月光飞步时，装回 '+sets.step[label].afterRelay+' 次。');
+      parts.push('去程和返程重试躲藏合计用了 '+x.extraSeconds+' 秒。');
+      reportCard(board,title,'装回两颗 '+x.afterRelay+' / 64',...parts);
+    }
+    const a=sets.base.usual,b=sets.base.short;
+    const ref=fixed ? '由诗人侦察的替补队分别装回 '+a.ref[0]+' 和 '+b.ref[0]+' 次。'
+      : '替补队派向导时分别装回 '+a.ref[0]+' 和 '+b.ref[0]+' 次，派护卫时分别装回 '+a.ref[1]+' 和 '+b.ref[1]+' 次。';
+    put('standin','去程有 '+a.fork+' 次需要第三次尝试。按常规组、短耐心组的顺序，'+ref);
+  }
+
+  function workshop() {
+    const pick=id=>document.getElementById('work-'+id);
+    const policy=pick('limit').value;
+    const teams=retry.shop[policy][pick('room').value];
+    const board=pick('teams');
+    board.replaceChildren();
+    pick('plan').textContent=policy==='usual'
+      ? '前三轮自己停柱后等下回合再走。第四轮施法后就走。'
+      : '听到柱子停响，能动就走。第四轮是最后的施法机会。'+
+        (policy==='move-wounded'?'每人首次仍能尝试，之后只在生命值高于上限一半时重试。':'');
+    for(const [k,name]of [['cleric','牧师队'],['ref','普通替补队']]){
+      const x=teams[k];
+      const detail='停柱 '+x.disabled+' 次，限制本体 '+x.mage+' 次。';
+      const move='四人按时撤出 '+x.moved+' 次'+(x.proof?'，另证实有退路 '+x.proof+' 次。':'。');
+      reportCard(board,name,(x.points/x.n).toFixed(2)+' 分',detail,move,
+        '共 '+x.n+' 条路线，队员死亡 '+x.dead+' 人次，解除魔法实付 '+x.slots+' 个法术位。');
+    }
+    if(pick('room').value==='apart')pick('plan').textContent += ' 这一组由 11c 的游荡者负责攻击本体。牧师在这里没有参与停柱，其他分工尚待验证。';
+    const diff=teams.cleric.points/teams.cleric.n-teams.ref.points/teams.ref.n;
+    pick('diff').textContent='在这组条件下，牧师队相对替补队的任务均分差为 '+(diff>0?'+':'')+diff.toFixed(2)+' 分。';
+  }
+  for(const name of ['work-room','work-limit']) document.getElementById(name).addEventListener('change',workshop);
+  workshop();
+
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
     const group = groups[[grid, sample, team, role, plan].join('/')];
@@ -249,6 +299,7 @@
         : '混合队由护卫接应。换成普通替补后，全队没有任意门。接应、直接取物分别测量。',
     );
     const path = [grid, sample, team, role, plan].join('/');
+    showRetry(path, fixed);
     showScout(path, fixed);
     showPlans(path, fixed);
     showPlacement(path, fixed);
