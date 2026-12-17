@@ -151,6 +151,7 @@ KEYS = (
     | set(MASKS)
     | set(EVENTS)
     | {
+        "pursuit/pairs",
         "outpost/pairs",
         "escape/pairs",
         "survival-pairs/cases",
@@ -346,6 +347,41 @@ def load(key, rows):
                 b,
                 (r["goals"], r["refGoals"]),
             )
+    elif key == "pursuit/pairs":
+        from . import pursuit_support, pursuit_trials
+        from .margin_review import bounded
+
+        plans = set(pursuit_trials.schedule()) | set(pursuit_support.schedule())
+        for r in rows:
+            name, g, m, opt = (r[z] for z in ("class", "gate", "method", "condition"))
+            panel, seed = int(r["panel"]), int(r["seed"])
+            require(
+                name != "Ref"
+                and (name, g, m, opt) in plans
+                and ("Ref", g, m, opt) in plans
+                and r["grid"] in ("square", "alternating")
+                and panel in (1, 2)
+                and r["measure"] in ("actual", "verified", "rally", "next"),
+                "unpaired pursuit",
+            )
+            start = pursuit_trials.gate.STARTS[panel - 1]
+            require(start <= seed < start + pursuit_trials.field.N, "different opening")
+            ctx = Context("4D", name, r["measure"], r["grid"], r["panel"], "pursuit")
+            arms = (
+                ("start", "two" if g == "after" else g),
+                ("timer", "breach" if g == "after" else "first"),
+                ("extraction", m),
+                ("pursuit", "stay" if opt == "hold" else "follow"),
+                ("door", "wide" if opt == "wide" else "narrow"),
+                ("opening", "rear" if opt == "last" else "first"),
+                ("entrance", "east" if opt == "east" else "west"),
+                ("deploy", "ethereal" if opt == "veil" else "invisible"),
+                ("movement", "disengage" if opt in ("step", "reserve") else "dash"),
+                ("reserve", "yes" if opt == "reserve" else "no"),
+                ("sound", opt if opt in ("normal", "clash", "hush") else "watch"),
+            )
+            one, two = r["goals"], r["refGoals"]
+            cells.add(ctx, arms, seed, bounded(one), bounded(two), (one, two))
     elif key == "outpost/pairs":
         from .margin_review import bounded
         from .outpost_entry import STARTS as doors

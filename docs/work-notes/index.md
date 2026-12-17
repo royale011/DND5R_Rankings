@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [4D 工坊里，谁能摆脱追兵](2026-12-18-pursuit.md)更正铁魔像体型，核对五轮起点、增援和乘客分工。[切换入口、时点和队员](../weight-preview/pursuit.html)。
+
 - [从外围走到工坊，两路怎样计时和撤出](2026-12-17-outpost.md)核对守卫、暗门、分路安全和后续接应。可在[离线页](../weight-preview/workshop.html)切换队员与起算点。
 
 - [队伍均分和职业净增为何反着走](2026-12-17-coordination.md)核对历次反向变化、工坊联络、暗门与两种撤离目标。可直接[切换两队的做法](../weight-preview/changes.html)。
