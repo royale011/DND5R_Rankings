@@ -111,6 +111,7 @@ def compact(data):
 
 def page(data):
     from .table_preview import dataset as table_observations
+    from .signs_preview import dataset as sign_observations
     raw=compact(data)
     packed=gzip.compress(raw,compresslevel=9,mtime=0)
     # The gzip OS byte differs between Python/zlib platforms but does not describe the data.
@@ -118,6 +119,8 @@ def page(data):
     out=(ASSETS/'page.html').read_text('utf8')
     for token,value in (
         ('@@COVEJSON@@',compact(table_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@SIGNDATA@@',compact(sign_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@SIGNUI@@',(ASSETS/'signs.js').read_text('utf8')),
         ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),
         ('@@ENGINE@@',(ASSETS/'engine.js').read_text('utf8')),
         ('@@UI@@',(ASSETS/'ui.js').read_text('utf8')),

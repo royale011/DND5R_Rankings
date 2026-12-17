@@ -142,6 +142,10 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 .cove-modes strong{font-size:1.24rem;color:var(--accent);display:block;margin:6px 0}
 .cove-modes p{font-size:.9rem;margin:4px 0}
 @media(max-width:670px){.cove-modes{grid-template-columns:1fr}}
+#spell-info .cove-controls{grid-template-columns:repeat(2,minmax(0,1fr));max-width:38em}
+#sign-teams{margin:12px 0}
+#sign-diff{margin-bottom:10px}
+@media(max-width:540px){#spell-info .cove-controls{grid-template-columns:1fr}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -264,6 +268,27 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine">96 个开场分别运行两种救助顺序。两处房间不能直接共享战况。额外证明的退路只在同一时刻确实能带齐四人、保留其他任务成果时计一次，不能用来改写实际伤亡或消耗。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/retry.md">试验条件和复算步骤</a></p>
 </details>
 </section>
+<section class="panel" id="spell-info">
+<details id="disclosure">
+<summary>魔像工坊 · 报出攻击总值，护盾术能省多少？<span class="cove-scope">信息共享 · 17 级 · 4D</span></summary>
+<p class="fine">法师听到“命中”就要决定是否用护盾术。有的桌还会告知攻击总值和是否重击，让玩家看出这一次能不能挡住。两种桌都看不到后续伤害，也不提前向敌人透露法术名和目标。</p>
+<div class="cove-controls">
+<label>替换第二名队员<select id="sign-seat">
+<option value="Cleric">牧师</option><option value="Paladin">圣武士</option><option value="Wizard">法师</option><option value="Fighter">战士</option><option value="Barbarian">野蛮人</option>
+</select></label>
+<label>敌人如何用反应<select id="sign-style">
+<option value="guard">挥剑后先留着反应</option><option value="first">有机会就反制</option><option value="triage">猜对方要救人就放过</option>
+</select></label>
+</div>
+<p id="sign-tactic" class="fine"></p>
+<div aria-live="polite" aria-atomic="true">
+<div id="sign-teams" class="cove-modes"></div>
+<p id="sign-diff" class="cove-report"></p>
+</div>
+<p class="fine">同一批 128 个开场。法师和魔契师在法柱旁，游荡者在另一间房。第二个位置和两名施法者一起行动，对照队在这个位置放普通替补。选法师时队里有两名法师，分别付费。</p>
+<p class="fine">每个开场都算进分母。任务满分 100，停柱和撤回各占 42.5，压制本体占 15。生还分别看第二名队员和其余三人的平均值。这里的选择只影响这组对照，正式分和下方榜单不变。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/spell-notice.md">规则与复算步骤</a></p>
+</details>
+</section>
 <section class="panel" id="classpanel">
 <details id="classoverview"><summary>带子职的职业概览 <span id="overviewhint" class="fine"></span></summary>
 <p class="fine">先看选定子职后，这个职业有哪些表现不同的选择。每个子职用完整人物的现有综合分；中位数表示这组选项居中的分数，偶数项取中间两分的平均。最低到最高分显示选项的差距。这些统计量不另授档位，设计质量请读各篇评测。</p>
@@ -302,4 +327,6 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script>@@UI@@</script>
 <script type="application/json" id="cove-data">@@COVEJSON@@</script>
 <script>@@COVEUI@@</script>
+<script type="application/json" id="sign-data">@@SIGNDATA@@</script>
+<script>@@SIGNUI@@</script>
 </html>

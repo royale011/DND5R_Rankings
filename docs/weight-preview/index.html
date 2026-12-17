@@ -142,6 +142,10 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 .cove-modes strong{font-size:1.24rem;color:var(--accent);display:block;margin:6px 0}
 .cove-modes p{font-size:.9rem;margin:4px 0}
 @media(max-width:670px){.cove-modes{grid-template-columns:1fr}}
+#spell-info .cove-controls{grid-template-columns:repeat(2,minmax(0,1fr));max-width:38em}
+#sign-teams{margin:12px 0}
+#sign-diff{margin-bottom:10px}
+@media(max-width:540px){#spell-info .cove-controls{grid-template-columns:1fr}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -262,6 +266,27 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <div id="work-teams" class="cove-modes" aria-live="polite"></div>
 <p id="work-diff" class="cove-report"></p>
 <p class="fine">96 个开场分别运行两种救助顺序。两处房间不能直接共享战况。额外证明的退路只在同一时刻确实能带齐四人、保留其他任务成果时计一次，不能用来改写实际伤亡或消耗。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/retry.md">试验条件和复算步骤</a></p>
+</details>
+</section>
+<section class="panel" id="spell-info">
+<details id="disclosure">
+<summary>魔像工坊 · 报出攻击总值，护盾术能省多少？<span class="cove-scope">信息共享 · 17 级 · 4D</span></summary>
+<p class="fine">法师听到“命中”就要决定是否用护盾术。有的桌还会告知攻击总值和是否重击，让玩家看出这一次能不能挡住。两种桌都看不到后续伤害，也不提前向敌人透露法术名和目标。</p>
+<div class="cove-controls">
+<label>替换第二名队员<select id="sign-seat">
+<option value="Cleric">牧师</option><option value="Paladin">圣武士</option><option value="Wizard">法师</option><option value="Fighter">战士</option><option value="Barbarian">野蛮人</option>
+</select></label>
+<label>敌人如何用反应<select id="sign-style">
+<option value="guard">挥剑后先留着反应</option><option value="first">有机会就反制</option><option value="triage">猜对方要救人就放过</option>
+</select></label>
+</div>
+<p id="sign-tactic" class="fine"></p>
+<div aria-live="polite" aria-atomic="true">
+<div id="sign-teams" class="cove-modes"></div>
+<p id="sign-diff" class="cove-report"></p>
+</div>
+<p class="fine">同一批 128 个开场。法师和魔契师在法柱旁，游荡者在另一间房。第二个位置和两名施法者一起行动，对照队在这个位置放普通替补。选法师时队里有两名法师，分别付费。</p>
+<p class="fine">每个开场都算进分母。任务满分 100，停柱和撤回各占 42.5，压制本体占 15。生还分别看第二名队员和其余三人的平均值。这里的选择只影响这组对照，正式分和下方榜单不变。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/strength/adventure/spell-notice.md">规则与复算步骤</a></p>
 </details>
 </section>
 <section class="panel" id="classpanel">
@@ -1357,6 +1382,52 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
   }
   for (const field of fields) el(field).addEventListener('change', draw);
   draw();
+})();
+</script>
+<script type="application/json" id="sign-data">{"Barbarian":{"first":{"announced":{"team":{"score":85.351562,"shield":103,"spent":23,"stops":114,"home":124,"body":54},"ref":{"score":82.03125,"shield":103,"spent":23,"stops":114,"home":114,"body":54},"net":3.320312,"own":0.0,"peers":2.604167},"hit":{"team":{"score":86.660156,"shield":199,"spent":44,"stops":120,"home":123,"body":51},"ref":{"score":83.671875,"shield":199,"spent":44,"stops":120,"home":114,"body":51},"net":2.988281,"own":0.0,"peers":2.34375}},"guard":{"announced":{"team":{"score":84.140625,"shield":109,"spent":109,"stops":109,"home":125,"body":55},"ref":{"score":83.476562,"shield":109,"spent":109,"stops":109,"home":123,"body":55},"net":0.664062,"own":0.0,"peers":0.520833},"hit":{"team":{"score":84.140625,"shield":229,"spent":229,"stops":109,"home":125,"body":55},"ref":{"score":83.476562,"shield":229,"spent":229,"stops":109,"home":123,"body":55},"net":0.664062,"own":0.0,"peers":0.520833}},"triage":{"announced":{"team":{"score":81.445312,"shield":109,"spent":109,"stops":103,"home":125,"body":49},"ref":{"score":80.117188,"shield":109,"spent":109,"stops":103,"home":121,"body":49},"net":1.328125,"own":0.0,"peers":0.78125},"hit":{"team":{"score":81.445312,"shield":233,"spent":233,"stops":103,"home":125,"body":49},"ref":{"score":80.117188,"shield":233,"spent":233,"stops":103,"home":121,"body":49},"net":1.328125,"own":0.0,"peers":0.78125}}},"Cleric":{"first":{"announced":{"team":{"score":85.957031,"shield":86,"spent":20,"stops":124,"home":119,"body":45},"ref":{"score":82.03125,"shield":103,"spent":23,"stops":114,"home":114,"body":54},"net":3.925781,"own":0.0,"peers":1.302083},"hit":{"team":{"score":87.597656,"shield":180,"spent":43,"stops":126,"home":123,"body":42},"ref":{"score":83.671875,"shield":199,"spent":44,"stops":120,"home":114,"body":51},"net":3.925781,"own":0.0,"peers":2.34375}},"guard":{"announced":{"team":{"score":87.65625,"shield":89,"spent":89,"stops":125,"home":121,"body":51},"ref":{"score":83.476562,"shield":109,"spent":109,"stops":109,"home":123,"body":55},"net":4.179688,"own":0.0,"peers":-0.520833},"hit":{"team":{"score":87.65625,"shield":191,"spent":191,"stops":125,"home":121,"body":51},"ref":{"score":83.476562,"shield":229,"spent":229,"stops":109,"home":123,"body":55},"net":4.179688,"own":0.0,"peers":-0.520833}},"triage":{"announced":{"team":{"score":87.421875,"shield":92,"spent":92,"stops":123,"home":123,"body":49},"ref":{"score":80.117188,"shield":109,"spent":109,"stops":103,"home":121,"body":49},"net":7.304688,"own":0.0,"peers":0.520833},"hit":{"team":{"score":87.421875,"shield":196,"spent":196,"stops":123,"home":123,"body":49},"ref":{"score":80.117188,"shield":233,"spent":233,"stops":103,"home":121,"body":49},"net":7.304688,"own":0.0,"peers":0.520833}}},"Fighter":{"first":{"announced":{"team":{"score":85.351562,"shield":103,"spent":23,"stops":114,"home":124,"body":54},"ref":{"score":82.03125,"shield":103,"spent":23,"stops":114,"home":114,"body":54},"net":3.320312,"own":0.0,"peers":2.604167},"hit":{"team":{"score":86.660156,"shield":199,"spent":44,"stops":120,"home":123,"body":51},"ref":{"score":83.671875,"shield":199,"spent":44,"stops":120,"home":114,"body":51},"net":2.988281,"own":0.0,"peers":2.34375}},"guard":{"announced":{"team":{"score":84.140625,"shield":109,"spent":109,"stops":109,"home":125,"body":55},"ref":{"score":83.476562,"shield":109,"spent":109,"stops":109,"home":123,"body":55},"net":0.664062,"own":0.0,"peers":0.520833},"hit":{"team":{"score":84.140625,"shield":229,"spent":229,"stops":109,"home":125,"body":55},"ref":{"score":83.476562,"shield":229,"spent":229,"stops":109,"home":123,"body":55},"net":0.664062,"own":0.0,"peers":0.520833}},"triage":{"announced":{"team":{"score":81.113281,"shield":109,"spent":109,"stops":103,"home":124,"body":49},"ref":{"score":80.117188,"shield":109,"spent":109,"stops":103,"home":121,"body":49},"net":0.996094,"own":0.0,"peers":0.78125},"hit":{"team":{"score":81.113281,"shield":233,"spent":233,"stops":103,"home":124,"body":49},"ref":{"score":80.117188,"shield":233,"spent":233,"stops":103,"home":121,"body":49},"net":0.996094,"own":0.0,"peers":0.78125}}},"Paladin":{"first":{"announced":{"team":{"score":83.515625,"shield":77,"spent":40,"stops":126,"home":110,"body":44},"ref":{"score":82.03125,"shield":103,"spent":23,"stops":114,"home":114,"body":54},"net":1.484375,"own":0.0,"peers":-1.041667},"hit":{"team":{"score":83.261719,"shield":162,"spent":79,"stops":126,"home":111,"body":39},"ref":{"score":83.671875,"shield":199,"spent":44,"stops":120,"home":114,"body":51},"net":-0.410156,"own":0.0,"peers":-0.78125}},"guard":{"announced":{"team":{"score":84.296875,"shield":78,"spent":78,"stops":125,"home":113,"body":45},"ref":{"score":83.476562,"shield":109,"spent":109,"stops":109,"home":123,"body":55},"net":0.820312,"own":0.0,"peers":-2.604167},"hit":{"team":{"score":84.296875,"shield":173,"spent":173,"stops":125,"home":113,"body":45},"ref":{"score":83.476562,"shield":229,"spent":229,"stops":109,"home":123,"body":55},"net":0.820312,"own":0.0,"peers":-2.604167}},"triage":{"announced":{"team":{"score":84.296875,"shield":78,"spent":78,"stops":125,"home":113,"body":45},"ref":{"score":80.117188,"shield":109,"spent":109,"stops":103,"home":121,"body":49},"net":4.179688,"own":0.0,"peers":-2.083333},"hit":{"team":{"score":84.296875,"shield":171,"spent":171,"stops":125,"home":113,"body":45},"ref":{"score":80.117188,"shield":233,"spent":233,"stops":103,"home":121,"body":49},"net":4.179688,"own":0.0,"peers":-2.083333}}},"Wizard":{"first":{"announced":{"team":{"score":85.742188,"shield":117,"spent":51,"stops":125,"home":117,"body":46},"ref":{"score":82.03125,"shield":103,"spent":23,"stops":114,"home":114,"body":54},"net":3.710938,"own":0.0,"peers":0.78125},"hit":{"team":{"score":85.9375,"shield":243,"spent":106,"stops":126,"home":118,"body":42},"ref":{"score":83.671875,"shield":199,"spent":44,"stops":120,"home":114,"body":51},"net":2.265625,"own":0.0,"peers":1.041667}},"guard":{"announced":{"team":{"score":87.65625,"shield":132,"spent":132,"stops":125,"home":121,"body":51},"ref":{"score":83.476562,"shield":109,"spent":109,"stops":109,"home":123,"body":55},"net":4.179688,"own":0.0,"peers":-0.520833},"hit":{"team":{"score":87.65625,"shield":296,"spent":296,"stops":125,"home":121,"body":51},"ref":{"score":83.476562,"shield":229,"spent":229,"stops":109,"home":123,"body":55},"net":4.179688,"own":0.0,"peers":-0.520833}},"triage":{"announced":{"team":{"score":86.09375,"shield":129,"spent":129,"stops":123,"home":119,"body":49},"ref":{"score":80.117188,"shield":109,"spent":109,"stops":103,"home":121,"body":49},"net":5.976562,"own":0.0,"peers":-0.520833},"hit":{"team":{"score":86.09375,"shield":290,"spent":290,"stops":123,"home":119,"body":49},"ref":{"score":80.117188,"shield":233,"spent":233,"stops":103,"home":121,"body":49},"net":5.976562,"own":0.0,"peers":-0.520833}}}}</script>
+<script>(() => {
+  const get = id => document.getElementById(id);
+  const trials = JSON.parse(get('sign-data').textContent);
+  const seat = get('sign-seat');
+  const style = get('sign-style');
+  const decimal = n => n.toFixed(2);
+  const delta = n => (n > 0 ? '+' : '') + decimal(n);
+  const text = (tag, value) => {
+    const el = document.createElement(tag);
+    el.textContent = value;
+    return el;
+  };
+  function card(title, row) {
+    const node = document.createElement('article');
+    const {team, ref, net, own, peers} = row;
+    node.append(
+      text('b', title),
+      text('strong', '任务净增 ' + delta(net) + ' 分'),
+      text('p', '评测队 ' + decimal(team.score) + ' 分，替补队 ' + decimal(ref.score) + ' 分。'),
+      text('p', '评测队停柱 ' + team.stops + ' 次，四人撤回 ' + team.home + ' 次，压制本体 ' + team.body + ' 次。'),
+      text('p', '护盾术尝试 ' + team.shield + ' 次，实付 ' + team.spent + ' 个法术位。替补队尝试 ' + ref.shield + ' 次，实付 ' + ref.spent + ' 个。'),
+      text('p', '与替补队相比，本人生还率 ' + delta(own) + ' 个百分点，队友平均 ' + delta(peers) + ' 个百分点。')
+    );
+    return node;
+  }
+  function render() {
+    const {hit, announced} = trials[seat.value][style.value];
+    const facts = {
+      guard:'敌人看到挥剑命中后紧接着有人施法，先不反制。遇到其他符合条件的施法就出手。',
+      first:'敌人看见符合条件的施法就反制，可能轮到真正威胁法柱的施法时已用掉反应。',
+      triage:'敌人也会在挥剑后保留反应。若另有明显伤者和仍能行动的对手，它会猜这次是救人，可能猜错。'
+    };
+    get('sign-tactic').textContent = facts[style.value];
+    get('sign-teams').replaceChildren(card('只报命中',hit),card('公开总值与重击',announced));
+    const saved = hit.team.spent - announced.team.spent;
+    const gap = announced.net - hit.net;
+    const cost = saved === 0 ? '花费的法术位总数相同' :
+      (saved > 0 ? '少用 ' : '多用 ') + Math.abs(saved) + ' 个法术位';
+    get('sign-diff').textContent = '公布总值和重击后，128 场里评测队为护盾术' + cost +
+      (gap === 0 ? '，任务净增不变。' : '，任务净增的变化为 ' + delta(gap) + ' 分。');
+  }
+  for (const control of [seat,style]) control.addEventListener('change',render);
+  render();
 })();
 </script>
 </html>
