@@ -62,6 +62,11 @@ def read(a, b=None, unit=1):
     return lo, hi
 
 
+def bounded(text):
+    require(len(text) == 3 and set(text) <= {"Y", "-", "?"}, "bad objective bounds")
+    return mask(text.replace("?", "-"))[0], mask(text.replace("?", "Y"))[0]
+
+
 def mask(text):
     require(len(text) == 3 and set(text) <= {"Y", "-"}, "bad objective mask")
     score = sum(w for x, w in zip(text, (85, 85, 30), strict=True) if x == "Y")
@@ -106,9 +111,12 @@ class Cells:
             for side, tag, score in zip(
                 ("team", "ref"), components, (own, ref), strict=True
             ):
-                require(mask(tag) == score, "unearned objective credit")
+                require(bounded(tag) == score, "unearned objective credit")
                 for goal, flag in zip(("Pillar", "Exit", "Body"), tag, strict=True):
                     self.goals[ctx, tuple(arms)][side + goal] += flag == "Y"
+                    self.goals[ctx, tuple(arms)][side + goal + "Possible"] += (
+                        flag != "-"
+                    )
         group[seed] = (*own, *ref)
 
 
@@ -219,21 +227,28 @@ def comparisons(source, cells):
                 )
             }
             if ctx.day == "4D":
+                intervals = {}
                 for k in contributions:
-                    contributions[k] = (
-                        cells.goals[ctx, finish][k] - cells.goals[ctx, start][k]
-                    )
-                for k in ("team", "ref"):
-                    value = (
-                        85 * (contributions[k + "Pillar"] + contributions[k + "Exit"])
-                        + 30 * contributions[k + "Body"]
-                    )
-                    require(
-                        fmt(value, sizes["n"])
-                        == sizes[k + "ChangeLow"]
-                        == sizes[k + "ChangeHigh"],
-                        "attribution failure",
-                    )
+                    current = cells.goals[ctx, finish]
+                    prior = cells.goals[ctx, start]
+                    lo = current[k] - prior[k + "Possible"]
+                    hi = current[k + "Possible"] - prior[k]
+                    intervals[k] = (lo, hi)
+                    contributions[k] = lo if lo == hi else f"{lo}..{hi}"
+                for side in ("team", "ref"):
+                    for index, suffix in enumerate(("Low", "High")):
+                        value = sum(
+                            weight * intervals[side + name][index]
+                            for name, weight in [
+                                ("Pillar", 85),
+                                ("Exit", 85),
+                                ("Body", 30),
+                            ]
+                        )
+                        require(
+                            fmt(value, sizes["n"]) == sizes[side + "Change" + suffix],
+                            "attribution failure",
+                        )
             yield {
                 "source": source,
                 **vars(ctx),
@@ -248,6 +263,15 @@ def comparisons(source, cells):
 
 
 BASELINES = {
+    "start": ("now",),
+    "timer": ("first",),
+    "payer": ("warlock",),
+    "guards": ("block",),
+    "web": ("bow",),
+    "cover": ("none",),
+    "warning": ("quiet",),
+    "attempts": ("usual",),
+    "identification": ("portrait",),
     "exitMode": ("old",),
     "action": ("direct", "hunch"),
     "plan": ("respond", "base", "quiet", "plain"),

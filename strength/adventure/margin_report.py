@@ -18,7 +18,7 @@ from .live_pilot import ROOT, sha, write
 from .validation import encode
 
 EVIDENCE = ROOT / "docs/work-notes/adventure-policy-evidence"
-PUBLIC = EVIDENCE / "margin-20261217"
+PUBLIC = EVIDENCE / "margin-outpost-20261217"
 HERE = Path(__file__).parent
 ARCHIVE = "signs/4a-teams"
 COLUMNS = audit.LABELS
@@ -87,7 +87,7 @@ def catalog(inputs):
             tag = "probability"
         elif key in sources.KEYS or key == ARCHIVE:
             tag = "paired"
-        elif key.startswith(("coord/", "escape/")):
+        elif key.startswith(("coord/", "escape/", "outpost/")):
             tag = "derived"
         elif {"seed", "reference"} <= header or (
             "seed" in header
@@ -127,7 +127,7 @@ def audit_table(inputs):
                 "legacy"
                 if key in sources.ARCHIVE
                 else "current-study"
-                if key in ("coord/pairs", "escape/pairs")
+                if key == "outpost/pairs"
                 else "historical"
             )
             name = (level, key, r["day"], r["measure"], r["grid"], r["axis"])
@@ -135,6 +135,13 @@ def audit_table(inputs):
             if r["direction"].startswith("opposite"):
                 opposites.append(list(r.values()))
                 if r["day"] == "4D":
+                    if any(
+                        ".." in str(r[p + k])
+                        for p in ("team", "ref")
+                        for k in ("Pillar", "Exit", "Body")
+                    ):
+                        reasons[name]["interval"] += 1
+                        continue
                     contributions = {
                         tag: number * (r["team" + tag] - r["ref" + tag])
                         for tag, number in [("Pillar", 85), ("Exit", 85), ("Body", 30)]
@@ -165,6 +172,7 @@ def audit_table(inputs):
             "exit",
             "body",
             "shared",
+            "unfixedAttribution",
         ]
     ]
     for key, c in sorted(tally.items()):
@@ -177,6 +185,7 @@ def audit_table(inputs):
                 *[c[v] for v in COLUMNS],
                 *[reason[t] for t in ("Pillar", "Exit", "Body")],
                 sum(v for tag, v in reason.items() if "+" in tag),
+                reason["interval"],
             ]
         )
     totals = {

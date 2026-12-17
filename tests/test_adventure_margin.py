@@ -137,5 +137,8 @@ class Margins(unittest.TestCase):
             self.assertLess(F(r["teamChangeHigh"]) * F(r["netChangeHigh"]), 0)
             if r["day"] == "4D":
                 self.assertEqual(
-                    F(r["teamChangeLow"]) - F(r["refChangeLow"]), F(r["netChangeLow"])
+                    F(r["teamChangeLow"]) - F(r["refChangeHigh"]), F(r["netChangeLow"])
+                )
+                self.assertEqual(
+                    F(r["teamChangeHigh"]) - F(r["refChangeLow"]), F(r["netChangeHigh"])
                 )

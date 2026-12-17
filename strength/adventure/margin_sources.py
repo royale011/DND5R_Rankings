@@ -151,6 +151,7 @@ KEYS = (
     | set(MASKS)
     | set(EVENTS)
     | {
+        "outpost/pairs",
         "escape/pairs",
         "survival-pairs/cases",
         "frontier-town/cases",
@@ -345,6 +346,73 @@ def load(key, rows):
                 b,
                 (r["goals"], r["refGoals"]),
             )
+    elif key == "outpost/pairs":
+        from .margin_review import bounded
+        from .outpost_entry import STARTS as doors
+        from .outpost_trials import STARTS as routes
+        from .outpost_trials import N
+
+        for r in rows:
+            require(
+                r["measure"] in ("boundary", "rally", "local")
+                and r["batch"] in ("route", "door"),
+                "wrong task",
+            )
+            if r["plan"] == "held" and r["measure"] != "rally":
+                # These are the very same outcomes as 'two'. Reusing them
+                # would count the same uncertainty in two opposite directions.
+                cells.excluded["unchanged-local-history"] += 1
+                continue
+            panel = int(r["panel"])
+            seed = int(r["seed"])
+            require(panel in (1, 2), "unknown group")
+            start = (doors if r["batch"] == "door" else routes)[panel - 1]
+            require(start <= seed < start + N, "foreign opening")
+            ctx = Context(
+                "4D", r["class"], r["measure"], r["grid"], r["panel"], r["batch"]
+            )
+            # Changing the deadline does not also change the opening.
+            # An evasive defender and an allied Web are two separate choices.
+            arm = r["approach"]
+            require(
+                arm
+                in (
+                    "normal",
+                    "wizard",
+                    "web",
+                    "evasive",
+                    "blind",
+                    "noise",
+                    "brief",
+                    "narrow",
+                    "name",
+                ),
+                "undocumented condition",
+            )
+            arms = (
+                ("start", "two" if r["plan"] in ("after", "held") else r["plan"]),
+                (
+                    "timer",
+                    {"held": "frozen", "after": "breach"}.get(r["plan"], "first"),
+                ),
+                ("opening", r["order"]),
+                ("payer", "wizard" if arm == "wizard" else "warlock"),
+                (
+                    "guards",
+                    "dodge"
+                    if arm in ("web", "evasive")
+                    else "withdraw"
+                    if arm == "blind"
+                    else "block",
+                ),
+                ("web", "adapt" if arm == "web" else "bow"),
+                ("cover", "half" if arm == "narrow" else "none"),
+                ("warning", "loud" if arm == "noise" else "quiet"),
+                ("attempts", "once" if arm == "brief" else "usual"),
+                ("identification", "name" if arm == "name" else "portrait"),
+            )
+            one, two = r["goals"], r["refGoals"]
+            cells.add(ctx, arms, seed, bounded(one), bounded(two), (one, two))
     elif key == "escape/pairs":
         for r in rows:
             ctx = Context(
