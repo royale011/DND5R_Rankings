@@ -1,5 +1,7 @@
 # 海湾侦察者受伤以后
 
+> 后续已修正 B4 厨房视线，接入混合队取物。本页只描述当时的控制条件，现行试验见[接应和实物送件](rendezvous.md)。
+
 [读本次结果](../../docs/work-notes/2026-12-17-cavern.md) · [回放和明细](../../docs/work-notes/adventure-policy-evidence/cavern-20261217/) · [前一轮岗哨对照](tabletop.md) · [复核程序](cavern_report.py)
 
 ## 先说明在比什么

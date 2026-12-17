@@ -87,10 +87,15 @@ def dataset(root=PANEL):
         len(data) == 32 and all(set(v) == set(PROFILES) for v in data.values()),
         "missing panel",
     )
+    active = scout_results(data, root.with_name("cavern-20261217"))
+    relay = latest(
+        active, root.with_name("harbour-20261217"), root.with_name("courier-20261217")
+    )
     return {
         "groups": data,
         "primary": header["grid"]["primary"],
-        "scout": scout_results(data, root.with_name("cavern-20261217")),
+        "scout": active,
+        "courier": relay,
     }
 
 
@@ -205,3 +210,95 @@ def scout_results(groups, folder):
         "partial scouting report",
     )
     return output
+
+
+def latest(scout, harbour, transport):
+    def read(folder):
+        manifest = json.loads((folder / "summary.json").read_bytes())
+        raw = (folder / "groups.csv").read_bytes()
+        require(
+            not manifest["rankEligible"]
+            and manifest["grid"] == {"primary": "square", "quarantined": {}}
+            and sha(raw) == manifest["files"]["groups.csv"],
+            "incorrect delivery inputs",
+        )
+        return list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
+
+    def key(r):
+        role = {"Druid": "druid", "Druid/Circle of the Moon/XPHB": "moon"}[r["seat"]]
+        plan = "direct" if r["plan"] in ("survey", "plain") else "aura"
+        return f"{r['grid']}/{r['batch']}/{r.get('team', 'mixed')}/{role}/{plan}"
+
+    used = set()
+    for row in read(harbour):
+        if row["policy"] != "corner" or row["arm"] not in ("ordinary", "quiet"):
+            continue
+        code = key(row)
+        token = (code, row["arm"])
+        require(token not in used and row["n"] == "64", "unpaired post")
+        used.add(token)
+        standard = row["arm"] == "ordinary"
+        item = scout[code]
+        require(
+            item["alert" if standard else "quietAlert"] == int(row["alert"]),
+            "earlier conflict changed",
+        )
+        item["reported" if standard else "quietReport"] = int(row["reported"])
+        if row["team"] == "fixed":
+            item[row["arm"]] = int(row["installed"])
+            if standard:
+                item["net"] = item["ordinary"] - item["reference"]
+        else:
+            require(row["installed"] == "", "borrowed flight")
+        if standard:
+            for n in ("lostAtPost", "postDeaths", "slots"):
+                item[n] = int(row[n])
+    require(len(used) == 2 * len(scout), "incomplete relief")
+    if len(scout) != 32:
+        raise ValueError("incomplete table")
+    records = read(transport)
+    refs = {}
+    for r in records:
+        if r["seat"] != "Ref":
+            continue
+        id_ = (r["grid"], r["batch"], r["order"])
+        require(id_ not in refs and r["n"] == "64", "incomplete reference")
+        refs[id_] = int(r["installed"])
+    result = {}
+    for r in records:
+        if r["seat"] == "Ref":
+            continue
+        name = r["order"]
+        suffix = "match" if name == "match" else "bank"
+        method = result.setdefault(key(r), {})
+        require(
+            name not in method and name in ("search", "match") and r["n"] == "64",
+            "mixed orders",
+        )
+        a = {
+            k: int(r[k])
+            for k in ("first", "arrived", "took", "atCove", "installed", "dropped")
+        }
+        require(
+            64
+            >= a["first"]
+            >= a["arrived"]
+            >= a["took"]
+            >= a["atCove"]
+            >= a["installed"]
+            >= 0
+            and a["atCove"] + a["dropped"] <= a["took"],
+            "missing item",
+        )
+        a["guide"] = refs[r["grid"], r["batch"], "rogue-" + suffix]
+        a["guard"] = refs[r["grid"], r["batch"], "cleric-" + suffix]
+        method[name] = a
+    require(
+        len(result) == 16
+        and all(
+            len(v) == 2 and v["search"]["arrived"] == v["match"]["arrived"]
+            for v in result.values()
+        ),
+        "different exposure",
+    )
+    return result

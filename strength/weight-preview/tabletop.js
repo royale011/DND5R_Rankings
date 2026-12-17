@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const el = (key) => document.getElementById('cove-' + key);
-  const { groups, primary, scout } = JSON.parse(el('data').textContent);
+  const { groups, primary, scout, courier } = JSON.parse(el('data').textContent);
   const choices = {
     standard: [
       '常规合作',
@@ -80,6 +80,16 @@
         (fixed ? '，装回两颗 ' + r.quiet + ' 次。' : '。'),
     );
     put(
+      'aid',
+      '岗哨接应中，侦察者和接应者合计 ' +
+        r.lostAtPost +
+        ' 人次未回岸，其中确认死亡 ' +
+        r.postDeaths +
+        ' 人次。接应用了 ' +
+        r.slots +
+        ' 个法术位。',
+    );
+    put(
       'result',
       fixed
         ? '最终装回两颗宝石 ' +
@@ -88,11 +98,38 @@
             r.reference +
             ' 次，净增 ' +
             sign(r.net) +
-            ' 次。按相同量距保留原侦察策略时，评测队能装回 ' +
-            r.corrected +
             ' 次。'
-        : '混合队的第二颗宝石仍在核对送件路线，目前只报告侦察结果。',
+        : '本组让侦察者先回来报告，下面另测这次就把宝石带走的做法。',
     );
+    el('courier').hidden = fixed;
+    el('scene').replaceChildren();
+    if (fixed) return;
+    for (const [id, title] of [
+      ['search', '花一个动作辨认'],
+      ['match', '凭样品直接认出'],
+    ]) {
+      const x = courier[key][id];
+      const panel = document.createElement('article');
+      const name = document.createElement('b');
+      name.textContent = title;
+      const answer = document.createElement('strong');
+      answer.textContent = '装回两颗 ' + x.installed + ' / 64';
+      const log = document.createElement('p');
+      log.textContent =
+        '第一颗回岸 ' +
+        x.first +
+        ' 次，抵达龙巢 ' +
+        x.arrived +
+        ' 次，拿到第二颗 ' +
+        x.took +
+        ' 次，带回岸上 ' +
+        x.atCove +
+        ' 次。';
+      const ref = document.createElement('p');
+      ref.textContent = '替补队由向导送回 ' + x.guide + ' 次，护卫送回 ' + x.guard + ' 次。';
+      panel.append(name, answer, log, ref);
+      el('scene').append(panel);
+    }
   }
   function draw() {
     const [team, role, plan, sample, grid] = fields.map((id) => el(id).value);
@@ -105,7 +142,7 @@
       'mission',
       fixed
         ? '固定队有诗人接应。换成普通替补后，由诗人亲自侦察、护卫接应。比较两颗宝石装回风向标的次数。'
-        : '混合队缺少诗人的任意门，只比较第一颗宝石回岸。这个目标在岗哨接应前已结算，后续变化请看出动与伤亡。第二颗的送件尚未测完。',
+        : '混合队由护卫接应。换成普通替补后，全队没有任意门。接应、直接取物分别测量。',
     );
     showScout([grid, sample, team, role, plan].join('/'), fixed);
     el('archive').hidden = grid !== 'square';

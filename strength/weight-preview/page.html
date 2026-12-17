@@ -135,6 +135,13 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #cove-archive[hidden],#cove-revision[hidden]{display:none}
 #cove-revision{padding:.8em 1em;border-left:3px solid var(--accent);background:var(--tint)}
 @media(max-width:540px){#cove-outcomes{grid-template-columns:1fr}#cove-outcomes b{display:inline;font-size:1.1rem;margin-left:.7em}}
+#cove-archive{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px}
+#cove-archive summary{font-size:.94rem}
+.cove-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cove-modes article{border:1px solid var(--rule);border-radius:8px;padding:13px 16px}
+.cove-modes strong{font-size:1.24rem;color:var(--accent);display:block;margin:6px 0}
+.cove-modes p{font-size:.9rem;margin:4px 0}
+@media(max-width:670px){.cove-modes{grid-template-columns:1fr}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -167,7 +174,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <section class="panel" id="cove-panel">
 <details id="cove">
 <summary>团风试验 · 失联后，谁能把队友接回来？<span class="cove-scope">10 级 · 海湾 2D</span></summary>
-<p>同一批 64 个开场，先看侦察者在洞内怎么脱险，再看队友何时赶去接人。两次试验分开读，选择只在本题生效。</p>
+<p>每组保留同一批 64 个开场。先看侦察与接应。选择混合队，还能比较直接取物的结果。这里的选项不改动正式榜单。</p>
 <div class="cove-controls">
 <label>同行队伍<select id="cove-team"><option value="fixed">固定诗人队</option><option value="mixed">混合队</option></select></label>
 <label>评测席<select id="cove-role"><option value="druid">德鲁伊</option><option value="moon">月亮结社</option></select></label>
@@ -180,13 +187,19 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
 <strong>常规合作 · 受伤后按已知情况决定是否再次变形、求援或撤回</strong>
 <div id="cove-outcomes"></div>
-<p id="cove-calls"></p><p id="cove-result"></p><p id="cove-quiet"></p>
+<p id="cove-calls"></p><p id="cove-aid"></p><p id="cove-result"></p><p id="cove-quiet"></p>
 </div>
-<p class="fine">64 个开场全部计入，包含没到 B12 的场次。洞内倒地单列，发出信号或队友出发都不算已经获救。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-cavern.md">查看受伤、求援与返程记录</a></p>
-<p id="cove-revision" hidden>上方已修复交替量距下测完方位后少走 55 尺的问题。上一轮岗哨的六组对照还没有全部重跑，暂时只展示每格 5 尺的对照。</p>
-<div id="cove-archive">
-<h3 class="cove-batch">上一轮单独看岗哨接应 · 六种做法</h3>
-<p class="fine">这次对照沿用当时的侦察策略，洞内不主动呼救，也不再次变形。以下选择只改变这一组结果。</p>
+<p class="fine">64 个开场全部计入，包含没到 B12 的场次。洞内倒地单列，发出信号或队友出发都不算已经获救。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-17-rendezvous.md">查看接应与交付记录</a></p>
+<section id="cove-courier" hidden>
+<h3 class="cove-batch">混合队 · 如果这趟直接去取宝石</h3>
+<p class="fine">第一颗留在岸上。德鲁伊用猫头鹰的爪子带走一颗松放的蓝宝石。替补队分别派向导或护卫步行，两边按同样的辨认条件比较。下面是另一条路线，不能同时拿到上方的侦察收益。</p>
+<div class="cove-modes" id="cove-scene" aria-live="polite"></div>
+<p class="fine">未装回包括中途停止、遇警和失去行动能力。这里没有让队友接着尝试其他路线，不能据此断定队伍一定失败。</p>
+</section>
+<p id="cove-revision" hidden>以下旧记录曾漏算交替量距的剩余移动，所以这里只显示修正后的试验。</p>
+<details id="cove-archive">
+<summary>查看早期的六种接应对照（旧地图）</summary>
+<p class="fine">以下保留早期的单项对照。旧地图未计入厨房墙的遮挡，侦察者在洞内不呼救也不再变形。下列选项只改变旧对照，不能与上面的结果组合。</p>
 <div class="cove-picks" role="group" aria-label="选择一种团风与基准比较" id="cove-picks"></div>
 <div class="cove-report" role="status" aria-live="polite" aria-atomic="true">
 <strong id="cove-selection"></strong><p id="cove-meaning"></p>
@@ -199,7 +212,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p class="fine">前三列数字按任务完成次数计算，净增为评测队减去替补队。后四列只看评测队的岗哨接应。未回岸合计侦察者和接应者的人次，包括仍留在洞内的死者。接应法术位不含重新给向导施法和后续送件。</p>
 <p class="fine" id="cove-limit"></p>
 <p class="fine"><a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-16-tabletop.md">开场记录与裁定依据</a> · 两批开场分别展示，切换团风不会更改正式评分。</p>
-</div>
+</details>
 </details>
 </section>
 <section class="panel" id="classpanel">
