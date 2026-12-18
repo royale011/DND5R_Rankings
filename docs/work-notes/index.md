@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [第 18 号税务站，庭院和主厅从什么时候一起打](2026-12-19-station.md)。[攻门时钟](station-20261219/clock.csv)、[威胁判断](station-20261219/attention.csv)和[逐轮交锋](station-20261219/link.csv)分开复核。
+
 - [先攻靠后算不算耽搁救援](2026-12-19-trail.md)。按首次机会、实际伤亡、急救和后续存活分别核查。[首轮](trail-20261219/opening-fresh.csv)与[税站人数条件](trail-20261219/handoff.csv)分开。
 
 - [敌人看到护卫没有僵住，下一爪打谁](2026-12-19-enemy-decisions.md)。[三只恶魔的先攻对照](militia-20261219/order.csv)和[独立确认](militia-20261219/confirm.csv)区分转移伤害、队员错过行动和回合末恢复。
