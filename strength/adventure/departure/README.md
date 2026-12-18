@@ -66,3 +66,5 @@ python -B -m unittest discover -s tests -p test_seagrow_controls.py
 ```
 
 查看[各场赠礼与交还](../../../docs/work-notes/routine-preparation-20261218/gifts.csv)、[救援处理](../../../docs/work-notes/2026-12-18-seagrow.md)和[战斗后续](../../../docs/work-notes/2026-12-18-seagrow-followup.md)。两种准备共用观察条件。不能把战况未决、稳定但仍在敌人身边、全员死亡合成同一种未交付。
+
+完成直穿对照后，按[撤离与掩护](../fungi_retreat.md)在同一批开场继续核对普通替补、救人分工、后续结果和可选外援。

@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[1B 如何救人和撤离](fungi_retreat.md)从原作清障完成的位置继续，支持按队员查看生还与未脱险人数。[重放结果](../../docs/work-notes/2026-12-18-seagrow-rescue.md)含普通替补、两种法师准备、条件变化和按场次复查的方法。
+
 新任务和重评请从[现行任务条件](current_contracts.mjs)读取题目。历史签收包仍用[原条件](card_contracts.mjs)复现。两者在 1B 的补给时限上有区别。实际动作由[菌洞结算](fungi_goals.mjs)核实。参见[出发前的选择与复算](departure/README.md)和[实测结论](../../docs/work-notes/2026-12-18-seagrow.md)。
 
 [按等级试排题量](../../docs/work-notes/2026-12-18-day-bank.md)核查同级题、来源集中度和不同队伍的净增，附《封冻恶疾》的施法、交涉和冰水开箱对照。[试排程序](day_bank.py)拒绝缺项、重复结果和候选题直接出分。它不接入公开榜。
