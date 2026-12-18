@@ -1,0 +1,48 @@
+﻿level,key,book,chapter,goal,test,limit,carry,overlap,use,source,new
+2,frozen,FS,Frozen Sick,取回解药并让它及时到达村庄,感染、保暖、往返路程和解药数量共用一条时间线。,找到了药却来不及交付，仍有人可能死亡。,接续前段委托和已有资金。两处古龙语只是可用的线索，不另计分。,入口辨字已经用于独立校验，不是一整个冒险日。,模拟题量,/adventureData/0/data/0/entries/5/entries/6/entries/0,True
+3,codex,KftGV,Reach for the Stars,带回受托的书，另核主人的结局,搜索、避开危险和救人会争用时间。,主人获救与取回书可能分别达成。,,,模拟题量,/adventureData/0/data/3/entries/0,True
+4,hollow,JttRC,The Fiend of Hollow Mine,带 Serapio 活着见到母亲,保护特定人物,另记附身是否解除，不能拿团聚代替。,,,模拟题量,/adventureData/0/data/4/entries/0,False
+4,prison,KftGV,Prisoner 13,潜入监狱并把指定文身交给委托人,潜入与交付,看过钥匙不等于交出钥匙。,,,仅保留线索,/adventureData/0/data/4/entries/0,False
+4,rhyme,CM,Shemshime's Bedtime Rhyme,隔离期间找出诅咒来源并设法终止,调查与时限,剧情自行进入下一幕时，查清玩家究竟改变了什么。,,,模拟题量,/adventureData/0/data/6/entries/1/items/0,False
+4,salvage,GoS,Chapter 4: Salvage Operation,船沉前将箱子运离险区，交还给委托人,负重与撤离,分开追踪每个搬运者、箱子和接应船。,,,模拟题量,/adventureData/0/data/4/entries/2,False
+4,temple,DrDe-TWoO,The Will of Orcus,庙中威胁是否解除，再清点归还的财物,清除威胁,支付报酬不能证明庙内已经安全。,,另查独立场景是否重复计入同一成果。原局部题为 Orcus。,仅保留线索,/adventureData/0/data/1/entries/0/items/0,False
+5,spa,CM,The Price of Beauty,查明变貌交易并解除受害人面临的威胁,身份判断、救援与战斗共享人手。,消灭敌人不保证每名受害者恢复。,,,模拟题量,/adventureData/0/data/7/entries/1/items/0,True
+6,axe,KftGV,Axe from the Grave,取回乐器并交还原主,查访、进入学院和带走乐器需要配合。,据为己有与归还的后果不同。,,,模拟题量,/adventureData/0/data/7/entries/0,True
+7,azrok,WDMM,Level 3: Sargauth Level,追踪窃贼去向，核实是否找回失物,跨层追查,任务在地城第三层接到，追查会到第六层。不能整段都按 7 级。,,,仅保留线索,/adventureData/0/data/3/entries/1,False
+7,diadem,KftGV,Vidorant's Vault,拿到冠饰，处理正主返回后的交涉，完成事先约定的交付,潜入与交付,明确受托方和可接受的改约条件。警报和取物只记经过。,,,仅保留线索,/adventureData/0/data/8/entries/0,False
+7,gold,JttRC,Gold for Fools and Princes,核实矿场事件，跟踪指控是否引发正式查证,调查与采信,区分发现线索、公开指控和后续行动。,,,模拟题量,/adventureData/0/data/7/entries/0,False
+7,miners,PaBTSO,Chapter 6: The Shattered Obelisk,从矿洞带出三名被困矿工,营救与撤离,第四人已经回镇。上一章已发现的地点不能因为幸存者又指认一次而重复获益。,,,模拟题量,/adventureData/0/data/6/entries/4/entries/1/entries/0,False
+7,najkir,DrDe-TDoN,The Dragon of Najkir,分开记录船况、落水者和 Devi 能否回家,防护与人员安全,船沉后船长放弃钱箱，原来的交涉机会不再成立。漂流上岛仍能推进后面的任务。,,另查独立场景是否重复计入同一成果。原局部题为 Orso。,仅保留线索,/adventureData/0/data/1/entries/0/items/0,False
+7,pharaoh,QftIS,Chapter 5: Pharaoh,把两件指定物品一起带出墓室,负重与撤离,每件分别核对持有人及离场时间。任务可能跨天，先分清补给和休息。,,,仅保留线索,/adventureData/0/data/5/entries/1,False
+7,sarah,CM,Sarah of Yellowcrest Manor,查清宅邸与教团的关系，核实受害者下落,追查与营救,分开记录知情者、留存的证物与教团威胁。,,,仅保留线索,/adventureData/0/data/9/entries/1/items/0,False
+8,ashes,KftGV,Heart of Ashes,把 Jhaeros 仍在跳动的心脏交给城外的 Naevys,潜入与交付,追踪运送中途状态与交付对象。与同书修复任务分别核对。,,,仅保留线索,/adventureData/0/data/10/entries/0,False
+8,caverns,WDMM,Level 4: Twisted Caverns,观察湖区控制权和居民处境,势力与后果,局部胜利可能只维持很短时间，需先设定观察期限。,,,仅保留线索,/adventureData/0/data/4/entries/1,False
+8,lurue,CM,Lore of Lurue,只检查水池危机中能被玩家改变的损失,结局对照,书的终幕固定。单看是否进入终幕会让每支队伍都成功。,,,仅保留线索,/adventureData/0/data/10/entries/1/items/0,False
+8,memories,DSotDQ,Chapter 6: City of Lost Names,通过记忆之路，记录从 Demelin 实际取得的情报,穿越与交涉,进入城市后会升级。对方无论问不问都会说出的内容不计作交涉增益。,,,模拟题量,/adventureData/0/data/6/entries/2/entries/2/entries/1/items/0,False
+8,plume,TftYP-WPM,White Plume Mountain,带着委托物离开白羽山,负重与撤离,按回收物数量核对出口的变化，保留不同离场方式。,,,仅保留线索,/adventureData/0/data/1/entries/6/entries/0,False
+8,shard,KftGV,Shard of the Accursed,修复 Xeluan 的心脏并确认震动停止,修复与止灾,拿到碎片之后还要追踪使用结果。,,,模拟题量,/adventureData/0/data/9/entries/0,False
+8,tletepec,JttRC,Trail of Destruction,在天文台救人、脱困，再查清神殿危机是否解除,灾害与救援,普通行程超过一天。救人、复活和本地人指路各有条件。平息危机可走不同路线。,,另查独立场景是否重复计入同一成果。原局部题为 Basalt。,仅保留线索,/adventureData/0/data/8/entries/0,False
+8,wyllow,WDMM,Level 5: Wyllowwood,观察当地势力、环境和通行情况的后续变化,势力与后果,需先约定委托。击败当地领袖可能导致长期损害，不能默认有利。,,,仅保留线索,/adventureData/0/data/5/entries/1,False
+9,express,KftGV,Affair on the Concordant Express,找到囚犯并让委托人取得真名,车厢通行、守卫与传送限制相互影响。,找到囚犯仍可能没拿到情报。,,,模拟题量,/adventureData/0/data/11/entries/0,True
+10,pangil,JttRC,Between Tangled Roots,查明袭击原因，保护城镇和受影响的龙,调查与解除威胁会改变对抗方式。,击杀与解救对后续关系的影响不同。,,,模拟题量,/adventureData/0/data/10/entries/0,True
+11,festival,JttRC,Shadow of the Sun,处理袭击，向约定的一方完成交代,立场、会面与冲突可能互斥。,不同阵营结局不可叠加。,,,模拟题量,/adventureData/0/data/11/entries/0,True
+12,maze,WDMM,Level 12: Maze Level,核对当地势力能否阻止后续威胁,势力与后果,先约定委托和后续观察期限，再决定取哪条分支。,,,仅保留线索,/adventureData/0/data/12/entries/1,False
+12,nightsea,JttRC,The Nightsea's Succor,完成深海探访，查明书的去向并安全返程,跨环境行动,目的地和受领者可选，预先约定要保护谁的利益。,,,模拟题量,/adventureData/0/data/12/entries/0,False
+12,pages,CM,The Book of Inner Alchemy,追回失窃书页,追查与取回,击败敌人后另核书页是否在手。,,,模拟题量,/adventureData/0/data/14/entries/1/items/0,False
+12,song,DrDe-ACfaS,A Copper for a Song,取回遗失的歌词，按委托完成交付,交涉与交付,核对接受者和最终去向，单独记其他有效结局。,,另查独立场景是否重复计入同一成果。原局部题为 Giants。,仅保留线索,/adventureData/0/data/1/entries/0/items/0,False
+12,zenith,VEoR,Chapter 3: The Lambent Zenith's Last Voyage,取回第二块碎片并返回传送门,跨环境行动,本章入口等级适用到升级点。升级后的返程另记。,,,仅保留线索,/adventureData/0/data/3/entries/3/entries/2/entries/0,False
+13,canopic,CM,The Canopic Being,阻止 Valin 重生，核实 Alessia 是否获救,保护特定人物,复原 Mayastan 涉及主持人裁定，分开检查。,,另查独立场景是否重复计入同一成果。原局部题为 Pool。,仅保留线索,/adventureData/0/data/15/entries/1/items/0,False
+13,colossus,VEoR,Chapter 4: The Ruined Colossus,进入兰德罗并实际取得第三块碎片,跨环境行动,定位后从入口选择开始。保留前段实耗、同调与预警。实际取得即升级，撤离和返程另记。,,,模拟题量,/adventureData/0/data/4/entries/3/entries/3/entries/0,False
+13,dynasty,JttRC,Buried Dynasty,查清阴谋，核实证据是否获采信,调查与采信,护送学者出城可以避开陷阱。事先没有理由为取证而进入传送门，自行离开后如何取得同一批证据和觐见机会也未写明。,,,仅供复盘,/adventureData/0/data/13/entries/0,False
+13,obstacle,WDMM,Level 15: Obstacle Course,在障碍层中追踪队伍穿越及撤离情况,复杂地形,先确定终点和委托，不把进入一个房间当成整日目标。,,,仅保留线索,/adventureData/0/data/15/entries/1,False
+13,pyarados,AUD,Chapter 4: Peril in Pyarados,争取民团结盟,防护与交付,指挥官及至少一名其他民团成员生还，战斗结束后确认结盟。香炉先行只作同一位置的替换对照。,,,模拟题量,/adventureData/0/data/4/entries/1/entries/0/items/0,False
+14,mark,CM,The Scrivener's Tale,调查印记并解除威胁,印记进展、旅程、恢复和交战互相制约。,知道来源仍可能错过阻止进展的机会。,,,模拟题量,/adventureData/0/data/16/entries/1/items/0,True
+15,scroll,CM,Alkazaar's Appendix,在遗迹中保护目标并核查卷轴归属,旅行、保护和探索消耗同一队伍的资源。,抵达遗迹不等于阻止对手取得卷轴。,,,模拟题量,/adventureData/0/data/17/entries/1/items/0,True
+16,spire,ICC,Chapter 1: The Lower Spire,清出撤离点并登上飞艇,突进与保护撤离次序有冲突。,清空一处敌人不代表安全登船。,,,模拟题量,/adventureData/0/data/1/entries/1,True
+17,apparatus,ICC,Chapter 2: The Plagueworks,击败首脑并摧毁装置,人员与装置是两个不同的受影响目标。,只击倒首脑仍要核实装置。,核实先前空运和本章开始时的整备，不能再次领高等级起装。,,模拟题量,/adventureData/0/data/2/entries/1,True
+17,shadowdusk,WDMM,Level 22: Shadowdusk Hold,处置家族威胁，查明死后变化,接触不同成员和处理复起风险会影响后果。,击倒死亡骑士不能证明永久消除威胁。,与 4D 同书但楼层、目标和敌方状态有别。,,仅保留线索,/adventureData/0/data/22/entries/1,True
+18,minchar,ICC,Chapter 3: The Crimson Hall,解救密探并阻止敌方首领,即将执行的处决与攻坚争用时间。,敌方首领倒下不能代替人质脱险。,,C4 口令已作为现场岗位验证，整日不能再次独立计同一脱困成果。,仅保留线索,/adventureData/0/data/3/entries/1,True
+18,trapdoor,AUD,Chapter 6: Precipice of Oblivion,穿过遭袭的城堡并进入通往要塞的通道,结界、受损建筑与袭击者阻碍移动。,到达城堡并不等于找到并通过活板门。,按原文在城堡前升至 18 级，先核 4B 留下的人手与消耗。,,模拟题量,/adventureData/0/data/6/entries/5/entries/1/entries/0,True
+19,guardians,AUD,Chapter 7: Szass Tam Must Die,绕开或处理守卫并抵达仪式室之前的通路,通行、守卫、法术和危险地形改变后续战力。,强行突破会消耗下一段仍需的资源。,到达 Z14 前核实升级，不能重置生命、物资或法术位。,,模拟题量,/adventureData/0/data/7/entries/6/entries/0,True
+20,censer,AUD,Chapter 7: Szass Tam Must Die,阻止仪式，保留同伴和关键物品的实际结局,仪式目标、援军、通道和首领共同施压。,不把盟军预先解决的问题算作本队收益。,承接圣所入口。不能只凭升级就把前后两段当两次独立出发。,若没有独立的资源压力与后果，只作同一任务的 20 级后段。,仅保留线索,/adventureData/0/data/7/entries/6/entries/0,True
+20,throne,ICC,Chapter 5: The Frozen Throne,解救被困者，处理首领和后续威胁,最终战与营救消耗同一批资源。,原书指定的外力介入不能自动归功于参评者。,先核 4A 的战果及下一章能否恢复。,,模拟题量,/adventureData/0/data/5/entries/1,True

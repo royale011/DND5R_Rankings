@@ -2,7 +2,9 @@
 
 ## 当前评测
 
-- [什么时候该换一道冒险日题](2026-12-19-tier-three.md)说明评分收敛、改动幅度和社区证据如何一起判断。附[现行题库](current-bank-20261219/levels.csv)、[十三等级两题的分步结果](tier-three-20261219/party.csv)。
+- [十三级的第二个冒险日与民团救援](2026-12-19-ironrot.md)。[现行试排](ironrot-bank-20261219/levels.csv)在十三级纳入兰德罗取件。附[民团首轮](ironrot-20261219/militia.csv)、[撤离与交接](ironrot-20261219/evacuation.csv)和[法术位对照](ironrot-20261219/reserve.csv)。
+
+- [什么时候该换一道冒险日题](2026-12-19-tier-three.md)说明评分收敛、改动幅度和社区证据如何一起判断。附[上一版题库](current-bank-20261219/levels.csv)、[十三等级两题的分步结果](tier-three-20261219/party.csv)。
 
 - [等到矿工能说话，绕开传送门又会怎样](2026-12-18-inquiry.md)核对本人和授权代查、纸条与行动顺序、短讯术卷轴、铜门和其他出口。[两队条件对照](inquiry-20261218/directions.csv)。
 

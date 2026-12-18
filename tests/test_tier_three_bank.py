@@ -20,7 +20,7 @@ from strength.adventure.tier_three_cards import Entry, direct
 from strength.storage import ROOT
 
 NOTES = ROOT / "docs/work-notes"
-ACTIVE = NOTES / "current-bank-20261219"
+ACTIVE = NOTES / "ironrot-bank-20261219"
 DATA = NOTES / "tier-three-20261219"
 
 
@@ -64,13 +64,15 @@ class Selection(TestCase):
 
     def test_exclude_chapter_not_book(self):
         p = bank.plan(3)
-        self.assertEqual((len(p.cases), bank.unique(p.cases), p.gaps), (13, 12, ()))
+        self.assertEqual((len(p.cases), bank.unique(p.cases), p.gaps), (14, 13, ()))
         self.assertEqual({r.key for r in p.cases if r.status == "reference"}, {"3A", "3B", "3C", "3D", "3E"})
         self.assertEqual({r.key for r in p.cases if r.book == "jttrc"}, {"festival", "nightsea", "3D"})
-        self.assertEqual({r.key for r in p.cases if r.level == 13}, {"pyarados"})
-        self.assertTrue(all(r.key not in ("dynasty", "colossus") for r in p.cases))
-        self.assertEqual(p.allocation()[13, "pyarados"], F(1, 6))
-        self.assertEqual(p.book_mass()["aud"], F(2, 9))
+        self.assertEqual({r.key for r in p.cases if r.level == 13}, {"pyarados", "colossus"})
+        self.assertTrue(all(r.key != "dynasty" for r in p.cases))
+        self.assertEqual(p.allocation()[13, "pyarados"], F(1, 12))
+        self.assertEqual(p.allocation()[13, "colossus"], F(1, 12))
+        self.assertEqual(p.book_mass()["veor"], F(1, 12))
+        self.assertEqual(p.book_mass()["aud"], F(5, 36))
         self.assertEqual(bank.overview(p)["measured"], 0)
         for level in range(11, 17):
             self.assertEqual(sum(x for (lv, _), x in p.allocation().items() if level == lv), F(1, 6))
@@ -92,7 +94,7 @@ class Selection(TestCase):
         a = bank.plan(3)
         b = bank.plan(3, first="censer")
         self.assertEqual(a.allocation(), b.allocation())
-        self.assertEqual([d.outcomes for d in b.cases if d.level == 13], [("take-censer",)])
+        self.assertEqual({d.outcomes for d in b.cases if d.level == 13}, {("colossus",), ("take-censer",)})
         with self.assertRaises(ValueError):
             bank.plan(3, first="both")
 

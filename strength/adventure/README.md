@@ -4,7 +4,9 @@
 
 ### 从一个问题开始复查
 
-[现行选题入口](current_bank.py)和[十三等级复算](tier_three.md)取代旧的候选试排。新一轮使用[最新清单](../../docs/work-notes/current-bank-20261219/allocation.csv)。[判断依据](../../docs/work-notes/2026-12-19-tier-three.md)区分可修正、局部待核与转为历史复盘。
+[现行试排与十三等级重放](chapter_replay.md)核对山路首轮、三段转场、取件和竖井撤离。[评测记录](../../docs/work-notes/2026-12-19-ironrot.md)包含决策和未解决的条件。
+
+[现行选题入口](current_bank.py)和[十三等级复算](tier_three.md)取代旧的候选试排。新一轮使用[最新清单](../../docs/work-notes/ironrot-bank-20261219/allocation.csv)。[判断依据](../../docs/work-notes/2026-12-19-tier-three.md)区分可修正、局部待核与转为历史复盘。
 
 [矿工证言和旧城出口](inquiry.md)从开场卡复算时间线、等候成本、联络卷轴和受限移动。参见[七级与十三级对照](../../docs/work-notes/2026-12-18-inquiry.md)。
 

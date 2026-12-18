@@ -1,0 +1,157 @@
+{
+  "addedToTrial": [
+    "colossus"
+  ],
+  "archiveOnly": [
+    "dynasty"
+  ],
+  "current": [
+    {
+      "allocated": "1",
+      "books": {
+        "cm": "1/12",
+        "dosi": "3/16",
+        "fs": "1/8",
+        "gos": "1/12",
+        "hotdq": "1/16",
+        "jttrc": "1/12",
+        "kftgv": "3/16",
+        "pabtso": "1/16",
+        "tftyp-tfof": "1/8"
+      },
+      "candidates": 5,
+      "chains": 10,
+      "gaps": [],
+      "measured": 0,
+      "references": 5,
+      "slots": 11,
+      "tier": 1
+    },
+    {
+      "allocated": "1",
+      "books": {
+        "cm": "1/18",
+        "drde-bts": "1/12",
+        "dsotdq": "1/12",
+        "jttrc": "1/4",
+        "kftgv": "11/36",
+        "pabtso": "1/12",
+        "skt": "1/18",
+        "tftyp-dit": "1/12"
+      },
+      "candidates": 8,
+      "chains": 13,
+      "gaps": [],
+      "measured": 0,
+      "references": 5,
+      "slots": 13,
+      "tier": 2
+    },
+    {
+      "allocated": "1",
+      "books": {
+        "aud": "5/36",
+        "cm": "5/18",
+        "icc": "1/12",
+        "jttrc": "2/9",
+        "rot": "1/9",
+        "tftyp-atg": "1/12",
+        "veor": "1/12"
+      },
+      "candidates": 8,
+      "chains": 13,
+      "gaps": [],
+      "measured": 0,
+      "references": 5,
+      "slots": 14,
+      "tier": 3
+    },
+    {
+      "allocated": "1",
+      "books": {
+        "aud": "47/240",
+        "icc": "47/240",
+        "tofw": "1/20",
+        "veor": "67/240",
+        "wdmm": "67/240"
+      },
+      "candidates": 4,
+      "chains": 12,
+      "gaps": [],
+      "measured": 0,
+      "references": 8,
+      "slots": 15,
+      "tier": 4
+    }
+  ],
+  "decisions": {
+    "colossus": "retain",
+    "dynasty": "archive",
+    "gold": "retain",
+    "pyarados": "isolate"
+  },
+  "eligibleForRating": false,
+  "files": {
+    "allocation": [
+      53,
+      "bc7d92be44b736495aa0bec5276f68931383df211800d30703f87f14a034866d"
+    ],
+    "candidates": [
+      47,
+      "98256189f595d3c203d1c43785ee1ac9f5cc46b1a5422e97d3ede7d87023cff1"
+    ],
+    "levels": [
+      20,
+      "b93efafaa3c09d5b04e7d54bb6e21474d0027a3672ff6b0c07b5bc724d7c6304"
+    ]
+  },
+  "inputs": {
+    "bank_review.py": "9aab3f7642e410946ea24bb6e2b1f5725f9ea040503f3e28a19cefb7ddae54f8",
+    "candidate_days.json": "78fd19c5b475441d114408864fe793d6fa3666f7832ad0b354f4c6f3912aaf04",
+    "cards.json": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "case_reviews.json": "b8c1c1aee5f156f783e3ec9f4560437b32631597c9c3a946afec8e60f623588f",
+    "chain_candidates.json": "e07d50748efb5aa22ca29995926fbce31383d14dd6cdbeef883da2bb0dcd68f0",
+    "chain_windows.py": "3b53d8e9e68ba46e24ef28bb43c77d9390bdd5df60a50ef012dee0dbbb9d7e49",
+    "companion_levels.json": "5cecc4495555d0ed05d4373e50f0eb93611c1e390f77884ac79ed800498a1228",
+    "current_bank.py": "7e262c607ac1a2f9a01b0b2fb09b226545d499baea8096817d5eb87efcb398b8",
+    "day_bank.py": "c198f104d6b21ae12348cb6ead61c4cde9beef74579ea4f555f5172d1dcbb3da"
+  },
+  "originalTier3": {
+    "allocated": "2/3",
+    "books": {
+      "aud": "1/12",
+      "cm": "1/6",
+      "jttrc": "1/12",
+      "rot": "1/6",
+      "tftyp-atg": "1/6"
+    },
+    "candidates": 0,
+    "chains": 5,
+    "gaps": [
+      12,
+      13
+    ],
+    "measured": 0,
+    "references": 5,
+    "slots": 6,
+    "tier": 3
+  },
+  "priorTier3": {
+    "allocated": "1",
+    "books": {
+      "aud": "5/36",
+      "cm": "5/18",
+      "icc": "1/12",
+      "jttrc": "11/36",
+      "rot": "1/9",
+      "tftyp-atg": "1/12"
+    },
+    "candidates": 8,
+    "chains": 13,
+    "gaps": [],
+    "measured": 0,
+    "references": 5,
+    "slots": 14,
+    "tier": 3
+  }
+}

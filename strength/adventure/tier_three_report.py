@@ -44,14 +44,16 @@ def verify():
     require(len({(f, p) for f, p, h in pins["rules"]}) == 69, "incomplete sources")
     for f, p, h in pins["rules"]:
         require(digest(read(f, p)) == h, "review changed passage: " + f + p)
+    # This program reproduces the earlier local probes. They were recorded
+    # when the colossus was a control. Do not use the changing live schedule.
+    snapshot = ROOT / "docs/work-notes/current-bank-20261219"
+    original = (snapshot / "selection.json").read_bytes()
     require(
-        {d.key for d in current_bank.plan(3).cases if d.level == 13} == {"pyarados"},
-        "review change to current selection",
+        sha(original) == "d6430154f4d6b3a5ec39327eb9f909bff33b3af5a6cf1bf48059ee4487934730",
+        "changed historical selection",
     )
-    require(
-        all(r["use"] == "仅保留线索" for r in current_bank.candidates() if r["key"] == "colossus"),
-        "this is a control only",
-    )
+    for f, (count, h) in json.loads(original)["files"].items():
+        require(sha((snapshot / (f + ".csv")).read_bytes()) == h, "changed historical cases")
     return pins
 
 

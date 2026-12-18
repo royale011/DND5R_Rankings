@@ -1,6 +1,8 @@
 # 当前冒险日选题与十三级对照
 
-[现行题量](../../docs/work-notes/current-bank-20261219/levels.csv) · [取舍依据](case_reviews.json) · [本轮结果和限制](../../docs/work-notes/2026-12-19-tier-three.md)
+[现行试排](../../docs/work-notes/ironrot-bank-20261219/levels.csv)已纳入兰德罗取件。下文保留民团与巨像早期局部对照的复算方式。旧表按当时书目生成，程序校验值已随新入口更新。
+
+[此前题量](../../docs/work-notes/current-bank-20261219/levels.csv) · [取舍依据](case_reviews.json) · [本轮结果和限制](../../docs/work-notes/2026-12-19-tier-three.md)
 
 ## 新评测使用哪个入口
 
@@ -23,7 +25,7 @@ python -B -m strength.adventure.social_roster "$d/hands" "$workers"
 python -B -m strength.adventure.inquiry_cards "$d/hands" "$d/bodies" "$workers"
 python -B -m strength.adventure.tier_three_cards "$d/hands" "$d/casts" "$workers"
 python -B -m strength.adventure.tier_three_report "$d/hands" "$d/bodies" "$d/casts" "$d/report"
-diff -qr "$d/selection" docs/work-notes/current-bank-20261219
+diff -qr "$d/selection" docs/work-notes/ironrot-bank-20261219
 diff -qr "$d/report" docs/work-notes/tier-three-20261219
 PYTHONPATH="$PWD:$PWD/tests" python -B -m unittest test_tier_three_bank test_day_bank test_chain_windows
 ```

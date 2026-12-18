@@ -59,6 +59,9 @@ def reviews():
 DECISIONS = reviews()
 EXCLUDED = {k: (r["book"], r["chapter"]) for k, r in DECISIONS.items() if r["decision"] == "archive"}
 FIRST = ("militia", "censer")
+# Admitted only to the extended trial. Never convert the archived component
+# tests or an alternate choice of entrance into a new whole-day score.
+PROMOTED = {"colossus": ("veor", 4, 13)}
 
 
 def source(row):
@@ -88,11 +91,16 @@ def screen(rows):
                 goal="争取民团结盟",
                 limit="指挥官及至少一名其他民团成员生还，战斗结束后确认结盟。香炉先行只作同一位置的替换对照。",
             )
-        elif r["key"] == "colossus":
+        elif r["key"] in PROMOTED:
+            require(
+                (*identity, r["level"]) == PROMOTED[r["key"]] and not r["overlap"],
+                "review chapter or field overlap",
+            )
             r = dict(
                 r,
-                goal="在 L28 取得第三块碎片",
-                limit="取得即升级。撤退与返程另记，先验证整段进入和取件，不占本轮份额。",
+                use="模拟题量",
+                goal="进入兰德罗并实际取得第三块碎片",
+                limit="定位后从入口选择开始。保留前段实耗、同调与预警。实际取得即升级，撤离和返程另记。",
             )
         out.append(r)
     return tuple(out)
@@ -100,7 +108,7 @@ def screen(rows):
 
 def candidates():
     raw = archive.candidates()
-    require(DECISIONS.keys() <= {row["key"] for row in raw}, "missing reviewed source")
+    require(DECISIONS.keys() | PROMOTED.keys() <= {row["key"] for row in raw}, "missing reviewed source")
     return screen(raw)
 
 
@@ -181,15 +189,16 @@ def projections():
     alternate = plan(3, first="censer")
     require(current.allocation() == alternate.allocation(), "order changed allocation")
     removed = {(r["level"], r["key"]) for r in rows if archive_only(r)}
+    added = {(r["level"], r["key"]) for r in rows if r["key"] in PROMOTED and not archive_only(r)}
     require(
-        {(c.level, c.key) for c in before.cases} - removed == current.allocation().keys(),
+        ({(c.level, c.key) for c in before.cases} - removed) | added == current.allocation().keys(),
         "unexpected selection change",
     )
     require(
         all(
             v == before.allocation()[k]
             for k, v in current.allocation().items()
-            if k[0] not in {lv for lv, _ in removed}
+            if k[0] not in {lv for lv, _ in removed | added}
         ),
         "other levels changed",
     )
@@ -227,6 +236,7 @@ def projections():
         "current": [overview(p) for p in plans],
         "priorTier3": overview(before),
         "archiveOnly": sorted(EXCLUDED),
+        "addedToTrial": sorted(k for _, k in added),
         "decisions": {k: r["decision"] for k, r in DECISIONS.items()},
         "originalTier3": overview(archive.schedule(3, rows)),
         "inputs": {

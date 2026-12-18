@@ -97,5 +97,33 @@
       }
     ],
     "evidence": "2026-12-19-tier-three.md"
+  },
+  {
+    "key": "colossus",
+    "book": "veor",
+    "chapter": 4,
+    "scope": "local",
+    "issue": "高位入口和撤离路径有不同理解。取得碎片有明确升级点，能否平安离开需要接着结算。",
+    "reports": [
+      "https://www.reddit.com/r/VecnaEveofRuin/comments/1ut13m3/landro_confusion/"
+    ],
+    "otherViews": [
+      "https://www.reddit.com/r/VecnaEveofRuin/comments/1rek6f0/landro_self_destruct_help/"
+    ],
+    "alternatives": [
+      {
+        "origin": "original",
+        "scope": "same",
+        "result": "converged",
+        "finding": "保留三处破口和不同进入成本。直接取件、先解除保护、转移意识后拾取都以实际入手为准，升级后撤离不重复计分。"
+      },
+      {
+        "origin": "project",
+        "scope": "same",
+        "result": "partial",
+        "finding": "山外行程传递资源、预警和物品。竖井撤离已有两套量距和守卫压力对照，正式复评仍需完整战斗和实际出口。"
+      }
+    ],
+    "evidence": "2026-12-19-ironrot.md"
   }
 ]

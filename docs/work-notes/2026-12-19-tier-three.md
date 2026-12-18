@@ -1,5 +1,7 @@
 # 什么时候该换一道冒险日题
 
+[后续已将兰德罗取件列为第二道十三级试排题](2026-12-19-ironrot.md)。[现行份额](ironrot-bank-20261219/allocation.csv)取代本页的旧试排。下文保留移出旧城任务时的判断。
+
 [现行试排](current-bank-20261219/levels.csv) · [逐题份额](current-bank-20261219/allocation.csv) · [选题与备选](current-bank-20261219/candidates.csv) · [判据和修法](../../strength/adventure/case_reviews.json) · [十三等级两队结果](tier-three-20261219/party.csv) · [复算](../../strength/adventure/tier_three.md)
 
 《埋葬的王朝》已从现行试排移出，只保留历史复盘。T3 还有 **5 条原题、7 条候选**。3E 在两个等级复测，合计 13 个等级与任务的组合、12 条不同任务链。11 至 16 级都有题。这些是题库覆盖数，尚无通过新版整日验收的成绩。
