@@ -93,7 +93,11 @@
 
 [神殿对照](seagrow-rescue-20261218/optional.csv)里，留在神殿的队伍没有一支得到赠礼。如果回程没有再受阻，190 条都实际回到了 B5，次晨收到赠礼并送回 Tarak。原批次优先撤离的 28 条中，15 条在获救时火蛇仍活着，13 条只剩烟雾龙兽。新开场有一条火蛇在救援前就已追到门外。回程无阻是这组对照额外给定的条件，不能据此给主评补分。
 
-### 还需决定什么
+### 后续核对
+
+[两种火蛇行为的重放结果](2026-12-18-seagrow-aftercare.md)已覆盖下文提出的问题。上面的范围保留作修改前的记录。
+
+### 当时还需决定什么
 
 建议继续保留门外接应、实际战斗和死亡豁免，优先查最后一人失能后火蛇如何选择目标。原书说明了它为何主动袭击，没有规定它会对每个倒地者追击到什么时候。[关于撤离的实桌讨论](https://www.reddit.com/r/DMAcademy/comments/1021g66)涉及移动速度、脱离和掩护，[关于倒地者的讨论](https://www.reddit.com/r/DMAcademy/comments/v3bhm9/when_should_a_monster_execute_downed_pcs_versus/)会看怪物动机和下一位威胁。[本章的实桌案例](https://www.reddit.com/r/DMAcademy/comments/13zlqc6)还涉及主持人调整火蛇出现的时间。这些材料都不足以估算通用概率。
 

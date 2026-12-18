@@ -2,6 +2,12 @@
 
 ## 当前评测
 
+- [最后一人倒下后，火蛇会继续攻击吗？](2026-12-18-seagrow-aftercare.md)核对原先未定的伤员结局，分开看停手、继续攻击、重新接敌和独立骰序。[同场替补差值](seagrow-aftercare-20261218/margins.csv)。
+
+- [去程多一天，甲板上少一轮](2026-12-18-journey-and-salvage.md)核对《封冻恶疾》的时间与物资、《打捞行动》的搬运与伤害掩护，附原生角色支付记录。
+
+- [什么时候需要掷说服，什么时候证据就够了](2026-12-18-chain-windows.md)核对 15 个候选的升级、借物与实际交付。七级和十三级各有[分条件读数](chain-windows-20261218/speech.csv)。
+
 - [打碎晶体后，先带人走还是留在原地作战](2026-12-18-seagrow-rescue.md)比较四种救援选择，单列本人和队友生还。[队伍与替补](seagrow-rescue-20261218/margins.csv) · [未定结局](seagrow-rescue-20261218/exposure.csv)。
 
 - [为什么多带一壶箭曾经场场有效](2026-12-18-seagrow-followup.md)检查 1B 未决战斗、走位、切换武器和火蛇追击。[穿过失能者空间后的两种准备结果](seagrow-20261218/crossing.csv)。
