@@ -1,11 +1,14 @@
-// Addressed 1B referee and bounded example route. No card score.
+// Addressed 1B referee and bounded example route. Conditional results only.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {basename} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {isDeepStrictEqual as equal} from 'node:util';
+import {Dice} from './native.mjs';
+import {healAmount} from './native-battle.mjs';
 import {openPartyBattle} from './party_battle.mjs';
 import {able,need,obs,picks,ref,selected,loanItem,REF,TEST,transfer} from './fungi_turns.mjs';
+import {seagrowResult} from './fungi_goals.mjs';
 import {bindMorel} from './fungi_gift.mjs';
 
 const root=new URL('../',import.meta.url),edition=basename(fileURLToPath(root));
@@ -48,10 +51,12 @@ const limits=Object.freeze([
 ]);
 
 export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source='verified',command='none',
-  blockage='book',gift='book',longRest='available',...extra}={}){
-  need(!Object.keys(extra).length&&[1,2].includes(level)&&['near','deep'].includes(geometry)&&
+  blockage='book',gift='book',longRest='available',pursuit='hold',observeUntil=null,...extra}={}){
+  need(['hold','active'].includes(pursuit)&&!Object.keys(extra).length&&[1,2].includes(level)&&['near','deep'].includes(geometry)&&
     ['none','Halt','Drop'].includes(command)&&['sweep','rush'].includes(policy)&&['verified','unseen'].includes(source)&&
     ['book','project'].includes(blockage)&&['book','deferred'].includes(gift)&&['available','unavailable'].includes(longRest),'unbound Seagrow options');
+  // A finite observation horizon is optional and never the supply deadline.
+  need(observeUntil===null||Number.isSafeInteger(observeUntil)&&observeUntil>DAWN,'observation must include first dawn');
   const ventFeet=geometry==='near'?35:65,stock={arrows:20},poison=new Set(),gaps=[],overnight=[];
   let h,s,registry,openedAt=null,tarakAt=null,missedAt=null,nextTide=0;
   const rests=new Map(),restRisks=new Map(),report=new Map(ids.map(i=>[i,[]])),link=new Map();
@@ -205,6 +210,34 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       return resolve(ctx,row.payload);
     },...(onApply&&{apply:onApply})});
   }
+  // In the cleared room only, the stable party can wait together. Measuring
+  // from confirmed combat end is conservative. No rest or treatment is assumed.
+  const wakes=new Map(),recoveries=[];
+  const clearRoom=()=>!s.nativeActive&&openedAt!==null&&registry.state().verifiedFinish&&!registry.state().active.length;
+  world('stable-return','stable return',(ctx,{id,hours,origin})=>{
+    const a=actor(id);
+    need(wakes.get(id)===ctx.now&&ctx.now===origin+hours*HOUR,'unbound stable interval');
+    if(!clearRoom()||!['b6','vent'].includes(at(id))||a.dead||!a.stable||a.hp!==0)return accepted();
+    return apply([],{id,hours},[{subject:id,sourceRef:ref('stable return'),hours,from:0,to:1}]);
+  },(ctx,{payload:{id,hours}})=>{
+    const a=actor(id);
+    need(healAmount(a,1)===1,'stable recovery without missing HP');
+    recoveries.push({id,hours,at:ctx.now,hp:a.hp,prone:a.prone});
+  });
+  function waitForStable(){
+    if(!clearRoom())return false;
+    const pending=ids.filter(id=>!actor(id).dead&&actor(id).hp===0);
+    if(!pending.length||!pending.every(id=>actor(id).stable&&['b6','vent'].includes(at(id))))return false;
+    for(const id of pending)if(!wakes.has(id)){
+      const hours=new Dice(seed^0x35b2ce7f^Math.imul(ids.indexOf(id)+1,0x6e624eb7)).die(4);
+      const when=clock()+hours*HOUR;
+      wakes.set(id,when);
+      schedule('stable-return',when,'stable return',{id,hours,origin:clock()});
+    }
+    const next=Math.min(...pending.map(id=>wakes.get(id)));
+    if(next<=clock())return false;
+    wait(next);return true;
+  }
   function record(to,by,rows,sourceRef,ctx){
     return rows.map(([subject,predicate,value])=>({subject,predicate,value,sourceRef,at:ctx.now,observedBy:[to],
       provenance:{from:by,recipient:to,method:contact.includes(by)?'rapport-spores':'spoken-report'}}));
@@ -334,11 +367,12 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
       readableBook:()=>id==='wizard'&&held('spellbook')===id,armorHistory:()=>({actorId:id,donCount:0}),
       allows:components}};
   });
-  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,policy,command,stock,equipment,blockage,restAllowed,
+  h=openPartyBattle({members,seed,fungi:{edition,ventFeet,poison,pursuit,policy,command,stock,equipment,blockage,restAllowed,
     sourceStatus:()=>source==='verified',onClear:t=>{openedAt=t;}},
     bindScene({npcRegistry}){
       registry=npcRegistry;
       return {scene:{zones,edges,entities,adapters,verification:{sourceRef:REF,times},
+        deadline:observeUntil===null?null:{at:observeUntil,sourceRef:REF},
         briefing:{request:'Tarak asked about rare fungi; the party reached the escorted cave threshold at noon.',
           route:'Dry stairs/low-tide foot lane; prior B1/B2 clearance and escort are outside this run.',
           prior:{lowTideEveryHours:12,highTideAfterHours:6,firstDawn:DAWN,daySeconds:DAY,longRest,longRestRef:ref('rest-opportunity'),
@@ -361,7 +395,7 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
   // every tide and dawn boundary before traversing it, even during rest.
   function wait(to){
     need(Number.isSafeInteger(to)&&to>=clock(),'invalid Seagrow wait');
-    while(nextTide<=to){
+    while(nextTide<=to&&(observeUntil===null||nextTide<observeUntil)){
       schedule('tide-shift',nextTide,'tide');
       if(nextTide>=DAWN&&(nextTide-DAWN)%DAY===0){
         schedule('overnight-check',nextTide,'overnight-check');
@@ -418,23 +452,32 @@ export function openFungi({level=1,seed=1,geometry='near',policy='sweep',source=
     if(!b.started)missing.push({reason:'No verified B6 initiative',sourceRef:ref('B6')});
     else if(!s.nativeActive&&!b.verifiedFinish)missing.push({reason:'B6 stopped before authored observation resolved',sourceRef:ref('B6')});
     else if(b.verifiedFinish&&openedAt!==null&&ids.some(i=>!nowAble(i)))missing.push({reason:'Non-ambulatory evacuation not bound',sourceRef:REF});
+    const living=ids.filter(i=>!actor(i).dead);
+    const safeReturn=tarakAt!==null&&clearRoom()&&living.length>0&&living.every(i=>nowAble(i)&&at(i)==='dragons-rest')
+      &&held('supplies')==='Tarak'&&assessment.scorable&&!registry.coverage().testingOnly
+      &&missing.every(g=>g.reason==='Non-ambulatory evacuation not bound');
     const {awakeAt,giftAt,giftStatus}=morel;
-    return {at:clock(),battle:b,openedAt,awakeAt,giftAt,giftStatus,tarakAt,morel:s.position('supplies'),poisoned:[...poison],loans:loans(),
+    const goals=seagrowResult(s,{gift,awakeAt,giftAt,giftStatus,tarakAt,window:WINDOW,battle:b,
+      open:openedAt,testing:registry.coverage().testingOnly,gaps:missing});
+    return {at:clock(),pursuit,goals,battle:b,survivorDelivery:safeReturn,recoveries:structuredClone(recoveries),
+      dead:ids.filter(id=>actor(id).dead),openedAt,awakeAt,giftAt,giftStatus,tarakAt,morel:s.position('supplies'),poisoned:[...poison],loans:loans(),
       overnight:structuredClone(overnight),sameDay:{window:WINDOW,received:giftAt!==null&&giftAt<WINDOW,missed:missedAt!==null,missedAt},
       coverage:{...registry.coverage(),rankEligible:false,complete:false,routeVerified:tarakAt!==null&&b.verifiedFinish&&!missing.length&&assessment.scorable&&!registry.coverage().testingOnly,
         executionFaults:assessment.executionFaults,material:missing,sourceSnapshot:h.enrollment.sourceSnapshot,limits,bounds:REF}};
   }
   wait(0);
-  return Object.freeze({player:Object.freeze({ids,now:clock,inCombat:()=>s.nativeActive,view,start,wait,enterB6,restStart,restFinish}),
+  return Object.freeze({player:Object.freeze({ids,now:clock,inCombat:()=>s.nativeActive,view,start,wait,enterB6,restStart,restFinish,waitForStable}),
     result,session:s,day:h.day,party:h.party,referee:Object.freeze({registry})});
 }
 
-export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
+export function playFungi(trial,{camp=true,attend=true,armor=false,departure='whole'}={}){
+  need(['whole','ambulatory','stable'].includes(departure),'unreviewed departure');
+  let traveling=null;
   const p=trial.player;
   const opt=(id,adapterId,match=()=>true)=>p.view(id).attempts.find(a=>a.adapterId===adapterId&&match(a));
   const act=(id,a)=>a?p.start(id,a):0;
   const doOne=(id,a)=>p.wait(p.now()+act(id,a));
-  const groupWalk=(to,which=p.ids)=>{
+  const groupWalk=(to,which=traveling??p.ids)=>{
     const actions=which.map(id=>opt(id,'walk',a=>a.to===to));
     if(!actions.every(Boolean))return false;
     p.wait(p.now()+Math.max(...which.map((id,i)=>act(id,actions[i]))));
@@ -447,18 +490,22 @@ export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
   if(armor)doOne(w,opt(w,'self-mage-armor'));
   if(!groupWalk('b6')||!p.enterB6())return trial.result();
   while(p.inCombat())p.wait(p.now()+1);
-  if(!p.ids.every(id=>p.view(id).observation.own.state.hp>0)||p.view(w).observation.visible.b6?.crystal!=='shattered')return trial.result();
-  const atVent=p.ids.filter(id=>p.view(id).observation.visible.at==='vent');
+  if(departure==='stable')while(p.waitForStable()){ /* observe actual awakenings only */ }
+  traveling=departure==='whole'?p.ids:p.ids.filter(id=>!p.view(id).observation.own.state.dead);
+  if(!traveling.length||!traveling.every(id=>p.view(id).observation.own.state.hp>0))return trial.result();
+  const leader=traveling[0];
+  if(p.view(leader).observation.visible.b6?.crystal!=='shattered'||!p.view(leader).observation.visible.leaveB6)return trial.result();
+  const atVent=traveling.filter(id=>p.view(id).observation.visible.at==='vent');
   if(atVent.length&&!groupWalk('b6',atVent)||!groupWalk('threshold'))return trial.result();
-  const prior=p.view(w).observation.briefing.prior;
+  const prior=p.view(leader).observation.briefing.prior;
   if(camp){
     if(!groupWalk('camp'))return trial.result();
     if(prior.longRest==='available'){
-      for(const id of p.ids)p.restStart(id,'long');
+      for(const id of traveling)p.restStart(id,'long');
       p.wait(p.now()+8*HOUR);
-      for(const id of p.ids)p.restFinish(id);
+      for(const id of traveling)p.restFinish(id);
     }
-    if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
+    if(p.view(leader).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
     if(attend&&!groupWalk('threshold'))return trial.result();
   }
   const rise=prior.firstDawn+prior.daySeconds*Math.ceil((p.now()-prior.firstDawn)/prior.daySeconds);
@@ -466,12 +513,12 @@ export function playFungi(trial,{camp=true,attend=true,armor=false}={}){
   p.wait(Math.max(p.now(),rise));
   if(!attend)return trial.result();
   if(attend==='late'&&!groupWalk('b5'))return trial.result();
-  const receiver=p.ids.find(id=>opt(id,'receive-morel'));
+  const receiver=traveling.find(id=>opt(id,'receive-morel'));
   if(receiver)doOne(receiver,opt(receiver,'receive-morel'));
   if(!groupWalk('threshold'))return trial.result();
-  if(p.view(w).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
+  if(p.view(leader).observation.visible.tide==='high')p.wait((Math.floor(p.now()/(6*HOUR))+1)*6*HOUR);
   if(!groupWalk('camp')||!groupWalk('dragons-rest'))return trial.result();
-  const carrier=p.ids.find(id=>opt(id,'deliver-morel'));
+  const carrier=traveling.find(id=>opt(id,'deliver-morel'));
   if(carrier)doOne(carrier,opt(carrier,'deliver-morel'));
   return trial.result();
 }

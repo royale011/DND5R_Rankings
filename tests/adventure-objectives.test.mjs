@@ -2,7 +2,26 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {AdventureSession} from '../strength/adventure/session.mjs';
 import {evaluateObjectives} from '../strength/adventure/objectives.mjs';
-import {cardContracts, cardContract} from '../strength/adventure/card_contracts.mjs';
+import {cardContracts, cardContract, seagrowContract} from '../strength/adventure/current_contracts.mjs';
+
+import {cardContract as archived} from '../strength/adventure/card_contracts.mjs';
+
+test('the new gift condition preserves all other cards and every original weight',()=>{
+  for (const id of Object.keys(cardContracts)) {
+    for (const l of id==='4E'?[17,18,19,20]:[0]) {
+      const current=cardContract(id,l), previous=archived(id,l);
+      if (id!=='1B') {
+        assert.deepEqual(current,previous);
+        continue;
+      }
+      assert.deepEqual(current.parts.slice(0,2),previous.parts.slice(0,2));
+      assert.equal(current.parts[2].id,previous.parts[2].id);
+      assert.deepEqual(current.parts[2].weight,previous.parts[2].weight);
+      assert.notDeepEqual(current.parts[2].test,previous.parts[2].test);
+      assert.deepEqual(seagrowContract({midnight:true}),previous);
+    }
+  }
+});
 
 // Synthetic authority fixtures: the declaration can select a reviewed adapter,
 // never its effects, clock, actor, result, or payment. Each actor has one IO.
@@ -64,7 +83,7 @@ test('1A: first cart cannot stand for second; guide must arrive alive (not neces
   for(const [dead,expected] of [[false,true],[true,false]])check(run('1A',{...opts,states:{guide:{hp:0,incapacitated:true,dead}}}),'guide',expected);
   const unknown=run('1A',{...opts,states:{guide:{hp:8}}});assert.equal(unknown.value,null);assert.match(row(unknown,'guide').reasons.join(),/unknown dead state/);
 });
-test('1B: actual clearance, not a prescribed action count; separate access and actual timely handoff',()=>{
+test('1B: actual clearance, not a prescribed action count; separate access and actual gift, with midnight pressure only',()=>{
   const opts={actors:['worker','guard'],entities:[person('myconid'),{id:'supplies',kind:'item',holder:'myconid'}],zones:['vent'],times:{'supply-window':10},
     steps:[world(0,read('vent','obstruction','blocked'),read('cave','air','foul')),
       world(1,move('start','vent','worker'),read('vent','approach','safe')),act(2,'worker',read('vent','obstruction','debris-removed')),
@@ -78,10 +97,29 @@ test('1B: actual clearance, not a prescribed action count; separate access and a
   check(run('1B',remote),'smoke',true);check(run('1B',remote),'vent-access',false);check(run('1B',remote),'supplies',false);
   remote.steps.push(world(2,read('vent','obstruction','blocked'),read('cave','air','foul')));
   check(run('1B',remote),'smoke',false);
-  // Sinensa's source gift the next morning cannot satisfy an earlier authored
-  // supply deadline merely because the vent was repaired on the first day.
-  const later={...opts,steps:opts.steps.slice(0,-1).concat(world(11,give('supplies','start','myconid','guard')))};
-  check(run('1B',later),'supplies',false);check(run('1B',later),'smoke',true);
+  const pressure=seagrowContract({midnight:true});
+  assert.deepEqual(pressure.parts.map(p=>p.weight),cardContract('1B').parts.map(p=>p.weight));
+  assert.throws(()=>seagrowContract({midnight:1}),/invalid/);
+  for(const when of [9,10,11]){
+    const award=world(when,give('supplies','start','myconid','guard'));
+    const s=scene({...opts,steps:opts.steps.slice(0,-1).concat(award)}).s;
+    const main=evaluateObjectives(s,cardContract('1B'));
+    const stress=evaluateObjectives(s,pressure);
+    check(main,'supplies',true);check(stress,'supplies',when<10);
+    assert.equal(main.value,1);assert.equal(stress.value,when<10?1:.675);
+  }
+  // Neither waking, party possession via a third party, nor a promise is a gift.
+  const noGift={...opts,entities:opts.entities.concat(person('visitor')),
+    steps:[...opts.steps.slice(0,-1),world(11,read('myconid','consciousness','awake')),
+      world(12,give('supplies','start','myconid','visitor')),world(13,give('supplies','start','visitor','guard'))]};
+  check(run('1B',noGift),'supplies',false);
+  const native={...opts,entities:[person('Sinensa'),person('Tarak'),{id:'supplies',kind:'item',holder:'Sinensa'}],
+    times:{},steps:[...opts.steps.slice(0,-1),world(11,give('supplies','start','Sinensa','guard'))]};
+  const atGift=evaluateObjectives(scene(native).s,seagrowContract({native:true}));
+  check(atGift,'supplies',true);assert.equal(atGift.value,1);
+  native.steps.push(world(15,give('supplies','start','guard','Tarak')));
+  const after=evaluateObjectives(scene(native).s,seagrowContract({native:true}));
+  assert.equal(after.value,1);assert.equal(row(after,'supplies').witness,row(atGift,'supplies').witness);
 });
 test('1C: recipient custody before midnight, detention independent of being inside or outside',()=>{
   const opts={actors:['carrier','slow'],entities:[item('egg'),person('receiver')],zones:['outside'],times:{midnight:6},steps:[world(0,

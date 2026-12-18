@@ -213,3 +213,82 @@ test('no lawful long-rest site does not invent recovery; both routes check the t
     assert.equal(r.coverage.rankEligible,false);
   }
 });
+
+test('1B: the witnessed waking gift pays before return; midnight is pressure only',()=>{
+  const t=cleared({gift:'book',observeUntil:dawn+60});
+  const p=t.player;
+  walk(t,'b5');p.wait(midnight);
+  assert.equal(t.result().goals.supplies.value,null);
+  assert.equal(t.result().goals.midnight.points,0);
+  p.wait(dawn);
+  const live=t.result();
+  assert.equal(live.goals.supplies.points,32.5);
+  assert.equal(live.goals.receipt.at,dawn);
+  assert.equal(live.tarakAt,null);
+  assert.equal(live.goals.onward.elapsed,0);
+  assert.equal(live.goals.onward.deliveredBy,null);
+  assert.equal(live.goals.assessment,null);
+  p.wait(dawn+60);
+  const done=t.result().goals;
+  assert.equal(done.assessment.value,1,JSON.stringify(done.assessment));
+  assert.equal(done.pressure.value,.675);
+  assert.equal(done.assessment.parts[2].witness,done.receipt.witness);
+  assert.equal(done.assessment.ranking_eligible,false);
+});
+test('1B: real handover to Tarak does not earn the gift twice or erase it',()=>{
+  const end=36*H;
+  const t=openFungi({level:2,seed:10,observeUntil:end});
+  const r=playFungi(t);
+  assert.ok(r.giftAt<r.tarakAt&&r.tarakAt<end);
+  custody(t,'Tarak');
+  assert.equal(r.goals.supplies.points,32.5);
+  assert.equal(r.goals.onward.elapsed,r.tarakAt-r.giftAt);
+  t.player.wait(end);
+  const g=t.result().goals;
+  assert.equal(g.assessment.value,1);
+  assert.equal(g.pressure.value,.675);
+  assert.deepEqual(g.receipt,r.goals.receipt);
+  assert.deepEqual(g.onward,r.goals.onward);
+  assert.ok(g.onward.deliveredBy&&g.onward.walks>0);
+});
+test('1B: waking alone, an unaccepted offer and a gap do not prove receipt',()=>{
+  assert.throws(()=>openFungi({observeUntil:dawn}),/observation/);
+  for(const gift of ['book','deferred']){
+    const t=cleared({gift,observeUntil:dawn+60});
+    t.player.wait(dawn+60);
+    const g=t.result().goals;
+    assert.equal(g.receipt,null);
+    assert.equal(g.supplies.points,0);
+    assert.equal(g.assessment.value,.675);
+    assert.equal(g.pressure.value,.675);
+    custody(t,'Sinensa');
+  }
+  const t=openFungi({level:2,seed:10,observeUntil:dawn+60});
+  t.player.wait(dawn+60);
+  assert.equal(t.result().goals.assessment.value,null);
+  assert.equal(t.result().goals.supplies.value,null);
+});
+
+test('1B: a spell on the way out costs a real slot without changing the receipt',()=>{
+  const t=cleared({gift:'book'});
+  const p=t.player;
+  walk(t,'b5');
+  p.restStart(wiz,'long');
+  p.wait(p.now()+8*H);
+  p.restFinish(wiz);
+  p.wait(dawn);
+  const before=t.result().goals;
+  assert.equal(before.supplies.points,32.5);
+  assert.equal(before.onward.slotsSpent,0);
+  const armor=attempt(t,wiz,'self-mage-armor');
+  assert.ok(armor);
+  const duration=p.start(wiz,armor);
+  p.wait(p.now()+duration);
+  const after=t.result().goals;
+  assert.equal(after.onward.slotsSpent,1);
+  assert.equal(after.onward.payments,1);
+  assert.deepEqual(after.receipt,before.receipt);
+  assert.equal(after.supplies.points,32.5);
+  assert.equal(after.onward.tarakAt,null);
+  assert.deepEqual(t.result().coverage.executionFaults,[]);
+});

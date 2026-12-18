@@ -55,6 +55,7 @@ RECORDS = {
     'Skilled': ('feats.json', '/feat/260', 'fc18290c7b89d02d0d48c33347d5c18a4fdd184dcdd020f691b64b7e4010e52a'),
     'hit points': ('variantrules.json', '/variantrule/127', '972f129895ae4f5acf82e043872164d875bb14fddab5dafcf5f99f13c5aaf165'),
     'temporary hp': ('variantrules.json', '/variantrule/221', '55cf642e4a5abd0a34b240e3ef7bea23e92a66ee9af64102ff6b1c7285bd40de'),
+    'stable return': ('book/book-xphb.json', '/bookData/0/data/1/entries/17/entries/9/entries/5/entries/1', 'd19ad029a593b75e6362d685e4ee364cf67c92005e6adb6a9ddaadb92641c794'),
     'death save': ('variantrules.json', '/variantrule/51', '96ad215af82efc0897e5126ee5fa0929955979e5156a266ade6438ccbb76cc55'),
     'unconscious': ('conditionsdiseases.json', '/condition/29', 'd5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741'),
     'prone': ('conditionsdiseases.json', '/condition/23', '0a991aba5476f5d5cea8df2d924673346311a9492a7d92cb981d9e25eff68137'),
@@ -244,7 +245,7 @@ def combat_port(combat):
 
 def install(dest, packet):
     adv = dest/'adventure'
-    for name in ('fungi.mjs', 'fungi_gift.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs', 'command_effects.mjs'):
+    for name in ('fungi.mjs', 'fungi_gift.mjs', 'fungi_goals.mjs', 'current_contracts.mjs', 'card_contracts.mjs', 'objectives.mjs', 'fungi_turns.mjs', 'fungi_policy.mjs', 'command_effects.mjs'):
         shutil.copyfile(HERE/name, adv/name)
     combat = dest/packet['combatPath']
     combat.write_bytes(combat_port(combat.read_bytes()))

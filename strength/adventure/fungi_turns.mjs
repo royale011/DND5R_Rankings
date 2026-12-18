@@ -63,7 +63,7 @@ function pcInjury(m,dice,parts,critical){
       ruleRefs:['hit points','temporary hp','death save','unconscious','prone'].map(ref)}};
 }
 
-export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,command,equipment,onClear,sourceStatus,blockage}){
+export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,pursuit,policy,command,equipment,onClear,sourceStatus,blockage}){
   const ids=roster.map(m=>m.id),vent=[ventFeet,0],project=blockage==='project';
   const pc=startPoints.map(p=>[...p]), fume=day.lv===1?2:3;
   for(const m of roster)m.actor.prone=!!m.actor.prone;
@@ -159,8 +159,38 @@ export function fungiRegistry(day,roster,{edition,ventFeet,poison,stock,policy,c
   function enemyMove(r,t,distance){
     const limit=r.e.m.speed-(r.speedUntil===null?0:10),old=r.xy;
     const want=Math.min(limit,Math.max(0,gap(old,t.xy)-distance));
-    if(want<=0||victims().some(p=>p.i!==undefined&&near(old,p.xy)))return;
-    r.xy=step(old,t.xy,want);
+    if(want<=0)return;
+    const adjacent=victims().filter(p=>p.i!==undefined&&near(old,p.xy));
+    // 'hold' reproduces the historical stand-by-the-body policy. The new
+    // route distinguishes a creature's space from its ability to react.
+    if(adjacent.length&&(pursuit==='hold'||adjacent.some(p=>able(day.party[p.i]))))return;
+    let next=step(old,t.xy,want);
+    if(adjacent.length){
+      // Keep newly opened paths outside other bodies, without treating a
+      // downed PC as threatening. Do not model a free pass through their space.
+      const others=victims().filter(u=>u.id!==r.id);
+      const free=end=>others.every(u=>{
+        const dx=end[0]-old[0],dy=end[1]-old[1],d2=dx*dx+dy*dy;
+        if(!d2)return false;
+        const f=Math.max(0,Math.min(1,((u.xy[0]-old[0])*dx+(u.xy[1]-old[1])*dy)/d2));
+        const nearest=[old[0]+f*dx,old[1]+f*dy];
+        return gap(u.xy,end)>=5-1e-7&&gap(u.xy,nearest)>=Math.min(5,gap(u.xy,old))-1e-7;
+      });
+      if(!free(next)){
+        const angle=Math.atan2(t.xy[1]-old[1],t.xy[0]-old[0]);
+        const paths=[];
+        for(let i=-5;i<=5;i++){
+          const a=angle+i*Math.PI/12;
+          for(const n of [want,limit,limit/2,5])if(n>0&&n<=limit){
+            const xy=[old[0]+Math.cos(a)*n,old[1]+Math.sin(a)*n];
+            if(free(xy)&&gap(xy,t.xy)<gap(old,t.xy)-1e-7)paths.push(xy);
+          }
+        }
+        if(!paths.length)return;
+        next=paths.sort((a,b)=>gap(a,t.xy)-gap(b,t.xy)||gap(a,old)-gap(b,old))[0];
+      }
+    }
+    r.xy=next;
     note({action:'movement',actorId:r.id,from:old,to:r.xy,feet:gap(old,r.xy),limit});
   }
   function cone(apex,aim,point){

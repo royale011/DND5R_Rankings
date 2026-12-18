@@ -1,0 +1,7 @@
+﻿choice,policy,records,approached,sameTurn,hurtWaiting,hostiles,downTogether,ventAlreadyOpen,stoodAgain,laterDelivered,atEnd,lateDeaths,unknown
+regular,both,1024,1024,939,0,417,178,178,59,1,17,158,3
+regular,sweep,512,512,447,0,0,45,45,14,0,8,36,1
+regular,rush,512,512,492,0,417,133,133,45,1,9,122,2
+translation,both,1024,1010,888,1,428,271,271,63,1,32,239,0
+translation,sweep,512,506,437,0,0,79,79,15,1,12,67,0
+translation,rush,512,504,451,1,428,192,192,48,0,20,172,0
