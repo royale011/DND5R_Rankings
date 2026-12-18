@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [敌人看到护卫没有僵住，下一爪打谁](2026-12-19-enemy-decisions.md)。[三只恶魔的先攻对照](militia-20261219/order.csv)和[独立确认](militia-20261219/confirm.csv)区分转移伤害、队员错过行动和回合末恢复。
+
 - [十三级的第二个冒险日与民团救援](2026-12-19-ironrot.md)。[现行试排](ironrot-bank-20261219/levels.csv)在十三级纳入兰德罗取件。附[民团首轮](ironrot-20261219/militia.csv)、[撤离与交接](ironrot-20261219/evacuation.csv)和[法术位对照](ironrot-20261219/reserve.csv)。
 
 - [什么时候该换一道冒险日题](2026-12-19-tier-three.md)说明评分收敛、改动幅度和社区证据如何一起判断。附[上一版题库](current-bank-20261219/levels.csv)、[十三等级两题的分步结果](tier-three-20261219/party.csv)。

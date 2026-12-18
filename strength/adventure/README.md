@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[民团山路的第一轮](militia_replay.md)核查敌方可见信息、换人、友军误伤、按先攻介入和付费解控。[结果与边界](../../docs/work-notes/2026-12-19-enemy-decisions.md)区分回合内行动和过后恢复。
+
 [现行试排与十三等级重放](chapter_replay.md)核对山路首轮、三段转场、取件和竖井撤离。[评测记录](../../docs/work-notes/2026-12-19-ironrot.md)包含决策和未解决的条件。
 
 [现行选题入口](current_bank.py)和[十三等级复算](tier_three.md)取代旧的候选试排。新一轮使用[最新清单](../../docs/work-notes/ironrot-bank-20261219/allocation.csv)。[判断依据](../../docs/work-notes/2026-12-19-tier-three.md)区分可修正、局部待核与转为历史复盘。
