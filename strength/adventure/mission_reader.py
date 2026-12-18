@@ -91,7 +91,8 @@ def archive(folder):
 
 
 def render(folder):
-    names = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())["verified_files"]
+    from .roster_review import study_publication
+    names = study_publication()["verified_files"]
     records = archive(folder)
     result = io.StringIO(newline="")
     writer = csv.writer(result, lineterminator="\n")

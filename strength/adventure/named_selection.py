@@ -25,7 +25,7 @@ PINS = {
     MANUSCRIPTS + 'sources.json': 'dfece2a01967eb8bad3b6698721a29aa258d796c61f34ff85979ad698b6b1586',
 }
 PRINT_SHA = '37af121efea3117862a83a2e7eaeebacb6074fc7d5ad47bc4db8b88628f00886'
-PRODUCER_SHA = 'feca49c2f726512abb9da27e6a8ce7dd3e85489b3092d59cbf5c5c08251e6e1e'
+PRODUCER_SHA = 'ad90ec27a8e17af63877a7c1dc0438f78d096cd1ffad26df4ee21cc8f178ac0f'
 PRODUCERS = (
     'strength/reviews/original.py', 'strength/reviews/index.py', 'strength/reviews/builds.py',
     'strength/damage/named_cards.py', 'strength/damage/named_rules.py', 'strength/damage/named_features.py',
@@ -43,7 +43,7 @@ def _pinned(snap, path):
 def _authority(snap):
     roster = _pinned(snap, ROSTER)
     sources = _pinned(snap, MANUSCRIPTS + 'sources.json')
-    pub, _, _, published, _, proof = current_authorities(snap)
+    pub, _, _, published, _, proof = current_authorities(snap, archive=True)
     require(pub['edition'] == roster['edition'] and all(roster['proof'][k] == v for k, v in proof.items()),
             'publication does not match the pinned reassessment')
     require(sorted(published) == sorted(roster['formal_only']) == sorted(sources) and len(published) == 15,
@@ -132,7 +132,7 @@ def _outside(path):
     return path
 
 
-def _work(identity=None, level=None):
+def _work(identity=None, level=None, archive=True):
     # Confined to a fresh interpreter: no legacy sys.path/roster side effects,
     # no persistent caches, and no prior card/score input.
     snap = Snapshot()
@@ -185,7 +185,7 @@ def _work(identity=None, level=None):
                                                 progression_line=card['progression_line'], card_sha256=proof))
                 final_levels[key, variant] = card['levels']
             elif lv == level:
-                profile = inputs(card)
+                profile = inputs(card, historical=archive)
                 rows[key].append(dict(variant=variant, card_sha256=proof, typed_build=card,
                                       opening_runtime=dict(profile=profile),
                                       spell_prints=_spell_prints(profile, cards.game_spells(), spell_refs, hashes, snap)))
@@ -202,11 +202,11 @@ def _work(identity=None, level=None):
                 ]) for key, variants in sorted(published.items())])
 
 
-def _isolated(identity=None, level=None):
+def _isolated(identity=None, level=None, *, archive=True):
     process = subprocess.run([sys.executable, '-B', '-c',
                               'import json,sys; from strength.adventure.named_selection import _work; '
                               'print(json.dumps(_work(*json.loads(sys.argv[1])), ensure_ascii=True, allow_nan=False))',
-                              json.dumps([identity, level])], cwd=ROOT, capture_output=True, timeout=120)
+                              json.dumps([identity, level, archive])], cwd=ROOT, capture_output=True, timeout=120)
     if process.returncode:
         error = process.stderr.decode('utf-8', errors='replace').strip().splitlines()
         if error and error[-1] == f'KeyError: {identity!r}' and identity is not None:
@@ -215,20 +215,47 @@ def _isolated(identity=None, level=None):
     return decode(process.stdout)
 
 
+def active_selection(identity=None, level=None):
+    """Filter only after authenticating all original sources and starting cards."""
+    snap = Snapshot()
+    pub, _, _, active, _, proof = current_authorities(snap)
+    if identity is not None and identity not in active:
+        raise KeyError(identity)
+    result = _isolated(identity, level, archive=False)
+    if identity is not None:
+        result['variants'] = [v for v in result['variants'] if v['variant'] in active[identity]]
+        if {v['variant'] for v in result['variants']} != set(active[identity]):
+            raise ValueError('missing fixed subclass variant')
+    else:
+        rows = [s for s in result['identities'] if s['identity'] in active]
+        for row in rows:
+            row['trajectories'] = [t for t in row['trajectories'] if t['variant'] in active[row['identity']]]
+        require({r['identity']:set(t['variant'] for t in r['trajectories']) for r in rows} ==
+                {k:set(v) for k,v in active.items()}, 'incomplete active selections')
+        result['identities'] = rows
+        routes = [t for r in rows for t in r['trajectories']]
+        result['summary'] = dict(identities=len(rows), trajectories=len(routes),
+                                 level_cards=sum(len(t['levels']) for t in routes))
+    result['provenance']['current_publication'] = proof['formal_sha256']
+    snap.verify()
+    return result
+
+
 def selection(identity, level):
     """Return all printed variants of an exact named identity at this level."""
     require(type(identity) is str and identity.startswith('build:') and level_number(level), 'expected a named identity and level 1–20')
-    return _isolated(identity, level)
+    return active_selection(identity, level)
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', required=True, type=Path, help='new JSON file outside this repository')
+    parser.add_argument('--archive', action='store_true', help='reconstruct the pre-filter source audit')
     args = parser.parse_args(argv)
     try:
         path = _outside(args.out)
         require(not path.exists() and path.parent.is_dir(), 'output must be a new file in an existing directory')
-        contents = json.dumps(_isolated(), ensure_ascii=False, separators=(',', ':'), allow_nan=False) + '\n'
+        contents = json.dumps(_isolated() if args.archive else active_selection(), ensure_ascii=False, separators=(',', ':'), allow_nan=False) + '\n'
         with _outside(path).open('x', encoding='utf-8') as stream:
             stream.write(contents)
     except (ValueError, OSError) as error:

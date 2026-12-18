@@ -564,12 +564,13 @@ def render(pack):
 
 def verify(path=PUBLIC):
     out = render({n: ledger.parse(path, n) for n in PROGRAMS})
-    require(
-        set(out) == {f.name for f in path.iterdir()}
-        and all((path / k).read_bytes() == v for k, v in out.items()),
-        "stale route records",
-    )
-    return json.loads(out["summary.json"])
+    from .study_sources import check_receipt
+    require(set(out) == {f.name for f in path.iterdir()}, "stale file list")
+    recorded = (path / "summary.json").read_bytes()
+    require(encode(json.loads(recorded)) == recorded, "changed summary bytes")
+    check_receipt(json.loads(recorded), json.loads(out.pop("summary.json")), "checkers")
+    require(all((path / k).read_bytes() == v for k, v in out.items()), "stale route records")
+    return json.loads(recorded)
 
 
 if __name__ == "__main__":

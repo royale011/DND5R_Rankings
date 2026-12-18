@@ -2,41 +2,41 @@
   "adventure_days": {
     "alternate_environment_stages": 139,
     "alternate_route_stages": 120,
-    "day_rows": 11260,
-    "displayed_margins": 35075,
-    "stages": 2252
+    "day_rows": 11140,
+    "displayed_margins": 34715,
+    "stages": 2228
   },
   "alternate_shelf_stages": 120,
   "band_policy": "tier-bands-v1.1",
   "batch_review": {
     "counts": {
-      "两者稳定": 2009,
-      "仅固定临界": 134,
-      "仅相对临界": 38,
-      "双重临界": 71
+      "两者稳定": 1989,
+      "仅固定临界": 133,
+      "仅相对临界": 37,
+      "双重临界": 69
     },
     "version": "paired-position-v1"
   },
   "boards": {
-    "build_progressions": 16,
+    "build_progressions": 10,
     "class_overviews": 32,
     "indexes": 43,
-    "linked_build_originals": 15,
+    "linked_build_originals": 9,
     "official_overview_subclasses": 143,
     "portal_preview_rows": 44,
-    "score_reason_links": 4734,
+    "score_reason_links": 4710,
     "tier_tables": 248
   },
   "capability_guides": {
-    "reviews": 574,
-    "stages": 2252
+    "reviews": 568,
+    "stages": 2228
   },
-  "checklist_rows": 574,
+  "checklist_rows": 568,
   "complete": true,
   "edition": "v2.41.4-strength-1d3c266b34a63cca",
   "errors": {},
-  "independent_and_sensitivity_stages": 2252,
-  "individually_verified": 574,
+  "independent_and_sensitivity_stages": 2228,
+  "individually_verified": 568,
   "missing_links": {},
   "prose_for_review": {
     "Artificer": [
@@ -5659,26 +5659,6 @@
         "text": "EX 始终按同一分数线判定"
       }
     ],
-    "build:圣武士 ／ 吟游诗人：光环辅助施法者": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
-    "build:圣武士 ／ 魔契师：魅力武器前排": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
     "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）": [
       {
         "section": "两批复核",
@@ -5690,16 +5670,6 @@
       }
     ],
     "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
-    "build:战士 1 ／ 法师 X：护甲法师": [
       {
         "section": "两批复核",
         "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
@@ -5739,36 +5709,6 @@
         "text": "EX 始终按同一分数线判定"
       }
     ],
-    "build:术士 ／ 魔契师：Sorlock 爆发炮台": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
-    "build:武僧 ／ 游侠：高速多段攻击猎手": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
-    "build:牧师 1 ／ 法师 X：神术装甲法师": [
-      {
-        "section": "两批复核",
-        "text": "同批档把 A、B 分别与同批的 143 个官方子职比较"
-      },
-      {
-        "section": "两批复核",
-        "text": "EX 始终按同一分数线判定"
-      }
-    ],
     "build:诡术师游荡者 ／ 法师：技能控制混合": [
       {
         "section": "两批复核",
@@ -5789,12 +5729,12 @@
   "reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
   "roles": {
     "base": 35,
-    "build": 15,
+    "build": 9,
     "subclass": 524
   },
-  "roster": 574,
+  "roster": 568,
   "score_format": "score-percentile-v3",
-  "stage_scores": 2252,
+  "stage_scores": 2228,
   "verified_files": {
     "Artificer": "Rankings/奇械师/README.md",
     "Artificer/Alchemist/EFA": "Rankings/奇械师/炼金师.md",
@@ -6358,17 +6298,11 @@
     "build:制图师奇械师 ／ 盗贼：Dora 探险支援": "Rankings/构筑/制图师奇械师 ／ 盗贼：Dora 探险支援.md",
     "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手.md",
     "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台": "Rankings/构筑/勇气吟游诗人 ／ 魔契师：咒唤微元素炮台.md",
-    "build:圣武士 ／ 吟游诗人：光环辅助施法者": "Rankings/构筑/圣武士 ／ 吟游诗人：光环辅助施法者.md",
-    "build:圣武士 ／ 魔契师：魅力武器前排": "Rankings/构筑/圣武士 ／ 魔契师：魅力武器前排.md",
     "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）": "Rankings/构筑/天界宗主魔契师：The Celestial Generalist（跨版本通才）.md",
     "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探": "Rankings/构筑/奇械师 1 ／ 预言师法师 X：塔拉什克侦探.md",
-    "build:战士 1 ／ 法师 X：护甲法师": "Rankings/构筑/战士 1 ／ 法师 X：护甲法师.md",
     "build:战士 ／ 奇械师：魔法装备武器平台": "Rankings/构筑/战士 ／ 奇械师：魔法装备武器平台.md",
     "build:战士 ／ 游侠：远程武器专家": "Rankings/构筑/战士 ／ 游侠：远程武器专家.md",
     "build:月亮德鲁伊 ／ 武僧：形态防御游击": "Rankings/构筑/月亮德鲁伊 ／ 武僧：形态防御游击.md",
-    "build:术士 ／ 魔契师：Sorlock 爆发炮台": "Rankings/构筑/术士 ／ 魔契师：Sorlock 爆发炮台.md",
-    "build:武僧 ／ 游侠：高速多段攻击猎手": "Rankings/构筑/武僧 ／ 游侠：高速多段攻击猎手.md",
-    "build:牧师 1 ／ 法师 X：神术装甲法师": "Rankings/构筑/牧师 1 ／ 法师 X：神术装甲法师.md",
     "build:诡术师游荡者 ／ 法师：技能控制混合": "Rankings/构筑/诡术师游荡者 ／ 法师：技能控制混合.md"
   }
 }

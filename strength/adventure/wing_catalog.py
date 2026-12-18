@@ -54,7 +54,7 @@ def rows():
     from strength.resources.cold_cards import options
 
     snap = roster_review.Snapshot()
-    book, _, _, builds, _, proof = roster_review.current_authorities(snap)
+    book, _, _, builds, _, proof = roster_review.current_authorities(snap, archive=True)
     snap.verify()
     roster = set(book["verified_files"])
     data = []
@@ -92,7 +92,7 @@ def rows():
                     put(key, "profile", {p["cls"]: p["level"]}, f, j, p, digest(p))
             require(len(data) > long_before, "missing source")
     for key in sorted(builds):
-        sample = named_selection.selection(key, 10)
+        sample = named_selection._isolated(key, 10)
         require(
             set(builds[key]) == {v["variant"] for v in sample["variants"]},
             "lost named branch",

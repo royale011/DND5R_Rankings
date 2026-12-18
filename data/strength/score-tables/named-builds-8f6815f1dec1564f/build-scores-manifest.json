@@ -1,10 +1,57 @@
 {
+  "admission": {
+    "careers": 10,
+    "eligible": [
+      {
+        "identity": "build:制图师奇械师 ／ 盗贼：Dora 探险支援",
+        "variant": "default"
+      },
+      {
+        "identity": "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手",
+        "variant": "default"
+      },
+      {
+        "identity": "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+        "variant": "Fighter2_turret"
+      },
+      {
+        "identity": "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+        "variant": "default"
+      },
+      {
+        "identity": "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）",
+        "variant": "default"
+      },
+      {
+        "identity": "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探",
+        "variant": "default"
+      },
+      {
+        "identity": "build:战士 ／ 奇械师：魔法装备武器平台",
+        "variant": "default"
+      },
+      {
+        "identity": "build:战士 ／ 游侠：远程武器专家",
+        "variant": "default"
+      },
+      {
+        "identity": "build:月亮德鲁伊 ／ 武僧：形态防御游击",
+        "variant": "default"
+      },
+      {
+        "identity": "build:诡术师游荡者 ／ 法师：技能控制混合",
+        "variant": "default"
+      }
+    ],
+    "manuscripts": 9,
+    "scores": 40
+  },
   "band_policy": "tier-bands-v1.1",
   "batch_review": "paired-position-v1",
   "display_scale": "score-percentile-v3",
   "files": {
-    "具名构筑.csv": "532f133d3bca1c8c50153e5884425dd9078c4888fb80f277535fbe5c99038c7f",
-    "具名阶段明细.csv": "c23ae1adf6116bddaa056ba47d803508f2c262a70a787b53083a138693e2c2a5"
+    "具名构筑.csv": "fb2dfaa46428e78ee4ce782f80041829f4797a550834402d25c67fd40ddf4f0f",
+    "具名阶段明细.csv": "5c734b383d666c0b4a7c32ca36b162653009dd4bed2b18589e3c81b08b341daa"
   },
   "percentile_reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
   "policy": {

@@ -76,7 +76,8 @@ def dispatch(folder):
 
 
 def matched(folder, report):
-    names = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())[
+    from .roster_review import study_publication
+    names = study_publication()[
         "verified_files"
     ]
     headers = ["角色或评测路径", "成长路线", "队友", "等级", "目标"]
@@ -247,12 +248,13 @@ def verify(folder):
     for day in days.DAYS:
         report = json.loads((folder / (day + ".json")).read_bytes())
         counts[day] = check_day(day, (folder / (day + ".jsonl")).read_bytes(), report)
+    from .study_sources import verify_programs
     roles_doc = json.loads((folder / "decision.json").read_bytes())
+    verify_programs(roles_doc, "code")
     require(
         roles_doc["rankingEligible"] is False
         and roles_doc["source"] == sha(roles.chain.RECEIPTS.read_bytes())
         and roles_doc["driver"] == sha((HERE / "decision_trials.py").read_bytes())
-        and all(Path(n).name == n and sha((HERE / n).read_bytes()) == v for n, v in roles_doc["code"].items())
         and roles_doc["bounds"]["sha256"] == sha((folder / "bounds.csv").read_bytes()),
         "changed exact inputs",
     )

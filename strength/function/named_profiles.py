@@ -11,7 +11,7 @@ WPN={"Dagger":(1,4,"piercing",20,60),"Rapier":(1,8,"piercing",5,5),"Shortsword":
      "Longsword":(1,8,"slashing",5,5),"Unarmed Strike":(0,1,"bludgeoning",5,5)}
 
 
-def inputs(card):
+def inputs(card, *, historical=False):
     load=literary(card);levels=card["levels"];spells=card["spells"];saves=card["save_training"]
     short={k:SHORT[n] for k,n in card["subclasses"].items() if n}
     fixed={n for names in spells["always_prepared"].values() for n in names}
@@ -34,6 +34,9 @@ def inputs(card):
     for name in sorted(arc):owners[name]="Warlock"
     ability=max(card["spellcasting"],key=lambda c:(levels[c],c==card["first_class"])) if card["spellcasting"] else card["first_class"]
     primary=card["spellcasting"].get(ability,{}).get("mod",mods["wis"] if mon else max(mods["str"],mods["dex"]))
+    if not historical and n=='远程武器专家' and 'Magic Initiate (Druid)' in spells['limited_uses']:
+        # This manuscript chooses Wisdom at level 1, before Ranger spellcasting.
+        primary=mods['wis']
     weapons=[]
     for side in ("far","near"):
         name=card["weapons"][side]
@@ -43,7 +46,8 @@ def inputs(card):
         if "Pact of the Blade" in inv and side=="near":m=mods["cha"]
         enhanced=a.get("repeating_shot",{}).get("available",False) and name=="Hand Crossbow"
         if enhanced and short.get("Artificer")=="Battle Smith":m=mods["int"]
-        style=2 if side=="far" and name in ("Hand Crossbow","Longbow") and levels.get("Fighter") and n in ("魔法装备武器平台","远程武器专家") else 0
+        archery=n in ("魔法装备武器平台","远程武器专家") and card.get('fighting_style','Archery')=='Archery'
+        style=2 if side=="far" and name in ("Hand Crossbow","Longbow") and levels.get("Fighter") and archery else 0
         if mon and side=="near":die=max(die,pools.get("martial_arts",{}).get("die",6))
         weapons.append({"name":name,"range":r if side=="far" else 5,"longRange":l if side=="far" else 5,"flat":m+int(enhanced),
                         "hit":m+pb+style+int(enhanced),"die":die,"dice":count,"type":damage,"crit":20,"edge":0,
@@ -54,8 +58,8 @@ def inputs(card):
             "scope":"one identity and payment history, with genuine class-level and spellcasting-ability gates"}
 
 
-def raw(card,world):
-    q=inputs(card);levels=card["levels"];total=card["level"];pb=card["proficiency"];mods=card["modifiers"];pools=q["resources"]
+def raw(card,world, *, historical=False):
+    q=inputs(card,historical=historical);levels=card["levels"];total=card["level"];pb=card["proficiency"];mods=card["modifiers"];pools=q["resources"]
     prime=q["primary"];sub=q["subclass"];rays=world["defaultRays"];slug=card["id"].split("：")[-1]
     source_feats={n["name"] for n in card["features"]}
     traits=[]
@@ -66,8 +70,15 @@ def raw(card,world):
     permissions={"scout":[{"method":"familiar","spell":"Find Familiar"}] if "Find Familiar" in q["known"] else []}
     # Each actual spell belongs to its printed casting ability on the full character.
     owner_dc={n:card["spellcasting"][c]["dc"] for n,c in q["spell_owners"].items() if c in card["spellcasting"]}
+    if not historical and slug=='远程武器专家':
+        for spell in card['spells']['limited_uses'].get('Magic Initiate (Druid)',()):
+            owner_dc[spell]=8+pb+mods['wis']
     released=sorted(set(q["ordinary_prepared"])-set(q["always"])-set(q["free"]))
     sp=q["known"];named={**q,"total":total,"owner_dc":owner_dc,"features":sorted(source_feats),"slug":slug,"economy":card["action_economy"]}
+    if not historical and slug=="远程武器专家":
+        named.update(style=card.get("fighting_style","Archery"),arrows=20)
+        if sub.get("Ranger")=="Hunter":
+            named["prey"]="Colossus Slayer"
     at_will=[n for inv,n in (("Pact of the Chain","Find Familiar"),("Otherworldly Leap","Jump"),("Fiendish Vigor","False Life")) if inv in q["invocations"]]
     school=q["subclass"][max(q["subclass"],key=levels.get)] if q["subclass"] else ""
     return {"cls":"Named build","level":total,"short":school,"pb":pb,"prime":prime,"hp":card["hit_points"],"ac":q["ac"],"dc":8+pb+prime,"stat":[mods[s] for s in ABIL],

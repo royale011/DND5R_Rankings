@@ -34,11 +34,11 @@ class RosterReview(unittest.TestCase):
         regenerated = public_scope.main(self.work / 'independent')
         independently_admitted = {row['identity'] for row in regenerated if row['status'] == 'included'}
         self.assertEqual(len(independently_admitted), 559)
-        self.assertEqual(audited['formal_count'], 574)
+        self.assertEqual(audited['formal_count'], 568)
         split = audited['formal_vs_cold']
         self.assertEqual(set(split['overlap']), independently_admitted)
         self.assertEqual(split['right_only'], [])
-        self.assertEqual(len(split['left_only']), 15)
+        self.assertEqual(len(split['left_only']), 9)
         self.assertEqual({k for k,v in rows.items() if v['role'] == 'build'}, set(split['left_only']))
         self.assertEqual(Counter(r['status'] for r in regenerated), {'included': 559, 'historical': 33, 'unverified': 3})
         self.assertEqual(audited['native_admission_counts'], {'default-base':13, 'default-subclass':4, 'opt-in-subclass-registry':12})

@@ -160,7 +160,8 @@ def summary(index, cards, work, evidence, order, out):
         and signed["pairs"] == 20 * len(roster),
         "not the admitted roster",
     )
-    names = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())["verified_files"]
+    from .roster_review import study_publication
+    names = study_publication()["verified_files"]
     require(set(names) == {r[0] for r in roster}, "missing public names")
     bound = verify.proofs(work, evidence)
     confirmed = json.loads(order.read_bytes())

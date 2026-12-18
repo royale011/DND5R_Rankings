@@ -100,7 +100,7 @@ def release_proof(folder:Path,*,deep=False):
     sealed=json.loads(manifest.read_text('utf8')).get('verification',{}) if manifest.exists() else {}
     if sealed.get('kind')=='independent-named-builds':
         from .build_careers import load as build_scores
-        bank,scores=build_scores(folder)
+        bank,scores=build_scores(folder, archive=True)
         if (not sealed.get('complete') or sealed['matrix_sha256']!=checksum(bank.path) or
                 sealed['roster_sha256']!=checksum(bank.roster_path) or len(scores)!=sealed['scores'] or
                 len(bank.gates)!=2*len(scores)):

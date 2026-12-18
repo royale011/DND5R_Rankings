@@ -124,9 +124,8 @@ def scan(cards):
         map(json.loads, (cards / "10/cards.jsonl").read_bytes().splitlines())
     )
     entries = [x for x in all_cards if x["key"] != "Ref"]
-    publication = json.loads(
-        (ROOT / "data/strength/formal-publication.json").read_bytes()
-    )["verified_files"]
+    from .roster_review import study_publication
+    publication = study_publication()["verified_files"]
     old = ROOT / "docs/work-notes/published-coverage/identities.csv"
     with old.open(encoding="utf-8-sig") as src:
         caps = {r["身份"]: int(r["截止级"]) for r in csv.DictReader(src)}
@@ -265,10 +264,8 @@ def verify(folder=PUBLISHED):
         sheet = csv.reader(text)
         require(next(sheet) == COLUMNS, "wrong sheet")
         rows = [[*r[:2], *map(int, r[2:])] for r in sheet]
-    require(
-        result == summarize(data, rows, result["unavailable"]),
-        "changed source receipts",
-    )
+    from .study_sources import check_receipt
+    check_receipt(result, summarize(data, rows, result["unavailable"]), "programs")
     return result
 
 

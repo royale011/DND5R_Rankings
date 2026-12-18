@@ -110,6 +110,7 @@ def compact(data):
 
 
 def page(data):
+    from .career_view import dataset as career_observations
     from .table_preview import dataset as table_observations
     from .signs_preview import dataset as sign_observations
     raw=compact(data)
@@ -121,6 +122,8 @@ def page(data):
         ('@@COVEJSON@@',compact(table_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@SIGNDATA@@',compact(sign_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@SIGNUI@@',(ASSETS/'signs.js').read_text('utf8')),
+        ('@@CAREERS@@',compact(career_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@CAREERUI@@',(ASSETS/'career.js').read_text('utf8')),
         ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),
         ('@@ENGINE@@',(ASSETS/'engine.js').read_text('utf8')),
         ('@@UI@@',(ASSETS/'ui.js').read_text('utf8')),

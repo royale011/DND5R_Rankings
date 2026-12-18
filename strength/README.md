@@ -61,6 +61,8 @@ python -m strength.holdout_report tmp/confirm-a tmp/confirm-b --output tmp/confi
 
 ## 离线调权预览
 
+[固定路线与条件试算](adventure/portfolios.md)说明九篇、十条具名兼职如何进入正式名单，怎样按纯职打法、法术选择和物资条件分别试算。原始观测仍保留全部成长原稿。调权页的[构筑试算](../docs/weight-preview/index.html#career)独立于已发布分数。
+
 [哪些失败可以再试](adventure/retry.md)把当事人的反馈、时限、代价和程序停止点分开，补充海湾与工坊的离线比较。
 
 [宝石位置和护送](adventure/placement.md)按格心和可见边角分开展示，混合队从入洞到交付沿用同一批开场。

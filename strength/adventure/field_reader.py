@@ -47,7 +47,8 @@ def present(value, key):
 
 
 def render(source, target):
-    lookup = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())["verified_files"]
+    from .roster_review import study_publication
+    lookup = study_publication()["verified_files"]
     results = json.loads((source / "measures.json").read_bytes())
     require(results["rankingEligible"] is False and results["roster"] == len(lookup), "not a field report")
     values = {}

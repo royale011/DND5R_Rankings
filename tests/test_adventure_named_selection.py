@@ -24,7 +24,7 @@ class NamedSelectionTests(unittest.TestCase):
             self.assertNotEqual(subprocess.run(command, cwd=named.ROOT, capture_output=True).returncode, 0)
             self.assertEqual(out.read_bytes(), first)
         report = json.loads(first)
-        self.assertEqual(report['summary'], dict(identities=15, trajectories=16, level_cards=320))
+        self.assertEqual(report['summary'], dict(identities=9, trajectories=10, level_cards=200))
         self.assertFalse(report['ranking_eligible'])
         witness = current_authorities(Snapshot())[3]
         self.assertEqual({i['identity'] for i in report['identities']}, set(witness))
@@ -81,6 +81,8 @@ class NamedSelectionTests(unittest.TestCase):
         for key, lv in [('Wizard', 12), (TURRET, 0), (TURRET, 21), (TURRET, True)]:
             with self.subTest(key=key, lv=lv), self.assertRaises(ValueError):
                 named.selection(key, lv)
+        with self.assertRaises(KeyError):
+            named.selection('build:战士 1 ／ 法师 X：护甲法师', 12)
         with self.assertRaises(KeyError):
             named.selection('build:unpublished', 12)
         with self.assertRaises(ValueError):

@@ -68,7 +68,7 @@ def named_rows(work,index,level,keys,world):
             name=key if branch=='default' else key+'#'+branch
             require(name not in seen,'duplicate named seat')
             seen.add(name)
-            yield seat(name,key,1,raw(card,world),'named:'+proof['card_sha256'],
+            yield seat(name,key,1,raw(card,world,historical=True),'named:'+proof['card_sha256'],
                        dict(variant=branch,manuscript=subject['manuscript'],career=card['levels']))
     require(keys=={q['identity'] for q in manifest['identities'] if q['identity'] in keys},
             'missing named subject')

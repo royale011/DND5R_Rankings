@@ -73,7 +73,7 @@ def inputs(store, key, course, level, named, samples, screen):
         store.root = named
         store.ensure_world(1)
         store.ensure_program("standard")
-        card, spec, labels = named_scenes.request(store, key, course, level, samples)
+        card, spec, labels = named_scenes.request(store, key, course, level, samples, historical=True)
         require((card["id"], card["variant"], card["level"]) == (key, course, level), "different manuscript")
         label = named_scenes.program_for(card)
         spec["jobs"] = [dict(j, seats=["candidate", "reference"]) for j in spec["jobs"] if j["kind"] == "day"]
@@ -100,7 +100,7 @@ def inputs(store, key, course, level, named, samples, screen):
         ),
         "not two arms, two seeds, five independent days",
     )
-    return kernel.materialize(store, label), spec
+    return kernel.materialize(store, label, historical_named=True), spec
 
 
 def invoke(root, spec):

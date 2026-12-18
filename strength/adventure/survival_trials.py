@@ -25,7 +25,8 @@ LEVEL_ORDER = (3, 10, 13, 19, 1, 5, 11, 17, 4, 8, 15, 20, 2, 6, 12, 18, 7, 9, 14
 
 
 def subjects():
-    release = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())
+    from .roster_review import study_publication
+    release = study_publication()
     require(
         release["complete"] and release["roster"] == 574, "unexpected public roster"
     )
@@ -119,7 +120,7 @@ def executable(ctx, kind, programs):
     from strength.function.kernel import materialize
 
     if kind not in programs:
-        origin = materialize(ctx, kind)
+        origin = materialize(ctx, kind, historical_named=True)
         code = observe((origin / DRIVER).read_text()).encode()
         derived = ctx.workspace / "observer" / origin.name
         if not derived.exists():
@@ -143,7 +144,7 @@ def make(ctx, entry):
     else:
         ctx.ensure_world(1)
         ctx.ensure_program("standard")
-        item, spec, _ = named_scenes.request(ctx, who, variant, lv, SAMPLES)
+        item, spec, _ = named_scenes.request(ctx, who, variant, lv, SAMPLES, historical=True)
         kind = named_scenes.program_for(item)
         spec["jobs"] = [j for j in spec["jobs"] if j["kind"] == "day"]
         for j in spec["jobs"]:

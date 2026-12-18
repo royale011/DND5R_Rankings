@@ -40,7 +40,8 @@ COLUMNS = [
 
 
 def render(source, target):
-    names = json.loads((ROOT / "data/strength/formal-publication.json").read_bytes())["verified_files"]
+    from .roster_review import study_publication
+    names = study_publication()["verified_files"]
     proof = json.loads((source / "proof.json").read_bytes())
     require(
         proof["edition"] == roles.EDITION

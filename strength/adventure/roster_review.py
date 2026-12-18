@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -152,8 +153,21 @@ class Snapshot:
             require(self.signature(path) == before, f'input changed: {path.name}')
 
 
-def current_authorities(snap):
-    pub_data = snap.read(snap.public(PUBLICATION))
+def archived_bytes(snap):
+    """Sealed population of the December studies. Its file paths are historical labels."""
+    blob = snap.read(snap.public(DATA + 'history/publication-before-build-scope.json.gz'))
+    raw = gzip.decompress(blob)
+    require(digest(raw) == 'd59f1b10ccddfa309247b1b14146f4903f26f70c1830db7e31c7c761a44e01b0',
+            'archived publication fingerprint mismatch')
+    return raw
+
+
+def study_publication():
+    return publication(archived_bytes(Snapshot()))
+
+
+def current_authorities(snap, *, archive=False):
+    pub_data = archived_bytes(snap) if archive else snap.read(snap.public(PUBLICATION))
     pub = publication(pub_data)
     current = decode(snap.read(snap.public(DATA + 'current.json')))
     edition = pub['edition']
@@ -183,9 +197,17 @@ def current_authorities(snap):
     for row in build['character_sources']:
         identity, variant = row['identity'], row['variant']
         require(identity.startswith('build:') and variant not in manuscripts[identity] and is_hash(row['card_proof']) and
-                pub['verified_files'].get(identity) == row['source_path'], 'duplicate or foreign build witness')
+                row['source_path'].startswith('Rankings/构筑/'), 'duplicate or foreign build witness')
         manuscripts[identity][variant] = {k: row[k] for k in ('variant', 'source_path', 'card_proof')}
     require(len(manuscripts) == build['manuscripts'] and not (scope.keys() & manuscripts.keys()), 'build scope mismatch')
+    if not archive:
+        from .. import build_scope
+        active = build_scope.admitted()
+        require(set(active) <= {(k,v) for k,vs in manuscripts.items() for v in vs}, 'missing active career')
+        manuscripts = {key: {v: record for v,record in variants.items() if (key,v) in active}
+                       for key,variants in manuscripts.items() if (key,'default') in active}
+    require(all(pub['verified_files'].get(key) == row['source_path']
+                for key,variants in manuscripts.items() for row in variants.values()), 'foreign build witness')
     admitted = {k for k, row in scope.items() if row['status'] == 'included'}
     require(set(pub['verified_files']) == admitted | manuscripts.keys(), 'formal and independently published populations disagree')
     roles = Counter(scope[k]['role'] for k in admitted)

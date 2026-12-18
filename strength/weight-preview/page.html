@@ -146,6 +146,16 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #sign-teams{margin:12px 0}
 #sign-diff{margin-bottom:10px}
 @media(max-width:540px){#spell-info .cove-controls{grid-template-columns:1fr}}
+.career-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.career-stats div{background:var(--tint);padding:13px 16px;border-radius:9px;font-size:14px}
+.career-stats strong{display:block;color:var(--accent);font-size:25px}
+#career label{min-width:0;max-width:100%}
+#career select{max-width:100%}
+#career table{width:100%;min-width:0;table-layout:fixed}
+#career th,#career td{text-align:right;padding:8px;white-space:normal;width:auto}
+#career th:first-child{text-align:left}
+#career [hidden]{display:none}
+@media(max-width:670px){.career-stats{grid-template-columns:1fr;gap:5px}.career-stats div{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.career-stats strong{font-size:20px}#career th,#career td{padding:6px 4px;font-size:13px}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -173,6 +183,60 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>表现类别</th><th>占总分</th><th>对分差的贡献</th><th>去掉这一类后<br>交换先后 / 变为同分</th></tr></thead>
 <tbody id="impactrows"></tbody></table>
 <p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
+</details>
+</section>
+<section class="panel" id="career">
+<details id="career-box">
+<summary>构筑试算 · 多带一壶箭，或换一道法术，差距会有多大？<span class="cove-scope">独立对照</span></summary>
+<p>固定成长路线，换入同一支队伍。下面的选择独立于正式榜单和页面上方的权重。正值表示先写出的路线领先。切换队伍或批次可检查差距是否稳定。</p>
+<div class="row">
+<label>等级 <select id="career-tier"><option value="1">T1 · 1–4 级</option><option value="2">T2 · 5–10 级</option><option selected value="3">T3 · 11–16 级</option><option value="4">T4 · 17–20 级</option></select></label>
+<label>队伍与开场 <select id="career-party"><option selected value="both/0">两队两批等权</option><option value="mixed/0">混合队</option><option value="bard/0">固定诗人队</option><option value="both/1">第一批</option><option value="both/2">第二批</option></select></label>
+<button id="career-reset" type="button">重置本试算</button>
+</div>
+<h3>远程武器专家和纯职战斗大师</h3>
+<p class="fine">按冒险日 50% 和现场岗位 22% 计算，单位为加权百分点。未加入伤害和独立场景。默认两边采用同样的法术组合和备箭条件。</p>
+<div class="cove-controls">
+<label>买箭和回收<select id="career-gear"><option value="20">战士起装 20 支</option><option selected value="40">40 支 · 加购 2 GP</option><option value="60">60 支 · 加购 4 GP</option><option value="recover">20 支 · 有一分钟回收</option></select></label>
+<label>魔法学徒的选择<select id="career-magic"><option selected value="original">神导术和治愈真言</option><option value="control">神导术和纠缠术</option><option value="change2">获得第二击时换治愈真言</option><option value="change3">获得第三击时换治愈真言</option><option value="custom">四套配法 · 调整占比</option></select></label>
+<label>兼职后再用法术位<select id="career-plan"><option selected value="0">按原策略决定</option><option value="4">只用起源免费次数</option><option value="5">用另一批选择用法</option></select></label>
+</div>
+<p class="fine">按向导背景的金币方案购置物品，战士起装含 20 支箭。每多买 20 支和一个箭袋花 2 GP。若选向导的装备包，直接多得 20 支，但另有装备和余款差异。</p>
+<p class="fine" hidden id="career-gear-note">此物资对照只跑了原稿法术和原策略。回收要求打完、无人追击并有一分钟可用。</p>
+<div id="career-mixbox" hidden><label for="career-portion">治愈真言占比 <output id="career-label"></output>，其余选纠缠术</label>
+<input id="career-portion" type="range" min="0" max="100" value="50" step="1">
+<p class="fine">固定星光飞舞，另一个戏法在神导术与荆棘之鞭之间等分。调整的是整条路线的比例，不会让同一个人遇到题目再换法术。</p>
+<label><input type="checkbox" id="career-fixed"> 兼职固定用原稿，只给纯职取平均</label></div>
+<div class="career-stats" aria-live="polite">
+<div>兼职相对普通替补<strong id="career-mine"></strong></div>
+<div>兼职相对纯职长弓<strong id="career-bow"></strong></div>
+<div>兼职相对三种纯职平均<strong id="career-three"></strong></div>
+</div>
+<p class="fine" id="career-point"></p>
+<table aria-label="同一职业内的打法差别"><thead><tr><th>纯职打法</th><th>纯职相对替补</th><th>兼职减纯职</th></tr></thead><tbody id="career-styles"></tbody></table>
+<h3>法师的两套法术书</h3>
+<p class="fine">先按升级顺序追踪每本书和专长，再改变两种路线的比例。下方为冒险日和现场岗位的加权百分点。原配比来自项目假设。</p>
+<div class="row">
+<label>法师子职 <select id="career-school"><option value="Diviner" selected>预言师</option><option value="Abjurer">防护师</option><option value="Evoker">塑能师</option><option value="Illusionist">幻术师</option><option value="Bladesinger">剑咏者</option><option value="Conjurer">咒法师 · 启封奥秘</option><option value="Enchanter">惑控师 · 启封奥秘</option><option value="Necromancer">死灵师 · 启封奥秘</option><option value="Transmuter">变化师 · 启封奥秘</option></select></label>
+<label for="career-share">侦察路线占 <output id="career-share-label">25%</output>，其余为混合路线</label>
+</div>
+<input id="career-share" type="range" min="0" max="100" step="1" value="25">
+<div class="career-stats" aria-live="polite">
+<div>按当前比例，相对替补<strong id="career-weighted"></strong></div>
+<div>相对原配比的变化<strong id="career-weight-change"></strong></div>
+<div>若把每张当级配卡等权<strong id="career-naive"></strong></div>
+</div>
+<p class="fine" id="career-book-note"></p>
+<h3>诗人的魔法奥秘和短休</h3>
+<p class="fine">这里单看五个冒险日，单位为任务净增的百分点。10 级时一条路线补治疗祷言和护盾术，另一条选力场墙和法术反制。两条路线继续按自己的升级记录选择。</p>
+<label>原先有机会休息的时段 <select id="career-duration"><option value="0" selected>原题短休</option><option value="1">仅十分钟 · 不施祷言</option><option value="2">仅十分钟 · 可施祷言</option></select></label>
+<div class="career-stats" aria-live="polite">
+<div>优先恢复，相对优先控场<strong id="career-bard"></strong></div>
+<div>另选 AU 专长，相对优先控场<strong id="career-au"></strong></div>
+<div>十分钟内，允许祷言多完成多少<strong id="career-effect"></strong></div>
+</div>
+<p class="fine" id="career-cost-note"></p><p class="fine">AU 指另行开放《Arcana Unleashed》。专长分支已在 8 级付出选择代价。第三项只比较同一条恢复路线有无祷言，不受上方休整选项影响。</p>
+<p class="fine">每个条件两批各 256 次。角色走完固定路线后再汇总，试算占比不代表社区选取率。旧题仍有未接入的法术、物品和后续行动，零差距只反映这组任务。</p>
 </details>
 </section>
 <section class="panel" id="cove-panel">
@@ -329,4 +393,6 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script>@@COVEUI@@</script>
 <script type="application/json" id="sign-data">@@SIGNDATA@@</script>
 <script>@@SIGNUI@@</script>
+<script type="application/json" id="career-data">@@CAREERS@@</script>
+<script>@@CAREERUI@@</script>
 </html>

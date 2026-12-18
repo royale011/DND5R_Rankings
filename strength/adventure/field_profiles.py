@@ -180,7 +180,7 @@ def _named(directory, index, level, names):
                 == (key, level, variant, subject["manuscript"]["sha256"]),
                 "different named card",
             )
-            profile = raw(card, world)
+            profile = raw(card, world, historical=True)
             _check_profile(profile, level)
             ability = literary(card)
             proficient = "Acrobatics" in ability["trained"]

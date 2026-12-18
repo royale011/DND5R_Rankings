@@ -13,14 +13,24 @@ import tempfile
 from .skill_check_rules import transform as skill_checks
 
 HERE = Path(__file__).resolve().parent
-EDITION = 'adventure-policy-development-v1'
+EDITION = 'adventure-policy-development-v3'
 
 
 def install(original: dict[str, str]) -> dict[str, str]:
     files = dict(original)
     actions = 'tier-adventure-days/trial/actions.mjs'
-    patched, evidence = skill_checks(files[actions].encode('utf8'))
-    files[actions] = patched.decode('utf8')
+    from ..function import career_rules
+    if career_rules.MODULE in files:
+        # Named programs apply their class-owner check when materialized.
+        for guard in ('if(career.canUseMind(a))chance+=.16;', 'else if(total<dc&&career.canUseMind(a)){'):
+            if files[actions].count(guard)!=1:
+                raise ValueError('unverified named skill rule')
+        evidence = dict(edition='career-turn', module=career_rules.MODULE)
+    else:
+        patched, evidence = skill_checks(files[actions].encode('utf8'))
+        files[actions] = patched.decode('utf8')
+        if 'tier-adventure-days/trial/combat.mjs' in files:
+            career_rules.install(files, named=False)
     files['adventure/skill-check-rules.json'] = json.dumps(evidence, ensure_ascii=False, sort_keys=True)
 
     def edit(path, old, new, count=1):
@@ -34,6 +44,13 @@ def install(original: dict[str, str]) -> dict[str, str]:
          'if(!found&&d.policy>=2){d.overnight();found=routeExists(d,all,10);}',
          'if(!found&&d.policy>=2&&d.overnight()!==false){found=routeExists(d,all,10);}')
     driver = 'function_vector_driver.mjs'
+    files['adventure/companion_skills.mjs'] = (HERE/'companion_skills.mjs').read_text('utf8')
+    files[driver] = "import {companionSkills} from './adventure/companion_skills.mjs';\n" + files[driver]
+    edit(driver,"const helpers=['Guard','Guide'].map(j=>commoner(ref,j));",
+         """const helpers=['Guard','Guide'].map(j=>{
+    const helper=commoner(ref,j);
+    return spec.helperMode==='legacy'?helper:companionSkills(helper);
+  });""")
     files['adventure/metrics.mjs'] = (HERE / 'metrics.mjs').read_text('utf8')
     files[driver] = "import {appendDay,episodeValue,metricLayout} from './adventure/metrics.mjs';\n" + files[driver]
     edit(driver, 'values.push(...metrics);previous=d;', 'appendDay(values,metrics,di);previous=d;')
