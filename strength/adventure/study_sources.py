@@ -13,6 +13,10 @@ from .validation import digest
 # Each key is the digest of the entire original JSON receipt, including all
 # producer hashes. The values bind exactly the source files that changed.
 READERS = {
+    "b6615390e0fe0aaa177b7ca83fbdb9080c3e34ccdf314c9e88ff83483201266f": {
+        "survival_census.py": "6bca3f50dcbbd98104a840988e447ad8ee7e3fb34a36f97a96d3cdacd29b3cac",
+        "survival_trials.py": "8c5416c4e6e8fb7f51899af2742aa4e8de012dcdc8035c78b3f49e6667cc61fa",
+    },
     "b8f020c7e862360d90e2890a57381be47cdd0cf57c11a238a4ed194c50f9646b": {
         "college_audit.py": "b92ba0fee8b313ca985db1cd6459ccb0fbd5a69f2478af60f637c4bb5a9b18f7",
     },

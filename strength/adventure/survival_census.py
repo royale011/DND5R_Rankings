@@ -200,7 +200,7 @@ def pair(left, right):
     return a - b, *score.compare(s, t)
 
 
-def summarize(raw):
+def summarize(raw, *, source_report=None):
     states = raw["states"]
     require(len(set(map(tuple, states))) == len(states), "duplicated state rows")
     values = list(map(checked_side, states))
@@ -261,6 +261,12 @@ def summarize(raw):
         "unused state or untested edition",
     )
     runner = {k: sha((HERE / k).read_bytes()) for k in PROGRAMS}
+    if source_report is not None:
+        # Old observations are bound to the exact producer used at collection.
+        # Authenticate the entire archived report and the current readers first.
+        from .study_sources import verify_programs
+        require(verify_programs(source_report, "programs") == runner, "wrong survival readers")
+        runner = source_report["programs"]
     require(
         digest(
             {
@@ -410,7 +416,7 @@ def verify(folder=PUBLIC):
         "entries": read("profiles.jsonl"),
         "states": read("terminal.jsonl"),
     }
-    result = summarize(raw)
+    result = summarize(raw, source_report=summary)
     require(
         {f.name for f in folder.iterdir()} == set(result)
         and all((folder / k).read_bytes() == v for k, v in result.items()),

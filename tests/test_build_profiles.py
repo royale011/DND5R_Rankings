@@ -44,6 +44,14 @@ class RosterTests(unittest.TestCase):
         self.assertEqual(set(a.by_key),{r.key for r in current.values()})
         self.assertEqual({k for k,v in current},set(build_careers.first_multiclass(folder)))
 
+    def test_survival_archive_binds_both_the_recorded_plan_and_current_readers(self):
+        doc=json.loads((ROOT/'docs/work-notes/adventure-policy-evidence/survival-screen-20261214/summary.json').read_bytes())
+        current=study_sources.verify_programs(doc,'programs')
+        self.assertNotEqual(doc['programs']['survival_trials.py'],current['survival_trials.py'])
+        self.assertEqual(doc['programs']['survival_score.py'],current['survival_score.py'])
+        for bad in ({**doc,'plan':'0'*64},{**doc,'rankEligible':True}):
+            with self.assertRaises(ValueError):study_sources.verify_programs(bad,'programs')
+
     def test_source_migration_does_not_admit_tampered_data(self):
         doc=json.loads((ROOT/'docs/work-notes/adventure-policy-evidence/decisions-20261213/decision.json').read_bytes())
         study_sources.verify_programs(doc,"code")
