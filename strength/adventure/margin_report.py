@@ -18,7 +18,7 @@ from .live_pilot import ROOT, sha, write
 from .validation import encode
 
 EVIDENCE = ROOT / "docs/work-notes/adventure-policy-evidence"
-PUBLIC = EVIDENCE / "margin-pursuit-20261218"
+PUBLIC = EVIDENCE / "margin-shelter-20261218"
 HERE = Path(__file__).parent
 ARCHIVE = "signs/4a-teams"
 COLUMNS = audit.LABELS
@@ -87,7 +87,7 @@ def catalog(inputs):
             tag = "probability"
         elif key in sources.KEYS or key == ARCHIVE:
             tag = "paired"
-        elif key.startswith(("coord/", "escape/", "outpost/", "pursuit/")):
+        elif key.startswith(("coord/", "escape/", "outpost/", "pursuit/", "shelter/")):
             tag = "derived"
         elif {"seed", "reference"} <= header or (
             "seed" in header
@@ -127,7 +127,7 @@ def audit_table(inputs):
                 "legacy"
                 if key in sources.ARCHIVE
                 else "current-study"
-                if key == "pursuit/pairs"
+                if key == "shelter/contrasts"
                 else "historical"
             )
             name = (level, key, r["day"], r["measure"], r["grid"], r["axis"])

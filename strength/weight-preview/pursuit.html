@@ -45,6 +45,7 @@ th,td{padding:7px 3px;font-size:14px}label{font-size:14px}
 }
 </style>
 <main>
+<p><a href="shelter.html">查看新版退路计分和武器、增援对照</a>。本页保留原有走法，新增的以太化备选证据见新版。</p>
 <small>冒险日　／　17 级　／　4D 工坊　　局部重放</small>
 <header>
 <div><h1>谁能摆脱追兵？</h1>
@@ -59,7 +60,7 @@ th,td{padding:7px 3px;font-size:14px}label{font-size:14px}
 <label>南路怎么走<select id="route"></select></label>
 <label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">交替 5 尺、10 尺</option></select></label>
 <label>开场<select id="panel"><option value="all">合看两批</option><option value="1">第一批</option><option value="2">第二批</option></select></label>
-<label>退路分按什么看<select id="metric"><option value="actual">本次实际走法</option><option value="verified">加上同一时点验证过的备选</option><option value="next">允许下一回合先于追兵施法</option><option value="rally">要求限时内全员会合</option></select></label>
+<label>退路分按什么看<select id="metric"><option value="actual">严格截止对照</option><option value="verified">加上同一时点验证过的备选</option><option value="next" selected>计入无人能干预的最后一步</option><option value="rally">要求限时内全员会合</option></select></label>
 <label>何时开门<select id="time"></select></label>
 </div>
 <p class="sub" id="note"></p>
@@ -90,7 +91,7 @@ const routes={
   'pair/last':'敌方后动，乘客优先','linked/last':'敌方后动，碎片传送','pair/normal':'闻声查探，普通声响','pair/clash':'闻声查探，响亮碰撞','pair/hush':'响亮碰撞，能用沉默就用'
 };
 const clocks={two:'门外等两轮',one:'门外等一轮',now:'立即开门',after:'等两轮，开门才起算'};
-const notes={actual:'退路按截止时的安全情况计分。',verified:'只有分岔前相同、同时保住其余成果的撤离才能作证。',next:'仅作对照。五轮内已经越线，下一轮第一时间成功施法离开，期间追兵没有行动机会。',rally:'额外压力。五轮内须到同一地点且安全。'};
+const notes={actual:'退路按截止时的安全情况计分。',verified:'只有分岔前相同、同时保住其余成果的撤离才能作证。',next:'已采用的退路判定。五轮内已经越线，下一轮第一时间成功施法离开，期间追兵没有行动机会。',rally:'额外压力。五轮内须到同一地点且安全。'};
 const pick=(node,entries,test)=>{const prior=node.value;node.replaceChildren();for(const [k,v] of Object.entries(entries))if(test(k))node.add(new Option(v,k));if([...node.options].some(x=>x.value===prior))node.value=prior;};
 function span(a,b,signed=false){const n=f=>(signed&&f>0?'+':'')+f.toFixed(2);return n(a)+(a===b?'':' 至 '+n(b))}
 function render(){

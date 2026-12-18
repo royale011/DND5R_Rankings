@@ -151,6 +151,7 @@ KEYS = (
     | set(MASKS)
     | set(EVENTS)
     | {
+        "shelter/contrasts",
         "pursuit/pairs",
         "outpost/pairs",
         "escape/pairs",
@@ -346,6 +347,63 @@ def load(key, rows):
                 a,
                 b,
                 (r["goals"], r["refGoals"]),
+            )
+    elif key == "shelter/contrasts":
+        from . import shelter_report
+        from .margin_review import bounded
+        from .outpost_entry import STARTS
+        from .outpost_trials import N
+
+        plans = {s: set(shelter_report.schedule(s)) for s in shelter_report.SERIES}
+        plans["base"] = {
+            k
+            for who in shelter_report.group.SUBJECTS
+            for _, k in shelter_report.parent.cases(who)
+        }
+        arms = {
+            "identity": ("portrait", "reaction"),
+            "group": ("proof", "actual-cast"),
+            "outer": ("formation", "extraction", "sound"),
+            "base": ("last-cast",),
+            "strike": ("assignment", "spell-support", "target"),
+            "shop": ("purchase",),
+            "bow": ("range-kit",),
+            "style": ("training", "purchase"),
+        }
+        for r in rows:
+            w = r["class"]
+            series, gate, route, condition = r["experiment"].split("/")
+            n = int(r["panel"])
+            seed = int(r["seed"])
+            require(
+                w != "Ref"
+                and series in plans
+                and r["axis"] in arms[series]
+                and (w, gate, route, condition) in plans[series]
+                and (
+                    ("Ref", gate, route, condition) in plans[series]
+                    or (
+                        series == "style"
+                        and ("Ref", gate, "linked", condition)
+                        in plans["shop" if route == "finesse" else "strike"]
+                    )
+                )
+                and r["grid"] in ("square", "alternating")
+                and n in (1, 2)
+                and STARTS[n - 1] <= seed < STARTS[n - 1] + N
+                and r["choice"] in ("initial", "changed"),
+                "unmatched workshop branch",
+            )
+            ctx = Context("4D", w, r["axis"], r["grid"], r["panel"], r["experiment"])
+            options = (
+                (r["axis"], "0-initial" if r["choice"] == "initial" else "1-changed"),
+            )
+            a, b = r["goals"], r["refGoals"]
+            cells.add(ctx, options, seed, bounded(a), bounded(b), (a, b))
+        for values in cells.data.values():
+            require(
+                len(values) == 2 and all(len(v) == N for v in values.values()),
+                "partial contrast",
             )
     elif key == "pursuit/pairs":
         from . import pursuit_support, pursuit_trials
