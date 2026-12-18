@@ -1,0 +1,11 @@
+﻿route,round,action,slot,check,psychic,removed,retrieved,advance,barrier,sentinels,detonation,expired
+touch,0,touch,,15,5,0,True,True,False,True,10,False
+retry,0,touch,,14,11,,False,False,True,False,,False
+retry,1,touch,,15,5,1,True,True,False,True,11,False
+suppressed,0,dispel,3,14,0,,False,False,True,False,,False
+suppressed,9,touch,,,0,9,True,True,False,True,19,False
+expired,0,dispel,3,14,0,,False,False,True,False,,False
+expired,10,touch,,14,11,,False,False,True,False,,False
+crystal,0,transfer,,,0,0,False,False,False,True,10,False
+crystal,1,pick-up,,,0,0,True,True,False,True,10,False
+alert,0,damage-sentinel,,,0,,False,False,True,True,,False

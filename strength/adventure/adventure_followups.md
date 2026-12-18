@@ -36,6 +36,8 @@ cmp "$w/isolated/fire-dice.csv" "$d/fire-dice.csv"
 
 ## 重算新任务的条件分支
 
+本节复现 12 月 18 日的旧试排。新评测请使用[现行选题和复算入口](tier_three.md)。
+
 ```bash
 set -eu
 out=$(mktemp -d /tmp/5r-window.XXXXXXXX)

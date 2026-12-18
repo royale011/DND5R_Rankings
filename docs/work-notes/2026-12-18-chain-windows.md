@@ -1,5 +1,7 @@
 # 什么时候需要掷说服，什么时候证据就够了
 
+[12 月 19 日的选题复核](2026-12-19-tier-three.md)已将《埋葬的王朝》移出当前试排。下文保留当时的记录与条件。
+
 [15 条任务的具体目标](chain-windows-20261218/windows.csv) · [7 级与 13 级逐项比较](chain-windows-20261218/speech.csv) · [原文定位](../../strength/adventure/chain_windows.json) · [执行与复核](../../strength/adventure/adventure_followups.md)
 
 上次[按等级试排题量](2026-12-18-day-bank.md)后，本轮逐一复查了缺题等级的十一条任务和高阶四条候选。先保留原来的等级与题量份额。两种可选顺序各自跑，不能在本阶重复领取同一个目标。这里没有新增整日成绩。
