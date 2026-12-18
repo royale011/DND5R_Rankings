@@ -52,3 +52,59 @@ cmp "$out/plot/audit.json" docs/work-notes/chain-windows-20261218/audit.json
 - `windows.csv` 是 15 个候选在当前试排中的有效范围，仍须检查完整的任务链。若同一章先做另一件事，调用 `chain_windows.plan(..., first="censer")`，完整替换该位置，不能增添题量。`speech.csv` 的 `personal` 只看本人，`team` 允许同伴按已知熟练接手。第四位是普通同伴或固定诗人。表中分开列出不同能力模板，尚未给模板、NPC 处境或扮演路线估算出现频率。
 
 本次在 NERO-FLOW 上复现，`5etools-src` 为 `59e39df`。程序与上次对照的差别有实际回归用例。先修了最后一名活人已经稳定、晶体尚未破坏时的提前结束，重放全部 3,200 个开场。重新校验短暂中断不触发新先攻。冰原的快慢行军优势在开发时曾写反，现用独立的累积概率交叉核对。施法检查另外区分了手持长棍与未持、有无材料、姿势和休息。
+
+## 复算王子和学者的交谈
+
+```bash
+set -eu
+out=$(mktemp -d /tmp/5r-social.XXXXXXXX)
+workers=8
+export DND5R_SOURCE_ONLY_ROSTER=1
+python -B -m strength.adventure.social_roster "$out/hands" "$workers"
+python -B -m strength.adventure.social_report "$out/hands" "$out/results"
+diff -qr "$out/results" docs/work-notes/social-20261218
+PYTHONPATH="$PWD:$PWD/tests" python -B -m unittest test_social_evidence test_chain_windows
+```
+
+从有公开规则输入和资源快照的独立工作树运行。按本机物理核心数设定并发数，最多 16。中间卡片和数据库都写在工作树外。核对 [49 个来源位置](social_sources.json)、护卫与向导的模板、开场卡摘要和[验收文件](../../docs/work-notes/social-20261218/audit.json)。书目、卡片或原文改变时要回到对应依据重核。参见[结论和仍待决定的问题](../../docs/work-notes/2026-12-18-social.md)。
+
+- `social_roster` 在隔离进程中扩展原十三列，增加巧手、宗教、历史。普通卡保持原来无新增库存、未获专项情报的起手分布。逐项核对配置和份额后，只有检定完全相同的卡才合并计算。具名路线按各自的职业等级和稿件生成，未并入本职分布。`exchange` 是七级职业熟练对换，另作对照。
+- `anchor` 为第四位队员。混合队带普通同伴，固定诗人队带同级诗人。另两人是护卫和向导。参评席换成普通替补后重新分工。每项事先按已知加值及保底算期望总值，优先期望高者，同期望优先保底总值高者。选择时看不到 DC、后续考题或别人将掷出的结果。默认每个关口只派一人，不默认全队试一遍。只用卡面已有加值、适用的可靠才能和银舌，以及剧情明示的优势。有条件能力见验收文件的复查清单，不为它们自动支付费用或加骰。
+- `social_actions` 只接收当事人能掌握的事实。两次洞悉各自提供追问理由。确认诉求、是否在场、获得机会和亲自完成分别传入。`social_evidence` 在相同的已知信息下沿原作分支枚举。各次独立检定按 d20 精确计数，后一次使用前一步真实结果。两种主持裁定没有混合比例。
+- `social_report` 按同一身份下已有的开场份额对条件概率求平均，表中为百分数，最多保留六位小数。每个 `Net` 列是该项相对同条件替补的有符号百分点变化。包括被赶走、额外花一小时等代价，此类列增加通常更差。表中多个列反映同一事件的不同条件或步骤，不能相加。
+
+### 七级列名
+
+默认全程能交流，纸条因倒地而掉落，一名指定观察者能接触，不偷祭司笔记，存活矿工提供线索，王子能出面。表的每个变化从同一组条件出发，采用对应列明示的改动。
+
+| 列 | 读法 |
+| --- | --- |
+| encouraged、extraHour、minerFallback | 已鼓励，另花一小时问路，或调查没找到而由矿工指认。另有去学院的十分钟步行。 |
+| seeCopy、takeCopy、admit | 抢先发现、够得着并取得、问出合谋。追问合谋不要求先拿到纸条。 |
+| paperAndAdmission、private、requested | 书面匹配加口供后顶住辩解。只捡一张纸时，矿工私下提示或仅请求作证的结果相同。 |
+| verified、noDropVerified | 主管当面核实补充证言的条件，后者没有掉纸事件。核实机会没有默认开放。 |
+| paperAndInference、corroboratedAdmission、noDropWitnesses | 另试允许单份匹配材料加间接证据推断，或允许凭交代与转述的旁证。最后一列假定没有纸条掉落。 |
+| doubtfulSupport、doubtful、beforeDenial | 只知缺乏信心时的支持、最终拘押和主管听取后相信指控的概率。后者还未处理 Kirina 的辩解。 |
+| diceOnly、missed | 限定只掷说服，或错过与 Simbon 的交谈。均保留结尾反驳。 |
+| askedAgainSupport、askedAgain | 已听到缺乏信心，另外察觉到线索并成功问明时可针对回应。未察觉的分支仍会普通鼓励。两列依次为取得支持和最终拘押。 |
+| noAnswer、clueOnly、confirmed、confirmedSupport | 没听到挖苦时需先有追问依据。分别没有回答、只听出不自信、确知救人责任。末列为第三种情况下王子支持的概率。 |
+| declinedLead、completedLead | 只知缺乏信心，额外邀请被拒或确实完成带队行动。 |
+| allSee、recovered、far、farRecovery | 四人都在场各有一次观察，或另见捡回并有机会偷取。后两项是够不到掉落点时，没有或另有偷取机会。 |
+| research、dismissed、understood、pageOnly | 限定看到研究且有理由才取页，分别看识别、被送客、至少十五分钟读懂、无掉纸时靠纸页和交代走通。 |
+| both、bothPrivate、bothVerified | 两处都有取证机会。依次按匹配纸面材料加口供、两人的纸面材料也能互证、再允许已核实的证言来补证。 |
+| bothInference、bothWitnesses、noSurvivor | 前两项在两处均有机会时分别放宽对推断和转述的要求。末项回到只捡纸条，没有矿工能指符文。 |
+
+### 十三级列名
+
+默认已实际保留长生药和龙鳞，有一次 S3 查找并带回文件的机会，学者在觐见现场。表中没有授予通往这些地点的战斗胜利。能获得和保有这些东西的概率需由前面遭遇给出。
+
+| 列 | 读法 |
+| --- | --- |
+| noticed、slip、admitted、noticeWithoutSlip、earlyDice | 洞悉成功、没人看出时听见失言、追问出目的。另测听不清失言和只能掷威吓。 |
+| documents、history、sufficient | 找到文件、找到且知道历史背景、已有三类证据。背景知识不增加证据种类。 |
+| full、appeal、afterDenialOpen | 需要且得到完整供述、仍需向皇帝说服、常规举证没能取信而尚有开放解法。 |
+| twoPlusSearch、onePlusSearch、searchAlone | 查文件前已有两类、一类或没有其他在手证物，分别计算皇帝最终采信的机会。 |
+| noSearch、noSpy、alchemist | 以两类为起点。分别不查文件、学者不能在场作证、已带来独立炼金师供词。 |
+| helped、withHelp | 允许近处另一名调查熟练者及时[协助](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#HelpAction)时，实际获得协助的概率和最终采信率。 |
+
+`changes.csv` 和 `opposite.csv` 分别汇总及逐条列出反向变化。使用既有 `margin_review.classify` 判定，升降方向指队伍本身。`history.csv` 的旧实跑来自[分工累计](../../docs/work-notes/wizard-options-20261218/movements.csv)，旧精确检定来自[三种视角](../../docs/work-notes/adventure-policy-evidence/margin-shelter-20261218/checks.csv)。每种视角复用原始条件，不把它们加成独立样本。
