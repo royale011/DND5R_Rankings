@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [接应者救醒队友后，自己还能回来吗](2026-12-19-egress.md)。[同一次治疗后的选择](../weight-preview/index.html#egress)、[伤员和接应者的去向](egress-20261219/order/joint.csv)、[先后顺序对职业净增的影响](egress-20261219/order/whole.csv)。
+
 - [队友在楼下，什么时候上来](2026-12-19-rally.md)。[独立试算](../weight-preview/index.html#rally)、[各级行动机会](rally-20261219/levels.csv)、[同一名取件人与接应者](rally-20261219/posted.csv.gz)和[伤势对照](rally-20261219/condition.csv.gz)。
 
 - [巨像取件，谁去，谁先撤](2026-12-19-recovery.md)。[切换分工与休整](../weight-preview/index.html#recovery)、[遗体接运](recovery-20261219/packs.csv)、[同一人的前后风险](recovery-20261219/exposure.csv.gz)和[同场职业净增](recovery-20261219/net.csv.gz)。

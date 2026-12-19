@@ -1,0 +1,208 @@
+{
+  "files": {
+    "docs/work-notes/rally-20261219/audit.json": "8005191bfdb6eab25cbae76f63b21cf40693d32b00a13a606b2ba5fe20b3a0d8",
+    "docs/work-notes/rally-20261219/history.csv": "d65078781bac474194620995d1e51e8243156be83b72c9dc2d081902a794f197",
+    "docs/work-notes/rally-20261219/panels.csv.gz": "d588df6eb9308a25dea4eeee0d7526ee3bc61dc5cab95240f74e1e5b75ebe2af",
+    "docs/work-notes/rally-20261219/posted.csv.gz": "02b2f939d75b5b74d0549c80aa856d96c23bcced386735b6d032e47946e8ada7",
+    "docs/work-notes/rally-20261219/weights.csv": "84e42fc9a40d000f2c904c98dc9f462db4b062625e91f59cf924aeb12dbb61dd",
+    "strength/adventure/chapter_trials.py": "75a85de328a1005bff587e630fb111ac68fdc3720873be6e3b865730962a634c",
+    "strength/adventure/choice_continue.py": "3d807223d518edfeb838bdc3ae5bcb7fd524a2e8a3d346bd8b2d8aeaee388e42",
+    "strength/adventure/choice_giant.py": "769e30ba05050ddb16450631cb2d38ae1591fabf135f4140bd3a248a049d036b",
+    "strength/adventure/choice_passage.py": "ee94a14534b00530366bfca4d1c1541bd8911b7d479a1b67f7800712350d8562",
+    "strength/adventure/choice_people.py": "4d3fb2cf2b2eb2bab27cc3f26fc8c7167d3f0f2f5105a20600de202fc6294510",
+    "strength/adventure/choice_review.py": "4486bbcdbcd1e0047ee6752620e465898ab31e3762385b7cb6ac89e40468d2c0",
+    "strength/adventure/fort_aid.py": "e26eae5cecaf5b0d5680158e9f506418d8aeec8573a10a15676b98a6ed1f6798",
+    "strength/adventure/fort_field.py": "91869b8c05451a6a0c4f76d28174384466e25e95996e87fe1836b82edc3ca273",
+    "strength/adventure/fort_units.py": "142eef6d91e99137998f91599c87e4403aeaae7bf2e52067505ff6b3f2eb15a6",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/ironrot_grid.py": "20ffb860cc0c7d0519cdc0b38980da5228e34f049005e7bf01f066c788062c14",
+    "strength/adventure/ironrot_paths.py": "4f68232990e7cfb777b4776056d3063a7e21808d968034a848d031dc5740e423",
+    "strength/adventure/rally_condition.py": "bc57a8ed60c67e0bd74fe97900f7c63043b4f10747655b74875ace7862f44f27",
+    "strength/adventure/rally_handoff.py": "82845fcfac3b11fb6b8d736173687ac98e9cab01159aa3a1a2f34c04e1274e3b",
+    "strength/adventure/rally_knowledge.py": "20d1d433dde20e5a1258761b8d511b6c4d0452dcb34b32364b9c1a7884da4c20",
+    "strength/adventure/rally_report.py": "af2f85135862a1e986e2aa03f50c0f766c98bbce31a296f0afa69f3cab1ba912",
+    "strength/adventure/rally_response.py": "651ab4e2d74c57326b91b0c7cdf8c6de4012126b284c95edee980b64347407fd",
+    "strength/adventure/rally_sources.json": "5bd3320b0e4e089cc17dc2323b20f72fe7ba0529d3c08708ec02f1f76aac1c4b",
+    "strength/adventure/rally_tiers.py": "c6fe7a155e8bdc82f9fc104f670cba5318fd1f31200bdc43cc69dd242c04522e",
+    "strength/adventure/rally_trials.py": "4a1f823d2d086d3369c54076f26a42182c2a8b7736f251f85cafa63280613424",
+    "strength/adventure/reclaim_move.py": "58608a35aee56d804a35b10cffd603eae89dd99ce0fd1216a864e0d434122c4d",
+    "strength/adventure/reclaim_retry.py": "c1c7099daf1fabfe90626cb49e0e574a3cf57ce232fa93f5fce5873ca65e47c7",
+    "strength/adventure/reclaim_scene.py": "6da692fe63c86237d8cd438fcea94df009c3db30c65944582c2994c3e5817a92",
+    "strength/adventure/reclaim_split.py": "48a197b8ee93d3a7d157868369652d00882994c09dae1d04247b46f5ccfeb26d",
+    "strength/adventure/reclaim_trials.py": "0e016c0db25aeb9018285bc223f3e171e63a7d34294822c337a6beaa6e78e6d0",
+    "strength/adventure/roles_defence.py": "78e13a15c51c13c41aefbdacfc835a13bb6beac10cde939374c7b43195bd656b",
+    "strength/adventure/roles_engine.py": "8093c8bd869ecd19067a85e6a1f0eef13286b942813abc27c6f70288c3366699",
+    "strength/adventure/secure_checks.py": "304570bd60ece252b369df42411a09cd7b405c4dae37d832f34768e83a60f1d5",
+    "strength/adventure/station_trials.py": "fb4b77f8dde8eabf77ab3102fb44f89d6694c3c1526ed816cad8129b855b2b12",
+    "strength/adventure/timely_aid.py": "cd4e49e3e6eba2acec457195cd3043fd1626fa5f7053c3539584cb97ddc7b60a",
+    "strength/adventure/timely_colossus.py": "8455bd6e5bef56c0927105b5720477889b165a534409c0b68af1cd816aeefc3e"
+  },
+  "objects": [
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/19",
+      "abf6c235412f75c4cbdd17745dcea8e9a961aa97d26ad0ef433a48d34f37a2eb"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/27",
+      "69519f68f7bbff11e1a2275299f0ceaaa8a0c79c3232166303f6bbb1f6941cc0"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/28",
+      "2b74b8168629d6313b35494fe727dcd2ca533c56ce56176655a1b037bd967ea7"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/29",
+      "b37833f331acd22e7bfdf125f161088d32c68e9352924cd5fffb696162522c38"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/6/entries/8",
+      "7634a1012f6204ccdac7e12429c18ece8c91764e44f504c3f2e48f039635e167"
+    ],
+    [
+      "actions.json",
+      "/action/6",
+      "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc"
+    ],
+    [
+      "actions.json",
+      "/action/9",
+      "db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589"
+    ],
+    [
+      "actions.json",
+      "/action/11",
+      "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"
+    ],
+    [
+      "actions.json",
+      "/action/31",
+      "2e490de5b304852461cf0ab174a5a86ca6266ba89953840e098c067905b01204"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/29",
+      "5b1a515f5913e4bcf24217515857a3975ac5290a020c7294b825473a35c99f10"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/32",
+      "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/180",
+      "093d1b6aa2d5181f498f397e2b456c2a6dd99009c37b0c4c182d29d02121581e"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/205",
+      "b37fbe272077360a241018848d044481890b5e19bc1d125cade5889a93e62571"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/condition/23",
+      "0a991aba5476f5d5cea8df2d924673346311a9492a7d92cb981d9e25eff68137"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/condition/29",
+      "d5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/86",
+      "d4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/133",
+      "22191f595891dc1a5337cdc725c03cb5efba93a9b4bece695463b0477bee39dc"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/179",
+      "e827fecd686541889a3680e81c040c0911de632185cf8aa609e3b042c2528977"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/180",
+      "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/226",
+      "aa89f0560c3b683d54a9a8099762d207e6f6d97b83747199c677912dc9dbdd49"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/397",
+      "06c91097fa9e319fe8a442ed4012ddc24e4acc243d921e724aa0e85210a1eccd"
+    ],
+    [
+      "trapshazards.json",
+      "/hazard/22",
+      "e6b1728f7cf8f4a24d5c3893d521383d8378562fa99b52ab62f9c960e8154bb1"
+    ],
+    [
+      "class/class-rogue.json",
+      "/classFeature/27",
+      "9ed9fe97a68894ac4a20182992407380d73a07e3ce4993fbd577431dac729576"
+    ],
+    [
+      "class/class-monk.json",
+      "/classFeature/41",
+      "7aef159fd5b071f4e6084c309baf886976dec5513cc05039f4586cb5136deadc"
+    ],
+    [
+      "class/class-monk.json",
+      "/classFeature/42",
+      "4726653b9a5454d6e4baba7f3eb25fce9e840a28b45da72f9bab3eb772897116"
+    ],
+    [
+      "class/class-ranger.json",
+      "/classFeature/40",
+      "ea933c7f53fef615b7f8b9709dd669fefa35f1b93f2600493d0fac09f40f4a1a"
+    ],
+    [
+      "class/class-paladin.json",
+      "/classFeature/24",
+      "ca7cfed3293d5eb12ff4e041bd6888b2a82ee46085a42ce26b0a1accf5fd6d61"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/16/entries/3",
+      "b0799c41b6b10736715e93e7bbb64fee5eaddeb027c5e9589b357886613f26b1"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/16/entries/7/entries/2",
+      "7c64139d3570132a662ee276c4e37fb102def62e4d76b4f02130985475fbf164"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/7/entries/3/entries/4/entries/1",
+      "b79ea9119c79f1287ca850bf353d285d89e26366169176c06e59c8956e9f9ba7"
+    ],
+    [
+      "book/book-xsac.json",
+      "/bookData/0/data/0/entries/13/entries/0/entries/0/entries/0",
+      "60b8eeeee1d0b78c6809616178f117ef7c8e1247c4173015c722e0db5f73ecbe"
+    ]
+  ],
+  "pilot": {
+    "ledge": "994a111233aa7c92c5dd989fff5fd700303fc90f6f35103b527da5fe8da22964",
+    "match": "3b0c5d854dda0067201f607456eb4cc41861704aaf31372cff5c95240c0a3141"
+  },
+  "runs": {
+    "judgment": "0f3b95e9a47377cc7bafed65495676857f60c12dcced03e37aaf060b432ede76",
+    "ledge": "98fde17af490add6266fe6a74a5d0235eb7afef0d509fd855b82fdc9febc9dde",
+    "match": "f202a033a8ebb024e84f0c4015340a916fd4bea6b047b84c01a1f8d2bd8664e5",
+    "rope": "81a48b0c186ae819a63390c32a63db13f48a46a592c94db6b21768fff7d15642"
+  },
+  "selected": "5a521f1a764f450ccd0a53ffecdd48aef8d1b5c220cfd10afbb435199950cbbc"
+}

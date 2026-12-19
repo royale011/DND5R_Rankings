@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[接应者自己的退路](egress.md)核实救人后还剩多少移动、是否要承受借机攻击、谁先用绳索。查看[结果与边界](../../docs/work-notes/2026-12-19-egress.md)或[切换行动先后](../../docs/weight-preview/index.html#egress)。
+
 [分路前怎样判断队友赶不赶得上](rally.md)先查当时拿到的情报、动作和接应位置，再重放信号、治疗和撤回。查看[逐人结果](../../docs/work-notes/2026-12-19-rally.md)或[切换接应办法](../../docs/weight-preview/index.html#rally)。
 
 [巨像的现场救援和交付](reclaim.md)核对遗体能否先移到爆区外、复活后如何脱险和取件失败后的重试。查看[同场结果](../../docs/work-notes/2026-12-19-recovery.md)或[切换分工与休整](../../docs/weight-preview/index.html#recovery)。

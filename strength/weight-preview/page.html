@@ -159,6 +159,12 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 @media(min-width:1080px){#recovery .choice-controls{grid-template-columns:1.06fr 1.15fr 1.07fr 1.06fr .76fr}}
 @media(min-width:760px) and (max-width:1079px){#recovery .choice-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #rally .choice-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#egress table{min-width:0;table-layout:fixed}
+#egress th,#egress td{white-space:normal;padding:.52em .28em;font-size:clamp(.76rem,1.75vw,.94rem)}
+#egress th:first-child{text-align:left;width:31%}
+#egress tbody th{background:none;font-weight:500}
+#egress .choice-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,177px),1fr))}
+@media (max-width:600px){#egress .choice-controls{grid-template-columns:1fr}}
 #rally-net{margin:.8em 0}
 @media(min-width:1010px){#rally .choice-controls:first-of-type{grid-template-columns:1.55fr 1.12fr 1fr .8fr}}
 .recovery-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
@@ -289,7 +295,7 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <section class="panel" id="rally">
 <details id="rally-box">
 <summary>队友在楼下，什么时候上来？<span class="cove-scope">13 级 · 接应试算</span></summary>
-<p>队伍听说取件会引发自毁，还不知道墙后藏着守卫。取件人在上层，接应者在低 15 尺的平台。震动传到楼下时，接应者看不到上面的伤势。</p>
+<p>本组保留早期的井口视线判定，另见<a href="#egress" id="show-egress">复核楼板遮挡后的撤离对照</a>。队伍听说取件会引发自毁，还不知道墙后藏着守卫。取件人在上层，接应者在低 15 尺的平台。震动传到楼下时，接应者看不到上面的伤势。</p>
 <div class="choice-controls">
 <label>约定的做法<select id="rally-policy">
 <option value="distress">听见交锋或明确求援就上楼</option>
@@ -320,6 +326,24 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <div id="rally-net" class="recovery-pair"></div>
 </div>
 <p class="fine">净增按全部开场和原有配法份额计算，范围来自各条完整路线。没有合适接应者时按可用人手分工，不能分路时仍然集结。备钻石时每队有一颗价值 300 金币的钻石。这里不改正式权重。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-rally.md">查看规则、情报与逐场检验</a></p>
+</details>
+</section>
+<section class="panel" id="egress">
+<details id="egress-box">
+<summary>救醒以后，谁能撤出来？<span class="cove-scope">13 级 · 同场撤离</span></summary>
+<p>这里只看接应者到场就救醒取件人的场次。先固定同一次救治，再换接应者的下一步。试着切换谁先行动，观察风险落在谁身上。</p>
+<div class="choice-controls">
+<label>救醒后的先后<select id="egress-next"><option value="all">全部顺序</option><option value="patient">取件人先行动</option><option value="guards">守卫先行动</option></select></label>
+<label>上楼的信号<select id="egress-cue"><option value="quietCall">明确求援或失约</option><option value="distress">听见交锋也上楼</option></select></label>
+<label>准备和休整<select id="egress-plan"><option value="restDivine">可短休，未另备钻石</option><option value="restStone">可短休，备钻石</option><option value="stone">不短休，备钻石</option></select></label>
+<label>开场<select id="egress-sample"><option value="six">原六批</option><option value="four">另四批</option></select></label>
+<label>量距<select id="egress-grid"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine" id="egress-n"></p>
+<table aria-label="相同救治后双方各自脱险和最终交付的次数"><thead><tr><th scope="col">接应者怎么做</th><th scope="col">接应者<br>脱险</th><th scope="col">取件人<br>脱险</th><th scope="col">两人都<br>脱险</th><th scope="col">交付<br>成功</th></tr></thead><tbody id="egress-results"></tbody></table>
+<p class="choice-message" id="egress-delta" aria-live="polite"></p>
+<p class="fine">“立即下井”允许在移动足够时冒着借机攻击撤离。“让绳”要求改抓井壁的运动检定成功。“看行动顺序”只在已公开或现场已确认取件人能先于守卫行动时选择立即下井，其余情况优先避免借机攻击。</p>
+<p class="fine">备钻石时每队一颗，价值 300 金币。采用楼板遮挡视线、剩九轮行动的对照。数字是模拟记录，同一开场会用于不同配法，不能直接换算成职业得分。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-egress.md">查看退路、资源和完整开场</a></p>
 </details>
 </section>
 <section class="panel" id="career">
@@ -535,6 +559,8 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script>@@RECOVERYUI@@</script>
 <script type="application/json" id="rally-data">@@RALLYDATA@@</script>
 <script>@@RALLYUI@@</script>
+<script type="application/json" id="egress-data">@@EGRESSDATA@@</script>
+<script>@@EGRESSUI@@</script>
 <script>@@CAREERUI@@</script>
 <script type="application/json" id="choice-data">@@CHOICEDATA@@</script>
 <script>@@CHOICEUI@@</script>
