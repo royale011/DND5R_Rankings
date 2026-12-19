@@ -1,5 +1,7 @@
 # 队伍里有几个人回来，谁帮上了忙
 
+新版生还贡献主要看[原队是否确认脱险](secure.md)，死亡和安危未决分开记录。下面保存早期的生存权重敏感性对照，正式权重保持原样。
+
 [结果与建议](../../docs/work-notes/2026-12-14-survival.md) · [逐场对照](../../docs/work-notes/adventure-policy-evidence/survival-pairs-20261214/) · [二十题检查](../../docs/work-notes/adventure-policy-evidence/survival-screen-20261214/)
 
 这批结果只用来检查评分方案。所有输出都保留 `rankEligible=false` 的用途限制，正式发行与排行榜沿用原值。

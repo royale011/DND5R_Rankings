@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [能救醒，能脱险，要不要撤离](2026-12-19-secure.md)。[原队和替补](secure-20261219/routes.csv.gz)、[实际用量](secure-20261219/use.csv)、[撤离时机](secure-20261219/overlap.csv)和[旧题复核](secure-20261219/previous.csv)。
+
 - [没能结盟，路上救回来的人算不算](2026-12-19-roles.md)。[救醒与后续行动](roles-20261219/mercy.csv)、[逐人伤亡对照](roles-20261219/exposure.csv)和[巨像撤离](roles-20261219/passage.csv.gz)。
 
 - [从山路到税站，结盟次数够不够比较职业](2026-12-19-relay.md)。[分路救援](relay-20261219/progress.csv)、[十三级全名册](relay-20261219/coverage.csv)、[开场集中度](relay-20261219/concentration.csv)和[十二轮配对](relay-20261219/paired.csv)。
