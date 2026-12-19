@@ -95,36 +95,7 @@ class Finish(Hostiles):
         # recovery/checks before recording an audience.
         self.owner = "return"
         time = 0
-        for j in range(1, 7):
-            self.tick += 1
-            self.owner = "after"
-            for p in self.party:
-                if p.life.dying:
-                    p.life.death_save(self.roll(f"return/{p.i}"), self.aura(p))
-                if (
-                    p.stun
-                    and p.stun[0] == "word"
-                    and self.save(p, 2, p.stun[2], f"shake/{p.i}", important=True)
-                ):
-                    p.stun = None
-                if p.awake:
-                    p.reset()
-            for h in self.party:
-                if not h.awake:
-                    continue
-                h.spent = False
-                h.main = True
-                self.unplayed = set()
-                self.aid_allies(h)
-            for i, t in enumerate(self.soldiers):
-                if t.dying:
-                    t.death_save(self.roll(f"guard/{i}"))
-            if (
-                j >= 5
-                or not any(t.life.dying for t in self.party)
-                and not any(t.dying for t in self.soldiers)
-            ):
-                break
+        self.after_battle()
         if self.soldiers[0].stable and any(h.awake for h in self.party):
             hours = self.roll("stable/Nor", 4)
             self.tick += 600 * hours
@@ -159,3 +130,35 @@ class Finish(Hostiles):
         self.record["allied"] = int(report["state"] == "allied")
         self.record["stone"] = int(report["handed"])
         self.note("audience", report["state"], report["handed"])
+
+    def after_battle(self):
+        for j in range(1, 7):
+            self.tick += 1
+            self.owner = "after"
+            for p in self.party:
+                if p.life.dying:
+                    p.life.death_save(self.roll(f"return/{p.i}"), self.aura(p))
+                if (
+                    p.stun
+                    and p.stun[0] == "word"
+                    and self.save(p, 2, p.stun[2], f"shake/{p.i}", important=True)
+                ):
+                    p.stun = None
+                if p.awake:
+                    p.reset()
+            for h in self.party:
+                if not h.awake:
+                    continue
+                h.spent = False
+                h.main = True
+                self.unplayed = set()
+                self.aid_allies(h)
+            for i, t in enumerate(self.soldiers):
+                if t.dying:
+                    t.death_save(self.roll(f"guard/{i}"))
+            if (
+                j >= 5
+                or not any(t.life.dying for t in self.party)
+                and not any(t.dying for t in self.soldiers)
+            ):
+                break

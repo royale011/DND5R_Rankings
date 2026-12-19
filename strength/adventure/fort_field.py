@@ -213,6 +213,8 @@ class Field:
             mod += self.roll(key + "/bless", 4)
         if face + mod >= dc:
             return True
+        if getattr(self, "techniques", False) and p.card:
+            return self.rescue_save(p, key, face, mod, dc, important)
         if p.card and important:
             if p.stock["reroll"]:
                 p.debit("reroll")

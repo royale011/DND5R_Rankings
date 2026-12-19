@@ -116,6 +116,8 @@ class Attacks(Field):
             u.awake and self.dist(p, u) <= 5 and self.sight(u, p)
             for u in (self.live() if p.card else self.party)
         )
+        if getattr(self, "techniques", False) and self.unhindered(p, tool):
+            adjacent = weak = False
         bad = bool(
             weak
             or defend
@@ -135,6 +137,10 @@ class Attacks(Field):
             score -= self.roll(key + "/static", 6)
         ac = q.ac + self.cover(p, q) + 5 * int(q.shield)
         hit = face >= crit or face != 1 and score >= ac
+        if getattr(self, "techniques", False):
+            before_defense = hit
+            score = self.contest(p, q, key, tool, face, crit, score, hit)
+            hit = face >= crit or face != 1 and score >= ac
         if hit and q.react and q.awake:
             if q.parry and melee:
                 q.react = False
@@ -153,6 +159,11 @@ class Attacks(Field):
                     if face < crit and score < ac:
                         self.notify(q, "blocked")
             hit = face >= crit or face != 1 and score >= ac
+        if getattr(self, "techniques", False):
+            if before_defense and not hit and p.card:
+                score = self.contest(p, q, key, tool, face, crit, score, False)
+                hit = face != 1 and score >= ac
+            self.resolved(p, q, key, tool, face, hit)
         p.studied = None
         if not hit:
             if p.level("Fighter") >= 13:
@@ -228,6 +239,16 @@ class Attacks(Field):
                 else:
                     q.grant = p.i
                     q.slow = p.i
+        if getattr(self, "techniques", False):
+            rider += self.on_hit(p, q, key, tool, double, dmg, rider)
+            if (
+                q.card
+                and q.level("Monk") >= 13
+                and q.react
+                and q.awake
+                and kind not in ("slashing", "bludgeoning", "piercing")
+            ):
+                dmg, rider = self.energy_guard(q, key, dmg, rider)
         if q.card and q.react and q.awake:
             original = dmg + rider
             if q.level("Rogue") >= 5:

@@ -108,4 +108,6 @@ def recover(break_, q):
     if q.level("Barbarian") == 13:
         q.stock["rage"] = min(5, q.stock["rage"] + 1)
         q.relentless = 10
+    if hasattr(q, "after_rest"):
+        q.after_rest()
     q.check()
