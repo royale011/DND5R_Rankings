@@ -104,7 +104,7 @@ class After(road.FirstLeg):
             if not any(t.hp or t.life.dying for t in self.men):
                 end = "fallen"
                 break
-        after = road.day.observe(self.men, 7 if end == "cleared" else 0)
+        after = road.day.observe(self.men, (1 << len(self.men)) - 1 if end == "cleared" else 0)
         return [after.safe, after.dead, self.tick - start, a, b, end, initial, left, self.exchanges, ongoing]
 
 

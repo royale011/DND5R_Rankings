@@ -1,0 +1,154 @@
+﻿study,identity,variant,mode,prior,plan,metric,first,second,refFirst,refSecond,net,label,both
+lifeline-before-request,Artificer,,alternating,single,singleMove,dead,-12,4,-8,-1,1,opposite-down,0
+lifeline-before-request,Artificer,,square,single,singleMove,patrolDead,-2,0,-10,-5,13,opposite-down,0
+lifeline-before-request,Barbarian,,alternating,single,singleMove,personal,-4,6,2,1,-1,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,single,singleMove,patrolDead,-7,0,-2,-6,1,opposite-down,0
+lifeline-before-request,Barbarian,,alternating,single,singleMove,carried,-1,12,11,15,-15,opposite-up,0
+lifeline-before-request,Cleric,,alternating,single,singleMove,patrol,4,-2,11,15,-24,opposite-up,0
+lifeline-before-request,Cleric,,alternating,single,singleMove,patrolDead,-2,-5,-2,-6,1,opposite-down,0
+lifeline-before-request,Cleric,,alternating,single,singleMove,carried,7,10,11,15,-9,opposite-up,1
+lifeline-before-request,Cleric,,square,single,singleMove,personal,-1,2,-2,4,-1,opposite-up,0
+lifeline-before-request,Cleric,,square,single,singleMove,patrolDead,-11,-1,-10,-5,3,opposite-down,0
+lifeline-before-request,Druid,,square,single,singleMove,patrolDead,-13,1,-10,-5,3,opposite-down,0
+lifeline-before-request,Fighter,,alternating,single,singleMove,personal,0,2,2,1,-1,opposite-up,0
+lifeline-before-request,Fighter,,alternating,single,singleMove,patrolDead,-3,1,-2,-6,6,opposite-down,0
+lifeline-before-request,Fighter,,square,single,singleMove,patrol,5,1,0,20,-14,opposite-up,0
+lifeline-before-request,Fighter,,square,single,singleMove,patrolDead,-2,-6,-10,-5,7,opposite-down,0
+lifeline-before-request,Monk,,alternating,single,singleMove,patrol,-2,7,11,15,-21,opposite-up,0
+lifeline-before-request,Monk,,alternating,single,singleMove,carried,7,13,11,15,-6,opposite-up,1
+lifeline-before-request,Monk,,square,single,singleMove,carried,2,16,3,17,-2,opposite-up,1
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,single,singleMove,dead,0,-1,-8,-1,8,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,single,singleMove,patrol,-3,26,11,15,-3,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,single,singleMove,patrol,9,9,0,20,-2,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,single,singleMove,patrolDead,-10,4,-10,-5,9,opposite-down,0
+lifeline-before-request,Paladin,,alternating,single,singleMove,patrol,13,11,11,15,-2,opposite-up,0
+lifeline-before-request,Ranger,,alternating,single,singleMove,patrol,8,15,11,15,-3,opposite-up,0
+lifeline-before-request,Ranger,,alternating,single,singleMove,carried,14,9,11,15,-3,opposite-up,0
+lifeline-before-request,Ranger,,square,single,singleMove,team,-7,8,-10,16,-5,opposite-up,0
+lifeline-before-request,Ranger,,square,single,singleMove,patrolDead,-6,-8,-10,-5,1,opposite-down,0
+lifeline-before-request,Rogue,,alternating,single,singleMove,personal,-1,3,2,1,-1,opposite-up,0
+lifeline-before-request,Rogue,,square,single,singleMove,patrolDead,-6,-7,-10,-5,2,opposite-down,0
+lifeline-before-request,Sorcerer,,alternating,single,singleMove,dead,-5,2,-8,-1,6,opposite-down,0
+lifeline-before-request,Artificer,,alternating,advantage,advantageMove,dead,-14,3,-9,-5,3,opposite-down,0
+lifeline-before-request,Artificer,,square,advantage,advantageMove,patrol,17,23,14,28,-2,opposite-up,0
+lifeline-before-request,Artificer,,square,advantage,advantageMove,patrolDead,0,-8,-14,-11,17,opposite-down,0
+lifeline-before-request,Artificer,,square,advantage,advantageMove,carried,14,26,17,25,-2,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,team,-11,22,10,7,-6,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,personal,-3,5,4,2,-4,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,others,-8,17,6,5,-2,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,dead,-1,-9,-9,-5,4,opposite-down,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,patrol,2,5,24,18,-35,opposite-up,1
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,patrolDead,-7,2,-9,-6,10,opposite-down,0
+lifeline-before-request,Barbarian,,alternating,advantage,advantageMove,carried,5,14,24,18,-23,opposite-up,1
+lifeline-before-request,Barbarian,,square,advantage,advantageMove,patrol,14,23,14,28,-5,opposite-up,0
+lifeline-before-request,Barbarian,,square,advantage,advantageMove,carried,14,19,17,25,-9,opposite-up,1
+lifeline-before-request,Bard,,square,advantage,advantageMove,patrolDead,-7,-16,-14,-11,2,opposite-down,0
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,team,5,9,10,7,-3,opposite-up,0
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,others,4,4,6,5,-3,opposite-up,1
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,dead,0,-11,-9,-5,3,opposite-down,0
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,patrol,10,2,24,18,-30,opposite-up,1
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,patrolDead,-8,-6,-9,-6,1,opposite-down,0
+lifeline-before-request,Cleric,,alternating,advantage,advantageMove,carried,16,16,24,18,-10,opposite-up,1
+lifeline-before-request,Cleric,,square,advantage,advantageMove,team,2,2,2,8,-6,opposite-up,0
+lifeline-before-request,Cleric,,square,advantage,advantageMove,personal,0,2,1,2,-1,opposite-up,0
+lifeline-before-request,Cleric,,square,advantage,advantageMove,others,2,0,1,6,-5,opposite-up,0
+lifeline-before-request,Cleric,,square,advantage,advantageMove,patrol,8,31,14,28,-3,opposite-up,0
+lifeline-before-request,Cleric,,square,advantage,advantageMove,patrolDead,-12,-10,-14,-11,3,opposite-down,1
+lifeline-before-request,Druid,,alternating,advantage,advantageMove,patrol,5,6,24,18,-31,opposite-up,1
+lifeline-before-request,Druid,,alternating,advantage,advantageMove,carried,23,15,24,18,-4,opposite-up,1
+lifeline-before-request,Druid,,square,advantage,advantageMove,others,-2,7,1,6,-2,opposite-up,0
+lifeline-before-request,Druid,,square,advantage,advantageMove,patrolDead,-13,-6,-14,-11,6,opposite-down,1
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,team,-1,7,10,7,-11,opposite-up,0
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,personal,0,1,4,2,-5,opposite-up,0
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,others,-1,6,6,5,-6,opposite-up,0
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,dead,-9,-3,-9,-5,2,opposite-down,0
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,patrol,17,20,24,18,-5,opposite-up,0
+lifeline-before-request,Fighter,,alternating,advantage,advantageMove,carried,19,21,24,18,-2,opposite-up,0
+lifeline-before-request,Fighter,,square,advantage,advantageMove,dead,-3,1,0,-3,1,opposite-down,0
+lifeline-before-request,Fighter,,square,advantage,advantageMove,patrol,11,3,14,28,-28,opposite-up,1
+lifeline-before-request,Fighter,,square,advantage,advantageMove,patrolDead,-8,-8,-14,-11,9,opposite-down,1
+lifeline-before-request,Fighter,,square,advantage,advantageMove,carried,13,18,17,25,-11,opposite-up,1
+lifeline-before-request,Monk,,alternating,advantage,advantageMove,patrol,9,10,24,18,-23,opposite-up,1
+lifeline-before-request,Monk,,alternating,advantage,advantageMove,patrolDead,-1,-9,-9,-6,5,opposite-down,0
+lifeline-before-request,Monk,,alternating,advantage,advantageMove,carried,18,19,24,18,-5,opposite-up,0
+lifeline-before-request,Monk,,square,advantage,advantageMove,team,8,-3,2,8,-5,opposite-up,0
+lifeline-before-request,Monk,,square,advantage,advantageMove,personal,3,-1,1,2,-1,opposite-up,0
+lifeline-before-request,Monk,,square,advantage,advantageMove,others,5,-2,1,6,-4,opposite-up,0
+lifeline-before-request,Monk,,square,advantage,advantageMove,patrol,16,11,14,28,-15,opposite-up,0
+lifeline-before-request,Monk,,square,advantage,advantageMove,patrolDead,-12,-1,-14,-11,12,opposite-down,1
+lifeline-before-request,Monk,,square,advantage,advantageMove,carried,10,14,17,25,-18,opposite-up,1
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,advantage,advantageMove,team,13,-1,10,7,-5,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,advantage,advantageMove,personal,3,0,4,2,-3,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,advantage,advantageMove,others,10,-1,6,5,-2,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,advantage,advantageMove,patrol,5,30,24,18,-7,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,advantage,advantageMove,carried,17,18,24,18,-7,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,advantage,advantageMove,dead,-5,3,0,-3,1,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,advantage,advantageMove,patrol,7,3,14,28,-32,opposite-up,1
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,advantage,advantageMove,patrolDead,-12,4,-14,-11,17,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,advantage,advantageMove,carried,13,3,17,25,-26,opposite-up,1
+lifeline-before-request,Paladin,,alternating,advantage,advantageMove,others,8,2,6,5,-1,opposite-up,0
+lifeline-before-request,Paladin,,alternating,advantage,advantageMove,patrol,24,14,24,18,-4,opposite-up,0
+lifeline-before-request,Paladin,,square,advantage,advantageMove,team,3,-1,2,8,-8,opposite-up,0
+lifeline-before-request,Paladin,,square,advantage,advantageMove,others,4,-2,1,6,-5,opposite-up,0
+lifeline-before-request,Ranger,,alternating,advantage,advantageMove,patrol,19,18,24,18,-5,opposite-up,0
+lifeline-before-request,Ranger,,alternating,advantage,advantageMove,carried,25,15,24,18,-2,opposite-up,0
+lifeline-before-request,Ranger,,square,advantage,advantageMove,personal,0,2,1,2,-1,opposite-up,0
+lifeline-before-request,Ranger,,square,advantage,advantageMove,patrol,13,25,14,28,-4,opposite-up,1
+lifeline-before-request,Ranger,,square,advantage,advantageMove,patrolDead,-10,-13,-14,-11,2,opposite-down,0
+lifeline-before-request,Rogue,,alternating,advantage,advantageMove,team,0,8,10,7,-9,opposite-up,0
+lifeline-before-request,Rogue,,alternating,advantage,advantageMove,personal,-1,3,4,2,-4,opposite-up,0
+lifeline-before-request,Rogue,,alternating,advantage,advantageMove,others,1,5,6,5,-5,opposite-up,0
+lifeline-before-request,Rogue,,square,advantage,advantageMove,patrol,15,24,14,28,-3,opposite-up,0
+lifeline-before-request,Rogue,,square,advantage,advantageMove,patrolDead,-10,-8,-14,-11,7,opposite-down,1
+lifeline-before-request,Sorcerer,,alternating,advantage,advantageMove,personal,6,-1,4,2,-1,opposite-up,0
+lifeline-before-request,Warlock,,alternating,advantage,advantageMove,team,14,2,10,7,-1,opposite-up,0
+lifeline-before-request,Warlock,,alternating,advantage,advantageMove,personal,4,1,4,2,-1,opposite-up,0
+lifeline-before-request,Warlock,,alternating,advantage,advantageMove,dead,-9,-4,-9,-5,1,opposite-down,0
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,team,-4,8,11,5,-12,opposite-up,0
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,personal,0,1,4,1,-4,opposite-up,0
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,others,-4,7,7,4,-8,opposite-up,0
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,dead,-4,-6,-3,-9,2,opposite-down,0
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,patrol,1,1,12,10,-20,opposite-up,1
+lifeline-before-request,Artificer,,alternating,urgent,urgentMove,carried,7,10,12,10,-5,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,urgent,urgentMove,personal,-1,3,4,1,-3,opposite-up,0
+lifeline-before-request,Barbarian,,alternating,urgent,urgentMove,dead,3,-4,-3,-9,11,opposite-down,0
+lifeline-before-request,Barbarian,,alternating,urgent,urgentMove,carried,-9,11,12,10,-20,opposite-up,0
+lifeline-before-request,Bard,,alternating,urgent,urgentMove,team,1,7,11,5,-8,opposite-up,0
+lifeline-before-request,Bard,,alternating,urgent,urgentMove,personal,0,4,4,1,-1,opposite-up,0
+lifeline-before-request,Bard,,alternating,urgent,urgentMove,others,1,3,7,4,-7,opposite-up,1
+lifeline-before-request,Bard,,alternating,urgent,urgentMove,dead,7,-9,-3,-9,10,opposite-down,0
+lifeline-before-request,Cleric,,alternating,urgent,urgentMove,carried,9,9,12,10,-4,opposite-up,1
+lifeline-before-request,Druid,,alternating,urgent,urgentMove,dead,-4,-7,-3,-9,1,opposite-down,0
+lifeline-before-request,Druid,,alternating,urgent,urgentMove,patrol,4,2,12,10,-16,opposite-up,1
+lifeline-before-request,Druid,,alternating,urgent,urgentMove,carried,10,8,12,10,-4,opposite-up,1
+lifeline-before-request,Druid,,square,urgent,urgentMove,team,-7,-2,-14,0,5,opposite-down,0
+lifeline-before-request,Druid,,square,urgent,urgentMove,others,-6,-3,-9,-1,1,opposite-down,0
+lifeline-before-request,Fighter,,alternating,urgent,urgentMove,patrol,-3,9,12,10,-16,opposite-up,0
+lifeline-before-request,Fighter,,alternating,urgent,urgentMove,carried,3,15,12,10,-4,opposite-up,0
+lifeline-before-request,Fighter,,square,urgent,urgentMove,personal,-4,2,-5,1,2,opposite-down,0
+lifeline-before-request,Monk,,alternating,urgent,urgentMove,team,-7,20,11,5,-3,opposite-up,0
+lifeline-before-request,Monk,,alternating,urgent,urgentMove,others,-7,13,7,4,-5,opposite-up,0
+lifeline-before-request,Monk,,alternating,urgent,urgentMove,carried,3,9,12,10,-10,opposite-up,1
+lifeline-before-request,Monk,,square,urgent,urgentMove,team,6,-8,-14,0,12,opposite-down,0
+lifeline-before-request,Monk,,square,urgent,urgentMove,others,4,-6,-9,-1,8,opposite-down,0
+lifeline-before-request,Monk,,square,urgent,urgentMove,patrolDead,0,-2,-9,4,3,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,urgent,urgentMove,others,4,-2,7,4,-9,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,alternating,urgent,urgentMove,patrol,-5,10,12,10,-17,opposite-up,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,urgent,urgentMove,team,-8,3,-14,0,9,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,urgent,urgentMove,personal,-2,1,-5,1,3,opposite-down,0
+lifeline-before-request,Monk/Warrior of Mercy/XPHB,,square,urgent,urgentMove,others,-6,2,-9,-1,6,opposite-down,0
+lifeline-before-request,Ranger,,alternating,urgent,urgentMove,patrol,-4,6,12,10,-20,opposite-up,0
+lifeline-before-request,Ranger,,alternating,urgent,urgentMove,carried,5,9,12,10,-8,opposite-up,1
+lifeline-before-request,Ranger,,square,urgent,urgentMove,personal,-5,2,-5,1,1,opposite-down,0
+lifeline-before-request,Rogue,,alternating,urgent,urgentMove,team,0,10,11,5,-6,opposite-up,0
+lifeline-before-request,Rogue,,alternating,urgent,urgentMove,others,-1,6,7,4,-6,opposite-up,0
+lifeline-before-request,Rogue,,alternating,urgent,urgentMove,patrol,3,16,12,10,-3,opposite-up,0
+lifeline-before-request,Rogue,,square,urgent,urgentMove,personal,-2,1,-5,1,3,opposite-down,0
+lifeline-before-request,Sorcerer,,alternating,urgent,urgentMove,dead,0,-11,-3,-9,1,opposite-down,0
+lifeline-before-request,Sorcerer,,square,urgent,urgentMove,patrolDead,-2,1,-9,4,4,opposite-down,0
+lifeline-before-request,Warlock,,alternating,urgent,urgentMove,others,6,4,7,4,-1,opposite-up,0
+lifeline-before-request,Warlock,,alternating,urgent,urgentMove,dead,-3,-3,-3,-9,6,opposite-down,0
+lifeline-before-request,Warlock,,square,urgent,urgentMove,team,-11,3,-14,0,6,opposite-down,0
+lifeline-before-request,Warlock,,square,urgent,urgentMove,others,-6,2,-9,-1,6,opposite-down,0
+lifeline-before-request,Wizard,,alternating,urgent,urgentMove,personal,-3,5,4,1,-3,opposite-up,0
+lifeline-before-request,Wizard,,alternating,urgent,urgentMove,patrol,4,-1,12,10,-19,opposite-up,0

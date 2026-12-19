@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [再等一轮，谁还能带人走](2026-12-20-lifeline.md)。[切换时机、交涉和全部十三级参评路线](../weight-preview/lifeline.html)，核对[反应与专注](lifeline-20261220/casting.csv)、[民兵先靠拢](lifeline-20261220/consent/consent.csv)和[全名册](lifeline-20261220/roster.csv.gz)。
+
 - [山路上能带走原队，能不能也救下民兵](2026-12-19-relief.md)。[切换职业、替补和八种撤离安排](../weight-preview/relief.html)，另查[税站的攻击目标](relief-20261219/changes.csv)、[菌洞临时接手](relief-20261219/dice.csv)和[工坊的进门顺序](relief-20261219/shop.csv)。
 
 - [接应者救醒队友后，自己还能回来吗](2026-12-19-egress.md)。[同一次治疗后的选择](../weight-preview/index.html#egress)、[伤员和接应者的去向](egress-20261219/order/joint.csv)、[先后顺序对职业净增的影响](egress-20261219/order/whole.csv)。
