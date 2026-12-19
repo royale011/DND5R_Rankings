@@ -1,0 +1,152 @@
+{
+  "files": {
+    "docs/work-notes/lifeline-20261220/audit.json": "34c8bd96e80ed64f5dd56a11c33ffa2bc86ce328e663e7e2f9479aefe13e056c",
+    "docs/work-notes/lifeline-20261220/consent/audit.json": "593bf7a68f850d2046b308da49261e0a53b060ba5933e27e94b1aa300971ea80",
+    "docs/work-notes/lifeline-20261220/consent/consent.csv": "34ec8fc839acec5f5b78772f98957c5484d1320498be1769c0be45d333106b7f",
+    "docs/work-notes/lifeline-20261220/consent/history.csv": "e524f7a4a8a81098d72d80c40a0d860c752f4b72a9e2ec088b0db923265f640a",
+    "docs/work-notes/secure-20261219/coverage.csv": "66eb88b69706d87757fbe80d811ee535d939e37f2bf4f1a64cce3af8a6227417",
+    "strength/adventure/chapter_trials.py": "75a85de328a1005bff587e630fb111ac68fdc3720873be6e3b865730962a634c",
+    "strength/adventure/fort_cards.py": "8064d045863a382a3c2906edbacf8b6f941690cad602c898c754c423b77dec95",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/inputs.py": "be6134255750e4f91280a3d416f58f1923d22738613f40e88d7f6e01e61c549e",
+    "strength/adventure/lifeline_report.py": "a8521fd036894b20fb4f99955b8187060474935ca9ea4aae9c4a2cebd7190db5",
+    "strength/adventure/lifeline_sources.json": "b6c518fb3c505089523594203278c0272245cf1279ea057c1ed72a16f40450a3",
+    "strength/adventure/patrol_consent.py": "0f5cf7bfeacc756410f4eaa2944b8293bc6c1250c85a498f2479d80d16a44d8e",
+    "strength/adventure/patrol_ruling.py": "a00f68a0230d16c2011f68c3745d70ba42bc19a4a772aac8c80227546595d673",
+    "strength/adventure/relay_profile.py": "8a824d9e539626bb8835a7419aa0cec1569a6a45ab9892a21c73e5046e5b8c66",
+    "strength/adventure/roles_trials.py": "1e223c9a3c4a65880240c1fd8c785821772ac97fcdef815a89f5471edcff89c2",
+    "strength/adventure/secure_checks.py": "304570bd60ece252b369df42411a09cd7b405c4dae37d832f34768e83a60f1d5",
+    "strength/adventure/social_roster.py": "e0c4aa6a6575e577ef2085139061882c87085aedeb6c2f227ced0b06a764219b",
+    "strength/adventure/station_trials.py": "fb4b77f8dde8eabf77ab3102fb44f89d6694c3c1526ed816cad8129b855b2b12",
+    "strength/adventure/timely_review.py": "7ae9f86a03a1aa9417e4b00c9d76f0b6c13ce301addad637a6af33f23b8159c8",
+    "strength/adventure/trail_cards.py": "bece5097eb29cf4929e4b83cfb5263f7312fa9e677663b403ef3023ea6c1aa3d",
+    "strength/adventure/validation.py": "9c117a70bab8a3553131a12a942bf79e5bcfd114c12e63d0c62573618c4a6854"
+  },
+  "references": [
+    [
+      "adventure/adventure-aud.json",
+      "/adventureData/0/data/4/entries/8/entries/3",
+      "7f2dac1a03b6aa3bfb0e6bed3f19a614de90801fe52ce6316db84376c6b63f91"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/2/entries/3/entries/4/entries/6",
+      "3fe84f79eba805fc45373859da3d7159221aef7fc201f5d615d44c99af658a5e"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/465",
+      "af602f165a9db5049e1ef8343bc115c02f217549c31d4d1d3c3661e5248eb570"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/89",
+      "954123c8e4049b12691579f5e7f64951a792706a5ed04410616020a778d97939"
+    ],
+    [
+      "actions.json",
+      "/action/27",
+      "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/95",
+      "d5bab2257f7dbde83b3a853095d778e63019e50e0cf208537edd43e8710df2f2"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/219",
+      "946a3b9492e032bbf4c222274822720b4d42127e12634d34c1be569e3816328e"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/60",
+      "967125267246f3836de664c4659ff628a35e36a048c83f98da314c1fa61b1141"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/232",
+      "2c79a32407428553494e85b3298e83c84b6ed7717305478c7f8a09a245cd0c08"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/281",
+      "e87ca064b450da6bfd27502f98f33ab8ed62ddf6ea336644a8a767f3ed6b9b39"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/300",
+      "159b5c0c60f6b20be9cdb0e59b5af99799f809b0c1eddaf52fe2d7fde2dbf59e"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/350",
+      "97247c2523e710db51eed7ee2d7b964cf242d6d48506cc05c12cee175e45e1bc"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/360",
+      "31e549cd9b4545fd9d648afa64424045891f07f61e504e99f17aa3afbd4d4f03"
+    ],
+    [
+      "class/class-fighter.json",
+      "/classFeature/24",
+      "4f9133acf81ecbb2381c81682e655f0fa80c2991719655b83f94c1268a9a7cb7"
+    ],
+    [
+      "class/class-fighter.json",
+      "/classFeature/27",
+      "0cece08209f19cee736f2266686b51e273ad6c12b52a6468a83157f50d83fbbe"
+    ],
+    [
+      "class/class-fighter.json",
+      "/subclassFeature/99",
+      "f4addf78fbb193d87e1667e83dc91110b1e429014f077bc6015292625e91ad88"
+    ],
+    [
+      "class/class-fighter.json",
+      "/subclassFeature/100",
+      "76ba80bf0cd6dec02806d056770142a4f06da3dcaa9dfc1ad9d6fd8fdaf64576"
+    ],
+    [
+      "class/class-fighter.json",
+      "/subclassFeature/101",
+      "9b845a32e9a542ac47ec741f4866256f7193b2f181aa97ce532bf901ad206e1f"
+    ],
+    [
+      "class/class-bard.json",
+      "/subclassFeature/19",
+      "515b4a40f07fe3e769e95663684ae6edabe473e678502bd125422eba7cfa1eb1"
+    ],
+    [
+      "class/class-cleric.json",
+      "/subclassFeature/154",
+      "4b530c39778c69767cd499407f572d23c046bc76fa69e039320a3bf593394251"
+    ],
+    [
+      "class/class-cleric.json",
+      "/subclassFeature/155",
+      "366f9560f0ea70b47f565d7d702d8e26b5186696d8a599beef8434de5e7d6410"
+    ],
+    [
+      "class/class-cleric.json",
+      "/subclassFeature/156",
+      "61d706f9fe2740f310faa657eb43fcd3f1eabcd7180a55c0d1cc7117afebc97c"
+    ],
+    [
+      "class/class-rogue.json",
+      "/subclassFeature/91",
+      "eaa6a233d6c1dcd9c235ac554a6f6146e6e3d1aa7c3d6f93c293bcab9817398b"
+    ],
+    [
+      "class/class-rogue.json",
+      "/subclassFeature/94",
+      "b031f1bde285e5a139e5b74a7ce0a21bed7ca32e06fe871aee22b6e88b3e57cc"
+    ],
+    [
+      "class/class-warlock.json",
+      "/subclassFeature/91",
+      "0aee93dd3db514b2622f6357e4e1481de9232fced7dbde881be2eec9c71b2e65"
+    ]
+  ]
+}

@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[巡逻队能否帮忙传话](interpret.md)区分语言、发话与答复、施法者见闻、实际撤离及税站后续。查看[实测与判断](../../docs/work-notes/2026-12-20-interpreter.md)和[同场比较](../../docs/weight-preview/interpreter.html)。
+
 [再等一轮还有退路吗](lifeline.md)核对已见伤势、行动先后、替补、预备与民兵的决定。查看[工作记录](../../docs/work-notes/2026-12-20-lifeline.md)和[十三级撤离与交涉对照](../../docs/weight-preview/lifeline.html)。
 
 [在山路上先撤，谁能回来](relief.md)把救人、接手和撤离放回原任务。查看[试算结论](../../docs/work-notes/2026-12-19-relief.md)、[逐题核对表](../../docs/work-notes/relief-20261219/scope.csv)和[不同职业与替补的同场对照](../../docs/weight-preview/relief.html)。

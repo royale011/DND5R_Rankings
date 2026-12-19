@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [巡逻队愿意靠拢，谁能把话带到](2026-12-20-interpreter.md)。[交涉、职业能力和跨门接应对照](../weight-preview/interpreter.html)覆盖十三级 547 条路线和普通替补。复核语言、行动顺序、未决去向及[返程后剩余的资源](interpreter-20261220/station/return/return.csv)。
+
 - [再等一轮，谁还能带人走](2026-12-20-lifeline.md)。[切换时机、交涉和全部十三级参评路线](../weight-preview/lifeline.html)，核对[反应与专注](lifeline-20261220/casting.csv)、[民兵先靠拢](lifeline-20261220/consent/consent.csv)和[全名册](lifeline-20261220/roster.csv.gz)。
 
 - [山路上能带走原队，能不能也救下民兵](2026-12-19-relief.md)。[切换职业、替补和八种撤离安排](../weight-preview/relief.html)，另查[税站的攻击目标](relief-20261219/changes.csv)、[菌洞临时接手](relief-20261219/dice.csv)和[工坊的进门顺序](relief-20261219/shop.csv)。

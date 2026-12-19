@@ -1,0 +1,318 @@
+﻿group,seed,identity,variant,mode,plan,norUp,norDead,safe,spentScroll,spentSlot,arrivals,classes,hp,known,seven,scrollRetained,withReader,casters,available
+sample,7627130009,Bard,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Monk/Ranger/Artificer,60/26/26/36,0,1,0,0,0,0
+sample,7627130009,Bard,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Monk/Ranger/Artificer,60/26/26/36,0,1,0,0,0,0
+sample,7627130015,Cleric,,square,hold,0,0,4,1,0,0/1/2/3,Sorcerer/Warlock/Barbarian/Cleric,55/82/20/38,1,0,0,0,0,0
+sample,7627130015,Cleric,,square,inspect,0,0,4,1,0,0/1/2/3,Sorcerer/Warlock/Barbarian/Cleric,55/82/20/38,1,0,0,0,0,0
+sample,7627130021,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Monk/Cleric,107/12/9/0,0,0,0,0,0,0
+sample,7627130021,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Monk/Cleric,107/12/9/0,0,0,0,0,0,0
+sample,7627130027,Monk,,square,hold,1,0,4,0,1,0/1/2/3,Monk/Paladin/Wizard/Warlock,45/108/55/0,1,0,1,1,0,1
+sample,7627130027,Monk,,square,inspect,1,0,4,0,1,0/1/2/3,Monk/Paladin/Wizard/Warlock,45/108/55/0,1,0,1,1,0,1
+sample,7627130027,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Paladin/Wizard/Warlock,19/0/1/0,1,0,0,0,0,0
+sample,7627130027,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Paladin/Wizard/Warlock,19/0/1/0,1,0,0,0,0,0
+sample,7627130029,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Warlock/Bard,1/9/1/42,0,1,0,0,0,0
+sample,7627130029,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Warlock/Bard,1/9/1/42,0,1,0,0,0,0
+sample,7627130047,Fighter,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Fighter/Fighter/Ranger,28/0/0/5,1,0,0,0,0,0
+sample,7627130047,Fighter,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Fighter/Fighter/Ranger,28/0/0/5,1,0,0,0,0,0
+sample,7627130049,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,3,1,0,0/1/2/3,Barbarian/Paladin/Sorcerer/Monk,2/0/48/0,1,0,0,0,0,0
+sample,7627130049,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,3,1,0,0/1/2/3,Barbarian/Paladin/Sorcerer/Monk,2/0/48/0,1,0,0,0,0,0
+sample,7627130050,Fighter,,alternating,hold,1,0,2,1,0,1/3,Bard/Wizard,1/1,1,0,0,0,0,0
+sample,7627130050,Fighter,,alternating,inspect,1,0,2,1,0,1/3,Bard/Wizard,1/1,1,0,0,0,0,0
+sample,7627130054,Monk,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Artificer/Monk/Sorcerer,69/0/28/53,1,0,0,0,0,0
+sample,7627130054,Monk,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Artificer/Monk/Sorcerer,69/0/28/53,1,0,0,0,0,0
+sample,7627130054,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Artificer/Monk/Sorcerer,80/0/20/93,1,0,0,0,0,0
+sample,7627130054,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Artificer/Monk/Sorcerer,80/0/20/93,1,0,0,0,0,0
+sample,7627130056,Druid,,alternating,hold,1,0,4,0,1,0/1/2/3,Druid/Paladin/Sorcerer/Cleric,1/1/66/25,1,2,1,1,0,1
+sample,7627130056,Druid,,alternating,inspect,1,0,4,0,1,0/1/2/3,Druid/Paladin/Sorcerer/Cleric,1/1/66/25,1,2,1,1,0,1
+sample,7627130056,Ranger,,alternating,hold,1,0,3,0,1,0/1/2/3,Ranger/Paladin/Sorcerer/Cleric,1/5/59/0,1,0,1,1,0,1
+sample,7627130056,Ranger,,alternating,inspect,1,0,3,0,1,0/1/2/3,Ranger/Paladin/Sorcerer/Cleric,1/5/59/0,1,0,1,1,0,1
+sample,7627130060,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Fighter/Monk/Warlock,14/19/13/20,0,1,0,0,0,0
+sample,7627130060,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Fighter/Monk/Warlock,14/19/13/20,0,1,0,0,0,0
+sample,7627130072,Paladin,,alternating,hold,1,0,3,1,0,0/1/2/3,Cleric/Paladin/Ranger/Sorcerer,0/0/0/19,1,0,0,0,0,0
+sample,7627130072,Paladin,,alternating,inspect,1,0,3,1,0,0/1/2/3,Cleric/Paladin/Ranger/Sorcerer,0/0/0/19,1,0,0,0,0,0
+sample,7627130073,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Bard/Paladin/Barbarian,1/65/48/22,1,1,0,0,1,1
+sample,7627130073,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Bard/Paladin/Barbarian,1/65/48/22,1,1,0,0,1,1
+sample,7627130073,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Monk/Paladin/Barbarian,93/1/53/52,1,0,0,0,0,0
+sample,7627130073,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Monk/Paladin/Barbarian,93/1/53/52,1,0,0,0,0,0
+sample,7627130073,Paladin,,square,hold,0,1,3,1,0,0/1/2,Wizard/Paladin/Paladin,1/1/1,1,0,0,0,0,0
+sample,7627130073,Paladin,,square,inspect,0,1,3,1,0,0/1/2,Wizard/Paladin/Paladin,1/1/1,1,0,0,0,0,0
+sample,7627130085,Barbarian,,square,hold,1,0,4,0,1,0/1/2/3,Paladin/Sorcerer/Barbarian/Ranger,36/1/1/4,1,0,1,1,0,1
+sample,7627130085,Barbarian,,square,inspect,1,0,4,0,1,0/1/2/3,Paladin/Sorcerer/Barbarian/Ranger,36/1/1/4,1,0,1,1,0,1
+sample,7627130085,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Paladin/Sorcerer/Monk/Ranger,12/7/19/51,1,0,0,0,0,0
+sample,7627130085,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Paladin/Sorcerer/Monk/Ranger,12/7/19/51,1,0,0,0,0,0
+sample,7627130091,Monk,,alternating,hold,1,0,3,1,0,0/1/2/3,Bard/Rogue/Barbarian/Monk,49/94/0/31,0,1,0,0,0,0
+sample,7627130091,Monk,,alternating,inspect,1,0,3,1,0,0/1/2/3,Bard/Rogue/Barbarian/Monk,49/94/0/31,0,1,0,0,0,0
+sample,7627130091,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,3,1,0,0/1/2/3,Bard/Rogue/Barbarian/Monk,49/94/0/31,0,1,0,0,0,0
+sample,7627130091,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,3,1,0,0/1/2/3,Bard/Rogue/Barbarian/Monk,49/94/0/31,0,1,0,0,0,0
+sample,7627130096,Artificer,,alternating,hold,1,0,4,1,0,0/1/2/3,Artificer/Paladin/Bard/Ranger,64/20/9/8,0,1,0,0,0,0
+sample,7627130096,Artificer,,alternating,inspect,1,0,4,1,0,0/1/2/3,Artificer/Paladin/Bard/Ranger,64/20/9/8,0,1,0,0,0,0
+sample,7627130096,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,1/0/38/16,0,1,0,0,0,0
+sample,7627130096,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,1/0/38/16,0,1,0,0,0,0
+sample,7627130096,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,17/12/40/1,0,1,0,0,0,0
+sample,7627130096,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,17/12/40/1,0,1,0,0,0,0
+sample,7627130096,Cleric,,alternating,hold,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Bard/Ranger,107/12/2/1,0,1,0,0,0,0
+sample,7627130096,Cleric,,alternating,inspect,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Bard/Ranger,107/12/2/1,0,1,0,0,0,0
+sample,7627130096,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Bard/Ranger,107/12/25/1,0,1,0,0,0,0
+sample,7627130096,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Cleric/Paladin/Bard/Ranger,107/12/25/1,0,1,0,0,0,0
+sample,7627130096,Monk,,alternating,hold,1,0,4,1,0,0/1/2/3,Monk/Paladin/Bard/Ranger,29/24/73/1,0,1,0,0,0,0
+sample,7627130096,Monk,,alternating,inspect,1,0,4,1,0,0/1/2/3,Monk/Paladin/Bard/Ranger,29/24/73/1,0,1,0,0,0,0
+sample,7627130096,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Monk/Paladin/Bard/Ranger,29/24/73/1,0,1,0,0,0,0
+sample,7627130096,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Monk/Paladin/Bard/Ranger,29/24/73/1,0,1,0,0,0,0
+sample,7627130096,Rogue,,square,hold,1,0,4,1,0,0/1/2/3,Rogue/Paladin/Bard/Ranger,17/0/7/9,0,1,0,0,0,0
+sample,7627130096,Rogue,,square,inspect,1,0,4,1,0,0/1/2/3,Rogue/Paladin/Bard/Ranger,17/0/7/9,0,1,0,0,0,0
+sample,7627130096,Warlock,,alternating,hold,1,0,4,1,0,0/1/2/3,Warlock/Paladin/Bard/Ranger,4/14/67/0,0,1,0,0,0,0
+sample,7627130096,Warlock,,alternating,inspect,1,0,4,1,0,0/1/2/3,Warlock/Paladin/Bard/Ranger,4/14/67/0,0,1,0,0,0,0
+sample,7627130096,Warlock,,square,hold,1,0,4,1,0,0/1/2/3,Warlock/Paladin/Bard/Ranger,9/0/9/16,0,1,0,0,0,0
+sample,7627130096,Warlock,,square,inspect,1,0,4,1,0,0/1/2/3,Warlock/Paladin/Bard/Ranger,9/0/9/16,0,1,0,0,0,0
+sample,7627130099,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Wizard/Cleric/Artificer/Paladin,93/1/28/45,1,0,0,0,0,0
+sample,7627130099,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Wizard/Cleric/Artificer/Paladin,93/1/28/45,1,0,0,0,0,0
+sample,7627130099,Druid,,alternating,hold,1,0,3,1,0,0/1/2/3,Wizard/Druid/Artificer/Paladin,93/0/0/0,1,1,0,0,0,0
+sample,7627130099,Druid,,alternating,inspect,1,0,3,1,0,0/1/2/3,Wizard/Druid/Artificer/Paladin,93/0/0/0,1,1,0,0,0,0
+sample,7627130099,Paladin,,square,hold,1,0,3,1,0,0/1/2,Wizard/Paladin/Artificer,59/27/1,1,0,0,0,0,0
+sample,7627130099,Paladin,,square,inspect,1,0,3,1,0,0/1/2,Wizard/Paladin/Artificer,59/27/1,1,0,0,0,0,0
+sample,7627130100,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Monk/Druid/Rogue/Sorcerer,0/0/74/62,1,1,0,0,0,0
+sample,7627130100,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Monk/Druid/Rogue/Sorcerer,0/0/74/62,1,1,0,0,0,0
+sample,7627130105,Barbarian,,alternating,hold,1,0,2,1,0,0/1/2,Barbarian/Sorcerer/Ranger,0/1/0,1,0,0,0,0,0
+sample,7627130105,Barbarian,,alternating,inspect,1,0,2,1,0,0/1/2,Barbarian/Sorcerer/Ranger,0/1/0,1,0,0,0,0,0
+sample,7627130105,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,0,1,0/1/2/3,Barbarian/Sorcerer/Ranger/Monk,33/8/108/61,1,0,1,1,0,1
+sample,7627130105,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,0,1,0/1/2/3,Barbarian/Sorcerer/Ranger/Monk,33/8/108/61,1,0,1,1,0,1
+sample,7627130105,Paladin,,square,hold,1,0,4,0,1,0/1/2/3,Barbarian/Sorcerer/Ranger/Paladin,19/1/108/45,1,0,1,1,0,1
+sample,7627130105,Paladin,,square,inspect,1,0,4,0,1,0/1/2/3,Barbarian/Sorcerer/Ranger/Paladin,19/1/108/45,1,0,1,1,0,1
+sample,7627130110,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,3,0,1,0/1/2/3,Fighter/Barbarian/Monk/Wizard,134/0/0/93,1,0,1,1,0,1
+sample,7627130110,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,3,0,1,0/1/2/3,Fighter/Barbarian/Monk/Wizard,134/0/0/93,1,0,1,1,0,1
+sample,7627130115,Wizard,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Cleric/Paladin,139/9/1/72,1,0,0,0,0,0
+sample,7627130115,Wizard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Cleric/Paladin,139/9/1/72,1,0,0,0,0,0
+sample,7627130127,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Paladin/Druid/Paladin/Wizard,20/1/0/93,1,1,0,0,0,0
+sample,7627130127,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Paladin/Druid/Paladin/Wizard,20/1/0/93,1,1,0,0,0,0
+sample,7627130146,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Cleric,107/10/42/10,1,1,0,0,0,0
+sample,7627130146,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Cleric,107/10/42/10,1,1,0,0,0,0
+sample,7627130146,Druid,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Druid,64/11/28/19,1,1,0,0,0,0
+sample,7627130146,Druid,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Druid,64/11/28/19,1,1,0,0,0,0
+sample,7627130146,Fighter,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Fighter,107/16/0/47,1,1,0,0,0,0
+sample,7627130146,Fighter,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Fighter,107/16/0/47,1,1,0,0,0,0
+sample,7627130146,Monk,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Monk,107/10/0/41,1,1,0,0,0,0
+sample,7627130146,Monk,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Monk,107/10/0/41,1,1,0,0,0,0
+sample,7627130146,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Paladin,22/31/1/27,1,1,0,0,0,0
+sample,7627130146,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Wizard/Cleric/Paladin,22/31/1/27,1,1,0,0,0,0
+sample,7627130161,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Ranger/Barbarian/Paladin,93/0/88/8,1,0,0,0,0,0
+sample,7627130161,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Ranger/Barbarian/Paladin,93/0/88/8,1,0,0,0,0,0
+sample,7627130162,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Barbarian/Cleric/Sorcerer/Barbarian,148/0/93/16,1,1,0,0,0,0
+sample,7627130162,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Cleric/Sorcerer/Barbarian,148/0/93/16,1,1,0,0,0,0
+sample,7627130182,Artificer,,alternating,hold,0,0,4,1,0,0/1/2/3,Artificer/Artificer/Sorcerer/Cleric,17/0/37/13,1,0,0,0,0,0
+sample,7627130182,Artificer,,alternating,inspect,0,0,4,1,0,0/1/2/3,Artificer/Artificer/Sorcerer/Cleric,17/0/37/13,1,0,0,0,0,0
+sample,7627130182,Rogue,,square,hold,1,0,4,0,1,0/1/2/3,Rogue/Artificer/Sorcerer/Cleric,94/0/93/0,1,0,1,1,0,1
+sample,7627130182,Rogue,,square,inspect,1,0,4,0,1,0/1/2/3,Rogue/Artificer/Sorcerer/Cleric,94/0/93/0,1,0,1,1,0,1
+sample,7627130205,Ranger,,square,hold,1,0,4,1,0,0/1/2/3,Ranger/Bard/Monk/Druid,0/1/25/0,0,0,0,0,0,0
+sample,7627130205,Ranger,,square,inspect,1,0,4,1,0,0/1/2/3,Ranger/Bard/Monk/Druid,0/1/25/0,0,0,0,0,0,0
+sample,7627130215,Bard,,alternating,hold,0,1,4,1,0,0/1/2/3,Fighter/Bard/Monk/Paladin,24/17/0/0,0,0,0,0,0,0
+sample,7627130215,Bard,,alternating,inspect,0,1,4,1,0,0/1/2/3,Fighter/Bard/Monk/Paladin,24/17/0/0,0,0,0,0,0,0
+sample,7627130229,Monk/Warrior of Mercy/XPHB,,square,hold,0,0,4,1,0,0/1/2/3,Barbarian/Monk/Bard/Ranger,0/23/21/0,0,1,0,0,0,0
+sample,7627130229,Monk/Warrior of Mercy/XPHB,,square,inspect,0,0,4,1,0,0/1/2/3,Barbarian/Monk/Bard/Ranger,0/23/21/0,0,1,0,0,0,0
+sample,7627130229,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,18/25/107/64,0,1,0,0,0,0
+sample,7627130229,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Paladin/Bard/Ranger,18/25/107/64,0,1,0,0,0,0
+sample,7627130235,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Bard/Fighter/Druid,66/19/17/20,0,3,0,0,0,0
+sample,7627130235,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Bard/Fighter/Druid,66/19/17/20,0,3,0,0,0,0
+sample,7627130235,Cleric,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Cleric/Fighter/Druid,65/10/55/9,0,0,0,0,0,0
+sample,7627130235,Cleric,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Cleric/Fighter/Druid,65/10/55/9,0,0,0,0,0,0
+sample,7627130235,Druid,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Druid/Fighter/Druid,67/15/17/20,0,3,0,0,0,0
+sample,7627130235,Druid,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Druid/Fighter/Druid,67/15/17/20,0,3,0,0,0,0
+sample,7627130235,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Monk/Fighter/Druid,69/15/16/0,0,1,0,0,0,0
+sample,7627130235,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Monk/Fighter/Druid,69/15/16/0,0,1,0,0,0,0
+sample,7627130235,Ranger,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Ranger/Fighter/Druid,68/15/35/0,0,2,0,0,0,0
+sample,7627130235,Ranger,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Ranger/Fighter/Druid,68/15/35/0,0,2,0,0,0,0
+sample,7627130238,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Fighter/Bard/Cleric/Monk,0/73/0/9,0,1,0,0,0,0
+sample,7627130238,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Fighter/Bard/Cleric/Monk,0/73/0/9,0,1,0,0,0,0
+sample,7627130240,Cleric,,alternating,hold,1,0,4,1,0,0/1/2/3,Cleric/Sorcerer/Wizard/Artificer,4/15/0/120,2,0,0,0,0,0
+sample,7627130240,Cleric,,alternating,inspect,1,0,4,1,0,0/1/2/3,Cleric/Sorcerer/Wizard/Artificer,4/15/0/120,2,0,0,0,0,0
+sample,7627130252,Monk,,square,hold,0,0,3,1,0,0/1/2/3,Warlock/Monk/Bard/Monk,30/38/89/0,0,1,0,0,0,0
+sample,7627130252,Monk,,square,inspect,0,0,3,1,0,0/1/2/3,Warlock/Monk/Bard/Monk,30/38/89/0,0,1,0,0,0,0
+sample,7627130257,Monk,,alternating,hold,0,0,4,1,0,0/1/2/3,Wizard/Cleric/Paladin/Monk,41/85/11/1,1,0,0,0,0,0
+sample,7627130257,Monk,,alternating,inspect,0,0,4,1,0,0/1/2/3,Wizard/Cleric/Paladin/Monk,41/85/11/1,1,0,0,0,0,0
+sample,7627130257,Monk/Warrior of Mercy/XPHB,,alternating,hold,0,0,4,1,0,0/1/2/3,Wizard/Cleric/Paladin/Monk,29/5/14/1,1,0,0,0,0,0
+sample,7627130257,Monk/Warrior of Mercy/XPHB,,alternating,inspect,0,0,4,1,0,0/1/2/3,Wizard/Cleric/Paladin/Monk,29/5/14/1,1,0,0,0,0,0
+sample,7627130263,Artificer,,square,hold,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Artificer,0/0/49/0,1,0,1,1,0,1
+sample,7627130263,Artificer,,square,inspect,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Artificer,0/0/49/0,1,0,1,1,0,1
+sample,7627130263,Barbarian,,alternating,hold,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Barbarian,87/0/61/20,1,0,1,1,0,1
+sample,7627130263,Barbarian,,alternating,inspect,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Barbarian,87/0/61/20,1,0,1,1,0,1
+sample,7627130263,Barbarian,,square,hold,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Barbarian,87/0/54/1,1,0,1,1,0,1
+sample,7627130263,Barbarian,,square,inspect,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Barbarian,87/0/54/1,1,0,1,1,0,1
+sample,7627130263,Cleric,,square,hold,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Cleric,0/55/88/0,1,0,1,1,0,1
+sample,7627130263,Cleric,,square,inspect,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Cleric,0/55/88/0,1,0,1,1,0,1
+sample,7627130263,Monk,,square,hold,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Monk,10/0/54/44,1,0,1,1,0,1
+sample,7627130263,Monk,,square,inspect,1,0,4,0,1,0/1/2/3,Fighter/Ranger/Sorcerer/Monk,10/0/54/44,1,0,1,1,0,1
+sample,7627130275,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Barbarian,93/1/107/58,1,1,0,0,0,0
+sample,7627130275,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Barbarian,93/1/107/58,1,1,0,0,0,0
+sample,7627130275,Monk,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627130275,Monk,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627130275,Monk,,square,hold,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/107/0,1,1,0,0,0,0
+sample,7627130275,Monk,,square,inspect,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/107/0,1,1,0,0,0,0
+sample,7627130275,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627130275,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627130275,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627130275,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Wizard/Warlock/Cleric/Monk,93/1/79/0,1,0,0,0,0,0
+sample,7627210004,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Barbarian,17/16/21/0,1,0,0,0,0,0
+sample,7627210004,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Barbarian,17/16/21/0,1,0,0,0,0,0
+sample,7627210004,Barbarian,,square,hold,0,1,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Barbarian,22/16/80/19,1,0,0,0,0,0
+sample,7627210004,Barbarian,,square,inspect,0,1,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Barbarian,22/16/80/19,1,0,0,0,0,0
+sample,7627210004,Monk,,alternating,hold,1,0,3,1,0,1/2/3,Sorcerer/Cleric/Monk,53/11/17,1,0,0,0,0,0
+sample,7627210004,Monk,,alternating,inspect,1,0,3,1,0,1/2/3,Sorcerer/Cleric/Monk,53/11/17,1,0,0,0,0,0
+sample,7627210004,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Monk,53/76/40/10,1,0,0,0,0,0
+sample,7627210004,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Fighter/Sorcerer/Cleric/Monk,53/76/40/10,1,0,0,0,0,0
+sample,7627210005,Artificer,,square,hold,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Barbarian/Monk,31/53/88/0,1,0,0,0,0,0
+sample,7627210005,Artificer,,square,inspect,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Barbarian/Monk,31/53/88/0,1,0,0,0,0,0
+sample,7627210005,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Barbarian/Monk,0/61/26/67,1,0,0,0,0,0
+sample,7627210005,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Barbarian/Monk,0/61/26/67,1,0,0,0,0,0
+sample,7627210005,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Barbarian/Monk,0/76/0/71,1,0,0,0,0,0
+sample,7627210005,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Wizard/Barbarian/Monk,0/76/0/71,1,0,0,0,0,0
+sample,7627210005,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Cleric/Wizard/Barbarian/Monk,0/67/98/14,1,0,0,0,0,0
+sample,7627210005,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Cleric/Wizard/Barbarian/Monk,0/67/98/14,1,0,0,0,0,0
+sample,7627210005,Fighter,,square,hold,1,0,4,1,0,0/1/2/3,Fighter/Wizard/Barbarian/Monk,0/38/17/59,1,0,0,0,0,0
+sample,7627210005,Fighter,,square,inspect,1,0,4,1,0,0/1/2/3,Fighter/Wizard/Barbarian/Monk,0/38/17/59,1,0,0,0,0,0
+sample,7627210005,Monk,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Wizard/Barbarian/Monk,0/18/26/65,1,0,0,0,0,0
+sample,7627210005,Monk,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Wizard/Barbarian/Monk,0/18/26/65,1,0,0,0,0,0
+sample,7627210005,Wizard,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Wizard/Barbarian/Monk,19/0/18/94,2,0,0,0,0,0
+sample,7627210005,Wizard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Wizard/Barbarian/Monk,19/0/18/94,2,0,0,0,0,0
+sample,7627210010,Sorcerer,,square,hold,1,0,4,1,0,0/1/2/3,Druid/Warlock/Sorcerer/Monk,35/23/34/22,1,1,0,0,0,0
+sample,7627210010,Sorcerer,,square,inspect,1,0,4,1,0,0/1/2/3,Druid/Warlock/Sorcerer/Monk,35/23/34/22,1,1,0,0,0,0
+sample,7627210018,Monk,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Cleric/Bard/Monk,0/14/39/9,0,0,0,0,0,0
+sample,7627210018,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Cleric/Bard/Monk,0/14/54/9,0,0,0,0,0,0
+sample,7627210020,Wizard,,alternating,hold,1,0,4,1,0,0/1/2/3,Druid/Wizard/Cleric/Paladin,73/9/1/17,1,1,0,0,0,0
+sample,7627210020,Wizard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Druid/Wizard/Cleric/Paladin,73/9/1/17,1,1,0,0,0,0
+sample,7627210023,Paladin,,alternating,hold,1,0,4,0,1,0/1/2/3,Sorcerer/Barbarian/Warlock/Paladin,25/0/51/6,1,0,1,1,0,1
+sample,7627210023,Paladin,,alternating,inspect,1,0,4,0,1,0/1/2/3,Sorcerer/Barbarian/Warlock/Paladin,25/0/51/6,1,0,1,1,0,1
+sample,7627210047,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/3,Monk/Wizard,1/3,1,0,0,0,0,0
+sample,7627210047,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/3,Monk/Wizard,1/3,1,0,0,0,0,0
+sample,7627210047,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Monk/Rogue/Wizard,1/31/7/93,1,0,0,0,0,0
+sample,7627210047,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Monk/Rogue/Wizard,1/31/7/93,1,0,0,0,0,0
+sample,7627210076,Cleric,,square,hold,1,0,4,0,1,0/1/2/3,Wizard/Druid/Cleric/Cleric,93/9/75/9,1,1,1,1,0,1
+sample,7627210076,Cleric,,square,inspect,1,0,4,0,1,0/1/2/3,Wizard/Druid/Cleric/Cleric,93/9/75/9,1,1,1,1,0,1
+sample,7627210082,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Artificer/Monk/Warlock,107/11/23/107,0,0,0,0,0,0
+sample,7627210082,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Artificer/Monk/Warlock,107/11/23/107,0,0,0,0,0,0
+sample,7627210082,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Artificer/Monk/Warlock,107/11/23/107,0,0,0,0,0,0
+sample,7627210082,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Artificer/Monk/Warlock,107/11/23/107,0,0,0,0,0,0
+sample,7627210089,Bard,,alternating,hold,0,0,4,1,0,0/1/2/3,Bard/Druid/Ranger/Monk,107/14/11/10,0,1,0,0,0,0
+sample,7627210089,Bard,,alternating,inspect,0,0,4,1,0,0/1/2/3,Bard/Druid/Ranger/Monk,107/14/11/10,0,1,0,0,0,0
+sample,7627210089,Bard,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Druid/Ranger/Monk,107/0/0/13,0,1,0,0,0,0
+sample,7627210089,Bard,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Druid/Ranger/Monk,107/0/0/13,0,1,0,0,0,0
+sample,7627210096,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Bard/Monk/Warlock,16/66/0/107,0,1,0,0,0,0
+sample,7627210096,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Bard/Monk/Warlock,16/66/0/107,0,1,0,0,0,0
+sample,7627210098,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Monk/Cleric/Bard/Paladin,44/10/1/0,0,1,0,0,0,0
+sample,7627210098,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Monk/Cleric/Bard/Paladin,44/10/1/0,0,1,0,0,0,0
+sample,7627210098,Sorcerer,,alternating,hold,1,0,4,0,1,0/1/2/3,Monk/Cleric/Sorcerer/Paladin,44/0/1/0,1,0,1,1,0,1
+sample,7627210098,Sorcerer,,alternating,inspect,1,0,4,0,1,0/1/2/3,Monk/Cleric/Sorcerer/Paladin,44/0/1/0,1,0,1,1,0,1
+loss,7627210101,Paladin/Oath of the Spellguard/XUA2026MysticSubclasses,,square,inspect,0,1,4,1,0,0/1/2/3,Paladin/Bard/Monk/Fighter,22/1/0/87,0,1,0,0,0,0
+sample,7627210104,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Sorcerer/Barbarian/Rogue/Barbarian,93/0/94/0,1,0,0,0,0,0
+sample,7627210104,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Sorcerer/Barbarian/Rogue/Barbarian,93/0/94/0,1,0,0,0,0,0
+sample,7627210107,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,4,1,0,0/1/2/3,Monk/Barbarian/Bard/Monk,1/23/42/12,0,1,0,0,0,0
+sample,7627210107,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Barbarian/Bard/Monk,1/23/42/12,0,1,0,0,0,0
+sample,7627210107,Paladin,,square,hold,1,0,4,1,0,0/1/2/3,Paladin/Barbarian/Bard/Monk,25/1/50/16,0,0,0,0,0,0
+sample,7627210107,Paladin,,square,inspect,1,0,4,1,0,0/1/2/3,Paladin/Barbarian/Bard/Monk,25/1/50/16,0,0,0,0,0,0
+sample,7627210111,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Rogue/Fighter/Druid,62/18/23/0,0,2,0,0,0,0
+sample,7627210111,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Rogue/Fighter/Druid,62/18/23/0,0,2,0,0,0,0
+sample,7627210111,Bard,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Rogue/Fighter/Druid,61/16/39/0,0,1,0,0,0,0
+sample,7627210111,Bard,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Rogue/Fighter/Druid,61/16/39/0,0,1,0,0,0,0
+sample,7627210111,Sorcerer,,alternating,hold,1,0,4,1,0,0/1/2/3,Sorcerer/Rogue/Fighter/Druid,55/0/52/0,1,1,0,0,0,0
+sample,7627210111,Sorcerer,,alternating,inspect,1,0,4,1,0,0/1/2/3,Sorcerer/Rogue/Fighter/Druid,55/0/52/0,1,1,0,0,0,0
+sample,7627210111,Sorcerer,,square,hold,1,0,4,1,0,0/1/2/3,Sorcerer/Rogue/Fighter/Druid,64/18/68/10,1,1,0,0,0,0
+sample,7627210111,Sorcerer,,square,inspect,1,0,4,1,0,0/1/2/3,Sorcerer/Rogue/Fighter/Druid,64/18/68/10,1,1,0,0,0,0
+sample,7627210111,Wizard,,square,hold,1,0,4,0,1,0/1/2/3,Wizard/Rogue/Fighter/Druid,93/0/65/0,1,1,1,1,0,1
+sample,7627210111,Wizard,,square,inspect,1,0,4,0,1,0/1/2/3,Wizard/Rogue/Fighter/Druid,93/0/65/0,1,1,1,1,0,1
+sample,7627210124,Sorcerer,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Ranger/Artificer/Sorcerer,62/29/19/33,1,1,0,0,0,0
+sample,7627210124,Sorcerer,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Ranger/Artificer/Sorcerer,62/29/19/33,1,1,0,0,0,0
+sample,7627210128,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Barbarian/Druid/Monk/Wizard,45/0/48/60,1,1,0,0,0,0
+sample,7627210128,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Druid/Monk/Wizard,45/0/48/60,1,1,0,0,0,0
+sample,7627210128,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Barbarian/Druid/Monk/Wizard,67/0/48/93,1,1,0,0,0,0
+sample,7627210128,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Barbarian/Druid/Monk/Wizard,67/0/48/93,1,1,0,0,0,0
+sample,7627210128,Bard,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Druid/Monk/Wizard,51/15/0/30,1,1,0,0,0,0
+sample,7627210128,Bard,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Druid/Monk/Wizard,51/15/0/30,1,1,0,0,0,0
+sample,7627210128,Monk,,square,hold,0,0,4,1,0,0/1/2/3,Monk/Druid/Monk/Wizard,0/0/32/77,1,1,0,0,0,0
+sample,7627210128,Monk,,square,inspect,0,0,4,1,0,0/1/2/3,Monk/Druid/Monk/Wizard,0/0/32/77,1,1,0,0,0,0
+sample,7627210128,Monk/Warrior of Mercy/XPHB,,square,hold,1,0,3,1,0,0/2/3,Monk/Monk/Wizard,0/0/56,1,0,0,0,0,0
+sample,7627210128,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,4,1,0,0/1/2/3,Monk/Druid/Monk/Wizard,0/0/78/93,1,1,0,0,0,0
+loss,7627210135,Monk,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Sheep Dragon Shepherd/ObojimaTallGrass,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Tattooed Warrior/XUA2025ArcaneUpdates,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Cosmic Balance/CthulhuTorchlight,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Mystic Brews/WoW,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Pride/GrimHollowPG24,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Regret/GrimHollowPG24,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Shadow/XPHB,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of Venom/XUA2026VillainousOptions2,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of the Celestial/24GriffonsSaddlebag1,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of the Leaden Crown/GrimHollowPG24,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of the Living Weapon/ExploringEberron24,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of the Pestilent Haze/CrookedMoon24,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Warrior of the Street/ValdaPlayerPack,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of Tranquility (UA)/UAMonk,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Aether/GriffonsSaddlebag2,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Ascendant Dragon/FTD,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Astral Self/TCE,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Cobalt Soul/TalDoreiCampaignSettingReborn,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Kensei/XGE,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Prophet/BookOfEbonTides,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+loss,7627210135,Monk/Way of the Sun Soul/XGE,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+sample,7627210135,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Cleric/Barbarian,107/0/0/26,0,1,0,0,0,0
+sample,7627210135,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Cleric/Barbarian,107/0/0/26,0,1,0,0,0,0
+sample,7627210135,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Cleric/Barbarian,107/39/107/53,0,0,0,0,0,0
+sample,7627210135,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Bard/Barbarian/Cleric/Barbarian,107/39/107/53,0,0,0,0,0,0
+sample,7627210135,Monk,,square,inspect,1,0,3,1,0,0/2/3,Bard/Cleric/Barbarian,11/29/17,0,0,0,0,0,0
+sample,7627210135,Monk/Warrior of Mercy/XPHB,,square,inspect,1,0,3,1,0,0/1/2,Bard/Monk/Cleric,16/21/1,0,0,0,0,0,0
+sample,7627210145,Cleric,,alternating,hold,1,0,2,1,0,1/2,Wizard/Cleric,29/14,1,0,0,0,0,0
+sample,7627210145,Cleric,,alternating,inspect,1,0,2,1,0,1/2,Wizard/Cleric,29/14,1,0,0,0,0,0
+sample,7627210145,Paladin,,alternating,hold,0,0,1,1,0,1,Wizard,1,1,0,0,0,0,0
+sample,7627210145,Paladin,,alternating,inspect,0,0,1,1,0,1,Wizard,1,1,0,0,0,0,0
+sample,7627210158,Barbarian,,alternating,hold,1,0,4,1,0,0/1/2/3,Druid/Fighter/Wizard/Barbarian,66/25/33/1,1,1,0,0,0,0
+sample,7627210158,Barbarian,,alternating,inspect,1,0,4,1,0,0/1/2/3,Druid/Fighter/Wizard/Barbarian,66/25/33/1,1,1,0,0,0,0
+sample,7627210158,Cleric,,square,hold,1,0,4,0,1,0/1/2/3,Druid/Fighter/Wizard/Cleric,99/34/93/33,1,1,1,1,0,1
+sample,7627210158,Cleric,,square,inspect,1,0,4,0,1,0/1/2/3,Druid/Fighter/Wizard/Cleric,99/34/93/33,1,1,1,1,0,1
+sample,7627210158,Druid,,alternating,hold,1,0,4,0,1,0/1/2/3,Druid/Fighter/Wizard/Druid,14/25/1/1,1,2,1,1,0,1
+sample,7627210158,Druid,,alternating,inspect,1,0,4,0,1,0/1/2/3,Druid/Fighter/Wizard/Druid,14/25/1/1,1,2,1,1,0,1
+sample,7627210168,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Paladin/Artificer/Wizard,1/59/1/13,1,1,0,0,1,1
+sample,7627210168,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Paladin/Artificer/Wizard,1/59/1/13,1,1,0,0,1,1
+sample,7627210175,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Cleric/Barbarian/Sorcerer/Monk,0/12/79/20,1,0,0,0,0,0
+sample,7627210175,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Cleric/Barbarian/Sorcerer/Monk,0/12/79/20,1,0,0,0,0,0
+sample,7627210175,Monk,,alternating,hold,1,0,4,0,1,0/1/2/3,Monk/Barbarian/Sorcerer/Monk,72/4/56/0,1,0,1,1,0,1
+sample,7627210175,Monk,,alternating,inspect,1,0,4,0,1,0/1/2/3,Monk/Barbarian/Sorcerer/Monk,72/4/56/0,1,0,1,1,0,1
+sample,7627210179,Monk,,square,hold,1,0,3,1,0,0/1/2,Sorcerer/Monk/Bard,11/15/84,1,0,0,0,0,0
+sample,7627210179,Monk,,square,inspect,1,0,3,1,0,0/1/2,Sorcerer/Monk/Bard,11/15/84,1,0,0,0,0,0
+sample,7627210180,Barbarian,,square,hold,0,0,4,1,0,0/1/2/3,Cleric/Wizard/Paladin/Barbarian,0/11/18/52,1,0,0,0,0,0
+sample,7627210180,Barbarian,,square,inspect,0,0,4,1,0,0/1/2/3,Cleric/Wizard/Paladin/Barbarian,0/11/18/52,1,0,0,0,0,0
+sample,7627210180,Paladin,,square,hold,0,0,4,1,0,0/1/2/3,Cleric/Wizard/Paladin/Paladin,1/33/1/1,1,0,0,0,0,0
+sample,7627210180,Paladin,,square,inspect,0,0,4,1,0,0/1/2/3,Cleric/Wizard/Paladin/Paladin,1/33/1/1,1,0,0,0,0,0
+sample,7627210181,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Paladin/Bard/Monk/Warlock,11/7/64/1,0,1,0,0,0,0
+sample,7627210181,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Paladin/Bard/Monk/Warlock,11/7/64/1,0,1,0,0,0,0
+sample,7627210181,Paladin,,alternating,hold,1,0,4,1,0,0/1/2/3,Paladin/Bard/Paladin/Warlock,1/76/23/5,0,1,0,0,0,0
+sample,7627210181,Paladin,,alternating,inspect,1,0,4,1,0,0/1/2/3,Paladin/Bard/Paladin/Warlock,1/76/23/5,0,1,0,0,0,0
+sample,7627210181,Paladin,,square,hold,1,0,4,1,0,0/1/2/3,Paladin/Bard/Paladin/Warlock,1/76/23/5,0,1,0,0,0,0
+sample,7627210181,Paladin,,square,inspect,1,0,4,1,0,0/1/2/3,Paladin/Bard/Paladin/Warlock,1/76/23/5,0,1,0,0,0,0
+sample,7627210181,Sorcerer,,square,hold,1,0,4,1,0,0/1/2/3,Paladin/Bard/Sorcerer/Warlock,0/54/71/18,1,1,0,0,0,0
+sample,7627210181,Sorcerer,,square,inspect,1,0,4,1,0,0/1/2/3,Paladin/Bard/Sorcerer/Warlock,0/54/71/18,1,1,0,0,0,0
+sample,7627210205,Bard,,alternating,hold,1,0,4,1,0,0/1/2/3,Bard/Rogue/Druid/Paladin,107/15/1/26,0,2,0,0,0,0
+sample,7627210205,Bard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Bard/Rogue/Druid/Paladin,107/15/1/26,0,2,0,0,0,0
+sample,7627210221,Barbarian,,square,hold,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Barbarian/Sorcerer,65/0/0/69,2,0,0,0,0,0
+sample,7627210221,Barbarian,,square,inspect,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Barbarian/Sorcerer,65/0/0/69,2,0,0,0,0,0
+sample,7627210221,Wizard,,square,hold,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Wizard/Sorcerer,81/28/45/47,3,0,0,0,0,0
+sample,7627210221,Wizard,,square,inspect,1,0,4,1,0,0/1/2/3,Artificer/Wizard/Wizard/Sorcerer,81/28/45/47,3,0,0,0,0,0
+sample,7627210229,Monk/Warrior of Mercy/XPHB,,alternating,hold,0,0,4,1,0,0/1/2/3,Ranger/Sorcerer/Monk/Warlock,0/1/6/8,1,0,0,0,0,0
+sample,7627210229,Monk/Warrior of Mercy/XPHB,,alternating,inspect,0,0,4,1,0,0/1/2/3,Ranger/Sorcerer/Monk/Warlock,0/1/6/8,1,0,0,0,0,0
+sample,7627210230,Bard,,square,hold,1,0,3,1,0,0/1/2/3,Bard/Monk/Druid/Paladin,1/1/0/1,0,2,0,0,0,0
+sample,7627210230,Bard,,square,inspect,1,0,3,1,0,0/1/2/3,Bard/Monk/Druid/Paladin,1/1/0/1,0,2,0,0,0,0
+sample,7627210230,Sorcerer,,square,hold,1,0,4,1,0,0/1/2/3,Sorcerer/Monk/Druid/Paladin,44/20/14/21,1,1,0,0,0,0
+sample,7627210230,Sorcerer,,square,inspect,1,0,4,1,0,0/1/2/3,Sorcerer/Monk/Druid/Paladin,44/20/14/21,1,1,0,0,0,0
+sample,7627210233,Sorcerer,,alternating,hold,1,0,4,0,1,0/1/2/3,Ranger/Paladin/Sorcerer/Fighter,30/0/39/0,1,0,1,1,0,1
+sample,7627210233,Sorcerer,,alternating,inspect,1,0,4,0,1,0/1/2/3,Ranger/Paladin/Sorcerer/Fighter,30/0/39/0,1,0,1,1,0,1
+sample,7627210250,Wizard,,alternating,hold,1,0,4,1,0,0/1/2/3,Artificer/Barbarian/Paladin/Wizard,120/20/74/19,1,0,0,0,0,0
+sample,7627210250,Wizard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Artificer/Barbarian/Paladin/Wizard,120/20/74/19,1,0,0,0,0,0
+sample,7627210253,Cleric,,alternating,hold,1,0,4,1,0,0/1/2/3,Warlock/Cleric/Fighter/Wizard,107/0/33/26,1,0,0,0,0,0
+sample,7627210253,Cleric,,alternating,inspect,1,0,4,1,0,0/1/2/3,Warlock/Cleric/Fighter/Wizard,107/0/33/26,1,0,0,0,0,0
+sample,7627210257,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/3,Monk/Monk/Wizard,2/0/14,1,0,0,0,0,0
+sample,7627210257,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/3,Monk/Monk/Wizard,2/0/14,1,0,0,0,0,0
+sample,7627210269,Sorcerer,,square,hold,1,0,4,1,0,0/1/2/3,Sorcerer/Monk/Fighter/Ranger,93/0/77/11,1,0,0,0,0,0
+sample,7627210269,Sorcerer,,square,inspect,1,0,4,1,0,0/1/2/3,Sorcerer/Monk/Fighter/Ranger,93/0/77/11,1,0,0,0,0,0
+sample,7627210269,Wizard,,alternating,hold,1,0,4,1,0,0/1/2/3,Wizard/Monk/Fighter/Ranger,93/0/64/45,1,0,0,0,0,0
+sample,7627210269,Wizard,,alternating,inspect,1,0,4,1,0,0/1/2/3,Wizard/Monk/Fighter/Ranger,93/0/64/45,1,0,0,0,0,0
+sample,7627210277,Cleric,,square,hold,1,0,4,1,0,0/1/2/3,Wizard/Fighter/Cleric/Cleric,93/63/0/0,1,0,0,0,0,0
+sample,7627210277,Cleric,,square,inspect,1,0,4,1,0,0/1/2/3,Wizard/Fighter/Cleric/Cleric,93/63/0/0,1,0,0,0,0,0
+sample,7627210278,Monk,,square,hold,1,0,4,1,0,0/1/2/3,Rogue/Bard/Monk/Artificer,25/35/34/27,0,1,0,0,0,0
+sample,7627210278,Monk,,square,inspect,1,0,4,1,0,0/1/2/3,Rogue/Bard/Monk/Artificer,25/35/34/27,0,1,0,0,0,0
+sample,7627210282,Monk/Warrior of Mercy/XPHB,,alternating,hold,1,0,4,1,0,0/1/2/3,Cleric/Monk/Sorcerer/Barbarian,72/26/93/28,1,1,0,0,0,0
+sample,7627210282,Monk/Warrior of Mercy/XPHB,,alternating,inspect,1,0,4,1,0,0/1/2/3,Cleric/Monk/Sorcerer/Barbarian,72/26/93/28,1,0,0,0,0,0
