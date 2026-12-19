@@ -1,0 +1,810 @@
+{
+  "review": "adventure-source-recheck-v1",
+  "scope": "source-projection-only",
+  "rankingEligible": false,
+  "allEffectsCovered": false,
+  "planSha256": "c2d5e7d4ec3e06dc3dd71a5a0b92f673fc721fdc14f3487e0f79fd3a62caf8b7",
+  "censusCode": "bf1efe76dcdc480d8baa1509698953e7fbd4477cd6d937898f512b9cbf6c53a8",
+  "orderedCaseDigests": "56f728044b1c99de67896bbc6b1e09ab1dc775d03ddc832a75df6c7f195547f8",
+  "index": {
+    "public-scope.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "resource-index.sqlite3": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+    "resource-manifest.json": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7"
+  },
+  "sourceFileCount": 146,
+  "sourceRevisions": "cdb8a310d009de5e44c7e4c3ad679257d54e90afd4983648c1fe62efc80b400e",
+  "subjects": 559,
+  "eligible": 10940,
+  "outsideCareer": 240,
+  "levels": {
+    "1": {
+      "identities": 559,
+      "alternatives": 844
+    },
+    "2": {
+      "identities": 559,
+      "alternatives": 869
+    },
+    "3": {
+      "identities": 559,
+      "alternatives": 1249
+    },
+    "4": {
+      "identities": 559,
+      "alternatives": 2232
+    },
+    "5": {
+      "identities": 559,
+      "alternatives": 2267
+    },
+    "6": {
+      "identities": 555,
+      "alternatives": 2290
+    },
+    "7": {
+      "identities": 555,
+      "alternatives": 2294
+    },
+    "8": {
+      "identities": 555,
+      "alternatives": 3185
+    },
+    "9": {
+      "identities": 555,
+      "alternatives": 3194
+    },
+    "10": {
+      "identities": 555,
+      "alternatives": 3408
+    },
+    "11": {
+      "identities": 537,
+      "alternatives": 3393
+    },
+    "12": {
+      "identities": 537,
+      "alternatives": 4355
+    },
+    "13": {
+      "identities": 537,
+      "alternatives": 4355
+    },
+    "14": {
+      "identities": 537,
+      "alternatives": 4371
+    },
+    "15": {
+      "identities": 537,
+      "alternatives": 4371
+    },
+    "16": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "17": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "18": {
+      "identities": 537,
+      "alternatives": 4372
+    },
+    "19": {
+      "identities": 537,
+      "alternatives": 3842
+    },
+    "20": {
+      "identities": 537,
+      "alternatives": 4474
+    }
+  },
+  "alternatives": {
+    "projected": 9814,
+    "partial": 54295
+  },
+  "unsupported": [],
+  "gapOccurrences": {
+    "class-list: selected public printing lacks a verified applicable class membership": 359123,
+    "known: mixed known field alone cannot distinguish fixed preparation, pet, item, feat or other conditional route": 237089,
+    "chosen: selected position lacks verified book membership, applicable class list or learned-spell rule": 35308,
+    "book: typed book position lacks a verified in-rank Wizard addition or paid Arcane Initiate replacement": 23024,
+    "ritual: ritual marker does not identify an owned ritual book": 19453,
+    "arcane-initiate: no verified domain row or completed-domain and Cleric-list prerequisite at acquisition": 16052,
+    "always: no verified unlocked additional-spell route for this printing and producer position": 15188,
+    "arcanum: no verified non-formula arcanum grant for this class, level and selection": 12360,
+    "mapped-effect: Shared Channel Arcana uses, Wizard-level scaling and Wizard save DC are not casting grants.": 9228,
+    "mapped-effect: Domain entry benefits other than Channel Divinity require separate adapters; no armor or weapon proficiencies.": 8424,
+    "mastery: mastery flag does not specify a reviewed casting cost or granting feature": 7862,
+    "mapped-effect: Domain level 6 benefit requires a separate adapter with Wisdom effects/uses converted to Intelligence.": 6804,
+    "mapped-effect: Domain level 17 benefit requires a separate adapter; no inferred high-rank acquisitions.": 4536,
+    "additionalSpells: multiple source branches and no exact typed-sheet witness for this alternative": 2932,
+    "additionalSpells: no reviewed casting route for this spell group": 2928,
+    "arcane-initiate: not a verified leveled substitution of one of this level’s two Wizard additions": 2794,
+    "mapped-grant: sheet label alone does not establish an independent mapped feature grant": 2415,
+    "free: no verified unlocked additional-spell route for this printing and producer position": 1753,
+    "book: no bound final paid spellbook; a publication Wizard delta is not an acquisition ledger": 1593,
+    "evocation-adept: producer access does not match the unlocked feat printing": 740,
+    "domain-table: no unique complete printed domain-spell column bound to this branch": 684,
+    "book: only explicit final Wizard book positions bound; latent growth acquisitions not reconstructed": 472,
+    "additionalSpells: conditional or nonliteral spell entry not resolved": 336,
+    "book: book position lacks verified list membership for this printing": 323,
+    "list: no verified unlocked additional-spell route for this printing and producer position": 192,
+    "maverick-cantrip: no separate subclass cantrip selection identified by the preparation producer": 151,
+    "sheet_data: no unique raw_profile return with a typed sheet equals this final alternative; expanded, fixed, paid book and cantrip choices cannot be reconstructed from known": 133,
+    "additionalSpells: unreviewed innate casting condition": 15
+  },
+  "independentColdMatches": [
+    {
+      "identity": "Wizard",
+      "level": 1
+    },
+    {
+      "identity": "Wizard",
+      "level": 3
+    },
+    {
+      "identity": "Wizard",
+      "level": 5
+    },
+    {
+      "identity": "Wizard",
+      "level": 7
+    },
+    {
+      "identity": "Wizard",
+      "level": 10
+    },
+    {
+      "identity": "Wizard",
+      "level": 11
+    },
+    {
+      "identity": "Wizard",
+      "level": 17
+    },
+    {
+      "identity": "Wizard",
+      "level": 20
+    },
+    {
+      "identity": "Artificer",
+      "level": 1
+    },
+    {
+      "identity": "Artificer",
+      "level": 3
+    },
+    {
+      "identity": "Artificer",
+      "level": 5
+    },
+    {
+      "identity": "Artificer",
+      "level": 7
+    },
+    {
+      "identity": "Artificer",
+      "level": 10
+    },
+    {
+      "identity": "Artificer",
+      "level": 11
+    },
+    {
+      "identity": "Artificer",
+      "level": 17
+    },
+    {
+      "identity": "Artificer",
+      "level": 20
+    },
+    {
+      "identity": "Bard",
+      "level": 1
+    },
+    {
+      "identity": "Bard",
+      "level": 3
+    },
+    {
+      "identity": "Bard",
+      "level": 5
+    },
+    {
+      "identity": "Bard",
+      "level": 7
+    },
+    {
+      "identity": "Bard",
+      "level": 10
+    },
+    {
+      "identity": "Bard",
+      "level": 11
+    },
+    {
+      "identity": "Bard",
+      "level": 17
+    },
+    {
+      "identity": "Bard",
+      "level": 20
+    },
+    {
+      "identity": "Cleric",
+      "level": 1
+    },
+    {
+      "identity": "Cleric",
+      "level": 3
+    },
+    {
+      "identity": "Cleric",
+      "level": 5
+    },
+    {
+      "identity": "Cleric",
+      "level": 7
+    },
+    {
+      "identity": "Cleric",
+      "level": 10
+    },
+    {
+      "identity": "Cleric",
+      "level": 11
+    },
+    {
+      "identity": "Cleric",
+      "level": 17
+    },
+    {
+      "identity": "Cleric",
+      "level": 20
+    },
+    {
+      "identity": "Druid",
+      "level": 1
+    },
+    {
+      "identity": "Druid",
+      "level": 3
+    },
+    {
+      "identity": "Druid",
+      "level": 5
+    },
+    {
+      "identity": "Druid",
+      "level": 7
+    },
+    {
+      "identity": "Druid",
+      "level": 10
+    },
+    {
+      "identity": "Druid",
+      "level": 11
+    },
+    {
+      "identity": "Druid",
+      "level": 17
+    },
+    {
+      "identity": "Druid",
+      "level": 20
+    },
+    {
+      "identity": "Ranger",
+      "level": 1
+    },
+    {
+      "identity": "Ranger",
+      "level": 3
+    },
+    {
+      "identity": "Ranger",
+      "level": 5
+    },
+    {
+      "identity": "Ranger",
+      "level": 7
+    },
+    {
+      "identity": "Ranger",
+      "level": 10
+    },
+    {
+      "identity": "Ranger",
+      "level": 11
+    },
+    {
+      "identity": "Ranger",
+      "level": 17
+    },
+    {
+      "identity": "Ranger",
+      "level": 20
+    },
+    {
+      "identity": "Paladin",
+      "level": 1
+    },
+    {
+      "identity": "Paladin",
+      "level": 3
+    },
+    {
+      "identity": "Paladin",
+      "level": 5
+    },
+    {
+      "identity": "Paladin",
+      "level": 7
+    },
+    {
+      "identity": "Paladin",
+      "level": 10
+    },
+    {
+      "identity": "Paladin",
+      "level": 11
+    },
+    {
+      "identity": "Paladin",
+      "level": 17
+    },
+    {
+      "identity": "Paladin",
+      "level": 20
+    },
+    {
+      "identity": "Warlock",
+      "level": 1
+    },
+    {
+      "identity": "Warlock",
+      "level": 3
+    },
+    {
+      "identity": "Warlock",
+      "level": 5
+    },
+    {
+      "identity": "Warlock",
+      "level": 7
+    },
+    {
+      "identity": "Warlock",
+      "level": 10
+    },
+    {
+      "identity": "Warlock",
+      "level": 11
+    },
+    {
+      "identity": "Warlock",
+      "level": 17
+    },
+    {
+      "identity": "Warlock",
+      "level": 20
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 1
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 3
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 5
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 7
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 10
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 11
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 17
+    },
+    {
+      "identity": "Sorcerer",
+      "level": 20
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 1
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 3
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 5
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 7
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 10
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 11
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 17
+    },
+    {
+      "identity": "Rogue/Arcane Trickster/XPHB",
+      "level": 20
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 1
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 3
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 5
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 7
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 10
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 11
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 17
+    },
+    {
+      "identity": "Artificer/Maverick/ExploringEberron24",
+      "level": 20
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 1
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 3
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 5
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 7
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 10
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 11
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 17
+    },
+    {
+      "identity": "Druid/Circle of the Old Ways/CrookedMoon24",
+      "level": 20
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 1
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 3
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 5
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 7
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 10
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 11
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 17
+    },
+    {
+      "identity": "Bard/College of Adventurers/GrimHollowPG24",
+      "level": 20
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 1
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 3
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 5
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 7
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 10
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 11
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 17
+    },
+    {
+      "identity": "Bard/College of Masks/ValdaPlayerPack2",
+      "level": 20
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 1
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 3
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 5
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 7
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 10
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 11
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 17
+    },
+    {
+      "identity": "Blood Hunter/Order of the Mutant/BH2022",
+      "level": 20
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 1
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 3
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 5
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 7
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 10
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 11
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 17
+    },
+    {
+      "identity": "Wizard/Theurgy/Ambition Domain (PSA)/PSA",
+      "level": 20
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 1
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 3
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 5
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 7
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 10
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 11
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 17
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "level": 20
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 1
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 3
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 5
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 7
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 10
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 11
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 17
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "level": 20
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 1
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 3
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 5
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 7
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 10
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 11
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 17
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "level": 20
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 1
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 3
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 5
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 7
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 10
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 11
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 17
+    },
+    {
+      "identity": "Pugilist/Hand of Dread/Pugilist2024",
+      "level": 20
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 1
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 3
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 5
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 7
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 10
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 11
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 17
+    },
+    {
+      "identity": "Warlord/Chieftain's Presence/KT-CLL",
+      "level": 20
+    }
+  ]
+}

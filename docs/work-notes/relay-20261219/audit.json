@@ -1,0 +1,179 @@
+{
+  "arms": {
+    "earlier": [
+      "ordinary",
+      "direct",
+      "assist",
+      "alone",
+      "previous",
+      "treat",
+      "mountain",
+      "refusal",
+      "diamond",
+      "after",
+      "two",
+      "own",
+      "party",
+      "asked",
+      "marked",
+      "both"
+    ],
+    "fresh": [
+      "ordinary",
+      "direct",
+      "assist",
+      "diamond",
+      "after",
+      "asked",
+      "marked",
+      "both"
+    ]
+  },
+  "eligible": false,
+  "full": {
+    "distinct": 370176,
+    "distinctProfiles": 807,
+    "hands": 432,
+    "openings": 572,
+    "participants": 626912,
+    "reserve": "Ref",
+    "routes": 548,
+    "sourceCards": 4366
+  },
+  "groups": {
+    "earlier": [
+      408937,
+      408953
+    ],
+    "fresh": [
+      762713,
+      762721
+    ]
+  },
+  "health": "12d86f0aa58554ba3be0d0a6bf4c3aaa3e6a76b6ce05b3da70b3763724761455",
+  "level": 13,
+  "programs": {
+    "relay_air.py": "3c855d5a0cbfbed81092649d998aeb0b4c32f7840ce025ed5f4aed5a995884b4",
+    "relay_all.py": "551fdd806c3c5cd2bd4524137271c2b820e4abd383e811e49f09c9e5a302f79b",
+    "relay_examples.py": "82c23f187de8ed0ea9a176746fd30ca9c01c83040496329bf49a194380a14b53",
+    "relay_focus.py": "2c20aeadc3ec38e2c77d2b418050ddf7142d4056a6e540549122de271921ab26",
+    "relay_hands.py": "4dd4390d20ad61537fdf2c994c244a534f715dd4f15b906e926f38cadef88c01",
+    "relay_march.py": "b7045d9429ab8ced55c24d396446ba7640d36aaccac3b79f41501b75ad10a0c3",
+    "relay_profile.py": "8a824d9e539626bb8835a7419aa0cec1569a6a45ab9892a21c73e5046e5b8c66",
+    "relay_repeat.py": "8e68c939e2405f1d475e8ce37ffa9c922ab215edacf9796f5c9c605baf515dbf",
+    "relay_report.py": "cc6fe1ffb47a5845c27bf637fe4f4aab76a9a026f5c0338daf7d9ea88ea05fb6",
+    "relay_rescue.py": "5b84047ca41934966939f49739f3231746832c73cdd738be33cf4a69415a1d1d",
+    "relay_station.py": "fa71ccc6ae9abf3debb0ad869854c78004160a217d1b5d7578b2d732838d8121",
+    "relay_stock.py": "b271b7dade6662c082701cd2793cd0ecf1f4962b4de63071320400f86d4c2cbd",
+    "relay_traits.py": "34196bfac90b7ed3ffec236a7400d81956105c90d7a37ee78586a0d8ef27960c",
+    "relay_trials.py": "9bba0bc4f8d8c94844440d388059cc795963154419876c11445a174b7992c3f3",
+    "relay_window.py": "3e4b2943029c00451caef539e517107b3c6360420e31b8106a470ec47188cf3b"
+  },
+  "receipts": [
+    [
+      "abilities.csv",
+      48,
+      "7662dce1bfafa3e4a16dfd8a233e37411b48533af1cd5677adf09c92c3a512dc"
+    ],
+    [
+      "air.csv",
+      2,
+      "6d8dc4113899879c23b9d3ac6c5c5579e1acec82925c76e531114d85349f7f93"
+    ],
+    [
+      "arms.csv.gz",
+      1344,
+      "229f9da33ae2dbc851a4fb65a8de7dff22fb5682c3cae10a2ec4dab7a01be433"
+    ],
+    [
+      "arrivals.csv.gz",
+      1096,
+      "aa669e7aa25654200947b418bd731a3a53b65ae905b7dfcf6cdf0083be6cf798"
+    ],
+    [
+      "concentration.csv",
+      2,
+      "6e59b56c5b6cddf071767aab492ef06072b071854153d5a973d1c4f0ae67aa2f"
+    ],
+    [
+      "coverage.csv",
+      6,
+      "71fd0cc3a653d4a9bfe1ad0eb7d9d38c2399eb22ed3027f79b99dc511250b598"
+    ],
+    [
+      "directions.csv.gz",
+      612,
+      "d3da2b57e5ad3d645dd82f87d6f96304a9bc5b3cc981bc1f75f6b1ab3f942fb2"
+    ],
+    [
+      "history.csv",
+      65,
+      "efeaba098092ee5330c14782ee3086d78135d8e54f1dc1c4bbf57bea93ef6956"
+    ],
+    [
+      "independent.csv",
+      416,
+      "905374e6c5a8d9394f69252b6a412452fd35e8e07fa70b5df77a4c24320f8d94"
+    ],
+    [
+      "influence.csv",
+      180,
+      "259db2a61a659333770c25a8e263217ee0c83344e0f17b0d28321f34f7e55891"
+    ],
+    [
+      "ledger.csv.gz",
+      2192,
+      "a329b32c959e03cb51fb5e8d2b26e3e346e3497e0f76f8a9f2bed77e758ba8d5"
+    ],
+    [
+      "matches.csv.gz",
+      434,
+      "1cf4d493f7d2f236d88be9ec603cbc6efc0ee1396358588ca4245f4cb9f7d6e5"
+    ],
+    [
+      "openings.csv",
+      1144,
+      "fc9ada756f4a9e791c64c1493161ed70e5842d77c14f7c2cc9a80116b78c7b1c"
+    ],
+    [
+      "opposite.csv.gz",
+      742,
+      "0c4f0a1fbd1efbb8f252f2baaea143e412d34dc4aa7fd8951b6f881a19b03508"
+    ],
+    [
+      "paired.csv",
+      416,
+      "78cf7fdd49df07c908edcd2217679a2d4f0451ad4dd26d8c6a226ad881de3536"
+    ],
+    [
+      "profiles.csv",
+      624,
+      "d29f59e578e01d1ff9451d79aa92a58bc3c83c952b7cd655ad555db57de81d3e"
+    ],
+    [
+      "progress.csv",
+      96,
+      "2761800db5a074e4f4190caa3943fd22322f4b02f69bcf2279f317e7178e3338"
+    ],
+    [
+      "routes.csv",
+      1096,
+      "ff80dfc33da7d57469b166e68cac3ec24e67bb49f38176084bcddc43c6f3587c"
+    ],
+    [
+      "shared.csv",
+      142,
+      "efe24078d8564fe05781a50ecdf6d4fc36c4cb1880d5aee87af6b8ccb6a31112"
+    ],
+    [
+      "timing.csv",
+      30,
+      "5f3ea0310d1fc4cd841eba3a33d61efb176b12abb733595ae2f40cf81006f231"
+    ]
+  ],
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "sources": "54cd6e9748516579022856a7c51440b8d526ce4d5b4d8976aa9aea559f738cba"
+}

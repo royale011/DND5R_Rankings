@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>山路上的撤离选择 · 5R 冒险日试算</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f2ea;
+      --card: #fffefa;
+      --ink: #143630;
+      --muted: #50665f;
+      --edge: #d5dcd0;
+      --sea: #146b5a;
+      --rust: #994329;
+      --pending: #dcdccf;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font:
+        16px/1.62 system-ui,
+        'Microsoft YaHei',
+        sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    main {
+      width: min(1100px, 94%);
+      margin: auto;
+      padding: 2rem 0;
+    }
+    header {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    a {
+      color: var(--sea);
+      text-underline-offset: 4px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font:
+        700 clamp(1.7rem, 4vw, 2.55rem)/1.38 'Noto Serif CJK SC',
+        serif;
+      margin: 0.3rem 0;
+    }
+    h2 {
+      font-size: 1.16rem;
+      line-height: 1.45;
+      margin-bottom: 0.7rem;
+    }
+    p,
+    .sub {
+      color: var(--muted);
+    }
+    .sub,
+    label,
+    small {
+      font-size: 0.91rem;
+    }
+    section {
+      border: 1px solid var(--edge);
+      border-radius: 15px;
+      background: var(--card);
+      padding: clamp(0.9rem, 2.6vw, 1.6rem);
+      margin: 1rem 0;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr 1fr 1fr;
+      gap: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+    select {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      padding: 0.58rem 0.38rem;
+      color: inherit;
+      font-size: 1rem;
+      border: 1px solid #aebdb1;
+      border-radius: 7px;
+      background: #fff;
+      margin-top: 0.24rem;
+    }
+    label {
+      font-weight: 600;
+      min-width: 0;
+    }
+    #guide {
+      border-left: 3px solid var(--sea);
+      padding-left: 0.85rem;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .stats div {
+      border-top: 1px solid var(--edge);
+      padding-top: 0.65rem;
+    }
+    .stats b {
+      display: block;
+      font-size: clamp(1.36rem, 3vw, 2.05rem);
+      line-height: 1.55;
+    }
+    .stats small {
+      display: block;
+      color: var(--muted);
+    }
+    .wrap {
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      white-space: nowrap;
+      font-size: 0.95rem;
+    }
+    th,
+    td {
+      text-align: right;
+      padding: 0.52rem 0.64rem;
+      border-bottom: 1px solid var(--edge);
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+      padding-left: 0.3rem;
+    }
+    thead {
+      color: var(--muted);
+    }
+    tr.active {
+      background: #deeee7;
+    }
+    td.pos {
+      color: var(--sea);
+    }
+    td.neg {
+      color: var(--rust);
+    }
+    button {
+      font: inherit;
+      background: none;
+      color: var(--sea);
+      border: none;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+      padding: 0.2rem;
+    }
+    a:focus-visible,
+    button:focus-visible,
+    select:focus-visible,
+    .wrap:focus-visible {
+      outline: 3px solid #ad711b;
+      outline-offset: 2px;
+    }
+    .charts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin: 0.8rem 0;
+    }
+    .bar {
+      display: flex;
+      overflow: hidden;
+      border-radius: 0.35rem;
+      height: 0.95rem;
+      background: var(--pending);
+      margin: 0.25rem 0 0.6rem;
+    }
+    .bar i,
+    .key i {
+      background: var(--sea);
+    }
+    .bar i:nth-child(2),
+    .key i:nth-of-type(2) {
+      background: var(--rust);
+    }
+    .bar i:last-child,
+    .key i:nth-of-type(3) {
+      background: repeating-linear-gradient(
+        120deg,
+        #c5c8b9 0px,
+        #c5c8b9 2px,
+        var(--pending) 2px,
+        var(--pending) 5px
+      );
+    }
+    .key i {
+      display: inline-block;
+      width: 0.8rem;
+      height: 0.8rem;
+      border-radius: 2px;
+      margin: 0 0.3rem 0 1rem;
+    }
+    .key i:first-child {
+      margin-left: 0;
+    }
+    .numbers {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+    .hint {
+      margin-top: 0.85rem;
+      font-size: 0.93rem;
+    }
+    details {
+      margin: 1rem 0.2rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    details p {
+      margin-top: 0.6rem;
+    }
+    @media (max-width: 800px) {
+      .controls {
+        grid-template-columns: 1fr 1fr;
+      }
+      .charts {
+        grid-template-columns: 1fr;
+      }
+      .stats {
+        gap: 0.55rem;
+      }
+      .stats small {
+        font-size: 0.8rem;
+      }
+      main {
+        padding: 1.1rem 0;
+      }
+    }
+    @media (max-width: 520px) {
+      body {
+        font-size: 0.95rem;
+      }
+      .stats {
+        grid-template-columns: 1fr;
+      }
+      .stats div {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+      }
+      .stats small {
+        grid-column: 1/-1;
+      }
+      .controls label:nth-child(1),
+      .controls label:nth-child(2) {
+        grid-column: 1/-1;
+      }
+      th,
+      td {
+        padding: 0.5rem 0.42rem;
+      }
+      .numbers {
+        font-size: 0.82rem;
+      }
+      .stats b {
+        font-size: 1.32rem;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <div>
+        <div class="sub">第 18 号税务站 · 13 级 · 独立试算</div>
+        <h1>从山路撤回，谁能脱险？</h1>
+        <p>同一条山路，同一批搭档。换掉一个人，再看冒险者、民兵和委托各自的结局。</p>
+      </div>
+      <a href="index.html">返回试算首页</a>
+    </header>
+    <section>
+      <div class="controls">
+        <label>待评席<select id="who"></select></label>
+        <label>山路上的选择<select id="rule"></select></label>
+        <label
+          >开场<select id="sample">
+            <option value="new">复验两批</option>
+            <option value="old">原两批</option>
+          </select></label
+        >
+        <label
+          >斜格量距<select id="mode">
+            <option value="square">固定 5 尺</option>
+            <option value="alternating">5、10 尺交替</option>
+          </select></label
+        >
+      </div>
+      <p id="guide"></p>
+    </section>
+    <section aria-live="polite">
+      <h2 id="head"></h2>
+      <p id="denominator"></p>
+      <div class="stats" id="stats"></div>
+      <div class="wrap" tabindex="0" aria-label="各项实际结果">
+        <table>
+          <thead>
+            <tr>
+              <th>实际结果</th>
+              <th id="actor">待评队</th>
+              <th>替补队</th>
+              <th>净增（百分点）</th>
+            </tr>
+          </thead>
+          <tbody id="metrics"></tbody>
+        </table>
+      </div>
+      <p id="note" class="hint"></p>
+    </section>
+    <section>
+      <h2>还没确认安全的人去了哪里</h2>
+      <div class="key"><i></i>确认脱险<i></i>死亡<i></i>安危未决</div>
+      <div class="charts" id="health"></div>
+      <p class="hint">
+        冒险者算到本次行动结束，民兵只看山路这一段。还活着但敌人仍在场，单独记作安危未决。这里的数字不能直接换算成最终生还率。
+      </p>
+    </section>
+    <section>
+      <h2>换一种决定，结局会怎样</h2>
+      <p class="sub">
+        点选打法查看上方明细。前两列是待评队的脱险比例，括号内是相对同一打法下普通替补的差值，单位为百分点。
+      </p>
+      <div class="wrap" tabindex="0" aria-label="八种决定的同场对照">
+        <table>
+          <thead>
+            <tr>
+              <th>山路安排</th>
+              <th>原队四人</th>
+              <th>三名民兵</th>
+              <th>结盟次数</th>
+              <th>山路传送次数</th>
+            </tr>
+          </thead>
+          <tbody id="plans"></tbody>
+        </table>
+      </div>
+    </section>
+    <details>
+      <summary>这组试验能说明什么</summary>
+      <p>
+        小队立即介入战斗。队员事先同意紧急撤回，拥有通往安全地点的关联物。委托人提供往返各一张卷轴。读卷人和准备法术均在出发前确定。施法时必须能看到同行者，距离不超过
+        10 尺。愿意和原队一起撤离的民兵只在相应对照中出现。
+      </p>
+      <p>
+        抵达税站后沿用相同的作战和救援选择。完成结盟需要清除威胁、指挥官与至少一名其他民兵生还、实际会面并交付传讯石。不能把山路接应算成已经结盟。这个试算不改正式配比，没有风险折扣。
+      </p>
+      <p>
+        <a href="../work-notes/2026-12-19-relief.md">核对任务条件与边界</a>　<a
+          href="../work-notes/relief-20261219/road.csv"
+          >下载同场数据</a
+        >
+      </p>
+    </details>
+  </main>
+  <script type="application/json" id="data">
+    @@RELIEF@@
+  </script>
+  <script>
+    'use strict';
+    const $ = (id) => document.getElementById(id),
+      db = JSON.parse($('data').textContent);
+    const names = {
+      13: '十三本职等份',
+      Artificer: '奇械师',
+      Barbarian: '野蛮人',
+      Bard: '吟游诗人',
+      Cleric: '牧师',
+      Druid: '德鲁伊',
+      Fighter: '战士',
+      Monk: '武僧',
+      Paladin: '圣武士',
+      Ranger: '游侠',
+      Rogue: '游荡者',
+      Sorcerer: '术士',
+      Warlock: '魔契师',
+      Wizard: '法师',
+      'Monk/Warrior of Mercy/XPHB': '命流武者',
+    };
+    const common = '至少两人倒下，或一人倒下、另有人只剩半血或更少且没有可靠的及时接应时，尝试撤回。';
+    const options = {
+      stay: ['在山路坚持', '在山路继续战斗。保留返程手段，若有人抵达税站，仍可在税站紧急撤回。'],
+      first: ['第一人倒下就试撤', '一名原队员倒下就尝试撤走原队。未同行的民兵继续按自己的回合战斗和救人。'],
+      standard: ['按伤势撤回原队', common + '只带原队，留下的民兵继续战斗。'],
+      last: ['只剩一人站着才撤', '原队只剩一人有正生命值才尝试撤走原队。要有当场能行动的施法者或读卷人。'],
+      reserve: ['在山路只用自备法术', common + '返程卷轴留给税站。'],
+      together: [
+        '等三名民兵都能同行',
+        common + '要求三人都清醒、明确愿意且能同行。按原有站位战斗，不另招呼他们靠拢。',
+      ],
+      rally: ['招呼靠拢后继续战斗', common + '如果暂时带不齐人，就在能沟通时招呼三人靠拢，随后留下战斗。'],
+      call: [
+        '招呼靠拢后一起撤',
+        common +
+          '三名民兵都愿意时，听到呼喊再用自己的回合靠近。原队生者和三名民兵均能同行时才一起走，期间仍会受到攻击。',
+      ],
+    };
+    const fmt = (x) => x.toLocaleString('zh-CN'),
+      pct = (x) => x.toFixed(2) + '%',
+      diff = (x) => (x > 0 ? '+' : '') + x.toFixed(2);
+    const lookup = (id, rule) => {
+      const values = db.rows[[id, rule, $('sample').value, $('mode').value].join('|')];
+      return Object.fromEntries(db.fields.map((k, i) => [k, values[i]]));
+    };
+    const delta = (a, b, k, n) => (100 * (a[k] / a.n - b[k] / b.n)) / n;
+    const net = (x) => '<td class="' + (x < 0 ? 'neg' : 'pos') + '">' + diff(x) + '</td>';
+    for (const [id, n] of Object.entries(names)) $('who').add(new Option(n, id));
+    for (const [id, [n]] of Object.entries(options)) $('rule').add(new Option(n, id));
+    $('who').value = 'Wizard';
+    $('rule').value = 'call';
+    $('mode').value = db.primary;
+    function render() {
+      const who = $('who').value,
+        rule = $('rule').value,
+        a = lookup(who, rule),
+        b = lookup('Ref', rule),
+        name = names[who];
+      $('head').textContent = name + ' · ' + options[rule][0];
+      $('actor').textContent = who === '13' ? '本职合计' : name + '队';
+      $('guide').textContent = options[rule][1];
+      $('denominator').textContent =
+        who === '13'
+          ? '每个本职 572 场，共 7,436 条记录。替补的 572 场按相同比例比较，净增按各自分母计算。'
+          : '双方各 572 场。每批轮换 286 组三人搭档，待评席和替补各自决定谁接手。';
+      const items = [
+        ['原队脱险', 'safe', 4],
+        ['民兵脱险', 'militia', 3],
+        ['结盟并交付', 'joined', 1],
+      ];
+      $('stats').innerHTML = items
+        .map(
+          ([title, k, d]) =>
+            '<div><span>' +
+            title +
+            '</span><b>' +
+            pct((100 * a[k]) / a.n / d) +
+            '</b><small>相对替补 ' +
+            diff(delta(a, b, k, d)) +
+            ' 个百分点</small></div>',
+        )
+        .join('');
+      const cols = [
+        ['待评席脱险', 'personal', 1],
+        ['另三人脱险', 'others', 3],
+        ...items,
+        ['山路成功传送', 'roadTrip', 1],
+        ['其中待评席施法或读卷', 'carrierSelf', 1],
+        ['有人抵达税站', 'dispatch', 1],
+      ];
+      const cell = (x, k, d) => '<td>' + fmt(x[k]) + ' / ' + fmt(x.n * d) + '</td>';
+      $('metrics').innerHTML = cols
+        .map(
+          ([title, k, d]) =>
+            '<tr><th>' + title + '</th>' + cell(a, k, d) + cell(b, k, d) + net(delta(a, b, k, d)) + '</tr>',
+        )
+        .join('');
+      $('note').textContent =
+        '待评队在各场山路交锋中合计消耗返程卷轴 ' +
+        fmt(a.costScroll) +
+        ' 张、自备七环位 ' +
+        fmt(a.costSlot) +
+        ' 次。与坚持到山路交锋结束相比，另有 ' +
+        fmt(a.improved) +
+        ' 人次确认脱险，另有 ' +
+        fmt(a.worse) +
+        ' 人次失去原先的脱险结果。';
+      $('health').innerHTML = [
+        ['原队四人', ['safe', 'dead', 'open']],
+        ['三名民兵', ['militia', 'militiaDead', 'militiaOpen']],
+      ]
+        .map(
+          ([label, keys]) =>
+            '<div><b>' +
+            label +
+            '</b>' +
+            [
+              [a, '待评队'],
+              [b, '替补队'],
+            ]
+              .map(([x, l]) => {
+                const total = keys.reduce((s, k) => s + x[k], 0);
+                return (
+                  '<div class="numbers"><span>' +
+                  l +
+                  '</span><span>' +
+                  keys.map((k) => fmt(x[k])).join(' / ') +
+                  '</span></div><div class="bar" aria-hidden="true">' +
+                  keys.map((k) => '<i style="width:' + (100 * x[k]) / total + '%"></i>').join('') +
+                  '</div>'
+                );
+              })
+              .join('') +
+            '</div>',
+        )
+        .join('');
+      $('plans').innerHTML = Object.entries(options)
+        .map(([v, [title]]) => {
+          const own = lookup(who, v),
+            other = lookup('Ref', v);
+          return (
+            '<tr class="' +
+            (v === rule ? 'active' : '') +
+            '"><th><button type="button" data-rule="' +
+            v +
+            '" aria-pressed="' +
+            (v === rule) +
+            '">' +
+            title +
+            '</button></th>' +
+            items
+              .slice(0, 2)
+              .map(
+                ([, k, n]) =>
+                  '<td>' + pct((100 * own[k]) / own.n / n) + '（' + diff(delta(own, other, k, n)) + '）</td>',
+              )
+              .join('') +
+            '<td>' +
+            fmt(own.joined) +
+            '</td><td>' +
+            fmt(own.roadTrip) +
+            '</td></tr>'
+          );
+        })
+        .join('');
+    }
+    $('plans').addEventListener('click', (e) => {
+      if (e.target.dataset.rule) {
+        $('rule').value = e.target.dataset.rule;
+        render();
+        $('rule').focus();
+      }
+    });
+    ['who', 'rule', 'sample', 'mode'].forEach((k) => $(k).addEventListener('change', render));
+    render();
+  </script>
+</html>

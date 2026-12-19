@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-11",
+  "scope": "Source/mechanism integration only; not complete P1/P2, scenario success probability, DPR or formal ranking",
+  "rankEligible": false,
+  "baseCommit": "bb90cd26251e25be9c19cb4272d4a47e7984f18c",
+  "initialFullRun": {
+    "pythonTests": 435,
+    "pythonSeconds": 610.396,
+    "errors": 1,
+    "failedEntry": "test_adventure_party_battle_levels.SharedPartyLevels.test_continuous_source_parties",
+    "independentNodeTests": 122,
+    "skillBundles": 4,
+    "independentNodeAndBundlesPassed": true,
+    "timedOut": false,
+    "truncated": false,
+    "resultsSha256": "cc52bdca6aae7de63a75f19f556840f2b7e957490816cc0e83b97929bc223518"
+  },
+  "expectationUpdate": {
+    "path": "tests/adventure_party_battle_levels.mjs",
+    "beforeSha256": "cc1b7ac5189a9ca4bb9edfc7bde1f1c54e3f7eb8c851817a0ae368bedb87d81e",
+    "afterSha256": "a480146541d30e1a557db5a6f06e195c3cf095af89b442a05b63dbf7c1571929",
+    "scope": "Preserve complete pre-rest resource/history comparison while recognizing current contextual availability and the implemented level-20 capacity upgrade."
+  },
+  "productionChangedAfterFullRun": false,
+  "targetedRetry": {
+    "suite": "test_adventure_party_battle_levels.py",
+    "pythonTests": 2,
+    "seconds": 29.442,
+    "passed": true,
+    "coverage": "Real continuous source parties at every level1..20 plus selection/tamper restrictions; all pre-completion resources and history still compared."
+  },
+  "assessment": "Required checks are covered after the test-only expectation update. The initial full-run failure remains preserved; this is not represented as a second all-green full run.",
+  "policySha256": "e1f97357db40c5964eeb516c6b2d0ce7f3cd1102085714c195e50787ea3dcdea",
+  "validationLocation": "Exact-byte task copy with fixed in-bound public source checkouts; homebrew image assets excluded from the local checkout, source-object/hash guards retained."
+}

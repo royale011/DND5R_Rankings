@@ -1,0 +1,3198 @@
+{
+  "alternatives": {
+    "confirmation": {
+      "hurry": {
+        "combined": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 27,
+          "clear": 84,
+          "deaths": 40,
+          "entry": 107,
+          "firstDeath": 1,
+          "lost": 1,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "191/256",
+            "101/128"
+          ]
+        },
+        "medic": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 24,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 24,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 83,
+          "deaths": 40,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 8,
+          "range": [
+            "95/128",
+            "101/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 85,
+          "deaths": 39,
+          "entry": 107,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "3/4",
+            "203/256"
+          ]
+        }
+      },
+      "ordinary": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 124,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "239/256",
+            "123/128"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        },
+        "nearby/low": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 116,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 3,
+          "range": [
+            "241/256",
+            "247/256"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 116,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 3,
+          "range": [
+            "241/256",
+            "247/256"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 115,
+          "deaths": 10,
+          "entry": 125,
+          "firstDeath": 1,
+          "lost": 0,
+          "n": 128,
+          "open": 3,
+          "range": [
+            "15/16",
+            "123/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 115,
+          "deaths": 9,
+          "entry": 125,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "15/16",
+            "247/256"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 19,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 15,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 16,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        },
+        "nearby/low": {
+          "added": 2,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 99,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "109/128",
+            "223/256"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 2,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 99,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "109/128",
+            "223/256"
+          ]
+        },
+        "nearby/ten": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 98,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 5,
+          "range": [
+            "217/256",
+            "223/256"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 97,
+          "deaths": 30,
+          "entry": 119,
+          "firstDeath": 2,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "27/32",
+            "221/256"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 1,
+          "clear": 97,
+          "deaths": 28,
+          "entry": 119,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 6,
+          "range": [
+            "27/32",
+            "223/256"
+          ]
+        }
+      }
+    },
+    "confirmationA": {
+      "hurry": {
+        "combined": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 14,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "medic": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 14,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 14,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 39,
+          "deaths": 23,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 5,
+          "range": [
+            "91/128",
+            "97/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 41,
+          "deaths": 22,
+          "entry": 52,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "93/128",
+            "49/64"
+          ]
+        }
+      },
+      "ordinary": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "nearby/low": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 60,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 0,
+          "range": [
+            "31/32",
+            "31/32"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 60,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 0,
+          "range": [
+            "31/32",
+            "31/32"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 59,
+          "deaths": 5,
+          "entry": 64,
+          "firstDeath": 1,
+          "lost": 0,
+          "n": 64,
+          "open": 0,
+          "range": [
+            "123/128",
+            "123/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 59,
+          "deaths": 4,
+          "entry": 64,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 1,
+          "range": [
+            "123/128",
+            "31/32"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 8,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 6,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 6,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        },
+        "nearby/low": {
+          "added": 2,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 54,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "57/64",
+            "29/32"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 2,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 54,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "57/64",
+            "29/32"
+          ]
+        },
+        "nearby/ten": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 53,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "113/128",
+            "29/32"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 52,
+          "deaths": 12,
+          "entry": 60,
+          "firstDeath": 2,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "7/8",
+            "57/64"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 52,
+          "deaths": 10,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 4,
+          "range": [
+            "7/8",
+            "29/32"
+          ]
+        }
+      }
+    },
+    "confirmationB": {
+      "hurry": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 13,
+          "clear": 43,
+          "deaths": 18,
+          "entry": 55,
+          "firstDeath": 1,
+          "lost": 1,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "49/64",
+            "13/16"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 44,
+          "deaths": 17,
+          "entry": 55,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "99/128",
+            "105/128"
+          ]
+        }
+      },
+      "ordinary": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 60,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "29/32",
+            "61/64"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 5,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 56,
+          "deaths": 5,
+          "entry": 61,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 3,
+          "range": [
+            "117/128",
+            "123/128"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 11,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 9,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 10,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 1,
+          "clear": 45,
+          "deaths": 18,
+          "entry": 59,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 64,
+          "open": 2,
+          "range": [
+            "13/16",
+            "107/128"
+          ]
+        }
+      }
+    },
+    "extra": {
+      "hurry": {
+        "combined": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 22,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 114,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "103/128",
+            "219/256"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 17,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 18,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 1,
+          "clear": 92,
+          "deaths": 30,
+          "entry": 113,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 4,
+          "avoidedDeath": 0,
+          "changed": 23,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "medic": {
+          "added": 4,
+          "avoidedDeath": 0,
+          "changed": 15,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby": {
+          "added": 4,
+          "avoidedDeath": 0,
+          "changed": 18,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "nearby/wake": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 3,
+          "range": [
+            "217/256",
+            "221/256"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 97,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 8,
+          "range": [
+            "213/256",
+            "111/128"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 3,
+          "clear": 101,
+          "deaths": 26,
+          "entry": 116,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        }
+      }
+    },
+    "previous": {
+      "hurry": {
+        "combined": {
+          "added": 3,
+          "avoidedDeath": 2,
+          "changed": 115,
+          "clear": 337,
+          "deaths": 157,
+          "entry": 452,
+          "firstDeath": 2,
+          "lost": 0,
+          "n": 512,
+          "open": 24,
+          "range": [
+            "789/1024",
+            "831/1024"
+          ]
+        },
+        "medic": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 93,
+          "clear": 336,
+          "deaths": 156,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "833/1024"
+          ]
+        },
+        "nearby": {
+          "added": 2,
+          "avoidedDeath": 1,
+          "changed": 97,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 1,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        },
+        "nearby/wake": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 337,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "395/512",
+            "831/1024"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 334,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 26,
+          "range": [
+            "787/1024",
+            "13/16"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 4,
+          "clear": 336,
+          "deaths": 157,
+          "entry": 453,
+          "firstDeath": 1,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "13/16"
+          ]
+        }
+      },
+      "ordinary": {
+        "combined": {
+          "added": 1,
+          "avoidedDeath": 2,
+          "changed": 55,
+          "clear": 440,
+          "deaths": 49,
+          "entry": 488,
+          "firstDeath": 2,
+          "lost": 2,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "29/32",
+            "973/1024"
+          ]
+        },
+        "medic": {
+          "added": 1,
+          "avoidedDeath": 2,
+          "changed": 47,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby": {
+          "added": 1,
+          "avoidedDeath": 2,
+          "changed": 49,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby/low": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby/ten": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "nearby/wake": {
+          "added": 1,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 443,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 22,
+          "range": [
+            "931/1024",
+            "975/1024"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 441,
+          "deaths": 49,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 22,
+          "range": [
+            "929/1024",
+            "973/1024"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 2,
+          "clear": 442,
+          "deaths": 47,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 5,
+          "avoidedDeath": 3,
+          "changed": 74,
+          "clear": 424,
+          "deaths": 70,
+          "entry": 488,
+          "firstDeath": 1,
+          "lost": 1,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "57/64",
+            "937/1024"
+          ]
+        },
+        "medic": {
+          "added": 5,
+          "avoidedDeath": 3,
+          "changed": 65,
+          "clear": 425,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "913/1024",
+            "469/512"
+          ]
+        },
+        "nearby": {
+          "added": 5,
+          "avoidedDeath": 3,
+          "changed": 66,
+          "clear": 425,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "913/1024",
+            "469/512"
+          ]
+        },
+        "nearby/low": {
+          "added": 10,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 435,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 9,
+          "range": [
+            "923/1024",
+            "469/512"
+          ]
+        },
+        "nearby/noDeal": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 425,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "913/1024",
+            "469/512"
+          ]
+        },
+        "nearby/repeat": {
+          "added": 11,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 436,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 8,
+          "range": [
+            "231/256",
+            "469/512"
+          ]
+        },
+        "nearby/ten": {
+          "added": 5,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 430,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 14,
+          "range": [
+            "459/512",
+            "469/512"
+          ]
+        },
+        "nearby/wake": {
+          "added": 5,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 430,
+          "deaths": 76,
+          "entry": 488,
+          "firstDeath": 7,
+          "lost": 0,
+          "n": 512,
+          "open": 7,
+          "range": [
+            "459/512",
+            "931/1024"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 0,
+          "clear": 420,
+          "deaths": 72,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 21,
+          "range": [
+            "227/256",
+            "935/1024"
+          ]
+        },
+        "versusMedic": {
+          "added": 0,
+          "avoidedDeath": 0,
+          "changed": 1,
+          "clear": 425,
+          "deaths": 69,
+          "entry": 488,
+          "firstDeath": 0,
+          "lost": 0,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "913/1024",
+            "469/512"
+          ]
+        }
+      }
+    }
+  },
+  "code": {
+    "recovery_after.mjs": "0cc0646b828c576078850402954ad075eb9ece307f8c47ad8d6a5535edb9a7c1",
+    "recovery_credit.mjs": "bca2bae431aaf4c60443864a3c852265d8fd91f70530a36d54efd9bef4118a7b",
+    "recovery_edition.py": "ad9425f8f3b9d7eb294b543fdc5bb14e6007a869ece8756d45c8be63b823ad29",
+    "recovery_episode.mjs": "6606f8a04daf2e6651bf91de42eb938f5239721e8ccd8658859ff975acf98905",
+    "recovery_followup.py": "3a4d988c4e5e767fbd623411663cfaacd99be98fd7dbdaff92b8828abd2877eb",
+    "recovery_muster.mjs": "2d9fd9c7c3d2a9126cef854a3512a701eef8d55e08c7201581a2002a9d04facb",
+    "recovery_nearby.mjs": "367ee86fdca6c1d7b8c73438138584534dc39fdfcee06eb6e331801ed486631d",
+    "recovery_patron.py": "7f77d26dc90f1a9b8bea858f21a2341b6e44ae61c2b75dbe9aac26f55ff481d6",
+    "recovery_pledge.mjs": "5899a18b8cb1d6f795fe79926f2059bba4f18ea9234d7261ce06043846f9effe",
+    "recovery_report.py": "8e68b9239e02db5552d8ac215489b79293fff5f11aa207c29d3c7ccf090b0285",
+    "recovery_run.py": "a34973833d2499933b8920c511effb4a2ce83acd17955169ec07a4244ee349a1",
+    "recovery_sources.json": "c18fffe6f8c224766bdfdbc02044223d65740f28165810381a0b7d85380901a6"
+  },
+  "data": {
+    "additional": "9ed4cc9fd6e06d10507a6724e408c60dea4f699508e801c4c510f2fcfe6a8ec6",
+    "network": "acda6b9d6199bc102a8ed91a49715fe63fbf8705ce6ce880c25231bbd835e9f0",
+    "openings": "6df80828f1912b1934c7eea84b9e774b2864f326123d7c3dcfd1725be0f11d0e",
+    "outcomes": "2858fc1b94ddc6228a8b93bdd57d39d013e49b9de2fdce5c0b99c7d5c24464da",
+    "scenes": "b82ff01ab1ba5c915a18770e9b7f6d6fe86290e83ac9f854898545545ef07172"
+  },
+  "front": {
+    "extra": {
+      "hurry": {
+        "combined": {
+          "added": 0,
+          "attempted": 15,
+          "clear": 92,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 30,
+          "entry": 114,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "103/128",
+            "219/256"
+          ]
+        },
+        "medic": {
+          "added": 0,
+          "attempted": 15,
+          "clear": 92,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 30,
+          "entry": 113,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "attempted": 0,
+          "clear": 92,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 30,
+          "entry": 113,
+          "lost": 0,
+          "n": 128,
+          "open": 7,
+          "range": [
+            "205/256",
+            "109/128"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 4,
+          "attempted": 11,
+          "clear": 101,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 26,
+          "entry": 116,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "medic": {
+          "added": 4,
+          "attempted": 11,
+          "clear": 101,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 26,
+          "entry": 116,
+          "lost": 0,
+          "n": 128,
+          "open": 4,
+          "range": [
+            "217/256",
+            "111/128"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "attempted": 0,
+          "clear": 97,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 26,
+          "entry": 116,
+          "lost": 0,
+          "n": 128,
+          "open": 8,
+          "range": [
+            "213/256",
+            "111/128"
+          ]
+        }
+      }
+    },
+    "previous": {
+      "hurry": {
+        "combined": {
+          "added": 3,
+          "attempted": 85,
+          "clear": 337,
+          "deathAdded": 2,
+          "deathAvoided": 2,
+          "deaths": 157,
+          "entry": 452,
+          "lost": 0,
+          "n": 512,
+          "open": 24,
+          "range": [
+            "789/1024",
+            "831/1024"
+          ]
+        },
+        "medic": {
+          "added": 2,
+          "attempted": 87,
+          "clear": 336,
+          "deathAdded": 0,
+          "deathAvoided": 1,
+          "deaths": 156,
+          "entry": 453,
+          "lost": 0,
+          "n": 512,
+          "open": 25,
+          "range": [
+            "789/1024",
+            "833/1024"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "attempted": 0,
+          "clear": 334,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 157,
+          "entry": 453,
+          "lost": 0,
+          "n": 512,
+          "open": 26,
+          "range": [
+            "787/1024",
+            "13/16"
+          ]
+        }
+      },
+      "ordinary": {
+        "combined": {
+          "added": 1,
+          "attempted": 46,
+          "clear": 440,
+          "deathAdded": 2,
+          "deathAvoided": 2,
+          "deaths": 49,
+          "entry": 488,
+          "lost": 2,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "29/32",
+            "973/1024"
+          ]
+        },
+        "medic": {
+          "added": 1,
+          "attempted": 43,
+          "clear": 442,
+          "deathAdded": 0,
+          "deathAvoided": 2,
+          "deaths": 47,
+          "entry": 488,
+          "lost": 0,
+          "n": 512,
+          "open": 23,
+          "range": [
+            "465/512",
+            "975/1024"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "attempted": 0,
+          "clear": 441,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 49,
+          "entry": 488,
+          "lost": 0,
+          "n": 512,
+          "open": 22,
+          "range": [
+            "929/1024",
+            "973/1024"
+          ]
+        }
+      },
+      "react": {
+        "combined": {
+          "added": 5,
+          "attempted": 50,
+          "clear": 424,
+          "deathAdded": 1,
+          "deathAvoided": 3,
+          "deaths": 70,
+          "entry": 488,
+          "lost": 1,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "57/64",
+            "937/1024"
+          ]
+        },
+        "medic": {
+          "added": 5,
+          "attempted": 51,
+          "clear": 425,
+          "deathAdded": 0,
+          "deathAvoided": 3,
+          "deaths": 69,
+          "entry": 488,
+          "lost": 0,
+          "n": 512,
+          "open": 19,
+          "range": [
+            "913/1024",
+            "469/512"
+          ]
+        },
+        "prior": {
+          "added": 0,
+          "attempted": 0,
+          "clear": 420,
+          "deathAdded": 0,
+          "deathAvoided": 0,
+          "deaths": 72,
+          "entry": 488,
+          "lost": 0,
+          "n": 512,
+          "open": 21,
+          "range": [
+            "227/256",
+            "935/1024"
+          ]
+        }
+      }
+    }
+  },
+  "patients": {
+    "buddy/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 3,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 3,
+        "await-recovery": 20,
+        "observation-ended": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 27,
+      "payer": 0,
+      "range": [
+        "19/60",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "carry/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 8,
+      "detained": 0,
+      "endings": {
+        "await-recovery": 22,
+        "observation-ended": 8
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 28,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "17/20"
+      ],
+      "released": 0
+    },
+    "combined/low": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 13,
+      "deaths": 8,
+      "detained": 18,
+      "endings": {
+        "all-four-withdrew": 3,
+        "no-confirmed-access": 1,
+        "observation-ended": 8,
+        "partial-custody": 1,
+        "physically-released": 11,
+        "west-side-hold": 6
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 15,
+      "payer": 11,
+      "range": [
+        "29/60",
+        "17/20"
+      ],
+      "released": 16
+    },
+    "combined/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 3,
+      "deaths": 8,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 3,
+        "await-recovery": 19,
+        "observation-ended": 8
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 25,
+      "payer": 0,
+      "range": [
+        "19/60",
+        "17/20"
+      ],
+      "released": 0
+    },
+    "combined/wake": {
+      "awake": 27,
+      "blink": 0,
+      "clear": 8,
+      "deaths": 15,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 8,
+        "observation-ended": 22
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 12,
+      "payer": 0,
+      "range": [
+        "2/5",
+        "43/60"
+      ],
+      "released": 0
+    },
+    "medic/low": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 13,
+      "deaths": 6,
+      "detained": 18,
+      "endings": {
+        "all-four-withdrew": 3,
+        "no-confirmed-access": 1,
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 11,
+        "west-side-hold": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 17,
+      "payer": 11,
+      "range": [
+        "29/60",
+        "9/10"
+      ],
+      "released": 16
+    },
+    "medic/repeat": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 14,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "all-four-withdrew": 3,
+        "no-confirmed-access": 1,
+        "observation-ended": 7,
+        "physically-released": 12,
+        "west-side-hold": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 16,
+      "payer": 12,
+      "range": [
+        "1/2",
+        "9/10"
+      ],
+      "released": 19
+    },
+    "medic/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 3,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 3,
+        "await-recovery": 20,
+        "observation-ended": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 27,
+      "payer": 0,
+      "range": [
+        "19/60",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "medic/ten": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 8,
+      "deaths": 6,
+      "detained": 18,
+      "endings": {
+        "all-four-withdrew": 3,
+        "no-confirmed-access": 1,
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 6,
+        "unaffordable": 5,
+        "west-side-hold": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 22,
+      "payer": 6,
+      "range": [
+        "2/5",
+        "9/10"
+      ],
+      "released": 6
+    },
+    "medic/wake": {
+      "awake": 28,
+      "blink": 0,
+      "clear": 9,
+      "deaths": 13,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 9,
+        "observation-ended": 21
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 13,
+      "payer": 0,
+      "range": [
+        "5/12",
+        "23/30"
+      ],
+      "released": 0
+    },
+    "observe/dark": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "in-pen-no-confirmed-exit": 12,
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/delayed": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 7,
+      "deaths": 6,
+      "detained": 12,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 7,
+        "wake-during-watch": 7,
+        "west-side-hold": 8
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 23,
+      "payer": 7,
+      "range": [
+        "23/60",
+        "9/10"
+      ],
+      "released": 10
+    },
+    "observe/donor": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 12,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 17
+    },
+    "observe/high": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "unaffordable": 12,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/hold": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "in-pen": 12,
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/lit": {
+      "awake": 0,
+      "blink": 8,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "in-pen-no-confirmed-exit": 4,
+        "observation-ended": 7,
+        "outside-pen-not-safe": 8,
+        "partial-custody": 1,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/low": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 11,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 12,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 19,
+      "payer": 12,
+      "range": [
+        "9/20",
+        "9/10"
+      ],
+      "released": 17
+    },
+    "observe/noDeal": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "refused": 12,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/repeat": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 12,
+      "deaths": 6,
+      "detained": 20,
+      "endings": {
+        "observation-ended": 7,
+        "physically-released": 13,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 18,
+      "payer": 13,
+      "range": [
+        "7/15",
+        "9/10"
+      ],
+      "released": 20
+    },
+    "observe/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "await-recovery": 23,
+        "observation-ended": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "observe/ten": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 6,
+      "deaths": 6,
+      "detained": 19,
+      "endings": {
+        "observation-ended": 7,
+        "partial-custody": 1,
+        "physically-released": 7,
+        "unaffordable": 5,
+        "west-side-hold": 10
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 24,
+      "payer": 7,
+      "range": [
+        "11/30",
+        "9/10"
+      ],
+      "released": 7
+    },
+    "observe/wake": {
+      "awake": 33,
+      "blink": 0,
+      "clear": 9,
+      "deaths": 13,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 9,
+        "observation-ended": 21
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 13,
+      "payer": 0,
+      "range": [
+        "5/12",
+        "23/30"
+      ],
+      "released": 0
+    },
+    "patrol/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 3,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 3,
+        "await-recovery": 20,
+        "observation-ended": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 27,
+      "payer": 0,
+      "range": [
+        "19/60",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "prior/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 0,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "observation-ended": 30
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 30,
+      "payer": 0,
+      "range": [
+        "4/15",
+        "9/10"
+      ],
+      "released": 0
+    },
+    "vigil/wake": {
+      "awake": 41,
+      "blink": 0,
+      "clear": 10,
+      "deaths": 15,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 10,
+        "observation-ended": 20
+      },
+      "entry": 18,
+      "n": 30,
+      "open": 11,
+      "payer": 0,
+      "range": [
+        "7/15",
+        "11/15"
+      ],
+      "released": 0
+    },
+    "volunteer/stand": {
+      "awake": 0,
+      "blink": 0,
+      "clear": 3,
+      "deaths": 6,
+      "detained": 0,
+      "endings": {
+        "all-four-withdrew": 3,
+        "await-recovery": 20,
+        "observation-ended": 7
+      },
+      "entry": 16,
+      "n": 30,
+      "open": 27,
+      "payer": 0,
+      "range": [
+        "19/60",
+        "9/10"
+      ],
+      "released": 0
+    }
+  },
+  "rankEligible": false,
+  "relations": {
+    "camp": {
+      "added": 5,
+      "avoidedDeath": 0,
+      "changed": 0,
+      "clear": 11,
+      "deaths": 6,
+      "entry": 16,
+      "firstDeath": 0,
+      "lost": 0,
+      "n": 30,
+      "open": 19,
+      "range": [
+        "9/20",
+        "9/10"
+      ],
+      "support": 5,
+      "transferred": 2200
+    },
+    "declined": {
+      "added": 0,
+      "avoidedDeath": 0,
+      "changed": 0,
+      "clear": 6,
+      "deaths": 6,
+      "entry": 16,
+      "firstDeath": 0,
+      "lost": 0,
+      "n": 30,
+      "open": 24,
+      "range": [
+        "11/30",
+        "9/10"
+      ],
+      "support": 0,
+      "transferred": 0
+    },
+    "stranger": {
+      "added": 0,
+      "avoidedDeath": 0,
+      "changed": 0,
+      "clear": 6,
+      "deaths": 6,
+      "entry": 16,
+      "firstDeath": 0,
+      "lost": 0,
+      "n": 30,
+      "open": 24,
+      "range": [
+        "11/30",
+        "9/10"
+      ],
+      "support": 0,
+      "transferred": 0
+    },
+    "town": {
+      "added": 0,
+      "avoidedDeath": 0,
+      "changed": 0,
+      "clear": 6,
+      "deaths": 6,
+      "entry": 16,
+      "firstDeath": 0,
+      "lost": 0,
+      "n": 30,
+      "open": 24,
+      "range": [
+        "11/30",
+        "9/10"
+      ],
+      "support": 0,
+      "transferred": 0
+    }
+  }
+}

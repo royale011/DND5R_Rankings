@@ -1,0 +1,593 @@
+[
+  {
+    "id": "frozen",
+    "book": "FS",
+    "chapter": 0,
+    "title": "Frozen Sick",
+    "level": 2,
+    "label": "封冻恶疾",
+    "goal": "取回解药并让它及时到达村庄",
+    "pressure": "感染、保暖、往返路程和解药数量共用一条时间线。",
+    "failure": "找到了药却来不及交付，仍有人可能死亡。",
+    "carry": "接续前段委托和已有资金。两处古龙语只是可用的线索，不另计分。",
+    "overlap": "入口辨字已经用于独立校验，不是一整个冒险日。",
+    "levelSource": [
+      "/adventureData/0/data/0/entries/5/entries/6/entries/0",
+      "259a8cce188b5f158b994332157c62369f97303f331e7d1551b0e98840073e51"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/0/entries/5/entries/5",
+        "f1fe6d513321755b26a210cd26eb7fcf975e0969cf2aa090c7345164f7458fa8"
+      ],
+      [
+        "/adventureData/0/data/0/entries/6/entries/4",
+        "ecff186c60c53f99fa892fdbd41db61630f5488fe820e2097f23ca5a5bb96ed0"
+      ],
+      [
+        "/adventureData/0/data/0/entries/7/entries/2/entries/2",
+        "a78b0cdf560b23e9596989fbbb239687e975321a6d69207159ca5f9324aff110"
+      ],
+      [
+        "/adventureData/0/data/0/entries/7/entries/4/entries/3",
+        "922170d1f60599c48024738698e95cb897af2c09420848045a84ffdf0973e889"
+      ],
+      [
+        "/adventureData/0/data/0/entries/8/entries/1",
+        "11db857d8190f38a61954a73e93fdae9a17bf801d8c171a9bd7be3f61ec69298"
+      ],
+      [
+        "/adventureData/0/data/0/entries/9/entries/4",
+        "7bf25cb2484b03220308679642a75ec943c0df0559e6bd659c9d0e7fc00f7642"
+      ],
+      [
+        "/adventureData/0/data/0/entries/10/entries/3/entries/4",
+        "86969c546cbae883162269237f713f44cba213dcd1fcaa7d247d1f628b184aab"
+      ],
+      [
+        "/adventureData/0/data/0/entries/11/entries/5",
+        "f8e28867839e168d9c5771f39baf90651a1587e20e677dce69799ac8ab49e5f0"
+      ],
+      [
+        "/adventureData/0/data/0/entries/12",
+        "2b0ddf9a88a6adb976717c63b19dbf32110c3c061986079980a4e70aab506dbb"
+      ]
+    ]
+  },
+  {
+    "id": "codex",
+    "book": "KftGV",
+    "chapter": 3,
+    "title": "Reach for the Stars",
+    "level": 3,
+    "label": "宅邸里的星象书",
+    "goal": "带回受托的书，另核主人的结局",
+    "pressure": "搜索、避开危险和救人会争用时间。",
+    "failure": "主人获救与取回书可能分别达成。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/3/entries/0",
+      "af00d70f66cc73cf05761f4fd13b45b6eb9b8269e3b01d8f95a6022d775387ef"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/3/entries/7",
+        "db6238539f4be3e91d6fae319da28a8aa1a9a9792f75d64e1214eefe8d6605f6"
+      ],
+      [
+        "/adventureData/0/data/3/entries/9",
+        "5f5ae0fe0b668ba5dd9042b6fe46ddc734bb0f2b184946be3d18745f224b0162"
+      ],
+      [
+        "/adventureData/0/data/3/entries/10",
+        "93e6088fdca73fa88f5ec943a3cff5cbea3411de504234ef851bb34155ce3ad8"
+      ]
+    ]
+  },
+  {
+    "id": "spa",
+    "book": "CM",
+    "chapter": 7,
+    "title": "The Price of Beauty",
+    "level": 5,
+    "label": "疗养院的交易",
+    "goal": "查明变貌交易并解除受害人面临的威胁",
+    "pressure": "身份判断、救援与战斗共享人手。",
+    "failure": "消灭敌人不保证每名受害者恢复。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/7/entries/1/items/0",
+      "127d87305e9633769ef6b678bad225a20fb84f25c1288dd2a7ed427974938ace"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/7/entries/4",
+        "a1fa0348cb486db1fb884a735a5d780d39ebd5d4efabe62bef29fb2fb6b02198"
+      ],
+      [
+        "/adventureData/0/data/7/entries/5",
+        "d94d361090f34e4ddc7cc692a5bc8afedc0cf32c09ee7048d78c98ddadbc1363"
+      ],
+      [
+        "/adventureData/0/data/7/entries/6",
+        "f5363d35b3b8c9e4e0446b5a3baa13b8d382d51cb005a2833552765888825b16"
+      ]
+    ]
+  },
+  {
+    "id": "axe",
+    "book": "KftGV",
+    "chapter": 7,
+    "title": "Axe from the Grave",
+    "level": 6,
+    "label": "失窃的乐器",
+    "goal": "取回乐器并交还原主",
+    "pressure": "查访、进入学院和带走乐器需要配合。",
+    "failure": "据为己有与归还的后果不同。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/7/entries/0",
+      "521facf6364e11b4efc6518b21768a9ed9e980a967421c4f2d627fe37d0125a2"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/7/entries/5",
+        "4849273b23db12ef471e78b41d5b6e9d64579286d0ed8624887403d38674bf9b"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8",
+        "4e241a906b9c7e8cf825d2d7f395a13e352aa20607353ae806fce2c6cffab3d9"
+      ],
+      [
+        "/adventureData/0/data/7/entries/9",
+        "847f0ecbfe82061e658a929d4afc0cfa591fb98c19bcfda3ba8d4dd5a26a096f"
+      ]
+    ]
+  },
+  {
+    "id": "express",
+    "book": "KftGV",
+    "chapter": 11,
+    "title": "Affair on the Concordant Express",
+    "level": 9,
+    "label": "跨位面列车",
+    "goal": "找到囚犯并让委托人取得真名",
+    "pressure": "车厢通行、守卫与传送限制相互影响。",
+    "failure": "找到囚犯仍可能没拿到情报。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/11/entries/0",
+      "9d3ad35f7e8f3618ba65bef51ad6d4d5acdc87658e40c3bb5164a1be0632b527"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/11/entries/6",
+        "4f26852ef61cad7ecaa804403cbefc0e612ed1d62017720466565c10673003c9"
+      ],
+      [
+        "/adventureData/0/data/11/entries/7",
+        "67b80815958bd4fe9057a5582c7a97c0719891d0a7011727fa60bf0e11737e5f"
+      ],
+      [
+        "/adventureData/0/data/11/entries/8",
+        "31d76de5003b99fec1f29813b2ee06166bef83d6edfa6bed2a3c469a0208ddc3"
+      ],
+      [
+        "/adventureData/0/data/11/entries/9",
+        "ea611777e69fba998c7c96b2e9adf7846ada802f660da8865f7a67b20256c1c5"
+      ]
+    ]
+  },
+  {
+    "id": "pangil",
+    "book": "JttRC",
+    "chapter": 10,
+    "title": "Between Tangled Roots",
+    "level": 10,
+    "label": "解救失控的龙",
+    "goal": "查明袭击原因，保护城镇和受影响的龙",
+    "pressure": "调查与解除威胁会改变对抗方式。",
+    "failure": "击杀与解救对后续关系的影响不同。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/10/entries/0",
+      "a8fdb9e06ececd4858ad7ae9c0caa9987f3f67d410b353ab9c9a3f0681971138"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/10/entries/3",
+        "27bec43777b5edfd781b95027c2a9b38103bf410cd82e8be03784d957ad7e34c"
+      ],
+      [
+        "/adventureData/0/data/10/entries/4",
+        "762e4e285b6690bb53760b91f9b6d741872c39d2db5355cd11d32e9c905f525a"
+      ],
+      [
+        "/adventureData/0/data/10/entries/5",
+        "4332273702eb40f1ab85bf4ddd80be9fb73227ff45f9ab88d15af5d06ccfef43"
+      ],
+      [
+        "/adventureData/0/data/10/entries/6",
+        "6b75858b8a051652459ade0d1bf8072dc1e9a0670b31831a2d272585d5554545"
+      ]
+    ]
+  },
+  {
+    "id": "festival",
+    "book": "JttRC",
+    "chapter": 11,
+    "title": "Shadow of the Sun",
+    "level": 11,
+    "label": "节庆中的阵营选择",
+    "goal": "处理袭击，向约定的一方完成交代",
+    "pressure": "立场、会面与冲突可能互斥。",
+    "failure": "不同阵营结局不可叠加。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/11/entries/0",
+      "4e4c5358600182326d9bb75790a541e7427f6b78f8091b5f5008f9623ddc1256"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/11/entries/4",
+        "48f2590ae4e1cf8a6cb8e55300acac0e12d71bab9e29a5495a3921c765bc8d28"
+      ],
+      [
+        "/adventureData/0/data/11/entries/5",
+        "2905b164847e2c705c7d69da114cc11e560c405cb5892622fafd511520bc42b9"
+      ],
+      [
+        "/adventureData/0/data/11/entries/8",
+        "471aec0482b3dccbc807675ad04690e457e3ff74c4503751ed1488a539d22b3c"
+      ],
+      [
+        "/adventureData/0/data/11/entries/9",
+        "37eaab2b2b706671d29df5dda3e342a94c8b219ef02d30b80a8ac4e092d56469"
+      ],
+      [
+        "/adventureData/0/data/11/entries/10",
+        "9e025b6d177a0543ed072d938e2474bc3b56bbd5565c44a289c7f07b4423f27e"
+      ]
+    ]
+  },
+  {
+    "id": "mark",
+    "book": "CM",
+    "chapter": 16,
+    "title": "The Scrivener's Tale",
+    "level": 14,
+    "label": "抄写员的印记",
+    "goal": "调查印记并解除威胁",
+    "pressure": "印记进展、旅程、恢复和交战互相制约。",
+    "failure": "知道来源仍可能错过阻止进展的机会。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/16/entries/1/items/0",
+      "ba05fc5ea600f8d87ea576ac23ee54aefac7c79b4db9c1af03d2ea48f81cf41c"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/16/entries/5",
+        "96d3f1ffdd3ceeb5b25b20c4eddc01b869b3dccd59599127fd19ab36795984d8"
+      ],
+      [
+        "/adventureData/0/data/16/entries/7",
+        "bd01217549af774a17f3e305c387981bffc8fa080b9d4d58c3b072bd3e0d3b50"
+      ],
+      [
+        "/adventureData/0/data/16/entries/9",
+        "207fc845e387ab7e6e65a760e33d41f518d8cb67f9e52f20483875c2c7e69fcb"
+      ],
+      [
+        "/adventureData/0/data/16/entries/10",
+        "378e04d3b6a6fef70c8a4e8fdd8252b06ef6bf35cd0e8e75cdc26114b76cccef"
+      ]
+    ]
+  },
+  {
+    "id": "scroll",
+    "book": "CM",
+    "chapter": 17,
+    "title": "Alkazaar's Appendix",
+    "level": 15,
+    "label": "耐色卷轴的归属",
+    "goal": "在遗迹中保护目标并核查卷轴归属",
+    "pressure": "旅行、保护和探索消耗同一队伍的资源。",
+    "failure": "抵达遗迹不等于阻止对手取得卷轴。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/17/entries/1/items/0",
+      "25db35964384b90be9e92b969461d2e26ea1e36d84571bb02715dbbf65a01182"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/17/entries/7",
+        "187d214f2ebaaefbacbf7cda7c93c6d034ed36c19970aa814101664fc213b9ff"
+      ],
+      [
+        "/adventureData/0/data/17/entries/10",
+        "cbdbdfb7caf3973d7a1789a4c5108aeed5c83f2ff4e82d8125e68ee400d06b47"
+      ],
+      [
+        "/adventureData/0/data/17/entries/11",
+        "97694eeb676f2dec6d495948da17de2104fd841f9ee70a89948657bde8fc0571"
+      ]
+    ]
+  },
+  {
+    "id": "spire",
+    "book": "ICC",
+    "chapter": 1,
+    "title": "Chapter 1: The Lower Spire",
+    "level": 16,
+    "label": "下层尖塔",
+    "goal": "清出撤离点并登上飞艇",
+    "pressure": "突进与保护撤离次序有冲突。",
+    "failure": "清空一处敌人不代表安全登船。",
+    "carry": "",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/1/entries/1",
+      "76ddce849ade21e99018bb2a9fdcaa882ec1ef5fa2601f408d09981bfa7f6690"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/1/entries/2",
+        "ce0051c8650d918f7cb94e534afb374b62bfcce82efdb37f9d5a0e408f929cda"
+      ],
+      [
+        "/adventureData/0/data/1/entries/4",
+        "b89e7f1552fe8ceda44919b386843fb8e03610c1d835c31abb55f7bf05f5c900"
+      ],
+      [
+        "/adventureData/0/data/1/entries/5",
+        "c3574fd5223215442d8295f137da95e239cb4dacc4a18f2ed8fa9675cede7e21"
+      ]
+    ]
+  },
+  {
+    "id": "shadowdusk",
+    "book": "WDMM",
+    "chapter": 22,
+    "title": "Level 22: Shadowdusk Hold",
+    "level": 17,
+    "label": "暗影黄昏堡",
+    "goal": "处置家族威胁，查明死后变化",
+    "pressure": "接触不同成员和处理复起风险会影响后果。",
+    "failure": "击倒死亡骑士不能证明永久消除威胁。",
+    "carry": "与 4D 同书但楼层、目标和敌方状态有别。",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/22/entries/1",
+      "6a22533408668409efcad982840f44c57b58eb5659df28ad8035986d2bbad87f"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/22/entries/4/entries/11",
+        "98c241dbac0c9adb5c5810f56d93c1382f84390dbe65e42353594cb15b05f336"
+      ],
+      [
+        "/adventureData/0/data/22/entries/6",
+        "8da113c911434d0494253c82827ee353497b5eb1a89f52998812c265957ed1e5"
+      ],
+      [
+        "/adventureData/0/data/22/entries/7",
+        "a0cd2eccd042d0c58cd858d82ad06b69ad20ae87cffa3a214aafdce8ef31c20c"
+      ]
+    ]
+  },
+  {
+    "id": "apparatus",
+    "book": "ICC",
+    "chapter": 2,
+    "title": "Chapter 2: The Plagueworks",
+    "level": 17,
+    "label": "瘟疫装置",
+    "goal": "击败首脑并摧毁装置",
+    "pressure": "人员与装置是两个不同的受影响目标。",
+    "failure": "只击倒首脑仍要核实装置。",
+    "carry": "核实先前空运和本章开始时的整备，不能再次领高等级起装。",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/2/entries/1",
+      "9dc5a3ddbc2a05697cb660bbcff4f0628fb825d45def607af5d66223f7df8cbb"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/2/entries/2",
+        "c4af10b6c6299e1493e2e31235aef74a803d32d569cd6c7b3a408734b08dae4c"
+      ],
+      [
+        "/adventureData/0/data/2/entries/4",
+        "afcd247683495d353cbd01d18663d3add6ac0dd0d6f0dac035e9ec8c0be1efbe"
+      ],
+      [
+        "/adventureData/0/data/2/entries/5",
+        "c95122bb5b791d00f9d1e2e4dff6e41fa367ba14df53d1409404272bb5f5fd9a"
+      ]
+    ]
+  },
+  {
+    "id": "minchar",
+    "book": "ICC",
+    "chapter": 3,
+    "title": "Chapter 3: The Crimson Hall",
+    "level": 18,
+    "label": "救出被俘的密探",
+    "goal": "解救密探并阻止敌方首领",
+    "pressure": "即将执行的处决与攻坚争用时间。",
+    "failure": "敌方首领倒下不能代替人质脱险。",
+    "carry": "",
+    "overlap": "C4 口令已作为现场岗位验证，整日不能再次独立计同一脱困成果。",
+    "levelSource": [
+      "/adventureData/0/data/3/entries/1",
+      "35602123a24b204087e6621dd25577e32a94656d2ce3295cc09bade757e033d5"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/3/entries/2",
+        "f8a83f422945fb3c9a9b730b165087f6319271819774b33142fcc840a19b06d2"
+      ],
+      [
+        "/adventureData/0/data/3/entries/4/entries/2/entries/4",
+        "215d62daf902c4348ab634f9a9cd6872321d70a409e554260aa669fc4f38ba66"
+      ],
+      [
+        "/adventureData/0/data/3/entries/5",
+        "1f97927febe22269308e3f8b46b42cf3892b318701dfbc633f0d26ce7108f6a6"
+      ]
+    ]
+  },
+  {
+    "id": "trapdoor",
+    "book": "AUD",
+    "chapter": 6,
+    "title": "Chapter 6: Precipice of Oblivion",
+    "level": 18,
+    "label": "城堡下的通道",
+    "goal": "穿过遭袭的城堡并进入通往要塞的通道",
+    "pressure": "结界、受损建筑与袭击者阻碍移动。",
+    "failure": "到达城堡并不等于找到并通过活板门。",
+    "carry": "按原文在城堡前升至 18 级，先核 4B 留下的人手与消耗。",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/6/entries/5/entries/1/entries/0",
+      "cb84189f3a24de79f8239c610acd4bb7bdf0fed4d18b2d3df90ffaf701b38518"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/6/entries/12/entries/1",
+        "8d730430ac5baaeed30da9885775767bea83fed0626a9551d270c364072bae30"
+      ],
+      [
+        "/adventureData/0/data/6/entries/12/entries/3",
+        "93ca5936903fcffef78f707d9841547a3df0d3f4e3f0dcb77e08e6b3adeaefb1"
+      ],
+      [
+        "/adventureData/0/data/6/entries/12/entries/4/entries/14",
+        "2b563ba3e81e28a4f328c96eea5ba1259ef6f9c041fbf587845a3801422257de"
+      ],
+      [
+        "/adventureData/0/data/6/entries/13",
+        "84bfd7234b2fbbed561863570ee9afc64ef283c549ab655d8fc8105fbe185d00"
+      ]
+    ]
+  },
+  {
+    "id": "guardians",
+    "book": "AUD",
+    "chapter": 7,
+    "title": "Chapter 7: Szass Tam Must Die",
+    "level": 19,
+    "label": "圣所入口",
+    "goal": "绕开或处理守卫并抵达仪式室之前的通路",
+    "pressure": "通行、守卫、法术和危险地形改变后续战力。",
+    "failure": "强行突破会消耗下一段仍需的资源。",
+    "carry": "到达 Z14 前核实升级，不能重置生命、物资或法术位。",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/7/entries/6/entries/0",
+      "cab688938ec367d5ed555a71fa36296129d208e4752935f5bd86874eeff78f5d"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/7/entries/3",
+        "a75306a91ab54885692bd109e3813cb51b1a71af35de236904ea1fe6d0f3a058"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/13",
+        "fa5053fbe3f21553c26c3363b22b687e66ed18d356cb2a6546f17e02e9015ef1"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/14",
+        "f9d47600bdeff02323e24fba3f6edff793d5859153d215e156faee76a1fe653a"
+      ]
+    ]
+  },
+  {
+    "id": "censer",
+    "book": "AUD",
+    "chapter": 7,
+    "title": "Chapter 7: Szass Tam Must Die",
+    "level": 20,
+    "label": "仪式室",
+    "goal": "阻止仪式，保留同伴和关键物品的实际结局",
+    "pressure": "仪式目标、援军、通道和首领共同施压。",
+    "failure": "不把盟军预先解决的问题算作本队收益。",
+    "carry": "承接圣所入口。不能只凭升级就把前后两段当两次独立出发。",
+    "overlap": "若没有独立的资源压力与后果，只作同一任务的 20 级后段。",
+    "levelSource": [
+      "/adventureData/0/data/7/entries/6/entries/0",
+      "cab688938ec367d5ed555a71fa36296129d208e4752935f5bd86874eeff78f5d"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/15/entries/0",
+        "8fdcee9dd763c3698703c6e6c15a2463b13db77f4f97de4890cdea73be909286"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/15/entries/7",
+        "28f34b083ae8a95bebd9fc9e2c40e978ab00ef6a8adc5c82bfabfe5249dbeb06"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/15/entries/8",
+        "bb224302b380a848fde85608934bb15f5099740ebf7e0edf87f3e95c1464405f"
+      ],
+      [
+        "/adventureData/0/data/7/entries/8/entries/3/entries/15/entries/10",
+        "e77f070c552735d15ca07c8f8c03f6c94fe9cc3f15ca1c5ee1d9ef93b5d8e9a8"
+      ],
+      [
+        "/adventureData/0/data/7/entries/9",
+        "50811b91a5ec999a1baa008d734ee68ffc5dd9b0279bcc127df871f7f64fd553"
+      ]
+    ]
+  },
+  {
+    "id": "throne",
+    "book": "ICC",
+    "chapter": 5,
+    "title": "Chapter 5: The Frozen Throne",
+    "level": 20,
+    "label": "冰封王座",
+    "goal": "解救被困者，处理首领和后续威胁",
+    "pressure": "最终战与营救消耗同一批资源。",
+    "failure": "原书指定的外力介入不能自动归功于参评者。",
+    "carry": "先核 4A 的战果及下一章能否恢复。",
+    "overlap": "",
+    "levelSource": [
+      "/adventureData/0/data/5/entries/1",
+      "7088e78ac0a1a2f214211615dbd3b8eb9a5ced19843ac37155ece983adeb1e61"
+    ],
+    "events": [
+      [
+        "/adventureData/0/data/5/entries/2",
+        "a5e2b5d4775dc8724128c0f5f80472a389b6634e93f1508f2e049ca80fd63a0c"
+      ],
+      [
+        "/adventureData/0/data/5/entries/4/entries/3/entries/1/entries/7",
+        "052ae14394014a7cd805625ca4d1bab722c48959a7b36713ee2f10ee3836e0db"
+      ],
+      [
+        "/adventureData/0/data/5/entries/4/entries/3/entries/1/entries/8",
+        "8cf32ea0f97ea55d682e273dc88e9fa8dfc73ac7329a6ceb0f4ee97b37b4531d"
+      ],
+      [
+        "/adventureData/0/data/5/entries/4/entries/3/entries/1/entries/10",
+        "db64885b35b64ae321647190e754239f921f601a165eb752474125e5c9917b55"
+      ],
+      [
+        "/adventureData/0/data/5/entries/5",
+        "9a17b1136cc084141dec0cf68731bb19014acbee9e711f9919ad559b4f8f527f"
+      ]
+    ]
+  }
+]

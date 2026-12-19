@@ -1,0 +1,36 @@
+{
+  "driver": "0ffedfcbedd6f12dd258b7f1e101527c8f658d0c2aab4e1373bb0e87122aae9c",
+  "files": {
+    "cohorts.csv": "90e083e44ef410f1c11e2564e7e690060e418dc2be47e03cdfa4a90c94c6a7bf",
+    "direction.csv": "775f5bfdb6a9825d2a0baf1e68bc8e1c42547170c749d6a82c1d6a472434b5f3",
+    "margins.csv": "fcc348802f38f95584bb1af7cc68fb9adde368f355d32ecaea4603842ce1ce2e",
+    "priority.csv": "0f784f799674a4137a4dc24d4f578bd4c5c086db97a3459c5a0af41b3d77a1a4",
+    "roles.csv": "ad8cdd3fbeaf2a56dd58a5c1a40c1504cba13b68b8e2d18bef23e92e54853d62",
+    "seeds.csv": "0be97088bcf5f7a9036d0a3a3aa5df33b4db89a4deb3faaf1653c3c8402921b2",
+    "switches.csv": "b8efa818532eb40762de39407601eb3cfb5f715be4ce454ca52e5a53ba2ef0e4"
+  },
+  "historicalControl": "c29b58efeda1c0fe2f4363886ef78e9e336ccfb94c080787982ce761abcb403d",
+  "matchedArmInputs": 640,
+  "modes": {
+    "clear": 640,
+    "cover": 640,
+    "normal": 640,
+    "pull": 640
+  },
+  "observations": "92eb42653f66ac723c75eae4fa8499ddabcb24509cc8c5bf398fdcd8215ff23f",
+  "rankEligible": false,
+  "reading": "confirmed gift, post-fight life, verified home and open bounds kept distinct",
+  "repeat": true,
+  "rows": 2560,
+  "scoresWritten": false,
+  "seedCount": 32,
+  "subjects": {
+    "reference": 512,
+    "regular": 1024,
+    "translation": 1024
+  },
+  "upstream": {
+    "docs/work-notes/routine-preparation-20261218/seagrow.json.gz": "cdc650a84618f4e2d13c2ecb969bd8c53489a387aaf1f228b4b921a434ac4f87",
+    "docs/work-notes/seagrow-20261218/crossing.json.gz": "c29b58efeda1c0fe2f4363886ef78e9e336ccfb94c080787982ce761abcb403d"
+  }
+}

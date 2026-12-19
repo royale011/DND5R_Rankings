@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-12",
+  "sourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "scope": "3B–3D、4A–4D、4E的17和18级限定路线，2B与3E的生命结算以及相关回归。",
+  "formalRatingsChanged": false,
+  "rankingEligible": false,
+  "completeAdventureCoverage": false,
+  "inputs": {
+    "strength/adventure/allies_fleet.md": "98264806db022439e17f23a097e83df7677a3392c8c3a066185af3e566377ef7",
+    "strength/adventure/allies_fleet.mjs": "4466b7edc259d4fed6c7edd179334b6a76fac7fff0f31745ecb2ad0415fe444c",
+    "strength/adventure/allies_fleet_edition.py": "0dcc4fa1f4e89aac3fc12afce0b53da4e15eba9868010be570177d4d49939b27",
+    "strength/adventure/allies_fleet_policy.mjs": "239482eca688ce1dd07a9814073c5516596483c7e600125d243adb01b42ed136",
+    "strength/adventure/allies_fleet_rules.py": "831eaa7224be280d0bc25e936a363490eafc3f4dcdabc7ff3d12f744ca0e2d12",
+    "strength/adventure/avernus.md": "b1012c1636e892ca2c3de5efca6e856950ea19e11458527eac68efe947d4f4f0",
+    "strength/adventure/avernus.mjs": "bc3239c8498a13dd7e5de3a62e1621e1a660c6f52f1104414c41dbd180fde70c",
+    "strength/adventure/avernus_edition.py": "438eb1238b63571a0ec480098fe9d5695afeacc9edfe8393f581ee3cd1d55314",
+    "strength/adventure/avernus_policy.mjs": "2b54d89de87c1327bfbd0eff31e4ddcbbca3aea8ea0a5cad650bd78820d01b8c",
+    "strength/adventure/avernus_rules.py": "348c5897fa13dbafc77e3810da264b58965287acb8d6ace28b931e3ddc404d7c",
+    "strength/adventure/avernus_sources.json": "e246b39d027d6ced44c4470d807a189da8a91104e59d7e7e138194d01b97bf75",
+    "strength/adventure/breach.md": "fca71c6b9c981df6bec6a6c965bb1ac98b5303c11730502e0752c90df127ed9f",
+    "strength/adventure/breach.mjs": "13c1c5c73b1cf9184d1a5bc8c92f78dfc37151c73fcb3a6d782df8d7c693a792",
+    "strength/adventure/breach_edition.py": "0fac4b76232b08e04df4210bd69da047462efab3c03e570af481b190c7a75f5c",
+    "strength/adventure/breach_geometry.mjs": "f7fd681c5977efb276118336077de167ed80f87966a95665bf94b8fd0ce5775f",
+    "strength/adventure/breach_policy.mjs": "d4354cde558e4234c57664cdaf8e74c7b14e1b16c5e8f7257b14634ba4a25e2f",
+    "strength/adventure/breach_rules.py": "9246de23b957fbe70bfbe07058378afdfd1006096f2f3891a473592058542ad3",
+    "strength/adventure/breach_sources.json": "ae0e71b4fb95aa95409ee9661c76c1fbbc391bf185c028b60467e2d25b52ed47",
+    "strength/adventure/evacuation_column.md": "e708f84714813cc7b76f03a3d10b1672fad405086cde66931c594cbe95d77a17",
+    "strength/adventure/evacuation_column.mjs": "05d20caaa72b220ad616441dcdbc2c5ea36e4fbf8568599613dade8a458d3ec0",
+    "strength/adventure/evacuation_column_edition.py": "da922bf1307203e495af4797984d8ed58272ad0970103a419d4192b1240d733c",
+    "strength/adventure/evacuation_column_policy.mjs": "e54e41fc0e27af2459e596fb42d12d7eb2a4b77eba50333d0c3e687be7fd8a4b",
+    "strength/adventure/evacuation_column_sources.json": "1efb8c056730673197b6cacd3a616dafbcc9a9934f89d6149d96d713acf78ffc",
+    "strength/adventure/evacuation_t5.mjs": "3ee8b3aa0400241bb62636892214998b2f9111bfa3e796e360c246b928b68cd2",
+    "strength/adventure/icecrown_finish.md": "c8d630e91e43074628eb956ef95d537f5f1740274faf2c496cdf358f7fe4ba66",
+    "strength/adventure/icecrown_finish.mjs": "b46ab42a7f010bbff77ea8c838592e23938f9e1b3707f714410e95decca69249",
+    "strength/adventure/icecrown_finish_edition.py": "604ad56b0c93e771d5205bd4778d5e298f375f5cd2919f853a43a08c4584a0e6",
+    "strength/adventure/icecrown_finish_policy.mjs": "77a0bd82bc7f310f0217bc9d0deed5da58d069488d60f724b3378ae5686ef309",
+    "strength/adventure/icecrown_finish_rules.py": "814d5c6c42f4d6a14ca7e503a1a9ebfe5a164490906f1098c37aa727766f1b66",
+    "strength/adventure/icecrown_finish_sources.json": "da046a80792844314e6881634486664950921ee907eb55740e0527c36654ecb0",
+    "strength/adventure/life.md": "1b5d4fc875595f8bcfae664c36217a8b04c4ac6fe7b21b091b47a3ef8f5febe0",
+    "strength/adventure/machines_edition.py": "7db32ab6159f0e7c81084930f0190937d053713952ceb0eab386ef95a7af108d",
+    "strength/adventure/outlook.mjs": "c6feea6f617a92ce20ca9689d521d6e81b0bd2b98351a683a21904735b1805e2",
+    "strength/adventure/outlook_ridge.md": "685aa9f27e04bb25bb6a72d571dc8c3770f512fcccebf38116cbe46cc9cc874b",
+    "strength/adventure/outlook_ridge.mjs": "3981888869ef0dab811e1980d60ac884ba602e42ab4a431b9e6ecbc80537dc55",
+    "strength/adventure/outlook_ridge_edition.py": "2971d04c42daa3d74c1f2eea274aeb34fe67818746642f49a47dfdab4ec83941",
+    "strength/adventure/outlook_ridge_policy.mjs": "307097178507e14a02f2bffe185c2b54c9221d22e8fc5a85b24f838188c9e4f0",
+    "strength/adventure/outlook_ridge_rules.py": "0dd2804e1dc860efbd12bf6ab99065fd0773f4fe1a49a33c68df29288780a4c2",
+    "strength/adventure/outlook_ridge_sources.json": "9c1e01478796ca782b4cb88cf54ca0af28b9933d02dde875296b88226cfe3a93",
+    "strength/adventure/parley.md": "220bdba28db6d5efd458a23b117fb55c912fcafe4443c9035e9b95ce4562b505",
+    "strength/adventure/parley.mjs": "bbf141f80b8d31b8497dfb66c317657d92c501fcabd5d26d228797b3f7b7a9bc",
+    "strength/adventure/parley_edition.py": "93c0b1f7d210908b3ebaeae9fbe7f3abd3d6b9f5a4bdcaa11251429fb63044b8",
+    "strength/adventure/parley_policy.mjs": "d2b5e4a2b30da4d80c18f87176e66403881c09c6c9363d6253707b3b17648b82",
+    "strength/adventure/parley_rules.py": "564cafc24ea5eafacf865ea312fe09ae45087b4d446eb2447bf6f203b54dcaa2",
+    "strength/adventure/plague_cavern.md": "5f1811cb03e7c4b529168498e168b28c8118483a9bacc85811ccc977dfbb643b",
+    "strength/adventure/plague_cavern.mjs": "d0902544bdc77b0c6579d4bb1f70352c51f2d1799fb863ff84ded57cb4a9d64f",
+    "strength/adventure/plague_cavern_edition.py": "64eac7325ca58cb82e0560a209793e363cd0bf21d85e53f91d31aad69c32338e",
+    "strength/adventure/plague_cavern_policy.mjs": "5a79d7d2054c78941bb04d63513238d51697b1a8cda8a91c2745fba14cd1e809",
+    "strength/adventure/plague_cavern_rules.py": "8e44692f28bdfcf77a9fa7f9308cb4706f443eea9fc0f65dcfdbb01e6ce5b5b1",
+    "strength/adventure/plague_cavern_sources.json": "37c16a5258d3ef9b0971979f47adc43b2848cc472c3b694813da0e596f867b93",
+    "strength/adventure/ritual_edition.py": "de219bce32942a4d7519039440c824b69cb76f742651ea21803f9ad14ad6bf9f",
+    "strength/adventure/workshop_exit.md": "1bcbb83a74fc72ccac407e2c5aa20debf2259fe4b531c9a99fdfc35ded987baf",
+    "strength/adventure/workshop_exit.mjs": "c920bde1c1dd88aaec5fdc83905006294bceb685e6f5c628d52451324dbdf1d8",
+    "strength/adventure/workshop_exit_edition.py": "a5cc58b0bcb2ed3d1dabe7c56524ffc3717da2269987b8f19b4502bfba280776",
+    "strength/adventure/workshop_exit_policy.mjs": "759d0204de498fc789df350a4fd8d2729e3b49890a94b9689528df2086dfd818",
+    "strength/adventure/workshop_exit_rules.py": "93bad9e6e00bd393b738a966429093903ff92b84e59fee429fd5b7ee37bdc7fa",
+    "tests/adventure_allies_fleet.mjs": "0ea6e281c1c8de677319332f88c35737e56c2197161419113e3ae31fc409cdda",
+    "tests/adventure_avernus.mjs": "f04a3126e9895f825668f554940697139283197183a93304259e0d37583078c0",
+    "tests/adventure_breach.mjs": "b55243392ff080b59e1431e7bb31bf71bb696cc5b5ca1bda94610d66c3f1bfa7",
+    "tests/adventure_evacuation_column.mjs": "4ab2a98409fed1d17e94b759e7d983db5fd0e07dbeabd26b1bed9ca3d6abc30f",
+    "tests/adventure_icecrown_finish.mjs": "e603d748ca0a7a5ab59c1b2e8c781189c5308a806ef72604a9202dfd4163a013",
+    "tests/adventure_life_consumers.mjs": "bfb076354590ef8afc19c26411a0fb032b1002aaac591ba3f869f708ffab187e",
+    "tests/adventure_outlook_ridge.mjs": "b0608b1f391fa0290177026db1e2bf7e522375fbfebfff24be5fdfe234374736",
+    "tests/adventure_parley.mjs": "ef27dcf0d5568408ff32daa2e86509737a08cb357c7f4d1b3c463305cdc217a0",
+    "tests/adventure_plague_cavern.mjs": "ca7f68ac05909dd67d419f51adf7ab4afdb081d0fe80841fcfd6991652577681",
+    "tests/adventure_workshop_exit.mjs": "f5a555959c119f097767568b46b766f98cd999501c34f3069f794fbc148b7e03",
+    "tests/test_adventure_allies_fleet.py": "9964ecfdf674ce3afa1821fe3d2e150995dc2c04c42b85050e752a83e21b1fbe",
+    "tests/test_adventure_avernus.py": "5b83d1ddcd5c4b68409491cce229982ed1eb6e7ce89e87093afe92d4687167d7",
+    "tests/test_adventure_breach.py": "a0c23ec734eea3c2e2dfa4ccc1e75a47e8d750d525ca7ec4a3a8a6dcf5dfb6da",
+    "tests/test_adventure_evacuation_column.py": "666af73c2881244e32407ebb6efeca93745095a7f4c68ae881d8a9a26dfc07aa",
+    "tests/test_adventure_icecrown_finish.py": "9d55627febd9becd4f92a66e7b8ea640f35826b149773e304b54f836eaa4abbc",
+    "tests/test_adventure_life_consumers.py": "ae113ca4726b68d8993e12ef984f16c7b0c3cb0742cb8ef12c47ceb518588663",
+    "tests/test_adventure_outlook_ridge.py": "ef8dec843f465457b48f8b62849a5b38dec79987ebffcf75625f8e69dfa54000",
+    "tests/test_adventure_parley.py": "218f56d00e8c29078195fca88643a8eb6a04455b79219c093d84abf78a2a9454",
+    "tests/test_adventure_plague_cavern.py": "239a13ac0a1dc4dc4e9df5e90dd4537e169131489a9c82795e296705a254711a",
+    "tests/test_adventure_workshop_exit.py": "992b8b72d1fbab217cd5af6fb31ce1b32edd9264659be6a85fdd459968ae85ab"
+  },
+  "tests": [
+    {
+      "test": "tests/test_adventure_plague_cavern.py",
+      "testSha256": "239a13ac0a1dc4dc4e9df5e90dd4537e169131489a9c82795e296705a254711a",
+      "python": 1,
+      "nodeTapPassCounts": [
+        4
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_allies_fleet.py",
+      "testSha256": "9964ecfdf674ce3afa1821fe3d2e150995dc2c04c42b85050e752a83e21b1fbe",
+      "python": 1,
+      "nodeTapPassCounts": [
+        18,
+        18,
+        9
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_breach.py",
+      "testSha256": "a0c23ec734eea3c2e2dfa4ccc1e75a47e8d750d525ca7ec4a3a8a6dcf5dfb6da",
+      "python": 2,
+      "nodeTapPassCounts": [
+        13
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_icecrown_finish.py",
+      "testSha256": "9d55627febd9becd4f92a66e7b8ea640f35826b149773e304b54f836eaa4abbc",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_parley.py",
+      "testSha256": "218f56d00e8c29078195fca88643a8eb6a04455b79219c093d84abf78a2a9454",
+      "python": 1,
+      "nodeTapPassCounts": [
+        11
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_evacuation_column.py",
+      "testSha256": "666af73c2881244e32407ebb6efeca93745095a7f4c68ae881d8a9a26dfc07aa",
+      "python": 1,
+      "nodeTapPassCounts": [
+        9
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_workshop_exit.py",
+      "testSha256": "992b8b72d1fbab217cd5af6fb31ce1b32edd9264659be6a85fdd459968ae85ab",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_avernus.py",
+      "testSha256": "5b83d1ddcd5c4b68409491cce229982ed1eb6e7ce89e87093afe92d4687167d7",
+      "python": 2,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_outlook_ridge.py",
+      "testSha256": "ef8dec843f465457b48f8b62849a5b38dec79987ebffcf75625f8e69dfa54000",
+      "python": 1,
+      "nodeTapPassCounts": [
+        11,
+        6
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_life_consumers.py",
+      "testSha256": "ae113ca4726b68d8993e12ef984f16c7b0c3cb0742cb8ef12c47ceb518588663",
+      "python": 2,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_combat_horizon.py",
+      "testSha256": "a062c2b419b4753ccc1615d0d69aa56a46ad44391b13285c5aa2267e6f04933d",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_machines.py",
+      "testSha256": "365a8a8b2863c528252853534baa2a758ddf42df16dde412bff65d710ce460f8",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_ritual.py",
+      "testSha256": "167bf901499fdbefeb51332e1069b9e82218c02c058223d75c502de8e73b9c89",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_raid.py",
+      "testSha256": "94e39776f00cb1edb001ce5737732e950c016723782115805c33563124d3e05d",
+      "python": 1,
+      "nodeTapPassCounts": [],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_outlook.py",
+      "testSha256": "4fc344f3082b6d7f94eebf8484ec8240a6a25b910d5e29e7b7b2f88b2f501903",
+      "python": 1,
+      "nodeTapPassCounts": [
+        11
+      ],
+      "exit": 0
+    },
+    {
+      "test": "tests/test_adventure_evacuation_t5.py",
+      "testSha256": "bb7c042a9031d3b05e489055af9eda79949772f09e23f5f1e3b274b4f8a1c5a9",
+      "python": 1,
+      "nodeTapPassCounts": [
+        18
+      ],
+      "exit": 0
+    }
+  ],
+  "command": "python -B -m unittest discover -s tests -p <test filename> -v",
+  "runEnvironment": "Linux; single physical core per process, V8 and library pools limited to one; separate cold runs, read-only public snapshot and fresh writable scratch.",
+  "interpretation": "Nested Node counts are reported only where a TAP summary was printed. Repeated parent tests are not new measurements.",
+  "resolved": [
+    "旧规范指纹使战斗版拒绝构建。核对变动并固定当前文本，另加技能测试。",
+    "3C 手写的法术书标记不符合接口，改用本人的持书与抄录服务。",
+    "4A 按事件顺序复查同一整数秒内的两次行动。法师不以敌方精确生命值和后台反应标记安排法术。"
+  ]
+}

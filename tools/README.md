@@ -28,6 +28,7 @@
 - `rebuild_official_review_checklist.py` 在当前发布中读取正式验收的项目。使用 `--discover` 检查来源新增项，复核正式版、兼容旧版、UA 与同名异书之后再纳入。
 - `ranking_scale.py` 分辨已知综合表格式，核对综合档位、临界标记、分数、百分位、阶段及版本。现行格式为 `score-percentile-v3`。旧数值表与旧字母表保留原语义。
 - `audit_design_scores.py` 独立核对五个设计项目及其理由。跨作品比较可加 `--require-single-rubric`。私人意图或旧稿不进入公开总榜。
+- `audit_icecrown.py --out /tmp/icecrown-audit.json` 在独立临时快照中复核 [4A/F2限定片段](../strength/adventure/icecrown.md)的来源、原场景、永久边界与独立状态对照。需固定资源子模块和 Node；不生成正式评分，也不认证完整遭遇。
 - `update_readme_toc.py` 维护活动文稿目录。正式文件的目录在渲染过程中同步生成，改动后重新验证其指纹。
 
 [计算入口和定制](../strength/README.md) · [DPR 模型](../dpr/README.md) · [资料更新规则](../.codex/skills/update-dnd-resources/SKILL.md)。一次性重写脚本不属于可发布的维护工具。

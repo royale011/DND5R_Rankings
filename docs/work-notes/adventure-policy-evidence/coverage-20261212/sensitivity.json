@@ -1,0 +1,188 @@
+{
+  "levels": [
+    {
+      "counts": {
+        "certainAt12": 0,
+        "certainAt14": 0,
+        "certainAt16": 0,
+        "certainAt18": 0,
+        "certainAt20": 0
+      },
+      "level": 3,
+      "proficiency": 2,
+      "profile": "b1cb94d7858e199b3f227b7a761be936282b7dfdac79680e338c99eaf773b225",
+      "seats": 575,
+      "skillModifier": 7,
+      "table": "d21038596b52d22917787dd367ce891b829b43da5d5f55ad71e48e08c1bf35e1",
+      "wizard": [
+        {
+          "arcana": "7/10",
+          "dc": 12,
+          "investigation": "4/5"
+        },
+        {
+          "arcana": "3/5",
+          "dc": 14,
+          "investigation": "7/10"
+        },
+        {
+          "arcana": "1/2",
+          "dc": 16,
+          "investigation": "3/5"
+        },
+        {
+          "arcana": "2/5",
+          "dc": 18,
+          "investigation": "1/2"
+        },
+        {
+          "arcana": "3/10",
+          "dc": 20,
+          "investigation": "2/5"
+        }
+      ]
+    },
+    {
+      "counts": {
+        "allObserved": 27,
+        "allObservedButNotCertain": 0,
+        "always": 27,
+        "certainAt12": 30,
+        "certainAt14": 27,
+        "certainAt16": 27,
+        "certainAt18": 27,
+        "certainAt20": 1,
+        "floorMatters": 27
+      },
+      "level": 7,
+      "proficiency": 3,
+      "profile": "345bce6c139e4bb62fe7a7cfc40d6514097c14daeb616fa3a5b724837707f13d",
+      "seats": 571,
+      "skillModifier": 10,
+      "table": "2b8b5e1d2daf3743938386398d113af988948f09b71c26064e433506bf0ec222",
+      "wizard": [
+        {
+          "arcana": "4/5",
+          "dc": 12,
+          "investigation": "19/20"
+        },
+        {
+          "arcana": "7/10",
+          "dc": 14,
+          "investigation": "17/20"
+        },
+        {
+          "arcana": "3/5",
+          "dc": 16,
+          "investigation": "3/4"
+        },
+        {
+          "arcana": "1/2",
+          "dc": 18,
+          "investigation": "13/20"
+        },
+        {
+          "arcana": "2/5",
+          "dc": 20,
+          "investigation": "11/20"
+        }
+      ]
+    },
+    {
+      "counts": {
+        "allObserved": 111,
+        "allObservedButNotCertain": 0,
+        "always": 111,
+        "certainAt12": 111,
+        "certainAt14": 111,
+        "certainAt16": 27,
+        "certainAt18": 27,
+        "certainAt20": 27,
+        "floorMatters": 26,
+        "modifierSufficient": 85
+      },
+      "level": 11,
+      "proficiency": 4,
+      "profile": "49b0af19894e98323b5bb37a70d46ed2957272f0c8d9852f01447496bda98c2f",
+      "seats": 553,
+      "skillModifier": 13,
+      "table": "7cc12b5296dda5903ab2cf9feea46a9fe13b8b533c521062a3ad83303186a0af",
+      "wizard": [
+        {
+          "arcana": "9/10",
+          "dc": 12,
+          "investigation": "1"
+        },
+        {
+          "arcana": "4/5",
+          "dc": 14,
+          "investigation": "1"
+        },
+        {
+          "arcana": "7/10",
+          "dc": 16,
+          "investigation": "9/10"
+        },
+        {
+          "arcana": "3/5",
+          "dc": 18,
+          "investigation": "4/5"
+        },
+        {
+          "arcana": "1/2",
+          "dc": 20,
+          "investigation": "7/10"
+        }
+      ]
+    },
+    {
+      "counts": {
+        "allObserved": 114,
+        "allObservedButNotCertain": 0,
+        "always": 114,
+        "certainAt12": 182,
+        "certainAt14": 114,
+        "certainAt16": 114,
+        "certainAt18": 114,
+        "certainAt20": 28,
+        "floorMatters": 1,
+        "modifierSufficient": 113
+      },
+      "level": 17,
+      "proficiency": 6,
+      "profile": "4ac2dac02fbd12037730aa2b2a05aa638f66fa14fa0f6e12a55d23a9ffb97609",
+      "seats": 553,
+      "skillModifier": 17,
+      "table": "b7ba37dffcbf6728330004680d913dc828c8163be405378c0846c9282a348e52",
+      "wizard": [
+        {
+          "arcana": "1",
+          "dc": 12,
+          "investigation": "1"
+        },
+        {
+          "arcana": "9/10",
+          "dc": 14,
+          "investigation": "1"
+        },
+        {
+          "arcana": "4/5",
+          "dc": 16,
+          "investigation": "1"
+        },
+        {
+          "arcana": "7/10",
+          "dc": 18,
+          "investigation": "1"
+        },
+        {
+          "arcana": "3/5",
+          "dc": 20,
+          "investigation": "9/10"
+        }
+      ]
+    }
+  ],
+  "program": "2e5710c2e328f00fc5d429e7d99a941bf7bb807d5b382d4244418a5597c0c28f",
+  "rankingEligible": false
+}

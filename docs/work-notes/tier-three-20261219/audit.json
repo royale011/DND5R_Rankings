@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "colossus": "control",
+    "pyarados": "candidate"
+  },
+  "eligibleForRating": false,
+  "files": {
+    "directions": [
+      24,
+      "07ad82999aecfc99f62866c02fabb2ab97adfb852be441ab0638acadb93a2afe"
+    ],
+    "engine": [
+      10,
+      "1ed140f71c69b73f75e331fad0e1627b0fa01c80789cff411a69ebc72af435c5"
+    ],
+    "history": [
+      14,
+      "84bf00d554fd60bf594e0aabd1660172b0b423a5f62820c0492c0f47fa2f87cf"
+    ],
+    "opposite": [
+      6602,
+      "bbc63d14872c3a90a63fb0bf3d45b95dd23de41e8e76ac28770503b95368d641"
+    ],
+    "party": [
+      1096,
+      "834e31f82dab109d4790bbaa733143af23049bc3578615acca8571722f1e97b0"
+    ],
+    "road": [
+      4,
+      "9fc4f8f3586fd9acb53004329dbf4d54157468e63e3872c98b356917d103528f"
+    ],
+    "shots": [
+      12,
+      "2e5fb49c544d669b2edf0e395af958af04fba62dccd0fe26e6859e3567e38180"
+    ],
+    "station": [
+      8,
+      "fe87ce1431ab789ddbede18cf8436c272163f9dcb42d0ad006c3dd0c93a21f6a"
+    ],
+    "travel": [
+      60,
+      "37cacdb2dd6196002c6d19414cc3121c2bef157c66bf5d744f7d56c6f25a920f"
+    ]
+  },
+  "level": 13,
+  "scripts": {
+    "burden_sheets.py": "cd79b9fd5c38a9055f5e027479acbc6f25c4f05a1e8700d8bd39c13daf666c95",
+    "current_bank.py": "7e262c607ac1a2f9a01b0b2fb09b226545d499baea8096817d5eb87efcb398b8",
+    "field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "inquiry_cards.py": "df38ed7954bb7cab0140600b6b54fb2c1b43554c2f52099a8519196d9ede370c",
+    "landro.py": "b07a747b2b01dd090da0e3546a2651bd815982dcf10c38b86787c6ec036f0c0a",
+    "margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "pyarados.py": "b82798d744ac970fbb6c1ecd85a7814e901704f7ae50637ca6ef9e0bc3742e9a",
+    "social_actions.py": "b47bc4e2ace7a51504cf3de1f8bfc7d07bb8f4cb5af7bbe36b66ee676b6702fb",
+    "tier_three_cards.py": "5bdc11068d4a3ce9592ceb8309501c107337d127f3cefd55d3e79317985ed436",
+    "tier_three_report.py": "dcacc238aba6c260d70e90f4f8417806dc6d7ef37b22690ec54d5beb4984ac1b"
+  },
+  "source": "2fe6b675d54fddbcdfe50b36ddd1b0d3bf29bb8a73c1a72cb40c76c7644fdaea"
+}

@@ -1,0 +1,686 @@
+{
+  "cells": 5056,
+  "edition": "fa71c90df3bf32198e65cc4de3e24f5e7ae0c8a8a1ade2610ac32882b0d558f0",
+  "levels": [
+    1,
+    7,
+    11,
+    17
+  ],
+  "plan": "ec3ec9867ba9ac3c3ddd58c94ac66ad8744b812a067db07837d659ad6a19a419",
+  "population": [
+    [
+      "independent",
+      "Wizard"
+    ],
+    [
+      "independent",
+      "Cleric"
+    ],
+    [
+      "independent",
+      "Warlock"
+    ],
+    [
+      "independent",
+      "Rogue"
+    ],
+    [
+      "joint",
+      "Wizard"
+    ]
+  ],
+  "program": "b66ba334128992ab0ca5dc968eb6311cab8f8792b3e286aae10ba9b740ae7785",
+  "rankingEligible": false,
+  "roles": "Independent or continuous four-member party; joint subject is the focal seat",
+  "runner": "controlled_coverage",
+  "seeds": [
+    170341,
+    170342,
+    170343,
+    170344,
+    170345,
+    170346,
+    170347,
+    170348,
+    170349,
+    170350,
+    170351,
+    170352
+  ],
+  "table": "f5c824442d9a04cf12623a3d59d977e1a7531d4a52b9a9ac7bcf409603bf5bb3",
+  "traceSeries": "cc65086af49045e638d798c42ac9a0b6e5c8ac8a28534906202ee36c889115e1",
+  "diagnosticOnly": {
+    "all": {
+      "trials": 60672,
+      "delivered": 9902,
+      "not_delivered": 16018,
+      "incomplete": 34752,
+      "partial_yes": 5665,
+      "partial_no": 25691,
+      "measurement": 960,
+      "unobserved": 2436,
+      "payments": 12587
+    },
+    "independent-ordinary": {
+      "trials": 26112,
+      "delivered": 4334,
+      "not_delivered": 6802,
+      "incomplete": 14976,
+      "partial_yes": 2271,
+      "partial_no": 11361,
+      "measurement": 384,
+      "unobserved": 960,
+      "payments": 4496
+    },
+    "0.0": {
+      "trials": 1728,
+      "delivered": 1218,
+      "not_delivered": 510,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 848
+    },
+    "independent-expedition": {
+      "trials": 26112,
+      "delivered": 4334,
+      "not_delivered": 6802,
+      "incomplete": 14976,
+      "partial_yes": 2873,
+      "partial_no": 10783,
+      "measurement": 384,
+      "unobserved": 936,
+      "payments": 4664
+    },
+    "joint-ordinary": {
+      "trials": 4224,
+      "delivered": 617,
+      "not_delivered": 1207,
+      "incomplete": 2400,
+      "partial_yes": 225,
+      "partial_no": 1809,
+      "measurement": 96,
+      "unobserved": 270,
+      "payments": 1690
+    },
+    "joint-expedition": {
+      "trials": 4224,
+      "delivered": 617,
+      "not_delivered": 1207,
+      "incomplete": 2400,
+      "partial_yes": 296,
+      "partial_no": 1738,
+      "measurement": 96,
+      "unobserved": 270,
+      "payments": 1737
+    },
+    "0.1": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 732,
+      "partial_no": 996,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "0.2": {
+      "trials": 1728,
+      "delivered": 1084,
+      "not_delivered": 644,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "0.3": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 68,
+      "partial_no": 124,
+      "measurement": 0,
+      "unobserved": 768,
+      "payments": 192
+    },
+    "1.0": {
+      "trials": 1728,
+      "delivered": 936,
+      "not_delivered": 792,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 768
+    },
+    "1.1": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 656,
+      "partial_no": 304,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 192
+    },
+    "1.2": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 48,
+      "partial_no": 420,
+      "measurement": 0,
+      "unobserved": 492,
+      "payments": 48
+    },
+    "1.3": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 960,
+      "unobserved": 0,
+      "payments": 1872
+    },
+    "10.0": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 528,
+      "partial_no": 1200,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "10.1": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 136,
+      "partial_no": 1592,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 48
+    },
+    "10.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 395,
+      "partial_no": 1333,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 251
+    },
+    "10.3": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 93,
+      "partial_no": 867,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 72
+    },
+    "2.0": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 248,
+      "partial_no": 1480,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 528
+    },
+    "2.1": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 64,
+      "partial_no": 1664,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 528
+    },
+    "2.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 164,
+      "partial_no": 1564,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 922
+    },
+    "2.3": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 72,
+      "partial_no": 1656,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 1392
+    },
+    "3.0": {
+      "trials": 1728,
+      "delivered": 140,
+      "not_delivered": 1588,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 662
+    },
+    "3.1": {
+      "trials": 960,
+      "delivered": 364,
+      "not_delivered": 596,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 386
+    },
+    "3.2": {
+      "trials": 960,
+      "delivered": 300,
+      "not_delivered": 660,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 406
+    },
+    "3.3": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 134,
+      "partial_no": 826,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 334
+    },
+    "4.0": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 1300,
+      "partial_no": 428,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 192
+    },
+    "4.1": {
+      "trials": 1728,
+      "delivered": 242,
+      "not_delivered": 1486,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 470
+    },
+    "4.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 48,
+      "partial_no": 1680,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 192
+    },
+    "4.3": {
+      "trials": 960,
+      "delivered": 474,
+      "not_delivered": 486,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 298
+    },
+    "5.0": {
+      "trials": 1728,
+      "delivered": 456,
+      "not_delivered": 1272,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 264
+    },
+    "5.1": {
+      "trials": 960,
+      "delivered": 240,
+      "not_delivered": 720,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 240
+    },
+    "5.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 120,
+      "partial_no": 1608,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 120
+    },
+    "5.3": {
+      "trials": 1728,
+      "delivered": 454,
+      "not_delivered": 1274,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 930
+    },
+    "6.0": {
+      "trials": 960,
+      "delivered": 638,
+      "not_delivered": 322,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "6.1": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 24,
+      "partial_no": 240,
+      "measurement": 0,
+      "unobserved": 696,
+      "payments": 24
+    },
+    "6.2": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 24,
+      "partial_no": 456,
+      "measurement": 0,
+      "unobserved": 480,
+      "payments": 24
+    },
+    "6.3": {
+      "trials": 960,
+      "delivered": 112,
+      "not_delivered": 848,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "7.0": {
+      "trials": 1728,
+      "delivered": 618,
+      "not_delivered": 1110,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "7.1": {
+      "trials": 960,
+      "delivered": 84,
+      "not_delivered": 876,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "7.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 494,
+      "partial_no": 1234,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 96
+    },
+    "7.3": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 59,
+      "partial_no": 1669,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "8.0": {
+      "trials": 1728,
+      "delivered": 1422,
+      "not_delivered": 306,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 120
+    },
+    "8.1": {
+      "trials": 1728,
+      "delivered": 96,
+      "not_delivered": 1632,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 120
+    },
+    "8.2": {
+      "trials": 1728,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 1728,
+      "partial_yes": 150,
+      "partial_no": 1578,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "8.3": {
+      "trials": 960,
+      "delivered": 516,
+      "not_delivered": 444,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "9.0": {
+      "trials": 960,
+      "delivered": 508,
+      "not_delivered": 452,
+      "incomplete": 0,
+      "partial_yes": 0,
+      "partial_no": 0,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "9.1": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 12,
+      "partial_no": 948,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    },
+    "9.2": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 60,
+      "partial_no": 900,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 48
+    },
+    "9.3": {
+      "trials": 960,
+      "delivered": 0,
+      "not_delivered": 0,
+      "incomplete": 960,
+      "partial_yes": 36,
+      "partial_no": 924,
+      "measurement": 0,
+      "unobserved": 0,
+      "payments": 0
+    }
+  },
+  "tableFile": "controlled-cells-20261212.csv",
+  "earlierRun": {
+    "cells": 4800,
+    "edition": "e19c5c609324244366cee13ac12222bc21f79188e0ecc32c4c6bc40d86ea60b6",
+    "levels": [
+      1,
+      7,
+      11,
+      17
+    ],
+    "plan": "57e582f98287fdbfdc12ffd3cd53ef8f713e150a9e5f919f25cd561b047ea8db",
+    "population": [
+      [
+        "independent",
+        "Wizard"
+      ],
+      [
+        "independent",
+        "Cleric"
+      ],
+      [
+        "independent",
+        "Warlock"
+      ],
+      [
+        "independent",
+        "Rogue"
+      ],
+      [
+        "joint",
+        "Wizard"
+      ]
+    ],
+    "program": "b66ba334128992ab0ca5dc968eb6311cab8f8792b3e286aae10ba9b740ae7785",
+    "rankingEligible": false,
+    "roles": "Independent or continuous four-member party; joint subject is the focal seat",
+    "runner": "controlled_coverage",
+    "seeds": [
+      170341,
+      170342,
+      170343,
+      170344
+    ],
+    "table": "fd1f4631b02efd2769d5aab84d500cd74cc3e6ab211d0df9f361301a971e407c",
+    "traceSeries": "bf128636f2df029a3abadfed96d8bd3495a8d73962bd929d2111fbebec7aa4dd",
+    "indicators": {
+      "2.1": {
+        "trials": 576,
+        "delivered": 0,
+        "not_delivered": 0,
+        "incomplete": 576,
+        "partial_yes": 0,
+        "partial_no": 576,
+        "measurement": 0,
+        "unobserved": 0,
+        "payments": 176
+      },
+      "4.2": {
+        "trials": 320,
+        "delivered": 0,
+        "not_delivered": 0,
+        "incomplete": 320,
+        "partial_yes": 0,
+        "partial_no": 0,
+        "measurement": 0,
+        "unobserved": 320,
+        "payments": 0
+      },
+      "5.2": {
+        "trials": 320,
+        "delivered": 0,
+        "not_delivered": 0,
+        "incomplete": 320,
+        "partial_yes": 0,
+        "partial_no": 320,
+        "measurement": 0,
+        "unobserved": 0,
+        "payments": 0
+      },
+      "8.1": {
+        "trials": 320,
+        "delivered": 0,
+        "not_delivered": 320,
+        "incomplete": 0,
+        "partial_yes": 0,
+        "partial_no": 0,
+        "measurement": 0,
+        "unobserved": 0,
+        "payments": 0
+      }
+    }
+  }
+}

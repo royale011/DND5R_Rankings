@@ -1,0 +1,9 @@
+﻿mode,panel,order,n,delivered,unknown,refDelivered,refUnknown,low,high
+alternating,fresh,pair,64,2,40,2,40,-175/8,175/8
+alternating,fresh,same,64,22,32,2,40,-175/16,455/16
+alternating,replication,pair,128,1,85,1,85,-2975/128,2975/128
+alternating,replication,same,128,33,80,1,85,-1855/128,245/8
+square,fresh,pair,64,2,40,2,40,-175/8,175/8
+square,fresh,same,64,22,32,2,40,-175/16,455/16
+square,replication,pair,128,1,85,1,85,-2975/128,2975/128
+square,replication,same,128,33,80,1,85,-1855/128,245/8

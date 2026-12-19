@@ -1,0 +1,2351 @@
+{
+  "count": 1472,
+  "groups": {
+    "blind-sight": {
+      "alarm": 63,
+      "b13": 0,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 32,
+          "b13": 0,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B13-cover": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 31,
+          "b13": 0,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B13-cover": 31,
+            "None": 1
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 64,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B13-cover": 63,
+        "None": 1
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    },
+    "direct": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "direct-no-rest": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 0,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "exposed-approach": {
+      "alarm": 63,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 32,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B2": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 31,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B2": 31,
+            "None": 1
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 64,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B2": 63,
+        "None": 1
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    },
+    "exposed-door": {
+      "alarm": 63,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 32,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B6-door": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 31,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B6-door": 31,
+            "None": 1
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 64,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B6-door": 63,
+        "None": 1
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    },
+    "no-bars": {
+      "alarm": 0,
+      "b13": 50,
+      "b6": 50,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 26,
+          "b6": 26,
+          "caster": {
+            "None": 6,
+            "wizard": 26
+          },
+          "gap": 6,
+          "knock": 0,
+          "lower": "1729/1920",
+          "report": 0,
+          "rescued": {
+            "2": 5,
+            "3": 27
+          },
+          "runs": 32,
+          "shortRest": 26,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "371/384",
+          "vane": {
+            "None": 6,
+            "True": 26
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 24,
+          "b6": 24,
+          "caster": {
+            "None": 8,
+            "wizard": 24
+          },
+          "gap": 8,
+          "knock": 0,
+          "lower": "1687/1920",
+          "report": 0,
+          "rescued": {
+            "2": 5,
+            "3": 27
+          },
+          "runs": 32,
+          "shortRest": 24,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "371/384",
+          "vane": {
+            "None": 8,
+            "True": 24
+          }
+        }
+      ],
+      "caster": {
+        "None": 14,
+        "wizard": 50
+      },
+      "gap": 14,
+      "knock": 0,
+      "lower": "427/480",
+      "report": 0,
+      "rescued": {
+        "2": 10,
+        "3": 54
+      },
+      "runs": 64,
+      "shortRest": 50,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "371/384",
+      "vane": {
+        "None": 14,
+        "True": 50
+      }
+    },
+    "no-survey": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 32,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 31,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "precaution": {
+      "alarm": 21,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 12,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 20,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B2": 12,
+            "B5-lock": 20
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 9,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 22,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B2": 9,
+            "B5-lock": 22,
+            "None": 1
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 64,
+      "knock": 42,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B2": 21,
+        "B5-lock": 42,
+        "None": 1
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    },
+    "rain": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "round-four": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "633/640",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1273/1280",
+      "report": 0,
+      "rescued": {
+        "3": 64
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "1",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "round-two": {
+      "alarm": 0,
+      "b13": 40,
+      "b6": 40,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 17,
+          "b6": 17,
+          "caster": {
+            "None": 15,
+            "wizard": 17
+          },
+          "gap": 15,
+          "knock": 0,
+          "lower": "757/960",
+          "report": 0,
+          "rescued": {
+            "1": 1,
+            "2": 5,
+            "3": 26
+          },
+          "runs": 32,
+          "shortRest": 17,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1829/1920",
+          "vane": {
+            "None": 15,
+            "True": 17
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 23,
+          "b6": 23,
+          "caster": {
+            "None": 9,
+            "wizard": 23
+          },
+          "gap": 9,
+          "knock": 0,
+          "lower": "141/160",
+          "report": 0,
+          "rescued": {
+            "2": 3,
+            "3": 29
+          },
+          "runs": 32,
+          "shortRest": 23,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "627/640",
+          "vane": {
+            "None": 9,
+            "True": 23
+          }
+        }
+      ],
+      "caster": {
+        "None": 24,
+        "wizard": 40
+      },
+      "gap": 24,
+      "knock": 0,
+      "lower": "1603/1920",
+      "report": 0,
+      "rescued": {
+        "1": 1,
+        "2": 8,
+        "3": 55
+      },
+      "runs": 64,
+      "shortRest": 40,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "371/384",
+      "vane": {
+        "None": 24,
+        "True": 40
+      }
+    },
+    "scout-silent": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "scout-spell": {
+      "alarm": 22,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 12,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 20,
+          "lower": "13/20",
+          "report": 32,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B2": 12,
+            "B5-lock": 20
+          },
+          "swap": {
+            "Knock": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 10,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 21,
+          "lower": "247/384",
+          "report": 31,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B2": 10,
+            "B5-lock": 21,
+            "None": 1
+          },
+          "swap": {
+            "Knock": 31,
+            "None": 1
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 64,
+      "knock": 41,
+      "lower": "2483/3840",
+      "report": 63,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B2": 22,
+        "B5-lock": 41,
+        "None": 1
+      },
+      "swap": {
+        "Knock": 63,
+        "None": 1
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    },
+    "scout-tools": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 32,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "Knock": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 31,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "Knock": 31,
+            "None": 1
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 63,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "Knock": 63,
+        "None": 1
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "scout-tools-no-rest": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 32,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 31,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 63,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 0,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "spell-no-book": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 32,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 31,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 63,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "spell-no-rest": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 32,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 31,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 63,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 0,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "spell-silent": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 0,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 0,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "substitute": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "warlock": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "warlock": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "warlock": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "swap": {
+      "alarm": 0,
+      "b13": 63,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 32,
+          "b6": 32,
+          "caster": {
+            "wizard": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "1",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "Dimension Door": 32
+          },
+          "upper": "1",
+          "vane": {
+            "True": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 31,
+          "b6": 31,
+          "caster": {
+            "None": 1,
+            "wizard": 31
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "943/960",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "Dimension Door": 31,
+            "None": 1
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 1,
+            "True": 31
+          }
+        }
+      ],
+      "caster": {
+        "None": 1,
+        "wizard": 63
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "1903/1920",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "Dimension Door": 63,
+        "None": 1
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 1,
+        "True": 63
+      }
+    },
+    "swap-no-book": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 32,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 31,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "swap-no-rest": {
+      "alarm": 0,
+      "b13": 0,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 32,
+          "caster": {
+            "None": 32
+          },
+          "gap": 0,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "13/20",
+          "vane": {
+            "False": 32
+          }
+        },
+        {
+          "alarm": 0,
+          "b13": 0,
+          "b6": 31,
+          "caster": {
+            "None": 32
+          },
+          "gap": 1,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 0,
+          "stop": {
+            "None": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "157/240",
+          "vane": {
+            "False": 31,
+            "None": 1
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 1,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 0,
+      "stop": {
+        "None": 64
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "313/480",
+      "vane": {
+        "False": 63,
+        "None": 1
+      }
+    },
+    "visit-side-room": {
+      "alarm": 63,
+      "b13": 0,
+      "b6": 63,
+      "batches": [
+        {
+          "alarm": 32,
+          "b13": 0,
+          "b6": 32,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "13/20",
+          "report": 0,
+          "rescued": {
+            "3": 32
+          },
+          "runs": 32,
+          "shortRest": 32,
+          "stop": {
+            "B4": 32
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1",
+          "vane": {
+            "None": 32
+          }
+        },
+        {
+          "alarm": 31,
+          "b13": 0,
+          "b6": 31,
+          "caster": {
+            "None": 32
+          },
+          "gap": 32,
+          "knock": 0,
+          "lower": "247/384",
+          "report": 0,
+          "rescued": {
+            "2": 1,
+            "3": 31
+          },
+          "runs": 32,
+          "shortRest": 31,
+          "stop": {
+            "B4": 31,
+            "None": 1
+          },
+          "swap": {
+            "None": 32
+          },
+          "upper": "1907/1920",
+          "vane": {
+            "None": 32
+          }
+        }
+      ],
+      "caster": {
+        "None": 64
+      },
+      "gap": 64,
+      "knock": 0,
+      "lower": "2483/3840",
+      "report": 0,
+      "rescued": {
+        "2": 1,
+        "3": 63
+      },
+      "runs": 64,
+      "shortRest": 63,
+      "stop": {
+        "B4": 63,
+        "None": 1
+      },
+      "swap": {
+        "None": 64
+      },
+      "upper": "3827/3840",
+      "vane": {
+        "None": 64
+      }
+    }
+  },
+  "observations": "c3bec27f3d62e80d30d37590da6e3f180b52aeeb5a35090be63faf2c1611e0a5",
+  "plan": {
+    "conditions": {
+      "blind-sight": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "b13Cover": "three-quarters"
+        }
+      },
+      "direct": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {}
+      },
+      "direct-no-rest": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": false,
+          "scouting": "none"
+        },
+        "world": {}
+      },
+      "exposed-approach": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "entrance": "exposed"
+        }
+      },
+      "exposed-door": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "sideDoor": "exposed"
+        }
+      },
+      "no-bars": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "crowbars": false
+        }
+      },
+      "no-survey": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "survey": false
+        }
+      },
+      "precaution": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "field": {
+            "opening": "locks"
+          },
+          "tools": false
+        }
+      },
+      "rain": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "prepareWater": true
+        }
+      },
+      "round-four": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "collapseRound": 4
+        }
+      },
+      "round-two": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "collapseRound": 2
+        }
+      },
+      "scout-silent": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "silent"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          }
+        }
+      },
+      "scout-spell": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "report"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          },
+          "tools": false
+        }
+      },
+      "scout-tools": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "report"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          }
+        }
+      },
+      "scout-tools-no-rest": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": false,
+          "scouting": "report"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          }
+        }
+      },
+      "spell-no-book": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "report"
+        },
+        "world": {
+          "field": {
+            "book": "lodging",
+            "study": "report"
+          },
+          "tools": false
+        }
+      },
+      "spell-no-rest": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": false,
+          "scouting": "report"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          },
+          "tools": false
+        }
+      },
+      "spell-silent": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "silent"
+        },
+        "world": {
+          "field": {
+            "study": "report"
+          },
+          "tools": false
+        }
+      },
+      "substitute": {
+        "itinerary": {
+          "caster": "available",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "field": {
+            "book": "lodging",
+            "opening": "locks",
+            "study": "survey"
+          }
+        }
+      },
+      "swap": {
+        "itinerary": {
+          "caster": "wizard",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "field": {
+            "opening": "locks",
+            "study": "survey"
+          }
+        }
+      },
+      "swap-no-book": {
+        "itinerary": {
+          "caster": "wizard",
+          "explore": false,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "field": {
+            "book": "lodging",
+            "opening": "locks",
+            "study": "survey"
+          }
+        }
+      },
+      "swap-no-rest": {
+        "itinerary": {
+          "caster": "wizard",
+          "explore": false,
+          "rest": false,
+          "scouting": "none"
+        },
+        "world": {
+          "field": {
+            "opening": "locks",
+            "study": "survey"
+          }
+        }
+      },
+      "visit-side-room": {
+        "itinerary": {
+          "caster": "available",
+          "explore": true,
+          "rest": true,
+          "scouting": "none"
+        },
+        "world": {
+          "survey": false
+        }
+      }
+    },
+    "edition": "dbb74fe76875e1f4143fa55a3562b22d5df0cd5fb2d6287687a905c53efb031c",
+    "first": [
+      520181,
+      563381
+    ],
+    "native": "0adfa6a8842c57775e40581d10cc609f1f7dc070d8e3b2268cccd1024a39bd17",
+    "program": {
+      "cove_trials.mjs": "9af5a5a1af388b9be3ce838c7e49b24af1a426190025c586a5205cf7593a2f43",
+      "cove_trials.py": "bd1c0ff91d1fa4664d7193745b3c1b582276966c361bbae95de3ac6814802cee"
+    },
+    "rankEligible": false,
+    "scope": "one fixed party, conditional observations only",
+    "size": 32
+  }
+}

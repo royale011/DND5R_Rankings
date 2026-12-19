@@ -1,0 +1,13 @@
+﻿grid,activation,subset,openings,compared,party,replacement,difference
+alternating,arrival,both,64,50,49,49,0
+alternating,arrival,outsideReach,64,36,35,35,0
+alternating,room,both,64,50,50,50,0
+alternating,room,outsideReach,64,36,36,36,0
+alternating,threshold,both,64,50,44,25,19
+alternating,threshold,outsideReach,64,36,30,16,14
+square,arrival,both,64,50,48,49,-1
+square,arrival,outsideReach,64,36,34,35,-1
+square,room,both,64,50,50,50,0
+square,room,outsideReach,64,36,36,36,0
+square,threshold,both,64,50,42,25,17
+square,threshold,outsideReach,64,36,28,16,12

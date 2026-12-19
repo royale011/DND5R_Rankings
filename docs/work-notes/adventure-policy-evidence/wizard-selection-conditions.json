@@ -1,0 +1,83 @@
+{
+  "schema": "wizard-selection-conditional-comparisons-v1",
+  "intended_use": "candidate development and sensitivity analysis",
+  "confirmation_environments": "not evaluated; require separate environments not used in development",
+  "weights": null,
+  "formal_score": null,
+  "supply": {
+    "scope": "Author-chosen sensitivity response to reliable known access; no shop/supply probability.",
+    "candidates": [
+      "Alarm|XPHB",
+      "Identify|XPHB",
+      "Fly|XPHB",
+      "Hypnotic Pattern|XPHB"
+    ],
+    "without_supply_evidence": [
+      "Alarm|XPHB",
+      "Identify|XPHB"
+    ],
+    "with_received_source_condition": [
+      "Fly|XPHB",
+      "Hypnotic Pattern|XPHB"
+    ],
+    "text_already_added_to_book": false,
+    "explanation": "The source condition can change priority, but has not itself supplied or copied either low-level spell.",
+    "probability": null,
+    "after_asserted_successful_copy": {
+      "next_free_choices": [
+        "Identify|XPHB",
+        "Fly|XPHB"
+      ],
+      "ordinary_history_positions_still_paid": 12,
+      "remaining_declared_gp": 250,
+      "copy_seconds": 7200,
+      "execution_bound": false
+    }
+  },
+  "information_book_and_window": {
+    "information_kind": "reported-claim, not certified world truth",
+    "unowned_after_info_rejection": "preparation cannot acquire an absent book spell",
+    "rejected_record_atomic": true,
+    "book_unchanged": true,
+    "prepared_immediately_after_copy": false,
+    "prepared_after_declared_window": true,
+    "elapsed_copy_plus_rest_seconds": 25200,
+    "declared_gp_spent": 150,
+    "execution_bound": false,
+    "native_receipt": null,
+    "route_demonstrated": "ordinary preparation via Memorize Spell, not the only or fastest countermeasure route",
+    "ritual_alternative": {
+      "ritual_tag": true,
+      "base_time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "additional_ritual_seconds": 600,
+      "conditions": "after actual book acquisition: readable book, components and sufficient time; Ritual Adept may avoid ordinary preparation",
+      "execution_bound": false,
+      "effect_executed": false
+    }
+  },
+  "independent_grant_overlap": {
+    "actual_grant": "Abjurer10 Spell Breaker",
+    "already_prepared_independently": [
+      "Counterspell|XPHB",
+      "Dispel Magic|XPHB"
+    ],
+    "not_yet_in_book": true,
+    "neutral_priority": [
+      "Counterspell|XPHB",
+      "Globe of Invulnerability|XPHB"
+    ],
+    "explicitly_defer_redundant_source": [
+      "Globe of Invulnerability|XPHB",
+      "Mass Suggestion|XPHB"
+    ],
+    "previously_paid_Dispel_Magic_still_in_history": true,
+    "ordinary_positions_still_paid": 24,
+    "not_a_new_free_origin_or_feat": true,
+    "weight": null
+  }
+}

@@ -1,0 +1,1560 @@
+{
+  "5etools-src/data/class/class-bard.json#/class/1": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/class/1",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "7d0b2de1b92f928da71afe3e37dd2d73d74833456e22a6d61cdad872e93e5279"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/29": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/29",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "788e373c6b443ddb4dceb04a7b9ec3068e5058a3f07fbef8fea738d9162f9955"
+  },
+  "5etools-src/data/class/class-cleric.json#/class/1": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/class/1",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "1023dad3ad23df3a10ec286dc90ca5028fc007d540a30ce0a0847e53e9c0a75a"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/26": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/26",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "0eef7e729201ec88281e2642fd0442b5c0af7c5e2e12e481234401eacdd77ad5"
+  },
+  "5etools-src/data/class/class-druid.json#/class/1": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/class/1",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "3de31214dd3e36da111bbd0d13e4d8863c6b5e9a2023d579e165ae9387c6f060"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/22": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/22",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "c0ba8b9af106fb51b136a35157c241d52c932d42d587a7b0ffe715b3fb3f03ea"
+  },
+  "5etools-src/data/class/class-paladin.json#/class/1": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/class/1",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "d752335f280c63d801d87e3e27dfb960639072acdb22295dfede249beecf6f65"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/25": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/25",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "77a36cc1c9b1e9729e3069eb96b05f0bb8ff48b4a3e85cde0c847f965b4abaa8"
+  },
+  "5etools-src/data/class/class-ranger.json#/class/1": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/class/1",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "304c8a5511bf5cb2474535a33a78b4e79f564f4b9a794b8775aca25f36ef5c37"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/32": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/32",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "5d7d63827dd1c8d78c1e15345a695be35c7ad57aeb6a2e7274a720bad446eaa7"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/class/1": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/class/1",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "44783c61812fe7964c7b831fa8d2441c503895646085f9f5f29ede6f0ff8fb0d"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/21": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/21",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "18207485aa70a0a1806aedd902c083685002e0b3eaf1ed050f03fb0efc861cbc"
+  },
+  "5etools-src/data/class/class-warlock.json#/class/1": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/class/1",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "f324a1fac3383e5164c4f008094ffaec6f89fcaf773ab5b69b5dde1f921297f5"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/20": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/20",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "84224b3efbc94e1060cc137dff7032a26d15a6b6ef646eba916800ab3b686f7e"
+  },
+  "5etools-src/data/class/class-wizard.json#/class/1": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/class/1",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "65e145476dcbc06b1e910bd8d3351149571c872e3da73d53a362a521167a07b7"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/16": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/16",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+  },
+  "5etools-src/data/class/class-artificer.json#/class/1": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/class/1",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "e2911ab83dd355fca99e57eb029d7beb81a0d0cb299697c16530af6ec5125989"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/0": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/0",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "167b2f698e07b67c700aebe8ac6287e1dc29ea5663f470ae47de14e91f398aba"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/15": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/15",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "1ad8ef442842f8c15b5bc3a43ba28e1926703bd5957caec9c7f82a9c0dc5a63f"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/20": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/20",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/27": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/27",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "4ee3480812f31c0b384ad98659646be7692d5ececd01e276d9d7b109fed74aaf"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/29": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/29",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "dce32ac5b4867dd34767ada9592f55b812d47ecbc6572306e52f316ccca834d7"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/39": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/39",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "6f4c24731652d3ceed8c87ded2731d0439ef5b389da427d366e75bfc32acbff5"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/19": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/19",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "36d5b1454985f96cf6d1a37f3ec67a739afcbf9203331bbc3db2774e2547c874"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/28": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/28",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "8d84be0aa1cd4b77243723793d2d0c8bc8cb184b72f7ac8a831d0b421810068c"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/5": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/5",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "3b2df697666f86578153971f850003a632cf9689f78f478332d9148f26d7dd0a"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/6/entries/6/entries/4": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/6/entries/6/entries/4",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "0c6692aa177e7f4665e6690c16cc32ce27d890a5627bfddcd1b7d624d0e02075"
+  },
+  "5etools-src/data/class/class-fighter.json#/subclass/22": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/subclass/22",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "7efced92038f62eefc046c94f4ccca5e3c2ce7979dd1f182d5eeb58fde87c4a6"
+  },
+  "5etools-src/data/class/class-fighter.json#/subclassFeature/121": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/subclassFeature/121",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "4224f940188e76ac02066d75489bb2dd54b8745f78cf8a6b6822a5e49c0b9aa3"
+  },
+  "5etools-src/data/class/class-rogue.json#/subclass/18": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/subclass/18",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "b8c23299b6c935b6fc9f51cdb18ed3eee368df02c35d8051a6f6003a7ab71b37"
+  },
+  "5etools-src/data/class/class-rogue.json#/subclassFeature/80": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/subclassFeature/80",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "bec61b080b676461d57400f473ab47bcfef7877b1a6c2ffe82d841c9b25de6b1"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/80": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/80",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "c81d9519fd05b9a2464b44bf236e79e327ae74f5b685013af1e581ca15d98f8a"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/87": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/87",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "99cabc0176ccfe73e573a622922a552fb55f6fcc1280d7fead7d771053e2ecd4"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/93": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/93",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "82c86ffcbb6277e8cdf269f56415c3d83da85166855199aa8f7c1d595dc3fd56"
+  },
+  "5etools-src/data/class/class-druid.json#/subclassFeature/61": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/subclassFeature/61",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "edaa0f2c361121643a2e40ef4635f92864f375b766d179d1a1be2c1b66570e92"
+  },
+  "5etools-src/data/class/class-druid.json#/subclassFeature/66": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/subclassFeature/66",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "9ebe0dbe2ae7ffb00dd9249b85e3ff6b29ff807815d9e25757e2d89a8c98bdbc"
+  },
+  "5etools-src/data/class/class-artificer.json#/subclassFeature/1": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/subclassFeature/1",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "d23a8e9e3b16dfa066d9095eb1eead31c8f990fbcd701dce87a465c12cd932f6"
+  },
+  "5etools-src/data/class/class-artificer.json#/subclassFeature/10": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/subclassFeature/10",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "3f04694e09fe4d00ba358056f7f1c80da0bbc202e1a6c4ca4c3f970c9315e825"
+  },
+  "5etools-src/data/class/class-artificer.json#/subclassFeature/19": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/subclassFeature/19",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "c1c5baf8ed1856c0b5d924873e2ba44f5e0cf913d6e43656620beb32fa9c21ad"
+  },
+  "5etools-src/data/class/class-artificer.json#/subclassFeature/27": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/subclassFeature/27",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "e078ab4da11d761b54ff5e4ece89ae9592e626d99bf89bc6d6be7e4f67f6b06f"
+  },
+  "5etools-src/data/class/class-artificer.json#/subclassFeature/35": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/subclassFeature/35",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "a5c435e75e334657c7f6559b8966384958755ae207d72e8f1a32e9aff2322068"
+  },
+  "5etools-src/data/class/class-cleric.json#/subclassFeature/213": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/subclassFeature/213",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "085f1b94007d866c459f75a3bb43b1285850c3d5413b53bf85eb08079f41b80a"
+  },
+  "5etools-src/data/class/class-cleric.json#/subclassFeature/218": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/subclassFeature/218",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "64206082f770f1443da7ec3da5e9c09ce7c64d11196047e974d6fcad795095a7"
+  },
+  "5etools-src/data/class/class-cleric.json#/subclassFeature/226": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/subclassFeature/226",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "635cafb40abb47653b397dad747e92c67f06c9db1fa5998f7cdf589726a765ba"
+  },
+  "5etools-src/data/class/class-cleric.json#/subclassFeature/231": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/subclassFeature/231",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "b4a5f1e231334aa00d9a9da8d5e20575219abdbcee635c1200934d7bca45dc43"
+  },
+  "5etools-src/data/class/class-ranger.json#/subclassFeature/82": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/subclassFeature/82",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "c362f91cafb542dd974423e38e9692ccfd7f7743fc61def0c6b358153a45ca4e"
+  },
+  "5etools-src/data/class/class-ranger.json#/subclassFeature/89": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/subclassFeature/89",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "78f2027da66162c0586bce8357e3d302645991275ae18abfa209b5838e1305fc"
+  },
+  "5etools-src/data/class/class-paladin.json#/subclassFeature/99": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/subclassFeature/99",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "af4fe3f86df341558f9091417a27624e915d4f38b7ee38d309ef719a3a9dd6d3"
+  },
+  "5etools-src/data/class/class-paladin.json#/subclassFeature/104": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/subclassFeature/104",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "7eebbe46bb8266b469eeb11326091e1cf829895052f166a3b33f90d091a4566e"
+  },
+  "5etools-src/data/class/class-paladin.json#/subclassFeature/111": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/subclassFeature/111",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "5171e18df3130c93767b82228a9c329c61a9119b79b8f32df471076132b1813e"
+  },
+  "5etools-src/data/class/class-paladin.json#/subclassFeature/117": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/subclassFeature/117",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "de1f1968f2831c79a6b66b29fa6d8adc0ed50faa98850882c75cf6e991f2579f"
+  },
+  "5etools-src/data/class/class-warlock.json#/subclassFeature/73": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/subclassFeature/73",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "0c33736c2d72ee8e9e69a92f67bc25631812caa6dfe31b5776f98fb4ece6f0c5"
+  },
+  "5etools-src/data/class/class-warlock.json#/subclassFeature/79": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/subclassFeature/79",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "60eb234f95bb61b3fcb6f26a2d7238129f832d456c427e03d66b0099c0745091"
+  },
+  "5etools-src/data/class/class-warlock.json#/subclassFeature/86": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/subclassFeature/86",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "6562a04eb373ebbd1f1458f185db20392da8a01348e0a56b43e0f6a7456f9e47"
+  },
+  "5etools-src/data/class/class-warlock.json#/subclassFeature/92": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/subclassFeature/92",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "9e917c21cbd87df87c589759a5591950a402ebc39876ff0a60a1468081d2b796"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/19": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/19",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "87114ac78f4bce1c9285343f0e2f7746b0ef9e3e7c3ec3a136b7d803ab1ce354"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/45": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/45",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "d9d74660f10f96b75374e3973de04bf619326b0fc946f031360bb26d90562d0c"
+  },
+  "5etools-src/data/class/class-bard.json#/subclassFeature/66": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/subclassFeature/66",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "52ce059caecb68181f458ca31987c596d93af383b5d059f9e4fe005fb151d9f6"
+  },
+  "5etools-src/data/class/class-bard.json#/subclassFeature/68": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/subclassFeature/68",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "7c63cf8d3cb888ad1609703c962cdb1112fa91b2a70da54aaabead96708bed24"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/31": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/31",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "ee339d1ab37ce016fe9310abd77c614c9fa9140ba85f240938663e262768d1d9"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/28": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/28",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "81db98e8b0790850c1fd99ae32276fda1fea1279a90e8970100703b0e856b300"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/34": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/34",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "d0e6e7afeb186d006e8911b2f51e9178477a1b67e741450f21b89d73aeeba777"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/26": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/26",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "13f8ec83c3c8d7ddece97d737d819a5f2b02304a85119fb161cf75de3d369f22"
+  },
+  "5etools-src/data/class/class-warlock.json#/subclassFeature/95": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/subclassFeature/95",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "740ca31d09327b5568e80821896c1486d0433c3b8fc9f256c7c0e63a04786d38"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/130": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/130",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/147": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/147",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "3188839906013487b9ed01509401f06ecdf3e732a6d1f57dfc7c35ceae1353ea"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/1": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/1",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "cf4bf276ba08b7919053866ae39f1da1ad55c2fc3e43c6c1fff368a4a481924a"
+  },
+  "5etools-src/data/class/class-bard.json#/subclassFeature/73": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/subclassFeature/73",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "940e2553dac4e1377dc68903f441bf354c4b5976695d98b5eeb8c42e1546927a"
+  },
+  "5etools-src/data/class/class-druid.json#/subclassFeature/54": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/subclassFeature/54",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "905658af872ca50cd1aba67b24d1b1bed887bcc88c226f4ea35e64c8aeadaa2f"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/127": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/127",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/133": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/133",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/139": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/139",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/145": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/145",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "0e291470260ed058b13f1ae3a6a1c72eb68a87679b453e55fe2ed88d80c527e5"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/24": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/24",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "819c28f9785fc543f005064ff0e5fb2804e010b3d788083d85db07f2f2e48979"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/27": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/27",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "c07aef788eadf3f08b0a2aa410a420cf7bb38d0f584c1e4763ed764ea81890b7"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/20": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/20",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "eba7e837f8ce1fd1b917a85435e0ed5753e395d1662c7de7cece52875d21b12e"
+  },
+  "5etools-src/data/class/class-wizard.json#/subclassFeature/146": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/subclassFeature/146",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "178b81fd9a6907d9ecfd71185790e322de320baf195aa347109169e4f8f6ca37"
+  },
+  "5etools-src/data/feats.json#/feat/118": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/118",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "d7b76920e2acb353942735b7342e8ad70158e63403a05373ceddd45ab03466b4"
+  },
+  "5etools-src/data/feats.json#/feat/185": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/185",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "04d39091bd12b301f74c669926ccf5b84287ab5393064184afc552cd1bef8866"
+  },
+  "5etools-src/data/feats.json#/feat/239": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/239",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "04e1e4396b028f8ab622d15584dfd6277862ba69d02a6271172d878e8a7c4173"
+  },
+  "5etools-src/data/feats.json#/feat/250": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/250",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "d88671bd5a6ae65758418678ae3776fba12be9b7e09c176d5d234a3a1c3affd5"
+  },
+  "5etools-src/data/feats.json#/feat/270": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/270",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "843ad2d328e41c53ef016b8a2c3485cd850daa4b3326d4c81f61699f33a35b20"
+  },
+  "5etools-src/data/feats.json#/feat/287": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/287",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "3c83a14bb58380787c527a8a4564dad20c42a69115649e67851f4474b8b6d5e8"
+  },
+  "5etools-src/data/feats.json#/feat/289": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/289",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "cd7dc942f34f8a298189df11ea9de727fe147bfea277ac1217844a1e09d79831"
+  },
+  "5etools-src/data/optionalfeatures.json#/optionalfeature/120": {
+    "path": "5etools-src/data/optionalfeatures.json",
+    "pointer": "/optionalfeature/120",
+    "fileSha256": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992",
+    "objectSha256": "2877f92f60bcca20d66c06e175b076435a655cd202fff8861d1b627020e59b9f"
+  },
+  "5etools-src/data/optionalfeatures.json#/optionalfeature/153": {
+    "path": "5etools-src/data/optionalfeatures.json",
+    "pointer": "/optionalfeature/153",
+    "fileSha256": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992",
+    "objectSha256": "57796668379ef3b62601e845ffa6fd85468a504e01a2af612c3d1c556a1d90c3"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/2/entries/2": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/7/entries/2/entries/2",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "54374dda95dc124dbbdf9cf53a71b652fbddadd9ab4647c0766bd6f10a4231bc"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/3/entries/1/entries/2/entries/1/items/0": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/7/entries/3/entries/1/entries/2/entries/1/items/0",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "1cf63acda5ea6c54de55408cb2c19e4c5991d52651361e2d717ca9f32e139961"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/3/entries/1/entries/2/entries/1/items/1": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/7/entries/3/entries/1/entries/2/entries/1/items/1",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "637440d73a3c79f6a8a81bbfae8492527efb648a6ffe256da2dcd394745ccd0d"
+  },
+  "5etools-src/data/variantrules.json#/variantrule/23": {
+    "path": "5etools-src/data/variantrules.json",
+    "pointer": "/variantrule/23",
+    "fileSha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+    "objectSha256": "445ea6a6b7186c940d06f91ed93594d18a128d65c66a825265b1c21fcc2a0b94"
+  },
+  "5etools-src/data/variantrules.json#/variantrule/184": {
+    "path": "5etools-src/data/variantrules.json",
+    "pointer": "/variantrule/184",
+    "fileSha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+    "objectSha256": "6469ab47b01faeee64216c07f8c058c9929e2871daaba1a2f8d6786aef7cde5b"
+  },
+  "5etools-src/data/variantrules.json#/variantrule/206": {
+    "path": "5etools-src/data/variantrules.json",
+    "pointer": "/variantrule/206",
+    "fileSha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+    "objectSha256": "648679f2d496b44bbcdf285c4c9bdd9dabbd34c1c503d33767119b7e3a16ccb4"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/7/entries/2": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/7/entries/2",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "a50f20d3bbe26496c44af0408e662fe314a9c0b44ad0f59ff5b3cba636f38a0e"
+  },
+  "5etools-src/data/backgrounds.json#/background/2": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/2",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "b46dac22dc5e545f5aca302ef06d8830b7c65feb51a1010caf964cdc26921e43"
+  },
+  "5etools-src/data/backgrounds.json#/background/7": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/7",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "7d2bcebacc8e47c142eed541bae43a740e6a58a4efad12c047d9836ea5f1a98e"
+  },
+  "5etools-src/data/backgrounds.json#/background/30": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/30",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "6e12ea19fe1a1784e9bc759995fad764c1a3161d239880d3bb536cc6ac12b2c6"
+  },
+  "5etools-src/data/backgrounds.json#/background/40": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/40",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "9853bb888125dd3d485ce4e019bbf295e1931486f1ee524fa87ddcfbcb411b2d"
+  },
+  "5etools-src/data/backgrounds.json#/background/49": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/49",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "19c57dc139bf06e6246a9433f291c04bd299cc925840529c15ace01376700f08"
+  },
+  "5etools-src/data/backgrounds.json#/background/56": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/56",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "ff42e9d195ff05bedfdc4e2d69e57f3337cd33b26335b3a7cb6ae009220ba8ed"
+  },
+  "5etools-src/data/backgrounds.json#/background/68": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/68",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "4e1a5fd33bb949b816f4feac1bb62cf05cab922cee2bd3004f82e3c2dbe2d43b"
+  },
+  "5etools-src/data/backgrounds.json#/background/69": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/69",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "5667d5d12bee6be33d8a69ce535b01f29aa4c8127339a3b044c04e439e81aab2"
+  },
+  "5etools-src/data/backgrounds.json#/background/75": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/75",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "3de14f5cc17e6060336153c637debc5ddc6e892a72f2687bfdf6ea06133b91d8"
+  },
+  "5etools-src/data/backgrounds.json#/background/100": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/100",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "6142a26d70ef0c376082d78838ebdab7b3fbf688ae0d593a5465b113707e9402"
+  },
+  "5etools-src/data/backgrounds.json#/background/105": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/105",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "45275560445c7cf7c863c7bd9852349cfa8abba222e74a8d08fcdc8c0af26e49"
+  },
+  "5etools-src/data/backgrounds.json#/background/111": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/111",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "b011e6159d9a610a59f62129aecea90c77ed4070928eca0409090f816ef08309"
+  },
+  "5etools-src/data/backgrounds.json#/background/119": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/119",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "e629aa28fc17ebf2eacbebc3bbd416e2ce2f578efe8264ea867245092b03a5ec"
+  },
+  "5etools-src/data/backgrounds.json#/background/136": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/136",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "c6ff5b7fadd6f09369ef99f65c45fc394abee142989545307310801e8d7849f4"
+  },
+  "5etools-src/data/backgrounds.json#/background/137": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/137",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "690ab1e51ed76832c87a412bf73894f2c11a85cfb959cdf070660f808579671d"
+  },
+  "5etools-src/data/backgrounds.json#/background/139": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/139",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "a8bc609d7ead7c726b0c60dc8254d0ac05cedb9c0570f4ef56d89fd969a1f98f"
+  },
+  "5etools-src/data/backgrounds.json#/background/140": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/140",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "5c94deeee691b3d83219e21260e5507d01b9c8183069b153113b2efd7eef50c5"
+  },
+  "5etools-src/data/backgrounds.json#/background/150": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/150",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "dc62e731ba05917b5016ca38e3196b29d587f0648b995850b5249f76a21c18c8"
+  },
+  "5etools-src/data/backgrounds.json#/background/170": {
+    "path": "5etools-src/data/backgrounds.json",
+    "pointer": "/background/170",
+    "fileSha256": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "objectSha256": "07a470375118f3efe9f654a9166ecdfa7cf6b1e01a5a812b6afb3bfd79efd1a6"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/32": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/32",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "ee128b44f099fb3bb9ed49ebe64dfc5c94326a490295f6f54d909e3e327824cc"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/38": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/38",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "b0e4b1c41285c804de1fcbc237a2a3c92235c6ec2ddf160482c47ff836ff4335"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/40": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/40",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "727820e26a61cec0c96c3c05b50bc86ca588500e87cf1ade283b424e72861f61"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/42": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/42",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "4c8db35a7891bea5294b30935957be8109725ae0d064d07e99485ea6b97f0255"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/44": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/44",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "9f85a43e36172a36aa6aa1331025b7fc2752145425c5dbbf6ef518690635fabc"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/33": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/33",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "69636a3c549a91ce1d8815f43f582bfcb1c66c4c047a9ced1219862d04ca2d96"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/37": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/37",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "224d84286616137c5defabc107922f45787d11fc7fa258998ed0fb91d386bc0e"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/40": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/40",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "3a516a6476ab4753f28db9fd3eba0ed146dd9403a6f92c7cd373dfcf8e46866a"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/42": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/42",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "20e252cbbf462729a66fb7b75762fd9f3abeaebaeeb2a124bc04576fef5034ec"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/44": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/44",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "b02fba67f04cb8f973963d597a71e21c8915fbebb9f20f2d8f1398f97af247ad"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/27": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/27",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "89c7224133de2c7b8c277a4e6707d4da9e96c7e092246c8f2fa1478b03936fb8"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/33": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/33",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "d4e813066f896eedc283d2f0ebbe22efc56142e3cede0787cea76df7e946622c"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/35": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/35",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "ee3f3179d455c55b8fdedec702c607fd806edd4829490dd041482199a8ad36f0"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/38": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/38",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "813d8dd9f15b36644c5df9ee627603126f45d5926edd018ed23164045d6adcc9"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/40": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/40",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "c9302c405ac6153016c2772d190a35369d0ee7d04648032827692101d3883d1b"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/26": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/26",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "f30d62e90236a33ad40ad9ee71ed46e1cfcd7cb15c292d55adff854908ec7da8"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/30": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/30",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "c65ac5b90e86bf921093c6731e5bdce2723c3297a7cb71cd113cfb8f46d9e735"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/32": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/32",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "309d141af884072c320825e75083bbf6fc21c9393fa086b7034848e20ab93a68"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/34": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/34",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "14302b73df8f303ee0118cfe8b733b80b53c46dd8564fe564c311763f1326ee7"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/37": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/37",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "d100545f7803d250d44581a69922a054d8c218bf2472494d38726544b63901bd"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/23": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/23",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "6d41f6293ec5fb06bc23fa62fa144c8e31be208d22d99af086189fc67ebdfad2"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/25": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/25",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "0a3b037396eec1e65459ca15c69e21beb72642e30776dd5217076b5917207960"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/29": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/29",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "667c75edeb4c30c02c20865ce50762ac9715ae3f3503a5c6a1688fc0484d23f1"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/33": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/33",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "5fe1bf8f09656c34e253ccd378bba64cf487f01a1e0e45360e52dee5fd39422e"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/35": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/35",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "888b7de09ae1b00b4cda779bd43547a95c72464c15e3c22f6e3d0332fe12e917"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/19": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/19",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "19a8952f6adf6126e3e484b78fd8b54fd0264f109b5f56a1223c2d0aee072403"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/22": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/22",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "da4350d566615a138ada2712ac0704dd265aa4d09b62f079970dfdbaa84f720b"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/24": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/24",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "07b21e32fc7078d90ee36da11493d2c12474ddfc0adfe6123d6897334b4d889e"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/26": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/26",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "6e389b4c7d9b13f1071c043b658cc2e19a56c4d699ead35ee24738398cd47753"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/28": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/28",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "712c3157428de4e4840c4b15e8f39fd7f98b4f7ef2431c88c736224f82a50742"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/32": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/32",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "54a895fb34a4307d31637e253b17c24bd7d1568f275fdb3e9448e066c912f487"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/37": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/37",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "8ac0ccc387ec788af6fb6a97b5e97eb091e352ee76e3c2c02d6abf9a4dd276af"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/41": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/41",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "9accbfc4953576b8b900401705ca0973eee044f7331dccef2d8ba1cbfb1c7141"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/44": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/44",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "255e6cece84045b361c1f33fbee6c3827ca223812be1b593e91e6e02927acb7d"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/46": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/46",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "a92f5405b764af5789eb72b2b39bf8c5947b5a49b49655d92d5df896d55c9743"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/37": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/37",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "715f2b8b27ee80530e3abb12020338e842ba555d4802c0d0404cd0f4ccb212ac"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/42": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/42",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "a090359f412c227475dccc6efbbc060db4007ecf2258abcc8d9fcab1d730e096"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/46": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/46",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "a5623713147dac98fe05caa788f066ba99d392dedb5bb069d48a303e14ca1f16"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/50": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/50",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "5d43060be2b3afe423f34279e4b0668178b6e92ae86a0a413706b330d0a8cdfb"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/53": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/53",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "eecaf51adfd2f86d000c4525222597d222738789bf87bb8199c0b98c0ef69c5b"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/29": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/29",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "7fbe128b893dce92f8d5ab95c67f276d3b1e5cbb48690f12d0ee8afb6d56c09d"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/32": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/32",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "8dc59a8b5ad3531b7898afe0d1cfc31240afc7e84e78bf1b5c6cf977ba558c45"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/34": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/34",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "7fc6754101f0071a4ba8b8634caaf6b2ccf3f9cc0003c4694b677fafc120ad39"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/39": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/39",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "78503114fc569f5b83b0e42ef83dfebd713c836e6ee09266b5c00f0ab41fdced"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/42": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/42",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "c670439800a167dda3b2fa4caf4a7a231ecc629a4c625c2e6fb7928012c98b21"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/44": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/44",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "b5b94f17fac7d0b20c07fbce596e2fd29c52ffed2c6cd428e152ab6326ebc1b9"
+  },
+  "5etools-src/data/class/class-fighter.json#/classFeature/48": {
+    "path": "5etools-src/data/class/class-fighter.json",
+    "pointer": "/classFeature/48",
+    "fileSha256": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "objectSha256": "0df814c06214a86d167c7689dc3575aa915097356571b794333e1c3ea557a318"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/30": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/30",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "6fb7ea082737770f6796eaaa7efe52eadbe3e9275532e31f61c2466c1e0678b9"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/39": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/39",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "d2662be03ff0b2740e9396ffeee9775bf99f5b7f2af7fbe4c86887de3952d965"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/41": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/41",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "f494a0127539b7a75f8b9e26e90b9a5725306244581a7a057311158b67c62659"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/43": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/43",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "1730e5875d91850931766a1c45ad81235d7c97d803b7ddfdc003388bc5b8906d"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/50": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/50",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "2a9d807cd67a8f4d2e5bb496c2fc791eb403c1e34724ada650f72167cd88bf66"
+  },
+  "5etools-src/data/class/class-rogue.json#/classFeature/53": {
+    "path": "5etools-src/data/class/class-rogue.json",
+    "pointer": "/classFeature/53",
+    "fileSha256": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "objectSha256": "b99ef282fec91fcc4418558acd33b6e3dc032016ff50c6eb5b82dcc8b1107be9"
+  },
+  "5etools-src/data/class/class-barbarian.json#/classFeature/33": {
+    "path": "5etools-src/data/class/class-barbarian.json",
+    "pointer": "/classFeature/33",
+    "fileSha256": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "objectSha256": "0d4c28968a4f750a3dc87519e21ef2bf9bf8293c9dccefcc8c0c4635fabc255a"
+  },
+  "5etools-src/data/class/class-barbarian.json#/classFeature/39": {
+    "path": "5etools-src/data/class/class-barbarian.json",
+    "pointer": "/classFeature/39",
+    "fileSha256": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "objectSha256": "71249ccb089694e43966ff0fcfd7610bbe7898cc1819fd9178ce904524c11746"
+  },
+  "5etools-src/data/class/class-barbarian.json#/classFeature/43": {
+    "path": "5etools-src/data/class/class-barbarian.json",
+    "pointer": "/classFeature/43",
+    "fileSha256": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "objectSha256": "16261fb8ab7f225569d42f1ada46fb7110c4bc65a29c8c11b54791954e43a0f4"
+  },
+  "5etools-src/data/class/class-barbarian.json#/classFeature/47": {
+    "path": "5etools-src/data/class/class-barbarian.json",
+    "pointer": "/classFeature/47",
+    "fileSha256": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "objectSha256": "21678ddb4a9f3293f3358add689a3bbcf96f7a5fb5cc77a8679cc4c159db1ff5"
+  },
+  "5etools-src/data/class/class-barbarian.json#/classFeature/50": {
+    "path": "5etools-src/data/class/class-barbarian.json",
+    "pointer": "/classFeature/50",
+    "fileSha256": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "objectSha256": "03581a70103c49062d1ce253a7c3c2e316f60a05ec2dff5a0a140254a67c5250"
+  },
+  "5etools-src/data/class/class-monk.json#/classFeature/47": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/classFeature/47",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "a9c544e4321a7f4310bb515a0399126bad7e5f6c176056320266f2f01c25e67b"
+  },
+  "5etools-src/data/class/class-monk.json#/classFeature/54": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/classFeature/54",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "d4b6bd516e9b0d3fc1e908c0a2754cc54ab179f18edb8225ed56423fc3cbfbf2"
+  },
+  "5etools-src/data/class/class-monk.json#/classFeature/59": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/classFeature/59",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "926553a12d5b4bff350d459801c5366eb1fa1e7ba7728c3b7c42d605fc5a59dc"
+  },
+  "5etools-src/data/class/class-monk.json#/classFeature/63": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/classFeature/63",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "55e1d6bd584c31b94c58f44c7bfc87b60effc62ed9291636b3b3865852706719"
+  },
+  "5etools-src/data/class/class-monk.json#/classFeature/66": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/classFeature/66",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "1cbb617af640e133fd1df27fbd72e8ce9fc0b275dda4c291d6f8a1aaf056dfe6"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/4": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/4",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "58bf6064defdb5f1018bae001df37bd4dd5e44a0c25f724faf9abdcdda644adc"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/8": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/8",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "136d3cd8751ed184543f6e19635f3e610ad76f7a99e9e067f1ae4c945daca090"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/12": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/12",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "7520d8d1bfeedc106483ceb8a6f0e7d7cebcca32de59745cdc1ec0afb4232009"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/15": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/15",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "2ce85c2b2d0605382440fa2fea6a70eb0ecbd71db3d8d78539ef48032097b35c"
+  },
+  "5etools-src/data/class/class-artificer.json#/classFeature/17": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "pointer": "/classFeature/17",
+    "fileSha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "objectSha256": "f2748532cf3cfb8c1c3b6497e05933ceba9cda14c33d3a93fe98d921655a9cbd"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/4/entries/2": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/3/entries/4/entries/2",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "8e082e9a70cf054a47c68c7f3800ba28e11b8a2cee425d0a54f1e3541688ea06"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/1/entries/1": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/3/entries/5/entries/1/entries/1",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "1a83e241658929f5be66f305062d4cedda32420f6ad0b9333fbe7d871f1fc00a"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/1/entries/3": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/3/entries/5/entries/1/entries/3",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "b7fe9b0b1d60a818543a9133b7f33a8c69001c69c47d59d52f7412e8dd47ef9d"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/3": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/3/entries/5/entries/3",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "acf22348871e0229edb77a9ccd5efc0bf892e5c166a850e9d4774bef7d09145b"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/3/entries/5/entries/3/entries/2": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/3/entries/5/entries/3/entries/2",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "8e72d9ca653747b6dcb52820072535a92a020f7734ffc26a28f85bf5fe3de9b2"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/2/entries/4/entries/5/entries/4/entries/1": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/2/entries/4/entries/5/entries/4/entries/1",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "d51d3058353f9f3b899b5afaef32cd8c617348040f1f4c5b5e9f9210160eb4d3"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/5/entries/5",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "d45d8bb9760c3ec6784fe4fd20ee80fb19c9d5af06b0fadf81091359c179bda8"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/5/entries/5/entries/1",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "3712bd2baf1cc2dc299669d7dba9f1c5e1f14aac885f69355a7eb4502ff980b8"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1/entries/1/entries/1": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/5/entries/5/entries/1/entries/1/entries/1",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "6808e670788730aa893df53b35362f1f6d596d40c65f9103a56fbde13563cf0d"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/5/entries/5/entries/1/entries/1/entries/3": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/5/entries/5/entries/1/entries/1/entries/3",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "c7a45b6b9c4e936f764af3f34b00dac1b76d2505c999122194c129ee6d95acc1"
+  },
+  "5etools-src/data/book/book-xdmg.json#/bookData/0/data/2/entries/4": {
+    "path": "5etools-src/data/book/book-xdmg.json",
+    "pointer": "/bookData/0/data/2/entries/4",
+    "fileSha256": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+    "objectSha256": "e215f10f76096fde92f1860688f733420c171f93704d295f7a41deb8cac76a57"
+  },
+  "5etools-src/data/feats.json#/feat/3": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/3",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "caabaa08d5af56d709f6ca605105aff99101456cbd940ffa5719fb571001be14"
+  },
+  "5etools-src/data/feats.json#/feat/76": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/76",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "8bb95ab2c1f0ac6b1717a06e4a01875daa91eff8629137572f8bc21e81620b0f"
+  },
+  "5etools-src/data/feats.json#/feat/209": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/209",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "dd5df6c6a3dc4d35f1bc8bce5c204c626e771700b02a59e97e6bd6cf30c81b1f"
+  },
+  "5etools-src/data/feats.json#/feat/260": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/260",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "fc18290c7b89d02d0d48c33347d5c18a4fdd184dcdd020f691b64b7e4010e52a"
+  },
+  "5etools-src/data/class/class-bard.json#/class/0": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/class/0",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "962adb5fab17a73567971ed0695e2f0eb9375af381c027d9092c89688847dff2"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/1": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/1",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "48e5d0083007253ef01b31c6597461d291d9aa698b742ca708866eb6339b334b"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/class/0": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/class/0",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "7632e6b6292a1301650a2c2eda260abdd2702ed242ae52bed2252378572d01c1"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/1": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/1",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "d9285b17b4ecde74b811a5faa8ba55fca7ab7fbb04359c2435687df8773a507b"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/1": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/1",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "be61643c0245df27e13158e2d41e53d31d38a3536bd027bd0b2439c91c331722"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/25": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/25",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "c7dc640d86ed0c6a064198755c8c8211f0df8f0ae7e8af82e1cc2979e38a49f0"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/32": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/32",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "c6aaf801128a394050144e15b09b90a5f511e4f090f95cb8ced1a341aa85ce76"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/subclassFeature/38": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/subclassFeature/38",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "6dec006e5a7fad5359a34dc45060f7c6b967606a2c800788b973eb995a890172"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/8": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/8",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "f219cfc772f6dd5b535a690cbdd44de384efcaae4b935adf356052626d338773"
+  },
+  "5etools-src/data/class/class-bard.json#/classFeature/17": {
+    "path": "5etools-src/data/class/class-bard.json",
+    "pointer": "/classFeature/17",
+    "fileSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "objectSha256": "b7e9b58f5d0f021ec1396a6d32cfd73391c8c124393cb0defc024890cd481601"
+  },
+  "5etools-src/data/class/class-sorcerer.json#/classFeature/8": {
+    "path": "5etools-src/data/class/class-sorcerer.json",
+    "pointer": "/classFeature/8",
+    "fileSha256": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "objectSha256": "eceb76c7dba850356f07cd5aa8bd2779a6186ae013825b461549942eb6768cab"
+  },
+  "5etools-src/data/class/class-warlock.json#/classFeature/5": {
+    "path": "5etools-src/data/class/class-warlock.json",
+    "pointer": "/classFeature/5",
+    "fileSha256": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "objectSha256": "2661ba7a6a463a2184cb8a6a7a68de22771746d5fd3003da3470435148b1b47c"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/3": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/3",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "22381f43c24c3894ab71dae0c0263d95d0ea6771a2b498589165262bb2d8eee3"
+  },
+  "5etools-src/data/class/class-wizard.json#/classFeature/11": {
+    "path": "5etools-src/data/class/class-wizard.json",
+    "pointer": "/classFeature/11",
+    "fileSha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "objectSha256": "4a09bf0c6680afb35e79a57bdf828c8cd6e6d7988b46db5cd8f027e9f6998479"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/7": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/7",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "6466b7c770d77fbb593e6788cffcdf7901256140c67343e467ca6331570207cd"
+  },
+  "5etools-src/data/class/class-druid.json#/classFeature/6": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/classFeature/6",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "7f1d4cf027233cf6518771260b11ff37d03cd44cac92f2b1410788617aebdcfa"
+  },
+  "5etools-src/data/class/class-druid.json#/subclassFeature/2": {
+    "path": "5etools-src/data/class/class-druid.json",
+    "pointer": "/subclassFeature/2",
+    "fileSha256": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "objectSha256": "9ce178d6af429c476bc48f53ba85d9139e8fa1448fc539b57adef3581a95b81d"
+  },
+  "5etools-src/data/optionalfeatures.json#/optionalfeature/25": {
+    "path": "5etools-src/data/optionalfeatures.json",
+    "pointer": "/optionalfeature/25",
+    "fileSha256": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992",
+    "objectSha256": "002be93f257e300b74ad632859ea37b5acd24cd95e8d038f4374de58c39f5ca4"
+  },
+  "5etools-src/data/optionalfeatures.json#/optionalfeature/152": {
+    "path": "5etools-src/data/optionalfeatures.json",
+    "pointer": "/optionalfeature/152",
+    "fileSha256": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992",
+    "objectSha256": "479594eda7a2941c5f7e705e60bddbec25265ca838d3c2e6f9f2db9a94f8c3ad"
+  },
+  "5etools-src/data/feats.json#/feat/101": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/101",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "0bde7884a380ed1d48fe1dd92ca3923ea5141b8816a40a8f6108d66817401caf"
+  },
+  "5etools-src/data/feats.json#/feat/27": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/27",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "91d75c46bfd98d5a17ad8a73229cba73ac948c330728e0dbe5eeb72447cd34e1"
+  },
+  "5etools-src/data/class/class-paladin.json#/classFeature/27": {
+    "path": "5etools-src/data/class/class-paladin.json",
+    "pointer": "/classFeature/27",
+    "fileSha256": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "objectSha256": "05c1c8d08cf7f8dda043e2b78ce2ef054ac0627e10b8a99f947d09d3e7fdf326"
+  },
+  "5etools-src/data/feats.json#/feat/92": {
+    "path": "5etools-src/data/feats.json",
+    "pointer": "/feat/92",
+    "fileSha256": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "objectSha256": "f56baf94e5b84c9b0be638f1043d5ec58115f466f1cbe0b2cdf72680b5cf6c33"
+  },
+  "5etools-src/data/class/class-ranger.json#/classFeature/35": {
+    "path": "5etools-src/data/class/class-ranger.json",
+    "pointer": "/classFeature/35",
+    "fileSha256": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "objectSha256": "9bf68f39bfd5d898138095cc8b1ec3d118b9fd91a5002cf3a448ee10d8195597"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/39": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/39",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "81475432e6f87cfffaf98869c590aadaf01f4d8d12fd40c5d6b2a0e43f4a8c3d"
+  },
+  "5etools-src/data/class/class-cleric.json#/classFeature/45": {
+    "path": "5etools-src/data/class/class-cleric.json",
+    "pointer": "/classFeature/45",
+    "fileSha256": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "objectSha256": "c4ff1e7e4a3f2726cdadf46de364f358cbfbca9c7a5e5780b9e65f79ef969738"
+  },
+  "5etools-src/data/items.json#/item/2193": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2193",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "3af1e5a25e8ce37db567ca5f3c42d457abf6ccc503fd74ff6f0a43bbef42789e"
+  },
+  "5etools-src/data/items.json#/item/2194": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2194",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "f423f7059fc2b815975a5af7f61a664a807619a1e131e0f1977692fce7abfe76"
+  },
+  "5etools-src/data/items.json#/item/2195": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2195",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "95ceaf57a1f7a97c222c8028a996609e30a8c8070d495fce80667b809d86ae56"
+  },
+  "5etools-src/data/items.json#/item/2196": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2196",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "931ddae7ef75898b3807c4da41b165c9972cf1a321dbe3ccaaf00083051aa3ee"
+  },
+  "5etools-src/data/items.json#/item/2197": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2197",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "3b51e360ceb7aaf919ed626bd4e0155be7569c939e47ff54bcdc4e26f35818ec"
+  },
+  "5etools-src/data/items.json#/item/2198": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2198",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "f2bafb16756e470daa5e558110bd193b7c96f8dd027efa34ea3ddab090388c5d"
+  },
+  "5etools-src/data/items.json#/item/2199": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2199",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "7a6c61145c0cd668db2ae1d60fd76105af3d9178125662ec636cbddb124df90b"
+  },
+  "5etools-src/data/items.json#/item/2200": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2200",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "93eee17ea509a223ba70734a9619ae9ceae2900cf80d4f9e276bbc705c673571"
+  },
+  "5etools-src/data/items.json#/item/2201": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2201",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "54f05a65a82248457383b7cb7ca4c9ba302fb0f3b854bf051d917a25eeca0af1"
+  },
+  "5etools-src/data/items.json#/item/2202": {
+    "path": "5etools-src/data/items.json",
+    "pointer": "/item/2202",
+    "fileSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "objectSha256": "1c03bc2682a174ef4c3373af997030380311005ec3b2db46fab2292c55563c3e"
+  },
+  "5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/10/entries/3": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "pointer": "/bookData/0/data/6/entries/10/entries/3",
+    "fileSha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "objectSha256": "99a42a44110eeede69507acb2c4dd0816358e376075ff0af6838e18f41c8e80f"
+  },
+  "5etools-homebrew/class/Benjamin Huffman; The Magus - 2024.json#/class/0": {
+    "path": "5etools-homebrew/class/Benjamin Huffman; The Magus - 2024.json",
+    "pointer": "/class/0",
+    "fileSha256": "ea6f92d23774815d17db6fd3bbdb003575fa9e9cd40f36ce3c610152186d7831",
+    "objectSha256": "853936bb15fcbba65077700ab52dff2716a12e9a148763798fd05cd8fe08ab8c"
+  },
+  "5etools-homebrew/class/Benjamin Huffman; The Magus - 2024.json#/classFeature/1": {
+    "identity": "base:Magus/Magus2024",
+    "path": "5etools-homebrew/class/Benjamin Huffman; The Magus - 2024.json",
+    "pointer": "/classFeature/1",
+    "fileSha256": "ea6f92d23774815d17db6fd3bbdb003575fa9e9cd40f36ce3c610152186d7831",
+    "objectSha256": "1e53898beed3de1bca5d1ad5618d6c117cc16b5fe275a021490a8133ebce857e"
+  },
+  "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/class/0": {
+    "path": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+    "pointer": "/class/0",
+    "fileSha256": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+    "objectSha256": "e7b0b4ed47dcc47b57f8d454105b9c750066980ca438b0265e05955dd7f58154"
+  },
+  "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json#/classFeature/7": {
+    "identity": "base:Tamer/HelianasGuidetoMonsterHunting",
+    "path": "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json",
+    "pointer": "/classFeature/7",
+    "fileSha256": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+    "objectSha256": "a9e4da7b09faecda05a85a773944992491b764cfa202220166d8f0c71f96b1bc"
+  },
+  "5etools-src/data/class/class-sidekick.json#/class/1": {
+    "path": "5etools-src/data/class/class-sidekick.json",
+    "pointer": "/class/1",
+    "fileSha256": "8075ac640418e7ea9558a4f173cf11d011020c00d5f8b994eaa33759d5849a7f",
+    "objectSha256": "ef8a7604a6d92d5525a6642a61768d20fb6708a6edd71fca22bbd44ee4b543db"
+  },
+  "5etools-src/data/class/class-sidekick.json#/classFeature/20": {
+    "identity": "base:Spellcaster Sidekick/TCE",
+    "path": "5etools-src/data/class/class-sidekick.json",
+    "pointer": "/classFeature/20",
+    "fileSha256": "8075ac640418e7ea9558a4f173cf11d011020c00d5f8b994eaa33759d5849a7f",
+    "objectSha256": "574d84e76cc481e18885284c274389f44f1fef5baeb7ead648f9c55036360e82"
+  },
+  "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json#/subclassFeature/15": {
+    "identity": "Fighter/Bonesmith/PartneredDDDoD",
+    "path": "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json",
+    "pointer": "/subclassFeature/15",
+    "fileSha256": "0912ea907908ae9bc89a1e9fe28fa371cfa6348d959aa6dd7575ced1176be8b0",
+    "objectSha256": "c0d360c687961a5f6ca24b67610f1e430f160857b27317016b9c5943a27aa686"
+  },
+  "5etools-homebrew/class/Mage Hand Press; Gunslinger.json#/subclass/3": {
+    "path": "5etools-homebrew/class/Mage Hand Press; Gunslinger.json",
+    "pointer": "/subclass/3",
+    "fileSha256": "df6e85e2dded78d2bbdd29646a632de072b9ca034d4fe2515dbe84d99da8fde2",
+    "objectSha256": "64edfec5dcc703c1fa0c489960b0a5eca90950318d7e335da3a2ea9d7a87b6da"
+  },
+  "5etools-homebrew/class/Mage Hand Press; Gunslinger.json#/subclassFeature/20": {
+    "identity": "Gunslinger/Spellslinger/ValdaGunslinger",
+    "path": "5etools-homebrew/class/Mage Hand Press; Gunslinger.json",
+    "pointer": "/subclassFeature/20",
+    "fileSha256": "df6e85e2dded78d2bbdd29646a632de072b9ca034d4fe2515dbe84d99da8fde2",
+    "objectSha256": "2cb5a78e7ea91798568a13cb5753c1dc0cfae6de566d91188e1ca2e73c11a21e"
+  },
+  "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclass/0": {
+    "path": "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json",
+    "pointer": "/subclass/0",
+    "fileSha256": "a8c94b3ef0c8c4a98fd0f5585314aef7d4616d544026d0ee3d1044b399ec505d",
+    "objectSha256": "1533b2d39d3f5f0558c2d4780f49973b82f70af98554251772c9d92a7776c178"
+  },
+  "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json#/subclassFeature/3": {
+    "identity": "Illrigger/Architect of Ruin/IllriggerRevised",
+    "path": "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json",
+    "pointer": "/subclassFeature/3",
+    "fileSha256": "a8c94b3ef0c8c4a98fd0f5585314aef7d4616d544026d0ee3d1044b399ec505d",
+    "objectSha256": "bc574eb4682322986091cee88cc0a20bf5ae82356b492c807726f4ff66e79d8b"
+  },
+  "5etools-src/data/class/class-monk.json#/subclass/24": {
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/subclass/24",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "8ed4df791a1e685f9200da281ee7a3c1e6381cff8b69dd67adf111564c890b86"
+  },
+  "5etools-src/data/class/class-monk.json#/subclassFeature/61": {
+    "identity": "Monk/Warrior of the Mystic Arts/AU",
+    "path": "5etools-src/data/class/class-monk.json",
+    "pointer": "/subclassFeature/61",
+    "fileSha256": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "objectSha256": "f44623d2e2545180e752a99039339b0fb84c186b55a78540edcc5c07920ced0e"
+  },
+  "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/22": {
+    "path": "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+    "pointer": "/subclass/22",
+    "fileSha256": "db3789f0851c868dbf28b3843f6782e38110228d7692cb780dca79454235c488",
+    "objectSha256": "4d832bdffa777fcca9e005c44c9428bdb1af09630802bd55a678bb9099d2178c"
+  },
+  "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/17": {
+    "identity": "Monster Hunter/Occultist Guild/GrimHollowPG24",
+    "path": "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+    "pointer": "/subclassFeature/17",
+    "fileSha256": "db3789f0851c868dbf28b3843f6782e38110228d7692cb780dca79454235c488",
+    "objectSha256": "e5f25d8e960a32a7b94ba4cd5160799c2e09c3c721bbaf8ba566dba2bd8bf379"
+  },
+  "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclass/30": {
+    "path": "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+    "pointer": "/subclass/30",
+    "fileSha256": "db3789f0851c868dbf28b3843f6782e38110228d7692cb780dca79454235c488",
+    "objectSha256": "ec3dac92439a950da4c62f7c6e86ee227b459a999d1bf5a67082235a901b7809"
+  },
+  "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json#/subclassFeature/193": {
+    "identity": "Rogue/Sanguine Thief/GrimHollowPG24",
+    "path": "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json",
+    "pointer": "/subclassFeature/193",
+    "fileSha256": "db3789f0851c868dbf28b3843f6782e38110228d7692cb780dca79454235c488",
+    "objectSha256": "26607bbb35f4270898a3abeddd8279031d9d2fda25364c709f6241e3f7086286"
+  },
+  "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclass/3": {
+    "path": "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json",
+    "pointer": "/subclass/3",
+    "fileSha256": "00c08ba8d0067cf2b8b0754ab8e3826f375f569ce9e9f9fd58302560aa02f5e3",
+    "objectSha256": "8b6d93a1630bb1133f989bc0e95f4ad8186ebb6ede39b411323aaeaee674446a"
+  },
+  "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json#/subclassFeature/25": {
+    "identity": "Blood Hunter/Order of the Profane Soul/BH2022/The Archfey",
+    "path": "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json",
+    "pointer": "/subclassFeature/25",
+    "fileSha256": "00c08ba8d0067cf2b8b0754ab8e3826f375f569ce9e9f9fd58302560aa02f5e3",
+    "objectSha256": "8f6d77f5cc2adad65e0421f091edc10765fc860422028760d7cb9e1061499bcb"
+  },
+  "5etools-src/data/spells/spells-xphb.json#/spell/194": {
+    "path": "5etools-src/data/spells/spells-xphb.json",
+    "pointer": "/spell/194",
+    "fileSha256": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "objectSha256": "3af5091ead5596a9319260f5e3b9431ae22228e898adcfa829e1e3999a0d4e92"
+  },
+  "Rankings/法师/神圣奇术/README.md#text-section:project Theurgy effective text": {
+    "path": "Rankings/法师/神圣奇术/README.md",
+    "pointer": "text-section:project Theurgy effective text",
+    "format": "text-section",
+    "fileSha256": "5a7f193f1af70739f112f0a799b600729194fcc3bb16970e562b0316e83b9092",
+    "start_marker": "### 神圣奇术规则（by 落雨随枫）",
+    "end_marker": "## 分支的四阶段排序",
+    "sectionSha256": "53ab308e2eb0304f04932e520efd87fe8c1dd9704cd5077fb7d3886866b7c67b"
+  },
+  ".codex/skills/theurgy-ua-ranking-review/references/domain-mapping.md#text-section:project Theurgy selection/lock": {
+    "path": ".codex/skills/theurgy-ua-ranking-review/references/domain-mapping.md",
+    "pointer": "text-section:project Theurgy selection/lock",
+    "format": "text-section",
+    "fileSha256": "48b58af3e3f5d55dd889e5e1d200095e795b136819aab74efa35fe03b4a5e25e",
+    "start_marker": "## 领域映射规则",
+    "end_marker": "### 领域特性能否适用于法师",
+    "sectionSha256": "40ec2d762e6d35d64b9c6f5ddae9c20b6619be9f9862caa99befa53095dc1506"
+  },
+  ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md#text-section:project Strixhaven class/slot mapping": {
+    "path": ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
+    "pointer": "text-section:project Strixhaven class/slot mapping",
+    "format": "text-section",
+    "fileSha256": "8771bfc212ceb4d0cf21eacb571e2ea4a6012ae350470cd899a23440aa431be5",
+    "start_marker": "## 核心映射规则",
+    "end_marker": "## 成文要求",
+    "sectionSha256": "2776528f923cab0188e9a90ca9060e4445f9ee95763267ffd1a67523b9cb3ced"
+  },
+  ".codex/skills/official-dnd-ranking-review/references/srd521-compat.md#text-section:project pre3 subclass grants at3": {
+    "path": ".codex/skills/official-dnd-ranking-review/references/srd521-compat.md",
+    "pointer": "text-section:project pre3 subclass grants at3",
+    "format": "text-section",
+    "fileSha256": "0130535fadbe9c47a8587d6a35ef24137002069081093f05b46c9afca2796415",
+    "start_marker": "### 子职入口与旧版补足特性",
+    "end_marker": "### 城市 UA 与枪械",
+    "sectionSha256": "899d691301c1b08306f14359d1709020ee02461cda30a6749daa94dd276d10d1"
+  }
+}

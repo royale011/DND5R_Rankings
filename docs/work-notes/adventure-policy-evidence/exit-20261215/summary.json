@@ -1,0 +1,31 @@
+{
+  "files": {
+    "actions.jsonl": "ab1cd0c547aa9e8e83d3022dc2c616eecdc47e20d851a5ae37de832151e8e256",
+    "cases.csv": "6b3f462902c7383b409d55789e6bf20d3759c19413d500d62b232aaa75aee54b",
+    "changes.csv": "937b1d713e87ae049de86350660e2482a252a051aefa2f35a7865b7d0a9ed33a",
+    "groups.csv": "87543f0fcedc164a3044f9bbf4016c7684f849f17de9b605980e51d33705cba6",
+    "index.jsonl": "0040ed083b3ce0ed07343acfd846b5f27c54b7b889d93d2ef59c8712edebbdb7",
+    "inputs.json": "b9fea06fd237b606b9d2be163c893ac1c3c11e05f0544dfec877d9f2c0b366d0",
+    "net.csv": "33dc4c54b2adaaf89aa0f44c25f00d580beca7cb42f910335a0ee42aae0a2e2c",
+    "pairs.csv": "0a818e88e38c0098c8e91f4f84cf78fb5a9048e5b3908fa756e17ca6efdf217a",
+    "resources.csv": "ad67452879d7ec660014ceeda7a9a7362c14d9ccc69b7aba5767d676f88be7a9",
+    "witnesses.csv": "c390831aea7baa30a274623e0cca513e031577cea8f2c41fa84eebdb5599c5bf"
+  },
+  "inputs": "b46289273d79a65431f350954aaabf4fb670e177430e7c645bc9d2119a5d1f2b",
+  "oldControls": 512,
+  "openings": 1568,
+  "rankEligible": false,
+  "replays": 12544,
+  "rosterPairs": 6272,
+  "sources": {
+    "aftermath_audit.py": "1ce35b2c3d53b2bc3b485cec77e2dd52168ce025335ab70ca874a4cea4f44df5",
+    "aftermath_scores.py": "0732103c3f73d546b90e1d4f4f3511d461d97142311a0cb6abe011063a81c3b8",
+    "exit_audit.py": "7558f8fd4c4ab788c54971e7b53dd589fc014c8f93c441dd283e0df96ae72735",
+    "exit_evidence.py": "79946b3a6f0d85396a3ec1b93b89b5b481542414e02868db2f0977485ef7d757",
+    "exit_orders.mjs": "121cf5201df1dc33b31386aecb09df9dc95d909461a028ed283e391516ae9b2b",
+    "exit_replay.mjs": "d26b00a88b85dff0fd6c630720a7771eec6b497b92389ed601bf0104cd6f8692",
+    "exit_report.py": "f91729d10ebc5b0c21762045c79de63f3a76a35f6dc11b708fe603234814a29c",
+    "exit_trials.py": "33d1c251d50d71e203f7c3807187dddb94150ee861b08ac808b3c3c50b766a53",
+    "survival_score.py": "3fbbf29122d48dd40bc57ba840d2d85a1d5946b189dbf2e35f8ca93ce2071505"
+  }
+}

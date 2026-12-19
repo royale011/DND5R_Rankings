@@ -107,18 +107,27 @@ def verify(boards,root=ROOT):
         raise ValueError('build summary navigation missing')
     summary=main_text.partition('\n## 构筑综合强度表\n')[2].split('\n## ',1)[0]
     build_rows=[l[2:-2].split(' | ') for l in summary.splitlines() if l.startswith('| [') and l.endswith(' |')]
+    files={p.relative_to(root).as_posix() for p in build_hub.parent.rglob('*.md') if p!=build_hub}
+    wanted_files={boards.named[k].as_posix() for k in builds}
+    if files!=wanted_files:
+        raise ValueError(('unregistered or missing build review',sorted(files ^ wanted_files)))
     originals=[l[2:-2].split(' | ') for l in hub_text.splitlines() if re.match(r'^\| \[.*\| \[已核成长原稿\]',l)]
     if len(build_rows)!=len(builds) or len(originals)!=len(builds):
         raise ValueError('incomplete build sources or overview')
     from ..build_careers import ROSTER
+    from ..build_scope import admitted
+    active=admitted()
     joined=defaultdict(dict)
     class_names={k:s.zh for k,s in boards.all_results.items() if s.kind=='base'}
     with closing(read_only(boards.folder/ROSTER)) as db:
         for row in db.execute('SELECT identity,variant,subject FROM build_variant'):
+            if (row['identity'],row['variant']) not in active:continue
             levels=[(lv,json.loads(counts)) for lv,counts in db.execute('SELECT level,class_levels FROM progression WHERE subject=? ORDER BY level',(row['subject'],))]
             initial_class,=levels[0][1]
             newly_present=next(((lv,next(c for c in counts if c!=initial_class)) for lv,counts in levels if len(counts)>1),None)
             joined[row['identity']][row['variant']]=(initial_class,newly_present)
+    if {(k,v) for k,variants in joined.items() for v in variants}!=set(active) or set(builds)!=set(joined):
+        raise ValueError('incomplete or unqualified published build roster')
     for k,cells,links in zip(sorted(builds),build_rows,originals,strict=True):
         dest=(root/boards.named[k]).resolve()
         wanted=[boards.cell(boards.stages[k,t]) if (k,t) in boards.stages else '—' for t in range(1,5)]

@@ -1,0 +1,1136 @@
+{
+  "allowedBooks": [
+    "AU",
+    "XPHB"
+  ],
+  "asOf": "2026-12-11",
+  "candidateFile": "strength/adventure/bard_selection/candidates.json",
+  "candidateSha256": "fbed5101693d5d796097584f7ac09a4885dcf7dfda5b05c265796d36dd40cec8",
+  "edition": "bard-trajectory-study-v1",
+  "populationWeights": null,
+  "program": {
+    "bard_study.mjs": "c6fa0933235078093eed76ce0df57d15936d528a454603c78646b5d41bf80bf7",
+    "bard_study.py": "634395b11d0f6e7c9f1df3350cf853cd0fa587038611471b0b0ce8bd3937711c",
+    "preparation_services.mjs": "47cc5cc891ff8bf12f8153e9e2e154ba346f6b73b3a07f12a04d1e8a9e9fc8b0",
+    "preparation_study.mjs": "1b31314ca91aafda34397d3f478b22b6eb2cc4a24d9a418c5c98121b7b4cdbda"
+  },
+  "rankingEligible": false,
+  "verifiedRegister": {
+    "path": "strength/adventure/bard_selection/source-evidence.json",
+    "registeredSourceCommit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "sha256": "7d7e19ef551b9b347d62171de5489b2672c142eaeb40006e7a2c156df2015f52"
+  },
+  "rawSHA256": "96b6e050e8db30cf3870c1f2723668c1e3e6ab360883a1906f9be72b561f5b7b",
+  "routes": [
+    {
+      "id": "low_coverage",
+      "nativeEdition": "0062988877b6e9cb4890e2fa25c7dee96f5b775055010367406d968bbbfb8a82",
+      "conditionExecutionBound": false,
+      "levels": [
+        {
+          "level": 9,
+          "kept": 12,
+          "preparedOrdinary": 14,
+          "added": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 0
+        },
+        {
+          "level": 10,
+          "kept": 13,
+          "preparedOrdinary": 15,
+          "added": [
+            "Prayer of Healing|XPHB"
+          ],
+          "replace": [
+            [
+              "Comprehend Languages|XPHB",
+              "Shield|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 2
+        },
+        {
+          "level": 11,
+          "kept": 14,
+          "preparedOrdinary": 16,
+          "added": [
+            "Wall of Force|XPHB"
+          ],
+          "replace": [
+            [
+              "Dissonant Whispers|XPHB",
+              "Revivify|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 12,
+          "kept": 15,
+          "preparedOrdinary": 16,
+          "added": [],
+          "replace": [
+            [
+              "Mass Healing Word|XPHB",
+              "Aura of Vitality|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 4
+        },
+        {
+          "level": 13,
+          "kept": 15,
+          "preparedOrdinary": 17,
+          "added": [
+            "Teleport|XPHB"
+          ],
+          "replace": [
+            [
+              "Faerie Fire|XPHB",
+              "Counterspell|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 5
+        },
+        {
+          "level": 14,
+          "kept": 16,
+          "preparedOrdinary": 17,
+          "added": [],
+          "replace": [
+            [
+              "Invisibility|XPHB",
+              "Misty Step|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 15,
+          "kept": 16,
+          "preparedOrdinary": 18,
+          "added": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            [
+              "Suggestion|XPHB",
+              "Heal|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 16,
+          "kept": 17,
+          "preparedOrdinary": 18,
+          "added": [],
+          "replace": [
+            [
+              "Detect Magic|XPHB",
+              "Mass Suggestion|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 17,
+          "kept": 17,
+          "preparedOrdinary": 19,
+          "added": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            [
+              "Hypnotic Pattern|XPHB",
+              "Foresight|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 18,
+          "kept": 18,
+          "preparedOrdinary": 20,
+          "added": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": [
+            [
+              "Greater Restoration|XPHB",
+              "Contingency|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 19,
+          "kept": 20,
+          "preparedOrdinary": 21,
+          "added": [
+            "Forcecage|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 20,
+          "kept": 21,
+          "preparedOrdinary": 22,
+          "added": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [
+            "Power Word Heal|XPHB",
+            "Power Word Kill|XPHB"
+          ],
+          "offListRanks1to3": 6
+        }
+      ],
+      "actualRequests": [
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Magical Secrets",
+            "spell": "Prayer of Healing"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "no-eligible-target",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "visible-near",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "bonus",
+            "rank": 2,
+            "route": "slot",
+            "spell": "Misty Step"
+          }
+        },
+        {
+          "id": "visible-far",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 4,
+            "route": "slot",
+            "spell": "Dimension Door"
+          }
+        },
+        {
+          "id": "save-ninth",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        },
+        {
+          "id": "allow-duplication",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        },
+        {
+          "id": "allow-duplication-long",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "control_shared_support",
+      "nativeEdition": "dbabbd4fa42443a819b57dac7d52a140c5528cca0be4b1a201276e851f4250c2",
+      "conditionExecutionBound": false,
+      "levels": [
+        {
+          "level": 9,
+          "kept": 12,
+          "preparedOrdinary": 14,
+          "added": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 0
+        },
+        {
+          "level": 10,
+          "kept": 13,
+          "preparedOrdinary": 15,
+          "added": [
+            "Wall of Force|XPHB"
+          ],
+          "replace": [
+            [
+              "Mass Healing Word|XPHB",
+              "Counterspell|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 1
+        },
+        {
+          "level": 11,
+          "kept": 14,
+          "preparedOrdinary": 16,
+          "added": [
+            "Mass Suggestion|XPHB"
+          ],
+          "replace": [
+            [
+              "Comprehend Languages|XPHB",
+              "Shield|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 2
+        },
+        {
+          "level": 12,
+          "kept": 15,
+          "preparedOrdinary": 16,
+          "added": [],
+          "replace": [
+            [
+              "Dissonant Whispers|XPHB",
+              "Misty Step|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 13,
+          "kept": 15,
+          "preparedOrdinary": 17,
+          "added": [
+            "Forcecage|XPHB"
+          ],
+          "replace": [
+            [
+              "Faerie Fire|XPHB",
+              "Teleport|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 14,
+          "kept": 16,
+          "preparedOrdinary": 17,
+          "added": [],
+          "replace": [
+            [
+              "Invisibility|XPHB",
+              "Contingency|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 15,
+          "kept": 16,
+          "preparedOrdinary": 18,
+          "added": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            [
+              "Suggestion|XPHB",
+              "Maze|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 16,
+          "kept": 18,
+          "preparedOrdinary": 18,
+          "added": [],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 17,
+          "kept": 17,
+          "preparedOrdinary": 19,
+          "added": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            [
+              "Hypnotic Pattern|XPHB",
+              "Foresight|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 18,
+          "kept": 19,
+          "preparedOrdinary": 20,
+          "added": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 19,
+          "kept": 20,
+          "preparedOrdinary": 21,
+          "added": [
+            "Mass Heal|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 20,
+          "kept": 21,
+          "preparedOrdinary": 22,
+          "added": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [
+            "Power Word Heal|XPHB",
+            "Power Word Kill|XPHB"
+          ],
+          "offListRanks1to3": 3
+        }
+      ],
+      "actualRequests": [
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "visible-near",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "bonus",
+            "rank": 2,
+            "route": "slot",
+            "spell": "Misty Step"
+          }
+        },
+        {
+          "id": "visible-far",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 4,
+            "route": "slot",
+            "spell": "Dimension Door"
+          }
+        },
+        {
+          "id": "save-ninth",
+          "level": 17,
+          "goal": "service",
+          "status": "no-offered-route-in-policy",
+          "cost": null
+        },
+        {
+          "id": "allow-duplication",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "main",
+            "rank": 9,
+            "route": "wish",
+            "spell": "Heal"
+          }
+        },
+        {
+          "id": "allow-duplication-long",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 9,
+            "route": "wish",
+            "spell": "Heal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adept_at8_coverage",
+      "nativeEdition": "9102407dfaed18aa5436f301a2059b97855e76a30c15d6c94f17f8e7f52c537b",
+      "conditionExecutionBound": false,
+      "levels": [
+        {
+          "level": 9,
+          "kept": 12,
+          "preparedOrdinary": 14,
+          "added": [
+            "Greater Restoration|XPHB",
+            "Synaptic Static|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [
+            "Wall of Force|XPHB"
+          ],
+          "offListRanks1to3": 0
+        },
+        {
+          "level": 10,
+          "kept": 13,
+          "preparedOrdinary": 15,
+          "added": [
+            "Prayer of Healing|XPHB"
+          ],
+          "replace": [
+            [
+              "Comprehend Languages|XPHB",
+              "Shield|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 2
+        },
+        {
+          "level": 11,
+          "kept": 14,
+          "preparedOrdinary": 16,
+          "added": [
+            "Mass Suggestion|XPHB"
+          ],
+          "replace": [
+            [
+              "Dissonant Whispers|XPHB",
+              "Revivify|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 3
+        },
+        {
+          "level": 12,
+          "kept": 15,
+          "preparedOrdinary": 16,
+          "added": [],
+          "replace": [
+            [
+              "Mass Healing Word|XPHB",
+              "Aura of Vitality|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 4
+        },
+        {
+          "level": 13,
+          "kept": 15,
+          "preparedOrdinary": 17,
+          "added": [
+            "Teleport|XPHB"
+          ],
+          "replace": [
+            [
+              "Faerie Fire|XPHB",
+              "Counterspell|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 5
+        },
+        {
+          "level": 14,
+          "kept": 16,
+          "preparedOrdinary": 17,
+          "added": [],
+          "replace": [
+            [
+              "Invisibility|XPHB",
+              "Misty Step|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 15,
+          "kept": 16,
+          "preparedOrdinary": 18,
+          "added": [
+            "Mind Blank|XPHB"
+          ],
+          "replace": [
+            [
+              "Suggestion|XPHB",
+              "Heal|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 16,
+          "kept": 17,
+          "preparedOrdinary": 18,
+          "added": [],
+          "replace": [
+            [
+              "Detect Magic|XPHB",
+              "Contingency|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 17,
+          "kept": 17,
+          "preparedOrdinary": 19,
+          "added": [
+            "Wish|XPHB"
+          ],
+          "replace": [
+            [
+              "Hypnotic Pattern|XPHB",
+              "Foresight|XPHB"
+            ]
+          ],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 18,
+          "kept": 19,
+          "preparedOrdinary": 20,
+          "added": [
+            "True Polymorph|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 19,
+          "kept": 20,
+          "preparedOrdinary": 21,
+          "added": [
+            "Forcecage|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [],
+          "offListRanks1to3": 6
+        },
+        {
+          "level": 20,
+          "kept": 21,
+          "preparedOrdinary": 22,
+          "added": [
+            "Power Word Stun|XPHB"
+          ],
+          "replace": [],
+          "independentAdded": [
+            "Power Word Heal|XPHB",
+            "Power Word Kill|XPHB"
+          ],
+          "offListRanks1to3": 6
+        }
+      ],
+      "actualRequests": [
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Magical Secrets",
+            "spell": "Prayer of Healing"
+          }
+        },
+        {
+          "id": "respite-targeted",
+          "level": 11,
+          "goal": "recovery",
+          "status": "no-eligible-target",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "wound",
+          "status": "executed",
+          "cost": {
+            "channel": "bonus",
+            "rank": 1,
+            "rule": "Spellcasting",
+            "spell": "Healing Word"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "seal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 3,
+            "rule": "Spellcasting",
+            "spell": "Dispel Magic"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "conceal",
+          "status": "executed",
+          "cost": {
+            "channel": "main",
+            "rank": 2,
+            "rule": "Spellcasting",
+            "spell": "Invisibility"
+          }
+        },
+        {
+          "id": "relay-interrupted",
+          "level": 11,
+          "goal": "night",
+          "status": "not-prepared",
+          "cost": null
+        },
+        {
+          "id": "visible-near",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "bonus",
+            "rank": 2,
+            "route": "slot",
+            "spell": "Misty Step"
+          }
+        },
+        {
+          "id": "visible-far",
+          "level": 14,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 4,
+            "route": "slot",
+            "spell": "Dimension Door"
+          }
+        },
+        {
+          "id": "save-ninth",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        },
+        {
+          "id": "allow-duplication",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 3612,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        },
+        {
+          "id": "allow-duplication-long",
+          "level": 17,
+          "goal": "service",
+          "status": "executed",
+          "cost": {
+            "at": 28812,
+            "channel": "main",
+            "rank": 6,
+            "route": "slot",
+            "spell": "Heal"
+          }
+        }
+      ]
+    }
+  ]
+}

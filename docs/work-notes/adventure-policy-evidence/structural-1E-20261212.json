@@ -1,0 +1,321 @@
+{
+  "cases": [
+    {
+      "allObserved": 20,
+      "conditions": {
+        "returnFixture": "expedition",
+        "variant": "card"
+      },
+      "fractions": {
+        "entry": 0.875,
+        "returned": 0.625
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 28,
+        "returned": 20
+      },
+      "partition": "crossed",
+      "trialDigest": "4130f0aae28693de1b918dbcfce6ce532a10c3d0070b52b8075f6d05c2bd5159",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 0,
+            "lost": 0
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 20,
+      "conditions": {
+        "returnFixture": "light",
+        "variant": "card"
+      },
+      "fractions": {
+        "entry": 0.90625,
+        "returned": 0.625
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 29,
+        "returned": 20
+      },
+      "partition": "crossed",
+      "trialDigest": "60967e7153ff7420159fd2226efa9dbcd83366777a7e49672980d81b5f96e130",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 1,
+            "lost": 0
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 19,
+      "conditions": {
+        "returnFixture": "heavy",
+        "variant": "card"
+      },
+      "fractions": {
+        "entry": 0.875,
+        "returned": 0.59375
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 28,
+        "returned": 19
+      },
+      "partition": "crossed",
+      "trialDigest": "5e15fed7dab661ceffc04eb5ca1ac62c506a7b7a3dadc5868f1575d01cca9412",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 1,
+            "lost": 1
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 1
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 15,
+      "conditions": {
+        "returnFixture": "expedition",
+        "variant": "early"
+      },
+      "fractions": {
+        "entry": 0.78125,
+        "returned": 0.46875
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 25,
+        "returned": 15
+      },
+      "partition": "crossed",
+      "trialDigest": "0071974a26fb5b9da6f3ac43829d1dce813925a9020dd8dcb90dd2e7bde1d525",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 1,
+            "lost": 4
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 5
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 15,
+      "conditions": {
+        "returnFixture": "light",
+        "variant": "early"
+      },
+      "fractions": {
+        "entry": 0.8125,
+        "returned": 0.46875
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 26,
+        "returned": 15
+      },
+      "partition": "crossed",
+      "trialDigest": "2b935f03353974231ba038c0e2d1fa085cd93ceaaa0a76a7d9f8d6835f563476",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 2,
+            "lost": 4
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 5
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 16,
+      "conditions": {
+        "returnFixture": "heavy",
+        "variant": "early"
+      },
+      "fractions": {
+        "entry": 0.8125,
+        "returned": 0.5
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 26,
+        "returned": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "118d75f54a3f3a37376a9007e9ebebcf19f7a9f57907a1a05d2ce32bdce4f732",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 1,
+            "lost": 3
+          },
+          "returned": {
+            "gained": 0,
+            "lost": 4
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 27,
+      "conditions": {
+        "returnFixture": "expedition",
+        "variant": "book"
+      },
+      "fractions": {
+        "entry": 0.90625,
+        "returned": 0.84375
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 29,
+        "returned": 27
+      },
+      "partition": "crossed",
+      "trialDigest": "168a325ea0b6a5f2424a0f5034ffd0bb8bf345e3309b255b3cb373173c2d023c",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 1,
+            "lost": 0
+          },
+          "returned": {
+            "gained": 7,
+            "lost": 0
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 27,
+      "conditions": {
+        "returnFixture": "light",
+        "variant": "book"
+      },
+      "fractions": {
+        "entry": 0.9375,
+        "returned": 0.84375
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 30,
+        "returned": 27
+      },
+      "partition": "crossed",
+      "trialDigest": "6eeecb40e588587f76ede381f4476d32c3e7a62ea168eb9b8c829fe846b4a059",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 2,
+            "lost": 0
+          },
+          "returned": {
+            "gained": 7,
+            "lost": 0
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "allObserved": 26,
+      "conditions": {
+        "returnFixture": "heavy",
+        "variant": "book"
+      },
+      "fractions": {
+        "entry": 0.9375,
+        "returned": 0.8125
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "entry": 30,
+        "returned": 26
+      },
+      "partition": "crossed",
+      "trialDigest": "60f8f4e6b98d474c4af19e0899d7b0c2e58fbfad5c6c074b7947e47b4163a992",
+      "trials": 32,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "entry": {
+            "gained": 2,
+            "lost": 0
+          },
+          "returned": {
+            "gained": 7,
+            "lost": 1
+          }
+        },
+        "paired": 32,
+        "unknown": 0
+      }
+    }
+  ],
+  "edition": "a57541f6a8f69f1f070b725126c25a16cff96b30a99662687e7fcfc9efba6773",
+  "firstSeed": 786539,
+  "planSha256": "921a38425bcfe6a16ed0676629a2a8f8b3f591504f26201fcaad9befd3f8b2ad",
+  "purpose": "local condition comparisons",
+  "rankingEligible": false,
+  "runner": {
+    "route_trials.mjs": "f95372ae6c698780a61ee14627e3ada640ff9dc34a12becf17d20e08b0d19efe",
+    "route_trials.py": "a4139d5b0fe02781182077e60f97935ee48656702a3a5541e42feeb418eca7e4"
+  },
+  "study": "1E",
+  "trialsPerWorld": 32
+}

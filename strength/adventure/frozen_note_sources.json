@@ -1,0 +1,52 @@
+{
+  "desk": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/10/entries/3/entries/4",
+    "digest": "86969c546cbae883162269237f713f44cba213dcd1fcaa7d247d1f628b184aab"
+  },
+  "ferol": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/11/entries/4/entries/2",
+    "digest": "85c7e9d1c349986bd543168779ffe467ac3b1979d2a06ea272d4dc491cf799ee"
+  },
+  "keys": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/11/entries/4/entries/3",
+    "digest": "01dd4b993c872fb4a0caece530f5cdecd7caa1ae9259dc35d2c5ba46baba21b7"
+  },
+  "chest": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/9/entries/2/entries/2",
+    "digest": "8042ceb84b9e66c8d975381529d0fde34844786b4e2882fff6a9a0407917b68f"
+  },
+  "water": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/9/entries/2/entries/8",
+    "digest": "60feb15cf27fab08082ff19ed670f3044eddd97678b06581a0680961404e1c2a"
+  },
+  "s18": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/11/entries/5",
+    "digest": "f8e28867839e168d9c5771f39baf90651a1587e20e677dce69799ac8ab49e5f0"
+  },
+  "return": {
+    "file": "adventure/adventure-fs.json",
+    "pointer": "/adventureData/0/data/0/entries/12",
+    "digest": "2b0ddf9a88a6adb976717c63b19dbf32110c3c061986079980a4e70aab506dbb"
+  },
+  "sal": {
+    "file": "bestiary/bestiary-egw.json",
+    "pointer": "/monster/15",
+    "digest": "f85b7eb4f24453a9971d6dfe323079153ec672a8bda3d5b874298664a44d4d21"
+  },
+  "wight": {
+    "file": "bestiary/bestiary-mm.json",
+    "pointer": "/monster/421",
+    "digest": "24f3fecc4aecea7344020e6f9e38bab3a524bca4ade62a0c262eb7a16640e3d4"
+  },
+  "exhaustion": {
+    "file": "conditionsdiseases.json",
+    "pointer": "/condition/7",
+    "digest": "8f0c39fe8ea53634c2f6d39f47b55b05a81f1b5f0c0cb6f95dc7adc02d42a3ae"
+  }
+}

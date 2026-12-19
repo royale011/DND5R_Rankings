@@ -1,0 +1,537 @@
+{
+  "code": {
+    "dynasty_contact.py": "c8fe3bf0c4598685630abfd8032b190bede8090076fb9b25f1f2ecedd24e0957",
+    "dynasty_evidence.py": "a4426ea1d0ea3fa69539e5a396ad96f0d09956db2f49d4aa0c84f21f1b4a9819",
+    "dynasty_exit.py": "ef89bb4bf47ab580d43765f5caede409bccb60c0fd50dcd2455cd849fb6e7a4e",
+    "field_challenges.py": "90cb5f0a6e3a8cdd81a501dff896c7c773498a5eb057f16b65c1db4e63ce2481",
+    "goldwarren_floor.py": "a60df6048b0f56525f2f0a6363f253ff8e90f0bcd920002c20c8c5ecae29ff90",
+    "goldwarren_inquiry.py": "83cc3ae6221965fd727bc87eabb16320003f609d62e5faf725260b696f9b2771",
+    "goldwarren_routes.py": "fcbca794e890d358170459d9101e836218697b12cc016ea134ac770c2159bdf4",
+    "grid_geometry.mjs": "5846a6686e89934cdbc8ff3e40194a42af9e88eaa4db0fc3328bc894cd05cf4a",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "inquiry_cards.py": "df38ed7954bb7cab0140600b6b54fb2c1b43554c2f52099a8519196d9ede370c",
+    "inquiry_paths.mjs": "8f09c630048eafad755e1d5c469d07a75c92ff7cf19578bf3ffd04cca385d31f",
+    "inquiry_paths.py": "5a4795526646404560250f79cd746010daf0cfca34c6c8bd3f5302951dee40e5",
+    "inquiry_report.py": "4d05a6bdd1e43feed4fd97a8029e67d992be78b3face619d34240b6b37361fc2",
+    "margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "social_actions.py": "b47bc4e2ace7a51504cf3de1f8bfc7d07bb8f4cb5af7bbe36b66ee676b6702fb",
+    "social_evidence.py": "ccc423f3f2a3b84cb81846aab20e4ff83727a20a01064512597386b614c45ba0",
+    "social_roster.py": "e0c4aa6a6575e577ef2085139061882c87085aedeb6c2f227ced0b06a764219b"
+  },
+  "files": {
+    "contact.csv": [
+      1096,
+      "ca571d82fc53465a974fcc2e58d1cc85f221ac7a557d65a4ac3ebe98d90f5a15"
+    ],
+    "differences.csv": [
+      3513,
+      "8d5aa2412c792127bf06ce7393639a8dc64dda932c7a0d5467035fbb7beedb7b"
+    ],
+    "directions.csv": [
+      36,
+      "e59d8d14e7d249dd1121cd434536eb82e6d2c2595ec15b96e9d9d9fe4fe1841e"
+    ],
+    "exit.csv": [
+      547,
+      "3845845b606d17b3d2eb658dec54867c9c15349956f4f0f88f2eeb828d8a382e"
+    ],
+    "history.csv": [
+      12,
+      "e1d8440b4f105f1117a0d2a2ebcb91336db8d7cf5af630466736da67a27ff908"
+    ],
+    "mine.csv": [
+      1132,
+      "bc07a65849c5e7868e8620c37dd741016c4f2886f14a59d5cf22943e5bc316d7"
+    ],
+    "opposite.csv": [
+      2554,
+      "c434ee22c3c0caa956281289f5120a6c9f385b5e5a17a19e701d37cabff6ad43"
+    ],
+    "palace.csv": [
+      1096,
+      "b7993fef1bc6ef8eda4ba5b2a7920c2f8145f3ef7b93d9ee1a9ad48e7b4ce9a1"
+    ],
+    "timelines.csv": [
+      30,
+      "b8d475af2244dc2b6a5fecc92fca8d389c14eaf5e4cac5f330dcabc7309f3941"
+    ]
+  },
+  "geometry": {
+    "alternating": {
+      "beside": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "ledger": [],
+        "rough": [],
+        "sight": 5,
+        "target": [
+          5,
+          0,
+          0
+        ],
+        "touch": 5,
+        "travel": 0
+      },
+      "gate": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            15,
+            15,
+            0
+          ],
+          [
+            20,
+            20,
+            0
+          ],
+          [
+            25,
+            20,
+            0
+          ],
+          [
+            30,
+            20,
+            0
+          ],
+          [
+            35,
+            20,
+            0
+          ],
+          [
+            40,
+            20,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          10,
+          5,
+          10,
+          5,
+          5,
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 55,
+        "target": [
+          45,
+          20,
+          0
+        ],
+        "touch": 5,
+        "travel": 50
+      },
+      "near": {
+        "carry": 1,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            5,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 15,
+        "target": [
+          15,
+          5,
+          0
+        ],
+        "touch": 5,
+        "travel": 10
+      },
+      "reach": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            15,
+            10,
+            0
+          ],
+          [
+            20,
+            10,
+            0
+          ],
+          [
+            25,
+            10,
+            0
+          ],
+          [
+            30,
+            10,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          10,
+          5,
+          5,
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 40,
+        "target": [
+          35,
+          10,
+          0
+        ],
+        "touch": 5,
+        "travel": 35
+      },
+      "rubble": {
+        "carry": 1,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            5,
+            0
+          ],
+          [
+            15,
+            5,
+            0
+          ],
+          [
+            20,
+            5,
+            0
+          ],
+          [
+            25,
+            5,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          10,
+          5,
+          10,
+          5
+        ],
+        "rough": [
+          2,
+          4
+        ],
+        "sight": 30,
+        "target": [
+          30,
+          5,
+          0
+        ],
+        "touch": 5,
+        "travel": 35
+      }
+    },
+    "square": {
+      "beside": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "ledger": [],
+        "rough": [],
+        "sight": 5,
+        "target": [
+          5,
+          0,
+          0
+        ],
+        "touch": 5,
+        "travel": 0
+      },
+      "gate": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            15,
+            15,
+            0
+          ],
+          [
+            20,
+            20,
+            0
+          ],
+          [
+            25,
+            20,
+            0
+          ],
+          [
+            30,
+            20,
+            0
+          ],
+          [
+            35,
+            20,
+            0
+          ],
+          [
+            40,
+            20,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 45,
+        "target": [
+          45,
+          20,
+          0
+        ],
+        "touch": 5,
+        "travel": 40
+      },
+      "near": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            5,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 15,
+        "target": [
+          15,
+          5,
+          0
+        ],
+        "touch": 5,
+        "travel": 10
+      },
+      "reach": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            15,
+            10,
+            0
+          ],
+          [
+            20,
+            10,
+            0
+          ],
+          [
+            25,
+            10,
+            0
+          ],
+          [
+            30,
+            10,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "rough": [],
+        "sight": 35,
+        "target": [
+          35,
+          10,
+          0
+        ],
+        "touch": 5,
+        "travel": 30
+      },
+      "rubble": {
+        "carry": 0,
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            10,
+            5,
+            0
+          ],
+          [
+            15,
+            5,
+            0
+          ],
+          [
+            20,
+            5,
+            0
+          ],
+          [
+            25,
+            5,
+            0
+          ]
+        ],
+        "ledger": [
+          5,
+          10,
+          5,
+          10,
+          5
+        ],
+        "rough": [
+          2,
+          4
+        ],
+        "sight": 30,
+        "target": [
+          30,
+          5,
+          0
+        ],
+        "touch": 5,
+        "travel": 35
+      }
+    }
+  },
+  "hands": 1114,
+  "inputs": "8e8e13d4573936fd1ff444130e4d4d5e2c6f9503e9e8e85d1f427918814a9f10",
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  }
+}

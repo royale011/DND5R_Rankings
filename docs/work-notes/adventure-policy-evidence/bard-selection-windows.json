@@ -1,0 +1,115 @@
+{
+  "rules": "XPHB",
+  "sources": [
+    {
+      "name": "Bard",
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/class/1",
+      "objectSha256": "7d0b2de1b92f928da71afe3e37dd2d73d74833456e22a6d61cdad872e93e5279",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27"
+    },
+    {
+      "name": "Spellcasting",
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/classFeature/29",
+      "objectSha256": "788e373c6b443ddb4dceb04a7b9ec3068e5058a3f07fbef8fea738d9162f9955",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27"
+    },
+    {
+      "name": "Magical Secrets",
+      "path": "5etools-src/data/class/class-bard.json",
+      "pointer": "/classFeature/39",
+      "objectSha256": "6f4c24731652d3ceed8c87ded2731d0439ef5b389da427d366e75bfc32acbff5",
+      "documentSha256": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27"
+    }
+  ],
+  "rows": [
+    {
+      "bardLevel": 10,
+      "ordinaryPrepared": 15,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 2
+    },
+    {
+      "bardLevel": 11,
+      "ordinaryPrepared": 16,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 4
+    },
+    {
+      "bardLevel": 12,
+      "ordinaryPrepared": 16,
+      "newSelections": 0,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 5
+    },
+    {
+      "bardLevel": 13,
+      "ordinaryPrepared": 17,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 7
+    },
+    {
+      "bardLevel": 14,
+      "ordinaryPrepared": 17,
+      "newSelections": 0,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 8
+    },
+    {
+      "bardLevel": 15,
+      "ordinaryPrepared": 18,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 10
+    },
+    {
+      "bardLevel": 16,
+      "ordinaryPrepared": 18,
+      "newSelections": 0,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 11
+    },
+    {
+      "bardLevel": 17,
+      "ordinaryPrepared": 19,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 13
+    },
+    {
+      "bardLevel": 18,
+      "ordinaryPrepared": 20,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 15
+    },
+    {
+      "bardLevel": 19,
+      "ordinaryPrepared": 21,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 17
+    },
+    {
+      "bardLevel": 20,
+      "ordinaryPrepared": 22,
+      "newSelections": 1,
+      "optionalReplacements": 1,
+      "maximumDistinctOffListViaOrdinarySecrets": 19
+    }
+  ],
+  "formula": "sum(prepared[level]-prepared[level-1]+1 for level in 10..current)",
+  "meaning": "Theoretical maximum using every new position and each optional replacement on a distinct off-list spell. Ordinary level 1+ only; not a typical build, probability, success rate or score.",
+  "excludes": [
+    "cantrips",
+    "subclass grants",
+    "feats",
+    "species grants",
+    "multiclass grants"
+  ],
+  "allows": "New positions may select lower-level spells; replacement is optional and may retain native Bard choices."
+}

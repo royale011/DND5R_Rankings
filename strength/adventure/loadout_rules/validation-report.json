@@ -1,0 +1,22 @@
+{
+  "source_objects": 256,
+  "source_files": 33,
+  "rules": 128,
+  "semantic_review": "manual declarations; SHA equality is not proof of interpretation",
+  "runtime_authority": false,
+  "tests": "24 declared-history/source contract checks (original18 + new6); not live Actor execution",
+  "core_rules": 85,
+  "reviewed_extension_rules": 43,
+  "necessary_closed_source_bounds": {
+    "Bard9_ordinary_level5": 3,
+    "Warlock9_ordinary_level5": 2,
+    "Wizard5_free_book_level3": 2,
+    "Wizard10_free_book_level5": 4,
+    "Bard10_new_outside_base_list": 2
+  },
+  "not_frequency_estimates": true,
+  "independent_checks": 17,
+  "original_failure_probes_replayed": 8,
+  "window_evaluator_scope": "core85 entries with implemented level/rest event modes only; appendix evaluators remain Unknown",
+  "source_storage": "verified original resource files; reference-only published source records"
+}

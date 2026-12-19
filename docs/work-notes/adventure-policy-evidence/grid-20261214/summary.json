@@ -1,0 +1,31 @@
+{
+  "inputs": "a83219bda74d3ef678bc9f8ec016a297e7b7d1f30a8c68d9e9f48091b0f6b4d9",
+  "openings": 840,
+  "outcomes": {
+    "incomplete -> incomplete": 298,
+    "installed -> installed": 197,
+    "pending-B1 -> pending-B1": 12,
+    "pending-B13 -> installed": 60,
+    "pending-B13 -> pending-B13": 135,
+    "pending-B6 -> pending-B6": 132,
+    "pending-survey -> pending-survey": 6
+  },
+  "parents": "608675a792e4c5b9f547558eaa2a670830cdfde18fd8590674ef1559b970eb07",
+  "plays": 1680,
+  "programs": {
+    "grid_audit.py": "1616df572e5fff166d9f37b9517cec4b849f954419ed9a4c62cc9cc26e7e2fbe",
+    "grid_cove.mjs": "3e3b3e2c338384f4678e2035130f08e13c363ca481a64f60248b8e3de01f0e36",
+    "grid_edition.py": "a1c8c8cf8927db8a592365a975c1eb0996def532ab901ea795e34879b7aa5eb0",
+    "grid_geometry.mjs": "5846a6686e89934cdbc8ff3e40194a42af9e88eaa4db0fc3328bc894cd05cf4a",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "grid_report.py": "326502d5511f9cc4c6db6f87b80086add3a6359c0c444feb4e7d671ffba42650",
+    "grid_stops.mjs": "779ca88175abd9095ccc6f5b637294c6bd025da7adc69b8ef3fb2573dd843552",
+    "grid_trials.py": "1bb9dffe3c2617b3b8c1a1c69eae55e02cc1e227a537c41278fcc6733b13d708",
+    "grid_witness.mjs": "ec271201eeea3177263b41f117b98607a6ce03ffc830e97ed8b5c5b574600a56"
+  },
+  "rankEligible": false,
+  "rules": {
+    "primary": "square",
+    "quarantined": {}
+  }
+}

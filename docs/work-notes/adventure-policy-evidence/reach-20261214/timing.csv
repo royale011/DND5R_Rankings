@@ -1,0 +1,421 @@
+﻿rule,site,actor,partner,cover,seed,method,result,pilot,tripStart,leaveCove,seconds,guideTurns,guideFt
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,consider,intervention,warlock,40178,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,consider,first-withdrawal,warlock,40160,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,consider,intervention,warlock,40136,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,consider,intervention,warlock,40148,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,consider,intervention,warlock,40142,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,consider,intervention,warlock,40142,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40130,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,consider,intervention,warlock,40136,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,consider,intervention,warlock,40148,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,intervention,warlock,40148,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,warlock,40130,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,consider,intervention,warlock,40178,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,consider,first-withdrawal,warlock,40160,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,consider,installed,warlock,40136,40160,24,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,consider,intervention,warlock,40148,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,consider,intervention,warlock,40142,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,consider,installed,warlock,40142,40166,24,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40130,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,consider,installed,warlock,40136,40160,24,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,consider,installed,warlock,40148,40172,24,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,installed,warlock,40148,40172,24,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,first-withdrawal,warlock,40130,,,0,0
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,pace,intervention,warlock,40178,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,pace,first-withdrawal,warlock,40160,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,pace,intervention,warlock,40136,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,pace,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,pace,intervention,warlock,40142,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,pace,intervention,warlock,40142,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,intervention,warlock,40130,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,pace,intervention,warlock,40136,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,pace,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,warlock,40130,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,pace,installed,warlock,40178,40190,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,pace,installed,warlock,40160,40172,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,pace,installed,warlock,40136,40148,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,pace,installed,warlock,40148,40160,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,pace,installed,warlock,40142,40154,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,pace,installed,warlock,40142,40154,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40130,40142,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,pace,installed,warlock,40136,40148,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,pace,installed,warlock,40148,40160,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,installed,warlock,40148,40160,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40130,40142,12,2,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,walk,intervention,warlock,40178,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,walk,first-withdrawal,warlock,40160,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,walk,intervention,warlock,40136,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,walk,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,walk,intervention,warlock,40142,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,walk,intervention,warlock,40142,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,intervention,warlock,40130,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,walk,intervention,warlock,40136,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,walk,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,intervention,warlock,40148,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,warlock,40130,,,1,5
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,walk,installed,warlock,40178,40208,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,walk,installed,warlock,40160,40190,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,walk,installed,warlock,40136,40166,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,walk,installed,warlock,40148,40178,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,walk,installed,warlock,40142,40172,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,walk,installed,warlock,40142,40172,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40130,40160,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,walk,installed,warlock,40136,40166,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,walk,installed,warlock,40148,40178,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,installed,warlock,40148,40178,30,4,40
+square,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40130,40160,30,4,40
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,intervention,warlock,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40130,40142,12,2,40
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,intervention,warlock,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40130,40160,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,consider,intervention,wizard,40178,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,consider,first-withdrawal,wizard,40160,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,consider,intervention,wizard,40136,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,consider,intervention,wizard,40148,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,consider,intervention,wizard,40142,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,consider,intervention,wizard,40142,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,intervention,wizard,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,consider,intervention,wizard,40136,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,consider,intervention,wizard,40148,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,intervention,wizard,40148,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,wizard,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,consider,intervention,wizard,40178,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,consider,first-withdrawal,wizard,40160,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,consider,installed,wizard,40136,40160,24,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,consider,intervention,wizard,40148,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,consider,intervention,wizard,40142,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,consider,installed,wizard,40142,40166,24,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,intervention,wizard,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,consider,installed,wizard,40136,40160,24,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,consider,installed,wizard,40148,40172,24,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,installed,wizard,40148,40172,24,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,first-withdrawal,wizard,40130,,,0,0
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,pace,intervention,wizard,40178,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,pace,first-withdrawal,wizard,40160,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,pace,intervention,wizard,40136,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,pace,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,pace,intervention,wizard,40142,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,pace,intervention,wizard,40142,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,intervention,wizard,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,pace,intervention,wizard,40136,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,pace,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,wizard,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,pace,installed,wizard,40178,40190,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,pace,installed,wizard,40160,40172,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,pace,installed,wizard,40136,40148,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,pace,installed,wizard,40148,40160,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,pace,installed,wizard,40142,40154,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,pace,installed,wizard,40142,40154,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40130,40142,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,pace,installed,wizard,40136,40148,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,pace,installed,wizard,40148,40160,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,installed,wizard,40148,40160,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40130,40142,12,2,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,walk,intervention,wizard,40178,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,walk,first-withdrawal,wizard,40160,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,walk,intervention,wizard,40136,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,walk,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,walk,intervention,wizard,40142,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,walk,intervention,wizard,40142,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,intervention,wizard,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,walk,intervention,wizard,40136,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,walk,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,intervention,wizard,40148,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,wizard,40130,,,1,5
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,walk,installed,wizard,40178,40208,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,walk,installed,wizard,40160,40190,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,walk,installed,wizard,40136,40166,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,walk,installed,wizard,40148,40178,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,walk,installed,wizard,40142,40172,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,walk,installed,wizard,40142,40172,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40130,40160,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,walk,installed,wizard,40136,40166,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,walk,installed,wizard,40148,40178,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,installed,wizard,40148,40178,30,4,40
+square,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40130,40160,30,4,40
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,intervention,warlock,40148,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,installed,warlock,40130,40166,36,6,150
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,separated,warlock,40148,,,2,50
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,installed,warlock,40130,40166,36,6,150
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,intervention,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,intervention,warlock,40148,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40130,40166,36,6,150
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,separated,warlock,40148,,,2,50
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40130,40166,36,6,150
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,intervention,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,intervention,warlock,40148,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,warlock,40130,,,1,5
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40130,40196,66,10,150
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,separated,warlock,40148,,,3,50
+square,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40130,40196,66,10,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,intervention,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,intervention,wizard,40148,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,installed,wizard,40130,40166,36,6,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,separated,wizard,40148,,,2,50
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,installed,wizard,40130,40166,36,6,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,intervention,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,intervention,wizard,40148,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40130,40166,36,6,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,separated,wizard,40148,,,2,50
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40130,40166,36,6,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,intervention,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,intervention,wizard,40148,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,wizard,40130,,,1,5
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40130,40196,66,10,150
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,separated,wizard,40148,,,3,50
+square,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40130,40196,66,10,150
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40130,,,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,intervention,warlock,40148,,,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,warlock,40130,,,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40130,,,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,installed,warlock,40148,40172,24,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,first-withdrawal,warlock,40130,,,0,0
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,intervention,warlock,40130,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,intervention,warlock,40148,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,warlock,40130,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40130,40142,12,2,60
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,installed,warlock,40148,40160,12,2,60
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40130,40142,12,2,60
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,intervention,warlock,40130,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,intervention,warlock,40148,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,warlock,40130,,,1,5
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40130,40160,30,4,60
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,installed,warlock,40148,40178,30,4,60
+square,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40130,40160,30,4,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,intervention,wizard,40130,,,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,intervention,wizard,40148,,,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,wizard,40130,,,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,intervention,wizard,40130,,,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,installed,wizard,40148,40172,24,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,first-withdrawal,wizard,40130,,,0,0
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,intervention,wizard,40130,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,intervention,wizard,40148,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,first-withdrawal,wizard,40130,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40130,40142,12,2,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,installed,wizard,40148,40160,12,2,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40130,40142,12,2,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,intervention,wizard,40130,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,intervention,wizard,40148,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,first-withdrawal,wizard,40130,,,1,5
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40130,40160,30,4,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,installed,wizard,40148,40178,30,4,60
+square,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40130,40160,30,4,60
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,consider,intervention,warlock,40214,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,consider,first-withdrawal,warlock,40196,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,consider,intervention,warlock,40172,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,consider,intervention,warlock,40184,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,consider,intervention,warlock,40178,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,consider,intervention,warlock,40178,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,consider,intervention,warlock,40172,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,consider,intervention,warlock,40184,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,intervention,warlock,40184,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,warlock,40166,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,consider,intervention,warlock,40214,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,consider,first-withdrawal,warlock,40196,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,consider,installed,warlock,40172,40196,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,consider,intervention,warlock,40184,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,consider,installed,warlock,40178,40202,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,consider,installed,warlock,40178,40202,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,consider,installed,warlock,40172,40196,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,consider,installed,warlock,40184,40208,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,installed,warlock,40184,40208,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,installed,warlock,40166,40190,24,0,0
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,pace,installed,warlock,40214,40226,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,pace,installed,warlock,40196,40208,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,pace,installed,warlock,40172,40184,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,pace,installed,warlock,40178,40190,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,pace,installed,warlock,40178,40190,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,pace,installed,warlock,40172,40184,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,pace,installed,warlock,40214,40226,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,pace,installed,warlock,40196,40208,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,pace,installed,warlock,40172,40184,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,pace,installed,warlock,40178,40190,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,pace,installed,warlock,40178,40190,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,pace,installed,warlock,40172,40184,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,installed,warlock,40184,40196,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191242,walk,installed,warlock,40214,40244,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191244,walk,installed,warlock,40196,40226,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191245,walk,installed,warlock,40172,40202,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191246,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191249,walk,installed,warlock,40178,40208,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191251,walk,installed,warlock,40178,40208,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191260,walk,installed,warlock,40172,40202,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191264,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191242,walk,installed,warlock,40214,40244,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191244,walk,installed,warlock,40196,40226,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191245,walk,installed,warlock,40172,40202,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191246,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191249,walk,installed,warlock,40178,40208,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191251,walk,installed,warlock,40178,40208,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191260,walk,installed,warlock,40172,40202,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191264,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,installed,warlock,40184,40214,30,4,40
+alternating,original,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,consider,intervention,wizard,40214,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,consider,first-withdrawal,wizard,40196,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,consider,intervention,wizard,40172,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,consider,intervention,wizard,40184,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,consider,intervention,wizard,40178,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,consider,intervention,wizard,40178,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,intervention,wizard,40166,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,consider,intervention,wizard,40172,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,consider,intervention,wizard,40184,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,intervention,wizard,40184,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,wizard,40166,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,consider,intervention,wizard,40214,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,consider,first-withdrawal,wizard,40196,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,consider,installed,wizard,40172,40196,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,consider,intervention,wizard,40184,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,consider,installed,wizard,40178,40202,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,consider,installed,wizard,40178,40202,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,intervention,wizard,40166,,,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,consider,installed,wizard,40172,40196,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,consider,installed,wizard,40184,40208,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,installed,wizard,40184,40208,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,installed,wizard,40166,40190,24,0,0
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,pace,installed,wizard,40214,40226,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,pace,installed,wizard,40196,40208,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,pace,installed,wizard,40172,40184,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,pace,installed,wizard,40178,40190,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,pace,installed,wizard,40178,40190,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,installed,wizard,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,pace,installed,wizard,40172,40184,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,installed,wizard,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,pace,installed,wizard,40214,40226,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,pace,installed,wizard,40196,40208,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,pace,installed,wizard,40172,40184,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,pace,installed,wizard,40178,40190,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,pace,installed,wizard,40178,40190,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,pace,installed,wizard,40172,40184,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,installed,wizard,40184,40196,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40166,40178,12,2,50
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191242,walk,installed,wizard,40214,40244,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191244,walk,installed,wizard,40196,40226,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191245,walk,installed,wizard,40172,40202,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191246,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191249,walk,installed,wizard,40178,40208,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191251,walk,installed,wizard,40178,40208,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,installed,wizard,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191260,walk,installed,wizard,40172,40202,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191264,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,installed,wizard,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191242,walk,installed,wizard,40214,40244,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191244,walk,installed,wizard,40196,40226,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191245,walk,installed,wizard,40172,40202,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191246,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191249,walk,installed,wizard,40178,40208,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191251,walk,installed,wizard,40178,40208,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40166,40196,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191260,walk,installed,wizard,40172,40202,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191264,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,installed,wizard,40184,40214,30,4,40
+alternating,original,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40166,40196,30,4,40
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,separated,warlock,40184,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,installed,warlock,40166,40214,48,8,180
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,separated,warlock,40184,,,4,70
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,installed,warlock,40166,40214,48,8,180
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,separated,warlock,40184,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40166,40214,48,8,180
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,separated,warlock,40184,,,4,70
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40166,40214,48,8,180
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,separated,warlock,40184,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,separated,warlock,40166,,,1,20
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40166,40232,66,10,180
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,separated,warlock,40184,,,4,70
+alternating,raised,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40166,40232,66,10,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,separated,wizard,40184,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,installed,wizard,40166,40214,48,8,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,separated,wizard,40184,,,4,70
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,installed,wizard,40166,40214,48,8,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,separated,wizard,40184,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40166,40214,48,8,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,separated,wizard,40184,,,4,70
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40166,40214,48,8,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,separated,wizard,40184,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,separated,wizard,40166,,,1,20
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40166,40232,66,10,180
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,separated,wizard,40184,,,4,70
+alternating,raised,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40166,40232,66,10,180
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,consider,intervention,warlock,40184,,,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,warlock,40166,,,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,consider,intervention,warlock,40166,,,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,consider,installed,warlock,40184,40208,24,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,consider,installed,warlock,40166,40190,24,0,0
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,pace,separated,warlock,40166,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,pace,separated,warlock,40184,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,pace,separated,warlock,40166,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,pace,installed,warlock,40166,40184,18,3,70
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,pace,installed,warlock,40184,40202,18,3,70
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,pace,installed,warlock,40166,40184,18,3,70
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191257,walk,separated,warlock,40166,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191266,walk,separated,warlock,40184,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,three-quarters,8191280,walk,separated,warlock,40166,,,1,20
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191257,walk,installed,warlock,40166,40196,30,4,70
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191266,walk,installed,warlock,40184,40214,30,4,70
+alternating,slope,Cleric/Light Domain/XPHB:10:0:0:0:0,Bard:10:0:0:0:0,total,8191280,walk,installed,warlock,40166,40196,30,4,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,consider,intervention,wizard,40166,,,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,consider,intervention,wizard,40184,,,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,consider,first-withdrawal,wizard,40166,,,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,consider,intervention,wizard,40166,,,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,consider,installed,wizard,40184,40208,24,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,consider,installed,wizard,40166,40190,24,0,0
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,pace,separated,wizard,40166,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,pace,separated,wizard,40184,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,pace,separated,wizard,40166,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,pace,installed,wizard,40166,40184,18,3,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,pace,installed,wizard,40184,40202,18,3,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,pace,installed,wizard,40166,40184,18,3,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191257,walk,separated,wizard,40166,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191266,walk,separated,wizard,40184,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,three-quarters,8191280,walk,separated,wizard,40166,,,1,20
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191257,walk,installed,wizard,40166,40196,30,4,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191266,walk,installed,wizard,40184,40214,30,4,70
+alternating,slope,Wizard:10:0:0:0:0,Ref:10:0:0:0:0,total,8191280,walk,installed,wizard,40166,40196,30,4,70

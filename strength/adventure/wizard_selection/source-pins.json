@@ -1,0 +1,144 @@
+{
+  "schema": "wizard-selection-sources-v1",
+  "source_gitlink": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "files": {
+    "5etools-src/data/class/class-wizard.json": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "5etools-src/data/spells/spells-xphb.json": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "5etools-src/data/spells/sources.json": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+    "5etools-src/data/books.json": "08d930a5ecca6e4f5213be9c0352be336a355b5fb1046d9840586330b3e54bfd",
+    "5etools-src/data/items.json": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "5etools-src/data/variantrules.json": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c"
+  },
+  "objects": {
+    "wizard": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/class/1",
+      "sha256": "65e145476dcbc06b1e910bd8d3351149571c872e3da73d53a362a521167a07b7"
+    },
+    "spellcasting": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/16",
+      "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7"
+    },
+    "ritual-adept": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/15",
+      "sha256": "1ad8ef442842f8c15b5bc3a43ba28e1926703bd5957caec9c7f82a9c0dc5a63f"
+    },
+    "memorize": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/20",
+      "sha256": "756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0"
+    },
+    "abjuration-savant": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/127",
+      "sha256": "685ca78689dfa2d53fc137a5301cbb3c4d78cdebe58d5b98a3aed9f5d6e7302e"
+    },
+    "divination-savant": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/133",
+      "sha256": "7446e6b3569b77ea0e68fce23018592c1c9d063c0ed912118c0f95c0c0da03d5"
+    },
+    "evocation-savant": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/139",
+      "sha256": "005737aead28c92db0f79e64850a449d257000e77da2d82d64fe707ec4a42482"
+    },
+    "illusion-savant": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/145",
+      "sha256": "0e291470260ed058b13f1ae3a6a1c72eb68a87679b453e55fe2ed88d80c527e5"
+    },
+    "spell-breaker": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/130",
+      "sha256": "616d4b11dc99b89af5a9890112077b8ce1b254d54d75ce8f9e17c0a37f809817"
+    },
+    "phantasmal-creatures": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/subclassFeature/147",
+      "sha256": "3188839906013487b9ed01509401f06ecdf3e732a6d1f57dfc7c35ceae1353ea"
+    },
+    "spells": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "",
+      "sha256": "3d446b642812afefa3d76d7b28d800b108a4dca9490a7e1ff436cc2a8477310e"
+    },
+    "memberships": {
+      "path": "5etools-src/data/spells/sources.json",
+      "pointer": "",
+      "sha256": "3739253707a88413a05567c5c9d5ebdb6d7d35f269e675a88e2e8112eccbaab7"
+    },
+    "publication": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/50",
+      "sha256": "86b9ffa4fe53e18d27a4d556fede908af0c66f26623354c94ce0297b24dc2fc7"
+    },
+    "scroll1": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2194",
+      "sha256": "f423f7059fc2b815975a5af7f61a664a807619a1e131e0f1977692fce7abfe76"
+    },
+    "scroll2": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2195",
+      "sha256": "95ceaf57a1f7a97c222c8028a996609e30a8c8070d495fce80667b809d86ae56"
+    },
+    "scroll3": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2196",
+      "sha256": "931ddae7ef75898b3807c4da41b165c9972cf1a321dbe3ccaaf00083051aa3ee"
+    },
+    "scroll4": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2197",
+      "sha256": "3b51e360ceb7aaf919ed626bd4e0155be7569c939e47ff54bcdc4e26f35818ec"
+    },
+    "scroll5": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2198",
+      "sha256": "f2bafb16756e470daa5e558110bd193b7c96f8dd027efa34ea3ddab090388c5d"
+    },
+    "scroll6": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2199",
+      "sha256": "7a6c61145c0cd668db2ae1d60fd76105af3d9178125662ec636cbddb124df90b"
+    },
+    "scroll7": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2200",
+      "sha256": "93eee17ea509a223ba70734a9619ae9ceae2900cf80d4f9e276bbc705c673571"
+    },
+    "scroll8": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2201",
+      "sha256": "54f05a65a82248457383b7cb7ca4c9ba302fb0f3b854bf051d917a25eeca0af1"
+    },
+    "scroll9": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2202",
+      "sha256": "1c03bc2682a174ef4c3373af997030380311005ec3b2db46fab2292c55563c3e"
+    },
+    "find-familiar": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/135",
+      "sha256": "f00c4664c5e37c142b404cecd085b33dcf0ec78b6a06bb29e9fbffb6b84ce3bb"
+    },
+    "ritual-rule": {
+      "path": "5etools-src/data/variantrules.json",
+      "pointer": "/variantrule/184",
+      "sha256": "6469ab47b01faeee64216c07f8c058c9929e2871daaba1a2f8d6786aef7cde5b"
+    },
+    "long-rest": {
+      "path": "5etools-src/data/variantrules.json",
+      "pointer": "/variantrule/147",
+      "sha256": "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+    },
+    "short-rest": {
+      "path": "5etools-src/data/variantrules.json",
+      "pointer": "/variantrule/195",
+      "sha256": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+    }
+  }
+}

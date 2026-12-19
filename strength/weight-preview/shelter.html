@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>退路、装备与分工 · 4D 工坊</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2ea;--card:#fffefa;--ink:#143630;--muted:#50665f;--edge:#d5dcd0;--sea:#127461;--rust:#a45022}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:30px 25px 55px}
+header,section,details{border:1px solid var(--edge);margin:14px 0;border-radius:14px;padding:21px 24px;background:var(--card)}
+header{background:#153f38;color:#fffdf3;display:flex;align-items:center;justify-content:space-between;gap:24px}
+header svg{width:192px;flex:none}
+h1,h2,p{margin:0 0 10px}h1{line-height:1.3;font-size:clamp(1.65rem,4vw,2.05rem)}h2{font-size:1.17rem}
+header p{color:#d9eae0;max-width:35em;margin-bottom:0}
+small,label,.tag{font-size:.89rem;font-weight:580}
+.tag{letter-spacing:.1em}.controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+label{min-width:0}select{display:block;width:100%;font:inherit;font-weight:400;font-size:1rem;background:white;color:var(--ink);border:1px solid #9db7ab;border-radius:7px;padding:9px 7px;margin-top:4px;cursor:pointer}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}summary{font-weight:650;cursor:pointer}
+a{color:var(--sea)}.hint{font-size:.92rem;color:var(--muted);margin:13px 0 0}.rule{border-left:3px solid var(--rust);padding-left:12px;margin:15px 0 2px}
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.numbers>div{background:#eaf3eb;padding:13px 16px;border-radius:9px}
+.numbers>div:last-child{background:#fae9d7;color:#773614}
+.numbers b{display:block;font-size:clamp(1.15rem,2vw,1.46rem)}
+table{border-collapse:collapse;width:100%;text-align:right;table-layout:fixed}
+th:first-child{text-align:left;width:45%}th,td{border-bottom:1px solid var(--edge);padding:8px 6px}
+tbody th{font-weight:400}td{font-weight:620}tr.accent{background:#eef4eb}td span{display:inline-block;width:55%;height:8px;margin-right:9px;background:#e2e8df;overflow:hidden;border-radius:5px}
+i{display:block;height:100%;background:var(--sea)}td:last-child i{background:var(--rust)}
+details p{margin:.8em 0}.small{font-size:.88rem;color:var(--muted)}[hidden]{display:none}
+@media(max-width:680px){main{padding:10px}header,section,details{padding:15px 13px;margin:10px 0}header svg,td span{display:none}.controls{grid-template-columns:1fr 1fr;gap:10px}.long{grid-column:1/-1}.numbers{grid-template-columns:1fr;gap:6px}.numbers>div{display:flex;justify-content:space-between;align-items:center;padding:9px}th,td{padding:8px 3px;font-size:.9rem}th:first-child{width:48%}select{font-size:.94rem}}
+</style>
+<main>
+<div class="tag">17 级　／　4D 工坊　／　两支四人队</div>
+<header><div><h1>能撤出去，代价是多少？</h1>
+<p>游荡者去北路找本体，固定法师和魔契师走南路。换一名同行者，看看谁能停柱、谁能把人带回来。</p></div>
+<svg viewBox="0 0 210 128" role="img" aria-label="北路与南路可分别撤出，也可会合。示意不按比例绘制。">
+<g stroke="#9acabb" fill="none" stroke-width="2"><path d="M30 28 H178 V56 M30 100 H94 V71 H139"/><circle cx="178" cy="70" r="14"/><path d="M164 70H139M143 64l8 6-8 6M172 44l6 6 6-6"/></g>
+<g fill="#ffd29e"><circle cx="27" cy="28" r="6"/><circle cx="24" cy="100" r="5"/><circle cx="40" cy="100" r="5"/><circle cx="56" cy="100" r="5"/></g>
+<g font-size="13" fill="#fff8df"><text x="39" y="19">北路 · 11c</text><text x="21" y="86">南路 · 13</text><text x="162" y="106">11a</text></g></svg></header>
+<section>
+<div class="controls">
+<label>比较内容<select id="topic"><option value="exit">两路撤离</option><option value="name">没有画像</option><option value="smash">武器与分工</option><option value="alert">外围增援</option></select></label>
+<label>第二名队员<select id="who"></select></label>
+<label class="long">行动方案<select id="plan"></select></label>
+<label class="long">退路怎么计分<select id="mode"><option value="main">主评，含已验证备选</option><option value="observed">只看实际走法，含无干预撤离</option><option value="strict">严格截止，按实际走法</option><option value="rally">五轮内安全会合</option></select></label>
+<label>量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5 尺、10 尺交替</option></select></label>
+<label>开场<select id="panel"><option value="all">合看两批</option><option value="1">第一批</option><option value="2">第二批</option></select></label>
+</div>
+<p id="guide" class="rule"></p>
+<p class="hint">只显示实际跑过的组合。除开门起算对照外，首次对目标动手或触发工坊交战，取较早者计五轮。</p>
+</section>
+<div aria-live="polite">
+<section><h2 id="title"></h2>
+<div class="numbers"><div><span id="team"></span><b id="own"></b></div><div>普通替补队<b id="ref"></b></div><div>换人净增<b id="net"></b></div></div>
+<p id="reading" class="hint"></p>
+</section>
+<section><h2>退路分从哪里来</h2>
+<table><thead><tr><th>场次</th><th id="label"></th><th>替补队</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="hint">前一轮已经到达，下一步确实能在敌人干预前直接施法离开，算已有退路。实际施法和会合仍按发生时间记录。备选走法须从同一时点重放，并保住其他已完成目标。</p></section>
+<section><h2>实际行动与代价</h2>
+<table><thead><tr><th>记录</th><th id="team2"></th><th>替补队</th></tr></thead><tbody id="cost"></tbody></table>
+<p class="hint" id="uncertain"></p></section>
+</div>
+<details><summary>数字的适用范围</summary>
+<p>停用一根法柱或破柱使工坊失去施法魔像，占 42.5 分。全队有安全的退路占 42.5 分。阻止金属法师恢复行动占 15 分。净增按两队未舍入的数值相减。区间来自尚未确认的目标。</p>
+<p>武器测试由第二名队员攻击同一根法柱。“协作”允许法师和魔契师同时解除，“独打”让两人暂缓解除。战士的战斗风格在升级时预先选择。购入刺剑的对照让普通替补也花 25 GP 购买。没有把不同成长选择的长处合成一张人物卡。</p>
+<p>增援测试需要七只燃焰之颅站得足够密，力场墙能把它们一起围住。无法成墙、失去专注或队员阵亡导致后续未核实时，保留已完成事项。后面的未决项没有当成失败。</p>
+<p>仍是项目的条件试验。未改正式榜单、生存权重或战斗与非战斗配比。</p>
+</details>
+<p class="small"><a href="pursuit.html">前一批追击记录</a>　·　<a href="workshop.html">早期时限对照</a></p>
+</main>
+<script>
+const study=__ROWS__;
+const el=id=>document.getElementById(id),val=id=>el(id).value;
+const hero={Cleric:'牧师',Fighter:'战士',Barbarian:'野蛮人',Paladin:'圣武士',Wizard:'法师'};
+const moment={now:'立即进门',one:'等一轮',two:'等两轮',after:'等两轮，开门起算'};
+const act={linked:'带碎片传送',pair:'分批接应',walk:'原接应顺序',rally:'转角传送',duel:'对决，弯刀',dual:'双武器战斗，短剑与弯刀',finesse:'对决，购入刺剑'};
+const notes={observe:'只观察',defend:'受袭后还击',retreat:'受袭即撤',west:'西门',east:'东门',step:'移动够用时撤离',reserve:'预留魔契位',clash:'响亮碰撞',hush:'响亮时预先沉默',normal:'普通声响',evade:'响亮时法师先回避',mixed:'协作',physical:'独打',target:'协作，敌人优先打第二席'};
+const selected={exit:'base|two|pair|step',smash:'strike|two|linked|mixed',name:'identity|now|linked|observe',alert:'outer|two|pair|clash'};
+function label(k){
+ const [s,g,m,c]=k.split('|');
+ const what=s==='identity'?notes[c]:s==='strike'?'原装备，'+notes[c]:s==='bow'?'箭术长弓，'+notes[c]:s==='shop'?'购入刺剑，'+notes[c]:s==='style'?act[m]+'，'+notes[c]:act[m]+'，'+notes[c];
+ return moment[g]+' · '+what+(s==='group'?'，尝试以太化':'');
+}
+const groups={};
+for(const k of Object.keys(study.cases)){
+ const [s,w,g,m,c]=k.split('/'), topic=({base:'exit',group:'exit',outer:'alert',identity:'name'})[s]||'smash';
+ const map=groups[topic]??={};
+ const key=[s,g,m,c].join('|');(map[w]??={})[key]=label(key);
+}
+function select(id,list,preferred){
+ const item=el(id),saved=item.value;item.replaceChildren();
+ for(const [key,name] of Object.entries(list))item.add(new Option(name,key));
+ item.value=Object.hasOwn(list,saved)?saved:Object.hasOwn(list,preferred)?preferred:Object.keys(list)[0];
+}
+function format(lo,hi,signed=false){
+ const n=a=>(signed&&a>0?'+':'')+a.toFixed(2);return n(lo)+(lo===hi?'':' 至 '+n(hi));
+}
+function populate(id,fields,data,which){
+ const box=el(id);box.replaceChildren();
+ for(const [key,text] of Object.entries(fields)){
+  const r=box.insertRow();if(key===which)r.className='accent';
+  const h=document.createElement('th');h.scope='row';h.textContent=text;r.appendChild(h);
+  for(const x of [data.own,data.ref]){
+   const td=r.insertCell();
+   if(!x.full&&['deathCases','ownDead','peersDead','unjoined','teleport','door','observedLimit'].includes(key)){td.textContent='待判';continue}
+   if(id==='scores'){
+    const b=document.createElement('span'),bar=document.createElement('i');bar.style.width=(100*x[key]/x.n)+'%';b.append(bar);td.append(b)
+   }
+   td.append(String(x[key]));
+  }
+ }
+}
+function show(){
+ const topic=val('topic'),list=groups[topic];
+ select('who',Object.fromEntries(Object.entries(hero).filter(([k])=>k in list)),topic==='smash'?'Fighter':'Cleric');
+ const w=val('who'),method=val('mode');
+ select('plan',list[w],selected[topic]);
+ const [s,g,m,c]=val('plan').split('|');
+ const record=study.cases[[s,w,g,m,c,val('grid'),val('panel')].join('/')];
+ for(const id of ['team','label','team2'])el(id).textContent=hero[w]+'队';
+ el('title').textContent=record.own.n+' 个开场的任务均分';
+ el('guide').textContent=({
+  base:'实际按选定路线行动。凡有同一状态的以太化备选证据，另列它能保住的退路。',group:'实际支付八环位带南路三人转移，或在收到示警后支付九环位带四人转移。条件不足时沿用原路。',identity:'游荡者只听过名字。不会主动攻击石台上的陌生人，也不能凭醒来认人。',outer:'增援闻声查探。只在确实见到队伍后施法，队员依靠自己剩余的法术位接手。',strike:'只用已带进工坊的武器。此组未设能提高近战伤害的战斗风格。',bow:'战士预选箭术，用长弓，替补用短弓。每次射击实扣一箭，能看见射手且能行动的敌人贴身时有劣势。',shop:'战士和替补都在出发前花 25 GP 买刺剑，原武器寄存。',style:'战斗风格事先选定。对决要求单手持武器且没有其他武器在手。双武器战斗配合迅击，每回合至多多一次攻击。'
+ })[s];
+ const [a,b,d,e,f,h]=record[method];
+ el('own').textContent=format(a,b);el('ref').textContent=format(d,e);el('net').textContent=format(f,h,true);
+ el('reading').textContent=({main:'只给已证实的退路计分。备选路线的伤亡和资源不会并入实际账本。',observed:'含无人能干预的最后一步，不借用另一条路线。',strict:'只看截止之前已经安全的队员。',rally:'额外要求五轮内安全抵达同一点。'})[method]+(a!==b||d!==e?' 区间表示还有目标未判。':'');
+ populate('scores',{stopped:'停柱或破柱',denied:'阻止法师恢复行动',strictSafe:'截止前已确认安全',late:'另有无干预的最后一步',safe:'按实际走法确认有退路',alt:'另有可行的备选路线',planSafe:'主评确认有退路',planOpen:'主评退路待判',stress:'限时安全会合'},record,({main:'planSafe',observed:'safe',strict:'strictSafe',rally:'stress'})[method]);
+ const more=topic==='smash'?{broken:'亲手破柱的场次',strikes:'武器攻击次数',under:'命中未过阈值次数',actionSurge:'动作如潮次数'}:topic==='alert'?{salvo:'遭遇增援场次',wall:'施展力场墙次数',wallLost:'力场墙中断场次',heldBeforeLoss:'中断前已停柱场次',heal:'群体医疗术次数',wish:'祈愿术复制医疗术次数'}:{chased:'北路法师追击场次',ethereal8:'八环以太化次数',ethereal9:'九环以太化次数'};
+ populate('cost',{full:'后段有完整记录的场次',...more,door:'任意门次数',teleport:'传送术次数',ownDead:'第二名队员阵亡次数',peersDead:'其余队员阵亡人次',unjoined:'观察结束仍分开',observedLimit:'仍在交战时观察截止'},record);
+ el('uncertain').textContent=(topic==='alert'?'已中断的记录只保留此前确认的成果。后段施法、阵亡与会合只统计走完后段的记录。':'')+'会合、伤亡和消耗按各自实际走法记录。仍有威胁时，不能把观察结束当成安全。';
+}
+el('grid').value=study.ruler;
+if(study.ruler!=='square')el('grid').options[0].disabled=true;
+for(const e of document.querySelectorAll('select'))e.addEventListener('change',show);
+show();
+</script>
+</html>

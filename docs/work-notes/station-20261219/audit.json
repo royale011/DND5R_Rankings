@@ -1,0 +1,4986 @@
+{
+  "batches": {
+    "all": [
+      946103,
+      946139
+    ],
+    "fresh": [
+      435127,
+      435133
+    ]
+  },
+  "counts": {
+    "all": 128,
+    "fresh": 2048
+  },
+  "files": [
+    [
+      "rolls.csv.gz",
+      93856,
+      "9654a9752bc310d4914881010be8ac64aca6fb3971a14f84ccb1835e2a15b8c0"
+    ],
+    [
+      "opening.csv.gz",
+      11240,
+      "0fce349c30ae1096bbe9c6f53eb1510f9719a1c2f8710e1a6b03b4ca51e9a39a"
+    ],
+    [
+      "directions.csv",
+      1788,
+      "a168f9dac5964e92718174738247e2a99bd8fe312a6e098d0bf1bf1fd80d8558"
+    ],
+    [
+      "opposite.csv.gz",
+      7367,
+      "2f80f44a1ef68d2a7999eff0aa902cf4c8761346365bcb56fbba37bacbde2f40"
+    ],
+    [
+      "attention-counts.csv.gz",
+      1568,
+      "6a661c912b87dca257c4a44d2212e0489f55755d6652424a141a6c9c25dac6de"
+    ],
+    [
+      "link-counts.csv.gz",
+      1008,
+      "dd42f479ddadecd7c1696d7310a2d65c5467ae1faf4b64e4c21dea1a9215aeb0"
+    ],
+    [
+      "attention.csv",
+      392,
+      "f562c81fcbad83dbe595476d3c590a7983e29199ee51c6719027a3b89e2358eb"
+    ],
+    [
+      "link.csv",
+      2520,
+      "ca23def348291b34965ffae44a49ee1d578abbe2856cd655e6c1f97448fb18e1"
+    ],
+    [
+      "clock.csv",
+      560,
+      "6cee8c946b35cb1a791d3f33be8b78773b85e382bf694f39c6835e68097d22e6"
+    ],
+    [
+      "exact.csv",
+      12,
+      "e023e2c4178d7ea5f18b194f02f0a8fb7da658597059e2b35da5e9e0ec425625"
+    ],
+    [
+      "pressure-counts.csv.gz",
+      416,
+      "ce4d04b90ab5d061cc3dfc0457546f280ddacc284abc4fe2c095031a36335e7e"
+    ],
+    [
+      "pressure.csv",
+      208,
+      "92b852e7e1d2f2842b26a2e08758d67162e2aac052cf5ffb984ddfda3d37fb27"
+    ],
+    [
+      "availability.csv",
+      548,
+      "99a85e7b06e9f79dcc9ed57beddf8e2c4d70e7834f65a60d7676786b13e6c825"
+    ],
+    [
+      "history.csv",
+      44,
+      "31cb0ca2cf5ce5986dfbc0eaa973ed42df3354230ff7574725e16d33fc357767"
+    ],
+    [
+      "confirmation.csv",
+      280,
+      "12fa7308b068fabd6de2002d44228c28bbf30d53e2dc6eedb8f7f72a692cf7c6"
+    ]
+  ],
+  "placement": "b6530f081a76d96d8e45470c32148dfdb3179e8f013f858ff88108d5bed9e0c8",
+  "pressureCount": 4096,
+  "pressureSeeds": [
+    621253,
+    621283
+  ],
+  "rankEligible": false,
+  "script": {
+    "abveku.py": "e84cc602013b5b758314eddf35bbd00f0ed7fdbd6a0b7ba87de514c8effc2d06",
+    "grid_geometry.mjs": "5846a6686e89934cdbc8ff3e40194a42af9e88eaa4db0fc3328bc894cd05cf4a",
+    "militia_aid.py": "579def04e1fc709e26a60b04df9df75ea48f92b55b0d8ab413c0d1d13cce5c50",
+    "militia_replay.py": "e0db8586384aa6afb01be83bc5295413335fb1b0526ccade9e3e3a324218bb61",
+    "militia_saves.py": "b581d70623ab614e5ab90bf6865e0e08f80e6f683f64882fec6f4d98f632db3a",
+    "pyarados.py": "b82798d744ac970fbb6c1ecd85a7814e901704f7ae50637ca6ef9e0bc3742e9a",
+    "rescue_targets.py": "535e81f9e9a7b9799d79986def27fa6f0492f1185b0a68ac38f2aebf35258def",
+    "station_attention.py": "2d83249d38f940476b816c4206a85d5815c9e82fee6f970fb8cf15322ce0f214",
+    "station_breach.py": "6f180d69953cb10f8da6ac6ac9c0fc4eab5d90f29c2ecd13cb932adacf899f17",
+    "station_cards.py": "048746910394d9299faea1890c3b6106685c88811ce0ed59ed82fd455d702e18",
+    "station_controls.py": "4ca8d48dea03bcd7072b72199e310cdea696a94fedca2287c1de705fdd886784",
+    "station_events.py": "dc4c926df9715ab8df3de852294ab79b0e005c12e57b035b997cbc3250e6431c",
+    "station_grid.mjs": "c37fc31ca9e22b1afad664f6f0f315ac48028d401adadc41057ba3762710a1f6",
+    "station_grid.py": "5216dc035c578d4a6aef5f728f899061a78eba907fd6ddd0ce8688d9ab9d4efc",
+    "station_hall.py": "972577ed2f797710dcb3c701f29c63bf2aa0bc6c02388af296c224433b4a8741",
+    "station_lines.mjs": "7815deb796633eb553d78e56096adfaac4e9c3959a3b07af4a5da56b3c533580",
+    "station_lines.py": "33cf56171384c281d053e1c4fc1bcfcc3b18083c1676d11146a14e60f196a064",
+    "station_link.py": "a086aacec7c550ea486e911eacebf15f89e74a163370576c2218c2d239ca8581",
+    "station_party.py": "3369682c998375a0920e02edf87b9894c9b7319cf5549effcc04f211fa5194f0",
+    "station_pressure.py": "07d582212a2fb89820679a114f7f88db9e1e7e76acb495e7438f8a8b336a765f",
+    "station_report.py": "69c87f2a3c57dcff35615be8cb3c442b707f175435259cbbdac2976c612aae2a",
+    "station_trials.py": "fb4b77f8dde8eabf77ab3102fb44f89d6694c3c1526ed816cad8129b855b2b12",
+    "trail_cards.py": "bece5097eb29cf4929e4b83cfb5263f7312fa9e677663b403ef3023ea6c1aa3d"
+  },
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "snapshots": {
+    "change": {
+      "a": "step",
+      "b": "nearLimit",
+      "panels": [
+        {
+          "events": [
+            [
+              "action",
+              0,
+              [
+                [
+                  "Wall of Force",
+                  5
+                ]
+              ]
+            ],
+            [
+              "action",
+              3,
+              []
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              78
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              63
+            ],
+            [
+              "target",
+              1,
+              0,
+              true,
+              0
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "hit",
+              2,
+              1,
+              14,
+              95
+            ],
+            [
+              "target",
+              2,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "restrained",
+              0
+            ],
+            [
+              "hit",
+              0,
+              0,
+              19,
+              25
+            ],
+            [
+              "hit",
+              0,
+              0,
+              19,
+              6
+            ],
+            [
+              "hit",
+              0,
+              0,
+              19,
+              0
+            ],
+            [
+              "action",
+              1,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              2,
+              "hammer",
+              1,
+              0,
+              80
+            ],
+            [
+              2,
+              "hammer",
+              2,
+              34,
+              46
+            ],
+            [
+              2,
+              "shatter-door",
+              42,
+              4
+            ],
+            [
+              3,
+              "hammer",
+              1,
+              44,
+              0
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              22,
+              139
+            ],
+            [
+              3,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              39
+            ],
+            [
+              3,
+              "thunder",
+              0,
+              39,
+              100
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              2,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              39,
+              26
+            ],
+            [
+              3,
+              "relocate",
+              1
+            ],
+            [
+              3,
+              "relocate",
+              2
+            ],
+            [
+              3,
+              "relocate",
+              3
+            ],
+            [
+              3,
+              "relocate",
+              4
+            ],
+            [
+              3,
+              "reply",
+              0,
+              13,
+              281
+            ],
+            [
+              3,
+              "relocate",
+              0
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              19,
+              81
+            ],
+            [
+              4,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              31
+            ],
+            [
+              4,
+              "thunder",
+              1,
+              31,
+              0
+            ],
+            [
+              4,
+              "thunder",
+              3,
+              15,
+              11
+            ],
+            [
+              4,
+              "thunder",
+              4,
+              15,
+              11
+            ],
+            [
+              4,
+              "reply",
+              2,
+              30,
+              251
+            ],
+            [
+              4,
+              "reply",
+              3,
+              13,
+              238
+            ],
+            [
+              4,
+              "reply",
+              0,
+              11,
+              227
+            ],
+            [
+              4,
+              "reply",
+              0,
+              29,
+              198
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              21,
+              60
+            ],
+            [
+              5,
+              "hammer-target",
+              2,
+              20,
+              6
+            ],
+            [
+              5,
+              "burst",
+              [
+                45,
+                5,
+                0
+              ],
+              28,
+              26
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              3,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              4,
+              26,
+              0
+            ],
+            [
+              5,
+              "reply",
+              0,
+              18,
+              180
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              22,
+              38
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              26,
+              12
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              41
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              41,
+              0
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              41,
+              0
+            ],
+            [
+              7,
+              "reply",
+              0,
+              14,
+              166
+            ],
+            [
+              7,
+              "reply",
+              0,
+              34,
+              132
+            ],
+            [
+              8,
+              "hammer-target",
+              0,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            7,
+            0,
+            6,
+            3,
+            5,
+            8,
+            4,
+            1,
+            2
+          ],
+          "party": [
+            0,
+            95,
+            82,
+            80
+          ],
+          "reason": "none",
+          "turns": {
+            "1": {
+              "acted": 3,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "blades": 6,
+              "bursts": 0,
+              "conChecks": 2,
+              "constrict": 1,
+              "counter": 0,
+              "counterHall": 0,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 0,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "effect": 1,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 1,
+              "lost": 1,
+              "maintained": 0,
+              "moved": 5,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "origin": 0,
+              "otherTurns": 2,
+              "othersDown": 0,
+              "ownTurn": 1,
+              "partyDown": 1,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 1,
+              "shots": 0,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 1,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 0,
+              "tried": 1,
+              "untouched": 1,
+              "up": 5,
+              "uses": 2,
+              "veto": 0,
+              "wall": 1,
+              "wardBefore": 1
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 2,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 0,
+              "hammerHits": 1,
+              "neutralized": 0,
+              "nor": 100,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 8,
+              "through": 5,
+              "up": 5
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 238,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 2,
+              "neutralized": 0,
+              "nor": 81,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 18,
+              "through": 8,
+              "up": 4
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 198,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 4,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 60,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 21,
+              "through": 11,
+              "up": 1
+            },
+            "6": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 180,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 5,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 24,
+              "through": 13,
+              "up": 0
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 132,
+              "bursts": 5,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 7,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 27,
+              "through": 13,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Wall of Force",
+                5
+              ],
+              [
+                "Shield",
+                1
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "events": [
+            [
+              "action",
+              0,
+              [
+                [
+                  "Wall of Force",
+                  5
+                ]
+              ]
+            ],
+            [
+              "action",
+              3,
+              []
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              78
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              63
+            ],
+            [
+              "target",
+              1,
+              0,
+              true,
+              0
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "hit",
+              2,
+              0,
+              14,
+              49
+            ],
+            [
+              "hit",
+              2,
+              0,
+              10,
+              39
+            ],
+            [
+              "target",
+              2,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              75
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              56
+            ],
+            [
+              "hit",
+              0,
+              1,
+              11,
+              45
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              26
+            ],
+            [
+              "action",
+              1,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              2,
+              "hammer",
+              1,
+              0,
+              80
+            ],
+            [
+              2,
+              "hammer",
+              2,
+              34,
+              46
+            ],
+            [
+              2,
+              "shatter-door",
+              42,
+              4
+            ],
+            [
+              3,
+              "hammer",
+              1,
+              44,
+              0
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              22,
+              139
+            ],
+            [
+              3,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              39
+            ],
+            [
+              3,
+              "thunder",
+              0,
+              39,
+              100
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              2,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              39,
+              26
+            ],
+            [
+              3,
+              "relocate",
+              1
+            ],
+            [
+              3,
+              "relocate",
+              2
+            ],
+            [
+              3,
+              "relocate",
+              3
+            ],
+            [
+              3,
+              "relocate",
+              4
+            ],
+            [
+              3,
+              "reply",
+              0,
+              13,
+              281
+            ],
+            [
+              3,
+              "relocate",
+              0
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              19,
+              81
+            ],
+            [
+              4,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              31
+            ],
+            [
+              4,
+              "thunder",
+              1,
+              31,
+              0
+            ],
+            [
+              4,
+              "thunder",
+              3,
+              15,
+              11
+            ],
+            [
+              4,
+              "thunder",
+              4,
+              15,
+              11
+            ],
+            [
+              4,
+              "reply",
+              2,
+              30,
+              251
+            ],
+            [
+              4,
+              "reply",
+              3,
+              13,
+              238
+            ],
+            [
+              4,
+              "reply",
+              0,
+              11,
+              227
+            ],
+            [
+              4,
+              "reply",
+              0,
+              29,
+              198
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              21,
+              60
+            ],
+            [
+              5,
+              "hammer-target",
+              2,
+              20,
+              6
+            ],
+            [
+              5,
+              "burst",
+              [
+                45,
+                5,
+                0
+              ],
+              28,
+              26
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              3,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              4,
+              26,
+              0
+            ],
+            [
+              5,
+              "reply",
+              0,
+              18,
+              180
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              22,
+              38
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              26,
+              12
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              41
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              41,
+              0
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              41,
+              0
+            ],
+            [
+              7,
+              "reply",
+              0,
+              14,
+              166
+            ],
+            [
+              7,
+              "reply",
+              0,
+              34,
+              132
+            ],
+            [
+              8,
+              "hammer-target",
+              0,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            7,
+            0,
+            6,
+            3,
+            5,
+            8,
+            4,
+            1,
+            2
+          ],
+          "party": [
+            39,
+            26,
+            82,
+            80
+          ],
+          "reason": "none",
+          "turns": {
+            "1": {
+              "acted": 3,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "blades": 6,
+              "bursts": 0,
+              "conChecks": 2,
+              "constrict": 1,
+              "counter": 0,
+              "counterHall": 0,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 0,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "effect": 1,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 1,
+              "lost": 1,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "origin": 0,
+              "otherTurns": 2,
+              "othersDown": 0,
+              "ownTurn": 1,
+              "partyDown": 0,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 0,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 0,
+              "tried": 1,
+              "untouched": 1,
+              "up": 5,
+              "uses": 2,
+              "veto": 0,
+              "wall": 1,
+              "wardBefore": 1
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 2,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 0,
+              "hammerHits": 1,
+              "neutralized": 0,
+              "nor": 100,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 8,
+              "through": 5,
+              "up": 5
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 238,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 2,
+              "neutralized": 0,
+              "nor": 81,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 18,
+              "through": 8,
+              "up": 4
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 198,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 4,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 60,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 21,
+              "through": 11,
+              "up": 1
+            },
+            "6": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 180,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 5,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 24,
+              "through": 13,
+              "up": 0
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 132,
+              "bursts": 5,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 7,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 27,
+              "through": 13,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Wall of Force",
+                5
+              ],
+              [
+                "Shield",
+                1
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "seed": 4351270009
+    },
+    "first": {
+      "a": "blind",
+      "b": "sight",
+      "panels": [
+        {
+          "events": [
+            [
+              "action",
+              0,
+              []
+            ],
+            [
+              "action",
+              3,
+              []
+            ],
+            [
+              "hit",
+              1,
+              1,
+              15,
+              94
+            ],
+            [
+              "hit",
+              1,
+              1,
+              15,
+              79
+            ],
+            [
+              "target",
+              1,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "hit",
+              2,
+              0,
+              14,
+              79
+            ],
+            [
+              "target",
+              2,
+              0,
+              true,
+              0
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              45
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              26
+            ],
+            [
+              "hit",
+              0,
+              1,
+              11,
+              15
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              0
+            ],
+            [
+              "hit",
+              0,
+              3,
+              13,
+              67
+            ]
+          ],
+          "interior": [
+            [
+              1,
+              "hammer",
+              1,
+              48,
+              32
+            ],
+            [
+              1,
+              "hammer",
+              2,
+              46,
+              0
+            ],
+            [
+              1,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              40
+            ],
+            [
+              1,
+              "thunder",
+              0,
+              20,
+              141
+            ],
+            [
+              1,
+              "thunder",
+              1,
+              40,
+              25
+            ],
+            [
+              1,
+              "thunder",
+              2,
+              40,
+              25
+            ],
+            [
+              1,
+              "thunder",
+              3,
+              40,
+              25
+            ],
+            [
+              1,
+              "thunder",
+              4,
+              20,
+              45
+            ],
+            [
+              1,
+              "reply",
+              1,
+              9,
+              285
+            ],
+            [
+              1,
+              "relocate",
+              1
+            ],
+            [
+              1,
+              "relocate",
+              2
+            ],
+            [
+              1,
+              "reply",
+              3,
+              13,
+              272
+            ],
+            [
+              1,
+              "relocate",
+              3
+            ],
+            [
+              1,
+              "relocate",
+              4
+            ],
+            [
+              1,
+              "relocate",
+              0
+            ],
+            [
+              2,
+              "hammer-target",
+              0,
+              17,
+              124
+            ],
+            [
+              2,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              21
+            ],
+            [
+              2,
+              "thunder",
+              1,
+              21,
+              4
+            ],
+            [
+              2,
+              "thunder",
+              3,
+              10,
+              15
+            ],
+            [
+              2,
+              "thunder",
+              4,
+              21,
+              24
+            ],
+            [
+              2,
+              "reply",
+              1,
+              24,
+              248
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              22,
+              102
+            ],
+            [
+              3,
+              "hammer-target",
+              2,
+              22,
+              3
+            ],
+            [
+              3,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              39
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              39,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              39,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              39,
+              0
+            ],
+            [
+              3,
+              "reply",
+              2,
+              16,
+              232
+            ],
+            [
+              3,
+              "reply",
+              0,
+              13,
+              219
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              19,
+              83
+            ],
+            [
+              4,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              31
+            ],
+            [
+              4,
+              "thunder",
+              0,
+              31,
+              52
+            ],
+            [
+              4,
+              "thunder",
+              2,
+              15,
+              0
+            ],
+            [
+              4,
+              "reply",
+              0,
+              11,
+              208
+            ],
+            [
+              4,
+              "reply",
+              0,
+              29,
+              179
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              21,
+              31
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              28,
+              3
+            ],
+            [
+              5,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              26
+            ],
+            [
+              5,
+              "thunder",
+              0,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              26,
+              0
+            ],
+            [
+              7,
+              "reply",
+              0,
+              14,
+              165
+            ],
+            [
+              7,
+              "reply",
+              0,
+              34,
+              131
+            ],
+            [
+              8,
+              "hammer-target",
+              0,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            7,
+            0,
+            6,
+            3,
+            5,
+            8,
+            4,
+            1,
+            2
+          ],
+          "party": [
+            79,
+            0,
+            82,
+            67
+          ],
+          "reason": "obscured",
+          "turns": {
+            "1": {
+              "acted": 2,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 272,
+              "blades": 6,
+              "bursts": 1,
+              "conChecks": 0,
+              "constrict": 1,
+              "counter": 1,
+              "counterHall": 0,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 1,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 0,
+              "dying": 0,
+              "effect": 0,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 0,
+              "lost": 0,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 141,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "origin": 0,
+              "otherTurns": 1,
+              "othersDown": 1,
+              "ownTurn": 1,
+              "partyDown": 1,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 8,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 5,
+              "tried": 0,
+              "untouched": 0,
+              "up": 5,
+              "uses": 1,
+              "veto": 0,
+              "wall": 0,
+              "wardBefore": 0
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 232,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 3,
+              "neutralized": 0,
+              "nor": 102,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 24,
+              "through": 11,
+              "up": 2
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 219,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 4,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 52,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 28,
+              "through": 13,
+              "up": 1
+            },
+            "5": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 179,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 5,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 31,
+              "through": 15,
+              "up": 0
+            },
+            "6": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 179,
+              "bursts": 5,
+              "dead": 2,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 31,
+              "through": 15,
+              "up": 0
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 131,
+              "bursts": 5,
+              "dead": 3,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 7,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 34,
+              "through": 15,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Counterspell",
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "events": [
+            [
+              "action",
+              0,
+              [
+                [
+                  "Wall of Force",
+                  5
+                ]
+              ]
+            ],
+            [
+              "action",
+              3,
+              []
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              78
+            ],
+            [
+              "hit",
+              1,
+              0,
+              15,
+              63
+            ],
+            [
+              "target",
+              1,
+              0,
+              true,
+              0
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "hit",
+              2,
+              0,
+              14,
+              49
+            ],
+            [
+              "hit",
+              2,
+              0,
+              10,
+              39
+            ],
+            [
+              "target",
+              2,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              75
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              56
+            ],
+            [
+              "hit",
+              0,
+              1,
+              11,
+              45
+            ],
+            [
+              "hit",
+              0,
+              1,
+              19,
+              26
+            ],
+            [
+              "action",
+              1,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              2,
+              "hammer",
+              1,
+              0,
+              80
+            ],
+            [
+              2,
+              "hammer",
+              2,
+              34,
+              46
+            ],
+            [
+              2,
+              "shatter-door",
+              42,
+              4
+            ],
+            [
+              3,
+              "hammer",
+              1,
+              44,
+              0
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              22,
+              139
+            ],
+            [
+              3,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              39
+            ],
+            [
+              3,
+              "thunder",
+              0,
+              39,
+              100
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              2,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              39,
+              26
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              39,
+              26
+            ],
+            [
+              3,
+              "relocate",
+              1
+            ],
+            [
+              3,
+              "relocate",
+              2
+            ],
+            [
+              3,
+              "relocate",
+              3
+            ],
+            [
+              3,
+              "relocate",
+              4
+            ],
+            [
+              3,
+              "reply",
+              0,
+              13,
+              281
+            ],
+            [
+              3,
+              "relocate",
+              0
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              19,
+              81
+            ],
+            [
+              4,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              31
+            ],
+            [
+              4,
+              "thunder",
+              1,
+              31,
+              0
+            ],
+            [
+              4,
+              "thunder",
+              3,
+              15,
+              11
+            ],
+            [
+              4,
+              "thunder",
+              4,
+              15,
+              11
+            ],
+            [
+              4,
+              "reply",
+              2,
+              30,
+              251
+            ],
+            [
+              4,
+              "reply",
+              3,
+              13,
+              238
+            ],
+            [
+              4,
+              "reply",
+              0,
+              11,
+              227
+            ],
+            [
+              4,
+              "reply",
+              0,
+              29,
+              198
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              21,
+              60
+            ],
+            [
+              5,
+              "hammer-target",
+              2,
+              20,
+              6
+            ],
+            [
+              5,
+              "burst",
+              [
+                45,
+                5,
+                0
+              ],
+              28,
+              26
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              3,
+              26,
+              0
+            ],
+            [
+              5,
+              "thunder",
+              4,
+              26,
+              0
+            ],
+            [
+              5,
+              "reply",
+              0,
+              18,
+              180
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              22,
+              38
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              26,
+              12
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              41
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              41,
+              0
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              41,
+              0
+            ],
+            [
+              7,
+              "reply",
+              0,
+              14,
+              166
+            ],
+            [
+              7,
+              "reply",
+              0,
+              34,
+              132
+            ],
+            [
+              8,
+              "hammer-target",
+              0,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            7,
+            0,
+            6,
+            3,
+            5,
+            8,
+            4,
+            1,
+            2
+          ],
+          "party": [
+            39,
+            26,
+            82,
+            80
+          ],
+          "reason": "none",
+          "turns": {
+            "1": {
+              "acted": 3,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "blades": 6,
+              "bursts": 0,
+              "conChecks": 2,
+              "constrict": 1,
+              "counter": 0,
+              "counterHall": 0,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 0,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "effect": 1,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 1,
+              "lost": 1,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "origin": 0,
+              "otherTurns": 2,
+              "othersDown": 0,
+              "ownTurn": 1,
+              "partyDown": 0,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 0,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 0,
+              "tried": 1,
+              "untouched": 1,
+              "up": 5,
+              "uses": 2,
+              "veto": 0,
+              "wall": 1,
+              "wardBefore": 1
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 2,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 0,
+              "hammerHits": 1,
+              "neutralized": 0,
+              "nor": 100,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 8,
+              "through": 5,
+              "up": 5
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 238,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 2,
+              "neutralized": 0,
+              "nor": 81,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 18,
+              "through": 8,
+              "up": 4
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 198,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 4,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 60,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 21,
+              "through": 11,
+              "up": 1
+            },
+            "6": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 180,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 5,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 24,
+              "through": 13,
+              "up": 0
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 132,
+              "bursts": 5,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 7,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 1,
+              "shots": 27,
+              "through": 13,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Wall of Force",
+                5
+              ],
+              [
+                "Shield",
+                1
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "seed": 4351270009
+    },
+    "position": {
+      "a": "forward",
+      "b": "nearLimit",
+      "panels": [
+        {
+          "events": [
+            [
+              "restrained",
+              0
+            ],
+            [
+              "hit",
+              0,
+              0,
+              21,
+              57
+            ],
+            [
+              "hit",
+              0,
+              0,
+              16,
+              41
+            ],
+            [
+              "hit",
+              0,
+              0,
+              22,
+              19
+            ],
+            [
+              "hit",
+              0,
+              0,
+              22,
+              0
+            ],
+            [
+              "target",
+              1,
+              2,
+              false,
+              1
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "hit",
+              2,
+              3,
+              24,
+              56
+            ],
+            [
+              "target",
+              2,
+              3,
+              false,
+              1
+            ],
+            [
+              "stunned",
+              3
+            ],
+            [
+              "action",
+              1,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              1,
+              "hammer",
+              1,
+              44,
+              36
+            ],
+            [
+              1,
+              "hammer",
+              2,
+              52,
+              0
+            ],
+            [
+              1,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              36
+            ],
+            [
+              1,
+              "thunder",
+              0,
+              18,
+              143
+            ],
+            [
+              1,
+              "thunder",
+              1,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              2,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              3,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              4,
+              36,
+              29
+            ],
+            [
+              1,
+              "reply",
+              0,
+              19,
+              275
+            ],
+            [
+              1,
+              "reply",
+              0,
+              23,
+              252
+            ],
+            [
+              1,
+              "relocate",
+              0
+            ],
+            [
+              1,
+              "reply",
+              1,
+              11,
+              241
+            ],
+            [
+              1,
+              "relocate",
+              1
+            ],
+            [
+              1,
+              "reply",
+              2,
+              19,
+              222
+            ],
+            [
+              1,
+              "relocate",
+              2
+            ],
+            [
+              1,
+              "relocate",
+              3
+            ],
+            [
+              1,
+              "relocate",
+              4
+            ],
+            [
+              2,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              20
+            ],
+            [
+              2,
+              "thunder",
+              1,
+              20,
+              9
+            ],
+            [
+              2,
+              "thunder",
+              3,
+              20,
+              9
+            ],
+            [
+              2,
+              "thunder",
+              4,
+              20,
+              9
+            ],
+            [
+              2,
+              "reply",
+              0,
+              17,
+              205
+            ],
+            [
+              2,
+              "reply",
+              0,
+              20,
+              185
+            ],
+            [
+              2,
+              "reply",
+              1,
+              21,
+              164
+            ],
+            [
+              2,
+              "reply",
+              2,
+              17,
+              147
+            ],
+            [
+              2,
+              "reply",
+              3,
+              22,
+              125
+            ],
+            [
+              2,
+              "reply",
+              3,
+              12,
+              113
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              25,
+              118
+            ],
+            [
+              3,
+              "hammer-target",
+              2,
+              28,
+              1
+            ],
+            [
+              3,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              31
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              31,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              31,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              15,
+              0
+            ],
+            [
+              3,
+              "reply",
+              0,
+              18,
+              95
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              25,
+              93
+            ],
+            [
+              4,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              30
+            ],
+            [
+              4,
+              "thunder",
+              0,
+              30,
+              63
+            ],
+            [
+              4,
+              "thunder",
+              2,
+              30,
+              0
+            ],
+            [
+              4,
+              "reply",
+              0,
+              25,
+              70
+            ],
+            [
+              5,
+              "reply",
+              0,
+              15,
+              55
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              26,
+              37
+            ],
+            [
+              5,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              29
+            ],
+            [
+              5,
+              "thunder",
+              0,
+              14,
+              23
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              29,
+              0
+            ],
+            [
+              5,
+              "reply",
+              1,
+              7,
+              48
+            ],
+            [
+              6,
+              "reply",
+              0,
+              24,
+              24
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              21,
+              2
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              31
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              15,
+              0
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              31,
+              0
+            ],
+            [
+              7,
+              "hammer-target",
+              1,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            6,
+            4,
+            5,
+            7,
+            1,
+            2,
+            3,
+            8,
+            0
+          ],
+          "party": [
+            0,
+            109,
+            82,
+            56
+          ],
+          "reason": "available",
+          "turns": {
+            "1": {
+              "acted": 1,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 222,
+              "blades": 6,
+              "bursts": 1,
+              "conChecks": 0,
+              "constrict": 1,
+              "counter": 1,
+              "counterHall": 1,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 1,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 0,
+              "dying": 0,
+              "effect": 0,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 0,
+              "lost": 0,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 143,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "origin": 0,
+              "otherTurns": 1,
+              "othersDown": 0,
+              "ownTurn": 0,
+              "partyDown": 1,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 1,
+              "shots": 11,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 5,
+              "tried": 0,
+              "untouched": 0,
+              "up": 5,
+              "uses": 1,
+              "veto": 0,
+              "wall": 0,
+              "wardBefore": 0
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 95,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 2,
+              "neutralized": 0,
+              "nor": 118,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 27,
+              "through": 11,
+              "up": 2
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 70,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 3,
+              "neutralized": 0,
+              "nor": 63,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 32,
+              "through": 13,
+              "up": 2
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 48,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 23,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 38,
+              "through": 15,
+              "up": 2
+            },
+            "6": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 24,
+              "bursts": 6,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 5,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 2,
+              "shots": 41,
+              "through": 17,
+              "up": 1
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 24,
+              "bursts": 6,
+              "dead": 3,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 1,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 2,
+              "shots": 41,
+              "through": 17,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Counterspell",
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "events": [
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              21,
+              78
+            ],
+            [
+              "hit",
+              0,
+              1,
+              16,
+              62
+            ],
+            [
+              "hit",
+              0,
+              1,
+              22,
+              40
+            ],
+            [
+              "hit",
+              0,
+              1,
+              17,
+              23
+            ],
+            [
+              "hit",
+              1,
+              1,
+              18,
+              5
+            ],
+            [
+              "hit",
+              1,
+              1,
+              23,
+              0
+            ],
+            [
+              "target",
+              1,
+              2,
+              false,
+              2
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "hit",
+              2,
+              0,
+              24,
+              69
+            ],
+            [
+              "target",
+              2,
+              0,
+              true,
+              2
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "action",
+              3,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              1,
+              "hammer",
+              1,
+              44,
+              36
+            ],
+            [
+              1,
+              "hammer",
+              2,
+              52,
+              0
+            ],
+            [
+              1,
+              "burst",
+              [
+                40,
+                0,
+                0
+              ],
+              31,
+              36
+            ],
+            [
+              1,
+              "thunder",
+              0,
+              18,
+              143
+            ],
+            [
+              1,
+              "thunder",
+              1,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              2,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              3,
+              36,
+              29
+            ],
+            [
+              1,
+              "thunder",
+              4,
+              36,
+              29
+            ],
+            [
+              1,
+              "reply",
+              0,
+              19,
+              275
+            ],
+            [
+              1,
+              "reply",
+              0,
+              23,
+              252
+            ],
+            [
+              1,
+              "relocate",
+              0
+            ],
+            [
+              1,
+              "reply",
+              1,
+              11,
+              241
+            ],
+            [
+              1,
+              "relocate",
+              1
+            ],
+            [
+              1,
+              "reply",
+              2,
+              19,
+              222
+            ],
+            [
+              1,
+              "relocate",
+              2
+            ],
+            [
+              1,
+              "relocate",
+              3
+            ],
+            [
+              1,
+              "relocate",
+              4
+            ],
+            [
+              2,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              20
+            ],
+            [
+              2,
+              "thunder",
+              1,
+              20,
+              9
+            ],
+            [
+              2,
+              "thunder",
+              3,
+              20,
+              9
+            ],
+            [
+              2,
+              "thunder",
+              4,
+              20,
+              9
+            ],
+            [
+              2,
+              "reply",
+              0,
+              17,
+              205
+            ],
+            [
+              2,
+              "reply",
+              0,
+              20,
+              185
+            ],
+            [
+              2,
+              "reply",
+              1,
+              21,
+              164
+            ],
+            [
+              2,
+              "reply",
+              2,
+              17,
+              147
+            ],
+            [
+              2,
+              "reply",
+              3,
+              22,
+              125
+            ],
+            [
+              2,
+              "reply",
+              3,
+              12,
+              113
+            ],
+            [
+              3,
+              "hammer-target",
+              0,
+              25,
+              118
+            ],
+            [
+              3,
+              "hammer-target",
+              2,
+              28,
+              1
+            ],
+            [
+              3,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              31
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              31,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              31,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              15,
+              0
+            ],
+            [
+              3,
+              "reply",
+              0,
+              18,
+              95
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              25,
+              93
+            ],
+            [
+              4,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              30
+            ],
+            [
+              4,
+              "thunder",
+              0,
+              30,
+              63
+            ],
+            [
+              4,
+              "thunder",
+              2,
+              30,
+              0
+            ],
+            [
+              4,
+              "reply",
+              0,
+              25,
+              70
+            ],
+            [
+              5,
+              "reply",
+              0,
+              15,
+              55
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              26,
+              37
+            ],
+            [
+              5,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              29
+            ],
+            [
+              5,
+              "thunder",
+              0,
+              14,
+              23
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              29,
+              0
+            ],
+            [
+              5,
+              "reply",
+              1,
+              7,
+              48
+            ],
+            [
+              6,
+              "reply",
+              0,
+              24,
+              24
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              21,
+              2
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              31
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              15,
+              0
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              31,
+              0
+            ],
+            [
+              7,
+              "hammer-target",
+              1,
+              20,
+              0
+            ]
+          ],
+          "order": [
+            6,
+            4,
+            5,
+            7,
+            1,
+            2,
+            3,
+            8,
+            0
+          ],
+          "party": [
+            69,
+            0,
+            82,
+            80
+          ],
+          "reason": "beyond",
+          "turns": {
+            "1": {
+              "acted": 1,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 222,
+              "blades": 6,
+              "bursts": 1,
+              "conChecks": 0,
+              "constrict": 1,
+              "counter": 1,
+              "counterHall": 0,
+              "counterTooFar": 1,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 1,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 0,
+              "dying": 0,
+              "effect": 0,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 0,
+              "lost": 0,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 143,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "origin": 0,
+              "otherTurns": 1,
+              "othersDown": 1,
+              "ownTurn": 0,
+              "partyDown": 1,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 11,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 5,
+              "tried": 0,
+              "untouched": 0,
+              "up": 5,
+              "uses": 1,
+              "veto": 0,
+              "wall": 0,
+              "wardBefore": 0
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 95,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 2,
+              "neutralized": 0,
+              "nor": 118,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 27,
+              "through": 11,
+              "up": 2
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 70,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 3,
+              "neutralized": 0,
+              "nor": 63,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 0,
+              "shots": 32,
+              "through": 13,
+              "up": 2
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 48,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 23,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 1,
+              "shots": 38,
+              "through": 15,
+              "up": 2
+            },
+            "6": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 24,
+              "bursts": 6,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 5,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 2,
+              "shots": 41,
+              "through": 17,
+              "up": 1
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 24,
+              "bursts": 6,
+              "dead": 3,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 1,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 1,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 2,
+              "shots": 41,
+              "through": 17,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Counterspell",
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "seed": 4351270000
+    },
+    "reserve": {
+      "a": "sight",
+      "b": "holdReaction",
+      "panels": [
+        {
+          "events": [
+            [
+              "hit",
+              1,
+              1,
+              18,
+              91
+            ],
+            [
+              "target",
+              1,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "hit",
+              2,
+              0,
+              14,
+              79
+            ],
+            [
+              "hit",
+              2,
+              0,
+              32,
+              47
+            ],
+            [
+              "target",
+              2,
+              0,
+              true,
+              0
+            ],
+            [
+              "stunned",
+              0
+            ],
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              13,
+              67
+            ],
+            [
+              "hit",
+              0,
+              1,
+              16,
+              51
+            ],
+            [
+              "hit",
+              0,
+              1,
+              26,
+              25
+            ],
+            [
+              "hit",
+              0,
+              1,
+              36,
+              0
+            ],
+            [
+              "hit",
+              0,
+              3,
+              18,
+              62
+            ],
+            [
+              "hit",
+              0,
+              3,
+              11,
+              51
+            ],
+            [
+              "action",
+              3,
+              []
+            ]
+          ],
+          "interior": [
+            [
+              1,
+              "hammer",
+              1,
+              46,
+              34
+            ],
+            [
+              1,
+              "hammer",
+              2,
+              0,
+              34
+            ],
+            [
+              1,
+              "shatter-door",
+              56,
+              0
+            ],
+            [
+              1,
+              "relocate",
+              1
+            ],
+            [
+              1,
+              "relocate",
+              2
+            ],
+            [
+              1,
+              "relocate",
+              3
+            ],
+            [
+              1,
+              "relocate",
+              4
+            ],
+            [
+              1,
+              "reply",
+              0,
+              14,
+              280
+            ],
+            [
+              1,
+              "reply",
+              0,
+              23,
+              257
+            ],
+            [
+              1,
+              "reply",
+              0,
+              25,
+              232
+            ],
+            [
+              1,
+              "relocate",
+              0
+            ],
+            [
+              2,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              35
+            ],
+            [
+              2,
+              "thunder",
+              1,
+              35,
+              30
+            ],
+            [
+              2,
+              "thunder",
+              3,
+              35,
+              30
+            ],
+            [
+              2,
+              "thunder",
+              4,
+              35,
+              30
+            ],
+            [
+              2,
+              "reply",
+              0,
+              21,
+              211
+            ],
+            [
+              2,
+              "reply",
+              0,
+              24,
+              187
+            ],
+            [
+              3,
+              "reply",
+              0,
+              28,
+              159
+            ],
+            [
+              3,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              41
+            ],
+            [
+              3,
+              "thunder",
+              1,
+              41,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              3,
+              41,
+              0
+            ],
+            [
+              3,
+              "thunder",
+              4,
+              20,
+              10
+            ],
+            [
+              3,
+              "reply",
+              0,
+              16,
+              143
+            ],
+            [
+              4,
+              "hammer-target",
+              0,
+              24,
+              137
+            ],
+            [
+              4,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              28
+            ],
+            [
+              4,
+              "thunder",
+              0,
+              14,
+              123
+            ],
+            [
+              4,
+              "thunder",
+              2,
+              14,
+              51
+            ],
+            [
+              4,
+              "reply",
+              4,
+              6,
+              137
+            ],
+            [
+              5,
+              "hammer-target",
+              0,
+              19,
+              104
+            ],
+            [
+              5,
+              "hammer-target",
+              2,
+              23,
+              28
+            ],
+            [
+              5,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              28
+            ],
+            [
+              5,
+              "thunder",
+              0,
+              28,
+              76
+            ],
+            [
+              5,
+              "thunder",
+              2,
+              14,
+              14
+            ],
+            [
+              5,
+              "reply",
+              0,
+              17,
+              120
+            ],
+            [
+              6,
+              "hammer-target",
+              0,
+              18,
+              58
+            ],
+            [
+              6,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              32
+            ],
+            [
+              6,
+              "thunder",
+              0,
+              16,
+              42
+            ],
+            [
+              6,
+              "thunder",
+              2,
+              32,
+              0
+            ],
+            [
+              6,
+              "reply",
+              1,
+              6,
+              114
+            ],
+            [
+              6,
+              "reply",
+              0,
+              22,
+              92
+            ],
+            [
+              6,
+              "reply",
+              0,
+              21,
+              71
+            ],
+            [
+              7,
+              "reply",
+              0,
+              11,
+              60
+            ],
+            [
+              7,
+              "hammer-target",
+              0,
+              17,
+              25
+            ],
+            [
+              7,
+              "burst",
+              [
+                45,
+                -5,
+                0
+              ],
+              26,
+              24
+            ],
+            [
+              7,
+              "thunder",
+              1,
+              24,
+              0
+            ],
+            [
+              7,
+              "thunder",
+              4,
+              24,
+              0
+            ],
+            [
+              7,
+              "reply",
+              0,
+              21,
+              39
+            ],
+            [
+              8,
+              "hammer-target",
+              0,
+              18,
+              7
+            ],
+            [
+              8,
+              "burst",
+              [
+                25,
+                20,
+                0
+              ],
+              5,
+              31
+            ],
+            [
+              8,
+              "thunder",
+              0,
+              31,
+              0
+            ],
+            [
+              8,
+              "thunder",
+              2,
+              31,
+              0
+            ]
+          ],
+          "order": [
+            8,
+            5,
+            0,
+            7,
+            4,
+            2,
+            6,
+            1,
+            3
+          ],
+          "party": [
+            47,
+            0,
+            82,
+            51
+          ],
+          "reason": "available",
+          "turns": {
+            "1": {
+              "acted": 1,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "blades": 6,
+              "bursts": 1,
+              "conChecks": 0,
+              "constrict": 1,
+              "counter": 2,
+              "counterHall": 1,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 1,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 0,
+              "dying": 0,
+              "effect": 0,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 0,
+              "lost": 0,
+              "maintained": 0,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "origin": 0,
+              "otherTurns": 1,
+              "othersDown": 1,
+              "ownTurn": 0,
+              "partyDown": 1,
+              "pattern": 0,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 0,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 0,
+              "tried": 0,
+              "untouched": 0,
+              "up": 5,
+              "uses": 2,
+              "veto": 0,
+              "wall": 0,
+              "wardBefore": 0
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 159,
+              "bursts": 3,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 2,
+              "shots": 24,
+              "through": 6,
+              "up": 3
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 143,
+              "bursts": 4,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 1,
+              "neutralized": 0,
+              "nor": 123,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 2,
+              "shots": 31,
+              "through": 8,
+              "up": 3
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 137,
+              "bursts": 5,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 2,
+              "hammerHits": 3,
+              "neutralized": 0,
+              "nor": 76,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 2,
+              "shots": 38,
+              "through": 10,
+              "up": 3
+            },
+            "6": {
+              "allDown": 0,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 120,
+              "bursts": 6,
+              "dead": 0,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 3,
+              "hammerHits": 4,
+              "neutralized": 0,
+              "nor": 42,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 1,
+              "reply": 2,
+              "shots": 45,
+              "through": 12,
+              "up": 2
+            },
+            "8": {
+              "allDown": 1,
+              "allUp": 0,
+              "anyFall": 1,
+              "attacker": 39,
+              "bursts": 8,
+              "dead": 1,
+              "destroyed": 1,
+              "doorHP": 0,
+              "dying": 4,
+              "hammerHits": 6,
+              "neutralized": 0,
+              "nor": 0,
+              "norDead": 0,
+              "norFell": 1,
+              "norUp": 0,
+              "open": 1,
+              "reply": 3,
+              "shots": 56,
+              "through": 16,
+              "up": 0
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Counterspell",
+                3
+              ],
+              [
+                "Counterspell",
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "events": [
+            [
+              "hit",
+              1,
+              1,
+              18,
+              91
+            ],
+            [
+              "target",
+              1,
+              2,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              2
+            ],
+            [
+              "hit",
+              2,
+              1,
+              14,
+              77
+            ],
+            [
+              "hit",
+              2,
+              1,
+              32,
+              45
+            ],
+            [
+              "target",
+              2,
+              3,
+              false,
+              0
+            ],
+            [
+              "stunned",
+              3
+            ],
+            [
+              "action",
+              0,
+              [
+                [
+                  "Hypnotic Pattern",
+                  3
+                ]
+              ]
+            ],
+            [
+              "restrained",
+              1
+            ],
+            [
+              "hit",
+              0,
+              1,
+              13,
+              21
+            ],
+            [
+              "hit",
+              0,
+              1,
+              16,
+              5
+            ],
+            [
+              "hit",
+              0,
+              1,
+              26,
+              0
+            ],
+            [
+              "hit",
+              0,
+              3,
+              36,
+              44
+            ],
+            [
+              "hit",
+              0,
+              3,
+              18,
+              26
+            ],
+            [
+              "hit",
+              0,
+              3,
+              11,
+              15
+            ]
+          ],
+          "interior": [],
+          "order": [
+            8,
+            5,
+            0,
+            7,
+            4,
+            2,
+            6,
+            1,
+            3
+          ],
+          "party": [
+            93,
+            0,
+            82,
+            15
+          ],
+          "reason": "none",
+          "turns": {
+            "1": {
+              "acted": 1,
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "blades": 6,
+              "bursts": 0,
+              "conChecks": 0,
+              "constrict": 1,
+              "counter": 0,
+              "counterHall": 0,
+              "counterTooFar": 0,
+              "dead": 0,
+              "deferred": 0,
+              "destroyed": 0,
+              "disengage": 0,
+              "dispel": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "effect": 1,
+              "endSave": 0,
+              "flashes": 0,
+              "hammerHits": 0,
+              "hold": 0,
+              "interrupted": 1,
+              "lost": 0,
+              "maintained": 1,
+              "moved": 0,
+              "neutralized": 0,
+              "nonSlots": 0,
+              "none": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "origin": 0,
+              "otherTurns": 0,
+              "othersDown": 1,
+              "ownTurn": 1,
+              "partyDown": 1,
+              "pattern": 1,
+              "pincers": 4,
+              "pool": 0,
+              "prevented": 0,
+              "pummels": 0,
+              "reply": 0,
+              "rerolls": 0,
+              "restrained": 1,
+              "retreat": 3,
+              "revived": 0,
+              "selfDown": 0,
+              "shots": 0,
+              "shrug": 0,
+              "stepDisabled": 0,
+              "stepProtected": 0,
+              "stepSpent": 0,
+              "stepTried": 0,
+              "stoppedHall": 0,
+              "stripped": 0,
+              "stuns": 2,
+              "teleported": 0,
+              "through": 0,
+              "tried": 1,
+              "untouched": 1,
+              "up": 5,
+              "uses": 1,
+              "veto": 0,
+              "wall": 0,
+              "wardBefore": 0
+            },
+            "3": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 0,
+              "dead": 0,
+              "destroyed": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "reply": 0,
+              "shots": 0,
+              "through": 0,
+              "up": 5
+            },
+            "4": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 0,
+              "dead": 0,
+              "destroyed": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "reply": 0,
+              "shots": 0,
+              "through": 0,
+              "up": 5
+            },
+            "5": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 0,
+              "dead": 0,
+              "destroyed": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "reply": 0,
+              "shots": 0,
+              "through": 0,
+              "up": 5
+            },
+            "6": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 0,
+              "dead": 0,
+              "destroyed": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "reply": 0,
+              "shots": 0,
+              "through": 0,
+              "up": 5
+            },
+            "8": {
+              "allDown": 0,
+              "allUp": 1,
+              "anyFall": 0,
+              "attacker": 294,
+              "bursts": 0,
+              "dead": 0,
+              "destroyed": 0,
+              "doorHP": 80,
+              "dying": 0,
+              "hammerHits": 0,
+              "neutralized": 0,
+              "nor": 161,
+              "norDead": 0,
+              "norFell": 0,
+              "norUp": 1,
+              "open": 0,
+              "reply": 0,
+              "shots": 0,
+              "through": 0,
+              "up": 5
+            }
+          },
+          "uses": [
+            [
+              [
+                "Mage Armor",
+                1
+              ],
+              [
+                "Hypnotic Pattern",
+                3
+              ]
+            ],
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "seed": 4351270025
+    }
+  },
+  "sources": "24cdcf0b4ab7d444db335f457df67159377bd5df0c6d70dc4f7380fd395f4b45",
+  "stances": "a1d492f3cf309aa529e7cd9cce3b916387fec37f6ad6ea3ae1cddea07efa5212"
+}

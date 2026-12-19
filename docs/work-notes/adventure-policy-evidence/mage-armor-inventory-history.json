@@ -1,0 +1,257 @@
+{
+  "scope": "Same source fixture before/after stock history correction; other-actor conjuration/custody is not this Wizard donning armor.",
+  "rankEligible": false,
+  "traceSource": "Frozen author actual-source replay; final behavior independently checked by parent cold/runtime cases.",
+  "beforeTraceSha256": "dbc5594673470dd263059e23ff1a86a9498c3b73c9a0c7899423464b0cd52691",
+  "afterTraceSha256": "16f9c2a5366bba9cbb7867d99b433eaee8280ea5798ae1c27a79e2191e98c5ca",
+  "before": {
+    "label": "before",
+    "stages": [
+      {
+        "stage": "initial",
+        "at": 0,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 12,
+          "effect": "not-cast",
+          "rule": "XPHB:5etools-src/data/variantrules.json#/variantrule/12",
+          "gap": null
+        },
+        "slots": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 0
+      },
+      {
+        "stage": "actual-cast",
+        "at": 6,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 15,
+          "effect": "active",
+          "rule": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/216",
+          "gap": null
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 0
+      },
+      {
+        "stage": "other-conjured-tome",
+        "at": 3606,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": null,
+          "effect": "unproved-armor-history",
+          "rule": null,
+          "gap": "no actor-specific armor history across custody change"
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 1
+      },
+      {
+        "stage": "other-transferred-parcel",
+        "at": 3612,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": null,
+          "effect": "unproved-armor-history",
+          "rule": null,
+          "gap": "no actor-specific armor history across custody change"
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 2
+      }
+    ],
+    "actorIdentityRetained": true,
+    "explicitArmorDonningExecuted": false,
+    "inventory": [
+      {
+        "at": 3606,
+        "kind": "conjured-book",
+        "creator": "Warlock",
+        "bookId": "book-of-shadows:Warlock:1",
+        "oldId": null,
+        "restEventId": "rest-event-2",
+        "sourceRef": "XPHB:5etools-src/data/optionalfeatures.json#/optionalfeature/153"
+      },
+      {
+        "at": 3612,
+        "kind": "give",
+        "actionId": "a2",
+        "actorId": "Warlock",
+        "itemId": "parcel",
+        "holder": "Rogue",
+        "held": true,
+        "zone": null,
+        "sourceRef": "audit:mage-armor-global-revision-counterexample"
+      }
+    ]
+  },
+  "after": {
+    "label": "after",
+    "stages": [
+      {
+        "stage": "initial",
+        "at": 0,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 12,
+          "effect": "not-cast",
+          "rule": "XPHB:5etools-src/data/variantrules.json#/variantrule/12",
+          "gap": null
+        },
+        "slots": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 0
+      },
+      {
+        "stage": "actual-cast",
+        "at": 6,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 15,
+          "effect": "active",
+          "rule": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/216",
+          "gap": null
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 0
+      },
+      {
+        "stage": "other-conjured-tome",
+        "at": 3606,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 15,
+          "effect": "active",
+          "rule": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/216",
+          "gap": null
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 1
+      },
+      {
+        "stage": "other-transferred-parcel",
+        "at": 3612,
+        "defense": {
+          "inputAC": 15,
+          "dex": 2,
+          "baseAC": 15,
+          "effect": "active",
+          "rule": "XPHB:5etools-src/data/spells/spells-xphb.json#/spell/216",
+          "gap": null
+        },
+        "slots": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "revision": 2
+      }
+    ],
+    "actorIdentityRetained": true,
+    "explicitArmorDonningExecuted": false,
+    "inventory": [
+      {
+        "at": 3606,
+        "kind": "conjured-book",
+        "creator": "Warlock",
+        "bookId": "book-of-shadows:Warlock:1",
+        "oldId": null,
+        "restEventId": "rest-event-2",
+        "sourceRef": "XPHB:5etools-src/data/optionalfeatures.json#/optionalfeature/153"
+      },
+      {
+        "at": 3612,
+        "kind": "give",
+        "actionId": "a2",
+        "actorId": "Warlock",
+        "itemId": "parcel",
+        "holder": "Rogue",
+        "held": true,
+        "zone": null,
+        "sourceRef": "audit:mage-armor-global-revision-counterexample"
+      }
+    ]
+  }
+}

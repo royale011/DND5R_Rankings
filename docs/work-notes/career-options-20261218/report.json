@@ -1,0 +1,197 @@
+{
+  "bardDriver": "4bf89077c62e29f54e6963c8c53231c3d33fadcf9f034dde39c7c1f58d1b7055",
+  "daySeeds": [
+    61172147,
+    70513931
+  ],
+  "edition": "career-choices-v1",
+  "engines": {
+    "named": "30df4a90abcadb68d7663441b1a72ffca35b4201a888e21d1c4d84c616bfd5d6",
+    "named:steel": "4d87fd00b5a9884b8b4c05cfe21ddf37938e71ffebe54b14627e64039c902bbc"
+  },
+  "exposure": {
+    "free": {
+      "cells": 117,
+      "people": 86
+    },
+    "joint": {
+      "cells": 6423,
+      "people": 349
+    },
+    "loadout": {
+      "cells": 135,
+      "people": 9
+    },
+    "ordinary": {
+      "cells": 4913,
+      "people": 278
+    },
+    "people": 559,
+    "rows": {
+      "cells": 8667,
+      "people": 466
+    },
+    "spells": {
+      "cells": 6423,
+      "people": 349
+    },
+    "stock1_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock1_loadout": {
+      "cells": 10381,
+      "people": 559
+    },
+    "stock1_ordinary": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock1_prepared": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock2_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock2_loadout": {
+      "cells": 10381,
+      "people": 559
+    },
+    "stock2_ordinary": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock2_prepared": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock3_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock3_loadout": {
+      "cells": 10381,
+      "people": 559
+    },
+    "stock3_ordinary": {
+      "cells": 0,
+      "people": 0
+    },
+    "stock3_prepared": {
+      "cells": 0,
+      "people": 0
+    },
+    "total": 10940,
+    "window1_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "window1_loadout": {
+      "cells": 0,
+      "people": 0
+    },
+    "window1_ordinary": {
+      "cells": 0,
+      "people": 0
+    },
+    "window1_prepared": {
+      "cells": 0,
+      "people": 0
+    },
+    "window2_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "window2_loadout": {
+      "cells": 0,
+      "people": 0
+    },
+    "window2_ordinary": {
+      "cells": 0,
+      "people": 0
+    },
+    "window2_prepared": {
+      "cells": 705,
+      "people": 38
+    },
+    "window3_free": {
+      "cells": 0,
+      "people": 0
+    },
+    "window3_loadout": {
+      "cells": 0,
+      "people": 0
+    },
+    "window3_ordinary": {
+      "cells": 18,
+      "people": 1
+    },
+    "window3_prepared": {
+      "cells": 724,
+      "people": 39
+    },
+    "within": 6731
+  },
+  "fieldSeeds": [
+    74252281,
+    89400169
+  ],
+  "files": {
+    "all.csv": "e65cf3b741e695fb104bde412758a7adb7804eda11f0539cc6f490c37a714aed",
+    "bard-levels.csv": "2fca21574ade6bffb2a3feef8492a76aaaf312c7fc27b2d7c3cfc7b2e5020bc1",
+    "bard-payments.csv": "067222d9b28f71e35c3d9528f7bc7f305855d9b882496e9a8c2d72db24629195",
+    "bard-profiles.csv": "8f6b6e6a934105dad52fdf44131e203a987bbc7715a9c786db88edd496c20615",
+    "bard-stages.csv": "b22e19575e4f8154dacd57c7128d3904f6ec7b9cfebfa30a8fd22fcfcb7c04ad",
+    "costs.csv.gz": "dd03f105da06d36f3bf2d8b894d19d7edafe5f5ceabeb7c59ec46bbd0bc7c07a",
+    "equipment.csv": "ad22662fdfb027ad412801319b7130938d4dfb052a04f2706f918dbef76538ff",
+    "fighters.csv": "4d32fdef9964b581d04ccf6c626f073dab1ef757f0c4f10f2b88088fdb95e4ca",
+    "openings.csv.gz": "edec8c8d0c42fb499bac47d5570768fd303e17773a91109f155537b0d4f096d5",
+    "paired.csv.gz": "7b4cd5c07a5b1a6079b6f97a6111423c7bcd46d03e8898b3b9b739e83d547d24",
+    "plan.json.gz": "6563e82863d8e79b0b72a60e034edf6d88b7a44854b1b528391adde676c6f703",
+    "reserve.csv": "1eb0f66f1150b1664fba34777ee5e80f9925084e037ce66fb7649482b1f769bc",
+    "respite.csv": "6b6fd2bc47a2799ac76dbd427cfd02915e87c44ef34ae40a77dd66b12c54fdc5",
+    "split.csv": "1adb4077a4ccb871ad8328d300e4c60ef35b22840cab1929d01f37f32067c40c",
+    "switch.csv": "7ed998002d35b257ced839881bc63cf956f0b853ceec76d6ba5fb48b000f41ac"
+  },
+  "followDriver": "f08602a27f3b0dacf5b7461a0c2fc26a82ebbdd2ce3c268e58c970cc94b515e2",
+  "inputs": 1100,
+  "named": 10,
+  "rankingEligible": false,
+  "samples": 256,
+  "sources": {
+    "5etools-src/data/backgrounds.json": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "5etools-src/data/class/class-bard.json": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "5etools-src/data/class/class-fighter.json": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "5etools-src/data/class/class-ranger.json": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "5etools-src/data/class/class-rogue.json": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "5etools-src/data/class/class-wizard.json": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "5etools-src/data/feats.json": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "5etools-src/data/items-base.json": "73b9e26b579de8a2410a5a1f9964046e3aca2c62ea490b991ca0c52688685a0e",
+    "5etools-src/data/items.json": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "5etools-src/data/spells/spells-xphb.json": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "data/strength/inputs/build-manuscripts/sources.json": "dfece2a01967eb8bad3b6698721a29aa258d796c61f34ff85979ad698b6b1586",
+    "strength/adventure/bard_respite.mjs": "07645c03ce9f0e2958e74aa0d5ba9b1eae861607cba68c24b8cb65ef55b2b83a",
+    "strength/adventure/bard_selection/candidates.json": "fbed5101693d5d796097584f7ac09a4885dcf7dfda5b05c265796d36dd40cec8",
+    "strength/adventure/career_bard.py": "564485247d89b26bb81a8964f9624f6edf7acd855e966fe6426046f293359b73",
+    "strength/adventure/career_fighter.py": "227bb748a34f06925cff99d57ee3873a5769cc5d31664c68ca995526bafb9164",
+    "strength/adventure/career_replay.py": "ecc47dc733225a8fd79574caf165a45bef163cb6473ecac56581b6772b648366",
+    "strength/adventure/career_report.py": "8eef03ce6412557008cee3cca31fb9b2f638f9eb8a1a692f29532d74fb74ade4",
+    "strength/adventure/companion_skills.mjs": "d90521d22de0cbb7acb17a5cee512a3e6ca8d82286b447311d7bfc0646c94319",
+    "strength/adventure/portfolio.py": "712ed1aa7118a09a95312df6db00ccfb1fb4860fbbb4707935c822b3628a7d1e",
+    "strength/adventure/portfolio_scan.py": "624e9340808183a48286c8bd92515673a11719c91e63ede9044898e86c1a2af5",
+    "strength/adventure/preparation_services.mjs": "47cc5cc891ff8bf12f8153e9e2e154ba346f6b73b3a07f12a04d1e8a9e9fc8b0",
+    "strength/adventure/respite_followup.py": "c6a9a352e38b31f8ec9a1f8c865cf9bfcdc8e0af19dcb600df30278785e5750e",
+    "strength/adventure/respite_isolation.py": "ee9400fcc81737b57c3fd53ed7e20268c9aab30f50812878c011d22cb3c7a3f3",
+    "strength/adventure/revision.py": "f64c9d993346c50f947a1a54f9cfb66b72636a8b262d43072be86c1c8241c32d",
+    "strength/build_scope.py": "a81223b20fda149d9850c1ca0a53180474011230f72b26064cdb5f32c6580179",
+    "strength/function/career_rules.py": "3acf1b802ceec541351680fd80f270a1b36b3e4d8003e75b475fdc52c731d6a9",
+    "strength/function/career_turn.mjs": "185aab771c24f3803296206207588954d99f7f76273ccf11ec358c73718e0fd4",
+    "strength/function/named_profiles.py": "fc962fb5fcf104ab6124a2341908008b6c4efd3ab81bbb872209310bcc8dafc3",
+    "strength/function/named_scenes.py": "f02721c06edcee552c7f926d0578c4c6f6d67ff6b8e2b8e9cb0aed973412345f"
+  },
+  "splitDriver": "1e43596c979779f21f831e238d27e6932554cf07309e9096784b5ce4dc4b0be0",
+  "splitService": "ec4bcb495c19e54f3fc0738625aeb7234c9e1572156b5c4cb2c03ddfb076ad48",
+  "weightsChanged": false
+}

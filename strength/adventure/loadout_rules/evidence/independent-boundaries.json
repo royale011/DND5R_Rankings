@@ -1,0 +1,175 @@
+{
+  "scope": "declaration checks only; no acquisition/rest/IO proof",
+  "checks": [
+    {
+      "case": "Bard10 two legal low-level external selections",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "status": "valid-under-declared-initial-history",
+        "class": "Bard",
+        "level": 10,
+        "choices": [
+          "Bane|XPHB",
+          "Bless|XPHB",
+          "Charm Person|XPHB",
+          "Color Spray|XPHB",
+          "Command|XPHB",
+          "Comprehend Languages|XPHB",
+          "Cure Wounds|XPHB",
+          "Detect Magic|XPHB",
+          "Disguise Self|XPHB",
+          "Dissonant Whispers|XPHB",
+          "Faerie Fire|XPHB",
+          "Feather Fall|XPHB",
+          "Healing Word|XPHB",
+          "Heroism|XPHB",
+          "Shield|XPHB"
+        ],
+        "runtime_events_verified": false,
+        "does_not_rewrite_an_existing_actor": true
+      }
+    },
+    {
+      "case": "Bard10 third ordinary external choice rejected",
+      "status": "Invalid",
+      "reason": "only one class-level replacement"
+    },
+    {
+      "case": "Bard12 flat capacity still permits only the replacement",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "new_positions": 0,
+        "ordinary_replacements": 1,
+        "pool": [
+          "Bard",
+          "Cleric",
+          "Druid",
+          "Wizard"
+        ]
+      }
+    },
+    {
+      "case": "Wizard10 free book has four real fifth-level choices",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "status": "valid-under-declared-initial-history",
+        "class": "Wizard",
+        "level": 10,
+        "choices": [
+          "Alarm|XPHB",
+          "Burning Hands|XPHB",
+          "Charm Person|XPHB",
+          "Chromatic Orb|XPHB",
+          "Cloudkill|XPHB",
+          "Color Spray|XPHB",
+          "Comprehend Languages|XPHB",
+          "Cone of Cold|XPHB",
+          "Detect Magic|XPHB",
+          "Disguise Self|XPHB",
+          "Expeditious Retreat|XPHB",
+          "False Life|XPHB",
+          "Feather Fall|XPHB",
+          "Find Familiar|XPHB",
+          "Fog Cloud|XPHB",
+          "Grease|XPHB",
+          "Ice Knife|XPHB",
+          "Identify|XPHB",
+          "Illusory Script|XPHB",
+          "Jump|XPHB",
+          "Longstrider|XPHB",
+          "Mage Armor|XPHB",
+          "Teleportation Circle|XPHB",
+          "Wall of Force|XPHB"
+        ],
+        "runtime_events_verified": false,
+        "does_not_rewrite_an_existing_actor": true
+      }
+    },
+    {
+      "case": "Wizard8 cannot preload the fifth-level choice",
+      "status": "Invalid",
+      "reason": "spell exceeded eligible class rank at its acquisition event"
+    },
+    {
+      "case": "group LR independent actor pal",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "declared_window_consumed": true,
+        "runtime_authority": false
+      }
+    },
+    {
+      "case": "group LR independent actor rng",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "declared_window_consumed": true,
+        "runtime_authority": false
+      }
+    },
+    {
+      "case": "separately declared MI instance cleric",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "declared_window_consumed": true,
+        "runtime_authority": false
+      }
+    },
+    {
+      "case": "separately declared MI instance wizard",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "declared_window_consumed": true,
+        "runtime_authority": false
+      }
+    },
+    {
+      "case": "same MI instance cannot claim again",
+      "status": "Invalid",
+      "reason": "replayed source change window"
+    },
+    {
+      "case": "unknown other prepared print is not silently absent",
+      "status": "Unknown",
+      "reason": "spell printing not bound in this validator: Unknown spell|TCE"
+    },
+    {
+      "case": "MS pool alone does not unlock a Wizard-only scroll",
+      "status": "Invalid",
+      "reason": "Magical Secrets candidate pool is not current scroll readability"
+    },
+    {
+      "case": "shared Cleric/Wizard scroll copying is allowed at Wizard1",
+      "status": "accepted-within-declared-scope",
+      "value": {
+        "hours": 2,
+        "gold_gp": 50,
+        "check": "Intelligence (Arcana)",
+        "dc": 11,
+        "scroll_destroyed_on_success": true,
+        "scroll_destroyed_on_failure": true,
+        "actual_payment_or_check_performed": false,
+        "prepared_added_by_copy": false
+      }
+    },
+    {
+      "case": "combined high slots do not change declared Wizard1 rank",
+      "status": "Invalid",
+      "reason": "ordinary Wizard scroll-copy eligibility not met"
+    },
+    {
+      "case": "explicit forbidden book rejected even when already published",
+      "status": "Invalid",
+      "reason": "book is not explicitly admitted: XPHB"
+    },
+    {
+      "case": "publication before sample is not enough without a whitelist",
+      "status": "Unknown",
+      "reason": "explicit allowed-book/printing set and sample date required"
+    },
+    {
+      "case": "rest preparation history remains unimplemented",
+      "status": "Unknown",
+      "reason": "this history mode needs its own declared preparation/rest events"
+    }
+  ]
+}
