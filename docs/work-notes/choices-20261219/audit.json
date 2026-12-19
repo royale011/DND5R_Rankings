@@ -1,0 +1,169 @@
+{
+  "additional": 1144,
+  "cases": 1716,
+  "changesWeights": false,
+  "code": {
+    "choice_balance.py": "b287d544d86f00b9972998a416d4957c198b953355ea5ba147abb1684c6f09dc",
+    "choice_battle.py": "f6e23f15367d5912e1a272e2abcbed659bf95fe893c3bcf31f634fcd7953ce18",
+    "choice_calibration.py": "5038570b0431d4cf6097661412d4048c54f9b0fe943d8b8488d314bf84933e9e",
+    "choice_catalog.py": "c48ca50fa2a7d4027dc049aa197316d84bbad6769e380fa5b81d8280a7257b3f",
+    "choice_chapters.py": "385943ad86c2f6234f35e68a37cea4ea12d1f508813f547bef08677b34f89903",
+    "choice_climb.py": "c1b869874b8de9577116bfbe0ab8446ece164cd8a932ad92646ca423881e62b8",
+    "choice_continue.py": "3d807223d518edfeb838bdc3ae5bcb7fd524a2e8a3d346bd8b2d8aeaee388e42",
+    "choice_days.py": "d6046295ae2b5aec7bab6a65884ea0c0b814494786c8adb9915016bd56174bed",
+    "choice_extra.py": "ed90a3bbdb2182ac1e97ef25302cf8f547482ea685daa515e5047713552579f1",
+    "choice_giant.py": "769e30ba05050ddb16450631cb2d38ae1591fabf135f4140bd3a248a049d036b",
+    "choice_passage.py": "ee94a14534b00530366bfca4d1c1541bd8911b7d479a1b67f7800712350d8562",
+    "choice_people.py": "4d3fb2cf2b2eb2bab27cc3f26fc8c7167d3f0f2f5105a20600de202fc6294510",
+    "choice_probe.py": "3e93d1643d6a12f92a9bcffad9514b8a6e85b5e8fb5a3787bfa7ae370a902a15",
+    "choice_recheck.py": "36ad5c6f74f6f0059621d93efbcdd5d872227b294781738c1cd05c0b5ed47b9f",
+    "choice_report.py": "d3984b48a87adbe0a6c63f7123d3ebb7fc24501ddc9c210956ed48e3711b601a",
+    "choice_reserve.py": "afb4cf8180fa000e09fbfc5563608fdde0aa84b6d8ee41dab041f5535cba6ebb",
+    "choice_review.py": "4486bbcdbcd1e0047ee6752620e465898ab31e3762385b7cb6ac89e40468d2c0",
+    "choice_station.py": "11e8766df649235dbe7c9fcb87f67762097a85c211d93de5984d4e3409f4de47"
+  },
+  "confirmPerJob": 1024,
+  "eligible": false,
+  "files": [
+    [
+      "after.csv.gz",
+      576,
+      "5ec5b17c84339875855786665c1bc32266412e5d21d5fcfc64152ad5c1179ac3"
+    ],
+    [
+      "alternative.csv",
+      30,
+      "9d6769d5843f7fb5edba3a3e8e68ce77c86dc65acdd0fd44a41a7d3b440b54c6"
+    ],
+    [
+      "challenge.csv.gz",
+      144,
+      "f656413a87b9f4e2c69948f4cefd7e038ddd0e46ab333e9288c198a3ef311f37"
+    ],
+    [
+      "daily.csv.gz",
+      8800,
+      "7a707046e26658b3c499f5beecba119bc29a6bc86b75f07aed008b78e5187fa0"
+    ],
+    [
+      "estimates.csv.gz",
+      15603,
+      "15a7586213cf5a9ddeb48d6098d00c90a01b3dcc423c1dda0758da7e7f9cecb1"
+    ],
+    [
+      "flips.csv.gz",
+      972,
+      "e6e519305747a2ecddc54d5e65e5defbd5319780c69f1a4b88a8d8626aa5d96d"
+    ],
+    [
+      "giant.csv.gz",
+      1728,
+      "bb19ee4145be385d3eae759f3ef0aaa192129cc8272e00852e5131ffe0f9da25"
+    ],
+    [
+      "grouping.csv",
+      20,
+      "b9bef6535442348c2a3408f726c9dfed06f02721602a536bf4d1ebaa99df882a"
+    ],
+    [
+      "growth.csv.gz",
+      220,
+      "65585f3b49bf8d1dab2b8b2a065f4d4a48d49e478496313c40ccdfbe9820c49d"
+    ],
+    [
+      "history.csv",
+      100,
+      "4d9193f32ec76c5a86c568fb725fbe9d58fa78896d97650092e2149898693b9f"
+    ],
+    [
+      "individual.csv.gz",
+      57211,
+      "d17f030fe908dd4a2057f2c523bbbc0afc081e6ccf5205921be535b9779d4ee9"
+    ],
+    [
+      "missile.csv.gz",
+      48,
+      "bc91d3444b757139b90c1d842a680ffb771d6a2e113f297f3cab0a33326c1e1d"
+    ],
+    [
+      "more.csv.gz",
+      2400,
+      "4fd6d8ce38dd86ac2a3ebdf699951da8762578f1a97e9dde2cfb7064f7f33de3"
+    ],
+    [
+      "openings.csv.gz",
+      1716,
+      "b1d446514ab1bac0e10faac967b64496b8bd85bdb17d8a4d30e426d030922f98"
+    ],
+    [
+      "opposite.csv.gz",
+      3708,
+      "4037daf6db33423e8d836d47a9027dc1f9fade5f2bea6e290f4fc79069e09fd1"
+    ],
+    [
+      "reserve.csv.gz",
+      576,
+      "fe883642488dfebea314187f8e77276b360e624b614a7a38793fb0eacbf7e4a6"
+    ],
+    [
+      "resume.csv.gz",
+      1728,
+      "3cb89b42278e6a7a44bdae300b376cd071e6d4b660c941b9c6c261d98bf58480"
+    ],
+    [
+      "robust.csv",
+      186,
+      "ed097e8af4a272edbf7ba3ce4659c9a802caa85958862e371631b49918e69ee1"
+    ],
+    [
+      "seventh.csv.gz",
+      1279,
+      "f6d23a3e8e1953d2a00cf1632aaed5ec4411cd07402b7c736b9bab8d8d0c8a61"
+    ],
+    [
+      "station.csv.gz",
+      432,
+      "62ee99fb800bccf08a3dd24fe5a25c7762e2cf7443b01ed1de07ce402e849870"
+    ],
+    [
+      "weights.csv",
+      11,
+      "84e42fc9a40d000f2c904c98dc9f462db4b062625e91f59cf924aeb12dbb61dd"
+    ]
+  ],
+  "firstPerJob": 256,
+  "identityComparisons": 25212,
+  "largerPerJob": 4096,
+  "maps": {
+    "giant": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "station": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "measuredLevels": [
+    137,
+    137,
+    58
+  ],
+  "names": [
+    "Bard/recover/cage",
+    "Bard/recover/travel",
+    "Bard/control/cage",
+    "Bard/control/travel",
+    "Bard/control/both",
+    "Wizard/pressure/cage",
+    "Wizard/pressure/travel",
+    "Wizard/damage/cage",
+    "Wizard/damage/travel",
+    "Wizard/safety/cage",
+    "Wizard/safety/travel"
+  ],
+  "opposite": 3708,
+  "replicated": 1506,
+  "schema": 1,
+  "sources": "b367b567be8546e64bbe5ee4a9b7516a2562fe0294e32d68e61dec1f7f97337e"
+}

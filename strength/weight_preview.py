@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+from contextlib import closing
 import csv
 import gzip
 import json
@@ -36,7 +37,7 @@ def dataset(folder):
     roster,refs=approved(); eligible=public_keys(folder)
     with (folder/'public-scope.csv').open(encoding='utf-8-sig',newline='') as f:
         sources={r['identity']:r for r in csv.DictReader(f) if r['status']=='included'}
-    with read_only(folder/'review-index.sqlite3') as d:
+    with closing(read_only(folder/'review-index.sqlite3')) as d:
         documents={r['identity']:dict(r) for r in d.execute('SELECT identity,title,path FROM document')}
     from .formal_assessments import notes
     annotations=notes();subjects=[];guides=[]
@@ -111,6 +112,7 @@ def compact(data):
 
 def page(data):
     from .career_view import dataset as career_observations
+    from .choice_view import dataset as path_observations
     from .table_preview import dataset as table_observations
     from .signs_preview import dataset as sign_observations
     raw=compact(data)
@@ -122,6 +124,8 @@ def page(data):
         ('@@COVEJSON@@',compact(table_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@SIGNDATA@@',compact(sign_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@SIGNUI@@',(ASSETS/'signs.js').read_text('utf8')),
+        ('@@CHOICEDATA@@',compact(path_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@CHOICEUI@@',(ASSETS/'choices.js').read_text('utf8')),
         ('@@CAREERS@@',compact(career_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@CAREERUI@@',(ASSETS/'career.js').read_text('utf8')),
         ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),

@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [多写几条路线，会不会让一种选择多占分](2026-12-19-choices.md)。[默认值与配法范围](../weight-preview/index.html#choices)、[各选择份额](choices-20261219/weights.csv)、[四批复查](choices-20261219/flips.csv.gz)和[减员后的交付](choices-20261219/resume.csv.gz)。
+
 - [能救醒队友，来得及让他出手吗](2026-12-19-timely.md)。[救援时机](timely-20261219/windows.csv)、[实际治疗与行动](timely-20261219/patients.csv.gz)、[三种撤离策略](timely-20261219/routes.csv.gz)和[诗人与法师的同场对照](timely-20261219/paired.csv)。
 
 - [能救醒，能脱险，要不要撤离](2026-12-19-secure.md)。[原队和替补](secure-20261219/routes.csv.gz)、[实际用量](secure-20261219/use.csv)、[撤离时机](secure-20261219/overlap.csv)和[旧题复核](secure-20261219/previous.csv)。

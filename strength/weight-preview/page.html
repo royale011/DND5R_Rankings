@@ -156,6 +156,26 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #career th:first-child{text-align:left}
 #career [hidden]{display:none}
 @media(max-width:670px){.career-stats{grid-template-columns:1fr;gap:5px}.career-stats div{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.career-stats strong{font-size:20px}#career th,#career td{padding:6px 4px;font-size:13px}}
+#choices [hidden]{display:none}
+.choice-controls{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,206px),1fr))}
+.choice-controls label{font-size:.87rem;color:var(--muted);min-width:0}
+.choice-controls select{display:block;margin-top:4px;width:100%;font-size:.96rem}
+.choice-plot{padding:.25rem 0 .6rem}
+.choice-line{display:grid;align-items:center;grid-template-columns:4rem 5.6rem minmax(70px,1fr) 10rem;gap:1rem;margin-top:1rem}
+.choice-line strong{text-align:right;font-size:1.23rem;color:var(--accent)}
+.choice-extent{text-align:right;font-size:.92rem}
+.choice-track{height:3px;background:var(--rule);position:relative;margin:0 .4em}
+.choice-track span,.choice-track b{position:absolute;background:var(--accent);top:50%}
+.choice-track span{height:6px;min-width:1px;transform:translateY(-50%);border-radius:4px;opacity:.57}
+.choice-track b{width:13px;height:13px;box-shadow:0 0 0 2px var(--paper);transform:translate(-50%,-50%);border-radius:50%}
+.choice-scale{display:flex;justify-content:space-between;grid-column:3;grid-row:1;color:var(--muted);font-size:.84rem}
+.choice-caption{margin-top:.3rem;font-size:.87rem;color:var(--muted)}
+.choice-message{padding:12px 16px;background:var(--tint);border-left:3px solid var(--accent);margin:.6rem 0 1rem}
+.choice-list table{min-width:0;width:100%;table-layout:fixed}
+.choice-list :is(th,td){white-space:normal;width:auto;text-align:right;padding:6px 8px}
+.choice-list th:first-child{text-align:left;width:34%}
+.choice-list th:nth-child(2),.choice-list td:nth-child(2){width:29%;text-align:left}
+@media(max-width:620px){.choice-line{grid-template-columns:2.6rem 4.7rem 1fr;gap:.7rem .55rem}.choice-line strong{font-size:1rem}.choice-extent{grid-column:3;font-size:.83rem}.choice-caption .choice-extent{display:none}.choice-list :is(th,td){font-size:13px;padding:5px 2px}.choice-controls{gap:.5rem}}
 </style>
 <main>
 <header><div><div class="eyebrow">DND 5R　／　离线调权</div><h1>换一种团风，谁能多做些事？</h1></div>
@@ -183,6 +203,39 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <table aria-label="当前配比对净增差异和角色先后的影响"><thead><tr><th>表现类别</th><th>占总分</th><th>对分差的贡献</th><th>去掉这一类后<br>交换先后 / 变为同分</th></tr></thead>
 <tbody id="impactrows"></tbody></table>
 <p class="fine">权重是你给这一类表现的比重。“对分差的贡献”说明它拉开了多少角色之间的差距，负数表示抵消了一部分差距。最后一列比较所有角色配对：去掉这一类后，有多少对交换先后，或从分数不同变成同分。这些数值只解释已有测试，不说明哪一类天然更重要。</p>
+</details>
+</section>
+<section class="panel" id="choices">
+<details id="choice-box">
+<summary>配法会改变先后吗？诗人与法师<span class="cove-scope">独立试算</span></summary>
+<p>让诗人、法师和普通替补轮流站在同一位置。图上显示队伍相对替补多完成了多少，单位为百分点。每种打法先分到固定份额，再分给其中的选择。</p>
+<div class="choice-controls">
+<label>看哪项结果<select id="choice-target">
+<option value="delivered">13 级 · 巨像带件返回</option>
+<option value="returned">13 级 · 巨像全员带件返回</option>
+<option value="arrived">13 级 · 巨像直接传到门旁</option>
+<option value="station">13 级 · 税站结盟并交付</option>
+<option value="tier">旧题库 · 按阶段看整日</option>
+<option value="level">旧题库 · 按等级看整日</option>
+</select></label>
+<label id="choice-level-field">等级或阶段<select id="choice-level"></select></label>
+<label id="choice-condition-field"><span id="choice-condition-label">战后决定</span><select id="choice-condition"></select></label>
+<label id="choice-policy-field">七环位<select id="choice-policy">
+<option value="normal">不刻意留给传送术</option>
+<option value="own">待评角色为传送预留</option>
+<option value="all">所有准备传送的人预留</option>
+<option value="release">遇险时可提前动用</option>
+</select></label>
+<label id="choice-grid-field">量距<select id="choice-grid"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine" id="choice-scope"></p>
+<div class="choice-plot" id="choice-plot" aria-live="polite"></div>
+<p class="choice-message" id="choice-conclusion"></p>
+<details class="choice-list"><summary>查看每条成长路线的份额和实测净增</summary>
+<p class="fine">诗人分两种打法，法师分三种。每种打法内，十三级常备与不常备传送术各占一半。同一选择下有多条路线时，共用这一半。十三级选法用来辨认成长路线，低等级不会提前得到这些法术。</p>
+<table aria-label="每条路线对本职的份额和净增"><thead><tr><th>本职与打法</th><th>十三级选法</th><th>份额</th><th>净增</th></tr></thead><tbody id="choice-rows"></tbody></table>
+</details>
+<p class="fine">范围显示同一条件下整条路线的最低和最高值。它不表示抽样误差。试算尚未覆盖所有法术、入口和救援办法，不计入正式榜单，也不受上方调权影响。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-choices.md">查看任务条件、复验与局限</a></p>
 </details>
 </section>
 <section class="panel" id="career">
@@ -395,4 +448,6 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script>@@SIGNUI@@</script>
 <script type="application/json" id="career-data">@@CAREERS@@</script>
 <script>@@CAREERUI@@</script>
+<script type="application/json" id="choice-data">@@CHOICEDATA@@</script>
+<script>@@CHOICEUI@@</script>
 </html>

@@ -1,5 +1,7 @@
 # 纯职路线、法术选择和物资条件
 
+[后续汇总规则](choices.md)已增加打法内部的重要选择。同一选择下新增路线只能分用这一份。默认值与整条路线的范围同时展示。本文旧两层计算仍用于复验对应的历史测量。
+
 [查看这轮实测](../../docs/work-notes/2026-12-18-careers.md) · [离线试算](../../docs/weight-preview/index.html#career) · [按条件查表](../../docs/work-notes/career-options-20261218/report.json)
 
 ## 三个问题分开回答
