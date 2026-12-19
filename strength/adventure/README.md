@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[分路前怎样判断队友赶不赶得上](rally.md)先查当时拿到的情报、动作和接应位置，再重放信号、治疗和撤回。查看[逐人结果](../../docs/work-notes/2026-12-19-rally.md)或[切换接应办法](../../docs/weight-preview/index.html#rally)。
+
 [巨像的现场救援和交付](reclaim.md)核对遗体能否先移到爆区外、复活后如何脱险和取件失败后的重试。查看[同场结果](../../docs/work-notes/2026-12-19-recovery.md)或[切换分工与休整](../../docs/weight-preview/index.html#recovery)。
 
 [默认值和常规配法范围](choices.md)按打法与重要选择分配份额，逐级核对完整路线。查看[旧题与两项官模比较](../../docs/work-notes/2026-12-19-choices.md)或[切换交付条件](../../docs/weight-preview/index.html#choices)。

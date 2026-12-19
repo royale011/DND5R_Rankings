@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [队友在楼下，什么时候上来](2026-12-19-rally.md)。[独立试算](../weight-preview/index.html#rally)、[各级行动机会](rally-20261219/levels.csv)、[同一名取件人与接应者](rally-20261219/posted.csv.gz)和[伤势对照](rally-20261219/condition.csv.gz)。
+
 - [巨像取件，谁去，谁先撤](2026-12-19-recovery.md)。[切换分工与休整](../weight-preview/index.html#recovery)、[遗体接运](recovery-20261219/packs.csv)、[同一人的前后风险](recovery-20261219/exposure.csv.gz)和[同场职业净增](recovery-20261219/net.csv.gz)。
 
 - [多写几条路线，会不会让一种选择多占分](2026-12-19-choices.md)。[默认值与配法范围](../weight-preview/index.html#choices)、[各选择份额](choices-20261219/weights.csv)、[四批复查](choices-20261219/flips.csv.gz)和[减员后的交付](choices-20261219/resume.csv.gz)。

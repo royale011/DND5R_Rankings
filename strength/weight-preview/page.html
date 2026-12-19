@@ -158,6 +158,9 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 @media(max-width:670px){.career-stats{grid-template-columns:1fr;gap:5px}.career-stats div{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.career-stats strong{font-size:20px}#career th,#career td{padding:6px 4px;font-size:13px}}
 @media(min-width:1080px){#recovery .choice-controls{grid-template-columns:1.06fr 1.15fr 1.07fr 1.06fr .76fr}}
 @media(min-width:760px) and (max-width:1079px){#recovery .choice-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#rally .choice-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#rally-net{margin:.8em 0}
+@media(min-width:1010px){#rally .choice-controls:first-of-type{grid-template-columns:1.55fr 1.12fr 1fr .8fr}}
 .recovery-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
 .recovery-pair article{padding:14px;background:var(--bg);border-radius:10px;min-width:0}
 .recovery-pair h3,.recovery-pair p{margin:.15rem 0 .45rem}
@@ -281,6 +284,42 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <p id="recovery-risk" class="choice-message" aria-live="polite"></p>
 <p class="fine">这里只核对实际分路的记录，合看十一条配法与普通替补。不同路线会重复同一开场。死亡、脱险和安危未决分开记录，脱险不保证交付。没有可用绳路、人员或负重余量时维持集结。重伤指生命值不超过一半。选“能传送就全员去”时，缺少传送术的队伍优先派两人。</p>
 <p class="fine">本试算沿用上方的配法份额，加入现场复活、取件重试和分路，不改正式成绩。比较的是下层入口的一条路线。短休要求确实休满一小时。备钻石时每队有一颗价值 300 金币的钻石。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-recovery.md">查看原作依据和逐场复核</a></p>
+</details>
+</section>
+<section class="panel" id="rally">
+<details id="rally-box">
+<summary>队友在楼下，什么时候上来？<span class="cove-scope">13 级 · 接应试算</span></summary>
+<p>队伍听说取件会引发自毁，还不知道墙后藏着守卫。取件人在上层，接应者在低 15 尺的平台。震动传到楼下时，接应者看不到上面的伤势。</p>
+<div class="choice-controls">
+<label>约定的做法<select id="rally-policy">
+<option value="distress">听见交锋或明确求援就上楼</option>
+<option value="quietCall">只认明确求援或失约</option>
+<option value="watch">先看井口，等一轮</option>
+<option value="call">还在上层就喊，交锋也上楼</option>
+<option value="sequential">一震动就上楼</option>
+<option value="wait">等一轮，只看是否已过平台</option>
+<option value="pair">取件人和接应者一起进去</option>
+<option value="solo">接应者跟着其他人先撤出</option>
+</select></label>
+<label>准备和休整<select id="rally-plan">
+<option value="restDivine">可以短休，未另备钻石</option>
+<option value="restStone">可以短休，备钻石</option>
+<option value="stone">不短休，备钻石</option>
+</select></label>
+<label>每条路线的开场<select id="rally-sample"><option value="rounds">原六批 · 1,716 场</option><option value="mirror">另四批 · 1,144 场</option></select></label>
+<label>量距<select id="rally-mode"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="choice-message" id="rally-notice"></p>
+<div aria-live="polite">
+<div id="rally-pair" class="recovery-pair"></div>
+<p class="fine" id="rally-scope"></p>
+<h3>把没走到取件室的队伍也算回来</h3>
+<div class="choice-controls">
+<label>相对普通替补的净增（百分点）<select id="rally-metric"><option value="delivered">幸存者带齐碎片交付</option><option value="returned">四人带件返回</option><option value="outside">全队脱险比例</option><option value="selfSafe">本人脱险</option><option value="otherSafe">其余三人脱险比例</option></select></label>
+</div>
+<div id="rally-net" class="recovery-pair"></div>
+</div>
+<p class="fine">净增按全部开场和原有配法份额计算，范围来自各条完整路线。没有合适接应者时按可用人手分工，不能分路时仍然集结。备钻石时每队有一颗价值 300 金币的钻石。这里不改正式权重。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-rally.md">查看规则、情报与逐场检验</a></p>
 </details>
 </section>
 <section class="panel" id="career">
@@ -494,6 +533,8 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script type="application/json" id="career-data">@@CAREERS@@</script>
 <script type="application/json" id="recovery-data">@@RECOVERYDATA@@</script>
 <script>@@RECOVERYUI@@</script>
+<script type="application/json" id="rally-data">@@RALLYDATA@@</script>
+<script>@@RALLYUI@@</script>
 <script>@@CAREERUI@@</script>
 <script type="application/json" id="choice-data">@@CHOICEDATA@@</script>
 <script>@@CHOICEUI@@</script>
