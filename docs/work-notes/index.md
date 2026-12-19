@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [税站能打到结盟，哪一段最能区分职业](2026-12-19-fort.md)。[接战条件](fort-20261219/stages.csv)、[换人](fort-20261219/teams.csv)和[游荡者新开场复查](fort-20261219/confirmation.csv)分开看。
+
 - [第 18 号税务站，庭院和主厅从什么时候一起打](2026-12-19-station.md)。[攻门时钟](station-20261219/clock.csv)、[威胁判断](station-20261219/attention.csv)和[逐轮交锋](station-20261219/link.csv)分开复核。
 
 - [先攻靠后算不算耽搁救援](2026-12-19-trail.md)。按首次机会、实际伤亡、急救和后续存活分别核查。[首轮](trail-20261219/opening-fresh.csv)与[税站人数条件](trail-20261219/handoff.csv)分开。
