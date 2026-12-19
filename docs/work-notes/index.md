@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [从山路到税站，结盟次数够不够比较职业](2026-12-19-relay.md)。[分路救援](relay-20261219/progress.csv)、[十三级全名册](relay-20261219/coverage.csv)、[开场集中度](relay-20261219/concentration.csv)和[十二轮配对](relay-20261219/paired.csv)。
+
 - [四人队的另三个位置交给谁](2026-12-19-lookout.md)。[队友轮换](lookout-20261219/rotation.csv)、[接战地点](lookout-20261219/stages.csv)、[民兵分工](lookout-20261219/orders.csv)与[独立确认](lookout-20261219/confirmation.csv)。
 
 - [税站能打到结盟，哪一段最能区分职业](2026-12-19-fort.md)。[接战条件](fort-20261219/stages.csv)、[换人](fort-20261219/teams.csv)和[游荡者新开场复查](fort-20261219/confirmation.csv)分开看。
