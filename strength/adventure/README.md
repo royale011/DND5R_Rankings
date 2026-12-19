@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[在山路上先撤，谁能回来](relief.md)把救人、接手和撤离放回原任务。查看[试算结论](../../docs/work-notes/2026-12-19-relief.md)、[逐题核对表](../../docs/work-notes/relief-20261219/scope.csv)和[不同职业与替补的同场对照](../../docs/weight-preview/relief.html)。
+
 [接应者自己的退路](egress.md)核实救人后还剩多少移动、是否要承受借机攻击、谁先用绳索。查看[结果与边界](../../docs/work-notes/2026-12-19-egress.md)或[切换行动先后](../../docs/weight-preview/index.html#egress)。
 
 [分路前怎样判断队友赶不赶得上](rally.md)先查当时拿到的情报、动作和接应位置，再重放信号、治疗和撤回。查看[逐人结果](../../docs/work-notes/2026-12-19-rally.md)或[切换接应办法](../../docs/weight-preview/index.html#rally)。

@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [山路上能带走原队，能不能也救下民兵](2026-12-19-relief.md)。[切换职业、替补和八种撤离安排](../weight-preview/relief.html)，另查[税站的攻击目标](relief-20261219/changes.csv)、[菌洞临时接手](relief-20261219/dice.csv)和[工坊的进门顺序](relief-20261219/shop.csv)。
+
 - [接应者救醒队友后，自己还能回来吗](2026-12-19-egress.md)。[同一次治疗后的选择](../weight-preview/index.html#egress)、[伤员和接应者的去向](egress-20261219/order/joint.csv)、[先后顺序对职业净增的影响](egress-20261219/order/whole.csv)。
 
 - [队友在楼下，什么时候上来](2026-12-19-rally.md)。[独立试算](../weight-preview/index.html#rally)、[各级行动机会](rally-20261219/levels.csv)、[同一名取件人与接应者](rally-20261219/posted.csv.gz)和[伤势对照](rally-20261219/condition.csv.gz)。
