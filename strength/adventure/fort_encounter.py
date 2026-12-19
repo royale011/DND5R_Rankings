@@ -2,7 +2,7 @@
 
 from .fort_finish import Finish
 from .fort_map import between, shortest, travel
-from .fort_units import ROOF, G, M, R
+from .fort_units import DANCER, ROOF, G, M, R
 from .station_events import COURT, HOSTILES, START_HP
 
 
@@ -71,12 +71,12 @@ class Encounter(Finish):
             others = {p for j, p in enumerate(self.guardsOutside) if j != i and p}
             reserved = tuple(sorted(people | others))
             dest = (cell[0], -12)
-            path = shortest(self.mode, cell, 1, dest, 1, 5, blocked, reserved, 0, 45)
+            path = shortest(self.mode, cell, 1, dest, 1, 5, blocked, reserved, 0, 45, floor=self.floor)
             if not path:
                 continue
             home = cell
             for j, p in enumerate(path[0]):
-                if travel(self.mode, path[0][: j + 1])[0] > 30:
+                if travel(self.mode, path[0][: j + 1], floor=self.floor)[0] > 30:
                     break
                 if p not in reserved:
                     home = p
@@ -124,14 +124,44 @@ class Encounter(Finish):
         elif p.pos[1] <= 0:
             blocks = tuple(sorted(t for u in self.live() if u.awake for t in u.tiles))
             reserved = tuple(sorted(t for u in self.present() if u is not p for t in u.tiles))
-            self.walk(p, shortest(self.mode, p.pos, 1, (0, 2), 1, 5, blocks, reserved, p.parity))
+            self.walk(
+                p,
+                shortest(
+                    self.mode,
+                    p.pos,
+                    1,
+                    (0, 2),
+                    1,
+                    5,
+                    blocks,
+                    reserved,
+                    p.parity,
+                    self.path_limit,
+                    floor=self.floor,
+                ),
+            )
         else:
             # No visible target inside. Check the known door or the
             # direction of arrival of the reinforcements.
             target = (-4, 3) if self.roofAt else (3, 9)
             blocks = tuple(sorted(t for u in self.live() if u.awake for t in u.tiles))
             reserved = tuple(sorted(t for u in self.present() if u is not p for t in u.tiles))
-            self.walk(p, shortest(self.mode, p.pos, 1, target, 1, 5, blocks, reserved, p.parity))
+            self.walk(
+                p,
+                shortest(
+                    self.mode,
+                    p.pos,
+                    1,
+                    target,
+                    1,
+                    5,
+                    blocks,
+                    reserved,
+                    p.parity,
+                    self.path_limit,
+                    floor=self.floor,
+                ),
+            )
 
     def turn_start(self, p):
         p.reset()
@@ -145,7 +175,7 @@ class Encounter(Finish):
             if name == "Banishment":
                 for k in ids:
                     t = self.enemy[k]
-                    if t.vanish == p.i and k in (M, *G, R, ROOF[0]):
+                    if t.vanish == p.i and k in (M, *G, R, ROOF[0], DANCER):
                         t.active = False
                         self.record["banished"] += 1
             self.release(p)
@@ -257,15 +287,13 @@ class Encounter(Finish):
                 friends = [
                     h for h in self.party if h.awake and (h.aura or h.aid.heal is not None or h.stock["lay"])
                 ]
-                if friends and not any(
-                    self.dist(p, q) <= (10 if q.i in (*G, R) else 5) for q in self.live() if q.awake
-                ):
+                if friends and not any(self.dist(p, q) <= q.reach for q in self.live() if q.awake):
                     anchor = min(friends, key=lambda h: self.dist(p, h))
                     if self.walk(p, self.route(p, anchor, 5)):
                         self.record["stunWalk"] += 1
-            elif p.i in (M, *G, ROOF[0]):
+            elif p.i in (M, *G, ROOF[0], DANCER):
                 q = self.target(p)
-                reach = 10 if p.i in G else 5
+                reach = p.reach
                 if q and self.dist(p, q) > reach:
                     self.walk(p, self.route(p, q, reach))
         self.turn_end(p)

@@ -1,7 +1,7 @@
 """Funnel through S4, or teleport through the collapse; no free round or recovery."""
 
 from .fort_hostiles import Hostiles
-from .fort_map import FLOOR, cells, shortest
+from .fort_map import cells, shortest
 from .fort_units import ROOF, Body
 
 
@@ -33,7 +33,7 @@ class Finish(Hostiles):
         teleport = p.i == ROOF[0] and p.ready and self.rule.roof == "hole"
         # Count every cell; do not put a second demon in a blocked entry.
         options = ((-5, 8), (-5, 7), (-6, 8)) if teleport else ((-4, 3),)
-        spot = next((t for t in options if set(cells(t, p.size)) <= FLOOR - placed), None)
+        spot = next((t for t in options if set(cells(t, p.size)) <= self.floor - placed), None)
         distance = 0 if teleport else p.entry_delay
         self.owner = p.i
         pace = p.speed
@@ -70,7 +70,9 @@ class Finish(Hostiles):
         users = [p for p in self.party if p.awake and p.aid.hand.entry.seat.lock() is not None]
         if users:
             h = max(users, key=lambda t: t.aid.hand.entry.seat.lock().modifier)
-            journey = shortest(self.mode, h.pos, 1, (3, 9), 1, 5, limit=220)
+            journey = shortest(
+                self.mode, h.pos, 1, (3, 9), 1, 5, limit=self.path_limit - 20, floor=self.floor
+            )
             if not journey:
                 return False
             self.record["walkToNor"] = max(self.record["walkToNor"], (journey[1] + h.speed - 1) // h.speed)
@@ -135,7 +137,7 @@ class Finish(Hostiles):
         for h in self.party:
             if not h.awake:
                 continue
-            path = shortest(self.mode, h.pos, 1, (3, 9), 1, 5, limit=220)
+            path = shortest(self.mode, h.pos, 1, (3, 9), 1, 5, limit=self.path_limit - 20, floor=self.floor)
             if path:
                 routes.append((path[1], h.i, path))
         if not routes:

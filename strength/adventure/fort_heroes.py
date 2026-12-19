@@ -76,7 +76,7 @@ class Heroes(Aid):
             p.sorcery = self.tick + 10
             p.debit("innate")
         if not p.focus:
-            gate = self.enemy[R]
+            gate = self.enemy.get(R)
             if (
                 gate in targets
                 and gate.awake

@@ -13,7 +13,9 @@ from .station_cards import Kit
 from .station_events import START_HP
 from .trail_cards import Supply
 
+DANCER = "abveku"
 MONSTERS = {
+    DANCER: 0,
     "marilith-a": 292,
     "glabrezu-a": 207,
     "glabrezu-b": 207,
@@ -35,7 +37,7 @@ def num(d):
 
 @lru_cache(None)
 def stats(key):
-    book = "aud" if key == R else "xmm"
+    book = "aud" if key in (R, DANCER) else "xmm"
     record = read(f"bestiary/bestiary-{book}.json", f"/monster/{MONSTERS[key]}")
     abilities = [(record[k] - 10) // 2 for k in KIND]
     saves = tuple(int(record.get("save", {}).get(k, x)) for k, x in zip(KIND, abilities, strict=True))
@@ -132,6 +134,8 @@ class Control:
 class Body:
     def __init__(self, i, p, entry=None):
         self.i, self.pos, self.card = i, p, entry
+        self.parry = 5 if i in (M, ROOF[0], DANCER) else 0
+        self.reach = 10 if i in (*G, R, DANCER) else 5
         self.react = True
         self.bonus = True
         self.spent = False
@@ -162,6 +166,7 @@ class Body:
         self.blessed = None
         self.reserved = False
         self.used = []
+        self.refilled = []
         self.burn = 0
         self.stood = 0
         self.silenced = False
@@ -173,7 +178,7 @@ class Body:
         if entry is None:
             self.name, hp, self.ac, self.saves, large, self.init = stats(i)
             self.size = 2 if large else 1
-            self.life = Casualty(hp, START_HP[i], False)
+            self.life = Casualty(hp, hp if i == DANCER else START_HP[i], False)
             self.speed = 50 if i == R else 40 if i != "Omina" else 30
             self.slots = []
             self.slots0 = ()
@@ -249,7 +254,7 @@ class Body:
     def impaired(self):
         # Stun and paralysis confer Advantage and force failed Str/Dex
         # saves. Incapacitation on its own does neither.
-        return bool(self.stun and self.stun[0] in ("word", "ki", "Hold Monster", "wand"))
+        return bool(self.stun and self.stun[0] in ("word", "ki", "Hold Monster", "wand", "dance"))
 
     @property
     def busy(self):
@@ -258,7 +263,7 @@ class Body:
             or self.pinned
             or self.stopped_by
             or self.stun
-            and self.stun[0] in ("Hypnotic Pattern", "Hold Monster", "wand")
+            and self.stun[0] in ("Hypnotic Pattern", "Hold Monster", "wand", "dance")
         )
 
     @property
@@ -296,6 +301,16 @@ class Body:
         require(min(self.stock.values()) >= 0 and 0 <= self.hp <= self.life.maximum, "corrupt resource")
         if self.card:
             require(
-                min([0, *self.slots]) == 0 and sum(self.slots) + len(self.used) == sum(self.slots0),
+                min([0, *self.slots]) == 0
+                and sum(self.slots) + len(self.used) == sum(self.slots0) + len(self.refilled)
+                and (
+                    not self.refilled
+                    or all(
+                        0 <= count <= self.slots0[i]
+                        and count + sum(k == i + 1 for _, k in self.used)
+                        == self.slots0[i] + self.refilled.count(i + 1)
+                        for i, count in enumerate(self.slots)
+                    )
+                ),
                 "slot ledger",
             )

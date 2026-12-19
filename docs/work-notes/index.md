@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [四人队的另三个位置交给谁](2026-12-19-lookout.md)。[队友轮换](lookout-20261219/rotation.csv)、[接战地点](lookout-20261219/stages.csv)、[民兵分工](lookout-20261219/orders.csv)与[独立确认](lookout-20261219/confirmation.csv)。
+
 - [税站能打到结盟，哪一段最能区分职业](2026-12-19-fort.md)。[接战条件](fort-20261219/stages.csv)、[换人](fort-20261219/teams.csv)和[游荡者新开场复查](fort-20261219/confirmation.csv)分开看。
 
 - [第 18 号税务站，庭院和主厅从什么时候一起打](2026-12-19-station.md)。[攻门时钟](station-20261219/clock.csv)、[威胁判断](station-20261219/attention.csv)和[逐轮交锋](station-20261219/link.csv)分开复核。

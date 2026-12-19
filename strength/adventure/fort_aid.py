@@ -8,17 +8,17 @@ from .fort_units import R
 
 
 @lru_cache(20480)
-def footprint(mode, points, radius, shape):
+def footprint(mode, points, radius, shape, floor=FLOOR):
     return frozenset(
         (x, y)
-        for x, y in FLOOR
+        for x, y in floor
         if any(
             (
                 gap(mode, t, (x, y)) <= radius
                 if shape == "ball"
                 else -2 <= t[0] - x <= 3 and -2 <= t[1] - y <= 3
             )
-            and ray((x, y), t) is not None
+            and ray((x, y), t, floor) is not None
             for t in points
         )
     )
@@ -95,7 +95,7 @@ class Aid(Attacks):
             return None
 
         def zone(t):
-            return footprint(self.mode, t.tiles, radius, shape)
+            return footprint(self.mode, t.tiles, radius, shape, self.floor)
 
         friends = self.party if p.card else self.live()
         forbidden = set()
@@ -104,8 +104,8 @@ class Aid(Attacks):
                 forbidden.update(zone(h))
         if p.card:
             for cell in self.civilians:
-                forbidden.update(footprint(self.mode, (cell,), radius, shape))
-        possible = footprint(self.mode, p.tiles, reach, "ball") - forbidden
+                forbidden.update(footprint(self.mode, (cell,), radius, shape, self.floor))
+        possible = footprint(self.mode, p.tiles, reach, "ball", self.floor) - forbidden
         if not possible:
             return None
         targets = [(u, zone(u)) for u in enemies]
@@ -197,7 +197,7 @@ class Aid(Attacks):
                 p.bonus = False
                 if rank > 0:
                     amount = self.total("mass", rank - 1, 4) + p.aid.mass
-                    for ally in down:
+                    for ally in down[: 6 - int(nor)]:
                         self.heal(p, ally, amount, "mass")
                     if nor:
                         self.heal(p, commander, amount, "mass")

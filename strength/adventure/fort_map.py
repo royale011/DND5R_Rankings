@@ -55,50 +55,50 @@ def between(mode, a, n, b, m):
 
 
 @lru_cache(90000)
-def ray(a, b):
+def ray(a, b, floor=FLOOR):
     if a > b:
-        return ray(b, a)
+        return ray(b, a, floor)
     x, y = a
     dx, dy = b[0] - x, b[1] - y
     if y <= 0 <= b[1] or b[1] <= 0 <= y:
         if not dy:
             return () if a in GATE and b in GATE else None
         if dy < 0:
-            return descending(a, b)
+            return descending(a, b, floor)
         for t in (max(-1, 4 * y), min(1, 4 * b[1])):
             k = 4 * dy * x + (t - 4 * y) * dx
             if k < -2 * dy or k > 6 * dy:
                 return None
-    return internal(a, b)
+    return internal(a, b, floor)
 
 
-def descending(a, b):
+def descending(a, b, floor):
     x, y = b
     dx, dy = a[0] - x, a[1] - y
     for t in (max(-1, 4 * y), min(1, 4 * a[1])):
         k = 4 * dy * x + (t - 4 * y) * dx
         if k < -2 * dy or k > 6 * dy:
             return None
-    return internal(a, b)
+    return internal(a, b, floor)
 
 
-def internal(a, b):
+def internal(a, b, floor):
     dx, dy = b[0] - a[0], b[1] - a[1]
     length = max(abs(dx), abs(dy))
     pts = tuple(
         (a[0] + (2 * dx * j + length) // (2 * length), a[1] + (2 * dy * j + length) // (2 * length))
         for j in range(1, length)
     )
-    return pts if all(t in FLOOR for t in pts) else None
+    return pts if all(t in floor for t in pts) else None
 
 
 @lru_cache(80000)
-def lanes(a, n, b, m):
-    return tuple(route for u in cells(a, n) for v in cells(b, m) if (route := ray(u, v)) is not None)
+def lanes(a, n, b, m, floor=FLOOR):
+    return tuple(route for u in cells(a, n) for v in cells(b, m) if (route := ray(u, v, floor)) is not None)
 
 
 @lru_cache(None)
-def neighbours(p, n):
+def neighbours(p, n, floor=FLOOR):
     x, y = p
     out = []
     for dx, dy in DIRS:
@@ -107,7 +107,7 @@ def neighbours(p, n):
         if dx and dy:
             swept.update(cells((x + dx, y), n))
             swept.update(cells((x, y + dy), n))
-        if not swept <= FLOOR:
+        if not swept <= floor:
             continue
         out.append(
             (
@@ -120,10 +120,10 @@ def neighbours(p, n):
     return tuple(out)
 
 
-def travel(mode, path, n=1, carry=0):
+def travel(mode, path, n=1, carry=0, *, floor=FLOOR):
     spent = 0
     for a, b in pairwise(path):
-        options = [k for k in neighbours(a, n) if k[0] == b]
+        options = [k for k in neighbours(a, n, floor) if k[0] == b]
         require(len(options) == 1, "wall, jump or occupied corner")
         _, diagonal, rough, _ = options[0]
         spent += 5 * (1 + int(rough) + int(mode == "alternating" and diagonal and carry))
@@ -133,7 +133,7 @@ def travel(mode, path, n=1, carry=0):
 
 
 @lru_cache(100000)
-def shortest(mode, origin, n, goal, m, reach, blocked=(), stop=(), carry=0, limit=240):
+def shortest(mode, origin, n, goal, m, reach, blocked=(), stop=(), carry=0, limit=240, *, floor=FLOOR):
     """A paid route to reach. Allies can be crossed, but not occupied at the end."""
     if between(mode, origin, n, goal, m) <= reach:
         return (origin,), 0, carry
@@ -151,7 +151,7 @@ def shortest(mode, origin, n, goal, m, reach, blocked=(), stop=(), carry=0, limi
             continue
         if cost(p) == 0 and not occupied.intersection(cells(p, n)):
             return route, spent, parity
-        for q, diag, rough, swept in neighbours(p, n):
+        for q, diag, rough, swept in neighbours(p, n, floor):
             if not ban.isdisjoint(swept):
                 continue
             extra = diag and mode == "alternating"

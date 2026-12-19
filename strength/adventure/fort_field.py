@@ -18,13 +18,19 @@ from .fort_map import (
     travel,
 )
 from .fort_orders import Clock, Evidence
-from .fort_units import ROOF, Body, G, M, R
+from .fort_units import DANCER, ROOF, Body, G, M, R
 from .station_events import Station
 from .station_pressure import Office
 
 
 class Field:
-    def __init__(self, team, seed, mode, room, rule, *, trace=False, policy="entered", offset=0):
+    def __init__(self, team, seed, mode, room, rule, *, trace=False, policy="entered", offset=0, floor=FLOOR):
+        require(
+            isinstance(floor, frozenset) and (floor is FLOOR or FLOOR <= floor),
+            "the station must remain intact",
+        )
+        self.floor = floor
+        self.path_limit = 240 if floor is FLOOR else 540
         self.mode, self.rule = mode, rule
         self.dice = Dice(seed)
         self.log = [] if trace else None
@@ -109,7 +115,7 @@ class Field:
     def audit(self):
         cells_used = set()
         for p in self.present():
-            require(all(t in FLOOR and t not in cells_used for t in p.tiles), "overlap or wall")
+            require(all(t in self.floor and t not in cells_used for t in p.tiles), "overlap or wall")
             cells_used.update(p.tiles)
             p.check()
 
@@ -136,14 +142,20 @@ class Field:
         from .fort_map import ray
 
         return any(
-            gap(self.mode, u, v) <= limit and ray(u, v) is not None for u in cells(a, n) for v in cells(b, m)
+            gap(self.mode, u, v) <= limit and ray(u, v, self.floor) is not None
+            for u in cells(a, n)
+            for v in cells(b, m)
         )
 
     def cover(self, a, b):
         if self.dist(a, b) <= 5:
             return 0
         blocks = {pt for t in self.present() if t is not a and t is not b for pt in t.tiles}
-        return 2 if all(not blocks.isdisjoint(path) for path in lanes(a.pos, a.size, b.pos, b.size)) else 0
+        return (
+            2
+            if all(not blocks.isdisjoint(path) for path in lanes(a.pos, a.size, b.pos, b.size, self.floor))
+            else 0
+        )
 
     def notify(self, p, kind, *affected):
         if not p.card:
@@ -182,7 +194,7 @@ class Field:
         mod = p.saves[stat]
         if p.card:
             mod += self.aura(p) - p.aura
-        good = magic and p.i in (M, *G, R, ROOF[0]) or p.i == "Garos" and p.hp * 2 <= p.life.maximum
+        good = magic and p.i in (M, *G, R, ROOF[0], DANCER) or p.i == "Garos" and p.hp * 2 <= p.life.maximum
         if p.card:
             good |= (
                 stat == 0
@@ -245,7 +257,7 @@ class Field:
     def restore_position(self, p):
         others = {c for q in self.present() if q != p for c in q.tiles}
         if not others.isdisjoint(p.tiles):
-            spots = [q for q in FLOOR if set(cells(q, p.size)) <= FLOOR - others]
+            spots = [q for q in self.floor if set(cells(q, p.size)) <= self.floor - others]
             p.pos = min(spots, key=lambda q: (gap(self.mode, p.pos, q), q))
 
     def disable(self, p, condition):
@@ -258,7 +270,7 @@ class Field:
     def damage(self, p, amount, source, kind, *, critical=False, packet=None):
         if p.life.dead or not amount:
             return 0
-        if not p.card and p.i in (M, *G, R, ROOF[0]) and kind in ("cold", "fire", "lightning"):
+        if not p.card and p.i in (M, *G, R, ROOF[0], DANCER) and kind in ("cold", "fire", "lightning"):
             amount //= 2
         if p.rage and kind in ("piercing", "slashing", "bludgeoning"):
             amount //= 2
@@ -322,7 +334,19 @@ class Field:
         reserved = tuple(sorted([c for u in here if u is not p for c in u.tiles] + self.civilians))
         if not p.card:
             blocked = tuple(sorted((*blocked, *self.civilians)))
-        return shortest(self.mode, p.pos, p.size, q.pos, q.size, reach, blocked, reserved, p.parity)
+        return shortest(
+            self.mode,
+            p.pos,
+            p.size,
+            q.pos,
+            q.size,
+            reach,
+            blocked,
+            reserved,
+            p.parity,
+            self.path_limit,
+            floor=self.floor,
+        )
 
     def walk(self, p, path, *, safe=False):
         if not path or not p.can_move or p.move <= 0:
@@ -338,7 +362,7 @@ class Field:
         used = 0
         parity = p.parity
         for n in range(1, len(r)):
-            v, parity = travel(self.mode, r[n - 1 : n + 1], p.size, parity)
+            v, parity = travel(self.mode, r[n - 1 : n + 1], p.size, parity, floor=self.floor)
             entered = set(cells(r[n], p.size)) - set(cells(r[n - 1], p.size))
             if not difficult.isdisjoint(entered):
                 from .fort_map import DEBRIS, ROCKS
@@ -357,7 +381,7 @@ class Field:
                 for u in attackers:
                     if not u.awake or not u.react:
                         continue
-                    reach = 10 if u.i in (*G, R) else 5
+                    reach = u.reach
                     if self.dist(u, p) <= reach < between(
                         self.mode, u.pos, u.size, r[n], p.size
                     ) and self.sight(u, p):

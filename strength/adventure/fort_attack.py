@@ -2,7 +2,7 @@
 
 from .chain_catalog import require
 from .fort_field import Field
-from .fort_units import ROOF, G, M, R
+from .fort_units import DANCER, ROOF, G, M, R
 
 
 class Attacks(Field):
@@ -136,9 +136,9 @@ class Attacks(Field):
         ac = q.ac + self.cover(p, q) + 5 * int(q.shield)
         hit = face >= crit or face != 1 and score >= ac
         if hit and q.react and q.awake:
-            if q.i in (M, ROOF[0]) and melee:
+            if q.parry and melee:
                 q.react = False
-                ac += 5
+                ac += q.parry
             elif q.i == "Omina" and not q.shield and q.stock["magic"]:
                 q.debit("magic")
                 q.react = False
@@ -158,7 +158,7 @@ class Attacks(Field):
             if p.level("Fighter") >= 13:
                 p.studied = q.i
             return False
-        double = face >= crit or bool(q.stun and q.stun[0] in ("Hold Monster", "wand") and d <= 5)
+        double = face >= crit or bool(q.stun and q.stun[0] in ("Hold Monster", "wand", "dance") and d <= 5)
         n = 2 if double else 1
         dmg = max(0, self.total(key + "/dmg", number * n, die) + flat)
         rider = 0
@@ -242,7 +242,7 @@ class Attacks(Field):
         if q.rage and kind in ("slashing", "bludgeoning", "piercing"):
             dmg //= 2
             kind = "mixed"
-        if q.i in (*G, M, R, ROOF[0]) and kind in ("cold", "fire", "lightning"):
+        if q.i in (*G, M, R, ROOF[0], DANCER) and kind in ("cold", "fire", "lightning"):
             dmg //= 2
             kind = "mixed"
         if self.damage(q, dmg + rider, key, kind, critical=double) > 0 and p.card:
@@ -298,7 +298,7 @@ class Attacks(Field):
 
     def claw(self, p, q, key):
         if self.attack(p, q, key, 9, 2, 10, 5, "slashing", melee=True):
-            if sum(p.i in h.held for h in self.party) < 2:
+            if q.size == 1 and sum(p.i in h.held for h in self.party) < 2:
                 q.held[p.i] = 15
             return True
         return False

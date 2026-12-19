@@ -1,7 +1,7 @@
 """Choice by witnessed harm, control or rescue. No access to scores or remaining spell slots."""
 
 from .fort_heroes import Heroes
-from .fort_map import FLOOR, ROCKS, between, cells, gap
+from .fort_map import ROCKS, between, cells, gap
 from .fort_units import ROOF, G, M, R
 
 
@@ -44,7 +44,7 @@ class Hostiles(Heroes):
             for b in range(y - 2, y + 2):
                 pos = (a, b)
                 region = set(cells(pos, 2))
-                if not region <= FLOOR or not region.isdisjoint(blocked) or not region.isdisjoint(ROCKS):
+                if not region <= self.floor or not region.isdisjoint(blocked) or not region.isdisjoint(ROCKS):
                     continue
                 if not self.sight_at(p.pos, 2, pos, 2, 120):
                     continue
@@ -76,7 +76,19 @@ class Hostiles(Heroes):
             blocks = tuple(sorted(t for h in self.party if h.awake for t in h.tiles))
             occupied = tuple(sorted(t for h in self.present() if h != p for t in h.tiles))
             self.walk(
-                p, shortest(self.mode, p.pos, p.size, (0, -2 if p.pos[1] > 0 else 2), 1, 5, blocks, occupied)
+                p,
+                shortest(
+                    self.mode,
+                    p.pos,
+                    p.size,
+                    (0, -2 if p.pos[1] > 0 else 2),
+                    1,
+                    5,
+                    blocks,
+                    occupied,
+                    limit=self.path_limit,
+                    floor=self.floor,
+                ),
             )
             q = self.target(p)
             if not q or not p.awake:
@@ -193,7 +205,7 @@ class Hostiles(Heroes):
         group = [
             t
             for t in self.party
-            if not t.life.dead and point in footprint(self.mode, t.tiles, radius, "ball")
+            if not t.life.dead and point in footprint(self.mode, t.tiles, radius, "ball", self.floor)
         ]
         for t in group:
             value = amount
@@ -210,7 +222,19 @@ class Hostiles(Heroes):
 
         foes = tuple(sorted(t for h in self.party if h.awake for t in h.tiles))
         allocated = tuple(sorted(t for h in self.present() if h != p for t in h.tiles))
-        return shortest(self.mode, p.pos, p.size, (3, 9), 1, 5, foes, allocated, p.parity)
+        return shortest(
+            self.mode,
+            p.pos,
+            p.size,
+            (3, 9),
+            1,
+            5,
+            foes,
+            allocated,
+            p.parity,
+            self.path_limit,
+            floor=self.floor,
+        )
 
     def siege(self, p):
         if not self.hallLive:

@@ -109,7 +109,7 @@ def examine(g, row):
     for h in g.party:
         if not h.awake:
             continue
-        path = shortest(g.mode, h.pos, 1, STONE, 1, 5, limit=220)
+        path = shortest(g.mode, h.pos, 1, STONE, 1, 5, limit=g.path_limit - 20, floor=g.floor)
         if path:
             choices.append((h, (path[1] + h.speed - 1) // h.speed + int(h.life.prone)))
     if not choices or not g.room.gate.blocked:
