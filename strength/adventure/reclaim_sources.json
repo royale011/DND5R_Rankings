@@ -1,0 +1,407 @@
+{
+  "files": {
+    "docs/work-notes/choices-20261219/audit.json": "c19f8b4daf8d0ee868d95f76c69a6f177f5415bc08b04470dba6ea295bb9172c",
+    "docs/work-notes/choices-20261219/history.csv": "4d9193f32ec76c5a86c568fb725fbe9d58fa78896d97650092e2149898693b9f",
+    "docs/work-notes/choices-20261219/weights.csv": "84e42fc9a40d000f2c904c98dc9f462db4b062625e91f59cf924aeb12dbb61dd",
+    "strength/adventure/burden_sheets.py": "cd79b9fd5c38a9055f5e027479acbc6f25c4f05a1e8700d8bd39c13daf666c95",
+    "strength/adventure/chapter_hands.py": "0434adf9a295e0a045c166a65614416498b7931e7fc99ed494aa285a378d1b78",
+    "strength/adventure/chapter_trials.py": "75a85de328a1005bff587e630fb111ac68fdc3720873be6e3b865730962a634c",
+    "strength/adventure/choice_battle.py": "f6e23f15367d5912e1a272e2abcbed659bf95fe893c3bcf31f634fcd7953ce18",
+    "strength/adventure/choice_climb.py": "c1b869874b8de9577116bfbe0ab8446ece164cd8a932ad92646ca423881e62b8",
+    "strength/adventure/choice_continue.py": "3d807223d518edfeb838bdc3ae5bcb7fd524a2e8a3d346bd8b2d8aeaee388e42",
+    "strength/adventure/choice_giant.py": "769e30ba05050ddb16450631cb2d38ae1591fabf135f4140bd3a248a049d036b",
+    "strength/adventure/choice_passage.py": "ee94a14534b00530366bfca4d1c1541bd8911b7d479a1b67f7800712350d8562",
+    "strength/adventure/choice_people.py": "4d3fb2cf2b2eb2bab27cc3f26fc8c7167d3f0f2f5105a20600de202fc6294510",
+    "strength/adventure/choice_probe.py": "3e93d1643d6a12f92a9bcffad9514b8a6e85b5e8fb5a3787bfa7ae370a902a15",
+    "strength/adventure/choice_report.py": "d3984b48a87adbe0a6c63f7123d3ebb7fc24501ddc9c210956ed48e3711b601a",
+    "strength/adventure/choice_review.py": "4486bbcdbcd1e0047ee6752620e465898ab31e3762385b7cb6ac89e40468d2c0",
+    "strength/adventure/choice_sources.json": "b367b567be8546e64bbe5ee4a9b7516a2562fe0294e32d68e61dec1f7f97337e",
+    "strength/adventure/fort_map.py": "52077591dd90ef284ec5c3650c268acdf3b8e32aa70e3e9ed569222247ffaa48",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/ironrot_grid.py": "20ffb860cc0c7d0519cdc0b38980da5228e34f049005e7bf01f066c788062c14",
+    "strength/adventure/landro_return.py": "b048fc197afd520bf611dd26e4053803378dd8f0a671b320af1d79eed8c6034c",
+    "strength/adventure/margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "strength/adventure/relay_march.py": "b7045d9429ab8ced55c24d396446ba7640d36aaccac3b79f41501b75ad10a0c3",
+    "strength/adventure/relay_profile.py": "8a824d9e539626bb8835a7419aa0cec1569a6a45ab9892a21c73e5046e5b8c66",
+    "strength/adventure/relay_rescue.py": "5b84047ca41934966939f49739f3231746832c73cdd738be33cf4a69415a1d1d",
+    "strength/adventure/rescue_targets.py": "535e81f9e9a7b9799d79986def27fa6f0492f1185b0a68ac38f2aebf35258def",
+    "strength/adventure/roles_loadout.py": "b5d6e12d72ccaff6eabcece8d3882f15a345974cf99eafe3a62a9d4b276e7c0b",
+    "strength/adventure/secure_checks.py": "304570bd60ece252b369df42411a09cd7b405c4dae37d832f34768e83a60f1d5",
+    "strength/adventure/watch_recovery.py": "bbe5418f408ce64899579c4d281793629d9df9250d94173494544e3066a08f39"
+  },
+  "objects": [
+    [
+      "variantrules.json",
+      "/variantrule/24",
+      "d3ebf266863b9e2375076c3823b68c07acc589a024d41d1e9461db25840ab0f6"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/29",
+      "5b1a515f5913e4bcf24217515857a3975ac5290a020c7294b825473a35c99f10"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/44",
+      "9094333a94c1b56b8851be676128612eeb7a11e37d583d31c11d246ee6e1f45b"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/50",
+      "3fe028e0e0cabd3e5369a355a782b5626be291a462eaba1f4035769a21320a73"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/51",
+      "96ad215af82efc0897e5126ee5fa0929955979e5156a266ade6438ccbb76cc55"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/53",
+      "db82f92442e925d4bd535dfa9836d85adb2710e5c1575d6bfbdee9b886349f8b"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/126",
+      "3379529ea6083fb56b2826b1749098eab7a3cb7efe56d40aa38cdc376bf62200"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/136",
+      "917d1c13f073dd635232eb7edcdf73f92366aec5c9470e3e0c520aaa9424e5d5"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/147",
+      "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/161",
+      "8283db06ef129ed9cb1af3db5f1047d27ca4d5b04a37bb7c37c83493fd33aae5"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/195",
+      "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/205",
+      "b37fbe272077360a241018848d044481890b5e19bc1d125cade5889a93e62571"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/159",
+      "456efbd83af3cddd21b57faa8995a8f89161ea874f021a4ced2c071464e42023"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/269",
+      "a81a64bad742224118d774e9bd2fc9505bda9a2236f28624cdb89ed07d6f4840"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/280",
+      "ac99728b0e5072275dadbbb379acdbbdcf80c5acc14263d794f7245c0e83e901"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/289",
+      "56a4e8ea5c60bd33da161554e88fcf5cfb29b60906b2d09456fdf8a4a487ada9"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/291",
+      "53c0cb56b7bc6f063be797a0c659e83c7755faa7821f86f9483d29f49be2df99"
+    ],
+    [
+      "generated/gendata-spell-source-lookup.json",
+      "/xphb/revivify",
+      "11adda2ee2c254542d2b9854d45b90e6551ba14fe7705c72819572f866d2963c"
+    ],
+    [
+      "generated/gendata-spell-source-lookup.json",
+      "/xphb/raise dead",
+      "187e8606dba1a88d5e01f5865b4efe1a7123dfa8b9667f9e7894f695da43b07a"
+    ],
+    [
+      "generated/gendata-spell-source-lookup.json",
+      "/xphb/prayer of healing",
+      "afce677159c835d940a70937d798742367b42a225594f18f8d7eecd19be16ebe"
+    ],
+    [
+      "class/class-cleric.json",
+      "/classFeature/39",
+      "81475432e6f87cfffaf98869c590aadaf01f4d8d12fd40c5d6b2a0e43f4a8c3d"
+    ],
+    [
+      "class/class-wizard.json",
+      "/classFeature/14",
+      "0b9cff301ae387423ae6703ba4e6abe08be2a242538e9c5bf2cce468c0cc56dc"
+    ],
+    [
+      "class/class-bard.json",
+      "/classFeature/34",
+      "fcb39d913702541f39acd80735b337f46761ef7f4b4eb86cababf6a2c58caa78"
+    ],
+    [
+      "class/class-monk.json",
+      "/classFeature/40",
+      "2bb455392812b50791c225579f037d75e1b05e678d68e03e591582bafebb0d7f"
+    ],
+    [
+      "bestiary/bestiary-veor.json",
+      "/monster/4",
+      "1960f3f7a9f0a9e533ddbb970a802a118b7bad0682ce7845b4811b70ea3f8d0f"
+    ],
+    [
+      "bestiary/bestiary-veor.json",
+      "/monster/18",
+      "cf66cf28fbb3df43529dcadf654a4ade482482de1cddf244a7f186f2512ac76d"
+    ],
+    [
+      "items.json",
+      "/item/1938",
+      "2c90804d532448e6a1bf7dde699baef71caece92f25efdc3f324572a39c1fa3f"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/1/entries/6/entries/2/entries/8/entries/6/entries/0",
+      "dc100762038b122dd25ae4948e091160156f83973a8469a4ab8033024d601316"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/2/entries/7/entries/1/entries/4/entries/2",
+      "c59fd9619153b128aea504df09a882f57052274592571646f0f6c89972f98bb6"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/9",
+      "223bdf47f07630ce12c9efdf27b7c160aa7f1259473cf8164ac6eac3146d04c8"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/6/entries/3/entries/2",
+      "007ebf745f3ef77abdbcc559a8da74be74dc7ff7d31a6f522ee45d3ddec4acb2"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/2",
+      "dbefbf99e385ca49971297b493d6f5e8f649e26741146513260753f9efab4075"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/4/entries/4",
+      "c3184a52eb5d38664e3dfbfba36c397f8978b4db10fd79442a50aabe5cb11b22"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/11",
+      "f19fa0597b1160d3cd5c2fae650089d2d2c2c1f6d210cd470d4d203e2a8664f1"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/16",
+      "6ca7d78c33c2131553170b48c63c9f96649653577783b66404c5b6d4b2285eb8"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/17",
+      "bfc63474e70ab78affeeaa54f1b09cc4354f1afca2148dc83922f5be7547f77c"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/19",
+      "abf6c235412f75c4cbdd17745dcea8e9a961aa97d26ad0ef433a48d34f37a2eb"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/27",
+      "69519f68f7bbff11e1a2275299f0ceaaa8a0c79c3232166303f6bbb1f6941cc0"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/28",
+      "2b74b8168629d6313b35494fe727dcd2ca533c56ce56176655a1b037bd967ea7"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/5/entries/29",
+      "b37833f331acd22e7bfdf125f161088d32c68e9352924cd5fffb696162522c38"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/6/entries/7",
+      "8cd113e4276ced04f80c1fa14db313d3a17806f1344f48e6a6b1456d2d90426a"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/4/entries/8/entries/6/entries/8",
+      "7634a1012f6204ccdac7e12429c18ece8c91764e44f504c3f2e48f039635e167"
+    ]
+  ],
+  "orders": "293a16e6a32f0441507eb5a05b8ce7aad426beb0f47843b06e1eeeb7adf346e4",
+  "prepared": {
+    "Artificer": [
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ]
+    ],
+    "Barbarian": [
+      [],
+      []
+    ],
+    "Bard": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Cleric": [
+      [
+        "Raise Dead",
+        "Revivify"
+      ],
+      [
+        "Raise Dead",
+        "Revivify"
+      ],
+      [
+        "Raise Dead",
+        "Revivify"
+      ],
+      [
+        "Raise Dead",
+        "Revivify"
+      ],
+      [
+        "Raise Dead"
+      ],
+      [
+        "Raise Dead"
+      ],
+      [
+        "Raise Dead"
+      ],
+      [
+        "Raise Dead"
+      ]
+    ],
+    "Druid": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Fighter": [
+      []
+    ],
+    "Monk": [
+      []
+    ],
+    "Paladin": [
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ]
+    ],
+    "Ranger": [
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ],
+      [
+        "Revivify"
+      ]
+    ],
+    "Rogue": [
+      []
+    ],
+    "Sorcerer": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Warlock": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Wizard": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "retry": "34d3f5f55029305cd103c9587cc3d85b763b9fde88f7e680e8d75fe469961a9e",
+  "runs": {
+    "mirror": "ba0c2d247e9e1fa4226186c38ec4247e39b8ddafa50aee5f1f4eb22b5e525f66",
+    "pilot": "b18dbdcad48f50cdc87b56abc25cc2f2e1fd6698a939b6e21f8919b352143af7",
+    "rounds": "f3206e31f85911074dbe37e25f7fe8c2a0a1d846fa8a709454316475358360aa"
+  },
+  "split": "6589c4edbfa3cbeb35e7e6c692e53b52b295388b1c57cf421378f922d48cb5d2"
+}

@@ -156,6 +156,15 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 #career th:first-child{text-align:left}
 #career [hidden]{display:none}
 @media(max-width:670px){.career-stats{grid-template-columns:1fr;gap:5px}.career-stats div{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}.career-stats strong{font-size:20px}#career th,#career td{padding:6px 4px;font-size:13px}}
+@media(min-width:1080px){#recovery .choice-controls{grid-template-columns:1.06fr 1.15fr 1.07fr 1.06fr .76fr}}
+@media(min-width:760px) and (max-width:1079px){#recovery .choice-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.recovery-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.recovery-pair article{padding:14px;background:var(--bg);border-radius:10px;min-width:0}
+.recovery-pair h3,.recovery-pair p{margin:.15rem 0 .45rem}
+.recovery-pair p,.recovery-pair small{color:var(--muted)}
+.recovery-pair article>div{display:flex;align-items:baseline;gap:3px 12px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--rule);padding:9px 0 2px;margin-top:8px}
+.recovery-pair strong{font-size:1.1rem;color:var(--accent)}
+.recovery-pair small{flex-basis:100%}
 #choices [hidden]{display:none}
 .choice-controls{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,206px),1fr))}
 .choice-controls label{font-size:.87rem;color:var(--muted);min-width:0}
@@ -236,6 +245,42 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <table aria-label="每条路线对本职的份额和净增"><thead><tr><th>本职与打法</th><th>十三级选法</th><th>份额</th><th>净增</th></tr></thead><tbody id="choice-rows"></tbody></table>
 </details>
 <p class="fine">范围显示同一条件下整条路线的最低和最高值。它不表示抽样误差。试算尚未覆盖所有法术、入口和救援办法，不计入正式榜单，也不受上方调权影响。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-choices.md">查看任务条件、复验与局限</a></p>
+</details>
+</section>
+<section class="panel" id="recovery">
+<details id="recovery-box">
+<summary>巨像取件 · 谁去，谁先撤？<span class="cove-scope">13 级独立试算</span></summary>
+<p>队伍知道取走碎片会引发自毁。有人可以先退到洞外，等取件人沿竖井回来。分路后，洞外的人不能隔空治疗，也不能跟着里面的人一起传送。</p>
+<div class="choice-controls">
+<label>取件安排<select id="recovery-choice">
+<option value="solo">尽量只派一人</option>
+<option value="duo">两人，优先带救援者</option>
+<option value="trio">派三人</option>
+<option value="injuries">重伤先撤，留足两人</option>
+<option value="portal">能传送就全员去</option>
+<option value="walk">全员走竖井</option>
+</select></label>
+<label>取件前的准备<select id="recovery-plan">
+<option value="restDivine">可短休，未另备钻石</option>
+<option value="restStone">可短休，备钻石</option>
+<option value="stone">不短休，备钻石</option>
+</select></label>
+<label>比较哪项结果<select id="recovery-metric">
+<option value="delivered">幸存者带齐碎片交付</option>
+<option value="returned">四人带齐碎片返回</option>
+<option value="outside">队伍脱险比例</option>
+<option value="selfSafe">本人脱险</option>
+<option value="otherSafe">其余三人脱险比例</option>
+</select></label>
+<label>开场（每条路线）<select id="recovery-sample"><option value="rounds">原六批 · 1,716 场</option><option value="mirror">另四批 · 1,144 场</option></select></label>
+<label>量距<select id="recovery-mode"><option value="square">斜格五尺</option><option value="alternating">交替五／十尺</option></select></label>
+</div>
+<p class="fine">两种安排都算上没能走到取件室的开场。队伍重分任务后，普通替补的同伴也能调整做法。百分比按所选项目计算，净增为本队减去同批替补队，单位为百分点。</p>
+<div class="recovery-pair" id="recovery-compare" aria-live="polite"></div>
+<h3>同一批取件人承担了多少风险？</h3>
+<p id="recovery-risk" class="choice-message" aria-live="polite"></p>
+<p class="fine">这里只核对实际分路的记录，合看十一条配法与普通替补。不同路线会重复同一开场。死亡、脱险和安危未决分开记录，脱险不保证交付。没有可用绳路、人员或负重余量时维持集结。重伤指生命值不超过一半。选“能传送就全员去”时，缺少传送术的队伍优先派两人。</p>
+<p class="fine">本试算沿用上方的配法份额，加入现场复活、取件重试和分路，不改正式成绩。比较的是下层入口的一条路线。短休要求确实休满一小时。备钻石时每队有一颗价值 300 金币的钻石。<a href="https://github.com/royale011/DND5R_Rankings/blob/main/docs/work-notes/2026-12-19-recovery.md">查看原作依据和逐场复核</a></p>
 </details>
 </section>
 <section class="panel" id="career">
@@ -447,6 +492,8 @@ td details{font-size:.81rem;color:var(--muted)}td summary{font-weight:500}td det
 <script type="application/json" id="sign-data">@@SIGNDATA@@</script>
 <script>@@SIGNUI@@</script>
 <script type="application/json" id="career-data">@@CAREERS@@</script>
+<script type="application/json" id="recovery-data">@@RECOVERYDATA@@</script>
+<script>@@RECOVERYUI@@</script>
 <script>@@CAREERUI@@</script>
 <script type="application/json" id="choice-data">@@CHOICEDATA@@</script>
 <script>@@CHOICEUI@@</script>

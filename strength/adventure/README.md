@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[巨像的现场救援和交付](reclaim.md)核对遗体能否先移到爆区外、复活后如何脱险和取件失败后的重试。查看[同场结果](../../docs/work-notes/2026-12-19-recovery.md)或[切换分工与休整](../../docs/weight-preview/index.html#recovery)。
+
 [默认值和常规配法范围](choices.md)按打法与重要选择分配份额，逐级核对完整路线。查看[旧题与两项官模比较](../../docs/work-notes/2026-12-19-choices.md)或[切换交付条件](../../docs/weight-preview/index.html#choices)。
 
 [来得及救治吗](timely.md)核对已经观察到的行动顺序、接近伤员的代价、实际支付与伤员下回合。[同场结果](../../docs/work-notes/2026-12-19-timely.md)还比较了巨像传送与竖井撤离，以及本人和队友各自的升级选择。

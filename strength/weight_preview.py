@@ -113,6 +113,7 @@ def compact(data):
 def page(data):
     from .career_view import dataset as career_observations
     from .choice_view import dataset as path_observations
+    from .recovery_view import dataset as recovery_observations
     from .table_preview import dataset as table_observations
     from .signs_preview import dataset as sign_observations
     raw=compact(data)
@@ -126,6 +127,8 @@ def page(data):
         ('@@SIGNUI@@',(ASSETS/'signs.js').read_text('utf8')),
         ('@@CHOICEDATA@@',compact(path_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@CHOICEUI@@',(ASSETS/'choices.js').read_text('utf8')),
+        ('@@RECOVERYDATA@@',compact(recovery_observations()).decode('utf-8').replace('<',r'\u003c')),
+        ('@@RECOVERYUI@@',(ASSETS/'recovery.js').read_text('utf8')),
         ('@@CAREERS@@',compact(career_observations()).decode('utf-8').replace('<',r'\u003c')),
         ('@@CAREERUI@@',(ASSETS/'career.js').read_text('utf8')),
         ('@@COVEUI@@',(ASSETS/'tabletop.js').read_text('utf8')),
