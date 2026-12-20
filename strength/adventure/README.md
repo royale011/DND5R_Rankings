@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[敌方情报与同距决策](attention.md)提供 4E、4D 与 3E 的复算流程。[比较接手前后和四席替补](../../docs/weight-preview/attention.html)。
+
 [预判抗性与队伍伤亡](veor.md)按第 11 章的指定目标条件确认结局，严格抵抗独立列出。[比较打法和同距选择](../../docs/weight-preview/chime.html)可查配对得失与生存代价。
 
 [放逐钟琴、传奇抗性与剧情结局](chime.md)先重放严格抵抗，再按第 11 章文字核对目标。[同场试算](../../docs/weight-preview/chime.html)列出卡斯与维克那的不同结果。
