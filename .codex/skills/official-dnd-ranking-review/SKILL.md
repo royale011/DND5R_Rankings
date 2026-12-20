@@ -40,6 +40,8 @@ description: "评审 DND5R_Rankings 根 Rankings 的职业、子职、构筑和�
 读者询问特定模组、章节或逐日表现时，见[指定模组的评测与逐日读数](references/module-reviews.md)。其中区分已有标准题、模组专用权重和实际评到的等级。
 评估临场救援时，先查[队友来得及出手吗](references/module-reviews.md#队友来得及出手吗)。分开核实能不能赶到、救治是否生效、伤员何时能行动和最后是否脱险。[减员后的交付](references/module-reviews.md#减员后谁来交付)按原作目标验收。允许幸存者分工完成，伤亡、复活、遗体去向和实际消耗另记。[分路前](references/module-reviews.md#分路前能相信队友赶得上吗)按当时情报核实退路或接应。队友愿意配合，也要查他能否赶上，[救人后自己怎样撤回](references/module-reviews.md#救人后接应者自己怎么撤)。[换到另一题](references/module-reviews.md#换到另一道题时要重新查什么)时，重查当地威胁、谁知情、谁能接手和何时才算安全。[判断最后一次撤离机会](references/module-reviews.md#还能不能再等一轮)要看下一次能否真的出手。确认带不齐所有人、再等可能连原队也撤不走时，可以提前撤。需要[同伴转达](references/module-reviews.md#同伴能否替人转达)时，核实谁听得懂、何时说得出口、谁看到了答复。靠拢、帮忙传话和本人同意离开分别判断。
 
+选择语言、技能和工具先核对[建卡时知道什么](references/module-reviews.md#建卡时知道什么)。小队撤回或倒下后，按[留场和折返](references/module-reviews.md#撤走以后原地发生什么)继续核实守军、时间与交付物，不能只凭返程资源算完成。
+
 1. 锁定资源、出版日期、规则世代、本职能力、特性等级和原文。先开 `5etools-src/data`、`5etools-cn/data` 的实际对象，用 `DND5e_chm` 核实中文名和措辞，旧版缺项再查 `DND2014_legacy`。重名、外部 JSON、译名缺失、正式版与 UA 并存或全职业清点，查[来源与版本](references/sources-and-versions.md)。旧稿、对话与历史分数只能提示核查方向。
 2. 核实实际规则后做同版本社区校准，只采用和当前源文相符的意见，引用采用的来源。逐级说明动作、资源及恢复、专注、射程、替代打法与同阶队伍席位。按相同规则、书目和代价比较完整人物，具体区分本职能力、子职增量和限制。按[机制索引](references/rules-interactions.md)选取实际触发的专题。
 3. 综合与功能定档前通读[现行量尺](references/ranking-scale.md)，顺序和版本以[机器可读定义](references/ranking-scale.json)为准。

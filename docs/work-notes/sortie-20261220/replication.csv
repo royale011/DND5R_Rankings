@@ -1,0 +1,234 @@
+﻿seed,sample,identity,mode,plan,method,back,mishap,healing,treatment,stop,norHP,team,met,attended,deliveredBy
+7627130056,case,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+7627130056,case,Cleric/Life Domain/XPHB,alternating,fork,scroll,0,12,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Life Domain/XPHB,alternating,gate,scroll,1,12,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Life Domain/XPHB,alternating,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Life Domain/XPHB,alternating,treat,scroll,1,12,224,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Cure Wounds"",5,[1,3,0,2],92]]",cleared,25,4,1,1,0
+7627130056,case,Cleric/Life Domain/XPHB,alternating,treatClear,scroll,1,0,224,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Cure Wounds"",5,[1,3,0,2],92]]",cleared,25,4,1,1,0
+7627130056,case,Cleric/Life Domain/XPHB,alternating,treatLife,scroll,1,12,254,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Cure Wounds"",5,[1,3,0,2],116],[7,0,""Blessed Healer"",0,[0],6]]",cleared,25,4,1,1,0
+7627130056,case,Cleric/Life Domain/XPHB,alternating,treatClearLife,scroll,1,0,254,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Cure Wounds"",5,[1,3,0,2],116],[7,0,""Blessed Healer"",0,[0],6]]",cleared,25,4,1,1,0
+7627130056,case,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+7627130056,case,Cleric/Order Domain/TCE,alternating,fork,scroll,0,12,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Order Domain/TCE,alternating,gate,scroll,1,12,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+7627130056,case,Cleric/Order Domain/TCE,alternating,treat,scroll,1,12,180,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Healing Word"",4,[1,3,0,2],48]]",fallen,0,0,0,0,-1
+7627130056,case,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,180,"[[7,3,""Heal"",6,[0],70],[7,1,""Lay on Hands"",62,[2],62],[7,0,""Mass Healing Word"",4,[1,3,0,2],48]]",cleared,25,4,1,1,0
+9472130002,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130002,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130012,new,Wizard,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130012,new,Wizard,square,fork,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130012,new,Wizard,square,gate,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130012,new,Wizard,square,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130012,new,Wizard,square,treat,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130012,new,Wizard,square,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130063,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130085,new,Cleric,square,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130085,new,Cleric,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric,square,treat,scroll,0,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric,square,treatClear,scroll,1,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,treat,scroll,0,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,treatClear,scroll,1,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,treatLife,scroll,0,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric/Life Domain/XPHB,square,treatClearLife,scroll,1,0,42,"[[3,3,""Cure Wounds"",4,[1],42]]",fallen,0,0,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,treat,scroll,0,0,83,"[[3,3,""Cure Wounds"",1,[1],13],[3,2,""Heal"",6,[3],70]]",fallen,0,1,0,0,-1
+9472130085,new,Cleric/Order Domain/TCE,square,treatClear,scroll,1,0,83,"[[3,3,""Cure Wounds"",1,[1],13],[3,2,""Heal"",6,[3],70]]",fallen,0,1,0,0,-1
+9472130116,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130116,new,Cleric,alternating,fork,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric,alternating,gate,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric,alternating,treat,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,fork,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,gate,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,treat,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,treatLife,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Life Domain/XPHB,alternating,treatClearLife,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,fork,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,gate,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,treat,scroll,0,32,0,[],fallen,0,2,0,0,-1
+9472130116,new,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130135,new,Sorcerer,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130137,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130137,new,Cleric,alternating,fork,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric,alternating,gate,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric,alternating,treat,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,fork,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,gate,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,treat,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,treatLife,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Life Domain/XPHB,alternating,treatClearLife,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,fork,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,gate,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,treat,scroll,0,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,0,[],fallen,0,2,0,0,-1
+9472130137,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130139,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130141,new,Bard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130149,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130154,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130172,new,Wizard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130172,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130173,new,Cleric,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130173,new,Cleric,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric,square,treat,scroll,0,0,79,"[[5,1,""Lay on Hands"",59,[2],59],[5,0,""Cure Wounds"",2,[0],20]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric,square,treatClear,scroll,1,0,79,"[[5,1,""Lay on Hands"",59,[2],59],[5,0,""Cure Wounds"",2,[0],20]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,treat,scroll,0,0,96,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],36]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,treatClear,scroll,1,0,96,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],36]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,treatLife,scroll,0,0,120,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],54],[4,0,""Blessed Healer"",0,[0],6]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Life Domain/XPHB,square,treatClearLife,scroll,1,0,120,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],54],[4,0,""Blessed Healer"",0,[0],6]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,treat,scroll,0,0,93,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],33]]",fallen,0,1,0,0,-1
+9472130173,new,Cleric/Order Domain/TCE,square,treatClear,scroll,1,0,93,"[[4,1,""Lay on Hands"",60,[0],60],[4,0,""Mass Healing Word"",4,[1,2,0],33]]",fallen,0,1,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,treat,scroll,0,0,31,"[[3,1,""Lay on Hands"",4,[0],4],[3,0,""Healing Word"",5,[0],27]]",fallen,0,1,0,0,-1
+9472130173,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,treatClear,scroll,1,0,31,"[[3,1,""Lay on Hands"",4,[0],4],[3,0,""Healing Word"",5,[0],27]]",fallen,0,1,0,0,-1
+9472130183,new,Sorcerer,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130183,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,2,0,0,-1
+9472130183,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130193,new,Bard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130193,new,Wizard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130193,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130208,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130216,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130229,new,Sorcerer,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,fork,scroll,0,16,0,[],fallen,0,0,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,gate,scroll,0,16,0,[],fallen,0,0,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,treat,scroll,0,16,2,"[[5,0,""Lay on Hands"",2,[2],2]]",fallen,0,0,0,0,-1
+9472130231,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,treatClear,scroll,1,0,2,"[[5,0,""Lay on Hands"",2,[2],2]]",fallen,0,0,0,0,-1
+9472130241,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130244,new,Sorcerer,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130244,new,Sorcerer,alternating,fork,scroll,0,0,0,[],fallen,0,3,0,0,-1
+9472130244,new,Sorcerer,alternating,gate,scroll,0,0,0,[],fallen,0,3,0,0,-1
+9472130244,new,Sorcerer,alternating,clearGate,scroll,1,0,0,[],fallen,0,3,0,0,-1
+9472130244,new,Sorcerer,alternating,treat,scroll,0,0,0,[],fallen,0,3,0,0,-1
+9472130244,new,Sorcerer,alternating,treatClear,scroll,1,0,0,[],fallen,0,3,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,gate,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,treat,scroll,0,0,32,"[[4,0,""Healing Word"",5,[3],32]]",fallen,0,0,0,0,-1
+9472130246,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,treatClear,scroll,1,0,32,"[[4,0,""Healing Word"",5,[3],32]]",fallen,0,0,0,0,-1
+9472130278,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270003,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270003,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270003,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270003,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270003,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270027,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270027,new,Cleric,alternating,fork,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric,alternating,gate,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric,alternating,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric,alternating,treat,scroll,0,0,63,"[[6,0,""Cure Wounds"",3,[2],39],[6,3,""Cure Wounds"",2,[3],24]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric,alternating,treatClear,scroll,1,0,63,"[[6,0,""Cure Wounds"",3,[2],39],[6,3,""Cure Wounds"",2,[3],24]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,fork,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,gate,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,treat,scroll,0,0,155,"[[5,0,""Mass Cure Wounds"",5,[3,1,2,0],136],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,treatClear,scroll,1,0,155,"[[5,0,""Mass Cure Wounds"",5,[3,1,2,0],136],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,treatLife,scroll,0,0,190,"[[5,0,""Mass Cure Wounds"",5,[3,1,2,0],164],[5,0,""Blessed Healer"",0,[0],7],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Life Domain/XPHB,alternating,treatClearLife,scroll,1,0,190,"[[5,0,""Mass Cure Wounds"",5,[3,1,2,0],164],[5,0,""Blessed Healer"",0,[0],7],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,fork,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,gate,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,treat,scroll,0,0,63,"[[5,0,""Mass Healing Word"",3,[3,1,2,0],44],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,63,"[[5,0,""Mass Healing Word"",3,[3,1,2,0],44],[5,3,""Cure Wounds"",2,[3],19]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,fork,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,gate,scroll,0,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,clearGate,scroll,1,0,0,[],fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,treat,scroll,0,0,60,"[[4,0,""Mass Healing Word"",5,[3,1,0,2],60]]",fallen,0,0,0,0,-1
+9472270027,new,Cleric/Order Domain/TCE,square,treatClear,scroll,1,0,60,"[[4,0,""Mass Healing Word"",5,[3,1,0,2],60]]",fallen,0,0,0,0,-1
+9472270061,new,Sorcerer,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270081,new,Cleric,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270081,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270083,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270116,new,Cleric,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270116,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,gate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,treat,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270116,new,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270125,new,Sorcerer,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270127,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270127,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270127,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270128,new,Cleric,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270128,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270138,new,Wizard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270139,new,Bard,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270139,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270148,new,Sorcerer,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270149,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270149,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270157,new,Bard,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270157,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270181,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472270181,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472270181,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,3,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,gate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,treat,scroll,1,0,63,"[[5,3,""Mass Cure Wounds"",5,[3,1],54],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,treatClear,scroll,1,0,63,"[[5,3,""Mass Cure Wounds"",5,[3,1],54],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,treatLife,scroll,1,0,84,"[[5,3,""Mass Cure Wounds"",5,[3,1],68],[5,3,""Blessed Healer"",0,[3],7],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270185,new,Cleric/Life Domain/XPHB,alternating,treatClearLife,scroll,1,0,84,"[[5,3,""Mass Cure Wounds"",5,[3,1],68],[5,3,""Blessed Healer"",0,[3],7],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,fork,scroll,0,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,gate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,clearGate,scroll,1,0,0,[],fallen,0,1,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,treat,scroll,1,0,41,"[[5,3,""Mass Healing Word"",4,[3,1],32],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270185,new,Cleric/Order Domain/TCE,alternating,treatClear,scroll,1,0,41,"[[5,3,""Mass Healing Word"",4,[3,1],32],[5,1,""Cure Wounds"",1,[3],9]]",fallen,0,0,0,0,-1
+9472270187,new,Cleric/Life Domain/XPHB,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270187,new,Cleric/Order Domain/TCE,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270195,new,Cleric,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270195,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270195,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270197,new,Wizard/Theurgy/Community Domain/HumblewoodCampaignSetting,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270212,new,Wizard,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270223,new,Bard,square,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270225,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270225,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270244,new,Bard,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270281,new,Cleric/Life Domain/XPHB,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
+9472270281,new,Cleric/Order Domain/TCE,alternating,wait,none,0,0,0,[],fallen,0,4,0,0,-1
