@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>升级时，伤势怎么带过去？ · 5R 冒险日</title>
+<style>
+:root{color-scheme:light;--ink:#17383a;--muted:#4b6361;--green:#126957;--brick:#963d24;--paper:#f6f3ec;--edge:#cedad5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:20px clamp(14px,3vw,32px) 60px}
+a{color:var(--green);text-underline-offset:4px}
+nav,.along{display:flex;gap:6px 24px;flex-wrap:wrap;align-items:center}
+nav,small,.hint{font-size:.9rem;color:var(--muted)}
+header{margin-top:22px}.tag{color:var(--brick);font-weight:bold;letter-spacing:.1em}
+h1,h2,h3{line-height:1.35;margin:8px 0}
+h1{font-size:clamp(1.65rem,4vw,2.45rem)}h2{font-size:1.3rem}h3{font-size:1rem}
+p{margin:.55em 0}label{display:block;font-size:.92rem;font-weight:650;min-width:0}
+select{font:inherit;width:100%;display:block;min-height:44px;background:white;border:1px solid #788c84;color:inherit;border-radius:6px;padding:6px;margin-top:5px}
+input{accent-color:var(--green)}select:focus-visible,input:focus-visible{outline:3px solid #be6518;outline-offset:3px}
+.fields,.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:20px 0}
+.stats{grid-template-columns:1fr 1fr;margin:14px 0}
+article,section{border:1px solid var(--edge);background:#fffefb;border-radius:10px;padding:16px 19px}
+article{border-top:4px solid var(--green)}article+article{border-top-color:var(--brick)}
+article strong{display:block;font-size:1.7em;color:var(--green)}article+article strong{color:var(--brick)}
+.track{height:10px;background:#e3e8e5;border-radius:6px;overflow:hidden;margin:8px 0}
+.track i{height:100%;background:var(--green);display:block}article+article i{background:var(--brick)}
+#flight{padding:8px 12px;border-left:4px solid var(--green);background:#e5eee8}
+.note{color:var(--brick)}
+#debt{margin-top:30px}
+output{display:inline-block;font-weight:700}
+#faces{display:grid;grid-template-columns:repeat(20,1fr);gap:4px}
+#faces button{color:var(--ink);background:#e9ece9;border:1px solid transparent;font:inherit;padding:8px 2px;border-radius:5px;cursor:pointer;min-height:44px}
+#faces .diff{color:#733112;background:#f9ddc9;border-color:#cf8a62}
+#faces [aria-pressed="true"]{background:var(--ink);color:#fff}
+footer{margin-top:25px}
+@media(max-width:780px){.fields{grid-template-columns:1fr 1fr;gap:10px}#faces{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:540px){article,section{padding:12px}.stats{gap:9px}article strong{font-size:1.42em}.stats p{font-size:.9rem}#faces{grid-template-columns:repeat(5,1fr)}.along label{width:100%}}
+</style></head>
+<body><main>
+<nav><a href="daystart.html">← 从日初走到工坊</a><a href="../work-notes/2026-12-20-continuity.md">评测记录</a><a href="#debt">4C 交涉骰面</a></nav>
+<header><div class="tag">冒险日 4E　/　18 至 19 级</div>
+<h1>升级时，伤势怎么带过去？</h1>
+<p>让同一队四人追踪卡斯。游荡者走在最前面。更换第二位，另外两人依次补位。五个泉眼轮流喷发，选定先后再行动。</p>
+</header>
+<div class="fields">
+<label>第二位<select id="order"><option value="Wizard">法师</option><option value="Cleric">牧师</option><option value="Fighter">战士</option></select></label>
+<label>怎么过泉区<select id="route"><option value="dash-safe">疾走，避开泉眼停步</option><option value="safe">走，避开泉眼停步</option><option value="move">走满步速</option><option value="dash">直接疾走</option></select></label>
+<label>第一个喷发的泉眼<select id="phase"><option value="0">一号</option><option value="1">二号</option><option value="2">三号</option><option value="3">四号</option><option value="4">五号</option><option value="-1">列出五种开场总计</option></select></label>
+<label>斜格量距<select id="ruler"><option value="square">固定五尺</option><option value="alternating">五、十尺交替</option></select></label>
+</div>
+<p id="flight" aria-live="polite"></p>
+<h2>19 级对照　能否听到仪式地点</h2>
+<p class="note">这里假设山脊和通路守军已处理。中间的交战与消耗尚未验证，不能当作整日成绩。</p>
+<div class="along"><label><input type="checkbox" id="spare"> 近战留活口，并假设卡斯再生醒来后求饶</label></div>
+<div class="stats" id="answers" aria-live="polite"></div>
+<section><h2>如果带了放逐钟琴</h2>
+<label>假定持钟者<select id="owner"><option value="wizard">法师</option><option value="cleric">牧师</option><option value="rogue">游荡者</option><option value="fighter">战士</option></select></label>
+<p id="moment" aria-live="polite"></p>
+<p class="hint">只查原路线中该角色能行动、看得见、距离足够近且卡斯生命值已降到 50 或以下的回合。物品是否在手、是否尚有次数、是否选择使用和传奇抗性另核。机会不加到上面的结果中。</p></section>
+<section id="debt"><div class="tag">冒险日 4C　/　17 级</div>
+<h2>谁来还价，会改变多少人的命运？</h2>
+<p>一千名主队成员等着撤离。神先索要一半，谈成可以降到四分之一。点选 d20 的结果，看两人能否说服它。浅橙色的五个结果会改变代价。</p>
+<div id="faces"></div>
+<p id="price" aria-live="polite"></p>
+<p class="hint">两队若获得同样的有效承诺机会，还可以许诺日后带来一条龙。这种走法当场能送达一千人，债务仍在。其他队员和接收地点的条件不变。</p>
+</section>
+<footer><a href="../work-notes/continuity-20261220/scope.csv">逐题查看起点</a>　<a href="../work-notes/continuity-20261220/kas.csv">下载卡斯对照表</a>　<a href="../work-notes/continuity-20261220/column.csv">下载千人撤离记录</a></footer>
+<script>
+const {table,main,offers}=@@DATA@@;
+const el=k=>document.getElementById(k);
+const node=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const row=rule=>table[['ruler','order','route','phase'].map(k=>el(k).value).join('/')+'/'+rule];
+function render(){
+ const a=row("current"),b=row("wounds"),all=a.n===320,spare=el('spare').checked;
+ el('flight').textContent='18 级共 '+a.n+' 条记录，'+a.admitted+' 条确认四人抵达，另有 '+(a.n-a.admitted)+' 条待核。'+(all?'包含同一批 64 个开场的五种喷发顺序，不代表五组独立样本。':'');
+ el('answers').replaceChildren();
+ for(const [x,title]of [[a,'保持当前生命值'],[b,'保持已损失的点数']]){
+   const n=spare?x.spared:x.informed;
+   const box=node('article',''),bar=node('div','');bar.className='track';
+   const fill=node('i','');fill.style.width=100*n/x.n+'%';bar.append(fill);
+   box.append(node('h3',title),node('strong',n+' / '+x.n+' 场'),bar,
+    node('p','封印米斯卡 '+x.seal+' 次'),
+    node('p','击昏后醒来求饶可多确认 '+(x.spared-x.informed)+' 次'),
+    node('p','用掉 '+x.cost+' 次回气'));
+   el('answers').append(box)
+ }
+ const k=el('owner').value;
+ el('moment').textContent='按原来的近战做法，保持当前生命值时有 '+a[k]+' 场出现窗口，保持伤势时有 '+b[k]+' 场。其中原先没听到地点的分别有 '+a['extra'+k]+' 场和 '+b['extra'+k]+' 场。';
+}
+el('ruler').value=main;
+for(const e of document.querySelectorAll('select,input'))e.addEventListener('change',render);
+for(let i=0;i<20;i++){
+ const face=node('button',i+1);
+ if(offers.rogue[i]!==offers.warlock[i])face.className='diff';
+ face.onclick=()=>{
+  for(const other of el('faces').children)other.setAttribute('aria-pressed',String(face===other));
+  el('price').textContent='掷出 '+(i+1)+' 时，游荡者能送达 '+offers.rogue[i]+' 人，魔契师能送达 '+offers.warlock[i]+' 人。'
+ };
+ el('faces').append(face);
+}
+el('faces').children[8].click();render();
+</script>
+</main></body></html>

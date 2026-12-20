@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[跨段与跨级交接](continuity.md)按实际前段、合理整备处、仍待核实分别处理。提供 4C 逐个骰面与 4E 组队通行、升级和击昏的[对照页](../../docs/weight-preview/continuity.html)。
+
 [日初到决战的资源](daystart.md)接续 4D 前段、判断休息是否生效，另用 1B 验证跨夜交接。[查看各队还剩什么](../../docs/weight-preview/daystart.html)
 
 [常规治疗和工坊追击](cordon.md)从上轮等待、失去屏障的时刻继续，查明谁能何时行动和实际花费。[切换资源与接应分工](../../docs/weight-preview/cordon.html)
