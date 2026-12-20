@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[常规治疗和工坊追击](cordon.md)从上轮等待、失去屏障的时刻继续，查明谁能何时行动和实际花费。[切换资源与接应分工](../../docs/weight-preview/cordon.html)
+
 [能不能安全等人醒来](afterguard.md)核对稳定时点、体质豁免、现场看护、委托时限和长休回访。另有工坊屏障中断前后的对照。[查两支队伍的结果](../../docs/weight-preview/afterguard.html)
 
 [撤离后怎样继续](sortie.md)核对守军回合、原队落地急救、第二次传送与实体交付。另看[建卡提示和工具选择](../../docs/work-notes/2026-12-20-sortie.md)与[试算页](../../docs/weight-preview/sortie.html)。

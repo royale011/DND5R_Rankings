@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [最后一格留给谁](2026-12-20-cordon.md)核对安全等待、治疗、追击与入口前恢复。[同场切换](../weight-preview/cordon.html)能一起查看原队、替补和未决范围。
+
 - [等人醒来后，委托还来得及吗](2026-12-20-afterguard.md)核对税站交付、零生命值时的体质豁免、独立回访和工坊中断。[换一条路线或一个时限](../weight-preview/afterguard.html)
 
 - [撤离以后，谁还能守住税站](2026-12-20-sortie.md)。[切换守军、折返与建卡提示](../weight-preview/sortie.html)，核对[实际交付](sortie-20261220/events.csv.gz)、[跨日回访](sortie-20261220/contact/contact.csv)和[未舍入的反向比较](sortie-20261220/opposite.csv.gz)。

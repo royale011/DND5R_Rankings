@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最后一个法术位 · 5R 冒险日试算</title>
+<style>
+:root{color-scheme:light;--ink:#123637;--paper:#f5f2e9;--sheet:#fffef9;--faint:#4d6266;--line:#d4ded9;--teal:#086858;--rust:#9c401a;--sand:#fbefe1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.66 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:0 auto;padding:22px clamp(12px,3vw,36px) 60px}
+a{color:var(--teal);text-underline-offset:.23em}
+nav{display:flex;gap:1.15rem;flex-wrap:wrap;font-size:.92rem;align-items:center}
+header{padding:30px 0 16px}
+h1,h2,h3{font-family:Georgia,"Noto Serif CJK SC",serif;line-height:1.4;text-wrap:balance;margin:.15rem 0 .8rem}
+h1{font-size:clamp(1.8rem,7.7vw,3.35rem)}h1 span{display:inline-block}h2{font-size:1.55rem}h3{font-size:1.18rem;margin-top:1.6rem}
+p{color:var(--faint);margin:.4rem 0 .85rem;max-width:55em}
+small,.note{color:var(--faint);font-size:.9rem}
+strong,b{color:var(--ink)}
+.eyebrow{color:var(--rust);font-size:.85rem;font-weight:700;letter-spacing:.07em}
+section{background:var(--sheet);border:1px solid var(--line);margin:12px 0 20px;border-radius:12px;padding:clamp(14px,3vw,30px)}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:1rem 0}
+label{color:var(--faint);font-size:.9rem;min-width:0;flex:1 1 165px}
+label.wide{flex:2 1 284px}
+select{display:block;margin-top:.2rem;line-height:1.5;font-family:inherit;font-size:1rem;font-weight:550;width:100%;min-width:0;max-width:100%;border:1px solid #8ca59d;color:var(--ink);background:white;padding:.65rem .5rem;border-radius:.45rem;text-overflow:ellipsis}
+:focus-visible{outline:3px solid #b65a2c;outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:.9rem 0}
+.card{background:#e8f1ee;border-top:3px solid var(--teal);padding:.7rem 1rem;border-radius:3px}
+.card strong{display:block;font-size:1.46rem}
+.hint{background:var(--sand);border-left:3px solid #bd7651;padding:.85rem 1rem;color:#603112;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{padding:.53rem .45rem;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}thead{color:var(--faint)}
+tbody tr.active{background:#e7f1eb}
+tbody tr.baseline{color:var(--teal)}
+.metric{display:grid;grid-template-columns:95px 1fr 148px;gap:13px;align-items:center;padding:.52rem 0;border-bottom:1px solid var(--line)}
+.metric b{font-size:.92rem}
+.metric span:last-child{text-align:right;white-space:nowrap}
+.rails{display:grid;gap:4px}
+.rails i{display:block;background:#eef0ea;height:9px}
+.rails i:before{content:"";display:block;height:100%;width:var(--n);background:var(--teal)}
+.rails i:last-child:before{background:var(--rust)}
+.legend{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin:.75rem 0 .1rem}
+.legend b{font-size:.9rem;color:var(--teal)}
+.legend b+ b{color:var(--rust)}
+.legend b:before{content:"";display:inline-block;background:currentColor;width:1.25rem;height:.6rem;margin-right:.35rem}
+#example{line-height:1.65}
+#subject{overflow-wrap:anywhere}
+@media(max-width:580px){
+ body{font-size:15px}nav{gap:.72rem}.controls{gap:.6rem}label{flex-basis:132px}
+ .card{padding:.55rem .3rem}.card strong{font-size:1.15rem}.cards{gap:.4rem}
+ table,small,.note{font-size:.84rem}th,td{padding:.5rem .16rem}
+ .metric{grid-template-columns:77px 1fr 87px;gap:.4rem}.metric b{font-size:.85rem}
+ .hint{padding:.75rem}.legend{gap:.6rem}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="afterguard.html">← 苏醒和进门时点</a><a href="../work-notes/2026-12-20-cordon.md">评测记录</a><a href="../work-notes/cordon-20261220/audit.json">验收</a><a href="index.html">试算首页</a></nav>
+<header>
+<p class="eyebrow">5R 冒险日　/　资源管理</p>
+<h1><span>最后一个法术位，</span><span>留给谁？</span></h1>
+<p>同一名魔契师可以再试一次解除魔法，也可以把最后一个五环位留给任意门。对照原队和替补队，看清这次决定救了谁，又放弃了什么。</p>
+<nav><a href="#workshop">工坊</a><a href="#danger">追击</a><a href="#station">税站</a></nav>
+</header>
+<section id="workshop">
+<div class="eyebrow">十七级　/　4D 增援压力对照</div>
+<h2>魔像停了，全队还能撤走吗</h2>
+<p>这里假设燃焰之颅被吸引到 11a，队伍用力场墙困住它们。比较同一个开场换掉牧师的影响。普通替补与原队各跑两批，搭档都是法师、魔契师和游荡者。</p>
+<div class="controls">
+<label>两题共用量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">交替五、十尺</option></select></label>
+<label>南路进门<select id="gate"><option value="now">第一轮</option><option value="one" selected>第二轮</option></select></label>
+<label>工坊样本<select id="batch"><option value="both">两批合看</option><option value="prior">原批</option><option value="repeat">复验批</option></select></label>
+</div>
+<div class="controls"><label class="wide">工坊计划<select id="policy"></select></label></div>
+<p id="about"></p>
+<div class="legend"><b>牧师队</b><b>替补队</b><small id="size"></small></div>
+<div id="bars"></div>
+<p class="note">“四人 HP＞0”只看进入工坊后的队伍在截止时是否都还有正生命值，不保证已脱险。停柱、压制和退路按五轮内能确认的场数统计，死亡按人次计。未决部分保留在下表的可能范围内。</p>
+<table><thead><tr><th>队伍</th><th>进场</th><th>死亡人次</th><th>未决场次</th><th>均分范围</th></tr></thead><tbody id="compare"></tbody></table>
+<div class="hint" id="net" aria-live="polite"></div>
+<h3>临时接应，实际有几次跟上</h3>
+<table><thead><tr><th>队伍</th><th>尝试改派</th><th>法师带人</th><th>魔契师跟上</th></tr></thead><tbody id="relay"></tbody></table>
+<p class="note">只列从 13 室直接用任意门赶回的临时分工。原定从转角返回的行动另计。到达时队友可能仍在交战。</p>
+<p class="note" id="resource"></p>
+<h3>换一种安排，谁受益更多</h3>
+<table><thead><tr><th>安排</th><th>牧师停柱</th><th>替补停柱</th><th>相差</th></tr></thead><tbody id="choices"></tbody></table>
+<p class="note" id="contrast"></p>
+<h3>把两支队伍放回同一开场</h3>
+<div class="controls"><label>开场编号<select id="seed"></select></label></div>
+<table><thead><tr><th>队伍</th><th>停柱</th><th>退路</th><th>压制</th><th>死亡</th></tr></thead><tbody id="pair"></tbody></table>
+<div id="example"></div>
+</section>
+<section id="danger">
+<div class="eyebrow">同一条退路　/　改变敌方行动</div>
+<h2>屏障失效，谁能看见谁</h2>
+<p>这里沿用原分工。对比守在 11a、沿北侧追击，以及改变攻击手段的结果。每行都保留没触发增援后续的开场。</p>
+<div class="controls">
+<label>队伍<select id="who"><option value="Cleric">牧师队</option><option value="Ref">替补队</option></select></label>
+<label class="wide">进门安排<select id="entrance"><option value="now">第一轮法师先入</option><option value="one">第二轮法师先入</option><option value="two">第三轮法师先入</option><option value="evade">第三轮法师先入并回避</option><option value="rear">法师延后到第四轮</option><option value="partner">牧师或替补第二轮先入</option><option value="duo">两名同伴第二轮先入</option></select></label>
+</div>
+<table><thead><tr><th>敌方处理</th><th>墙中断</th><th>停柱</th><th>死亡</th><th>游荡者死亡</th></tr></thead><tbody id="foes"></tbody></table>
+<p class="note">死亡统计到第五轮结束，用人次表示。两种魔法飞弹结算法采用同一批伤害骰。这里的射线对照只改屏障失效后的攻击。</p>
+</section>
+<section id="station">
+<div class="eyebrow">十三级　/　第 18 号税务站</div>
+<h2>留多少时间救醒指挥官</h2>
+<p>现场安全，先让人拿着传讯石走到 Nor 身边。原作未另设交付期限。选一到四小时，可以观察有明确时限时，靠多等一会儿能省下多少资源。</p>
+<div class="controls">
+<label class="wide">参评路线<select id="route"></select></label>
+<label>清场后时限<select id="deadline"><option value="0">原作条件</option><option value="1">一小时</option><option value="2" selected>两小时</option><option value="3">三小时</option><option value="4">四小时</option></select></label>
+<label>只换苏醒骰<select id="rolls"><option value="integrated">展开所有点数</option><option value="retained">保留原骰</option></select></label>
+</div>
+<h3 id="subject"></h3>
+<div class="cards" id="totals"></div>
+<table><thead><tr><th>怎么处理</th><th>按时交付</th><th>治疗</th><th>用法术位</th></tr></thead><tbody id="payments"></tbody></table>
+<div id="saving" class="hint"></div>
+<p class="note">每条路线各 572 场。全名册合计不含普通替补，同一开场会出现多次。展开苏醒骰时，小数是各场内的期望次数之和。法术位只计为救醒 Nor 新花的次数，圣疗只计入治疗次数。没有给等待本身发放休息收益。</p>
+</section>
+<footer><p>本页是局部重放。没有按事后成绩挑选打法，没有给失败风险另扣分，也没有更新正式榜单。</p></footer>
+</main>
+<script type="application/json" id="model">@@TABLES@@</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id), read=id=>get(id).value;
+const model=JSON.parse(get('model').textContent),names={
+ plain:['原分工','魔契师可以把最后一格魔契位用来解除法柱。撤离时仍按原分工到转角接应。'],
+ save:['保留魔契位','魔契师把最后一个五环位留给任意门。魔像可能继续施法，队伍仍按原路线撤离。'],
+ prompt:['破墙就接应','不预留。法师失去专注后，若南路三人在同一处，魔契师有余力跟上，就尝试直接传回。'],
+ delayed:['等信号再接应','不预留。还要亲眼看见停柱，或已到第四轮，才尝试直接传回。'],
+ call:['留槽，尽快接应','先为任意门留一格。失去屏障后，只要南路有条件分开传送，就尝试提前返回。'],
+ last:['留槽，择机接应','留一格。失去屏障后，等到看见停柱或已到第四轮才尝试返回。'],
+ rite:['秘法回流','当天尚未用过秘法回流的对照。魔契师趁游荡者搜查时完成一分钟仪式，随后按原分工行动。'],
+ funded:['回流，再留槽','先完成秘法回流，再留最后一格魔契位。此前已用掉的行动、物品和生命值保持不变。'],
+ signal:['回流、留槽并接应','完成仪式并保留最后一个五环位。失去屏障后，符合条件就尽快尝试传回。'],
+ defer:['牧师推迟治疗','只有牧师队改变安排。首波火球后先不花九环位，仍可按真实伤势和资源在后面救治。'],
+ wave:['法师复制群体治疗伤势','保持牧师队不变。替补队若全员清醒且有人伤至半血或以下，法师用祈愿术复制群体治疗伤势。'],
+ bare:['治疗祷言，不花生命骰','全队都能受益时，牧师尝试神圣干预，替补队由法师用祈愿术。只结算法术治疗和魔契位恢复，保留生命骰。'],
+ pray:['治疗祷言，花生命骰','同样的治疗祷言。这次允许用人物卡上还剩的生命骰，逐颗扣除。替补队用过祈愿术后，法师无法再用九环以太化。']
+};
+const label={Cleric:"牧师队",Ref:"替补队"};
+const as=(data,keys)=>Object.fromEntries(keys.map((k,i)=>[k,data[i]]));
+const num=x=>String(+x.toFixed(2)), sign=x=>(x>0?"+":"")+num(x);
+function row(id,cells,style=""){
+ const tr=get(id).insertRow();tr.className=style;
+ for(const t of cells){const td=tr.insertCell();td.textContent=t}
+}
+function text(id,t){get(id).textContent=t}
+function summary(plan,who,g=read("gate")){
+ const group=model.team[[read("grid"),g,plan,who].join("/")];
+ const totals=read("batch")==="both"?group.prior.map((v,i)=>v+group.repeat[i]):group[read("batch")];
+ return as(totals,model.fields);
+}
+function showPair(){
+ const plan=read("policy"),seed=read("seed"),entries=get("example");entries.replaceChildren();get("pair").replaceChildren();
+ for(const who of ["Cleric","Ref"]){
+  const z=as(model.log[[read("grid"),read("gate"),plan,who].join("/")][seed],model.columns);
+  const parts=Array.from(z.mask,t=>t==="Y"?"确认":t==="?"?"待定":"未达");
+  row("pair",[label[who],...parts,z.entered?z.dead:"—"]);
+  const p=document.createElement("p");p.className="note";
+  p.textContent=label[who]+"　"+(!z.entered?"首波后没有进入工坊，三项仍待定。":
+      (z.interrupted?"屏障失效。":"屏障保持。")+
+      "尝试干扰法柱 "+z.pillarActions+" 次。"+
+      (z.tried?"法师"+(z.wizLeft?"已带同伴离开":"未能直接离开")+"，魔契师"+(z.lockLeft?"已直接跟上。":"未直接跟上。"):"没有启动提前折返。")+
+      (z.fifth?"队伍在五轮内进入边境以太。":z.later?"队伍在第六轮进入边境以太，未补算退路。":""));
+  entries.appendChild(p);
+ }
+}
+
+function work(){
+ const plan=read("policy"), a=summary(plan,"Cleric"),b=summary(plan,"Ref");
+ text("about",names[plan][1]);text("size","每队 "+a.n+" 场，含首波后未能进场者");
+ const panel=get("bars");panel.replaceChildren();
+ for(const [k,name] of [["pillar","确认停柱"],["escape","确认退路"],["suppress","压制法师"],["allUp","四人 HP＞0"],["later","第六轮跨界"]]){
+   const line=document.createElement("div"),t=document.createElement("b"),rail=document.createElement("span"),v=document.createElement("span");
+   line.className="metric";rail.className="rails";t.textContent=name;
+   for(const n of [a[k],b[k]]){const bar=document.createElement("i");bar.style.setProperty("--n",100*n/a.n+"%");rail.appendChild(bar)}
+   v.textContent=a[k]+" / "+b[k];line.append(t,rail,v);panel.appendChild(line);
+ }
+ get("compare").replaceChildren();
+ const points=(n,r)=>n/(r.n*2);
+ for(const [n,r] of [["牧师队",a],["替补队",b]]){
+   row("compare",[n,r.entered,r.dead,r.open,num(points(r.low,r))+"–"+num(points(r.high,r))]);
+ }
+ get("relay").replaceChildren();const details=[];
+ for(const [who,r] of [["Cleric",a],["Ref",b]]){
+   row("relay",[label[who],r.tried,r.wizLeft,r.lockLeft]);
+   const receipts=model.supplies[[read("grid"),read("gate"),plan,who].join("/")];
+   if(!receipts)continue;
+   const [ritual,divine,wish,hd]=read("batch")==="both"?receipts.prior.map((v,i)=>v+receipts.repeat[i]):receipts[read("batch")];
+   if(ritual)details.push(label[who]+"完成秘法回流 "+ritual+" 次。");
+   if(divine||wish)details.push(label[who]+"分队前"+(divine?"使用神圣干预 "+divine:"用祈愿术复制"+(plan==="wave"?"群体治疗伤势 ":"治疗祷言 ")+wish)+" 次，共用掉 "+hd+" 颗生命骰。");
+ }
+ text("resource",details.join(" "));
+ const lo=points(a.low-b.high,a),hi=points(a.high-b.low,a);
+ text("net","牧师队相对替补的任务净增范围为 "+sign(lo)+" 至 "+sign(hi)+" 分。"+
+   (lo<=0&&hi>=0?"范围包含零，目前还不能判断净增方向。":"仅适用于这组条件。")+
+   "死亡统计到第五轮。第六轮的补救不追溯加分。");
+ const opts=get("choices");opts.replaceChildren();
+ for(const [id,l] of Object.entries(names)){
+   const t=summary(id,"Cleric").pillar,r=summary(id,"Ref").pillar;
+   row("choices",[l[0],t,r,sign(t-r)],id===plan?"active":id==="plain"?"baseline":"");
+ }
+ const own=a.pillar-summary("plain","Cleric").pillar,ref=b.pillar-summary("plain","Ref").pillar;
+ text("contrast",plan==="plain"?"表中高亮的是当前安排。切换计划可以同时查看两队的变化。":
+  "与原分工相比，牧师队停柱变化 "+sign(own)+" 次，替补队 "+sign(ref)+" 次，差距变化 "+sign(own-ref)+" 次。"+
+  (own*(own-ref)<0?"本队表现和相对替补的变化方向相反。":""));
+ const list=Object.keys(model.log[[read("grid"),read("gate"),plan,"Cleric"].join("/")]).sort().filter(x=>read("batch")==="both"|| (read("batch")==="prior")===(+x<60000000));
+ const current=read("seed");get("seed").replaceChildren();for(const id of list)get("seed").add(new Option(id,id));
+ if(list.includes(current))get("seed").value=current;
+ showPair();danger()
+}
+function danger(){
+ get("foes").replaceChildren();
+ for(const [id,name] of [["guard","守住出口"],["search","沿北侧追击"],["rays","改用射线"],["darts","飞弹逐枚结算"]]){
+   const a=summary(id,read("who"),read("entrance"));
+   row("foes",[name,a.interrupted,a.pillar,a.dead,a.deadScout],id==="search"?"active":"");
+ }
+}
+function station(){
+ const hour=+read("deadline"),who=read("route"),totals=get("totals");
+ const approach=p=>model.tax[[read("grid"),read("rolls"),hour,p].join("/")][who];
+ text("subject",model.title[who]);get("payments").replaceChildren();totals.replaceChildren();
+ const a=approach("standard"),overall=who==="*",n=572*(overall?547:1);
+ for(const [key,value] of [["按时交付",num(a[0])],["占全部开场",num(a[0]*100/n)+"%"],["交付净增",sign(a[3])]]){
+   const item=document.createElement("div");item.className="card";
+   const lab=document.createElement("small"),number=document.createElement("strong");lab.textContent=key;number.textContent=value;
+   item.append(lab,number);totals.appendChild(item)
+ }
+ for(const [id,label] of [["wait","等自然苏醒"],["early","能赶上就治疗"],["standard","预留一轮"],["tight","按路程压线"]]){
+   if(!hour&&id!=="standard")continue;
+   const u=approach(id);row("payments",[hour?label:"安全等候",num(u[0]),num(u[2]),num(u[1])],id==="standard"?"active":"");
+ }
+ if(!hour)text("saving","没有另外规定截止点。确认现场安全后先办理接手，等到双方能行动再完成交付，常规组不为催醒额外付费。");
+ else {
+   const early=approach("early");
+   text("saving","按路程倒推，预留一轮，和能赶上就治疗相比，按时交付相差 "+sign(a[0]-early[0])+" 次，少用 "+num(early[2]-a[2])+" 个法术位。以当前清醒队员的走位、准备治疗、实际治疗与交付用时判断。");
+ }
+}
+for(const [k,v] of Object.entries(names))get("policy").add(new Option(v[0],k));
+for(const [k,v] of Object.entries(model.title).sort((x,y)=>x[1].localeCompare(y[1],"zh-CN")))get("route").add(new Option(v,k));
+get("route").value="*";get("grid").value=model.primary;get("policy").value="save";
+get("grid").onchange=()=>{work();station()};
+for(const k of ["gate","batch","policy"])get(k).onchange=work;
+get("seed").onchange=showPair;
+for(const k of ["who","entrance"])get(k).onchange=danger;
+for(const k of ["route","deadline","rolls"])get(k).onchange=station;
+work();station();
+</script>
+</body></html>
