@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[放逐钟琴、传奇抗性与剧情结局](chime.md)先重放严格抵抗，再按第 11 章文字核对目标。[同场试算](../../docs/weight-preview/chime.html)列出卡斯与维克那的不同结果。
+
 [跨段与跨级交接](continuity.md)按实际前段、合理整备处、仍待核实分别处理。提供 4C 逐个骰面与 4E 组队通行、升级和击昏的[对照页](../../docs/weight-preview/continuity.html)。
 
 [日初到决战的资源](daystart.md)接续 4D 前段、判断休息是否生效，另用 1B 验证跨夜交接。[查看各队还剩什么](../../docs/weight-preview/daystart.html)

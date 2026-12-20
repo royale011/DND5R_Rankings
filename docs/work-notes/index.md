@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [传奇抗性与放逐钟琴](2026-12-20-chime.md)比较抵抗法术与原章胜利条件。[查看同场对照](../weight-preview/chime.html)可切换打法、持钟者和法术位安排。
+
 - [把前段消耗带到下一场](2026-12-20-continuity.md)核对不同任务的起点、穿过泉区的队形和升级时的伤势。[切换交接与留活口条件](../weight-preview/continuity.html)
 
 - [从日初走到工坊](2026-12-20-daystart.md)逐人查开门、问路、救治和恢复成本。[对比开场与决战余量](../weight-preview/daystart.html)，另查菌洞跨夜。

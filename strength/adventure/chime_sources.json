@@ -1,0 +1,333 @@
+{
+  "arrivals": {
+    "inputs": {
+      "alternating-Cleric": [
+        "b9b04e3e9cd0c437517215dd7f2acae23811431fc87c55b8bd2bc95183e57eb2",
+        "5450ac08deee08bb6ab41f458fbf22e0c5a6fc4eab333cc1e230d052c6aeff48"
+      ],
+      "alternating-Rogue": [
+        "e708f545862bb7beabe0f0d7912f78402c38a0bdc4ac598b5b33819356b252cd",
+        "169576a54df98beddb8da5cab60b9676b7a91d96fca402ea12d19c9a7a4fed6d"
+      ],
+      "alternating-Wizard": [
+        "2ef84ec9b9ec787d368dbd655753f9c2ef6894ed55a3a08c652ca217db2c6afe",
+        "0a9849d61f1965775de8325273d378ae3d558020d09b6d10b889213b649d204c"
+      ],
+      "square-Cleric": [
+        "5c473d5867f6221f003980e2d81c6c401d95fb848bae972e29a8b46f55b850cb",
+        "725d7b739c915cf061454ee6da859700d7182fa6c8dd8fce1d2abb255098a5df"
+      ],
+      "square-Rogue": [
+        "5a6c0ea07ec1089e74454cd5a572df309cb4df0c06bcac3bdbe7e9f3fd7e46fc",
+        "b36683747f74d60a958ea4b6bc89c6c63f4431f080cec0a5b0cd7a8326f9b173"
+      ],
+      "square-Wizard": [
+        "ac506612a275b7d888f2da7bffddf8a7c637689dbc1b38f46d86c4e3104af2d5",
+        "1ccf7ee8e6b12ccd2076a87c84a0aa0e1f112b295a00e1345df6a312e226600e"
+      ]
+    },
+    "receipts": [
+      {
+        "primary": "square",
+        "quarantined": {}
+      },
+      {
+        "primary": "square",
+        "quarantined": {}
+      },
+      {
+        "primary": "square",
+        "quarantined": {}
+      }
+    ]
+  },
+  "parents": {
+    "docs/work-notes/continuity-20261220/audit.json": "5aeca3554ebdc4e34e4c770fe945135a55e0683708799cd936cdf490d0acdab4",
+    "docs/work-notes/tier-adventure-days/cards.json": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565",
+    "strength/adventure/card_contracts.mjs": "8ef177b843319433c9ba6a93e0fb8f846a2d1c9c7f06d78562dbb0a401ad76d7",
+    "strength/adventure/continuity_edition.py": "1df9072d1d7fb7867ac071d1a84e20ea395e6e9ab2065c09f5f62d926be9aa51",
+    "strength/adventure/continuity_late.py": "d5d5e19981998e3f4d45b4009f162f0e79e8825deae75e552283844a0d23d33f",
+    "strength/adventure/continuity_later.mjs": "a56206ea97fd787b300f1af01f7c3ed7526b0be5d9a0a0164a3e93099eb19f74",
+    "strength/adventure/continuity_report.py": "ee14bccdb8f37c49960d3042140a393465e5ed40fc3447cedff6160126ceb4bb",
+    "strength/adventure/continuity_sources.json": "601d0fcd6eb6cb513832981bf8e263e4a87ed0c0c8e810fb724c54b42c143b72",
+    "strength/adventure/continuity_start.py": "30e9f588c6b2b9c6c14e3f396dff7210b74505d693b94fc33f3525edb9a9c887",
+    "strength/adventure/continuity_tape.mjs": "4ceddb9e8c3208705c2d5a90e138be16540819cecdd80a18bef2270b6bc65c6e",
+    "strength/adventure/continuity_upgrade.mjs": "5433f31d17c8413be7fab4a1228e5fb3977b58f8e125680ae8fda83b7c5e3a45",
+    "strength/adventure/cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "strength/adventure/dismantle.mjs": "7eb520d506e4b42dce90d0d3e49ed8db41184a0b4d15bb2ce14f9fff8394c55a",
+    "strength/adventure/dismantle_combat.mjs": "c92ca81e4ce1b4106f1b2f1cfce8ac8974891a13ade5e627f8eaf4af32a16add",
+    "strength/adventure/dismantle_edition.py": "721aeaaf6f0e9271790a11bd972e8d08a207edcb38fcd96e0c92b8e3d0a5b832",
+    "strength/adventure/dismantle_policy.mjs": "43c0f1d41529310d59a835e124e74311c4db53cf4782dccda0555d82236cabee",
+    "strength/adventure/dismantle_rules.py": "6b7810207597e5b31b09a6be6635541c093f083633ed360c2f369de558c8bcb1",
+    "strength/adventure/dismantle_sources.json": "3adee79aa4eb60068a4d0cc824940fdb2bf1e486ca74098053733cd0ae7a61ff",
+    "strength/adventure/outpost_gate.mjs": "935d30558db0c51472b6e98b69fcb95af301e30e762112cffcfb050d4fc28452",
+    "strength/adventure/reseal.mjs": "d056bc53663629eb10fb1185a4c7b6c6e8bd43337559d3cb3297c9f94e82bdcf",
+    "strength/adventure/reseal_edition.py": "8c8256e069dbe4e1515c1a50e85fd1400d6b09e1e6877494ede6edaf62c7acd4",
+    "strength/adventure/reseal_encounter.mjs": "fb1205374e46d107766b106537bb5e7bdc0287036250dbb49b20762858294363",
+    "strength/adventure/reseal_policy.mjs": "d8d0e2a99dc56e830cde7ddd2cf76f270b6291dab7e730abdec088e62ae8c699",
+    "strength/adventure/reseal_sources.json": "9251f4c50f55c5f14f9b56b52146c801c8190ae33881dacce519a68e9e067ff3"
+  },
+  "raw": {
+    "alt/Cleric": "0916c0fa1e5e6e3d08ad306b9bdf0a7d2588cf44293ce8c34240359603b2caf8",
+    "alt/Rogue": "facee9eac2d8da84aae594b33e4e146df161ee42b2a1742f084a3179158e5c29",
+    "alt/Wizard": "957c6b6867af1e3c30a23a4f8fbd35686bf443f7ed98b1d0baf1a81878190c6f",
+    "base/chapter": "fc549f450625460ed967645a7c79c01d380ca797bba5dc1a553cf3608cc07ff7",
+    "base/strict": "005f39d8a692fd1c49a32e48e6b3a373c37578d420a540f889fd6b98e30f9efd",
+    "boundary/base-plain": "b292e5a93f76ddb580c8165bdf095f6960b89a00fa42c4a73a603b44aff23ad3",
+    "boundary/confirm-change": "abdc669455f3ae0ab658fce9de8b224f912202154c07703bbc0622b7d12ce4dd",
+    "boundary/confirm-last": "b1f925eaef86cee010508b4fe8424fda459aa7231b3203299e6f3f97e9fdcf89",
+    "boundary/confirm-light": "04d08a2b7ad3e3fa975f8d1c763b920e97632c27fc4016bdaf0de8d658814fae",
+    "boundary/confirm-plain": "15ed260bd94c8d3141e1611d83c92c078283a159505bdec062d446ff1c1153e4",
+    "boundary/knock-prompt": "efd4b18b8739b7dc431bb9c918501255d32e7acffb8ffafeaac74c0eea686f03",
+    "boundary/knock-ring": "2b9079daa5433247e7a79324f92bde0c7152333291ba642ed52df8e8a65abb7e",
+    "boundary/pressure-change": "9936673ffc54674ace9aa7f5fb45800ee4aef819f2818496b328a6816f17028e",
+    "boundary/pressure-last": "52f4600c7594a71d5702c8a1cdfbd8fe05e192ab9f87fbb2e66244b150b32d93",
+    "boundary/pressure-light": "bcaef34d8b7fde5b0339a28ec0f26a3b09cd967695783c0d00b2ce94d803d174",
+    "boundary/pressure-plain": "32b2fe8f4a65ae287f1b2a591376df86613b38e47c29f0f2212a77fbaeaec472",
+    "compare/capture-0": "f47a80232b6d8bbc992dc41224551642262cfbdad7f96538596ecfccb88c2e02",
+    "compare/capture-192": "14be6d8592a5cd78d5c1501df653dd08c6e73c08dbdf57be60ade5aeab72d16c",
+    "compare/capture-384": "e73b96c1a3bd32ea3235a9d2590405dcddb504e5f3688c163c32f0d2b026c40d",
+    "compare/capture-576": "e6afcb9078dbdeaaac4c375a7ebda081227c9da2390679102b640cd6a43fab65",
+    "compare/capture-768": "d35646442e183f4fd4f73562cf770d718999664a71e4d8830e25d4df412e41db",
+    "compare/capture-960": "ab4a6087f7e2c37a98853b917bcce97c022f719a0dede69a2d68178b5c419b42",
+    "compare/direct-0": "22a5ac8d3cd1732c2eaec0855ce8e28e91bfc105bf6efdf62a231e432af02cc8",
+    "compare/direct-192": "d61ee5d4a9ab6f5e3d9d2e8b4ffba9f1c845ee93049ea9132d3cea1e509e4718",
+    "compare/direct-384": "7f073017ecce3512fe08153049a7cd86b03b3a32ef43bc11772fa51a93c7c907",
+    "compare/direct-576": "ffc0920895fbe9508d4efd55f0479f8091856041c0ccf9175af8484e08dda442",
+    "compare/direct-768": "b7a1e7a6f633e2083d47c1da69e43e87849023683513b4d54a07912ef7462be4",
+    "compare/direct-960": "707f44ce32653c0437ba2eff66fc46812b7a1a527d31238d40e57734c659d7c1",
+    "confirm/chapter-change": "cc8013f1d6573551e9e511f8dc23f45d231c58214f756ac9a98e207cadab41fd",
+    "confirm/chapter-last": "3b0cd63a13c0c48e23cf0ac711905abd6ddc8b6d089149695cd69b71a3693a55",
+    "confirm/chapter-light": "11f6781464652e0026fd8c64d31d0ace639caa86712babcf69c9797f995aba75",
+    "confirm/chapter-plain": "30db971767bb20937f0ef0569a3d04687dcbad8d112f21b3fb2dd1484edf975b",
+    "confirm/strict-change": "d5c539ef0066c7f521bcb15111f02bb5cca3ba2a542a6da19a328df211b0a8f9",
+    "confirm/strict-last": "ed737ea480c0cf2891551305c646e7675a6d78c8306438224b559f4670a7c1bb",
+    "confirm/strict-light": "0c2292175a921ae1f8c201fc72966faa5e2a39765bd49bd9515f1e540a5857fe",
+    "confirm/strict-plain": "2de3650b1a78cbc036e3e530977c468f31e858cb458e88d6262e9cbf13a382d9",
+    "form/four": "35ea737e37c54e3bf27de997d287fa2beb71d74655fb65c162e23f22b339ffbc",
+    "form/no-ray": "b297fdd13985e65b3a8bd74b51cf0d8f72e2425e0ee60c5e4d444aed7ce48971",
+    "form/shape": "c027629023723073575d6ca6765ab58862370d762ae540f4fabd5d032ede68fb",
+    "kas/Cleric": "17e9fc24d05a4f8201e47feaaa626e4372028684e9fb79d37ac7eac81336298f",
+    "kas/Rogue": "933df0583d9f1b967ccf9e21ecec42c1d96e21a8c2b73d4ddbb2f661d6f935b4",
+    "kas/Wizard": "c7be1e4177f0398e987fd361fa542a0f5b46e208fa8a7ebff53642d3bd8f28ce",
+    "kas/capture-0": "b76a1985384ba20496afe9e2f77a4a3ea58d911a8f66975962a11f9785a72c63",
+    "kas/capture-1152": "724260d1c10e77b7326a321b9f54c32bd2c01b05f0c6957181d9cc40f8b823ad",
+    "kas/capture-1344": "cd68d697304c0b7ad326dfab13ff18c12aa26a832f6872dc6ffaed8fa86445c1",
+    "kas/capture-192": "1ae10c79d78b006219e942e96f7a62070b16314dda4af62f22b0298e43ec69ea",
+    "kas/capture-384": "ebf91adc0b59d0784ea593818c3f738c19055d8fbb393752f46936a2a636f586",
+    "kas/capture-576": "bbd9a7d4a6a84a8c90145f13909292be57401fc237f266f14a8835653a2bfb39",
+    "kas/capture-768": "cad4afa7396023f01dfa512dada3f8e384039bed223f7890367eea1225495bab",
+    "kas/capture-960": "56685c85e68df54ac57171bcaefe0aaf9babcecb64affd77abe61df005308bc9",
+    "kas/direct-0": "c929a651d5b941c62bd4eef41e5106c5afa08573434c1304ddd1b61eaa813b54",
+    "kas/direct-1152": "5467e6f93211bd2062ee1e2ecc5342abe6eebd98d4ccc9815b0bacc82804d0fc",
+    "kas/direct-1344": "87a9602a7acd199fd91fab6106c7bb2a548cf051b1c392d34f7cd27aa87dc4dc",
+    "kas/direct-192": "a2f1b5c3eb0d4b70091f0f6737059005539a92e77b5d3e692ae9d83147183b16",
+    "kas/direct-384": "9ddfa9f2e79c5bb79430195b8a23cb4b4ecc1248e13ed5ed7cddb5a83de7e277",
+    "kas/direct-576": "8a6914f6ba3caa7759a37d856a52845816645aa0281feeba864c64d849bce718",
+    "kas/direct-768": "4d3ba5dc87afc061103830909f91fa0b935b17384335e9d88e97dc42bec8365f",
+    "kas/direct-960": "7dffc3e6b6b7ced4f3cb49c050c3a52214760b444e4a0e1a6443e39e998dc475",
+    "knock/chapter-foresight": "333e726c7cdfdc455498781f06c49b2edec462079480d796b627e88512fea68f",
+    "knock/chapter-guarded": "51f788975aa6962569299f790fe6da5cf6a78ce470813652e725757855915468",
+    "knock/chapter-prompt": "ae5a10ea18c79d38bd93fab74af61448968e4c11beb672f43cc6e7d30538dd13",
+    "knock/chapter-rays": "cb45fe4e6b7c6b483959c18cb87989fa89b7b5fe95ae447bb41d7565ff9ca230",
+    "knock/chapter-refusal": "657c3a3d2318e91dc62a90bf40c032c09b010d7587452ffa8c3d416630cd74ac",
+    "knock/chapter-ring": "d0c3b036029dcdf372298f98b96732db87fdf47ba16280bef539de6605af53d1",
+    "knock/chapter-wait": "986a83ca94d3cd1751c136a2ddec74ef39d0ddd3d62619d898f2f91c5c56967b",
+    "knock/strict-foresight": "902b63bc332c09bf158f012d54d962982a3f16b645a464822c06d8060c1c65d5",
+    "knock/strict-guarded": "8ba019c7e4fefbb640365bf54141bd08052d3c81a1fd2e3612633a03f309cdfe",
+    "knock/strict-prompt": "b5d5b03cfa7100ff3e8767391108a628be624a30b46405898191bc054cfa3a36",
+    "knock/strict-rays": "3edbf21a1f9eb5a1f07398d120779a430a466bde14028dd2241955df84cb94eb",
+    "knock/strict-refusal": "4717bdfcd36483d0bef130e988fce55902e4ba2f05e2458783986c9e93a9fe61",
+    "knock/strict-ring": "f37df6ab2799f6f824a1e47fa3b2f04fe3e1abb74ffe6fd142564e6ecd6c2b03",
+    "knock/strict-wait": "493e7c1eda7bcc5870f6ed72e98f9ef85d427f65187cb11d3565879ad9eea32c",
+    "pressure/chapter-change": "53d8fe52c5e2a2b1f91d4b7dfc5b96ff5b14c928dc9c0249f37b715678c117ca",
+    "pressure/chapter-last": "bd038317eafce2b9ab225ddb45bd2e661ca2492b0d47d6f4bc789b0f5601dba1",
+    "pressure/chapter-light": "92e3d90ddd4a2fb7b9134533d9c62c5daecfdc5fd64b7dcbb3ff0f221178854d",
+    "pressure/chapter-plain": "806c81623eab563254e34977f90ef14764214517794bb8e302d74a1ae5bca0df",
+    "pressure/strict-change": "f637f94312d2a0585f2173f493819eea6eaa8514a6ac20fe4b7c20ae7a534654",
+    "pressure/strict-last": "516602236175ef82cc755da44d35913dd2be7739eefea8a6ad2acb7fbf7f9fea",
+    "pressure/strict-light": "e05e77c0da379281c6f0b44143c2b340cca2960671b6b5349ffa4ff973696fe3",
+    "pressure/strict-plain": "87f2902b47cfae94dbb84874faad9616a9ab56fbbcb905f6c3ece1c9c91edf73",
+    "supply/none": "5f8dd00917227ef080b9c17eea31396f8b94b5441eabeb85a11666cf5bbd0c3f",
+    "supply/one": "2668e4e7e8bc29ba87b37587644626299045a489f63e2126693fb5e45c859ca3",
+    "supply/share": "472bb4f031a401ca02badc07aab7412bef2bc7a499fc46b4c2d4b33b495a335b",
+    "supply/spent": "687b97607710b7f98a50457ec7b0ae4cefbbeae3c5b1a83d04aacfbda4e4e72a"
+  },
+  "sources": [
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/0/entries/11",
+      "031d993dad3055ae2af8c8882e6b2d5ff07ea26299ae39ab17ea90581aba87e5"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/2/entries/8/entries/5",
+      "84119c5848849dfa1d53efa348f2d9abe7e06d8cab322eac26aae609e6de1954"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/9/entries/5/entries/4/entries/7",
+      "7a174b3560b90e31a71aeba18083e81b1381d4d919e0711f826d76fd0a339f50"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/10/entries/2/entries/1",
+      "6d0c6a18ae48cbedcf2bfa34f969ea6c440e9c8cce38413dac0ad2b3e941de12"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/10/entries/8",
+      "909c606fa0bcdd258441bed7c8ea7b8436e7961de4ed66b07b6d33250baa8139"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/2",
+      "9e3c9c6a75e8b72c28e2d59e5b1af28f4ba8cdde6a7a42be45310fbdc4c05cc5"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/8",
+      "1b01aef0b5c9113f1627a6a5f928ac6b8c0d8b3734cfb121de016cd95c456df5"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/9",
+      "cdccf29a99f617395f126de10a484b4f295a97d15a994c5236a76d9c2adf8c40"
+    ],
+    [
+      "bestiary/bestiary-veor.json",
+      "/monster/27",
+      "73132895012ea5699728797501151cc8d575c5dddf80a17c3b49951727010228"
+    ],
+    [
+      "bestiary/bestiary-veor.json",
+      "/monster/63",
+      "4d3e55d2c92a0b1b464ef962e5af754c0c0b62105e1e714283537fb5f1ed71db"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/condition/13",
+      "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f"
+    ],
+    [
+      "conditionsdiseases.json",
+      "/condition/29",
+      "d5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741"
+    ],
+    [
+      "bestiary/bestiary-xmm.json",
+      "/monster/160",
+      "fa9b3b257ba63900c351dae9f99c9eab1bea71dbba2fa3eddce2c48c272180a7"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/136",
+      "917d1c13f073dd635232eb7edcdf73f92366aec5c9470e3e0c520aaa9424e5d5"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/147",
+      "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+    ],
+    [
+      "variantrules.json",
+      "/variantrule/195",
+      "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/26",
+      "ecc821569026bff760f1fa6250b1ce5ffb420847fd398771e62118082064bf0e"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/56",
+      "e1296abb4ec2e64e32cb80cb4527a9a61689f1263cfb71491a53ca63087b3230"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/101",
+      "baecf6ea037d31ce5b06f01c5bc103a92737045f9317f7eb079f03ceec64407a"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/130",
+      "3743efdb88075b673126a2da56c0bf7e4e1b9ce52a53ed9ffdf009177cef11d6"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/152",
+      "729d98088699ac0066eeb92d0b26aec808cd50ef0d8ca9db792c4f38ecb5a18f"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/191",
+      "d1e23684c5bcfca52aa33a652046bffe3962d7aea53c2e886c93721d5f2cc662"
+    ],
+    [
+      "spells/spells-xphb.json",
+      "/spell/264",
+      "bd1d678bff0508858b1bfee488d847b0ec2ab77e156af89122d53a6e21c7e109"
+    ],
+    [
+      "items.json",
+      "/item/444",
+      "301dff93c70c84a4cf144c895c3b9b176515ded215dcc50386e60f0364999589"
+    ],
+    [
+      "items.json",
+      "/item/1933",
+      "d0090d1b1160430c1952db90c8a213ec58313765042c4024bdf58ea9940b4d7f"
+    ],
+    [
+      "book/book-xphb.json",
+      "/bookData/0/data/1/entries/17/entries/9/entries/3/entries/1",
+      "6d5eb9fc8692d240074c6301ec430a82028bf4d40c4dd203f0bc1bc9acf55425"
+    ],
+    [
+      "book/book-xdmg.json",
+      "/bookData/0/data/6/entries/8/entries/6",
+      "c562c2e025b41447fb40ca6f241a94538c072d0fb1f5f6dc68e28e77fc5d2e09"
+    ],
+    [
+      "book/book-xdmg.json",
+      "/bookData/0/data/6/entries/8/entries/5/entries/3",
+      "78517e3f083a0b895b1f3932a99948e44da0a854ef331fe37fcf7874e8b006df"
+    ],
+    [
+      "book/book-xge.json",
+      "/bookData/0/data/2/entries/9/entries/1",
+      "af57a47ca73d9b5ea7cc0f588119231fe5db8d313dd98685b3c88daa32cc5041"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/8/entries/2/entries/4/entries/4",
+      "da5b877338d3a37f4edae96ba273ed9e3eed031d6defbdcce426889d695cb60f"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/8/entries/1/entries/4",
+      "a1ddf47c6ea358415b75c9aa3fecc00e12b178d743b009c6d39a499e79ffe383"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/8/entries/2/entries/4/entries/2",
+      "028e803d41de132892023b9569fec097b2b9e533287df8943e1a0a5d47f10fc4"
+    ],
+    [
+      "adventure/adventure-veor.json",
+      "/adventureData/0/data/11/entries/4/entries/1/entries/3",
+      "9f2c4ba184a1e33b0222135fa787acec15be5b3591f8b7fdca0a187aad020f4a"
+    ],
+    [
+      "class/class-paladin.json",
+      "/classFeature/35",
+      "0b3d82a5c12f6195fe7ecf5fba204c4972a7585107b6e1d5f972e80c192e8b10"
+    ],
+    [
+      "class/class-paladin.json",
+      "/classFeature/33",
+      "361925d4e2bd5b6b10c67b7343b69bbc9ca8aa359474240dba8030a328c010b9"
+    ]
+  ]
+}

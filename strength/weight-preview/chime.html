@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最后一次传奇抗性 · 冒险日 4E</title>
+<style>
+:root{color-scheme:light;--paper:#f4f1e8;--ink:#193539;--line:#ced6cd;--teal:#0a6b5b;--rust:#9d4123;--dim:#4c6363}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1000px;margin:auto;padding:20px clamp(14px,3.5vw,40px) 64px}
+a{color:var(--teal);text-underline-offset:4px}
+nav,footer,.inline{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+nav,footer,.hint{font-size:.91rem;color:var(--dim)}
+.tag{color:var(--rust);letter-spacing:.085em;font-weight:700;margin:22px 0 4px}
+h1,h2,h3{line-height:1.32;margin:8px 0}
+h1{font-size:clamp(1.85rem,4vw,2.6rem)}h2{font-size:1.4rem}h3{font-size:1.08rem}p{margin:.55em 0}
+section{background:#fffefa;padding:18px 22px;border:1px solid var(--line);border-radius:12px;margin-top:16px}
+.fields,.twice,.box,.read{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+.twice,.box{grid-template-columns:repeat(2,minmax(0,1fr))}
+.read{grid-template-columns:repeat(4,minmax(0,1fr))}
+label{display:block;font-weight:620;font-size:.94rem;min-width:0}
+select{width:100%;min-height:46px;display:block;margin-top:4px;border-radius:6px;background:white;border:1px solid #788a82;font:inherit;color:var(--ink);padding:6px}
+select:focus-visible,input:focus-visible{outline:3px solid #a34a1c;outline-offset:3px}
+input{accent-color:var(--teal)}
+#context,#caution{color:#674129;background:#f7ecdd;padding:11px 15px;border-radius:6px}
+.line{display:grid;grid-template-columns:6.4em 1fr 8em;gap:12px;align-items:center;margin:12px 0}
+.track{height:17px;border-radius:3px;background:#edf0eb;display:flex;overflow:hidden}
+.track b{display:block;background:var(--teal)}
+.line:last-child .track b{background:var(--rust)}
+.track i{background:#d9d8cb}
+strong{font-weight:760}.right{text-align:right}
+.box>div{padding-top:10px;border-top:2px solid var(--teal)}
+.box>div+div{border-color:var(--rust)}
+.stat{display:block;font-weight:700;font-size:1.6rem}
+details{margin-top:15px}summary{cursor:pointer;color:var(--teal);font-weight:650}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:680px){section{padding:12px}.fields,.read{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fields>label:first-child{grid-column:1/-1}.line{grid-template-columns:1fr auto;gap:4px}.track{grid-column:1/-1;grid-row:2}.box{gap:10px}.twice{grid-template-columns:1fr;gap:10px}nav,footer{gap:6px 13px}#context{padding:9px}.stat{font-size:1.35rem}}
+</style>
+</head>
+<body><main>
+<nav><a href="continuity.html">← 从山脊到卡斯</a><a href="../work-notes/2026-12-20-chime.md">证据与裁定</a><a href="#kas">19 级持钟人</a></nav>
+<header><p class="tag">4E　/　20 级终局　/　条件对照</p>
+<h1>最后一次传奇抗性</h1>
+<p>三处半位面都已拆除，维克那还活着，生命值降到 50 或以下。敲响放逐钟琴后，传奇抗性能否挡住仪式的结局？</p></header>
+<section>
+<h2>同一队伍，两种结算</h2>
+<div class="fields">
+<label>打法<select id="plan">
+<option value="confirm/plain">按法杖命中次数收手</option>
+<option value="confirm/change">先用变形术等逼出抗性</option>
+<option value="confirm/last">对手愿意硬接一次解离术</option>
+<option value="confirm/light">对手也会抵抗妖火</option>
+<option value="knock/ring">击昏后直接敲钟</option>
+<option value="knock/rays">击昏后五次解离术</option>
+<option value="knock/wait">法师和持钟人稍后入场</option>
+<option value="knock/foresight">先给圣武士预见术</option>
+<option value="knock/prompt">预见术、晚进场、直接敲钟</option>
+<option value="knock/guarded">预见术、晚进场、五次解离术</option>
+<option value="knock/refusal">维克那拒绝用最后一次抗性</option>
+</select></label>
+<label>维克那的行动<select id="enemy"><option value="rotten-fate">腐烂命运和匕首</option><option value="dagger">只用匕首</option></select></label>
+<label>新开场<select id="part"><option value="all">两批合看</option><option value="first">第一批</option><option value="repeat">第二批</option></select></label>
+</div>
+<label><input type="checkbox" id="hp"> 控制组，公开维克那的精确生命值</label>
+<div id="cave" aria-live="polite"><p id="context"></p>
+<div id="bars"></div>
+<p id="origin" class="hint"></p>
+<p id="detail"></p>
+</div>
+<details open><summary>两种结算分别要求什么</summary>
+<p><strong>严格规则</strong>　目标自动豁免失败，维克那仍可用传奇抗性改为成功。必须真正完成放逐。<br>
+<strong>章节触发</strong>　满足原章全部前提、持钟人在自己的回合付费指定目标时，直接触发第 11 章的特殊结局。</p>
+<p class="hint">两种结算共用同一批开场。条形全长是进入决战的场数，着色部分是完成次数。未核实的后续仍然待定。明牌与隐藏生命值使用不同的集火约定。击昏路线只按可见的倒地行动。</p></details>
+</section>
+<section>
+<h2>法术位够不够用？</h2>
+<p>以下固定采用严格规则、预见术和稍后进场。沿用上面选定的敌方行动和开场批次。</p>
+<label>改变一项条件<select id="stock">
+<option value="knock/guarded">原安排，七碎片之杖有两充</option>
+<option value="supply/one">只剩一充，法师补两次</option>
+<option value="supply/none">没有充能，法师优先付款</option>
+<option value="supply/share">没有充能，改由诗人付款</option>
+<option value="supply/spent">钟琴在上次黎明后已经用过</option>
+<option value="form/four">四次解离术，最后改用变形术</option>
+<option value="form/shape">不抵抗最后一次成功的变形</option>
+<option value="form/no-ray">击昏后只用变形术</option>
+</select></label>
+<p id="cost" aria-live="polite"></p>
+</section>
+<div id="kas"><p class="tag">4E　/　19 级　/　同场回放</p>
+<h2>是谁让卡斯说出了地点？</h2><p>每项 64 个开场。参评队在印记城已经借到一件可用的钟琴。默认假设守军已被处理，这一段仍缺完整战斗记录。</p>
+<section>
+<div class="read">
+<label>持钟人<select id="owner"><option value="Rogue">游荡者</option><option value="Wizard">法师</option><option value="Cleric">牧师</option></select></label>
+<label>施法决策<select id="style"><option value="signal">见到机会就敲</option><option value="break">先消耗抗性</option><option value="hold">卡斯保留抗性</option></select></label>
+<label>升级处理<select id="level"><option value="current">当前生命不变</option><option value="wounds">保留受伤点数</option></select></label>
+<label>最后一击<select id="last"><option value="direct">照常攻击</option><option value="capture">击昏后醒来求饶</option></select></label>
+</div>
+<div id="party" class="box" aria-live="polite"></div><p id="cause"></p><p class="hint">见机敲钟的对照在同一回合停手。主动消耗抗性的对照仍施放相同的前置法术，随后保留钟琴，按现场状态重新行动。</p>
+</section></div>
+<p id="caution">19 级与 20 级不是同一套人物卡。不会把最有利的两条路线拼作一场。钟琴用过后，需核实下一个黎明或主持人明确指定的恢复事件。</p>
+<footer><a href="../work-notes/chime-20261220/ritual.csv">终局汇总</a><a href="../work-notes/chime-20261220/steal.csv">卡斯战汇总</a><a href="../work-notes/chime-20261220/activation.csv.gz">分歧现场</a></footer>
+<script>
+const {cave,tower}=@@DATA@@;
+const get=k=>document.getElementById(k);
+const value=k=>get(k).value;
+function node(tag,cls,text){const e=document.createElement(tag);e.className=cls;e.textContent=text??"";return e}
+const notes={
+ plain:'圣武士用法杖，法师用魔法飞弹等支援。命中本身没有消耗传奇抗性。',
+ change:'先尝试五轮豁免法术，法师用解离术，诗人用变形术，圣武士用放逐术。假定会宣布已经消耗的抗性。',
+ last:'与前一项共用施法安排。只剩最后一次抗性时，若肯定能承受本次解离术的最大伤害，维克那会选择承受伤害。',
+ light:'用妖火替代变形术。这组额外假定能单独覆盖敌人，并且维克那愿意为此花费传奇抗性。',
+ ring:'用近战将维克那留在 1 点生命，第一次能敲钟时就出手。他保留了传奇抗性。',
+ rays:'把维克那击昏后再用五次解离术。这条能力对照依赖他每次都选择消耗抗性保住躯体。',
+ wait:'游荡者与法师延后三轮进中央室。仍要承受洞内的嗡鸣。击昏之后再用五次解离术。',
+ foresight:'诗人花九环位和一分钟给圣武士施放预见术。队员一起进入，击昏后再用五次解离术。',
+ prompt:'预见术和延后三轮进场都保留。击昏后直接敲钟，不用解离术。',
+ guarded:'用预见术，法师和持钟人延后三轮进场。击昏后五次解离术都被抗性挡住，才按约定敲钟。',
+ refusal:'与上一项共用全部准备。维克那在第五次解离术时选择承受伤害，可能直接被摧毁，不能再用钟琴指定活目标。'
+};
+function show(){
+ const p=value('plan'),f=p.split('/')[1],isKnock=p.startsWith('knock/');
+ get('hp').disabled=isKnock;
+ if(isKnock)get('hp').checked=false;
+ const mode=get('hp').checked?'open-hp':'blind',end='/'+value('enemy')+'/'+value('part');
+ const rows=['strict','chapter'].map(j=>cave[p+'/'+j+'/'+mode+end]);
+ const first=rows[0],color=['严格规则','章节触发'];
+ get('context').textContent=notes[f];
+ get('bars').replaceChildren();
+ rows.forEach((r,i)=>{
+  const line=node('div','line'),bar=node('div','track'),b=node('b');
+  b.style.width=(100*r.won/r.entered)+'%';bar.append(b);
+  line.append(node('strong','',color[i]),bar,node('div','right',r.won+' / '+r.entered+' 场'));get('bars').append(line)
+ });
+ get('origin').textContent='原始出发 '+first.n+' 场，'+first.entered+' 场进入决战。另有 '+(first.n-first.entered)+' 场在无冬城环节失去继续行动的条件。';
+ get('detail').textContent='严格组实际敲钟 '+first.paid+' 次，其中 '+first.weak+' 次目标仍活着且不超过 50 点生命，'+first.resisted+' 次在这个窗口被抗性改判。'+(isKnock?'击昏 '+first.down+' 次。':'共有 '+first.empty+' 场在敲钟前已用完五次抗性。')+'到观察上限仍未结束的有 '+first.limit+' 场。';
+ const w=cave[value('stock')+'/strict/blind'+end];
+ get('cost').textContent=w.entered+' 次决战中，完成目标 '+w.won+' 次。'+(value('stock').includes('form')?'施放变形术共 '+w.bard+' 次。':('累计施放 '+w.ray+' 次解离术。'))+(value('stock')==='form/shape'?'有 '+w.form+' 场在变形仍有效时完成了放逐。':'')+'仍有 '+w.limit+' 场在观察截止时待定。';
+ const path=[value('last'),value('style'),value('level'),value('owner'),'all'].join('/');
+ const t=tower[path],box=get('party');box.replaceChildren();
+ for(const [title,num,detail] of [
+  ['按计划动用钟琴',t.known,'实际敲钟 '+t.used+' 次，放逐成功 '+t.exiled+' 次，另有 '+t.heard+' 次从卡斯处听到地点。'],
+  ['同场保留钟琴',t.other,'原本同样能取得情报的开场不会重复计为钟琴收益。']]){
+  const card=node('div','');card.append(node('h3','',title),node('span','stat',num+' / '+t.n+' 场'),node('p','',detail));box.append(card)
+ }
+ get('cause').textContent='动用钟琴新增 '+t.extra+' 场取得地点，另有 '+t.minus+' 场失去原有结果。';
+}
+for(const s of document.querySelectorAll('select,input'))s.addEventListener('change',show);
+show();
+</script></main></body></html>

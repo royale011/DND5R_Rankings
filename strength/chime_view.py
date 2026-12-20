@@ -1,0 +1,52 @@
+"""The comparison table keeps the two readings and the two parties separate."""
+
+import argparse
+import json
+from pathlib import Path
+
+from .adventure import chime_report as report
+from .adventure.chain_catalog import require
+from .adventure.sortie_results import rows
+from .storage import ROOT
+
+UI = ROOT / "strength/weight-preview/chime.html"
+PAGE = ROOT / "docs/weight-preview/chime.html"
+
+
+def model(folder=report.PUBLIC):
+    report.public(folder)
+
+    def byfile(file, labels, sizes):
+        result = {}
+        for item in rows(folder / file):
+            if item.get("test") in ("base", "pressure"):
+                continue
+            k = "/".join(item.pop(x) for x in labels.split())
+            require(k not in result, "duplicate setting")
+            result[k] = {key: int(item[key]) for key in sizes.split()}
+        return result
+
+    final = byfile(
+        "ritual.csv",
+        "test plan rule mode enemy part",
+        "n entered won paid weak resisted down limit empty slain lost spell counters form ray bard",
+    )
+    kas = byfile("steal.csv", "phase plan mode bearer part", "n used exiled heard known other extra minus")
+    require(len(kas) == 144 and len(final) == 222, "partial view")
+    return {"cave": final, "tower": kas}
+
+
+def render(folder=report.PUBLIC):
+    s = UI.read_text()
+    require(s.count("@@DATA@@") == 1, "payload")
+    return s.replace("@@DATA@@", json.dumps(model(folder), separators=(",", ":"))).encode()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    if args.output:
+        args.output.write_bytes(render())
+    else:
+        require(PAGE.read_bytes() == render(), "rebuild the chime page")
