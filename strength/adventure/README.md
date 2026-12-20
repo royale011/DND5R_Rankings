@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[预判抗性与队伍伤亡](veor.md)按第 11 章的指定目标条件确认结局，严格抵抗独立列出。[比较打法和同距选择](../../docs/weight-preview/chime.html)可查配对得失与生存代价。
+
 [放逐钟琴、传奇抗性与剧情结局](chime.md)先重放严格抵抗，再按第 11 章文字核对目标。[同场试算](../../docs/weight-preview/chime.html)列出卡斯与维克那的不同结果。
 
 [跨段与跨级交接](continuity.md)按实际前段、合理整备处、仍待核实分别处理。提供 4C 逐个骰面与 4E 组队通行、升级和击昏的[对照页](../../docs/weight-preview/continuity.html)。

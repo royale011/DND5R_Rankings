@@ -36,15 +36,58 @@ strong{font-weight:760}.right{text-align:right}
 details{margin-top:15px}summary{cursor:pointer;color:var(--teal);font-weight:650}
 footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:680px){section{padding:12px}.fields,.read{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fields>label:first-child{grid-column:1/-1}.line{grid-template-columns:1fr auto;gap:4px}.track{grid-column:1/-1;grid-row:2}.box{gap:10px}.twice{grid-template-columns:1fr;gap:10px}nav,footer{gap:6px 13px}#context{padding:9px}.stat{font-size:1.35rem}}
+table{width:100%;border-collapse:collapse;line-height:1.45;margin:.65em 0 1em;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-size:.9rem;color:var(--dim);padding-bottom:.65em}
+th,td{padding:.36em .6em;border-bottom:1px solid #dce1d7;text-align:right;overflow-wrap:anywhere}
+th:first-child{width:44%;text-align:left;font-weight:500}
+thead{background:#e5eee7;color:#18433b}
+th:not(:first-child){width:28%}
+tbody tr:first-child td{font-weight:740;color:var(--teal)}
+tbody tr:nth-child(5) td{color:var(--rust);font-weight:680}
+#timeCost{font-weight:550}
+#tieEffect{padding-left:12px;border-left:3px solid var(--line)}
+#tieEffect:empty{display:none}
+@media(max-width:500px){table{font-size:.88rem}th,td{padding:.42em .23em}th:first-child{width:42%}th:not(:first-child){width:29%}}
 </style>
 </head>
 <body><main>
-<nav><a href="continuity.html">← 从山脊到卡斯</a><a href="../work-notes/2026-12-20-chime.md">证据与裁定</a><a href="#kas">19 级持钟人</a></nav>
+<nav><a href="continuity.html">← 从山脊到卡斯</a><a href="../work-notes/2026-12-20-veor.md">证据与裁定</a><a href="#archive">原批次</a><a href="#kas">19 级持钟人</a></nav>
 <header><p class="tag">4E　/　20 级终局　/　条件对照</p>
 <h1>最后一次传奇抗性</h1>
-<p>三处半位面都已拆除，维克那还活着，生命值降到 50 或以下。敲响放逐钟琴后，传奇抗性能否挡住仪式的结局？</p></header>
-<section>
-<h2>同一队伍，两种结算</h2>
+<p><strong>本章主评</strong>　先拆除三处半位面，把维克那削弱到 1–50 点生命。持钟人必须能行动，能在 30 尺内看清他，并真的花掉这次使用机会。此时按第 11 章触发结局。严格对照还要让放逐生效。</p></header>
+<section id="expense">
+<h2>先耗抗性，队伍撑得住吗？</h2>
+<div class="fields">
+<label>两套打法<select id="contrast">
+<option value="five">直接击昏／争取耗光</option>
+<option value="probe">直接击昏／试探一轮</option>
+<option value="three">直接击昏／先逼三次</option>
+<option value="warn">争取耗光／伤重就转攻</option>
+<option value="parallel">争取耗光／边打边施法</option>
+<option value="prepared">争取耗光／另加预见术</option>
+<option value="change">按命中数收手／争取耗光</option>
+<option value="sight">直接击昏／加上预见术</option>
+<option value="wait">直接击昏／两人晚进场</option>
+<option value="cover">已有预见术／两人晚进场</option>
+<option value="rays">击昏后敲钟／追加解离术</option>
+<option value="guarded">有准备时再比较五次解离术</option>
+</select></label>
+<label>维克那的行动<select id="foe"><option value="dagger">只用匕首</option><option value="rotten-fate">腐烂命运和匕首</option></select></label>
+<label>复核批次<select id="batch"><option value="all">两批合看</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+</div>
+<p id="strategy"></p>
+<div aria-live="polite">
+<table id="risks"><caption></caption><thead><tr><th scope="col">决战记录</th><th scope="col"></th><th scope="col"></th></tr></thead><tbody></tbody></table>
+<p id="compare"></p><p id="timeCost"></p><p class="hint" id="tieEffect"></p>
+</div>
+<details><summary>为什么两套打法的观察时间不同？</summary>
+<p>看到维克那倒地才敲钟，或按事先约定的法杖命中次数收手。敲钟时记录四人状态。未能敲钟则记到行动中止或观察截止。另对每对开场，只查到双方较早停止的时刻之前，以免把多打几轮的伤害全归给开局选择。</p>
+<p>均值按每场四人合计。只计实际损失的生命、为消耗抗性而施法遭到的反制、匕首命中后触发的持续伤害。匕首命中会阻止恢复生命，直至受害者通过相应的体质豁免。高环位从六环算起，含战前预见术，不含拆解固定支出。队员仍活着时可能已经倒地，仍须另查能否真正脱险。</p>
+</details>
+<p class="hint">同一支四人队，隐藏精确生命值。前段行动和伤势照常带入。没有模拟所有急救、接手和战后分支。停表时尚未完成不代表战役已经失败。以下旧批次单列，不合并计算。</p>
+</section>
+<section id="archive">
+<h2>原批次 · 钟琴何时生效？</h2>
 <div class="fields">
 <label>打法<select id="plan">
 <option value="confirm/plain">按法杖命中次数收手</option>
@@ -60,7 +103,7 @@ footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
 <option value="knock/refusal">维克那拒绝用最后一次抗性</option>
 </select></label>
 <label>维克那的行动<select id="enemy"><option value="rotten-fate">腐烂命运和匕首</option><option value="dagger">只用匕首</option></select></label>
-<label>新开场<select id="part"><option value="all">两批合看</option><option value="first">第一批</option><option value="repeat">第二批</option></select></label>
+<label>原始批次<select id="part"><option value="all">两批合看</option><option value="first">第一批</option><option value="repeat">第二批</option></select></label>
 </div>
 <label><input type="checkbox" id="hp"> 控制组，公开维克那的精确生命值</label>
 <div id="cave" aria-live="polite"><p id="context"></p>
@@ -100,9 +143,9 @@ footer{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
 <div id="party" class="box" aria-live="polite"></div><p id="cause"></p><p class="hint">见机敲钟的对照在同一回合停手。主动消耗抗性的对照仍施放相同的前置法术，随后保留钟琴，按现场状态重新行动。</p>
 </section></div>
 <p id="caution">19 级与 20 级不是同一套人物卡。不会把最有利的两条路线拼作一场。钟琴用过后，需核实下一个黎明或主持人明确指定的恢复事件。</p>
-<footer><a href="../work-notes/chime-20261220/ritual.csv">终局汇总</a><a href="../work-notes/chime-20261220/steal.csv">卡斯战汇总</a><a href="../work-notes/chime-20261220/activation.csv.gz">分歧现场</a></footer>
+<footer><a href="../work-notes/veor-20261220/summary.csv">伤亡与消耗</a><a href="../work-notes/veor-20261220/targets.csv">同距择敌</a><a href="../work-notes/chime-20261220/ritual.csv">终局汇总</a><a href="../work-notes/chime-20261220/steal.csv">卡斯战汇总</a><a href="../work-notes/chime-20261220/activation.csv.gz">分歧现场</a></footer>
 <script>
-const {cave,tower}=@@DATA@@;
+const {cave,tower,risk,paired,ties}=@@DATA@@;
 const get=k=>document.getElementById(k);
 const value=k=>get(k).value;
 function node(tag,cls,text){const e=document.createElement(tag);e.className=cls;e.textContent=text??"";return e}
@@ -119,13 +162,65 @@ const notes={
  guarded:'用预见术，法师和持钟人延后三轮进场。击昏后五次解离术都被抗性挡住，才按约定敲钟。',
  refusal:'与上一项共用全部准备。维克那在第五次解离术时选择承受伤害，可能直接被摧毁，不能再用钟琴指定活目标。'
 };
+const styles={
+ plain:'数命中',change:'先逼再数命中',knock:'直接击昏',probe:'试探一轮',three:'先逼三次',five:'争取耗光',
+ warn:'伤重转攻',parallel:'边打边施法',prepared:'预见后先逼',sight:'先用预见术',wait:'两人晚进场',
+ cover:'预见与晚进',rays:'再用解离术',guarded:'再用解离术'
+};
+const aims={
+ change:'两组都按目睹的法杖命中次数收手，法师用魔法飞弹等支援。后一组先尝试用尽五次抗性。',
+ probe:'预判强敌可能有抗性，三人各试一次就转攻。无需知道总数，也不用主持人报数。',
+ three:'只根据已宣布的消耗，听到第三次就转攻。小队没有得到剩余次数。',
+ five:'一组直接让圣武士近战留活口。另一组知道有五次抗性，等主持人宣布用完，或到了约定上限，才集中进攻。',
+ warn:'两组原计划都先耗光五次抗性。后一组约定，队员在自己回合发现生命不超过一半，就发信号让全队转攻。',
+ parallel:'两组都想逼出五次抗性。后一组让圣武士一直挥杖，由法师和诗人在目标仍清醒时施压。',
+ prepared:'两组都优先消耗五次抗性。后一组让诗人多花一分钟和九环位，提前给圣武士施放预见术。',
+ sight:'两组都进场就挥杖。后一组由诗人事先给圣武士施放预见术，花一分钟和九环位。',
+ wait:'后一组让法师和持钟人晚三轮进中央室，等待期间仍要承受嗡鸣。两组都没有预见术。',
+ cover:'两组都有预见术。后一组让法师和持钟人晚三轮进中央室。击昏后直接敲钟。',
+ rays:'击昏后，一组直接敲钟，另一组先由法师分五轮施放解离术。假定维克那每次都愿意用抗性保住躯体。',
+ guarded:'两组都有预见术，法师和持钟人晚三轮入场。第二组击昏后再用五次解离术，假定维克那每次都抵抗。'
+};
+function compareRisk(){
+ const k=value('contrast'),end='/'+value('foe')+'/'+value('batch');
+ const d=paired[k+end],a=risk[d.baseline+end],b=risk[k+end],n=a.entered;
+ const avg=x=>(x/n).toFixed(1);
+ const header=document.querySelectorAll('#risks thead th');
+ header[1].textContent=styles[d.baseline];header[2].textContent=styles[k];
+ get('strategy').textContent=aims[k]+(['change','five','three','warn','parallel','prepared'].includes(k)?'施压最多五轮。法师用解离术，诗人用变形术，圣武士若参与则用放逐术。':'');
+ document.querySelector('#risks caption').textContent='各从印记城出发 '+a.n+' 次，同样的 '+n+' 次到达内室。场次按这 '+n+' 次计算。';
+ const tbody=document.querySelector('#risks tbody');tbody.replaceChildren();
+ for(const [label,read] of [
+   ['主评完成',x=>x.main+' 场'],['严格对照完成',x=>x.strict+' 场'],['已用尽五次抗性',x=>x.empty+' 场'],
+   ['有人倒地',x=>x.injured+' 场'],['有人死亡',x=>x.dead+' 场'],['完成且无人死亡',x=>x.whole+' 场'],
+   ['平均损失生命',x=>avg(x.harm)+' 点'],['平均花费高环位',x=>avg(x.high)+' 个'],
+   ['平均遭反制',x=>avg(x.counter)+' 次'],['平均触发持续伤害',x=>avg(x.ticks)+' 次']
+ ]){
+   const tr=node('tr'),th=node('th','',label);th.scope='row';
+   tr.append(th,node('td','',read(a)),node('td','',read(b)));tbody.append(tr)
+ }
+ const gain=d.mainAdded,loss=d.mainLost;
+ const task=gain&&loss?'新增 '+gain+' 场完成，也失去 '+loss+' 场原能完成的结果':gain?'新增 '+gain+' 场完成':loss?'失去 '+loss+' 场原能完成的结果':'完成的场次完全相同';
+ const deaths=[];
+ if(d.deadAdded)deaths.push(d.deadAdded+' 场从无人死亡变为有人死亡');
+ if(d.deadLost)deaths.push(d.deadLost+' 场避免了原有的死亡');
+ get('compare').textContent='改用第二种打法，'+task+'。'+(deaths.length?deaths.join('，')+'。':'有无人员死亡的结果不变。');
+ get('timeCost').textContent='只看双方都还在战斗的时间，每场四人合计损失的生命平均为 '+avg(d.sharedOld)+' 和 '+avg(d.sharedNew)+' 点。'+(d.later?'第二种打法有 '+d.later+' 场持续更久。':'');
+ const detail=[];
+ for(const plan of [d.baseline,k]){
+   const other=ties[plan+end],orig=risk[plan+end];
+   if(other)detail.push('「'+styles[plan]+'」完成 '+orig.main+' → '+other.main+' 场，有人死亡 '+orig.dead+' → '+other.dead+' 场');
+ }
+ get('tieEffect').textContent=detail.length?'法师和诗人并列最近时，改让维克那优先攻击诗人。'+detail.join('。')+'。其余条件不变。':'';
+}
 function show(){
+ compareRisk();
  const p=value('plan'),f=p.split('/')[1],isKnock=p.startsWith('knock/');
  get('hp').disabled=isKnock;
  if(isKnock)get('hp').checked=false;
  const mode=get('hp').checked?'open-hp':'blind',end='/'+value('enemy')+'/'+value('part');
- const rows=['strict','chapter'].map(j=>cave[p+'/'+j+'/'+mode+end]);
- const first=rows[0],color=['严格规则','章节触发'];
+ const rows=['chapter','strict'].map(j=>cave[p+'/'+j+'/'+mode+end]);
+ const first=rows[1],color=['章节主评','严格对照'];
  get('context').textContent=notes[f];
  get('bars').replaceChildren();
  rows.forEach((r,i)=>{

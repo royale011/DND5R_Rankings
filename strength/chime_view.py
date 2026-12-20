@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from .adventure import chime_report as report
+from .adventure import veor_results as results
 from .adventure.chain_catalog import require
 from .adventure.sortie_results import rows
 from .storage import ROOT
@@ -33,7 +34,30 @@ def model(folder=report.PUBLIC):
     )
     kas = byfile("steal.csv", "phase plan mode bearer part", "n used exiled heard known other extra minus")
     require(len(kas) == 144 and len(final) == 222, "partial view")
-    return {"cave": final, "tower": kas}
+    results.public()
+
+    def risk_table(file):
+        table = {}
+        for item in rows(results.PUBLIC / (file + ".csv")):
+            if file == "targets" and item.pop("order") != "swap":
+                continue
+            key = "/".join(item.pop(x) for x in ("plan", "enemy", "part"))
+            require(key not in table, "duplicate pairing")
+            table[key] = {k: v if k == "baseline" else int(v) for k, v in item.items()}
+        return table
+
+    risk, paired, ties = map(risk_table, ("summary", "paired", "targets"))
+    for k, pair in paired.items():
+        _, end = k.split("/", 1)
+        comp = pair["baseline"] + "/" + end
+        require(risk[k]["entered"] == risk[comp]["entered"] == pair["n"] > 0, "different denominators")
+    require(
+        len(risk) == len(results.trial.PLANS) * 6
+        and len(paired) == len(results.PAIRS) * 6
+        and len(ties) == len(results.targets.SAMPLE) * 6,
+        "incomplete risk panel",
+    )
+    return {"cave": final, "tower": kas, "risk": risk, "paired": paired, "ties": ties}
 
 
 def render(folder=report.PUBLIC):

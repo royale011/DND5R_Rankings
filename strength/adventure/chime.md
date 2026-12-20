@@ -2,6 +2,8 @@
 
 [规则取舍和实测](../../docs/work-notes/2026-12-20-chime.md) · [切换同一批开场](../../docs/weight-preview/chime.html) · [规则与运行指纹](chime_sources.json) · [验收清单](../../docs/work-notes/chime-20261220/audit.json)
 
+[后续复核](veor.md)沿用本批原始数据，另测预判、禁疗、队员伤亡和同距择敌。第 11 章采用指定目标触发结局，严格口径保留为对照。
+
 本次保留旧执行包，另建按内容核对的版本。19 级由 [continuity_late](continuity_late.py) 接续，20 级从 [dismantle](dismantle.md) 的独立印记城起点出发。不同等级没有统一角色阵容，不能直接合并结果。
 
 ## 检查已签收的表格
