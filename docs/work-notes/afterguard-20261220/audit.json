@@ -1,0 +1,186 @@
+{
+  "code": {
+    "afterguard_care.py": "c23a89bcb22795d0d1cd37e9309a466349679e8b2f9815a93c32657799e1b1c6",
+    "afterguard_cases.py": "7e3433b30c12c4e74e1fa58d02347daf914cc68d470c28649aab67e1afe173c8",
+    "afterguard_combat.py": "572402ba39a91b81d00cc25ef0cfad9abb1865cb1a2c16e8b78e665c20ea2bea",
+    "afterguard_distinct.py": "17d9bf18c687627b132c05105f8e2f12f94cd43512da9ab74732c9af974d4cbb",
+    "afterguard_exact.py": "d5c941fd007be49183c1f6678e344d7d4b678d142acdadd62949bcdaa7a25a8a",
+    "afterguard_finish.py": "ba17e05f4753cf17ebf511c78245838c835685769f134cf516d5c614ab4d5f84",
+    "afterguard_join.py": "478bc8edef642877af7482f0ad095e9695162a4a92da1aec8b89416ee2967516",
+    "afterguard_path.py": "ea7c79757b6eddc1d432cdc061f3d77a7cb741ff670007c9ef5db3ec0b15b485",
+    "afterguard_policy.py": "82877c274ecf2be43f9a609e86532e52e02ace540ba9e3570cbb01ca16a3af7f",
+    "afterguard_report.py": "50166067c05dd098fdc3606465ab2bd31f29d656b57d434454313d0c4fbd2998",
+    "afterguard_results.py": "f98e7a60591955eb677a8db2b984e6e0e449579d80bf5d044268b93068ce238a",
+    "afterguard_stage.py": "b5b56810040a68526f9f0f1a3aed6776e5c45fdb68fe3cfc6296f74e3d1f1c23",
+    "afterguard_trace.py": "0456894287e2cca0328cea46a42748f55c495466ee25799dcd9bdf642292fae2",
+    "afterguard_trials.py": "e46a9c30bc718f8a955eadd9c2c8554cda5f15a4952ab2e645497a37ef840998",
+    "afterguard_word.py": "39cc250157642e85487d997dd91a25b20aa313f2a35da3c459a10aac209b4036",
+    "recontact_early.py": "3fece8b67c75156e4404c90cbfdc82e8c56e1afa341fe63a54573ee01ad69d27",
+    "recontact_report.py": "7bc7717ab5effe6b803d5664dbbb86a0f6145df01069a035efb3b811eb10c8fa",
+    "recontact_trials.py": "629608a1903216690efaf6bbe75257cedde1573afaa598299564387ae0258d67",
+    "recontact_watch.py": "805f21f2be582c048d44efa1712f36ee3a47dbd3e269f116d32673cb87480a4d"
+  },
+  "entry": {
+    "now": {
+      "grid": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "raw": {
+        "Cleric": "3aae61e739a1e3242f72b2a6c301036d25e821baac281b9dd14e24d2f8dd41c3",
+        "Ref": "7f6dd016651a2c742bcd52243704b437b8be4fa9107f81d00b793a06f331de41"
+      }
+    },
+    "one": {
+      "grid": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "raw": {
+        "Cleric": "66eed2edd1f721482feb1b688ff08b8e3393b71d97be8ad0af6176c801db7093",
+        "Ref": "a1df254734ef71fe18ebcc339f2a56143702ef81f4e7eff8a97000cd9aa8981d"
+      }
+    }
+  },
+  "files": [
+    [
+      "batches.csv.gz",
+      6576,
+      "cf59c28224c707e5767def7c41d270856306f76279ccdcd7b22f33795610fd74"
+    ],
+    [
+      "care.csv.gz",
+      2119,
+      "0e0c950d34b62612cc967dbb2159524283add11d2a7c622e4f13d8659373a0c6"
+    ],
+    [
+      "changes.csv.gz",
+      4545,
+      "8a3227699faa9ebc0bd8f448d2f915cf36a0d90c8024a1f65b060cd31d9f0eda"
+    ],
+    [
+      "confirmations.csv",
+      120,
+      "2b3fbc30b0df5dfb15a95563be408559c826df3f4d31282acbe16c9bb4e19db7"
+    ],
+    [
+      "contact.csv.gz",
+      5120,
+      "8520c347cb7caf3462bf6fe821c720c9445335f8a319ecf66e289a954153ac44"
+    ],
+    [
+      "entry.csv.gz",
+      1536,
+      "028a3ff88672e9c4f2c0d3655a59575ca8e03b666190882c99f152fd09a4b60c"
+    ],
+    [
+      "events.csv.gz",
+      6588,
+      "dfbf95ce09c8ca1b83d5b55c0051318fd40389a7a7db4e1d9c799cdc18ce9480"
+    ],
+    [
+      "following.csv",
+      103,
+      "c3f495b85c2103b79f71980493f4e516a6d2d53b43c4771aa7575897aacff109"
+    ],
+    [
+      "history.csv",
+      186,
+      "8e21462587ed6699f95e1a5f6b20052adf0d9e36a53d1ec604d1a5c84a8a2b68"
+    ],
+    [
+      "openings.csv",
+      159,
+      "7b805a413747a4dd3382da7bd0a38bb3882de5ec6c43fac9238497dd5b0ed38e"
+    ],
+    [
+      "outcomes.csv",
+      12,
+      "06438f0f472e77016cb106cf09db82d68bc0f63ee40363d195b7fd485cb02820"
+    ],
+    [
+      "paired.csv.gz",
+      1536,
+      "f9f60b2e8701d6ccfad4f9004943c6c78ed18747eab58054a5e7839b288396b4"
+    ],
+    [
+      "rest.csv.gz",
+      943,
+      "b19923f6831e517d68964bf6a5ff00b333f6ee479f3ec06a542a34c4951e069f"
+    ],
+    [
+      "roster.csv.gz",
+      3288,
+      "87250cdbfcf2606be25b44df40b19758d75fa23a3419a6bc3f5e498ffc370db7"
+    ],
+    [
+      "schedules.csv",
+      72,
+      "b44473e91b09dc3f9c83ae179002ecf20ca586504be952382816a7a980e5c083"
+    ],
+    [
+      "stage.csv.gz",
+      1836,
+      "c8f8a182f1146c5fdb654b2f786d5969dc510ec623b790d38fc37618c538d320"
+    ],
+    [
+      "workshop.csv",
+      240,
+      "0cd1f0f72c56d28b06d4743442fdac8a4de5191966ba6d977fd1a66b5d2d80e7"
+    ]
+  ],
+  "grid": {
+    "floor": {
+      "alternating": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      },
+      "square": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      }
+    },
+    "selection": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "pins": "d54c5bd89c3f11fac6c76d35554dd9683b2e5a9548286589c9a596f4c00dcad3",
+  "rankEligible": false,
+  "station": {
+    "both": 0,
+    "care": "17987c57c037e63faa23e5e3bdda91a84f53b7fd92f6f1a6c37cc38324455429",
+    "comparisons": 17504,
+    "counts": {
+      "ability": 43511,
+      "early": 4539,
+      "n": 95936,
+      "slots": 3594
+    },
+    "data": [
+      "690e369084d5c5313ca56d316cb2ae5ccb77170c6048bb8871e6788ed9e805f5",
+      "71a49c79be3213477f9c5f63e39d1867b1566d492b23c8c951b64ae4e8c69ae5",
+      "e2071ac5029f417f4d30d4dfcb13cf6cd5902f90fb54fff7b0c331a05cb864ee"
+    ],
+    "opposite": 0,
+    "stage": "d889848fce627e16bec7d14f803bcfb7580ac03d9070f7ccca4010d76a8c69dd"
+  },
+  "verifiedHands": [
+    34650,
+    "8c5b9001697bac2d6b47bf43add8fad7bda1a59805edaf36317d8c7bf8478a57"
+  ],
+  "workshop": {
+    "grid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "raw": {
+      "Cleric-prior.json.gz": "103d8af974df87bdfb3cea51de9f8191b072db550c6b753e1a66b5401486e399",
+      "Cleric-repeat.json.gz": "617e5a797ff71bdb02c56476db912c7923dd0c65f636b1806c7a559f9bd6fc86",
+      "Ref-prior.json.gz": "f5b694f8883451b615ee0a04ff597a2802fb81138b7d6ef5fea5df4ce8150281",
+      "Ref-repeat.json.gz": "16c52ed28556e3c9489480a4987256077beae31e472a5f7c330ba996615c3650"
+    }
+  }
+}

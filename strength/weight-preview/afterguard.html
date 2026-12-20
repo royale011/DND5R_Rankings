@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>等得起，也要送得及 · 5R 冒险日</title>
+<style>
+:root{--ink:#193337;--low:#49636a;--paper:#f5f3ec;--teal:#146658;--line:#d6dbd5;--rust:#8e4728}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.68 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:1090px;margin:auto;padding:26px clamp(14px,4vw,44px) 54px}
+nav,.controls,.split{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+nav{font-size:.91rem}a{color:var(--teal);text-underline-offset:.2rem}
+header{padding:34px 0 15px}h1,h2,h3,p{margin:0 0 .65rem}
+h1,h2,h3{line-height:1.4}h1,h2{font-family:Georgia,"Noto Serif CJK SC",serif}h1{font-size:clamp(1.9rem,5vw,3.1rem)}
+h2{font-size:1.48rem}h3{font-size:1rem;margin-top:1.1rem}
+.tag{font-size:.86rem;font-weight:650;color:var(--rust);letter-spacing:.06em}
+p{max-width:56em;color:var(--low)}strong{color:var(--ink)}
+section{margin-top:1.1rem;background:#fffefa;border:1px solid var(--line);border-radius:12px;padding:clamp(14px,3vw,30px)}
+.controls{align-items:end;gap:12px;margin:12px 0 22px}
+label{min-width:0;flex:1 1 170px;font-size:.89rem;color:var(--low);font-weight:600}
+label.grow{flex:2 1 290px}
+select{display:block;width:100%;max-width:100%;color:var(--ink);font:inherit;font-size:1rem;background:white;border:1px solid #8d9b98;padding:.6rem .45rem;border-radius:6px;margin-top:.25rem;text-overflow:ellipsis}
+select:focus-visible,a:focus-visible{outline:3px solid #ca773c;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:10px;margin:1rem 0}
+figure{margin:0}.grid figure{background:#edf3ee;padding:14px;border-top:3px solid var(--teal)}.grid small{display:block;font-size:.8rem;color:var(--low)}
+b{font-size:1.5rem;font-variant-numeric:tabular-nums;display:block;line-height:1.45;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:90px 1fr 75px;align-items:center;gap:.7rem;padding:.46rem 0;font-size:.94rem}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.rail{background:#e8ede9;height:12px;border-radius:2px;overflow:hidden}.rail i{display:block;height:100%;background:var(--teal)}
+.row[data-on="true"]{color:var(--rust);font-weight:bold}.row[data-on="true"] i{background:var(--rust)}
+aside{border-left:3px solid #c99260;background:#f8f2e9;padding:.9rem;margin-top:1rem;font-size:.92rem}
+option{font-size:.95rem} table{border-collapse:collapse;width:100%;font-size:.94rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:.57rem .3rem}
+th:first-child,td:first-child{text-align:left}
+thead{color:var(--low)}.desc{font-size:.9rem;line-height:1.65;margin-top:1rem}
+#caseInfo{background:#f0f5f2;padding:.7rem 1rem;border-radius:6px}
+#caseInfo p{margin:.2rem 0} #pairing td{font-size:.93rem} #pairing td:last-child{color:var(--teal);font-weight:650} #pairing td:nth-child(5){font-variant-numeric:tabular-nums} #opening{font-variant-numeric:tabular-nums}#caseInfo ol{padding-left:1.4rem;margin:.2rem 0}
+#name{overflow-wrap:anywhere}footer{margin-top:1.5rem}
+@media(max-width:580px){main{padding:16px 12px 36px}.controls{gap:8px}.grid{grid-template-columns:1fr 1fr}.grid figure{padding:9px}b{font-size:1.24rem}th,td{padding:.45rem .15rem;font-size:.85rem}nav{gap:.75rem}label{flex-basis:128px}.row{grid-template-columns:75px 1fr 61px}}
+</style></head>
+<body><main>
+<nav><a href="sortie.html">← 守军与折返</a><a href="../work-notes/2026-12-20-afterguard.md">实测与限制</a><a href="../work-notes/afterguard-20261220/audit.json">验收记录</a><a href="index.html">试算首页</a></nav>
+<header><p class="tag">冒险日研究　/　两道题的局部结果</p>
+<h1>等得起，也要送得及</h1>
+<p>守军清场以后，谁能醒来，谁能走到指挥官面前？试着缩短交付时限，再看同一支队伍的表现。这里的试算不改变公开榜和生还权重。</p></header>
+<div class="controls">
+<label class="grow">十三级参评路线<select id="route"></select></label>
+<label>两题共用量距<select id="mode"><option value="square">固定五尺</option><option value="alternating">交替五、十尺</option></select></label>
+<label>清场后的交付时限<select id="hours"><option value="0">原作未另设时限</option><option value="1">一小时</option><option value="2">两小时</option><option value="3">三小时</option><option value="4">四小时</option></select></label>
+</div>
+<section><p class="tag">第 18 号税务站　/　每条路线 572 场</p>
+<h2 id="name"></h2><p>同一条路线轮换 286 组三人搭档，各跑两批。每组都用相同开场换入普通替补。没能抵达税站的场次也留在分母里。</p>
+<div id="cards" class="grid" aria-live="polite"></div>
+<p id="reading"></p>
+<h3>能赶在时限内交付多少次</h3><div id="bars"></div>
+<p class="desc">横条按本路线在原作条件下的交付次数缩放。小时数仅作压力对照，包含等候、接手和走到面前的用时。小数是本批其余骰子不变、只把苏醒用的每个 d4 全部展开后的平均次数。</p>
+<h3>同一批人，追踪到哪一步</h3>
+<table><thead><tr><th>观察方式</th><th>交付</th><th>脱险</th><th>死亡</th><th>未决</th></tr></thead><tbody id="team"></tbody></table>
+<p class="desc" id="cost"></p>
+<div id="support" hidden>
+<h3>全名册里，先送石头还是先救醒 Nor</h3><p class="desc">表内合计 547 条路线，按原骰比较所选时限与一开始等人醒来再送件的差别。只在当事人有把握赶上时才安排治疗。每行是独立做法，用槽次数包含在治疗次数内。</p>
+<table><thead><tr><th>开始处理</th><th>多交付</th><th>治疗</th><th>其中用槽</th></tr></thead><tbody id="care"></tbody></table>
+</div><aside id="visit"></aside>
+</section>
+<section><p class="tag">现场记录　/　只列实际交付</p><h2>从清场到交出传讯石</h2>
+<label id="eventLabel">开场编号与清场后用时<select id="event"></select></label>
+<div id="caseInfo" aria-live="polite"></div>
+</section>
+<section><p class="tag">4D 工坊　/　独立压力对照</p><h2>力场墙消失时，队伍做到了什么</h2>
+<p>这一题只比较固定牧师队和替补队。每组共 128 场，含未能施放屏障的开场。工坊只沿用上方的量距设置。采用新版法师之手，开门者这一轮不能再放火球。</p>
+<div class="controls"><label class="grow">进门分工<select id="plan">
+<option value="now">第一轮法师先入</option><option value="one">第二轮法师先入</option><option value="together" selected>第三轮法师先入</option><option value="evade">第三轮法师先入并回避</option><option value="partner">第二轮牧师或替补先入</option><option value="duo">第二轮两名同伴先入</option><option value="rear">法师第四轮入场</option></select></label>
+<label class="grow">观察到什么时候<select id="cut"><option value="old">刚刚失去屏障</option><option value="turn" selected>敌人下次有机会行动前</option><option value="door">敌人留守，重新碰面前</option></select></label></div>
+<table><thead><tr><th>已确认</th><th>牧师队</th><th>替补队</th><th>相差</th></tr></thead><tbody id="shop"></tbody></table>
+<p class="desc" id="risk"></p>
+<h3>同一开场，法师带队早进还是晚进</h3>
+<p class="desc">这个对照固定法师先入。游荡者从第一轮就已出手，南路等候要占用原有的五轮窗口。沿用上方的量距和观察时点。</p>
+<div class="controls">
+<label>队伍<select id="side"><option value="Cleric">牧师队</option><option value="Ref">替补队</option></select></label>
+<label class="grow">开场编号<select id="opening"></select></label>
+</div>
+<table><thead><tr><th>进门</th><th>停柱</th><th>退路</th><th>压制</th><th>任务分</th></tr></thead><tbody id="pairing"></tbody></table>
+<p class="desc">“待定”代表这条路线尚有未决部分。分数按 42.5、42.5、15 分列出已确认值和可能上限。每一行独立计算，不能跨行拼接。</p>
+<aside id="pattern"></aside>
+</section>
+<footer><p>同一开场可能在多条路线里出现。任务完成、原队脱险、消耗和战役后续分别看。请勿把这里的次数换算成职业总分。</p></footer>
+</main>
+<script id="data" type="application/json">@@MODEL@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id),M=JSON.parse(el("data").textContent), val=id=>el(id).value;
+const col=(a,k)=>a[M.columns.indexOf(k)];
+const opt=(box,v,t)=>box.add(new Option(t,v));
+const size=(n,d=2)=>Number(n.toFixed(d)).toString();
+const sign=n=>(n>0?"+":"")+size(n);
+function row(id,values){
+ const r=el(id).insertRow();
+ values.forEach(t=>{const c=r.insertCell();c.textContent=t});
+}
+function metric(title,x,label){
+ const f=document.createElement("figure");
+ for(const [tag,txt] of [["span",title],["b",x],["small",label]]){
+   const e=document.createElement(tag);e.textContent=txt;f.appendChild(e)
+ }
+ el("cards").appendChild(f);
+}
+const amount=(a,h)=>h?col(a,"exact"+h)/M.scale:col(a,"joined");
+const stamps=(tick)=>{const s=tick*6;return [Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(v=>String(v).padStart(2,"0")).join("∶")};
+function cases(){
+ const arr=M.events[val("route")]?.[val("mode")]||[];
+ el("eventLabel").hidden=!arr.length;
+ if(!arr.length){el("caseInfo").textContent="这条路线本批没有完成交付。可以在上方查看队伍去向，或换一条路线。";return}
+ const a=arr[+val("event")||0],get=k=>a[M.timeline.indexOf(k)],cap=+val("hours");
+ const finish=get("finish")-get("clear"),start=get("action")-get("clear");
+ const person=i=>"队员 "+(i+1);
+ const where={own:"携带者本人送达",dead:"队友从阵亡者处取回",asleep:"队友从未能行动的携带者处接手",disabled:"队友代为接手"};
+ const msgs=["清场发生在第 "+get("clear")+" 轮。急救结算后有 "+get("watch")+" 人清醒。",
+   "清场后 "+stamps(start)+" 开始送件，"+where[get("method")]+"。原携带者是"+person(get("courier"))+"，交付人是"+person(get("speaker"))+"。",
+   "清场后 "+stamps(finish)+" 完成交付。"+(!cap?"原作条件下可计。":finish<=cap*600?"赶上所选时限。":start<=cap*600?"开始时来得及，送到时已超时。":"开始时已超时。")];
+ const reads=get("timeline").filter(t=>t[0]<4||t[0]===get("nor")).map(([id,s,d,t])=>{
+   return (id===get("nor")?"Nor":person(id))+" 在第 "+s+" 轮稳定，"+(t<=get("finish")?"第 "+t+" 轮苏醒。":"交付时尚未醒来。")
+ });
+ if(reads.length)msgs.splice(1,0,...reads);
+ el("caseInfo").replaceChildren();
+ const list=document.createElement("ol");
+ for(const line of msgs){const li=document.createElement("li");li.textContent=line;list.appendChild(li)}
+ el("caseInfo").appendChild(list);
+}
+function render(){
+ const k=val("route"),m=val("mode"),h=Number(val("hours"));
+ const z=M.table[k][m],r=z.actual,f=M.table["Ref@"][m].actual;
+ const total=amount(r,h),base=amount(f,h);
+ el("name").textContent=M.menu[k];el("cards").replaceChildren();
+ metric(h?"平均按时交付":"实际交付",size(total)+" 次",size(total*100/572,3)+"% 的开场");
+ metric("替补队",size(base)+" 次","同样的时限和量距");
+ metric("交付净增",sign((total-base)*100/572),"个百分点");
+ metric("原队脱险",col(r,"team")+" 人次","本人与队友合计，最多 2,288");
+ el("reading").textContent=h?"保留原骰时按时交付 "+col(r,"limit"+h)+" 次。展开苏醒骰后，平均 "+size(col(r,"miss"+h)/M.scale)+" 次能开始送件却赶不上。":"实际交付中有 "+col(r,"waiting")+" 次需先等人醒来，"+col(r,"afterDeath")+" 次从阵亡者处取回传讯石。两类可能重合。";
+ el("bars").replaceChildren();
+ for(const hour of [1,2,3,4,0]){
+   const line=document.createElement("div"),caption=document.createElement("span"),rail=document.createElement("div"),bar=document.createElement("i"),n=document.createElement("em");
+   line.className="row";line.dataset.on=hour===h;caption.textContent=hour?hour+" 小时":"原作条件";
+   rail.className="rail";bar.style.width=100*amount(r,hour)/Math.max(1,amount(r,0))+"%";n.textContent=size(amount(r,hour));
+   rail.appendChild(bar);line.append(caption,rail,n);el("bars").appendChild(line)
+ }
+ el("team").replaceChildren();
+ for(const [id,title] of [["prior","上轮记录"],["handoff","重核等待和交接"],["actual","再补战中豁免"]]){
+   row("team",[title,...["joined","team","dead","open"].map(x=>col(z[id],x))])
+ }
+ el("cost").textContent="表内用原作时限，交付按场、去向按人次。"+col(r,"arrival")+" 场到过税站，"+col(r,"saving")+" 场补了体质豁免。最后一行里，本人确认脱险 "+col(r,"personal")+" 人次，其余三人合计 "+col(r,"others")+" 人次。";
+ el("support").hidden=!h;el("care").replaceChildren();
+ if(h){
+   const prep=M.stage[[m,h,0].join("/")];
+   row("care",["先送石头，等苏醒",sign(prep[3]),0,0]);
+   for(const [minutes,title] of [[0,"能赶上就治"],[20,"剩两分钟"],[10,"剩一分钟"]]){
+    const key=[m,h,minutes].join("/");
+    for(const [label,v] of [["先治",M.care[key]],["先送",M.stage[key]]])row("care",[label+" · "+title,sign(v[0]),v[1],v[2]]);
+   }
+ }
+ const [left,ready,met]=M.visits[m];
+ el("visit").textContent="另看全名册的跨日回访。原队撤回、守军随后清场共 "+left+" 次。假定可以安全长休且次日仍能前往，有 "+ready+" 次能再次施法，"+met+" 次真正交付。这些均未补入当天。";
+ const events=M.events[k]?.[m]||[],selected=el("event").value;
+ el("event").replaceChildren();
+ events.forEach((a,i)=>opt(el("event"),i,a[0]+" · "+stamps(a[4]-a[1])));
+ if(selected!==""&&Number(selected)<events.length)el("event").value=selected;
+ else if(events.length)el("event").value=Math.max(0,events.findIndex(a=>a[3]>a[2]));
+ cases();shop()
+}
+function pairing(){
+ const k=val("mode")+"/"+val("side"),cut=["old","turn","door"].indexOf(val("cut"));
+ const choices=M.paired[k],list=Object.values(choices);
+ const pair=choices[val("opening")],gates=["now","one","two"];
+ const grade=s=>[42.5,42.5,15].reduce((n,w,i)=>n+(s[i]==="Y"?w:0),0);
+ el("pairing").replaceChildren();
+ for(const [j,g] of gates.entries()){
+   const mask=pair[g][cut],max=grade(mask.replaceAll("?","Y")),min=grade(mask);
+   row("pairing",[["首轮","第二轮","第三轮"][j],...[...mask].map(t=>t==="Y"?"完成":t==="?"?"待定":"未达"),min===max?min:min+"–"+max]);
+ }
+ const all=list.filter(item=>gates.every(g=>!item[g][cut].includes("?"))).length;
+ const trade=list.filter(item=>item.now[cut]==="Y--"&&item.two[cut]==="-Y-").length;
+ el("pattern").textContent="这 128 个开场中，三种时点的所有目标都能判定的有 "+all+" 个。首轮只完成停柱、第三轮只确认退路的有 "+trade+" 个。这两种结果各得 42.5 分。";
+}
+function shop(){
+ const key=[val("mode"),val("plan"),val("cut")].join("/");
+ const a=M.shop[key+"/Cleric"],r=M.shop[key+"/Ref"];
+ el("shop").replaceChildren();
+ ["停柱","确认退路","解除威胁"].forEach((t,i)=>row("shop",[t,a[i+1],r[i+1],sign(a[i+1]-r[i+1])]));
+ const prev=val("opening");
+ el("opening").replaceChildren();
+ const group=M.paired[val("mode")+"/"+val("side")];
+ for(const id of Object.keys(group).sort())opt(el("opening"),id,id);
+ el("opening").value=prev&&group[prev]?prev:"48319019";
+ pairing();
+ el("risk").textContent="屏障中断次数为牧师队 "+a[4]+" 次、替补队 "+r[4]+" 次。表中只列已确认结果。观察更久可能多确认一些进展，仍在遭遇威胁的退路不记成功。";
+}
+for(const [k,title] of Object.entries(M.menu).sort((a,b)=>a[1].localeCompare(b[1],"zh-CN")))opt(el("route"),k,title);
+el("mode").value=M.primary;
+el("route").value=Object.keys(M.table).find(k=>k.startsWith("Paladin/Oath of the Holy/")&&M.events[k]?.square?.length)||"Cleric@";
+for(const k of ["mode","route","hours"])el(k).onchange=()=>{if(k!=="hours")el("event").selectedIndex=-1;render()};
+el("opening").onchange=pairing;
+for(const k of ["plan","cut","side"])el(k).onchange=shop;
+el("event").onchange=cases;render();
+</script></body></html>

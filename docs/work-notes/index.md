@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [等人醒来后，委托还来得及吗](2026-12-20-afterguard.md)核对税站交付、零生命值时的体质豁免、独立回访和工坊中断。[换一条路线或一个时限](../weight-preview/afterguard.html)
+
 - [撤离以后，谁还能守住税站](2026-12-20-sortie.md)。[切换守军、折返与建卡提示](../weight-preview/sortie.html)，核对[实际交付](sortie-20261220/events.csv.gz)、[跨日回访](sortie-20261220/contact/contact.csv)和[未舍入的反向比较](sortie-20261220/opposite.csv.gz)。
 
 - [巡逻队愿意靠拢，谁能把话带到](2026-12-20-interpreter.md)。[交涉、职业能力和跨门接应对照](../weight-preview/interpreter.html)覆盖十三级 547 条路线和普通替补。复核语言、行动顺序、未决去向及[返程后剩余的资源](interpreter-20261220/station/return/return.csv)。
