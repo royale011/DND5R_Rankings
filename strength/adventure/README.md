@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[敌人能否阻止同伴接手](bell.md)提供 4E、1B 与另外十个选择点的重放和验收步骤。[查看钟琴、菌洞和交涉](../../docs/weight-preview/bell.html)。
+
 [敌方情报与同距决策](attention.md)提供 4E、4D 与 3E 的复算流程。[比较接手前后和四席替补](../../docs/weight-preview/attention.html)。
 
 [预判抗性与队伍伤亡](veor.md)按第 11 章的指定目标条件确认结局，严格抵抗独立列出。[比较打法和同距选择](../../docs/weight-preview/chime.html)可查配对得失与生存代价。
