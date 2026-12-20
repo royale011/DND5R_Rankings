@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[日初到决战的资源](daystart.md)接续 4D 前段、判断休息是否生效，另用 1B 验证跨夜交接。[查看各队还剩什么](../../docs/weight-preview/daystart.html)
+
 [常规治疗和工坊追击](cordon.md)从上轮等待、失去屏障的时刻继续，查明谁能何时行动和实际花费。[切换资源与接应分工](../../docs/weight-preview/cordon.html)
 
 [能不能安全等人醒来](afterguard.md)核对稳定时点、体质豁免、现场看护、委托时限和长休回访。另有工坊屏障中断前后的对照。[查两支队伍的结果](../../docs/weight-preview/afterguard.html)

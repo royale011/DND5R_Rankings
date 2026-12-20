@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>走到工坊，还剩几次施法 · 5R 冒险日</title>
+<style>
+:root{color-scheme:light;--ink:#133437;--page:#f6f3ec;--white:#fffefb;--sea:#116254;--ember:#924223;--rule:#c6d4d1;--mute:#476064}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);margin:0;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;padding:24px clamp(14px,3vw,34px) 56px;margin:auto}
+nav,.legend,.line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+a{color:var(--sea);text-underline-offset:4px}
+nav,small,.sub{font-size:.9rem;color:var(--mute)}
+header{padding:20px 0 10px}
+.kicker{color:var(--ember);margin:0;letter-spacing:.08em;font-weight:700}
+h1{margin:.2em 0 .3em;line-height:1.25;font-size:clamp(1.75rem,4vw,2.55rem)}
+h2{margin:1.1em 0 .34em;font-size:1.27rem}
+p{margin:.45em 0}
+.controls{display:grid;gap:14px;grid-template-columns:2fr 1fr 1fr}
+label{font-size:.9rem;font-weight:650;min-width:0}
+select{display:block;margin-top:3px;background:white;min-height:44px;width:100%;padding:6px;border-radius:6px;border:1px solid #718784;color:var(--ink);font:inherit}
+select:focus-visible{outline:3px solid #a45018;outline-offset:2px}
+section.box{margin-top:12px;padding:18px 22px;background:var(--white);border:1px solid var(--rule);border-radius:10px}
+.box h2{margin-top:0}
+#situation{border-left:4px solid var(--sea);padding-left:14px;margin:1.1em 0}
+#attention{color:var(--ember);font-weight:600}
+.scout{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.kit{border-top:3px solid var(--sea);padding-top:8px}
+.kit:last-child{border-color:var(--ember)}
+.large{font-weight:720;line-height:1.4;font-size:clamp(1.2rem,3vw,1.6rem)}
+.legend{font-size:.89rem}
+.legend span:before{content:"";display:inline-block;vertical-align:-.1em;width:1em;height:1em;margin-right:.38em;border-radius:2px;background:var(--sea)}
+.legend span+span:before{background:var(--ember)}
+.legend span:last-child:before,.unknown{background:repeating-linear-gradient(135deg,#dfdacf,#dfdacf 3px,#fffdf6 3px,#fffdf6 6px)}
+.row{padding:14px 0;border-top:1px solid var(--rule)}
+.row:last-child{padding-bottom:0}
+.line{justify-content:space-between;gap:4px}
+.line b{font-size:1.03rem}
+.mark{display:grid;grid-template-columns:4em 1fr 10.5em;gap:12px;align-items:center;font-size:.93rem;margin-top:8px}
+.track{height:14px;display:flex;border-radius:3px;overflow:hidden;background:#edf1ef}
+.solid{background:var(--sea)}
+.mark:last-child .solid{background:var(--ember)}
+.value{text-align:right}
+.note{background:#ebe8df;padding:12px 15px;border-radius:5px;margin:12px 0}
+footer{margin-top:20px;border-top:1px solid var(--rule);padding-top:12px}
+@media(max-width:640px){.controls{grid-template-columns:1fr 1fr;gap:9px}.controls label:first-child{grid-column:1/-1}.mark{grid-template-columns:1fr auto;gap:2px}.track{grid-column:1/-1;grid-row:2}.value{text-align:left}.scout{gap:12px}.kit .sub{font-size:.84rem}section.box{padding:13px}.line{display:block}.line b{display:block}nav{gap:4px 12px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="cordon.html">← 工坊的分工与追击</a><a href="../work-notes/2026-12-20-daystart.md">评测记录</a><a href="../work-notes/daystart-20261220/overview.csv">下载汇总表</a></nav>
+<header>
+<p class="kicker">冒险日 4D　/　17 级　/　条件对照</p>
+<h1>走到工坊，还剩几次施法？</h1>
+<p>法师、魔契师和游荡者固定。第四人分别由牧师和普通替补担任。两队从相同开场出发，分别为当天的选择付费。</p>
+</header>
+<div class="controls">
+<label>当天的走法<select id="plan">
+<optgroup label="11a 没有引来增援">
+<option value="quiet" selected>不停留，继续前进</option>
+<option value="calm">在传送柱前短休一小时</option>
+<option value="prayer-quiet">提前使用治疗祷言</option>
+</optgroup>
+<optgroup label="七只燃焰之颅来袭，压力对照">
+<option value="march">两次飞行，不短休</option>
+<option value="rest">两次飞行，短休一小时</option>
+<option value="prayer">提前使用治疗祷言</option>
+<option value="early">提前用秘法回流</option>
+<option value="rope">只飞一次，绳索协助</option>
+<option value="hold">保留前段治疗</option>
+<option value="fire">首位触发火焰法印</option>
+<option value="boon">法师先过，法印恢复法术位</option>
+<option value="notes">已记得矮人王的名字</option>
+<option value="divine">宗主不知，改问预言术</option>
+<option value="before">旧对照，从第 8 室开始</option>
+</optgroup>
+<optgroup label="先检查能否出发或抵达">
+<option value="camp">尝试在第 36 室过夜</option>
+<option value="missing">没有已核实的通行物</option>
+<option value="blocked">未能从宗主处取得答案</option>
+</optgroup></select></label>
+<label>开场<select id="batch"><option value="all">两批合看</option><option value="prior">第一批</option><option value="repeat">第二批</option></select></label>
+<label>斜格量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+</div>
+<div id="results" aria-live="polite">
+<p id="situation"></p>
+<div class="scout" id="stock"></div>
+<p id="attention"></p>
+<section class="box">
+<h2 id="title"></h2>
+<p class="legend"><span>牧师队已确认</span><span>替补队已确认</span><span>结果待定</span></p>
+<div id="bars"></div>
+<p class="sub">浅灰部分为该路线已确认没做到的场次。净增用两队已确认次数之差除以全部开场。任务结果仍有待定时，旁边同时保留可能范围。</p>
+</section>
+<h2>任务分能确定到什么程度？</h2>
+<p id="score"></p>
+<p class="sub">权重沿用停柱 42.5%、退路 42.5%、压制法师 15%。只为已确认的成果计下限，假设未决项都成功，得到上限。范围是证据边界，不代表发生概率。</p>
+</div>
+<div class="note">各走法没有分配出现率。短休需要确实能安全停留。第 7 室的谜题与进入工坊的五轮窗口分开计时。这里没有更新职业总榜。</div>
+<footer><a href="../work-notes/daystart-20261220/decisions.csv.gz">逐场查第一次不同的行动</a>　<a href="../work-notes/daystart-20261220/schedule.csv">各题从哪里往前查</a></footer>
+</main>
+<script>
+const {data,main}=@@TABLES@@;
+const el=id=>document.getElementById(id);
+const story={
+ quiet:"两次飞行后带着伤势前进。如果守卫战没有引来追兵，两队不必为这波袭击花费反制资源。",calm:"在第 7 室停留一小时，魔契师恢复契约位，伤员按需逐颗花生命骰。",march:"交出先前取得的隐形药水。游荡者承受法印，魔契师两次飞行。随后在守卫战中遇袭。",rest:"第 7 室足够安全，队伍短休一小时。后面的袭击与不停留组相同。",prayer:"用神圣干预或祈愿术施放治疗祷言，获得短休收益。稍后仍要应付袭击。","prayer-quiet":"用神圣干预或祈愿术施放治疗祷言。后来没有引来增援。",early:"把秘法回流的一分钟提前至第 7 室。同一天到守卫区不能再用。",rope:"先带两人飞过，再协助最后一人靠绳索穿过倒置图书室。这条路线取决于对固定身体的裁定。",hold:"游荡者受伤后先不动用治疗，保留资源应付后续交锋。",fire:"游荡者先通过，火焰改用敏捷豁免，成功时可以靠反射闪避免伤。",boon:"法师先过门，法印补回已花在法师护甲上的一环位。此时不会再得到抗性。",notes:"队伍能凭第 6 层的见闻答题，省下联络宗主。",divine:"宗主不知道答案。牧师用神圣干预，替补队由法师用祈愿术复制预言术。这里假定预言给了可用线索。",before:"旧对照直接从第 8 室整备，保留法师护甲的费用。前面的路和休息资格都没有验证。",camp:"第 36 室很少受打扰，但每个人仍须通过感知豁免才能获得长休收益。缺少前一天状态时停在这里。",missing:"没有记录能证明队伍持有合格的魔法物品。没有触碰拱门，不判石化，也不免费通行。",blocked:"没能问出答案，其他解法尚待核实。已消耗的物品和法术位照记。"};
+function node(tag,cls,txt){const n=document.createElement(tag);n.className=cls;n.textContent=txt??"";return n}
+function signed(v){return (v>0?"+":"")+v.toFixed(1)}
+function show(){
+ const key=el("plan").value,g=el("grid").value,b=el("batch").value;
+ const pair=["Cleric","Ref"].map(k=>data[[key,g,b,k].join("/")]);
+ const labels=["牧师队","替补队"],[a,r]=pair,n=a.n;
+ el("situation").textContent=story[key];
+ el("stock").replaceChildren();
+ pair.forEach((row,i)=>{
+  const box=node("div","kit");
+  const count=x=>Number(x.toFixed(1)).toString();
+  const v=row.entered?"还剩 "+count(row.pactRoom/row.entered)+" 个":"待确认";
+  const secs=row.stage?Math.round(row.at8/row.stage):0;
+  const mean=key==="before"?"第 8 室前没有记录":!row.stage?"未确认抵达第 8 室":
+     Math.floor(secs/60)+" 分 "+secs%60+" 秒到第 8 室，剩 "+count(row.pact8/row.stage)+" 个";
+  box.append(node("b","",labels[i]),node("div","large",v),node("div","sub","决战开始时的平均契约位"),
+  node("div","sub","进入决战 "+row.entered+" / "+n+" 场"),
+  node("div","sub",mean),node("div","sub","累计记录 "+row.dice+" 颗生命骰支出"));
+  el("stock").append(box)
+ });
+ el("attention").textContent=r.noCopy?"替补队有 "+r.noCopy+" 场在救人时已用掉祈愿术，后续待核。":(a.rejected||r.rejected?"缺少前一天的余量，牧师队 "+a.rejected+" 场、替补队 "+r.rejected+" 场无法确定如何继续。":"");
+ el("title").textContent="每队 "+n+" 个开场，有多少次能确认？";
+ el("bars").replaceChildren();
+ for(const [k,title]of [["pillar","工坊停用"],["exit","确认退路"],["mage","压制法师"]]){
+  const diff=v=>signed(v*100/n),d=a[k]-r[k],u=k+"Open";
+  const card=node("div","row"),line=node("div","line");
+  line.append(node("b","",title),node("span","sub","已确认净增 "+diff(d)+" 个百分点"+(a[u]+r[u]?"　可能为 "+diff(d-r[u])+" 至 "+diff(d+a[u]):"")));
+  card.append(line);
+  pair.forEach((row,i)=>{
+   const section=node("div","mark"),track=node("div","track");
+   for(const [name,num]of [["solid",row[k]],["unknown",row[u]]]){
+    const part=node("span",name);part.style.width=100*num/n+"%";track.append(part)
+   }
+   section.append(node("span","",labels[i]),track,node("span","value",row[k]+" 次　待定 "+row[u]+" 次"));card.append(section)
+  });el("bars").append(card)
+ }
+ const val=x=>(x/(2*n)).toFixed(1);
+ el("score").textContent="牧师队 "+val(a.low2)+" 至 "+val(a.high2)+" 分，替补队 "+val(r.low2)+" 至 "+val(r.high2)+" 分。净增范围 "+val(a.low2-r.high2)+" 至 "+val(a.high2-r.low2)+" 分。";
+}
+el("grid").value=main;
+for(const s of document.querySelectorAll("select"))s.addEventListener("change",show);
+show();
+</script>
+</body></html>

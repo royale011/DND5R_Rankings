@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [从日初走到工坊](2026-12-20-daystart.md)逐人查开门、问路、救治和恢复成本。[对比开场与决战余量](../weight-preview/daystart.html)，另查菌洞跨夜。
+
 - [最后一格留给谁](2026-12-20-cordon.md)核对安全等待、治疗、追击与入口前恢复。[同场切换](../weight-preview/cordon.html)能一起查看原队、替补和未决范围。
 
 - [等人醒来后，委托还来得及吗](2026-12-20-afterguard.md)核对税站交付、零生命值时的体质豁免、独立回访和工坊中断。[换一条路线或一个时限](../weight-preview/afterguard.html)
