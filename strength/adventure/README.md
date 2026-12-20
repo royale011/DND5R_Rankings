@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[井口等候与护送](shaft.md)提供 1A 逐人进场、反应施法、真实负重和普通替补的复算步骤。[试算表](../../docs/weight-preview/shaft.html)按开场、队列和量距切换。
+
 [叶米克为什么肯再谈](crag.md)提供 1A 第一次停战、战败后再谈和送回的复算命令。[切换路线和赎金](../../docs/weight-preview/crag.html)。
 
 [敌人能否阻止同伴接手](bell.md)提供 4E、1B 与另外十个选择点的重放和验收步骤。[查看钟琴、菌洞和交涉](../../docs/weight-preview/bell.html)。

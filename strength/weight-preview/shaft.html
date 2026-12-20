@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>烟囱口要不要等人？ · 冒险日 1A</title>
+<style>
+:root{--bg:#f4f1e8;--ink:#163739;--green:#086754;--soft:#e6eee6;--line:#ccd6cc;--quiet:#496665;--red:#914122}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:22px clamp(14px,4vw,34px) 54px}a{color:var(--green);text-underline-offset:4px}
+nav,footer{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}header{margin:25px 0 15px}
+small,.quiet,caption{color:var(--quiet);font-size:.92rem}
+h1,h2,p{margin:.5em 0}h1{font-size:clamp(1.85rem,5vw,2.5rem);line-height:1.2;margin:.25em 0}h2{font-size:1.29rem}
+.tag{color:var(--red);letter-spacing:.08em;font-size:.9rem;font-weight:700}
+section{background:#fffefa;border:1px solid var(--line);border-radius:12px;margin:16px 0;padding:14px 20px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+label{font-weight:650}select{display:block;color:var(--ink);width:100%;min-width:0;background:white;padding:8px;border:1px solid #84988c;border-radius:6px;min-height:44px;font:inherit;margin:3px 0}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#note{padding:10px 13px;background:var(--soft);border-radius:6px;margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:1em 0}.kpis div{border-top:2px solid var(--green);padding-top:6px}.kpis div:last-child{border-color:var(--red)}.kpis strong{display:block;font-size:clamp(1.3rem,3.7vw,1.85rem);line-height:1.44}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:.4em .48em;text-align:right}th:first-child{text-align:left}
+tbody th{font-weight:500}thead{color:var(--quiet)}caption{text-align:left;margin-bottom:.6em}tr.active{background:var(--soft)}
+td:last-child{font-weight:700}button{padding:5px 0;background:none;color:var(--green);text-decoration:underline;text-underline-offset:3px;text-align:left;font:inherit;border:0;cursor:pointer}
+details{margin:.8em 0}summary{cursor:pointer;color:var(--green);font-weight:630}footer{padding-top:8px}
+h1{max-width:21em}h2{line-height:1.4}progress{width:100%;height:13px;border:0;border-radius:6px;overflow:hidden;display:block;background:var(--soft);accent-color:var(--green)}
+progress::-webkit-progress-bar{background:var(--soft)}progress::-webkit-progress-value{background:var(--green)}
+ol{list-style:none;padding:0}li{display:grid;grid-template-columns:minmax(6em,1fr) 2fr 3em;align-items:center;gap:10px;margin:.6em 0}li b{text-align:right}
+@media(max-width:580px){.fields{grid-template-columns:minmax(0,1fr)}main{padding:14px 12px 32px}section{padding:12px}.kpis{gap:6px}.kpis div{font-size:.86rem}.kpis strong{font-size:1.18rem}table{font-size:.87rem}th,td{padding:.45em .25em}nav{gap:5px 14px}}
+td,th{vertical-align:top} .fields{align-items:end}#pairing{grid-column:1/-1}
+tr.current{background:var(--soft)}.ruler{height:10px;border-radius:8px;background:#e2e8dd;display:block;margin-top:4px}
+.ruler i{display:block;height:100%;border-radius:8px;background:var(--green)}td:last-child .ruler i{background:#ad512b}
+#path th{width:34%}#path td{width:33%}.kpis div:last-child strong{color:#81391e}
+@media(max-width:501px){.kpis small{font-size:.8rem}.kpis{gap:8px}.kpis strong{font-size:1.38rem}}
+</style></head>
+<body><main>
+<nav><a href="crag.html">← 最初的交涉</a><a href="../work-notes/2026-12-21-shaft.md">实测和依据</a><a href="#positions">只换站位</a></nav>
+<header><div class="tag">冒险日 1A　·　局部对照</div>
+<h1>烟囱口要不要等人？</h1>
+<p>牧师把发光的小物件收起来，停在洞口下方。后面的人能很快跟上，也可能还要爬十分钟。先出去，还是等到收到信号？</p>
+<p class="quiet">同一批开场，分别由法师和普通替补跟随牧师、魔契师和游荡者。从官道伏击开始，两队都按自己的伤势和资源行动。本页只看把希尔达活着送回村的结果。</p></header>
+<section><div class="fields">
+<label>队伍等级<select id="level"><option value="1">一级 · 章节开场</option><option value="2">二级 · 等级对照</option></select></label>
+<label>洞内斜格<select id="grid"><option value="square">固定 5 尺</option><option value="alternating">5 尺和 10 尺交替</option></select></label>
+<label>看哪批开场<select id="part"><option value="all">两批合计</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+<label>只看哪些队伍<select id="cohort"><option value="all">全部出发的队伍</option><option value="terms">双方都接下委托</option><option value="contact">双方都在上层接战</option></select></label>
+<label id="pairing">攀爬和接战条件<select id="arm"></select></label></div>
+<p id="note"></p>
+<div class="kpis" aria-live="polite"><div>法师队送回<strong id="wizard"></strong></div><div>替补队送回<strong id="sub"></strong></div><div>确认次数差<strong id="margin"></strong></div></div>
+<p id="scope"></p>
+<small>两队各自确认送回的次数相减。未决分支仍可能改变差值，本页不产生正式得分。</small>
+</section>
+<section><h2>每一步还剩多少支队伍</h2>
+<table><caption id="caption"></caption><thead><tr><th>进度</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="path"></tbody></table>
+<p class="quiet" id="heard"></p>
+<details><summary>哪些情况仍未解决？</summary>
+<table><thead><tr><th>接战中断时</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="missing"></tbody></table><p id="bounds"></p>
+</details></section>
+<section id="positions"><h2>领队不变，只换跟进位置</h2>
+<label>可停留条件<select id="condition"><option value="shelf">支点可靠，可以等齐</option><option value="grip">只能短停，最多等一分钟</option></select></label>
+<label>谁换位置<select id="seat"><option value="full">法师</option><option value="ref">普通替补</option></select></label>
+<p id="joint"></p>
+<table><thead><tr><th>重放结果</th><th>排第二</th><th>排最后</th></tr></thead><tbody id="swap"></tbody></table>
+<p class="quiet">队列中的其他人保持相对顺序。上来时用动作疾走，就少一次立即出手的机会。先露面也可能更早受击。角色换位置时，其他队员的接应时点也会变。</p>
+<div id="landingBlock">
+<h2>把洞口的落脚偏好换一换</h2><p id="landmark"></p>
+<table><thead><tr><th>先找哪边的空位</th><th>排第二</th><th>排最后</th></tr></thead><tbody id="landings"></tbody></table><p id="risk" class="quiet"></p></div>
+</section>
+<section><h2>把法术位花在防护上</h2>
+<p>下面固定用两批开场、可靠支点和防护较好者带队，随等级与量距切换。护盾术要等攻击命中，羽落术只验证法师自己坠落的情况。</p>
+<table><thead><tr><th>法师的做法</th><th>护盾术</th><th>羽落术</th><th>送回</th></tr></thead><tbody id="spells"></tbody></table>
+<p id="armor"></p><small>法术按实际施放次数计。一次施法未挡下攻击也要扣位。关闭反应只用于核对修正影响。</small>
+<details><summary>叶米克早一点或晚一点提停战</summary><p>每格为 96 个开场中实际送回的次数。倒下几名守军才让叶米克觉得局势不利，是项目试设。</p>
+<table><thead><tr><th>守军倒下</th><th>法师队</th><th>预施护甲</th><th>替补队</th></tr></thead><tbody id="gate"></tbody></table></details></section>
+<footer><a href="../work-notes/shaft-20261221/paired.csv">成对结果</a><a href="../work-notes/shaft-20261221/order.csv">领队与顺序</a><a href="../work-notes/shaft-20261221/history.csv">历次方向核查</a></footer>
+<noscript>请启用 JavaScript，或打开上方项目表格。</noscript></main>
+<script>
+const db=@@DATA@@;
+const arms={
+ shelf:['有稳定支点，等全队','先头停在出口下方 5 尺，其他人依次靠近，最后一人给出信号再出去。这是能找到可靠支点的条件试算。'],
+ grip:['只能短停，到一分钟就出去','一分钟是预先约定的等待时间。到时即使没等齐也出去，用于检验主动冒险的代价。'],
+ press:['第一人到达就出去','后续队员要在自己的回合尝试攀爬。上层开战不能让慢爬自动完成。'],
+ tandem:['等第二人跟上就出去','只等一名同伴确认到位，余下的人按真实顺序跟进。'],
+ glow:['有支点，但光源外露','队伍停下时，设上层能看见井口光晕。知道有异常不能自动得到埋伏收益。'],
+ quiet:['有支点，水声完全掩盖攀爬','声音无法传到上层。火把仍会漏光。'],
+ warning:['有支点，对方已获明确警报','克拉格已经知道有人来袭，按原书处理埋伏。'],
+ scout:['全队按潜行能力排序','改变整条队列，不额外赠送隐藏成功。'],
+ leader:['只把擅长潜行者调到最前','领队以外的其他人仍按原次序跟进。'],
+ signal:['优先让能当场援助的人跟上','先看还付得起的治疗和魔法飞弹，再把可以用附赠动作疾走的人留后。'],
+ second:['法师或替补排第二','保持领队不变，让受测成员尽早出来。'],
+ last:['法师或替补排最后','保持领队不变，让受测成员最晚出来。'],
+ 'short-second':['短停，受测成员排第二','固定领队和一分钟的耐心，受测成员排第二。'],
+ 'short-last':['短停，受测成员排最后','固定领队和一分钟的耐心，受测成员排最后。']
+};
+const by=id=>document.getElementById(id), put=(id,text)=>{by(id).textContent=text};
+for(const [key,[label]] of Object.entries(arms))by('arm').add(new Option(label,key));
+const signed=v=>v>0?'+'+v:String(v);
+function table(id,list,denom=0){
+ const base=by(id);base.replaceChildren();
+ for(const row of list){
+  const tr=base.insertRow();
+  row.forEach((item,i)=>{
+    const cell=document.createElement(i?'td':'th');if(!i)cell.scope='row';cell.textContent=item;tr.append(cell);
+    if(denom&&i){const bar=document.createElement('span'),inside=document.createElement('i');bar.className='ruler';inside.style.width=100*item/denom+'%';bar.append(inside);cell.append(bar)}
+  });
+ }
+}
+function update(){
+ const [level,grid,part,c,arm,seat,condition]=['level','grid','part','cohort','arm','seat','condition'].map(k=>by(k).value);
+ const key=grid+'/'+level+'/'+part+'/',p=db.pair[key+arm],a=db.stages[key+arm+'/full'],b=db.stages[key+arm+'/ref'];
+ const n=c==='all'?p.n:c==='terms'?p.bothTerms:p.both;
+ const label=c==='all'?'delivered':c==='terms'?'termsBoth':'contact';
+ put('note',arms[arm][1]);
+ put('wizard',n?p[label+'Full']+' / '+n:'—');put('sub',n?p[label+'Ref']+' / '+n:'—');put('margin',n?signed(p[label+'Net']):'—');
+ put('scope',c==='all'?'只有法师队确认送回 '+p.gain+' 场，只有替补队确认送回 '+p.loss+' 场。':'仅保留两个版本都走到这一步的 '+n+' 个开场。前段产生的差异可在下表查看。');
+ put('caption','两队都从 '+p.n+' 个开场算起。');
+ const rows=labels=>labels.map(([name,k])=>[name,a[k],b[k]]);
+ table('path',rows([['接下交易','terms'],['开始进井','assembled'],['上层接战','enter'],['取到凭证','proof'],['带回凭证','returned'],['护送回村','delivered']]),p.n);
+ put('heard','接战前，法师队有 '+a.hearing+' 场动静传到守卫耳中，'+a.lit+' 场漏光。替补队分别为 '+b.hearing+' 和 '+b.lit+' 场。两种情况可能重合。');
+ table('missing',rows([['上层仍有伤员','downAbove'],['上层全员阵亡','deadAbove'],['上层胜，仍分离','aboveWon'],['洞口受阻','stuck'],['所有仍有活口的未决','liveOpen']]));
+ put('bounds','仅用已核实的生死和交付条件，全部开场的送回次数差仍可能在 '+signed(p.low)+' 至 '+signed(p.high)+' 之间。这是未决结果的边界，不是置信区间。');
+ const s=db.order[key+condition+'/'+seat];
+ put('joint','在 '+s.swapped+' 场实际换序的开场里，只比较两种顺序都进入上层的 '+s.joint+' 场。');
+ table('swap',[['进场当回合攻击','acted'],['用动作疾走进场','mainDash'],['曾被直接攻击','exposed'],['在上层被击倒','fellInFight'],['受测成员死亡','seatDead'],['送回希尔达','delivered']].map(([name,k])=>[name,s[k+'_second'],s[k+'_last']]));
+ by('landingBlock').hidden=condition!=='shelf';
+ const landing=place=>db.landing[key+seat+'/'+place],raw=landing('original');
+ put('landmark','本表从 '+raw.n+' 个开场算起，列出确认送回的次数。地图两侧分别用井口相邻的第 10、12 行标记，前两组固定方向的对照让所有人优先找同一侧空位。末两组不预定方向，同样可行时独立取骰。');
+ table('landings',[['原来的席位偏好','original'],['都先看第 10 行','10'],['都先看第 12 行','12'],['等距空位独立取骰','blind'],['能看清才避开近敌','aware']].map(([label,k])=>[label,landing(k).second,landing(k).last]));
+ put('risk','回到原来两种顺序都进场的 '+raw.joint+' 场。受测成员排第二与排最后时，其他三名队员分别遭受 '+raw.second_other+' 和 '+raw.last_other+' 次直接攻击，死亡 '+(raw.second_dead-raw.second_seatDead)+' 和 '+(raw.last_dead-raw.last_seatDead)+' 人次。');
+ table('gate',[1,2,3].map(k=>[k+' 名',...['full','armor','ref'].map(v=>db.threshold[grid+'/'+level+'/'+k+'/'+v].delivered)]));
+ const look=tag=>db.spells[grid+'/'+level+'/'+tag],original=look('shelf');
+ table('spells',[['关闭两种反应',0,0,original.deliveredBefore],...[['洞内护盾术','cave'],['仅羽落术','self'],['洞内两种反应','combined'],['从官道开始','shelf']].map(([title,tag])=>{const v=look(tag);return [title,v.shield+v.shieldEarly,v.feather,v.deliveredNow]})]);
+ const extra=db.armor[grid+'/'+level+'/shelf'];
+ put('armor','另测进洞前施放法师护甲。'+extra.casts+' 场实际付费，最后确认送回 '+extra.delivered+' 场。');
+}
+by('grid').value=db.main;
+document.querySelectorAll('select').forEach(s=>s.addEventListener('change',update));update();
+</script></body></html>
