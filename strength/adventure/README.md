@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[犬舍与调查者](kennel.md)从 1A 的逃兵出发，核查私人关系、共同先攻、挣链时机、撤开和调查人数。[切换反应](../../docs/weight-preview/kennel.html)
+
 [行前准备、短休和接敌](advance.md)从 1A 的问话与小路出发，核查备光、法师护甲、收起光源和安抚狼群。另列已经准备却没赶上或必须放弃其他用途的情况。[切换法术位和时机](../../docs/weight-preview/advance.html)
 
 [1A 岗哨和追击](picket.md)比较相同开局的首轮还击、伤员分工与追击。单独核对行动时点、打火钢遮光和第一道解链。[切换条件](../../docs/weight-preview/picket.html)
