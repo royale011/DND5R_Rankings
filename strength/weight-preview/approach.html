@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三人先到，等不等第四人？ · 冒险日 1A</title>
+<style>
+:root{--ink:#162e2c;--green:#086357;--gold:#9b481a;--line:#cbd9d2;--muted:#4d615c;--pale:#e4efe6}
+*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(92%,980px);padding:18px 0 55px}nav,header,.row{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding:0 0 13px}header{margin-top:19px}
+nav,.muted,footer,small{color:var(--muted);font-size:.91rem}a{color:var(--green);text-underline-offset:4px}
+h1,h2{line-height:1.32;font-family:serif;margin:.26em 0;text-wrap:balance}h1{font-size:clamp(1.65rem,4.5vw,2.7rem)}h2{font-size:1.34rem}
+p{margin:.5em 0 1em;max-width:53em}section{margin:1.9rem 0}
+fieldset{padding:0;border:0;margin:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;min-width:0}
+label{font-size:.9rem;font-weight:600;color:var(--green);min-width:0}
+select{display:block;width:100%;min-width:0;font:inherit;font-size:.98rem;font-weight:500;color:var(--ink);background:#fff;border-radius:6px;border:1px solid #98afa6;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.watch{border:1px solid var(--line);background:#fff;padding:16px 19px 12px;border-radius:9px}
+.hours{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 19px}
+button{font:inherit;font-size:.9rem;cursor:pointer;padding:6px 10px;border:1px solid #9cb8ad;border-radius:6px;color:var(--ink);background:#fff}
+button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}
+.chart{display:grid;grid-template-columns:1fr;gap:7px}
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr) 4.8em;align-items:center;gap:9px}
+.track{background:#e7eee8;overflow:hidden;height:14px;border-radius:2px}
+.track i{background:var(--green);height:100%;display:block}.bar:first-child i{background:var(--gold)}.bar:last-child i{background:#527475}
+.bar output{text-align:right;white-space:nowrap}.label{margin:.8em 0 .2em;font-weight:650}
+.notice{background:var(--pale);border-left:3px solid var(--green);padding:9px 12px;margin:1em 0 .35em}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}thead th{color:var(--muted);font-size:.9em}tbody th{font-weight:500}
+footer{border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:740px){fieldset{grid-template-columns:repeat(2,1fr)}.watch{padding:13px}table{font-size:.87rem}td,th{padding:6px 2px}.bar{font-size:.91rem}}
+@media(max-width:440px){button{font-size:.85rem;padding:6px 7px}.hours{gap:5px}.watch{padding:10px}.bar{grid-template-columns:5.4em minmax(0,1fr) 4.9em;gap:5px;font-size:.85rem}table{font-size:.8rem}td,th{padding:6px 1px}header{gap:0}nav,small,footer,.muted{font-size:.82rem}select{font-size:.91rem}h2{font-size:1.2rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　侦察与接应</b><a href="convoy.html">回到驾驶者选择 →</a></nav>
+<header><h1>三人先到，等不等第四人？</h1><small>条件试测 · 不计入榜单</small></header>
+<p>一人赶车去凡达林，另三人先到洞口。可以当天进洞，也可以探过路后退回官道，等驾驶者交货、休息并返回。先看时间有没有那么宽裕。</p>
+<fieldset aria-label="条件">
+<label>开局<select id="source"><option value="repeat">新开局</option><option value="archive">原开局</option></select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>斜格距离<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺十尺交替</option></select></label>
+<label>看哪支队伍<select id="side"><option value="full">法师队</option><option value="ref">普通替补队</option></select></label>
+</fieldset>
+<section class="watch">
+<div class="row"><h2>此时已经做到了什么</h2><small id="when"></small></div>
+<div class="hours" aria-label="伏击后的小时数" role="group" id="hours"></div>
+<div id="results" aria-live="polite"></div>
+<p class="notice" id="lead"></p>
+<p class="muted">只比较已经分队的同一批开局。切换观察时刻不会让队伍预见结果。先看是否解除束缚，再看希尔达是否活着回村。原章没有给他设置八小时死线。</p>
+</section>
+<section>
+<h2>到观察期结束，代价有多大</h2>
+<p id="warn"></p>
+<table aria-label="行动后果"><thead><tr><th>走法</th><th>送回</th><th>人质未决</th><th>脱险</th><th>死亡</th><th>安危未决</th></tr></thead><tbody id="fates"></tbody></table>
+<p class="muted">人质按场次，队员按人次。计入原队四人。会合时驾驶者也要参与战斗，交货成功后仍可能阵亡。前五区沿用已清理的对照条件。</p>
+</section>
+<section>
+<h2>回到全部 256 个开局</h2>
+<p>两队各自决定谁驾驶、是否分队，只改变分队后的选择。未拆队和在路上战败的开局也计入。两队任务分只列已确认部分，货物占 75%，希尔达回村占 25%。</p>
+<table aria-label="同组比较"><thead><tr><th>安排</th><th>法师队</th><th>替补队</th><th>相差百分点</th></tr></thead><tbody id="gaps"></tbody></table>
+<p class="muted" id="bounds"></p>
+</section>
+<section>
+<h2>如果洞口还有岗哨</h2>
+<p id="guards"></p>
+<table aria-label="H2 开局"><thead><tr><th>接触方式</th><th>守军先射</th><th>有人受伤</th><th>有人倒下</th><th>护盾术</th></tr></thead><tbody id="salvo"></tbody></table>
+<p class="muted">只统计队伍第一个先攻位到来前的场次。谨慎涉水影响守卫是否受突袭，不能保证悄悄通过。这个独立对照没有计入上面的整天结果。</p>
+</section>
+<section>
+<h2>把牧师放在不同位置</h2>
+<p>假定三人先在原地应对一轮。在自己的回合看到同伴倒下，牧师可以用治愈真言。若暂时没人倒下，另一种做法是先花一环位预备疗伤术，等身边有人倒下再用反应施放。</p>
+<label>比较谁先进入射界<select id="layout"><option value="0">隐匿最高者在前</option><option value="1">第二人移到前面</option><option value="2">第三人移到前面</option></select></label>
+<p id="front" class="muted"></p>
+<table aria-label="首轮结束时三人都有生命值的场次"><thead><tr><th>涉水</th><th>当场急救</th><th>提前预备</th><th>预备次数</th><th>已触发</th></tr></thead><tbody id="ready"></tbody></table>
+<p class="notice" id="held"></p>
+<p class="muted">前两列为首轮结束时三人都还有正生命值的场次。预备法术需要专注，施放时已耗费法术位。只跑到这一轮结束，不能把站起来视为已经撤出。</p>
+</section>
+<footer>法师或同级普通替补与牧师、魔契师、游荡者同行。所有结果均附带本次地点、行军和休息条件。<a href="priorities.html">查看委托与分工</a></footer>
+</main>
+<script>
+const data=@@PANEL@@;
+const $=id=>document.getElementById(id),set=(id,value)=>$(id).textContent=value,sg=x=>(x>0?'+':'')+x.toFixed(2);
+const trio=['urgent','assemble','alert'], labels=['三人先行','等齐四人','等齐 · 戒备'];
+let tick=30;
+$('grid').value=data.primary;
+for(const value of [8,24,26,30,36,48,72]){
+ const button=document.createElement('button');button.type='button';button.textContent=value+' 小时';button.value=value;
+ button.onclick=()=>{tick=value;paint();};$('hours').appendChild(button);
+}
+const line=(title,nums)=>'<tr><th scope="row">'+title+'</th>'+nums.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function paint(){
+ const cell=data.cells[['source','level','grid'].map(i=>$(i).value).join('/')],profile=cell[$('side').value];
+ const n=profile.assemble.whole.split, clock=trio.map(k=>profile[k][tick]);
+ set('when','伏击后 '+tick+' 小时 · '+n+' 个开局');
+ for(const b of $('hours').children)b.setAttribute('aria-pressed',Number(b.value)===tick?'true':'false');
+ $('results').innerHTML=[['release','已解除束缚'],['safeAt','已活着送回村']].map(([f,l])=>
+    '<div class="label">'+l+'</div><div class="chart">'+clock.map((r,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><i style="width:'+r[f]*100/n+'%"></i></div><output>'+r[f]+' / '+n+'</output></div>').join('')+'</div>').join('');
+ set('lead','已有 '+clock[0].signed+' 车签收。三人先行时，'+clock[0].entered+' 场进入人质洞。等齐四人时有 '+clock[1].entered+' 场进入。');
+ const primary=profile.assemble.whole;
+ set('warn','这组有 '+primary.reported+' 场逃兵已经报信。戒备对照另让其余 '+profile.alert.whole.overdue+' 场的守军在次晨察觉巡逻队失约。');
+ $('fates').innerHTML=trio.map((k,i)=>line(labels[i],['escort','open','safe','dead','unknown'].map(f=>profile[k].whole[f]))).join('');
+ $('gaps').innerHTML=[['noSplit','自主同行'],['urgent','分队后先行'],['assemble','分队后会合'],['alert','会合 · 戒备'],['deliver','全队先交货'],['pursue','全队先追人']].map(([k,l])=>{
+  const r=cell.gaps[k];return line(l,[r.full.toFixed(2)+'%',r.ref.toFixed(2)+'%',sg(r.net)]);
+ }).join('');
+ const m=cell.gaps.assemble;
+ set('bounds','分队后会合的差额，计入未决后的最宽范围是 '+sg(m.low)+' 至 '+sg(m.high)+' 个百分点。队员生还单列。');
+ const h=data.posts[$('grid').value];
+ set('guards','本表单独看同一把尺子下 '+h.camp.n+' 条接近记录，合并两级和两队。只改变接触方式与指定裁定。');
+ $('salvo').innerHTML=[['camp','洞口扎营'],['wade','普通涉水'],['scout','谨慎涉水'],['camp-bow','首领也持弓'],['camp-cover','队员有掩护'],['camp-hidden','射手未暴露']].map(([k,l])=>line(l,['early','injured','down','shield'].map(f=>h[k][f]))).join('');
+ const positions=data.positions[$('grid').value],wade=positions['wade'+$('layout').value],scout=positions['scout'+$('layout').value];
+ set('front','仍用上面的 '+scout.n+' 条记录。牧师有 '+scout.clericFront+' 次在前。每一行比较同一次接近、同一个先攻顺序。');
+ $('ready').innerHTML=[wade,scout].map((r,i)=>line(i?'谨慎':'普通',[r.aidUp,r.readyUp,r.prepared,r.released])).join('');
+ set('held','谨慎涉水时，提前预备让 '+scout.gain+' 场从有人倒地变为三人都能行动，另有 '+scout.loss+' 场出现反向变化。首轮结束时仍在维持 '+scout.held+' 次预备，因专注中断或失能失效 '+(scout.lost+scout.incapacitated)+' 次。');
+}
+for(const id of ['source','level','grid','side','layout'])$(id).onchange=paint;
+paint();
+</script>
+</html>
