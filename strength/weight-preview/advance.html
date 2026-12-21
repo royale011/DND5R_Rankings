@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提前准备，用掉了什么？ · 冒险日 1A</title>
+<style>
+:root{--ink:#142e2d;--sub:#49635f;--green:#086253;--paper:#fbfaf3;--line:#cbd8cf;--warm:#964519}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:972px;margin:auto;width:92%;padding:18px 0 55px}
+nav,.row{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}nav,small,.sub,footer{font-size:.91rem;color:var(--sub)}
+nav{border-bottom:1px solid var(--line);padding-bottom:13px}a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.72rem,5vw,2.6rem);margin:.7em 0 .2em}
+h2{font-size:1.35rem;margin:0}p{max-width:56em;margin:.5em 0}
+fieldset{display:grid;grid-template-columns:1fr 1fr 2.2fr;gap:14px;border:0;padding:0;margin:19px 0 0;min-width:0}
+label{color:var(--green);font-size:.9rem;font-weight:600;min-width:0}
+select{width:100%;display:block;min-width:0;font:inherit;font-size:.98rem;font-weight:500;border:1px solid #9eb5ab;border-radius:6px;padding:9px 6px;color:var(--ink);background:white;margin-top:4px}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+section{margin:20px 0;padding:18px 22px;background:white;border:1px solid var(--line);border-radius:9px}
+.route{border-top:1px solid var(--line);list-style:none;display:grid;grid-template-columns:repeat(3,1fr);padding:0;margin:22px 0 14px;gap:18px}
+.route b{display:block;font-size:.94rem;color:var(--green)}li{line-height:1.5}li:before{content:'';display:block;background:var(--green);width:11px;height:11px;border-radius:100%;margin:-6px 0 8px}
+.bars{margin:18px 0}.bars div{display:grid;grid-template-columns:7em 1fr 2.6em;align-items:center;gap:9px;margin:.5em 0}
+.bars b{background:#e5eee9;height:15px;border-radius:3px;overflow:hidden}.bars i{display:block;background:#207461;height:100%}
+.bars .risk i{background:#bc6735}output{font-weight:700;text-align:right}
+#net{padding-left:12px;border-left:3px solid #b26a39}
+table{border-collapse:collapse;width:100%;margin:10px 0 15px;font-size:.94rem}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+thead th{color:var(--sub)}tbody th{font-weight:500}footer{margin-top:18px}
+@media(max-width:675px){fieldset{grid-template-columns:1fr 1fr;gap:9px}label:last-child{grid-column:1/-1}section{padding:14px}
+.route{border:0;border-left:1px solid var(--line);display:block;margin:16px 5px}.route li{margin:10px 0;padding-left:16px;position:relative}
+li:before{position:absolute;left:-6px;top:12px}th,td{padding:7px 2px;font-size:.82rem}.bars div{font-size:.91rem;grid-template-columns:6em 1fr 2em}
+h2{font-size:1.17rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　行前准备</b><a href="picket.html">← 岗哨与追击</a></nav>
+<h1>提前准备，用掉了什么？</h1>
+<p>从官道走到地精洞穴要走 100 分钟。光亮术只能维持一小时。试试让牧师在路上重施，再看法师值不值得把最后一个一环位用在防护上。</p>
+<fieldset aria-label="队伍怎么进场">
+<label>接近洞口<select id="place"><option value="scout">谨慎涉水</option><option value="wade">普通涉水</option></select></label>
+<label>斜向量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">5／10 尺交替</option></select></label>
+<label>给谁提前备光<select id="plan">
+<option value="ordinary">问出关押地点，途中续施</option>
+<option value="initial">问出地点，只在出发时施法</option>
+<option value="guide">向导也说明了洞穴环境</option>
+<option value="habit">所有队伍都习惯备光</option>
+<option value="delayed">问出地点，见到逃兵才开盒</option>
+<option value="steps">问出地点，允许追到台阶</option>
+</select></label></fieldset>
+<section aria-live="polite">
+<div class="row"><h2>光亮术什么时候派得上用场？</h2><small id="cohort"></small></div>
+<ol class="route"><li><b>从路口出发</b><span id="reason"></span></li><li><b>走满一小时</b><span id="hour"></span></li><li><b>到了洞口</b><span id="arrive"></span></li></ol>
+<div class="bars" id="bars"></div>
+<p id="net"></p><p id="scope" class="sub"></p>
+</section>
+<section>
+<div class="row"><h2>法师护甲和魔法飞弹共用法术位</h2>
+<label>短休后一环位<select id="slots"><option value="one">只剩一个</option><option value="more">至少两个</option><option value="all">全部开局</option></select></label></div>
+<p class="sub" id="at"></p>
+<table><thead><tr><th>做法</th><th>护甲</th><th>飞弹</th><th>受击</th><th>控制</th><th>阵亡</th></tr></thead><tbody id="spells"></tbody></table>
+<p id="trade"></p>
+<p class="sub">护甲、飞弹按施法次数统计。受击和阵亡只计法师，控制指三人实际占据岗哨。死亡只统计到当前观察终点。这组始终采用问出地点后途中续施的安排，切换上面的备光条件不会改动法师试验。</p>
+</section>
+<footer>这里只看三人先行队的局部交锋。调查者是否赶到、撤离和人质回村还要另算。正式分数和权重未变。<br>
+<a href="../work-notes/2026-12-22-advance.md">查看试验和规则出处</a>　<a href="../work-notes/advance-20261221/slots.csv">查看法术位明细</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const basis={guide:'另计向导事先说明洞穴的队伍。',habit:'出发前就有备光习惯，无需取得口供。'};
+function paint(){
+ const p=$('plan').value,base=$('grid').value+'/'+$('place').value+'/',id=base+p;
+ const r=data.light[id],c=data.paired[id];
+ $('cohort').textContent='两队到场共 '+r.n+' 条';
+ $('reason').textContent=basis[p]||'明确得知人质被关在洞里，才施法并遮光。';
+ $('hour').textContent=p==='initial'?'法术过期，不再重施。':'确认法术已过期，再施法和遮光，共用 12 秒。';
+ $('arrive').textContent=p==='delayed'?'牧师亲眼看到逃兵后，等自己的回合开盒。':p==='initial'?'失去视线后才临场照明。':'接战时轮到牧师再开盒，'+(p==='steps'?'最远追到台阶。':'最远追到洞口。');
+ const b=$('bars');b.replaceChildren();
+ for(const [key,label]of [['ready','到场时有效'],['unlit','临场照明控制'],['control','所选方案控制'],['wolf','已放出狼']]){
+  const line=document.createElement('div');
+  if(key==='wolf')line.className='risk';
+  line.innerHTML='<span>'+label+'</span><b><i style="width:'+100*r[key]/r.n+'%"></i></b><output>'+r[key]+'</output>';
+  b.append(line);
+ }
+ $('net').textContent='在双方都分队的 '+c.n+' 对中，法师队控制岗哨从 '+c.unlitFull+' 次变为 '+c.controlFull+' 次，替补队从 '+c.unlitRef+' 次变为 '+c.controlRef+' 次。两队现在相差 '+(c.controlGap>0?'+':'')+c.controlGap+' 次。';
+ $('scope').textContent='另有 '+r.rally+' 次退到西岸，'+r.lost+' 次无人能继续，'+r.open+' 次仍未决。到场时有效只代表光源可用，拿到岗哨也不保证已经脱险。';
+ const a=data.armor,s=base+$('slots').value+'/',q=a[s+'hold'],t=a[s+'post'];
+ $('at').textContent='只看法师随队的 '+q.n+' 次交锋。法师护甲使 AC 从 12 升至 15。短休前法术位已经用尽时，无法提前施法。';
+ const table=$('spells');table.replaceChildren();
+ for(const [k,n]of [['hold','留作临场'],['pre','短休前施法'],['post','短休后施法'],['reserve','保留最后一环位']]){
+  const tr=document.createElement('tr'),v=a[s+k];
+  tr.innerHTML='<th scope="row">'+n+'</th>'+['cast','missiles','hit','held','wizardDead'].map(key=>'<td>'+v[key]+'</td>').join('');
+  table.append(tr);
+ }
+ $('trade').textContent='短休后施放护甲时，法师受到 '+t.targeted+' 次攻击。留作临场时为 '+q.targeted+' 次，此时还施放了 '+q.shield+' 次护盾术。';
+}
+$('grid').value=data.primary;
+for(const id of ['place','grid','plan','slots'])$(id).onchange=paint;
+paint();
+</script>
+</html>
