@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地精往洞里跑，追到哪里？ · 冒险日 1A</title>
+<style>
+:root{--ink:#172f2c;--muted:#53645e;--line:#cedad2;--green:#106257;--amber:#94451f;--cream:#f8f8f0}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:970px;width:92%;margin:auto;padding:18px 0 60px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding-bottom:13px}
+nav,small,footer,.note{color:var(--muted);font-size:.9rem}a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.4;text-wrap:balance}h1{font-size:clamp(1.65rem,5vw,2.65rem);margin:.7em 0 .22em}
+h2{font-size:1.34rem;margin:1.5em 0 .3em}p{margin:.5em 0;max-width:56em}
+fieldset{display:grid;grid-template-columns:1fr 1fr 1fr 1.64fr;gap:10px;margin:20px 0 8px;padding:0;border:0;min-width:0}
+label{min-width:0;font-size:.88rem;font-weight:600;color:var(--green)}
+select{display:block;min-width:0;width:100%;font:inherit;font-size:.96rem;font-weight:500;margin-top:4px;background:white;color:var(--ink);border:1px solid #95ada7;border-radius:6px;padding:9px 7px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.panel{background:white;border:1px solid var(--line);border-radius:9px;margin:1.3rem 0;padding:16px 21px}
+.panel h2{margin:0 0 .45em}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-bottom:1px solid var(--line);padding:0 0 14px;margin:0 0 13px}
+.facts div{display:grid;gap:2px}.facts output{font-size:clamp(1.6rem,4vw,2.1rem);font-weight:630;line-height:1.1;color:var(--green)}
+.facts div:nth-child(4) output{color:var(--amber)}
+.bar{display:grid;grid-template-columns:7em 1fr 3em;gap:12px;align-items:center;margin-top:7px;font-size:.96rem}
+.bar b{height:13px;background:#edf0ea}.bar i{background:#508776;height:100%;display:block}.bar span:last-child{text-align:right}
+#intercept{border-left:3px solid #b77346;padding-left:12px;margin-top:1em}
+table{width:100%;border-collapse:collapse;text-align:right;margin:.6em 0 .7em;font-size:.95rem}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line)}th{font-weight:550}th:first-child,td:first-child{text-align:left}
+tr[aria-current=true]{background:#e0ece1}button{font:inherit;color:var(--green);border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+#pair{font-size:1.16rem;font-weight:600}footer{margin:2rem 0;padding-top:15px;border-top:1px solid var(--line)}
+@media(max-width:760px){fieldset{grid-template-columns:1fr 1fr}.panel{padding:15px}.facts{grid-template-columns:1fr 1fr;row-gap:14px}}
+@media(max-width:520px){th,td{padding:7px 3px;font-size:.83rem}select{padding:9px 4px;font-size:.9rem}.bar{gap:7px;font-size:.9rem}.facts{font-size:.93rem}h2{font-size:1.18rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　岗哨与犬舍</b><a href="approach.html">← 洞口的首轮与会合</a></nav>
+<h1>地精往洞里跑，追到哪里？</h1>
+<p>三人看见守卫逃走，可以担心它去报信。他们还不知道犬舍里会发生什么。试着改变出手时机和追击距离，看看有几次真的能阻止放狼。</p>
+<fieldset aria-label="本次观察条件">
+<label>接敌方式<select id="approach"><option value="scout">谨慎涉水</option><option value="wade">普通涉水</option><option value="camp">西岸暴露</option></select></label>
+<label>量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">5／10 尺交替</option></select></label>
+<label>到场记录<select id="side"><option value="all">两队合看</option><option value="full">法师队</option><option value="ref">替补队</option></select></label>
+<label>行动选择<select id="style"></select></label>
+</fieldset>
+<p class="note" id="why"></p>
+<section aria-live="polite" aria-atomic="true" class="panel">
+<h2 id="size"></h2>
+<div class="facts">
+<div>已控制岗哨<output id="control"></output></div>
+<div>看到有人逃跑<output id="saw"></output></div>
+<div>打倒过逃兵<output id="kill"></output></div>
+<div>已放出第一只狼<output id="wolf"></output></div>
+</div>
+<div id="path"></div>
+<p id="intercept"></p>
+<p class="note" id="balance"></p>
+</section>
+<h2>在相同的开局下比较</h2>
+<p class="note">点选走法可查看上方明细。首轮决定会改变逃跑发生的次数。控制岗哨的要求是三名守卫都已倒下，有人实际到位，仍然活着的伤员已经稳定或恢复行动。</p>
+<table><thead><tr><th>选择</th><th>控制</th><th>逃跑</th><th>放狼</th><th>死亡人数</th></tr></thead><tbody id="compare"></tbody></table>
+<p class="note">西岸一组以扎营等明显动静暴露，另列施法就惊动守卫的情况。退至西岸仍可能遭到射击。统计在首次放狼或其他观察终点停下，表内死亡人数只截至当时。</p>
+<h2>换成普通替补，差多少？</h2>
+<p id="pair"></p><p id="join" class="note"></p>
+<footer>
+<p>这里只看两队进入同一种场合的记录。驾驶者还在路上，不能从远处出手。一次拦截、一次站稳或发现敌情都不直接加分。生还另记，正式配比不变。</p>
+<a href="../work-notes/2026-12-21-picket.md">查看原作依据、其他对照和限制</a>　<a href="../work-notes/picket-20261221/paired.csv">取同场记录</a>
+</footer>
+</main>
+<script>
+const data=@@PANEL@@;
+const $=k=>document.getElementById(k);
+const routes={
+ letGo:['不追','首轮可以还击。看见逃跑也只守岗哨。'],
+ standFast:['原地拦截','首轮可以还击。到自己行动时，逃兵仍看得见才能出手。'],
+ answer:['追到洞口','首轮可以还击。有伤员先照应，失去视野后才考虑跟上或照明。'],
+ stairs:['追到台阶','首轮可以还击。保持同伴可以接应，最远到犬舍外的台阶。'],
+ answerLight:['首轮照明','牧师先救急，有动作才给自己携带的物品施放光亮术。其余人可以还击。追到洞口。'],
+ covered:['提前备光','假定施法时未暴露。牧师花 12 秒施法和遮光，轮到自己再打开火绒盒。追到洞口。'],
+ coveredSteps:['备光到台阶','同样提前备光，最远跟到台阶。没人进犬舍。'],
+ routine:['首轮防守','首轮优先救人，能行动的其他队员闪避。第二轮起可以还击，看到逃兵可追到洞口。'],
+ none:['防守后不追','首轮防守，已逃走的守卫交给后续处理。'],
+ press:['防守后追到台阶','首轮防守，随后最多追到台阶。'],
+ withdraw:['尽早撤开','先救急，再尝试撤到西岸。到岸后仍须核实能否脱险。'],
+ commit:['坚持作战','首轮防守，随后尽量作战，已有伤员时仍先救人。'],
+ alarm:['施法时暴露','假定在西岸施法就引来射击。没能遮光或继续观察，按照西岸遇袭的首轮防守处理。']
+};
+const sets={ford:['letGo','standFast','answer','stairs','answerLight','covered','coveredSteps','routine'],camp:['none','routine','press','withdraw','commit','alarm']};
+const keys=()=>sets[$('approach').value==='camp'?'camp':'ford'];
+function options(){
+ const a=$('style'),s=a.value;
+ a.replaceChildren(...keys().map(k=>new Option(routes[k][0],k)));
+ a.value=keys().includes(s)?s:keys()[0]==='none'?'routine':'answer';
+ paint();
+}
+function paint(){
+ const style=$('style').value,side=$('side').value,base=$('grid').value+'/'+$('approach').value+'/';
+ const q=data.cells[base+style],v=q[side],c=q.pair;
+ $('why').textContent=routes[style][1];
+ $('size').textContent='三人到场的 '+v.n+' 条记录';
+ for(const k of ['control','saw','kill','wolf'])$(k).textContent=v[k];
+ $('path').replaceChildren();
+ for(const [k,title] of [['out','守卫开始逃跑'],['window','轮到过队员'],['follow','实际跟上去'],['shot','向逃兵出手']]){
+  const row=document.createElement('div');
+  row.className='bar';
+  row.innerHTML='<span>'+title+'</span><b><i style="width:'+100*v[k]/(v.out||1)+'%"></i></b><span>'+v[k]+'</span>';
+  $('path').append(row);
+ }
+ $('intercept').textContent='有 '+v.kill+' 次打倒过逃兵。其中 '+v.stillReleased+' 次，另一名守卫依然放出了狼。';
+ $('balance').textContent='另有 '+v.rally+' 次撤到西岸，'+v.lost+' 次三人都已死亡或倒地稳定，'+v.open+' 次到观察结束仍未分出结果。';
+ $('compare').replaceChildren();
+ for(const k of keys()){
+  const r=data.cells[base+k][side],tr=document.createElement('tr');
+  tr.setAttribute('aria-current',String(k===style));
+  tr.innerHTML='<td><button type="button">'+routes[k][0]+'</button></td><td>'+r.control+'</td><td>'+r.out+'</td><td>'+r.wolf+'</td><td>'+r.dead+'</td>';
+  tr.querySelector('button').onclick=()=>{$('style').value=k;paint();$('style').focus();};
+  $('compare').append(tr);
+ }
+ const d=c.controlDelta;
+ $('pair').textContent='同场 '+c.n+' 对，法师队控制 '+c.controlFull+' 次，替补队 '+c.controlRef+' 次，相差 '+(d>0?'+':'')+d+' 次。';
+ $('join').textContent='这项比较只看双方都分队的开局。其中 '+c.sameDriver+' 对由相同队员赶车。另有 '+c.fullOnly+' 条仅法师队分队，'+c.refOnly+' 条仅替补队分队。不能用两队各自的到场率直接相减。';
+}
+$('grid').value=data.primary;
+$('approach').onchange=options;
+for(const k of ['grid','side','style'])$(k).onchange=paint;
+options();
+</script>
+</html>

@@ -1,0 +1,138 @@
+{
+  "Armor of Agathys": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/16",
+    "sha256": "cfd979c6603a4bb18951ca2db8c4513b0facdb82e088604a148bbb3a90d6bb63"
+  },
+  "Dagger": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/49",
+    "sha256": "708709f491661b3352376d14eb10bb009b59e185c2912a5e5a24e218e39846aa"
+  },
+  "Dash": {
+    "ref": "5etools-src/data/actions.json#/action/6",
+    "sha256": "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc"
+  },
+  "Disengage": {
+    "ref": "5etools-src/data/actions.json#/action/9",
+    "sha256": "db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589"
+  },
+  "Dodge": {
+    "ref": "5etools-src/data/actions.json#/action/11",
+    "sha256": "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"
+  },
+  "Eldritch Blast": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/117",
+    "sha256": "e5f9e7e9d2873c06caebc5d6de2bd7ed5cfaa5468a4b792f7de9b72fae0005bc"
+  },
+  "Healing Word": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/180",
+    "sha256": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7"
+  },
+  "Interacting with Things": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3/entries/3",
+    "sha256": "5c388ab354ffc39105f19f24bd1e65696a360dbb5342b0bb4345605864b5a75b"
+  },
+  "Javelin": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/96",
+    "sha256": "893092dd4dc63b99d17e1b4e181c147fd140e295636c5834d42d64c30649ddcd"
+  },
+  "Light": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/209",
+    "sha256": "c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060"
+  },
+  "Magic Missile": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/220",
+    "sha256": "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d"
+  },
+  "Opportunity Attack": {
+    "ref": "5etools-src/data/actions.json#/action/31",
+    "sha256": "2e490de5b304852461cf0ab174a5a86ca6266ba89953840e098c067905b01204"
+  },
+  "Rapier": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/157",
+    "sha256": "1c0b1d5488a37ddfd620c51b0f6d8105fc1d7e35d8a52a80d40736f00970212a"
+  },
+  "Ray of Frost": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/283",
+    "sha256": "e4b8a075db14d2e94cda12c64cc0ddae4c540776a4890ff031470444416ab653"
+  },
+  "Rogue Dash": {
+    "ref": "5etools-src/data/class/class-rogue.json#/classFeature/27",
+    "sha256": "9ed9fe97a68894ac4a20182992407380d73a07e3ce4993fbd577431dac729576"
+  },
+  "Sacred Flame": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/293",
+    "sha256": "f8cb78506a3f35a107dbeae411962e67ba776dad1dc9ca5cc3e33590f5c88fae"
+  },
+  "Scimitar": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/169",
+    "sha256": "7a84657fab351d2232037152bc6646522433c58cfc31dc074b862acd931dbd11"
+  },
+  "Shield": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/175",
+    "sha256": "06f3c5a68434728fca40671cdace8b18504d40df97c94b6d466eb7f17e9cf0df"
+  },
+  "Shortbow": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/177",
+    "sha256": "b24452deecf7c5a3da9d44e1fc16a4e6f76f749ee33ded7861871ecb3496dd4b"
+  },
+  "Sneak Attack": {
+    "ref": "5etools-src/data/class/class-rogue.json#/classFeature/24",
+    "sha256": "409139985f008cc1dfc0ad9dbc8f567eb6b473742085035e8906313f54f33ff7"
+  },
+  "Tinderbox": {
+    "ref": "5etools-src/data/items.json#/item/2397",
+    "sha256": "75654ae95b0a7d325d871fd90606c59c950fc4e5a4852ecf35991a3d5cb1a1b0"
+  },
+  "boss": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/197",
+    "sha256": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35"
+  },
+  "cover": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/32",
+    "sha256": "69fb343f3cbe8b9a11ad350f819a44d7b0691576789dbc3792bf498f59e0c89b"
+  },
+  "creatures": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/3/entries/9",
+    "sha256": "a8cbeaefd7fefe4fd39c7fed56e42c2e9193db63f52a1fbddd9f3b6b5ec47b75"
+  },
+  "entrance": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/2",
+    "sha256": "820c454f6e883c747187cdede08f6b360edb6d2ec19b20af8b136aa06f4e2fb1"
+  },
+  "features": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3",
+    "sha256": "52c4550f67db32410f54f676f486cffc0426e34b810a6c701f3b46b818733941"
+  },
+  "goblin": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+    "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+  },
+  "guards": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+    "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+  },
+  "kennel": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4",
+    "sha256": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3"
+  },
+  "map": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/1/images/0",
+    "sha256": "eed2c7e857fbfc738849f50d52eefaed698030e069b7437fc62eb16295f86ad4"
+  },
+  "reaction": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/180",
+    "sha256": "093d1b6aa2d5181f498f397e2b456c2a6dd99009c37b0c4c182d29d02121581e"
+  },
+  "shield": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/304",
+    "sha256": "181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f"
+  },
+  "terrain": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/53",
+    "sha256": "db82f92442e925d4bd535dfa9836d85adb2710e5c1575d6bfbdee9b886349f8b"
+  },
+  "tiles": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/3/entries/5/entries/2",
+    "sha256": "fb0a7e1131d771212d28aefe447bab7c856b08ecc1520b1bb90d49d3e6bda83d"
+  }
+}
