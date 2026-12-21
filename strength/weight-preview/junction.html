@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知道人质在哪，要马上追吗？ · 冒险日 1A</title>
+<style>
+:root{--ink:#162e2c;--sea:#086357;--rust:#9c491f;--paper:#faf9f3;--line:#cfdbd2;--quiet:#52675f;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:20px 5% 55px}nav,header,.heading{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-bottom:14px}nav b{letter-spacing:.08em}nav a,a{color:var(--sea);text-underline-offset:4px}
+h1,h2{font:700 clamp(1.83rem,4.7vw,3.15rem)/1.32 serif;margin:6px 0;text-wrap:balance}
+h2{font-size:1.48rem}p{max-width:56em;margin:.45em 0 1em}header{margin-top:22px}
+.hint,small,nav,footer{font-size:.9rem;color:var(--quiet)}
+fieldset{border:0;padding:0;margin:17px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;min-width:0}
+label{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;font-weight:600;gap:4px;font-size:.87rem;color:var(--sea)}
+select{padding:9px 7px;font:inherit;font-weight:500;font-size:1rem;background:#fff;color:var(--ink);border:1px solid #9eb8b0;border-radius:6px;min-width:0;width:100%}
+:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+section{margin:28px 0}
+.heading b{font-weight:500;color:var(--sea);letter-spacing:.09em;font-size:.84rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{border-bottom:1px solid var(--line);padding:8px 4px;font-weight:450;text-align:right}
+th:first-child{text-align:left}thead th{font-weight:650;color:var(--quiet)}th[rowspan]{text-align:left}
+td:last-child{font-weight:600}.two{grid-template-columns:1fr 1.6fr}
+.lead{border-radius:11px;padding:22px 24px;background:#113e39;color:white;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lead>div+div{border-left:1px solid #57817c;padding-left:18px}.lead strong{font-weight:500;color:#ffdfab;font-size:clamp(1.9rem,4vw,2.8rem);display:block;line-height:1.3}
+.lead p{grid-column:1/-1;border-top:1px solid #638783;padding-top:13px;margin:2px 0;font-size:.95rem}
+#note{border-left:3px solid var(--sea);padding-left:10px}.full{color:var(--sea)}.ref{color:var(--rust)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.order{margin:23px 0;padding:15px 17px;background:#e4eee7;border-radius:7px}.order p:last-child{margin-bottom:2px}
+.front{background:#e4eee7;padding:2px 6px;border-radius:4px;font-size:.8rem;display:inline-block}
+footer{padding-top:18px;border-top:1px solid var(--line)}summary{cursor:pointer;color:var(--sea);font-weight:600}
+@media(max-width:740px){.pair{grid-template-columns:1fr;gap:14px}nav,.hint{font-size:.86rem}fieldset{grid-template-columns:1fr 1.1fr;gap:8px}fieldset:not(.two) label:last-child{grid-column:1/-1}.lead{padding:16px}table{font-size:.87rem}td,th{padding:7px 2px}.lead>div{font-size:.9rem}.lead>div+div{padding-left:12px}.lead p{font-size:.87rem}h2{font-size:1.3rem}}
+@media(max-width:460px){.two{grid-template-columns:1fr}h1{font-size:1.65rem}nav{gap:7px}header{gap:2px}main{padding-inline:4.5%}.lead{gap:8px;padding:12px}select{font-size:.95rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　路口决策</b><a href="wagon.html">送货与折返 →</a></nav>
+<header><h1>知道人质在哪，要马上追吗？</h1><small>条件试测 · 未计入榜单</small></header>
+<p>同一批开场，各派一队人去凡达林。法师和普通替补只换一个席位，牧师、魔契师和游荡者照旧。牛车交到补给站占 75%，把希尔达活着送回村占 25%。</p>
+<fieldset aria-label="共同条件">
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶对照</option></select></label>
+<label>斜格距离<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>开场<select id="part"><option value="all">两批合看</option><option value="c">第一批</option><option value="d">第二批</option></select></label>
+</fieldset>
+<section>
+<div class="heading"><h2>同样先做一件事</h2><b>一　按相同顺序比较</b></div>
+<p class="hint" id="base"></p><div id="fixed"></div>
+<p class="hint">每格按法师队／替补队排列。差额只算已确认成果，单位为百分点。两队仍各自决定怎么施法、治疗和救人。</p>
+</section>
+<section>
+<div class="heading"><h2>队伍自己做决定</h2><b>二　看实际选择</b></div>
+<fieldset class="two" aria-label="行动规则">
+<label>决策倾向<select id="policy"><option value="regular">常规</option><option value="cautious">保守</option><option value="urgent">激进</option></select></label>
+<label>人质有多危险<select id="danger"><option value="unknown">原作口供，伤势不明</option><option value="injury">假设另有可靠受伤消息</option><option value="immediate">假设另有迫近威胁的证据</option></select></label>
+</fieldset>
+<p id="note"></p>
+<div class="lead" aria-live="polite"><div>问出地点 · 法师队<strong id="mage"></strong><span id="mageRest"></span></div>
+<div>问出地点 · 替补队<strong id="ref"></strong><span id="refRest"></span></div>
+<p id="status"></p></div>
+<div class="pair"><div id="plans"></div><div id="out"></div></div>
+<div class="order" id="check"></div>
+<p class="hint" id="uncertain"></p>
+</section>
+<section>
+<div class="heading"><h2>还能怎样完成任务</h2><b>三　能力范围</b></div>
+<p class="hint">每行是一条完整路线。标记“保留”的路线位于帕累托前沿。在这五条路线里，找不到另一条能在交货、救人、早救、队员安全和未决上都不差，且至少一项更好。不能把每行最好的结果加在一起。</p>
+<label>查看哪一队<select id="team"><option value="full">法师队</option><option value="ref">普通替补队</option></select></label>
+<div id="ability"></div>
+<p class="hint">早救指伏击后八小时内实际解除束缚，仅作时间观察。抵村才计护送分。各行的策略在出发前指定，未从同一场的结局倒选。</p>
+</section>
+<section><div class="heading"><h2>谁能赶在岗哨之前行动</h2><b>下一段 · H2</b></div>
+<p class="hint">单独检验隐匿和先攻。安静接近时按先行者最低的隐匿结果，让三名守卫分别掷察觉。受突袭只让先攻有劣势。表中“先行动”指至少一名能及时介入的队员排在所有守卫前面。</p>
+<fieldset><label>守军准备<select id="alert"><option value="0">原作分神</option><option value="1">充分戒备</option></select></label><label>同点先攻<select id="tie"><option value="1">队员先动</option><option value="0">守卫先动</option></select></label>
+<label>后队能否立即介入<select id="support"><option value="0">只有先行队</option><option value="1">全队可介入</option></select></label></fieldset>
+<div id="watch"></div><p class="hint">这两个接应条件只表示时机边界。没有赋予后队免费移动、额外攻击或确定的视线。上面的整日结果仍沿用前五区已清理的条件。</p></section>
+<footer>同一批开场反复用于对照，不能相加扩充样本。<a href="../work-notes/junction-20261221/teams.csv">各队记录</a>　<a href="../work-notes/junction-20261221/partition.csv">顺序对照</a>　<a href="../work-notes/junction-20261221/sentries.csv">岗哨计算</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id),v=id=>$(id).value;
+const display=n=>(n>0?'+':'')+Number(n.toFixed(2));
+const names={pursue:'短休后追',deliver:'先交货',camp:'路口过夜',unled:'短休后自寻路',regroup:'短休再过夜'};
+const make=(head,rows)=>'<table><thead><tr>'+head.map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function redraw(){
+ const arm=v('policy')+'-'+v('danger'),key=[v('level'),v('grid'),v('part')].join('/')+'/';
+ const get=(name,side)=>Object.fromEntries(data.names.map((k,i)=>[k,data.cases[key+name][side][i]]));
+ const a=get(arm,'full'),b=get(arm,'ref'),n=a.n,pp=t=>display(t*25/n);
+ const value=(name,k)=>get(name,'full')[k]+' / '+get(name,'ref')[k];
+ const t=data.cases[key+arm],[gap,low,high]=t.limits;
+ $('base').textContent='每队 '+n+' 场 · '+(data.primary===v('grid')?'主量距':'量距对照')+'。法师队与替补队都执行表中指定的任务顺序。';
+ $('fixed').innerHTML=make(['先后顺序','交货','送回人质','确认差'],['pursue','deliver','camp'].map(k=>[names[k],value(k,'cargo'),value(k,'escort'),pp(data.cases[key+k].limits[0])]));
+ const risk={unknown:'原作口供可以指出关押地点。路口还不知道人质的伤势，原作没有规定处决时限。',injury:'仅额外告知受伤。激进队会考虑立即动身，另两组仍要求更直接的危险证据。',immediate:'假设事先有可信的紧急消息，状态允许时跳过短休。不新增人质处决时限。'};
+ const test={regular:'常规组要求四人都在半血以上，且有人还能施放治愈真言。',cautious:'保守组还要求每人至少有四分之三生命值，并有医疗包可用。',urgent:'激进组允许一人处于浴血状态。每人至少有 2 点生命，并有治愈真言或医疗包。'};
+ $('note').textContent=risk[v('danger')]+test[v('policy')];
+ for(const [id,r] of [['mage',a],['ref',b]]){
+  $(id).textContent=r.informed+' 场';
+  $(id+'Rest').textContent='其中 '+r.restAtClue+' 场先长休';
+ }
+ $('status').textContent='已确认部分，法师队相对替补队相差 '+pp(gap)+' 个百分点。仅遮去口供里的关押地点，不改变本组决策。';
+ const group=(title,fields)=>make([title,'法师队','替补队'],fields.map(([k,h])=>[h,a[k],b[k]]));
+ $('plans').innerHTML=group('选择（场）',[['tooklost','官道战败'],['tookdirect','直接追踪'],['tookpursue','短休后追'],['tookdeliver','送货后过夜'],['tookregroup','短休再过夜']]);
+ $('out').innerHTML=group('结果（场）',[['cargo','完成交货'],['escort','送回人质'],['cargoUnknown','交货未决'],['open','护送未决'],['rescued8','八小时内救出']]);
+ if(t.orders){
+   const [x,y,d,f,r]=t.orders;
+   $('check').innerHTML='<strong>让两队互换顺序</strong><p>都照法师队的顺序，差额为 '+pp(x)+' 个百分点。都照替补队的顺序，差额为 '+pp(y)+' 个百分点。</p><p>两队都赢下伏击后，有 '+d+' 场选择不同。只有法师队当天追踪 '+f+' 场，只有替补队当天追踪 '+r+' 场。其余差别在过夜地点。</p>';
+ }else $('check').textContent='危险消息是额外条件，未按任何频率并入原作。表中按现场可执行的选择结算，没有替未测量的顺序补分。';
+ $('uncertain').textContent='将未决向两端放宽，差额从 '+pp(low)+' 到 '+pp(high)+' 个百分点。这只能说明还缺多少结局，不能当作置信区间。';
+ $('ability').innerHTML=make(['完整路线','交货','送回','早救','回村人次'],Object.keys(names).map(k=>{const r=get(k,v('team'));return [names[k]+(r.front?' <span class="front">保留</span>':''),r.cargo,r.escort,r.rescued8,r.safe];}));
+ const gate=k=>data.watch[[v('team'),v('level'),k,v('alert'),v('tie'),v('support')].join('/')];
+ $('watch').innerHTML=make(['先行者','守卫全受突袭','先行动','至少两人先动'],[['scout','游荡者'],['pair','受测席同行'],['all','四人一起']].map(([k,s])=>[s,gate(k)[0],gate(k)[2],gate(k)[3]]));
+}
+$('grid').value=data.primary;
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',redraw));redraw();
+</script>
+</html>

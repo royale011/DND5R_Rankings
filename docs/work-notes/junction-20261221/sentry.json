@@ -1,0 +1,47 @@
+{
+  "basis": {
+    "captive_sentries.py": "af7f5253dd4284ea566522fe0001d4ce4024de27ad48aa6837d42758c28761a7",
+    "evidence.json": "c817c032cff2a97729e9cef4719cbf1e5075884118e4e35d41bf551f55c5a575",
+    "junction_post.py": "0a944b43f9d453b404413e4224ca0a9623c248b7a477d9cab13a4d6c4019b28b"
+  },
+  "file": [
+    "sentries.csv",
+    96,
+    "682de100617e74d124413309281ca2173fc50af552b030d60f697fcf2abad633"
+  ],
+  "rankEligible": false,
+  "rule": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/2",
+    "sha256": "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+  },
+  "sources": {
+    "Breastplate": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/24",
+      "sha256": "ea022bbf290f58b7fa2e7318af40fd1edb5cd56b18a7378e6e0479577596c9ee"
+    },
+    "Chain Shirt": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/36",
+      "sha256": "c5a34860d5c0d54e0b5a5656e49645d52aace50b36feafdb4a119182dac0e594"
+    },
+    "Leather Armor": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/106",
+      "sha256": "1a72047d2c9becd5358cb0422edc5f887f6a0bcf0a67248b1fa03ba4c7c67ebd"
+    },
+    "Scale Mail": {
+      "ref": "5etools-src/data/items-base.json#/baseitem/167",
+      "sha256": "25f42cfb71d694456a49f9793cc5b22253df1b84d2dc91d09ecd339d814dd9e8"
+    },
+    "boss": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/197",
+      "sha256": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35"
+    },
+    "goblin": {
+      "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+      "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+    },
+    "sentry": {
+      "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3",
+      "sha256": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca"
+    }
+  }
+}
