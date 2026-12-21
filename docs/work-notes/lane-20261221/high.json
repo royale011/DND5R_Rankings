@@ -1,0 +1,50 @@
+{
+  "basis": {
+    "4A-input.json": "d39ef0949a8b596191ed113ae981916eb35c43856e7f465aeca42c61cab0d90e",
+    "aftermath_crown_probe.mjs": "926bc12e8f014355acb91d13ab952710b5a42efcbde97ec466cf44101f69cff1",
+    "aftermath_probe.mjs": "2e94fb575291395f4b41934ea87ad471b03ab0e2dc9a9873296a2a223c4c02ef",
+    "audit.json": "c98c4ef8fb09d3b24670c2f6437a527c58d8c3d4db348dbc11374ee3ce175804",
+    "daystart_sources.json": "f18d8b65a0b0f2aab1913fb7a8e2600af4f3d87232ad41532444b0365eb2e532",
+    "lane_high.py": "8f95595fcac33f1b91484867b1c5124e4e7940df743fddd414b9c63a28f661fe",
+    "lane_rules.mjs": "edec8cd15f0001130fd5e3f0631e5f3d6eae2745612b93832396bc72cf18263c",
+    "lane_target.mjs": "3979285c35b1b6df5b05abdaa74b82b3ce0bf07b0cdc31eca162b19955ff6a3e"
+  },
+  "files": [
+    [
+      "peers.csv.gz",
+      768,
+      "b1ed76dea7d27021522b122260a435ca91cc89e80a3a9904bd09cbb9192358a3"
+    ],
+    [
+      "higher.csv",
+      8,
+      "7897c7f153e3222724be927badc8f0f1b53d6693d5fcdc78106f2ff5a1b81369"
+    ]
+  ],
+  "geometry": {
+    "4A-Cleric": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "4A-Ref": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "4D-Cleric": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "4D-Ref": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "rankEligible": false,
+  "versions": {
+    "4D": "5ff8f5a0d205ffff3fc226f0e92746a173ebafaa1f9969e639baff4bd31f2a7d",
+    "ice-alternating-0": "c33c6db7e75f070c79085c2065e6bac4853f61ae74ca336194be0a8836927c03",
+    "ice-alternating-1": "91e95af90bf9ef8e1e824082e04a758fdc1570e3a968582f4b1968afed3c44ac",
+    "ice-square-0": "1d6298cb6963f77775a9a9fab5bd30f8635b3dbf1e22c79b7daab2810036625d",
+    "ice-square-1": "8666b71e45ba774bc0347c039bf79af44f26581b17c5232ef65c4ef2bdd7a65f"
+  }
+}

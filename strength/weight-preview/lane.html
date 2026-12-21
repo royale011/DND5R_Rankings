@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给下一位留个位置 · 冒险日实测</title>
+<style>
+:root{color-scheme:light;--ink:#203830;--muted:#4e645f;--line:#c9d7cd;--teal:#146954;--accent:#894425;--tint:#edf3eb}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:28px clamp(15px,4vw,60px) 44px;max-width:1080px;background:#fafaf5;color:var(--ink);font:16px/1.7 system-ui,"Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal);text-underline-offset:.23em}
+nav,footer,.inputs{display:flex;flex-wrap:wrap;gap:10px 24px}
+nav,footer{font-size:.93rem}
+header{margin:36px 0 28px;border-top:3px solid var(--teal);padding-top:18px}
+small,label,caption{font-size:.9rem;font-weight:650}
+small{color:var(--accent);letter-spacing:.06em}
+h1,h2,h3{line-height:1.32;margin:.36em 0 .5em}
+h1{font:700 clamp(1.9rem,5vw,3.2rem)/1.26 serif}
+h2{font-size:1.45rem}h3{font-size:1.12rem}
+p{margin:.5em 0;max-width:54em}p,.hint{color:var(--muted)}
+section{padding:24px 0;border-top:1px solid var(--line)}
+label{display:block;min-width:0}
+select{display:block;border:1px solid #90a99e;border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:1rem;padding:9px;max-width:100%;margin:4px 0}
+select:focus-visible,a:focus-visible{outline:3px solid #cd8242;outline-offset:3px}
+.inputs{gap:8px 18px;align-items:end;margin:12px 0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+article{border:1px solid var(--line);background:#fff;border-radius:9px;padding:16px 18px;min-width:0}
+.big{font-size:1.9em;line-height:1.4;font-weight:750;color:var(--teal)}
+em{font-style:normal;font-size:.96rem;color:var(--muted)}
+progress{width:100%;accent-color:var(--teal);display:block;height:13px;margin:7px 0 9px}
+.delta{background:var(--tint);border-left:4px solid var(--teal);padding:11px 14px;margin:12px 0}
+strong{color:var(--teal)}
+table{width:100%;border-collapse:collapse;margin:.6em 0}
+td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:right}
+td:first-child,th:first-child{text-align:left}
+caption{text-align:left;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:580px){body{font-size:15px}.cards{grid-template-columns:1fr}article{padding:10px 14px}table{font-size:.91rem;table-layout:fixed}td,th{padding:7px 3px;vertical-align:top}td:first-child,th:first-child{width:28%}.inputs label{flex-grow:1}select{width:100%}}
+</style>
+<nav><a href="shaft.html">← 在烟囱里等队友</a><a href="#third">十三级的两次委托</a><a href="#others">其他现场</a></nav>
+<header><small>冒险日　／　局部重放</small>
+<h1>给下一位留个位置</h1>
+<p>先爬上来的人挪开一步，队友能接上吗？守卫会不会抢先堵住出口？同一批开场分别派法师或普通替补出发，两支队伍各自走到任务结束或证据中断。</p>
+<div class="inputs">
+<label>斜格量距<select id="grid"><option value="square">固定 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label>
+<label>1A 和十三级的开场<select id="part"><option value="all">合并两批</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+</div>
+<p class="hint" id="ruler"></p></header>
+<main>
+<section aria-labelledby="firstTitle">
+<h2 id="firstTitle">1A　谁把希尔达活着送回村？</h2>
+<p>从官道出发。两队各有牧师、魔契师和游荡者。只有抵达烟囱上方才有机会让位，途中先倒下的队伍仍计入分母。</p>
+<div class="inputs">
+<label>队伍等级<select id="level"><option value="1">一级</option><option value="2" selected>二级</option></select></label>
+<label>上方的应对<select id="tag">
+<option value="watch">看清敌人再落脚，随后留在原位</option>
+<option value="normal" selected>看清敌人再落脚，有余力就让位</option>
+<option value="careful">让位时不增加近身危险</option>
+<option value="push">让位时可冒一次借机攻击的风险</option>
+<option value="leave">愿用主要动作撤离让位</option>
+<option value="cover">守住井口，其他位置可让</option>
+<option value="sign">按已见行动和同伴信号让位</option>
+<option value="turn">按公开顺序让位</option>
+</select></label></div>
+<div id="first" aria-live="polite"></div>
+<p>净增按两队确认送回的场次相减。未决表示还有活口，后续尚未确定。区间展示把这些开场分别向两端结算时的界限。让位、借机攻击和伤亡不单独换成任务分。</p>
+</section>
+<section id="third">
+<h2>十三级　站位和选敌</h2>
+<p>每批轮换 286 种三人组合。山路救人和税站结盟分开看，巨像以幸存者实际交付为准。生还按四名冒险者逐人统计。</p>
+<div class="inputs">
+<label>委托<select id="day"><option value="station">民团救援与结盟</option><option value="colossus">毁灭的巨像</option></select></label>
+<label>结算方式<select id="arm"><option value="old">原有程序</option><option value="debit">按实际停点结算移动</option><option class="giant" value="assist">巨像先考虑集群战术</option><option value="neutral">再移除坐标和席位偏向</option><option value="space" selected>再比较同等代价的落脚点</option><option class="giant" value="gaze">只加凝视平手对照</option><option class="giant" value="snare">只加陷阱平手对照</option><option class="giant" value="area">同时处理凝视和陷阱平手</option></select></label>
+</div>
+<div id="thirdResult" aria-live="polite"></div>
+<p>“改换落脚点”按场统计，只比较同样能接近目标、耗费相同的最后一步。逼近、负伤和撤离会影响后续行动。民团的确认脱险取交锋结束或撤离时，巨像取实际过门时。</p>
+</section>
+<section id="others">
+<h2>其他现场　走法改变了哪一步？</h2>
+<div id="sites"></div>
+</section>
+</main>
+<footer><a href="../work-notes/2026-12-21-lane.md">依据与限制</a><a href="../work-notes/lane-20261221/paired.csv">1A 成对结果</a><a href="../work-notes/lane-20261221/teams.csv">十三级队伍</a><a href="../work-notes/lane-20261221/directions.csv">均分与净增方向</a></footer>
+<script>
+'use strict';
+const data=@@MODEL@@;
+const el=id=>document.getElementById(id), value=id=>el(id).value, signed=n=>n>0?'+'+n:String(n);
+const card=(name,n,total,detail)=>'<article><h3>'+name+'</h3><div class="big">'+n+' <em>／ '+total+' 场</em></div><progress aria-label="'+name+'确认完成" max="'+total+'" value="'+n+'"></progress>'+detail+'</article>';
+const two=fn=>'<div class="cards">'+[0,1].map(fn).join('')+'</div>';
+const note=s=>'<div class="delta">'+s+'</div>';
+const table=(caption,heads,rows)=>'<table><caption>'+caption+'</caption><thead><tr>'+heads.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr><th scope="row">'+r[0]+'</th>'+r.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const lead=['法师队','普通替补队'];
+function update(){
+ const g=value('grid'),part=value('part'),a=[g,value('level'),part,value('tag')].join('/');
+ el('ruler').textContent=(g===data.primary?'当前为主量距。':'当前为量距对照。')+'切换后仍是同一批开场。1E 沿用连续距离。所有结果只供检查，正式权重不变。';
+ const b=data.pairs[a];
+ el('first').innerHTML=two(i=>{
+  const x=data.first[a+'/'+['full','ref'][i]];
+  return card(lead[i],x.delivered,x.n,'未决 '+x.liveOpen+' 场，死亡 '+x.dead+' 人次<p>实际让位 '+x.involved+' 场，下一名队员在让出的格子落脚 '+x.help+' 场，守卫先占井口 '+x.rival+' 场。</p>队员受到 '+x.strikes+' 次借机攻击');
+ })+note('送回净增 <strong>'+signed(b.deliveredNet)+' 场</strong>。只有法师队确认送回 '+b.gain+' 场，只有替补队确认送回 '+b.loss+' 场。计入未决后的差值范围为 '+signed(b.low)+' 到 '+signed(b.high)+' 场。');
+ const d=value('day');
+ document.querySelectorAll('.giant').forEach(o=>{o.disabled=d==='station';o.hidden=o.disabled});
+ if(el('arm').selectedOptions[0].disabled)el('arm').value='space';
+ const m=[g,d,part,value('arm')].join('/'),n=data.net[m];
+ el('thirdResult').innerHTML=two(i=>{
+  const x=data.teams[m+'/'+['Wizard','Ref'][i]];
+  return card(lead[i]+(d==='station'?'结盟':'交付'),x.task,x.n,(d==='station'?'山路救下 '+x.patrol+' 人次，抵达税站 '+x.arrived+' 场':'打赢 L27 交锋 '+x.mouth+' 场')+'<p>确认脱险 '+x.safe+' 人次，死亡 '+x.dead+' 人次，安危未决 '+x.open+' 人次。</p>改换落脚点 '+x.changedPosition+' 场');
+ })+note('任务净增 <strong>'+signed(n.taskNet)+' 场</strong>。只有法师队完成 '+n.gain+' 场，只有替补队完成 '+n.loss+' 场。确认脱险净增 <strong>'+signed(n.safeNet)+' 人次</strong>。');
+ const paths=[['山堡',data.town['1E/continuous']],['巨人袭镇',data.town['2A/'+g]],['计入落马',data.mounted['2A/'+g]]];
+ let text=table('更换路线前后，冒险者受到的借机攻击',['场景','开场','原走法','新走法','已核变化¹'],paths.map(([k,r])=>[k,r.n,r.againstPartyA,r.againstPartyB,r.clearChange]));
+ text+='<p>¹ 两种走法的任务结果均已确定，且前后不同的场次。后两行共用同一批开场。未决不记作失败。</p>';
+ text+=table('2D　法师队在黑龙巢穴清场，每种方案 128 场',['做法','受到吐息²','击杀黑龙','装回宝石','交付未决'],['fixed','ties','spread'].map((k,i)=>{
+  const v=data.dragon[g+'/full/'+k];return [['原次序','平手另掷','见吐息后散开'][i],v.struck,v.slain,v.vane,v.unknown];
+ }));
+ text+='<p>² 按被吐息覆盖的人次统计。替补队没能进入这条特定路线，这里不能推算完整冒险日的职业净增。</p>';
+ for(const site of ['4A','4D']){
+  const ice=site==='4A',j=ice?2:1;
+  text+=table(ice?'4A　晶体交付':'4D　安全撤离',['队伍','开场','原次序','平手另掷','调整后未决'],['Cleric','Ref'].map((k,i)=>{
+   const v=data.high[g+'/'+site+'/'+k];return [i?'普通替补':'牧师',v.n,v['prior'+j],v['after'+j],v['after'+j+'Open']];
+  }));
+ }
+ el('sites').innerHTML=text+'<p>保留已有目标与威胁次序，检查等价选择。4A 同时核对连锁闪电的可见范围和后续照料。</p>';
+}
+el('grid').value=data.primary;
+document.querySelectorAll('select').forEach(n=>n.addEventListener('change',update));update();
+</script>
+</html>
