@@ -1,0 +1,17 @@
+﻿panel,grid,level,side,n,atRoad,startH6,inH6,reachesZero,countZero,oldMelee,moves,attacks,starts,melee,rogue,replacement,both,won
+initial,square,1,full,96,12,94,57,15,16,48,1175,3072,96,49,49,0,0,71
+initial,square,1,ref,96,37,82,62,21,26,54,1331,3950,89,48,46,4,2,55
+initial,square,2,full,96,3,96,30,6,6,52,996,2809,96,69,69,0,0,94
+initial,square,2,ref,96,19,95,59,25,40,70,1329,4574,96,66,66,5,5,74
+initial,alternating,1,full,96,12,94,57,15,16,48,1148,3105,94,43,43,0,0,76
+initial,alternating,1,ref,96,37,82,62,21,26,54,1419,4131,85,30,27,3,0,51
+initial,alternating,2,full,96,3,96,30,6,6,52,1010,2959,96,58,58,0,0,95
+initial,alternating,2,ref,96,19,95,59,25,40,70,1361,4694,95,56,55,3,2,74
+repeat,square,1,full,256,32,253,135,31,39,117,3089,8093,253,119,119,0,0,189
+repeat,square,1,ref,256,84,235,169,49,61,153,3623,10540,228,103,88,31,16,132
+repeat,square,2,full,256,10,256,64,16,19,127,2667,7485,256,158,158,0,0,251
+repeat,square,2,ref,256,42,253,127,64,95,177,3696,12573,256,180,173,39,32,208
+repeat,alternating,1,full,256,32,253,135,31,39,117,3107,8224,254,124,124,0,0,200
+repeat,alternating,1,ref,256,84,235,169,49,61,153,3669,10925,234,117,107,19,9,150
+repeat,alternating,2,full,256,10,256,64,16,19,127,2609,7662,256,155,155,0,0,251
+repeat,alternating,2,ref,256,42,253,127,64,95,177,3555,12324,255,188,183,14,9,222

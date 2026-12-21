@@ -1,0 +1,48 @@
+{
+  "checked": 120,
+  "files": [
+    [
+      "care.csv",
+      12,
+      "618b1109a0e883d4f52e7d35efb22d1045de6610948cf70a8dfb5bd86224c0e0"
+    ],
+    [
+      "outcomes.csv",
+      384,
+      "9c0f8c7d4a890bc145845ff38625e4b2b3dae66b1220c55783cbba916e7fa5e7"
+    ],
+    [
+      "paired.csv",
+      192,
+      "b883215bfc6ced0793d9bd15edcdc0024615ffcd3ab51eac3af8601d239ec344"
+    ],
+    [
+      "policy.csv",
+      168,
+      "2335998f337d17c2d66a379c7925214c89761380738e65c61cb56f5fbf32664f"
+    ],
+    [
+      "ledger.csv",
+      225,
+      "f0270d481888fe60094b1cee8dc43c458b2429a25388a2f5faa854d2ea71b436"
+    ]
+  ],
+  "geometry": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "links": {
+    "personal-1": "961634a9928604681eab6b715e3cd52d2a867cbb66616db29f8f6ac0f176c7af",
+    "personal-2": "0688d675ab741b0f9467ca6eed1affddb404c2fb955b21be0853ce3e2f9c8bd3",
+    "personal-main": "b524487c1e1e034214ecf8bc18331a4aedcf64092c2b8c8697eee8d562426600",
+    "shared-1": "bbdfa7ede744bfd635cc5c93d594973082e2e892b8b986ded2c9c75d2a854888",
+    "shared-2": "acb7c6f879e4da2c587147f7b0e6befe5fcac959c19c35a70e8897cf8121151a",
+    "shared-main": "258cf373f6395256e9c4f1a084b67d77f0130be2e40f0c0c1ae3a2531a08ab54"
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "sources": {
+    "final.json": "395f7d7e66358e364a5108ee149b825f1a85ff7fb696ba7ad3f8ad6913e1fa14",
+    "well_care.py": "235d7370a067fac3861c46abbb2b60741b83c054453219fb867ee1c65f4d01e5"
+  }
+}

@@ -1,0 +1,13 @@
+﻿kind,panel,arm,side,level,seed,grid,patient,who,helper,elapsed,potions,medicine,borrowed,result,dead,delivered,witness
+personal,initial,open,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,6,0,1,0,delivered,1,1,501fcde6b5ad477070edeb7cad89037690f36f3776c97da45fac0a257e67774b
+shared,initial,open,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,12,1,0,1,delivered,1,1,32ae31c1c0e2bff094d3dd680554d6756eb2a6e9501968c1fe60a7a5cf4b0cd3
+personal,initial,exit,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,6,0,1,0,delivered,1,1,304a70291eaf3458da9daf2faf854b01da63962b1aba4d3ab78768720b7f5921
+shared,initial,exit,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,12,1,0,1,delivered,1,1,071d9fe450798f6d0989629c6b70e514341e985814472e81f34dffd7b2661c09
+personal,initial,sides,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,6,0,1,0,delivered,1,1,10a198b4e2cb9bf3e6be1008f65f133508e91b4e561bcda71895201e571e393c
+shared,initial,sides,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,12,1,0,1,delivered,1,1,09e95a01b3eb046a1ffdbe5b9b6d0dccbd82440b287417c12ab2333681efc9e6
+personal,initial,reserve,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,6,0,1,0,delivered,1,1,87dfda36b3250ac242a29fd0faf9280900f04964b0888eb4fb61b7789c4ba3ac
+shared,initial,reserve,full,1,113074003,square,wizard,cleric/rogue/warlock/wizard,warlock,12,1,0,1,delivered,1,1,73813728c04d7063e0f6091860d2e21cc18c9e9ecff430e26c615ec395cffcaa
+personal,initial,noAid,full,1,113074003,square,warlock/wizard,cleric/rogue/warlock|cleric/rogue/warlock/wizard,cleric/cleric,12,0,2,0,delivered,1,1,5bf99c059bba446e50ad98fdf66cb7500f6f4b04bc929f6e61e1e9a095c43549
+shared,initial,noAid,full,1,113074003,square,warlock/wizard,cleric/rogue/warlock|cleric/rogue/warlock/wizard,cleric/cleric,18,1,1,1,delivered,1,1,f803881460f4076868cdd0ecfcf4d5092a01012c0976b3cf427abf6712a11aa6
+personal,repeat,noAid,full,2,116221015,alternating,warlock,cleric/rogue/warlock/wizard,cleric,12,1,0,0,delivered,1,1,2fcfb8a4242ef135bf3f9500d1d9364b24d7cf2c803913316df57ac0a4965bbc
+shared,repeat,noAid,full,2,116221015,alternating,warlock,cleric/rogue/warlock/wizard,cleric,12,1,0,0,delivered,1,1,2fcfb8a4242ef135bf3f9500d1d9364b24d7cf2c803913316df57ac0a4965bbc

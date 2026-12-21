@@ -1,0 +1,68 @@
+{
+  "basis": {
+    "crag_trial.mjs": "e1cc257aebe8485962ab419405de4988a5bd8be8f9a224adf92ce13059fb8510",
+    "outpost_gate.mjs": "935d30558db0c51472b6e98b69fcb95af301e30e762112cffcfb050d4fc28452",
+    "well_address.py": "5089b2165c482476e0c38f9dedbf918be873f24b4fa25fa83e5fc084a7f3e484",
+    "well_audit.py": "919babf62468dc1d04a0e6d56230bc2a3249416fe7e27994db9807cf4e906d53",
+    "well_dice.mjs": "d82efa5659f779cbdd9d55c3a8e72acce4fa067afbd976f97f32d1855d835fe0",
+    "well_streams.py": "1c43eaff2275b5956ecda7fe54ddd84f44cd670e54d5d0a3f8e77f41567731a6"
+  },
+  "files": [
+    [
+      "repeat-rolls.csv.gz",
+      3072,
+      "5ba59a41721eb0007d93550edcd9a7d2398a724f9989312fd1a25058e4290836"
+    ],
+    [
+      "repeat-stream.csv",
+      36,
+      "ff130871b506f1558f1587246e241bc6de6531a3a6d87fd0f5f4281bb06e0d5c"
+    ],
+    [
+      "repeat-difference.csv",
+      24,
+      "442c4418c1cd0abc158b4c1ec945012cc7cf311724b9a31c54902d7ee67af63c"
+    ]
+  ],
+  "geometry": {
+    "full-event": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-fixedInit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-observe": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-event": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-fixedInit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-observe": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "hashes": {
+    "full-event": "5cf2540fc191bc71bddd2aed3c8157dd32550e1873819ea117dc75be0c88b4cd",
+    "full-fixedInit": "55931a70b084eae64b4f46a2c5aa3c2f1420968fd992e83e7a6347ae15c77780",
+    "full-observe": "3cbe5ef5aeb7941f4be313849545a4b2ddef3e9bec18a23631fe83f4aaa34365",
+    "ref-event": "29d425d8ee06fd4d285b5f5925d964592a26465ebbe2c953492c11d8e8002fda",
+    "ref-fixedInit": "6ec686eb5f03eb70f7c0296682d309b8fe1a0e7ab0008395112fdae4c4dcea11",
+    "ref-observe": "aeece9a6ad842c6dbe9414af9fa7b34518e1248d932888798878ef3c4f52cadb"
+  },
+  "links": {
+    "1": "e9c2c8206c731e6453a162031e69af16095a3df9482bfdba3ef3a47fc052c195",
+    "2": "ca007700d57aa40db6d11f88f4130f3eb11f4497acba6391da6215281ad8f990",
+    "main": "9cc3967517ad70ec228242e87cff7625a5f101072320f379c9497c3e9b15a126"
+  },
+  "rankEligible": false,
+  "repeat": true
+}

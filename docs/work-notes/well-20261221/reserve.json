@@ -1,0 +1,25 @@
+{
+  "basis": {
+    "home.json": "ad3f07bd454f25aeedac572e04e4d82d06ec80607c76114b7d00c66f6a3354ed",
+    "well_reserve.py": "efaab57f92320fb31377605d67f7d678abc6c8ab520901630e09effae0b3f350"
+  },
+  "files": [
+    [
+      "slots.csv",
+      48,
+      "f754ca3ffa8d17af06c68bcd3b820ad6a02bd4c8baf39af2a335d71804593ce7"
+    ],
+    [
+      "cost.csv.gz",
+      2816,
+      "0e410c89f692fac89735b9f0b874e239688fa51c250d9fdcea522bd8915cc9bd"
+    ]
+  ],
+  "grid": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "hash": "764554d054bb2974d41c54db3a35de2cb2fb7e9963aa058e989d9519877df3d6",
+  "program": "2cf66e4cb4fd21fd175b9e112965089bc354c18a277f4e43d9bdd396a389ee8d",
+  "rankEligible": false
+}
