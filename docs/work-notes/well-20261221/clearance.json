@@ -3,13 +3,13 @@
     "care.json": "0126c598b483ae4fb8b99e7d7868c7b672f32b5c97ff37fb06ea9e54d1cd5522",
     "well_floor.js.inc": "2dc7c6464238664c84527a93dee98b083086cefb62aba24ad8eaf2be07b0ff57",
     "well_floor.mjs": "644075b3fa7c816bc60cae6e2cd6582a0fc603eb60c0f1aba009c993477b3b43",
-    "well_geometry.py": "72515cbcb3a625b59343bce5700872863f01a99be069076970f9da4061d01a74",
-    "well_grid.py": "8cb857961bfed75d9323d80511818234ca68aa13d14b8308c370c54c5287eaeb",
+    "well_geometry.py": "6149c3cec290b8d006c62a1e8f2fdf6ff36caa792a0b9f8cca2e9a4ddf2e0c29",
+    "well_grid.py": "b9fd7e406208c2b6d4596557ebd9a0f858ac1e4bdcc9bc7eb8581ac2c5271558",
     "well_road.mjs": "3095eda64c77d3cc53cf76aaf894447f87addbaa31346a2effa7c25336cceec8",
     "well_road.py": "c1a3d5f835a3f10c919f9a85175689f030bb1bd7668b755c2069a1193ca69ff8",
     "well_survey.js.inc": "ddfa116c0aab1db680ff589486f35be9e440dda26325ab8fa2f18f872a0c73a6"
   },
-  "executed": 5056,
+  "executed": 5028,
   "files": [
     [
       "retired.csv.gz",
@@ -19,37 +19,37 @@
     [
       "front.csv.gz",
       2816,
-      "d67850f4579d6c82e1ca862c886e8a9517cc6b6547b89c3abc48f6bce2b86ffb"
+      "1753e3fe6495a126fa2f1cae3b714a7e98f6ac34338d1609a89f45d4e6594a16"
     ],
     [
       "space.csv",
       16,
-      "62e7f000af62dd08da7f10eca88bae8e84074d2d56bd0756642f9dac02350878"
+      "b743e92fa0f640e4bb7c9ee042dab67c7384f90a08a6a8b7b2414d76165d88d9"
     ],
     [
       "active.csv.gz",
       22528,
-      "04bb132dbbfac4d30947e8d72120247f9ed12d05ca71c6c04360d9bab3af8e00"
+      "115c492abf9076228ba75d57144345595d44684b63a536e0aac99b02cb11bd2e"
     ],
     [
       "falls.csv",
-      419,
-      "f7ebfda7b792e56575d92fe2d1689336f129643aedad766e23ce950345b87c8b"
+      418,
+      "97bfbc6507051215fe2662476578de79e73335b456efd06d787513e21b1782b2"
     ],
     [
       "delivery.csv",
       192,
-      "9769b0b1f2fcf89cd152d8c94984c93c7aba347b0650d6439ce073b32eddbeb7"
+      "731580dfe45758b13144d4f95dc5bcb9261eae6beb0b73f676d3497f36523c85"
     ],
     [
       "comparison.csv",
       168,
-      "0f18002eff81de2165a18b1c5de1782cfe3bb8fe5901b990aa1381d106e4d5e3"
+      "8cde9ec138ef53b8c8928c571275e6f1ed430299a98e56091de532d3d72ba6b4"
     ],
     [
       "summary.csv",
       384,
-      "b298d90aed7c4264771ce73c22d6427bcf58520f17303b025efcd42ed0323e52"
+      "ed5bd6c044695e9c20502627f45839fa7232e447f0f3cdefd8ca4457db31f2de"
     ],
     [
       "directions-current.csv",
@@ -94,75 +94,75 @@
   "primary": "square",
   "prior": "quarantined",
   "programs": {
-    "1": "878c4bd42f661a0e07253dcb9e8f9f3468f24a0a4ebeba7b96d30316505e2101",
-    "2": "8bbc69b0ed500641d358e7b4b45c9584d563ad32d7be0f30d25aa8dd581ec617",
-    "main": "ad4ba17af9d1b7bb801ba659ce6bc9ab526281d1a0d2118a8af44d777082e5f2"
+    "1": "a9015195d2f2e70bcd0558f7dfc6790fd14eca5bf329744741cdf55894734e49",
+    "2": "001d7f40a5f39a042803b9b47c98f0df548bb4992690918cf88e2c80e8f1271e",
+    "main": "07b32ea1e87caab4b32679ca6babf9047d9e30c4a27b6d0f059c309ee48f2ac2"
   },
   "rankEligible": false,
   "raw": {
     "full-bump": [
-      160,
-      "abdbadb61be3af56cb4014072922c3d832d5f15b5ac69ca076c61b30bccf67d5"
+      158,
+      "9457be9278822da6ef0f4f79801022af6c857db5ae1aac0949069870ab3468fe"
     ],
     "full-cover": [
-      160,
-      "f56983ec5aaea5f1f80f65035ddf3a708cf21ee3c15551eb41c574cc896a16e4"
+      158,
+      "314311879de2ec8a3a9fabcb4ba9fe19d3f382e451576bd8ec2a4ec8ad03beed"
     ],
     "full-exit": [
       1408,
-      "b67b34d59869732d82411c7b42aea647c307d43fd87bb1e8672aad99833a6787"
+      "48f252f8d65f00d4d41436183747cb18eabd10e5de327a34d7eb12ba5434f102"
     ],
     "full-hands": [
-      160,
-      "5e2cd55f03a363f1ff43b70601eed8128f51df410a05ad1f572d6adaa0c10b61"
+      158,
+      "b23211cfcba7a827692aae27fee120540e87bc66348af0334652190307e21aff"
     ],
     "full-noAid": [
-      160,
-      "8882690153db1895eb7b70703e482084d232e7bd4fd467f2d50464542c703393"
+      158,
+      "87c1ff14bb816e595770b1ead4985453a9d07473b8f8efbc217d7db0da08124b"
     ],
     "full-open": [
-      160,
-      "a7f96a1706455f44e91778d29d859885c4119dd80b0e76affd1f237299850ab6"
+      158,
+      "f579a01c0888c53a8c0de79f445f18df1ce5e1331d710338cc6572fa71022092"
     ],
     "full-reserve": [
-      160,
-      "062dd001dbfc74fc5a74b73bc01aa6bbf6f504080524d01272b4199ef7085c1f"
+      158,
+      "fac19d25d62f0f236b15a0ef0b343e4d97cd9c46982f7ecda57fdabf78223c4d"
     ],
     "full-sides": [
-      160,
-      "50d93768c699671e1deb75414886d47846725c0747c766d8a23125a0fcb57c57"
+      158,
+      "6f69041f8fdc568c277b15b12dc2c71ae7c5d892cb060e9278a73f4d7f7a276d"
     ],
     "ref-bump": [
-      160,
-      "085766c0b55f9ff30940dc2f9e0ecb3bc961f82808ea89c6659ab6930987e353"
+      158,
+      "2d576688f566bf39bd8566fa988f02ac9a7c731a1c3bf3f53dc48076cdf01000"
     ],
     "ref-cover": [
-      160,
-      "0cadf663ab1e7be782a767b37767387197bb2c2be8fa95727cd7e1189d46d240"
+      158,
+      "023139f543ccb150a21b3957f9c1c47222f58b572165bdd60e5cd43e1c2eee14"
     ],
     "ref-exit": [
       1408,
-      "38a97136ede860a1ed45ddbef9db5e839e5da9bc0800bd45c973f6a8b335e4c1"
+      "27f19818513f810f609371a8a0c9b498be854b2b811c6c8f75358249b843ab6a"
     ],
     "ref-hands": [
-      160,
-      "c985e2fa033f2531d58294014cfe16caaceea0dd42d320d10b36b64a87725e31"
+      158,
+      "ceadcfd3c6af78508c1cbcc4a2bf1d6d2b460aa4518a3a33d73336c821a9cf30"
     ],
     "ref-noAid": [
-      160,
-      "9b80adebe2ecee6c5f9b6bbdff1b69cb7aa880e099a5a0018523ee5a875a9a07"
+      158,
+      "241249e077ff48f06709d40165c328a8741c628b180db10ab33ee4e82437c8fb"
     ],
     "ref-open": [
-      160,
-      "945123c1bd340b6dfd5840ee5813e163493a6c53490a3371112b09022bdf185e"
+      158,
+      "8d8c554894983aabbdb2d958e83568c4a98f2cba1ae9609a6f7f9764f7419b6f"
     ],
     "ref-reserve": [
-      160,
-      "4f86e4733d26c89bf5b0b8fe000336df43b311528c9e6d88c3f5f31aa586c5ee"
+      158,
+      "bc381eee8beb2679b5a33ea0678277f07cfb3db786119db68f695253ffb8286e"
     ],
     "ref-sides": [
-      160,
-      "98ce2a5e865365fa0ab0186f505e68b385c4ce925abc5843b72fae01666a4915"
+      158,
+      "80ba3b41e5f547dc0dc1a54622c609c02554c529e8fb6ee4b20f42e4e8bfcafd"
     ]
   },
   "reason": "shared road and H6 endpoint occupancy",

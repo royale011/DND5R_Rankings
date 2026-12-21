@@ -53,7 +53,7 @@ td,th{font-variant-numeric:tabular-nums} #slotPanel th:first-child,#steps th:fir
 p b{color:var(--ink)}
 @media(max-width:580px){.headline svg{display:none}.big{font-size:1.7em}h2{font-size:1.2rem}.cards{grid-template-columns:1fr 1fr;gap:8px}article{padding:11px}article h3{font-size:1rem}.big em{font-size:.8rem}.key{font-size:.87rem}}
 </style>
-<nav><a href="lane.html">← 井口让位</a><a href="#harm">坠落和救援</a><a href="#slots">法术位</a><a href="#roll">站位核查</a></nav>
+<nav><a href="captive.html">官道生擒</a><a href="lane.html">← 井口让位</a><a href="#harm">坠落和救援</a><a href="#slots">法术位</a><a href="#roll">站位核查</a></nav>
 <header class="headline"><div><small>冒险日 1A　／　地精巢穴</small>
 <h1>井口下方五尺</h1>
 <p>守卫踩住井口，攀爬者再往上一步就能出井。他能腾出手来反击吗？如果他失去意识，下面的队友来得及接应吗？</p>
@@ -126,7 +126,7 @@ function update(){
  const u=space('full'),v=space('ref');
  id('audit').innerHTML=table('每队 '+u[0]+' 场，独立核对前段',['检查项','法师队','替补队'],[
  ['旧官道重叠',u[1],v[1]],['旧 H6 移动后重叠',u[3],v[3]],['旧零距离攻击',u[4],v[4]],
- ['新零距离攻击',0,0],['复核移动次数',u[5],v[5]],['复核攻击次数',u[6],v[6]]]);
+ ['官道可留活口',u[7],v[7]],['新零距离攻击',0,0],['复核移动次数',u[5],v[5]],['复核攻击次数',u[6],v[6]]]);
 }
 id('grid').value=data.primary;
 document.querySelectorAll('select').forEach(e=>e.addEventListener('change',update));update();

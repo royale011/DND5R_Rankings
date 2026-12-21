@@ -1,0 +1,78 @@
+{
+  "captive-Guidance": {
+    "ref": "5etools-src/data/spells/spells-xphb.json#/spell/171",
+    "sha256": "0bc91bb41b340340221573d6cb4e76971acfc766d760e1656d161626b4d90d03"
+  },
+  "captive-KO": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/142",
+    "sha256": "62487fc2fbad9796693fe3dbd30c1c1ab4fc4583239c8d58f8568fbd3582040a"
+  },
+  "captive-assist": {
+    "ref": "5etools-src/data/actions.json#/action/21",
+    "sha256": "de4ece3fff7adf4f0b08a4ee6f16168d3c563c1344c17e76ca622567e82e5c88"
+  },
+  "captive-blade": {
+    "ref": "5etools-src/data/items-base.json#/baseitem/169",
+    "sha256": "7a84657fab351d2232037152bc6646522433c58cfc31dc074b862acd931dbd11"
+  },
+  "captive-cord": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/19",
+    "sha256": "9ee0d040d192e24cf261212d94c4cfd1f7d39fcd47816f6b2ffecb2dcd3e4b22"
+  },
+  "captive-flight": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4/entries/7",
+    "sha256": "d32e03a1cac0274d08a5f3373f5e68f5e53409ff0970998ad96a455b57b53a27"
+  },
+  "captive-general": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/7/entries/3",
+    "sha256": "7574c2ff82a1950f4463dbe2382e92df6a008f02b612b4c6baad681d0a2d8bd9"
+  },
+  "captive-goblin": {
+    "ref": "5etools-src/data/bestiary/bestiary-mm.json#/monster/196",
+    "sha256": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003"
+  },
+  "captive-horses": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4/entries/4",
+    "sha256": "7aa76f2dde6a64f89e80aca99a7cc3c91ec7cf9badaa5a5aa92886bb12ff034b"
+  },
+  "captive-hostile": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/129",
+    "sha256": "2d63f956eb55426b49b616889e19fffddb6f59fcc481749f2120436f5e073212"
+  },
+  "captive-improvised": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/134",
+    "sha256": "77a0fe3660204e38315e4a829dbd1ce1a2cea5b3e5b0e22b842dc5afd25af40d"
+  },
+  "captive-propose": {
+    "ref": "5etools-src/data/actions.json#/action/27",
+    "sha256": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"
+  },
+  "captive-report": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/5",
+    "sha256": "8aafe2b4b9bfda5b75185ae16045f31f949532ee8971e83e324fdd8a2cfd10e1"
+  },
+  "captive-rest": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/195",
+    "sha256": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"
+  },
+  "captive-road": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4/entries/8/entries/1",
+    "sha256": "32bde94592244c61aac11bf30a114a99fdad086a0e33f93911e11e46d8f5370b"
+  },
+  "captive-search": {
+    "ref": "5etools-src/data/actions.json#/action/37",
+    "sha256": "20494c6aa6049a5d679e37adb1e6be4ac49e21d056aa86db9c783208718a441f"
+  },
+  "captive-strike": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/17/entries/9/entries/3/entries/1",
+    "sha256": "6d5eb9fc8692d240074c6301ec430a82028bf4d40c4dd203f0bc1bc9acf55425"
+  },
+  "captive-trail": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/6",
+    "sha256": "7413cf9120d9392d4eb9bed03ccf0c25297c500c89e664e9aab809a9da3d8f88"
+  },
+  "captive-unarmed": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/225",
+    "sha256": "ac5cc098dd8bea2f5acd3edc550e29843fe7586ceeac0ffe19d7dd3a88ddf01a"
+  }
+}

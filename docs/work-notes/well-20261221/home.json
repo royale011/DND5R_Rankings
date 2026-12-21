@@ -1,33 +1,33 @@
 {
   "basis": {
-    "clearance.json": "6cabaf1d9418b1c0ae6c524edabfe43383e06f006a97f99ca47da3f846b2988c",
+    "clearance.json": "adf86ea76e0dce11cb79ac19962919126d1d3c10fe8cd5e26d93faeccb7d8da5",
     "well_home.py": "039b11fdfc5833f1238e52ebeffd887c66d25cfd17c470d0a55dede763fdb654"
   },
   "files": [
     [
       "home.csv.gz",
-      2530,
-      "fa1ed03145bf5e5bc92043b9eff29e71d83d542e5c8c2c6b9ed1459d6e052390"
+      2537,
+      "7baeb6218c9925b56da387faa0e6dedf2744aa0f6e0461a80ada395b1ee55421"
     ],
     [
       "routes.csv.gz",
       22528,
-      "377d8e5457ed1a60e0a088f82d0cbe294851d0ee920312bf5738d1ad42974498"
+      "511e67b51d4d02e83f66de2624b0fc4e5e5489c6b08c81effe4e6b4b539374d9"
     ],
     [
       "current.csv",
       384,
-      "50e16e6b84a093652efb4ed79379556736d42fb13111b7dd67070cd964406242"
+      "afcee15725d74375c5fc81bf30f2197511e61c5d7c0cf858b0c6a2ae7f3843c3"
     ],
     [
       "paired-current.csv",
       192,
-      "1a0bcc4917fe9c41dcd051ffd515e98201286f4b5e4c729a8d28c10ba98249c9"
+      "5e00f2d6019eecf0bc8cee0e138001c622f830527cdb90e937a69f7a2f15f890"
     ],
     [
       "effects-current.csv",
       168,
-      "0046a4848c5763b7fef6e4bf025987468f5dd9a933232b3ec009a56843093c3d"
+      "d9933178bd453a3b5960b6f44ed91479a0be8a7ab9e6ad2dc2bcccf82442a3aa"
     ],
     [
       "history-current.csv",
@@ -70,15 +70,15 @@
     }
   },
   "hashes": {
-    "full": "be076020dd394c27f91356d01062385a3fcb042ca5fbbc004c63dae09ffd4cb8",
-    "ref": "a51863dc5fdfc8bdeaa67a27b841d809ed85c479e25d51e1d15fddbbd5667504"
+    "full": "f8473ec3e0efe80af33d7360dff709da21c6a113e5c6969bb0c50319fb65d705",
+    "ref": "9ebf1195f7e793b6bfffa4155cfb3fcf79568bbcf3a8d9cf37d40c967d7fce1c"
   },
   "primary": "square",
   "programs": {
-    "1": "0dda181662d220f79a445bfdae8d1616474270bec358a74e32015b6a7d62fe0f",
-    "2": "35a27188018be1fbf608a6da47a53b3b945348379621a39acad43966f01e6fd9",
-    "main": "4c86b15577d3df5e78b0ea172d4805c6f59fe0e92e08fb8c3a23d6abbfecc466"
+    "1": "368bd78112d89ed8d147e03f15b6c9c787b320cb05dbd4bd365f67f4c79ea7f0",
+    "2": "c4f79c9cc78506cb9dbe8d0a556562ff4831095e9e37b70ce4e5cd35b64f0fae",
+    "main": "fb954c00d0e57f8fbc0a3eea7bbe9c39867ba139fd28ea4b4de859d90f4a73f0"
   },
   "rankEligible": false,
-  "trials": 815
+  "trials": 808
 }

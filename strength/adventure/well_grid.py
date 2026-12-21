@@ -99,6 +99,32 @@ def build(work, parent):
             )
         ],
     )
+    # Freeze the H6/H8 recovery intervention to a comparable event in that
+    # room. The same team may have spent longer interviewing a witness.
+    install(
+        files,
+        source.CHAPTER,
+        [
+            ("  let treating=null;", "  let treating=null;\n  const careCount=new Map();"),
+            (
+                "const die=kit?null:advantage('medicine',20,i,target,ctx.startedAt);",
+                """const scene=treating?'shaft-foot':at(i);
+      const key=[scene,i,target].join('/');
+      const order=kit?null:1+(careCount.get(key)??0);
+      const die=kit?null:advantage('medicine',20,scene,i,target,order);""",
+            ),
+            (
+                "return apply([],{kit,die,target,ok:kit||die+equipped(i).mod.Medicine>=10});",
+                "return apply([],{kit,die,target,...(!kit&&{scene,order}),ok:kit||die+equipped(i).mod.Medicine>=10});",
+            ),
+            (
+                "      if(p.kit)stock.kit--;\n      if(p.ok){",
+                """      if(p.kit)stock.kit--;
+      else careCount.set([p.scene,ctx.actorId,p.target].join('/'),p.order);
+      if(p.ok){""",
+            ),
+        ],
+    )
     return seal(work, files)
 
 

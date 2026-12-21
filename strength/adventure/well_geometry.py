@@ -113,7 +113,32 @@ def trace(mode, seed, r):
     )
 
 
+def care_dice(x):
+    """Audit completed checks only. Clock time can change costs but is not a random address."""
+    counts = Counter()
+    stable = {}
+    for e in x["log"]:
+        if e["type"] != "aid":
+            continue
+        if e["kit"]:
+            require(e["die"] is None and "order" not in e and e["ok"], "kit used a random check")
+            continue
+        key = e["scene"], e["id"], e["target"]
+        counts[key] += 1
+        address = (*key, counts[key])
+        require(
+            key[0] in ("h6", "h8", "shaft-foot", "h7")
+            and key[1] != key[2]
+            and e["order"] == counts[key]
+            and e["die"] == roll(x["q"]["seed"], 20, "crag-deal", "medicine", *address),
+            "bad medicine sequence",
+        )
+        stable[address] = e["die"]
+    return stable
+
+
 def geometry(mode, key, x):
+    care_dice(x)
     audit.surface(mode, key, x)
     for r in x["front"]:
         trace(mode, x["q"]["seed"], r)
@@ -188,6 +213,22 @@ def diagnostics(first, second, work):
                 )
     require(not seen, "missing ruler")
     return detail
+
+
+def won_road(x):
+    """Only these archived two-cart runs have this exact independent receipt.
+
+    The sealed harness calls the *H6* defeat flag "lost". At this junction
+    the two staffed carts can pass only once all hostiles are gone. Both
+    always proceed on a win. Check coverage against the independent H6 entry
+    stamp for this historical cohort only. Future runs record road.lost.
+    """
+    receipt = x["goals"][0]
+    require(receipt is None or receipt == 1, "partial convoy outside this cohort")
+    crossed = receipt == 1
+    reached = any(e["kind"] == "start" and e["room"] == "h6" for e in x["front"])
+    require(crossed == reached, "unbound road outcome, read the native road receipt")
+    return crossed
 
 
 def summarize(archive, trace_rows):
@@ -277,7 +318,7 @@ def build(first, second, work, parents, runhome, out):
                         if v[0] == "road" and v[2] in ("Ref Dagger", "Rapier") and v[5] and v[6] == 0
                     }
                     starts = [u for u in x["front"] if u["kind"] == "start"]
-                    won = not x["lost"]
+                    won = won_road(x)
                     require(starts and starts[0]["room"] == "road", "missing start")
                     front.append(
                         {
