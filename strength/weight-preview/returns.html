@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法师的贡献从哪一步开始？ · 冒险日 1A</title>
+<style>
+:root{--ink:#183734;--muted:#48625e;--pine:#116652;--rust:#93441c;--line:#c6d7ce;--sand:#fbfaf3;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(94%,972px);padding:18px 0 48px}nav,footer{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:1px solid var(--line);padding:0 0 12px}
+nav b{margin-right:auto}a{color:var(--pine);text-underline-offset:4px}
+header{padding:14px 0 8px}h1,h2{font-family:serif;line-height:1.4;margin:.22em 0;text-wrap:balance}
+h1{font-size:clamp(1.72rem,5vw,2.46rem)}h2{font-size:1.32rem}p{margin:.48em 0}
+small,nav,footer,.note{color:var(--muted);font-size:.91rem}
+fieldset{display:grid;grid-template-columns:repeat(3,1fr);border:0;gap:14px;padding:0;margin:10px 0 18px;min-width:0}
+label{color:var(--pine);font-size:.94rem;font-weight:620;min-width:0}
+select{display:block;color:var(--ink);background:white;width:100%;font:inherit;font-weight:500;border:1px solid #8ca59b;border-radius:6px;padding:9px;margin-top:4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}section{background:white;padding:17px 22px;border:1px solid var(--line);border-radius:9px;margin:0 0 16px}
+.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hero div{border-top:3px solid var(--pine);background:#eaf3ee;padding:11px 14px}
+.hero b{font:600 2.1rem/1.28 system-ui;display:block}
+.neg{color:var(--rust)}.pos{color:var(--pine)}
+th,td{text-align:right;border-bottom:1px solid #dae3dc;padding:9px 7px}th:first-child,td:first-child{text-align:left}th{font-weight:560;font-size:.91rem}
+table{width:100%;border-collapse:collapse}caption{text-align:left;color:var(--muted);font-size:.9rem}
+.track{position:relative;height:12px;background:linear-gradient(to right,#f5ede7 50%,#eaf3ee 50%)}
+.track::after{content:"";position:absolute;left:50%;height:16px;top:-2px;border-left:1px solid var(--ink)}
+.bar{position:absolute;inset-block:0;background:var(--pine)}.bar.neg{background:var(--rust)}
+.chart{width:34%}ul{margin:.4em 0;padding-left:1.2em}.call{border-left:4px solid var(--pine);padding-left:14px}
+summary{cursor:pointer;color:var(--pine);font-weight:bold;margin:.8em 0 .4em}footer{border:0}
+@media(max-width:650px){fieldset{grid-template-columns:1fr 1fr;gap:9px}label:last-child{grid-column:1/-1}.hero{gap:5px}.hero div{padding:8px;font-size:.86rem}.hero b{font-size:1.45rem}section{padding:12px}.chart{width:20%}th,td{font-size:.85rem;padding:7px 3px}}
+@media(max-width:400px){.hero{grid-template-columns:1fr}.hero div{display:flex;justify-content:space-between;align-items:center}.hero b{font-size:1.23rem}fieldset{grid-template-columns:1fr}.chart{display:none}section{padding:10px}body{font-size:15px}th,td{font-size:.81rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　凡达林的货车</b><a href="branches.html">分段取样</a><a href="duty.html">岗哨撤退</a></nav>
+<header>
+<h1>法师的贡献从哪一步开始？</h1>
+<p>把法师换成普通替补，保留牧师、魔契师和游荡者。两队遇到同一场伏击，各自决定谁赶车、何时进洞。巴森签收原车补给占 75 分，希尔达活着回村占 25 分。</p>
+</header>
+<fieldset aria-label="比较条件">
+<label>开局样本<select id="source"><option value="fresh">新增 512 对</option><option value="old">原有 512 对</option></select></label>
+<label>队伍等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label>斜向量距<select id="grid"><option value="square">每格五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+</fieldset>
+<section aria-live="polite">
+<h2>已经送到的任务分</h2>
+<div class="hero"><div>法师队均分<b id="own"></b></div><div>替补队均分<b id="ref"></b></div><div>法师队净增<b id="gap"></b></div></div>
+<p id="parts"></p>
+<p class="note" id="uncertainty"></p>
+</section>
+<section>
+<h2>把 512 对开局按伏击结果分开看</h2>
+<p>每行都除以全部 512 对，相加就是上面的净增。两队都赢的那一行仍会受伏击时受的伤、耗掉的法术位和获得的情报影响。</p>
+<table><thead><tr><th>哪队打赢</th><th>开局对数</th><th class="chart">净增方向</th><th>贡献分</th></tr></thead><tbody id="roads"></tbody></table>
+<p id="roadNote" class="note"></p>
+</section>
+<section id="spells">
+<h2>伏击时把魔法飞弹留到后面，会怎样？</h2>
+<p>只改法师在第一战的进攻选择。护盾术仍可使用，离开官道后仍能施放魔法飞弹。替补队沿用同一批结果。</p>
+<p class="call" id="slot"></p>
+<table><thead><tr><th>法师队</th><th>签收</th><th>送回希尔达</th><th>净增</th></tr></thead><tbody id="bySpell"></tbody></table>
+<p id="adaptive"></p><p id="held"></p>
+</section>
+<section>
+<h2>任务与生还分开核对</h2>
+<table><thead><tr><th>确认结果</th><th>法师队</th><th>替补队</th><th>差额</th></tr></thead><tbody id="counts"></tbody></table>
+<p class="note">两队各有 2,048 人次。只有实际回村才记脱险，安危未决单列。人数或次数出现小数，来自实际触发的四种调查人数等权折算。生还没有另加任务分。</p>
+<details><summary>补上后续行动和改变裁定，差别有多大？</summary>
+<table><thead><tr><th>按同一批开局试算</th><th>法师队</th><th>替补队</th><th>净增</th></tr></thead><tbody id="compare"></tbody></table>
+<p class="note">前两项变化依次补上西路救援和后续行程。最后两项各自在当前方案上单独改动，不混合发生率。井底撤回要真的走出洞穴。战败重谈也要实际取得凭证、救人并回村。</p></details>
+</section>
+<section>
+<h2>还有多少分没有定论？</h2>
+<p id="bounds"></p>
+<table><thead><tr><th>最后走到哪里</th><th>法师队余量</th><th>替补队余量</th></tr></thead><tbody id="pending"></tbody></table>
+<p class="note">每一列用最宽的假设，把还没签收或没送回的目标全算成可补回，用来查漏。包含已经全员死亡等极端情况。没有据此预言能拿到这些分，也没有把分差范围换成正式名次。</p>
+</section>
+<footer>本地研究对照 · 正式评分未变<a href="custody.html">倒地与看守</a><a href="fork.html">队伍分工</a></footer>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const fmt=x=>x.toFixed(2), sign=x=>(x>0?'+':'')+fmt(x), tone=x=>x<0?'neg':x>0?'pos':'';
+function set(id,text){$(id).textContent=text}
+function row(id,values){
+ const line=$(id).insertRow();
+ for(const [i,v]of values.entries()){
+  const cell=i?line.insertCell():document.createElement('th');
+  if(!i){cell.scope='row';line.append(cell)}
+  if(v instanceof HTMLElement){cell.className='chart';cell.append(v)}else cell.textContent=v;
+ }
+ return line;
+}
+$('grid').value=data.primary;
+function draw(){
+ const key=[$('source').value,$('level').value,$('grid').value].join('/');
+ const v=data.conditions[key],x=v.scenarios.standard,b=v.bounds;
+ for(const id of ['roads','counts','compare','bySpell','pending'])$(id).replaceChildren();
+ set('own',fmt(x.fullMean));set('ref',fmt(x.refMean));set('gap',sign(x.gap));$('gap').className=tone(x.gap);
+ set('parts','货物贡献 '+sign(x.cargoGap)+' 分，救回希尔达贡献 '+sign(x.guideGap)+' 分。');
+ set('uncertainty','只看已确认交付，本条件的 95% 序贯区间为 '+sign(b.observedLow)+' 至 '+sign(b.observedHigh)+' 分。仍待核实的任务另见页末。');
+ const max=Math.max(1,...Object.values(v.road).map(a=>Math.abs(a[1])));
+ for(const [k,name]of [['both-win','双方都赢'],['ref-fail','仅法师队赢'],['full-fail','仅替补队赢'],['both-fail','双方都败']]){
+  const [n,p]=v.road[k]||[0,0],axis=document.createElement('div'),bar=document.createElement('span');
+  axis.className='track';axis.setAttribute('aria-hidden','true');bar.className='bar '+tone(p);
+  bar.style.width=50*Math.abs(p)/max+'%';bar.style.left=50+50*Math.min(p,0)/max+'%';axis.append(bar);
+  row('roads',[name,n,axis,sign(p)]).lastChild.className=tone(p);
+ }
+ set('roadNote','双方都赢的开局贡献 '+sign(v.road['both-win'][1])+' 分。其余开局合计贡献 '+sign(x.gap-v.road['both-win'][1])+' 分。表内分项分别四舍五入。');
+ const s=v.strategy;$('spells').hidden=!s;
+ if(s){
+   set('slot','一律改用戏法后，原先获胜的 '+s.newLoss+' 次变为落败，原先落败的 '+s.newWin+' 次获胜。全日已确认净增变化 '+sign(s.delta)+' 分。');
+   row('bySpell',['常规用法',s.spend_cargo,s.spend_hostage,sign(s.spendGap)]);
+   const alt=v.adaptive;
+   row('bySpell',['看战况保留',alt.hold_cargo,alt.hold_hostage,sign(alt.holdGap)]);
+   row('bySpell',['一律保留',s.hold_cargo,s.hold_hostage,sign(s.holdGap)]);
+   set('adaptive','只在四人都能行动、现场敌人至多两名时，暂留最后一个法术位。实际有 '+alt.hold_deferred+' 个开局选择过暂留。相对常规策略，净增变化 '+sign(alt.delta)+' 分。');
+   set('held','常规与一律保留两种打法都获胜的 '+s.sameVictory+' 对里，有 '+s.changeDuty+' 对改变了分工或任务顺序。这些开局对整批分差变化贡献 '+sign(s.pairedChange)+' 分，其余开局贡献 '+sign(s.otherChange)+' 分。');
+ }
+ for(const [k,name] of [['cargo','货车签收'],['hostage','希尔达回村'],['selfSafe','参评席脱险'],['othersSafe','三名队友脱险'],['dead','全队死亡人次'],['unknown','安危未决']]){
+  const a=x['full_'+k],r=x['ref_'+k];row('counts',[name,a,r,sign(a-r)]);
+ }
+ for(const [k,name] of [['origin','原策略'],['ridge','补西路救援'],['standard','当前方案'],['base','另试井底撤离'],['offer','另试战败重谈']]){
+  const u=v.scenarios[k];row('compare',[name,fmt(u.fullMean),fmt(u.refMean),sign(u.gap)]);
+ }
+ set('bounds','只放宽程序标记的未决项，样本内净增为 '+sign(b.flagLow)+' 至 '+sign(b.flagHigh)+' 分。把所有尚未确认的交付都留作可能，范围为 '+sign(b.low)+' 至 '+sign(b.high)+' 分。');
+ const names={H2:'入口与失联',H6:'囚室战败',H8:'首领洞战败',shaft:'井口及井底',robbery:'官道被劫',turned:'已撤回村', 'all-dead':'全员死亡',H4:'西路',delivered:'人质已送回'};
+ for(const [k,a]of Object.entries(v.pending).sort(([,u],[,w])=>w[0]+w[1]-u[0]-u[1])){
+  if(a[0]+a[1])row('pending',[names[k],fmt(a[0]),fmt(a[1])]);
+ }
+}
+for(const id of ['source','level','grid'])$(id).addEventListener('change',draw);draw();
+</script>
+</html>

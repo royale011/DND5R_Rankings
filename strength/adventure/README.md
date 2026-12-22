@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[从第一场伏击算到回村](returns.md)接上 1A 西路和岗哨的后续，比较法师何时使用魔法飞弹，另列官道获胜和全队脱险。[查看三个用法](../../docs/weight-preview/returns.html)
+
 [怎样计算分段重复](branches.md)给出整日权重、预演、独立确认和未决检查的入口。1A 分开核对首次接敌、西路、首领洞与折返时的行军决定。[切换节点和预算](../../docs/weight-preview/branches.html)
 
 [守军能否及时制止战狼](custody.md)从最后一人倒下时看实际行动，复核溪道口的拖行和占格。另看独立开局与局部重掷各能回答什么。[切换分工与抽样](../../docs/weight-preview/custody.html)
