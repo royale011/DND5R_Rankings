@@ -13,6 +13,7 @@ from strength.adventure import scout_report as report
 from strength.adventure import scout_timing as timing
 from strength.adventure import scout_verify as audit
 from strength.adventure.chapter_trials import save
+from strength.adventure.replay_csv import csv_bytes
 
 
 class ScoutGate(unittest.TestCase):
@@ -149,8 +150,8 @@ class ActualDay(unittest.TestCase):
             for k, items in data.items():
                 filename, _, _ = save(Path(d), k, items, compress=k in report.LARGE)
                 self.assertEqual(
-                    (Path(d) / filename).read_bytes(),
-                    (report.PUBLIC / filename).read_bytes(),
+                    csv_bytes(Path(d) / filename),
+                    csv_bytes(report.PUBLIC / filename),
                     k,
                 )
         self.assertEqual(scout_view.render(), scout_view.PAGE.read_bytes())

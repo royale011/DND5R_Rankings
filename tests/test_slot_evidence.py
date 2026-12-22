@@ -13,6 +13,7 @@ from strength.adventure import slot_excavation as site
 from strength.adventure import slot_order as order
 from strength.adventure import slot_report as report
 from strength.adventure.chapter_trials import save
+from strength.adventure.replay_csv import csv_bytes
 
 
 class Conditions(unittest.TestCase):
@@ -151,8 +152,8 @@ class Results(unittest.TestCase):
             for k, items in output.items():
                 name, _, _ = save(Path(folder), k, items, compress=k in report.LARGE)
                 self.assertEqual(
-                    (Path(folder) / name).read_bytes(),
-                    (report.PUBLIC / name).read_bytes(),
+                    csv_bytes(Path(folder) / name),
+                    csv_bytes(report.PUBLIC / name),
                     k,
                 )
 

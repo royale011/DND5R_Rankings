@@ -12,6 +12,7 @@ from strength.adventure import return_report as report
 from strength.adventure import return_summary as stats
 from strength.adventure import return_verify as audit
 from strength.adventure.chapter_trials import save
+from strength.adventure.replay_csv import csv_bytes
 from strength.adventure.cordon_grants import roll
 from strength.adventure.grid_policy import RangeConflict
 
@@ -96,8 +97,8 @@ class ReturnData(unittest.TestCase):
                     continue
                 save(Path(tmp), name, values, compress=name in report.COMPRESSED)
                 self.assertEqual(
-                    report.csv(Path(tmp), name).read_bytes(),
-                    report.csv(report.PUBLIC, name).read_bytes(),
+                    csv_bytes(report.csv(Path(tmp), name)),
+                    csv_bytes(report.csv(report.PUBLIC, name)),
                     name,
                 )
         self.assertEqual(return_view.PAGE.read_bytes(), return_view.render())

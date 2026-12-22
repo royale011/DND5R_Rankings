@@ -11,6 +11,7 @@ from strength.adventure import town_later as later
 from strength.adventure import town_ledger as check
 from strength.adventure import town_report as a
 from strength.adventure.chapter_trials import save
+from strength.adventure.replay_csv import csv_bytes
 
 
 class Gates(unittest.TestCase):
@@ -94,7 +95,7 @@ class Village(unittest.TestCase):
             for k, items in tables.items():
                 save(Path(d), k, items, compress=k in a.COMPRESSED)
                 self.assertEqual(
-                    a.file(Path(d), k).read_bytes(), a.file(a.PUBLIC, k).read_bytes(), k
+                    csv_bytes(a.file(Path(d), k)), csv_bytes(a.file(a.PUBLIC, k)), k
                 )
         self.assertEqual(presentation.render(), presentation.PAGE.read_bytes())
 

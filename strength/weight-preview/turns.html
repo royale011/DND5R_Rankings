@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>抢在队友回合前，能改变什么？ · 冒险日</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h1 span{display:inline-block}h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{min-width:0;display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 160px}
+label:first-child{flex:2 1 230px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+
+#bar{display:flex;height:14px;border-radius:3px;overflow:hidden;background:#e4ebe8;margin:12px 0}
+#split{display:flex;flex-wrap:wrap;gap:5px 20px}
+#split span{white-space:nowrap}#split i{display:inline-block;width:.66em;height:.66em;border-radius:1px;margin-right:5px}
+summary{cursor:pointer;color:var(--green);font-weight:bold}
+#policy{margin-top:10px}
+#facts{text-wrap:pretty}
+@media(max-width:440px){th,td{font-size:.82rem;padding:7px 2px}td{white-space:nowrap}#extra label{flex-basis:42%}#extra label:nth-child(3){flex-basis:100%}#policy td{font-size:.79rem}#policy th{max-width:6em}}
+</style>
+<main>
+<nav><b>冒险日　急救时机</b><a href="slots.html">保留法术位</a><a href="scout.html">过溪侦察</a></nav>
+<h1><span>抢在队友回合前，</span><span>能改变什么？</span></h1>
+<p>同一个开局，只让牧师错过第一次能及时救起这名队员的机会。之后照常行动，跟到任务结算。</p>
+<fieldset aria-label="比较条件">
+<label>冒险日<select id="day">
+<option value="1A">1A　护送与解救人质</option>
+<option value="1B">1B　菌洞排烟与赠礼</option>
+<option value="2A">2A　城镇遇袭与遗物</option></select></label>
+
+<label id="measure">量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label id="street" hidden>法师如何攻击火巨人<select id="order"><option value="regular">从低环位起</option><option value="both">尽量升环两次</option></select></label>
+<label>开局批次<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+</fieldset>
+<fieldset id="extra" aria-label="菌洞条件" hidden>
+<label>排烟口位置<select id="reach"><option value="deep">远处 · 65 尺</option><option value="near">近处 · 35 尺</option></select></label>
+<label>小队分工<select id="route"><option value="rush">尽快开排烟口</option><option value="sweep">先处理守敌</option></select></label>
+<label>法师准备<select id="book"><option value="regular">备有魔法飞弹</option><option value="translation">改备通晓语言</option></select></label>
+<label>法师护甲<select id="ward"><option value="1">出发时使用</option><option value="0">不预先使用</option></select></label>
+</fieldset>
+
+<div aria-live="polite">
+<section id="matched">
+<h2>放回全部开局，法师和普通替补相差多少？</h2>
+<p>只换法师这一席。两队的牧师照常救人，或暂缓在人质室第一次能赶上伤员回合的治疗真言。所有变化按各自实际机会结算。</p>
+<fieldset aria-label="完整开局条件">
+<label>队伍等级<select id="tier"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶对照</option></select></label>
+<label>井道失手以后<select id="tries"><option value="stop">沿用原来的退出条件</option><option value="more">有余力时多试一次</option></select></label>
+</fieldset>
+<div id="whole"></div>
+<p id="netResult"></p><p class="note" id="sample"></p>
+<div id="endings"></div>
+<p class="note">前两行是次数，其余是及时救治相对暂缓组的变化。交车和救回希尔达分别占 75、25 分。只计已确认交付。</p>
+<details id="climbing"><summary>多试一次，谁还能回来？</summary><p>沿用人质室的原救治决定。全队在井口暴露前最多多试一次，保留伤势、照明与守卫反应。</p><div id="ladder"></div><p class="note">每队头两行显示额外尝试和随后进入交锋的次数。其余各行显示与原退出条件相比的增减。伤亡发生在整段后续中。</p></details>
+<p class="note" id="why"></p>
+</section>
+<h2 id="study">二级侦察小组的逐回合对照</h2>
+<label id="rooms">只在这个地点暂缓治疗<select id="room"><option value="h6">人质室 · H6</option><option value="snake">岩架蛇咬 · H4</option><option value="rubble">岩架碎石 · H4</option><option value="h2">岗哨 · H2</option><option value="h8">克拉格洞穴 · H8</option></select></label>
+<p id="top"></p>
+<div id="cards" class="cards"></div>
+<section>
+<h2>多出来的回合用在了哪里</h2>
+<div id="bar" aria-hidden="true"></div>
+<div id="split"></div>
+<p id="facts" class="note"></p>
+<p id="both"></p>
+</section>
+<section><h2 id="heading"></h2>
+<div id="mainTable"></div>
+<p id="change"></p>
+<p id="limits" class="note"></p>
+</section>
+<section id="forecast">
+<h2>能预见队友赶不上，法师就该提前出手吗？</h2>
+<p>只在牧师能接应时换游荡者在前。蛇正威胁负伤的前排，以下四种做法都允许法师动用一次预留的法术位。</p>
+<div id="policy"></div>
+<p class="note">只改变魔法飞弹的出手条件。记录蛇咬后错过的第一个回合，反复倒下会再记。最后两列统计从出发到结束的结果。这里不套用上面的推迟治疗。</p>
+</section></div>
+<footer>诊断用对照，未写入榜单。<a href="branches.html">开局与增援骰</a></footer></main>
+<script>
+"use strict";
+const data=@@TURNS@@;
+const el=id=>document.getElementById(id), val=id=>el(id).value;
+const fmt=n=>(n===0?0:n).toLocaleString('zh-CN',{maximumFractionDigits:3}), sign=n=>(n>0?'+':'')+fmt(n);
+const note=(id,text)=>{el(id).textContent=text};
+const table=(id,headers,rows)=>{
+  const line=(row,head=false)=>'<tr>'+row.map((item,j)=>!j||head?'<th scope="'+(head?'col':'row')+'">'+item+'</th>':'<td>'+item+'</td>').join('')+'</tr>';
+  el(id).innerHTML='<table><thead>'+line(headers,true)+'</thead><tbody>'+rows.map(row=>line(row)).join('')+'</tbody></table>';
+};
+function showParty(){
+  const get=(id,seat)=>data.party[[val('tier'),val('grid'),val('part'),id,seat].join('/')];
+  const extend=val('tries')==='more';
+  const plans=extend?['more','both']:['first','wait'];
+  const names=['当时救','暂缓'];
+  const samples=plans.map((x,i)=>{
+    const a=get(x,'full'),r=get(x,'ref');
+    return [names[i],fmt(a.average),fmt(r.average),sign(a.average-r.average)];
+  });
+  const t=get(plans[0],'full'),u=get(plans[1],'full'),v=get(plans[0],'ref'),w=get(plans[1],'ref');
+  const diff=t.average-u.average-(v.average-w.average);
+  table('whole',['人质室','法师队均分','替补队均分','净增'],samples);
+  note('netResult','各 '+fmt(t.n)+' 个开局。及时救治使法师队均分变化 '+sign(t.average-u.average)+'，替补队变化 '+sign(v.average-w.average)+'，相对净增变化 '+sign(diff)+' 分。');
+  table('endings',['及时救治的影响','法师队','替补队'],[
+    ['保住伤员回合',fmt(t.saved),fmt(v.saved)],['其中稍后仍获治',fmt(t.eventual),fmt(v.eventual)],
+    ...[['货物签收','cargo'],['人质回村','hostage'],['人质目标未决','openHostage'],['队员脱险','safe'],['队员死亡','dead'],['队员安危未决','unknown']].map(([label,k])=>[label,sign(t[k]-u[k]),sign(v[k]-w[k])])
+  ]);
+  const im=data.omit[[val('tier'),val('grid'),val('part'),extend?'more-both':'first-wait'].join('/')];
+  note('sample',fmt(im.different)+' 对开局改变了分差。每次去掉一对，净增变化在 '+sign(im.low)+' 到 '+sign(im.high)+' 分之间。这个范围只说明单个开局的影响。');
+  const a=get('first','full'),b=get('first','ref'),c=get('more','full'),d=get('more','ref');
+  table('ladder',['仅改攀爬','法师队','替补队'],[
+    ['额外尝试',fmt(c.tries),fmt(d.tries)],['进入交锋',fmt(c.breach),fmt(d.breach)],
+    ...[['货物签收','cargo'],['人质回村','hostage'],['队员死亡','dead'],['队员脱险','safe'],['队员安危未决','unknown']].map(([label,k])=>[label,sign(c[k]-a[k]),sign(d[k]-b[k])])
+  ]);
+  note('why',(extend?'第三次上攀失手后，攀爬者还有至少 4 点生命、照明足够且同伴可以等候，全队可多试一次。':'原方案要求同一人上攀第三次失手或失手后只剩 3 点生命及以下就撤。')+' 下方的二级小组只观察原退出条件。');
+}
+
+function update(){
+  const day=val('day'),a=day==='1A',b=day==='1B',g=val('grid'),p=val('part'),m=val('room');
+  el('matched').hidden=el('study').hidden=el('rooms').hidden=el('forecast').hidden=!a;
+  if(a)showParty();
+  el('measure').hidden=b;el('street').hidden=a||b;el('extra').hidden=!b;
+  const trial=b?val('reach')+'/'+val('route'):g+'/'+val('order');
+  const role=b?val('book')+val('ward'):'party';
+  const k=(a?g+'/'+m:trial+'/'+role)+'/'+p+'/';
+  const x=data[day][k+'all'],y=data[day][k+'eventual'];
+  const target=a?'救回希尔达':b?'领取赠礼':'保住遗物';
+  const road=key=>data['1A-overview'][g+'/'+p+'/'+key];
+  const town=(mode,key)=>data[day+'-total'][trial+'/'+p+'/'+mode+'/'+key];
+  const now=a?road(m==='snake'?'support':'two'):town(role,'now');
+  const wait=a?road(m):town(role,'wait');
+  note('top',fmt(now.n)+' 个开局。'+(a?(m==='snake'?'牧师可以接应时由游荡者在前。':'原队形，走西路时牧师在前。')+'增援骰按原开局内四个面等分。':b?'同一支法师队，菌洞使用连续距离。':'牧师队，城镇只结算局部任务。')+(b?'':(g===data.focusedGrid?'主量距。':'量距对照。')));
+  const numbers=[['治疗机会',x?.n??0,'在伤员回合前用了治疗真言'],['及时恢复',x?.timely??0,'轮到本人时仍有生命值'],['保住回合',x?.saved??0,'对照里同一回合确实不能行动']];
+  el('cards').innerHTML=numbers.map(([name,n,desc])=>'<div class="card">'+name+'<b>'+fmt(n)+'</b><small>'+desc+'</small></div>').join('');
+  const categories=[['进攻',x?.attack,'#145a50'],['疾走',x?.dash,'#35799a'],['撤离动作',x?.disengage,'#8c5226'],['闪避',x?.dodge,'#936698'],['拖带与急救',(x?.rescue??0)+(x?.aid??0)+(x?.heal??0),'#996025'],['灭火',x?.douse,'#546095'],['其他动作',(x?.other??0)+(x?.crystal??0),'#746650'],['没记录到动作',x?.unspent,'#859991']].filter(v=>v[1]);
+  el('bar').innerHTML=categories.map(([l,v,c])=>'<span style="flex:'+v+';background:'+c+'"></span>').join('');
+  el('split').innerHTML=categories.map(([l,v,c])=>'<span><i style="background:'+c+'"></i>'+l+'　'+fmt(v)+'</span>').join('')||'这批没有确认保住的回合。';
+  note('facts',x?'治疗后又倒下 '+fmt(x.again)+' 次，交锋提前结束 '+fmt(x.noTurn)+' 次。暂缓组有 '+fmt(x.natural)+' 次掷出天然 20 自行恢复。只记一次主要用途，没记到动作仍可能移动。':'这批没有符合条件的施救机会。');
+  note('both',y?'在确实保住回合、推迟后也能获治的 '+fmt(y.n)+' 次，及时救治后「'+target+'」多成功 '+fmt(y.gain)+' 次，也有 '+fmt(y.loss)+' 次仅在暂缓组成功。此处按事后结果筛选。':'这批没有同时满足保住回合和稍后仍接受治疗的配对。');
+  const rows=[[target,a?'hostage':b?'gift':'kept'],...(a?[['人质目标未决','openHostage'],['人质死亡','guideDead']]:b?[['赠礼未决','unresolvedGift'],['送到 Tarak','delivery']]:[['战局未决','gap'],['居民抵达','arrived'],['居民确认生还','residentAlive'],['送达情报','message']]),['队员脱险','safe'],['队员死亡','dead'],['安危未决','unknown'],['治疗真言用量',a?'words':'charges']];
+  const values=rows.map(([name,key])=>[name,fmt(now[key]),fmt(wait[key]),sign(now[key]-wait[key])]);
+  note('heading','放回全部 '+fmt(now.n)+' 个开局，任务和伤亡怎么变？');
+  table('mainTable',['结果','当时救','暂缓','差值'],values);
+  if(a){
+    note('change','原车均已签收。按救回希尔达占 25 分计算，已确认任务的平均分变化为 '+sign((now.hostage-wait.hostage)*25/now.n)+'。');
+    note('limits','同一支二级法师队的选择对照。只含侦察成功、与赶车人会合的开局，不能据此估计职业净增。');
+    const tests=[['总是出手','always'],['牧师救不了','later'],['赶不上伤员回合','timely'],['还得无人抢攻','team']];
+    table('policy',['何时用飞弹','出手','丢回合','救回人质','死亡'],tests.map(([text,key])=>{
+      const v=road(key),h=data['1A-rooms'][g+'/'+p+'/'+key+'/snake'];
+      return [text,fmt(v.emergency),fmt(h.miss),fmt(v.hostage),fmt(v.dead)];
+    }));
+  }else{
+    const r=town(b?'reference0':'ref','now'),s=town(b?'reference0':'ref','wait'),field=b?'score':'kept',scale=(b?1:100)/now.n;
+    const team=(now[field]-wait[field])*scale,sub=(r[field]-s[field])*scale;
+    note('change',(b?'平均任务分':'保住遗物的比例')+'变化，参评队 '+sign(team)+'，普通替补队 '+sign(sub)+'，相对替补的净增变化 '+sign(team-sub)+(b?' 分。':' 个百分点。'));
+    note('limits',b?'只替换法师席。两支队伍都有牧师，按各自机会施救。先分别计算两队的平均任务分，再计算差值。':'只替换牧师席。普通替补没有治疗真言。改变救援对象时，仍照常消耗行动和法术位。');
+  }
+}
+el('grid').value=data.grid;
+document.querySelectorAll('select').forEach(f=>f.addEventListener('change',update));
+update();
+</script>
+</html>

@@ -13,6 +13,7 @@ from strength.adventure import branch_report as r
 from strength.adventure import branch_tables as agg
 from strength.adventure import branch_validation as validation
 from strength.adventure.chapter_trials import save
+from strength.adventure.replay_csv import csv_bytes
 
 
 class DayEvidence(unittest.TestCase):
@@ -166,8 +167,8 @@ class DayEvidence(unittest.TestCase):
             for name, table in final.items():
                 save(Path(tmp), name, table, compress=name in r.COMPRESSED)
                 self.assertEqual(
-                    r.csv(Path(tmp), name).read_bytes(),
-                    r.csv(r.PUBLIC, name).read_bytes(),
+                    csv_bytes(r.csv(Path(tmp), name)),
+                    csv_bytes(r.csv(r.PUBLIC, name)),
                     name,
                 )
         self.assertEqual(view.PAGE.read_bytes(), view.render())
