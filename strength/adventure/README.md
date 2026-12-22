@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[谁送货，谁去救人](fork.md)按同一批官道开局查看分工、退回路口、短休时机和守军巡查，复核每名队员最后的去向。[对照交付与伤亡](../../docs/weight-preview/fork.html)
+
 [两轮内能来几名地精](responder.md)检查 1A 调离岗位、接敌、回报、放水和送回。把一级与二级、交付与伤亡分开看。[切换调度与量距](../../docs/weight-preview/responder.html)
 
 [犬舍与调查者](kennel.md)从 1A 的逃兵出发，核查私人关系、共同先攻、挣链时机、撤开和调查人数。[切换反应](../../docs/weight-preview/kennel.html)
