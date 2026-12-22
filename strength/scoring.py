@@ -113,6 +113,19 @@ class Scores:
         if row is None:raise KeyError((subject_key,level,environment,team))
         return tuple(Term(k,g,v,w) for (k,g,w),v in zip(self.layouts[row[0]],unpack(row[1]),strict=True))
 
+    def repeated_days(self, replayed, subject_key, level, environment, team, measurements):
+        """Replace a complete, reviewed A/B day domain. Retain all existing weights."""
+        from .adventure.repeated_scoring import day_terms
+
+        slot = (subject_key, level, environment, team)
+        key = (*slot, "days")
+        if key in replayed.terms:
+            raise ValueError('days already supplied for this scoring coordinate')
+        template = tuple(t for t in self.level_terms(*slot) if t.group == "days")
+        terms = day_terms(slot, template, measurements)
+        replayed.terms[key] = terms
+        return terms
+
     def task_contributions(self, subject_key, stage, environment, policy, replayed=None):
         """Explain the same projection using its saved tier rows and only the changed level vectors."""
         sid=self.by_key[subject_key].id;e=ENVIRONMENTS.index(environment);out=defaultdict(list)
