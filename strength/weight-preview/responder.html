@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两轮之内，谁赶得来？ · 冒险日 1A</title>
+<style>
+:root{--ink:#153635;--muted:#4a635d;--pine:#096553;--rust:#9d491c;--line:#cbd8cf;--paper:#fbfaf3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;width:92%;padding:18px 0 52px}
+nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+a{color:var(--pine);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(1.8rem,4.8vw,2.55rem);margin:.58em 0 .14em}
+h2{font-size:1.35rem;margin:0}
+p{margin:.55em 0}
+nav,.note,small,footer,caption{font-size:.93rem;color:var(--muted)}
+fieldset{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:15px;border:0;margin:18px 0;padding:0;min-width:0}
+label{min-width:0;font-size:.9rem;color:var(--pine);font-weight:600}
+select{display:block;width:100%;padding:9px 4px;font:inherit;background:white;color:var(--ink);border:1px solid #9db5aa;border-radius:6px;margin-top:4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+section,details{border:1px solid var(--line);background:white;border-radius:9px;margin:16px 0;padding:18px 22px}
+summary{cursor:pointer;color:var(--pine);font-weight:700}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0 8px;gap:12px}
+.cmp div{border-top:3px solid var(--pine);background:#edf4f0;padding:10px 14px}
+.cmp div:nth-child(2){border-color:var(--rust);background:#fcf2ea}
+.cmp div:nth-child(3){border-color:var(--ink);background:#f3f4f3}
+strong{display:block;font-size:clamp(1.28rem,4vw,2rem);line-height:1.36}
+#localGap{color:var(--pine)}#fillGap{color:var(--rust)}
+table{border-collapse:collapse;width:100%;margin:.6em 0;font-size:.94rem}
+th,td{padding:7px;text-align:right;border-bottom:1px solid #e1e8e3}
+th:first-child{text-align:left}tbody th{font-weight:500}
+caption{text-align:left}thead th{color:var(--muted)}
+.track{height:15px;background:#e4ebe5;border-radius:3px;display:flex;overflow:hidden}
+.track i{display:block;background:var(--pine)}.track i+i{background:#bb6532}
+.key{display:inline-block;width:.72em;height:.72em;margin-right:.3em;background:var(--pine)}.key.b{background:#bb6532;margin-left:1em}
+#why{border-left:3px solid var(--rust);padding-left:12px}
+@media(max-width:800px){fieldset{grid-template-columns:1fr 1fr 1fr;gap:9px}label:first-child{grid-column:1/-1}}
+@media(max-width:560px){section,details{padding:13px}.cmp{gap:4px}.cmp div{padding:8px 5px}.cmp small,table{font-size:.79rem}th,td{padding:6px 2px}
+h2{font-size:1.19rem}fieldset{grid-template-columns:1fr 1fr}#common{font-size:.78rem}p{font-size:.94rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　守军调度</b><a href="kennel.html">← 犬舍与狼群</a></nav>
+<h1>两轮之内，谁赶得来？</h1>
+<p>听见犬舍的打斗声后，地精得从自己的岗位赶过去。人手不够时，附近若另有巡逻者补齐人数，会改变法师给队伍带来的帮助吗？</p>
+<fieldset aria-label="重放条件">
+<label>守军先派谁<select id="plan">
+<option value="join-reserve">水池两人 → 护卫 → 最后留守者</option>
+<option value="report-reserve">同样留人，见敌后优先报信</option>
+<option value="join-call">水池、护卫、人质洞分派</option>
+<option value="report-call">分派，见敌后优先报信</option>
+<option value="join-listen">分派，隔室先过察觉</option>
+<option value="report-listen">隔室先过察觉，优先报信</option>
+<option value="join-barracks">优先从人质洞穿过岩架</option>
+<option value="join-pools">先派水池三人，再走岩架</option>
+<option value="join-avoid">先派水池三人，再走烟囱</option>
+<option value="join-delay">分派，先花一轮确认声源</option>
+</select></label>
+<label>冒险等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option><option value="0">合看两级</option></select></label>
+<label>调查人数<select id="die"><option value="mean">四面等权</option><option value="roll">保留原骰</option>
+<option value="1">一人</option><option value="2">两人</option><option value="3">三人</option><option value="4">四人</option></select></label>
+<label>斜向量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">5、10 尺交替</option></select></label>
+<label>涉水方式<select id="water"><option value="scout">谨慎涉水</option><option value="wade">普通涉水</option></select></label>
+</fieldset>
+<section aria-live="polite">
+<h2>交付时，法师队比替补队多拿了几分？</h2>
+<p class="note" id="scope"></p>
+<div class="cmp">
+<div><small>只调原守军</small><strong id="localGap"></strong></div>
+<div><small>巡逻者补足</small><strong id="fillGap"></strong></div>
+<div><small>净增变化</small><strong id="change"></strong></div>
+</div>
+<p id="why"></p>
+<table><thead><tr><th>已经核实的结果</th><th>原守军</th><th>补足后</th></tr></thead><tbody id="results"></tbody></table>
+<p class="note" id="open"></p>
+<p class="note" id="road"></p>
+</section>
+<section>
+<h2>补来的人赶上了战斗吗？</h2>
+<p id="dispatch"></p>
+<div class="track"><i id="onTime"></i><i id="patrol"></i></div>
+<p class="note"><i class="key"></i>原守军到场 <b id="staff"></b><i class="key b"></i>额外补来 <b id="extra"></b></p>
+<p id="contact"></p><p id="watch"></p>
+<p class="note">这部分合看两队和两种涉水方式，只统计引发调查的记录。上面的交付表逐一配对，也包括没发生调查的开局。人数有小数时，表示把四种调查人数分别重放，按每种四分之一求平均。</p>
+</section>
+<details><summary>换尺以后，队友的伤亡会变化吗？</summary>
+<p class="note">合看一、二级。只取两把尺下双方都分队的 66 对，固定四面等权，保留当前调度和涉水方式。每格依次列法师队、替补队，死亡只记到实际观察结束。</p>
+<table id="common"><thead><tr><th>量距与调度</th><th>送回人质</th><th>死亡人次</th></tr></thead><tbody id="mortality"></tbody></table>
+<p class="note">队伍推进得更远，可能遇到更多危险。确认死亡、尚未脱险和已经安全回村要分别看待。</p>
+</details>
+<footer>条件对照 · 1 至 2 级 · 狼群认识据点守军。未改榜单、任务权重或生还权重。四面等权只平均调查人数，其他条件各自展示。</footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const num=(n,k=2)=>Number(n.toFixed(k)).toString();
+const signed=n=>(n>0?'+':'')+n.toFixed(3);
+function line(name,a,b){
+ const tr=document.createElement('tr'),label=document.createElement('th');
+ label.scope='row';label.textContent=name;tr.append(label);
+ for(const v of [a,b]){const td=document.createElement('td');td.textContent=v;tr.append(td)}
+ return tr;
+}
+function update(){
+ const p=$('plan').value,g=$('grid').value,d=$('die').value,c=$('water').value;
+ const key=[p,g,d,$('level').value].join('/');
+ const v=data.pairs[key+'/'+c],a=data.posts[key+'/local'],b=data.posts[key+'/fill'];
+ const [n,gap,changed,f,r,lo,hi]=v;
+ $('scope').textContent='两队都分队的 '+n+' 对开局，一车签收得 75 分，活着送回希尔达得 25 分。两队各自选择驾驶者。';
+ $('localGap').textContent=signed(v[23]);$('fillGap').textContent=signed(v[24]);$('change').textContent=signed(gap);
+ const which=v[9]===v[17]&&v[10]!==v[18]?'只有替补队的交付均分改变，法师队没有变化。':'';
+ const empty=v[13]===n&&v[14]===n&&v[21]===n&&v[22]===n;
+ $('why').textContent=empty?'两队只拿到了货车签收分。所有救人结局仍未决，当前分差无法区分救援能力。':(changed?'有 '+changed+' 对开局的交付记录改变。'+which:'补足人数后，没有一对开局的已确认交付分发生变化。')+
+  (d==='mean'?'每个开局的四种人数各算四分之一。':'');
+ $('results').replaceChildren(line('签收货车（两队各）',n,n),line('送回人质 · 法师队',num(v[7]),num(v[15])),
+   line('送回人质 · 替补队',num(v[8]),num(v[16])),line('交付均分 · 法师队',num(v[9]),num(v[17])),
+   line('交付均分 · 替补队',num(v[10]),num(v[18])),line('死亡 · 法师队',num(v[11]),num(v[19])),
+   line('死亡 · 替补队',num(v[12]),num(v[20])),line('救人未决 · 法师队',num(v[13]),num(v[21])),
+   line('救人未决 · 替补队',num(v[14]),num(v[22])));
+ const bounds=lo===hi?'未决结果不影响这批开局里两种增援裁定的差值。':'只看缺人场次，若把救援未决往两端估算，净增变化可在 '+signed(lo)+' 至 '+signed(hi)+' 分之间。';
+ $('open').textContent=bounds+' 另有 '+f+' 场只有法师队分队，'+r+' 场只有替补队分队。';
+ $('dispatch').textContent='共 '+a[0]+' 条调查记录，涉及 '+a[1]+' 个种子，按本条件应到 '+num(a[2])+' 人次。有 '+num(a[4])+' 场未能按时到齐。';
+ $('road').textContent='把仅一队分队的开局也算进来，在全部 '+v[25]+' 个官道开局中，只改三人先行时的增援裁定，已确认交付的净增变化为 '+signed(v[26])+' 分。其他路线保持原样。';
+ $('onTime').style.width=(100*a[3]/a[2])+'%';$('patrol').style.width=(100-100*a[3]/a[2])+'%';
+ $('staff').textContent=num(a[3]);$('extra').textContent=num(b[3]-a[3]);
+ $('contact').textContent='补来的巡逻者中，发现仍能行动的队员共 '+num(b[6])+' 人次，共出手 '+num(b[7])+' 次。有 '+num(a[5])+' 场水池室的三名地精全部离岗。';
+ $('watch').textContent='只调原守军时，调查者成功报信 '+num(a[8])+' 次，放水 '+num(a[9])+' 次。补足后分别为 '+num(b[8])+' 次和 '+num(b[9])+' 次。';
+ $('mortality').replaceChildren();
+ for(const m of ['square','alternating'])for(const arm of ['local','fill']){
+  const cells=['full','ref'].map(s=>data.common[[p,c,arm,m,s].join('/')]);
+  const both=k=>cells.map(t=>num(t[k])).join(' / ');
+  $('mortality').append(line((m==='square'?'五尺':'交替')+(arm==='local'?' · 原有':' · 补齐'),both(1),both(2)));
+ }
+}
+$('grid').value=data.primary;document.querySelectorAll('select').forEach(e=>e.onchange=update);update();
+</script>
+</html>

@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[两轮内能来几名地精](responder.md)检查 1A 调离岗位、接敌、回报、放水和送回。把一级与二级、交付与伤亡分开看。[切换调度与量距](../../docs/weight-preview/responder.html)
+
 [犬舍与调查者](kennel.md)从 1A 的逃兵出发，核查私人关系、共同先攻、挣链时机、撤开和调查人数。[切换反应](../../docs/weight-preview/kennel.html)
 
 [行前准备、短休和接敌](advance.md)从 1A 的问话与小路出发，核查备光、法师护甲、收起光源和安抚狼群。另列已经准备却没赶上或必须放弃其他用途的情况。[切换法术位和时机](../../docs/weight-preview/advance.html)
