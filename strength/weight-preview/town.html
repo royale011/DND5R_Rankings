@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伏击之后，先回村吗？ · 冒险日 1A</title>
+<style>
+:root{--ink:#183734;--muted:#48625e;--pine:#116652;--rust:#93441c;--line:#c6d7ce;--sand:#fbfaf3;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(94%,972px);padding:18px 0 48px}nav,footer{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:1px solid var(--line);padding:0 0 12px}
+nav b{margin-right:auto}a{color:var(--pine);text-underline-offset:4px}
+header{padding:14px 0 8px}h1,h2{font-family:serif;line-height:1.4;margin:.22em 0;text-wrap:balance}
+h1{font-size:clamp(1.72rem,5vw,2.46rem)}h2{font-size:1.32rem}p{margin:.48em 0}
+small,nav,footer,.note{color:var(--muted);font-size:.91rem}
+fieldset{display:grid;grid-template-columns:repeat(3,1fr);border:0;gap:14px;padding:0;margin:10px 0 18px;min-width:0}
+label{color:var(--pine);font-size:.94rem;font-weight:620;min-width:0}
+select{display:block;color:var(--ink);background:white;width:100%;font:inherit;font-weight:500;border:1px solid #8ca59b;border-radius:6px;padding:9px;margin-top:4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}section{background:white;padding:17px 22px;border:1px solid var(--line);border-radius:9px;margin:0 0 16px}
+.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hero div{border-top:3px solid var(--pine);background:#eaf3ee;padding:11px 14px}
+.hero b{font:600 2.1rem/1.28 system-ui;display:block}
+.neg{color:var(--rust)}.pos{color:var(--pine)}
+th,td{text-align:right;border-bottom:1px solid #dae3dc;padding:9px 7px}th:first-child,td:first-child{text-align:left}th{font-weight:560;font-size:.91rem}
+table{width:100%;border-collapse:collapse}caption{text-align:left;color:var(--muted);font-size:.9rem}
+.track{position:relative;height:12px;background:linear-gradient(to right,#f5ede7 50%,#eaf3ee 50%)}
+.track::after{content:"";position:absolute;left:50%;height:16px;top:-2px;border-left:1px solid var(--ink)}
+.bar{position:absolute;inset-block:0;background:var(--pine)}.bar.neg{background:var(--rust)}
+.chart{width:34%}ul{margin:.4em 0;padding-left:1.2em}.call{border-left:4px solid var(--pine);padding-left:14px}
+summary{cursor:pointer;color:var(--pine);font-weight:bold;margin:.8em 0 .4em}footer{border:0}
+@media(max-width:650px){fieldset{grid-template-columns:1fr 1fr;gap:9px}label:last-child{grid-column:1/-1}.hero{gap:5px}.hero div{padding:8px;font-size:.86rem}.hero b{font-size:1.45rem}section{padding:12px}.chart{width:20%}th,td{font-size:.85rem;padding:7px 3px}}
+@media(max-width:440px){.hero{grid-template-columns:1fr}.hero div{display:flex;justify-content:space-between;align-items:center}.hero b{font-size:1.23rem}fieldset{grid-template-columns:1fr}.chart{display:none}section{padding:10px}body{font-size:15px}th,td{font-size:.81rem}}
+
+fieldset{grid-template-columns:1fr 1fr}select{max-width:100%}
+.subtle{color:var(--muted);font-size:.92rem}.badge{padding:4px 8px;border-radius:4px;background:#edf4f0;color:var(--pine)}
+.selected{background:#eaf3ee;font-weight:650}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel>*{min-width:0}
+.track{background:#eee;border-radius:3px;height:10px;overflow:hidden;display:flex}.track::after{display:none}
+.paid,.lost,.uncertain{display:block;height:100%}.paid{background:#127862}.lost{background:#b86632}.uncertain{background:#b7bcb7}
+.bars{margin:9px 0 13px}.bars b{font-size:.91rem}
+@media(max-width:680px){.panel,fieldset{grid-template-columns:1fr}section{padding:12px 10px}.badge{font-size:.86rem}body{font-size:15px}td,th{padding:8px 3px;font-size:.85rem}}
+@media(max-width:405px){td,th{font-size:.8rem}h2{font-size:1.23rem}nav{font-size:.86rem}.hero div{padding:6px 10px}}
+</style>
+<main>
+<nav><b>冒险日 1A　凡达林的货车</b><a href="returns.html">第一战与用槽</a><a href="branches.html">分段取样</a></nav>
+<header><h1>伏击之后，先回村吗？</h1>
+<p>同一批 512 对开局。法师和普通替补各与牧师、魔契师、游荡者组队。原车补给签收占 75 分，希尔达活着回村占 25 分。未决保留，生还另列。</p></header>
+<fieldset aria-label="回村和重返">
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶对照</option></select></label>
+<label>斜向距离<select id="ruler"><option value="square">每格五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>打赢伏击后<select id="order">
+<option value="prior">沿用原分工</option><option value="injured">有人生命值不超过一半就回村</option>
+<option value="overnight">短休后仍需过夜就回村</option><option value="cautious">短休后按较谨慎的标准决定</option>
+<option value="village">全队先回村，再进洞</option><option value="shelter">先回村，过岗哨后再短休</option>
+<option value="save">再短休，暂留奥术回想</option></select></label>
+<label>被劫后的物资与可借额度<select id="loss">
+<option value="empty">装备全失，无新增资金</option>
+<option value="kept">保留穿戴和部分随身物品</option>
+<option value="small">装备全失，可借 10 金币</option>
+<option value="advance">装备全失，可借 40 金币</option>
+<option value="mixed">保留部分物品，可借 40 金币</option>
+<option value="sponsor">装备全失，可借 120 金币</option>
+</select></label></fieldset>
+<section aria-live="polite">
+<h2>全日已确认交付</h2>
+<div class="hero"><div>法师队均分<b id="own"></b></div><div>替补队均分<b id="ref"></b></div><div>法师队净增<b id="gap"></b></div></div>
+<p id="policy"></p><p class="note" id="assume"></p>
+<table><thead><tr><th>任务</th><th>法师队</th><th>替补队</th><th>贡献分</th></tr></thead><tbody id="tasks"></tbody></table>
+<p class="note" id="bound"></p>
+</section>
+<section><h2>同一场伏击的两种后续</h2>
+<div class="panel"><div><p class="badge">打赢了，有机会先送货</p><p id="win"></p>
+<table><thead><tr><th>交付分</th><th>原分工</th><th>全队回村</th></tr></thead><tbody id="compare"></tbody></table>
+<small>两列都保留同样的落败条件，按全部开局计算。</small></div>
+<div><p class="badge">被劫了，还能去多远</p>
+<table><thead><tr><th>落败开局</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="after"></tbody></table>
+<small id="scope"></small></div></div>
+</section>
+<section><h2>休息时点与奥术回想</h2>
+<p>只看法师队打赢后全员先回村的开局。后两行都在岗哨清除后走到弯道短休，区别在于是否当场使用奥术回想。首领洞前还需自行争取下一次短休。</p>
+<table><thead><tr><th>法师队</th><th>到首领洞</th><th>送回希尔达</th><th>回村人次</th></tr></thead><tbody id="study"></tbody></table>
+<p id="dice" class="note"></p>
+</section>
+<section><h2>生还与未决</h2>
+<div class="bars"><b>法师队</b><div class="track" id="barFull" aria-hidden="true"></div><b>替补队</b><div class="track" id="barRef" aria-hidden="true"></div></div>
+<table><thead><tr><th>人次</th><th>法师队</th><th>替补队</th><th>差额</th></tr></thead><tbody id="life"></tbody></table>
+<p>每队 2,048 人次。回村后再次出发的人按最后一次去向记录。死亡和未决单独列出。绿色为确认脱险，棕色为确认死亡，灰色为未决。</p>
+<p class="note">同一调查事件触发时四种人数按每种四分之一结算。小数代表这些路线的份额。没有给生还另加权重或风险折扣。</p></section>
+<footer>研究对照，正式榜单未更新。<a href="junction.html">路口情报</a><a href="fork.html">谁来赶车</a></footer>
+</main>
+<script>
+'use strict';
+const data=@@TOWN@@;
+const $=id=>document.getElementById(id);
+const fmt=x=>Number(x).toFixed(2),sign=n=>(n>0?'+':'')+fmt(n);
+const put=(id,x)=>$(id).textContent=x;
+function row(id,values,selected=false){
+  const line=$(id).insertRow();
+  if(selected)line.className='selected';
+  values.forEach((v,i)=>{
+    const cell=i?line.insertCell():document.createElement('th');
+    if(!i){cell.scope='row';line.append(cell)}
+    cell.textContent=v;
+  });
+}
+const orderText={
+ prior:'按路口伤势、治疗、情报与分工判断，允许派一人赶车。',
+ injured:'有人生命值不超过一半时，全队提前回村。其余开局按原分工。',
+ overnight:'用过短休仍有人生命值不超过一半或没有即时治疗时，改在村里过夜。',
+ cautious:'短休后缺少即时治疗、医疗包或有人生命值不足四分之三时，全队回村。',
+ village:'打赢后先把货车送到巴森，再长休出发。放弃只对立即追踪有效的带路机会。',
+ shelter:'先回村。再次出发清掉岗哨后，能恢复生命或法术位才走到弯道短休。假设这段时间能安全停留。',
+ save:'先回村，再到弯道短休。法师暂缓奥术回想，后续能否用上取决于实际进展。'
+};
+$('ruler').value=data.primary;
+function draw(){
+ const p=$('level').value+'/'+$('ruler').value+'/',o=$('order').value,l=$('loss').value;
+ const st=o==='shelter'||o==='save',value=data.summary[p+o+'/'+l];
+ const y=data.summary[p+'prior/'+l],z=data.summary[p+'village/'+l];
+ const refit=(side,place=st)=>data.recovery[p+side+'/'+Number(place)+'/'+l];
+ const a=refit('full'),b=refit('ref');
+ for(const id of ['tasks','life','compare','after','study'])$(id).replaceChildren();
+ put('own',fmt(value.full));put('ref',fmt(value.ref));put('gap',sign(value.net));$('gap').className=value.net<0?'neg':'pos';
+ put('policy',orderText[o]);
+ put('assume',l==='empty'?'这里假定全部可用装备被劫，缺少可确认的照明时，查看小路后返村。':'这是独立条件对照。商人是否愿意借钱、盗匪取走多少物品，原书没有统一规定。');
+ for(const [k,name,f] of [['cargo','签收次数',75],['hostage','救回次数',25]]){
+    const t=value['full_'+k],u=value['ref_'+k];row('tasks',[name,t,u,sign((t-u)*f/512)]);
+ }
+ put('bound','按未确认交付的最宽范围，样本内分差为 '+sign(value.low)+' 至 '+sign(value.high)+'。这个范围用来查漏，不能用作排行榜分数。');
+ put('win','法师队打赢 '+(512-a.n)+' 次，替补队打赢 '+(512-b.n)+' 次。');
+ for(const [k,name] of [['full','法师队'],['ref','替补队'],['net','净增']])row('compare',[name,fmt(y[k]),fmt(z[k])]);
+ for(const [k,name] of [['n','官道落败'],['wentBack','回到路口'],['post','接触岗哨'],['hostage','送回希尔达'],['village','返村人次'],['dead','死亡人次'],['unknown','未决人次']])row('after',[name,a[k],b[k]]);
+ const price=v=>v.n?fmt(v.priceCp/v.n/100)+' 金币':'无落败开局';
+ put('scope','只看落败的开局。'+(st?'有机会时计入弯道短休。':'保持原有休息安排。')+'没有补发原车货物。'+(a.paid||b.paid?'每次落败平均借用金额，法师队为 '+price(a)+'，替补队为 '+price(b)+'。':''));
+ for(const [act,name] of [['direct','照常行动'],['shelter','当场回想'],['save','暂留回想']]){
+   const c=data.shelter[p+'full/'+act];row('study',[name,c.den,c.hostage,c.village],o===act||act==='direct'&&o==='village');
+ }
+ const d=data.corrections[p+o];
+ put('dice','普通替补也能花生命骰。按本页的打赢策略，补上这一项后，替补队有 '+d.diff+' 个开局的已确认交付分发生变化。');
+ for(const [k,name] of [['village','确认脱险'],['dead','确认死亡'],['unknown','安危未决']]){
+   const u=value['full_'+k],v=value['ref_'+k];row('life',[name,u,v,sign(u-v)]);
+ }
+ for(const [id,name]of [['barFull','full'],['barRef','ref']]){
+   $(id).replaceChildren();
+   for(const [k,style]of [['village','paid'],['dead','lost'],['unknown','uncertain']]){
+     const t=document.createElement('span');t.className=style;t.style.width=value[name+'_'+k]/2048*100+'%';$(id).append(t);
+   }
+ }
+}
+for(const k of ['level','ruler','order','loss'])$(k).addEventListener('change',draw);
+draw();
+</script>
+</html>
