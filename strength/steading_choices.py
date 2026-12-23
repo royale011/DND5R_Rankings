@@ -1,0 +1,84 @@
+"""An offline selector. Only complete, directly measured plans can be displayed."""
+
+import json
+import sys
+from pathlib import Path
+
+from .adventure import road_report as proof
+from .adventure.captive_report import data
+from .adventure.chain_catalog import require
+from .storage import ROOT
+
+TEMPLATE = ROOT / "strength/weight-preview/steading.html"
+PAGE = ROOT / "docs/weight-preview/steading.html"
+
+
+def bundle(out=proof.PUBLIC):
+    proof.verify(out)
+    table = data(out / "cases.csv")
+    rows = {}
+    for t in table:
+        phase = t["phase"]
+        if (
+            phase not in ("limited", "field", "magus", "matched", "probe")
+            or t["terrain"] != "surface"
+        ):
+            continue
+        name = t["plan"] if phase == "limited" else phase
+        if phase != "limited":
+            require(t["plan"] == "posts", "wrong deployment")
+        group = rows.setdefault(t["route"], {}).setdefault(t["seed"], {})
+        require(
+            name not in group
+            and not t["reason"]
+            and t["condition"] in ("read", "returned"),
+            "unknown outcome",
+        )
+        group[name] = {
+            k: int(t[k]) if t[k] else None
+            for k in (
+                "halted",
+                "sent",
+                "delivered",
+                "firstAction",
+                "at",
+                "deliveryAt",
+                "wall",
+                "lastStudy",
+                "guidanceCasts",
+                "invisibilityLevels",
+                "droppedHex",
+                "probes",
+                "obtained",
+                "upperSeconds",
+                "lowerSeconds",
+            )
+        }
+    require(
+        set(rows) == {"default", "split"}
+        and rows["default"].keys() == rows["split"].keys()
+        and len(rows["default"]) == 8
+        and all(
+            set(q) == {"front", "posts", "rotate", "field", "magus", "matched", "probe"}
+            for d in rows.values()
+            for q in d.values()
+        ),
+        "missing paired route",
+    )
+    return rows
+
+
+def render(out=proof.PUBLIC):
+    source = TEMPLATE.read_text()
+    require(source.count("@@OBSERVATIONS@@") == 1, "template")
+    return source.replace(
+        "@@OBSERVATIONS@@",
+        json.dumps(bundle(out), sort_keys=True, separators=(",", ":")),
+    ).encode()
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        require(PAGE.read_bytes() == render(), "stale steading page")
+    else:
+        Path(sys.argv[1]).write_bytes(render())

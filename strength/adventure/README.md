@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[向导、守路与搜索分工](steading-roads.md)核对路口情报、倒地后的遮挡、亲自搜查和队友接手。保留个人辨认与试探幻象的独立条件。[查看同场交付和耗时](../../docs/weight-preview/steading.html)
+
 [等到苏醒还得走出去](town-departure.md)从同一份战斗记录继续走到南侧，分开核实已送达、能行动与最终生还。另附 1E、3A、3E 分组先攻和后续交付的复算步骤。[查看结果](../../docs/work-notes/2026-12-23-town-departure.md)
 
 [Triboar 的追击与撤离](triboar-duty.md)核实沿路接敌、移动与施法、居民抵达、守军伤亡和原队能否自行撤回。并对比 1B 烟雾龙兽的分批先攻。[切换条件与路线](../../docs/weight-preview/triboar.html)
