@@ -1,0 +1,355 @@
+﻿condition,tactic,stop,n
+assured,chase,Kelson,12
+assured,chase,contact,28
+assured,chase,courtyard,10
+assured,chase,courtyard approach,3
+assured,chase,laboratory companions,8
+assured,chase,laboratory entry,18
+assured,chase,no bargain,27
+assured,chase,returned,20
+assured,chase,white gate permission,2
+assured,defend-chase,Kelson,14
+assured,defend-chase,contact,6
+assured,defend-chase,courtyard,21
+assured,defend-chase,courtyard approach,3
+assured,defend-chase,laboratory companions,6
+assured,defend-chase,laboratory entry,6
+assured,defend-chase,no bargain,27
+assured,defend-chase,returned,43
+assured,defend-chase,white gate permission,2
+promise,chase,Kelson,12
+promise,chase,contact,28
+promise,chase,courtyard,10
+promise,chase,courtyard approach,3
+promise,chase,laboratory companions,8
+promise,chase,laboratory entry,18
+promise,chase,no bargain,35
+promise,chase,returned,12
+promise,chase,white gate permission,2
+promise,defend-chase,Kelson,14
+promise,defend-chase,contact,6
+promise,defend-chase,courtyard,21
+promise,defend-chase,courtyard approach,3
+promise,defend-chase,laboratory companions,6
+promise,defend-chase,laboratory entry,6
+promise,defend-chase,no bargain,39
+promise,defend-chase,returned,31
+promise,defend-chase,white gate permission,2
+half,chase,Kelson,12
+half,chase,contact,28
+half,chase,courtyard,10
+half,chase,courtyard approach,3
+half,chase,laboratory companions,8
+half,chase,laboratory entry,18
+half,chase,no bargain,47
+half,chase,white gate permission,2
+half,defend-chase,Kelson,14
+half,defend-chase,contact,6
+half,defend-chase,courtyard,21
+half,defend-chase,courtyard approach,3
+half,defend-chase,laboratory companions,6
+half,defend-chase,laboratory entry,6
+half,defend-chase,no bargain,70
+half,defend-chase,white gate permission,2
+volley,chase,Kelson,12
+volley,chase,contact,28
+volley,chase,courtyard,10
+volley,chase,courtyard approach,3
+volley,chase,laboratory companions,8
+volley,chase,laboratory entry,18
+volley,chase,no bargain,35
+volley,chase,returned,12
+volley,chase,white gate permission,2
+volley,defend-chase,Kelson,14
+volley,defend-chase,contact,6
+volley,defend-chase,courtyard,21
+volley,defend-chase,courtyard approach,3
+volley,defend-chase,laboratory companions,6
+volley,defend-chase,laboratory entry,6
+volley,defend-chase,no bargain,39
+volley,defend-chase,returned,31
+volley,defend-chase,white gate permission,2
+no-protection,chase,Kelson,1
+no-protection,chase,contact,4
+no-protection,chase,courtyard,3
+no-protection,chase,courtyard approach,1
+no-protection,chase,laboratory companions,5
+no-protection,chase,laboratory entry,2
+no-protection,chase,no bargain,16
+no-protection,defend-chase,Kelson,1
+no-protection,defend-chase,contact,2
+no-protection,defend-chase,courtyard,4
+no-protection,defend-chase,courtyard approach,1
+no-protection,defend-chase,laboratory companions,2
+no-protection,defend-chase,laboratory entry,1
+no-protection,defend-chase,no bargain,21
+clear,chase,Kelson,12
+clear,chase,contact,28
+clear,chase,courtyard,10
+clear,chase,courtyard approach,3
+clear,chase,laboratory companions,8
+clear,chase,laboratory entry,18
+clear,chase,no bargain,47
+clear,chase,white gate permission,2
+clear,defend-chase,Kelson,14
+clear,defend-chase,contact,6
+clear,defend-chase,courtyard,21
+clear,defend-chase,courtyard approach,3
+clear,defend-chase,laboratory companions,6
+clear,defend-chase,laboratory entry,6
+clear,defend-chase,no bargain,70
+clear,defend-chase,white gate permission,2
+temple,chase,Kelson,1
+temple,chase,contact,4
+temple,chase,courtyard,3
+temple,chase,courtyard approach,1
+temple,chase,laboratory companions,5
+temple,chase,laboratory entry,2
+temple,chase,no bargain,16
+temple,defend-chase,Kelson,1
+temple,defend-chase,contact,2
+temple,defend-chase,courtyard,4
+temple,defend-chase,courtyard approach,1
+temple,defend-chase,laboratory companions,2
+temple,defend-chase,laboratory entry,1
+temple,defend-chase,no bargain,21
+door,chase,Kelson,1
+door,chase,contact,4
+door,chase,courtyard,3
+door,chase,courtyard approach,1
+door,chase,laboratory companions,5
+door,chase,laboratory entry,2
+door,chase,no bargain,16
+door,defend-chase,Kelson,1
+door,defend-chase,contact,2
+door,defend-chase,courtyard,4
+door,defend-chase,courtyard approach,1
+door,defend-chase,laboratory companions,2
+door,defend-chase,laboratory entry,1
+door,defend-chase,no bargain,21
+quiet,chase,Kelson,1
+quiet,chase,contact,4
+quiet,chase,courtyard,3
+quiet,chase,courtyard approach,1
+quiet,chase,laboratory companions,5
+quiet,chase,laboratory entry,2
+quiet,chase,no bargain,16
+quiet,defend-chase,Kelson,1
+quiet,defend-chase,contact,2
+quiet,defend-chase,courtyard,4
+quiet,defend-chase,courtyard approach,1
+quiet,defend-chase,laboratory companions,2
+quiet,defend-chase,laboratory entry,1
+quiet,defend-chase,no bargain,21
+wait-brief,chase,Kelson,12
+wait-brief,chase,contact,28
+wait-brief,chase,courtyard,10
+wait-brief,chase,courtyard approach,3
+wait-brief,chase,laboratory companions,8
+wait-brief,chase,laboratory entry,18
+wait-brief,chase,no bargain,47
+wait-brief,chase,white gate permission,2
+wait-brief,defend-chase,Kelson,14
+wait-brief,defend-chase,contact,6
+wait-brief,defend-chase,courtyard,21
+wait-brief,defend-chase,courtyard approach,3
+wait-brief,defend-chase,laboratory companions,6
+wait-brief,defend-chase,laboratory entry,6
+wait-brief,defend-chase,no bargain,70
+wait-brief,defend-chase,white gate permission,2
+wait,chase,Kelson,12
+wait,chase,contact,28
+wait,chase,courtyard,10
+wait,chase,courtyard approach,3
+wait,chase,laboratory companions,8
+wait,chase,laboratory entry,18
+wait,chase,no bargain,15
+wait,chase,returned,32
+wait,chase,white gate permission,2
+wait,defend-chase,Kelson,15
+wait,defend-chase,contact,6
+wait,defend-chase,courtyard,21
+wait,defend-chase,courtyard approach,3
+wait,defend-chase,laboratory companions,5
+wait,defend-chase,laboratory entry,6
+wait,defend-chase,no bargain,24
+wait,defend-chase,returned,46
+wait,defend-chase,white gate permission,2
+wait-half,chase,Kelson,12
+wait-half,chase,contact,28
+wait-half,chase,courtyard,10
+wait-half,chase,courtyard approach,3
+wait-half,chase,laboratory companions,8
+wait-half,chase,laboratory entry,18
+wait-half,chase,no bargain,15
+wait-half,chase,returned,32
+wait-half,chase,white gate permission,2
+wait-half,defend-chase,Kelson,15
+wait-half,defend-chase,contact,6
+wait-half,defend-chase,courtyard,21
+wait-half,defend-chase,courtyard approach,3
+wait-half,defend-chase,laboratory companions,5
+wait-half,defend-chase,laboratory entry,6
+wait-half,defend-chase,no bargain,25
+wait-half,defend-chase,returned,45
+wait-half,defend-chase,white gate permission,2
+dodge,chase,Kelson,12
+dodge,chase,contact,28
+dodge,chase,courtyard,10
+dodge,chase,courtyard approach,3
+dodge,chase,laboratory companions,8
+dodge,chase,laboratory entry,18
+dodge,chase,no bargain,15
+dodge,chase,returned,32
+dodge,chase,white gate permission,2
+dodge,defend-chase,Kelson,15
+dodge,defend-chase,contact,6
+dodge,defend-chase,courtyard,21
+dodge,defend-chase,courtyard approach,3
+dodge,defend-chase,laboratory companions,5
+dodge,defend-chase,laboratory entry,6
+dodge,defend-chase,no bargain,24
+dodge,defend-chase,returned,46
+dodge,defend-chase,white gate permission,2
+first,chase,Kelson,12
+first,chase,contact,28
+first,chase,courtyard,10
+first,chase,courtyard approach,3
+first,chase,laboratory companions,8
+first,chase,laboratory entry,18
+first,chase,no bargain,25
+first,chase,returned,22
+first,chase,white gate permission,2
+first,defend-chase,Kelson,14
+first,defend-chase,contact,6
+first,defend-chase,courtyard,21
+first,defend-chase,courtyard approach,3
+first,defend-chase,laboratory companions,6
+first,defend-chase,laboratory entry,6
+first,defend-chase,no bargain,27
+first,defend-chase,returned,43
+first,defend-chase,white gate permission,2
+second,chase,Kelson,12
+second,chase,contact,28
+second,chase,courtyard,10
+second,chase,courtyard approach,3
+second,chase,laboratory companions,8
+second,chase,laboratory entry,18
+second,chase,no bargain,24
+second,chase,returned,23
+second,chase,white gate permission,2
+second,defend-chase,Kelson,15
+second,defend-chase,contact,6
+second,defend-chase,courtyard,21
+second,defend-chase,courtyard approach,3
+second,defend-chase,laboratory companions,5
+second,defend-chase,laboratory entry,6
+second,defend-chase,no bargain,27
+second,defend-chase,returned,43
+second,defend-chase,white gate permission,2
+assured-west-alcove,chase,Kelson,12
+assured-west-alcove,chase,contact,28
+assured-west-alcove,chase,courtyard,10
+assured-west-alcove,chase,courtyard approach,3
+assured-west-alcove,chase,laboratory companions,8
+assured-west-alcove,chase,laboratory entry,18
+assured-west-alcove,chase,occupied return,27
+assured-west-alcove,chase,returned,20
+assured-west-alcove,chase,white gate permission,2
+assured-west-alcove,defend-chase,Kelson,14
+assured-west-alcove,defend-chase,contact,6
+assured-west-alcove,defend-chase,courtyard,21
+assured-west-alcove,defend-chase,courtyard approach,3
+assured-west-alcove,defend-chase,laboratory companions,6
+assured-west-alcove,defend-chase,laboratory entry,6
+assured-west-alcove,defend-chase,occupied return,8
+assured-west-alcove,defend-chase,returned,62
+assured-west-alcove,defend-chase,white gate permission,2
+assured-east-alcove,chase,Kelson,12
+assured-east-alcove,chase,contact,28
+assured-east-alcove,chase,courtyard,10
+assured-east-alcove,chase,courtyard approach,3
+assured-east-alcove,chase,laboratory companions,8
+assured-east-alcove,chase,laboratory entry,18
+assured-east-alcove,chase,occupied return,27
+assured-east-alcove,chase,returned,20
+assured-east-alcove,chase,white gate permission,2
+assured-east-alcove,defend-chase,Kelson,14
+assured-east-alcove,defend-chase,contact,6
+assured-east-alcove,defend-chase,courtyard,21
+assured-east-alcove,defend-chase,courtyard approach,3
+assured-east-alcove,defend-chase,laboratory companions,6
+assured-east-alcove,defend-chase,laboratory entry,6
+assured-east-alcove,defend-chase,occupied return,8
+assured-east-alcove,defend-chase,returned,62
+assured-east-alcove,defend-chase,white gate permission,2
+assured-elsewhere,chase,Kelson,12
+assured-elsewhere,chase,contact,28
+assured-elsewhere,chase,courtyard,10
+assured-elsewhere,chase,courtyard approach,3
+assured-elsewhere,chase,laboratory companions,8
+assured-elsewhere,chase,laboratory entry,18
+assured-elsewhere,chase,occupied return,27
+assured-elsewhere,chase,returned,20
+assured-elsewhere,chase,white gate permission,2
+assured-elsewhere,defend-chase,Kelson,14
+assured-elsewhere,defend-chase,contact,6
+assured-elsewhere,defend-chase,courtyard,21
+assured-elsewhere,defend-chase,courtyard approach,3
+assured-elsewhere,defend-chase,laboratory companions,6
+assured-elsewhere,defend-chase,laboratory entry,6
+assured-elsewhere,defend-chase,more sources needed,19
+assured-elsewhere,defend-chase,occupied return,8
+assured-elsewhere,defend-chase,returned,43
+assured-elsewhere,defend-chase,white gate permission,2
+clear-west-alcove,chase,Kelson,12
+clear-west-alcove,chase,contact,28
+clear-west-alcove,chase,courtyard,10
+clear-west-alcove,chase,courtyard approach,3
+clear-west-alcove,chase,laboratory companions,8
+clear-west-alcove,chase,laboratory entry,18
+clear-west-alcove,chase,occupied return,47
+clear-west-alcove,chase,white gate permission,2
+clear-west-alcove,defend-chase,Kelson,14
+clear-west-alcove,defend-chase,contact,6
+clear-west-alcove,defend-chase,courtyard,21
+clear-west-alcove,defend-chase,courtyard approach,3
+clear-west-alcove,defend-chase,laboratory companions,6
+clear-west-alcove,defend-chase,laboratory entry,6
+clear-west-alcove,defend-chase,occupied return,20
+clear-west-alcove,defend-chase,returned,50
+clear-west-alcove,defend-chase,white gate permission,2
+clear-east-alcove,chase,Kelson,12
+clear-east-alcove,chase,contact,28
+clear-east-alcove,chase,courtyard,10
+clear-east-alcove,chase,courtyard approach,3
+clear-east-alcove,chase,laboratory companions,8
+clear-east-alcove,chase,laboratory entry,18
+clear-east-alcove,chase,occupied return,47
+clear-east-alcove,chase,white gate permission,2
+clear-east-alcove,defend-chase,Kelson,14
+clear-east-alcove,defend-chase,contact,6
+clear-east-alcove,defend-chase,courtyard,21
+clear-east-alcove,defend-chase,courtyard approach,3
+clear-east-alcove,defend-chase,laboratory companions,6
+clear-east-alcove,defend-chase,laboratory entry,6
+clear-east-alcove,defend-chase,occupied return,20
+clear-east-alcove,defend-chase,returned,50
+clear-east-alcove,defend-chase,white gate permission,2
+clear-elsewhere,chase,Kelson,12
+clear-elsewhere,chase,contact,28
+clear-elsewhere,chase,courtyard,10
+clear-elsewhere,chase,courtyard approach,3
+clear-elsewhere,chase,laboratory companions,8
+clear-elsewhere,chase,laboratory entry,18
+clear-elsewhere,chase,occupied return,47
+clear-elsewhere,chase,white gate permission,2
+clear-elsewhere,defend-chase,Kelson,14
+clear-elsewhere,defend-chase,contact,6
+clear-elsewhere,defend-chase,courtyard,21
+clear-elsewhere,defend-chase,courtyard approach,3
+clear-elsewhere,defend-chase,laboratory companions,6
+clear-elsewhere,defend-chase,laboratory entry,6
+clear-elsewhere,defend-chase,more sources needed,50
+clear-elsewhere,defend-chase,occupied return,20
+clear-elsewhere,defend-chase,white gate permission,2

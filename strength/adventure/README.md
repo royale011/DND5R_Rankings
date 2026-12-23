@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[2E 敌人会留下谈条件吗](truce.md)核对主动离开、相信承诺、换人说服、推迟施压和返回庭院查书。[同场结果](../../docs/work-notes/2026-12-23-parley.md) · [切换开局条件](../../docs/weight-preview/parley.html)
+
 [谁能接手并把事情做完](handoff.md)核对 3A 的真桶、1C 的展品、2E 的钥印。按当时可见情况继续交锋、抢救和谈判，分别保留收件和伤亡。[按修正后的通行条件查看结果](../../docs/work-notes/2026-12-23-handoff.md)
 
 [向导、守路与搜索分工](steading-roads.md)核对路口情报、倒地后的遮挡、亲自搜查和队友接手。保留个人辨认与试探幻象的独立条件。[查看同场交付和耗时](../../docs/weight-preview/steading.html)
