@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[庭院周围的房间](court.md)说明玩家能看到什么、守卫如何应援以及查书时的补员。复核 1C 闭馆后守卫换厅的时刻。[新结果](../../docs/work-notes/2026-12-23-court.md) · [切换条件](../../docs/weight-preview/court.html)
+
 [2E 敌人会留下谈条件吗](truce.md)核对主动离开、相信承诺、换人说服、推迟施压和返回庭院查书。[同场结果](../../docs/work-notes/2026-12-23-parley.md) · [切换开局条件](../../docs/weight-preview/parley.html)
 
 [谁能接手并把事情做完](handoff.md)核对 3A 的真桶、1C 的展品、2E 的钥印。按当时可见情况继续交锋、抢救和谈判，分别保留收件和伤亡。[按修正后的通行条件查看结果](../../docs/work-notes/2026-12-23-handoff.md)

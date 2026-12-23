@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>查书的一小时 · 冒险日 2E</title>
+<style>
+:root{color-scheme:light dark;--paper:#f9f8f0;--card:#fff;--ink:#183835;--sub:#46635c;--a:#176457;--b:#984515;--stroke:#d3dcd5;--wash:#e8f1e9}
+@media(prefers-color-scheme:dark){:root{--paper:#11211d;--card:#1b302a;--ink:#e4f2eb;--sub:#b7cfc3;--a:#8addbd;--b:#ffbb87;--stroke:#405e51;--wash:#254738}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:18px 4% 50px}nav,footer{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;font-size:.93rem}
+nav{border-bottom:1px solid var(--stroke);padding-bottom:12px}nav b{margin-right:auto}a{color:var(--a);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36}h1{font-size:clamp(1.75rem,5vw,2.65rem);margin:26px 0 10px}h2{font-size:1.35rem}
+p{margin:10px 0}section{border-block:1px solid var(--stroke);padding:6px 0 15px;margin:18px 0}
+.controls,.cards{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:18px}
+label,article{min-width:0}label{font-size:.94rem;font-weight:620}select{display:block;width:100%;font:inherit;font-weight:400;min-height:44px;padding:7px;background:var(--card);color:inherit;border:1px solid var(--stroke);border-radius:6px;margin-top:5px}select:disabled{opacity:.65}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.detail{background:var(--wash);padding:10px 15px;border-left:4px solid var(--a);margin:16px 0}article{--key:var(--a);background:var(--card);border-radius:6px;border-top:4px solid var(--key);padding:10px 16px}
+article+article{--key:var(--b)}article b{color:var(--key)}article strong{display:block;font:700 clamp(1.8rem,5vw,2.5rem)/1.35 serif;color:var(--key);margin:6px 0}
+table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:7px 6px;border-bottom:1px solid var(--stroke)}tr>:first-child{text-align:left}tbody th{font-weight:400}tr.result{font-weight:700;background:var(--wash)}
+small,.muted,footer{font-size:.92rem;color:var(--sub)}summary{color:var(--a);cursor:pointer;font-weight:600}details{margin:20px 0}
+@media(max-width:650px){.controls{grid-template-columns:1fr}.cards{gap:9px}article{padding:8px}body{font-size:15px}td,th{padding:6px 3px;font-size:.94rem}nav b{flex:1 0 100%}}
+.guide{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}.guide span{background:var(--wash);border-radius:4px;padding:4px 9px}
+article p{font-size:.96rem} table td{font-variant-numeric:tabular-nums}
+@media(max-width:400px){.cards{grid-template-columns:1fr}.guide{gap:5px}thead th{min-width:60px}}
+</style>
+
+<main>
+<nav><b>冒险日 2E　死于赛尔</b><a href="parley.html">前次交涉对照</a><a href="steading.html">巨人据点</a><a href="index.html">权重预览</a></nav>
+<h1>查书的一小时，守军在做什么？</h1>
+<p>法伊亚有自己的退路。即使没能说服她，救醒 Kelson 后，小队还可以返回庭院找资料。玩家见过一圈房门，但不知道哪两间是图书室。看看改变情报来源和补员的去向，有多少队伍能把后队接进来。</p>
+<div class="guide"><span>庭院有 12 间侧室</span><span>每间图书室查 1 小时</span><span>兵营补回 10 人</span></div>
+<div class="controls">
+<label>所需的后两条情报在哪儿<select id="source">
+<option value="d9">主条件 · 西南图书室可以查到</option>
+<option value="d6">位置对照 · 东南图书室可以查到</option>
+<option value="personal">严格对照 · 必须向指定人物取得</option>
+</select></label>
+<label>补员发现伤亡后的行动<select id="dispatch">
+<option value="post">检查并守住兵营</option>
+<option value="entrance">派两人去入口</option>
+<option value="court">派两人过白门逐室检查</option>
+</select></label>
+<label>法伊亚如何看待自己的退路<select id="policy">
+<option value="assured">担心被追上，愿意听条件</option>
+<option value="clear">相信能直接脱身，优先离开</option>
+</select></label>
+<label>哪些开局<select id="part">
+<option value="all">九、十级合计</option><option value="A">第一批</option><option value="B">第二批</option><option value="9">九级</option><option value="10">十级</option>
+</select></label>
+</div>
+<div aria-live="polite">
+<p id="response" class="detail"></p>
+<div class="cards"><article><b>尽快离开庭院</b><strong id="rush"></strong><p id="rushNotes"></p></article>
+<article><b>迎击已出现的援军</b><strong id="guard"></strong><p id="guardNotes"></p></article></div>
+<p class="muted">上面只数两处黑门都已干扰，且后队两人确实通过的开局。两列用同一批开局，不能相加。还有些路线只完成了一部分，或在后续交锋中停下。</p>
+<section><h2>这条路线走到了哪里</h2>
+<table><thead><tr><th scope="col">确认的结果</th><th scope="col">尽快走</th><th scope="col">迎击</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted" id="context"></p></section>
+</div>
+<details><summary>地图、警戒和题目假设</summary>
+<p>原作玩家图没有标明书房。庭院有三名学徒，战斗会惊动侧室内的塑能法师和另外三名学徒，他们分别掷骰决定何时出现。兵营原小队被消灭后，一小时内补员。这里取最晚抵达时点。</p>
+<p>书在哪间、守军选择哪条路都是先定好的条件。查书中断后，这一组保留完整重读的压力。另有保留阅读进度、牧师陪同、全队折返和短休的独立重放，见下方条件表。查书不自动恢复资源。</p>
+</details>
+<p class="muted">当前只测法师、牧师、魔契师和游荡者这支队伍，按实际到达的停点记录伤亡。本页不会修改正式排名或权重。</p>
+<footer><a href="../work-notes/court-20261223/scenarios.csv">完整场次表</a><a href="../work-notes/court-20261223/conditions.csv">其他条件</a><a href="../work-notes/court-20261223/returns.csv">逐场时刻</a><a href="../work-notes/court-20261223/museum.csv">1C 巡逻</a></footer>
+</main>
+<script>
+const data=@@COURT@@,by=id=>document.getElementById(id);
+const response={
+ post:'补员检查兵营和地上的钥印，留在本区。关闭的白门隔绝声音。',
+ entrance:'两人经碎片洞回查入口，八人留守。查书的人即使没遇见他们，开黑门回到入口时也可能接敌。',
+ court:'两人拾起适用的钥印，穿过白门，按固定方向检查房间。实际找到读者才会打断查书。'
+};
+function update(){
+ const mode=by('dispatch').value;
+ const table=data[['policy','source','dispatch','part'].map(k=>by(k).value).join('|')];
+ const a=table.chase,c=table['defend-chase'];
+ by('response').textContent=response[mode];
+ for(const [name,q]of [['rush',a],['guard',c]]){
+    by(name).textContent=q.complete+' / '+q.n;
+    by(name+'Notes').textContent=q.read?'其中 '+q.viaBooks+' 次是查书后完成的。':'离开时仍记得庭院有敌人，没派法师单独回去查书。';
+ }
+ const fields=[['entered','进入实验室'],['heard','听到法伊亚的答复'],['scout','回去逐门查找'],['read','开始查书'],['relief','停点前兵营已补员'],['disrupted','查书中断'],['viaBooks','查书后完整交接'],['received','后队实际通过'],['complete','两处干扰和后队通行都完成']];
+ by('rows').innerHTML=fields.map(([k,t])=>'<tr'+(k==='complete'?' class="result"':'')+'><th scope="row">'+t+'</th><td>'+a[k]+'</td><td>'+c[k]+'</td></tr>').join('');
+ by('context').textContent='迎击组累计开了 '+c.opened+' 扇侧室门，完成 '+c.examined+' 次整小时查阅。含受扰部分，查阅共用 '+Math.floor(c.studySeconds/3600)+' 小时 '+Math.floor(c.studySeconds%3600/60)+' 分 '+c.studySeconds%60+' 秒。';
+}
+for(const el of document.querySelectorAll('select'))el.addEventListener('change',update);
+update();
+</script>
+</html>
