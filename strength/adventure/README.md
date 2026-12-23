@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[1C 守卫怎么认出人](museum-signal.md)核实南北两道暗门、目击、传话、实际追赶、回合预算和交接。展台旁的外窗是待定的题卡条件。[同场结果](../../docs/work-notes/2026-12-24-signal.md) · [切换条件](../../docs/weight-preview/signal.html)
+
 [重返分区与守卫响应](patrol.md)核对 2E 的可选遭遇和 1C 的强制增援、移动与守卫拦截。旧的清洁通道直达街道只作简化对照。[同场结果](../../docs/work-notes/2026-12-24-patrol.md) · [切换补员和行动条件](../../docs/weight-preview/patrol.html)
 
 [庭院周围的房间](court.md)说明玩家能看到什么、守卫如何应援以及查书时的补员。复核 1C 闭馆后守卫换厅的时刻。[新结果](../../docs/work-notes/2026-12-23-court.md) · [切换条件](../../docs/weight-preview/court.html)

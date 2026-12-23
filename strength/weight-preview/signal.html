@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁能听见，谁能拦住？ · 冒险日 1C</title>
+<style>
+:root{color-scheme:light dark;--ink:#143d38;--sub:#4c605f;--line:#ccd8d3;--bg:#f9f8f2;--high:#98431e;--sheet:#fff;--wash:#e7f1eb}
+@media(prefers-color-scheme:dark){:root{--ink:#dcf3e8;--sub:#bcd2ca;--line:#476862;--bg:#13211f;--high:#ffbd86;--sheet:#192f2c;--wash:#21423b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:20px 5% 52px}
+nav,footer{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.94rem}nav b{margin-right:auto}
+h1,h2{font-family:serif;line-height:1.36;margin:26px 0 10px}h1{text-wrap:balance;font-size:clamp(1.78rem,5vw,2.5rem)}h2{font-size:1.33rem}
+a{color:inherit;text-underline-offset:4px}p{margin:10px 0}
+section,footer{border-top:1px solid var(--line);margin-top:22px}
+footer{padding-top:16px}small,.note{color:var(--sub);font-size:.93rem}
+.ctrl,.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:18px 0}
+label{font-weight:650}label,article{min-width:0}select{display:block;margin-top:4px;padding:6px;width:100%;min-height:44px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--sheet);font:inherit;font-weight:400}
+:focus-visible{outline:3px solid var(--high);outline-offset:3px}
+article{padding:14px 16px;border-radius:8px;background:var(--wash)}
+article+article{background:var(--sheet);color:var(--high);border:1px solid var(--line)}
+strong{display:block;font-size:1.85rem;line-height:1.42}article span{display:block;font-weight:650}
+table{width:100%;border-collapse:collapse;text-align:right}th,td{padding:7px 4px;border-bottom:1px solid var(--line)}
+tr>:first-child{text-align:left}td:last-child{color:var(--high)}
+.notice{padding:10px 14px;border-left:3px solid var(--high);background:var(--wash)}
+@media(max-width:630px){.ctrl{grid-template-columns:1fr}body{font-size:15px}article{padding:10px}.pair{gap:8px}th,td{padding:6px 3px}}
+@media(max-width:366px){.pair{grid-template-columns:1fr}table{font-size:.9rem}main{padding:16px 4% 38px}}
+
+.control{border-bottom:1px solid var(--line);padding-bottom:8px}
+.trace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:20px 0}
+.trace div{border-top:3px solid var(--ink);padding-top:5px}
+.trace b{display:block;font-size:1.2rem}.trace span{font-size:.91rem}
+tr>th:first-child{font-weight:500}
+@media(max-width:540px){.trace{grid-template-columns:1fr}.trace b{display:inline;margin-right:6px}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="patrol.html">守卫与增援</a><a href="index.html">权重预览</a></nav>
+<h1>玻璃碎了，谁能认出拿玉石的人？</h1>
+<p>旧的 32 条砸柜路线里，追兵在角色进厅以后才开始追。下一组试验让他们按照实际位置行动。可以分别改变守卫能听懂的话、看见的追赶和小队的分工。</p>
+<div class="trace" aria-label="旧路线的动作先后">
+<div><b>20:05:30</b><span>V9 守卫抵达，角色离开</span></div>
+<div><b>20:05:36</b><span>角色从暗门进入 V13</span></div>
+<div><b>20:05:42</b><span>V9 守卫才开始追赶</span></div>
+</div>
+<section><h2>宝石厅的守卫凭什么出手？</h2>
+<div class="ctrl">
+<label>经过暗道时<select id="actors"><option value="original">原有分工，64 条路线</option><option value="reassigned">砸柜后换人，32 条路线</option></select></label>
+<label>进厅以后<select id="wait"><option value="-pause">先停一轮</option><option value="">立即走向展台</option></select></label>
+<label>让西侧守卫获得什么线索<select id="sense"><option value="chase">看见追兵尝试抓人</option><option value="silent">没有听见，也没看清追赶</option><option value="words">听清对取件者的描述</option><option value="combined">描述和追赶都能核对</option><option value="cordon">已知暗门，且有人要求封住出口</option></select></label>
+<label>看哪一批<select id="part"><option value="all">两批一起</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+</div>
+<p class="note">左边只听见动静。右边增加所选条件，仍要现场具备这条线索才生效。基准和对照保留同一批 V9 守卫。每条路线重复 128 次，多个构筑共享同一批开局，不能当作独立冒险次数。</p>
+<div aria-live="polite">
+<div class="pair"><article><span>只听见动静</span><strong id="a"></strong><small>取到真卵</small></article><article><span>按所选线索</span><strong id="b"></strong><small>取到真卵</small></article></div>
+<table><thead><tr><th scope="col">局部重放</th><th scope="col">只听见动静</th><th scope="col">所选条件</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="why" class="notice"></p></div>
+<p class="note">听到警告不代表能把描述和眼前的人对上。目击与描述可能同时发生。拿到真卵后，巧手失败仍然会锁门。回到暗道后还要设法离馆。</p>
+</section>
+<section><h2>题卡对照　如果展台旁能破窗</h2>
+<p>原图没有标出这扇窗。另测一条事先确认有外窗、楼下有人接应的路线。直接取卵会触发锁门，角色还得赶到窗边并在下一个动作打破窗户。</p>
+<div class="ctrl"><label>接近方式与守卫应对<select id="plan"><option value="pull">直接走，守卫能拖走就拖走</option><option value="hold">直接走，守卫只抓住人</option><option value="pause">先停一轮，守卫只盘问后再拦截</option><option value="caution">先停一轮，守卫提前靠近并预备</option><option value="assist">提前预备，另一人还能接手拖离</option></select></label>
+<div class="note">这个对照跳过 V9，始终看同一批 64 条路线。上面的筛选不会改变这一组。</div></div>
+<table><thead><tr><th scope="col">两回合内</th><th scope="col">斜格 5 尺</th><th scope="col">5、10 交替</th></tr></thead><tbody id="pane"></tbody></table>
+<p class="note" id="cost" aria-live="polite"></p>
+<p>只看能否在窗边放出真卵。真实接应还需要取得真卵、找到接头人并完成交接。室内队员的安危另计。所有结果都未计入正式榜单。</p>
+</section>
+<footer><a href="../work-notes/signal-20261224/old.csv">原始时点</a><a href="../work-notes/signal-20261224/comparisons.csv">同场比较</a><a href="../work-notes/signal-20261224/paths.csv">移动距离</a><a href="../work-notes/signal-20261224/receipts.csv">实物交接</a></footer>
+</main>
+<script>
+const data=@@ROOM@@;
+const el=id=>document.getElementById(id), value=id=>el(id).value;
+function table(id,labels,a,b){
+ const tbody=el(id);tbody.replaceChildren();
+ for(const [k,label] of labels){
+  const tr=tbody.insertRow(),name=tr.appendChild(document.createElement('th'));name.scope='row';name.textContent=label;
+  for(const r of [a,b])tr.insertCell().textContent=r[k];
+ }
+}
+function change(){
+ const row=cue=>data[[value('actors')+value('wait'),cue,value('part'),'square'].join('|')];
+ const a=row('muffled'),b=row(value('sense'));
+ el('a').textContent=a.got+' / '+a.n;el('b').textContent=b.got+' / '+b.n;
+ table('rows',[['entered','进入宝石厅'],['word','收到明确讯息'],['seen','看见追兵动手'],['early','提前决定拦截'],['grab','到展台前被抓住'],['got','取到真卵'],['clean','调包未触发锁门'],['door','带卵回到暗道']],a,b);
+ el('why').textContent='这批重放里有 '+b.early+' 次足以提前拦截。'+(a.got===b.got?'取到真卵的次数相同。':'取到真卵的次数从 '+a.got+' 变为 '+b.got+'。')+(a.door===b.door?'带卵退回暗道的次数相同。':'带卵退回暗道的次数从 '+a.door+' 变为 '+b.door+'。');
+ const variant=k=>data[['window',value('plan'),'all',k].join('|')];
+ const start=['pull','hold'].includes(value('plan'));
+ table('pane',[['n','局部重放'],['got','取到真卵'],['pulled','从窗边拖开'],['sill','到窗边并破窗'],['stillHeld','其中仍被擒抱']],variant('square'),variant('alternating'));
+ el('cost').textContent=start?'从门外开始，取卵再到窗边最短需要 30 或 35 尺。速度为 30 尺的角色，走交替斜格需要再等一轮。':'已在门内停了一轮，再走需要 25 或 30 尺。守卫也有时间靠近，拖离时还要支付自己的移动。';
+}
+document.querySelectorAll('select').forEach(x=>x.addEventListener('change',change));change();
+</script>
+</html>
