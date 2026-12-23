@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[等到苏醒还得走出去](town-departure.md)从同一份战斗记录继续走到南侧，分开核实已送达、能行动与最终生还。另附 1E、3A、3E 分组先攻和后续交付的复算步骤。[查看结果](../../docs/work-notes/2026-12-23-town-departure.md)
+
 [Triboar 的追击与撤离](triboar-duty.md)核实沿路接敌、移动与施法、居民抵达、守军伤亡和原队能否自行撤回。并对比 1B 烟雾龙兽的分批先攻。[切换条件与路线](../../docs/weight-preview/triboar.html)
 
 [开口求助和后续行动](care-request.md)按现场情报验证额外合作、实际持有与救援时机。另查城镇范围法术的落点、专注、选敌与居民后续撤离。[比较四组重放](../../docs/weight-preview/aid-choices.html)

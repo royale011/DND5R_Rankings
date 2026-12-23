@@ -4,9 +4,8 @@ import json
 import sys
 from pathlib import Path
 
-from strength.adventure import raiders_recovery as recovery
 from strength.adventure import raiders_report as proof
-from strength.adventure.captive_report import data
+from strength.adventure import town_departure as settled
 from strength.adventure.chain_catalog import require
 from strength.aid_choices import join
 from strength.storage import ROOT
@@ -16,6 +15,11 @@ PAGE = ROOT / "docs/weight-preview/triboar.html"
 COLUMNS = """n arrived residentAlive residentDeaths residentOpen postDeath kept escaped relicOpen
 message guardDead guardStanding guardStable guardOpen safe selfSafe othersSafe dead unknown
 out inPassing oa limit cast upcasts helped reachedAfterHelp allArrive lowMean highMean"""
+RESULT = """n immediate escapedLate survivors deaths unresolved selfSafe alliesSafe
+selfNow alliesNow woke full allDead crewHit residentHit regained allDown
+booked healSpell healedHP careChecks lifts timelyResidents reached atSafety
+residentDeaths residentOpen laterResidents scheduledSeconds afterSeconds exitSeconds
+wakeInSafety lowMean highMean"""
 SEED = 35122201
 
 
@@ -62,19 +66,29 @@ def sample(battles, residents):
     return {"paths": paths, "outcomes": outcomes}
 
 
-def render():
-    h = proof.verify()
-    recovery.verify()
-    payload = {
+def report(h, battles, final):
+    allowed = set(settled.grid_policy.MODES) - set(h["distance"]["quarantined"])
+    require(
+        h["primary"] in allowed and {r["grid"] for r in final} == allowed,
+        "missing approved comparison",
+    )
+    return {
         "primary": h["primary"],
-        "totals": join(proof.rows("totals"), "grid part side trial", COLUMNS),
-        "late": join(
-            data(recovery.PUBLIC / "safe.csv"),
+        "rulers": sorted(allowed),
+        "totals": join(
+            [v for v in battles if v["grid"] in allowed],
             "grid part side trial",
-            "n safe dead unknown canWalk conditional unresolved",
+            COLUMNS,
         ),
-        "sample": sample(proof.rows("battles"), proof.rows("residents")),
+        "final": join(final, "grid part side trial weather", RESULT),
+        "sample": sample(proof.rows("battles"), proof.rows("residents"))
+        if "square" in allowed
+        else None,
     }
+
+
+def render():
+    payload = report(settled.verify(), proof.rows("totals"), settled.rows("totals"))
     template = TEMPLATE.read_text()
     require(template.count("@@DATA@@") == 1, "missing data")
     return template.replace(
