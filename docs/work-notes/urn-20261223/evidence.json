@@ -1,0 +1,26 @@
+{
+  "code": "dfea26aceb866411a9f81910d3003382c317f5f128714431975a6305b91c31da",
+  "driver": "67c17685fe5c7345221974d8fb1fb91629148c45987a3cdf8b16b8923ec8f2a0",
+  "parent": "1a76ed16a72cfaf61097395d870e2ea67e748208cc09f7d6f844ec64923ddd99",
+  "rankEligible": false,
+  "schema": "gate-after-urn-v1",
+  "scoresWritten": false,
+  "source": "5f316bf55c1e91d32d7a9c14a625a5bb55732e5f2a847811e8fd295a641d763b",
+  "tables": [
+    [
+      "receipts.csv.gz",
+      15,
+      "7e19687db52e2308b6f04d7dbcaa25134b2d50b3b90fbf477ea2a76ce8b6f084"
+    ],
+    [
+      "continuations.csv",
+      15,
+      "527bd29173fb09b7ec0781b1c59ddd58d3b361a3893861bce796de81ae327288"
+    ],
+    [
+      "outcomes.csv",
+      18,
+      "7b9c9f5c995187f0c3f8ca591565df472b6970175c65be8efc7cf9fa540b433d"
+    ]
+  ]
+}

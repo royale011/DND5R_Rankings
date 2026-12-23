@@ -4,6 +4,7 @@ import json
 import sys
 from pathlib import Path
 
+from .adventure import handoff_report as custody
 from .adventure import road_report as proof
 from .adventure.captive_report import data
 from .adventure.chain_catalog import require
@@ -64,6 +65,37 @@ def bundle(out=proof.PUBLIC):
             for q in d.values()
         ),
         "missing paired route",
+    )
+    custody.verify()
+    for row in data(custody.PUBLIC / "casks.csv"):
+        if row["kind"] != "probe":
+            continue
+        group = rows[row["route"]][row["seed"]]
+        v = group["probe"]
+        require(group["field"]["delivered"] == int(row["strict"]), "wrong strict pair")
+        if row["latch"] == "locked":
+            require(not int(row["opened"]) and not int(row["delivered"]), "false receipt")
+            v["lockedReturn"] = int(row["at"])
+            continue
+        require(
+            int(row["deliveryAt"]) == v["deliveryAt"]
+            and int(row["delivered"]) == v["delivered"]
+            and bool(row["passage"]) == bool(v["probes"]),
+            "wrong timing or delivery",
+        )
+        v.update(
+            passage=int(row["passage"]) if row["passage"] else None,
+            opening=int(row["attempt"]),
+            taking=int(row["taken"]),
+        )
+    require(
+        all(
+            "opening" in d["probe"]
+            and bool(d["probe"]["passage"]) == ("lockedReturn" in d["probe"])
+            for routes in rows.values()
+            for d in routes.values()
+        ),
+        "missing contact control",
     )
     return rows
 
