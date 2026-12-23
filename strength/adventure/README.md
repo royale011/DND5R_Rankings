@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[开口求助和后续行动](care-request.md)按现场情报验证额外合作、实际持有与救援时机。另查城镇范围法术的落点、专注、选敌与居民后续撤离。[比较四组重放](../../docs/weight-preview/aid-choices.html)
+
 [岔路口再出发](den-reentry.md)沿用 1A 真实旅程的交付、休整、伤亡和守军，核验首领的目击、守卫的传话、地精住处的答复以及队伍是否继续。[逐次查看](../../docs/weight-preview/den-reentry.html)
 
 [撤退与接应](mouth.md)核对先头暴露后的命令、传到各人的时间、让路和离井。另查地精能否追上，队伍能否从岔路口再出发。[比较信号与两队净增](../../docs/weight-preview/mouth.html)
