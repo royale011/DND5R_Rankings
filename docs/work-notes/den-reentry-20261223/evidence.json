@@ -1,0 +1,658 @@
+{
+  "files": {
+    "docs/work-notes/junction-20261223/evidence.json": "99c98b456ec509bce1c71a0e3efa134ef3d42e6aef1358bf00329bc15e68f714",
+    "docs/work-notes/mouth-20261223/evidence.json": "f5a98a93d79595763618e4099c19def0d8ebaa9ab421871b8f8dad1ae23a3138",
+    "strength/adventure/den_reentry_actions.js.inc": "8069a153c27d660f32d54efa2f30cd665b1f4aef1caa10c9ef1e36503f198ff3",
+    "strength/adventure/den_reentry_aid.py": "3fe58e636128159108e509acdb38196d90c71790d74f8b896c9ec4ccc7541243",
+    "strength/adventure/den_reentry_choice.py": "d61e8ee2f72ce028b2977a7df477168c74d8b42df000fd8180a6f7a4fc69aed2",
+    "strength/adventure/den_reentry_guard.js.inc": "57a77c445cb0825ed8bd94494d585b0fd6092b43f905eaba43ae3fd07817eeb8",
+    "strength/adventure/den_reentry_hooks.py": "bf7ddac4a607fcc5c62ba02c280b4e9fcb5c81db31d966fdeb9fee1c59b432dc",
+    "strength/adventure/den_reentry_ledger.py": "73b4e6317b1ba2c0da1af1ad9dfcd1d5cf9a0f906a66c1327d6620a8463274ef",
+    "strength/adventure/den_reentry_policy.mjs": "b57b528b9ccfe8a7972c85aef31820f8909a8e053ce19caecc7ea6584d13c674",
+    "strength/adventure/den_reentry_proof.py": "d30cd99254de33e4275527322c955f7dceeedfb7f742589686d0d42b24326b72",
+    "strength/adventure/den_reentry_report.py": "0520969fe1ec6be77bafc1ac48e81e68bd14079dad7cb0ee2febce897232478b",
+    "strength/adventure/den_reentry_resume.js.inc": "0063de833aa050ca3743723ecab4127912123d6d0008a40a4f47cbfde6051a00",
+    "strength/adventure/den_reentry_runs.py": "b448ce73cd492e6cabd91c009943ae5d005153f7825a87845adedf19299b2b29",
+    "strength/adventure/den_reentry_short.py": "42b810955571e32bd8dcfeb3ae7491789124a12df0e88a1220940f6573066737",
+    "strength/adventure/den_reentry_tables.py": "60e0f7a7db744cac9a146161f6a5084493b38e6ee361994f937c012d919f9529",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/junction_revisit.py": "246ce4b1f3b1a414677b0215302b98b86cb5e8e0c1dda0f85e1c013987668697",
+    "strength/adventure/margin_review.py": "a83f1d76871c5492e2d0191b31907a4bcf997aa0cc49d8bdcda0cad807898b8a",
+    "strength/adventure/responder_chamber.py": "d75a8beb09f15facde3c0d74729ec56456f3bb60fa79983048d478c8bd8fc5ec",
+    "strength/adventure/return_verify.py": "87bfa2f5e2d982afdb3e4b2d5cd8c00521252286951ca0d961a7303593ae0f7c"
+  },
+  "plans": {
+    "advance": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "aid": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "correct": {
+      "confirm-1": {
+        "repeat": 1
+      },
+      "confirm-2": {
+        "repeat": 2
+      },
+      "confirm-3": {
+        "repeat": 3
+      },
+      "confirm-4": {
+        "repeat": 4
+      },
+      "confirm-5": {
+        "repeat": 5
+      },
+      "confirm-6": {
+        "repeat": 6
+      },
+      "confirm-7": {
+        "repeat": 7
+      },
+      "confirm-8": {
+        "repeat": 8
+      }
+    },
+    "edge": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "hurry": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "listen": {
+      "bypass-1": {
+        "direct": true,
+        "repeat": 1
+      },
+      "bypass-2": {
+        "direct": true,
+        "repeat": 2
+      },
+      "bypass-3": {
+        "direct": true,
+        "repeat": 3
+      },
+      "bypass-4": {
+        "direct": true,
+        "repeat": 4
+      },
+      "bypass-5": {
+        "direct": true,
+        "repeat": 5
+      },
+      "bypass-6": {
+        "direct": true,
+        "repeat": 6
+      },
+      "bypass-7": {
+        "direct": true,
+        "repeat": 7
+      },
+      "bypass-8": {
+        "direct": true,
+        "repeat": 8
+      },
+      "confirm-1": {
+        "repeat": 1
+      },
+      "confirm-2": {
+        "repeat": 2
+      },
+      "confirm-3": {
+        "repeat": 3
+      },
+      "confirm-4": {
+        "repeat": 4
+      },
+      "confirm-5": {
+        "repeat": 5
+      },
+      "confirm-6": {
+        "repeat": 6
+      },
+      "confirm-7": {
+        "repeat": 7
+      },
+      "confirm-8": {
+        "repeat": 8
+      },
+      "picket-1": {
+        "picket": true,
+        "repeat": 1
+      },
+      "picket-2": {
+        "picket": true,
+        "repeat": 2
+      },
+      "picket-3": {
+        "picket": true,
+        "repeat": 3
+      },
+      "picket-4": {
+        "picket": true,
+        "repeat": 4
+      },
+      "picket-5": {
+        "picket": true,
+        "repeat": 5
+      },
+      "picket-6": {
+        "picket": true,
+        "repeat": 6
+      },
+      "picket-7": {
+        "picket": true,
+        "repeat": 7
+      },
+      "picket-8": {
+        "picket": true,
+        "repeat": 8
+      },
+      "pool-1": {
+        "pool": true,
+        "repeat": 1
+      },
+      "press-1": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 1
+      },
+      "press-2": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 2
+      },
+      "press-3": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 3
+      },
+      "press-4": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 4
+      },
+      "press-5": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 5
+      },
+      "press-6": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 6
+      },
+      "press-7": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 7
+      },
+      "press-8": {
+        "insist": true,
+        "path": "stairs",
+        "repeat": 8
+      },
+      "ready-1": {
+        "prepared": true,
+        "repeat": 1
+      },
+      "ready-2": {
+        "prepared": true,
+        "repeat": 2
+      },
+      "ready-3": {
+        "prepared": true,
+        "repeat": 3
+      },
+      "ready-4": {
+        "prepared": true,
+        "repeat": 4
+      },
+      "ready-5": {
+        "prepared": true,
+        "repeat": 5
+      },
+      "ready-6": {
+        "prepared": true,
+        "repeat": 6
+      },
+      "ready-7": {
+        "prepared": true,
+        "repeat": 7
+      },
+      "ready-8": {
+        "prepared": true,
+        "repeat": 8
+      },
+      "relay-1": {
+        "relay": true,
+        "repeat": 1
+      },
+      "stairs-1": {
+        "path": "stairs",
+        "repeat": 1
+      },
+      "stairs-2": {
+        "path": "stairs",
+        "repeat": 2
+      },
+      "stairs-3": {
+        "path": "stairs",
+        "repeat": 3
+      },
+      "stairs-4": {
+        "path": "stairs",
+        "repeat": 4
+      },
+      "stairs-5": {
+        "path": "stairs",
+        "repeat": 5
+      },
+      "stairs-6": {
+        "path": "stairs",
+        "repeat": 6
+      },
+      "stairs-7": {
+        "path": "stairs",
+        "repeat": 7
+      },
+      "stairs-8": {
+        "path": "stairs",
+        "repeat": 8
+      },
+      "tell-1": {
+        "repeat": 1,
+        "told": true
+      }
+    },
+    "muffled": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "noise": {
+      "confirm-1": {
+        "repeat": 1
+      },
+      "confirm-2": {
+        "repeat": 2
+      },
+      "confirm-3": {
+        "repeat": 3
+      },
+      "confirm-4": {
+        "repeat": 4
+      },
+      "confirm-5": {
+        "repeat": 5
+      },
+      "confirm-6": {
+        "repeat": 6
+      },
+      "confirm-7": {
+        "repeat": 7
+      },
+      "confirm-8": {
+        "repeat": 8
+      }
+    },
+    "react": {
+      "confirm-1": {
+        "repeat": 1
+      },
+      "confirm-2": {
+        "repeat": 2
+      },
+      "confirm-3": {
+        "repeat": 3
+      },
+      "confirm-4": {
+        "repeat": 4
+      },
+      "confirm-5": {
+        "repeat": 5
+      },
+      "confirm-6": {
+        "repeat": 6
+      },
+      "confirm-7": {
+        "repeat": 7
+      },
+      "confirm-8": {
+        "repeat": 8
+      }
+    },
+    "stay": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "tight": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    },
+    "wait": {
+      "confirm-1": {
+        "repeat": 1
+      }
+    }
+  },
+  "primary": "square",
+  "proof": {
+    "decision": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "main": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "rescue": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "three": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "threeRescue": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "rankEligible": false,
+  "rules": {
+    "actions.json#/action/27": "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3/entries/4": "2e13174354637f9b468d5a3b1b912afb4a2e8c4d9cca956336ad9a9003749078",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/3": "7ca48542ac4d560b59a3d11e132f924cf3b2f34c77f568a766fb4322fd77feca",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4": "59a4405c3505e518122a40c90ba18a8c025f453d494c38ef009f60cf77acb2d3",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/5": "4e37743f527977459a9b252d0678c8f23f90e1d93d187c22b931cabd3509d187",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/6": "9d452161dd84d6f9a2477562852b77c33217160cc54aec5d17eb98a39dab0991",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7": "1d59acb41cafff6ee7aa9b2deeac9d41c6a343f5643fd3c8127c324d92820604",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/8": "88b499a81f989825dbb3020a8668293e259ea634574922a87aaf9617e87039db",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9": "5224b94b805e9014b6eb2f8ed17002950e7012b4a694a491b4e456db67d957db",
+    "bestiary/bestiary-mm.json#/monster/196": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003",
+    "bestiary/bestiary-mm.json#/monster/197": "8b7abcbb9cf65968bc83d5a7d3ceff6f8decd5b3da5e7557d8b454dd92ae6c35",
+    "bestiary/bestiary-mm.json#/monster/425": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18",
+    "bestiary/bestiary-mm.json#/monster/68": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb",
+    "class/class-rogue.json#/classFeature/27": "9ed9fe97a68894ac4a20182992407380d73a07e3ce4993fbd577431dac729576",
+    "items.json#/item/1672": "426c06e17bc3bc0e71d06c94c104d9100e26f0573e5f41cd092f430fa7ff6046",
+    "spells/spells-xphb.json#/spell/180": "741ab26ef073d5ff4c029f5ecf6797ae9735fa5a784dc81e7786358799b9c6c7",
+    "spells/spells-xphb.json#/spell/209": "c1afdc9f41c18e55e1d2b739bf0ce7427cc22d69012f89bbb5df7bd04c5d7060",
+    "spells/spells-xphb.json#/spell/220": "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d",
+    "spells/spells-xphb.json#/spell/304": "181c80566240abc9bf959575073673925771b692927c47f2617164df0c97f86f",
+    "variantrules.json#/variantrule/136": "917d1c13f073dd635232eb7edcdf73f92366aec5c9470e3e0c520aaa9424e5d5",
+    "variantrules.json#/variantrule/147": "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052",
+    "variantrules.json#/variantrule/162": "204bd595de078c47051e3cc6400492104b5871c3707395c81acbd9abcc09e033",
+    "variantrules.json#/variantrule/29": "5b1a515f5913e4bcf24217515857a3975ac5290a020c7294b825473a35c99f10"
+  },
+  "schema": "h6-fork-v1",
+  "scoresWritten": false,
+  "short": {
+    "ask-1": {
+      "cautious": true,
+      "repeat": 1
+    },
+    "ask-2": {
+      "cautious": true,
+      "repeat": 2
+    },
+    "ask-3": {
+      "cautious": true,
+      "repeat": 3
+    },
+    "ask-4": {
+      "cautious": true,
+      "repeat": 4
+    },
+    "ask-5": {
+      "cautious": true,
+      "repeat": 5
+    },
+    "ask-6": {
+      "cautious": true,
+      "repeat": 6
+    },
+    "ask-7": {
+      "cautious": true,
+      "repeat": 7
+    },
+    "ask-8": {
+      "cautious": true,
+      "repeat": 8
+    },
+    "prove-1": {
+      "insist": true,
+      "repeat": 1,
+      "told": true
+    },
+    "prove-2": {
+      "insist": true,
+      "repeat": 2,
+      "told": true
+    },
+    "prove-3": {
+      "insist": true,
+      "repeat": 3,
+      "told": true
+    },
+    "prove-4": {
+      "insist": true,
+      "repeat": 4,
+      "told": true
+    },
+    "prove-5": {
+      "insist": true,
+      "repeat": 5,
+      "told": true
+    },
+    "prove-6": {
+      "insist": true,
+      "repeat": 6,
+      "told": true
+    },
+    "prove-7": {
+      "insist": true,
+      "repeat": 7,
+      "told": true
+    },
+    "prove-8": {
+      "insist": true,
+      "repeat": 8,
+      "told": true
+    },
+    "quiet-1": {
+      "repeat": 1
+    },
+    "quiet-2": {
+      "repeat": 2
+    },
+    "quiet-3": {
+      "repeat": 3
+    },
+    "quiet-4": {
+      "repeat": 4
+    },
+    "quiet-5": {
+      "repeat": 5
+    },
+    "quiet-6": {
+      "repeat": 6
+    },
+    "quiet-7": {
+      "repeat": 7
+    },
+    "quiet-8": {
+      "repeat": 8
+    },
+    "told-1": {
+      "relay": true,
+      "repeat": 1
+    },
+    "told-2": {
+      "relay": true,
+      "repeat": 2
+    },
+    "told-3": {
+      "relay": true,
+      "repeat": 3
+    },
+    "told-4": {
+      "relay": true,
+      "repeat": 4
+    },
+    "told-5": {
+      "relay": true,
+      "repeat": 5
+    },
+    "told-6": {
+      "relay": true,
+      "repeat": 6
+    },
+    "told-7": {
+      "relay": true,
+      "repeat": 7
+    },
+    "told-8": {
+      "relay": true,
+      "repeat": 8
+    },
+    "volunteer-1": {
+      "repeat": 1,
+      "told": true
+    },
+    "volunteer-2": {
+      "repeat": 2,
+      "told": true
+    },
+    "volunteer-3": {
+      "repeat": 3,
+      "told": true
+    },
+    "volunteer-4": {
+      "repeat": 4,
+      "told": true
+    },
+    "volunteer-5": {
+      "repeat": 5,
+      "told": true
+    },
+    "volunteer-6": {
+      "repeat": 6,
+      "told": true
+    },
+    "volunteer-7": {
+      "repeat": 7,
+      "told": true
+    },
+    "volunteer-8": {
+      "repeat": 8,
+      "told": true
+    }
+  },
+  "tables": [
+    [
+      "care.csv.gz",
+      16,
+      "ede388c4d1256c0e1c33fb57926e5dd2a4209187bfb3304ac3cdd80e138ab459"
+    ],
+    [
+      "cases.csv.gz",
+      556,
+      "61447d1c10dbae7b4dd45d220caff06855e01da50ff5f02f1a4d6c38c5209d1a"
+    ],
+    [
+      "changes.csv",
+      564,
+      "153fd7a91d637ee032ef5f81e20420ad2222f799f1503bb809b1033b3a4632fe"
+    ],
+    [
+      "decision.csv.gz",
+      64,
+      "0195e8efc227cceff519faa542edb4ca830dc08c955a158bc3846b26fdde7354"
+    ],
+    [
+      "frontier.csv",
+      120,
+      "9be7a20e765d68a301ae59eeca56865d3266a3215b7bd9b5bc3d4d75a770d51d"
+    ],
+    [
+      "history.csv",
+      438,
+      "9ac489d67c86fffa2724276459df2de2040dc5f231fa2e65396aa9a6d8de0413"
+    ],
+    [
+      "matched.csv",
+      64,
+      "f6aee30e35668e3dc4b7b0de3de4149b495ad120ef20244c0c7d942c99ac11a9"
+    ],
+    [
+      "pairs.csv.gz",
+      1479,
+      "d9d0b6d9f3a8e9c3a7d4fb9319dc05b4b2b54cee30e1dba879997ba73a23393c"
+    ],
+    [
+      "records.csv.gz",
+      4706,
+      "21106ebe06ad96d71c49e2453ba78177c23cc7907502709a05ff20516fd06a32"
+    ],
+    [
+      "smallTimeline.csv.gz",
+      90,
+      "d2928cd440e4d5e130506d22a90c82a58b77104bacd65b55cf5b29712e10976b"
+    ],
+    [
+      "smaller.csv",
+      10,
+      "6ccfaf42c295efd14e251f270af019e03dd686dc83e2943629385397825923f8"
+    ],
+    [
+      "smallerCases.csv.gz",
+      18,
+      "443d736d28027a3ba62217a31e1cdd6907c9a284d7c73a16e6666edcab97c1c8"
+    ],
+    [
+      "smallerRoutes.csv.gz",
+      720,
+      "2e3c367950cdcd06e1db78b39f29f7f3667b4358656c54daf08e8afc9eb373f9"
+    ],
+    [
+      "timeline.csv.gz",
+      1486,
+      "5c219fbeabb1f4941258286116cba0a1b2b3adf30f92cecbd508d1fb18fbe7d4"
+    ],
+    [
+      "totals.csv.gz",
+      1128,
+      "4fdc65bc05843e0171c9b06bc8ced24050767e369f2ea76f83b65a7fdbe5a110"
+    ],
+    [
+      "versus.csv",
+      216,
+      "6552c05f08d6140777f6de3ce1eec8506b2e04751f5aa3864ab621741ce91213"
+    ]
+  ],
+  "versions": {
+    "main": {
+      "006183dde5939d816e14ace023d97c35eeff2d3476d113d82357aa259b4c34fc": 6,
+      "77a4a77e7dd4353b002dd3301d674aa68c0b991e81b90b4831f27a45a42e742e": 225,
+      "8fc716b95f084b889278d81a9e5156a836c3c97ec7558be40c14e22a83e76a4c": 100,
+      "e7666b710a63cc5c0b38eb6fb1efab158b404814880d00de00140da7e555faa2": 225
+    },
+    "three": {
+      "0b9a7ae747442246bb919dbfa1c7cc5651cec1c995e7189439f245644f9cbc91": 10,
+      "c27059e58bc47fc5477b1a93673def401245f17a12f63b839f683b72c08908d9": 3,
+      "caf1829666df857d805a29f19d80de4a66c668f9b22076502dad0f4cbfe15170": 5
+    }
+  }
+}

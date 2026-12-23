@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岔路口要不要折返 · 冒险日 1A</title>
+<style>
+:root{--green:#105d4d;--amber:#96401b;--pale:#edf6ee;--line:#cbdcd1;--muted:#48635e}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#183835;font:16px/1.67 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1000px);margin:auto;padding:18px 0 40px}
+nav,footer{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}nav b{margin-right:auto}
+a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36;margin:.46em 0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.7vw,2.65rem)}
+h1 span{display:inline-block}h2{font-size:1.36rem;margin-top:0}
+p{margin:.55em 0}
+fieldset{display:flex;flex-wrap:wrap;padding:0;margin:16px 0;border:0;gap:10px 16px;min-width:0}
+label{min-width:0;display:block;font-size:.95rem;font-weight:650;color:var(--green);flex:1 1 160px}
+label:first-child{flex:2 1 230px}
+select{display:block;width:100%;max-width:100%;font:normal 1rem/1.4 system-ui;color:#183835;background:white;border:1px solid #85a399;border-radius:5px;padding:9px 6px;margin-top:4px}
+:focus-visible{outline:3px solid #a4430f;outline-offset:3px}
+[hidden]{display:none}
+#top{margin-top:6px;border-left:4px solid var(--green);padding-left:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#e6f1e8;color:var(--green);border-top:3px solid currentColor;padding:12px 15px}
+.card:last-child{background:#faf0df;color:var(--amber)}
+.card b{display:block;font:600 1.94rem/1.34 system-ui;font-variant-numeric:tabular-nums}
+.card small{color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:9px;margin:17px 0;padding:17px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid #e0e9e2}
+th{font-size:.93rem;font-weight:570}th:first-child{text-align:left}
+.note{color:var(--muted);font-size:.92rem}
+.track{display:block;max-width:100%;height:6px;background:#e7eee8;margin-top:2px}
+.track i{display:block;height:100%;background:var(--green)}
+#extra{margin:8px 0 0}
+@media(max-width:700px){section{padding:14px 9px}body{font-size:15px}th,td{font-size:.86rem;padding:7px 3px}fieldset{gap:9px}label{min-width:0;flex-basis:40%}label:first-child{flex-basis:100%}.cards{gap:6px}.card{padding:9px}.card b{font-size:1.5rem}}
+@media(max-width:530px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.card b{text-align:right}.card small{grid-column:1/-1}nav b{flex:0 0 100%}#extra label{flex-basis:100%}select{font-size:.93rem}}
+
+#controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#controls label:last-child{grid-column:span 4}
+#controls select{min-height:42px}
+h3{font-size:1.04rem;color:var(--green);margin:1em 0 .3em}
+caption{font-weight:650;text-align:left;margin:8px 0 6px}
+.accent{background:#edf6ee}
+#bar{border-left:4px solid var(--green);padding-left:11px;color:#254f47;margin:12px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#states{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+#states div{padding:9px 4px;background:#f2f2ef;text-align:center;border-top:3px solid #aaa}
+#states div.yes{background:#ecf5eb;color:#145949;border-color:#197661}
+#states div.no{background:#fcf0df;color:#7d321c;border-color:#b4512b}
+#states b,#states span{display:block}
+#paths{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+button{padding:7px 2px;font:inherit;background:white;border:1px solid #bed2c8;border-radius:5px;color:var(--green);cursor:pointer}
+button[aria-pressed="true"]{color:white;background:var(--green);border-color:var(--green)}
+#detail{padding:10px 0}
+#tip{background:#f9f1df;padding:10px;border-left:3px solid #bc7545}
+details summary{font-weight:600;color:var(--green);cursor:pointer}
+#choice th{font-size:.91rem}
+.num{text-align:right}
+@media(max-width:740px){.split{grid-template-columns:1fr;gap:0}#controls{grid-template-columns:repeat(2,minmax(0,1fr))}#controls label:last-child{grid-column:span 2}#choice th{font-size:.84rem}}
+@media(max-width:480px){#choice th{font-size:.76rem}#choice th:first-child{max-width:6.5em}#states{grid-template-columns:repeat(2,1fr)}#paths{gap:3px}#paths button{font-size:.86rem}#inputs{display:block}#inputs label{margin:8px 0}#actions{font-size:.88rem}th,td{font-size:.8rem;padding:7px 3px}#results th:first-child{width:46%}}
+</style>
+<main>
+<nav><b>冒险日 1A　岔路口</b><a href="mouth.html">撤令与求援</a><a href="niche.html">井口侦察</a></nav>
+<h1>交了货，还要折返救人吗？</h1>
+<p>第一次爬烟囱被发现，四人都已撤到岔路口，休整后还能再去一次。克拉格见过来人，扣着希尔达的叶米克又知道多少？</p>
+<fieldset id="controls" aria-label="选择四人组的折返条件">
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2" selected>二级 · 对照</option></select></label>
+<label>量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>开局批次<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label>每条折返测几次<select id="copies"><option>1</option><option>2</option><option>4</option><option selected>8</option></select></label>
+<label>同一趟冒险，比较回村与以下做法<select id="plan">
+<option value="confirm">先见叶米克，再走烟囱</option>
+<option value="tell">主动告诉叶米克上次撤了</option>
+<option value="relay">目击守卫亲自去报信</option>
+<option value="bypass">先走烟囱，拿到凭证再谈</option>
+<option value="picket">克拉格把一名守卫调近井口</option>
+<option value="ready">小队事先约定防备伏击</option>
+<option value="pool">桥哨可再请守军放水</option>
+<option value="stairs">打完双池洞再决定进退</option>
+<option value="press">打通双池洞后继续进攻</option>
+</select></label></fieldset>
+<div id="bar" aria-live="polite"></div>
+<div class="cards" id="cards"></div>
+<section><h2>从出发到交付</h2>
+<p class="note">法师队的另三人是牧师、魔契师、游荡者。替补队换掉法师一席，重新分工。两队都按听到撤令先让路、下回合可改口的做法走到岔路口。</p>
+<div class="split">
+<table><caption>折返后完成的环节</caption><thead><tr><th>折合次数</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="events"></tbody></table>
+<table id="results"><caption>与原先回村相比</caption><thead><tr><th>变化</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="effects"></tbody></table>
+</div>
+<p id="delta"></p><p class="note" id="sample"></p>
+<details><summary>为什么有小数和未决？</summary><p>每次开局只算一次。增援骰在同一次出发内等分，折返之后的重复测量也在该次出发内平均。额外重放不能多拿一次交付。人质明确送到村里才拿 25 分，先前已交货的 75 分不撤销。有人未能确认脱险时，分别记录死亡和安危未决。</p></details>
+</section>
+<section><h2>看同一支队伍的八次后续</h2>
+<p class="note">固定案例，独立于上方筛选。二级替补队，固定五尺，开局 227122060。先头曾被战狼咬到只剩 5 点生命。四人后来都退了出来。选择一个后续，看折返会怎样。</p>
+<div id="paths" aria-label="选择岔路口后的重放"></div><div id="detail" aria-live="polite"></div>
+<div id="states"></div>
+</section>
+<section><h2>如果四人出发，只有三人回来</h2>
+<p>另取四条路线，每条重放八次。缺席的都是牧师。叶米克看得出少了一个人，还不能仅凭这一点知道发生了什么。这里没有为两种做法指定发生率。</p>
+<fieldset id="inputs"><label>叶米克得到的消息<select id="news"><option value="volunteer">队伍告诉他曾经撤退</option><option value="quiet">没有收到上次的报告</option></select></label>
+<label>听到答复后<select id="policy"><option value="life">得到保证后再考虑进攻</option><option value="saved">少了人又缺少紧急治疗就撤回</option></select></label></fieldset>
+<table id="choice"><thead><tr><th>答复</th><th>次数</th><th>再去<br>烟囱</th><th>脱险<br>人次</th><th>新增<br>死亡</th><th>安危<br>未决</th></tr></thead><tbody id="social"></tbody></table>
+<p id="tip" aria-live="polite"></p>
+<p class="note">只数折返时仍然活着的三人。两次在岩架救治后先回村，没有见到叶米克。这组没有确认送回希尔达，不能从四条起始路线推断其他队伍的成功率。</p></section>
+<footer>条件对照，不计入榜单。<a href="../work-notes/den-reentry-20261223/changes.csv">分差明细</a><a href="../work-notes/den-reentry-20261223/versus.csv">换做法比较</a><a href="../work-notes/den-reentry-20261223/frontier.csv">任务与生还</a></footer>
+</main>
+<script>
+(()=>{
+const data=@@DATA@@;
+const by=id=>document.getElementById(id);
+const num=x=>Number(x.toFixed(3)).toString();
+const signed=x=>(x>0?'+':'')+num(x);
+const card=(title,x,note)=>'<div class="card">'+title+'<b>'+signed(x)+'</b><small>'+note+'</small></div>';
+const labels={confirm:'叶米克第一次见到他们回来。没有人把首领洞的交战经过告诉他。',tell:'队伍重新见面时主动说明上次没能完成交易。',relay:'只有目击过的在岗地精能报信，还要走到叶米克面前，实际说完再回岗。',bypass:'先进入狼舍。取得凭证以后还得通过岩架，才能见到叶米克。',picket:'调动一名已有守卫靠近井口，原岗位减少一人。',ready:'假设队伍已准备好应付伏击。没有提前告知敌人的具体位置。',pool:'桥哨还得活着，实际赶去发信号，下游才可能再次遭到水淹。',stairs:'先闯双池洞。打完以后查看人手、伤势、急救手段和退路。',press:'打通双池洞以后，能继续就打首领洞。战损和消耗照常保留。'};
+function draw(){
+ const trial=by('plan').value;
+ const single=['relay','tell','pool'].includes(trial);
+ by('copies').disabled=single;
+ if(single)by('copies').value='1';
+ const key=['level','grid','part','plan','copies'].map(k=>by(k).value).join('|');
+ const [f,r]=['full','ref'].map(k=>Object.fromEntries(data.keys.map((name,i)=>[name,data.totals[key+'|'+k][i]])));
+ const [before,after,d,n,low,high]=data.changes[key];
+ by('bar').textContent=labels[trial]+' 这批有 '+f.n+' 对完整开局。'+(single?'此项只测一次。':'游戏内最多折返一次。');
+ by('cards').innerHTML=card('法师队均分变化',f.after-f.before,num(f.before)+' → '+num(f.after))+card('替补队均分变化',r.after-r.before,num(r.before)+' → '+num(r.after))+card('两队分差变化',d,num(before)+' → '+num(after));
+ function rows(defs,delta=false){
+  return Object.entries(defs).map(([k,title])=>'<tr'+(['dhostage','dsafe','released'].includes(k)?' class="accent"':'')+'><th scope="row">'+title+'</th>'+[f,r].map(t=>'<td>'+(delta?signed:num)(t[k])+'</td>').join('')+'</tr>').join('');
+ }
+ by('events').innerHTML=rows({activated:'实际折返',...(trial==='relay'?{guard:'守卫完成传话'}:{}),...(trial!=='bypass'?{met:'与叶米克再谈'}:{}),...(['stairs','press'].includes(trial)?{pools:'进入双池洞',stopped:'打完主动撤走'}:{}),summit:'接战首领洞',killed:'击杀克拉格',presented:'出示凭证',released:'希尔达获释',dhostage:'送回希尔达'});
+ by('effects').innerHTML=rows({dhostage:'新增救人次数',dsafe:'确认脱险人次',dselfSafe:'其中参评席',dothersSafe:'其余三人',ddead:'死亡人次',dunknown:'安危未决人次'},true);
+ by('delta').textContent='只有 '+n+' 对的任务分差改变。逐次拿掉任意一对后，分差变化落在 '+signed(low)+' 至 '+signed(high)+' 分之间。';
+ by('sample').textContent='计入全部开局后，法师队有 '+num(f.openHostage)+' 次救人结果待定，替补队有 '+num(r.openHostage)+' 次。上面的均分只包含已核实交付。';
+}
+function story(i){
+ document.querySelectorAll('#paths button').forEach((b,j)=>b.setAttribute('aria-pressed',j+1===i?'true':'false'));
+ const s=data.story[i],hours=(s.cut-s.fork)/3600;
+ by('detail').textContent=(+s.hostage?'取得首级，出示凭证并支付赎金，用担架把希尔达送到村里。':+s.summit?(s.end==='returned-from-base'?'在井口交锋后撤出，队伍返回村里。':'打到首领洞，未能确认带回希尔达。'):'上攀途中放弃进攻，队伍返回村里。')+' 从岔路口到这一步约 '+hours.toFixed(2)+' 小时，原生战斗记录消耗法术位 '+s.slots+' 个。';
+ by('states').innerHTML=['普通替补','牧师','魔契师','游荡者'].map((t,j)=>{
+ const k=s.life[j];return '<div class="'+(k==='V'?'yes':k==='D'?'no':'')+'"><b>'+t+'</b><span>'+({V:'确认脱险',D:'死亡','?':'安危未决'})[k]+'</span></div>';
+ }).join('');
+}
+function choice(){
+ let dead=0,safe=0,unknown=0;
+ by('social').innerHTML=data.decisions.filter(x=>x[0]===by('news').value&&x[2]===by('policy').value).map(x=>{
+   const title={continue:'愿意继续',hold:'未再保证','':'未见面'}[x[1]];
+   safe+=x[5];dead+=x[6];unknown+=x[7];
+   return '<tr><th scope="row">'+title+'</th>'+x.slice(3).map(a=>'<td>'+a+'</td>').join('')+'</tr>'
+ }).join('');
+ by('tip').textContent='32 次重放中，确认脱险 '+safe+' 人次，新增死亡 '+dead+' 人次，安危未决 '+unknown+' 人次。切换队伍决定，已得到的答复保持不变。';
+}
+by('grid').value=data.primary;
+by('controls').addEventListener('change',e=>{
+ if(e.target.id==='plan'&&by('copies').disabled)by('copies').value='8';
+ draw()
+});
+by('inputs').addEventListener('change',choice);
+for(let i=1;i<=8;i++){
+ let b=document.createElement('button');b.textContent=i;b.addEventListener('click',()=>story(i));by('paths').append(b);
+}
+draw();story(1);choice()
+})();
+</script>
+</html>
