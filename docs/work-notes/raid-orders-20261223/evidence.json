@@ -1,0 +1,106 @@
+{
+  "conditions": [
+    "previous",
+    "chase",
+    "guard",
+    "route",
+    "chase_units",
+    "guard_units",
+    "route_units",
+    "orders",
+    "individual",
+    "merged",
+    "line",
+    "sweep",
+    "south",
+    "fire",
+    "team",
+    "focus",
+    "higher",
+    "advance",
+    "advance_chase",
+    "advance_line"
+  ],
+  "files": {
+    "docs/work-notes/long-road-20261223/evidence.json": "28b6f450e7a831b63e9a5054e9e3da981dba34eeadc8e91d5cc4a7ce9a51eed1",
+    "docs/work-notes/tier-adventure-days/cards.md": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+    "strength/adventure/captive_initiative.py": "902ffd1f21f72af62479d3e4daad5315a08b55fc62418c5d37306ceb6d9032c2",
+    "strength/adventure/long_road_trials.py": "f0c1e16e358d85d84dc1cbd00a165442b964597cdb4aa053742fbbfdd5a4db30",
+    "strength/adventure/passage_targets.json": "13cdbba932f0eca9c8dc92a65354d046728c16d49d36ba0a0fb44e572d778bfc",
+    "strength/adventure/raiders_aid_move.py": "31675ab4c0a72608517e5a065df62e05c0218cab5e85867f170c5e948d96d39a",
+    "strength/adventure/raiders_check.py": "5d9690927416cc915b699f0d8e4089160811395f446295c784edbd703ec414d1",
+    "strength/adventure/raiders_duty.py": "6c9ea4a28cf487adfea3793f997dd1d93e1c189894f13102b8a32e15e7d64545",
+    "strength/adventure/raiders_groups.py": "3e4bb06725c8752aade1a5ed72e740054f4b78dd963507298e7ddbc8cab2014a",
+    "strength/adventure/raiders_initiative.mjs": "039690e4175979bcf849560f6850844c4366316a190097d0f50d4cb92079a214",
+    "strength/adventure/raiders_orders.js.inc": "b4b9e5397fb48a30e476fc4c754b31688f7762ffb1febea0ce2db24122473e52",
+    "strength/adventure/raiders_orders.mjs": "38f2581ac7dcb5657639e31b1422c051cc5bfb43dbc65bc27b33613734102021",
+    "strength/adventure/raiders_paths.js.inc": "07b16f42f3d95fbbf7b51ce2ca589dcf80dfe6e9a78b8cd9a442ee8bf9c0995f",
+    "strength/adventure/raiders_paths.mjs": "a3f71c4f34be7116e7bd08217fc4385a9165a7b7527b57340fabe9c7bbe9eec9",
+    "strength/adventure/raiders_report.py": "0794c7231f4c36c343066ddab534ce115ace27bcf8a50baed5c483d240992816",
+    "strength/adventure/raiders_tables.py": "4480866bbad3d73b395dac00bb2866cf7d6f4477ce7916f249d91ff90d17a0ff",
+    "strength/adventure/raiders_wake.py": "9cabb4f8056920ef48cb6d2f0f123712ed4084b5d4f890376378ba8fe9e25986",
+    "strength/adventure/raiders_walk.py": "ce7fcd86562b93868c3fd9c1efaafee4355aa969c075b8c8152933ab647c1367",
+    "strength/adventure/slot_evidence.py": "f7c7434522cae4682580aaa83496515919270c2d71171831af38f6fefb499d99",
+    "strength/adventure/slot_excavation.py": "5e114a34c823f7ef0b27e08cea4a98438d91f8f045ace489eaee854cb56e994a",
+    "strength/adventure/triboar_focus.py": "73c98b3bcd4f2b5d7526b7f0a1a0125a5960057d17c0f0c02a4356c5867fa6e8",
+    "strength/adventure/triboar_proof.py": "5a8bb9eebe016bd2c7435dbc2bb0cdbac69fc1976d289b3edeff4d1605a34aa1"
+  },
+  "geometry": {
+    "s0": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "s1": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "s2": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "s3": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "s5": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "schema": "2A-duty-1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "battles.csv.gz",
+      3840,
+      "52d9ee40a947045dc2bcea3afc1e6178e4534f0c98384ba80e523b42d66ed3f7"
+    ],
+    [
+      "residents.csv.gz",
+      30720,
+      "42568748a12d10a88ece423c5adb9447d722325554cc895e94ca17b134c0b79e"
+    ],
+    [
+      "totals.csv",
+      240,
+      "1cdbdf5cd7214965729229e4080eae03a8fe7face72fae32ecdd5e5762e2365b"
+    ],
+    [
+      "pairs.csv",
+      1920,
+      "8c47417038c26327815d39eb878f962718d86fd810b88315e17c7d6c90ef2b28"
+    ],
+    [
+      "changes.csv",
+      1392,
+      "92804421f7354499a3fb442dfd7e9a5031d33abbfb69e693251f72aa3b83d136"
+    ],
+    [
+      "history.csv",
+      710,
+      "0f956fb7760cc38fbbb0a5b5cc470b41b668d8c815343b3b802c82e7db9aa59e"
+    ]
+  ]
+}

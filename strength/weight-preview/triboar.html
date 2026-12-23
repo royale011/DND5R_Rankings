@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>追击会改变谁的命运？ · 冒险日 2A</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f2;--card:white;--ink:#183835;--second:#46635c;--key:#105d4d;--copper:#9a401b;--rule:#ccdcd3;--tint:#e8f2ea;--tint2:#f8eddd}
+@media(prefers-color-scheme:dark){:root{--paper:#13231e;--card:#1c2d28;--ink:#ecf4ed;--second:#b9cfc4;--key:#86dcc2;--copper:#ffc291;--rule:#476158;--tint:#25483d;--tint2:#443125}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:20px 3% 40px}nav,footer{display:flex;flex-wrap:wrap;gap:6px 17px;color:var(--second);font-size:.94rem}
+nav{border-bottom:1px solid var(--rule);padding-bottom:12px}nav b{margin-right:auto}a{color:var(--key);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.35;margin:.5em 0}h1{font-size:clamp(1.75rem,4vw,2.65rem)}h2{font-size:1.35rem}
+p{margin:.5em 0}.note,small{color:var(--second);font-size:.91rem}label{font-weight:600;color:var(--key)}
+fieldset{margin:16px 0 0;display:grid;gap:12px;grid-template-columns:2fr 1fr 1fr;border:0;padding:0}
+label,fieldset,section{min-width:0}select{display:block;font:inherit;font-weight:400;width:100%;max-width:100%;min-height:44px;padding:8px;border:1px solid var(--rule);border-radius:6px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+#description{margin:15px 0;border-left:4px solid var(--key);padding:3px 12px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+section{background:var(--card);border:1px solid var(--rule);padding:8px 17px 14px;border-radius:9px}
+table{border-collapse:collapse;width:100%}td,th{font-weight:450;border-bottom:1px solid var(--rule);text-align:right;padding:6px 4px}th:first-child{text-align:left}
+thead th{color:var(--key);font-weight:660}tr.total{background:var(--tint)}tr.total td,tr.total th{font-weight:600}
+#delta{margin:14px 0;padding:11px 15px;background:var(--tint);border-radius:5px}
+#delta span{color:var(--key);white-space:nowrap;font-weight:700}
+#scores{margin:16px 0 8px}#scores table{max-width:45em}
+#scores th{width:25%}#scores p,.caption{font-size:.92rem;color:var(--second)}#scores td{overflow-wrap:anywhere}
+#path{margin:16px 0}.sketch{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:18px}
+svg{display:block;width:100%;height:auto}.path-key{background:var(--tint2);color:var(--copper);padding:4px 8px;border-radius:3px}
+#detail{line-height:1.8}.line-sample{display:inline-block;border-top:3px solid var(--key);vertical-align:middle;width:20px;margin-right:.35em}
+#context{color:var(--second)}footer{margin-top:22px}.sub{border-top:1px solid var(--rule);padding-top:10px}
+@media(max-width:820px){.columns,.sketch{grid-template-columns:1fr}.sketch{gap:4px}section{padding:5px 12px 12px}fieldset{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}nav b{flex:1 0 100%}svg{max-width:470px;margin:auto}}
+@media(max-width:510px){body{font-size:15px}fieldset{gap:8px}th,td{padding:6px 3px;font-size:.86rem}h2{font-size:1.21rem}.columns{gap:11px}#scores th{width:auto}select{font-size:16px}td{line-height:1.36}}
+</style>
+<main>
+<nav><b>冒险日 2A　·　Triboar</b><a href="aid-choices.html">治疗与范围法术</a><a href="turns.html">急救时点</a><a href="#path">看一次相遇</a></nav>
+<h1>追击会改变谁的命运？</h1>
+<p>五级法师、魔契师、游荡者，加一名牧师或普通替补。每场有八名撤离居民和四名当地守军。居民抵达、守军伤亡与队员生还分别记录。</p>
+<fieldset aria-label="选择对照">
+<label>比较条件<select id="test"></select></label>
+<label>斜格量距<select id="rule"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>同场开局<select id="part"><option value="all">两批合看</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+</fieldset>
+<p id="description"></p>
+<div aria-live="polite">
+<p id="context"></p>
+<p id="delta"></p>
+<div class="columns"><section id="before"></section><section id="after"></section></div>
+<section id="scores"><h2>按原题占比试算</h2>
+<p>遗物 45 分，撤离居民 45 分，向城防报告来路 10 分。按活着抵达的人数计撤离分，之后的伤亡继续记。守军和队员的生还单列。</p>
+<div id="ranges"></div>
+<p>队员到达南侧、现场再无袭击者，且仍有生命值或已经稳定，才确认脱险。稳定后仍留在镇内的队员另列<a href="../work-notes/triboar-recovery-20261223/safe.csv">自然苏醒对照</a>。</p>
+<p>读数为每场均分或未决范围。净增按每场牧师队减替补队计算。区间用两边各自最保守与最宽松的结果相减。没有用中点填空。</p>
+</section>
+</div>
+<section id="wake"><h2>如果等得到自然苏醒</h2>
+<p class="note">只看分组先攻、沿途攻击、倒地停手的两种做法。沿用上方的量距和批次。已无袭击者，假设火势未波及伤员和离场路线，按实际等待与移动核对，未纳入任务分。</p>
+<div id="rescue" aria-live="polite"></div></section>
+<section id="path"><h2>同样走 30 尺，会遇到同一个人吗？</h2>
+<p class="caption">固定五尺 · 第一批 35122201 · 牧师施法后留步。魔兽人 1 第一轮的第一段移动。这里固定起点、落脚点与费用，单独看北侧的一位居民。</p>
+<div class="sketch">
+<div><svg id="scene" viewBox="0 0 350 218" role="img" aria-label="魔兽人从左向右走六格，北侧居民在路线下方"></svg>
+<small><i class="line-sample"></i>行进路线　<span class="path-key">● 居民　虚线框内可触及</span></small></div>
+<div><label>等长的路线<select id="route"><option value="orders">原寻路顺序</option><option value="line">走较直的一条</option><option value="sweep">能顺路攻击时经过居民</option></select></label>
+<div aria-live="polite" id="detail"></div></div></div></section>
+<footer><a href="../work-notes/raid-orders-20261223/totals.csv">逐批统计</a><a href="../work-notes/raid-orders-20261223/pairs.csv">同场净增</a><a href="../work-notes/raid-orders-20261223/changes.csv">条件变化</a><span>本地街区试算，尚未计入正式排名</span></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const by=id=>document.getElementById(id);
+const options=[
+ ['advance_chase','advance','施法后继续移动，比较追击','持续追击','按职责行动','牧师施放援助术后继续走原本选好的路线。魔兽人只在前往守军的途中攻击触及内的居民。两组都保留借机攻击。'],
+ ['orders','advance','援助术之后是否移动','原地施法后停留','施法后继续接近','保留施法时已选的受益者和法术位。行动意图已选定时，可以用剩余移动接近目标。没有获得额外动作。'],
+ ['line','advance_line','走直线时是否继续接近','原地施法后停留','施法后继续接近','魔兽人走较直的等价路线。只比较援助术之后的移动。'],
+ ['chase_units','orders','持续追击与沿途攻击','持续追击','按职责行动','原书要求魔兽人攻击沿途居民。按职责行动时，它们向守军前进，途中能触及时才出手，居民倒下即停手。兽人骑手负责牵制，火童优先执行纵火指令。两边都可以借机攻击。'],
+ ['chase_units','guard_units','不主动攻击居民','持续追击','只保留借机攻击','限制的是主动选敌。居民仍可能遭受借机攻击、火焰和爆炸伤害。'],
+ ['guard_units','orders','沿途多一次出手机会','只保留借机攻击','可以沿途攻击','魔兽人不能为了接近居民改变目的地。途中砍人要支付本回合动作，也就不能再用这个动作疾走。'],
+ ['route_units','orders','居民倒下后是否补刀','仍可砍第二斧','倒地即停手','只在第一次命中后目标仍活着但已经倒下时，两种选择才可能产生差别。'],
+ ['individual','orders','逐人先攻与分组先攻','各自掷先攻','按小队掷先攻','同一组相同生物共用一次先攻。火童和居民分别按两支队伍行动。同组的成员仍然各自行动。'],
+ ['orders','merged','同类合组','按小队掷先攻','同类全部合组','把两队火童合组，两批居民也合组。骑手与坐骑、特殊 NPC 与对应玩家的行动顺序保持原规则。'],
+ ['orders','line','等长时优先直行','原寻路顺序','优先走直线','只处理魔兽人前往守军且附近能看到居民的移动。落脚点、步数、花费和下一斜格价格都要一样。'],
+ ['line','sweep','等长时经过居民','优先走直线','尽量顺路攻击','只有同样的移动费用和落脚点才比较经过居民的路线。攻击仍要付出动作，也可能错过下一次疾走。'],
+ ['orders','south','抵达后继续南撤','抵达后闪避','遇险再走一段','抵达后发现 120 尺内有威胁时，尝试再撤 120 尺。没有隐形的安全边界。'],
+ ['orders','fire','火球术','原魔法飞弹选择','尝试一次火球术','在原施法时点选择尽量覆盖多名兽人或魔兽人的位置。避开友军，支付真实法术位，火巨人和火童免疫火焰。'],
+ ['orders','team','催眠图纹','原魔法飞弹选择','避开已失能的敌人','法师尝试一次催眠图纹，队友根据亲眼见到的失能避让。敌人可以用自己的动作唤醒巨人。'],
+ ['team','focus','催眠后集中攻击','避开已失能的敌人','集中攻击一名巨人','可以事先指明一名巨人。只有看到目标和施法者信号的队友才能照做。'],
+ ['orders','higher','升环魔法飞弹','从低环开始','有三环位就对巨人升环','战术需要已确认的巨人目标和可支付的法术位。没有把巨人的精确生命和撤退条件告诉玩家。'],
+ ['previous','chase','旧程序的观察时限','原观察时限','继续观察','这组沿用旧先攻和持续追击。即使没有队员可以行动，也继续记录居民和守军的实际变化，最长观察八十轮。']
+];
+for(const [i,row] of options.entries())by('test').add(new Option(row[2],String(i)));
+const fmt=x=>x.toLocaleString('zh-CN',{maximumFractionDigits:3});
+const sign=x=>(x>1e-7?'+':'')+fmt(Math.abs(x)<1e-7?0:x);
+const group=(grid,part,key)=>['party','ref'].map(s=>data.totals[[grid,part,s,key].join('|')]);
+const fields=[['arrived','居民抵达'],['residentAlive','确认脱险'],['residentDeaths','居民死亡'],['postDeath','其中抵达后死亡'],['residentOpen','安危未决'],
+ ['kept','保住遗物'],['escaped','遗物被带走'],['relicOpen','去向未决'],['message','报告来路'],
+ ['safe','队员确认脱险'],['selfSafe','其中牧师或替补'],['othersSafe','另三名队友'],['dead','队员死亡'],['unknown','队员未决'],['out','全队阵亡'],
+ ['guardStanding','守军仍有正生命值'],['guardStable','守军昏迷已稳定'],['guardDead','守军死亡'],['guardOpen','守军仍在濒死']];
+const pair=(a,b,k)=>a[k]-b[k];
+function compare(target,title,[a,b]){
+ let body=fields.map(([k,label])=>'<tr class="'+(['arrived','kept','safe','guardStanding'].includes(k)?'total':'')+'"><th scope="row">'+label+'</th><td>'+a[k]+'</td><td>'+b[k]+'</td><td>'+sign(pair(a,b,k))+'</td></tr>').join('');
+ by(target).innerHTML='<h2>'+title+'</h2><table><thead><tr><th scope="col">结果</th><th scope="col">牧师队</th><th scope="col">替补队</th><th scope="col">差额</th></tr></thead><tbody>'+body+'</tbody></table>'+
+ '<p class="note">牧师队实际治疗过 '+a.helped+' 人次居民，其中 '+a.reachedAfterHelp+' 人次后来抵达。'+(a.cast||a.upcasts?'使用范围法术 '+a.cast+' 场，三环魔法飞弹 '+a.upcasts+' 次。':'')+'</p>';
+}
+function interval(lo,hi,signed=false){
+ const f=signed?sign:fmt;
+ return Math.abs(lo-hi)<1e-7?f(lo):f(lo)+' 至 '+f(hi);
+}
+function scoreRow(title,[a,b]){
+ return '<tr><th scope="row">'+title+'</th><td>'+interval(a.lowMean,a.highMean)+'</td><td>'+interval(b.lowMean,b.highMean)+'</td><td>'+interval(a.lowMean-b.highMean,a.highMean-b.lowMean,true)+'</td></tr>';
+}
+function draw(){
+ const [first,last,,left,right,desc]=options[+by('test').value], grid=by('rule').value,part=by('part').value;
+ const a=group(grid,part,first),b=group(grid,part,last),n=a[0].n;
+ by('description').textContent=desc+(+by('test').value>=3?' 这组沿用施放援助术后在原地停留的做法。':'');
+ by('context').textContent='每队 '+n+' 场，共 '+(n*8)+' 人次居民、'+(n*4)+' 人次守军。遗物、报告来路、全队阵亡按场计，其他按人次计。差额为牧师队减替补队。';
+ compare('before',left,a);compare('after',right,b);
+ by('delta').innerHTML='居民确认脱险的差额从 <span>'+sign(pair(...a,'residentAlive'))+'</span> 变为 <span>'+sign(pair(...b,'residentAlive'))+'</span> 人次。保住遗物的差额从 <span>'+sign(pair(...a,'kept'))+'</span> 变为 <span>'+sign(pair(...b,'kept'))+'</span> 场。';
+ checkRescue();
+ by('ranges').innerHTML='<table><thead><tr><th>条件</th><th>牧师队</th><th>替补队</th><th>净增</th></tr></thead><tbody>'+scoreRow(left,a)+scoreRow(right,b)+'</tbody></table>';
+}
+function checkRescue(){
+ const rows=['orders','advance'].map((t,i)=>{
+  const [x,y]=['party','ref'].map(s=>data.late[[by('rule').value,by('part').value,s,t].join('|')]);
+  const pair=k=>x[k]+'／'+y[k];
+  return '<tr><th scope="row">'+(i?'施法后接近':'施法后留步')+'</th><td>'+pair('safe')+'</td><td>'+pair('canWalk')+'</td><td>'+pair('conditional')+'</td><td>'+sign(x.conditional-y.conditional)+'</td></tr>';
+ });
+ by('rescue').innerHTML='<table><thead><tr><th>行动</th><th>已脱险</th><th>可自撤</th><th>合计</th><th>差额</th></tr></thead><tbody>'+rows.join('')+'</tbody></table><p class="note">牧师队／替补队，单位为人次。差额为两队合计之差。未借用守军救援，也没有把稳定当作立即起身。</p>';
+}
+function sketch(){
+ const k=by('route').value, walk=data.sample.paths[k];
+ const xy=([x,y])=>[(x+40)*8+12,(-y+5)*8-52];
+ const point=z=>xy(z).join(',');
+ let svg='<defs><pattern id="cells" width="40" height="40" patternUnits="userSpaceOnUse" x="32" y="8"><rect width="40" height="40" fill="none" stroke="var(--rule)"/></pattern></defs><rect x="32" y="8" width="280" height="200" fill="url(#cells)"/>';
+ svg+='<rect x="192" y="88" width="120" height="120" rx="2" fill="var(--tint2)" stroke="var(--copper)" stroke-dasharray="4 3"/>';
+ svg+='<polyline points="'+walk.map(point).join(' ')+'" stroke="var(--key)" stroke-width="3" fill="none"/>';
+ for(const p of walk){const [x,y]=xy(p);svg+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="var(--key)"/>';}
+ svg+='<circle cx="252" cy="148" r="7" fill="var(--copper)"/><g font-family="system-ui" font-size="14" text-anchor="middle" fill="var(--ink)"><text x="52" y="37">起</text><text x="292" y="37">止</text></g>';
+ by('scene').innerHTML=svg;
+ function label(side){
+  const [t,status,hits,healing]=data.sample.outcomes[k+'/'+side];
+  return '受攻击 '+hits+' 次，'+(healing==null?'':'第 '+healing+' 秒获治，')+(t?'第 '+t+' 秒抵达':status==='D'?'途中死亡':'未确认抵达')+'。';
+ }
+ by('detail').innerHTML='<p><b>牧师队</b>　'+label('party')+'</p><p><b>替补队</b>　'+label('ref')+'</p>';
+}
+by('rule').value=data.primary;
+for(const key of ['test','part','rule'])by(key).addEventListener('change',draw);
+by('route').addEventListener('change',sketch);
+draw();sketch();
+</script>
+</html>
