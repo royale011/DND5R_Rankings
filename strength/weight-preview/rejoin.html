@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁能在黑门旁帮上忙？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr;gap:8px}nav b{width:100%}#ritual .metrics{grid-template-columns:1fr}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+.readout{font-size:1.09rem;font-weight:620}
+.line{grid-template-columns:minmax(5em,9em) 1fr 3em}
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.scene{padding:0 0 0 14px;border-left:3px solid var(--line)}
+.scene b{display:block}
+a:hover{color:var(--rust)}
+label select{min-width:0}
+h3{font-size:1rem;margin:10px 0 0}
+@media(max-width:610px){.scenes{grid-template-columns:1fr}.line{grid-template-columns:6em 1fr 2em}form label{min-width:0}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="soul.html">四场缚魂</a><a href="legion.html">黑门交接</a><a href="bayvisit.html">博物馆</a><a href="index.html">权重预览</a></nav>
+<header><h1>只剩 1 点生命，还能帮什么忙？</h1>
+<p>法师要碰触黑门。魔契师只剩 1 点生命，经不起一次反噬。他仍然可以听完说明，在门边帮法师核对步骤。这次协助在第一座门起了作用。到第二座门时，魔契师已经倒下。</p>
+<small>十级第 310031 场　／　下方用同一批开局比较不同做法。缚魂单独试算，未加入冒险日成绩。</small></header>
+<section aria-labelledby="day">
+<div class="kicker">01　／　同一支四人队</div>
+<h2 id="day">从进门前到后援通过</h2>
+<form id="arms">
+<label>队伍做法<select id="arm">
+<option value="continue">接续原先的停点</option><option value="first">第一回先试协助</option><option value="again">重试时再协助</option>
+<option value="rank2-rogue">二环援助术，含魔契师</option><option value="rank2-warlock">二环援助术，含游荡者</option>
+<option value="rank4-rogue">四环援助术，含魔契师</option><option value="rank4-warlock">四环援助术，含游荡者</option>
+</select></label>
+<label>开局范围<select id="part"><option value="all">全部开局</option><option value="9">九级</option><option value="10">十级</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+<label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+</form>
+<div aria-live="polite" id="summary"></div>
+<details><summary>怎样读这些数？</summary>
+<p>两座门都要实际破坏。后援两人必须拿到可用路线、进门并抵达另一端。两项都确认才列为完整交付。还在等警戒处理、有人倒地或失联，均保留到最后一条记录。</p>
+<p>第一批与第二批各含两个等级。四人队用同一批骰子重复比较，不能把不同做法的样本数相加。法师、牧师、魔契师、游荡者都在队，本表不能解释更换整个职业后的变化。</p>
+</details>
+</section>
+<section aria-labelledby="slots">
+<div class="kicker">02　／　治疗时能不能换个环级</div>
+<h2 id="slots">二环位用光，手上还有一环位</h2>
+<p>从两个等级、两批开局各取八场。队友仍能行动但生命不足一半，眼前仍有威胁时，试试改用一环治疗真言。至少留一个一环位用于急救。</p>
+<form id="pressure">
+<label>出发前<select id="loadout"><option value="continue">不施放援助术</option>
+<option value="rank2-rogue">二环，含魔契师</option><option value="rank2-warlock">二环，含游荡者</option>
+<option value="rank4-rogue">四环，含魔契师</option><option value="rank4-warlock">四环，含游荡者</option></select></label>
+<label>斜格量距<select id="ruler"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+</form>
+<div id="switches" aria-live="polite"></div>
+<small>比较相同出发准备下的治疗决策。额外追查的四场不计入这 32 场。没有给任何一种玩家决策分配比例。</small>
+</section>
+<section aria-labelledby="stone">
+<div class="kicker">03　／　另外四次确实接通的求援</div>
+<h2 id="stone">当事人可以亲自主持吗？</h2>
+<p>先假设反抗军在现场完成缚魂，牧师恢复行动，队伍也已取得书面说明。只看第一次尝试。施法者需自己支付三环位并通过 DC 15 智力（奥秘）检定。</p>
+<form id="table">
+<label>主持条件<select id="mode"><option value="self">允许本人主持</option><option value="outside">必须另请一人</option><option value="hands">本人主持，另需人腾手</option><option value="no-hands">有额外操作，没人能接</option></select></label>
+<label>替补换下谁<select id="seat"><option value="cleric">受救的牧师</option><option value="wizard">法师</option><option value="warlock">魔契师</option><option value="rogue">游荡者</option></select></label>
+</form>
+<div id="ritual" aria-live="polite"></div>
+<p class="sub">“另需人腾手”是假设本人做不到其中一步。协助摆放的人在最后检定时仍然忙着，不能兼任检定帮手。替补可以接手物品，不能继承职业能力。</p>
+</section>
+<section aria-labelledby="gala"><div class="kicker">04　／　换到博物馆看分工</div>
+<h2 id="gala">谁真的在场？</h2>
+<p id="worker"></p>
+<div class="scenes"><div class="scene"><b>只有游侠能开口</b>若守卫已经介入且还没呼援，游侠单独做一次 DC 10 魅力检定，成功率为 50%。</div>
+<div class="scene"><b>交甲的人也能开口</b>同一条件下，普通替补有 65% 的把握。在另一队，在场交甲的是诗人，有 80% 的把握。要另查他能否停下来交涉。</div></div>
+<p class="sub">以上只涉及守卫离开。发现来客的清洁人员如何回应、随后能否继续藏身和交付，仍需分别判断。</p></section>
+<footer><a href="../work-notes/2026-12-24-rejoin.md">来源和逐场解释</a><a href="../work-notes/rejoin-20261224/summary.csv">冒险日比较</a><a href="../work-notes/rejoin-20261224/table-net.csv">仪式差额</a><a href="../work-notes/rejoin-20261224/staff.csv">现场人员</a></footer>
+</main>
+<script>
+'use strict';
+const data=@@REJOIN@@;
+const el=id=>document.getElementById(id);
+const val=id=>el(id).value;
+const prefix=x=>x>0?'+'+x:String(x);
+const percent=n=>Number((n*100).toFixed(4));
+const metric=(s,v)=>'<div>'+s+'<strong>'+v+'</strong></div>';
+function bar(s,n,total,newer){
+ return '<div class="line '+(newer?'new':'')+'"><span>'+s+'</span><div class="track"><div class="bar" style="width:'+n*100/total+'%"></div></div><b>'+n+'</b></div>';
+}
+function show(){
+ const label=n=>({before:'原停点',continue:'接续后',first:'首试协助',again:'重试也协助'}[n]||'施放援助术');
+ const key=val('grid')+'/'+val('part')+'/';
+ const arm=val('arm'),x=data.game[key+arm],b=data.game[key+x.ref],n=x.n;
+ const m=arm==='continue'?'白门受阻先压制巨魔。照看伤员，按实际情况联系援军，警戒升高时重新检查。':
+  arm.startsWith('rank')?'牧师进门前施放援助术，给法师、牧师和所选第三人增加生命上限和当前生命。黑门沿用接续组的分工。':
+  arm==='first'?'每座门先看魔契师能否协助一次。原有的解除魔法支援留到需要时再用。':'上一次协助已经用掉。每次重试重新看同伴能否出手。对照为每座门只协助一次。';
+ el('summary').innerHTML='<p id="scope">'+m+'</p><div class="metrics">'+metric('完整交付',x.full+' / '+n)+metric('后援通过',x.delivery)+metric('确认死亡人次',x.dead)+'</div>'+
+ bar(label(x.ref),b.full,n,false)+bar(label(arm),x.full,n,true)+
+ '<div class="verdict">同一批开局中，多确认 '+x.gain+' 场完整交付，少确认 '+x.loss+' 场。死亡人次变化为 '+prefix(x.additionalDead)+'。</div>'+
+ '<h3>停点与资源</h3><p>四人都还有生命值的有 '+x.allUp+' 场。最后记录中，'+x.stable+' 人次稳定昏迷，'+x.dying+' 人次仍在做死亡豁免。有生命值不保证已脱险。</p>'+
+ '<p>破坏黑门共尝试 '+x.attempts+' 次，队友协助 '+x.help+' 次，施放解除魔法 '+x.dispel+' 次。牧师共花掉 '+x.third+' 个三环位，对照组花掉 '+b.third+' 个。</p>'+
+ '<p class="sub">报告的是各自停点。流程走得更远，遇到危险和花费资源的机会也更多。死亡人次不能直接当作职业生还净增。</p>';
+}
+function slot(){
+ const s=data.pressure[val('ruler')+'/'+val('loadout')];
+ el('switches').innerHTML=bar('原先用法',s.old,s.n,false)+bar('允许降环',s.confirmed,s.n,true)+
+ '<p>共 '+s.n+' 场，新增 '+s.added+' 场完整交付，另有 '+s.lost+' 场失去原先的完整交付。死亡从 '+s.priorDead+' 人次变为 '+s.dead+' 人次。</p>';
+}
+function rite(){
+ const x=data.rite[val('mode')+'/'+val('seat')];
+ el('ritual').innerHTML='<div class="metrics">'+metric('原队首试成功率',percent(x.party)+'%')+metric('替补队',percent(x.substitute)+'%')+metric('原席净增（百分点）',prefix(percent(x.delta)))+'</div>'+
+ '<p>替补队在 4 场中有 '+x.eligible+' 场能开仪式。没有合格主持人的开局也保留在分母里。四个席位的差额不能相加。</p>';
+}
+el('arms').onchange=show;el('table').onchange=rite;
+el('pressure').onchange=slot;show();rite();slot();
+el('worker').textContent='清洁人员发现来客的条件记录里，'+data.staff.gala+' 条在闭馆前还够一次动作，'+data.staff['ends-at-close']+' 条恰好卡在闭馆时刻，'+data.staff.closed+' 条已到闭馆时间。这些条件没有按真实发生率加权。';
+</script>

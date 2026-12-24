@@ -1,0 +1,361 @@
+﻿level,seed,mode,plan,subset,old,now,extra,remaining,full,delivery,two,n31,n33,allUp,noneUp,dead,stable,dying,up,priestDead,heroDead,last,slots,priestLow,priestHigh,urgent,help,dispel,third,attempts,firstGate,newAlarm,gain,loss,delta,additionalDead,fewer,more,uncertain
+9,4,alternating,continue,stride,complete,complete,84/rogue/15/26 90/rogue/26/35 96/cleric/30/37,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,alternating,rank2-rogue,stride,complete,complete,78/rogue/6/16 84/rogue/10/20 90/rogue/20/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,alternating,rank2-warlock,stride,complete,complete,78/rogue/11/21 84/rogue/15/25 90/rogue/25/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,alternating,rank4-rogue,stride,complete,complete,90/rogue/30/43,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,alternating,rank4-warlock,stride,complete,complete,,3,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,3,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,square,continue,stride,complete,complete,84/rogue/15/26 90/rogue/26/35 96/cleric/30/37,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,square,rank2-rogue,stride,complete,complete,78/rogue/6/16 84/rogue/10/20 90/rogue/20/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,square,rank2-warlock,stride,complete,complete,78/rogue/11/21 84/rogue/15/25 90/rogue/25/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,square,rank4-rogue,stride,complete,complete,90/rogue/30/43,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,4,square,rank4-warlock,stride,complete,complete,,3,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,3,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,alternating,continue,stride,complete,complete,90/wizard/23/31 96/wizard/5/15 102/wizard/9/19,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,alternating,rank2-rogue,stride,complete,complete,84/wizard/10/22 90/wizard/22/33 96/wizard/7/15,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,alternating,rank2-warlock,stride,complete,complete,84/wizard/10/22 90/wizard/22/33 96/wizard/7/15,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,alternating,rank4-rogue,stride,complete,complete,90/rogue/14/24 96/wizard/12/20 102/wizard/14/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,alternating,rank4-warlock,stride,complete,complete,90/warlock/31/40 96/wizard/12/20 102/wizard/14/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,square,continue,stride,complete,complete,90/wizard/23/31 96/wizard/5/15 102/wizard/9/19,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,square,rank2-rogue,stride,complete,complete,84/wizard/10/22 90/wizard/22/33 96/wizard/7/15,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,square,rank2-warlock,stride,complete,complete,84/wizard/10/22 90/wizard/22/33 96/wizard/7/15,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,square,rank4-rogue,stride,complete,complete,90/rogue/14/24 96/wizard/12/20 102/wizard/14/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,8,square,rank4-warlock,stride,complete,complete,90/warlock/31/40 96/wizard/12/20 102/wizard/14/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,12,alternating,continue,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,alternating,rank2-rogue,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,alternating,rank2-warlock,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,alternating,rank4-rogue,stride,complete,complete,96/cleric/16/25 102/cleric/25/36 108/cleric/36/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,12,alternating,rank4-warlock,stride,complete,complete,96/cleric/16/25 102/cleric/25/36 108/cleric/36/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,12,square,continue,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,square,rank2-rogue,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,square,rank2-warlock,stride,alert,alert,,4,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,12,square,rank4-rogue,stride,complete,complete,96/cleric/16/25 102/cleric/25/36 108/cleric/36/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,12,square,rank4-warlock,stride,complete,complete,96/cleric/16/25 102/cleric/25/36 108/cleric/36/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,16,alternating,continue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,16,alternating,rank2-rogue,stride,complete,complete,84/wizard/16/25 90/wizard/25/38,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,18,0,2,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,16,alternating,rank2-warlock,stride,complete,complete,84/wizard/16/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,16,alternating,rank4-rogue,stride,complete,complete,90/warlock/11/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,16,alternating,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,16,square,continue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,16,square,rank2-rogue,stride,complete,complete,84/wizard/16/25 90/wizard/25/38,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,18,0,2,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,16,square,rank2-warlock,stride,complete,complete,84/wizard/16/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,16,square,rank4-rogue,stride,complete,complete,90/warlock/11/24,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,16,square,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,20,alternating,continue,stride,courtyard approach,courtyard approach,,2,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,alternating,rank2-rogue,stride,courtyard approach,courtyard approach,,1,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,alternating,rank2-warlock,stride,courtyard approach,courtyard approach,,1,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,alternating,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,20,alternating,rank4-warlock,stride,complete,complete,90/wizard/31/40,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,20,square,continue,stride,courtyard approach,courtyard approach,,2,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,square,rank2-rogue,stride,courtyard approach,courtyard approach,,1,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,square,rank2-warlock,stride,courtyard approach,courtyard approach,,1,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,20,square,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,20,square,rank4-warlock,stride,complete,complete,90/wizard/31/40,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,23,alternating,continue,spot,complete,complete,90/wizard/6/16 96/wizard/16/23 102/wizard/23/34,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,6,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,23,alternating,rank2-rogue,spot,courtyard,complete,84/wizard/21/31 90/wizard/3/16 96/wizard/16/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,5,0,1,3,3,1,0,1,0,1,-3,1,0,1
+9,23,alternating,rank2-warlock,spot,courtyard,complete,84/wizard/21/31 90/wizard/3/16 96/wizard/16/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,5,0,1,3,3,1,0,1,0,1,-3,1,0,1
+9,23,alternating,rank4-rogue,spot,complete,complete,90/wizard/21/31 96/wizard/31/38 102/cleric/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,23,alternating,rank4-warlock,spot,complete,complete,90/wizard/21/31 96/wizard/31/38 102/cleric/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,23,square,continue,spot,complete,complete,90/wizard/6/16 96/wizard/16/23 102/wizard/23/34,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,6,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,23,square,rank2-rogue,spot,courtyard,complete,84/wizard/21/31 90/wizard/3/16 96/wizard/16/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,5,0,1,3,3,1,0,1,0,1,-3,1,0,1
+9,23,square,rank2-warlock,spot,courtyard,complete,84/wizard/21/31 90/wizard/3/16 96/wizard/16/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,3,5,0,1,3,3,1,0,1,0,1,-3,1,0,1
+9,23,square,rank4-rogue,spot,complete,complete,90/wizard/21/31 96/wizard/31/38 102/cleric/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,23,square,rank4-warlock,spot,complete,complete,90/wizard/21/31 96/wizard/31/38 102/cleric/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,24,alternating,continue,stride,alert,alert,,4,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,24,alternating,rank2-rogue,stride,complete,complete,90/cleric/20/29 102/cleric/29/36,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,4,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,alternating,rank2-warlock,stride,complete,complete,90/cleric/20/29 102/cleric/29/36,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,4,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,alternating,rank4-rogue,stride,complete,complete,102/rogue/24/31,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,5,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,alternating,rank4-warlock,stride,complete,complete,102/rogue/39/46,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,5,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,square,continue,stride,alert,alert,,4,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+9,24,square,rank2-rogue,stride,complete,complete,90/cleric/20/29 102/cleric/29/36,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,4,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,square,rank2-warlock,stride,complete,complete,90/cleric/20/29 102/cleric/29/36,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,4,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,square,rank4-rogue,stride,complete,complete,102/rogue/24/31,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,5,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,24,square,rank4-warlock,stride,complete,complete,102/rogue/39/46,1,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,5,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,28,alternating,continue,stride,complete,complete,102/cleric/25/33 108/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,alternating,rank2-rogue,stride,complete,complete,96/cleric/20/29 102/cleric/28/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,alternating,rank2-warlock,stride,complete,complete,96/cleric/20/29 102/cleric/28/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,alternating,rank4-rogue,stride,complete,complete,102/cleric/40/48 108/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,alternating,rank4-warlock,stride,complete,complete,96/cleric/25/34 102/cleric/33/40 108/cleric/40/48,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,square,continue,stride,complete,complete,102/cleric/25/33 108/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,square,rank2-rogue,stride,complete,complete,96/cleric/20/29 102/cleric/28/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,square,rank2-warlock,stride,complete,complete,96/cleric/20/29 102/cleric/28/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,square,rank4-rogue,stride,complete,complete,102/cleric/40/48 108/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,28,square,rank4-warlock,stride,complete,complete,96/cleric/25/34 102/cleric/33/40 108/cleric/40/48,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,32,alternating,continue,stride,courtyard,courtyard,96/wizard/19/29,1,0,0,0,0,0,0,1,4,0,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,alternating,rank2-rogue,stride,courtyard,courtyard,90/cleric/29/40 96/wizard/24/34,2,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,alternating,rank2-warlock,stride,courtyard,courtyard,,3,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,alternating,rank4-rogue,stride,complete,complete,96/wizard/34/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7596,18,0,1,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,32,alternating,rank4-warlock,stride,courtyard,courtyard,,3,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,square,continue,stride,courtyard,courtyard,96/wizard/19/29,1,0,0,0,0,0,0,1,4,0,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,square,rank2-rogue,stride,courtyard,courtyard,90/cleric/29/40 96/wizard/24/34,2,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,square,rank2-warlock,stride,courtyard,courtyard,,3,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,32,square,rank4-rogue,stride,complete,complete,96/wizard/34/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7596,18,0,1,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,32,square,rank4-warlock,stride,courtyard,courtyard,,3,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310004,alternating,continue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310004,alternating,rank2-rogue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,0,0,0,0,0,0,1
+9,310004,alternating,rank2-warlock,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,0,0,0,0,0,0,1
+9,310004,alternating,rank4-rogue,stride,complete,complete,90/wizard/18/25 96/wizard/25/35 102/wizard/25/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310004,alternating,rank4-warlock,stride,complete,complete,96/wizard/18/25 102/wizard/15/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310004,square,continue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310004,square,rank2-rogue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,0,0,0,0,0,0,1
+9,310004,square,rank2-warlock,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,0,0,0,0,0,0,1
+9,310004,square,rank4-rogue,stride,complete,complete,90/wizard/18/25 96/wizard/25/35 102/wizard/25/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310004,square,rank4-warlock,stride,complete,complete,96/wizard/18/25 102/wizard/15/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,alternating,continue,stride,complete,complete,102/wizard/12/21 108/wizard/21/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,alternating,rank2-rogue,stride,complete,complete,90/wizard/10/18 102/wizard/9/22,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,alternating,rank2-warlock,stride,complete,complete,90/wizard/10/18 102/wizard/9/22,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,alternating,rank4-rogue,stride,complete,complete,96/wizard/20/28 102/wizard/19/32 108/wizard/32/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,alternating,rank4-warlock,stride,complete,complete,102/wizard/11/19 108/wizard/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,square,continue,stride,complete,complete,102/wizard/12/21 108/wizard/21/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,square,rank2-rogue,stride,complete,complete,90/wizard/10/18 102/wizard/9/22,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,square,rank2-warlock,stride,complete,complete,90/wizard/10/18 102/wizard/9/22,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,square,rank4-rogue,stride,complete,complete,96/wizard/20/28 102/wizard/19/32 108/wizard/32/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310008,square,rank4-warlock,stride,complete,complete,102/wizard/11/19 108/wizard/19/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310012,alternating,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,alternating,rank2-rogue,stride,complete,complete,78/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,alternating,rank2-warlock,stride,complete,complete,78/warlock/18/27 90/wizard/14/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,alternating,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310012,alternating,rank4-warlock,stride,complete,complete,84/rogue/8/18 90/wizard/24/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310012,square,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,square,rank2-rogue,stride,complete,complete,78/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,square,rank2-warlock,stride,complete,complete,78/warlock/18/27 90/wizard/14/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310012,square,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310012,square,rank4-warlock,stride,complete,complete,84/rogue/8/18 90/wizard/24/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310016,alternating,continue,stride,complete,complete,90/rogue/5/15 96/wizard/25/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,15,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,alternating,rank2-rogue,stride,complete,complete,84/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,alternating,rank2-warlock,stride,complete,complete,84/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,alternating,rank4-rogue,stride,complete,complete,90/rogue/21/32 96/rogue/32/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,alternating,rank4-warlock,stride,complete,complete,90/rogue/5/15 96/rogue/15/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,square,continue,stride,complete,complete,90/rogue/5/15 96/wizard/25/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,15,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,square,rank2-rogue,stride,complete,complete,84/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,square,rank2-warlock,stride,complete,complete,84/rogue/1/10,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,square,rank4-rogue,stride,complete,complete,90/rogue/21/32 96/rogue/32/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310016,square,rank4-warlock,stride,complete,complete,90/rogue/5/15 96/rogue/15/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310020,alternating,continue,stride,complete,complete,90/wizard/20/32 96/cleric/22/32 102/cleric/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,alternating,rank2-rogue,stride,complete,complete,84/cleric/25/33 90/wizard/25/37 96/cleric/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,alternating,rank2-warlock,stride,complete,complete,84/cleric/25/33 90/wizard/25/37 96/cleric/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,alternating,rank4-rogue,stride,complete,complete,90/wizard/35/47 96/cleric/37/47,1,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,alternating,rank4-warlock,stride,complete,complete,90/wizard/35/47 96/cleric/37/47,1,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,square,continue,stride,complete,complete,90/wizard/20/32 96/cleric/22/32 102/cleric/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,square,rank2-rogue,stride,complete,complete,84/cleric/25/33 90/wizard/25/37 96/cleric/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,square,rank2-warlock,stride,complete,complete,84/cleric/25/33 90/wizard/25/37 96/cleric/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,square,rank4-rogue,stride,complete,complete,90/wizard/35/47 96/cleric/37/47,1,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310020,square,rank4-warlock,stride,complete,complete,90/wizard/35/47 96/cleric/37/47,1,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310021,alternating,continue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310021,alternating,rank2-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,0,3,3,1,0,0,0,0,0,0,0,0
+9,310021,alternating,rank2-warlock,spot,requested,complete,84/cleric/24/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,0,3,3,1,0,1,0,1,-1,1,0,1
+9,310021,alternating,rank4-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310021,alternating,rank4-warlock,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310021,square,continue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310021,square,rank2-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,0,3,3,1,0,0,0,0,0,0,0,0
+9,310021,square,rank2-warlock,spot,requested,complete,84/cleric/24/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,0,3,3,1,0,1,0,1,-1,1,0,1
+9,310021,square,rank4-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,228,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310021,square,rank4-warlock,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,17,0,2,8,0,1,3,3,1,0,0,0,0,0,0,0,0
+9,310024,alternating,continue,stride,complete,complete,90/wizard/1/13 96/wizard/3/10 102/wizard/10/19,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,11,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,alternating,rank2-rogue,stride,complete,complete,84/warlock/20/29 90/wizard/6/18 96/wizard/8/15,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,alternating,rank2-warlock,stride,complete,complete,84/warlock/15/24 90/wizard/6/18 96/wizard/8/15,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,alternating,rank4-rogue,stride,complete,complete,96/wizard/20/29 102/wizard/29/39 108/wizard/14/23,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310024,alternating,rank4-warlock,stride,complete,complete,96/wizard/20/29 102/wizard/29/39 108/wizard/14/23,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,6,0,2,2,2,1,0,0,0,0,-1,1,0,0
+9,310024,square,continue,stride,complete,complete,90/wizard/1/13 96/wizard/3/10 102/wizard/10/19,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,11,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,square,rank2-rogue,stride,complete,complete,84/warlock/20/29 90/wizard/6/18 96/wizard/8/15,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,square,rank2-warlock,stride,complete,complete,84/warlock/15/24 90/wizard/6/18 96/wizard/8/15,0,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,0,0,0,1,0,1,0
+9,310024,square,rank4-rogue,stride,complete,complete,96/wizard/20/29 102/wizard/29/39 108/wizard/14/23,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+9,310024,square,rank4-warlock,stride,complete,complete,96/wizard/20/29 102/wizard/29/39 108/wizard/14/23,0,1,1,1,1,1,1,0,0,0,0,4,0,0,240,16,0,2,6,0,2,2,2,1,0,0,0,0,-1,1,0,0
+9,310028,alternating,continue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,alternating,rank2-rogue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,alternating,rank2-warlock,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,alternating,rank4-rogue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,alternating,rank4-warlock,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,square,continue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,square,rank2-rogue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,square,rank2-warlock,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,square,rank4-rogue,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310028,square,rank4-warlock,stride,courtyard,courtyard,,0,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+9,310032,alternating,continue,stride,complete,complete,102/wizard/10/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,alternating,rank2-rogue,stride,complete,complete,90/cleric/26/39,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,alternating,rank2-warlock,stride,complete,complete,90/cleric/26/39 96/wizard/15/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,alternating,rank4-rogue,stride,complete,complete,90/warlock/35/45 102/wizard/10/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310032,alternating,rank4-warlock,stride,complete,complete,102/wizard/10/20 108/wizard/20/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310032,square,continue,stride,complete,complete,102/wizard/10/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,square,rank2-rogue,stride,complete,complete,90/cleric/26/39,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,square,rank2-warlock,stride,complete,complete,90/cleric/26/39 96/wizard/15/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+9,310032,square,rank4-rogue,stride,complete,complete,90/warlock/35/45 102/wizard/10/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+9,310032,square,rank4-warlock,stride,complete,complete,102/wizard/10/20 108/wizard/20/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7590,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,4,alternating,continue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,alternating,rank2-rogue,stride,courtyard,courtyard,102/wizard/14/25,0,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,alternating,rank2-warlock,stride,courtyard,courtyard,102/wizard/14/25,0,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,alternating,rank4-rogue,stride,requested,requested,108/wizard/38/49,1,0,0,0,0,0,0,0,2,1,0,1,1,0,234,13,0,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,alternating,rank4-warlock,stride,courtyard,complete,102/cleric/29/39 108/wizard/38/49,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,19,0,1,8,0,1,3,3,1,0,1,0,1,-3,1,0,1
+10,4,square,continue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,square,rank2-rogue,stride,courtyard,courtyard,102/wizard/14/25,0,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,square,rank2-warlock,stride,courtyard,courtyard,102/wizard/14/25,0,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,square,rank4-rogue,stride,requested,requested,108/wizard/38/49,1,0,0,0,0,0,0,0,2,1,0,1,1,0,234,13,0,2,6,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,4,square,rank4-warlock,stride,courtyard,complete,102/cleric/29/39 108/wizard/38/49,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,19,0,1,8,0,1,3,3,1,0,1,0,1,-3,1,0,1
+10,8,alternating,continue,stride,complete,complete,90/wizard/20/31,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,13,0,3,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,alternating,rank2-rogue,stride,complete,complete,84/wizard/26/34 90/wizard/21/30 96/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,alternating,rank2-warlock,stride,complete,complete,84/wizard/26/34 90/wizard/21/30 96/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,alternating,rank4-rogue,stride,complete,complete,90/wizard/35/46,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,alternating,rank4-warlock,stride,complete,complete,90/wizard/35/46,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,square,continue,stride,complete,complete,90/wizard/20/31,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,13,0,3,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,square,rank2-rogue,stride,complete,complete,84/wizard/26/34 90/wizard/21/30 96/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,square,rank2-warlock,stride,complete,complete,84/wizard/26/34 90/wizard/21/30 96/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,square,rank4-rogue,stride,complete,complete,90/wizard/35/46,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,8,square,rank4-warlock,stride,complete,complete,90/wizard/35/46,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,12,alternating,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,9,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,alternating,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,alternating,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,alternating,rank4-rogue,stride,complete,complete,108/warlock/5/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,18,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,alternating,rank4-warlock,stride,complete,complete,102/wizard/33/41 108/warlock/7/19,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,18,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,square,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,9,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,square,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,square,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,19,0,1,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,square,rank4-rogue,stride,complete,complete,108/warlock/5/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,18,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,12,square,rank4-warlock,stride,complete,complete,102/wizard/33/41 108/warlock/7/19,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7608,18,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,16,alternating,continue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,alternating,rank2-rogue,stride,courtyard,courtyard,84/wizard/18/25,1,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,alternating,rank2-warlock,stride,courtyard,courtyard,84/wizard/18/25,1,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,alternating,rank4-rogue,stride,complete,complete,90/wizard/14/22 102/wizard/18/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,16,alternating,rank4-warlock,stride,complete,complete,90/wizard/14/22 102/wizard/18/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,19,0,1,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,16,square,continue,stride,courtyard,courtyard,,2,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,square,rank2-rogue,stride,courtyard,courtyard,84/wizard/18/25,1,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,square,rank2-warlock,stride,courtyard,courtyard,84/wizard/18/25,1,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,16,square,rank4-rogue,stride,complete,complete,90/wizard/14/22 102/wizard/18/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,16,square,rank4-warlock,stride,complete,complete,90/wizard/14/22 102/wizard/18/26,0,1,1,1,1,1,1,0,0,0,0,4,0,0,234,19,0,1,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,20,alternating,continue,stride,complete,complete,90/warlock/25/35 96/warlock/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,10,0,0,3,2,1,0,0,0,0,0,0,0,0
+10,20,alternating,rank2-rogue,stride,courtyard,complete,84/warlock/26/36 90/warlock/35/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,9,0,0,3,2,1,0,1,0,1,-2,1,0,1
+10,20,alternating,rank2-warlock,stride,requested,complete,84/warlock/26/36 90/warlock/35/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,258,20,0,0,10,0,0,3,2,1,0,1,0,1,-1,1,0,1
+10,20,alternating,rank4-rogue,stride,complete,complete,90/warlock/40/52 96/rogue/22/34 102/wizard/9/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,20,alternating,rank4-warlock,stride,complete,complete,90/rogue/37/49 102/wizard/9/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,20,square,continue,stride,complete,complete,90/warlock/25/35 96/warlock/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,10,0,0,3,2,1,0,0,0,0,0,0,0,0
+10,20,square,rank2-rogue,stride,courtyard,complete,84/warlock/26/36 90/warlock/35/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,9,0,0,3,2,1,0,1,0,1,-2,1,0,1
+10,20,square,rank2-warlock,stride,requested,complete,84/warlock/26/36 90/warlock/35/47,0,1,1,1,1,1,1,0,0,0,0,4,0,0,258,20,0,0,10,0,0,3,2,1,0,1,0,1,-1,1,0,1
+10,20,square,rank4-rogue,stride,complete,complete,90/warlock/40/52 96/rogue/22/34 102/wizard/9/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,20,square,rank4-warlock,stride,complete,complete,90/rogue/37/49 102/wizard/9/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,18,0,2,8,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,24,alternating,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,alternating,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,alternating,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,alternating,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,24,alternating,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,square,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,square,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,square,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,24,square,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,24,square,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7566,17,0,2,7,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,27,alternating,continue,spot,complete,complete,90/warlock/10/22 96/cleric/35/44 102/wizard/14/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,10,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,alternating,rank2-rogue,spot,partial,complete,84/cleric/33/43 90/warlock/15/27 96/cleric/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,1,0,1,0,0,0,1
+10,27,alternating,rank2-warlock,spot,complete,complete,84/cleric/33/43 90/warlock/10/22 96/cleric/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,alternating,rank4-rogue,spot,complete,complete,90/warlock/25/37 96/warlock/37/49 102/wizard/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,18,0,1,8,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,alternating,rank4-warlock,spot,complete,complete,90/warlock/10/22 96/warlock/22/34 102/wizard/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,square,continue,spot,complete,complete,90/warlock/10/22 96/cleric/35/44 102/wizard/14/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,10,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,square,rank2-rogue,spot,partial,complete,84/cleric/33/43 90/warlock/15/27 96/cleric/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,1,0,1,0,0,0,1
+10,27,square,rank2-warlock,spot,complete,complete,84/cleric/33/43 90/warlock/10/22 96/cleric/33/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,square,rank4-rogue,spot,complete,complete,90/warlock/25/37 96/warlock/37/49 102/wizard/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,18,0,1,8,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,27,square,rank4-warlock,spot,complete,complete,90/warlock/10/22 96/warlock/22/34 102/wizard/29/36,0,1,1,1,1,1,1,0,0,0,0,4,0,0,3954,19,0,0,9,0,1,3,4,1,0,0,0,0,0,0,0,0
+10,28,alternating,continue,stride,complete,complete,90/cleric/21/30 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,alternating,rank2-rogue,stride,complete,complete,84/wizard/30/40 90/cleric/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,alternating,rank2-warlock,stride,complete,complete,84/wizard/30/40 90/cleric/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,alternating,rank4-rogue,stride,complete,complete,90/cleric/36/45 102/wizard/23/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,alternating,rank4-warlock,stride,complete,complete,90/cleric/36/45 96/warlock/26/39,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,square,continue,stride,complete,complete,90/cleric/21/30 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,square,rank2-rogue,stride,complete,complete,84/wizard/30/40 90/cleric/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,square,rank2-warlock,stride,complete,complete,84/wizard/30/40 90/cleric/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,square,rank4-rogue,stride,complete,complete,90/cleric/36/45 102/wizard/23/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,28,square,rank4-warlock,stride,complete,complete,90/cleric/36/45 96/warlock/26/39,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,32,alternating,continue,stride,complete,complete,90/wizard/13/20 96/wizard/20/30 102/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,alternating,rank2-rogue,stride,complete,complete,90/wizard/18/25 96/wizard/25/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,alternating,rank2-warlock,stride,complete,complete,84/wizard/31/40 90/wizard/12/23 96/wizard/23/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,alternating,rank4-rogue,stride,complete,complete,96/wizard/28/35 102/wizard/35/45 108/warlock/21/29,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,19,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,alternating,rank4-warlock,stride,complete,complete,96/wizard/28/35 102/wizard/35/45 108/warlock/6/14,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,19,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,square,continue,stride,complete,complete,90/wizard/13/20 96/wizard/20/30 102/wizard/30/41,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,square,rank2-rogue,stride,complete,complete,90/wizard/18/25 96/wizard/25/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,square,rank2-warlock,stride,complete,complete,84/wizard/31/40 90/wizard/12/23 96/wizard/23/30,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,18,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,square,rank4-rogue,stride,complete,complete,96/wizard/28/35 102/wizard/35/45 108/warlock/21/29,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,19,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,32,square,rank4-warlock,stride,complete,complete,96/wizard/28/35 102/wizard/35/45 108/warlock/6/14,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,19,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310004,alternating,continue,stride,complete,complete,90/wizard/13/23 102/wizard/10/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,alternating,rank2-rogue,stride,complete,complete,84/warlock/9/19 90/wizard/18/28 96/wizard/2/12,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,16,0,3,6,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,alternating,rank2-warlock,stride,complete,complete,84/warlock/4/14 90/wizard/18/28 96/wizard/2/12,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,alternating,rank4-rogue,stride,complete,complete,90/wizard/28/38 96/wizard/12/22 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,alternating,rank4-warlock,stride,complete,complete,90/wizard/28/38 96/wizard/12/22 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,square,continue,stride,complete,complete,90/wizard/13/23 102/wizard/10/21,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,16,0,3,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,square,rank2-rogue,stride,complete,complete,84/warlock/9/19 90/wizard/18/28 96/wizard/2/12,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,16,0,3,6,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,square,rank2-warlock,stride,complete,complete,84/warlock/4/14 90/wizard/18/28 96/wizard/2/12,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,square,rank4-rogue,stride,complete,complete,90/wizard/28/38 96/wizard/12/22 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310004,square,rank4-warlock,stride,complete,complete,90/wizard/28/38 96/wizard/12/22 102/wizard/22/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,246,17,0,2,7,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310008,alternating,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,alternating,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,alternating,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,alternating,rank4-rogue,stride,complete,complete,96/warlock/34/45 102/warlock/41/52 108/rogue/2/11,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,alternating,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,square,continue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,square,rank2-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,square,rank2-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,5,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,square,rank4-rogue,stride,complete,complete,96/warlock/34/45 102/warlock/41/52 108/rogue/2/11,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310008,square,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,18,0,2,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310012,alternating,continue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,alternating,rank2-rogue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,alternating,rank2-warlock,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,alternating,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310012,alternating,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310012,square,continue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,square,rank2-rogue,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,square,rank2-warlock,stride,courtyard,courtyard,,1,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+10,310012,square,rank4-rogue,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310012,square,rank4-warlock,stride,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,alternating,continue,stride,complete,complete,90/warlock/23/31 96/warlock/22/32 102/warlock/8/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,alternating,rank2-rogue,stride,complete,complete,84/warlock/12/24 90/warlock/24/33 96/warlock/24/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310016,alternating,rank2-warlock,stride,complete,complete,84/warlock/7/19 90/warlock/19/28 96/warlock/19/27,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310016,alternating,rank4-rogue,stride,complete,complete,90/warlock/38/46 96/warlock/37/47 102/warlock/23/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,alternating,rank4-warlock,stride,complete,complete,90/warlock/23/31 96/warlock/22/32 102/warlock/8/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,square,continue,stride,complete,complete,90/warlock/23/31 96/warlock/22/32 102/warlock/8/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,16,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,square,rank2-rogue,stride,complete,complete,84/warlock/12/24 90/warlock/24/33 96/warlock/24/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310016,square,rank2-warlock,stride,complete,complete,84/warlock/7/19 90/warlock/19/28 96/warlock/19/27,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,3,6,0,2,3,2,1,0,0,0,0,0,0,0,0
+10,310016,square,rank4-rogue,stride,complete,complete,90/warlock/38/46 96/warlock/37/47 102/warlock/23/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310016,square,rank4-warlock,stride,complete,complete,90/warlock/23/31 96/warlock/22/32 102/warlock/8/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7578,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,alternating,continue,stride,courtyard,complete,90/wizard/22/32 96/wizard/4/11 102/wizard/11/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,6,0,2,2,2,1,0,1,0,1,-3,1,0,1
+10,310020,alternating,rank2-rogue,stride,complete,complete,84/rogue/5/15 90/wizard/27/37 96/wizard/9/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,alternating,rank2-warlock,stride,courtyard,complete,84/rogue/10/20 90/wizard/27/37 96/wizard/9/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,5,0,2,2,2,1,0,1,0,1,-3,1,0,1
+10,310020,alternating,rank4-rogue,stride,complete,complete,90/wizard/37/47 96/wizard/19/26 102/wizard/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,alternating,rank4-warlock,stride,complete,complete,90/wizard/37/47 96/wizard/19/26 102/wizard/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,square,continue,stride,courtyard,complete,90/wizard/22/32 96/wizard/4/11 102/wizard/11/20,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,6,0,2,2,2,1,0,1,0,1,-3,1,0,1
+10,310020,square,rank2-rogue,stride,complete,complete,84/rogue/5/15 90/wizard/27/37 96/wizard/9/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,square,rank2-warlock,stride,courtyard,complete,84/rogue/10/20 90/wizard/27/37 96/wizard/9/16,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,16,0,3,5,0,2,2,2,1,0,1,0,1,-3,1,0,1
+10,310020,square,rank4-rogue,stride,complete,complete,90/wizard/37/47 96/wizard/19/26 102/wizard/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310020,square,rank4-warlock,stride,complete,complete,90/wizard/37/47 96/wizard/19/26 102/wizard/26/35,0,1,1,1,1,1,1,0,0,0,0,4,0,0,216,17,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310021,alternating,continue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,282,21,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,alternating,rank2-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,276,22,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,alternating,rank2-warlock,spot,outpost,outpost,,0,0,0,0,1,0,0,1,3,1,0,0,1,0,270,17,0,3,7,0,1,3,1,1,0,0,0,0,0,0,0,1
+10,310021,alternating,rank4-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,282,22,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,alternating,rank4-warlock,spot,complete,complete,108/wizard/23/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,258,19,0,1,9,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,square,continue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,282,21,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,square,rank2-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,276,22,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,square,rank2-warlock,spot,outpost,outpost,,0,0,0,0,1,0,0,1,3,1,0,0,1,0,270,17,0,3,7,0,1,3,1,1,0,0,0,0,0,0,0,1
+10,310021,square,rank4-rogue,spot,complete,complete,,0,1,1,1,1,1,1,0,0,0,0,4,0,0,282,22,0,0,11,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310021,square,rank4-warlock,spot,complete,complete,108/wizard/23/33,0,1,1,1,1,1,1,0,0,0,0,4,0,0,258,19,0,1,9,0,1,3,2,1,0,0,0,0,0,0,0,0
+10,310024,alternating,continue,stride,complete,complete,102/wizard/18/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,alternating,rank2-rogue,stride,complete,complete,84/warlock/32/39 90/wizard/19/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,alternating,rank2-warlock,stride,complete,complete,84/warlock/27/34 90/wizard/19/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,alternating,rank4-rogue,stride,complete,complete,90/wizard/29/41 96/wizard/28/38 102/wizard/38/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,alternating,rank4-warlock,stride,complete,complete,90/wizard/29/41 102/wizard/28/38,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,square,continue,stride,complete,complete,102/wizard/18/25,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,square,rank2-rogue,stride,complete,complete,84/warlock/32/39 90/wizard/19/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,square,rank2-warlock,stride,complete,complete,84/warlock/27/34 90/wizard/19/31,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,15,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,square,rank4-rogue,stride,complete,complete,90/wizard/29/41 96/wizard/28/38 102/wizard/38/45,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310024,square,rank4-warlock,stride,complete,complete,90/wizard/29/41 102/wizard/28/38,0,1,1,1,1,1,1,0,0,0,0,4,0,0,222,16,0,2,6,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310028,alternating,continue,stride,complete,complete,84/rogue/21/32 90/cleric/30/39,1,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,alternating,rank2-rogue,stride,complete,complete,78/rogue/6/17 84/rogue/17/26 90/cleric/35/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,alternating,rank2-warlock,stride,complete,complete,78/rogue/11/22 84/rogue/22/31 90/cleric/35/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,alternating,rank4-rogue,stride,complete,complete,84/rogue/21/32 90/rogue/32/43,1,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,2,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,alternating,rank4-warlock,stride,complete,complete,84/rogue/36/47,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,square,continue,stride,complete,complete,84/rogue/21/32 90/cleric/30/39,1,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,square,rank2-rogue,stride,complete,complete,78/rogue/6/17 84/rogue/17/26 90/cleric/35/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,square,rank2-warlock,stride,complete,complete,78/rogue/11/22 84/rogue/22/31 90/cleric/35/44,0,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,3,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,square,rank4-rogue,stride,complete,complete,84/rogue/21/32 90/rogue/32/43,1,1,1,1,1,1,1,0,0,0,0,4,0,0,210,15,0,2,5,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310028,square,rank4-warlock,stride,complete,complete,84/rogue/36/47,2,1,1,1,1,1,1,0,0,0,0,4,0,0,210,14,0,2,4,0,2,2,4,1,0,0,0,0,0,0,0,0
+10,310032,alternating,continue,stride,complete,complete,,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,13,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,alternating,rank2-rogue,stride,complete,complete,96/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,alternating,rank2-warlock,stride,complete,complete,96/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,alternating,rank4-rogue,stride,complete,complete,96/warlock/22/32,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,2,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,alternating,rank4-warlock,stride,complete,complete,,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,2,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,square,continue,stride,complete,complete,,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,13,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,square,rank2-rogue,stride,complete,complete,96/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,square,rank2-warlock,stride,complete,complete,96/warlock/23/32,0,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,3,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,square,rank4-rogue,stride,complete,complete,96/warlock/22/32,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,2,5,0,2,2,2,1,0,0,0,0,0,0,0,0
+10,310032,square,rank4-warlock,stride,complete,complete,,1,1,1,1,1,1,1,0,0,0,0,4,0,0,7572,14,0,2,5,0,2,2,2,1,0,0,0,0,0,0,0,0

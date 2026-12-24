@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[2E 的急救和黑门协作](rejoin.md)从 128 个开局比较等待、提前防护、同伴协助和法术位支出，另查 1C 实际在场的交涉人。[工作笔记](../../docs/work-notes/2026-12-24-rejoin.md) · [交互对照](../../docs/weight-preview/rejoin.html)
+
 [2E 缚魂与庭院](soul.md)从四次真实联络复算遗体移动和解除能力，再从原 128 个开局核实早期决策、火球术落点和联络期间的威胁。[结果](../../docs/work-notes/2026-12-24-soul.md) · [离线对照](../../docs/weight-preview/soul.html)
 
 [2E 返程、换人和外援](legion.md)分别验证原先过门的队伍、第二次操作的条件概率、其余开局的伤员和联络记录。[离线对照](../../docs/weight-preview/legion.html)
