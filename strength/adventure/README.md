@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[踩点与支援](support.md)核实能否走近、是否挤掉短休或专注、什么时候实际用掉支援，以及首次被擒后的补救。包括 1A、1C、2D 和 3A。[工作笔记](../../docs/work-notes/2026-12-24-support.md) · [离线比较](../../docs/weight-preview/support.html)
+
 [1C 支援、增援和午夜结算](night.md)检查同一次失败的剩余动作、第一次可用的支援和真正接触的守卫，重放到真卵交接及全员去向。[读数和边界](../../docs/work-notes/2026-12-24-night.md) · [离线切换](../../docs/weight-preview/egress.html#night)
 
 [1C 法师换席与跨题核对](ruling.md)区分抓持、飞行、动作、短休和实际交付。用同一批开局比较是谁提供了这条选择，再核对 1A、2E、3A 的付款和触发条件。[结果](../../docs/work-notes/2026-12-24-rulings.md) · [离线对照](../../docs/weight-preview/egress.html#wizard)

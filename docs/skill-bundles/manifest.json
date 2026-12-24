@@ -7,11 +7,11 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "fd6a4e2ad1e0cbb97da5bdd07a23c66835c1ee4ccfbab915476163f0a946ced8"
+          "sha256": "81f68fdf758fbfd73a333e98bce93317bdbea95a3bd48635aa4d4037ee1ab2ab"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "87a025dfaef777573f4a42204775b9c0714e5b0cee056f5bfa7bf4b6d7c1fc19"
+          "sha256": "f606aa04d05259c28b4a667a5a52faa78d165d3386eaad7c11ceeeddd39006ee"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
@@ -51,7 +51,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "acdf69c41700ecd14fe45b3e00c123f8d7c70d8dbf8b39006e925185c9cc9b2a"
+          "sha256": "a7088269e39ab8e9b6682a8b48087f20aef99befb863ebd47c6e25d93dcf510f"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -122,9 +122,9 @@
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "330e184523ffc7fdd0397dba0cb67a34486410db5bbcb08c40ec1dc882911095",
-      "bytes": 463258,
-      "sha256": "709ce64d22bc9ea0fc65060b1ce003031a7d4f26480e186f513f3b1deae9c012"
+      "source_fingerprint": "975af4418055bcff8c862b4190c471c003da4e3465909af29e00cffc93bd1f4c",
+      "bytes": 465038,
+      "sha256": "8b321c2927cdc2d5e047a1626724ecd6bb7a86b9a474b4349664efbced5de8b5"
     },
     {
       "profile": "homebrew-dnd-ranking-review",
@@ -132,11 +132,11 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "fd6a4e2ad1e0cbb97da5bdd07a23c66835c1ee4ccfbab915476163f0a946ced8"
+          "sha256": "81f68fdf758fbfd73a333e98bce93317bdbea95a3bd48635aa4d4037ee1ab2ab"
         },
         {
           "path": ".codex/skills/homebrew-dnd-ranking-review/SKILL.md",
-          "sha256": "992e1566d15bc01ad33de0657728a566653c2e295afae99876019861b5f4eac7"
+          "sha256": "641094b1e102e3b01b598b1692e4ea38bae76b7df3abb3870d67b15659a2a8a1"
         },
         {
           "path": ".codex/skills/homebrew-dnd-ranking-review/references/archive-and-paths.md",
@@ -192,7 +192,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "acdf69c41700ecd14fe45b3e00c123f8d7c70d8dbf8b39006e925185c9cc9b2a"
+          "sha256": "a7088269e39ab8e9b6682a8b48087f20aef99befb863ebd47c6e25d93dcf510f"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -263,9 +263,9 @@
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "488ce0d8fcbbc2b20c54d003dbdf9e1aa1c362f813f40e21ed23edea903d204b",
-      "bytes": 479716,
-      "sha256": "91fb2e6696ba9ebb29c6328723b1d61d1359f083edc26d038515d40338ce9654"
+      "source_fingerprint": "fc7482a99fa2d56495dbd8949990b0ab852110e4f5b43eac5b57b3b0a5f77083",
+      "bytes": 481496,
+      "sha256": "4533a7d8b237dd485edc8da907ecb3b4ed74e606018dea361e95ccc09406504a"
     },
     {
       "profile": "strixhaven-ua-ranking-review",
@@ -273,15 +273,15 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "fd6a4e2ad1e0cbb97da5bdd07a23c66835c1ee4ccfbab915476163f0a946ced8"
+          "sha256": "81f68fdf758fbfd73a333e98bce93317bdbea95a3bd48635aa4d4037ee1ab2ab"
         },
         {
           "path": ".codex/skills/strixhaven-ua-ranking-review/SKILL.md",
-          "sha256": "7ab5f3808e51809fda511dcc129eb372df9946322ed9d6f7d0d507878756b58f"
+          "sha256": "e81034bafbf8e9c7579ad4ee4f2d9bb21ccaba19584df8c1dffb770d9b3a7d19"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "87a025dfaef777573f4a42204775b9c0714e5b0cee056f5bfa7bf4b6d7c1fc19"
+          "sha256": "f606aa04d05259c28b4a667a5a52faa78d165d3386eaad7c11ceeeddd39006ee"
         },
         {
           "path": ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
@@ -325,7 +325,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "acdf69c41700ecd14fe45b3e00c123f8d7c70d8dbf8b39006e925185c9cc9b2a"
+          "sha256": "a7088269e39ab8e9b6682a8b48087f20aef99befb863ebd47c6e25d93dcf510f"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -396,9 +396,9 @@
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "a8165f115f98045e7178a0fdce6ff98efbd1e4b95eaf7a5f0671ad5bfc3dd676",
-      "bytes": 476201,
-      "sha256": "4cf54f4224504e5ba4c704e2a5c9b5eb4ab29734f916b766f82b606857ec1388"
+      "source_fingerprint": "9560b40fdbcac76b84ea9e8e05e4b2a0469954a7bced9c43287871fb57cd8646",
+      "bytes": 478058,
+      "sha256": "11f00c71d549e865926b3e65ea10996e88a15bef1aa2f391baee6eab23adf013"
     },
     {
       "profile": "theurgy-ua-ranking-review",
@@ -406,15 +406,15 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "fd6a4e2ad1e0cbb97da5bdd07a23c66835c1ee4ccfbab915476163f0a946ced8"
+          "sha256": "81f68fdf758fbfd73a333e98bce93317bdbea95a3bd48635aa4d4037ee1ab2ab"
         },
         {
           "path": ".codex/skills/theurgy-ua-ranking-review/SKILL.md",
-          "sha256": "77da49636f040693da97f46295a53c69c46de8175ef05a96e1512a38c52ddcff"
+          "sha256": "de188a81591f9bda1a80c8ba97346fc2bd444b5d1119c844ae6f34b64b577972"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "87a025dfaef777573f4a42204775b9c0714e5b0cee056f5bfa7bf4b6d7c1fc19"
+          "sha256": "f606aa04d05259c28b4a667a5a52faa78d165d3386eaad7c11ceeeddd39006ee"
         },
         {
           "path": ".codex/skills/theurgy-ua-ranking-review/references/domain-mapping.md",
@@ -462,7 +462,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "acdf69c41700ecd14fe45b3e00c123f8d7c70d8dbf8b39006e925185c9cc9b2a"
+          "sha256": "a7088269e39ab8e9b6682a8b48087f20aef99befb863ebd47c6e25d93dcf510f"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -533,9 +533,9 @@
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "4bc5b78a4b6ed95065f49ebab7c07063756365b96f7dac343d6e54591bd6c455",
-      "bytes": 482756,
-      "sha256": "5e1072cdc911962ab87f52765cd4aeac3fbc7e5724699b37f00e078e0705583f"
+      "source_fingerprint": "929949e9fb0ed1575f88db0e63edcc352b06a43a0b11f4e6468a7e0ef13b6a21",
+      "bytes": 484613,
+      "sha256": "729589c0fbcae819314305c1c0acd6ade74492f8f740db1cd8fb3f7355188e5d"
     }
   ]
 }

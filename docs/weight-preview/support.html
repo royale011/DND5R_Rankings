@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>队友的支援，什么时候有用？ · 冒险日对照</title>
+<style>
+:root{color-scheme:light dark;--text:#153f39;--muted:#435e56;--paper:#f8f7ef;--panel:#fffefa;--wash:#e6efe8;--rule:#cbd9d0;--key:#944126;--tone:#236657}
+@media(prefers-color-scheme:dark){:root{--text:#dcf2e8;--muted:#b6cdc2;--paper:#10201e;--panel:#182e2a;--wash:#233e39;--rule:#45635d;--key:#ffc297;--tone:#92d6c1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:994px;margin:auto;padding:18px 5% 60px}
+nav,footer{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.93rem}nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:4px}
+h1,h2{line-height:1.4;text-wrap:balance;font-family:serif}h1{font-size:clamp(1.72rem,5vw,2.52rem);margin:26px 0 8px}h2{font-size:1.43rem;margin:0 0 7px}
+p{margin:8px 0 13px}.secondary,small{color:var(--muted);font-size:.93rem}
+#cases{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0}
+select,button{display:block;width:100%;min-width:0;cursor:pointer;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule);border-radius:7px;min-height:46px;padding:7px 10px}
+button[aria-pressed=true]{background:var(--text);color:var(--paper);border-color:var(--text)}
+:focus-visible{outline:3px solid var(--key);outline-offset:3px}
+#controls{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin:17px 0}
+label{font-size:.95rem;font-weight:640;min-width:0}select{font-weight:450;margin-top:5px}
+#metrics{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+article{border-radius:8px;background:var(--wash);padding:13px 16px;line-height:1.45}
+article:first-child{color:var(--key);border:1px solid var(--rule);background:var(--panel)}
+article strong{display:block;font-size:1.94rem;line-height:1.35;margin-top:5px}
+article span{font-size:.94rem;font-weight:640}
+#detail{border-left:3px solid var(--key);padding:5px 0 5px 15px;margin:18px 0}
+figure{margin:24px 0}figcaption{font-size:1rem;font-weight:650}
+#plot{display:grid;gap:9px;margin:14px 0}
+.line{display:grid;grid-template-columns:11em 1fr 7em;gap:12px;align-items:center;font-size:.96rem}
+.track{display:block;background:var(--wash);overflow:hidden;border-radius:4px;height:16px}
+.track i{display:block;height:100%;background:var(--tone);border-radius:4px}
+.line.active .track i{background:var(--key)}
+.active{color:var(--key);font-weight:650}output{text-align:right}
+footer{border-top:1px solid var(--rule);padding-top:16px;margin-top:25px}
+@media(max-width:690px){#cases{grid-template-columns:1fr 1fr}#metrics{grid-template-columns:1fr 1fr}article:first-child{grid-column:1/-1}article:first-child strong{font-size:2rem}
+#controls{grid-template-columns:1fr}.line{grid-template-columns:7em 1fr 5.2em;gap:6px;font-size:.89rem}article{padding:10px}article strong{font-size:1.45rem}body{font-size:15px}main{padding:15px 4% 38px}}
+@media(max-width:365px){.line{grid-template-columns:6.6em 1fr 5em;font-size:.84rem}article span{font-size:.85rem}button{padding-inline:4px}}
+</style>
+<main>
+<nav><b>冒险日研究</b><a href="egress.html">博物馆撤离</a><a href="index.html">权重预览</a></nav>
+<h1>队友的支援，什么时候有用？</h1>
+<p class="secondary">四个场景分别检查走近同伴、在分开前交代、赶路和更换专注的代价。每个场景有自己的目标，次数不能跨题相加。</p>
+<div id="cases" aria-label="选择场景"></div>
+<section aria-labelledby="title">
+<h2 id="title"></h2>
+<p id="setup"></p><div id="controls"></div>
+<div aria-live="polite"><div id="metrics"></div><p id="detail"></p></div>
+<figure><figcaption id="caption"></figcaption><div id="plot"></div></figure>
+<p id="scope" class="secondary"></p>
+</section>
+<footer><a href="../work-notes/2026-12-24-support.md">规则与局限</a><a id="sheet">逐组记录</a><span>条件对照 · 未改正式排名</span></footer>
+</main>
+<script>
+const data={"chase":{"alternating/grasp/armored":{"contacts":567,"double":0,"edge":561,"guardTook":0,"held":0,"knockout":6,"n":1},"alternating/grasp/avoid":{"contacts":567,"double":16,"edge":510,"guardTook":0,"held":41,"knockout":0,"n":1},"alternating/grasp/clock":{"contacts":567,"double":19,"edge":501,"guardTook":0,"held":47,"knockout":0,"n":1},"alternating/grasp/fixed":{"contacts":567,"double":22,"edge":487,"guardTook":0,"held":58,"knockout":0,"n":1},"alternating/grasp/late":{"contacts":567,"double":9,"edge":527,"guardTook":0,"held":31,"knockout":0,"n":1},"alternating/grasp/lift":{"contacts":567,"double":7,"edge":466,"guardTook":59,"held":35,"knockout":0,"n":1},"alternating/grasp/nimble":{"contacts":567,"double":8,"edge":483,"guardTook":42,"held":34,"knockout":0,"n":1},"alternating/grasp/no-repeat":{"contacts":567,"double":11,"edge":528,"guardTook":0,"held":28,"knockout":0,"n":1},"alternating/grasp/once":{"contacts":567,"double":36,"edge":420,"guardTook":0,"held":111,"knockout":0,"n":1},"alternating/grasp/press-lift":{"contacts":567,"double":0,"edge":503,"guardTook":59,"held":0,"knockout":5,"n":1},"alternating/grasp/pressed":{"contacts":567,"double":0,"edge":559,"guardTook":0,"held":0,"knockout":8,"n":1},"alternating/grasp/public":{"contacts":567,"double":30,"edge":465,"guardTook":0,"held":72,"knockout":0,"n":1},"alternating/grasp/quiet":{"contacts":567,"double":0,"edge":550,"guardTook":0,"held":17,"knockout":0,"n":1},"alternating/grasp/single":{"contacts":567,"double":13,"edge":514,"guardTook":0,"held":40,"knockout":0,"n":1},"alternating/grasp/six":{"contacts":567,"double":4,"edge":544,"guardTook":0,"held":19,"knockout":0,"n":1},"alternating/grasp/spear":{"contacts":567,"double":0,"edge":529,"guardTook":0,"held":0,"knockout":38,"n":1},"alternating/grasp/spear-lift":{"contacts":567,"double":0,"edge":487,"guardTook":59,"held":0,"knockout":21,"n":1},"alternating/grasp/spear-short":{"contacts":567,"double":16,"edge":499,"guardTook":0,"held":42,"knockout":10,"n":1},"alternating/grasp/twelve":{"contacts":567,"double":1,"edge":566,"guardTook":0,"held":0,"knockout":0,"n":1},"alternating/grasp/working":{"contacts":567,"double":19,"edge":500,"guardTook":0,"held":48,"knockout":0,"n":1},"alternating/none/armored":{"contacts":374,"double":0,"edge":369,"guardTook":0,"held":0,"knockout":5,"n":1},"alternating/none/avoid":{"contacts":374,"double":13,"edge":327,"guardTook":0,"held":34,"knockout":0,"n":1},"alternating/none/clock":{"contacts":374,"double":16,"edge":322,"guardTook":0,"held":36,"knockout":0,"n":1},"alternating/none/fixed":{"contacts":374,"double":16,"edge":319,"guardTook":0,"held":39,"knockout":0,"n":1},"alternating/none/late":{"contacts":374,"double":8,"edge":340,"guardTook":0,"held":26,"knockout":0,"n":1},"alternating/none/lift":{"contacts":374,"double":5,"edge":296,"guardTook":45,"held":28,"knockout":0,"n":1},"alternating/none/nimble":{"contacts":374,"double":6,"edge":308,"guardTook":34,"held":26,"knockout":0,"n":1},"alternating/none/no-repeat":{"contacts":374,"double":7,"edge":340,"guardTook":0,"held":27,"knockout":0,"n":1},"alternating/none/once":{"contacts":374,"double":23,"edge":264,"guardTook":0,"held":87,"knockout":0,"n":1},"alternating/none/press-lift":{"contacts":374,"double":0,"edge":327,"guardTook":45,"held":0,"knockout":2,"n":1},"alternating/none/pressed":{"contacts":374,"double":0,"edge":368,"guardTook":0,"held":0,"knockout":6,"n":1},"alternating/none/public":{"contacts":374,"double":29,"edge":295,"guardTook":0,"held":50,"knockout":0,"n":1},"alternating/none/quiet":{"contacts":374,"double":0,"edge":357,"guardTook":0,"held":17,"knockout":0,"n":1},"alternating/none/single":{"contacts":374,"double":12,"edge":326,"guardTook":0,"held":36,"knockout":0,"n":1},"alternating/none/six":{"contacts":374,"double":4,"edge":357,"guardTook":0,"held":13,"knockout":0,"n":1},"alternating/none/spear":{"contacts":374,"double":0,"edge":351,"guardTook":0,"held":0,"knockout":23,"n":1},"alternating/none/spear-lift":{"contacts":374,"double":0,"edge":317,"guardTook":45,"held":0,"knockout":12,"n":1},"alternating/none/spear-short":{"contacts":374,"double":14,"edge":319,"guardTook":0,"held":35,"knockout":6,"n":1},"alternating/none/twelve":{"contacts":374,"double":0,"edge":374,"guardTook":0,"held":0,"knockout":0,"n":1},"alternating/none/working":{"contacts":374,"double":16,"edge":319,"guardTook":0,"held":39,"knockout":0,"n":1},"square/grasp/armored":{"contacts":610,"double":0,"edge":606,"guardTook":0,"held":1,"knockout":3,"n":1},"square/grasp/avoid":{"contacts":610,"double":12,"edge":549,"guardTook":0,"held":49,"knockout":0,"n":1},"square/grasp/clock":{"contacts":610,"double":13,"edge":556,"guardTook":0,"held":41,"knockout":0,"n":1},"square/grasp/fixed":{"contacts":610,"double":16,"edge":535,"guardTook":0,"held":59,"knockout":0,"n":1},"square/grasp/late":{"contacts":610,"double":5,"edge":585,"guardTook":0,"held":20,"knockout":0,"n":1},"square/grasp/lift":{"contacts":610,"double":5,"edge":529,"guardTook":42,"held":34,"knockout":0,"n":1},"square/grasp/nimble":{"contacts":610,"double":4,"edge":540,"guardTook":31,"held":35,"knockout":0,"n":1},"square/grasp/no-repeat":{"contacts":610,"double":8,"edge":571,"guardTook":0,"held":31,"knockout":0,"n":1},"square/grasp/once":{"contacts":610,"double":19,"edge":475,"guardTook":0,"held":116,"knockout":0,"n":1},"square/grasp/press-lift":{"contacts":610,"double":0,"edge":563,"guardTook":44,"held":0,"knockout":3,"n":1},"square/grasp/pressed":{"contacts":610,"double":0,"edge":605,"guardTook":0,"held":1,"knockout":4,"n":1},"square/grasp/public":{"contacts":610,"double":24,"edge":519,"guardTook":0,"held":67,"knockout":0,"n":1},"square/grasp/quiet":{"contacts":610,"double":0,"edge":593,"guardTook":0,"held":17,"knockout":0,"n":1},"square/grasp/single":{"contacts":610,"double":9,"edge":557,"guardTook":0,"held":44,"knockout":0,"n":1},"square/grasp/six":{"contacts":610,"double":5,"edge":594,"guardTook":0,"held":11,"knockout":0,"n":1},"square/grasp/spear":{"contacts":610,"double":0,"edge":589,"guardTook":0,"held":0,"knockout":21,"n":1},"square/grasp/spear-lift":{"contacts":610,"double":0,"edge":554,"guardTook":44,"held":0,"knockout":12,"n":1},"square/grasp/spear-short":{"contacts":610,"double":11,"edge":552,"guardTook":0,"held":44,"knockout":3,"n":1},"square/grasp/twelve":{"contacts":610,"double":0,"edge":608,"guardTook":0,"held":2,"knockout":0,"n":1},"square/grasp/working":{"contacts":610,"double":12,"edge":552,"guardTook":0,"held":46,"knockout":0,"n":1},"square/none/armored":{"contacts":414,"double":0,"edge":410,"guardTook":0,"held":0,"knockout":4,"n":1},"square/none/avoid":{"contacts":414,"double":13,"edge":363,"guardTook":0,"held":38,"knockout":0,"n":1},"square/none/clock":{"contacts":414,"double":12,"edge":367,"guardTook":0,"held":35,"knockout":0,"n":1},"square/none/fixed":{"contacts":414,"double":14,"edge":363,"guardTook":0,"held":37,"knockout":0,"n":1},"square/none/late":{"contacts":414,"double":3,"edge":394,"guardTook":0,"held":17,"knockout":0,"n":1},"square/none/lift":{"contacts":414,"double":4,"edge":344,"guardTook":36,"held":30,"knockout":0,"n":1},"square/none/nimble":{"contacts":414,"double":3,"edge":354,"guardTook":30,"held":27,"knockout":0,"n":1},"square/none/no-repeat":{"contacts":414,"double":8,"edge":380,"guardTook":0,"held":26,"knockout":0,"n":1},"square/none/once":{"contacts":414,"double":21,"edge":305,"guardTook":0,"held":88,"knockout":0,"n":1},"square/none/press-lift":{"contacts":414,"double":0,"edge":377,"guardTook":36,"held":0,"knockout":1,"n":1},"square/none/pressed":{"contacts":414,"double":0,"edge":409,"guardTook":0,"held":0,"knockout":5,"n":1},"square/none/public":{"contacts":414,"double":21,"edge":346,"guardTook":0,"held":47,"knockout":0,"n":1},"square/none/quiet":{"contacts":414,"double":0,"edge":399,"guardTook":0,"held":15,"knockout":0,"n":1},"square/none/single":{"contacts":414,"double":11,"edge":368,"guardTook":0,"held":35,"knockout":0,"n":1},"square/none/six":{"contacts":414,"double":5,"edge":398,"guardTook":0,"held":11,"knockout":0,"n":1},"square/none/spear":{"contacts":414,"double":0,"edge":397,"guardTook":0,"held":0,"knockout":17,"n":1},"square/none/spear-lift":{"contacts":414,"double":0,"edge":371,"guardTook":36,"held":0,"knockout":7,"n":1},"square/none/spear-short":{"contacts":414,"double":13,"edge":363,"guardTook":0,"held":34,"knockout":4,"n":1},"square/none/twelve":{"contacts":414,"double":0,"edge":413,"guardTook":0,"held":1,"knockout":0,"n":1},"square/none/working":{"contacts":414,"double":14,"edge":363,"guardTook":0,"held":37,"knockout":0,"n":1}},"cove":{"alternating/full/extra":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/full/mile":{"converted":23,"n":64,"remaining":256,"rested":256,"returnGem":42,"spent":35,"valid":64},"alternating/full/none":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/full/rested":{"converted":0,"n":64,"remaining":256,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/full/separate":{"converted":0,"n":64,"remaining":256,"rested":192,"returnGem":39,"spent":0,"valid":0},"alternating/full/shore":{"converted":23,"n":64,"remaining":256,"rested":256,"returnGem":42,"spent":35,"valid":64},"alternating/full/square":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/full/tight":{"converted":0,"n":64,"remaining":256,"rested":0,"returnGem":39,"spent":0,"valid":0},"alternating/ref/extra":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/ref/mile":{"converted":23,"n":64,"remaining":256,"rested":256,"returnGem":42,"spent":35,"valid":64},"alternating/ref/none":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/ref/rested":{"converted":0,"n":64,"remaining":256,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/ref/separate":{"converted":0,"n":64,"remaining":256,"rested":192,"returnGem":39,"spent":0,"valid":0},"alternating/ref/shore":{"converted":23,"n":64,"remaining":256,"rested":256,"returnGem":42,"spent":35,"valid":64},"alternating/ref/square":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":39,"spent":0,"valid":0},"alternating/ref/tight":{"converted":0,"n":64,"remaining":256,"rested":0,"returnGem":39,"spent":0,"valid":0},"square/full/extra":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/full/mile":{"converted":22,"n":64,"remaining":256,"rested":256,"returnGem":35,"spent":33,"valid":64},"square/full/none":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/full/rested":{"converted":0,"n":64,"remaining":256,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/full/separate":{"converted":0,"n":64,"remaining":256,"rested":192,"returnGem":20,"spent":0,"valid":0},"square/full/shore":{"converted":22,"n":64,"remaining":256,"rested":256,"returnGem":35,"spent":33,"valid":64},"square/full/square":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/full/tight":{"converted":0,"n":64,"remaining":256,"rested":0,"returnGem":20,"spent":0,"valid":0},"square/ref/extra":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/ref/mile":{"converted":22,"n":64,"remaining":256,"rested":256,"returnGem":35,"spent":33,"valid":64},"square/ref/none":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/ref/rested":{"converted":0,"n":64,"remaining":256,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/ref/separate":{"converted":0,"n":64,"remaining":256,"rested":192,"returnGem":20,"spent":0,"valid":0},"square/ref/shore":{"converted":22,"n":64,"remaining":256,"rested":256,"returnGem":35,"spent":33,"valid":64},"square/ref/square":{"converted":0,"n":64,"remaining":320,"rested":256,"returnGem":20,"spent":0,"valid":0},"square/ref/tight":{"converted":0,"n":64,"remaining":256,"rested":0,"returnGem":20,"spent":0,"valid":0}},"giants":{"both":{"casts":32,"delivered":16,"droppedHex":8,"hides":24,"n":16,"passed":10,"probe":6},"local":{"casts":8,"delivered":16,"droppedHex":0,"hides":40,"n":16,"passed":9,"probe":7},"none":{"casts":0,"delivered":16,"droppedHex":0,"hides":40,"n":16,"passed":8,"probe":8},"remote":{"casts":16,"delivered":16,"droppedHex":8,"hides":40,"n":16,"passed":8,"probe":8},"stealth":{"casts":16,"delivered":16,"droppedHex":8,"hides":24,"n":16,"passed":8,"probe":8},"trade":{"casts":16,"delivered":16,"droppedHex":8,"hides":40,"n":16,"passed":10,"probe":6}},"heist":{"alternating/grasp":{"challenge":68,"entries":567,"kept":399,"lateGift":78,"n":8,"new":101,"now":500,"old":427,"pairs":1024,"recovered":55,"retry":223},"alternating/none":{"challenge":44,"entries":374,"kept":258,"lateGift":0,"n":8,"new":61,"now":319,"old":281,"pairs":1024,"recovered":32,"retry":166},"square/grasp":{"challenge":67,"entries":610,"kept":430,"lateGift":86,"n":8,"new":122,"now":552,"old":451,"pairs":1024,"recovered":49,"retry":202},"square/none":{"challenge":47,"entries":414,"kept":289,"lateGift":0,"n":8,"new":74,"now":363,"old":311,"pairs":1024,"recovered":29,"retry":161}},"kennel":{"hostile/extra":{"alone":26.05,"early":8.0,"late":11.77,"n":23},"hostile/same":{"alone":26.05,"early":10.23,"late":14.83,"n":23},"hostile/still":{"alone":18.09,"early":9.0,"late":12.59,"n":23},"ordinary/extra":{"alone":50.54,"early":15.28,"late":22.5,"n":23},"ordinary/same":{"alone":50.54,"early":19.84,"late":28.78,"n":23},"ordinary/still":{"alone":41.3,"early":21.54,"late":29.96,"n":23}}};
+const get=k=>document.getElementById(k);
+const el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
+const grid={square:'固定斜格 5 尺',alternating:'斜格 5、10 尺交替'};
+const names={'1C':'1C　博物馆','1A':'1A　犬舍','2D':'2D　海湾','3A':'3A　巨人据点'};
+const copy={
+ '1C':['真卵能否送到接头人手里？','各组 8 个开局，每个开局内重放 128 次。法师队与普通替补队都让游侠取件，独立执行后交付结果逐次相同。','paired'],
+ '1A':['走近施法，来不来得及？','固定斜格下，23 条岗哨记录中有 17 次牧师离驯兽者 10 尺。走近 5 尺就能接触。若狼已被激怒，时间也会改变结果。','kennel'],
+ '2D':['什么时候给激励才不会过期？','64 个开局。向导先跟队救人、经过休息点，再进海湾取第一颗宝石。最后一英里按瘴霾下的实走时间计算。','journey'],
+ '3A':['神导术用来藏身，还是调查木桶？','8 个开局各看两种守军走法，共 16 条。游荡者交代路线后，魔契师要亲自到场核实。只比较桶未上锁的条件。','investigation']};
+const mark=(labels)=>get('metrics').replaceChildren(...labels.map(([name,x])=>{
+ const a=el('article');a.append(el('span',name),el('strong',x));return a}));
+function plot(caption,rows,cap,unit='',active=''){
+ get('caption').textContent=caption;
+ get('plot').replaceChildren(...rows.map(([k,value,id])=>{
+ const r=el('div');r.className='line'+(id===active?' active':'');const track=el('span');track.className='track';
+ const fill=el('i');fill.style.width=(100*value/cap)+'%';track.appendChild(fill);
+ r.append(el('span',k),track,el('output',unit?value.toFixed(2)+unit:value+' / '+cap));return r;
+ }));}
+const plans={none:'不发放',square:'离村前',tight:'休息前，等齐',separate:'休息前，分开计时',extra:'多留六秒再休息',rested:'刚结束短休',mile:'最后一英里前',shore:'抵达洞口'};
+const actions={none:'全程不用',remote:'营地选调查',stealth:'营地选隐匿',local:'保留现有专注',trade:'到桶边换专注',both:'先隐匿，再调查'};
+const input={
+ '1C':[['支援安排',{grasp:'留给抵抗擒抱或挣脱',none:'本次没有激励'}],['量距',grid]],
+ '1A':[['狼群态度',{hostile:'敌对，检定有劣势',ordinary:'仅用原书 DC 15'}],['现场压力',{alone:'尚未激怒',late:'激怒后满一轮开始挣链',early:'激怒后立即开始挣链'}]],
+ '2D':[['发放时机',plans],['量距',grid],['参评席',{full:'法师',ref:'普通替补'}]],
+ '3A':[['支援时机',actions]]
+};
+let scene=null;
+function choose(k){
+ scene=k;
+ for(const b of get('cases').children)b.setAttribute('aria-pressed',String(k===b.dataset.scene));
+ const [title,summary,sheet]=copy[k];get('title').textContent=title;get('setup').textContent=summary;
+ get('sheet').href='../work-notes/support-20261224/'+sheet+'.csv';
+ get('controls').replaceChildren(...input[k].map(([s,opts])=>{
+  const select=el('select'),label=el('label',s);select.append(...Object.entries(opts).map(([v,t])=>new Option(t,v)));
+  if(k==='2D'&&opts===plans)select.value='mile';
+  select.addEventListener('change',render);label.appendChild(select);return label;
+ }));render();
+}
+function render(){
+ const [a,b,c]=[...document.querySelectorAll('#controls select')].map(x=>x.value);
+ let detail='',scope='';
+ if(scene==='1C'){
+  const p=data.heist[b+'/'+a],s=k=>data.chase[b+'/'+a+'/'+k].edge;
+  mark([['本次确认交付',p.now+' / '+p.pairs],['上次已交付，本次仍送到',p.kept],['上次停在途中，本次送到',p.new]]);
+  detail='原来确认的 '+p.old+' 次交付中，'+p.challenge+' 次遇到新增守卫，首次抗拒的原始骰面没有通过。其中 '+p.recovered+' 次经支援或挣脱后，实际完成交付。';
+  plot('单看抵达屋顶边缘，重试与守卫反应能改变多少？',
+   [['最多挣脱一次',s('once'),'once'],['最多三次',s('working'),'working'],['最多六次',s('six'),'six'],['最多十二次',s('twelve'),'twelve'],['十二次，可用矛',s('spear'),'spear'],['十二次，另测争夺',s('spear-lift'),'lift']],p.entries,'','working');
+  scope='上方交付数以 1,024 次开局内重放为基数，包含实际接应，最多观察三次挣脱。条形图只看进入本次路段的 '+p.entries+' 次。重试上限是观察边界，达到上限后仍受擒的记录保留待定。其他守卫、争夺和全队扣押仍要续算。';
+ }else if(scene==='1A'){
+  const f=k=>data.kennel[a+'/'+k][b];const pct=x=>x.toFixed(2)+'%';
+  mark([['走近并在同一回合施法',pct(f('same'))],['只能原地施法',pct(f('still'))],['另花一回合走近',pct(f('extra'))]]);
+  detail=b==='alone'?'没有挣链压力时，多花一轮不会改变这一掷。':'把安抚前狼仍受链条约束的机会算进去。多花一轮给了狼更多时间，支援有可能反而来不及。';
+  plot('在狼脱困前成功安抚的平均机会',[['原地施法',f('still'),'still'],['同回合走近',f('same'),'same'],['分两回合',f('extra'),'extra']],100,'%','same');
+  scope='按实际调整值枚举检定和挣链骰面。没有送食物，也没有假设狼一定会被激怒。23 条现场记录共享部分开局和掷骰，不能外推整日通过率。';
+ }else if(scene==='2D'){
+  const value=k=>data.cove[b+'/'+c+'/'+k],v=value(a);
+  mark([['带第一颗宝石回到洞口',v.returnGem+' / 64'],['完成短休的人数',v.rested/64+' / 4'],['到洞口时诗人还可用',v.remaining/64+' 次']]);
+  detail=a==='none'?'未给出激励。':(v.valid?'到洞口时激励仍然有效。使用 '+v.spent+' 次，其中 '+v.converted+' 次把失败改成成功。':'给过的激励在抵达前已过期。恢复使用次数不会延长已经发出的效果。');
+  plot('同一条路线，改变发放时点',Object.entries(plans).map(([k,t])=>[t,value(k).returnGem,k]),64,'',a);
+  scope='休息点距洞口还要走 80 分钟，最后一英里需要 40 分钟。分开计时假设听一句鼓励不妨碍休息，付出六秒的诗人自己则来不及休满一小时。本表不判定第二颗宝石和最终安装。';
+ }else{
+  const v=data.giants[a];
+  mark([['交回可靠定位线索',v.delivered+' / 16'],['直接认出幻象',v.passed+' / 16'],['改用法师之手试探',v.probe+' 次']]);
+  detail='共施放 '+v.casts+' 次神导术，'+v.droppedHex+' 次结束了原有的脆弱诅咒。到木桶前累计尝试躲藏 '+v.hides+' 次。';
+  plot('直接认出幻象的次数',Object.entries(actions).map(([k,t])=>[t,data.giants[k].passed,k]),16,'',a);
+  scope='神导术只持续一分钟。从营地出发到调查已经超过这个时间。未认出幻象时仍可按同伴提供的具体线索试探。桶若上锁，认出幻象也不保证能取图。';
+ }
+ get('detail').textContent=detail;get('scope').textContent=scope;
+}
+for(const [k,v]of Object.entries(names)){
+ const button=el('button',v);button.dataset.scene=k;button.type='button';button.addEventListener('click',()=>{history.replaceState(null,'','#'+k);choose(k)});get('cases').append(button);
+}
+const start=()=>choose(Object.hasOwn(names,location.hash.slice(1))?location.hash.slice(1):'1C');
+window.addEventListener('hashchange',start);start();
+</script>
+</html>
