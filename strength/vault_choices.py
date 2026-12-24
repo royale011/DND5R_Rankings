@@ -2,6 +2,7 @@
 
 import json
 import sys
+from fractions import Fraction
 from pathlib import Path
 
 from .adventure.captive_report import data
@@ -75,11 +76,46 @@ def values(folder=PUBLIC):
     return {"west": west, "days": days}
 
 
-def render(source=SOURCE, folder=PUBLIC):
+def finish(directory):
+    cases = {}
+    for row in data(directory / "summary.csv"):
+        if row["batch"] == "original":
+            continue
+        k = "/".join(row[field] for field in ("mode", "batch", "choice"))
+        n = int(row["runs"])
+        full, link = int(row["full"]), int(row["linked"])
+        require(
+            k not in cases
+            and n == (16 if row["batch"] == "initial" else 48)
+            and 0 <= full <= n - link <= n,
+            "wrong patrol batch",
+        )
+        cases[k] = {"full": full, "link": link, "n": n, "cost": int(row["paid"])}
+    curve = []
+    for hp, row in enumerate(data(directory / "chance.csv"), 1):
+        require(int(row["hp"]) == hp, "missing hp")
+        curve.append(
+            [float(Fraction(row[field])) for field in ("combined", "separate")]
+        )
+    require(
+        len(cases) == 12
+        and len(curve) == 18
+        and all(0 <= p <= 1 for pair in curve for p in pair),
+        "missing comparison",
+    )
+    return {"curve": curve, "finish": cases}
+
+
+def render(source=SOURCE, folder=PUBLIC, extra=None):
     text = source.read_text()
     require(text.count("@@VAULT@@") == 1, "stale template")
     return text.replace(
-        "@@VAULT@@", json.dumps(values(folder), separators=(",", ":"), sort_keys=True)
+        "@@VAULT@@",
+        json.dumps(
+            values(folder) | finish(extra or folder.with_name("conduit-20261225")),
+            separators=(",", ":"),
+            sort_keys=True,
+        ),
     ).encode()
 
 
