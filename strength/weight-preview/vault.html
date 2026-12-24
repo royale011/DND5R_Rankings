@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>早知道放逐术会失效，能省下什么？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr;gap:8px}nav b{width:100%}#ritual .metrics{grid-template-columns:1fr}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+.readout{font-size:1.09rem;font-weight:620}
+.line{grid-template-columns:minmax(5em,9em) 1fr 3em}
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.scene{padding:0 0 0 14px;border-left:3px solid var(--line)}
+.scene b{display:block}
+a:hover{color:var(--rust)}
+label select{min-width:0}
+h3{font-size:1rem;margin:10px 0 0}
+@media(max-width:610px){.scenes{grid-template-columns:1fr}.line{grid-template-columns:6em 1fr 2em}form label{min-width:0}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h3{font-size:1.05rem}.quote{border-left:3px solid var(--rust);padding-left:14px}.tabular{width:100%;border-collapse:collapse;text-align:right;font-size:.98rem}.tabular td,.tabular th{padding:6px 3px;border-bottom:1px solid var(--line)}.tabular th:first-child{text-align:left}.compare{background:var(--wash)}
+@media(max-width:680px){.split{grid-template-columns:1fr}.tabular{font-size:.9rem} .metrics div strong{font-size:1.4rem}}
+.pair td:first-child,.pair th:first-child{width:43%}
+td,th{vertical-align:middle}
+select{min-width:0}small strong{color:var(--ink)}
+@media(max-width:500px){.tabular td,.tabular th{padding:7px 2px}.tabular{font-size:.85rem}.pair td:first-child,.pair th:first-child{width:39%}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="horizon.html">高环位与休息</a><a href="rejoin.html">急救与交接</a><a href="index.html">权重预览</a></nav>
+<header><h1>放逐术受阻，<wbr>早知道能省下什么？</h1>
+<p>牧师已经用掉一个四环位，巨魔还站在眼前。赶往白门时，他仍可能有机会给三名队友加上援助术。若出发前就知道这里禁用放逐术，这一个法术位本来可以留给后面的任务。</p>
+<small>主评允许临时放逐并原地返回。阻断组用于检查知情时机。以下都是同队换做法，尚未调整职业总榜。</small></header>
+<section>
+<div class="kicker">01　／　原批次中固定的 32 个开局</div>
+<h2>什么时候得到消息？</h2>
+<form><label>法师的反应<select id="support"><option value="reply">命中后尝试护盾术</option><option value="disclosure">不使用护盾术</option></select></label>
+<label>等级<select id="level"><option value="all">九级和十级</option><option value="9">只看九级</option><option value="10">只看十级</option></select></label>
+<label>全页量距<select id="ruler"><option value="square">斜格固定 5 尺</option><option value="alternating">5、10 尺交替</option></select></label></form>
+<div id="known" aria-live="polite"></div>
+<p class="sub">四环位列为所有牧师的总支出，含后续战斗与治疗。能否补救须看当时的位置、动作和法术位。没有改变前面已发生的攻击。</p></section>
+<section>
+<div class="kicker">02　／　反应时机</div>
+<h2>这一击值得施放护盾术吗？</h2>
+<form><label>法师知道什么<select id="defense"><option value="hidden">只知道命中</option><option value="open">公开总值和自然 20</option><option value="second">只知命中，可用二环位</option><option value="off">不用护盾术</option></select></label></form>
+<div id="target" aria-live="polite"></div>
+<details><summary>攻击没挡下来，法术就浪费了吗？</summary>
+<p>法师原有 AC 16。攻击总值 22，护盾术增加 5 点 AC 仍挡不住。但直到法师的下一个回合开始，同一防护仍能挡下总值为 18 的后续攻击。每个反应窗口只付一次。</p>
+</details></section>
+<section>
+<div class="kicker">03　／　另外 32 个开局</div>
+<h2>把做法带到新开局，结果还一样吗？</h2>
+<form><label>检查版本<select id="sample"><option value="new">首轮原样记录</option><option value="adjusted">补齐会合和引导神力</option></select></label></form>
+<div id="independent" aria-live="polite"></div>
+<p class="sub">沿用同一地图和四人队，换了伏击、攻击和巡逻的骰序。首轮用来检查旧结论。后续补查用来找原因，不能当成另一批独立验证。</p></section>
+<section>
+<div class="kicker">04　／　九级第 12 场</div>
+<h2>四小时后，西边传来脚步声</h2>
+<p>牧师还没醒。另三人能否在恐惧武士引来瓦尔之前解决它们？固定先前经过和来敌，从巡逻队出现处重掷。</p>
+<form><label>查看哪批重掷<select id="round"><option value="repeats">六种做法，各 16 次</option><option value="confirm">加测两组，各 48 次</option><option value="melee">敌人接近，各 16 次</option></select></label></form>
+<div id="later" aria-live="polite"></div>
+<p class="sub">近战组允许受火焰攻击的恐惧武士在下次行动时走近，再看是否能安全施法。出现连接后暂停到下一项裁定，不能推定任务失败。每批都只代表本场后续，不能直接折算成新开局。</p>
+</section>
+<footer><a href="../work-notes/2026-12-25-vault.md">结果与规则选择</a><a href="../work-notes/vault-20261225/summary.csv">分组结果</a><a href="../work-notes/vault-20261225/medical.csv">补救记录</a><a href="../work-notes/vault-20261225/links.csv">反制条件</a></footer>
+</main>
+<script>
+'use strict';
+const dataset=@@VAULT@@;
+const el=id=>document.getElementById(id),v=id=>el(id).value;
+const metric=(s,n)=>'<div>'+s+'<strong>'+n+'</strong></div>';
+function showTable(names,rows){
+ const wrap=(seq,head)=>'<tr>'+seq.map((x,i)=>head||!i?'<th scope="'+(head?'col':'row')+'">'+x+'</th>':'<td>'+x+'</td>').join('')+'</tr>';
+ return '<table class="tabular pair"><thead>'+wrap(names,true)+'</thead><tbody>'+rows.map(row=>wrap(row,false)).join('')+'</tbody></table>';
+}
+const count=(r)=>r.full+' / '+r.n;
+function update(){
+ const get=(block,arm,part='all')=>dataset.days[[v('ruler'),block,part,arm].join('/')];
+ const group=v('support');
+ const start=arm=>get(group,arm,v('level'));
+ const pre=start('briefed'),back=start(group==='reply'?'discovered':'move');
+ const render=r=>showTable(['行动条件','完整交付','四环位','死亡人次'],r.map(([name,x])=>[name,count(x),x.high,x.dead]));
+ const cases=[['出发前获知',pre],['进兵营时获知',start('warned')],['受阻后调整',back],['受阻后沿用原路',start('blocked')]];
+ el('known').innerHTML='<div class="metrics">'+metric('提前获知',count(pre))+metric('受阻后调整',count(back))+metric('省下四环位',back.high-pre.high)+'</div>'+render(cases);
+ const shield=get('defense',v('defense'));
+ el('target').innerHTML='<div class="metrics">'+metric('完整交付',count(shield))+metric('施放次数',shield.shield)+metric('挡下攻击',shield.averted)+'</div>'+
+ '<p>其中 '+shield.additional+' 击由已经生效的护盾挡下。有 '+shield.missedPayment+' 次施法没能挡住触发攻击。使用二环位 '+shield.upcast+' 次。</p>';
+ const line=[['先留位','hold'],['允许放逐','local'],['允许放逐，公开命中','open'],['已知受阻，先援助','briefed'],['受阻后调整','discovered'],['先援助再放逐','two-slots']];
+ el('independent').innerHTML=render(line.map(([label,id])=>[label,get(v('sample'),id)]));
+ const choices=v('round')==='melee'?[['接近后集火','rested'],['允许五环，原落点','press'],['允许选空地','shift']]:v('round')==='confirm'?[['短休后集火','rested'],['加用五环火球','press']]:
+ [['常规目标顺序','ordinary'],['先打恐惧武士','alerted'],['提前听到示警','called'],['短休后集火','rested'],['改试分射飞弹','disperse'],['加用五环火球','press']];
+ el('later').innerHTML=showTable(['行动条件','完整交付','瓦尔连接','确认死亡'],choices.map(([name,code])=>{
+  const r=dataset.west[[v('ruler'),v('round'),code].join('/')];return [name,count(r),r.link,r.deaths];
+ }));
+}
+for(const f of document.forms)f.onchange=update;update();
+</script>

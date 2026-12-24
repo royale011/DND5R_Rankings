@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[2E 何时知道放逐受阻](vault_adjudication.md)从出发前、进兵营和试放后三个时点比较其他手段，追踪护盾术、升警与补救。[工作笔记](../../docs/work-notes/2026-12-25-vault.md) · [交互比较](../../docs/weight-preview/vault.html)
+
 [后援、短休和持续防护](doomvault_time.md)复算 2E 援助术、防死结界、放逐术以及交付以后的补员和取钥。[判断](../../docs/work-notes/2026-12-24-horizon.md) · [切换条件](../../docs/weight-preview/horizon.html)
 
 [2E 的急救和黑门协作](rejoin.md)从 128 个开局比较等待、提前防护、同伴协助和法术位支出，另查 1C 实际在场的交涉人。[工作笔记](../../docs/work-notes/2026-12-24-rejoin.md) · [交互对照](../../docs/weight-preview/rejoin.html)
