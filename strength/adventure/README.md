@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[守卫沿已知退路搜索](reacquire.md)重放 1C 翻出天窗后的视线、疾走、力竭和街上支援，并分开比较前方街巷长度和岔路。[结果](../../docs/work-notes/2026-12-24-trail.md) · [离线对照](../../docs/weight-preview/reacquire.html)
+
 [1C 的追捕与押送](watchhouse.md)从相同入口接续到交付或看守处，比较先挣脱与治疗、守卫何时可以动武，以及转过屋檐和街角能否摆脱追兵。[工作笔记](../../docs/work-notes/2026-12-24-watchhouse.md) · [离线对照](../../docs/weight-preview/watchhouse.html)
 
 [踩点与支援](support.md)核实能否走近、是否挤掉短休或专注、什么时候实际用掉支援，以及首次被擒后的补救。包括 1A、1C、2D 和 3A。[工作笔记](../../docs/work-notes/2026-12-24-support.md) · [离线比较](../../docs/weight-preview/support.html)
