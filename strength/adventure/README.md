@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[2E 缚魂与庭院](soul.md)从四次真实联络复算遗体移动和解除能力，再从原 128 个开局核实早期决策、火球术落点和联络期间的威胁。[结果](../../docs/work-notes/2026-12-24-soul.md) · [离线对照](../../docs/weight-preview/soul.html)
+
 [2E 返程、换人和外援](legion.md)分别验证原先过门的队伍、第二次操作的条件概率、其余开局的伤员和联络记录。[离线对照](../../docs/weight-preview/legion.html)
 
 [1C 闭馆前交甲](bayvisit.md)核查临时保管、当面交接、人员到访与准备时间。[离线对照](../../docs/weight-preview/bayvisit.html)
