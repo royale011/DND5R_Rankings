@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闭馆前，来得及把甲交给游侠吗？ · 博物馆闭馆之夜</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr 1fr;gap:8px}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+#shift{grid-template-columns:1.45fr 1fr}
+#times{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#times div{padding:11px 13px;background:var(--wash);border-radius:6px}
+#times b{display:block}
+#times strong{color:var(--rust);font-weight:650}
+#events{display:grid;grid-template-columns:max-content auto;gap:5px 17px;margin:16px 0}
+dt{color:var(--rust);font-weight:620}dd{margin:0}
+#scope{margin-bottom:13px}
+@media(max-width:630px){#times,#shift{grid-template-columns:minmax(0,1fr)}.line{grid-template-columns:7em 1fr 2.1em}.line span{line-height:1.35}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="outrun.html">追逐与防护</a><a href="patrol.html">巡逻与增援</a><a href="index.html">权重预览</a></nav>
+<header><div class="kicker">V13　／　晚宴结束前的三分钟</div>
+<h1>来得及把甲交给游侠吗？</h1>
+<p>博物馆 20:00 闭馆。游侠知道清洁通道能藏人，带着次元袋的队友还得去阁楼开窗。工作人员若来取用品，什么会改变？</p></header>
+<section>
+<h2>谁能赶上闭馆？</h2>
+<form id="shift"><label>工作人员何时来到通道
+<select id="arrival">
+<option value="quiet">未安排取用</option>
+<option value="supplies">19:00　只取用品</option>
+<option value="unclaimed" selected>19:00　收走无人看管的甲</option>
+<option value="busy">19:56:48　停留 30 秒</option>
+<option value="just-free">占用到 19:58:24</option>
+<option value="one-late">占用到 19:58:30</option>
+<option value="busy-long">占用到 19:59:18</option>
+<option value="inside">19:57:24　撞见通道里的人</option>
+<option value="forewarned">同一时间，问到了准确消息</option>
+<option value="no-notice">同一时间，没注意到人</option>
+<option value="interrupt">19:57:10　查看后有人来</option>
+<option value="north">19:57:32　从展厅一侧来</option>
+<option value="later">19:58:54　提前得知</option>
+<option value="overrun">取用时间比说好的更长</option>
+<option value="bad-tip">收到过时的消息</option>
+<option value="blocked">一直占用到闭馆后</option>
+<option value="before-close">19:59:54　闭馆前</option>
+<option value="closing">20:00　闭馆时</option>
+<option value="donning">20:00:30　穿甲时</option>
+<option value="don-tie">20:01　穿完的同一秒</option>
+<option value="geared">20:03:20　准备行动前</option>
+</select></label>
+<label>查看谁的经历<select id="method"><option value="exchange">在通道里当面交甲</option><option value="cache">提前把甲放在通道</option><option value="dress">只穿礼服</option><option value="spell">入场前施放法师护甲</option></select></label></form>
+<p class="sub" id="scope"></p>
+<div id="times" aria-live="polite"></div>
+<dl id="events"></dl>
+<div class="verdict" id="reason" role="status"></div>
+<small>原书没有给取用班表。这里改变的是已说明的现场条件。每种到访用八个开局的首次重放核实，另查激励和两种量距。选项数量不代表概率。</small>
+</section>
+<section>
+<div class="kicker">固定整备条件　／　与上面的到访分开</div>
+<h2>无人打断时，多一层防护有多大用？</h2>
+<form id="setup">
+<label>斜格<select id="ruler"><option value="square">固定 5 尺</option><option value="alternating">5 尺、10 尺交替</option></select></label>
+<label>晚宴激励<select id="song"><option value="grasp">有</option><option value="none">无</option></select></label>
+<label>观察结果<select id="metric"><option value="delivery">实际交付</option><option value="free">交付且全员未扣押</option><option value="through">通过通风口</option></select></label></form>
+<div class="metrics" id="totals" aria-live="polite"></div>
+<div id="lines"></div>
+<p class="sub">每组 8 个开局，每个重放 128 次。相同防具下，法师不施法和普通替补逐场一致。法师护甲花一个一环法术位。交付和全员去向分别确认。未决部分没有折成零分。</p>
+</section>
+<footer><a href="../work-notes/2026-12-24-bayvisit.md">核对原文和假设</a><a href="../work-notes/bayvisit-20261224/timing.csv">时刻表</a><a href="../work-notes/bayvisit-20261224/groups.csv">逐开局记录</a>暂不改动榜单</footer>
+</main>
+<script>
+const ledger=@@VISIT@@;
+const by=id=>document.getElementById(id);
+const fmt=s=>new Date((18*3600+s)*1000).toISOString().slice(11,19);
+const names={exchange:'当面交甲',cache:'提前存甲',dress:'只穿礼服',spell:'法师护甲'};
+const label={kit:'穿好镶钉皮甲',dress:'穿礼服行动',ward:'法术仍有效',blocked:'来不及进入',contact:'被看见，后续未决'};
+function timeline(){
+ const key=by('arrival').value+'/', method=by('method').value, t=ledger.timing[key+method];
+ by('scope').textContent=(t.arrives?'设定的取用时段为 '+fmt(t.arrives)+' 至 '+fmt(t.leaves)+'。':'没有额外到访。')+(t.told?'队伍听说会在 '+fmt(t.told)+' 前结束。':'队伍没有问到可靠的时间。');
+ by('times').innerHTML=Object.entries(names).map(([m,n])=>{
+  const r=ledger.timing[key+m];
+  return '<div><b>'+n+'</b><strong>'+label[r.outcome]+'</strong>'+(r.identified||!r.enters?'':'　AC '+r.armor)+'</div>';
+ }).join('');
+ const events=[[6906,'游侠打听通道何时有人。'],[t.look,'首次查看通道，共查看 '+t.checks+' 次。'],[t.enters,'游侠进入通道。'],[t.given,'队友把甲交到游侠手上。'],[t.post,'开窗者抵达 V15 的藏身点。'],[t.worn,'游侠穿好了甲。'],[t.identified,'工作人员看到了通道里的人。'],[t.found,'工作人员收走了甲。此刻队员还不知情。']];
+ if(method==='spell')events.push([-600,'入场前支付一个一环位。']);
+ if(method==='cache'){
+   if(t.outcome==='kit'||t.outcome==='dress')events.push([7206,t.found?'游侠这时才发现甲不见了。':'游侠把甲取回。']);
+ }
+ if(!t.identified&&t.enters)events.push([7506,'按约定开始行动。']);
+ by('events').innerHTML=(method==='cache'?'<dt>约 18:06</dt><dd>队友放下甲后离开通道。</dd>':'')+events.filter(a=>a[0]!==null).sort((a,b)=>a[0]-b[0]).map(([s,x])=>'<dt>'+fmt(s)+'</dt><dd>'+x+'</dd>').join('');
+ by('reason').textContent=t.identified?'被看见后还要看工作人员如何反应。这里停在接触时，没有直接记成被捕或任务失败。':!t.enters?'这条路赶不上闭馆。其他藏身处仍需另找。':t.found?'礼服仍能用。不要用事后才知道的消息，提前改成别的整备。':method==='exchange'?(t.given?'当面交接没有留下无人看管的甲。游侠在通道里的这段时间仍可能被发现。':'时间不够两个人进去交甲再分头就位。开窗者先走，游侠随后独自进入。'):method==='cache'?'这次找回了甲。原书没有保证这段时间无人取用。':method==='spell'?'施法后还剩一个一环位。游侠仍需找到藏身处。':'省下了交甲的时间，游侠仍需亲自进入通道。';
+}
+function chart(){
+ const key=by('ruler').value+'/'+by('song').value+'/',metric=by('metric').value;
+ const n=['base','base-kit','ward'].map(x=>ledger.groups[key+x][metric]);
+ const delta=[n[1]-n[0],n[2]-n[1],n[2]-n[0]];
+ by('totals').innerHTML=['交甲比礼服多','施法比交甲多','施法比礼服多'].map((s,i)=>'<div>'+s+'<strong>'+delta[i]+' 次</strong><small>每组 1,024 次</small></div>').join('');
+ by('lines').innerHTML=['礼服 AC 13','交甲 AC 15','法术 AC 16'].map((s,i)=>'<div class="line '+(i===1?'new':'')+'"><span>'+s+'</span><div class="track"><div class="bar" style="width:'+100*n[i]/1024+'%"></div></div><b>'+n[i]+'</b></div>').join('');
+}
+by('shift').onchange=timeline;by('setup').onchange=chart;timeline();chart();
+</script>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从黑门回来以后 · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#9d422c;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr 1fr;gap:8px}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+form{grid-template-columns:1fr 1.6fr}label{min-width:0}
+.chart{margin-top:16px}
+.cost{display:flex;gap:6px 22px;flex-wrap:wrap;color:var(--soft);font-size:.95rem}
+.cost b{color:var(--ink)}
+@media(max-width:660px){form{grid-template-columns:minmax(0,1fr)}.line{grid-template-columns:8em 1fr 2em;gap:6px}}
+</style><main>
+<nav><b>冒险日研究　2E</b><a href="patrol.html">巡逻与增援</a><a href="court.html">查书与补员</a><a href="bayvisit.html">1C 交接</a></nav>
+<header><div class="kicker">死于赛尔　／　31 区到 33 区</div>
+<h1>同样交了钥印，队伍还剩多少余力？</h1>
+<p>法师、牧师、魔契师和游荡者共 128 个开局。先看原来走到返程的 71 个，再看其他开局。不同接应办法都在同一批人身上试，不能相加。</p></header>
+<section><h2>先比较返程中的选择</h2>
+<form id="control">
+<label>补员去向<select id="unit"><option value="post">留守 35 区</option><option value="entrance">派两人查入口</option></select></label>
+<label>队伍的应对<select id="plan">
+<option value="fixed">保留五环位，不用灵体卫士</option>
+<option value="flex">必要时用五环火球术</option>
+<option value="ending">加灵体卫士，回合末触发</option>
+<option value="onset">加灵体卫士，施放即触发</option>
+<option value="care">先自疗，允许五环火球术</option>
+<option selected value="care-end">自疗和灵体卫士，回合末触发</option>
+<option value="care-now">自疗和灵体卫士，施放即触发</option>
+</select></label></form>
+<p class="sub" id="caption"></p>
+<div class="metrics" role="status" id="result"></div>
+<div id="comparisons"></div>
+<p class="cost" id="budget"></p>
+<div class="verdict" id="unclear"></div>
+<small>倒地可重复发生。死亡和仍失去行动能力按停点分别统计。未结束的交锋不作失败。资源从返程开始算，含过门前的自疗。</small>
+</section>
+<section><div class="kicker">单独重放　／　第二次尝试</div>
+<h2>法师再试，还是把钥印交给队友？</h2>
+<p>下面三个十级开局都采用重伤时先自疗、灵体卫士在敌人回合末触发的条件。沿用上方的补员位置。只重掷 31 区的第二次检定和失败反噬，其他骰子固定。</p>
+<form id="decision">
+<label>开局<select id="opening"><option value="27">27　法师刚被救起</option><option value="29" selected>29　法师剩 4 点生命</option><option value="310025">310025　法师剩 8 点生命</option></select></label>
+<label>失败后怎样分工<select id="route"><option value="retry">法师恢复以后再试</option><option value="relay">魔契师交还钥印就开门</option><option value="together">魔契师交还后再等一轮</option></select></label>
+</form>
+<div class="metrics" id="again" role="status"></div>
+<p id="time" class="cost"></p>
+<p id="why" class="verdict"></p>
+<small>每条分工分别核对 400 种优势检定结果和 36 种伤害组合。平均耗时和施法从第一次准备干扰黑门起算，已经包含之后实际发生的救治和交付。</small>
+</section>
+<section><h2>另外 57 个开局去了哪里？</h2>
+<p>单看补员留守的情况。延长庭院交锋，或集体折返后再查书，另确认 9 次完整交付。剩下的 48 场按最近看到的状态分别列出。</p>
+<div id="limits"></div>
+<p class="sub">其中四场联系到 Syranna。实验室的还生仪式、缚魂条件和外部援助另核。没有把取得联系算成已经获救。</p></section>
+<footer><a href="../work-notes/2026-12-24-legion.md">查看原文依据与统计范围</a><a href="../work-notes/legion-20261224/conditions.csv">返程对照</a><a href="../work-notes/recheck-20261224/mass.csv">局部概率</a>不改动榜单</footer>
+</main>
+<script>
+const data=@@LEGION@@,el=s=>document.getElementById(s);
+const bars=(list,count)=>list.map(([a,b],i)=>'<div class="line '+(i===0?'new':'')+'"><span>'+a+'</span><div class="track"><div class="bar" style="width:'+100*b/count+'%"></div></div><b>'+b+'</b></div>').join('');
+const boxes=list=>list.map(([a,b,c])=>'<div>'+a+'<strong>'+b+'</strong><small>'+c+'</small></div>').join('');
+const summary=list=>list.map(([a,b])=>'<span>'+a+'　<b>'+b+'</b></span>').join('');
+const percent=x=>Number((100*x).toFixed(2))+'%';
+function update(){
+ const team=el('unit').value, plan=el('plan').value;
+ const r=data.totals[team+'/'+plan];
+ el('caption').textContent=(team==='entrance'?'21 次返程已有守军拦人，另 50 次掷表。':'入口无人拦截，71 次返程都掷表。')+'押送队中的平民和守卫同行。除保留组外，法师必要时可用五环火球术，施放即触发的条件也检查回合末。';
+ el('result').innerHTML=boxes([['完成两处并交付',r.complete,'共 71 次返程'],['后队实际通过',r.passed,'包括部分任务'],['出现倒地',r.falling+' 人次','不含更早的遭遇']]);
+ el('comparisons').innerHTML=bars([['两处均完成',r.complete],['通过但未完成两处',r.passed-r.complete],['停在战斗或接管',71-r.passed]],71);
+ el('budget').innerHTML=summary([['用掉法术位',r.spent],['死亡',r.dead+' 人'],['仍倒地',r.down+' 人']]);
+ el('unclear').textContent=r.link?'其中一次恐惧武士撑过三轮，触发额外警戒。接管后的交锋未决。':'下方另查第一处失败后还能否补救。这里保留原来的停手决定。';
+ const id=el('route').value;
+ const sample=data.ways[team+'/'+el('opening').value+'/'+id];
+ el('again').innerHTML=boxes([['两处完成并交付',percent(sample.complete),'仅限这个开局'],['后队通过',percent(sample.passed),'包括部分完成'],['操作者倒地',percent(sample.newDrop),'仅这一次反噬']]);
+ el('time').innerHTML=summary([['平均用掉法术位',sample.slots.toFixed(2)+' 个'],['平均耗时',sample.elapsed.toFixed(1)+' 秒']]);
+ el('why').textContent=id==='retry'?'法师有 +9 奥秘。已经恢复到足以承受上次损失时，可以省下一次治疗。':id==='relay'?'魔契师有 +4 奥秘。归还钥印后立刻开门，牧师比其余三人早一轮到达。':'交还钥印后花六秒整队。牧师、游荡者和魔契师先过门，法师晚一轮。';
+}
+el('limits').innerHTML=bars([['有人行动，有死亡',data.groups['alive-with-loss']],['无人行动，有死亡',data.groups['down-with-loss']],['有人行动，无死亡',data.groups.alive],['无人行动，无死亡',data.groups.down]],48);
+el('control').onchange=update;el('decision').onchange=update;update();
+</script>

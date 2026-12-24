@@ -4,6 +4,10 @@
 
 ### 从一个问题开始复查
 
+[2E 返程、换人和外援](legion.md)分别验证原先过门的队伍、第二次操作的条件概率、其余开局的伤员和联络记录。[离线对照](../../docs/weight-preview/legion.html)
+
+[1C 闭馆前交甲](bayvisit.md)核查临时保管、当面交接、人员到访与准备时间。[离线对照](../../docs/weight-preview/bayvisit.html)
+
 [从观察线回查宝石厅](outrun.md)核对余量、擒抱、绳上落地和守卫通行条件。采用 V13 专条的全程结果见 [gala_report.py](gala_report.py) 和[离线页](../../docs/weight-preview/outrun.html)。
 
 [守卫沿已知退路搜索](reacquire.md)重放 1C 翻出天窗后的视线、疾走、力竭和街上支援，并分开比较前方街巷长度和岔路。[结果](../../docs/work-notes/2026-12-24-trail.md) · [离线对照](../../docs/weight-preview/reacquire.html)
