@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[1C 的追捕与押送](watchhouse.md)从相同入口接续到交付或看守处，比较先挣脱与治疗、守卫何时可以动武，以及转过屋檐和街角能否摆脱追兵。[工作笔记](../../docs/work-notes/2026-12-24-watchhouse.md) · [离线对照](../../docs/weight-preview/watchhouse.html)
+
 [踩点与支援](support.md)核实能否走近、是否挤掉短休或专注、什么时候实际用掉支援，以及首次被擒后的补救。包括 1A、1C、2D 和 3A。[工作笔记](../../docs/work-notes/2026-12-24-support.md) · [离线比较](../../docs/weight-preview/support.html)
 
 [1C 支援、增援和午夜结算](night.md)检查同一次失败的剩余动作、第一次可用的支援和真正接触的守卫，重放到真卵交接及全员去向。[读数和边界](../../docs/work-notes/2026-12-24-night.md) · [离线切换](../../docs/weight-preview/egress.html#night)

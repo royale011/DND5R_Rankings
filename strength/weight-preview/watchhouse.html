@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被抓住以后 · 博物馆闭馆之夜</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr 1fr;gap:8px}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="support.html#1C">上次拦截</a><a href="egress.html#night">取件路线</a><a href="index.html">权重预览</a></nav>
+<header>
+<div class="kicker">博物馆闭馆之夜　／　一级</div>
+<h1>被守卫抓住以后，还能把卵送出去吗？</h1>
+<p>诗人开窗，游侠取卵，圣武士在街上接手。把第四人从普通替补换成法师，两队在这条路线上的交付与扣押记录逐场相同。法师另有魔宠取件的选择。</p>
+</header>
+<form aria-label="选取重放条件">
+<label>斜格距离<select id="grid"><option value="square">固定 5 尺</option><option value="alternating">交替 5、10 尺</option></select></label>
+<label>诗人激励<select id="gift"><option value="grasp">留给游侠脱身</option><option value="none">不用激励</option></select></label>
+<label>开局范围<select id="series"><option value="all">全部八个开局</option><option value="29">第一批四个开局</option><option value="30">第二批四个开局</option></select></label>
+</form>
+<p id="scope" class="sub" aria-live="polite"></p>
+<section aria-labelledby="s1">
+<div class="kicker">01　从通风口到交付</div>
+<h2 id="s1">试过三次，追捕还在继续</h2>
+<p>守卫可以封住路口。游侠继续反抗，守卫也可以用近战攻击把人击昏。这里先看游侠一直尝试脱身的结果。</p>
+<div class="metrics" id="metrics"></div>
+<div id="changes"></div>
+<details><summary>守卫换一种做法，结果会怎样？</summary>
+<p class="sub">每条显示同一批开局中确认交付的次数。一次只看一种处理，不能相加。</p><div id="guards"></div></details>
+</section>
+<section aria-labelledby="s2">
+<div class="kicker">02　被擒时用掉一个动作</div>
+<h2 id="s2">先挣脱，还是先给自己治疗？</h2>
+<p>游侠有两个一环位。已经落地、仍被控制且生命值降到一半或更低时，可以用空着的手施放治疗伤势。这一轮就不能再花动作挣脱。</p>
+<label>怎么比较两种选择<select id="compare"><option value="relief">守卫能互相示警，按轮次配对</option><option value="witness">各自近距离目击反抗后才动武</option><option value="ordinal">把同一守卫的第几次出手配对</option></select></label>
+<div id="medicine" aria-live="polite"></div>
+</section>
+<section aria-labelledby="s3">
+<div class="kicker">03　交付后的 25 分</div>
+<h2 id="s3">追兵一度看不见人，就有机会甩掉他吗？</h2>
+<p id="denom"></p>
+<div id="lines"></div>
+<div class="verdict" id="pending"></div>
+<p class="sub">前三条改变判定视线的时点，最后两条分别假设追兵一直看得见或留守屋檐。视线被挡只是检定的前提，躲藏处少时仍取劣势。看不清后续的场次保留未决。</p>
+</section>
+<p class="sub">这里的次数来自指定路线和分段重放。真卵实际交给接头人才能确认 75 分，四人到午夜都未被扣押另占 25 分。未纳入职业总榜。</p>
+<footer><a href="../work-notes/watchhouse-20261224/openings.csv">下载各开局统计</a><a href="support.html#1C">回看增援时机</a></footer>
+</main>
+<script>
+const trials=@@CASES@@;
+const $=id=>document.getElementById(id);
+const item=(name,n,detail)=>'<div>'+name+'<strong>'+n+'</strong><small>'+detail+'</small></div>';
+const line=(label,n,d,active=false)=>'<div class="line'+(active?' new':'')+'"><span>'+label+'</span><div class="track"><div class="bar" style="width:'+100*n/d+'%"></div></div><b>'+n+'</b></div>';
+function render(){
+ const root=['grid','gift','series'].map(x=>$(x).value).join('/')+'/';
+ const get=k=>trials[root+k];
+ const a=get('relief');
+ $('scope').textContent='每个开局重放 128 次。选中的 '+a.trials+' 次里，'+a.entries+' 次进入 V12，另有 '+(a.trials-a.entries)+' 次在更早环节停下。下文两队共用的路线只计一次。';
+ $('metrics').innerHTML=item('确认交付',a.delivery,'原先确认 '+a.prior+' 次')+item('曾被抓住',a.caught,'其中 '+(a.caught-a.down)+' 次仍完成交付')+item('被击昏并送至看守处',a.down,'其中 '+a.separate+' 次真卵留馆');
+ $('changes').innerHTML='<p>接续后多确认 <em>'+a.back+'</em> 次交付，也有 <em>'+a.newLoss+'</em> 次原能交付的队伍被拦下。原先受擒的 '+a.original+' 次里，'+a.ledge+' 次还没从通风口落地。</p>';
+ $('guards').innerHTML=[['grip','只抓人，不动武'],['empty','只用徒手打击'],['single','北廊不增援'],['relief','南北两处拦截'],['late','北廊晚到一轮'],['both','可由两人擒抱']].map(([k,l])=>line(l,get(k).delivery,a.entries,k==='relief')).join('');
+ const k=$('compare').value,b=get(k),c=get(k==='relief'?'cure':k+'-cure');
+ $('medicine').innerHTML=line('先挣脱',b.delivery,b.entries)+line('重伤先治疗',c.delivery,b.entries,true)+'<p>尝试治疗的 '+c.healed+' 场共用去 '+c.slots+' 个一环位。多完成 '+c.gained+' 次交付，同时失去 '+c.lost+' 次，合计'+(c.delivery>=b.delivery?'增加 ':'减少 ')+'<em>'+Math.abs(c.delivery-b.delivery)+'</em> 次。</p>';
+ $('denom').textContent='回到第一组先挣脱的路线。下列各行以同样的 '+a.delivery+' 次交付为起点，数出确认全员未被扣押的次数。';
+ $('lines').innerHTML=[['turn','转角曾挡住视线'],['lane','街巷转弯有岔路'],['end','轮末视线仍受阻'],['seen','持续看得见人'],['post','追兵止步屋檐']].map(([k,l])=>line(l,a[k],a.delivery,k==='lane')).join('');
+ $('pending').innerHTML='<p>只在街巷有岔路时尝试摆脱，<b>'+a.lane+'</b> 次确认全员未被扣押。另有 '+(a.delivery-a.lane)+' 次未决。其中 '+a.tired+' 次游侠力竭退出追逐，'+a.ongoing+' 次仍要处理近身接触，'+a.street+' 次跑到街段尽头仍未甩掉守卫。</p>';
+}
+document.querySelectorAll('select').forEach(el=>el.addEventListener('change',render));
+render();
+</script>
+</html>
