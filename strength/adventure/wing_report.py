@@ -23,6 +23,26 @@ from .validation import digest, encode
 PUBLIC = bard.PUBLIC
 SAFE = {"cove", "vane", "square"}
 PROGRAMS = ledger.MODULES
+# This signed study covers the cove. Later museum modules also use wing_*
+# and have their own source checks in roving_report.pins.
+CHECKERS = (
+    "wing_audit.py",
+    "wing_care.py",
+    "wing_catalog.py",
+    "wing_count.py",
+    "wing_edition.py",
+    "wing_ledger.py",
+    "wing_measure.py",
+    "wing_muster.py",
+    "wing_posts.py",
+    "wing_report.py",
+    "wing_reserve.py",
+    "wing_sensor.py",
+    "wing_staff.py",
+    "wing_team.py",
+    "wing_transfer.py",
+    "wing_trials.py",
+)
 SIZES = {
     "bard": 624,
     "muster": 1928,
@@ -553,9 +573,7 @@ def render(pack):
             "rankEligible": False,
             "programs": {n: digest(mod.protocol()) for n, mod in PROGRAMS.items()},
             "scope": "level-10-2D-conditional-only",
-            "checkers": {
-                p.name: sha(p.read_bytes()) for p in sorted(HERE.glob("wing_*.py"))
-            },
+            "checkers": {name: sha((HERE / name).read_bytes()) for name in CHECKERS},
             "files": {k: sha(v) for k, v in out.items()},
         }
     )

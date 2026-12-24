@@ -25,7 +25,7 @@ READERS = {
     },
     "e34eaa118459088f39be937cfd0435a02463041779a4c6a0afd8e15235688686": {
         "wing_catalog.py": "52d47bd019e0c2bbb815b195434a14b3f3cd7cf07e945d8fa6ebead10f28146d",
-        "wing_report.py": "5d90f16f70b8105622d5d838be3507234ea469c9fff31f62b1e6f3ba72d90d4b",
+        "wing_report.py": "55e3d382473337c89fc6d64c49f2e7e52c1d9311e6591596b269eb2a0d63896e",
     },
 }
 

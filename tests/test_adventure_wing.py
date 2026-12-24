@@ -1,6 +1,7 @@
 """Signed, matched openings. Keep a missing report distinct from a failed goal."""
 
 import csv
+import json
 import unittest
 from collections import Counter
 from copy import deepcopy
@@ -25,6 +26,23 @@ def lookup(n):
 
 
 class Flight(unittest.TestCase):
+    def test_original_checkers_and_results_remain_bound(self):
+        from strength.adventure import study_sources
+
+        signed = json.loads((ROOT / "summary.json").read_bytes())
+        self.assertEqual(sorted(signed["checkers"]), list(report.CHECKERS))
+        self.assertEqual(len(report.CHECKERS), 16)
+        current = study_sources.verify_programs(signed, "checkers")
+        replay = signed | {"checkers": current}
+        study_sources.check_receipt(signed, replay, "checkers")
+        for change in (
+            {"checkers": current | {"wing_audit.py": "0" * 64}},
+            {"checkers": current | {"wing_grip.py": "0" * 64}},
+            {"records": signed["records"] - 1},
+        ):
+            with self.assertRaises(ValueError):
+                study_sources.check_receipt(signed, replay | change, "checkers")
+
     def test_full_reconstruction(self):
         v = report.verify()
         self.assertEqual(v["grid"], {"primary": "square", "quarantined": {}})
