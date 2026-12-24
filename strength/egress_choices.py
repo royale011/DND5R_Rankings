@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from .adventure import museum_egress as report
+from .adventure import ruling_report as rulings
 from .adventure.captive_report import data
 from .adventure.chain_catalog import require
 from .storage import ROOT
@@ -24,7 +25,53 @@ TITLES = (
 )
 
 
-def render(folder=report.PUBLIC):
+def receipt_cells(folder):
+    keys = (
+        "seed",
+        "pairs",
+        "ref",
+        "flight",
+        "walk",
+        "press",
+        "hold",
+        "strict",
+        "normalOnly",
+        "referenceOnly",
+        "pressOnly",
+        "refVsPress",
+        "holdOnly",
+        "refVsHold",
+        "heldUp",
+        "blockedByWest",
+    )
+    rows = []
+    for r in data(folder / "teams.csv"):
+        row = {k: int(r[k]) for k in keys}
+        require(
+            row["pairs"] == 128 and row["ref"] == row["walk"], "different comparison"
+        )
+        for name, pos, neg in (
+            ("flight", "normalOnly", "referenceOnly"),
+            ("press", "pressOnly", "refVsPress"),
+            ("hold", "holdOnly", "refVsHold"),
+        ):
+            require(row[name] - row["ref"] == row[pos] - row[neg], "non-paired receipt")
+        rows.append(dict(row, mode=r["mode"]))
+    require(
+        len(rows) == 16
+        and {(x["mode"], x["seed"]) for x in rows}
+        == {
+            (m, s + i)
+            for m in ("square", "alternating")
+            for s in (29122310, 30122310)
+            for i in range(4)
+        },
+        "incomplete comparison",
+    )
+    return rows
+
+
+def render(folder=report.PUBLIC, comparison=rulings.PUBLIC):
     vals = {}
     for row in data(folder / "conditions.csv"):
         name = "|".join(
@@ -43,7 +90,9 @@ def render(folder=report.PUBLIC):
     return doc.replace(
         "@@ROOF@@",
         json.dumps(
-            dict(cells=vals, counts=records), sort_keys=True, separators=(",", ":")
+            dict(cells=vals, counts=records, trials=receipt_cells(comparison)),
+            sort_keys=True,
+            separators=(",", ":"),
         ),
     ).encode()
 
