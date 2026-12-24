@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>离开博物馆 · 冒险日 1C</title>
+<style>
+:root{color-scheme:light dark;--ink:#143d38;--sub:#4c605f;--line:#ccd8d3;--bg:#f9f8f2;--high:#98431e;--sheet:#fff;--wash:#e7f1eb}
+@media(prefers-color-scheme:dark){:root{--ink:#dcf3e8;--sub:#bcd2ca;--line:#476862;--bg:#13211f;--high:#ffbd86;--sheet:#192f2c;--wash:#21423b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:20px 5% 52px}
+nav,footer{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.94rem}nav b{margin-right:auto}
+h1,h2{text-wrap:balance;font-family:serif;line-height:1.36;margin:26px 0 10px}h1{text-wrap:balance;font-size:clamp(1.78rem,5vw,2.5rem)}h2{font-size:1.33rem}
+a{color:inherit;text-underline-offset:4px}p{margin:10px 0}
+section,footer{border-top:1px solid var(--line);margin-top:22px}
+footer{padding-top:16px}small,.note{color:var(--sub);font-size:.93rem}
+.ctrl,.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:18px 0}
+label{font-weight:650}label,article{min-width:0}select{display:block;margin-top:4px;padding:6px;width:100%;min-height:44px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--sheet);font:inherit;font-weight:400}
+:focus-visible{outline:3px solid var(--high);outline-offset:3px}
+article{padding:14px 16px;border-radius:8px;background:var(--wash)}
+article+article{background:var(--sheet);color:var(--high);border:1px solid var(--line)}
+strong{display:block;font-size:1.85rem;line-height:1.42}article span{display:block;font-weight:650}
+table{width:100%;border-collapse:collapse;text-align:right}th,td{padding:7px 4px;border-bottom:1px solid var(--line)}
+tr>:first-child{text-align:left}td:last-child{color:var(--high)}
+.notice{padding:10px 14px;border-left:3px solid var(--high);background:var(--wash)}
+@media(max-width:630px){.ctrl{grid-template-columns:1fr}body{font-size:15px}article{padding:10px}.pair{gap:8px}th,td{padding:6px 3px}}
+@media(max-width:366px){.pair{grid-template-columns:1fr}table{font-size:.9rem}main{padding:16px 4% 38px}}
+
+.trace{display:flex;flex-wrap:wrap;gap:6px;font-size:.94rem;margin:18px 0}
+.trace span{background:var(--wash);border-radius:5px;padding:4px 10px}
+.graph{display:grid;gap:11px;margin:20px 0}
+.bar{display:grid;gap:10px;grid-template-columns:6em 1fr 8em;align-items:center}
+.bar output{text-align:right;font-size:.95rem}
+.track{background:var(--wash);height:14px;overflow:hidden;border-radius:4px}
+.track i{display:block;height:100%;background:var(--ink);border-radius:4px}
+.bar:last-child i{background:var(--high)}
+caption{font-weight:650;text-align:left;margin-bottom:8px}
+.note{font-size:.94rem}label{min-width:0}td{font-variant-numeric:tabular-nums}
+@media(max-width:555px){.bar{grid-template-columns:5.3em 1fr 5.9em;gap:4px}.bar output{font-size:.88rem}table{font-size:.92rem}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="signal.html">示警与追兵</a><a href="index.html">权重预览</a></nav>
+<h1>真卵怎么离开博物馆？</h1>
+<p>队友提前去阁楼开天窗，取件者从展台走西墙的通风口，绕到楼梯东侧。另一名队友留在街上接应。</p>
+<div class="trace"><span>V13 宝石厅</span>→<span>V12 通风口</span>→<span>V14 北廊</span>→<span>V15 楼梯</span>→<span>V17 天窗</span>→<span>街道</span></div>
+<p class="notice">默认对照补足预算后自行分工的队伍。图中的计数止于街面，交付须另查接头人和真卵的收件记录。V13 旁另设的外窗只在独立对照中出现。</p>
+<section>
+<h2>换人、换装备，结果会改变吗？</h2>
+<div class="ctrl">
+<label>固定三名队友<select id="team"><option value="learned">法师、牧师、战士</option><option value="patrol">诗人、圣武士、游侠</option></select></label>
+<label>第四个位置<select id="seat"><option value="Rogue">游荡者</option><option value="Artificer">奇械师</option><option value="Fighter">战士</option><option value="Ref">普通替补</option></select></label>
+<label>取件方式<select id="method"></select></label>
+<label>装备和分工<select id="stock"></select></label>
+<label>量距<select id="mode"><option value="square">固定斜格 5 尺</option><option value="alternating">斜格 5、10 尺交替</option></select></label>
+<label>开局批次<select id="batch"><option value="all">合看两批</option><option value="A">第一批</option><option value="B">第二批</option></select></label>
+</div>
+<div aria-live="polite">
+<p class="note" id="how"></p>
+<div class="graph" id="graph"></div>
+<p class="note">开窗和取件由不同成员完成，两项可以并行。每席来自 8 个固定开局，每个开局另跑 128 次局部动作。未走到下一步的路线保留停点。</p>
+<table><caption>相同条件下的四种参评席</caption><thead><tr><th>参评席</th><th>开窗</th><th>到街面</th><th>相对替补<br>多出次数</th></tr></thead><tbody id="participants"></tbody></table>
+<p class="notice" id="change"></p>
+</div>
+<p class="note">“可购置”表示一名队员按背景选了 50 金币，放弃相应物品包。只用职业零钱时，普通替补没有凭空多一份职业启动金。工具能转交，熟练加值仍按实际使用者算。</p>
+</section>
+<section>
+<h2>为什么同一只猫头鹰会有不同结果？</h2>
+<p>固定为法师队、可购置工具、游荡者席、固定斜格。只改变取物动作和守卫能否预备。各行是分开的条件，不能相加。</p>
+<table><thead><tr><th>条件</th><th>通过<br>通风口</th><th>V12<br>出手</th><th>到街面</th></tr></thead><tbody id="bird"></tbody></table>
+<p class="note">猫头鹰要能抓稳 10 磅的卵。基础负重只说明重量承受得住。消失会留下物品，飞掠也不能免去一次合法的预备攻击。</p>
+</section>
+<section>
+<h2>什么时候能确认 75 分？</h2>
+<p>只有同一枚真卵在午夜前交到接头人手中，才确认交付分。剩余 25 分仍需核对全员扣押情况。下表按验证目的选样，不计算通过率。</p>
+<table><thead><tr><th>接应路线</th><th>核对记录</th><th>确认交付 75 分</th></tr></thead><tbody id="receipts"></tbody></table>
+<p class="note">展示的是局部重放，常规条件尚待定。正门、地下室、守卫增援、伤亡与营救仍未全程闭合。没有更新职业榜单。</p>
+</section>
+<footer><a href="../work-notes/egress-20261224/conditions.csv">分组表</a><a href="../work-notes/egress-20261224/kit.csv">预算与分工</a><a href="../work-notes/egress-20261224/deliveries.csv">阁楼交接</a><a href="../work-notes/egress-20261224/window.csv">外窗对照</a></footer>
+</main>
+<script>
+const data=@@ROOF@@;
+const get=id=>document.getElementById(id),v=id=>get(id).value;
+const people={Ref:'普通替补',Fighter:'战士',Artificer:'奇械师',Rogue:'游荡者'};
+const common={avoid:'本人取卵，尽量先撤离近战',sprint:'本人取卵，尝试疾走',unopposed:'只查动作和路程，移除拦截'};
+const birds={appear:'展台旁现身，顺手抓起',care:'展台旁现身，取物用动作',fly:'从暗门飞入',ready:'法师预备开门',alarmed:'V12 一人已预备', 'two-sentries':'V12 两人已预备',instant:'取卵后守卫才反应',narrow:'通风口额外花费移动',vertical:'先升高再水平飞行','two-axes':'每步至多改变两轴','vertical-narrow':'先升高，通风口再放慢',warned:'从门口飞，V12 提前戒备','fixed-post':'V12 原地预备',halt:'追到转角即停下投矛',late:'错过走廊的攻击机会','grip-only':'V13 只擒抱'};
+const choices={cash:'可购置，原有分工',class:'职业套装与所附零钱',owned:'只用自带的盗贼工具',flex:'职业套装，另排分工','flex-cash':'可购置，另排分工','three-tries':'职业套装，每步最多三次','ten-tries':'职业套装，每步最多十次',skill:'职业套装，开锁加巧手优势',short:'测试绳索不够长','no-catch':'测试无处固定抓钩'};
+function options(id,list){
+ const box=get(id),old=box.value;
+ box.replaceChildren(...Object.entries(list).map(([k,t])=>new Option(t,k)));
+ if(Object.hasOwn(list,old))box.value=old;
+}
+function table(id,rows){
+ const pane=get(id);pane.replaceChildren();
+ for(const cols of rows){const r=pane.insertRow();for(const [i,x] of cols.entries()){
+ const a=i?r.insertCell():r.appendChild(document.createElement('th'));if(!i)a.scope='row';a.textContent=x;}}
+}
+function row(who,method=v('method'),stock=v('stock'),mode=v('mode'),batch=v('batch'),team=v('team')){
+ return data.cells[[team,method,stock,mode,batch,who].join('|')];
+}
+function update(){
+ options('method',v('team')==='learned'?{...birds,...common}:common);
+ options('stock',Object.fromEntries(Object.entries(choices).filter(([k])=>row('Ref',v('method'),k))));
+ const a=row(v('seat')),b=row('Ref');
+ get('how').textContent=(Object.hasOwn(birds,v('method'))?'法师事先完成仪式，实际消耗 10 金币熏香。':'由实际取件者支付移动、动作和擒抱脱离代价。')+'开天窗的每次尝试都计时，默认以约定出发时刻为界。';
+ const graph=get('graph');graph.replaceChildren();
+ for(const [key,i]of [['天窗就绪',1],['取得真卵',2],['穿出通风口',3],['送到街面',4]]){
+  const item=document.createElement('div');item.className='bar';const name=document.createElement('span');name.textContent=key;
+  const track=document.createElement('span');track.className='track';const mark=document.createElement('i');mark.style.width=a[i]*100/a[0]+'%';track.appendChild(mark);
+  const label=document.createElement('output');label.textContent=a[i]+' / '+a[0];item.append(name,track,label);graph.append(item);
+ }
+ table('participants',Object.entries(people).map(([id,txt])=>{const g=row(id);return [txt,g[1],g[4],(g[5]>0?'+':'')+g[5]]}));
+ get('change').textContent=(!a[1]?'当前条件未能准备好天窗，不能由此断言角色没有其他出路。':a[4]===b[4]?'这一组到达街面的次数和普通替补相同。':'这一组比普通替补'+(a[4]>b[4]?'多':'少')+Math.abs(a[4]-b[4])+' 次把真卵送到街面。')+'这项差额没有换算成职业分数。';
+}
+table('bird',Object.entries({instant:'守卫见卵离台才反应',appear:'守卫可以提前预备',care:'另需动作抓稳真卵',alarmed:'改为下一厅一人预备','two-sentries':'下一厅两人预备'}).map(([k,t])=>{const a=row('Rogue',k,'cash','square','all','learned');return [t,a[3],a[7],a[4]]}));
+table('receipts',data.counts.map(([n,s],i)=>[i?'假设外窗':'阁楼天窗',n,s]));
+for(const id of ['team','seat','method','stock','mode','batch'])get(id).addEventListener('change',update);
+update();get('method').value='avoid';get('stock').value='flex-cash';update();
+</script>
+</html>

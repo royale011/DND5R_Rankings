@@ -4,7 +4,9 @@
 
 ### 从一个问题开始复查
 
-[1C 守卫怎么认出人](museum-signal.md)核实南北两道暗门、目击、传话、实际追赶、回合预算和交接。展台旁的外窗是待定的题卡条件。[同场结果](../../docs/work-notes/2026-12-24-signal.md) · [切换条件](../../docs/weight-preview/signal.html)
+[1C 阁楼与真实交付](museum-egress.md)核对原图、备妥的物品、抓取、移动、拦截与收件。V13 另设的外窗只作对照。[本轮结果](../../docs/work-notes/2026-12-24-egress.md) · [离线对照](../../docs/weight-preview/egress.html)
+
+[1C 守卫怎么认出人](museum-signal.md)核实南北两道暗门、目击、传话、实际追赶、回合预算和交接。展台旁的外窗后来确定只作独立对照。[同场结果](../../docs/work-notes/2026-12-24-signal.md) · [切换条件](../../docs/weight-preview/signal.html)
 
 [重返分区与守卫响应](patrol.md)核对 2E 的可选遭遇和 1C 的强制增援、移动与守卫拦截。旧的清洁通道直达街道只作简化对照。[同场结果](../../docs/work-notes/2026-12-24-patrol.md) · [切换补员和行动条件](../../docs/weight-preview/patrol.html)
 
