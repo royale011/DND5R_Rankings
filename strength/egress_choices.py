@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from .adventure import museum_egress as report
+from .adventure import night_report as night
 from .adventure import ruling_report as rulings
 from .adventure.captive_report import data
 from .adventure.chain_catalog import require
@@ -71,7 +72,34 @@ def receipt_cells(folder):
     return rows
 
 
-def render(folder=report.PUBLIC, comparison=rulings.PUBLIC):
+def new_cells(folder):
+    cells = []
+    for row in data(folder / "openings.csv"):
+        cell = {k: int(v) for k, v in row.items() if k not in ("plan", "mode") and v}
+        require(
+            cell["handoff"]
+            == cell["freeAmongReceived"] + cell["unresolvedAmongReceived"]
+            <= cell["pairs"]
+            == 128,
+            "receipt",
+        )
+        cells.append(dict(cell, mode=row["mode"], plan=row["plan"]))
+    require(
+        len(cells) == 96
+        and {(r["mode"], r["seed"], r["plan"]) for r in cells}
+        == {
+            (m, s + i, p)
+            for m in ("square", "alternating")
+            for s in (29122310, 30122310)
+            for i in range(4)
+            for p in night.panel.ARMS
+        },
+        "incomplete night",
+    )
+    return cells
+
+
+def render(folder=report.PUBLIC, comparison=rulings.PUBLIC, after=night.PUBLIC):
     vals = {}
     for row in data(folder / "conditions.csv"):
         name = "|".join(
@@ -90,7 +118,12 @@ def render(folder=report.PUBLIC, comparison=rulings.PUBLIC):
     return doc.replace(
         "@@ROOF@@",
         json.dumps(
-            dict(cells=vals, counts=records, trials=receipt_cells(comparison)),
+            dict(
+                cells=vals,
+                counts=records,
+                trials=receipt_cells(comparison),
+                endings=new_cells(after),
+            ),
             sort_keys=True,
             separators=(",", ":"),
         ),

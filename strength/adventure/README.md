@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[1C 支援、增援和午夜结算](night.md)检查同一次失败的剩余动作、第一次可用的支援和真正接触的守卫，重放到真卵交接及全员去向。[读数和边界](../../docs/work-notes/2026-12-24-night.md) · [离线切换](../../docs/weight-preview/egress.html#night)
+
 [1C 法师换席与跨题核对](ruling.md)区分抓持、飞行、动作、短休和实际交付。用同一批开局比较是谁提供了这条选择，再核对 1A、2E、3A 的付款和触发条件。[结果](../../docs/work-notes/2026-12-24-rulings.md) · [离线对照](../../docs/weight-preview/egress.html#wizard)
 
 [1C 阁楼与真实交付](museum-egress.md)核对原图、备妥的物品、抓取、移动、拦截与收件。V13 另设的外窗只作对照。[本轮结果](../../docs/work-notes/2026-12-24-egress.md) · [离线对照](../../docs/weight-preview/egress.html)
