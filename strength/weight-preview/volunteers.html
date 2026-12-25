@@ -38,7 +38,7 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 @media(max-width:630px){.pair{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:1fr}.panel label{justify-content:space-between}td,th{font-size:.86rem}.summary{font-size:.92rem}.pair select{font-size:.95rem}th:first-child{width:36%}}
 </style>
 <main>
-<nav><b>冒险日研究　十三级</b><a href="road.html">548 席核查</a><a href="lane.html#third">两场交锋</a><a href="index.html">权重预览</a></nav>
+<nav><b>冒险日研究　十三级</b><a href="#spread">分差从哪来</a><a href="road.html">548 席核查</a><a href="lane.html#third">两场交锋</a><a href="index.html">权重预览</a></nav>
 <header><div class="tag">两项委托 · 同队换人</div>
 <h1>完成委托前，<wbr>队伍做到了什么？</h1>
 <p>每次只换一个队员，另外三人、出发条件和开局相同。三名队友从十三个本职中轮换。每批 286 种组合各来一次，两批各有自己的骰序。</p>
@@ -108,10 +108,30 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <p id="supportNote" class="callout" aria-live="polite"></p>
 <small>换骰只影响后段交锋，沿用进站时的伤势和库存。重复八次仍只占原开局的一份。生还单列，不附加风险折扣。<a href="../work-notes/intervention-stability-20261226/net.csv">逐席对照</a> · <a href="../work-notes/intervention-20261226/day.csv">交付和伤亡</a></small>
 </section>
-<footer><a href="../work-notes/road-safety-20261225/people.csv">逐人去向汇总</a><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
+<section id="spread">
+<div class="tag">单独试算　·　十三个本职</div>
+<h2>分数给多少，和分差从哪来</h2>
+<p>十三个本职两两比较，共 78 对。这里固定为独立复查、危急时可撤、山路脱险即验收。只用已确认的结果。下方单独选择条件，不沿用上面的两个人物或滑块。</p>
+<div class="panel">
+<label>量距<select id="spanGrid"><option value="square">每格五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>开局<select id="spanBatch"><option value="all">两批合看</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+<label>到站后测几次<select id="spanRepeat"><option>1</option><option>2</option><option>4</option><option selected>8</option></select></label>
+<label>民团题救援分<select id="spanWeight"><option>0</option><option>5</option><option>10</option><option selected>25</option><option>50</option></select></label>
+<label>巨像取件人<select id="spanCarrier"><option value="same">原分工</option><option value="fast">优先机动</option></select></label></div>
+<div class="chart">
+<div class="summary"><span>民团题分值上限</span><b id="splitTop"></b></div><div class="track" aria-hidden="true"><i id="splitA"></i><b id="splitB"></b></div>
+<div class="summary"><span>民团题已确认分差</span><b id="diffTop"></b></div><div class="track" aria-hidden="true"><i id="diffA"></i><b id="diffB"></b></div>
+<p id="localSpread" aria-live="polite"></p>
+<small>绿色为山路救援，斜纹为结盟交石。第二行把每对职业在各项上的分差取绝对值，分别相加后再看占比。两项各自的分值上限没有因观察结果改变。</small>
+</div>
+<h3>如果民团和巨像各占一半</h3>
+<p class="callout" id="bothSpread" aria-live="polite"></p>
+<small>先合计每个任务实际确认的分，再比较两题各自的绝对分差。巨像这里只看交付。同样的队友和骰面会用于多个比较，78 对不是 78 份独立样本。未决后续仍可能改变结果。</small>
+</section>
+<footer><a href="../work-notes/station-influence-20261226/sensitivity.csv">各项分差</a><a href="../work-notes/station-influence-20261226/days.csv">两题对照</a><a href="../work-notes/road-safety-20261225/people.csv">逐人去向汇总</a><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
 </main>
 <script>
-const {fields,names,values,tags,stages,trade,faster,helpTest}=@@DATA@@;
+const {fields,names,values,tags,stages,trade,faster,helpTest,influence}=@@DATA@@;
 const by=id=>document.getElementById(id);
 const num=x=>(Math.round(x*100)/100).toFixed(2), pp=x=>(x>0?'+':'')+num(x);
 for(const which of ['a','b']){
@@ -129,7 +149,20 @@ function select(i,arm='live'){
  const row=values[[by('trial').value,i,by('grid').value,by('part').value,by('task').value,arm].join('/')];
  return row&&Object.fromEntries(fields.map((field,j)=>[field,row[j]]))
 }
+function updateSpread(){
+ const path=['spanGrid','spanBatch','spanRepeat','spanWeight'].map(k=>by(k).value).join('/');
+ const [early,late,same,fraction]=influence.militia[path];
+ const [more,part,flipped,reverse]=influence.days[path+'/'+by('spanCarrier').value];
+ function bar(id,n){
+   by(id+'Top').textContent=num(n)+'% ／ '+num(100-n)+'%';
+   by(id+'A').style.width=n+'%';by(id+'B').style.width=(100-n)+'%';
+ }
+ bar('split',Number(by('spanWeight').value));bar('diff',100*fraction);
+ by('localSpread').textContent='山路分差较大的有 '+early+' 对，交石分差较大的有 '+late+' 对，两项分差一样大的有 '+same+' 对。';
+ by('bothSpread').textContent='巨像贡献了 '+num(100*part)+'% 的两题绝对分差。它的分差更大的有 '+more+' 对。两题合看，有 '+reverse+' 对与只看巨像的先后顺序相反。与救援占零分时相比，有 '+flipped+' 对交换先后。';
+}
 function update(){
+ updateSpread();
  const station=by('task').value==='station';
  const choice=by('trial').value==='confirmation';
  by('roadChoice').hidden=!station||!choice;

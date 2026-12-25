@@ -2,6 +2,7 @@
 
 import json
 import sys
+from fractions import Fraction
 from pathlib import Path
 
 from strength.adventure import volunteer_report as study
@@ -160,6 +161,45 @@ def rescue_comparison(other):
         "missing measurement",
     )
     return tests
+
+
+def influence(folder):
+    root = folder.parent / "station-influence-20261226"
+    keys = ("grid", "batch", "repeat", "nominal")
+
+    def address(v, *more):
+        return "/".join(v[k] for k in (*keys, *more))
+
+    scope = {}
+    for v in data(root / "sensitivity.csv"):
+        if v["condition"] == "respond" and v["scope"] == "core":
+            scope[address(v)] = [
+                int(v["roadLarger"]),
+                int(v["stationLarger"]),
+                int(v["equal"]),
+                float(Fraction(v["confirmedRescueShare"])),
+            ]
+    days = {}
+    for v in data(root / "days.csv"):
+        if (
+            v["condition"] == "respond"
+            and v["scope"] == "core"
+            and v["acquisition"] == "0"
+        ):
+            days[address(v, "colossus")] = [
+                int(v["giantLarger"]),
+                float(Fraction(v["giantDays"])),
+                int(v["changesFromDelivery"]),
+                int(v["againstGiant"]),
+            ]
+    require(
+        len(scope) == 120
+        and len(days) == 240
+        and all(sum(v[:3]) == 78 for v in scope.values())
+        and all(s + "/" + t in days for s in scope for t in ("same", "fast")),
+        "missing paired comparison",
+    )
+    return {"militia": scope, "days": days}
 
 
 def payload(folder=study.PUBLIC):
@@ -343,6 +383,7 @@ def payload(folder=study.PUBLIC):
     )
     return {
         "helpTest": rescue_comparison(other),
+        "influence": influence(folder),
         "over": over,
         "stages": stages,
         "trade": trade,
