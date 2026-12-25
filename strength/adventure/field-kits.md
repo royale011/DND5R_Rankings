@@ -2,6 +2,8 @@
 
 [装备与防护](../../docs/work-notes/2026-12-25-field-kits.md) · [持盾与反应](../../docs/work-notes/2026-12-25-spellguard.md) · [配法的影响](../../docs/work-notes/2026-12-25-road-growth.md) · [验收时点](rescue-window.md)
 
+后续另有[精确权重、专长与行动、装备和剩余机会](road-checks.md)的复算命令。
+
 ## 哪些证据可以一起读
 
 1. [锻造领域的人物卡](forge_profiles.py)对 `Wizard/Theurgy/Forge Domain/XGE` 的指定输入作版本化修正。按等级、库存和准备窗口调用 `produce`。默认 AC 按未施法记录。另存原 AC、施法后 AC、法术、消耗条件和新法术书见证。实际扣除一环位由[十三等级对照](forge_defense.py)逐次核实。只支持列明装备及当前选项。若以后人物另有重甲来源、施法专长或其他装备，应补新证据。不要改写旧版封存输入或只改汇总。
