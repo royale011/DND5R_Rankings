@@ -58,6 +58,14 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <p id="context"></p>
 <table><thead><tr><th scope="col">确认结果</th><th scope="col">甲队</th><th scope="col">乙队</th><th scope="col">替补队</th></tr></thead><tbody id="results"></tbody></table>
 <p class="muted" id="window"></p><div id="weapon"></div>
+<div id="impact" hidden>
+<table><caption>改成持续协防，比外围掩护多了多少人次？</caption>
+<thead><tr><th>截至观察结束</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="changes"></tbody></table>
+<small>驻军指原来就在税站的八人。两批民兵合计还包括山路三人。正数表示这种结果增多，死亡增加就是损失。尚未脱险的人可能改变最终结果。</small>
+<table><caption>把 25 分给山路救援，回防后有人阵亡怎么办？</caption>
+<thead><tr><th>本人相对替补的分差变化</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="retain"></tbody></table>
+<small>这里固定按救援 25%、结盟交付 75% 试算，不跟随下方滑块。每格是换成持续协防后的分差减去原来的分差，单位为百分点。尚未确认的后续不作推定。</small>
+</div>
 </section>
 <section>
 <div class="tag">只试算，不写入榜单</div>
@@ -78,7 +86,7 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <table><thead><tr><th>人次</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="survival"></tbody></table>
 <small>队友脱险按另外三人合计，死亡和安危未决按原队四人合计。生还暂不加权，未能确认脱险也不推定死亡。</small>
 </section>
-<footer><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
+<footer><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
 </main>
 <script>
 const {fields,names,values,tags,stages,trade,faster}=@@DATA@@;
@@ -142,7 +150,13 @@ function update(){
    const p=document.createElement('p');p.className='callout';
    p.textContent='未清场但实际救出民兵的场次，甲队 '+a.distinct+'、乙队 '+b.distinct+'、替补队 '+base.distinct+'。同伴可以转达请求。同行者须亲自同意，施法者还要看到答复。';by('weapon').append(p)
  }
+ by('impact').hidden=method!=='defend';
  if(method==='defend'){
+   const accounts=keys.map(k=>trade[[k,by('grid').value,by('part').value].join('/')]);
+   const change=(r,key)=>accounts[[a,b,base].indexOf(r)][key];
+   const counts=(r,key)=>{const v=change(r,key);return (v>0?'+':'')+v};
+   cells('changes',[['驻军确认脱险',r=>counts(r,'safetyDiff')],['驻军安危未决',r=>counts(r,'openDiff')],['驻军确认死亡',r=>counts(r,'deathDiff')],['两批民兵合计死亡变化',r=>counts(r,'allDiff')]]);
+   cells('retain',[['保留救援分',r=>pp(change(r,'portion0')/(12*n))],['扣回遇难者的一半',r=>pp(change(r,'portion50')/(12*n))],['扣回遇难者的全部',r=>pp(change(r,'portion100')/(12*n))]]);
    const title=document.createElement('h3');title.textContent='改为持续协防，同一队多做到了什么？';by('weapon').append(title);
    keys.forEach((k,j)=>{
       const row=trade[[k,by('grid').value,by('part').value].join('/')];

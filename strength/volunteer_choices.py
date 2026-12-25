@@ -213,6 +213,30 @@ def payload(folder=study.PUBLIC):
             for k in ("meetings", "gained", "lost", "additional", "spared")
         }
     require(len(trade) == 246, "partial comparison")
+    for rec in data(other / "garrison-20261225/differences.csv"):
+        key = "/".join([rec["index"], rec["grid"], rec["batch"]])
+        row = trade[key]
+        require(
+            "deathDiff" not in row
+            and row["gained"] - row["lost"] == int(rec["delivery"])
+            and row["additional"] - row["spared"] == int(rec["patrolDiff"]),
+            "wrong garrison",
+        )
+        row.update(
+            {
+                k: int(rec[k])
+                for k in (
+                    "deathDiff",
+                    "safetyDiff",
+                    "openDiff",
+                    "allDiff",
+                    "portion0",
+                    "portion50",
+                    "portion100",
+                )
+            }
+        )
+    require(all("portion100" in t for t in trade.values()), "missing defender")
     faster = {}
     for rec in data(other / "volunteer-exit-20261225/steps.csv.gz"):
         if rec["scope"] != "panel":

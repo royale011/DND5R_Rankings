@@ -2,6 +2,8 @@
 
 [民兵获救与税站交付](../../docs/work-notes/2026-12-25-stages.md) · [互动试算](../../docs/weight-preview/volunteers.html) · [工作记录目录](../../docs/work-notes/stages-20261225/evidence.json)
 
+[后续驻军复核](../../docs/work-notes/2026-12-25-garrison.md)重放两种安排下全部到站者，逐人核对内外驻军和两队的伤亡变化。见[执行程序](post_census.py)和[结果验收](post_report.py)。
+
 ## 先认结果，再合成一题
 
 [分项计算](outcome_shares.py)接受明确的受益人、预先选定的有理数份额、每人的实际结果和交付结果。每项取 `True`、`False` 或 `None`。三人占四分之一时，已确认部分是每人 1/12，交付 9/12。人员不能重复，不能缺名。需要前项才能完成末项时设 `linked=True`，不接受缺少前置凭据的交付。给[分段重放](repeated_scoring.py)的叶子保留上下界，默认不具备正式评分资格。计分程序在行动完成后读取结果，不给角色传入份额。

@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [回防救了谁，代价由谁承担](2026-12-25-garrison.md)逐人核对税站八名驻军与三名巡逻民兵。[比较两种分工](../weight-preview/volunteers.html)
+
 - [3A 的另一条楼梯](2026-12-25-pantry.md)核对西侧两道暗门和同一人的可靠才能。[比较两条取图路线](../weight-preview/steading.html#stairs)
 
 - [结盟成功，三人却都死了](2026-12-25-stages.md)核对救援发生的时点、回防的代价和两种任务目标。[调节救援份额](../weight-preview/volunteers.html)
