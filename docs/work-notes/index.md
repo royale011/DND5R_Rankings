@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [瓦尔会把尸妖也卷进去吗？](2026-12-25-friendly.md)比较 2E 的误伤、火球落点和三项子职能力。[切换站位与能力](../weight-preview/friendly.html)
+
 - [瓦尔借谁的手施法？](2026-12-25-connection.md)从 17 次提前解除的机会出发，核对反制、后续升警与幸存者交付。[切换做法和裁定](../weight-preview/connection.html)
 
 - [放逐术受阻，早知道能省下什么？](2026-12-25-vault.md)检查 2E 的施法时机、护盾术、警戒和现场补救。[切换不同条件](../weight-preview/vault.html)

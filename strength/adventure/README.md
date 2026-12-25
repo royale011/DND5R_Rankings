@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[瓦尔会不会牺牲尸妖？](friendly.md)复核 2E 的火球覆盖、队友牵制和三项子职能力。[复盘](../../docs/work-notes/2026-12-25-friendly.md) · [交互比较](../../docs/weight-preview/friendly.html)
+
 [知道瓦尔能施法，是否也知道可以提前解除？](connection.md)比较提前干预和等候反制，验算巡逻、受伤后重新稳定、幸存者接手和黑门检定。[复盘](../../docs/work-notes/2026-12-25-connection.md) · [交互比较](../../docs/weight-preview/connection.html)
 
 [2E 何时知道放逐受阻](vault_adjudication.md)从出发前、进兵营和试放后三个时点比较其他手段，追踪护盾术、升警与补救。[工作笔记](../../docs/work-notes/2026-12-25-vault.md) · [交互比较](../../docs/weight-preview/vault.html)
