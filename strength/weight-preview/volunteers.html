@@ -91,10 +91,27 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <table><thead><tr><th>人次</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="survival"></tbody></table>
 <small>队友脱险按另外三人合计，死亡和安危未决按原队四人合计。生还暂不加权，未能确认脱险也不推定死亡。</small>
 </section>
+<section id="helpStudy" hidden>
+<div class="tag">另做一次对照 · 不改变上面的结果</div>
+<h2>坐骑救起主人后，队伍多做到了什么？</h2>
+<p>一匹天界坐骑在后方待命。主人失能后，它可以穿过友军，到空位治疗，再回原位。没有提前部署、没有行动机会或来不及往返，都不会凭空获得这次治疗。</p>
+<details>
+<summary>这次救援在哪里结束？</summary>
+<table><caption>山路与税站分别验收，每队包含所有开局</caption>
+<thead><tr><th scope="col">坐骑组</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="roadProof"></tbody></table>
+<small>前三行合计为开局数的三倍。任务未完成的人可能还活着。民兵自愿回防后阵亡，先前的救援仍然成立。坐骑占地或受击有疑问时，该场留在分母，任务结果暂不确认。</small>
+</details>
+<h3>同一场里加上这次支援，会有什么变化？</h3>
+<p>下面只看本队和替补队都能核实站位的开局。每队只与自己的无坐骑版本比较。三名民兵占 25%，结盟并交付占 75%。固定按已确认的成果试算，单位为百分点。</p>
+<div class="panel"><label>税站每个到场条件<select id="resamples"><option value="1">原骰一次</option><option value="2">共两次</option><option value="4">共四次</option><option value="8" selected>共八次</option></select></label></div>
+<table><thead><tr><th scope="col">配对结果</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="supportChange"></tbody></table>
+<p id="supportNote" class="callout" aria-live="polite"></p>
+<small>换骰只影响后段交锋，沿用进站时的伤势和库存。重复八次仍只占原开局的一份。生还单列，不附加风险折扣。<a href="../work-notes/intervention-stability-20261226/net.csv">逐席对照</a> · <a href="../work-notes/intervention-20261226/day.csv">交付和伤亡</a></small>
+</section>
 <footer><a href="../work-notes/road-safety-20261225/people.csv">逐人去向汇总</a><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
 </main>
 <script>
-const {fields,names,values,tags,stages,trade,faster}=@@DATA@@;
+const {fields,names,values,tags,stages,trade,faster,helpTest}=@@DATA@@;
 const by=id=>document.getElementById(id);
 const num=x=>(Math.round(x*100)/100).toFixed(2), pp=x=>(x>0?'+':'')+num(x);
 for(const which of ['a','b']){
@@ -158,6 +175,26 @@ function update(){
  if(method==='rescue'){
    const p=document.createElement('p');p.className='callout';
    p.textContent='未清场但实际救出民兵的场次，甲队 '+a.distinct+'、乙队 '+b.distinct+'、替补队 '+base.distinct+'。同伴可以转达请求。同行者须亲自同意，施法者还要看到答复。';by('weapon').append(p)
+ }
+ by('helpStudy').hidden=method!=='rescue';
+ if(method==='rescue'){
+   const m=by('resamples').value;
+   const accounts=keys.map(k=>helpTest[[k,by('grid').value,by('part').value].join('/')]);
+   const proof=r=>accounts[[a,b,base].indexOf(r)];
+   const diff=(r,i)=>pp(proof(r).repeat[m][i]*100/(12*Number(m)*proof(r).common));
+   cells('roadProof',[
+     ['已救出的人次',r=>proof(r).first],['本次未能救出',r=>proof(r).ended],['救援仍待核实',r=>proof(r).taskOpen],
+     ['回防后阵亡人次',r=>proof(r).laterLoss],['确认交付场次',r=>proof(r).finish],['交付仍待核实',r=>proof(r).handOpen+proof(r).conflict],
+     ['其中坐骑位置或受击待查',r=>proof(r).conflict]
+   ]);
+   cells('supportChange',[
+     ['能配对的开局',r=>proof(r).common+' / '+n],['本队变化',r=>diff(r,0)],['同批替补变化',r=>diff(r,1)],['净增的变化',r=>diff(r,2)]
+   ]);
+   by('supportNote').textContent=accounts.slice(0,2).map((v,j)=>{
+     const [mine,,delta,sensitive]=v.repeat[m];
+     const change=mine>0&&delta<0?'本队有进步，但替补队的收益更大。':mine<0&&delta>0?'两队都有损失，替补队损失更大。':delta===0?'本队与替补队变化相同。':'本队的收益减去同批替补的收益，得到净增变化。';
+     return types[j]+'队'+(sensitive?'有 '+sensitive+' 个开局，单独去掉其中任意一个，就会改变领先、落后或平手的判断。':'没有单个开局能改变差值的方向。')+change
+   }).join(' ');
  }
  by('impact').hidden=method!=='defend';
  if(method==='defend'){

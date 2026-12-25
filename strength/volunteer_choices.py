@@ -105,6 +105,63 @@ def label(row):
     return BASE[name.split("/")[0]] + " · " + ROUTES[group]
 
 
+def rescue_comparison(other):
+    """Only the corresponding, same-seat, matched intervention test."""
+    tests = {}
+    for r in data(other / "intervention-20261226/day.csv"):
+        if r["arm"] != "cross":
+            continue
+        key = "/".join(r[k] for k in ("index", "grid", "batch"))
+        require(key not in tests and r["rankEligible"] == "False", "unexpected score")
+        t = {
+            k: int(r[k])
+            for k in (
+                "n",
+                "first",
+                "ended",
+                "taskOpen",
+                "handOpen",
+                "finish",
+                "conflict",
+                "common",
+                "handClosed",
+                "matched_first",
+                "reference_first",
+                "paired_first",
+                "laterLoss",
+            )
+        }
+        require(
+            t["first"] + t["ended"] + t["taskOpen"] == 3 * t["n"]
+            and t["handOpen"] + t["handClosed"] + t["conflict"] + t["finish"] == t["n"],
+            "incomplete rescue",
+        )
+        t["repeat"] = {}
+        tests[key] = t
+    for r in data(other / "intervention-stability-20261226/net.csv"):
+        key = "/".join(r[k] for k in ("index", "grid", "batch"))
+        t = tests[key]
+        m = r["repeat"]
+        own, ref, net = (int(r[k]) for k in ("matched12", "reference12", "paired12"))
+        require(
+            m not in t["repeat"]
+            and int(r["common"]) == t["common"]
+            and t["common"] > 0
+            and int(r["denominator"]) == t["common"] * 12 * int(m)
+            and int(r["roadNet"]) == t["paired_first"]
+            and own - ref == net
+            and (r["index"] != "0" or not net),
+            "unmatched control",
+        )
+        t["repeat"][m] = [own, ref, net, int(r["sensitive"])]
+    require(
+        len(tests) == 246
+        and all(set(v["repeat"]) == {"1", "2", "4", "8"} for v in tests.values()),
+        "missing measurement",
+    )
+    return tests
+
+
 def payload(folder=study.PUBLIC):
     parties = data(folder / "parties.csv")
     names = [label(r) for r in parties]
@@ -285,6 +342,7 @@ def payload(folder=study.PUBLIC):
         "alternate policy table",
     )
     return {
+        "helpTest": rescue_comparison(other),
         "over": over,
         "stages": stages,
         "trade": trade,
