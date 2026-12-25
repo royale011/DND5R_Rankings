@@ -1,0 +1,451 @@
+﻿grid,batch,identity,arm,n,first,dead,unknown,plus,minus,orderCases,firedCases,initial,used,melee,range,loaded,extraDenied,ranOut,offTurn,noBlade,after,piercing,held,spent,orders,expired,unused,unconfirmed,late,actual,spentAmmo,hit,damage,firstNet,rankEligible
+alternating,a,Kindred/Brujah/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Brujah/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Gangrel/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Gangrel/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Lasombra/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Lasombra/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Nosferatu/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Nosferatu/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Toreador/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Toreador/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Ventrue/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Kindred/Ventrue/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Mystic/Order of the Avatar/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Avatar/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Awakened/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Awakened/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Immortal/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Immortal/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Nomad/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Nomad/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Soul Knife/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Soul Knife/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Wu Jen/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Mystic/Order of the Wu Jen/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,Psion/Metamorph/XUA2025PsionUpdate,bow,286,192,261,405,0,0,0,0,11440,25,8,25,0,0,0,0,5,11415,33,0,1085,0,0,0,0,0,0,0,0,0,126,False
+alternating,a,Psion/Metamorph/XUA2025PsionUpdate,issued,286,192,261,405,0,0,0,0,11440,25,8,25,0,0,0,0,5,11415,33,0,1085,0,0,0,0,0,0,0,0,0,126,False
+alternating,a,Psion/Psi Warper/XUA2025PsionUpdate,bow,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,Psion/Psi Warper/XUA2025PsionUpdate,issued,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,Psion/Psykinetic/XUA2025PsionUpdate,bow,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,Psion/Psykinetic/XUA2025PsionUpdate,issued,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,Psion/Telepath/XUA2025PsionUpdate,bow,286,148,271,439,0,0,0,0,11440,23,3,23,0,0,0,0,4,11417,26,0,776,0,0,0,0,0,0,0,0,0,82,False
+alternating,a,Psion/Telepath/XUA2025PsionUpdate,issued,286,148,271,439,0,0,0,0,11440,23,3,23,0,0,0,0,4,11417,26,0,776,0,0,0,0,0,0,0,0,0,82,False
+alternating,a,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,286,135,285,438,33,43,0,0,11440,509,115,509,0,0,0,0,6,10931,624,0,361,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,286,145,283,430,0,0,0,0,1716,164,335,164,0,0,2,0,16,1552,499,0,241,0,0,0,0,0,0,0,0,0,79,False
+alternating,a,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,286,135,285,438,33,43,0,0,11440,509,115,509,0,0,0,0,6,10931,624,0,361,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,286,145,283,430,0,0,0,0,1716,164,335,164,0,0,2,0,16,1552,499,0,241,0,0,0,0,0,0,0,0,0,79,False
+alternating,a,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,286,135,285,438,33,43,0,0,11440,509,115,509,0,0,0,0,6,10931,624,0,361,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,286,145,283,430,0,0,0,0,1716,164,335,164,0,0,2,0,16,1552,499,0,241,0,0,0,0,0,0,0,0,0,79,False
+alternating,a,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,286,135,285,438,33,43,0,0,11440,509,115,509,0,0,0,0,6,10931,624,0,361,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,286,145,283,430,0,0,0,0,1716,164,335,164,0,0,2,0,16,1552,499,0,241,0,0,0,0,0,0,0,0,0,79,False
+alternating,a,Warlord/Chieftain's Presence/KT-CLL,bow,286,126,284,448,3,4,0,0,6816,402,233,402,0,0,5,3,5,6414,635,127,0,0,0,0,0,0,0,0,0,0,60,False
+alternating,a,Warlord/Chieftain's Presence/KT-CLL,grant,286,139,279,440,12,0,69,31,6816,266,231,266,172,21,5,3,5,6550,497,126,0,151,83,1,5,38,62,24,45,513,73,False
+alternating,a,Warlord/Chieftain's Presence/KT-CLL,issued,286,127,286,445,0,0,0,0,6816,258,231,258,164,164,5,3,5,6558,489,126,0,0,0,0,0,0,0,0,0,0,61,False
+alternating,a,Warlord/Commander's Presence/KT-CLL,bow,286,131,282,445,15,1,0,0,6782,507,322,507,0,0,4,3,7,6275,829,129,0,0,0,0,0,0,0,0,0,0,65,False
+alternating,a,Warlord/Commander's Presence/KT-CLL,grant,286,122,284,452,5,0,88,40,6782,291,322,291,198,22,4,3,7,6491,613,130,0,176,83,1,10,37,82,32,57,692,56,False
+alternating,a,Warlord/Commander's Presence/KT-CLL,issued,286,117,287,454,0,0,0,0,6782,301,324,301,208,207,4,3,7,6481,625,130,0,0,0,0,0,0,0,0,0,0,51,False
+alternating,a,Warlord/Dancer's Presence/KT-CLL,bow,286,135,288,435,15,11,0,0,11440,652,79,652,0,0,0,1,6,10788,731,24,0,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,Warlord/Dancer's Presence/KT-CLL,grant,286,137,289,432,9,3,131,62,11440,332,77,332,332,43,0,1,7,11108,409,24,0,288,155,2,11,63,120,44,87,1085,71,False
+alternating,a,Warlord/Dancer's Presence/KT-CLL,issued,286,131,292,435,0,0,0,0,11440,337,81,337,337,336,0,1,7,11103,418,25,0,0,0,0,0,0,0,0,0,0,65,False
+alternating,a,Warlord/Dreadlord's Presence/KT-CLL,bow,286,115,293,450,15,4,0,0,11440,578,79,578,0,0,0,1,5,10862,657,23,0,0,0,0,0,0,0,0,0,0,49,False
+alternating,a,Warlord/Dreadlord's Presence/KT-CLL,grant,286,116,291,451,15,3,127,59,11440,299,73,299,299,37,0,1,6,11141,372,22,0,262,135,2,11,60,114,43,82,1024,50,False
+alternating,a,Warlord/Dreadlord's Presence/KT-CLL,issued,286,104,299,455,0,0,0,0,11440,304,77,304,304,304,0,1,6,11136,381,22,0,0,0,0,0,0,0,0,0,0,38,False
+alternating,a,Warlord/Noble's Presence/KT-CLL,bow,286,128,286,444,15,4,0,0,11440,620,77,620,0,0,0,1,5,10820,697,23,0,0,0,0,0,0,0,0,0,0,62,False
+alternating,a,Warlord/Noble's Presence/KT-CLL,grant,286,129,287,442,15,3,131,61,11440,316,73,316,316,40,0,1,6,11124,389,22,0,276,146,2,11,61,117,43,85,1052,63,False
+alternating,a,Warlord/Noble's Presence/KT-CLL,issued,286,117,292,449,0,0,0,0,11440,320,77,320,320,320,0,1,6,11120,397,23,0,0,0,0,0,0,0,0,0,0,51,False
+alternating,a,Warlord/Packleader's Presence/KT-CLL,bow,286,126,277,455,21,5,0,0,11440,819,121,819,0,0,0,1,9,10621,940,35,0,0,0,0,0,0,0,0,0,0,60,False
+alternating,a,Warlord/Packleader's Presence/KT-CLL,grant,286,124,278,456,17,3,159,73,11440,401,115,401,401,63,0,1,9,11039,516,34,0,337,170,3,15,71,149,62,109,1343,58,False
+alternating,a,Warlord/Packleader's Presence/KT-CLL,issued,286,110,286,462,0,0,0,0,11440,405,119,405,405,403,0,1,9,11035,524,34,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,Warlord/Paragon's Presence/KT-CLL,bow,286,139,285,434,12,0,0,0,6782,385,234,385,0,0,3,1,5,6397,619,128,0,0,0,0,0,0,0,0,0,0,73,False
+alternating,a,Warlord/Paragon's Presence/KT-CLL,grant,286,130,288,440,3,0,68,29,6782,224,236,224,143,13,3,1,6,6558,460,128,0,130,65,1,6,29,58,19,41,528,64,False
+alternating,a,Warlord/Paragon's Presence/KT-CLL,issued,286,127,289,442,0,0,0,0,6782,232,238,232,151,151,3,1,6,6550,470,129,0,0,0,0,0,0,0,0,0,0,61,False
+alternating,a,Warlord/Tactician's Presence/KT-CLL,bow,286,108,295,455,18,5,0,0,11440,606,81,606,0,0,0,1,4,10834,687,24,0,0,0,0,0,0,0,0,0,0,42,False
+alternating,a,Warlord/Tactician's Presence/KT-CLL,grant,286,109,292,457,17,3,130,61,11440,313,75,313,313,36,0,1,5,11127,388,23,0,277,141,2,12,60,122,45,87,1105,43,False
+alternating,a,Warlord/Tactician's Presence/KT-CLL,issued,286,95,301,462,0,0,0,0,11440,317,79,317,317,317,0,1,5,11123,396,23,0,0,0,0,0,0,0,0,0,0,29,False
+alternating,a,base:Kindred/BoundByBlood,bow,286,110,298,450,0,0,0,0,11440,310,44,310,0,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,base:Kindred/BoundByBlood,issued,286,110,298,450,0,0,0,0,11440,310,44,310,310,0,0,1,6,11130,354,26,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,a,base:Mystic/UATheMysticClass,bow,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,base:Mystic/UATheMysticClass,issued,286,93,294,471,0,0,0,0,11440,334,62,334,0,0,0,2,7,11106,396,35,0,0,0,0,0,0,0,0,0,0,27,False
+alternating,a,base:Psion/XUA2025PsionUpdate,bow,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,base:Psion/XUA2025PsionUpdate,issued,286,144,273,441,0,0,0,0,11440,23,2,23,0,0,0,0,5,11417,25,0,776,0,0,0,0,0,0,0,0,0,78,False
+alternating,a,base:Tamer/HelianasGuidetoMonsterHunting,bow,286,135,285,438,33,43,0,0,11440,509,115,509,0,0,0,0,6,10931,624,0,361,0,0,0,0,0,0,0,0,0,69,False
+alternating,a,base:Tamer/HelianasGuidetoMonsterHunting,issued,286,145,283,430,0,0,0,0,1716,164,335,164,0,0,2,0,16,1552,499,0,241,0,0,0,0,0,0,0,0,0,79,False
+alternating,a,base:Warlord/KT-CLL,bow,286,115,293,450,15,4,0,0,11440,578,79,578,0,0,0,1,5,10862,657,23,0,0,0,0,0,0,0,0,0,0,49,False
+alternating,a,base:Warlord/KT-CLL,grant,286,116,291,451,15,3,127,59,11440,299,73,299,299,37,0,1,6,11141,372,22,0,262,135,2,11,60,114,43,82,1024,50,False
+alternating,a,base:Warlord/KT-CLL,issued,286,104,299,455,0,0,0,0,11440,304,77,304,304,304,0,1,6,11136,381,22,0,0,0,0,0,0,0,0,0,0,38,False
+alternating,all,Kindred/Brujah/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Brujah/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Gangrel/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Gangrel/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Lasombra/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Lasombra/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Nosferatu/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Nosferatu/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Toreador/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Toreador/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Ventrue/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Kindred/Ventrue/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,Mystic/Order of the Avatar/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Avatar/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Awakened/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Awakened/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Immortal/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Immortal/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Nomad/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Nomad/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Soul Knife/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Soul Knife/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Wu Jen/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Mystic/Order of the Wu Jen/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,Psion/Metamorph/XUA2025PsionUpdate,bow,572,423,497,796,0,0,0,0,22880,41,11,41,0,0,0,0,9,22839,52,0,2336,0,0,0,0,0,0,0,0,0,261,False
+alternating,all,Psion/Metamorph/XUA2025PsionUpdate,issued,572,423,497,796,0,0,0,0,22880,41,11,41,0,0,0,0,9,22839,52,0,2336,0,0,0,0,0,0,0,0,0,261,False
+alternating,all,Psion/Psi Warper/XUA2025PsionUpdate,bow,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,Psion/Psi Warper/XUA2025PsionUpdate,issued,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,Psion/Psykinetic/XUA2025PsionUpdate,bow,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,Psion/Psykinetic/XUA2025PsionUpdate,issued,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,Psion/Telepath/XUA2025PsionUpdate,bow,572,316,530,870,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1626,0,0,0,0,0,0,0,0,0,154,False
+alternating,all,Psion/Telepath/XUA2025PsionUpdate,issued,572,316,530,870,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1626,0,0,0,0,0,0,0,0,0,154,False
+alternating,all,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,572,303,548,865,77,76,0,0,22880,1144,255,1144,0,0,0,0,11,21736,1399,0,854,0,0,0,0,0,0,0,0,0,141,False
+alternating,all,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,572,302,556,858,0,0,0,0,3432,302,714,302,0,0,4,0,33,3130,1016,0,504,0,0,0,0,0,0,0,0,0,140,False
+alternating,all,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,572,303,548,865,77,76,0,0,22880,1144,255,1144,0,0,0,0,11,21736,1399,0,854,0,0,0,0,0,0,0,0,0,141,False
+alternating,all,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,572,302,556,858,0,0,0,0,3432,302,714,302,0,0,4,0,33,3130,1016,0,504,0,0,0,0,0,0,0,0,0,140,False
+alternating,all,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,572,303,548,865,77,76,0,0,22880,1144,255,1144,0,0,0,0,11,21736,1399,0,854,0,0,0,0,0,0,0,0,0,141,False
+alternating,all,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,572,302,556,858,0,0,0,0,3432,302,714,302,0,0,4,0,33,3130,1016,0,504,0,0,0,0,0,0,0,0,0,140,False
+alternating,all,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,572,303,548,865,77,76,0,0,22880,1144,255,1144,0,0,0,0,11,21736,1399,0,854,0,0,0,0,0,0,0,0,0,141,False
+alternating,all,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,572,302,556,858,0,0,0,0,3432,302,714,302,0,0,4,0,33,3130,1016,0,504,0,0,0,0,0,0,0,0,0,140,False
+alternating,all,Warlord/Chieftain's Presence/KT-CLL,bow,572,269,556,891,7,4,0,0,13326,785,513,785,0,0,7,5,11,12541,1298,259,0,0,0,0,0,0,0,0,0,0,107,False
+alternating,all,Warlord/Chieftain's Presence/KT-CLL,grant,572,281,549,886,15,0,134,61,13326,510,510,510,323,44,7,5,11,12816,1020,258,0,279,139,5,11,56,124,54,88,1044,119,False
+alternating,all,Warlord/Chieftain's Presence/KT-CLL,issued,572,266,557,893,0,0,0,0,13326,498,512,498,311,310,7,5,11,12828,1010,258,0,0,0,0,0,0,0,0,0,0,104,False
+alternating,all,Warlord/Commander's Presence/KT-CLL,bow,572,271,555,890,24,5,0,0,13122,1036,654,1036,0,0,8,6,15,12086,1690,255,0,0,0,0,0,0,0,0,0,0,109,False
+alternating,all,Warlord/Commander's Presence/KT-CLL,grant,572,254,564,898,5,3,169,78,13122,619,657,619,409,47,8,6,15,12503,1276,256,0,361,174,4,18,72,165,69,109,1368,92,False
+alternating,all,Warlord/Commander's Presence/KT-CLL,issued,572,252,565,899,0,0,0,0,13122,632,661,632,422,419,8,6,15,12490,1293,257,0,0,0,0,0,0,0,0,0,0,90,False
+alternating,all,Warlord/Dancer's Presence/KT-CLL,bow,572,283,547,886,21,14,0,0,22880,1338,182,1338,0,0,0,1,14,21542,1520,45,0,0,0,0,0,0,0,0,0,0,121,False
+alternating,all,Warlord/Dancer's Presence/KT-CLL,grant,572,282,549,885,12,6,273,131,22880,674,174,674,674,92,0,1,15,22206,848,44,0,580,290,8,23,118,259,110,177,2195,120,False
+alternating,all,Warlord/Dancer's Presence/KT-CLL,issued,572,276,555,885,0,0,0,0,22880,681,180,681,681,677,0,1,15,22199,861,45,0,0,0,0,0,0,0,0,0,0,114,False
+alternating,all,Warlord/Dreadlord's Presence/KT-CLL,bow,572,251,567,898,22,7,0,0,22880,1218,160,1218,0,0,0,1,13,21662,1378,41,0,0,0,0,0,0,0,0,0,0,89,False
+alternating,all,Warlord/Dreadlord's Presence/KT-CLL,grant,572,248,568,900,18,6,266,123,22880,623,152,623,623,81,0,1,14,22257,775,40,0,541,266,8,23,113,244,109,169,2100,86,False
+alternating,all,Warlord/Dreadlord's Presence/KT-CLL,issued,572,236,577,903,0,0,0,0,22880,628,156,628,628,625,0,1,14,22252,784,39,0,0,0,0,0,0,0,0,0,0,74,False
+alternating,all,Warlord/Noble's Presence/KT-CLL,bow,572,269,552,895,21,7,0,0,22880,1292,170,1292,0,0,0,1,13,21588,1462,39,0,0,0,0,0,0,0,0,0,0,107,False
+alternating,all,Warlord/Noble's Presence/KT-CLL,grant,572,267,555,894,18,6,272,129,22880,654,162,654,654,88,0,1,14,22226,816,37,0,565,282,8,23,117,252,114,175,2153,105,False
+alternating,all,Warlord/Noble's Presence/KT-CLL,issued,572,255,563,898,0,0,0,0,22880,657,168,657,657,654,0,1,14,22223,825,38,0,0,0,0,0,0,0,0,0,0,93,False
+alternating,all,Warlord/Packleader's Presence/KT-CLL,bow,572,272,541,903,41,9,0,0,22880,1636,244,1636,0,0,0,1,18,21244,1880,67,0,0,0,0,0,0,0,0,0,0,110,False
+alternating,all,Warlord/Packleader's Presence/KT-CLL,grant,572,254,553,909,20,6,326,152,22880,820,246,820,820,122,0,1,19,22060,1066,67,0,696,346,10,34,138,306,139,218,2664,92,False
+alternating,all,Warlord/Packleader's Presence/KT-CLL,issued,572,240,560,916,0,0,0,0,22880,825,252,825,825,821,0,1,19,22055,1077,67,0,0,0,0,0,0,0,0,0,0,78,False
+alternating,all,Warlord/Paragon's Presence/KT-CLL,bow,572,274,566,876,15,3,0,0,13122,846,484,846,0,0,5,4,13,12276,1330,251,0,0,0,0,0,0,0,0,0,0,112,False
+alternating,all,Warlord/Paragon's Presence/KT-CLL,grant,572,262,574,880,3,3,137,65,13122,508,483,508,319,36,5,4,14,12614,991,250,0,282,137,4,9,57,132,54,87,1115,100,False
+alternating,all,Warlord/Paragon's Presence/KT-CLL,issued,572,262,574,880,0,0,0,0,13122,520,485,520,331,328,5,4,14,12602,1005,251,0,0,0,0,0,0,0,0,0,0,100,False
+alternating,all,Warlord/Tactician's Presence/KT-CLL,bow,572,237,573,906,28,8,0,0,22880,1266,164,1266,0,0,0,1,12,21614,1430,44,0,0,0,0,0,0,0,0,0,0,75,False
+alternating,all,Warlord/Tactician's Presence/KT-CLL,grant,572,231,575,910,20,6,271,127,22880,652,158,652,652,80,0,1,13,22228,810,43,0,571,282,8,25,115,256,114,179,2230,69,False
+alternating,all,Warlord/Tactician's Presence/KT-CLL,issued,572,217,585,914,0,0,0,0,22880,656,162,656,656,653,0,1,13,22224,818,42,0,0,0,0,0,0,0,0,0,0,55,False
+alternating,all,base:Kindred/BoundByBlood,bow,572,239,580,897,0,0,0,0,22880,659,105,659,0,0,0,1,13,22221,764,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,base:Kindred/BoundByBlood,issued,572,239,580,897,0,0,0,0,22880,658,105,658,658,0,0,1,13,22222,763,58,0,0,0,0,0,0,0,0,0,0,77,False
+alternating,all,base:Mystic/UATheMysticClass,bow,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,base:Mystic/UATheMysticClass,issued,572,205,569,942,0,0,0,0,22880,692,137,692,0,0,0,2,16,22188,829,71,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,all,base:Psion/XUA2025PsionUpdate,bow,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,base:Psion/XUA2025PsionUpdate,issued,572,311,533,872,0,0,0,0,22880,44,4,44,0,0,0,0,11,22836,48,0,1616,0,0,0,0,0,0,0,0,0,149,False
+alternating,all,base:Tamer/HelianasGuidetoMonsterHunting,bow,572,303,548,865,77,76,0,0,22880,1144,255,1144,0,0,0,0,11,21736,1399,0,854,0,0,0,0,0,0,0,0,0,141,False
+alternating,all,base:Tamer/HelianasGuidetoMonsterHunting,issued,572,302,556,858,0,0,0,0,3432,302,714,302,0,0,4,0,33,3130,1016,0,504,0,0,0,0,0,0,0,0,0,140,False
+alternating,all,base:Warlord/KT-CLL,bow,572,251,567,898,22,7,0,0,22880,1218,160,1218,0,0,0,1,13,21662,1378,41,0,0,0,0,0,0,0,0,0,0,89,False
+alternating,all,base:Warlord/KT-CLL,grant,572,248,568,900,18,6,266,123,22880,623,152,623,623,81,0,1,14,22257,775,40,0,541,266,8,23,113,244,109,169,2100,86,False
+alternating,all,base:Warlord/KT-CLL,issued,572,236,577,903,0,0,0,0,22880,628,156,628,628,625,0,1,14,22252,784,39,0,0,0,0,0,0,0,0,0,0,74,False
+alternating,b,Kindred/Brujah/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Brujah/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Gangrel/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Gangrel/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Lasombra/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Lasombra/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Nosferatu/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Nosferatu/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Toreador/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Toreador/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Ventrue/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Kindred/Ventrue/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Mystic/Order of the Avatar/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Avatar/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Awakened/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Awakened/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Immortal/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Immortal/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Nomad/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Nomad/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Soul Knife/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Soul Knife/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Wu Jen/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Mystic/Order of the Wu Jen/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,Psion/Metamorph/XUA2025PsionUpdate,bow,286,231,236,391,0,0,0,0,11440,16,3,16,0,0,0,0,4,11424,19,0,1251,0,0,0,0,0,0,0,0,0,135,False
+alternating,b,Psion/Metamorph/XUA2025PsionUpdate,issued,286,231,236,391,0,0,0,0,11440,16,3,16,0,0,0,0,4,11424,19,0,1251,0,0,0,0,0,0,0,0,0,135,False
+alternating,b,Psion/Psi Warper/XUA2025PsionUpdate,bow,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,Psion/Psi Warper/XUA2025PsionUpdate,issued,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,Psion/Psykinetic/XUA2025PsionUpdate,bow,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,Psion/Psykinetic/XUA2025PsionUpdate,issued,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,Psion/Telepath/XUA2025PsionUpdate,bow,286,168,259,431,0,0,0,0,11440,21,1,21,0,0,0,0,7,11419,22,0,850,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Psion/Telepath/XUA2025PsionUpdate,issued,286,168,259,431,0,0,0,0,11440,21,1,21,0,0,0,0,7,11419,22,0,850,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,286,168,263,427,44,33,0,0,11440,635,140,635,0,0,0,0,5,10805,775,0,493,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,286,157,273,428,0,0,0,0,1716,138,379,138,0,0,2,0,17,1578,517,0,263,0,0,0,0,0,0,0,0,0,61,False
+alternating,b,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,286,168,263,427,44,33,0,0,11440,635,140,635,0,0,0,0,5,10805,775,0,493,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,286,157,273,428,0,0,0,0,1716,138,379,138,0,0,2,0,17,1578,517,0,263,0,0,0,0,0,0,0,0,0,61,False
+alternating,b,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,286,168,263,427,44,33,0,0,11440,635,140,635,0,0,0,0,5,10805,775,0,493,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,286,157,273,428,0,0,0,0,1716,138,379,138,0,0,2,0,17,1578,517,0,263,0,0,0,0,0,0,0,0,0,61,False
+alternating,b,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,286,168,263,427,44,33,0,0,11440,635,140,635,0,0,0,0,5,10805,775,0,493,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,286,157,273,428,0,0,0,0,1716,138,379,138,0,0,2,0,17,1578,517,0,263,0,0,0,0,0,0,0,0,0,61,False
+alternating,b,Warlord/Chieftain's Presence/KT-CLL,bow,286,143,272,443,4,0,0,0,6510,383,280,383,0,0,2,2,6,6127,663,132,0,0,0,0,0,0,0,0,0,0,47,False
+alternating,b,Warlord/Chieftain's Presence/KT-CLL,grant,286,142,270,446,3,0,65,30,6510,244,279,244,151,23,2,2,6,6266,523,132,0,128,56,4,6,18,62,30,43,531,46,False
+alternating,b,Warlord/Chieftain's Presence/KT-CLL,issued,286,139,271,448,0,0,0,0,6510,240,281,240,147,146,2,2,6,6270,521,132,0,0,0,0,0,0,0,0,0,0,43,False
+alternating,b,Warlord/Commander's Presence/KT-CLL,bow,286,140,273,445,9,4,0,0,6340,529,332,529,0,0,4,3,8,5811,861,126,0,0,0,0,0,0,0,0,0,0,44,False
+alternating,b,Warlord/Commander's Presence/KT-CLL,grant,286,132,280,446,0,3,81,38,6340,328,335,328,211,25,4,3,8,6012,663,126,0,185,91,3,8,35,83,37,52,676,36,False
+alternating,b,Warlord/Commander's Presence/KT-CLL,issued,286,135,278,445,0,0,0,0,6340,331,337,331,214,212,4,3,8,6009,668,127,0,0,0,0,0,0,0,0,0,0,39,False
+alternating,b,Warlord/Dancer's Presence/KT-CLL,bow,286,148,259,451,6,3,0,0,11440,686,103,686,0,0,0,0,8,10754,789,21,0,0,0,0,0,0,0,0,0,0,52,False
+alternating,b,Warlord/Dancer's Presence/KT-CLL,grant,286,145,260,453,3,3,142,69,11440,342,97,342,342,49,0,0,8,11098,439,20,0,292,135,6,12,55,139,66,90,1110,49,False
+alternating,b,Warlord/Dancer's Presence/KT-CLL,issued,286,145,263,450,0,0,0,0,11440,344,99,344,344,341,0,0,8,11096,443,20,0,0,0,0,0,0,0,0,0,0,49,False
+alternating,b,Warlord/Dreadlord's Presence/KT-CLL,bow,286,136,274,448,7,3,0,0,11440,640,81,640,0,0,0,0,8,10800,721,18,0,0,0,0,0,0,0,0,0,0,40,False
+alternating,b,Warlord/Dreadlord's Presence/KT-CLL,grant,286,132,277,449,3,3,139,64,11440,324,79,324,324,44,0,0,8,11116,403,18,0,279,131,6,12,53,130,66,87,1076,36,False
+alternating,b,Warlord/Dreadlord's Presence/KT-CLL,issued,286,132,278,448,0,0,0,0,11440,324,79,324,324,321,0,0,8,11116,403,17,0,0,0,0,0,0,0,0,0,0,36,False
+alternating,b,Warlord/Noble's Presence/KT-CLL,bow,286,141,266,451,6,3,0,0,11440,672,93,672,0,0,0,0,8,10768,765,16,0,0,0,0,0,0,0,0,0,0,45,False
+alternating,b,Warlord/Noble's Presence/KT-CLL,grant,286,138,268,452,3,3,141,68,11440,338,89,338,338,48,0,0,8,11102,427,15,0,289,136,6,12,56,135,71,90,1101,42,False
+alternating,b,Warlord/Noble's Presence/KT-CLL,issued,286,138,271,449,0,0,0,0,11440,337,91,337,337,334,0,0,8,11103,428,15,0,0,0,0,0,0,0,0,0,0,42,False
+alternating,b,Warlord/Packleader's Presence/KT-CLL,bow,286,146,264,448,20,4,0,0,11440,817,123,817,0,0,0,0,9,10623,940,32,0,0,0,0,0,0,0,0,0,0,50,False
+alternating,b,Warlord/Packleader's Presence/KT-CLL,grant,286,130,275,453,3,3,167,79,11440,419,131,419,419,59,0,0,10,11021,550,33,0,359,176,7,19,67,157,77,109,1321,34,False
+alternating,b,Warlord/Packleader's Presence/KT-CLL,issued,286,130,274,454,0,0,0,0,11440,420,133,420,420,418,0,0,10,11020,553,33,0,0,0,0,0,0,0,0,0,0,34,False
+alternating,b,Warlord/Paragon's Presence/KT-CLL,bow,286,135,281,442,3,3,0,0,6340,461,250,461,0,0,2,3,8,5879,711,123,0,0,0,0,0,0,0,0,0,0,39,False
+alternating,b,Warlord/Paragon's Presence/KT-CLL,grant,286,132,286,440,0,3,69,36,6340,284,247,284,176,23,2,3,8,6056,531,122,0,152,72,3,3,28,74,35,46,587,36,False
+alternating,b,Warlord/Paragon's Presence/KT-CLL,issued,286,135,285,438,0,0,0,0,6340,288,247,288,180,177,2,3,8,6052,535,122,0,0,0,0,0,0,0,0,0,0,39,False
+alternating,b,Warlord/Tactician's Presence/KT-CLL,bow,286,129,278,451,10,3,0,0,11440,660,83,660,0,0,0,0,8,10780,743,20,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,Warlord/Tactician's Presence/KT-CLL,grant,286,122,283,453,3,3,141,66,11440,339,83,339,339,44,0,0,8,11101,422,20,0,294,141,6,13,55,134,69,92,1125,26,False
+alternating,b,Warlord/Tactician's Presence/KT-CLL,issued,286,122,284,452,0,0,0,0,11440,339,83,339,339,336,0,0,8,11101,422,19,0,0,0,0,0,0,0,0,0,0,26,False
+alternating,b,base:Kindred/BoundByBlood,bow,286,129,282,447,0,0,0,0,11440,349,61,349,0,0,0,0,7,11091,410,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,base:Kindred/BoundByBlood,issued,286,129,282,447,0,0,0,0,11440,348,61,348,348,0,0,0,7,11092,409,32,0,0,0,0,0,0,0,0,0,0,33,False
+alternating,b,base:Mystic/UATheMysticClass,bow,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,base:Mystic/UATheMysticClass,issued,286,112,275,471,0,0,0,0,11440,358,75,358,0,0,0,0,9,11082,433,36,0,0,0,0,0,0,0,0,0,0,16,False
+alternating,b,base:Psion/XUA2025PsionUpdate,bow,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,base:Psion/XUA2025PsionUpdate,issued,286,167,260,431,0,0,0,0,11440,21,2,21,0,0,0,0,6,11419,23,0,840,0,0,0,0,0,0,0,0,0,71,False
+alternating,b,base:Tamer/HelianasGuidetoMonsterHunting,bow,286,168,263,427,44,33,0,0,11440,635,140,635,0,0,0,0,5,10805,775,0,493,0,0,0,0,0,0,0,0,0,72,False
+alternating,b,base:Tamer/HelianasGuidetoMonsterHunting,issued,286,157,273,428,0,0,0,0,1716,138,379,138,0,0,2,0,17,1578,517,0,263,0,0,0,0,0,0,0,0,0,61,False
+alternating,b,base:Warlord/KT-CLL,bow,286,136,274,448,7,3,0,0,11440,640,81,640,0,0,0,0,8,10800,721,18,0,0,0,0,0,0,0,0,0,0,40,False
+alternating,b,base:Warlord/KT-CLL,grant,286,132,277,449,3,3,139,64,11440,324,79,324,324,44,0,0,8,11116,403,18,0,279,131,6,12,53,130,66,87,1076,36,False
+alternating,b,base:Warlord/KT-CLL,issued,286,132,278,448,0,0,0,0,11440,324,79,324,324,321,0,0,8,11116,403,17,0,0,0,0,0,0,0,0,0,0,36,False
+square,a,Kindred/Brujah/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Brujah/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Gangrel/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Gangrel/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Lasombra/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Lasombra/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Nosferatu/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Nosferatu/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Toreador/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Toreador/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Ventrue/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Kindred/Ventrue/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,Mystic/Order of the Avatar/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Avatar/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Awakened/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Awakened/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Immortal/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Immortal/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Nomad/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Nomad/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Soul Knife/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Soul Knife/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Wu Jen/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Mystic/Order of the Wu Jen/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,Psion/Metamorph/XUA2025PsionUpdate,bow,286,181,259,418,0,0,0,0,11440,43,0,43,0,0,0,0,5,11397,43,0,1109,0,0,0,0,0,0,0,0,0,99,False
+square,a,Psion/Metamorph/XUA2025PsionUpdate,issued,286,181,259,418,0,0,0,0,11440,43,0,43,0,0,0,0,5,11397,43,0,1109,0,0,0,0,0,0,0,0,0,99,False
+square,a,Psion/Psi Warper/XUA2025PsionUpdate,bow,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,Psion/Psi Warper/XUA2025PsionUpdate,issued,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,Psion/Psykinetic/XUA2025PsionUpdate,bow,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,Psion/Psykinetic/XUA2025PsionUpdate,issued,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,Psion/Telepath/XUA2025PsionUpdate,bow,286,136,268,454,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,763,0,0,0,0,0,0,0,0,0,54,False
+square,a,Psion/Telepath/XUA2025PsionUpdate,issued,286,136,268,454,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,763,0,0,0,0,0,0,0,0,0,54,False
+square,a,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,286,158,265,435,37,30,0,0,11440,573,80,573,0,0,0,0,4,10867,653,0,382,0,0,0,0,0,0,0,0,0,76,False
+square,a,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,286,151,269,438,0,0,0,0,1716,137,312,137,0,0,1,0,19,1579,449,0,191,0,0,0,0,0,0,0,0,0,69,False
+square,a,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,286,158,265,435,37,30,0,0,11440,573,80,573,0,0,0,0,4,10867,653,0,382,0,0,0,0,0,0,0,0,0,76,False
+square,a,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,286,151,269,438,0,0,0,0,1716,137,312,137,0,0,1,0,19,1579,449,0,191,0,0,0,0,0,0,0,0,0,69,False
+square,a,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,286,158,265,435,37,30,0,0,11440,573,80,573,0,0,0,0,4,10867,653,0,382,0,0,0,0,0,0,0,0,0,76,False
+square,a,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,286,151,269,438,0,0,0,0,1716,137,312,137,0,0,1,0,19,1579,449,0,191,0,0,0,0,0,0,0,0,0,69,False
+square,a,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,286,158,265,435,37,30,0,0,11440,573,80,573,0,0,0,0,4,10867,653,0,382,0,0,0,0,0,0,0,0,0,76,False
+square,a,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,286,151,269,438,0,0,0,0,1716,137,312,137,0,0,1,0,19,1579,449,0,191,0,0,0,0,0,0,0,0,0,69,False
+square,a,Warlord/Chieftain's Presence/KT-CLL,bow,286,134,268,456,4,0,0,0,6816,449,257,449,0,0,2,8,5,6367,706,127,0,0,0,0,0,0,0,0,0,0,52,False
+square,a,Warlord/Chieftain's Presence/KT-CLL,grant,286,133,269,456,3,0,68,33,6816,280,252,280,180,28,2,8,5,6536,532,128,0,152,82,2,6,24,62,29,40,494,51,False
+square,a,Warlord/Chieftain's Presence/KT-CLL,issued,286,130,269,459,0,0,0,0,6816,275,251,275,175,174,2,8,5,6541,526,127,0,0,0,0,0,0,0,0,0,0,48,False
+square,a,Warlord/Commander's Presence/KT-CLL,bow,286,136,280,442,7,1,0,0,6782,582,329,582,0,0,1,5,10,6200,911,125,0,0,0,0,0,0,0,0,0,0,54,False
+square,a,Warlord/Commander's Presence/KT-CLL,grant,286,138,279,441,8,0,90,44,6782,332,324,332,244,40,1,4,11,6450,656,125,0,201,96,2,8,37,95,40,66,816,56,False
+square,a,Warlord/Commander's Presence/KT-CLL,issued,286,130,283,445,0,0,0,0,6782,333,326,333,245,244,1,4,11,6449,659,125,0,0,0,0,0,0,0,0,0,0,48,False
+square,a,Warlord/Dancer's Presence/KT-CLL,bow,286,137,272,449,8,2,0,0,11440,709,86,709,0,0,0,0,8,10731,795,22,0,0,0,0,0,0,0,0,0,0,55,False
+square,a,Warlord/Dancer's Presence/KT-CLL,grant,286,135,271,452,4,0,129,62,11440,354,85,354,354,63,0,0,8,11086,439,25,0,286,138,4,15,52,129,59,92,1163,53,False
+square,a,Warlord/Dancer's Presence/KT-CLL,issued,286,131,274,453,0,0,0,0,11440,352,86,352,352,349,0,0,8,11088,438,25,0,0,0,0,0,0,0,0,0,0,49,False
+square,a,Warlord/Dreadlord's Presence/KT-CLL,bow,286,117,281,460,5,0,0,0,11440,644,67,644,0,0,0,0,8,10796,711,16,0,0,0,0,0,0,0,0,0,0,35,False
+square,a,Warlord/Dreadlord's Presence/KT-CLL,grant,286,116,277,465,7,3,124,60,11440,324,70,324,324,49,0,0,8,11116,394,19,0,272,134,4,10,50,124,57,86,1099,34,False
+square,a,Warlord/Dreadlord's Presence/KT-CLL,issued,286,112,281,465,0,0,0,0,11440,319,71,319,319,317,0,0,8,11121,390,19,0,0,0,0,0,0,0,0,0,0,30,False
+square,a,Warlord/Noble's Presence/KT-CLL,bow,286,132,283,443,11,2,0,0,11440,682,73,682,0,0,0,0,8,10758,755,18,0,0,0,0,0,0,0,0,0,0,50,False
+square,a,Warlord/Noble's Presence/KT-CLL,grant,286,130,284,444,7,0,127,61,11440,338,73,338,338,55,0,0,8,11102,411,21,0,280,136,4,14,52,126,58,89,1130,48,False
+square,a,Warlord/Noble's Presence/KT-CLL,issued,286,123,288,447,0,0,0,0,11440,334,73,334,334,332,0,0,8,11106,407,21,0,0,0,0,0,0,0,0,0,0,41,False
+square,a,Warlord/Packleader's Presence/KT-CLL,bow,286,132,277,449,14,1,0,0,11440,886,96,886,0,0,0,1,11,10554,982,26,0,0,0,0,0,0,0,0,0,0,50,False
+square,a,Warlord/Packleader's Presence/KT-CLL,grant,286,130,279,449,11,0,158,75,11440,432,94,432,432,80,0,0,12,11008,526,27,0,349,179,4,13,57,153,67,111,1398,48,False
+square,a,Warlord/Packleader's Presence/KT-CLL,issued,286,119,281,458,0,0,0,0,11440,431,95,431,431,429,0,0,12,11009,526,26,0,0,0,0,0,0,0,0,0,0,37,False
+square,a,Warlord/Paragon's Presence/KT-CLL,bow,286,130,283,445,4,2,0,0,6782,462,250,462,0,0,2,3,8,6320,712,121,0,0,0,0,0,0,0,0,0,0,48,False
+square,a,Warlord/Paragon's Presence/KT-CLL,grant,286,132,278,448,4,0,68,36,6782,265,252,265,179,27,2,3,8,6517,517,123,0,149,68,2,5,33,74,35,49,642,50,False
+square,a,Warlord/Paragon's Presence/KT-CLL,issued,286,128,282,448,0,0,0,0,6782,265,252,265,179,177,2,3,8,6517,517,123,0,0,0,0,0,0,0,0,0,0,46,False
+square,a,Warlord/Tactician's Presence/KT-CLL,bow,286,116,281,461,10,0,0,0,11440,684,63,684,0,0,0,0,8,10756,747,14,0,0,0,0,0,0,0,0,0,0,34,False
+square,a,Warlord/Tactician's Presence/KT-CLL,grant,286,111,278,469,8,3,129,61,11440,342,66,342,342,49,0,0,8,11098,408,17,0,290,146,4,12,50,128,57,90,1167,29,False
+square,a,Warlord/Tactician's Presence/KT-CLL,issued,286,106,282,470,0,0,0,0,11440,337,67,337,337,335,0,0,8,11103,404,17,0,0,0,0,0,0,0,0,0,0,24,False
+square,a,base:Kindred/BoundByBlood,bow,286,125,283,450,0,0,0,0,11440,324,50,324,0,0,0,0,8,11116,374,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,base:Kindred/BoundByBlood,issued,286,125,285,448,0,0,0,0,11440,326,49,326,326,0,0,0,8,11114,375,21,0,0,0,0,0,0,0,0,0,0,43,False
+square,a,base:Mystic/UATheMysticClass,bow,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,base:Mystic/UATheMysticClass,issued,286,110,288,460,0,0,0,0,11440,354,69,354,0,0,0,0,9,11086,423,30,0,0,0,0,0,0,0,0,0,0,28,False
+square,a,base:Psion/XUA2025PsionUpdate,bow,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,base:Psion/XUA2025PsionUpdate,issued,286,126,268,464,0,0,0,0,11440,32,0,32,0,0,0,0,8,11408,32,0,755,0,0,0,0,0,0,0,0,0,44,False
+square,a,base:Tamer/HelianasGuidetoMonsterHunting,bow,286,158,265,435,37,30,0,0,11440,573,80,573,0,0,0,0,4,10867,653,0,382,0,0,0,0,0,0,0,0,0,76,False
+square,a,base:Tamer/HelianasGuidetoMonsterHunting,issued,286,151,269,438,0,0,0,0,1716,137,312,137,0,0,1,0,19,1579,449,0,191,0,0,0,0,0,0,0,0,0,69,False
+square,a,base:Warlord/KT-CLL,bow,286,117,281,460,5,0,0,0,11440,644,67,644,0,0,0,0,8,10796,711,16,0,0,0,0,0,0,0,0,0,0,35,False
+square,a,base:Warlord/KT-CLL,grant,286,116,277,465,7,3,124,60,11440,324,70,324,324,49,0,0,8,11116,394,19,0,272,134,4,10,50,124,57,86,1099,34,False
+square,a,base:Warlord/KT-CLL,issued,286,112,281,465,0,0,0,0,11440,319,71,319,319,317,0,0,8,11121,390,19,0,0,0,0,0,0,0,0,0,0,30,False
+square,all,Kindred/Brujah/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Brujah/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Gangrel/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Gangrel/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Lasombra/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Lasombra/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Nosferatu/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Nosferatu/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Toreador/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Toreador/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Ventrue/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Kindred/Ventrue/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,Mystic/Order of the Avatar/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Avatar/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Awakened/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Awakened/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Immortal/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Immortal/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Nomad/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Nomad/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Soul Knife/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Soul Knife/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Wu Jen/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Mystic/Order of the Wu Jen/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,Psion/Metamorph/XUA2025PsionUpdate,bow,572,373,514,829,0,0,0,0,22880,58,1,58,0,0,0,0,9,22822,59,0,2249,0,0,0,0,0,0,0,0,0,211,False
+square,all,Psion/Metamorph/XUA2025PsionUpdate,issued,572,373,514,829,0,0,0,0,22880,58,1,58,0,0,0,0,9,22822,59,0,2249,0,0,0,0,0,0,0,0,0,211,False
+square,all,Psion/Psi Warper/XUA2025PsionUpdate,bow,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,Psion/Psi Warper/XUA2025PsionUpdate,issued,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,Psion/Psykinetic/XUA2025PsionUpdate,bow,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,Psion/Psykinetic/XUA2025PsionUpdate,issued,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,Psion/Telepath/XUA2025PsionUpdate,bow,572,278,534,904,0,0,0,0,22880,43,4,43,0,0,0,0,17,22837,47,0,1593,0,0,0,0,0,0,0,0,0,116,False
+square,all,Psion/Telepath/XUA2025PsionUpdate,issued,572,278,534,904,0,0,0,0,22880,43,4,43,0,0,0,0,17,22837,47,0,1593,0,0,0,0,0,0,0,0,0,116,False
+square,all,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,572,331,530,855,83,63,0,0,22880,1170,183,1170,0,0,0,0,7,21710,1353,0,830,0,0,0,0,0,0,0,0,0,169,False
+square,all,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,572,311,537,868,0,0,0,0,3432,265,668,265,0,0,3,0,44,3167,933,0,424,0,0,0,0,0,0,0,0,0,149,False
+square,all,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,572,331,530,855,83,63,0,0,22880,1170,183,1170,0,0,0,0,7,21710,1353,0,830,0,0,0,0,0,0,0,0,0,169,False
+square,all,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,572,311,537,868,0,0,0,0,3432,265,668,265,0,0,3,0,44,3167,933,0,424,0,0,0,0,0,0,0,0,0,149,False
+square,all,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,572,331,530,855,83,63,0,0,22880,1170,183,1170,0,0,0,0,7,21710,1353,0,830,0,0,0,0,0,0,0,0,0,169,False
+square,all,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,572,311,537,868,0,0,0,0,3432,265,668,265,0,0,3,0,44,3167,933,0,424,0,0,0,0,0,0,0,0,0,149,False
+square,all,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,572,331,530,855,83,63,0,0,22880,1170,183,1170,0,0,0,0,7,21710,1353,0,830,0,0,0,0,0,0,0,0,0,169,False
+square,all,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,572,311,537,868,0,0,0,0,3432,265,668,265,0,0,3,0,44,3167,933,0,424,0,0,0,0,0,0,0,0,0,149,False
+square,all,Warlord/Chieftain's Presence/KT-CLL,bow,572,280,543,893,7,3,0,0,13326,855,545,855,0,0,9,13,16,12471,1400,257,0,0,0,0,0,0,0,0,0,0,118,False
+square,all,Warlord/Chieftain's Presence/KT-CLL,grant,572,282,545,889,6,0,133,62,13326,551,542,551,331,59,9,13,16,12775,1093,258,0,272,146,2,10,39,114,54,81,950,120,False
+square,all,Warlord/Chieftain's Presence/KT-CLL,issued,572,276,545,895,0,0,0,0,13326,547,541,547,327,326,9,13,16,12779,1088,258,0,0,0,0,0,0,0,0,0,0,114,False
+square,all,Warlord/Commander's Presence/KT-CLL,bow,572,261,562,893,16,5,0,0,13122,1067,687,1067,0,0,8,12,22,12055,1754,257,0,0,0,0,0,0,0,0,0,0,99,False
+square,all,Warlord/Commander's Presence/KT-CLL,grant,572,261,568,887,11,0,165,77,13122,648,676,648,432,71,8,11,22,12474,1324,256,0,358,177,3,11,68,167,70,110,1351,99,False
+square,all,Warlord/Commander's Presence/KT-CLL,issued,572,250,573,893,0,0,0,0,13122,651,678,651,435,434,8,11,22,12471,1329,256,0,0,0,0,0,0,0,0,0,0,88,False
+square,all,Warlord/Dancer's Presence/KT-CLL,bow,572,281,539,896,16,5,0,0,22880,1389,206,1389,0,0,0,1,20,21491,1595,52,0,0,0,0,0,0,0,0,0,0,119,False
+square,all,Warlord/Dancer's Presence/KT-CLL,grant,572,277,540,899,7,0,270,131,22880,706,189,706,706,133,0,1,19,22174,895,54,0,567,278,7,22,107,260,127,180,2186,115,False
+square,all,Warlord/Dancer's Presence/KT-CLL,issued,572,270,541,905,0,0,0,0,22880,706,190,706,706,701,0,1,19,22174,896,55,0,0,0,0,0,0,0,0,0,0,108,False
+square,all,Warlord/Dreadlord's Presence/KT-CLL,bow,572,235,552,929,11,3,0,0,22880,1257,160,1257,0,0,0,1,20,21623,1417,42,0,0,0,0,0,0,0,0,0,0,73,False
+square,all,Warlord/Dreadlord's Presence/KT-CLL,grant,572,234,559,923,10,3,262,122,22880,643,157,643,643,105,0,1,18,22237,800,43,0,535,275,5,17,95,238,114,164,2018,72,False
+square,all,Warlord/Dreadlord's Presence/KT-CLL,issued,572,227,561,928,0,0,0,0,22880,639,158,639,639,637,0,1,19,22241,797,44,0,0,0,0,0,0,0,0,0,0,65,False
+square,all,Warlord/Noble's Presence/KT-CLL,bow,572,264,555,897,19,5,0,0,22880,1334,180,1334,0,0,0,1,20,21546,1514,48,0,0,0,0,0,0,0,0,0,0,102,False
+square,all,Warlord/Noble's Presence/KT-CLL,grant,572,260,561,895,10,0,266,125,22880,672,170,672,672,119,0,1,18,22208,842,47,0,549,276,6,21,101,246,118,171,2079,98,False
+square,all,Warlord/Noble's Presence/KT-CLL,issued,572,250,565,901,0,0,0,0,22880,669,172,669,669,666,0,1,19,22211,841,49,0,0,0,0,0,0,0,0,0,0,88,False
+square,all,Warlord/Packleader's Presence/KT-CLL,bow,572,250,552,914,26,9,0,0,22880,1662,231,1662,0,0,0,2,23,21218,1893,65,0,0,0,0,0,0,0,0,0,0,88,False
+square,all,Warlord/Packleader's Presence/KT-CLL,grant,572,251,564,901,18,0,319,149,22880,839,223,839,839,154,0,1,23,22041,1062,65,0,681,357,6,23,116,295,130,209,2601,89,False
+square,all,Warlord/Packleader's Presence/KT-CLL,issued,572,233,568,915,0,0,0,0,22880,840,224,840,840,837,0,1,23,22040,1064,65,0,0,0,0,0,0,0,0,0,0,71,False
+square,all,Warlord/Paragon's Presence/KT-CLL,bow,572,259,558,899,10,2,0,0,13122,889,506,889,0,0,10,8,21,12233,1395,252,0,0,0,0,0,0,0,0,0,0,97,False
+square,all,Warlord/Paragon's Presence/KT-CLL,grant,572,258,561,897,7,0,131,66,13122,549,502,549,335,55,10,8,19,12573,1051,251,0,277,134,3,5,56,135,62,88,1093,96,False
+square,all,Warlord/Paragon's Presence/KT-CLL,issued,572,251,566,899,0,0,0,0,13122,550,502,550,336,334,10,8,20,12572,1052,251,0,0,0,0,0,0,0,0,0,0,89,False
+square,all,Warlord/Tactician's Presence/KT-CLL,bow,572,227,554,935,16,4,0,0,22880,1307,170,1307,0,0,0,1,20,21573,1477,44,0,0,0,0,0,0,0,0,0,0,65,False
+square,all,Warlord/Tactician's Presence/KT-CLL,grant,572,223,561,932,11,3,267,124,22880,666,167,666,666,104,0,1,18,22214,833,46,0,559,291,5,19,96,244,115,169,2095,61,False
+square,all,Warlord/Tactician's Presence/KT-CLL,issued,572,215,563,938,0,0,0,0,22880,662,168,662,662,660,0,1,19,22218,830,47,0,0,0,0,0,0,0,0,0,0,53,False
+square,all,base:Kindred/BoundByBlood,bow,572,236,564,916,0,0,0,0,22880,655,113,655,0,0,0,1,19,22225,768,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,base:Kindred/BoundByBlood,issued,572,236,566,914,0,0,0,0,22880,657,112,657,657,0,0,1,19,22223,769,54,0,0,0,0,0,0,0,0,0,0,74,False
+square,all,base:Mystic/UATheMysticClass,bow,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,base:Mystic/UATheMysticClass,issued,572,221,561,934,0,0,0,0,22880,708,144,708,0,0,0,2,22,22172,852,66,0,0,0,0,0,0,0,0,0,0,59,False
+square,all,base:Psion/XUA2025PsionUpdate,bow,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,base:Psion/XUA2025PsionUpdate,issued,572,262,533,921,0,0,0,0,22880,45,4,45,0,0,0,0,18,22835,49,0,1585,0,0,0,0,0,0,0,0,0,100,False
+square,all,base:Tamer/HelianasGuidetoMonsterHunting,bow,572,331,530,855,83,63,0,0,22880,1170,183,1170,0,0,0,0,7,21710,1353,0,830,0,0,0,0,0,0,0,0,0,169,False
+square,all,base:Tamer/HelianasGuidetoMonsterHunting,issued,572,311,537,868,0,0,0,0,3432,265,668,265,0,0,3,0,44,3167,933,0,424,0,0,0,0,0,0,0,0,0,149,False
+square,all,base:Warlord/KT-CLL,bow,572,235,552,929,11,3,0,0,22880,1257,160,1257,0,0,0,1,20,21623,1417,42,0,0,0,0,0,0,0,0,0,0,73,False
+square,all,base:Warlord/KT-CLL,grant,572,234,559,923,10,3,262,122,22880,643,157,643,643,105,0,1,18,22237,800,43,0,535,275,5,17,95,238,114,164,2018,72,False
+square,all,base:Warlord/KT-CLL,issued,572,227,561,928,0,0,0,0,22880,639,158,639,639,637,0,1,19,22241,797,44,0,0,0,0,0,0,0,0,0,0,65,False
+square,b,Kindred/Brujah/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Brujah/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Gangrel/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Gangrel/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Lasombra/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Lasombra/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Nosferatu/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Nosferatu/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Toreador/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Toreador/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Ventrue/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Kindred/Ventrue/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Avatar/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Avatar/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Awakened/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Awakened/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Immortal/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Immortal/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Nomad/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Nomad/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Soul Knife/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Soul Knife/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Wu Jen/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Mystic/Order of the Wu Jen/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Psion/Metamorph/XUA2025PsionUpdate,bow,286,192,255,411,0,0,0,0,11440,15,1,15,0,0,0,0,4,11425,16,0,1140,0,0,0,0,0,0,0,0,0,112,False
+square,b,Psion/Metamorph/XUA2025PsionUpdate,issued,286,192,255,411,0,0,0,0,11440,15,1,15,0,0,0,0,4,11425,16,0,1140,0,0,0,0,0,0,0,0,0,112,False
+square,b,Psion/Psi Warper/XUA2025PsionUpdate,bow,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,Psion/Psi Warper/XUA2025PsionUpdate,issued,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,Psion/Psykinetic/XUA2025PsionUpdate,bow,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,Psion/Psykinetic/XUA2025PsionUpdate,issued,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,Psion/Telepath/XUA2025PsionUpdate,bow,286,142,266,450,0,0,0,0,11440,11,4,11,0,0,0,0,9,11429,15,0,830,0,0,0,0,0,0,0,0,0,62,False
+square,b,Psion/Telepath/XUA2025PsionUpdate,issued,286,142,266,450,0,0,0,0,11440,11,4,11,0,0,0,0,9,11429,15,0,830,0,0,0,0,0,0,0,0,0,62,False
+square,b,Tamer/Infuser/HelianasGuidetoMonsterHunting,bow,286,173,265,420,46,33,0,0,11440,597,103,597,0,0,0,0,3,10843,700,0,448,0,0,0,0,0,0,0,0,0,93,False
+square,b,Tamer/Infuser/HelianasGuidetoMonsterHunting,issued,286,160,268,430,0,0,0,0,1716,128,356,128,0,0,2,0,25,1588,484,0,233,0,0,0,0,0,0,0,0,0,80,False
+square,b,Tamer/Leader/HelianasGuidetoMonsterHunting,bow,286,173,265,420,46,33,0,0,11440,597,103,597,0,0,0,0,3,10843,700,0,448,0,0,0,0,0,0,0,0,0,93,False
+square,b,Tamer/Leader/HelianasGuidetoMonsterHunting,issued,286,160,268,430,0,0,0,0,1716,128,356,128,0,0,2,0,25,1588,484,0,233,0,0,0,0,0,0,0,0,0,80,False
+square,b,Tamer/Necromancer/HelianasGuidetoMonsterHunting,bow,286,173,265,420,46,33,0,0,11440,597,103,597,0,0,0,0,3,10843,700,0,448,0,0,0,0,0,0,0,0,0,93,False
+square,b,Tamer/Necromancer/HelianasGuidetoMonsterHunting,issued,286,160,268,430,0,0,0,0,1716,128,356,128,0,0,2,0,25,1588,484,0,233,0,0,0,0,0,0,0,0,0,80,False
+square,b,Tamer/Splicer/HelianasGuidetoMonsterHunting,bow,286,173,265,420,46,33,0,0,11440,597,103,597,0,0,0,0,3,10843,700,0,448,0,0,0,0,0,0,0,0,0,93,False
+square,b,Tamer/Splicer/HelianasGuidetoMonsterHunting,issued,286,160,268,430,0,0,0,0,1716,128,356,128,0,0,2,0,25,1588,484,0,233,0,0,0,0,0,0,0,0,0,80,False
+square,b,Warlord/Chieftain's Presence/KT-CLL,bow,286,146,275,437,3,3,0,0,6510,406,288,406,0,0,7,5,11,6104,694,130,0,0,0,0,0,0,0,0,0,0,66,False
+square,b,Warlord/Chieftain's Presence/KT-CLL,grant,286,149,276,433,3,0,65,29,6510,271,290,271,151,31,7,5,11,6239,561,130,0,120,64,0,4,15,52,25,41,456,69,False
+square,b,Warlord/Chieftain's Presence/KT-CLL,issued,286,146,276,436,0,0,0,0,6510,272,290,272,152,152,7,5,11,6238,562,131,0,0,0,0,0,0,0,0,0,0,66,False
+square,b,Warlord/Commander's Presence/KT-CLL,bow,286,125,282,451,9,4,0,0,6340,485,358,485,0,0,7,7,12,5855,843,132,0,0,0,0,0,0,0,0,0,0,45,False
+square,b,Warlord/Commander's Presence/KT-CLL,grant,286,123,289,446,3,0,75,33,6340,316,352,316,188,31,7,7,11,6024,668,131,0,157,81,1,3,31,72,30,44,535,43,False
+square,b,Warlord/Commander's Presence/KT-CLL,issued,286,120,290,448,0,0,0,0,6340,318,352,318,190,190,7,7,11,6022,670,131,0,0,0,0,0,0,0,0,0,0,40,False
+square,b,Warlord/Dancer's Presence/KT-CLL,bow,286,144,267,447,8,3,0,0,11440,680,120,680,0,0,0,1,12,10760,800,30,0,0,0,0,0,0,0,0,0,0,64,False
+square,b,Warlord/Dancer's Presence/KT-CLL,grant,286,142,269,447,3,0,141,69,11440,352,104,352,352,70,0,1,11,11088,456,29,0,281,140,3,7,55,131,68,88,1023,62,False
+square,b,Warlord/Dancer's Presence/KT-CLL,issued,286,139,267,452,0,0,0,0,11440,354,104,354,354,352,0,1,11,11086,458,30,0,0,0,0,0,0,0,0,0,0,59,False
+square,b,Warlord/Dreadlord's Presence/KT-CLL,bow,286,118,271,469,6,3,0,0,11440,613,93,613,0,0,0,1,12,10827,706,26,0,0,0,0,0,0,0,0,0,0,38,False
+square,b,Warlord/Dreadlord's Presence/KT-CLL,grant,286,118,282,458,3,0,138,62,11440,319,87,319,319,56,0,1,10,11121,406,24,0,263,141,1,7,45,114,57,78,919,38,False
+square,b,Warlord/Dreadlord's Presence/KT-CLL,issued,286,115,280,463,0,0,0,0,11440,320,87,320,320,320,0,1,11,11120,407,25,0,0,0,0,0,0,0,0,0,0,35,False
+square,b,Warlord/Noble's Presence/KT-CLL,bow,286,132,272,454,8,3,0,0,11440,652,107,652,0,0,0,1,12,10788,759,30,0,0,0,0,0,0,0,0,0,0,52,False
+square,b,Warlord/Noble's Presence/KT-CLL,grant,286,130,277,451,3,0,139,64,11440,334,97,334,334,64,0,1,10,11106,431,26,0,269,140,2,7,49,120,60,82,949,50,False
+square,b,Warlord/Noble's Presence/KT-CLL,issued,286,127,277,454,0,0,0,0,11440,335,99,335,335,334,0,1,11,11105,434,28,0,0,0,0,0,0,0,0,0,0,47,False
+square,b,Warlord/Packleader's Presence/KT-CLL,bow,286,118,275,465,12,8,0,0,11440,776,135,776,0,0,0,1,12,10664,911,39,0,0,0,0,0,0,0,0,0,0,38,False
+square,b,Warlord/Packleader's Presence/KT-CLL,grant,286,121,285,452,7,0,161,74,11440,407,129,407,407,74,0,1,11,11033,536,38,0,332,178,2,10,59,142,63,98,1203,41,False
+square,b,Warlord/Packleader's Presence/KT-CLL,issued,286,114,287,457,0,0,0,0,11440,409,129,409,409,408,0,1,11,11031,538,39,0,0,0,0,0,0,0,0,0,0,34,False
+square,b,Warlord/Paragon's Presence/KT-CLL,bow,286,129,275,454,6,0,0,0,6340,427,256,427,0,0,8,5,13,5913,683,131,0,0,0,0,0,0,0,0,0,0,49,False
+square,b,Warlord/Paragon's Presence/KT-CLL,grant,286,126,283,449,3,0,63,30,6340,284,250,284,156,28,8,5,11,6056,534,128,0,128,66,1,0,23,61,27,39,451,46,False
+square,b,Warlord/Paragon's Presence/KT-CLL,issued,286,123,284,451,0,0,0,0,6340,285,250,285,157,157,8,5,12,6055,535,128,0,0,0,0,0,0,0,0,0,0,43,False
+square,b,Warlord/Tactician's Presence/KT-CLL,bow,286,111,273,474,6,4,0,0,11440,623,107,623,0,0,0,1,12,10817,730,30,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,Warlord/Tactician's Presence/KT-CLL,grant,286,112,283,463,3,0,138,63,11440,324,101,324,324,55,0,1,10,11116,425,29,0,269,145,1,7,46,116,58,79,928,32,False
+square,b,Warlord/Tactician's Presence/KT-CLL,issued,286,109,281,468,0,0,0,0,11440,325,101,325,325,325,0,1,11,11115,426,30,0,0,0,0,0,0,0,0,0,0,29,False
+square,b,base:Kindred/BoundByBlood,bow,286,111,281,466,0,0,0,0,11440,331,63,331,0,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,base:Kindred/BoundByBlood,issued,286,111,281,466,0,0,0,0,11440,331,63,331,331,0,0,1,11,11109,394,33,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,base:Mystic/UATheMysticClass,bow,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,base:Mystic/UATheMysticClass,issued,286,111,273,474,0,0,0,0,11440,354,75,354,0,0,0,2,13,11086,429,36,0,0,0,0,0,0,0,0,0,0,31,False
+square,b,base:Psion/XUA2025PsionUpdate,bow,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,base:Psion/XUA2025PsionUpdate,issued,286,136,265,457,0,0,0,0,11440,13,4,13,0,0,0,0,10,11427,17,0,830,0,0,0,0,0,0,0,0,0,56,False
+square,b,base:Tamer/HelianasGuidetoMonsterHunting,bow,286,173,265,420,46,33,0,0,11440,597,103,597,0,0,0,0,3,10843,700,0,448,0,0,0,0,0,0,0,0,0,93,False
+square,b,base:Tamer/HelianasGuidetoMonsterHunting,issued,286,160,268,430,0,0,0,0,1716,128,356,128,0,0,2,0,25,1588,484,0,233,0,0,0,0,0,0,0,0,0,80,False
+square,b,base:Warlord/KT-CLL,bow,286,118,271,469,6,3,0,0,11440,613,93,613,0,0,0,1,12,10827,706,26,0,0,0,0,0,0,0,0,0,0,38,False
+square,b,base:Warlord/KT-CLL,grant,286,118,282,458,3,0,138,62,11440,319,87,319,319,56,0,1,10,11121,406,24,0,263,141,1,7,45,114,57,78,919,38,False
+square,b,base:Warlord/KT-CLL,issued,286,115,280,463,0,0,0,0,11440,320,87,320,320,320,0,1,11,11120,407,25,0,0,0,0,0,0,0,0,0,0,35,False
