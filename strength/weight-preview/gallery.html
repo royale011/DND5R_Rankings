@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭馆前，谁来答话？ · 博物馆闭馆之夜</title>
+<style>
+:root{color-scheme:light dark;--ink:#183e36;--soft:#50645f;--paper:#f4f4eb;--face:#fffef8;--line:#c7d5ca;--brand:#146653;--wash:#e5eee5;--rust:#9b411c;--hot:#f4cead;--ground:#f8f8ef;--chip:#fffef8}
+@media(prefers-color-scheme:dark){:root{--ink:#e2f2e3;--soft:#b4cec3;--paper:#0f211f;--face:#172d27;--line:#435d53;--brand:#9ed9be;--wash:#203d34;--rust:#ffb38d;--hot:#664332;--ground:#152b25;--chip:#163229}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 4% 54px}
+header{margin:31px 0 20px}header p{max-width:50em}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.93rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1,h2{font-family:serif;text-wrap:balance;line-height:1.35;margin:6px 0 13px}h1{font-size:clamp(2rem,5vw,2.84rem)}h2{font-size:clamp(1.42rem,3vw,1.8rem)}h3{margin:0;font-size:1.12rem}
+p{margin:6px 0 12px}.muted,small,footer{color:var(--soft);font-size:.92rem}small{display:block}
+section{margin:20px 0 24px;border-radius:12px;background:var(--face);border:1px solid var(--line);padding:22px 26px}
+.tag{color:var(--rust);font-size:.88rem;font-weight:650;letter-spacing:.1em}
+button,select{border:1px solid var(--line);background:var(--face);color:var(--ink);min-height:43px;font:inherit;cursor:pointer;border-radius:6px;text-align:left;padding:7px 11px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);text-align:right;padding:9px 5px}
+th:first-child,td:first-child{text-align:left}thead{color:var(--soft)}tbody tr:last-child{background:var(--wash)}
+.panel{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.hero{display:grid;gap:10px;grid-template-columns:repeat(3,1fr);margin:14px 0 18px}
+.hero div{border-radius:9px;padding:13px;background:var(--wash)}
+.hero strong{font-size:1.8rem;display:block;letter-spacing:-.02em;color:var(--brand)}
+.lede{font-weight:650;color:var(--brand)}
+@media(max-width:640px){main{padding:15px 3%}section{padding:15px 12px}td,th{font-size:.83rem;padding:8px 2px}label{font-size:.95rem}.hero{gap:6px}.hero div{padding:9px 6px;font-size:.85rem}.hero strong{font-size:1.38rem}h1{font-size:1.9rem}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="bayvisit.html">交甲时间</a><a href="outrun.html">逃离博物馆</a><a href="index.html">权重预览</a></nav>
+<header><span class="tag">博物馆晚宴　·　清洁通道</span><h1>闭馆前，谁来答话？</h1>
+<p>工作人员发现了人。能不能回到原处，取决于闭馆前还剩多久、守卫有没有介入，以及队友当时还在不在身边。</p>
+<small>一级队伍的条件重放。每个时点采用相同的 8 个开场、两种激励安排与七套准备方案。不同条件不代表实际出现频率。</small></header>
+<div class="panel"><label>斜格<select id="mode"><option value="square">固定 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label></div>
+<section><h2>这次遇见工作人员，接下来呢？</h2>
+<label>被发现时刻<select id="case"><option value="inside">19:57:24　来取用品</option><option value="interrupt">19:57:12　进门时相遇</option><option value="north">19:57:32　另一侧来人</option><option value="bad-tip">19:59:00　消息过时</option></select></label>
+<table><thead><tr><th>现场反应</th><th>重新<br>就位</th><th>确认<br>送达</th><th>转入<br>V15</th><th>呼叫<br>增援</th></tr></thead><tbody id="events"></tbody></table>
+<p id="timing" class="lede"></p>
+<small>“只请离开”仍须离开、重新查看、确认无人并按时返回。“守卫询问”只在未呼救时允许一次说服。“持续关注”组另找地方躲藏。V15 可以藏人，回展台还要经过其他守卫。</small>
+</section>
+<section><h2>把两队的分工放在一起比较</h2>
+<p>同一条当面交甲路线，原先法师队由诗人带袋，替补队由替补本人带袋。法师在这三种对照里都没有使用法师护甲。</p>
+<label>分工<select id="seats"><option value="original">原来的带袋人</option><option value="self">一律由游侠出面</option><option value="bard">两队都由诗人带袋</option></select></label>
+<table><thead><tr><th>队伍</th><th>说服<br>成功</th><th>确认<br>送达</th><th>确认无人<br>被扣留</th></tr></thead><tbody id="roles"></tbody></table>
+<p id="compare" class="lede" aria-live="polite"></p>
+<small>每队 64 条。只有在场并且没有忙于其他行动的人能够代答。旧的开窗指标中，替补和诗人都得 7 分。诗人能否在场，取决于同分时如何安排任务。</small>
+</section>
+<section><h2>一枚激励能帮到哪一步？</h2><p>守卫尚未呼救，游侠第一次说服失败。此处比较是否花掉他在晚宴中已经获得的激励。花掉后不能再用同一枚骰子挣脱擒抱。</p>
+<div id="figures" class="hero"></div>
+<p id="detail"></p>
+<small>追加交锋只涉及两个开场，每条各重放八次。沿用已付出的交涉、开窗和结绳记录。没有按重复次数推算一般成功率。</small>
+</section>
+<section><h2>闭馆以后</h2>
+<p>工作人员实际走回大厅报告，V13 一名守卫再去暗门查看。这里的 18 秒是项目对照。报告、当场认出、擒抱和押送分别核实。</p>
+<small id="late"></small>
+</section>
+<footer><a href="../work-notes/2026-12-25-gallery.md">核对依据与假设</a><a href="../work-notes/gallery-20261225/counts.csv">分组读数</a><a href="../work-notes/gallery-20261225/path.csv">备用路线</a></footer>
+</main>
+<script>
+const data=@@GUEST@@,el=id=>document.getElementById(id);
+function row(...a){return '<tr>'+a.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>'}
+function paint(){
+ const get=(k,c='all',a='all')=>data[[el('mode').value,k,c,a].join('/')];
+ const c=el('case').value;
+ el('events').innerHTML=['redirect','appeal','watch'].map((k,i)=>{
+  const z=get(k,c);return row(['只请离开','守卫询问','持续关注'][i],z.launch,z.delivery,z.stalls,z.called)
+ }).join('');
+ el('timing').textContent='每行 '+get('watch',c).n+' 条。'+(c==='bad-tip'?'19:59:06 回到展厅。只剩 54 秒，赶不上这条去 V15 的路线。':'有时间去 V15。是否能在闭馆后返回展厅，需要另看路线和安保。');
+ const mode=el('seats').value;
+ const pair=[get(mode==='original'?'appeal':mode,'all','base-kit'),get(mode==='self'?'self':'appeal','all','skip-kit')];
+ el('roles').innerHTML=pair.map((z,i)=>row(['普通替补队','法师队'][i],z.answered,z.delivery,z.safe)).join('');
+ const gap=pair[1].delivery-pair[0].delivery;
+ el('compare').textContent=gap?'法师队多送达 '+gap+' 次。试着把两队的带袋人都换成诗人。':'两队确认送达的次数相同。';
+ const a=get('die'),b=get('reroll');
+ el('figures').innerHTML=[['有激励且失手',a.n],['挽回交涉',a.answered],['原骰送达',a.delivery]].map(([k,v])=>'<div>'+k+'<strong>'+v+'</strong></div>').join('');
+ el('detail').textContent='固定交涉和准备过程，重放之后的交锋。'+b.n+' 条里有 '+b.delivery+' 条确认送达，'+b.safe+' 条还确认无人被扣留。';
+ el('late').textContent='这把尺下，'+get('late').arrived+' 条闭馆后接触记录获得了实际出警结果。现场后续待核，未按任务失败处理。';
+}
+for(const id of ['mode','case','seats'])el(id).onchange=paint;
+paint();
+</script>
+</html>
