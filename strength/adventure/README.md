@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[伤员安置与折返](refuge.md)记录 2E 原队照料、驱散和持钥接替。新角色独立给出战役延续的增量。[现场复盘](../../docs/work-notes/2026-12-25-refuge.md) · [对照页](../../docs/weight-preview/refuge.html)
+
 [毒云如何改变反制和救人？](cloud.md)检查 2E 的视线、同轮多次施法、独立死亡豁免与换人过门。[复盘](../../docs/work-notes/2026-12-25-cloud.md) · [逐步回放](../../docs/weight-preview/cloud.html)
 
 [瓦尔会不会牺牲尸妖？](friendly.md)复核 2E 的火球覆盖、队友牵制和三项子职能力。[复盘](../../docs/work-notes/2026-12-25-friendly.md) · [交互比较](../../docs/weight-preview/friendly.html)
