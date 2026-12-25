@@ -18,7 +18,8 @@ jobs:
     runs-on: ubuntu-24.04
     # Several cold builds and long native journeys run serially. Keep all
     # checks enabled and print the active case if a worker times out.
-    timeout-minutes: 180
+    # The 180-minute limit expired during Python discovery run 51635803155.
+    timeout-minutes: 300
     env:
       PYTHONUTF8: "1"
       UV_THREADPOOL_SIZE: "1"

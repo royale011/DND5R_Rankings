@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[知道瓦尔能施法，是否也知道可以提前解除？](connection.md)比较提前干预和等候反制，验算巡逻、受伤后重新稳定、幸存者接手和黑门检定。[复盘](../../docs/work-notes/2026-12-25-connection.md) · [交互比较](../../docs/weight-preview/connection.html)
+
 [2E 何时知道放逐受阻](vault_adjudication.md)从出发前、进兵营和试放后三个时点比较其他手段，追踪护盾术、升警与补救。[工作笔记](../../docs/work-notes/2026-12-25-vault.md) · [交互比较](../../docs/weight-preview/vault.html)
 
 [后援、短休和持续防护](doomvault_time.md)复算 2E 援助术、防死结界、放逐术以及交付以后的补员和取钥。[判断](../../docs/work-notes/2026-12-24-horizon.md) · [切换条件](../../docs/weight-preview/horizon.html)

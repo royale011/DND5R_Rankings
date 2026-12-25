@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [瓦尔借谁的手施法？](2026-12-25-connection.md)从 17 次提前解除的机会出发，核对反制、后续升警与幸存者交付。[切换做法和裁定](../weight-preview/connection.html)
+
 - [放逐术受阻，早知道能省下什么？](2026-12-25-vault.md)检查 2E 的施法时机、护盾术、警戒和现场补救。[切换不同条件](../weight-preview/vault.html)
 
 - [后援到了，能休息了吗？](2026-12-24-horizon.md)核对 2E 高环位、持效、补员、追踪和实际回门房的条件。[切换两段任务](../weight-preview/horizon.html)

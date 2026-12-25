@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓦尔借谁的手施法？ · 死于赛尔</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr;gap:8px}nav b{width:100%}#ritual .metrics{grid-template-columns:1fr}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+
+
+small{display:block}h2{line-height:1.5}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:.7em 0 1.25em}
+.result>div{padding:13px 18px;border-radius:9px;background:var(--wash)}
+.result>div:nth-child(2){background:transparent;border:1px solid var(--line)}
+.result h3{font-size:1.03rem;margin:0 0 6px;line-height:1.4}
+.result strong{color:var(--rust);font-size:clamp(1.6rem,3.2vw,2.2rem);display:block}
+dl,dd{margin:0}dl>div{display:flex;justify-content:space-between;gap:.3em;border-top:1px solid var(--line);padding:.4em 0}
+dd{font-weight:640}
+label{min-width:0}label select{font-size:.94rem}
+button{cursor:pointer;border-radius:9px;padding:.35em .9em;background:var(--wash);color:var(--ink);border:1px solid var(--line);font:inherit}
+.track{height:12px;border-radius:4px;background:var(--dull)}
+.bar{height:12px;background:var(--green)}.line b{font-weight:620}
+.line{grid-template-columns:minmax(5.8em,auto) 1fr 4.7em}
+#odds{margin:18px 0}
+#first,#second,#rulepick{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:710px){#first,#second,#rulepick{grid-template-columns:1fr} .result{gap:9px}.result>div{padding:12px}.result dl{font-size:.9rem}}
+@media(max-width:525px){.result{grid-template-columns:1fr}.result>div{padding:14px}section{padding:16px 5%}.line{gap:6px;font-size:.9rem}}
+</style>
+<main>
+<nav><b>冒险日研究　2E</b><a href="vault.html">放逐与护盾术</a><a href="horizon.html">高环位与休息</a><a href="index.html">权重预览</a></nav>
+<header><h1>瓦尔借谁的手施法？</h1>
+<p>牧师倒在庭院，尸妖和四名恐惧武士从西侧赶来。第三轮时，如果还剩一名重伤的武士，法师要不要把最后一个五环位花在它身上？</p>
+<small>固定九级第 12 场的人员、经过和资源，只重掷巡逻队到场后的战斗。下列各组有重叠，不能相加。这些结果还没有计入总榜。</small></header>
+<form id="rulepick"><label>斜格距离<select id="mode"><option value="square">固定 5 尺</option><option value="alternating">交替 5／10 尺</option></select></label></form>
+<section>
+<div class="kicker">01　／　17 次相同机会</div>
+<h2>同样交付，花的是谁的法术位？</h2>
+<p>西兰娜会介绍借体施法。若只知道这一点，小队可以攻击或等看见施法再反制。选择提前解除，另需有人明确告知这个办法。</p>
+<form id="first"><label>做法一<select id="planA"></select></label><label>做法二<select id="planB"></select></label></form>
+<div id="pre" aria-live="polite"></div>
+<small>法师每次起初有一个五环位，魔契师有两个五环契约位。所列余额是整组的合计。提前解除仅压制连接，武士仍能攻击。触发警戒后，返程改遇一名恐惧武士和六只僵尸。</small>
+</section>
+<section>
+<div class="kicker">02　／　瓦尔已经察觉</div>
+<h2>哪些裁定会改变后续结果？</h2>
+<form id="second"><label>观察范围<select id="topic"></select></label><label>与默认做法比较<select id="method"></select></label></form>
+<p id="scene"></p>
+<div id="compare" aria-live="polite"></div>
+<small>完整交付要破坏两座黑门，并让两名后援实际通过。看到警报、联络门房或有人活着都不能替代交付。未完成的后续留待核查。伤亡按观察终点单列。</small>
+</section>
+<section>
+<div class="kicker">03　／　幸存者接手</div>
+<h2>游荡者能自己破坏黑门吗？</h2>
+<p>游荡者接过钥印、见到 Kelson，又从图书室取得必要情报。他的奥秘加值是 +2。牧师的三环位用完了，还可以花一个四环位，让接下来一分钟内的检定获得优势。</p>
+<label>到第二座门时的生命值<select id="hp"><option>5</option><option>16</option><option selected>22</option><option>27</option><option>37</option></select></label>
+<div id="odds" aria-live="polite"></div>
+<small>图中只算再次治疗或停手商量之前，成功破坏这座门的概率。检定失败要受 2d6 力场伤害。当余下生命不超过已经见过的最大一次损失时，小队暂停尝试。倒地后被救起和继续交付另看实际记录。</small>
+</section>
+<footer><a href="../work-notes/2026-12-25-connection.md">复盘与裁定</a><a href="../work-notes/connection-20261225/summary.csv">汇总数据</a><a href="../work-notes/connection-20261225/comparisons.csv">配对明细</a><a href="../work-notes/connection-20261225/gates.csv">检定概率</a></footer>
+</main>
+<script>
+'use strict';
+const run=@@CONNECTION@@;
+const el=x=>document.getElementById(x),val=x=>el(x).value;
+const first={guard:'戏法，等施法再反制',observe:'戏法，不用反制',advised:'知情后提前解除',survival:'提前解除，存活仍升警',combined:'飞弹集火，合计伤害',separate:'飞弹集火，逐枚判定'};
+const choices={
+ rules:['8 次单人连接','从 17 次中选择原来确实触发连接的 8 次。对比谁来反制、由谁豁免，以及打断能持续多久。',{guard:'武士豁免，压制一分钟',once:'只打断当前施法',remote:'瓦尔豁免',resist:'瓦尔豁免并用传奇抗性',book:'法师先反制',expend:'允许波及尸妖',share:'允许波及，分头照料'}],
+ multiple:['14 次多名武士存活','敌人尽量避开友军。比较能借用多少名武士的动作。固定一名时，选第一名能行动的武士。',{guard:'每名武士分别施法',one:'每轮一次，可换人',first:'始终只接管第一名'}],
+ live:['32 次已触发连接','保留已经发生的警戒和返程遭遇。后两种方案允许火球波及一只尸妖，比较谁负责守候伤员。',{guard:'避开友军，允许反制',observe:'避开友军，不反制',expend:'允许波及，全队等候',share:'允许波及，分头照料'}],
+ hazard:['32 次火球压力对照','现场至少有三名能战斗的对手，且范围内只有一名尸妖友军时，允许瓦尔用火球。能分工的队伍可以分头照料和查书。',{all:'多名武士，三环起',first:'固定一名，三环起',six:'固定一名，优先六环'}],
+ crew:['32 次含幸存者接手','敌人避开友军。仅在确实能换人时让幸存者接手，遗体留在庭院。统计仍保留死亡记录。',{guard:'反制，允许升环', 'guard-base':'反制，只用三环解除',observe:'不反制，允许升环','observe-base':'不反制，只用三环解除'}]
+};
+function fill(id,items,i=0){el(id).replaceChildren(...Object.entries(items).map(([k,name])=>new Option(name,k)));el(id).selectedIndex=i}
+function find(set,key){return run.plans[[val('mode'),set,key].join('/')]}
+function tile(title,x,labels){
+ const nums=labels.map(([label,field])=>'<div><dt>'+label+'</dt><dd>'+x[field]+'</dd></div>').join('');
+ return '<div><h3>'+title+'</h3><strong>'+x.full+' / '+x.n+'</strong><p>完整交付</p><dl>'+nums+'</dl></div>'
+}
+function update(){
+ const costs=[['额外升警','alerted'],['为预防花五环位','ward'],['二环飞弹','darts'],['反制次数','answers'],['返程五环火球','fireballs'],['法师剩余五环位','mageLeft'],['剩余契约位','pactLeft']];
+ el('pre').innerHTML='<div class="result">'+['planA','planB'].map(id=>tile(first[val(id)],find('information',val(id)),costs)).join('')+'</div>';
+ const topic=val('topic'),[,scene,items]=choices[topic];
+ el('scene').textContent=scene;
+ const labels=[['后援实际通过','passed'],['施放反制','answers'],['打断成功','stopped'],['确认死亡人次','dead'],['联络后待续','requests']];
+ el('compare').innerHTML='<div class="result">'+[Object.keys(items)[0],val('method')].map(name=>tile(items[name],find(topic,name),labels)).join('')+'</div>';
+ el('odds').innerHTML=['不加持','四环解除'].map((label,i)=>{
+   const x=run.gates[val('hp')+'/'+i], pct=(x[0]*100).toFixed(2)+'%';
+   return '<div class="line '+(i?'new':'')+'"><span>'+label+'</span><div class="track"><div class="bar" style="width:'+pct+'"></div></div><b>'+pct+'</b></div>';
+ }).join('');
+}
+function choose(){const items=choices[val('topic')][2];fill('method',Object.fromEntries(Object.entries(items).slice(1)));update()}
+fill('planA',first,2);fill('planB',first);
+fill('topic',Object.fromEntries(Object.entries(choices).map(([k,c])=>[k,c[0]])),2);
+for(const id of ['mode','planA','planB','method','hp'])el(id).onchange=update;
+el('topic').onchange=choose;choose();
+</script>
