@@ -2,6 +2,8 @@
 
 [本次结论](../../docs/work-notes/2026-12-23-steading.md) · [选择路线](../../docs/weight-preview/steading.html) · [上一次的分组先攻](town-departure.md) · [保管与交接](steading_guide.md) · [输入与代码校验值](../../docs/work-notes/steading-20261223/evidence.json)
 
+[西侧的后续重放](../../docs/work-notes/2026-12-25-pantry.md)沿原文第二座楼梯从 18A 抵达地牢。查看[程序](pantry_trial.py)和[交付核验](pantry_report.py)。
+
 ## 从哪里继续
 
 保留[上一版](formation_march.py)的十一级队伍、两队敌人、站位、先攻、拦截线、营地接应者和唯一地图。旧程序封存。各次重放都从准备阶段开始，沿用同一个角色实例到观察结束。小队与敌人各自作决定。裁判另存真实位置、身体遮挡、掷骰和物品保管情况。

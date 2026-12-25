@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [3A 的另一条楼梯](2026-12-25-pantry.md)核对西侧两道暗门和同一人的可靠才能。[比较两条取图路线](../weight-preview/steading.html#stairs)
+
 - [结盟成功，三人却都死了](2026-12-25-stages.md)核对救援发生的时点、回防的代价和两种任务目标。[调节救援份额](../weight-preview/volunteers.html)
 
 - [中途救下的人怎么算？](2026-12-25-volunteers.md)核对矿洞分工、税站救援和巨像取件。[试着换人](../weight-preview/volunteers.html) · [重评前先查各题条件](../../strength/adventure/review-scope.md)

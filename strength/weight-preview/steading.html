@@ -48,6 +48,14 @@ article .result{font-size:1.23rem;font-weight:700;color:var(--key)}article.no .r
 <div id="steps" aria-live="polite"></div>
 <p class="note">用时从这条路线首次出发或准备潜入算起，到接应者读图或空手回营的观察结束为止。法术位只列这段路上的隐形术。找暗门需要察觉 20，调查破桶按 15 试算。游荡者带路时，后一个数是取图者自己的调查结果。</p>
 </section>
+<section id="stairs">
+<h2>换一条楼梯，可靠才能有多大用处？</h2>
+<p>仍由游荡者先查，魔契师取图。这里固定使用可以目睹穿过影像的做法。东侧从小餐室下楼，西侧绕去食品储藏室，需要多搜两道地下暗门。两条路都只算一次交付。</p>
+<table><thead><tr><th scope="col">进入地牢</th><th scope="col">本次交图</th><th scope="col">本次已得</th><th scope="col">八场交图</th></tr></thead><tbody id="approach"></tbody></table>
+<p id="stonework" class="line" aria-live="polite"></p>
+<p id="late" class="note"></p>
+<p class="note">西侧假定路过厨房时有遮挡，角色保持隐藏，主动搜索楼梯旁的墙，并且没碰假财宝。另测有人盯着通道、改去搜箱子和不查楼梯旁的墙，具体见<a href="../work-notes/pantry-20261225/routes.csv">逐场记录</a>。仍需处理的接触不会记成失败。</p>
+</section>
 <p class="note">同一批八个开局分别切换敌军走法，不能当成十六次独立抽样。时间、分路、会合方式和幻象裁定均有明确的项目假设。本页不改变正式排名。</p>
 <footer><a href="../work-notes/handoff-20261223/casks.csv">从试探到交图</a><a href="../work-notes/steading-20261223/routes.csv">路线汇总</a><a href="../work-notes/steading-20261223/cases.csv">逐场结果</a><a href="../work-notes/steading-20261223/inspection.csv">逐次检查</a></footer>
 </main>
@@ -76,6 +84,15 @@ function update(){
   const support=[t.droppedHex?'结束脆弱诅咒':'',t.guidanceCasts?'使用神导术':'',t.probes?'额外试探一次':''].filter(Boolean);
   return '<article class="'+(t.delivered?'yes':'no')+'"><h3>'+title+'</h3><p class="result">'+result+'</p><p>找门 '+t.wall+'　调查 '+(t.lastStudy??'—')+'</p><p>用时 '+duration(end-t.firstAction)+'<br>隐形术 '+(t.invisibilityLevels/2)+' 次</p><p class="note">'+support.join('、')+'</p><b>八场交图 '+total(id,r=>r.delivered)+' 次</b></article>';
  }).join('');
+ const routes=choice.stairs,w=routes.west,plain=routes.roll;
+ by('approach').innerHTML=[['east','东侧楼梯'],['west','西侧楼梯'],['roll','西侧，仅搜门时去掉保底']].map(([k,name])=>{
+   const r=routes[k];
+   return '<tr><th scope="row">'+name+'</th><td>'+(r.delivered?'已交图':r.failed?'未找到门':'尚未确认')+'</td><td>'+r.earned+' 分</td><td>'+total('stairs',o=>o[k].delivered)+' / 8</td></tr>';
+ }).join('');
+ const faces=w.d20.split(' ').map(Number), first=faces.findIndex(t=>t<10);
+ by('stonework').textContent='西侧搜门的原始骰面为 '+faces.join('、')+'。这名游荡者的察觉加值为 +10，可靠才能把低于 10 的骰面按 10 算。'+(first<0?'这次每次都靠原骰通过了。':'去掉保底后，第 '+(first+1)+' 次只得到 '+(10+faces[first])+'，未达到 20。队伍在这里决定返回。');
+ const timing=z=>z.delivered?'用时 '+duration(z.receipt-v.firstAction)+' 交图':'用时 '+duration(z.at-v.firstAction)+' 空手回营';
+ by('late').textContent='同场东侧'+timing(routes.east)+'，西侧'+timing(w)+'。去掉搜门保底后，西侧'+timing(plain)+'。';
 }
 for(const k of ['seed','route','policy'])by(k).addEventListener('change',update);
 update();

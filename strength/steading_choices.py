@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from .adventure import handoff_report as custody
+from .adventure import pantry_report as pantry
 from .adventure import road_report as proof
 from .adventure.captive_report import data
 from .adventure.chain_catalog import require
@@ -74,7 +75,9 @@ def bundle(out=proof.PUBLIC):
         v = group["probe"]
         require(group["field"]["delivered"] == int(row["strict"]), "wrong strict pair")
         if row["latch"] == "locked":
-            require(not int(row["opened"]) and not int(row["delivered"]), "false receipt")
+            require(
+                not int(row["opened"]) and not int(row["delivered"]), "false receipt"
+            )
             v["lockedReturn"] = int(row["at"])
             continue
         require(
@@ -97,6 +100,27 @@ def bundle(out=proof.PUBLIC):
         ),
         "missing contact control",
     )
+    pantry.verify()
+    for t in data(pantry.OUT / "routes.csv"):
+        if t["arm"] not in ("east", "west", "roll"):
+            continue
+        group = rows[t["route"]][t["seed"]]
+        entry = group.setdefault("stairs", {})
+        require(t["arm"] not in entry, "duplicate stair")
+        entry[t["arm"]] = {
+            "d20": t["d20"],
+            "failed": t["failed"],
+            **{k: int(t[k]) for k in ("receipt", "at", "delivered", "earned")},
+        }
+    for side in rows.values():
+        for slot in side.values():
+            routes = slot["stairs"]
+            require(
+                set(routes) == {"east", "west", "roll"}
+                and routes["east"]["receipt"] == slot["probe"]["deliveryAt"]
+                and len(routes["west"]["d20"].split()) == 3,
+                "changed stair evidence",
+            )
     return rows
 
 
