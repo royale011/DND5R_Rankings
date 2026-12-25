@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[中途成果如何计分](stages.md)核对山路获救、回防阵亡和后来结盟。[切换验收时点](../../docs/weight-preview/volunteers.html)
+
 [给新评测选对目标](review-scope.md)把原生题目和历史对照分开，核对 53 个试排题位和 55 个既有目标。[同队换人](volunteers.md)复算矿洞、税站和巨像的分工、资源与实际交付。[试算页](../../docs/weight-preview/volunteers.html)
 
 [清洁通道与答话](gallery.md)核对 1C 的员工接触、诗人激励和替补队的分工。[复盘](../../docs/work-notes/2026-12-25-gallery.md) · [对照页](../../docs/weight-preview/gallery.html)

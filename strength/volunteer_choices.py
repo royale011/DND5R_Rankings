@@ -149,6 +149,70 @@ def payload(folder=study.PUBLIC):
                     "distinct",
                 )
             }
+    stages = {}
+    labels = {
+        "stand": "standing",
+        "respond": "rescue",
+        "missed": "missed",
+        "defend": "defend",
+    }
+    for rec in data(other / "stages-20261225/groups.csv"):
+        key = "/".join([labels[rec["arm"]], rec["index"], rec["grid"], rec["batch"]])
+        require(key not in stages, "duplicate stage")
+        group = {
+            k: int(rec[k])
+            for k in (
+                "first",
+                "finish",
+                "residual",
+                "late",
+                "saved",
+                "dead",
+                "open",
+                "selfSafe",
+                "friends",
+                "all",
+                "trip",
+                "passengers",
+                "partial",
+                "distinct",
+                "joinWithAll",
+                "joinWithout",
+                "laterDead",
+                "laterLoss",
+                "exposed",
+                "joinedLostAll",
+                "savedThenLost",
+                "unresolved",
+                "laterUnknown",
+                "allBack",
+                "different",
+                "losses",
+            )
+        }
+        group.update(count=int(rec["n"]), evidence=int(rec["arrived"]))
+        require(
+            group["count"] == (572 if rec["batch"] == "all" else 286)
+            and group["first"] + group["unresolved"] + group["losses"]
+            == group["count"] * 3
+            and group["finish"] == group["joinWithAll"] + group["different"]
+            and (
+                key not in over
+                or all(over[key][k] == v for k, v in group.items() if k in over[key])
+            ),
+            "changed rescue",
+        )
+        stages[key] = group
+    require(len(stages) == 984 and over.keys() <= stages.keys(), "incomplete missions")
+    trade = {}
+    for rec in data(other / "stages-20261225/trade.csv"):
+        key = "/".join([rec["index"], rec["grid"], rec["batch"]])
+        require(key not in trade, "duplicate response")
+        trade[key] = {
+            k: int(rec[k])
+            for k in ("meetings", "gained", "lost", "additional", "spared")
+        }
+    require(len(trade) == 246, "partial comparison")
     faster = {}
     for rec in data(other / "volunteer-exit-20261225/steps.csv.gz"):
         if rec["scope"] != "panel":
@@ -167,6 +231,8 @@ def payload(folder=study.PUBLIC):
     )
     return {
         "over": over,
+        "stages": stages,
+        "trade": trade,
         "faster": faster,
         "fields": FIELDS,
         "names": names,

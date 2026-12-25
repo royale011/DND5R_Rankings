@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [结盟成功，三人却都死了](2026-12-25-stages.md)核对救援发生的时点、回防的代价和两种任务目标。[调节救援份额](../weight-preview/volunteers.html)
+
 - [中途救下的人怎么算？](2026-12-25-volunteers.md)核对矿洞分工、税站救援和巨像取件。[试着换人](../weight-preview/volunteers.html) · [重评前先查各题条件](../../strength/adventure/review-scope.md)
 
 - [谁来向守卫解释？](2026-12-25-gallery.md)对照两队的开窗分工，核实提前花掉激励以后能否交付。[切换员工到访和答话人](../weight-preview/gallery.html)
