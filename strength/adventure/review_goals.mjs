@@ -3,6 +3,7 @@
 import {cardContract as archived} from './card_contracts.mjs';
 import {cardContract as current, seagrowContract} from './current_contracts.mjs';
 import {cardContract as breach} from './breach_contract.mjs';
+import {fireRescue} from './fire_rescue.mjs';
 
 function freeze(o) {
   if (o && typeof o === 'object' && !Object.isFrozen(o)) {
@@ -40,7 +41,7 @@ const paths = freeze({
   '1A': 'wagon_edition.py',
   '1B': 'fungi_goals.mjs',
   '1E': 'recovery_report.py',
-  '2D': 'harbor_edition.py',
+  '2D': 'fire_receipt.py',
   '3D': 'breach_contract.mjs',
   '4D': 'passage_score.py',
 });
@@ -51,6 +52,7 @@ export function reviewGoal(id, level, variant = 'main') {
   const previous = archived(id, level);
   const live = id === '1B' ? seagrowContract({native:true}) :
     id === '3D' ? breach(id, level) :
+    id === '2D' ? fireRescue(native[id]) :
     Object.hasOwn(native,id) ? native[id] : current(id,level);
   const namesAndWeights = c => JSON.stringify(c.parts.map(p => [p.id,p.weight]));
   if (namesAndWeights(live)!==namesAndWeights(previous)) throw Error('unreviewed weights');

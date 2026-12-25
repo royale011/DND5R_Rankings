@@ -204,6 +204,37 @@ def payload(folder=study.PUBLIC):
         )
         stages[key] = group
     require(len(stages) == 984 and over.keys() <= stages.keys(), "incomplete missions")
+    audited = set()
+    for rec in data(other / "road-safety-20261225/people.csv"):
+        key = "/".join([labels[rec["arm"]], rec["index"], rec["grid"], rec["batch"]])
+        group = stages[key]
+        require(
+            key in over
+            and key not in audited
+            and all(
+                group[previous] == int(rec[current])
+                for previous, current in (
+                    ("first", "first"),
+                    ("finish", "finish"),
+                    ("count", "n"),
+                    ("losses", "dead"),
+                    ("passengers", "carried"),
+                    ("unresolved", "unknown"),
+                    ("laterLoss", "stationDeath"),
+                )
+            ),
+            "lost rescue certificate",
+        )
+        audited.add(key)
+        for k in (
+            "stableInDanger",
+            "stableSafe",
+            "heldTheRoad",
+            "withoutTravel",
+            "neededAid",
+        ):
+            group[k] = int(rec[k])
+    require(audited == over.keys(), "incomplete coverage")
     trade = {}
     for rec in data(other / "stages-20261225/trade.csv"):
         key = "/".join([rec["index"], rec["grid"], rec["batch"]])

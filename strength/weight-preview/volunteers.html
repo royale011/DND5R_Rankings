@@ -57,6 +57,11 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <h2 id="heading"></h2>
 <p id="context"></p>
 <table><thead><tr><th scope="col">确认结果</th><th scope="col">甲队</th><th scope="col">乙队</th><th scope="col">替补队</th></tr></thead><tbody id="results"></tbody></table>
+<details id="checkpoints" hidden>
+<summary>谁真正脱险了？</summary>
+<table><caption>按山路当时的去向逐人核对</caption><thead><tr><th scope="col">人次</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="rescued"></tbody></table>
+<small>前三项加起来就是山路获救人数。仍在敌人面前的伤员即使已经稳定，仍然安危未决。获救后自愿回防，后续伤亡单列。只有明确要求持续保护的委托才到指定终点验收。</small>
+</details>
 <p class="muted" id="window"></p><div id="weapon"></div>
 <div id="impact" hidden>
 <table><caption>改成持续协防，比外围掩护多了多少人次？</caption>
@@ -70,7 +75,7 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <section>
 <div class="tag">只试算，不写入榜单</div>
 <h2>完成一部分，能保留多少？</h2>
-<div class="panel"><label id="how">结盟后怎么算<select id="rule"><option value="split">两项分别计分</option><option value="recheck">对照 · 扣回后来确认遇难者</option><option value="override">旧对照 · 交付就拿满分</option></select></label></div>
+<div class="panel"><label id="how">救援怎么算<select id="rule"><option value="split">山路脱险时验收</option><option value="recheck">对照 · 扣回后来确认遇难者</option><option value="override">旧对照 · 交付就拿满分</option></select></label></div>
 <p id="law"></p>
 <div class="summary"><label for="scale" id="caption"></label><output id="weight" class="mark" for="scale"></output></div>
 <input id="scale" type="range" min="0" max="100" step="1" value="25">
@@ -86,7 +91,7 @@ small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{ov
 <table><thead><tr><th>人次</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="survival"></tbody></table>
 <small>队友脱险按另外三人合计，死亡和安危未决按原队四人合计。生还暂不加权，未能确认脱险也不推定死亡。</small>
 </section>
-<footer><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
+<footer><a href="../work-notes/road-safety-20261225/people.csv">逐人去向汇总</a><a href="../work-notes/garrison-20261225/differences.csv">驻军与巡逻队</a><a href="../work-notes/stages-20261225/groups.csv">下载四组对照</a><a href="../work-notes/stages-20261225/trade.csv">对照协防得失</a><a href="../work-notes/stages-20261225/witness.csv">核对每次交付</a><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
 </main>
 <script>
 const {fields,names,values,tags,stages,trade,faster}=@@DATA@@;
@@ -137,7 +142,7 @@ function update(){
  if(method){
     lines.splice(1,0,['山路确认遇难人次',r=>r.losses],['山路安危未决人次',r=>r.unresolved],['只救下一两人的场次',r=>r.partial]);
     if(method==='rescue') lines.splice(4,0,['原队从山路撤走',r=>r.trip],['随队撤走的民兵人次',r=>r.passengers]);
-    lines.push(['到站后协防的民兵人次',r=>r.exposed],['协防中确认遇难人次',r=>r.laterLoss],['其中未交付场次',r=>r.laterLoss-r.laterDead],['救下三人后交付',r=>r.joinWithAll],['三人已遇难后交付',r=>r.joinWithout],['交付场次中，民兵后来遇难人次',r=>r.laterDead],['曾救下三人，交付时三人均已遇难',r=>r.savedThenLost])
+    lines.push(['到站后协防的民兵人次',r=>r.exposed],['协防中确认遇难人次',r=>r.laterLoss],['其中尚未交付时的死亡人次',r=>r.laterLoss-r.laterDead],['救下三人后交付',r=>r.joinWithAll],['三人已遇难后交付',r=>r.joinWithout],['交付场次中，民兵后来遇难人次',r=>r.laterDead],['曾救下三人，交付时三人均已遇难',r=>r.savedThenLost])
  }
  cells('results',[...lines,['最终交付',r=>r.finish],['交付净增',r=>pp((r.finish-base.finish)*100/n)]]);
  by('window').textContent=station?'后续交付已含在最终交付内。允许守军继续作战和伤员安全苏醒。有资源折返时，遵守委托方的落点要求。不补发卷轴，不恢复每日资源。':'已知自毁风险，从下层进入。取件前后的伤亡和消耗都保留。没有用未找到的入口或额外物资补算成功。';
@@ -146,6 +151,10 @@ function update(){
     const v=select(k,'close'),y=select(k);if(!v)return;
     const p=document.createElement('p');p.className='callout';p.textContent=types[j]+'队按正常射程停步，确认交付 '+y.finish+' 次。沿用主动接近的走法有 '+v.finish+' 次。同场新增 '+v.gained+' 次，也失去 '+v.lost+' 次。';by('weapon').append(p)
  });
+ by('checkpoints').hidden=!['rescue','standing'].includes(method);
+ if(!by('checkpoints').hidden){
+   cells('rescued',[['原队未撤，山路清场',r=>r.withoutTravel],['随队安全转移',r=>r.passengers],['原队撤走后自行脱险',r=>r.heldTheRoad],['总计确认获救',r=>r.first],['获救时稳定但未醒',r=>r.stableSafe],['已稳定，仍在危险中',r=>r.stableInDanger]])
+ }
  if(method==='rescue'){
    const p=document.createElement('p');p.className='callout';
    p.textContent='未清场但实际救出民兵的场次，甲队 '+a.distinct+'、乙队 '+b.distinct+'、替补队 '+base.distinct+'。同伴可以转达请求。同行者须亲自同意，施法者还要看到答复。';by('weapon').append(p)
@@ -176,7 +185,7 @@ function update(){
  by('law').textContent=station?(override?'旧对照中，交付后不再核对山路获救人数。未确认交付时，每救下一人仍可拿下面份额的三分之一。':'每救下一名巡逻队员，就拿到下面份额的三分之一。完成结盟并交付传讯石，另得 '+(100-pct)+' 分。'):'取到第三块碎片后先得 '+pct+' 分，真正交付再拿剩下的 '+(100-pct)+' 分。交付一定已经取件。';
  if(recheck)by('law').textContent='仅在这组对照中，山路救下的人若在协防时确认遇难，就扣回他那一份。结盟并交付仍得 '+(100-pct)+' 分。';
  by('goal').textContent=recheck?'保留获救人数':'山路获救';
- by('later').textContent=override?'旧算法中，哪怕在救援队到场前三人都已遇难，交付仍会拿满分。':recheck?'只扣回已确认的后续死亡。有人仍在交战、去向不明，不能据此认定其他人全部脱险。':'三人在山路获救后，若在税站再次参战遇难，仍按山路救下三人结算，后来的伤亡另记。';
+ by('later').textContent=override?'旧算法中，哪怕在救援队到场前三人都已遇难，交付仍会拿满分。':recheck?'只扣回已确认的后续死亡。有人仍在交战、去向不明，不能据此认定其他人全部脱险。':'三人在山路获救后自愿回防，即使后来在税站阵亡，山路救援仍然成立。';
  by('caption').textContent=station?(recheck?'保留三人的救援分':'三名巡逻队员都获救'):'取到第三块碎片';
  by('weight').textContent=pct+'%';
  const primary=override?100:100-pct,units=r=>override?r.residual:r.first-(recheck?r.laterLoss:0);

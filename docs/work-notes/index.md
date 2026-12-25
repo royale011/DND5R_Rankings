@@ -2,6 +2,12 @@
 
 ## 当前评测
 
+- [同一份配法为何会抽出不同人物](2026-12-25-road-growth.md)按原份额复算山路。另查[谁穿得上那身甲](2026-12-25-field-kits.md)和[护法之誓的反应](2026-12-25-spellguard.md)。
+
+- [山路、护送和火场怎样算获救](2026-12-25-rescue-window.md)核实第一处安全地点、回防和后来交付。[切换验收条件](../weight-preview/volunteers.html)
+
+- [碰见守卫，是否值得冒险游说？](2026-12-25-gala-return.md)沿着配合劝离的分支追到重新入场和交付。[查看八次后续](../weight-preview/gallery.html#return)
+
 - [回防救了谁，代价由谁承担](2026-12-25-garrison.md)逐人核对税站八名驻军与三名巡逻民兵。[比较两种分工](../weight-preview/volunteers.html)
 
 - [3A 的另一条楼梯](2026-12-25-pantry.md)核对西侧两道暗门和同一人的可靠才能。[比较两条取图路线](../weight-preview/steading.html#stairs)

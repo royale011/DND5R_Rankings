@@ -11,6 +11,7 @@ from pathlib import Path
 from types import MappingProxyType
 
 from strength.adventure import current_bank as bank
+from strength.adventure import fire_receipt as safety
 from strength.adventure import response_value as archive
 from strength.adventure import volunteer_balance as second
 from strength.adventure import volunteer_outcomes as exits
@@ -57,18 +58,31 @@ def compare(wagon_dir, cove_dir):
             "wrong native",
         )
         verify_bundle(folder, program)
-        require(
-            query(
-                """import {reviewGoal} from './review_goals.mjs';
+        # Check the historical content address first. The new live edition is
+        # derived from those exact bytes in temporary storage outside the checkout.
+        if key == "2D":
+            from tempfile import TemporaryDirectory
+
+            with TemporaryDirectory(prefix="5r-cove-proof-") as temp:
+                updated = safety.build(folder, Path(temp))
+                same_contract(updated / suffix, key)
+        else:
+            same_contract(folder / suffix, key)
+    return True
+
+
+def same_contract(path, key):
+    require(
+        query(
+            """import {reviewGoal} from './review_goals.mjs';
             import {pathToFileURL} from 'node:url';import {isDeepStrictEqual} from 'node:util';
             const x=await import(pathToFileURL(process.argv[1])), id=process.argv[2];
             console.log(JSON.stringify(isDeepStrictEqual(x.cardContract(id),reviewGoal(id).monitor)));""",
-                str((folder / suffix).resolve()),
-                key,
-            ),
-            "native condition differs",
-        )
-    return True
+            str(path.resolve()),
+            key,
+        ),
+        "native condition differs",
+    )
 
 
 @lru_cache(None)

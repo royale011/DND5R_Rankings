@@ -39,6 +39,16 @@ label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
 <p id="timing" class="lede"></p>
 <small>“只请离开”仍须离开、重新查看、确认无人并按时返回。“守卫询问”只在未呼救时允许一次说服。“持续关注”组另找地方躲藏。V15 可以藏人，回展台还要经过其他守卫。</small>
 </section>
+<section id="return"><h2>接受引导，先回展厅</h2>
+<p>按上面选择的到访时刻重放。游侠穿礼服回到宝石厅，不试图说服守卫离开。什么时候能再进通道，要等他亲自看过才知道。</p>
+<table><thead><tr><th>守卫继续观察</th><th>重新<br>就位</th><th>改去<br>V15</th><th>确认<br>交付</th><th>交付且<br>全员自由</th></tr></thead><tbody id="accept"></tbody></table>
+<p id="uniform" class="lede" aria-live="polite"></p>
+<small>每行 112 条。各观察时长都是项目假设。假定守卫肯代管带到展厅的甲，寄存后按礼服行动。留在馆内、被要求离开或听见呼援都不能单独证明被捕。</small>
+<h3>原本引发呼援的开局，改为配合后如何？</h3>
+<p>只取守卫回岗的条件。保留原来的答复、装备和架绳过程，改掷后半段的骰子，每次开局分八次续跑。这里沿用进入展厅前的分工，不让人物预知自己会失手。</p>
+<table><thead><tr><th>晚宴激励</th><th>原本呼援<br>续跑数</th><th>其中确认<br>交付</th><th>全部续跑<br>交付</th></tr></thead><tbody id="branches"></tbody></table>
+<p id="branchesNote" class="note"></p>
+<small>这是两种选择在同一批情境中的对照。没有把原来呼援的路线判为失败。续跑共用前段，不能按八倍独立样本理解。</small></section>
 <section><h2>把两队的分工放在一起比较</h2>
 <p>同一条当面交甲路线，原先法师队由诗人带袋，替补队由替补本人带袋。法师在这三种对照里都没有使用法师护甲。</p>
 <label>分工<select id="seats"><option value="original">原来的带袋人</option><option value="self">一律由游侠出面</option><option value="bard">两队都由诗人带袋</option></select></label>
@@ -55,7 +65,7 @@ label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
 <p>工作人员实际走回大厅报告，V13 一名守卫再去暗门查看。这里的 18 秒是项目对照。报告、当场认出、擒抱和押送分别核实。</p>
 <small id="late"></small>
 </section>
-<footer><a href="../work-notes/2026-12-25-gallery.md">核对依据与假设</a><a href="../work-notes/gallery-20261225/counts.csv">分组读数</a><a href="../work-notes/gallery-20261225/path.csv">备用路线</a></footer>
+<footer><a href="../work-notes/2026-12-25-gala-return.md">配合守卫与后续交付</a><a href="../work-notes/gala-choices-20261225/branches.csv">分段重放</a><a href="../work-notes/2026-12-25-gallery.md">核对依据与假设</a><a href="../work-notes/gallery-20261225/counts.csv">分组读数</a><a href="../work-notes/gallery-20261225/path.csv">备用路线</a></footer>
 </main>
 <script>
 const data=@@GUEST@@,el=id=>document.getElementById(id);
@@ -67,6 +77,16 @@ function paint(){
   const z=get(k,c);return row(['只请离开','守卫询问','持续关注'][i],z.launch,z.delivery,z.stalls,z.called)
  }).join('');
  el('timing').textContent='每行 '+get('watch',c).n+' 条。'+(c==='bad-tip'?'19:59:06 回到展厅。只剩 54 秒，赶不上这条去 V15 的路线。':'有时间去 V15。是否能在闭馆后返回展厅，需要另看路线和安保。');
+ const pick=(label,decision,tail='')=>data[[el('mode').value,label,c,decision,...(tail?[tail]:[])].join('/')];
+ const first=pick('keep','0','accept'),deny=pick('keep','0','exclude');
+ el('accept').innerHTML=['0','30','60','close'].map((d,i)=>{
+  const t=pick('keep',d,'accept');
+  return row(['立即回岗','30 秒','60 秒','直到闭馆'][i],t.ready,t.stall,t.delivery,t.free)
+ }).join('');
+ el('uniform').textContent='立即回岗时，原游说方案确认交付 '+first.oldHand+' 次，改为配合有 '+first.delivery+' 次。'+(deny?'其中 '+first.deposit+' 次须寄存甲。若守卫拒绝代管，这 '+deny.leave+' 次仍待处理。':'这组没有游侠当面交甲给守卫的情况。');
+ const variants=['grasp','none'].map(k=>pick('late',k));
+ el('branches').innerHTML=variants.map((z,i)=>row(i?'没给':'已给游侠',z.fromShout,z.whenShout,z.handoff+' / '+z.n)).join('');
+ el('branchesNote').textContent='全部续跑中，有 '+variants.reduce((a,v)=>a+v.clear,0)+' 次既确认交付，也确认全队未被扣留。实际用掉激励 '+variants[0].used+' 次。';
  const mode=el('seats').value;
  const pair=[get(mode==='original'?'appeal':mode,'all','base-kit'),get(mode==='self'?'self':'appeal','all','skip-kit')];
  el('roles').innerHTML=pair.map((z,i)=>row(['普通替补队','法师队'][i],z.answered,z.delivery,z.safe)).join('');

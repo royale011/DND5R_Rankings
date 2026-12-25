@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[什么时候算救下了人](rescue-window.md)核对山路的首次脱险、护送到村和火场分工。[配法、装备和出手条件](field-kits.md)核查护甲、法术、负重以及相同开局是否真的抽到了同一种成长。[配合守卫后还能回来吗](return-to-gala.md)核验返场的时间、装备和交付。
+
 [中途成果如何计分](stages.md)核对山路获救、回防阵亡和后来结盟。[切换验收时点](../../docs/weight-preview/volunteers.html)
 
 [给新评测选对目标](review-scope.md)把原生题目和历史对照分开，核对 53 个试排题位和 55 个既有目标。[同队换人](volunteers.md)复算矿洞、税站和巨像的分工、资源与实际交付。[试算页](../../docs/weight-preview/volunteers.html)

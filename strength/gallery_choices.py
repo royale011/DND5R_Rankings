@@ -50,6 +50,62 @@ def payload(folder=report.PUBLIC):
             rows[mode + "/bard/all/base-kit"] == rows[mode + "/appeal/all/skip-kit"],
             "different role",
         )
+    for t in data(folder.parent / "gala-return-20261225/counts.csv"):
+        if t["arm"] != "all":
+            continue
+        k = "/".join((t["grid"], "keep", t["case"], t["look"], t["custody"]))
+        require(k not in rows, "duplicate return")
+        rows[k] = {
+            name: int(t[name])
+            for name in (
+                "n",
+                "ready",
+                "oldHand",
+                "delivery",
+                "gained",
+                "lost",
+                "stall",
+                "closing",
+                "deposit",
+                "leave",
+                "statusOpen",
+                "free",
+            )
+        }
+    for t in data(folder.parent / "gala-choices-20261225/branches.csv"):
+        if t["arm"] != "all":
+            continue
+        k = "/".join((t["grid"], "late", t["case"], t["gift"]))
+        require(k not in rows, "duplicate interception")
+        rows[k] = {
+            name: int(t[name])
+            for name in (
+                "n",
+                "handoff",
+                "clear",
+                "fromShout",
+                "whenShout",
+                "partial",
+                "used",
+                "sameSecond",
+            )
+        }
+    for mode in ("square", "alternating"):
+        for condition in ("inside", "interrupt", "north", "bad-tip", "all"):
+            group = rows[mode + "/appeal/" + condition + "/all"]
+            against = rows[mode + "/keep/" + condition + "/0/accept"]
+            require(
+                group["n"] == against["n"] and group["delivery"] == against["oldHand"],
+                "wrong match",
+            )
+            repeats = [
+                rows[mode + "/late/" + condition + "/" + x] for x in ("grasp", "none")
+            ]
+            require(
+                sum(x["n"] for x in repeats) == group["n"] * 8
+                and sum(x["fromShout"] for x in repeats) == group["called"] * 8,
+                "wrong repetition",
+            )
     return rows
 
 
