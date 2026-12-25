@@ -1,0 +1,176 @@
+"""A searchable evidence view. Attach names from the edition, never its scores."""
+
+import json
+import sys
+from pathlib import Path
+
+from strength.adventure import action_arrival_report as arrival
+from strength.adventure import companion_report as last
+from strength.adventure import readiness_panel as roster
+from strength.adventure import resolution_check as checks
+from strength.adventure import shared_actions_report as other
+from strength.adventure import tracked_report as actions
+from strength.adventure.captive_report import data
+from strength.adventure.chain_catalog import require
+from strength.storage import ROOT
+
+PAGE = ROOT / "docs/weight-preview/road.html"
+SOURCE = ROOT / "strength/weight-preview/road.html"
+GRIDS = ("square", "alternating")
+NAMES = ROOT / "data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca"
+
+
+def marked(z):
+    if z["role"] != "subclass":
+        return z["role"]
+    if z["sameRecord"] == "1":
+        return "identical"
+    if z["everyCount"] == "1":
+        return "different"
+    if z["equalTotals"] == "1":
+        return "cancel"
+    return "shift"
+
+
+def payload():
+    lookup = {
+        x["身份"]: x
+        for table in ("本职", "T3-子职")
+        for x in data(NAMES / (table + ".csv"))
+    }
+    pairs = {
+        v["identity"]: v
+        for v in data(checks.PUBLIC / "seats.csv") + data(roster.PUBLIC / "new.csv")
+    }
+    subjects = data(roster.PUBLIC / "readiness.csv")
+    index = {x["identity"]: i for i, x in enumerate(subjects) if x["role"] == "base"}
+    roles = []
+    for z in subjects:
+        k = z["identity"]
+        label = k
+        if k in lookup:
+            label = lookup[k]["中文名"] or lookup[k]["英文名"]
+        elif z["role"] == "build":
+            label = k.removeprefix("build:")
+            if "微元素炮台" in label:
+                label += (
+                    " · 战士二级" if z["variant"] == "Fighter2_turret" else " · 原案"
+                )
+        else:
+            require(z["role"] == "replacement", "unknown subject")
+            label = "普通替补"
+        values = []
+        for g in GRIDS:
+            counts = [int(z[g + "_" + field]) for field in ("first", "dead", "unknown")]
+            require(
+                sum(counts) == 1716 and z["rankEligible"] == "False",
+                "inconsistent total",
+            )
+            if k in pairs:
+                counts.extend(
+                    int(pairs[k][g + "_" + p])
+                    for p in (
+                        "plus",
+                        "minus",
+                        "changedPeople",
+                        "changedDead",
+                        "changedRecords",
+                    )
+                )
+            values.append(counts)
+        parent = index[pairs[k]["parent"]] if k in pairs else index.get(k, -1)
+        roles.append([label, k, marked(z), parent, *values])
+    require(
+        len(roles) == 548
+        and len(pairs) == 509
+        and roles[0][1] == "Ref"
+        and len(index) == 28,
+        "not the declared roster",
+    )
+    for row in roles:
+        if row[1] in pairs:
+            for g in (4, 5):
+                require(
+                    row[g][0] - roles[row[3]][g][0] == row[g][3] - row[g][4],
+                    "changed parent",
+                )
+    probes = {}
+    for row in data(actions.PUBLIC / "effort.csv"):
+        if row["batch"] == "all" and row["arm"] != "base":
+            probes.setdefault(row["identity"], {}).setdefault(row["grid"], []).append(
+                [
+                    row["arm"],
+                    *(
+                        int(row[k])
+                        for k in ("invoked", "changed", "plus", "minus", "finish")
+                    ),
+                ]
+            )
+    extra = {}
+    for row in data(last.PUBLIC / "continuations.csv"):
+        if row["batch"] == "all":
+            extra.setdefault(row["grid"], {})[row["policy"]] = [
+                int(row[k])
+                for k in ("first", "arrived", "finish", "both", "leftHere", "leftPrior")
+            ]
+    require(
+        len(probes) == 3 and all(len(extra[g]) == 4 for g in GRIDS),
+        "missing comparison",
+    )
+    checks_by_name = {
+        t["identity"]: [int(t[k]) for k in ("sameCard", "different", "delivered")]
+        for t in data(other.PUBLIC / "comparison.csv")
+    }
+    play = {
+        (t["identity"], t["grid"], t["open"]): t
+        for t in data(other.PUBLIC / "replay.csv")
+        if t["role"] == "same"
+    }
+    variants = {}
+    for t in data(arrival.PUBLIC / "groups.csv"):
+        if t["batch"] != "all":
+            continue
+        name, g = t["identity"], t["grid"]
+        phase = int(t["arm"] == "enabled")
+        cross = play[name, g, str(phase)]
+        require(
+            t["first"] == cross["road"] and int(t["n"]) == int(cross["n"]) == 572,
+            "mixed entry",
+        )
+        record = [
+            int(t[k])
+            for k in ("first", "finish", "saved", "dead", "ownChange", "otherChange")
+        ]
+        record.extend(int(cross[k]) for k in ("acquired", "delivered", "dead"))
+        variants.setdefault(name, {}).setdefault(g, {})[phase] = record
+    require(
+        len(checks_by_name) == 93
+        and len(variants) == 11
+        and all(set(item[g]) == {0, 1} for item in variants.values() for g in GRIDS),
+        "partial review",
+    )
+    return {
+        "roles": roles,
+        "probes": probes,
+        "spells": extra,
+        "diagnosis": checks_by_name,
+        "variants": variants,
+    }
+
+
+def render():
+    t = SOURCE.read_text()
+    require(t.count("@@PAYLOAD@@") == 1, "wrong template")
+    return t.replace(
+        "@@PAYLOAD@@",
+        json.dumps(payload(), ensure_ascii=False, separators=(",", ":")).replace(
+            "<", "\\u003c"
+        ),
+    ).encode()
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        require(PAGE.read_bytes() == render(), "wrong view")
+    else:
+        Path(sys.argv[1]).write_bytes(render())

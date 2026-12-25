@@ -1,6 +1,6 @@
 # 同分的子职，是真的做了同样的事吗？
 
-2026 年 12 月 26 日 · [逐席核查](road-resolution-20261226/seats.csv) · [按本职汇总](road-resolution-20261226/parents.csv) · [复算入口](../../strength/adventure/arsenal.md)
+2026 年 12 月 26 日 · [逐席核查](road-resolution-20261226/seats.csv) · [按本职汇总](road-resolution-20261226/parents.csv) · [复算入口](../../strength/adventure/arsenal.md) · [补齐铳士与协力者后的 548 席](2026-12-26-level13.md)
 
 **502 个子职中有 135 个在两种量距下都和本职救出同样多的民兵。** 把每场实际经历逐个打开，能看出三种不同的原因。这是对十三级山路执行范围的检查，不能用来推断整级相同或职业强弱。
 
