@@ -17,9 +17,9 @@ from strength.adventure.live_pilot import ROOT, sha
 from strength.adventure.validation import digest, encode
 
 if __package__:
-    from . import fork_inventory as inventory
+    from . import road_inventory as inventory
 else:
-    import fork_inventory as inventory
+    import road_inventory as inventory
 
 PUBLIC = ROOT / "docs/work-notes/fork-20261225"
 TAPE = "town.jsonl.xz"

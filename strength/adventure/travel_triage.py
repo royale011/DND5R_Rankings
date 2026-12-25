@@ -13,10 +13,10 @@ from strength.adventure.live_pilot import ROOT, sha
 from strength.adventure.validation import digest, encode
 
 if __package__:
-    from . import fork_care as care
+    from . import road_care as care
     from . import road_landing as trip
 else:
-    import fork_care as care
+    import road_care as care
     import road_landing as trip
 
 PUBLIC = ROOT / "docs/work-notes/fork-care-20261225"

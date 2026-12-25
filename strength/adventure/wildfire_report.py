@@ -15,10 +15,10 @@ from strength.adventure.live_pilot import ROOT, sha
 from strength.adventure.validation import digest, encode
 
 if __package__:
-    from . import choice_cohorts as mix
+    from . import adept_cohorts as mix
     from . import wildfire_bond as study
 else:
-    import choice_cohorts as mix
+    import adept_cohorts as mix
     import wildfire_bond as study
 prior = study.prior
 PUBLIC = ROOT / "docs/work-notes/wildfire-20261225"

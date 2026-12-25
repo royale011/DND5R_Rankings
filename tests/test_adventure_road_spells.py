@@ -3,7 +3,7 @@
 import unittest
 from fractions import Fraction as Q
 
-from strength.adventure import choice_cohorts as feats
+from strength.adventure import adept_cohorts as feats
 from strength.adventure import omission_report as omit
 from strength.adventure import wildfire_report as trial
 from strength.adventure.captive_report import data

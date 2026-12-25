@@ -11,9 +11,9 @@ from strength.adventure.validation import digest, encode
 from strength.physical_workers import Job, run_jobs
 
 if __package__:
-    from . import fork_inventory as check
+    from . import road_inventory as check
 else:
-    import fork_inventory as check
+    import road_inventory as check
 
 travel = check.travel
 replay = check.replay
