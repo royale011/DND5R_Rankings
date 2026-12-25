@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中途救下的人怎么算？ · 十三级委托</title>
+<style>
+:root{color-scheme:light dark;--ink:#183e36;--soft:#50645f;--paper:#f4f4eb;--face:#fffef8;--line:#c7d5ca;--brand:#146653;--wash:#e5eee5;--rust:#9b411c;--hot:#f4cead;--ground:#f8f8ef;--chip:#fffef8}
+@media(prefers-color-scheme:dark){:root{--ink:#e2f2e3;--soft:#b4cec3;--paper:#0f211f;--face:#172d27;--line:#435d53;--brand:#9ed9be;--wash:#203d34;--rust:#ffb38d;--hot:#664332;--ground:#152b25;--chip:#163229}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 4% 54px}
+header{margin:31px 0 20px}header p{max-width:50em}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.93rem}nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1,h2{font-family:serif;text-wrap:balance;line-height:1.35;margin:6px 0 13px}h1{font-size:clamp(2rem,5vw,2.84rem)}h2{font-size:clamp(1.42rem,3vw,1.8rem)}h3{margin:0;font-size:1.12rem}
+p{margin:6px 0 12px}.muted,small,footer{color:var(--soft);font-size:.92rem}small{display:block}
+section{margin:20px 0 24px;border-radius:12px;background:var(--face);border:1px solid var(--line);padding:22px 26px}
+.tag{color:var(--rust);font-size:.88rem;font-weight:650;letter-spacing:.1em}
+button,select{border:1px solid var(--line);background:var(--face);color:var(--ink);min-height:43px;font:inherit;cursor:pointer;border-radius:6px;text-align:left;padding:7px 11px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);text-align:right;padding:9px 5px}
+th:first-child,td:first-child{text-align:left}thead{color:var(--soft)}tbody tr:last-child{background:var(--wash)}
+.panel{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:14px}
+.pair label{display:block;min-width:0}.pair select{width:100%;display:block;margin-top:4px}
+[hidden]{display:none!important}#roadTip{margin-top:10px}label{min-width:0}select{max-width:100%}h2{overflow-wrap:anywhere}
+.track{height:16px;background:var(--wash);border-radius:3px;display:flex;overflow:hidden;margin:4px 0 12px}
+.track i{background:var(--brand)}.track b{background:repeating-linear-gradient(115deg,var(--hot),var(--hot) 4px,var(--rust) 4px,var(--rust) 6px)}
+.chart{margin-top:22px}
+.summary{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.summary span{min-width:0;overflow-wrap:anywhere}.summary b{white-space:nowrap}
+input[type=range]{width:100%;min-height:30px;accent-color:var(--brand)}
+.mark{color:var(--brand);font-size:1.3rem;font-weight:650}#weight{width:5em;text-align:right}
+small{line-height:1.6}table{table-layout:fixed}th:first-child{width:40%}th,td{overflow-wrap:anywhere}
+.callout{padding:12px;border-left:4px solid var(--brand);background:var(--wash)}
+.sign{color:var(--brand);font-weight:bold}.shade{color:var(--rust)}
+@media(max-width:630px){.pair{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:1fr}.panel label{justify-content:space-between}td,th{font-size:.86rem}.summary{font-size:.92rem}.pair select{font-size:.95rem}th:first-child{width:36%}}
+</style>
+<main>
+<nav><b>冒险日研究　十三级</b><a href="lane.html#third">两场交锋</a><a href="index.html">权重预览</a></nav>
+<header><div class="tag">两项委托 · 同队换人</div>
+<h1>完成委托前，队伍做到了什么？</h1>
+<p>每次只换一个队员，另外三人、出发条件和开局相同。三名队友从十三个本职中轮换。每批 286 种组合各来一次，两批各有自己的骰序。</p>
+<p class="muted">这里比较部分能力已经接入的路线。选项包含 13 个本职、17 个子职和 9 篇具名构筑的 10 条路线。每条路线只和同场的普通替补比。没有给未决的后续定分。</p></header>
+<section>
+<div class="pair"><label>甲队加入<select id="a"></select></label><label>乙队加入<select id="b"></select></label></div>
+<div class="panel">
+<label>委托<select id="task"><option value="station">民团救援</option><option value="colossus">毁灭的巨像</option></select></label>
+<label>开局<select id="trial"><option value="confirmation">独立复查</option><option value="range">原开局</option></select></label>
+<label>批次<select id="part"><option value="all">两批合看</option><option value="a">第一批</option><option value="b">第二批</option></select></label>
+<label>斜格<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+<label id="roadChoice">山路做法<select id="road"><option value="">沿用前次分工</option><option value="standing">同版 · 留下接战</option><option value="rescue">同版 · 危急时可撤</option></select></label>
+</div><small id="roadTip"></small>
+</section>
+<section aria-live="polite">
+<h2 id="heading"></h2>
+<p id="context"></p>
+<table><thead><tr><th scope="col">确认结果</th><th scope="col">甲队</th><th scope="col">乙队</th><th scope="col">替补队</th></tr></thead><tbody id="results"></tbody></table>
+<p class="muted" id="window"></p><div id="weapon"></div>
+</section>
+<section>
+<div class="tag">只试算，不写入榜单</div>
+<h2>完成一部分，能保留多少？</h2>
+<p id="law"></p>
+<div class="summary"><label for="scale" id="caption"></label><output id="weight" class="mark" for="scale"></output></div>
+<input id="scale" type="range" min="0" max="100" step="1" value="0">
+<small>0% 只看完整交付。已经交付的开局始终计满，不再累加。滑块只改变已确认的中途成果能保留多少分。</small>
+<div id="charts" class="chart"></div>
+<small><span class="sign">实色为交付</span>　<span class="shade">斜线为保留的中途成果</span>　条长相对整题满分</small>
+<p id="compare" class="callout" aria-live="polite"></p>
+<p class="muted">净增用百分点表示，等于本队试算值减同场替补队试算值。顺序变化只适用于选中的条件。换一批开局也可能改变先后。</p>
+</section>
+<section>
+<h2>离开危险区的有谁？</h2>
+<table><thead><tr><th>人次</th><th>甲队</th><th>乙队</th><th>替补队</th></tr></thead><tbody id="survival"></tbody></table>
+<small>队友脱险按另外三人合计，死亡和安危未决按原队四人合计。生还暂不加权，未能确认脱险也不推定死亡。</small>
+</section>
+<footer><a href="../work-notes/volunteer-confirm-20261225/validation.csv">下载分组结果</a><a href="../work-notes/volunteer-confirm-20261225/meetings.csv">税站交付记录</a><a href="../work-notes/volunteers-20261225/equipment.csv">具名构筑的装备</a></footer>
+</main>
+<script>
+const {fields,names,values,tags,over,faster}=@@DATA@@;
+const by=id=>document.getElementById(id);
+const num=x=>(Math.round(x*100)/100).toFixed(2), pp=x=>(x>0?'+':'')+num(x);
+for(const which of ['a','b']){
+ for(const [k,t] of [['base','本职'],['subclass','指定子职'],['build','具名构筑'],['replacement','普通替补']]){
+   const g=document.createElement('optgroup');g.label=t;
+   tags.forEach((tag,j)=>{if(tag===k)g.append(new Option(names[j],j))});
+   by(which).append(g)
+ }
+}
+by('a').value='4';by('b').value='38';
+function select(i,arm='live'){
+ if(by('trial').value==='confirmation'&&by('task').value==='station'&&by('road').value){
+   return arm==='live'?over[[by('road').value,i,by('grid').value,by('part').value].join('/')]:null
+ }
+ const row=values[[by('trial').value,i,by('grid').value,by('part').value,by('task').value,arm].join('/')];
+ return row&&Object.fromEntries(fields.map((field,j)=>[field,row[j]]))
+}
+function update(){
+ const station=by('task').value==='station';
+ const choice=by('trial').value==='confirmation';
+ by('roadChoice').hidden=!station||!choice;
+ const method=choice&&station?by('road').value:'';
+ by('roadTip').textContent=station?(choice?'检验山路撤离时，请在两个「同版」选项间切换。它们用了相同的场地、预警和行动次序。':'山路撤离的两种做法只在独立复查中成对测过。'):'独立复查另有让跑得快的人取件的对照，见下方。';
+ const keys=[by('a').value,by('b').value,0], [a,b,base]=keys.map(k=>select(k)),n=a.count;
+ const pct=by('scale').valueAsNumber;
+ const types=['甲','乙','替补'];
+ function cells(id,list){
+  by(id).replaceChildren(...list.map(([title,read])=>{
+    const row=document.createElement('tr');const k=document.createElement('th');k.scope='row';k.textContent=title;row.append(k);
+    for (const r of [a,b,base]){const t=document.createElement('td');t.textContent=read(r);row.append(t)}
+    return row
+  }))
+ }
+ by('heading').textContent=station?'救下巡逻队，能否见到 Nor？':'取出碎片，能否把它带回去？';
+ by('context').textContent=station?'每队 '+n+' 次开局，每次有三名巡逻队员遇袭。救下人数按山路交锋结束时核对。交付要求解除威胁、达成结盟并交出传讯石。':'每队 '+n+' 次开局。取到第三块碎片是原书升级点。另用原十三级能力继续跑自毁、撤离和交付。';
+ const lines=station?[['山路获救人次',r=>r.first],['抵达税站',r=>r.evidence],['守军续战后交付',r=>r.late]]:[['通过井道到上层并清场',r=>r.evidence],['取到碎片',r=>r.first/3]];
+ if(method) lines.splice(1,0,['只救下部分的场次',r=>r.partial],['原队从山路撤走',r=>r.trip],['随队撤走的民兵人次',r=>r.passengers]);
+ cells('results',[...lines,['最终交付',r=>r.finish],['交付净增',r=>pp((r.finish-base.finish)*100/n)]]);
+ by('window').textContent=station?'后续交付已含在最终交付内。允许守军继续作战和伤员安全苏醒。有资源折返时，遵守委托方的落点要求。不补发卷轴，不恢复每日资源。':'已知自毁风险，从下层进入。取件前后的伤亡和消耗都保留。没有用未找到的入口或额外物资补算成功。';
+ by('weapon').replaceChildren();
+ keys.slice(0,2).forEach((k,j)=>{
+    const v=select(k,'close'),y=select(k);if(!v)return;
+    const p=document.createElement('p');p.className='callout';p.textContent=types[j]+'队按正常射程停步，确认交付 '+y.finish+' 次。沿用主动接近的走法有 '+v.finish+' 次。同场新增 '+v.gained+' 次，也失去 '+v.lost+' 次。';by('weapon').append(p)
+ });
+ if(method==='rescue'){
+   const p=document.createElement('p');p.className='callout';
+   p.textContent='未清场但实际救出民兵的场次，甲队 '+a.distinct+'、乙队 '+b.distinct+'、替补队 '+base.distinct+'。同伴可以转达请求。同行者须亲自同意，施法者还要看到答复。';by('weapon').append(p)
+ }
+ if(!station&&choice){
+   const title=document.createElement('h3');title.textContent='让跑得更快的人先取件，会怎样？';by('weapon').append(title);
+   const lines=keys.map((k,j)=>{const ref=faster[[k,by('grid').value,by('part').value].join('/')];
+    return types[j]+'队取件 '+ref.same[0]+' → '+ref.fast[0]+'，交付 '+ref.same[1]+' → '+ref.fast[1]+'，确认过门 '+ref.same[2]+' → '+ref.fast[2]+' 人次。'
+   });
+   const p=document.createElement('p');p.className='callout';p.textContent=lines.join(' ');by('weapon').append(p);
+   const q=document.createElement('small');q.textContent='四人能在取件前会合时，改由移动快的队员保管第二块，再优先取第三块。只在这里对照，不改变上表和下面的试算。';by('weapon').append(q)
+ }
+ by('law').textContent=station?'尚未确认交付时，每救下一名巡逻队员，可拿到下方份额的三分之一。':'尚未确认交付时，只有确实取到碎片的队伍能拿到下面这份分。';
+ by('caption').textContent=station?'三名巡逻队员都获救':'取到第三块碎片';
+ by('weight').textContent=pct+'%';
+ const raw=r=>300*r.finish+pct*r.residual,val=r=>raw(r)/(3*n);
+ by('charts').replaceChildren(...[a,b,base].map((r,j)=>{
+   const node=document.createElement('div'),lead=document.createElement('div'),t=document.createElement('span'),u=document.createElement('b');
+   lead.className='summary';t.textContent=(j===2?'':types[j]+' · ')+names[keys[j]];u.textContent=num(val(r))+'%';lead.append(t,u);
+   const bar=document.createElement('div');bar.className='track';bar.setAttribute('aria-hidden','true');
+   const done=document.createElement('i'),early=document.createElement('b');done.style.width=r.finish*100/n+'%';early.style.width=r.residual*pct/(3*n)+'%';bar.append(done,early);node.append(lead,bar);return node
+ }));
+ const top=300*(b.finish-a.finish),bottom=a.residual-b.residual,at=top/bottom;
+ const limit=bottom===0&&top===0?'这两条线始终重合。':at>0&&at<100?'两队在 '+num(at)+'% 时同分，超过这个比例后先后互换。':at===0||at===100?'两队只在 '+num(at)+'% 时同分。':'调到另一端也不会交换先后。';
+ by('compare').textContent='甲队净增 '+pp(val(a)-val(base))+' 个百分点，乙队净增 '+pp(val(b)-val(base))+' 个百分点。'+limit;
+ cells('survival',[['本人脱险',r=>r.selfSafe],['队友脱险',r=>r.friends],['确认死亡',r=>r.dead],['安危未决',r=>r.open],['全员脱险场次',r=>r.all]])
+}
+for(const el of document.querySelectorAll('select,input'))el.addEventListener('input',update);update()
+</script>
+</html>

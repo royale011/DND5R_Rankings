@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[给新评测选对目标](review-scope.md)把原生题目和历史对照分开，核对 53 个试排题位和 55 个既有目标。[同队换人](volunteers.md)复算矿洞、税站和巨像的分工、资源与实际交付。[试算页](../../docs/weight-preview/volunteers.html)
+
 [清洁通道与答话](gallery.md)核对 1C 的员工接触、诗人激励和替补队的分工。[复盘](../../docs/work-notes/2026-12-25-gallery.md) · [对照页](../../docs/weight-preview/gallery.html)
 
 [伤员安置与折返](refuge.md)记录 2E 原队照料、驱散和持钥接替。新角色独立给出战役延续的增量。[现场复盘](../../docs/work-notes/2026-12-25-refuge.md) · [对照页](../../docs/weight-preview/refuge.html)

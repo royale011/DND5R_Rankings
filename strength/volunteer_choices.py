@@ -1,0 +1,193 @@
+"""Diagnostic-only view. No connection to the published score store."""
+
+import json
+import sys
+from pathlib import Path
+
+from strength.adventure import volunteer_report as study
+from strength.adventure.captive_report import data
+from strength.adventure.chain_catalog import require
+from strength.storage import ROOT
+
+SOURCE = ROOT / "strength/weight-preview/volunteers.html"
+PAGE = ROOT / "docs/weight-preview/volunteers.html"
+BASE = dict(
+    zip(
+        [
+            "Artificer",
+            "Barbarian",
+            "Bard",
+            "Cleric",
+            "Druid",
+            "Fighter",
+            "Monk",
+            "Paladin",
+            "Ranger",
+            "Rogue",
+            "Sorcerer",
+            "Warlock",
+            "Wizard",
+        ],
+        [
+            "奇械师",
+            "野蛮人",
+            "诗人",
+            "牧师",
+            "德鲁伊",
+            "战士",
+            "武僧",
+            "圣武士",
+            "游侠",
+            "游荡者",
+            "术士",
+            "魔契师",
+            "法师",
+        ],
+        strict=True,
+    )
+)
+ROUTES = {
+    "Berserker": "狂战士道途",
+    "World Tree": "世界树道途",
+    "Zealot": "狂热者道途",
+    "Lore": "逸闻学院",
+    "Valor": "勇气学院",
+    "Battle Master": "战斗大师",
+    "Champion": "勇士",
+    "Psi Warrior": "灵能武士",
+    "Samurai": "武士",
+    "Open Hand": "散打武者",
+    "Mercy": "命流武者",
+    "Vengeance": "复仇之誓",
+    "Devotion": "奉献之誓",
+    "Gloom Stalker": "幽域追踪者",
+    "Hunter": "猎人",
+    "Swarmkeeper": "集群守卫",
+    "Assassin": "刺客",
+}
+FIELDS = (
+    "count",
+    "first",
+    "finish",
+    "saved",
+    "dead",
+    "open",
+    "selfSafe",
+    "friends",
+    "all",
+    "residual",
+    "late",
+    "changed",
+    "immediate",
+    "evidence",
+    "attempt",
+    "returned",
+    "gate",
+    "via",
+    "shots",
+    "melee",
+    "generated",
+    "gained",
+    "lost",
+)
+
+
+def label(row):
+    name = row["identity"]
+    if name == "Ref":
+        return "普通替补"
+    if name in BASE:
+        return BASE[name]
+    if row["role"] == "build":
+        extra = "（战士分支）" if row["variant"] != "default" else ""
+        return name.split("：")[-1] + extra
+    group = study.board.crew.roles_loadout.SUBS[name]
+    return BASE[name.split("/")[0]] + " · " + ROUTES[group]
+
+
+def payload(folder=study.PUBLIC):
+    parties = data(folder / "parties.csv")
+    names = [label(r) for r in parties]
+    require(
+        len(set(names)) == len(names) == 41 and names[0] == "普通替补", "display roster"
+    )
+    results = {}
+    for r in data(folder.parent / "volunteer-confirm-20261225/validation.csv"):
+        key = "/".join(r[q] for q in ("trial", "index", "grid", "batch", "day", "arm"))
+        require(key not in results, "duplicate row")
+        numbers = [int(r[k]) for k in FIELDS]
+        require(
+            numbers[0] in (286, 572) and numbers[2] <= numbers[0], "unpaired condition"
+        )
+        results[key] = numbers
+    require(len(results) == (41 + 2) * 2 * 2 * 3 * 2, "unverified display")
+    over = {}
+    other = folder.parent
+    for method in ("standing", "rescue"):
+        for rec in data(other / "volunteer-rescue-20261225" / (method + ".csv")):
+            key = "/".join([method, rec["index"], rec["grid"], rec["batch"]])
+            require(key not in over, "repeated rescue")
+            over[key] = {
+                k: int(rec[k])
+                for k in (
+                    "count",
+                    "first",
+                    "finish",
+                    "residual",
+                    "immediate",
+                    "late",
+                    "saved",
+                    "dead",
+                    "open",
+                    "selfSafe",
+                    "friends",
+                    "all",
+                    "evidence",
+                    "trip",
+                    "passengers",
+                    "partial",
+                    "distinct",
+                )
+            }
+    faster = {}
+    for rec in data(other / "volunteer-exit-20261225/steps.csv.gz"):
+        if rec["scope"] != "panel":
+            continue
+        key = "/".join([rec["index"], rec["grid"], rec["batch"]])
+        table = faster.setdefault(key, {})
+        require(rec["case"] not in table, "duplicate load")
+        table[rec["case"]] = [
+            int(rec[k]) for k in ("acquired", "delivered", "crossed", "dead")
+        ]
+    require(
+        len(over) == 492
+        and len(faster) == 246
+        and all(set(x) == {"same", "fast"} for x in faster.values()),
+        "alternate policy table",
+    )
+    return {
+        "over": over,
+        "faster": faster,
+        "fields": FIELDS,
+        "names": names,
+        "values": results,
+        "tags": [r["role"] for r in parties],
+    }
+
+
+def render(folder=study.PUBLIC, source=SOURCE):
+    contents = source.read_text()
+    require(contents.count("@@DATA@@") == 1, "missing page slot")
+    return contents.replace(
+        "@@DATA@@",
+        json.dumps(payload(folder), separators=(",", ":"), ensure_ascii=False).replace(
+            "<", "\\u003c"
+        ),
+    ).encode()
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        require(PAGE.read_bytes() == render(), "stale view")
+    else:
+        Path(sys.argv[1]).write_bytes(render())

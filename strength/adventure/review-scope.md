@@ -1,0 +1,49 @@
+# 给重评选对目标和分母
+
+[本轮记录](../../docs/work-notes/2026-12-25-volunteers.md) · [按等级看题位](../../docs/work-notes/review-scope-20261225/bank.csv) · [分项与实际份数](../../docs/work-notes/review-scope-20261225/objectives.csv) · [送货的 52 组上下界](../../docs/work-notes/review-scope-20261225/receipts.csv)
+
+有些单题已经改过，历史程序仍要按当时的条件复算。新任务从 [review_goals.mjs](review_goals.mjs) 读目标，从 [review_scope.py](review_scope.py) 读分项。两处都只核对这次要用的版本。正式发布仍需签收整套执行记录。
+
+| 题目 | 采用哪份证据 | 旧条件怎样保留 |
+|---|---|---|
+| 1A | [送货](wagon.md)核对完整货物在车上，巴森在村里接收这辆车。货物占 75%，希尔达活着送回占 25% | 两车通过路口留作单独对照。不能把一张接收凭据填两次 |
+| 1B | [菌洞](fungi_goals.mjs)由 Sinensa 实际赠礼 | 午夜时限只作压力对照 |
+| 1E | [山门](recovery.md)要求四名原队员进入同一守备区，撤离分另验原队如何把人带回 | 走过其他层不代表进入守备区 |
+| 2D | [火场](respite-card.md)查实际获救和结算时的生命状态。[海湾](harbor.md)查两颗宝石是否按时离开且实际装回 | 三轮塌顶和入夜前就装好分开对照 |
+| 3D | [仪式](breach_contract.mjs)以有效窗口内真正开门为准。后续个人回程和通路关闭仍要各自成立 | 是否持续护持和受伤另记 |
+| 4D | [撤退](passage.md)必须有同一局面下兼容其他战果的退路。[两路撤回](outpost.md)允许原队员安全分开 | 不能以简单的全员同处一地代替能力验证。旧图的体型问题见[后续修正](pursuit.md) |
+
+1E 和 4D 必须另核对逐人证据。`reviewGoal` 对这两题返回 `independent: true` 和空的 `monitor`，分项仍可查。4E 要给实际等级。归档时显式选 `archive`。1A 和 2D 的目标从验过的原生运行包取出，保留包和目标文件的指纹。核对入口不会改写封存包。旧版的 `current_contracts.mjs` 负责当时的题卡和 1B 调整，单独加载它不能覆盖其后各题自己的改动。
+
+## 从已判结果读上下界
+
+```python
+from strength.adventure.review_scope import confirmed_bounds
+
+low, high = confirmed_bounds("1A", 1, {"cargo": True, "guide": None})
+assert (float(low), float(high)) == (0.75, 1.0)
+```
+
+只有现场程序已经判定的完整交付、确认失去、尚未确定才能分别传入 `True`、`False`、`None`。函数不替场景判断因果。缺项、重复使用旧式两车编号或把数字当作布尔值都不能过。对 1A 历史的一车分支，只用逐场记录核对分母和已知区间。没有把这些旧场次当作当前模拟的独立开局。
+
+## 为什么还不能写入总榜
+
+[试排](current_bank.py)按阶段先给每级同等份额，再由同级不同任务分用。四阶段分别为 11、13、14、15 个题位，含 28 个既有题位和 25 个候选。跨等级使用的同一题会占不同等级的题位。移出的《埋葬的王朝》没有重新进入。十三级先取香炉只替换民团那个位置。
+
+[范围表](../../docs/work-notes/review-scope-20261225/bank.csv)依据出版封顶逐条筛选。原来的 559 个非具名身份和 9 篇具名构筑合计 568 个身份。具名构筑的 10 条分支用于计算，不增加身份权重。级别与题位加上这些路线后有 29,479 个组合，还没有展开环境、常规配法、队友或次数。表中 `thisStudy` 仅标这一次两道十三级任务的轮换观察，未包括七级的局部检定或往期实测。该列为零不说明别处没有试过。
+
+[十三级两题合看的对照](../../docs/work-notes/review-scope-20261225/paired.csv)沿用各占阶段冒险日 1/12、冒险日占总体一半的假设。列名末尾数字对应[本轮角色编号](../../docs/work-notes/volunteers-20261225/parties.csv)。只给这两题对应的线性贡献，不代表其余等级、作战和非战斗能力，也没有换算到公开评级。正式入口 [repeated_scoring.py](repeated_scoring.py) 仍验证整级、同一协议、双批次和完整的可评分证据。现行发行的队伍维度和试排的 286 组轮换尚未统一，不能把同一结果复制进两个固定队伍。
+
+## 验收
+
+```sh
+python -B -m strength.adventure.review_scope
+node tests/adventure-review-goals.test.mjs
+python -B -m unittest discover -s tests -p 'test_review_scope.py'
+```
+
+对照原始程序时，分别传入[货车版本](wagon_edition.py)和[海湾版本](harbor_edition.py)生成的、目录名等于完整版本指纹的运行包。
+
+```sh
+python -B -m strength.adventure.review_scope --compare "$wagon_bundle" "$harbor_bundle"
+```
