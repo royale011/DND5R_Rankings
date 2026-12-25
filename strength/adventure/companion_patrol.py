@@ -63,6 +63,31 @@ def eligible(old, hurt, maximum, used):
 
 
 @contextmanager
+def close_quarters(area, eligible):
+    """Only cancel proximity. The archer's separate cover exception stays local."""
+    original, cover = area.unhindered, area.cover
+    in_cover = False
+
+    def near(g, p, weapon):
+        return (not in_cover and eligible(g, p, weapon)) or original(g, p, weapon)
+
+    def obstruction(g, a, b):
+        nonlocal in_cover
+        prior = in_cover
+        in_cover = True
+        try:
+            return cover(g, a, b)
+        finally:
+            in_cover = prior
+
+    with (
+        patch.object(area, "unhindered", near),
+        patch.object(area, "cover", obstruction),
+    ):
+        yield
+
+
+@contextmanager
 def act(slot, facts, out, *, area=AIR, arriving=None):
     species, role = facts["body"], facts["role"]
     wolf = species == "Wolf"
@@ -79,7 +104,7 @@ def act(slot, facts, out, *, area=AIR, arriving=None):
         area.weapon,
         area.on_hit,
     )
-    reply, free, ready = area.opportunity, area.unhindered, area.strike
+    reply, ready = area.opportunity, area.strike
     original = Casualty.harm
     inventory_before = KITS.provision
     log = None
@@ -176,9 +201,7 @@ def act(slot, facts, out, *, area=AIR, arriving=None):
         return reply(g, p, q)
 
     def beyond(g, p, t):
-        if p.i == slot and open_range and pistol:
-            return True
-        return free(g, p, t)
+        return p.i == slot and open_range and t == p.card.far
 
     def choose(g, p, key):
         if p.i == slot and gun and pistol and p.stock["ammo"]:
@@ -318,9 +341,10 @@ def act(slot, facts, out, *, area=AIR, arriving=None):
             ("on_hit", effect),
             ("opportunity", respond),
             ("strike", choose),
-            ("unhindered", beyond),
         ):
             stack.enter_context(patch.object(area, name, fn))
+        if pistol:
+            stack.enter_context(close_quarters(area, beyond))
         if gun:
             stack.enter_context(patch.object(Casualty, "harm", harm))
         if wolf:

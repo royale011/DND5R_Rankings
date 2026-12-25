@@ -53,7 +53,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <label>中文名、英文名或来源<input type="search" id="search" autocomplete="off" placeholder="例如　兽心、Wild Heart"></label>
 <label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label></div>
 <label class="wide"><span id="matched"></span><select id="seat"></select></label>
-<div id="examples"><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
+<div id="examples"><button data-example="base:Gunslinger/ValdaGunslinger">铳士</button><button data-example="Gunslinger/Pistolero/ValdaPlayerPack2">Pistolero</button><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
 </section>
 <section id="reader" aria-live="polite"><div class="tag" id="section"></div><h2 id="title"></h2><small id="code"></small>
 <p>每组 1,716 人次。<span class="sign">绿色为确认脱险</span>，<span class="shade">红色为确认死亡</span>，斜线为安危未决。</p>
@@ -65,13 +65,25 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <section id="again" hidden><div class="tag">两道委托 · 重新接入动作</div><h2>同一张卡，能用上这些能力之后呢？</h2>
 <p id="skills"></p>
 <table><thead><tr><th scope="col">确认结果</th><th scope="col">接入前</th><th scope="col">接入后</th></tr></thead><tbody id="day"></tbody></table>
-<p id="balance" class="callout"></p><small>两道任务各有 572 场。税站需要实际结盟并交出传讯石。巨像需要取出碎片并送达。这里不拼成同一天，不折算总榜分数。</small></section>
+<p id="balance" class="callout"></p><h3>固定山路，只重放税站</h3>
+<p>每个开局的比重不变。交付列为后段累计次数。末列按山路占 25%、交付占 75% 试算，用全部开局计算已确认的任务变化。</p>
+<table><thead><tr><th scope="col">重放</th><th scope="col">原交付</th><th scope="col">新交付</th><th scope="col">百分点</th></tr></thead><tbody id="repeat"></tbody></table>
+<small>两道任务各有 572 场。税站需要实际结盟并交出传讯石。巨像需要取出碎片并送达。这里不拼成同一天，不折算总榜分数。</small></section>
+<section id="gun" hidden><div class="tag">左轮手枪 · 站位对照</div><h2>离敌人多近才开火？</h2>
+<p>两组各用原来的 572 个开局。旧走法倾向于贴身，另一组看见目标且进入三十尺正常射程就可以停步。实际能否开火仍要看视线、装填和当时的选择。</p>
+<table><thead><tr><th scope="col">走法</th><th scope="col">山路开枪</th><th scope="col">救出人次</th><th scope="col">交石</th></tr></thead><tbody id="shoot"></tbody></table>
+<div id="near" hidden><h3>把站位和武器分开看</h3><p id="training"></p>
+<p>上表每个开局只跑一次。下表固定山路，到站后重放八次。按救人 25%、交石 75% 试算，末列是本队相对普通替补的净增，单位为百分点，只计已确认的部分。</p>
+<table><thead><tr><th scope="col">走法</th><th scope="col">救出人次</th><th scope="col">交石合计</th><th scope="col">净增</th></tr></thead><tbody id="patrol"></tbody></table>
+<h3>巨像里的贴身选择</h3>
+<table><thead><tr><th scope="col">走法</th><th scope="col">交付</th><th scope="col">本人死亡</th><th scope="col">同伴死亡</th></tr></thead><tbody id="point"></tbody></table>
+<small>前半是站位，后半是贴身后的武器选择。按原定分工取件。死亡列按人次计，同伴包含另三人。换分工的对照另列在明细中。</small></div></section>
 <section><h2>怎样读这次观察</h2>
 <p>同一开局只替换一个席位。救出后自愿回防的人，后来遇难也不扣回这一项。山路未决的人没有被判死。表中没有把全队的生还净增加回任务分。</p>
 <p>131 个子职与本职在两套量距下的山路记录逐场相同。记录只覆盖停点、时钟、巡逻队员、撤离和部分资源。有些能力尚未接入，有些当时没有合适机会。新增对照不会把旧条件的结果改掉。</p></section>
-<footer><a href="../work-notes/two-missions-20261226/comparison.csv">跨任务比较</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
+<footer><a href="../work-notes/rotation-pairs-20261226/pairs.csv">配对与未决范围</a><a href="../work-notes/two-missions-20261226/comparison.csv">跨题首批 93 对</a><a href="../work-notes/paired-kits-20261226/pairs.csv">另 38 对</a><a href="../work-notes/close-training-20261226/situations.csv">近身射击</a><a href="../work-notes/ability-confirmation-20261226/estimates.csv">能力重放</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
 </main><script>
-const {roles,probes,spells,diagnosis,variants}=@@PAYLOAD@@;
+const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties}=@@PAYLOAD@@;
 const id=k=>document.getElementById(k),cols=['square','alternating'],all=roles.map((_,i)=>i);
 const names={base:'本职',build:'具名构筑',replacement:'普通替补',identical:'全部留存记录相同',different:'获救者相同，其他记录不同',cancel:'总数相同，逐场有得有失',shift:'至少有一种量距的合计不同'};
 for(const j of all.filter(i=>roles[i][2]==='base'))id('group').append(new Option(roles[j][0],String(j)));
@@ -81,7 +93,7 @@ function tr(values,heading=false){
  values.forEach((v,n)=>{const el=document.createElement(!n||heading?'th':'td');el.textContent=v;if(!n||heading)el.scope=heading?'col':'row';row.append(el)});return row
 }
 function panel(){
- const reader=id('reader'),other=id('other');other.hidden=true;id('again').hidden=true;
+ const reader=id('reader'),other=id('other');other.hidden=true;id('again').hidden=true;id('gun').hidden=true;id('near').hidden=true;
  reader.hidden=id('seat').value==='';
  if(reader.hidden)return;
  const num=Number(id('seat').value),r=roles[num],g=id('grid').value,pos=4+cols.indexOf(g);
@@ -113,6 +125,26 @@ function panel(){
    id('day').replaceChildren(...[[0,'山路救出人次'],[1,'税站交付场次'],[2,'原队脱险人次'],[3,'原队死亡人次'],[6,'巨像取件场次'],[7,'巨像交付场次'],[8,'巨像死亡人次']].map(([i,name])=>tr([name,old[i],now[i]])));
    const diff=x=>x>0?'多 '+x:x<0?'少 '+(-x):'没有变化';
    id('balance').textContent='民团任务中，'+['本人','其他三人合计'].map((s,i)=>s+(now[4+i]===0?'的脱险人次没有变化':diff(now[4+i])+' 人次脱险')).join('，')+'。未确认的后续另记。';
+ }
+ if(pair)id('repeat').replaceChildren(...[1,2,4,8].map(n=>{
+   const [a,b,d,q]=repeats[r[1]][g][n];
+   return tr([n+' 次',a,b,(d>0?'+':'')+(d*100/q).toFixed(3)])
+ }));
+ const firing=weapons[r[1]]?.[g],near=shots[r[1]]?.[g];
+ if(firing){
+   id('gun').hidden=false;
+   const plans=[['rush','靠近'],['hold','停步']];
+   id('shoot').replaceChildren(...plans.map(([k,title])=>tr([title,firing[k][0],firing[k][1],firing[k][3]])));
+   if(near){
+     id('near').hidden=false;
+     const entries=[['knife','匕首'],['fire','开枪']];
+     if(near['trained-rush'])entries.push(['trained','受训']);
+     id('training').textContent='“匕首”用本职贴身换刀。“开枪”用相同装备和属性，保留近身可能造成的劣势。'+(entries.length===3?'“受训”才启用 Pistolero 的近身射击，仍要检查掩护。':'在民团任务里，“开枪”用关闭近身射击的同配法角色作对照。');
+     id('patrol').replaceChildren(...plans.flatMap(([k,title])=>entries.map(([a,t])=>{
+       const [saved,done,net]=duties[g][a+'-'+k];return tr([title+' · '+t,saved,done,net.toFixed(3)])
+     })));
+     id('point').replaceChildren(...plans.flatMap(([k,title])=>entries.map(([a,t])=>tr([title+' · '+t,...near[a+'-'+k]]))));
+   }
  }
  const cases=probes[r[1]]?.[g];
  if(cases){

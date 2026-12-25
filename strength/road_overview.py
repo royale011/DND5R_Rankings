@@ -2,12 +2,18 @@
 
 import json
 import sys
+from fractions import Fraction
 from pathlib import Path
 
+from strength.adventure import ability_measurement as resample
 from strength.adventure import action_arrival_report as arrival
 from strength.adventure import companion_report as last
+from strength.adventure import gunner_results as return_fire
+from strength.adventure import paired_loadouts as more
+from strength.adventure import point_measurement as distance
 from strength.adventure import readiness_panel as roster
 from strength.adventure import resolution_check as checks
+from strength.adventure import rotation_report as rotation
 from strength.adventure import shared_actions_report as other
 from strength.adventure import tracked_report as actions
 from strength.adventure.captive_report import data
@@ -119,7 +125,7 @@ def payload():
     )
     checks_by_name = {
         t["identity"]: [int(t[k]) for k in ("sameCard", "different", "delivered")]
-        for t in data(other.PUBLIC / "comparison.csv")
+        for t in data(other.PUBLIC / "comparison.csv") + data(more.PUBLIC / "pairs.csv")
     }
     play = {
         (t["identity"], t["grid"], t["open"]): t
@@ -143,8 +149,59 @@ def payload():
         ]
         record.extend(int(cross[k]) for k in ("acquired", "delivered", "dead"))
         variants.setdefault(name, {}).setdefault(g, {})[phase] = record
+    repeats = {}
+    for t in data(resample.PUBLIC / "estimates.csv"):
+        if t["batch"] == "all":
+            n = int(t["repeat"])
+            require(int(t["scale"]) == 12 * n * 572, "unexpected denominator")
+            repeats.setdefault(t["identity"], {}).setdefault(t["grid"], {})[n] = [
+                int(t[k]) for k in ("ordinary", "enabled", "change12", "scale")
+            ]
+    weapons = {}
+    for t in data(more.PUBLIC / "position.csv"):
+        line = weapons.setdefault(t["identity"], {}).setdefault(t["grid"], {})
+        line[t["policy"]] = [
+            int(t[k]) for k in ("shots", "rescued", "entered", "delivered")
+        ]
+    duties = {}
+    nets = {
+        (v["grid"], v["pace"], v["choice"]): v
+        for v in data(rotation.PUBLIC / "pairs.csv")
+        if v["mission"] == "road" and v["batch"] == "all"
+    }
+    for t in data(return_fire.PUBLIC / "arms.csv"):
+        if t["batch"] != "all" or t["repeat"] != "8":
+            continue
+        g = t["grid"]
+        k = t["choice"] + "-" + t["pace"]
+        paired = nets[g, t["pace"], t["choice"]]
+        require(
+            int(t["score12"]) * Fraction(1, int(t["scale"]))
+            == Fraction(paired["confirmed"])
+            and paired["rankEligible"] == "False",
+            "unpaired reading",
+        )
+        duties.setdefault(g, {})[k] = [
+            int(t["first"]),
+            int(t["finish"]),
+            float(100 * Fraction(paired["net"])),
+        ]
+    require(len(nets) == 12 and all(len(duties[g]) == 6 for g in GRIDS), "trial subset")
+    shots = {}
+    for t in data(distance.PUBLIC / "situations.csv"):
+        if t["batch"] == "all":
+            x = shots.setdefault(t["identity"], {}).setdefault(t["grid"], {})
+            x[t["policy"] + "-" + t["pace"]] = [
+                int(t[k]) for k in ("finish", "death", "others")
+            ]
     require(
-        len(checks_by_name) == 93
+        set(checks_by_name) == {v[1] for v in roles if v[2] == "identical"}
+        and len(checks_by_name) == 131
+        and set(repeats) == set(variants)
+        and all(set(v[g]) == {1, 2, 4, 8} for v in repeats.values() for g in GRIDS)
+        and len(weapons) == 8
+        and len(shots) == 2
+        and set(shots) <= set(weapons)
         and len(variants) == 11
         and all(set(item[g]) == {0, 1} for item in variants.values() for g in GRIDS),
         "partial review",
@@ -155,6 +212,10 @@ def payload():
         "spells": extra,
         "diagnosis": checks_by_name,
         "variants": variants,
+        "repeats": repeats,
+        "weapons": weapons,
+        "shots": shots,
+        "duties": duties,
     }
 
 

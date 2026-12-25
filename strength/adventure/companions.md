@@ -57,3 +57,28 @@ python -B -m strength.adventure.fork_measurement "$w/secondTrip" "$w/return"
 ```
 
 后两组沿用已签收的 41 席记录。前面 11 项干预的名单、配法和执行条件各有来源。不能因为都用了同样的开局，就把不同版本的前后段接起来。
+
+## 同一套武器换站位
+
+[结果与判断](../../docs/work-notes/2026-12-26-approach.md)记录其余 38 对、近身射击和普通替补。先按上文准备 `$roles`、`$w` 和 `$n`。
+
+1. [巨像的其他配法](extended_mission.py)从已定的三批装备重建 48 席。十名本职与 38 个子职按实物发放弹药。取件前后都保留装填和已用能力。[两种距离](reach_replay.py)只在轮到本人、自己看得到对手并能行动时允许在射程内停下。两次独立委托的库存不相互挪用。[配对核验](paired_loadouts.py)从已保留的三批出发记录逐场核对份额、实际选到的卡、携行和开场。没有另测巨像的角色，站位表中对应的格子留空。
+2. [近身对照](point_blank.py)用同一件左轮、同种伤害和命中，先关掉 Pistolero 的近身射击，重现本职的两种走法，再开放训练。保留武器本身的装填和射程制约。掩护检查期间恢复原角色自己的能力，不能借用近身射击。表内 `trained` 是正在开枪且身边有可见威胁时，专属规则参与判断的次数。其他劣势、实际命中和最后交付另核。受击记录来自前段两处交锋，不含自毁，生还和交付延续到后段。
+3. [民团的整日流程](gunner_day.py)让三类选择都进入税站，分别保留弹药、装填、已用死亡欺诈、时钟和实际入场身份。普通攻击的参照取自本职。保持开枪偏好而关闭训练的对照使用相同纸面配法的 Pistolero。区别这个固定决策试验与允许临场换招的真实选择。实际到站后才重复。两次战斗后同一条命不能领用两次资源。
+4. [普通替补](rotation_reference.py)带自己的装备与补给重放前后段。[轮换比较](rotation_scoring.py)核对完整两批各 286 组三人搭档、每 13 组的职业数、开头 26 组的两两配合和四人位置轮换。每一侧交自己的完整开局，顺序可以变，不能只凭种子相同就配对。用原有的[分段汇总](repeated_scoring.py)合并各自的后续。入站时刻和余量不一致的两个队伍可以分别重放。没有进入后段的一方保留一份原结果，不额外创建重复开局。
+5. [逐批报告](rotation_report.py)里，`confirmed` 和 `reference` 分别是两侧的已确认部分，`net` 是二者之差。`low` 至 `high` 是宽范围检查，允许未核到后续的路线还有机会。普通替补单独重放，任务、环境或队伍版本不合要求时不能写入正式评测。当前样本只用于研究。没有把 286 份队伍复制到旧的两个固定队伍入口。
+
+```bash
+python -B -m strength.adventure.extended_mission "$roles" "$w/bigger" "$n"
+python -B -m strength.adventure.reach_replay "$roles" "$w/range" "$n"
+python -B -m strength.adventure.paired_loadouts "$w/bigger" "$w/range" "$w/paired"
+python -B -m strength.adventure.point_blank "$roles" "$w/close" "$n"
+python -B -m strength.adventure.point_measurement "$w/close" "$w/paired" "$w/train"
+python -B -m strength.adventure.gunner_day "$roles" "$w/patrol" "$n"
+python -B -m strength.adventure.gunner_results "$w/patrol" "$w/gun"
+python -B -m strength.adventure.rotation_reference "$roles" "$w/reserve" "$n"
+python -B -m strength.adventure.rotation_report "$w/reserve" "$w/pairedReturn"
+python -B -m unittest test_adventure_mission_pairing test_adventure_rotation_pairs test_repeated_scoring
+```
+
+后两份核查读取仓库内已签收的前段表，不自动把工作目录当作正式来源。若改变了前段，先比较两份原始记录、付款和程序版本，再用更新过的存档重算下游。
