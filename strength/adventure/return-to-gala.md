@@ -39,3 +39,26 @@ python -B -m strength.adventure.gala_consent_report "$work/run" "$work/visit"
 python -B -m strength.adventure.gala_continuation "$work/run" "$n" 8
 python -B -m strength.adventure.gala_follow "$work/run" "$work/late"
 ```
+
+## 从晚宴改道
+
+[结果与条件](../../docs/work-notes/2026-12-26-stalls.md) · [复核完整记录](gala_aisle_report.py)
+
+[重新核对门口](gala_refuge.py)的公开通行、手里物件和时间。从原来 3,712 条情况中筛出 1,248 条还停在劝离或藏身的记录。每个条件在原来的明确分歧处比较。原来交甲、被拒和采取消极配合的事实先确认，不能在护甲已交出后再次穿戴。走到闭馆时刻才到达的人不计入提前藏好。
+
+[改道](gala_aisle.py)把躲藏和第一次攀爬的骰序与取件后的擒抱、爬墙和追逐分开。[实际动作](privy_steps.js.inc)和[玩家安排](privy_guest.js.inc)核实两人位置。替代方案在未看后续结果前确定。两道检定分别最多两次，失败只记停点。续跑只用于守卫直到取件前都没有直接看见或发现动静的条件。守卫提前发现时不拿取件结果。保留原出发卡与开窗的实际掷骰，只有发生交甲才平移持袋人的时刻。原先从清洁门出发的时间和交付不可沿用。保存每次真正的物品转移和最终状态，核对交付和自由两个独立目标。
+
+```bash
+export PYTHONPATH="$PWD:$PWD/tests" PYTHONDONTWRITEBYTECODE=1 DND5R_SOURCE_ONLY_ROSTER=1
+python -B -m unittest test_adventure_privies test_adventure_gala_escort test_adventure_gala_follow test_adventure_gallery_visitors
+```
+
+完整重放先按[早先的准备步骤](gallery.md#复算)在外部目录生成 `$work/run`。运行完第一条后再生成表，不能将运行中的文件个数当作最后的分母。新增输出必须使用空路径。
+
+```bash
+export TMPDIR="$work" NODE_OPTIONS=--v8-pool-size=1 UV_THREADPOOL_SIZE=1
+n=1
+python -B -m strength.adventure.gala_aisle "$work/run" "$n"
+python -B -m strength.adventure.gala_aisle_report "$work/run" "$work/stalls"
+python -B -m strength.adventure.gala_aisle_report "$work/stalls"
+```

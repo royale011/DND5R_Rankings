@@ -1,6 +1,6 @@
 # 碰见守卫，是否值得冒险游说？
 
-2026 年 12 月 25 日 · [切换到访时刻与量距](../weight-preview/gallery.html#return) · [上轮遇见工作人员](2026-12-25-gallery.md) · [复算与边界](../../strength/adventure/return-to-gala.md)
+2026 年 12 月 25 日 · [切换到访时刻与量距](../weight-preview/gallery.html#return) · [上轮遇见工作人员](2026-12-25-gallery.md) · [复算与边界](../../strength/adventure/return-to-gala.md) · [V15 和被要求离场](2026-12-26-stalls.md)
 
 **宾客有时只需要照做。** [《金库钥匙》第一篇第 15–17、22 页](https://www.dndbeyond.com/sources/dnd/kftgv)要求穿礼服，收好武器和显眼的盔甲。守卫发现礼服宾客误入限制区时，会把他们带回宝石厅。客人反对，或试图支开守卫却失败，才会引起呼援。目击、盘问、听到呼援、控制住人和押走人分开记。已经呼援的场次不能倒回去改口。
 
