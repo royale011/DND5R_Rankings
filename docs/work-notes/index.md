@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [3A 西路受阻，还能不能换路找图](2026-12-26-foyer.md)复核门厅改道与疾走，另测假宝箱和蝎狮的射线。[逐场查看](../weight-preview/steading.html#turn) · [1C 改道时间](../weight-preview/gallery.html#stalls)
+
 - [1C 能否从盥洗室改道](2026-12-26-stalls.md)按图核对闭馆时间、取回护甲和准备天窗。两处巡逻都没有提前发现时，继续重放交锋和实际送达。
 
 - [贴身以后换刀还是继续开枪](2026-12-26-approach.md)补齐 131 对山路记录相同的跨题检查。用铳士和 Pistolero 分开比较站位、选择、专属训练和掩护。可在[逐席页](../weight-preview/road.html)切换。

@@ -4,6 +4,7 @@ import json
 import sys
 from pathlib import Path
 
+from .adventure import foyer_report as revisit
 from .adventure import handoff_report as custody
 from .adventure import pantry_report as pantry
 from .adventure import road_report as proof
@@ -121,6 +122,35 @@ def bundle(out=proof.PUBLIC):
                 and len(routes["west"]["d20"].split()) == 3,
                 "changed stair evidence",
             )
+    revisit.verify()
+    for event in data(revisit.PUBLIC / "routes.csv"):
+        record = rows[event["route"]][event["seed"]]
+        option = record.setdefault("revisit", {})
+        k = event["plan"]
+        require(
+            k not in option and event["rankEligible"] == "False", "repeated meeting"
+        )
+        option[k] = {
+            field: int(event[field])
+            for field in (
+                "gate",
+                "change",
+                "confirmed",
+                "delivered",
+                "received",
+                "lower",
+                "dash",
+            )
+        }
+        option[k]["dice"] = event["dice"]
+    require(
+        all(
+            set(v["revisit"]) == set(revisit.PLANS)
+            for sub in rows.values()
+            for v in sub.values()
+        ),
+        "missing option",
+    )
     return rows
 
 

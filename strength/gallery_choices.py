@@ -109,9 +109,62 @@ def payload(folder=report.PUBLIC):
     return rows
 
 
+def diversions(folder):
+    base = folder.parent / "stalls-20261226"
+    result = {}
+    clocks = data(base / "clocks.csv")
+    attempts = data(base / "approach.csv")
+    for mode in ("square", "alternating"):
+        options = {}
+        for plan in ("timed", "crowd", "minute"):
+            for early in ("0", "1"):
+                part = [
+                    v
+                    for v in clocks
+                    if v["grid"] == mode
+                    and v["plan"] == plan
+                    and v["early"] == early
+                    and v["exchange"] == "1"
+                ]
+                whole = [v for v in part if v["watch"] == "close"]
+                deny = [v for v in part if v["source"] == "visible armor"]
+                require(
+                    len(whole) == 2
+                    and sum(int(v["n"]) for v in whole) == 448
+                    and len(deny) == 1
+                    and int(deny[0]["n"]) == 64,
+                    "incomplete museum arrival",
+                )
+                options[plan + early] = [
+                    *(
+                        sum(int(v[k]) for v in whole)
+                        for k in ("stall", "armor", "pending")
+                    ),
+                    int(deny[0]["left"]),
+                ]
+        outcomes = {
+            v["arm"]: [int(v[k]) for k in ("n", "contact", "handed", "free")]
+            for v in attempts
+            if v["grid"] == mode
+        }
+        require(
+            len(outcomes) == 8
+            and outcomes["all"][0] == 3584
+            and all(0 <= d <= c <= b <= a for a, b, c, d in outcomes.values()),
+            "incomplete diversion",
+        )
+        result[mode] = {"clocks": options, "outcomes": outcomes}
+    return result
+
+
 def render(folder=report.PUBLIC, source=SOURCE):
     text = source.read_text()
     require(text.count("@@GUEST@@") == 1, "missing data")
+    require(text.count("@@DIVERSION@@") == 1, "missing clock")
+    text = text.replace(
+        "@@DIVERSION@@",
+        json.dumps(diversions(folder), sort_keys=True, separators=(",", ":")),
+    )
     return text.replace(
         "@@GUEST@@", json.dumps(payload(folder), separators=(",", ":"), sort_keys=True)
     ).encode()

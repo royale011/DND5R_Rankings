@@ -56,8 +56,23 @@ article .result{font-size:1.23rem;font-weight:700;color:var(--key)}article.no .r
 <p id="late" class="note"></p>
 <p class="note">西侧假定路过厨房时有遮挡，角色保持隐藏，主动搜索楼梯旁的墙，并且没碰假财宝。另测有人盯着通道、改去搜箱子和不查楼梯旁的墙，具体见<a href="../work-notes/pantry-20261225/routes.csv">逐场记录</a>。仍需处理的接触不会记成失败。</p>
 </section>
+<section id="turn"><h2>西路受阻，能否回到门厅再选一次？</h2>
+<p>沿用本页选中的开局和敌军走法。每次拦截各占 45 分，向导实际收到定位图才有最后 10 分。改道最多一次，来回赶路、开门和查验照常消耗时间。</p>
+<label>侦察者遇到了什么<select id="reason">
+<option value="search">取消搜门保底，没找到入口才改道</option>
+<option value="decline">没有理由搜楼梯旁的墙</option>
+<option value="workers">先听见工作间有人活动</option>
+<option value="alarm">已经被会呼援的仆役发现</option>
+<option value="risk">从窥孔看到铁栅和散落的宝物</option>
+<option value="undisturbed">原配法，隐蔽通过西路</option>
+<option value="dash">面对铁栅，花动作疾走</option>
+</select></label>
+<p id="choice" class="line" aria-live="polite"></p>
+<table><thead><tr><th scope="col">本场路线</th><th scope="col">已确认</th><th scope="col">交图</th><th scope="col">下层用时</th></tr></thead><tbody id="review"></tbody></table>
+<p id="times" class="note"></p>
+<small>直接看见、听到动静与能够攻击分别核对。经过宝箱不会触发机关。疾走缩短暴露，不能排除已准备好的尾刺攻击。示警后的增援仍待确认。</small></section>
 <p class="note">同一批八个开局分别切换敌军走法，不能当成十六次独立抽样。时间、分路、会合方式和幻象裁定均有明确的项目假设。本页不改变正式排名。</p>
-<footer><a href="../work-notes/handoff-20261223/casks.csv">从试探到交图</a><a href="../work-notes/steading-20261223/routes.csv">路线汇总</a><a href="../work-notes/steading-20261223/cases.csv">逐场结果</a><a href="../work-notes/steading-20261223/inspection.csv">逐次检查</a></footer>
+<footer><a href="../work-notes/foyer-20261226/routes.csv">改道与交付</a><a href="../work-notes/foyer-20261226/lines.csv">铁栅与射线</a><a href="../work-notes/handoff-20261223/casks.csv">从试探到交图</a><a href="../work-notes/steading-20261223/routes.csv">路线汇总</a><a href="../work-notes/steading-20261223/cases.csv">逐场结果</a><a href="../work-notes/steading-20261223/inspection.csv">逐次检查</a></footer>
 </main>
 <script>
 const data=@@OBSERVATIONS@@;
@@ -84,6 +99,11 @@ function update(){
   const support=[t.droppedHex?'结束脆弱诅咒':'',t.guidanceCasts?'使用神导术':'',t.probes?'额外试探一次':''].filter(Boolean);
   return '<article class="'+(t.delivered?'yes':'no')+'"><h3>'+title+'</h3><p class="result">'+result+'</p><p>找门 '+t.wall+'　调查 '+(t.lastStudy??'—')+'</p><p>用时 '+duration(end-t.firstAction)+'<br>隐形术 '+(t.invisibilityLevels/2)+' 次</p><p class="note">'+support.join('、')+'</p><b>八场交图 '+total(id,r=>r.delivered)+' 次</b></article>';
  }).join('');
+ const plans=choice.revisit,why=by('reason').value,item=plans[why];
+ const result=why==='alarm'?'仆役已呼援，其他人何时赶到还不知道。':item.change?'从第一次准备潜入起，经过 '+duration(item.gate-v.firstAction)+' 回到门厅，再改走东路。':why==='dash'?'两个角色合计使用疾走 '+item.dash+' 次。':why==='search'?'这次没有在前两道暗门前停下改道。':'这次继续走原路。';
+ by('choice').textContent=result+(item.dice?' 依次搜门的原始骰面为 '+item.dice.split(' ').join('、')+'。':'')+(item.delivered?' 从开始准备潜入到向导收到地图，经过 '+duration(item.received-v.firstAction)+'。':' 本次尚未确认交图。');
+ by('review').innerHTML=[['所选方案',item],['原配西路',plans.undisturbed]].map(([title,o])=>'<tr><th scope="row">'+title+'</th><td>'+o.confirmed+' 分</td><td>'+(o.delivered?'已交':'未确认')+'</td><td>'+duration(o.lower)+'</td></tr>').join('');
+ by('times').textContent='同种敌军走法的 8 个开局中，有 '+total('revisit',o=>o[why].change)+' 次改道，'+total('revisit',o=>o[why].delivered)+' 次交图。'+(why==='search'?' 没有保底也不改道时，交图 '+total('stairs',o=>o.roll.delivered)+' 次。':' 原西路在工作间有遮挡，队员没有引来示警。');
  const routes=choice.stairs,w=routes.west,plain=routes.roll;
  by('approach').innerHTML=[['east','东侧楼梯'],['west','西侧楼梯'],['roll','西侧，仅搜门时去掉保底']].map(([k,name])=>{
    const r=routes[k];
@@ -94,7 +114,7 @@ function update(){
  const timing=z=>z.delivered?'用时 '+duration(z.receipt-v.firstAction)+' 交图':'用时 '+duration(z.at-v.firstAction)+' 空手回营';
  by('late').textContent='同场东侧'+timing(routes.east)+'，西侧'+timing(w)+'。去掉搜门保底后，西侧'+timing(plain)+'。';
 }
-for(const k of ['seed','route','policy'])by(k).addEventListener('change',update);
+for(const k of ['seed','route','policy','reason'])by(k).addEventListener('change',update);
 update();
 </script>
 </html>
