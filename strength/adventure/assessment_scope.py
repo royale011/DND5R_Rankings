@@ -353,6 +353,9 @@ def meta():
                 sys.modules[__name__],
                 current.review_scope,
                 current.continuity_start,
+                current.chapter_endings,
+                current.chapter_endings.mine,
+                current.chapter_endings.gates,
                 current.current_bank,
                 current.day_ranges,
             )
@@ -360,6 +363,7 @@ def meta():
         "conditions": {
             n: sha((current.review_scope.HERE / n).read_bytes())
             for n in (
+                "ending_sources.json",
                 "review_goals.mjs",
                 "card_contracts.mjs",
                 "current_contracts.mjs",

@@ -7,6 +7,7 @@ from types import MappingProxyType
 
 from strength.adventure import (
     chain_windows,
+    chapter_endings,
     continuity_start,
     current_bank,
     day_ranges,
@@ -200,6 +201,19 @@ class Target:
 def targets():
     book = {v["key"]: v for v in current_bank.candidates() if v["use"] == "模拟题量"}
     stages = continuity_start.catalogue()
+    evidence = chapter_endings.verify()
+    require(
+        chapter_endings.CASES.keys() <= book.keys()
+        and not (CLOSE.keys() & chapter_endings.CASES.keys()),
+        "duplicate trial",
+    )
+    for k, (file, section, _) in evidence.items():
+        resource, branch = current_bank.source(book[k])
+        require(
+            file == f"adventure/adventure-{resource}.json"
+            and section == f"/adventureData/0/data/{branch}",
+            "changed chapter",
+        )
     earlier = {
         (t["task"], int(t["level"])): t
         for t in data(
@@ -241,7 +255,13 @@ def targets():
                     candidate["level"] == n and candidate["book"].lower() == unit.book,
                     "wrong chapter",
                 )
-                if tag in CLOSE:
+                if tag in chapter_endings.CASES:
+                    lv, description, note, parts = chapter_endings.CASES[tag]
+                    require(n == lv, "different trial level")
+                    limit += " " + note
+                    kind = "pilot"
+                    proof = "chapter_endings.py"
+                elif tag in CLOSE:
                     description, limit = CLOSE[tag]
                     parts = PILOTS[tag]
                     kind = "pilot"

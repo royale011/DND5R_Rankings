@@ -8,6 +8,8 @@
 
 [防护、附身与四项交付](../../docs/work-notes/2026-12-26-spirits.md)分别由 [spirit_cases](spirit_cases.py) 和 [quest_returns](quest_returns.py) 核实。
 
+[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。两个未核定完整分项的候选仍为 `pending`。[五级画像](portrait_rules.py)和[十六级尖塔](spire_resources.py)的局部试算不得冒充两次完整出发。
+
 ## 先核实这个等级有没有这道题
 
 新评测先调用 [mission_registry.current](mission_registry.py)，参数依次为实际等级和题目。它继承 `current_bank.plan` 的选题与份额，核对 [continuity_start](continuity_start.py) 的出发依据、[review_goals.mjs](review_goals.mjs) 与各题现场验收的分工。不能把早期候选简介或标题直接作为完成条件。以下例子里，已取件且撤出、仍没确认交付时，保留整个交付范围。未执行的题不能调用这个例子补值。
