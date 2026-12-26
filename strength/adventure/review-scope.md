@@ -1,5 +1,32 @@
 # 给重评选对目标和分母
 
+[每个等级的目标索引](../../docs/work-notes/new-targets-20261226/selection.csv) · [分项覆盖](../../docs/work-notes/new-targets-20261226/summary.csv) · [提前截住卡斯](../../docs/work-notes/2026-12-26-branch-goals.md)
+
+## 先核实这个等级有没有这道题
+
+新评测先调用 [mission_registry.current](mission_registry.py)，参数依次为实际等级和题目。它继承 `current_bank.plan` 的选题与份额，核对 [continuity_start](continuity_start.py) 的出发依据、[review_goals.mjs](review_goals.mjs) 与各题现场验收的分工。不能把早期候选简介或标题直接作为完成条件。以下例子里，已取件且撤出、仍没确认交付时，保留整个交付范围。未执行的题不能调用这个例子补值。
+
+```python
+from strength.adventure.mission_registry import current
+
+goal = current(13, "colossus")
+assert goal.kind == "pilot"
+outcome = goal.value({"delivery": None})
+assert (outcome.low, outcome.high) == (0, 1)
+```
+
+`registered` 有既定分项，`pilot` 有本次对照口径，`pending` 仍无已经核定的完整分项。前两种也不能凭此认领正式测量。现场先据实际记录区分明确达成、已证实失去和确有未决后续，分别交给 `True`、`False` 或 `None`。没有进入的支线、缺失的执行器或未知的角色能力不得借用这个三值入口。4E 失窃前的路线另由 [sanctuary_branch](sanctuary_branch.py) 核对。批次、配法和跨等级的后续步骤见[区间验收](interval-review.md)。
+
+在仓库根目录用 Python 3.12、Node 及项目的公开资料子模块复算。下列命令只核验，若给第一条命令追加一个全新的外部目录参数即可重建表格。旧版 `review_scope.weights` 只负责分项，不校验每个题位的适用等级。
+
+```bash
+export DND5R_SOURCE_ONLY_ROSTER=1 PYTHONDONTWRITEBYTECODE=1
+python -B -m strength.adventure.assessment_scope
+python -B -m unittest discover -s tests -p 'test_adventure_mission_registry.py'
+```
+
+## 原有题卡的独立核对
+
 [本轮记录](../../docs/work-notes/2026-12-25-volunteers.md) · [按等级看题位](../../docs/work-notes/review-scope-20261225/bank.csv) · [分项与实际份数](../../docs/work-notes/review-scope-20261225/objectives.csv) · [送货的 52 组上下界](../../docs/work-notes/review-scope-20261225/receipts.csv)
 
 有些单题已经改过，历史程序仍要按当时的条件复算。新任务从 [review_goals.mjs](review_goals.mjs) 读目标，从 [review_scope.py](review_scope.py) 读分项。两处都只核对这次要用的版本。正式发布仍需签收整套执行记录。

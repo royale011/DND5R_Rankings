@@ -1,0 +1,13 @@
+﻿case,stolen,defeated,retained,informed,secret,ridge,oldLow,oldHigh,alternateLow,alternateHigh,proceed19,automatic19,rankEligible
+not-yet,unresolved,False,False,False,unresolved,not-entered,,,,,False,0,False
+only-keep,False,False,True,False,unresolved,not-entered,,,,,False,0,False
+enemy-fled,False,False,True,True,False,not-entered,,,,,False,0,False
+did-not-hear,False,True,True,False,unresolved,not-entered,,,,,False,0,False
+missing-rod,False,True,False,True,True,not-entered,,,,,False,0,False
+early,False,True,True,True,False,not-entered,,,7/10,7/10,False,0,False
+early-secret,False,True,True,True,True,not-entered,,,1,1,False,0,False
+early-uncertain-secret,False,True,True,True,unresolved,not-entered,,,7/10,1,False,0,False
+pursuit,True,False,False,False,False,True,7/10,7/10,7/10,7/10,True,0,False
+pursuit-secret,True,False,False,False,True,True,1,1,1,1,True,0,False
+still-following,True,False,False,False,True,unresolved,3/10,1,3/10,1,False,0,False
+confirmed-lost,True,False,False,False,True,False,3/10,3/10,3/10,3/10,False,0,False
