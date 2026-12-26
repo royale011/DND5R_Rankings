@@ -1,0 +1,15 @@
+﻿task,grid,unit,plan,n,priorClosed,laterPaid,seconds,confirmed,scope
+2D,alternating,fixed,short,640,215,444,3630,97,partial
+2D,alternating,mixed,short,1024,262,527,4326,268,partial
+2D,alternating,fixed,usual,640,115,444,6240,137,partial
+2D,alternating,mixed,usual,1024,177,527,7518,325,partial
+2D,square,fixed,short,640,235,430,3390,70,partial
+2D,square,mixed,short,1024,390,458,3588,178,partial
+2D,square,fixed,usual,640,135,430,5922,97,partial
+2D,square,mixed,usual,1024,320,458,6270,213,partial
+pyarados,alternating,station,none,3770,2601,0,0,451,partial
+pyarados,alternating,station,scroll,2690,0,2690,22596,3,partial
+pyarados,alternating,station,slot,355,355,355,2982,0,partial
+pyarados,square,station,none,3388,2215,0,0,400,partial
+pyarados,square,station,scroll,2450,0,2450,20580,0,partial
+pyarados,square,station,slot,15,15,15,126,0,partial

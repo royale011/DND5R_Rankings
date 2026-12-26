@@ -1,0 +1,29 @@
+{
+  "code": "5cdb15a7fc0e5bb4d6fbbc47fcd3f8e6e373023d449ce97eae4527830405ef63",
+  "driver": "d16e09a52cdf665431456a54ce48a784770c27b2580c1f91e6f64df9bfea33fd",
+  "files": {
+    "bargain_probe.py": "3b680cd4b19963f9984b1ddb4e0e88cbd519aa6c9e324d32ce346bb3bde43b84",
+    "bargain_report.py": "9a999a03859910fa517351375cb3a4ea72b2e3949e8ad677c10db6bb1fd09a5d"
+  },
+  "parent": "718c42652dcc6a98a623c1794ed45d0317a1a4298bcb8ac3e964b325a9c5f456",
+  "rankEligible": false,
+  "schema": "threat-and-resources-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "receipts.csv.gz",
+      512,
+      "d4f61e93f6c6132ea62294da37b2a7fbd76f671753b0f74823959e2021e712df"
+    ],
+    [
+      "plans.csv",
+      12,
+      "c730c3056638c377799de7aece45c704383e939352a267e4ba41ba3483890dbd"
+    ],
+    [
+      "pairs.csv",
+      6,
+      "d891e7d23ef4aa8dc9c9885cad1b3ed5aec940e0818f0cd9ac7eaa12d29b773f"
+    ]
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "schema": "dnd-item-source-index-v1",
+  "canonical": "sorted compact UTF-8 JSON, ensure_ascii=False, allow_nan=False",
+  "source_gitlink": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "records": {
+    "awards": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/4",
+      "sha256": "63d1b4dae914e4d043272c9d93e1ad1899f2a7962e516b4872c5cf5d6952e156",
+      "source": null
+    },
+    "ordinary_magic_craft": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/9",
+      "sha256": "13e1318f75d8dda70a69ee8187319f1762f63c9b09e6a66f5373fcc28176f192",
+      "source": null
+    },
+    "high_level_start": {
+      "path": "5etools-src/data/book/book-xphb.json",
+      "pointer": "/bookData/0/data/2/entries/5",
+      "sha256": "3b2df697666f86578153971f850003a632cf9689f78f478332d9148f26d7dd0a",
+      "source": null
+    },
+    "attunement": {
+      "path": "5etools-src/data/book/book-xphb.json",
+      "pointer": "/bookData/0/data/6/entries/9/entries/2",
+      "sha256": "b8407945b0282600f16feeede0fe0c1003d64601b838e2e8f2ff5d403ba85ad6",
+      "source": null
+    },
+    "attunement_prerequisites": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/1/entries/1",
+      "sha256": "eb3d687de31912bd9b07f8f9e102fd62999aad5a3b045d05c550ab3b96e33869",
+      "source": null
+    },
+    "item_casting": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/5/entries/3",
+      "sha256": "78517e3f083a0b895b1f3932a99948e44da0a854ef331fe37fcf7874e8b006df",
+      "source": null
+    },
+    "phb_craft": {
+      "path": "5etools-src/data/book/book-xphb.json",
+      "pointer": "/bookData/0/data/6/entries/10",
+      "sha256": "2ed19f940d4e5fa7444b1a4e167e5ca2505893345dd370c53395c466f610e882",
+      "source": null
+    },
+    "artificer_table": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/class/1/classTableGroups/0",
+      "sha256": "ee8b504fde6698cadc0d447f6d0d3659f531470179dd9e32528dc1b3bdd46d7d",
+      "source": null
+    },
+    "artificer_start": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/class/1/startingEquipment",
+      "sha256": "95649344842bf7970ddccae933140e2afc601634a46fa3f1ee05877267c6ce26",
+      "source": null
+    },
+    "long_rest": {
+      "path": "5etools-src/data/variantrules.json",
+      "pointer": "/variantrule/147",
+      "sha256": "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052",
+      "source": "XPHB"
+    },
+    "short_rest": {
+      "path": "5etools-src/data/variantrules.json",
+      "pointer": "/variantrule/195",
+      "sha256": "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd",
+      "source": "XPHB"
+    },
+    "artificer_spellcasting": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/0",
+      "sha256": "167b2f698e07b67c700aebe8ac6287e1dc29ea5663f470ae47de14e91f398aba",
+      "source": "EFA"
+    },
+    "artificer_tinkers_magic": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/1",
+      "sha256": "cf4bf276ba08b7919053866ae39f1da1ad55c2fc3e43c6c1fff368a4a481924a",
+      "source": "EFA"
+    },
+    "artificer_replicate": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/2",
+      "sha256": "244326145cbfd7ce9b136bcab4fb67a6677ddd7f3c8217903edfc4323908cf3b",
+      "source": "EFA"
+    },
+    "artificer_tinker": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/6",
+      "sha256": "90313ae2d8996bd3025ccee6c2b4bfd2a47c2903ea7534127270cd772fa3753e",
+      "source": "EFA"
+    },
+    "artificer_adept": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/10",
+      "sha256": "4fd60f06ba877d4b6297cc122b4bd72a2bacf0e682c86ab3d483f0b6afd49f98",
+      "source": "EFA"
+    },
+    "artificer_spell_storing": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/11",
+      "sha256": "4d91c2584f2fec1075c1518a4902eed6a32cf31e3b7a4008eaffef761ef0f1ab",
+      "source": "EFA"
+    },
+    "artificer_advanced": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/13",
+      "sha256": "14601c739bf357ccd72b399c5990e5491ffeec15f38e695833c196c0c3c30e4d",
+      "source": "EFA"
+    },
+    "artificer_master": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/16",
+      "sha256": "7e042dfa95403379f04408becc53f30e63d28c7d56f3fcbe001a97bf09d975e8",
+      "source": "EFA"
+    },
+    "artificer_soul": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/classFeature/18",
+      "sha256": "108b995e4518dadf1c87152a8eeb22e319d8d4ef1addf5ce7bc63e72653151c4",
+      "source": "EFA"
+    },
+    "craft_Alchemist": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/subclassFeature/3",
+      "sha256": "42105e4daaffc269010b496d6bff4d3fc382fb4e1343e50e2a73f50d0048080a",
+      "source": "EFA"
+    },
+    "craft_Armorer": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/subclassFeature/14",
+      "sha256": "a8d843d9f8dd57798e2abaa3e285619af48a7aa71c2f39586f6456c711703249",
+      "source": "EFA"
+    },
+    "craft_Artillerist": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/subclassFeature/21",
+      "sha256": "ff7a8b45a6babe502a9d87159837caaf06cd9b115bb3315065865e562938ed1d",
+      "source": "EFA"
+    },
+    "craft_Battle Smith": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/subclassFeature/29",
+      "sha256": "9d871599fb9c0bfe3e76451c9d5fb468d395b83e5eadd85f9a60c122e48956df",
+      "source": "EFA"
+    },
+    "craft_Cartographer": {
+      "path": "5etools-src/data/class/class-artificer.json",
+      "pointer": "/subclassFeature/37",
+      "sha256": "86438edd9213e488448f6acda772a4b111ae7bb9e4443d7f41e6325c36e73948",
+      "source": "EFA"
+    },
+    "Alchemy Jug|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/61",
+      "sha256": "110c66e17168275a208d567a246ecba15c8c2bfc4ce6d076eb4bb0bf4d937210",
+      "source": "XDMG"
+    },
+    "Bag of Holding|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/167",
+      "sha256": "52cb08f9f34c4eb5db43650d30f09673febefb112a35c5eab57d3881989dc0a7",
+      "source": "XDMG"
+    },
+    "Cloak of Protection|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/480",
+      "sha256": "f2c4c1b8f98774fd899381cc53ad9de962ca12a4fff86fd9a8db095bfab1d210",
+      "source": "XDMG"
+    },
+    "Mind Sharpener|EFA": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/1397",
+      "sha256": "f36e4c4c5bd1a01e412ebde985bc01b32881078a221e89ead7b4541897f4ea2c",
+      "source": "EFA"
+    },
+    "Potion of Healing|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/1672",
+      "sha256": "426c06e17bc3bc0e71d06c94c104d9100e26f0573e5f41cd092f430fa7ff6046",
+      "source": "XDMG"
+    },
+    "Ring of Protection|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/1864",
+      "sha256": "118f823be084747466722758e618313c03fe4d7129f4ab8ab6d142101d308e89",
+      "source": "XDMG"
+    },
+    "Spell Scroll (Level 1)|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2194",
+      "sha256": "f423f7059fc2b815975a5af7f61a664a807619a1e131e0f1977692fce7abfe76",
+      "source": "XDMG"
+    },
+    "Spell-Refueling Ring|EFA": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2203",
+      "sha256": "02fbf6b8e4b4e19ed57df0a5bd4617ba2a6feea5b82550c8e428c98c7c59079c",
+      "source": "EFA"
+    },
+    "Spellwrought Tattoo (1st Level)|TCE": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2210",
+      "sha256": "05b9070659092ab4343be6cbf5975b7e31526b1decae8dea77d2548c7bb4a947",
+      "source": "TCE"
+    },
+    "Wand of Magic Missiles|XDMG": {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2500",
+      "sha256": "b268e2a2446dc7e68e83016ae5ca9e3f018dd284cd3e49d306f8292d69a1568d",
+      "source": "XDMG"
+    },
+    "+1 Armor|XDMG": {
+      "path": "5etools-src/data/magicvariants.json",
+      "pointer": "/magicvariant/3",
+      "sha256": "9266d0c0b256435955206f04904434ee03596db5cd0e0b0d136e8ff0d901376d",
+      "source": null
+    },
+    "+1 Weapon|XDMG": {
+      "path": "5etools-src/data/magicvariants.json",
+      "pointer": "/magicvariant/7",
+      "sha256": "38d8a1fa327877820a0e8a8f08ff370b69861c7961e9d30b44514d3ee6f1b8c2",
+      "source": null
+    },
+    "Repeating Shot|EFA": {
+      "path": "5etools-src/data/magicvariants.json",
+      "pointer": "/magicvariant/183",
+      "sha256": "80bcb887a2e36cf261a1bb36820b8f5a2bc326b1643526a9ffe42f416f42fe78",
+      "source": null
+    },
+    "Crafter": {
+      "path": "5etools-src/data/feats.json",
+      "pointer": "/feat/76",
+      "sha256": "8bb95ab2c1f0ac6b1717a06e4a01875daa91eff8629137572f8bc21e81620b0f",
+      "source": "XPHB"
+    },
+    "Magic Initiate": {
+      "path": "5etools-src/data/feats.json",
+      "pointer": "/feat/185",
+      "sha256": "04d39091bd12b301f74c669926ccf5b84287ab5393064184afc552cd1bef8866",
+      "source": "XPHB"
+    },
+    "Skilled": {
+      "path": "5etools-src/data/feats.json",
+      "pointer": "/feat/260",
+      "sha256": "fc18290c7b89d02d0d48c33347d5c18a4fdd184dcdd020f691b64b7e4010e52a",
+      "source": "XPHB"
+    },
+    "Artisan": {
+      "path": "5etools-src/data/backgrounds.json",
+      "pointer": "/background/7",
+      "sha256": "7d2bcebacc8e47c142eed541bae43a740e6a58a4efad12c047d9836ea5f1a98e",
+      "source": "XPHB"
+    },
+    "Hermit": {
+      "path": "5etools-src/data/backgrounds.json",
+      "pointer": "/background/75",
+      "sha256": "3de14f5cc17e6060336153c637debc5ddc6e892a72f2687bfdf6ea06133b91d8",
+      "source": "XPHB"
+    },
+    "Sage": {
+      "path": "5etools-src/data/backgrounds.json",
+      "pointer": "/background/137",
+      "sha256": "690ab1e51ed76832c87a412bf73894f2c11a85cfb959cdf070660f808579671d",
+      "source": "XPHB"
+    },
+    "ring_wearing": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/2/entries/4",
+      "sha256": "ca6cd44e0062a279254df0a42f47c791736795d569fe48b4578088420c19adaa",
+      "source": null
+    },
+    "wearing_and_wielding": {
+      "path": "5etools-src/data/book/book-xphb.json",
+      "pointer": "/bookData/0/data/6/entries/9/entries/3",
+      "sha256": "4748296aacfc22331becff2073e0662bac28951f23bdaa5a1b780a8a55649988",
+      "source": null
+    },
+    "wizard_spellbook": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/16",
+      "sha256": "438b1c397abb54fa138b55084c2917563fcd2aa8068775b72015dd92e1e0b5d7",
+      "source": "XPHB"
+    },
+    "magic_values": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/3",
+      "sha256": "28a87e180e73df979238cb81d46b49d3c595e657f1eb63d1363f10809797ab93",
+      "source": null
+    },
+    "charges": {
+      "path": "5etools-src/data/book/book-xdmg.json",
+      "pointer": "/bookData/0/data/6/entries/8/entries/5/entries/4",
+      "sha256": "68d07b1344837fb338713a16ef9d4e1c9bc49a3a8147de03948507c319efc6fc",
+      "source": null
+    },
+    "wizard_memorize": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/20",
+      "sha256": "756a46191499c809b9a903328ec7c7226a2a31a1f86fb594c25df84da6491ba0",
+      "source": "XPHB"
+    },
+    "publication_TCE": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/27",
+      "sha256": "c111a8c2392d5f80143f1e2e37410d75f8ce1a78df4a1079e088b987684446a8",
+      "source": "TCE",
+      "reviewed_scope": "publication metadata only"
+    },
+    "publication_XPHB": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/50",
+      "sha256": "86b9ffa4fe53e18d27a4d556fede908af0c66f26623354c94ce0297b24dc2fc7",
+      "source": "XPHB",
+      "reviewed_scope": "publication metadata only"
+    },
+    "publication_XDMG": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/51",
+      "sha256": "765b3da0585eb64861af39e024b49a6b38eac1ba7d39c3266a2b925706820506",
+      "source": "XDMG",
+      "reviewed_scope": "publication metadata only"
+    },
+    "publication_EFA": {
+      "path": "5etools-src/data/books.json",
+      "pointer": "/book/60",
+      "sha256": "cc657bf3db2250b6b6d9bfe8968912a0bbf6b543fc9743b00b1322b0644e0ef4",
+      "source": "EFA",
+      "reviewed_scope": "publication metadata only"
+    },
+    "wizard_ritual_adept": {
+      "path": "5etools-src/data/class/class-wizard.json",
+      "pointer": "/classFeature/15",
+      "sha256": "1ad8ef442842f8c15b5bc3a43ba28e1926703bd5957caec9c7f82a9c0dc5a63f",
+      "source": "XPHB"
+    },
+    "identify": {
+      "path": "5etools-src/data/spells/spells-xphb.json",
+      "pointer": "/spell/194",
+      "sha256": "3af5091ead5596a9319260f5e3b9431ae22228e898adcfa829e1e3999a0d4e92",
+      "source": "XPHB"
+    },
+    "incapacitated": {
+      "path": "5etools-src/data/conditionsdiseases.json",
+      "pointer": "/condition/13",
+      "sha256": "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f",
+      "source": "XPHB"
+    },
+    "unconscious": {
+      "path": "5etools-src/data/conditionsdiseases.json",
+      "pointer": "/condition/29",
+      "sha256": "d5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741",
+      "source": "XPHB"
+    }
+  }
+}

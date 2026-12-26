@@ -1,0 +1,259 @@
+{
+  "scope": "Original Actor/IO copy and study mechanism; not formal ranking",
+  "rankEligible": false,
+  "inputFixture": "Wizard9 seed2, already-held book, Passwall scroll,500GP and dedicated quiet work area; not module acquisition",
+  "originalEvidenceSha256": "4a5f052826a36c5410a82f77ef132aca8a4eafed35ffa4213740d38d87c60d10",
+  "receipt": {
+    "scope": "real same-Actor inventory/copy/study chain; initial fixtures, no module acquisition or spell target effect",
+    "before": {
+      "study": [
+        "Knock"
+      ],
+      "current": [
+        "A: elective Passwall is not represented acquisition"
+      ],
+      "history": [
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Passwall",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Passwall/class/0",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Passwall/class/0",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Passwall\\\"]\"]",
+          "message": "A: elective Passwall is not represented acquisition"
+        },
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Stone Shape",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Stone Shape/class/2",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Stone Shape/class/2",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Stone Shape\\\"]\"]",
+          "message": "A: elective Stone Shape is not represented acquisition"
+        }
+      ],
+      "book": [
+        "Arcane Eye",
+        "Burning Hands",
+        "Clairvoyance",
+        "Comprehend Languages",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Dispel Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ]
+    },
+    "copied": {
+      "actionId": "a1",
+      "at": 36000,
+      "status": "copied",
+      "scrollId": "scroll",
+      "bookId": "book",
+      "uid": "Passwall|XPHB",
+      "roll": {
+        "actorSource": "adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0",
+        "advantage": false,
+        "baseTotal": 24,
+        "checkSource": {
+          "name": "Ability Check",
+          "path": "5etools-src/data/variantrules.json",
+          "pointer": "/variantrule/0",
+          "sha256": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+          "sourceId": "XPHB:5etools-src/data/variantrules.json#/variantrule/0",
+          "visibility": "public"
+        },
+        "dc": 15,
+        "exhaustion": 0,
+        "exhaustionPenalty": 0,
+        "exhaustionSource": {
+          "name": "Exhaustion",
+          "path": "5etools-src/data/conditionsdiseases.json",
+          "pointer": "/condition/7",
+          "sha256": "c561fbf148e1dd2c9db7a93ec8892af5b7c4ebdd6b2de2fcc7882d2796d6bef3",
+          "sourceId": "XPHB:5etools-src/data/conditionsdiseases.json#/condition/7",
+          "visibility": "public"
+        },
+        "faces": [
+          15
+        ],
+        "floor": 1,
+        "modifier": 9,
+        "total": 24
+      },
+      "goldSpent": 250,
+      "scrollDestroyed": true,
+      "ordinaryPreparationChanged": false
+    },
+    "after": {
+      "study": [
+        "Knock",
+        "Passwall"
+      ],
+      "current": [],
+      "history": [
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Passwall",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Passwall/class/0",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Passwall/class/0",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Passwall\\\"]\"]",
+          "message": "A: elective Passwall is not represented acquisition"
+        },
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Stone Shape",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Stone Shape/class/2",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Stone Shape/class/2",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Stone Shape\\\"]\"]",
+          "message": "A: elective Stone Shape is not represented acquisition"
+        }
+      ],
+      "book": [
+        "Arcane Eye",
+        "Burning Hands",
+        "Clairvoyance",
+        "Comprehend Languages",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Dispel Magic",
+        "Feather Fall",
+        "Find Familiar",
+        "Fireball",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Magic Missile",
+        "Misty Step",
+        "Shield",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web",
+        "Passwall"
+      ]
+    },
+    "dropped": {
+      "study": [],
+      "current": [],
+      "history": [
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Passwall",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Passwall/class/0",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Passwall/class/0",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Passwall\\\"]\"]",
+          "message": "A: elective Passwall is not represented acquisition"
+        },
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Stone Shape",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Stone Shape/class/2",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Stone Shape/class/2",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Stone Shape\\\"]\"]",
+          "message": "A: elective Stone Shape is not represented acquisition"
+        }
+      ]
+    },
+    "returned": {
+      "study": [
+        "Knock",
+        "Passwall"
+      ],
+      "current": [],
+      "history": [
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Passwall",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Passwall/class/0",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Passwall/class/0",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Passwall\\\"]\"]",
+          "message": "A: elective Passwall is not represented acquisition"
+        },
+        {
+          "kind": "initial-unverified-elective",
+          "at": 0,
+          "actorId": "A",
+          "resource": "Stone Shape",
+          "sourceRef": {
+            "path": "5etools-src/data/spells/sources.json",
+            "pointer": "/XPHB/Stone Shape/class/2",
+            "sha256": "c05fb0cf188a5e2cb7c09b1677ba66c926fb1819867e2623754a923ccfdb6aee",
+            "sourceId": "5etools-src/data/spells/sources.json#/XPHB/Stone Shape/class/2",
+            "visibility": "public"
+          },
+          "grantId": "[\"A\",\"adventure-source-input-v1:1ccbdd1e6879a18340c867319159478f6303e8d53abec2f1f07c317027404132#/profiles/0/alternatives/0\",\"[\\\"elective\\\",\\\"prepared\\\",\\\"Stone Shape\\\"]\"]",
+          "message": "A: elective Stone Shape is not represented acquisition"
+        }
+      ]
+    },
+    "now": 36012,
+    "gold": 250,
+    "assessment": {
+      "executionFaults": [],
+      "scorable": true
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "archive": "ed73579986026501a55bf57878b91918198c80b01a522210c1893a5c5d90f88c",
+  "edition": "adventure-wizard-course-v1",
+  "firstSubclassLevel": 3,
+  "groups": {
+    "Wizard/Magic Missile Mage/ValdaPlayerPack2@related": {
+      "conflictedParents": 4,
+      "decisions": 248,
+      "investmentDecisions": 124,
+      "ordinaryPositions": 4424,
+      "parents": 228,
+      "preparationsChanged": 188,
+      "restPoolReduced": 248,
+      "unearnedFixedRemoved": 218
+    },
+    "Wizard/Magic Missile Mage/ValdaPlayerPack2@same": {
+      "conflictedParents": 4,
+      "decisions": 248,
+      "investmentDecisions": 124,
+      "ordinaryPositions": 4424,
+      "parents": 228,
+      "preparationsChanged": 188,
+      "restPoolReduced": 248,
+      "unearnedFixedRemoved": 218
+    },
+    "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting@same": {
+      "conflictedParents": 2,
+      "decisions": 248,
+      "investmentDecisions": 124,
+      "ordinaryPositions": 4424,
+      "parents": 228,
+      "preparationsChanged": 171,
+      "restPoolReduced": 248,
+      "unearnedFixedRemoved": 0
+    },
+    "Wizard/School of Invention (UA)/UAThreeSubclasses@same": {
+      "conflictedParents": 127,
+      "decisions": 248,
+      "investmentDecisions": 0,
+      "ordinaryPositions": 4424,
+      "parents": 175,
+      "preparationsChanged": 236,
+      "restPoolReduced": 0,
+      "unearnedFixedRemoved": 248
+    }
+  },
+  "oldConflictsReplayed": 133,
+  "programs": {
+    "book_history.py": "a2ecc8cac347ca079aee368153a50892f0e48b76d4e9c8468e71e1529011bf3a",
+    "wizard_course.py": "b04e818459ace5f87f954353dd0b29cc501507dfa8dc8b2322f96b1b47663e35",
+    "wizard_rebuild.py": "01cab0cbe54f11ef0f98d3a188339d69da523a767e38d910ebf1c9746c21c78d"
+  },
+  "rankingEligible": false,
+  "scope": "initial books, selections and eligible rest lists only",
+  "tables": {
+    "decisions.csv": "fdba53a420aa57d9cad956aa733ce9a47889227321a43e7fed8d4ee4e3871c3f",
+    "receipts.jsonl": "56197872947a9772e93addd7f053bfe813ebef0fa77773d41698f6bd72fa15f2"
+  },
+  "unresolvedOrdinaryBookConflicts": 0
+}

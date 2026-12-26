@@ -1,0 +1,179 @@
+{
+  "additionalProofs": {
+    "class-always": 7055,
+    "evocation-adept-always": 38272,
+    "subclass-prepared": 11468
+  },
+  "alternatives": [
+    {
+      "partial": 60840,
+      "projected": 3269
+    },
+    {
+      "partial": 54295,
+      "projected": 9814
+    }
+  ],
+  "basisByChoice": [
+    {
+      "additionalSpells": 9827,
+      "always": 2610,
+      "arcane-initiate": 3118,
+      "arcanum": 4440,
+      "book": 9557,
+      "chosen": 15341,
+      "class-list": 41188,
+      "domain-table": 684,
+      "evocation-adept": 300,
+      "free": 1543,
+      "known": 48265,
+      "list": 192,
+      "mapped-effect": 9228,
+      "mapped-grant": 1914,
+      "mastery": 6074,
+      "maverick-cantrip": 151,
+      "rank": 180,
+      "ritual": 13334,
+      "sheet_data": 37766
+    },
+    {
+      "additionalSpells": 6211,
+      "always": 2610,
+      "arcane-initiate": 3118,
+      "arcanum": 4440,
+      "book": 5183,
+      "chosen": 5277,
+      "class-list": 36449,
+      "domain-table": 684,
+      "evocation-adept": 300,
+      "free": 1543,
+      "known": 42186,
+      "list": 192,
+      "mapped-effect": 9228,
+      "mapped-grant": 1914,
+      "mastery": 6074,
+      "maverick-cantrip": 151,
+      "ritual": 8960,
+      "sheet_data": 133
+    }
+  ],
+  "bookQuestions": [
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "profiles": 1,
+      "spell": "Flawed Reconstruction"
+    },
+    {
+      "identity": "Wizard/Magic Missile Mage/ValdaPlayerPack2",
+      "profiles": 3,
+      "spell": "Shatter"
+    },
+    {
+      "identity": "Wizard/School of Biomancy/HelianasGuidetoMonsterHunting",
+      "profiles": 2,
+      "spell": "Kinetic Jaunt"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 2,
+      "spell": "Counterspell"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 88,
+      "spell": "Haste"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 61,
+      "spell": "Kinetic Jaunt"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 69,
+      "spell": "Sending"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 33,
+      "spell": "Suggestion"
+    },
+    {
+      "identity": "Wizard/School of Invention (UA)/UAThreeSubclasses",
+      "profiles": 15,
+      "spell": "Web"
+    }
+  ],
+  "bookTable": "ed73579986026501a55bf57878b91918198c80b01a522210c1893a5c5d90f88c",
+  "coverageOfEffects": false,
+  "edition": "adventure-source-recheck-v1",
+  "orderedInputs": [
+    "3f05402d8268f26a70071db60fb146a3a220338f7f626b542c2f0dd475637bbe",
+    "56f728044b1c99de67896bbc6b1e09ab1dc775d03ddc832a75df6c7f195547f8"
+  ],
+  "otherEvidenceLimits": {
+    "binding": 15235,
+    "evocation-adept-always": 2648,
+    "known": 214756,
+    "subclass-prepared": 4
+  },
+  "plans": [
+    "d664d2544e7e58659c6ed58c0a0d27d69f77beab42093eb96715bd08ac5c8eb2",
+    "c2d5e7d4ec3e06dc3dd71a5a0b92f673fc721fdc14f3487e0f79fd3a62caf8b7"
+  ],
+  "rankingEligible": false,
+  "remainingListChecks": {
+    "not-on-lists": 7855,
+    "replaced": 83928,
+    "unresolved": 267340
+  },
+  "remainingListUses": {
+    "opening-name": 28935,
+    "other-list-option": 278923,
+    "represented-book-or-flex": 51265
+  },
+  "selectorChecks": {
+    "paid": false,
+    "stock": 0,
+    "variant": "same",
+    "window": 0
+  },
+  "subjects": 559,
+  "table": "09ef3e93c635dae86ae553abe784c436d1270d62a3488f5af9cd130533bb6bfa",
+  "totals": {
+    "bookConflicts": 133,
+    "choices": 64109,
+    "distinctInvestments": 20270,
+    "explicitExtensions": 447271,
+    "identityLevels": 10940,
+    "knownProvenanceMissing": 35010,
+    "newlyClear": 6545,
+    "newlyIdentifiedKnown": 38888,
+    "newlyPartial": 0,
+    "onlyListOutsideOpening": 3842,
+    "onlyListQuestions": 5482,
+    "packProvenance": 846,
+    "partialAfter": 54295,
+    "partialBefore": 60840,
+    "preSubclass": 196,
+    "residualProvenance": 36,
+    "sheetLost": 0,
+    "sheetMissingAfter": 133,
+    "sheetMissingBefore": 37766,
+    "sheetRecovered": 37633,
+    "unrepresentedAfter": 4150,
+    "unrepresentedBefore": 9354
+  },
+  "transition": {
+    "partial → partial": 54295,
+    "partial → projected": 6545,
+    "projected → projected": 3269
+  },
+  "uniquePrintAndListChecks": [
+    3103,
+    2752
+  ],
+  "unresolvedLineage": {
+    "raw_profile: Wizard choices or acquisitions absent from actual book positions": 133
+  }
+}

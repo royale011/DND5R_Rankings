@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {planRelay,chooseTreatment,handleLoad} from '../strength/adventure/spell_day_policy.mjs';
+const req = ['arcaneSurveyRequested','medicalSuppliesRequested'].map(predicate=>({predicate,value:true}));
+const view = {ordinary:['Cure Wounds','Bless','Shield'], pool:['Detect Magic','Healing Word'],fixed:[],changes:1,facts:req};
+assert.deepEqual(planRelay(view), ['Cure Wounds','Bless','Detect Magic']);
+assert.deepEqual(planRelay({...view,changes:0}),view.ordinary);
+assert.deepEqual(planRelay({...view,facts:[]}),view.ordinary);
+assert.deepEqual(planRelay({...view,fixed:['Detect Magic']}),view.ordinary);
+assert.deepEqual(planRelay({...view,pool:[]}),view.ordinary);
+assert.deepEqual(view.ordinary,['Cure Wounds','Bless','Shield']);
+assert.equal(handleLoad({school:null,pennant:null}),'hand');
+assert.equal(handleLoad({school:null,pennant:'red'}),'sling');
+assert.equal(handleLoad({school:'abjuration',pennant:null}),'sling');
+assert.equal(chooseTreatment({attempts:[]}),null);
+const vial={kind:'administer',item:'physical bottle'},spell={kind:'cast',spell:'Healing Word',rank:1};
+assert.equal(chooseTreatment({attempts:[spell,vial]}),vial);
+assert.equal(chooseTreatment({attempts:[{...spell,rank:2},spell]}),spell);

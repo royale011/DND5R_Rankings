@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>守卫为什么在这时查岗？ · 冒险日 1A</title>
+<style>
+:root{--ink:#153632;--muted:#48615c;--pine:#086352;--line:#cbd8cf;--paper:#fbfaf3;--rust:#974619}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:92%;max-width:972px;margin:auto;padding:18px 0 55px}
+nav{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+nav,footer,.note,small{font-size:.92rem;color:var(--muted)}
+a{color:var(--pine);text-underline-offset:4px}p{margin:.52em 0}
+h1,h2,h3{font-family:serif;line-height:1.38;margin:0;text-wrap:balance}h1{font-size:clamp(1.73rem,5vw,2.5rem);margin:.62em 0 .2em}h2{font-size:1.36rem}h3{font-size:1.16rem;margin-top:1em}
+section{margin:18px 0;border:1px solid var(--line);background:white;padding:20px 23px;border-radius:9px}
+fieldset{margin:14px 0;border:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+label{font-size:.92rem;font-weight:600;color:var(--pine);min-width:0}
+select{display:block;color:var(--ink);background:#fff;width:100%;font:inherit;font-weight:500;margin-top:4px;border:1px solid #9bb1a9;border-radius:5px;padding:9px 4px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.flow div{border-top:3px solid var(--pine);background:#edf4f0;padding:12px}
+.flow div:last-child{border-color:var(--rust);background:#fbf1e9}
+strong{display:block;color:var(--pine);font-weight:700;font-size:clamp(1.23rem,4.8vw,1.95rem)}.flow div:last-child strong{color:var(--rust)}
+#meaning{border-left:3px solid var(--rust);padding-left:12px}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin:.85em 0}
+td,th{text-align:right;padding:7px 4px;border-bottom:1px solid #e2e8e3}
+th:first-child{text-align:left}tbody th{font-weight:500}
+.bar{display:flex;height:16px;border-radius:3px;background:#dfe8e3;overflow:hidden}
+.bar i{background:#117463}.bar i+i{background:#9c651c}
+@media(max-width:620px){fieldset{gap:8px}fieldset label.wide{grid-column:1/-1}section{padding:13px}.flow{gap:5px}.flow div{padding:8px 5px}.flow small{font-size:.79rem}h2{font-size:1.2rem}table{font-size:.85rem}td,th{padding:6px 2px}label{font-size:.88rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　岗哨与回访</b><a href="fork.html">← 回到官道路口</a><a href="custody.html">制止追咬与倒地后的救援 →</a></nav>
+<h1>守卫为什么在这时查岗？</h1>
+<p>洞口发生战斗，首领在更深处。守卫有理由离岗、实际走到现场、看清情况并回去报信，克拉格才有机会提前防备。</p>
+<fieldset aria-label="选择开局">
+<label>斜向移动<select id="grid"><option value="square">固定五尺</option><option value="alternating">5、10 尺交替</option></select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 对照</option></select></label>
+<label class="wide">队伍如何行动<select id="plan"><option value="split">按原分工，允许三人先行</option><option value="night">四人先送货，清理岗哨后回路口过夜</option></select></label>
+<label class="wide">守军另有什么安排<select id="mode"><option value="handover">事先排好，每晚零时交接检查</option><option value="late">犬舍调查者约定六小时内回报</option><option value="quarter">约定十五分钟，伤员留在现场</option><option value="carried">约定十五分钟，可提前搬走伤员</option></select></label>
+</fieldset>
+<section aria-live="polite">
+<h2>新警报改变了多少交付分？</h2>
+<p class="note" id="reason"></p>
+<div class="flow"><div><small>修正拾取前</small><strong id="prev"></strong></div><div><small>无额外查岗</small><strong id="base"></strong></div><div><small>所选条件</small><strong id="alt"></strong></div></div>
+<p id="meaning"></p>
+<table><thead><tr><th>两队各 64 次</th><th>无额外查岗</th><th>所选条件</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="note">每格依次为法师队和普通替补队。只看谨慎涉水。货车签收 75 分，希尔达活着回村 25 分。净增按法师队已确认均分减替补队已确认均分。仍有未决，不能据此直接排榜。</p>
+</section>
+<section aria-live="polite">
+<h2>同伴失约时，谁还在险境中？</h2>
+<p class="note">只看允许三人先行的原分工。随上方的等级和量距切换，沿用谨慎涉水的 64 对开局。驾驶者按时返回路口，尚不知岗哨处的情况。</p>
+<table><thead><tr><th>三人全部倒下后</th><th>法师队</th><th>替补队</th></tr></thead><tbody id="fallen"></tbody></table>
+<p id="exposure"></p>
+<p class="note">前四行按调查人数等权折算。最后一行只数涉及的不同开局。看得到、够得着都不保证会出手。这里没有判定狼会追咬、守军会干预或伤员能自行逃走。</p>
+</section>
+<section><h2>假如没有清掉岗哨，能退回多远？</h2>
+<p class="note">以下另取先行队撤到西岸的开局，合看两级和两种涉水，只跟随上面的量距。假定守军在失去视线后停止追击，遮蔽位置由项目设定。</p>
+<fieldset><label class="wide">越过图边多远才有遮蔽<select id="shelter"><option value="19">5 尺</option><option value="24" selected>30 尺</option><option value="42">120 尺</option></select></label>
+<label class="wide">地精首领什么时候离岗近战<select id="stance"><option value="relief">同伴留岗且本轮能在图内追上</option><option value="post">不离岗追击</option><option value="reach">本轮追得上便出发</option><option value="press">仍看得见就追近</option></select></label></fieldset>
+<div class="flow"><div><small>撤到西岸</small><strong id="n"></strong></div><div><small>幸存者会合</small><strong id="met"></strong></div><div><small>四人都到齐</small><strong id="all"></strong></div></div>
+<div class="bar"><i id="intact"></i><i id="partial"></i></div>
+<p id="escape"></p><p class="note">绿色为原队四人到齐，棕色为已有队员死亡但幸存者完成会合。灰色仍未确认会合。会合没有单独得分。</p>
+<h3>四人到齐再去一次</h3>
+<p class="note">固定采用有同伴留岗且本轮能在图内追上的条件，保留上方的遮蔽距离和量距。比较守卫亲眼见敌后，是否能抽人去报信。</p>
+<table><thead><tr><th>首领的安排</th><th>报信</th><th>送回人质</th><th>死亡人次</th></tr></thead><tbody id="again"></tbody></table>
+<p id="independent" class="note"></p></section>
+<footer>每个开局内按调查人数 1d4 的四个结果等权计算。小数是期望次数。没有为换岗、漏报或追击意愿指定概率。保留原评分与生还权重。</footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=s=>document.getElementById(s);
+const fmt=(v,d=2)=>v===null?'待判':String(Number(v.toFixed(d)));
+const delta=v=>v===null?'待判':(v>0?'+':'')+v.toFixed(2);
+function row(name,...values){
+ const tr=document.createElement('tr');
+ [name,...values].forEach((v,j)=>{const n=document.createElement(j?'td':'th');n.textContent=v;if(!j)n.scope='row';tr.append(n)});
+ return tr;
+}
+function update(){
+ const g=$('grid').value,m=$('mode').value,key=[$('plan').value,$('level').value,g].join('/');
+ const read=mode=>data.score[key+'/'+mode];
+ const a=read('plain'),b=read(m);
+ $('prev').textContent=delta(read('previous').gap);$('base').textContent=delta(a.gap);$('alt').textContent=delta(b.gap);
+ $('reason').textContent='两边都保留逃兵的实际报告。'+(m==='handover'?'按事先给定的班表行动。发现岗哨正常也会记下。':'只有派出调查者、有同伴留下接报、到期还没等到回音才检查。');
+ $('meaning').textContent=b.gap===null?'有人到场时队员还在照看伤员，新的接触尚未结算。表中只列已知结果，净增留待复核。':
+  '在修正过拾取机会的同一批开局中，这项安排让已确认净增变化 '+delta(b.gap-a.gap)+' 分。';
+ function pair(t,k){return [fmt(t['full_'+k]),fmt(t['ref_'+k])].join(' / ')}
+ $('scores').replaceChildren(...[['新收到警告','fresh'],['接触未决','open'],['货车签收','cargo'],['人质回村','hostage'],['队员回村','village'],['队员死亡','dead']].map(([t,k])=>row(t,pair(a,k),pair(b,k))));
+ const danger=side=>data.missing[[$('level').value,g,side].join('/')];
+ const d=danger('full'),r=danger('ref');
+ $('fallen').replaceChildren(...[['三人倒下的场次','down'],['仍然稳定的人次','stable'],['其中离狼不超过五尺的人次','adjacent'],['有伤员近狼的场次','threat'],['涉及的开局数','seeds']].map(([t,k])=>row(t,fmt(d[k]),fmt(r[k]))));
+ $('exposure').textContent='这批记录中货车都已签收。站在岗哨的地精有机会看到伤员，驾驶者即使从路口直奔洞口，也要再走一百分钟。';
+ const e=$('shelter').value;
+ const x=data.west[[g,e,$('stance').value].join('/')];
+ for(const [k,v]of [['n',x.n],['met',x.confirmed],['all',x.complete]])$(k).textContent=v;
+ $('intact').style.width=(x.complete*100/x.n)+'%';$('partial').style.width=((x.confirmed-x.complete)*100/x.n)+'%';
+ $('escape').textContent='守军出手 '+x.attacks+' 次。撤退前已有 '+x.earlier+' 人次死亡，撤退阶段又确认 '+(x.deaths-x.earlier)+' 人次死亡。';
+ let sample;
+ $('again').replaceChildren();
+ for(const [p,title]of [['stay','维持原岗'],['relay','有人留守才派人'],['urgent','独自也离岗报信']]){
+  const s=data.repeat[[g,e,p].join('/')];sample=s;
+  $('again').append(row(title,fmt(s.sent),fmt(s.hostage),fmt(s.deaths)));
+ }
+ $('independent').textContent='一共 '+sample.n+' 条四人会合记录，其中 '+sample.alone+' 条只剩地精首领守门。相同开局会重复使用，不能把每一次送回都视作独立证据。';
+}
+$('grid').value=data.primary;
+document.querySelectorAll('select').forEach(s=>s.onchange=update);update();
+</script>
+</html>

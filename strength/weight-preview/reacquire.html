@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追兵跟丢以后 · 博物馆闭馆之夜</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5eb;--face:#fffef8;--ink:#173f37;--soft:#45655e;--line:#d3d9ca;--green:#176153;--rust:#963f22;--wash:#e5eee6;--dull:#cedacf}
+@media(prefers-color-scheme:dark){:root{--paper:#102320;--face:#162c26;--ink:#e4f3e7;--soft:#b6d1c2;--line:#38594f;--green:#91dbb6;--rust:#ffb487;--wash:#203a32;--dull:#476259}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:25px 5% 60px}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;font-size:.94rem}
+nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:.22em}
+header{margin:32px 0 22px}header p{max-width:48em}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.9rem,4.3vw,2.7rem);margin:4px 0 10px}h2{margin:5px 0 15px;font-size:1.52rem}
+p{margin:7px 0 11px}small,.sub,footer{color:var(--soft);font-size:.93rem}
+form,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+label{font-weight:620;font-size:.95rem}
+select{display:block;width:100%;cursor:pointer;color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:450;margin:4px 0 0;min-height:44px;padding:5px 8px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+#scope{margin:13px 0 23px}
+section{margin:16px 0 28px;padding:21px 24px;border:1px solid var(--line);border-radius:11px;background:var(--face)}
+.kicker{color:var(--rust);font-size:.89rem;font-weight:670;letter-spacing:.08em}
+.metrics{margin:18px 0}
+.metrics div{border-radius:7px;padding:12px 14px;line-height:1.4;background:var(--wash)}.metrics strong{display:block;font-size:2rem;margin:4px 0 2px}
+.metrics div:first-child strong,em{color:var(--rust);font-style:normal;font-weight:700}
+.line{display:grid;grid-template-columns:10em 1fr 3em;align-items:center;gap:1em;margin:9px 0}
+.line b{text-align:right} .track{border-radius:3px;background:var(--wash);overflow:hidden}
+.bar{height:12px;background:var(--green)}.new .bar{background:var(--rust)}.new b{color:var(--rust)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.verdict{background:var(--wash);border-inline-start:4px solid var(--green);padding:10px 14px;margin:18px 0 6px}
+.verdict p{margin:2px 0}
+summary{cursor:pointer;font-weight:630}
+details{margin:16px 0 0}
+footer{margin-top:20px}
+@media(max-width:650px){main{padding:16px 4% 35px}header{margin-top:22px}form{grid-template-columns:1fr 1fr;gap:8px}form label:last-child{grid-column:1/-1}
+.line{grid-template-columns:8.25em 1fr 2.2em;gap:8px;font-size:.92rem}section{padding:15px 4%}.metrics{gap:7px;grid-template-columns:1fr 1fr}
+.metrics div:first-child{grid-column:1/-1}.metrics div{padding:10px}.metrics strong{font-size:1.65rem}body{font-size:15px}h2{font-size:1.3rem}small,.sub{font-size:.91rem}}
+.thirds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.thirds div{padding-left:12px;border-left:3px solid var(--line)}.thirds b{display:block;color:var(--rust);font-size:1.3rem}
+#details{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:12px 0}
+@media(max-width:550px){.thirds,#details{grid-template-columns:1fr}}
+</style>
+<main>
+<nav><b>冒险日研究　1C</b><a href="outrun.html">观察线与防具</a><a href="watchhouse.html">追捕与交付</a><a href="support.html#1C">守卫增援</a><a href="index.html">权重预览</a></nav>
+<header>
+<div class="kicker">博物馆闭馆之夜　／　从天窗到街巷</div>
+<h1>知道只有一条路，守卫还能追上吗？</h1>
+<p>守卫看到游侠翻出天窗，跟过去才能见到屋顶的绳子。走到屋檐，才看得清谁在往下爬。再次发现目标时，双方都带着先前的疾走次数和力竭继续行动。</p>
+</header>
+<form aria-label="重放条件">
+<label>斜格距离<select id="grid"><option value="square">固定 5 尺</option><option value="alternating">交替 5、10 尺</option></select></label>
+<label>晚宴上给激励<select id="gift"><option value="grasp">给游侠</option><option value="none">保留次数</option></select></label>
+<label>街上等候的位置<select id="station"><option value="70">第二个街角 · 70 尺</option><option value="30">第一个街角 · 30 尺</option><option value="120">第三个街角 · 120 尺</option><option value="160">第四个街角 · 160 尺</option></select></label></form>
+<p class="sub" id="scope" aria-live="polite"></p>
+<section>
+<div class="kicker">01　同一次追逐</div>
+<h2>先走到看得见的地方</h2>
+<div class="thirds" id="trail"></div>
+<p id="first"></p><div id="baseline"></div>
+<details><summary>其余人的去向</summary><p id="uncertain"></p></details>
+</section>
+<section>
+<div class="kicker">02　队友赶得上吗</div>
+<h2>人在绳上，诗人就可以帮忙</h2>
+<p>游侠事先约好信号，告诉诗人之前的激励已经用掉。诗人能在 60 尺内回应时，花附赠动作给一颗新骰。这里先把激励用在第一项符合条件的失败上。</p>
+<div id="aid"></div>
+<p id="cost" class="sub"></p>
+<hr>
+<h2>如果游侠已经五级力竭</h2>
+<p>另测第四人在一个约好的街角等候。看见游侠发出求援信号后，队友能不能走近、腾手接住他，再把他带走至少 5 尺？</p>
+<div id="details"><label>哪名队友接应<select id="seat"><option value="Ref">普通替补</option><option value="Wizard">法师</option></select></label>
+<label>队友的行动时机<select id="order"><option value="before">守卫行动前</option><option value="after">守卫行动后，避开争夺</option><option value="pull">守卫行动后，允许拉开</option></select></label></div>
+<div class="verdict" id="help" aria-live="polite"></div>
+<p class="sub">四个位置只能事先选一个。这部分只比较现场能做什么，不追加任务分。</p>
+</section>
+<section>
+<div class="kicker">03　地图没有画到的地方</div>
+<h2>多跑一段，结论会变吗？</h2>
+<label>改变 220 尺以外的街道<select id="blocks">
+<option value="base">停在原观察终点 · 220 尺</option>
+<option value="440blocks">再走一个相似街段 · 440 尺</option>
+<option value="660open">延长为直路 · 660 尺</option>
+<option value="660bend">只多一个转弯 · 660 尺</option>
+<option value="660blocks">再走两个相似街段 · 660 尺</option></select></label>
+<p id="subtitle" class="sub"></p>
+<div id="bars"></div><p id="change" aria-live="polite"></p>
+<p class="sub">原作没有规定馆外有几条岔路。延长部分只测追逐，不能把新增的脱身次数写回正式成绩。四级力竭后保留体力，指此后不再主动疾走。</p>
+</section>
+<footer><a href="../work-notes/reacquire-20261224/openings.csv">下载各开局统计</a><a href="watchhouse.html">回看原路线</a></footer>
+</main>
+<script>
+const tables=@@REPLAY@@;
+const $=id=>document.getElementById(id);
+const line=(name,n,d,highlight=false)=>'<div class="line'+(highlight?' new':'')+'"><span>'+name+'</span><div class="track"><div class="bar" style="width:'+100*n/d+'%"></div></div><b>'+n+'</b></div>';
+const step=(n,what)=>'<div><b>'+n+' 场</b>'+what+'</div>';
+function render(){
+ const key=$('grid').value+'/'+$('gift').value+'/';
+ const at=k=>tables.base[key+k],r=at('follow'),n=r.deliveries;
+ $('scope').textContent='八个开局各重放 128 次。这里单看其中已交付真卵的 '+n+' 场，比较到午夜四人都未被扣押的次数。';
+ $('trail').innerHTML=step(r.roof,'游侠在天窗处甩开追兵')+step(r.roof-r.search,'守卫在屋顶再次看见人')+step(r.search,'守卫到屋檐才看见人');
+ $('first').textContent='跟到屋檐时，走过的路已经花掉了移动。要是还用了疾走，守卫就得等有动作时才能抓人。';
+ $('baseline').innerHTML=line('跟丢就停下',at('no-lead').free,n)+line('沿已知退路搜寻',r.free,n,true)+line('放慢脚步搜索',at('scan').free,n);
+ $('uncertain').textContent='沿路搜寻时还剩 '+(n-r.free)+' 场去向未决。游侠先到五级力竭 '+r.quit+' 场，其中双方同轮退出追逐 '+r.both+' 场。另外 '+r.close+' 场需要继续处理近身接触，'+r.exposed+' 场跑到街段尽头仍未甩掉守卫。';
+ const a=at('aid'),b=at('early');
+ $('aid').innerHTML=line('街上不给新骰',b.free,n)+line('等游侠落地再给',at('foot').free,n)+line('下绳时就能给',a.free,n,true);
+ $('cost').textContent='允许提前接应后，'+a.giveOnLine+' 场在绳上给出，共花掉 '+a.grant+' 次街上支援。与不给新骰相比，多确认 '+a.gain+' 场，也有 '+a.loss+' 场从确认变为未决。';
+ const who=$('seat').value,m=tables.support[key+$('station').value+'/'+$('order').value],c=m[who+'move'],z=m[who+'ended'],caught=m[who+'held'];
+ $('help').innerHTML='<p>回到第一组的 '+r.quit+' 次五级力竭。<b>'+c+' 次</b>队友及时带人移动。继续追赶，'+z+' 次守卫先退出或两人隐蔽脱身，'+caught+' 次游侠又被抓住，另有 '+(c-z-caught)+' 次仍需处理。</p>';
+ const block=$('blocks').value;
+ const count=s=>block==='base'?at(s).free:tables.lengths[key+s][block];
+ $('subtitle').textContent=block==='base'?'显示确认全员未被扣押的场次。':'以下为假设地形下摆脱追兵的场次，沿用同一批交付。';
+ $('bars').innerHTML=line('双方继续疾走',count('follow'),n,true)+line('只让游侠保留体力',count('last'),n)+line('只让守卫保留体力',count('guard'),n)+line('双方都保留体力',count('two'),n);
+ const gap=count('two')-count('follow');
+ $('change').textContent='和双方继续疾走相比，双方都保留体力时，能确认脱身的场次'+(gap>0?'多 '+gap+' 次。':gap<0?'少 '+(-gap)+' 次。':'相同。');
+}
+document.querySelectorAll('select').forEach(sel=>sel.addEventListener('change',render));render();
+</script>
+</html>

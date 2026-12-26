@@ -1,0 +1,13 @@
+﻿mode,location,cost,stage,primary,rankEligible
+square,near,10,1,1,False
+square,reach,30,2,1,False
+square,rubble,35,3,1,False
+square,observerFalls,30,4,1,False
+square,spentBonus,30,5,1,False
+square,dash,30,6,1,False
+alternating,near,10,1,0,False
+alternating,reach,35,3,0,False
+alternating,rubble,35,3,0,False
+alternating,observerFalls,35,7,0,False
+alternating,spentBonus,35,8,0,False
+alternating,dash,35,9,0,False

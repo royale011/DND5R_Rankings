@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>还来得及再等一轮吗 · 十三级民团救援</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f3f1e9;
+        --paper: #fffef9;
+        --ink: #163932;
+        --sage: #506a60;
+        --line: #d3dbcc;
+        --green: #146855;
+        --orange: #9d462a;
+        --tint: #e5f1e9;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--bg);
+        font:
+          16px/1.65 system-ui,
+          'Microsoft YaHei',
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        width: min(1100px, 94%);
+        margin: 1.8rem auto 3rem;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font:
+          bold clamp(1.8rem, 4vw, 2.65rem)/1.48 'Noto Serif CJK SC',
+          serif;
+      }
+      h2 {
+        font-size: 1.32rem;
+        line-height: 1.55;
+        margin-bottom: 0.35rem;
+      }
+      h3 {
+        font-size: 1.04rem;
+        margin: 0 0 0.36rem;
+      }
+      p,
+      .sub {
+        color: var(--sage);
+      }
+      header {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 4px;
+      }
+      nav {
+        display: flex;
+        gap: 0.5rem 1.5rem;
+        flex-wrap: wrap;
+        font-size: 0.94rem;
+        margin: 1rem 0;
+      }
+      section {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        padding: clamp(0.9rem, 2.5vw, 1.6rem);
+        border-radius: 15px;
+        margin: 1rem 0;
+      }
+      .controls {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.85rem;
+        margin: 1rem 0;
+      }
+      label {
+        font-size: 0.88rem;
+        font-weight: 650;
+        min-width: 0;
+      }
+      select {
+        display: block;
+        width: 100%;
+        font: inherit;
+        font-size: 1rem;
+        font-weight: 400;
+        padding: 0.55rem 0.55rem;
+        border: 1px solid #aabbaa;
+        background: white;
+        border-radius: 7px;
+        color: inherit;
+        margin-top: 0.2rem;
+        text-overflow: ellipsis;
+      }
+      select:focus-visible,
+      summary:focus-visible,
+      a:focus-visible,
+      .wrap:focus-visible {
+        outline: 3px solid #ae7e34;
+        outline-offset: 3px;
+      }
+      .note {
+        padding: 0.8rem 1rem;
+        background: var(--tint);
+        border-left: 4px solid var(--green);
+        margin: 1rem 0;
+        font-size: 0.96rem;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+      }
+      .figure {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.4rem;
+        flex-wrap: wrap;
+      }
+      .figure span {
+        font-size: 0.9rem;
+      }
+      .figure b {
+        font-size: 1.04rem;
+      }
+      .bar {
+        height: 11px;
+        background: #ebede3;
+        border-radius: 4px;
+        margin: 0.25rem 0 0.8rem;
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        background: var(--green);
+        height: 100%;
+      }
+      .bar.later i {
+        background: #ac642d;
+      }
+      .nums {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.2rem;
+        margin: 1.1rem 0;
+      }
+      .nums div {
+        padding-top: 0.65rem;
+        border-top: 1px solid var(--line);
+      }
+      .nums b {
+        color: var(--ink);
+        display: block;
+        font-size: clamp(1.65rem, 4vw, 2.3rem);
+        line-height: 1.45;
+        font-weight: 620;
+      }
+      small {
+        display: block;
+        font-size: 0.89rem;
+        color: var(--sage);
+      }
+      .wrap {
+        overflow: auto;
+        margin: 0.75rem 0;
+      }
+      table {
+        border-collapse: collapse;
+        white-space: nowrap;
+        font-size: 0.96rem;
+        width: 100%;
+      }
+      td,
+      th {
+        border-bottom: 1px solid var(--line);
+        text-align: right;
+        padding: 0.54rem 0.55rem;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        padding-left: 0.15rem;
+      }
+      .pos {
+        color: var(--green);
+        font-weight: 650;
+      }
+      .neg {
+        color: var(--orange);
+        font-weight: 650;
+      }
+      details {
+        margin-top: 1rem;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      details p {
+        margin-top: 0.55rem;
+      }
+      #identity {
+        overflow-wrap: anywhere;
+      }
+      [hidden] {
+        display: none;
+      }
+      @media (max-width: 720px) {
+        main {
+          margin: 1rem auto;
+        }
+        body {
+          font-size: 0.96rem;
+        }
+        .controls,
+        .cols {
+          grid-template-columns: 1fr;
+          gap: 0.68rem;
+        }
+        .nums {
+          gap: 0.6rem;
+          grid-template-columns: 1fr;
+        }
+        .nums div {
+          display: grid;
+          grid-template-columns: 1fr auto;
+          align-items: center;
+          column-gap: 0.5rem;
+        }
+        small {
+          grid-column: 1/-1;
+        }
+        .nums b {
+          font-size: 1.5rem;
+        }
+        td,
+        th {
+          padding: 0.45rem 0.35rem;
+        }
+        .wrap {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <div class="sub">民团救援 · 十三级 · 独立试算</div>
+          <h1>还来得及再等一轮吗？</h1>
+          <p>原队四人，前方三名民兵。这次出击只有一张返程卷轴。</p>
+        </div>
+        <label
+          >斜格量距<select id="grid">
+            <option value="square">每格五尺</option>
+            <option value="alternating">五尺与十尺交替</option>
+          </select></label
+        >
+      </header>
+      <nav>
+        <a href="#timing">复盘撤离时机</a><a href="#talk">比较交涉代价</a><a href="#roster">对照职业和构筑</a
+        ><a href="interpreter.html">巡逻队转达与救援</a><a href="relief.html">上次的八种打法</a><a href="index.html">试算首页</a>
+      </nav>
+      <section id="timing">
+        <h2>同一批人，现在走或再等一次</h2>
+        <p>
+          十三本职的同场对照。只取确实有办法带原队离开、还带不齐三名民兵，而且队伍判断继续等有危险的第一次机会。
+        </p>
+        <div class="controls">
+          <label
+            >开场与判断方法<select id="trial">
+              <option value="fresh">新开场 · 核对现场站位</option>
+              <option value="new">复验两批 · 见过控制就警惕</option>
+              <option value="old">原两批 · 见过控制就警惕</option>
+            </select></label
+          >
+          <label
+            >民兵的回应<select id="consent">
+              <option value="yes">愿意靠拢并同行</option>
+              <option value="no">没有确认愿意同行</option>
+            </select></label
+          >
+          <label
+            >决定时的情形<select id="state">
+              <option value="multiple">原队至少两人能行动</option>
+              <option value="alone">只剩一人能行动</option>
+              <option value="damage">已见伤害足以击倒施法者</option>
+              <option value="control">主要担心再次受控</option>
+              <option value="all">全部撤离机会</option>
+            </select></label
+          >
+        </div>
+        <div id="condition" class="note"></div>
+        <div id="timingOut" aria-live="polite">
+          <div class="nums" id="numbers"></div>
+          <div class="cols" id="bars"></div>
+          <p id="late"></p>
+        </div>
+        <details>
+          <summary>怎样判断等不等</summary>
+          <p>
+            只用队员能看到或已经交换的情报。检查伤势、附近威胁、实际能用的传送术和卷轴，另查有无队友能在危险前接手。新开场还会查看，敌人重施已经展示的范围控制会不会波及自己人。
+          </p>
+          <p>
+            放过眼前的机会后，队伍照常行动，在原施法者下次回合内寻找下一次可支付的机会。之后照常追踪救治、撤回或清场。有人在此期间死亡、路线被阻与战斗已结束分别核对。两种做法不能把各自有利的结果拼起来。
+          </p>
+          <p>
+            预备传送还要当场付款、维持专注并留出反应。上面的时机对照单独检查立即传送与等待。下方另列允许预备的办法。不同开场不能直接相减归因。
+          </p>
+        </details>
+      </section>
+      <section id="closing">
+        <h2>敌人还能走近几步？</h2>
+        <p>
+          固定新开场中原计划会预备传送的那批人。若判断有敌人来得及靠近，就提前撤离。以下只比较这些机会，分母随量距变化。
+        </p>
+        <div class="wrap" tabindex="0" aria-label="移动威胁">
+          <table>
+            <thead>
+              <tr>
+                <th>怎样估计威胁</th>
+                <th>改为先撤</th>
+                <th>预备后释放</th>
+                <th>专注中断</th>
+                <th>原队脱险人次</th>
+                <th>民兵获救人次</th>
+              </tr>
+            </thead>
+            <tbody id="closingData"></tbody>
+          </table>
+        </div>
+        <p class="sub">多条记录会共用同一个开场。样本集中在少数行动顺序里，不能直接当成一般跑团的成功率。</p>
+      </section>
+      <section id="talk">
+        <h2>让谁来劝，能带走多少人？</h2>
+        <p>
+          这里固定使用新开场。三名民兵从未答应撤退，和已经约好只等信号，需要付出的代价不同。各组都保留没机会开口的场次。
+        </p>
+        <div class="controls">
+          <label>待评席<select id="speaker"></select></label>
+          <label>民兵的安排<select id="attitude"></select></label>
+          <label
+            >对照方式<select id="against">
+              <option value="decline">未确认同行意愿</option>
+              <option value="scene">已愿意，只等信号</option>
+              <option value="single">每人各付一次影响动作</option>
+              <option value="urgent">能开口就先试</option>
+            </select></label
+          >
+        </div>
+        <div class="note" id="voice"></div>
+        <div class="wrap" tabindex="0" aria-label="沟通时机">
+          <table>
+            <thead>
+              <tr>
+                <th>实际结果</th>
+                <th>当前安排</th>
+                <th>对照安排</th>
+                <th>普通替补队</th>
+              </tr>
+            </thead>
+            <tbody id="negotiation"></tbody>
+          </table>
+        </div>
+        <p id="why" class="sub"></p>
+        <details>
+          <summary>为什么语言和动作会改变结果</summary>
+          <p>
+            Yaris 和 Tilda 的怪物卡列有通用语。Ezkaar
+            的卡上列的是精灵语和木族语。能听懂的对照给了共同语言，不能从种族、职业或小队身份自动推定。
+          </p>
+          <p>
+            犹豫者采用说服检定，默认 DC
+            15。对同一个人不重复尝试。带队人能替三人传令的安排需要另有授权。原书没有说先喊话的人就是指挥官。传送只带上明确同意且当场符合条件的人。
+          </p>
+        </details>
+      </section>
+
+      <section id="roster">
+        <h2>把这一席换成普通替补</h2>
+        <p>
+          覆盖十三级已收录的 547 条路线。每个角色有 572 场，分两批轮换全部 286
+          种三人搭档。包括没有施法者、从未遇险和最终没到税站的队伍。
+        </p>
+        <div class="controls">
+          <label>职业或构筑<select id="base"></select></label>
+          <label>参评路线<select id="who"></select></label>
+          <label
+            >撤离安排<select id="policy">
+              <option value="stand">山路上继续战斗</option>
+              <option value="unanswered">未获同意，按风险撤原队</option>
+              <option value="respond">收到回应，考虑分批撤出</option>
+              <option value="ready" selected>收到回应，允许预备传送</option>
+            </select></label
+          >
+        </div>
+        <h3 id="identity"></h3>
+        <p class="note" id="scope"></p>
+        <div class="wrap" tabindex="0" aria-label="逐项比较">
+          <table>
+            <thead>
+              <tr>
+                <th>实测结果</th>
+                <th>待评队</th>
+                <th>普通替补队</th>
+                <th>净增（百分点）</th>
+              </tr>
+            </thead>
+            <tbody id="values"></tbody>
+          </table>
+        </div>
+        <p id="cost"></p>
+        <small id="shared"></small>
+        <details>
+          <summary>人数、计分和适用范围</summary>
+          <p>
+            原队按四名队员在本次出击结束时的状态计算。民兵只看到山路交锋结束。敌人仍在身边时，稳定的伤员仍计安危未决。死亡和未决的增减只表示数量变化。
+          </p>
+          <p>
+            全名册使用另一批独立开场，保留见过控制就警惕的条件。撤回原队、民兵脱险和抵达税站都不能直接换算为结盟。部分子职和构筑尚未接入全部能力，暂不改正式榜单。
+          </p>
+        </details>
+      </section>
+      <footer>
+        <a href="../work-notes/2026-12-20-lifeline.md">工作记录与限制</a>　<a
+          href="../work-notes/lifeline-20261220/delay.csv"
+          >时机明细</a
+        >　<a href="../work-notes/lifeline-20261220/roster.csv.gz">全名册数据</a>
+      </footer>
+    </main>
+    <script id="db" type="application/json">
+      @@RESULT@@
+    </script>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        get = (id) => $(id).value;
+      const db = JSON.parse($('db').textContent),
+        num = (x) => x.toLocaleString('zh-CN');
+      const pct = (x) => x.toFixed(2) + '%',
+        pp = (x) => (x > 0 ? '+' : '') + x.toFixed(2);
+      $('grid').value = db.primary;
+      const labels = {
+        singleMove: [
+          '先靠拢，再逐人说服',
+          '三名民兵愿意先向小队靠拢。是否放弃回防、被传送离开，仍要另花动作逐人说服。',
+        ],
+        urgentMove: ['先靠拢，能开口就试', '民兵先自行靠拢。有空的第一名队员花动作说服，不等其他人。'],
+        advantageMove: [
+          '先靠拢，友善但犹豫',
+          '民兵同意先靠拢，之后逐人花动作沟通。因态度友善，说服检定有优势。',
+        ],
+        single: [
+          '逐人说服',
+          '三个人各自犹豫，能互相听懂。优先让有把握又能及时开口的人逐一说服，每人要花一个动作。',
+        ],
+        common: ['只确认通用语', '只对两名确认能听懂的老兵尝试逐人说服。没有猜测第三个人会不会通用语。'],
+        urgent: ['能开口就先试', '当前队员有空就自己花动作说服，不等更擅长的同伴。'],
+        easy: [
+          '每人花动作，免检定',
+          '同样是谁先有空谁出手。每次都能说动一人，仍须付主动作，单查交涉用掉的时间。',
+        ],
+        advantage: ['友善但仍犹豫', '每人单独说服，态度友善，检定有优势。'],
+        delegate: [
+          '另有获授权的带队人',
+          '额外假定三人事先认可一名代表。向他说明并成功说服后，另外两人也愿意跟随。',
+        ],
+        scene: ['已愿意，只等信号', '只交代集合位置，不用再说服。'],
+        decline: ['未确认同行意愿', '本组未能确认同意。原队仍可以在失去退路前先撤。'],
+      };
+      const people = Object.keys(db.talk).map((k) => k.split('|')[0]);
+      for (const id of new Set(people)) $('speaker').add(new Option(db.groups[id + '@'][0], id));
+      $('speaker').value = '13';
+      for (const [id, v] of Object.entries(labels)) $('attitude').add(new Option(v[0], id));
+      function explain() {
+        const person = get('speaker'),
+          policy = get('attitude'),
+          test = get('against');
+        const read = (k, j) => db.talk[[k, j, get('grid')].join('|')];
+        const a = read(person, policy),
+          b = read(person, test),
+          ref = read('Ref', policy);
+        $('voice').textContent = labels[policy][1];
+        const counts = [
+          ['队伍场次', 'n'],
+          ['主动交涉的场次', 'any'],
+          ['影响动作', 'attempts'],
+          ['实际检定', 'rolls'],
+          ['通过检定', 'passes'],
+          ['当场传送三名民兵', 'full'],
+          ['传送带走的民兵人次', 'carried'],
+          ['民兵确认脱险人次', 'patrol'],
+          ['原队确认脱险人次', 'team'],
+          ['结盟并交付', 'joined'],
+        ];
+        $('negotiation').innerHTML = counts
+          .map(
+            ([text, k]) =>
+              '<tr><th>' +
+              text +
+              '</th><td>' +
+              num(a[k]) +
+              '</td><td>' +
+              num(b[k]) +
+              '</td><td>' +
+              num(ref[k]) +
+              '</td></tr>',
+          )
+          .join('');
+        $('why').textContent =
+          (person === '13'
+            ? '十三本职共用 572 个开场。普通替补按原来 572 场列出，净增先按双方各自人数计算。'
+            : '每方各 572 场。') +
+          '普通替补使用当前安排。每场有三名民兵，待评队确认其脱险的比例为 ' +
+          pct((100 * a.patrol) / (3 * a.n)) +
+          '，相对替补 ' +
+          pp(a.patrolPP) +
+          ' 个百分点。';
+      }
+      for (const id of ['speaker', 'attitude', 'against', 'grid']) $(id).addEventListener('change', explain);
+      explain();
+
+      function update() {
+        $('closingData').innerHTML = [
+          ['still', '只看当前站位'],
+          ['step', '再看五尺'],
+          ['seen', '按目击过的位移'],
+          ['thirty', '再看三十尺'],
+        ]
+          .map(([k, t]) => {
+            const v = db.movement[get('grid') + '|' + k];
+            return (
+              '<tr><th>' +
+              t +
+              '</th><td>' +
+              v.changed +
+              ' / ' +
+              v.n +
+              '</td><td>' +
+              v.held +
+              '</td><td>' +
+              v.lost +
+              '</td><td>' +
+              v.team +
+              ' / ' +
+              4 * v.n +
+              '</td><td>' +
+              v.militia +
+              ' / ' +
+              3 * v.n +
+              '</td></tr>'
+            );
+          })
+          .join('');
+        const sample = get('trial'),
+          confirmed = get('consent') === 'yes';
+        const kind =
+          sample === 'fresh' ? (confirmed ? 'scene' : 'decline') : confirmed ? 'respond' : 'unanswered';
+        const z = db.windows[[sample + '/' + kind, get('grid'), get('state')].join('|')];
+        $('timingOut').hidden = !z;
+        if (!z) {
+          $('condition').textContent = '这个条件下没有可核对的机会。';
+          return;
+        }
+        $('condition').textContent =
+          '共 ' +
+          num(z.n) +
+          ' 次决定。当时尝试传送有 ' +
+          num(z.paid) +
+          ' 次到达目的地。以下复盘改为等待的那一条路线。';
+        const notes = [
+          [
+            '及时带回当时还活着的人',
+            z.recovered,
+            '其中 ' + num(z.nextIntactHandoff) + ' 次由另一名队员接手。',
+          ],
+          [
+            '没等到有人能施法或读卷',
+            z.operator,
+            '其中 ' + num(z.laterAfterNoOperator) + ' 次后来又完成了传送。',
+          ],
+          ['改为清场', z.cleared, '没有赶上第二次尝试，后来在山路取胜。'],
+        ];
+        $('numbers').innerHTML = notes
+          .map(
+            ([k, v, detail]) =>
+              '<div><span>' + k + '</span><b>' + num(v) + '</b><small>' + detail + '</small></div>',
+          )
+          .join('');
+        const bar = (label, value, denom, later) =>
+          '<div class="figure"><span>' +
+          label +
+          '　' +
+          num(value) +
+          ' / ' +
+          num(denom) +
+          '</span><b>' +
+          pct((100 * value) / denom) +
+          '</b></div><div class="bar ' +
+          (later ? 'later' : '') +
+          '" aria-hidden="true"><i style="width:' +
+          (100 * value) / denom +
+          '%"></i></div>';
+        $('bars').innerHTML = [
+          ['原队最终确认脱险', z.leaveTeam, z.waitTeam, 4],
+          ['民兵在山路确认脱险', z.leaveGuard, z.waitGuard, 3],
+        ]
+          .map(
+            ([title, now, next, seats]) =>
+              '<div><h3>' +
+              title +
+              '</h3>' +
+              bar('现在撤', now, z.n * seats, false) +
+              bar('再等一次', next, z.n * seats, true) +
+              '</div>',
+          )
+          .join('');
+        $('late').textContent =
+          '另有 ' +
+          num(z.person) +
+          ' 次没有保住原有生者，' +
+          num(z.split) +
+          ' 次因站位或拦截没赶上，' +
+          num(z.unsettled) +
+          ' 次仍待判定。这些记录可以比较条件，无法推断玩家采用比例。';
+      }
+      const names = [
+        ...new Set(
+          Object.values(db.groups)
+            .filter((x) => x[3] !== 'replacement' && x[3] !== 'mean')
+            .map((x) => x[1]),
+        ),
+      ].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+      for (const n of names) $('base').add(new Option(n, n));
+      $('base').value = db.groups['Wizard@'][1];
+      function options() {
+        const xs = Object.entries(db.groups)
+          .filter(([, v]) => v[1] === get('base'))
+          .sort(
+            (a, b) =>
+              Number(b[1][3] === 'base') - Number(a[1][3] === 'base') ||
+              a[1][0].localeCompare(b[1][0], 'zh-CN'),
+          );
+        $('who').replaceChildren(
+          ...xs.map(([k, v]) => new Option((v[3] === 'base' ? '本职 · ' : '') + v[0], k)),
+        );
+        compare();
+      }
+      function compare() {
+        const id = get('who'),
+          plan = get('policy'),
+          slot = plan + '|' + get('grid');
+        const read = (key) => Object.fromEntries(db.columns.map((k, i) => [k, db.rows[key][slot][i]]));
+        const a = read(id),
+          b = read('Ref@');
+        const [name, base, source, role, same] = db.groups[id];
+        $('identity').textContent = (role === 'subclass' ? base + ' · ' : '') + name + '　' + source;
+        $('scope').textContent = {
+          stand: '保留传送手段。山路上继续战斗，抵达税站后仍可紧急撤回。',
+          unanswered: '遇险且下一次撤离受到威胁时，可先撤回原队。留在场上的民兵继续战斗。',
+          respond: '民兵同意同行，听到信号后自行靠拢。若已经等不起，带上视线和距离内能同行的人先走。',
+          ready:
+            '允许在能确认来得及时先付费预备传送，等三名民兵靠拢再用反应释放。专注中断、反应已用都可能使传送失败。',
+        }[plan];
+        const rows = [
+          ['待评者脱险', 'personal', 1],
+          ['三名同伴脱险', 'others', 3],
+          ['原队脱险', 'safe', 4],
+          ['原队死亡', 'dead', 4],
+          ['原队未决', 'open', 4],
+          ['山路民兵获救', 'patrol', 3],
+          ['山路成功传送', 'trip', 1],
+          ['抵达税站', 'station', 1],
+          ['实际结盟', 'joined', 1],
+        ];
+        const cell = (t, k, d) => '<td>' + num(t[k]) + ' / ' + num(t.n * d) + '</td>';
+        $('values').innerHTML = rows
+          .map(([title, k, d]) => {
+            const v = ((a[k] - b[k]) * 100) / (a.n * d);
+            return (
+              '<tr><th>' +
+              title +
+              '</th>' +
+              cell(a, k, d) +
+              cell(b, k, d) +
+              '<td class="' +
+              (['dead', 'open'].includes(k) || v === 0 ? '' : v > 0 ? 'pos' : 'neg') +
+              '">' +
+              pp(v) +
+              '</td></tr>'
+            );
+          })
+          .join('');
+        $('cost').textContent =
+          '山路上由待评者亲自发动 ' +
+          num(a.own) +
+          ' 次。全队共消耗 ' +
+          num(a.cast) +
+          ' 个七环位和 ' +
+          num(a.scroll) +
+          ' 张返程卷轴。预备 ' +
+          num(a.start) +
+          ' 次，实际释放 ' +
+          num(a.released) +
+          ' 次。';
+        $('shared').textContent = same
+          ? '这条路线和其他路线在本次记录的各项结果相同。还要核对未实现的能力。'
+          : '这里衡量指定场景下的队伍贡献，不代表其他等级和冒险日。';
+      }
+      $('base').addEventListener('change', options);
+      for (const key of ['who', 'policy', 'grid']) $(key).addEventListener('change', compare);
+      for (const key of ['trial', 'consent', 'state', 'grid']) $(key).addEventListener('change', update);
+      update();
+      options();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+﻿grid,retry,delay,guard,aid,contact,lostWake,returned,entry,read,reunited,helped,gates,through,verified,clericHP,rogueHP,clericDead,partyDead,channelLeft,slotsLeft,end,stop,rankEligible
+square,26,0,check,turn,14490,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,0,check,both,14490,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,0,attack,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+square,26,0,attack,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+square,26,0,finish,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+square,26,0,finish,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+square,26,3,check,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,3,check,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,3,attack,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,3,attack,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,3,finish,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,3,finish,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,4,check,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,4,check,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,4,attack,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,4,attack,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,26,4,finish,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+square,26,4,finish,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,0,check,turn,14490,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,0,check,both,14490,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,0,attack,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+alternating,26,0,attack,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+alternating,26,0,finish,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+alternating,26,0,finish,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14502,bedside unresolved,False
+alternating,26,3,check,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,3,check,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,3,attack,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,3,attack,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,3,finish,turn,14508,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,3,finish,both,14508,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,4,check,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,4,check,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,4,attack,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,4,attack,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+alternating,26,4,finish,turn,14514,0,1,14526,1,1,1,2,1,100,23,16,0,2,0,4,22062,delivered,False
+alternating,26,4,finish,both,14514,0,1,14520,1,1,1,2,1,100,12,4,0,2,0,4,22062,delivered,False
+square,41,0,check,turn,14484,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+square,41,0,check,both,14484,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+square,41,0,attack,turn,14484,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14490,bedside unresolved,False
+square,41,0,attack,both,14484,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14490,bedside unresolved,False
+square,41,0,finish,turn,14484,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14490,bedside unresolved,False
+square,41,0,finish,both,14484,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14490,bedside unresolved,False
+square,41,3,check,turn,14502,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+square,41,3,check,both,14502,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+square,41,3,attack,turn,14502,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14508,bedside unresolved,False
+square,41,3,attack,both,14502,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14508,bedside unresolved,False
+square,41,3,finish,turn,14502,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14508,bedside unresolved,False
+square,41,3,finish,both,14502,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14508,bedside unresolved,False
+square,41,4,check,turn,14508,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+square,41,4,check,both,14508,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+square,41,4,attack,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,41,4,attack,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,41,4,finish,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,41,4,finish,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,41,0,check,turn,14484,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+alternating,41,0,check,both,14484,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+alternating,41,0,attack,turn,14484,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14490,bedside unresolved,False
+alternating,41,0,attack,both,14484,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14490,bedside unresolved,False
+alternating,41,0,finish,turn,14484,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14490,bedside unresolved,False
+alternating,41,0,finish,both,14484,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14490,bedside unresolved,False
+alternating,41,3,check,turn,14502,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+alternating,41,3,check,both,14502,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+alternating,41,3,attack,turn,14502,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14508,bedside unresolved,False
+alternating,41,3,attack,both,14502,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14508,bedside unresolved,False
+alternating,41,3,finish,turn,14502,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14508,bedside unresolved,False
+alternating,41,3,finish,both,14502,1,0,,0,0,0,0,0,0,0,0,1,3,3,11,14508,bedside unresolved,False
+alternating,41,4,check,turn,14508,0,1,14526,1,1,1,2,1,100,15,21,0,2,1,5,22050,delivered,False
+alternating,41,4,check,both,14508,0,1,14520,1,1,1,1,1,55,7,4,0,2,1,5,22038,partial-handoff,False
+alternating,41,4,attack,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,41,4,attack,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,41,4,finish,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,41,4,finish,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,52,0,check,turn,14490,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+square,52,0,check,both,14490,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+square,52,0,attack,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+square,52,0,attack,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+square,52,0,finish,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+square,52,0,finish,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+square,52,3,check,turn,14508,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+square,52,3,check,both,14508,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+square,52,3,attack,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,52,3,attack,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,52,3,finish,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,52,3,finish,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+square,52,4,check,turn,14514,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+square,52,4,check,both,14514,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+square,52,4,attack,turn,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+square,52,4,attack,both,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+square,52,4,finish,turn,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+square,52,4,finish,both,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+alternating,52,0,check,turn,14490,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+alternating,52,0,check,both,14490,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+alternating,52,0,attack,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+alternating,52,0,attack,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+alternating,52,0,finish,turn,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+alternating,52,0,finish,both,14490,1,0,,0,0,0,0,0,0,0,0,0,2,3,11,14496,bedside unresolved,False
+alternating,52,3,check,turn,14508,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+alternating,52,3,check,both,14508,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+alternating,52,3,attack,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,52,3,attack,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,52,3,finish,turn,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,52,3,finish,both,14508,0,0,,0,0,0,0,0,0,0,0,0,2,3,11,14514,bedside unresolved,False
+alternating,52,4,check,turn,14514,0,1,14526,1,1,1,2,1,100,15,4,0,2,0,3,22068,delivered,False
+alternating,52,4,check,both,14514,0,1,14520,1,0,0,0,0,0,0,0,0,2,1,10,14526,healer down,False
+alternating,52,4,attack,turn,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+alternating,52,4,attack,both,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+alternating,52,4,finish,turn,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False
+alternating,52,4,finish,both,14514,0,0,,1,0,0,0,0,0,0,0,0,2,3,11,14520,bedside unresolved,False

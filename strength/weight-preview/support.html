@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>队友的支援，什么时候有用？ · 冒险日对照</title>
+<style>
+:root{color-scheme:light dark;--text:#153f39;--muted:#435e56;--paper:#f8f7ef;--panel:#fffefa;--wash:#e6efe8;--rule:#cbd9d0;--key:#944126;--tone:#236657}
+@media(prefers-color-scheme:dark){:root{--text:#dcf2e8;--muted:#b6cdc2;--paper:#10201e;--panel:#182e2a;--wash:#233e39;--rule:#45635d;--key:#ffc297;--tone:#92d6c1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:994px;margin:auto;padding:18px 5% 60px}
+nav,footer{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.93rem}nav b{margin-right:auto}
+a{color:inherit;text-underline-offset:4px}
+h1,h2{line-height:1.4;text-wrap:balance;font-family:serif}h1{font-size:clamp(1.72rem,5vw,2.52rem);margin:26px 0 8px}h2{font-size:1.43rem;margin:0 0 7px}
+p{margin:8px 0 13px}.secondary,small{color:var(--muted);font-size:.93rem}
+#cases{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0}
+select,button{display:block;width:100%;min-width:0;cursor:pointer;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule);border-radius:7px;min-height:46px;padding:7px 10px}
+button[aria-pressed=true]{background:var(--text);color:var(--paper);border-color:var(--text)}
+:focus-visible{outline:3px solid var(--key);outline-offset:3px}
+#controls{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin:17px 0}
+label{font-size:.95rem;font-weight:640;min-width:0}select{font-weight:450;margin-top:5px}
+#metrics{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+article{border-radius:8px;background:var(--wash);padding:13px 16px;line-height:1.45}
+article:first-child{color:var(--key);border:1px solid var(--rule);background:var(--panel)}
+article strong{display:block;font-size:1.94rem;line-height:1.35;margin-top:5px}
+article span{font-size:.94rem;font-weight:640}
+#detail{border-left:3px solid var(--key);padding:5px 0 5px 15px;margin:18px 0}
+figure{margin:24px 0}figcaption{font-size:1rem;font-weight:650}
+#plot{display:grid;gap:9px;margin:14px 0}
+.line{display:grid;grid-template-columns:11em 1fr 7em;gap:12px;align-items:center;font-size:.96rem}
+.track{display:block;background:var(--wash);overflow:hidden;border-radius:4px;height:16px}
+.track i{display:block;height:100%;background:var(--tone);border-radius:4px}
+.line.active .track i{background:var(--key)}
+.active{color:var(--key);font-weight:650}output{text-align:right}
+footer{border-top:1px solid var(--rule);padding-top:16px;margin-top:25px}
+@media(max-width:690px){#cases{grid-template-columns:1fr 1fr}#metrics{grid-template-columns:1fr 1fr}article:first-child{grid-column:1/-1}article:first-child strong{font-size:2rem}
+#controls{grid-template-columns:1fr}.line{grid-template-columns:7em 1fr 5.2em;gap:6px;font-size:.89rem}article{padding:10px}article strong{font-size:1.45rem}body{font-size:15px}main{padding:15px 4% 38px}}
+@media(max-width:365px){.line{grid-template-columns:6.6em 1fr 5em;font-size:.84rem}article span{font-size:.85rem}button{padding-inline:4px}}
+</style>
+<main>
+<nav><b>冒险日研究</b><a href="watchhouse.html">追捕与押送</a><a href="egress.html">博物馆撤离</a><a href="index.html">权重预览</a></nav>
+<h1>队友的支援，什么时候有用？</h1>
+<p class="secondary">四个场景分别检查走近同伴、在分开前交代、赶路和更换专注的代价。每个场景有自己的目标，次数不能跨题相加。</p>
+<div id="cases" aria-label="选择场景"></div>
+<section aria-labelledby="title">
+<h2 id="title"></h2>
+<p id="setup"></p><div id="controls"></div>
+<div aria-live="polite"><div id="metrics"></div><p id="detail"></p></div>
+<figure><figcaption id="caption"></figcaption><div id="plot"></div></figure>
+<p id="scope" class="secondary"></p>
+</section>
+<footer><a href="../work-notes/2026-12-24-support.md">规则与局限</a><a id="sheet">逐组记录</a><span>条件对照 · 未改正式排名</span></footer>
+</main>
+<script>
+const data=@@SUPPORT@@;
+const get=k=>document.getElementById(k);
+const el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
+const grid={square:'固定斜格 5 尺',alternating:'斜格 5、10 尺交替'};
+const names={'1C':'1C　博物馆','1A':'1A　犬舍','2D':'2D　海湾','3A':'3A　巨人据点'};
+const copy={
+ '1C':['真卵能否送到接头人手里？','各组 8 个开局，每个开局内重放 128 次。法师队与普通替补队都让游侠取件，独立执行后交付结果逐次相同。','paired'],
+ '1A':['走近施法，来不来得及？','固定斜格下，23 条岗哨记录中有 17 次牧师离驯兽者 10 尺。走近 5 尺就能接触。若狼已被激怒，时间也会改变结果。','kennel'],
+ '2D':['什么时候给激励才不会过期？','64 个开局。向导先跟队救人、经过休息点，再进海湾取第一颗宝石。最后一英里按瘴霾下的实走时间计算。','journey'],
+ '3A':['神导术用来藏身，还是调查木桶？','8 个开局各看两种守军走法，共 16 条。游荡者交代路线后，魔契师要亲自到场核实。只比较桶未上锁的条件。','investigation']};
+const mark=(labels)=>get('metrics').replaceChildren(...labels.map(([name,x])=>{
+ const a=el('article');a.append(el('span',name),el('strong',x));return a}));
+function plot(caption,rows,cap,unit='',active=''){
+ get('caption').textContent=caption;
+ get('plot').replaceChildren(...rows.map(([k,value,id])=>{
+ const r=el('div');r.className='line'+(id===active?' active':'');const track=el('span');track.className='track';
+ const fill=el('i');fill.style.width=(100*value/cap)+'%';track.appendChild(fill);
+ r.append(el('span',k),track,el('output',unit?value.toFixed(2)+unit:value+' / '+cap));return r;
+ }));}
+const plans={none:'不发放',square:'离村前',tight:'休息前，等齐',separate:'休息前，分开计时',extra:'多留六秒再休息',rested:'刚结束短休',mile:'最后一英里前',shore:'抵达洞口'};
+const actions={none:'全程不用',remote:'营地选调查',stealth:'营地选隐匿',local:'保留现有专注',trade:'到桶边换专注',both:'先隐匿，再调查'};
+const input={
+ '1C':[['支援安排',{grasp:'留给抵抗擒抱或挣脱',none:'本次没有激励'}],['量距',grid]],
+ '1A':[['狼群态度',{hostile:'敌对，检定有劣势',ordinary:'仅用原书 DC 15'}],['现场压力',{alone:'尚未激怒',late:'激怒后满一轮开始挣链',early:'激怒后立即开始挣链'}]],
+ '2D':[['发放时机',plans],['量距',grid],['参评席',{full:'法师',ref:'普通替补'}]],
+ '3A':[['支援时机',actions]]
+};
+let scene=null;
+function choose(k){
+ scene=k;
+ for(const b of get('cases').children)b.setAttribute('aria-pressed',String(k===b.dataset.scene));
+ const [title,summary,sheet]=copy[k];get('title').textContent=title;get('setup').textContent=summary;
+ get('sheet').href='../work-notes/support-20261224/'+sheet+'.csv';
+ get('controls').replaceChildren(...input[k].map(([s,opts])=>{
+  const select=el('select'),label=el('label',s);select.append(...Object.entries(opts).map(([v,t])=>new Option(t,v)));
+  if(k==='2D'&&opts===plans)select.value='mile';
+  select.addEventListener('change',render);label.appendChild(select);return label;
+ }));render();
+}
+function render(){
+ const [a,b,c]=[...document.querySelectorAll('#controls select')].map(x=>x.value);
+ let detail='',scope='';
+ if(scene==='1C'){
+  const p=data.heist[b+'/'+a],s=k=>data.chase[b+'/'+a+'/'+k].edge;
+  mark([['本次确认交付',p.now+' / '+p.pairs],['上次已交付，本次仍送到',p.kept],['上次停在途中，本次送到',p.new]]);
+  detail='原来确认的 '+p.old+' 次交付中，'+p.challenge+' 次遇到新增守卫，首次抗拒的原始骰面没有通过。其中 '+p.recovered+' 次经支援或挣脱后，实际完成交付。';
+  plot('单看抵达屋顶边缘，重试与守卫反应能改变多少？',
+   [['最多挣脱一次',s('once'),'once'],['最多三次',s('working'),'working'],['最多六次',s('six'),'six'],['最多十二次',s('twelve'),'twelve'],['十二次，可用矛',s('spear'),'spear'],['十二次，另测争夺',s('spear-lift'),'lift']],p.entries,'','working');
+  scope='上方交付数以 1,024 次开局内重放为基数，包含实际接应，最多观察三次挣脱。条形图只看进入本次路段的 '+p.entries+' 次。重试上限是观察边界，达到上限后仍受擒的记录保留待定。其他守卫、争夺和全队扣押仍要续算。';
+ }else if(scene==='1A'){
+  const f=k=>data.kennel[a+'/'+k][b];const pct=x=>x.toFixed(2)+'%';
+  mark([['走近并在同一回合施法',pct(f('same'))],['只能原地施法',pct(f('still'))],['另花一回合走近',pct(f('extra'))]]);
+  detail=b==='alone'?'没有挣链压力时，多花一轮不会改变这一掷。':'把安抚前狼仍受链条约束的机会算进去。多花一轮给了狼更多时间，支援有可能反而来不及。';
+  plot('在狼脱困前成功安抚的平均机会',[['原地施法',f('still'),'still'],['同回合走近',f('same'),'same'],['分两回合',f('extra'),'extra']],100,'%','same');
+  scope='按实际调整值枚举检定和挣链骰面。没有送食物，也没有假设狼一定会被激怒。23 条现场记录共享部分开局和掷骰，不能外推整日通过率。';
+ }else if(scene==='2D'){
+  const value=k=>data.cove[b+'/'+c+'/'+k],v=value(a);
+  mark([['带第一颗宝石回到洞口',v.returnGem+' / 64'],['完成短休的人数',v.rested/64+' / 4'],['到洞口时诗人还可用',v.remaining/64+' 次']]);
+  detail=a==='none'?'未给出激励。':(v.valid?'到洞口时激励仍然有效。使用 '+v.spent+' 次，其中 '+v.converted+' 次把失败改成成功。':'给过的激励在抵达前已过期。恢复使用次数不会延长已经发出的效果。');
+  plot('同一条路线，改变发放时点',Object.entries(plans).map(([k,t])=>[t,value(k).returnGem,k]),64,'',a);
+  scope='休息点距洞口还要走 80 分钟，最后一英里需要 40 分钟。分开计时假设听一句鼓励不妨碍休息，付出六秒的诗人自己则来不及休满一小时。本表不判定第二颗宝石和最终安装。';
+ }else{
+  const v=data.giants[a];
+  mark([['交回可靠定位线索',v.delivered+' / 16'],['直接认出幻象',v.passed+' / 16'],['改用法师之手试探',v.probe+' 次']]);
+  detail='共施放 '+v.casts+' 次神导术，'+v.droppedHex+' 次结束了原有的脆弱诅咒。到木桶前累计尝试躲藏 '+v.hides+' 次。';
+  plot('直接认出幻象的次数',Object.entries(actions).map(([k,t])=>[t,data.giants[k].passed,k]),16,'',a);
+  scope='神导术只持续一分钟。从营地出发到调查已经超过这个时间。未认出幻象时仍可按同伴提供的具体线索试探。桶若上锁，认出幻象也不保证能取图。';
+ }
+ get('detail').textContent=detail;get('scope').textContent=scope;
+}
+for(const [k,v]of Object.entries(names)){
+ const button=el('button',v);button.dataset.scene=k;button.type='button';button.addEventListener('click',()=>{history.replaceState(null,'','#'+k);choose(k)});get('cases').append(button);
+}
+const start=()=>choose(Object.hasOwn(names,location.hash.slice(1))?location.hash.slice(1):'1C');
+window.addEventListener('hashchange',start);start();
+</script>
+</html>

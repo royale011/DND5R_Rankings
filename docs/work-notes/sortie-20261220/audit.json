@@ -1,0 +1,119 @@
+{
+  "both": 9,
+  "code": {
+    "sortie_access.py": "7c925314a514167cd3f0cff908e944d08d12346cf783236a4711059233dfeb39",
+    "sortie_board.py": "5d5cc587282a23e8eba127b74c03ebf3758785586df3a2e59529bde3f2e4a6c5",
+    "sortie_care.py": "1fefc7b2a0db963ada0c0a53f98022fef90eef771d28d74a0036e2bc546b9c53",
+    "sortie_choices.py": "aaf57149cfda19a343628e7084ccdf449d7232b2035907806972cc10f32e9701",
+    "sortie_clock.py": "23638e44b8eded8c6d0369fc4c0c04422239d3013d504c8e8fd5577068c3e040",
+    "sortie_guard.py": "1349bdb496386f7d006ea8abadaad65812e97ac44c084d0954885f046cf0b1ab",
+    "sortie_repeat.py": "97d3633ae7535a82662619b2eeac3e2d15740eaf8963248b03020430524aa624",
+    "sortie_report.py": "b5e69132d697f9758f2e91bed5eeeb217aa4132d404e666812c4704c093ce809",
+    "sortie_results.py": "ccac020e229cd025cf8567b1e4b59b2dfb9b9eb9c4558dda028b26cd4964e38a",
+    "sortie_return.py": "349bd8efff5b78dec82b1d570c361093468b51f3a88a3344b92794802065cc01",
+    "sortie_snapshot.py": "7ac901f31ba8b8395f78bbc36ebe9d27c89db44042cbb4b87b4f90e28095c701",
+    "sortie_trials.py": "c1bd6f6575845eb7d3631f1c1499840c7d10e494cd6cb6adfdcc5fbc51a043c1"
+  },
+  "comparisons": 55270,
+  "files": [
+    [
+      "batches.csv.gz",
+      18016,
+      "ab62df70cf4f662ea047cefde0c9449f57a29861eccb4e7e5f01013cd680f806"
+    ],
+    [
+      "briefing.csv",
+      384,
+      "575b5356954e6572ef57b8adbbc07287d5e4347474abe1fc4c06067ec667221d"
+    ],
+    [
+      "comparisons.csv",
+      34,
+      "810bad0589f4a4b9294f5de498ac88af2cb8d1adb89deb4f459f886e7e42a02b"
+    ],
+    [
+      "defence.csv",
+      596,
+      "742531f44322d74226e38ffdd040e785a03dcf8d1b1937db22d13254a1005751"
+    ],
+    [
+      "events.csv.gz",
+      12668,
+      "a348195c3339a0ed5a9261b6593c5992cb2110fed3b82ecc899925c4245061b1"
+    ],
+    [
+      "history.csv",
+      184,
+      "0dd13766addbbad2d1d33e62ac947d2dfff69948f95baf84db13c7ddc628a4b7"
+    ],
+    [
+      "lock.csv",
+      64,
+      "8b392039d4960290a1edd36aff7b3abfde1419395e2520f621db76ce1c8051a2"
+    ],
+    [
+      "opposite.csv.gz",
+      82,
+      "df8810ac6540d2a9728c59583fa67de5a6926bc10270fa69db4e83f60b7b9822"
+    ],
+    [
+      "pilot.csv.gz",
+      240,
+      "ede65d86a7d671d77fa7f4b0c737af24d87ec60868726eb9065e6021b432460e"
+    ],
+    [
+      "repeat.csv",
+      200,
+      "dd9823c0a8900109a8fe1e20f4a3e719e7574360d9773852c59f73658b31f221"
+    ],
+    [
+      "replication.csv",
+      233,
+      "4e6a152466b81804f5894d5228e5622a4702f8c4559b4371838b15ff9ad5a403"
+    ],
+    [
+      "roster.csv.gz",
+      8768,
+      "0e21a4edc4b59ffef5ae1fb0820746ab2c3b946cf15936b97aa2ca4690b325bf"
+    ]
+  ],
+  "full": {
+    "n": 93783,
+    "raw": "571bea10ca57b63dc58051184d7d6cd44f70181009d587a321bbfc2a684b9263",
+    "routes": 547
+  },
+  "grid": {
+    "floor": {
+      "alternating": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      },
+      "square": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      }
+    },
+    "selection": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "input": "5d36d78593a4fb3b2814ec79db60eac5103b07b21e65429da446a4aa712e12b7",
+  "new": {
+    "case": 7627130056,
+    "raw": "ed5f0936fc9f770dfa5a0474e89ca48db753acc25ac0c7d0fd68423daa8d3cad",
+    "seeds": [
+      947213,
+      947227
+    ]
+  },
+  "pilot": {
+    "n": 2938,
+    "raw": "075fc3068bd1153cd3ba5b18314eaba79f9f40e95f2125c68974822e2f096aba"
+  },
+  "rankEligible": false,
+  "reversals": 82,
+  "roll": "107/330"
+}

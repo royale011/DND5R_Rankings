@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "allObserved": 1,
+      "conditions": {
+        "access": "hand",
+        "arrowCount": 13,
+        "variant": "default"
+      },
+      "fractions": {
+        "first": 1.0,
+        "mapDelivered": 1.0,
+        "second": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "first": 1,
+        "mapDelivered": 1,
+        "second": 1
+      },
+      "partition": "crossed",
+      "trialDigest": "bbd54c3a37417b737efa1595a2b6df92d36ffd810f52a015f930aa2276f54a0e",
+      "trials": 1,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "first": {
+            "gained": 0,
+            "lost": 0
+          },
+          "mapDelivered": {
+            "gained": 0,
+            "lost": 0
+          },
+          "second": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 1,
+        "unknown": 0
+      },
+      "interceptions": [
+        {
+          "passed": [
+            0,
+            0
+          ],
+          "receipt": 10586,
+          "stop": "local-chain-complete"
+        }
+      ]
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "access": "foot",
+        "arrowCount": 13,
+        "variant": "default"
+      },
+      "fractions": {
+        "first": 1.0,
+        "mapDelivered": 0.0,
+        "second": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "first": 1,
+        "mapDelivered": 0,
+        "second": 1
+      },
+      "partition": "crossed",
+      "trialDigest": "c6f05f2cd9a46649a9675702f0b61e16c4abe2052efcf946ba3e36bd8d154bd0",
+      "trials": 1,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "first": {
+            "gained": 0,
+            "lost": 0
+          },
+          "mapDelivered": {
+            "gained": 0,
+            "lost": 1
+          },
+          "second": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 1,
+        "unknown": 0
+      },
+      "interceptions": [
+        {
+          "passed": [
+            0,
+            0
+          ],
+          "receipt": null,
+          "stop": null
+        }
+      ]
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "access": "hand",
+        "arrowCount": 13,
+        "variant": "split"
+      },
+      "fractions": {
+        "first": 1.0,
+        "mapDelivered": 1.0,
+        "second": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "first": 1,
+        "mapDelivered": 1,
+        "second": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "5e85953e493eacffbbffff0931e114906f3cfc4b07ff99c1a0df2a870df3b933",
+      "trials": 1,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "first": {
+            "gained": 0,
+            "lost": 0
+          },
+          "mapDelivered": {
+            "gained": 0,
+            "lost": 0
+          },
+          "second": {
+            "gained": 0,
+            "lost": 1
+          }
+        },
+        "paired": 1,
+        "unknown": 0
+      },
+      "interceptions": [
+        {
+          "passed": [
+            0,
+            4
+          ],
+          "receipt": 11060,
+          "stop": "locator-received-after-missed-intercept"
+        }
+      ]
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "access": "foot",
+        "arrowCount": 13,
+        "variant": "split"
+      },
+      "fractions": {
+        "first": 1.0,
+        "mapDelivered": 0.0,
+        "second": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "first": 1,
+        "mapDelivered": 0,
+        "second": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "f896bdc0958e6765076004be4c0b4408c3855870bded98c5d84f3017f58aae87",
+      "trials": 1,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "first": {
+            "gained": 0,
+            "lost": 0
+          },
+          "mapDelivered": {
+            "gained": 0,
+            "lost": 1
+          },
+          "second": {
+            "gained": 0,
+            "lost": 1
+          }
+        },
+        "paired": 1,
+        "unknown": 0
+      },
+      "interceptions": [
+        {
+          "passed": [
+            0,
+            4
+          ],
+          "receipt": null,
+          "stop": null
+        }
+      ]
+    }
+  ],
+  "edition": "0dbc624b12620f40228569d630972971d7447f763f0d301d8202032de13ca789",
+  "firstSeed": 786539,
+  "planSha256": "581693ede1b07ae3c8711030c6f720bfe38139522dc0732206cea1f7a383ef2f",
+  "purpose": "local condition comparisons",
+  "rankingEligible": false,
+  "runner": {
+    "route_trials.mjs": "f95372ae6c698780a61ee14627e3ada640ff9dc34a12becf17d20e08b0d19efe",
+    "route_trials.py": "a4139d5b0fe02781182077e60f97935ee48656702a3a5541e42feeb418eca7e4"
+  },
+  "study": "3A",
+  "trialsPerWorld": 1
+}

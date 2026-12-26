@@ -1,0 +1,1012 @@
+{
+  "purpose": "Structural development checks, not rates or held-out confirmation",
+  "rows": [
+    {
+      "level": 1,
+      "seed": 1,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 1,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 1,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 1,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 1,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 7,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 7,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 7,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 7,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 7,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 12,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 12,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 12,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 12,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 12,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 19,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 19,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 19,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 19,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 19,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 24,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "road-not-cleared",
+      "carts": [
+        "waiting",
+        "waiting"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat robbery and new equipment route require a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 24,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "road-not-cleared",
+      "carts": [
+        "waiting",
+        "waiting"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat robbery and new equipment route require a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 24,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "road-not-cleared",
+      "carts": [
+        "waiting",
+        "waiting"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat robbery and new equipment route require a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 24,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "road-not-cleared",
+      "carts": [
+        "waiting",
+        "waiting"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat robbery and new equipment route require a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 24,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "road-not-cleared",
+      "carts": [
+        "waiting",
+        "waiting"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat robbery and new equipment route require a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 26,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 26,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 26,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 26,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 1,
+      "seed": 26,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 1,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 1,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 1,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 1,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 1,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 7,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 7,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "no-living-visible-guide",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 7,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "No actual bearer authority; PC exact Strength and carrying load are unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 7,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Litter exceeds actual bearer carrying capacity; alternate transport is unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 7,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 12,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 12,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 12,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 12,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 12,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 19,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 19,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 19,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "No actual bearer authority; PC exact Strength and carrying load are unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 19,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Litter exceeds actual bearer carrying capacity; alternate transport is unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 19,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 24,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 24,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 24,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 24,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 24,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 26,
+      "condition": "ordinary",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 26,
+      "condition": "no-rest",
+      "at": 86400,
+      "stop": "H6-not-cleared",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": true,
+      "material": [
+        "Post-defeat H6 custody and continuing enemy presence need a separate binding"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 26,
+      "condition": "no-bearers",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "No actual bearer authority; PC exact Strength and carrying load are unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 26,
+      "condition": "too-heavy",
+      "at": 86400,
+      "stop": "guide-transport-unresolved",
+      "carts": [
+        "arrived",
+        "arrived"
+      ],
+      "guide": "h6",
+      "guideDead": false,
+      "material": [
+        "Litter exceeds actual bearer carrying capacity; alternate transport is unbound"
+      ],
+      "faults": []
+    },
+    {
+      "level": 2,
+      "seed": 26,
+      "condition": "late-second-cart",
+      "at": 86400,
+      "stop": null,
+      "carts": [
+        "arrived",
+        "ordered"
+      ],
+      "guide": "village",
+      "guideDead": false,
+      "material": [],
+      "faults": []
+    }
+  ],
+  "address": "da6a84767f7544f8fa7bf4947715ef286833ad208c1d5e9140f53745933c97df",
+  "reproduce": "python -m strength.adventure.ambush_edition --work /tmp/ambush-recheck ; node docs/work-notes/adventure-policy-evidence/ambush-recovery-conditions.mjs EDITION /tmp/ambush-conditions.json",
+  "scope": "60 structural development checks with existing development seeds; no success-rate estimate, held-out confirmation or formal score"
+}

@@ -1,0 +1,58 @@
+{
+  "basis": {
+    "approach_ready.js.inc": "1e7fd361e71ae9d7da60bbfffdc285f84498aefc8f209196558d8af5fc689c57",
+    "approach_ready.py": "bda4c1dcc6b899aa794f2122ed6ff294b1de942a5233948376f5586542fd8428",
+    "approach_trigger.py": "4412f58360dc7442f3aeb477c6897189576d812c81c26456e62105f0feedd611",
+    "response.json": "79712e9b3b9e798845d48f1eccbc0bc44ce1fa331f93410f27a280350eec6aa9"
+  },
+  "files": [
+    [
+      "ready-detail.csv.gz",
+      756,
+      "01aad0b9564daef615d96b7468dc3051ade0379a8a66627a48d6786233d2e007"
+    ],
+    [
+      "ready-summary.csv",
+      4,
+      "7916129f202193901ea917a75a39e4957087681279230911c6cb0bd1c1b94630"
+    ]
+  ],
+  "programs": {
+    "1": "fb0ff8031d2d19df30f32960a1b73e7e02ab44bad573d5fbd0ae7b221c5c382d",
+    "2": "4a624e8f7069b78eaf986dbb35da513d30a9b2f0052e0b7146aa598e519ff11a",
+    "main": "6d26f596e5b2381d92f0ff76e5ac04b1daddb4ce7fad1f7a724de6469ec84e0b"
+  },
+  "rankEligible": false,
+  "raw": {
+    "scout-full": [
+      211,
+      "3e66c4420423097651b0d552169b75156839750b9c3abe29ce3683985ca2f89e"
+    ],
+    "scout-ref": [
+      167,
+      "84d73573c427326b72ac957b071f929d39c475003caf81b464517644b81833e4"
+    ],
+    "wade-full": [
+      211,
+      "052e76d6dfaf253d029ee99775fe3301711ee0c784f8e05e97ba7a5ad8399db5"
+    ],
+    "wade-ref": [
+      167,
+      "f22e63c3f136dd9c4de735513fe3266366bc90451dc0ed615912b6025fa308b8"
+    ]
+  },
+  "sources": {
+    "Concentration": {
+      "ref": "5etools-src/data/conditionsdiseases.json#/status/2",
+      "sha256": "be5b2601e1c4b4464bdf2ffcf825626788e928f80252afdb6fb35e704df02bef"
+    },
+    "Cure Wounds": {
+      "ref": "5etools-src/data/spells/spells-xphb.json#/spell/86",
+      "sha256": "d4a7307827bbabaa9a876010c59b0e07647a60c170dce2fadf7ba94ea15752ba"
+    },
+    "Ready": {
+      "ref": "5etools-src/data/actions.json#/action/35",
+      "sha256": "8beef263b6f98fd9a0b84afd7de9193906a41a10e8d6b8baf5404802390af040"
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "purpose": "regression-scope",
+  "ranking_eligible": false,
+  "private_scope": false,
+  "bundle_sha256": "7a31a513bfc6a5ec8041466592d38434d27e9b7af46f0c8c254cfb716139770a",
+  "entry": "evacuation.mjs",
+  "runner_sha256": "fcd845e7dd7b813ffd837f98a718ebfc581c084e01b6e31d83df213dc6b70d4f",
+  "world_defaults": {
+    "forks": "both",
+    "receiver": "open",
+    "horizon": 86400
+  },
+  "policy": {},
+  "first_seed": 62021,
+  "trials": 1,
+  "cases": [
+    {
+      "id": "regular",
+      "stage": "development",
+      "world": {},
+      "sourceRef": "authored:paired-shuttle-v1#regular",
+      "mean": 0.024,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "7583c1a10e81d31fd480b495d2a2ea417e4f246954cb93a7e350e45556cbf310",
+      "admitted": 24,
+      "castRoutes": [
+        "slot",
+        "slot",
+        "slot",
+        "slot",
+        "grand"
+      ],
+      "acceptedPerArrival": [
+        8,
+        8,
+        8
+      ],
+      "elapsedSeconds": 66
+    },
+    {
+      "id": "one-way",
+      "stage": "development",
+      "world": {
+        "forks": "outward-only"
+      },
+      "sourceRef": "authored:paired-shuttle-v1#one-way",
+      "mean": 0.016,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "3d2619e74277486e160019cc9fd42dc77a5748e1d976b7fb4ecefd3a719908f7",
+      "admitted": 16,
+      "castRoutes": [
+        "slot",
+        "grand",
+        "slot"
+      ],
+      "acceptedPerArrival": [
+        8,
+        8
+      ],
+      "elapsedSeconds": 42
+    },
+    {
+      "id": "later-loss",
+      "stage": "confirmation",
+      "world": {
+        "receiver": "late-diversion"
+      },
+      "sourceRef": "authored:paired-shuttle-v1#later-loss",
+      "mean": 0.011,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "85fc16c016e17d5b20a8c337217da5c997a09e8550bb00ead572e6344bf27e29",
+      "admitted": 11,
+      "castRoutes": [
+        "slot",
+        "slot",
+        "slot"
+      ],
+      "acceptedPerArrival": [
+        8,
+        3
+      ],
+      "elapsedSeconds": 42
+    },
+    {
+      "id": "miss-last-second",
+      "stage": "confirmation",
+      "world": {
+        "horizon": 18
+      },
+      "sourceRef": "authored:paired-shuttle-v1#miss-last-second",
+      "mean": 0.0,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "495c7fc005131c4147d6bfa0b8c4acd725ee6738bd7853eddf7e6da173a4930a",
+      "admitted": 0,
+      "castRoutes": [],
+      "acceptedPerArrival": [],
+      "elapsedSeconds": 0
+    },
+    {
+      "id": "just-in-time",
+      "stage": "confirmation",
+      "world": {
+        "horizon": 19
+      },
+      "sourceRef": "authored:paired-shuttle-v1#just-in-time",
+      "mean": 0.008,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "21e628ba3434c61e4daad44d9c01b2b2001d4aa3eb27f618ff353267a4d3bac1",
+      "admitted": 8,
+      "castRoutes": [
+        "slot"
+      ],
+      "acceptedPerArrival": [
+        8
+      ],
+      "elapsedSeconds": 18
+    },
+    {
+      "id": "no-forks",
+      "stage": "confirmation",
+      "world": {
+        "forks": "none"
+      },
+      "sourceRef": "authored:paired-shuttle-v1#no-forks",
+      "mean": 0.008,
+      "high": false,
+      "trials": 1,
+      "rawSeriesSha256": "2338d1c29cfa1e59e4877da12fe6f6792fdf61ef06a8f32bc77f32d1be609611",
+      "admitted": 8,
+      "castRoutes": [
+        "grand"
+      ],
+      "acceptedPerArrival": [
+        8
+      ],
+      "elapsedSeconds": 18
+    }
+  ]
+}

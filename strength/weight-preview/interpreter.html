@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>谁能把话带到？ · 第 18 号税务站</title>
+    <style>
+      :root {
+        --ink: #153b32;
+        --soft: #4b625c;
+        --line: #cdd7ce;
+        --bg: #f3f1e9;
+        --paper: #fffef9;
+        --teal: #126654;
+        --gold: #9b5216;
+        --muted: #e4e9e1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 system-ui,
+          "Noto Sans CJK SC",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1060px;
+        margin: auto;
+        padding: 28px 24px 46px;
+      }
+      a {
+        color: var(--teal);
+        text-underline-offset: 4px;
+      }
+      header,
+      footer,
+      .trail {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 0.9rem;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 12px;
+      }
+      h1 {
+        font:
+          bold clamp(30px, 4vw, 46px)/1.36 "Noto Serif CJK SC",
+          serif;
+        letter-spacing: 0.035em;
+        margin: 22px 0 6px;
+      }
+      h2 {
+        font-size: 1.24rem;
+        margin: 0;
+      }
+      p {
+        margin: 0;
+        color: var(--soft);
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 22px 0 14px;
+      }
+      button,
+      select {
+        font: inherit;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        min-height: 44px;
+        background: var(--paper);
+        cursor: pointer;
+        padding: 7px 12px;
+      }
+      button:hover {
+        border-color: var(--teal);
+      }
+      button[aria-pressed="true"] {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: white;
+      }
+      select {
+        width: 100%;
+        min-width: 0;
+        font-weight: 500;
+        text-overflow: ellipsis;
+      }
+      select:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #d9882a;
+        outline-offset: 2px;
+      }
+      section {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 22px;
+        margin-bottom: 14px;
+      }
+      .chooser,
+      .pair {
+        display: grid;
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+        gap: 16px;
+      }
+      .pair {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin: 12px 0;
+      }
+      label {
+        font-size: 0.91rem;
+        color: var(--soft);
+        font-weight: 600;
+        min-width: 0;
+      }
+      label span {
+        padding-bottom: 5px;
+        display: block;
+      }
+      .trail {
+        margin-bottom: 12px;
+      }
+      #a span,
+      .aa {
+        color: var(--gold);
+      }
+      #b span,
+      .bb {
+        color: var(--teal);
+      }
+      .subtitle {
+        font-size: 0.91rem;
+        line-height: 1.7;
+      }
+      #result {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+        border-block: 1px solid var(--line);
+        padding: 17px 0;
+        margin: 14px 0;
+      }
+      b {
+        font-weight: 650;
+      }
+      .big {
+        font-size: 1.7rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      .track {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 7px 0;
+        font-size: 0.91rem;
+      }
+      .track .rail {
+        height: 11px;
+        background: var(--muted);
+        border-radius: 4px;
+        flex: 1;
+        overflow: hidden;
+      }
+      .bar {
+        display: block;
+        height: 100%;
+        background: currentColor;
+      }
+      small {
+        color: var(--soft);
+        font-size: 0.87rem;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.92rem;
+        table-layout: fixed;
+      }
+      th,
+      td {
+        padding: 7px 4px;
+        border-bottom: 1px solid #dbe1d8;
+        text-align: right;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        width: 38%;
+      }
+      th {
+        font-weight: 600;
+      }
+      td {
+        overflow-wrap: anywhere;
+      }
+      section h2 + small {
+        display: block;
+        margin: 4px 0;
+      }
+      footer {
+        margin: 18px 0;
+      }
+      #counts {
+        font-weight: 500;
+        color: var(--soft);
+      }
+      @media (max-width: 690px) {
+        main {
+          padding: 15px 12px;
+        }
+        section {
+          padding: 14px;
+        }
+        .chooser,
+        .pair,
+        #result {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 10px;
+        }
+        nav button {
+          font-size: 0.87rem;
+          padding: 5px 9px;
+        }
+        table {
+          font-size: 0.83rem;
+        }
+        th:first-child,
+        td:first-child {
+          width: 36%;
+        }
+        th,
+        td {
+          padding: 7px 1px;
+        }
+        .big {
+          font-size: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>民团救援　／　13 级山路</b><a href="sortie.html">撤离以后的守军与折返 ↗</a><a href="lifeline.html">撤离时机与预备传送 ↗</a></header>
+      <h1>谁能把话带到？</h1>
+      <p>两名老兵和人马 Ezkaar 愿意靠拢。能否说服他们一起离开，还要看谁听得懂，谁来得及答复。</p>
+      <nav id="topics" aria-label="选择对照问题"></nav>
+      <section aria-label="同场比较">
+        <div class="chooser">
+          <label
+            ><span>参评席</span
+            ><select id="subject"></select></label
+          ><label
+            ><span>斜向量距</span
+            ><select id="rule">
+              <option value="square">每格五尺 · 主条件</option>
+              <option value="alternating">五、十尺交替 · 对照</option>
+            </select></label
+          >
+        </div>
+        <div class="pair">
+          <label id="a"
+            ><span>甲 · 起始条件</span
+            ><select id="first"></select
+          ></label>
+          <label id="b"
+            ><span>乙 · 比较条件</span
+            ><select id="second"></select
+          ></label>
+        </div>
+        <p id="scope" class="subtitle"></p>
+        <p class="subtitle" id="registration">
+          前五组保留旧版税站站位，供复核山路决策。山路之后的差异请另查「税站门洞」。
+        </p>
+      </section>
+      <section aria-live="polite">
+        <div class="trail">
+          <h2>同一批开场，谁脱险了？</h2>
+          <span id="counts"></span>
+        </div>
+        <p id="summary"></p>
+        <div id="result"></div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">实际结果</th>
+              <th class="aa" scope="col">甲</th>
+              <th class="bb" scope="col">乙</th>
+              <th scope="col">乙减甲</th>
+            </tr>
+          </thead>
+          <tbody id="detail"></tbody>
+        </table>
+      </section>
+      <section>
+        <h2>怎样读这组数</h2>
+        <p id="cost"></p>
+        <p>
+          脱险率按原队四人或巡逻队三人计算。净增比较同条件下换入普通替补后的结果，单位为百分点。原队生还看整次出击，巡逻队看山路结果。死亡与下落未决分列。结盟还要求交付传讯石。
+        </p>
+        <p>
+          同一开场会被多个角色共用。每组对照都在固定的案例中重放，不能跨组拼成一条路线。生还和救人暂不计入正式总分。
+        </p>
+      </section>
+      <footer>
+        <a href="../work-notes/2026-12-20-interpreter.md">工作记录与限制</a>
+        <a href="../work-notes/interpreter-20261220/audit.json">验收清单</a><a href="index.html">试算首页</a>
+      </footer>
+    </main>
+    <script id="db" type="application/json">
+      @@RESULT@@
+    </script>
+    <script>
+      const by = (id) => document.getElementById(id),
+        db = JSON.parse(by("db").textContent);
+      const title = {
+        languages: "老兵帮忙转达",
+        assignments: "谁懂精灵语",
+        tools: "职业手段",
+        roster: "战术思维",
+        recovery: "群体恢复",
+        station: "税站门洞",
+      };
+      const labels = {
+        common: "只确认通用语",
+        either: "两人可转达 · 就近先问",
+        yaris: "仅 Yaris 可以转达",
+        tilda: "仅 Tilda 可以转达",
+        direct: "四人都能直接沟通",
+        directFirst: "先问能直接听懂的人",
+        relayFirst: "先请老兵转达",
+        known: "事先已确认两人能翻译",
+        extended: "转达需另花动作",
+        peer: "老兵亲自劝说",
+        trusted: "老兵劝说 · 友善",
+        nearCommon: "三十尺 · 只确认通用语",
+        near: "三十尺 · 两人可转达",
+        nearDirect: "三十尺 · 能直接沟通",
+        prior: "旧对照 · 直接沟通立即答复",
+        instantCommon: "旧对照 · 通用语立即答复",
+      };
+      const start = {
+        languages: ["13@", "common", "either"],
+        assignments: ["13@", "common-roll", "either-roll"],
+        tools: ["Bard/College of Eloquence/TCE@", "common-ordinary", "common-tool"],
+        roster: ["Fighter/Banneret/FRHoF@", "ordinary", "mind"],
+        recovery: ["Fighter/Banneret/FRHoF@", "baseline", "hurt"],
+        station: ["Cleric@", "old", "opening"],
+      };
+      const help = {
+        languages:
+          "除了两项旧对照，民兵等到自己回合才表态。转达时，由冒险者先花动作，老兵在自己的回合转述。默认说话距离为六十尺。",
+        assignments:
+          "只有列出的角色可以亲自用精灵语交涉。甲乙两边的参评席换成替补后仍使用相同的语言安排。队友编号按该组搭档的登记顺序排列。",
+        tools:
+          "使用已核对的职业手段，按实际动作和资源支付。选择「参评席本就懂」时，普通替补也会这门语言。其他职业对照保留相同队友。",
+        roster:
+          "两名老兵都能转达。对比战士在直接说服失败后能否用回气补一次 1d10。仍失败则不扣回气。队友也能动用各自的能力。",
+        station:
+          "两名老兵都可以转达，战士可用战术思维。门洞对照要求通往指挥官的直线穿过门口内外两侧。座位和门沿为项目估计。变化场次以旧坐标为参照。",
+        recovery:
+          "旗将受伤后能用附赠动作回气，同时治疗三十尺内的一名原队队友。本题按角色卡的魅力计算，人数上限为一。三种时机都优先帮助倒地队友。",
+      };
+      const hints = {
+        "Bard/College of Eloquence/TCE@": "雄辩学院需要先用一个动作让对方听懂自己。之后还要有机会劝说。",
+        "Cleric/Knowledge Domain/FRHoF@": "知识领域牧师可用六十尺心灵感应，不另花动作建立联系。",
+        "Cleric/Commerce Domain/FoEQuickstone@":
+          "该领域的八份配法都有巧言术。施法者须能触及本人或队内的交涉者，支付动作和法术位。",
+        "Rogue/Soulknife/XPHB@": "魂刃用魔法动作建立心灵联系，首次不消耗灵能骰。",
+        "Fighter/Banneret/FRHoF@": "只在旗将事前确实学过合适语言的条件下启用。没有在看到人马后临时换语言。",
+      };
+      const fixed = {
+        roster: { ordinary: "不追加战术思维", mind: "失败后可用战术思维" },
+        station: {
+          old: "旧坐标 · 未查门洞",
+          shift: "只改退位距离",
+          opening: "校正退位并查门洞",
+          south: "向南一格再查门洞",
+        },
+        recovery: {
+          baseline: "不发动群体恢复",
+          down: "只在队友倒地时",
+          hurt: "本人半血时也帮伤员",
+          early: "任一方半血时就帮伤员",
+        },
+      };
+      function caption(key) {
+        if (section === "languages") return labels[key];
+        if (fixed[section]) return fixed[section][key];
+        const [prefix, v] = key.split("-"),
+          env = prefix === "common" ? "无转达" : "可转达";
+        if (section === "tools")
+          return (
+            env +
+            " · " +
+            {
+              ordinary: "不另加沟通手段",
+              language: "参评席本就懂",
+              tool: "有需要再启用",
+              urgent: "优先启用",
+            }[v]
+          );
+        return (
+          env +
+          " · " +
+          (v === "roll"
+            ? "按建卡表随机"
+            : v === "0"
+              ? "无人会"
+              : v === "15"
+                ? "四人都会"
+                : ["参评席", "队友一", "队友二", "队友三"].filter((_, i) => Number(v) & (1 << i)).join("、"))
+        );
+      }
+      let section;
+      function setOptions(el, values, view, selection) {
+        el.replaceChildren(...values.map((k) => new Option(view(k), k)));
+        el.value = selection;
+      }
+      function switchTo(key) {
+        section = key;
+        const [who, a, b] = start[key],
+          data = db.sheets[key];
+        for (const btn of by("topics").children) btn.setAttribute("aria-pressed", String(btn.value === key));
+        setOptions(by("subject"), Object.keys(data), (k) => db.names[k], who);
+        const codes = key === "languages" ? Object.keys(labels) : Object.keys(data[who].square);
+        setOptions(by("first"), codes, caption, a);
+        setOptions(by("second"), codes, caption, b);
+        update();
+      }
+      const num = (x, dec = 2) => x.toLocaleString("zh-CN", { maximumFractionDigits: dec });
+      const signed = (x) => (x > 0 ? "+" : "") + num(x);
+      function summaryCard(label, key, count, a, b) {
+        const col = key + "Net",
+          rate = (v) => (v[key] * 100) / v.n / count,
+          net = (v) => (v[col] * 100) / v.n / count;
+        const section = document.createElement("div");
+        section.innerHTML =
+          "<b>" + label + '</b><div class="big">' + num(rate(b)) + "% <small>乙的脱险率</small></div>";
+        for (const [letter, c, v] of [
+          ["甲", "aa", a],
+          ["乙", "bb", b],
+        ])
+          section.innerHTML +=
+            '<div class="track ' +
+            c +
+            '">' +
+            letter +
+            '<span class="rail"><span class="bar" style="width:' +
+            rate(v) +
+            '%"></span></span><b>' +
+            num(rate(v)) +
+            "%</b></div>";
+        section.innerHTML +=
+          "<small>相对替补净增　" + signed(net(a)) + " → " + signed(net(b)) + " 个百分点</small>";
+        return section;
+      }
+      function update() {
+        const id = by("subject").value,
+          mode = by("rule").value,
+          data = db.sheets[section][id][mode];
+        const get = (k) => Object.fromEntries(db.cols.map((name, i) => [name, data[by(k).value][i]]));
+        const a = get("first"),
+          b = get("second"),
+          expected = [by("first"), by("second")].some((e) => e.value.endsWith("-roll"));
+        by("scope").textContent =
+          help[section] + (section === "tools" ? hints[id] || "该席没有追加专属手段，作为控制组。" : "");
+        by("counts").textContent = num(a.n) + " 组配对" + (expected ? " · 含加权期望" : "");
+        by("cost").textContent =
+          section === "assignments"
+            ? "随机组等于全部十六种分配按建卡表加权。每人掷两门语言，自己掷到重复结果时重掷。小数表示期望人次，不代表玩家真实选择率。"
+            : "前两页各含两批新开场，其余对照沿用全名册的两批开场。每批有 286 组三人搭档。";
+        by("summary").textContent =
+          "换到乙，原队脱险人数变化为 " +
+          signed(b.team - a.team) +
+          " 人次，民兵为 " +
+          signed(b.patrol - a.patrol) +
+          " 人次。";
+        by("result").replaceChildren(
+          summaryCard("冒险者原队", "team", 4, a, b),
+          summaryCard("巡逻队", "patrol", 3, a, b),
+        );
+        for (const v of [a, b]) {
+          v.unresolved = v.n * 4 - v.team - v.dead;
+          v.left = v.n * 3 - v.patrol - v.patrolDead;
+        }
+        const core = [
+          ["team", "原队脱险"],
+          ["personal", "参评者脱险"],
+          ["others", "同伴脱险"],
+          ["dead", "原队死亡"],
+          ["unresolved", "原队未决"],
+          ["patrol", "民兵脱险"],
+          ["patrolDead", "民兵死亡"],
+          ["left", "民兵未决"],
+          ["ezSafe", "Ezkaar 脱险"],
+          ["ezAboard", "传走 Ezkaar"],
+          ["full", "传走三名民兵"],
+          ["joined", "结盟并交付"],
+        ];
+        const more = {
+          languages: [
+            ["sent", "委托转达"],
+            ["relayed", "实际转达"],
+            ["answer", "人马回应"],
+            ["nod", "人马同意"],
+          ],
+          assignments: [
+            ["sent", "委托转达"],
+            ["relayed", "实际转达"],
+          ],
+          tools: [
+            ["activation", "花动作启用"],
+            ["unusedSetup", "启用后未直谈"],
+          ],
+          roster: [
+            ["ownActions", "本人开口请求"],
+            ["ownOK", "本人说服成功"],
+            ["ownMind", "本人追加检定骰"],
+            ["ownWind", "因此消耗的回气"],
+          ],
+          station: [
+            ["entered", "进入税站"],
+            ["differentReach", "判定改变"],
+            ["changed", "结果或支出改变"],
+            ["lostDeal", "未能保留原结盟"],
+            ["newDeal", "新增结盟"],
+          ],
+          recovery: [
+            ["uses", "群体恢复次数"],
+            ["raised", "救起倒地队友"],
+          ],
+        };
+        const table = by("detail");
+        table.replaceChildren();
+        for (const [k, label] of [...more[section], ...core]) {
+          if (
+            a[k] == null ||
+            b[k] == null ||
+            (["nod", "answer"].includes(k) &&
+              [by("first").value, by("second").value].some((s) => ["instantCommon", "prior"].includes(s)))
+          )
+            continue;
+          const tr = table.insertRow();
+          for (const [i, value] of [label, num(a[k]), num(b[k]), signed(b[k] - a[k])].entries()) {
+            const cell = document.createElement(i ? "td" : "th");
+            if (!i) cell.scope = "row";
+            cell.textContent = value;
+            tr.append(cell);
+          }
+        }
+      }
+      for (const [key, label] of Object.entries(title)) {
+        const btn = document.createElement("button");
+        btn.value = key;
+        btn.textContent = label;
+        btn.onclick = () => switchTo(key);
+        by("topics").append(btn);
+      }
+      for (const sel of document.querySelectorAll("select")) sel.onchange = update;
+      switchTo("languages");
+    </script>
+  </body>
+</html>

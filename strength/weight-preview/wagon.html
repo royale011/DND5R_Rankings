@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先送货，还是先救人？ · 冒险日 1A</title>
+<style>
+:root{color-scheme:light;--ink:#162f2d;--green:#086357;--rust:#9a441e;--paper:#faf9f3;--fine:#ced9d2;--muted:#51645f}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1060px;padding:20px 5% 45px;margin:auto}
+nav,.flex,.legend,.summary{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--fine);padding-bottom:14px}nav b{letter-spacing:.1em}
+a{color:var(--green);text-underline-offset:4px}a:focus-visible,select:focus-visible{outline:3px solid #c7723f;outline-offset:3px}
+h1,h2,h3{font:700 clamp(1.8rem,4.7vw,3.2rem)/1.34 serif;text-wrap:balance;margin:8px 0}
+h2{font-size:1.42rem}h3{font-size:1.19rem}header{margin:23px 0 12px}
+p{margin:.5em 0 1em;max-width:56em}small,.hint,nav,footer{font-size:.91rem;color:var(--muted)}
+label{display:grid;gap:4px;grid-template-columns:minmax(0,1fr);min-width:0;font-weight:600;font-size:.9rem;color:var(--green)}
+select{background:white;color:var(--ink);font:inherit;font-weight:500;font-size:.97rem;border:1px solid #9bb5ac;border-radius:6px;padding:10px 7px;min-width:0;width:100%}
+fieldset{border:0;min-width:0;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;padding:0;margin:20px 0 14px}
+#route{border-left:3px solid var(--green);padding-left:12px}
+.summary{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#143f39;border-radius:11px;padding:21px;color:#fff}
+.summary>div{display:grid;gap:2px}.summary>div:nth-child(2){padding-left:20px;border-left:1px solid #589183}
+.summary b{font-size:clamp(1.65rem,4vw,2.8rem);font-weight:550;line-height:1.3}
+.summary b span{color:#ffdb9b;font-size:65%;padding-left:8px}.summary small{color:#d3f0e9}
+.summary p{grid-column:1/-1;padding-top:13px;border-top:1px solid #679389;margin:14px 0 0;font-size:.94rem}
+section{margin-top:25px}.legend{padding:6px 0;border-block:1px solid var(--fine);font-size:.87rem;gap:4px}
+.swatch:before{content:"";display:inline-block;width:16px;height:10px;margin-right:5px;background:var(--green)}
+.striped:before,.uncertain{background:repeating-linear-gradient(120deg,#d4ded8 0px,#d4ded8 4px,#a6bcb0 4px,#a6bcb0 6px)}
+.empty:before{background:#e8e8df}
+.row{display:grid;grid-template-columns:6em minmax(0,1fr) 6.6em;gap:8px;align-items:center;font-size:.93rem;margin:8px 0}
+.row b:last-child{text-align:right}
+.track{display:flex;background:#e8e8df;height:15px;border-radius:3px;overflow:hidden}
+.finished{background:currentColor}.full{color:var(--green)}.ref{color:var(--rust)}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{border-bottom:1px solid var(--fine);font-weight:400;padding:7px 1px;text-align:right}
+th:first-child{text-align:left}thead th{font-weight:650}
+details{border-top:1px solid var(--fine);margin:20px 0 12px;padding-top:14px}summary{color:var(--green);font-weight:600;cursor:pointer}
+footer{margin:26px 0 10px;padding-top:18px;border-top:1px solid var(--fine)}
+@media(max-width:760px){fieldset{grid-template-columns:1fr 1fr}.columns{grid-template-columns:1fr;gap:4px}.summary{padding:16px}.row{grid-template-columns:4rem minmax(0,1fr) 5.4rem;gap:6px;font-size:.84rem}.legend{font-size:.82rem}}
+@media(max-width:460px){fieldset label:first-child,fieldset label:last-child{grid-column:1/-1}.summary>div:nth-child(2){padding-left:10px}.summary b span{display:block;padding:0}.summary small{font-size:.8rem}.summary p{font-size:.85rem}nav{font-size:.85rem}.hint{font-size:.88rem}}
+</style>
+<main>
+<nav><b>冒险日 1A　货车与人质</b><a href="junction.html">情报与决策</a><a href="captive.html">官道生擒与岗哨 →</a></nav>
+<header class="flex"><h1>先送货，还是先救人？</h1><small>条件试测 · 正式榜单未改</small></header>
+<p>同一批开场，把法师换成同级普通替补。牧师、魔契师和游荡者不变。货车要由巴森补给站接收，希尔达要活着回到凡达林。队伍可以先完成其中一项。</p>
+<fieldset aria-label="选择已有重放">
+<label>从伏击现场出发<select id="arm">
+<optgroup label="先做哪件事">
+<option value="deliver">先交货，次晨折返</option><option value="pursue">先救人，回来取车</option>
+<option value="camp">路口扎营，次晨追踪</option><option value="news">问出人质位置才先追</option>
+<option value="signs">有口供或拖痕就先追</option>
+</optgroup>
+<optgroup label="已经交货，改变敌情">
+<option value="missing">失联后守军提高警觉</option><option value="alert">失联后首领也设伏</option>
+<option value="quiet">逃兵停在外围</option><option value="evening">交货当晚遇红标帮</option><option value="morning">次晨离镇遇红标帮</option>
+</optgroup>
+<optgroup label="其他对照"><option value="evening4">当晚遇袭，仅四人齐全才出发</option><option value="morning4">次晨遇袭，仅四人齐全才出发</option><option value="unled">先救人，自己探路</option><option value="two">旧题 · 两车通过路口</option></optgroup>
+</select></label>
+<label>等级<select id="level"><option value="1">一级 · 原章</option><option value="2">二级 · 同阶</option></select></label>
+<label>斜格距离<select id="grid"><option value="square">固定五尺</option><option value="alternating">五尺、十尺交替</option></select></label>
+<label>开场<select id="part"><option value="all">两批合看</option><option value="c">第一批</option><option value="d">第二批</option></select></label>
+</fieldset>
+<p id="route"></p><p id="decide" class="hint"></p>
+<div class="summary" aria-live="polite">
+<div><small id="freight"></small><b id="cargo"></b><small>法师队 / 替补队</small></div>
+<div><small>活着送回人质 · 25%</small><b id="escort"></b><small>法师队 / 替补队</small></div>
+<p id="delta"></p>
+</div>
+<section>
+<div class="flex"><h2>还有多少结局没确定？</h2><small id="sample"></small></div>
+<div class="legend"><span>实色为已确认</span><span class="swatch striped">斜纹为未决</span><span class="swatch empty">其余未完成</span><span>已确认 / 未决</span></div>
+<div id="bars"></div><p id="range" class="hint"></p>
+</section>
+<section>
+<h2>同样休整，地点有多重要？</h2>
+<p class="hint">下面三组都采用相同的报信规则。后两组都在进洞前完成长休，自行探路。切换等级、量距或开场后一起更新。</p>
+<div id="choices"></div>
+</section>
+<div class="columns">
+<section><h2>途中发生了什么</h2><div id="events"></div></section>
+<section><h2>最后人在哪里</h2><div id="people"></div></section>
+</div>
+<section><h2>守军和镇上的变化</h2><div id="threat"></div>
+<p class="hint">街头遇袭的队伍在交货后才遭拦截。若队伍减员后仍有人活着，却没有接上后续路线，救援保留未决。不能因人已经进镇就断定安全。</p>
+</section>
+<details><summary>试测边界与计分办法</summary>
+<p>货物占 75%，人质占 25%。确认差只使用已经完成的部分，未决依然有机会改变结论。差值下限假定只有替补队的未决项目全部实现，上限反过来。各组使用相同开场，不相加扩大样本，也不从不同路线拼出成绩。</p>
+<p>原题用两辆车和专职车夫。原题的对照还沿用逃兵加入人质洞的设定。新题是队员赶一辆牛车。以伏击前已行进四小时为条件，不强行赶路。巴森在白天接货。守军可以因报信或失联调整警戒，没有额外处决时限。沿用已清理的前五区与两位担架搬运者，部分路线仍未绑定完整结局。</p>
+</details>
+<footer><a href="../work-notes/wagon-20261221/teams.csv">各队记录</a>　<a href="../work-notes/wagon-20261221/paired.csv">同场比较</a>　<a href="../work-notes/wagon-20261221/changes.csv">前后变化</a>　<a href="https://5e.tools/adventure.html#pabtso,1">冒险章节</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const id=k=>document.getElementById(k),v=k=>id(k).value;
+const sign=x=>x>0?'+'+x:String(x);
+const labels={
+ deliver:'把货交给巴森，得知刚铎失踪，在镇里长休后折返。不要求已答应指路的地精在原地多等一天。',
+ pursue:'系好牛，短休后追踪。能说服地精就让它带路。救援成功或进洞受阻后，能撤出的人还要回来取车。',
+ camp:'系好牛，队员在路口轮流值夜，次日自行探路。货物仍在原处，回来后才能送货。',
+ news:'问出人质所在的洞室就先救人，否则先交货。两队各按自己获得的口供行动。',
+ signs:'问出了人质位置，或认出有人被拖走的痕迹，就先救人。否则先交货。',
+ missing:'先交货。若没有逃兵报信，次日只把巡逻队未归当成警讯。守军有戒心，首领还没确认有人来袭。',
+ alert:'先交货。只要巡逻队次晨未归，首领就安排伏击。这是更严的对照。',
+ quiet:'先交货。逃兵留在外围，不给首领送信。守军仍能对实际传来的声响作反应。',
+ evening:'先交货。离开补给站时遇到四名红标帮打手，打完后才有机会长休。',
+ morning:'先交货。睡过一夜，离镇时遇到四名打手。打完只短休，按剩余资源继续。',
+ evening4:'交货当晚遭拦截。只继续四名队员都生还、能出发的路线，减员后的救援先留未决。',
+ morning4:'次晨离镇前遭拦截。只继续四名队员都生还、能出发的路线，减员后的救援先留未决。',
+ unled:'系好牛后先追踪。即使地精愿意带路也自行搜索陷阱。',
+ two:'原有对照由两名车夫分别赶车通过路口。逃兵加入人质洞，沿用原来的时间和休息条件。'
+};
+const table=(title,rows)=>'<table><thead><tr><th scope="col">'+title+'</th><th scope="col" class="full">法师队</th><th scope="col" class="ref">替补队</th></tr></thead><tbody>'+rows.map(([name,a,b])=>'<tr><th scope="row">'+name+'</th><td>'+a+'</td><td>'+b+'</td></tr>').join('')+'</tbody></table>';
+function update(){
+ const key=['level','grid','part'].map(v).join('/'),current=v('arm'),old=current==='two';
+ const get=(name,side)=>Object.fromEntries(data.keys.map((k,i)=>[k,data.cases[name+'/'+key][side][i]]));
+ const a=get(current,'full'),b=get(current,'ref'),n=a.n;
+ const [gain,loss,low,high]=data.cases[current+'/'+key].paired;
+ const pp=x=>sign(Number((25*x/n).toFixed(2)));
+ id('route').textContent=labels[current];
+ id('decide').textContent=['news','signs'].includes(current)?'实际立即追踪的次数为法师队 '+a.immediate+' 场、替补队 '+b.immediate+' 场。两队会因为掌握的消息不同而选不同的路。':'';
+ id('freight').textContent=old?'两车通过 · 75%':'巴森签收 · 75%';
+ for(const f of ['cargo','escort'])id(f).innerHTML=a[f]+' / '+b[f]+' <span>'+sign(a[f]-b[f])+' 场</span>';
+ id('delta').textContent='只有法师队送回人质 '+gain+' 场，只有替补队送回 '+loss+' 场。按原配比，已确认部分相差 '+pp(a.total-b.total)+' 个百分点。';
+ id('sample').textContent='每队 '+n+' 场 · '+(v('grid')===data.primary?'主量距':'量距对照');
+ const band=(row,side,yes,unknown)=>'<div class="row '+side+'"><b>'+(side==='full'?'法师队':'替补队')+'</b><div class="track"><span class="finished" style="width:'+row[yes]*100/n+'%"></span><span class="uncertain" style="width:'+row[unknown]*100/n+'%"></span></div><b>'+row[yes]+' / '+row[unknown]+'</b></div>';
+ id('bars').innerHTML=[[(old?'两车通过':'货物交付'),'cargo','cargoUnknown'],['人质送回','escort','open']].map(([k,y,u])=>'<h3>'+k+'</h3>'+band(a,'full',y,u)+band(b,'ref',y,u)).join('');
+ id('range').textContent='考虑未决后，法师队相对替补队的差值范围为 '+pp(low)+' 到 '+pp(high)+' 个百分点。这个范围只描述还缺多少结局。';
+ const list=(name,fields)=>id(name).innerHTML=table(name==='people'?'人数与安危':'场次',fields.map(([k,t])=>[t,a[k],b[k]]));
+ list('events',[['won','官道获胜'],['informed','问出人质位置'],['guide','地精实际带路'],['pit','落坑'],['h6','到达人质洞'],['parley','回应停战'],['h8','进入首领洞'],...(!old?[['returned','从井内撤回'],['alone','撤回后单独交货'],['earlyCargo','长休前交货'],['earlyRescue','长休前已救出']]:[])]);
+ list('people',[['both','两项都完成（场）'],['seatSafe','受测席脱险（人次）'],['otherSafe','同伴脱险（人次）'],['dead','死亡（人次）'],['unknown','安危未决（人次）']]);
+ list('threat',[['signal','实际收到报信'],['watch','仅提高警觉'],['alert','首领获警设伏'],['street','街头遇袭'],['victory','街头清场'],['smaller','减员后继续尝试'],['reachedThree','减员后到达人质洞'],['savedThree','减员后送回人质'],['broken','清场后未到人质洞'],['streetLost','街头战败']]);
+ id('choices').innerHTML=table('确认送回人质',[['pursue','当天追击'],['camp','路口过夜'],['deliver','镇内过夜']].map(([arm,label])=>[label,get(arm,'full').escort,get(arm,'ref').escort]));
+}
+id('grid').value=data.primary;
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',update));update();
+</script>
+</html>

@@ -1,0 +1,1263 @@
+{
+  "cases": [
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "168472973a35541073d375238a79b2c1003b508bbb4feb5e9cb91f9095e977fd",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "0bcbb935e6bb0c068dafe4df0a4964cc0ad002508bf7c500d6e7f4b61945603e",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "5335a1b82033d6bfd121b1ea1a9d632c08b945bf7a44c7d4579cb09f3eccf9c0",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "db2faa2e282166ea6bf7b1e3b8d97d1ef3f5c4e145f465cea35cc3c8de45f738",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "0d66049bb1ddb80179cc480ce51b1a49cc8f048ea2b3509c9e25828a919202bd",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "6619f9c64ba6205743b2a4e7ed15b10972633152ffaff337d6c44e241fb14b75",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "f9fc76f19452223aba4eb889c6cdd1887363afd153c9e2fe8988ff0703228262",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": null
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "8628761b513e883433943472e52fef8550ab566a8fd18d11a9eefe376c679ce0",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "8bc5703a2ef43db0c3724b4f83f2ecf250698e17d6dd729c353a207980a7a53d",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 16,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {
+        "knock": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "809de71631d2b93b8c666326309c6a6f3543bcc56672affbfcbf060499d9e453",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 16,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {
+        "knock": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "434b51cca3cce7e3df0a3b751a81c73f84f4c3e2ed6d8330eeb43e53c789d70c",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "3da3aa1978a4056f51e01b5429499d8c040b05d1b7cd50c8afd341b13ffbcb1d",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "b210fee68354661b5f5a1a8defda3005bc5b2c1aaea52120e13ae527ea6623d9",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 16,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {
+        "knock": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "a9a8b6ab6c40944e3a468379d9579c749a1ca8faee54d96239364778de7e4886",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 16,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {
+        "knock": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "ff56b37c67578447e1b3b4dda2b046520702f70e79fcc3634faa7dbcdc158816",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Wizard"
+      },
+      "fractions": {
+        "hostage": 0.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 0,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "517abd02231f490dbd52bf615a7a84acd0dd608ee9c18b59a77bbbe4474286fb",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 0,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {}
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "aedf7c7a8e4d46f4250d6d7566756334cbf49a66d6a47f98bfa6b90368a51d31",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "4cc78af1f961d6178bcf1108432b3db67f7e1ab8d85a707b573666363734f2ec",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        28806
+      ],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "4309c0c37770f5c88da69580251d9190c38822372c4bc8d709da492542394d72",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "quiet",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "e7a8dae744fdf984702e3eb1c0dfb6433ac217fdb24c0139d1cd91c4544a072d",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "e502a51756d1eae0d759b0dad4de332b4e4250278856b834aedfa855a618591b",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "lock",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "2a38c3c4109ae38accb009954c5338ec553742747e8410b3bd57a6c04cfe0376",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [
+        32406
+      ],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "outside",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 1.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 16
+      },
+      "partition": "crossed",
+      "trialDigest": "d1eb46eaf3b6c0307accd5bfdd309899b6ff67b2ec35eeab93058b1e7fc6c17f",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 0
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {
+        "tools": 16
+      }
+    },
+    {
+      "allObserved": 0,
+      "conditions": {
+        "attitude": "friendly",
+        "border": "incursion",
+        "brief": "exchange",
+        "hostageTruce": "keep",
+        "night": "alarm",
+        "office": "expires",
+        "release": "renege",
+        "tradeTruce": "keep",
+        "visitor": "Rogue"
+      },
+      "fractions": {
+        "hostage": 1.0,
+        "trade": 0.0,
+        "truce": 0.0
+      },
+      "gaps": 0,
+      "observedCounts": {
+        "hostage": 16,
+        "trade": 0,
+        "truce": 0
+      },
+      "partition": "crossed",
+      "trialDigest": "2641057c88efe1b3d72ea70ca67664d95caeadbdf5e4cdd27b91115652dc1c99",
+      "trials": 16,
+      "unresolved": [],
+      "versusFirst": {
+        "changes": {
+          "hostage": {
+            "gained": 16,
+            "lost": 0
+          },
+          "trade": {
+            "gained": 0,
+            "lost": 0
+          },
+          "truce": {
+            "gained": 0,
+            "lost": 16
+          }
+        },
+        "paired": 16,
+        "unknown": 0
+      },
+      "knockPayments": 0,
+      "preparedAt": [],
+      "lockAttempts": {
+        "tools": 16
+      }
+    }
+  ],
+  "edition": "b89b7c52da55161024069992afd32597ba2a780e07f3584a69ee83bb1c683fea",
+  "firstSeed": 786539,
+  "planSha256": "45e7b7657f8540c0c0a9e95b7005260c863ba56d01004820cde7c8ec10db293a",
+  "purpose": "local condition comparisons",
+  "rankingEligible": false,
+  "runner": {
+    "route_trials.mjs": "f95372ae6c698780a61ee14627e3ada640ff9dc34a12becf17d20e08b0d19efe",
+    "route_trials.py": "a4139d5b0fe02781182077e60f97935ee48656702a3a5541e42feeb418eca7e4"
+  },
+  "study": "4B",
+  "trialsPerWorld": 16
+}

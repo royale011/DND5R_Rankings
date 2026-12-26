@@ -1,0 +1,14 @@
+﻿case,method,athletics,consequence
+1C/vent,climb,10,
+1C/vent,fly,,
+1C/strict,climb,10,
+1C/strict,fly,10,
+1C/alarm,touch,,ring
+1C/alarm,fly,,
+KftGV/cave,climb,15,
+KftGV/cave,fly,,
+ToA/maze,climb,20,expelled-after-crossing
+ToA/maze,fly,,expelled-after-crossing
+ToA/tiles,walk,,step-on-tiles
+ToA/tiles,climb,20,
+ToA/tiles,fly,,

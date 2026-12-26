@@ -1,0 +1,68 @@
+{
+  "basis": {
+    "crag_trial.mjs": "e1cc257aebe8485962ab419405de4988a5bd8be8f9a224adf92ce13059fb8510",
+    "outpost_gate.mjs": "935d30558db0c51472b6e98b69fcb95af301e30e762112cffcfb050d4fc28452",
+    "well_address.py": "5089b2165c482476e0c38f9dedbf918be873f24b4fa25fa83e5fc084a7f3e484",
+    "well_audit.py": "919babf62468dc1d04a0e6d56230bc2a3249416fe7e27994db9807cf4e906d53",
+    "well_dice.mjs": "d82efa5659f779cbdd9d55c3a8e72acce4fa067afbd976f97f32d1855d835fe0",
+    "well_streams.py": "1c43eaff2275b5956ecda7fe54ddd84f44cd670e54d5d0a3f8e77f41567731a6"
+  },
+  "files": [
+    [
+      "rolls.csv.gz",
+      1152,
+      "ab85b86324155aaee9bf2d9d74a6bc8766db743ea4c5aeb07ddd05b2a1b2c3ca"
+    ],
+    [
+      "stream.csv",
+      36,
+      "8e80c8aad11438521e40b0177b31227fe22be88f0d8048920d27ea946a42e2e9"
+    ],
+    [
+      "difference.csv",
+      24,
+      "591c7396c20e1db747383a2b561bfb112faf14af350236278d45674c833874bf"
+    ]
+  ],
+  "geometry": {
+    "full-event": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-fixedInit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "full-observe": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-event": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-fixedInit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "ref-observe": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "hashes": {
+    "full-event": "9fe7a7795ab3bb1f4da392ae9d0a1165bce5064e2c62574361d71d5d93dd5843",
+    "full-fixedInit": "3d64c10791a4537a64f2a96de7653402f6c5a1501c470cd00c919f7d4aa3b679",
+    "full-observe": "b4c84ba9a89583b40156b845f963db42910e6ea5a149f62c11712e7a12ef357d",
+    "ref-event": "deb339d997ecc2c69e48485c1d77bb77339b460187595b0a89f81c0eaca89fdb",
+    "ref-fixedInit": "e1ad405c0dd041fa1df4b71a3feb6698ff4aa189fc21065bac7a668070a073c5",
+    "ref-observe": "08b08db3e24cffeb20d08d82ba3cee1f3c0d626456e4b26ba35ce90e194f6361"
+  },
+  "links": {
+    "1": "e9c2c8206c731e6453a162031e69af16095a3df9482bfdba3ef3a47fc052c195",
+    "2": "ca007700d57aa40db6d11f88f4130f3eb11f4497acba6391da6215281ad8f990",
+    "main": "9cc3967517ad70ec228242e87cff7625a5f101072320f379c9497c3e9b15a126"
+  },
+  "rankEligible": false,
+  "repeat": false
+}

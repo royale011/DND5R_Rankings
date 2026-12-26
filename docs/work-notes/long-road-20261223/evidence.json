@@ -1,0 +1,31 @@
+{
+  "files": {
+    "docs/work-notes/care-request-20261223/evidence.json": "c5a79d9bab68670fc4b53f2e3088447805c784670275997b66ce40770122fb13",
+    "strength/adventure/long_road_report.py": "89239fc9970b7123b8a577c3e9d95cfddf2996c79f5e631c188ba2998635bdb3",
+    "strength/adventure/long_road_trials.py": "f0c1e16e358d85d84dc1cbd00a165442b964597cdb4aa053742fbbfdd5a4db30"
+  },
+  "geometry": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "scoresWritten": false,
+  "tables": [
+    [
+      "town.csv",
+      384,
+      "e0a16eeea7fe055dcd0f160d808f5e6e46898f8b5ed47e1a4f1afb439ed1a0c1"
+    ],
+    [
+      "residents.csv.gz",
+      3072,
+      "5bd56c9bdd5a0e149c6fd1e194f1d1d596cc3b8afebb3e9d24ce198139926408"
+    ],
+    [
+      "totals.csv",
+      24,
+      "de624522762244ce1c38f97677db6175a10dc42a86ffbd5cda0729fdbba3ccfb"
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>能把希尔达救回来吗？ · 冒险日 1A</title>
+<style>
+:root{--bg:#f4f1e8;--ink:#163739;--green:#086754;--soft:#e6eee6;--line:#ccd6cc;--quiet:#496665;--red:#914122}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:22px clamp(14px,4vw,34px) 54px}a{color:var(--green);text-underline-offset:4px}
+nav,footer{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}header{margin:25px 0 15px}
+small,.quiet,caption{color:var(--quiet);font-size:.92rem}
+h1,h2,p{margin:.5em 0}h1{font-size:clamp(1.85rem,5vw,2.5rem);line-height:1.2;margin:.25em 0}h2{font-size:1.29rem}
+.tag{color:var(--red);letter-spacing:.08em;font-size:.9rem;font-weight:700}
+section{background:#fffefa;border:1px solid var(--line);border-radius:12px;margin:16px 0;padding:14px 20px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+label{font-weight:650}select{display:block;color:var(--ink);width:100%;min-width:0;background:white;padding:8px;border:1px solid #84988c;border-radius:6px;min-height:44px;font:inherit;margin:3px 0}
+select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#note{padding:10px 13px;background:var(--soft);border-radius:6px;margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:1em 0}.kpis div{border-top:2px solid var(--green);padding-top:6px}.kpis div:last-child{border-color:var(--red)}.kpis strong{display:block;font-size:clamp(1.3rem,3.7vw,1.85rem);line-height:1.44}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:.4em .48em;text-align:right}th:first-child{text-align:left}
+tbody th{font-weight:500}thead{color:var(--quiet)}caption{text-align:left;margin-bottom:.6em}tr.active{background:var(--soft)}
+td:last-child{font-weight:700}button{padding:5px 0;background:none;color:var(--green);text-decoration:underline;text-underline-offset:3px;text-align:left;font:inherit;border:0;cursor:pointer}
+details{margin:.8em 0}summary{cursor:pointer;color:var(--green);font-weight:630}footer{padding-top:8px}
+h1{max-width:21em}h2{line-height:1.4}progress{width:100%;height:13px;border:0;border-radius:6px;overflow:hidden;display:block;background:var(--soft);accent-color:var(--green)}
+progress::-webkit-progress-bar{background:var(--soft)}progress::-webkit-progress-value{background:var(--green)}
+ol{list-style:none;padding:0}li{display:grid;grid-template-columns:minmax(6em,1fr) 2fr 3em;align-items:center;gap:10px;margin:.6em 0}li b{text-align:right}
+@media(max-width:580px){.fields{grid-template-columns:minmax(0,1fr)}main{padding:14px 12px 32px}section{padding:12px}.kpis{gap:6px}.kpis div{font-size:.86rem}.kpis strong{font-size:1.18rem}table{font-size:.87rem}th,td{padding:.45em .25em}nav{gap:5px 14px}}
+</style></head>
+<body><main>
+<nav><a href="bell.html#den">← 谁来得及答复</a><a href="../work-notes/2026-12-20-crag.md">查看依据</a><a href="shaft.html">烟囱口等人 →</a></nav>
+<header><div class="tag">冒险日 1A　·　地精巢穴救援　·　条件试算</div>
+<h1>叶米克肯谈，希尔达就能回村吗？</h1>
+<p>先听条件，进洞除掉克拉格，再回来接人。每级沿用同一队的 96 个开场。切换选项，可以看到队伍在哪一步受阻。</p>
+<small>法师、牧师、魔契师和游荡者。原题用一级，二级作对照。只计实际把活着的希尔达送回村的场次，未决保留，不换算职业分。</small></header>
+<section>
+<div class="fields">
+<label>小队等级<select id="level"><option value="1">一级</option><option value="2">二级对照</option></select></label>
+<label>洞内斜向量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5 尺与 10 尺交替</option></select></label>
+<label>首次停战后怎么走<select id="route"><option value="line">烟囱，依次进场</option><option value="line-scout">烟囱，擅长潜行者先上</option><option value="line-alarm">烟囱，对方已有警报</option><option value="file">烟囱，每轮多一人</option><option value="together">烟囱，全队已经集结</option><option value="stairs">穿过水潭，走楼梯</option></select></label>
+<label>战败后的另一次机会<select id="gate"><option value="line-retry">看小队刚才的表现</option><option value="line-strict">更看重伤势和上次拒绝</option><option value="line-open">三方各有人活着就谈</option></select></label>
+</div>
+<p id="note"></p>
+<div class="kpis" aria-live="polite"><div>首次交易救回<strong id="win"></strong></div><div>原先拒绝救回<strong id="old"></strong></div><div>两边都救回<strong id="same"></strong></div></div>
+<ol id="funnel"></ol>
+<p id="pair"></p><p class="quiet" id="fate"></p>
+<details><summary>按答复时能行动的人数做选择</summary>
+<p>同一个开场只执行选中的路线。两种应变各试一次，其余情况拒绝。末列只列人质和至少一名队员仍活着的未决场次，不能据此推定能够再试。</p>
+<table><thead><tr><th>何时答应</th><th>答应</th><th>送回</th><th>仍待查</th></tr></thead><tbody id="plans"></tbody></table></details>
+</section>
+<section><h2>带回凭证后，叶米克还要什么？</h2>
+<p>原书没有定价。上表用价值 40 金的玉蛙交易。下表只比较已经把凭证带回去的小队，不给他们提前花回村才有的赏金。</p>
+<table><thead><tr><th>追加要求</th><th>谈妥</th><th>送回</th></tr></thead><tbody id="prices"></tbody></table>
+<p class="quiet" id="priceNote"></p></section>
+<section><div class="tag">独立对照　·　不与首次交易相加</div>
+<h2>战败后，叶米克还肯再谈吗？</h2>
+<p id="threshold"></p><ol id="late"></ol><p id="result"></p>
+<small>这里沿用能答复就拒绝、来不及答复就继续交锋的路线，沿烟囱依次进场，以玉蛙交易。先等稳定者实际醒来，另假设守卫准许短休和带走原装备。重谈后新增的送回次数才列在这里。</small></section>
+<footer><a href="../work-notes/crag-20261220/summary.csv">各组与两批结果</a><a href="../work-notes/crag-20261220/offers.csv">每次重谈的依据</a><a href="../work-notes/crag-20261220/prices.csv">赎金对照</a></footer>
+<noscript>请启用 JavaScript，或直接查看上方表格文件。</noscript>
+</main>
+<script>
+const study=@@DATA@@;
+const by=id=>document.getElementById(id);
+const write=(key,value)=>{by(key).textContent=value};
+const describe={
+ line:'先头队员露面后按先攻行动。后面的人要等前人通过，付出移动，必要时疾走。',
+ 'line-scout':'换成擅长潜行者排在前面。没有额外赠送隐藏成功或先攻优势。',
+ 'line-alarm':'仍然依次上去，但克拉格已收到警告。这是单独的压力对照。',
+ file:'每过一轮才允许下一人露面。不代表爬过烟囱必然需要隔一轮。',
+ together:'假定在发生接触以前，所有人都已爬完并在上层站好。原书没有保证能这样做。',
+ stairs:'先对付水潭守卫。只有报信者实际跑到楼梯、抵达上层，克拉格才获得预警。'
+};
+const asks={'line-retry':'至少两人能行动，且叶米克看见小队打倒至少两名守军。','line-strict':'至少三人能行动，两人伤势较轻。原先拒绝过就须打倒三名守军，否则两名。','line-open':'只要人质、叶米克和小队都还有活口，等小队有人能回应就再谈。'};
+function table(id,rows){
+ const body=by(id);body.replaceChildren();
+ for(const row of rows){
+   const tr=body.insertRow();
+   row.forEach((v,j)=>{const cell=document.createElement(j?'td':'th');if(!j)cell.scope='row';cell.textContent=v;tr.append(cell)});
+ }
+}
+function bars(id,n,rows){
+ const ol=by(id);ol.replaceChildren();
+ for(const [label,value] of rows){
+   const li=document.createElement('li'),p=document.createElement('progress'),b=document.createElement('b');
+   p.max=n;p.value=value;p.setAttribute('aria-label',label);b.textContent=value;li.append(label,p,b);ol.append(li);
+ }
+}
+function update(){
+ const base=by('level').value+'/'+by('grid').value+'/',r=by('route').value,g=by('gate').value;
+ const key=base+r,s=study.summary[key],z=study.summary[base+g];
+ write('note',describe[r]);write('win',s.delivered+' / '+s.n);write('old',s.previous+' / '+s.n);write('same',s.same);
+ bars('funnel',s.n,[['有机会回应',s.answered],['接下条件',s.terms],...(r==='stairs'?[['水潭报信成功',s.warned]]:[]),['接触克拉格',s.h8],['带回凭证',s.returned],['护送回村',s.delivered]]);
+ write('pair','仅交易路线确认送回 '+s.onlyEarly+' 场。拒绝路线中，'+(s.onlyEarly-s.unknownEarly)+' 场明确没送回，'+s.savedFromStop+' 场到观察结束时人质已死或全队阵亡，其余 '+(s.unknownEarly-s.savedFromStop)+' 场还有活口但结果未定。仅拒绝路线确认送回 '+s.onlyOld+' 场。');
+ write('fate','交易路线剩下的 '+s.unresolved+' 场中，'+s.noSurvivor+' 场全队阵亡，'+s.liveOpen+' 场仍有人活着但未确认交付。洞口受阻待查 '+s.mouth+' 场。已救回的场次中，有 '+s.deathInDelivery+' 场出现队员死亡。');
+ table('plans',[['refuse','一律拒绝'],['all','只要能答复'],['hurt','一两人能行动'],['ready','至少三人能行动']].map(([k,label])=>{const x=study.choices[key+'/'+k];return [label,x.hear,x.delivered,x.liveOpen]}));
+ table('prices',[['promise','守约放人'],['twenty','20 金'],['statue','玉蛙，值 40 金'],['all-loot','玉蛙和钱币，共 72 金'],['high','坚持要 100 金'],['counter','开价 100 金，愿意还价'],['hostile','同样还价，敌对劣势']].map(([k,label])=>{
+    const a=study.prices[key+'/'+k];return [label,a.n?a.agreed:'—',a.n?a.delivered:'—'];
+ }));
+ write('priceNote',s.returned?'还价时最多交出 72 金。表中只改变报价和态度，先前行动保持相同。':'没有带回凭证的小队，这些条件没有实测机会。');
+ write('threshold',asks[g]+' 这些门槛是项目试设。');
+ bars('late',z.eligible,[['三方有人生还',z.eligible],['愿意再谈',z.accepted],['接触克拉格',z.h8],['新增送回',z.delivered]]);
+ write('result','愿意再谈的 '+z.accepted+' 场中，'+z.repeat+' 场之前明确拒绝过停战。这些拒绝过的队伍最后救回 '+z.recovered+' 次。');
+}
+by('grid').value=study.main;
+document.querySelectorAll('select').forEach(s=>s.addEventListener('change',update));update();
+</script></body></html>

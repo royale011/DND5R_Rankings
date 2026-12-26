@@ -1,0 +1,78 @@
+{
+  "wagon-ask-barthen": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/2/entries/6/entries/4/entries/1",
+    "sha256": "8e9e7c90a5820e766e056e3fc34415598f0f3d592af38f89383715ac77dc471d"
+  },
+  "wagon-carry": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/24",
+    "sha256": "d3ebf266863b9e2375076c3823b68c07acc589a024d41d1e9461db25840ab0f6"
+  },
+  "wagon-drive": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/5/entries/1/items/2",
+    "sha256": "7316f00ab2ee147608173cc153501a502f30e733e5244c457a9029a578911741"
+  },
+  "wagon-extended": {
+    "ref": "5etools-src/data/book/book-xdmg.json#/bookData/0/data/1/entries/8/entries/6/entries/3/entries/3",
+    "sha256": "2af5e795f397d2153f1323f1a63d3d2487b2b089e9f1aa801ab52ae3b99b7f23"
+  },
+  "wagon-hand-over": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/2/entries/6/entries/4/entries/2/entries/0",
+    "sha256": "474d9825e1b6d10483f6141b4fc830f8031413c9d5ecb4ad4fd79b5bc34b2b57"
+  },
+  "wagon-haul": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/6/entries/7/entries/1/entries/0",
+    "sha256": "bce3368798c18dbadd415e40da5376846c88517497f150d88148660f7d177319"
+  },
+  "wagon-loss": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4/entries/8/entries/0",
+    "sha256": "a6a4b939f9f6d327fb59779214dd81c3131544a2a3e6caec3bd058489c29b47c"
+  },
+  "wagon-ox": {
+    "ref": "5etools-src/data/bestiary/bestiary-mpmm.json#/monster/180",
+    "sha256": "4ac0ab7d215cefdfb169aa421e1183da1b9f02890843ef4b3f2d6ac150132b84"
+  },
+  "wagon-rest": {
+    "ref": "5etools-src/data/variantrules.json#/variantrule/147",
+    "sha256": "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"
+  },
+  "wagon-retrieve-oxen": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/3",
+    "sha256": "cc8692fa3689229c5b6999ff88a520e9a7dfa4ee3ff5446fd49a333643bc7df1"
+  },
+  "wagon-shop": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/2/entries/6/entries/4/entries/0",
+    "sha256": "3083784e2fa5d1601405f66cdd4b4755a2d81078177c1f4b6b1fbbf217394165"
+  },
+  "wagon-tether": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/6/entries/2",
+    "sha256": "14f2a85295e9bf7f08001a8e90500f4ae36197dc4b3937d2ab4b515a3fd0a56d"
+  },
+  "wagon-time": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/0",
+    "sha256": "e9f69643fc38ece656f553db67775345fbd453045c3c67bd7a8e17a47b429ef6"
+  },
+  "wagon-tip": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/6/entries/4/entries/8/entries/2",
+    "sha256": "0c767542536f1ea32c8ed4b6e07da4e4ebd570b49c1515a0d3b7ea8041078312"
+  },
+  "wagon-travel": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/15/entries/6/entries/3",
+    "sha256": "f22bdb03fc45241d07ef72bede98a835500222b9924329437d6ff12a72f1acef"
+  },
+  "wagon-vehicle": {
+    "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/15/entries/6/entries/4",
+    "sha256": "4b1863444d951dee5dfa2120222dcf7c2ee261b66338de633132c8848c0b9098"
+  },
+  "wagon-village": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/5/entries/1/items/0",
+    "sha256": "ba62e9a217a98871e464d8a9642f4a4bd9827eb2e1ad5a53ba42926894b2b950"
+  },
+  "wagon-warden": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/7/entries/4",
+    "sha256": "070c0f8cf9440d5f7136c319039cc9dcf803081f63a7c4ee2eb71e59ab23dd2c"
+  },
+  "wagon-warned": {
+    "ref": "5etools-src/data/adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9/entries/7",
+    "sha256": "add8f34821a367ac02dd54ce8349a17a0707bc465a4d9bb2a0e8f9e833b81d46"
+  }
+}

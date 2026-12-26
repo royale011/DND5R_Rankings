@@ -1,0 +1,17 @@
+﻿grid,panel,choice,seat,n,decisions,draws,picked,leftCove,handedIn,directAtDecision,unresolvedAtDecision,directOpenAtDecision,directLossesAtDecision,pullLossesAtDecision,directDebitsAtDecision,pullDebitsAtDecision,earlierDelivery,laterDelivery,newDelivery,noLongerConfirmed,moreDeaths,fewerDeaths,beforeDeaths,afterDeaths,beforeSafe,afterSafe,earlierCosts,laterCosts,beforeOpen,afterOpen
+alternating,fresh,recover-courier-6,Ref,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,256,256,0,0,0,0
+alternating,fresh,recover-courier-6,Wizard,64,25,25,21,1,1,0,24,15,15,24,186,136,22,23,1,0,14,7,38,47,186,168,443,393,30,39
+alternating,fresh,recover-fetch-18,Ref,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,256,256,0,0,0,0
+alternating,fresh,recover-fetch-18,Wizard,64,25,25,21,1,1,1,24,14,23,37,199,175,23,23,1,1,13,7,54,68,162,135,475,451,29,39
+alternating,replication,recover-courier-6,Ref,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,512,512,0,0,0,0
+alternating,replication,recover-courier-6,Wizard,128,53,53,43,1,1,0,52,40,50,58,400,289,33,34,1,0,17,13,121,129,314,290,918,807,77,89
+alternating,replication,recover-fetch-18,Ref,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,512,512,0,0,0,0
+alternating,replication,recover-fetch-18,Wizard,128,53,53,43,1,1,10,52,30,62,87,445,373,43,34,1,10,27,10,143,168,267,228,999,927,67,89
+square,fresh,recover-courier-6,Ref,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,256,256,0,0,0,0
+square,fresh,recover-courier-6,Wizard,64,25,25,21,1,1,0,24,15,15,24,186,136,22,23,1,0,14,7,38,47,186,168,443,393,30,39
+square,fresh,recover-fetch-18,Ref,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,256,256,0,0,0,0
+square,fresh,recover-fetch-18,Wizard,64,25,25,21,1,1,1,24,14,22,37,200,175,23,23,1,1,13,6,53,68,162,135,476,451,29,39
+square,replication,recover-courier-6,Ref,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,512,512,0,0,0,0
+square,replication,recover-courier-6,Wizard,128,53,53,43,1,1,0,52,40,49,58,401,289,33,34,1,0,17,12,120,129,314,290,919,807,77,89
+square,replication,recover-fetch-18,Ref,128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,512,512,0,0,0,0
+square,replication,recover-fetch-18,Wizard,128,53,53,43,1,1,10,52,30,61,87,446,373,43,34,1,10,28,10,142,168,267,228,1000,927,67,89

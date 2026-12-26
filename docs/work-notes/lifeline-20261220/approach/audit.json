@@ -1,0 +1,43 @@
+{
+  "both": 0,
+  "code": {
+    "closing_distance.py": "9d76fc17df214e7eb467e93e955f08d8b0d8e1cb9268122c195b3a40b276ca51",
+    "closing_report.py": "5befbb3795a98335f74fd0aeffd6d8b2de32bdc581ad1907687f057ab1f460d6"
+  },
+  "comparisons": 336,
+  "prior": "34c8bd96e80ed64f5dd56a11c33ffa2bc86ce328e663e7e2f9479aefe13e056c",
+  "rankEligible": false,
+  "reversals": 64,
+  "ruling": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "tables": [
+    [
+      "cohort.csv",
+      128,
+      "ce66e0c588f3c3fd678bf932b286ad4f0d926a65dec08f18c8533db33ea55c93"
+    ],
+    [
+      "contact.csv",
+      8,
+      "cf07cf41d391185452ffcfce030c4769afaaec64ae46a3c28a4c8c5fabe95f61"
+    ],
+    [
+      "history.csv",
+      171,
+      "3860714ff96f8d8cf101bf3f44db08751526534a713f880d0131ca7ecf538079"
+    ],
+    [
+      "opposite.csv",
+      64,
+      "a5b5625d1d75bed7c43f88d464e0e79888e9db7c7cf1661d4ea24823b731bb00"
+    ],
+    [
+      "traces.csv.gz",
+      664,
+      "76ce5cfbaa5cce08a5f97932c765a0559c4a18ea7f59a5c96df47867534541c5"
+    ]
+  ],
+  "trial": "e9b6139d04a888b45ed6b7677a389b8d59708c7642ec78a852ee4edc8640a53f"
+}

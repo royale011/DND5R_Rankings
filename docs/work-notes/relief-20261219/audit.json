@@ -1,0 +1,296 @@
+{
+  "both": 885,
+  "cave": {
+    "exposed": 1429,
+    "inputs": {
+      "reference": {
+        "guard": "0b799a7ab9eaba471ddde78f9d24b53ef1e4eb6853d8adc01c6c2e1e697d9990",
+        "line": "55df145591884f91866b82bec12fef112c438d1c6ccf9b283acd81fb3d24da9d",
+        "prior": "e6ff3c8410a548dc1d9344dd0b5896cb652f97f2c95d6c0fdf41413ebb93b30d",
+        "step": "13c8c28447b35b144a5fdb0786dfa9a6094459ff01470f660fd13776404a51ca"
+      },
+      "regular": {
+        "guard": "05c29298652b27c56348dbe8548220d15c1c2f86d1004d30c76d961866fc8081",
+        "line": "1e0e5ed4b214fc3d76aa69b7ad01bd608b91f1ca1fee4e99c87b8e4da39ac83d",
+        "prior": "9c503dcc214211dd9de355fd9788cc4f6f807d82d7ccc09c6d344d749356fa9b",
+        "step": "43ace0353e1aed4066ced05d46ad4741c7832bdb9aeea7a9f12ef1eeaf0a8b36"
+      },
+      "translation": {
+        "guard": "d701974b6b9ff6c312c4c05e82e17e93c7127183b4abcedc8abc38f864fd893e",
+        "line": "c6c27500c3cdc4c99d012ce3d1f8d17ff781f693597d8e2cb2b2afb24c65681f",
+        "prior": "450a4e8f6999c30f5e8fbad147e9993d538d2733a6af6745b460d9e6018daf24",
+        "step": "712d731c07df8a00fbbcb3f9910d92036f58d06a30b446532c639709f683adc2"
+      }
+    },
+    "readings": "b89f4aeda5103be5cbb38e49e9aba8ba48c03511e855c1048fec3654dd5e2072",
+    "trials": 6400
+  },
+  "code": {
+    "relief_cave.inc": "b99fcac498e2572fd38ba0de44b7cb1da89290d26bce1376b49cb1229ebf265d",
+    "relief_cave.mjs": "c1677ceb56683c2ec229be850be3dae7d5dca1b2b57cccffd27d339ab2e701ee",
+    "relief_cave_report.py": "85e861d102df20da90321291a0cb225c891b68f539b116c3c09a2830f077d90a",
+    "relief_dice.py": "5402e807b6e291efaf6e09aea1895edae9ee58171d803bb9aa5da67ab1249031",
+    "relief_dice_report.py": "8a188d3dcbdc5989afb1ff7e5df3751d36b6f83d3e6c29a9dd22aaf6065e5a1b",
+    "relief_driver.mjs": "5ba0a19a60560433406a239c71a9ef2bdd74c1d94a7709b9ce0ea323c42c7096",
+    "relief_fungi.py": "58ec5312c8bb28e9d950347d45f4b79a76721c9e7ab3e6a6b20e34af4add681a",
+    "relief_muster.py": "aa0ad7ab9cbe80736c89ce73f6a442d320e0a29c9bcabb2dc041a70007879508",
+    "relief_pair.py": "bb87b4b147ed800c55c13b6e978413f8b4d5e6afbfb405ec1cf3e991e159689e",
+    "relief_patrol.py": "d87858b34d299bad9b17e82cca2abbc38d6aeb0719665676140b3d682af23c41",
+    "relief_repeat.py": "655090b708d6546cfc657442a21c2978af652b5b1eb1b150ace7de5cc61b15ae",
+    "relief_report.py": "882fa7fb90e8e93a2e14c569d846f2e0a88e3acf0c39fdbe59daa3b103c7b915",
+    "relief_results.py": "4604a9f25dbbde2e04df69bee9245a5811d8e826725e93311563620172198632",
+    "relief_road.py": "ee9e965a6074c5f5c4cf8e3c2ca05edd54d99fb144db2b1130ad620413153ed4",
+    "relief_road_report.py": "08890aa8d7ae2e674b7ca641c8e668d25a5d42084a48740e8fef151cdc9dc0ee",
+    "relief_road_trials.py": "2e2656c88905c8915e74439e5e0418e832a44aa0ac9af92c52791a2072924c76",
+    "relief_roster.py": "9773830049416a79fcacd5d857ed2ba52276191dfdbbb128101e9e6578b06f7d",
+    "relief_scope.py": "57726c5c49b22567f553986a39c951e04b31dc5e68b8f9a586fde9d8b8845cff",
+    "relief_shop_report.py": "7781f2b3d9870965e0efe26821f0181f51bd8f161d63eb1d6e05b32ea23bde5b",
+    "relief_station.py": "2629c72e77a647542698f7d931e35d3a879fbfed82ebe77509f4717a93e699f5",
+    "relief_trace.py": "0fe0eebf5aff91c620bb7c6ff060c587095f200038c9d064ddfc806dfaa97cfb",
+    "relief_trials.py": "d150fed9e0b842795581f1f2a5bccae79238754c3613ee5aa3e295febb3ad654",
+    "relief_workshop.py": "05ba01cae2bedc8abc46b1eadb274bf614e75ae51f5b752a096d7c8c14f734d3"
+  },
+  "complete": false,
+  "fields": [
+    "safe",
+    "dead",
+    "joined",
+    "slots",
+    "active",
+    "attempt",
+    "home",
+    "slot",
+    "spentScroll",
+    "interrupted",
+    "when",
+    "actor",
+    "travellers",
+    "pendingAtDeparture",
+    "decisions",
+    "walkForAid",
+    "failedApproach",
+    "interruptedAid",
+    "revived",
+    "opportunities",
+    "firstMove",
+    "disengage",
+    "blocked",
+    "walked",
+    "next",
+    "fellAgain",
+    "clear",
+    "norDead",
+    "afterLoss",
+    "spareDivine",
+    "patrolDeaths"
+  ],
+  "files": [
+    [
+      "attacks.csv.gz",
+      5328,
+      "f41e99c3e4af1d47446e6874f38b4475b15dba564ce3e01b354ac4a6ed0917fd"
+    ],
+    [
+      "batches.csv.gz",
+      13872,
+      "122aec56afe41e622ae3b8a91c73bde484e099127b8f716ff2024db963c35f1f"
+    ],
+    [
+      "cave.csv",
+      48,
+      "2cff467d7bce4377cd77cd4c8f84c7684158a9949f94f0d0107292b28578bc3c"
+    ],
+    [
+      "caveContacts.csv",
+      112,
+      "aeab31dfa65add0c780bf1952eb971c1572e74c844c3e8ebddb7d4dee9c8875f"
+    ],
+    [
+      "caveTurns.csv.gz",
+      5716,
+      "965084b6df3015019ba2500d00266623433ac869e1ac87f3c3f3b6f8d455e62a"
+    ],
+    [
+      "changes.csv",
+      4,
+      "69f3d43eb5af8d4936c8dc3b3bcc2d94eaaf80d7b226c12bfb0d5f32b51bdc47"
+    ],
+    [
+      "contacts.csv",
+      564,
+      "a7783cfb7f741d04baac5c8e0fef481c06912fcc410976808bb2e54eb8f8d007"
+    ],
+    [
+      "crossings.csv",
+      16,
+      "988e3cbf89955cac96c20c9c32d9e578674f9383bb64a3b33bc4cc4a12ed084e"
+    ],
+    [
+      "dice.csv",
+      36,
+      "9b4d169a88583b557f481c9b9cd0abc819e809b633c936f3188836fab882c1ee"
+    ],
+    [
+      "diceTurns.csv.gz",
+      4287,
+      "51ae83331a9ed8e11cc82c1677f24f839fbc94c66a40efd195957ccffa51a59a"
+    ],
+    [
+      "early.csv",
+      4,
+      "e8c68694ef02a9bcea0c8e65c78cf8129aab2587f05084da7b4f90c204716a0f"
+    ],
+    [
+      "focus.csv.gz",
+      470,
+      "9c319bec8450ddacce07b6e78376b9985919b424aba0fc5b8f180c9683281fab"
+    ],
+    [
+      "history.csv",
+      163,
+      "453a1e946c4f203e8cf5cf6452a547d5faedef663703e3974435c21c3b77508b"
+    ],
+    [
+      "moves.csv.gz",
+      41622,
+      "f4b8f36a9b14dd990ac4b241bff42e76fbac19181c65f9e5f60a6b6e478239bd"
+    ],
+    [
+      "openings.csv.gz",
+      1716,
+      "84133dd2373d2d3fdc880b050461934b47284834840d494dfdf4b443e88ea536"
+    ],
+    [
+      "opposite.csv.gz",
+      1436,
+      "fcb9cc33e7b43a310a9e02ed37d9505ac9041c52a7eb0c85f1632c3c3d9b49f9"
+    ],
+    [
+      "overlap.csv.gz",
+      16184,
+      "74ad186f60cbcec9b0a6f0c673b7617889d2c57a6977d8336ec7e66b925214ca"
+    ],
+    [
+      "previous.csv",
+      68,
+      "a09ee4f0626d70ab71fa573ce51ceebb01410f5b4dc536914898eea160008383"
+    ],
+    [
+      "returns.csv.gz",
+      58165,
+      "5678c55d0dce3024c2951b1bdcba6ddbbf29cb6653fb41721a400668885fe433"
+    ],
+    [
+      "road.csv",
+      512,
+      "c603f3e6b7da7063b24e8935eb900717fb70bb72816702176335b98a169730eb"
+    ],
+    [
+      "routes.csv.gz",
+      6936,
+      "3368a0c08929d18814fd5d0cb387b73ce0d56a2a0b3a392241c754e8af25f3ee"
+    ],
+    [
+      "scope.csv",
+      22,
+      "a8b29ef268d838e5c4cd91548c2bad8ea22412561a99134866ab8064f22d1d27"
+    ],
+    [
+      "shop.csv",
+      40,
+      "e5e2772e1d47765dcd70665e1130c60fe11aaf3f3e81f04cca474c644c95abfc"
+    ],
+    [
+      "shopTurns.csv.gz",
+      2560,
+      "5924030efbe4e6d86716bfaa35989f96df82d659b16360d1d140760ac6f90913"
+    ]
+  ],
+  "grid": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "keyed": {
+    "arms": 4287,
+    "offers": 1429,
+    "paths": {
+      "reference": {
+        "once": "eb8f44fd71622550b6ea64c37028a70cbc40603fee2c67acdea60b87c8f2b5db",
+        "prior": "4d2c9512272804403da8581fd64eb6fcf3af396e572d05c82c85af42ff79ecdf",
+        "step": "16f899dd8cc90fc6c875c0307a0c5b7c78d5465cf97f6b1e79e750210e65212d"
+      },
+      "regular": {
+        "once": "db59d0d6e38b3f837c047ea25a020ec87acf336756cb899539c211c1934d2bfc",
+        "prior": "207259fd9d92ead684a3988f6cf332c169500b917428df097fe441d8dc0ff9b3",
+        "step": "a0358d514a398a2e6f08b36370677ebe559fbc299dd11fa56952d2a7e7df9198"
+      },
+      "translation": {
+        "once": "f306fdada7e30be141b47dc5689f8ef02dad3d46944ea7a790dc4ad9ebc695a0",
+        "prior": "e585ebe793088384f4e4a2ff18bed63f4de306d338615d12a11605289d3b5af1",
+        "step": "6f2474a14277184b875f304fe7f9ad5ce3be9b474151f879f278342400c10cd0"
+      }
+    },
+    "steps": "ebf57b45ead630bc522945256d8b967b1da4d9da4dff645d8c45bd5a1caec99d"
+  },
+  "opposite": 1436,
+  "plans": [
+    "stay",
+    "break",
+    "injured",
+    "known",
+    "public",
+    "once"
+  ],
+  "primary": "square",
+  "rankEligible": false,
+  "reversalChecks": 61118,
+  "road": {
+    "assembly": "af032fd43cb2d4d3e2ab037053dfbaef3b6208942dd76ba714fe42b630ca0afb",
+    "follow": "937be07680b927e151351e5ffbc69bac52a202d477c1789803a8fae976c09efc",
+    "grid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "records": "0db557b5005f913d72dd22ac5051bb1500564c07f3a1130c3097e6d43de27c9c"
+  },
+  "source": "600029b541165a9db5a2d72c1a4c29adc08501d3b1596de7696a444f45b24452",
+  "station": {
+    "independentRuns": 116440,
+    "localGrid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "stationArrivals": 177230,
+    "unshared": 6
+  },
+  "workshop": {
+    "prior": {
+      "grid": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "inputs": {
+        "Cleric": "ca62106c564dd192fe9c31f12c3861e70889d37f62e7616467d283aa22ed8023",
+        "Cleric/duo": "19aa2aff2781546749a14af09b4a5e8ac4e9339420c08fcaf12e8d663d21bdfd",
+        "Ref": "089673cd92c66ce2edb9e21aa50ec71464f01c040f0990eaa6ae63f42f48bbb6",
+        "Ref/duo": "b1b80ece5661ff9387bcbf4c8761e89dd8100046429bd48132fb4b327ad622dc"
+      }
+    },
+    "repeat": {
+      "grid": {
+        "primary": "square",
+        "quarantined": {}
+      },
+      "inputs": {
+        "Cleric/alert": "b59f1eaad322d053dc2133fa48e4543b922eb41dbe8ac0e5be900e761dc28e18",
+        "Cleric/duo": "b5264861dfd228e64f7b478ee915ca476b89f55448023f0007601d4270771171",
+        "Cleric/originals": "2f22be170ce82a418a095420750d6f6249dc21a480993f57240575ee2e209839",
+        "Cleric/split": "a392865e4f06700b2f6c911cbc9b261133815a58a39084bb8a58a1dc42a7398a",
+        "Ref/alert": "53ad0e42f812ac45647dc733457774f702618f3a5e1146e16ae0e438fd5cd147",
+        "Ref/duo": "1b3d70507976c4ab94d5e43eea534aafa5c29544f1c859330c3d1b336d95e917",
+        "Ref/originals": "79d8b25143519bd28e97f1fcd2b195a3e176ba10e003e0faab21589e82a45a11",
+        "Ref/split": "0eeb7059f7c06694dba7a5c0e6ea790050ca0a2cff20a03e13346fb4a9f293a5"
+      }
+    }
+  }
+}

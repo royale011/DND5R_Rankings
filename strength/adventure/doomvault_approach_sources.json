@@ -1,0 +1,22 @@
+{
+  "alert-level": ["adventure/adventure-tftyp-dit.json", "/adventureData/0/data/1/entries/5/entries/6/entries/3", "a9384d704d60ba8a22ef93a44f1d12d7b464478d26b9e812f8f5aa2d1f003a98"],
+  "reduced-threat": ["adventure/adventure-tftyp-dit.json", "/adventureData/0/data/1/entries/5/entries/4/entries/7", "b7d4db6e57676bbb9760f50011df468784958fa8cf38a19ec4a5364d63163257"],
+  "Troll": ["bestiary/bestiary-mm.json", "/monster/395", "6ed5a3075e30a3659cd5af4d8fa674a9445f9a3bff1bb3abf18f3a20eaddd89a"],
+  "Wight": ["bestiary/bestiary-mm.json", "/monster/421", "24f3fecc4aecea7344020e6f9e38bab3a524bca4ade62a0c262eb7a16640e3d4"],
+  "Reduced-Threat Wight": ["bestiary/bestiary-tftyp.json", "/monster/99", "454f86bf7da4c13916cc7ab3008cdfefc188496ac51e91b84988c4e774f6441a"],
+  "Thayan Apprentice": ["bestiary/bestiary-tftyp.json", "/monster/115", "52fabed1d7e10932ff43b56b2a0b3150663908906695d8f9353445b311baa360"],
+  "Deathlock Wight": ["bestiary/bestiary-mtf.json", "/monster/25", "c569efe83836011c78e52d574c713d0d73e913f46a779ccfe75169ca2705db48"],
+  "Evoker": ["bestiary/bestiary-vgm.json", "/monster/47", "45cf465934f634189d9da839059e49e10241a46b63245e3b38ef34a6a692061d"],
+  "Fireball": ["spells/spells-xphb.json", "/spell/143", "8248a0bdf1778b059e3d5fa625538a2dabf1c531d38731db7c9c05b31e90c0e2"],
+  "Magic Missile": ["spells/spells-xphb.json", "/spell/220", "19c86b31f5a77b3bc93232c82e4f4df9377ce76b4247654be2f4618c0fc5c81d"],
+  "Sacred Flame": ["spells/spells-xphb.json", "/spell/293", "f8cb78506a3f35a107dbeae411962e67ba776dad1dc9ca5cc3e33590f5c88fae"],
+  "Eldritch Blast": ["spells/spells-xphb.json", "/spell/117", "e5f9e7e9d2873c06caebc5d6de2bd7ed5cfaa5468a4b792f7de9b72fae0005bc"],
+  "Influence": ["actions.json", "/action/27", "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"],
+  "Attack": ["actions.json", "/action/2", "ecdf60c2911abc3f12a76af7977b8696cb87cedb01fcdee53a75821af4d8d58a"],
+  "Dodge": ["actions.json", "/action/11", "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"],
+  "Unarmed Strike": ["variantrules.json", "/variantrule/225", "ac5cc098dd8bea2f5acd3edc550e29843fe7586ceeac0ffe19d7dd3a88ddf01a"],
+  "Saving Throw": ["variantrules.json", "/variantrule/187", "42dad22251e01985d0063e6df3e0d3febbc97df19c304fca5ecad7a57775d900"],
+  "Critical Hit": ["variantrules.json", "/variantrule/38", "f56973351721fa5ae7cbfe49c3b59e076d8086ab29d38c757a5b1c06288fb27d"],
+  "Difficult Terrain": ["variantrules.json", "/variantrule/53", "db82f92442e925d4bd535dfa9836d85adb2710e5c1575d6bfbdee9b886349f8b"],
+  "Paralyzed": ["conditionsdiseases.json", "/condition/17", "073f887ff32a983eba8cb572d66f005d33499863147f8a52f9545be9036c233b"]
+}

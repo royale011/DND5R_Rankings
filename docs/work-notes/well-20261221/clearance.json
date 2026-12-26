@@ -1,0 +1,170 @@
+{
+  "basis": {
+    "care.json": "0126c598b483ae4fb8b99e7d7868c7b672f32b5c97ff37fb06ea9e54d1cd5522",
+    "well_floor.js.inc": "2dc7c6464238664c84527a93dee98b083086cefb62aba24ad8eaf2be07b0ff57",
+    "well_floor.mjs": "644075b3fa7c816bc60cae6e2cd6582a0fc603eb60c0f1aba009c993477b3b43",
+    "well_geometry.py": "6149c3cec290b8d006c62a1e8f2fdf6ff36caa792a0b9f8cca2e9a4ddf2e0c29",
+    "well_grid.py": "b9fd7e406208c2b6d4596557ebd9a0f858ac1e4bdcc9bc7eb8581ac2c5271558",
+    "well_road.mjs": "3095eda64c77d3cc53cf76aaf894447f87addbaa31346a2effa7c25336cceec8",
+    "well_road.py": "c1a3d5f835a3f10c919f9a85175689f030bb1bd7668b755c2069a1193ca69ff8",
+    "well_survey.js.inc": "ddfa116c0aab1db680ff589486f35be9e440dda26325ab8fa2f18f872a0c73a6"
+  },
+  "executed": 5028,
+  "files": [
+    [
+      "retired.csv.gz",
+      1408,
+      "062b1701b3973b9e903a05790c974e902276d759c5d752fe3c6916e9a292f62a"
+    ],
+    [
+      "front.csv.gz",
+      2816,
+      "1753e3fe6495a126fa2f1cae3b714a7e98f6ac34338d1609a89f45d4e6594a16"
+    ],
+    [
+      "space.csv",
+      16,
+      "b743e92fa0f640e4bb7c9ee042dab67c7384f90a08a6a8b7b2414d76165d88d9"
+    ],
+    [
+      "active.csv.gz",
+      22528,
+      "115c492abf9076228ba75d57144345595d44684b63a536e0aac99b02cb11bd2e"
+    ],
+    [
+      "falls.csv",
+      418,
+      "97bfbc6507051215fe2662476578de79e73335b456efd06d787513e21b1782b2"
+    ],
+    [
+      "delivery.csv",
+      192,
+      "731580dfe45758b13144d4f95dc5bcb9261eae6beb0b73f676d3497f36523c85"
+    ],
+    [
+      "comparison.csv",
+      168,
+      "8cde9ec138ef53b8c8928c571275e6f1ed430299a98e56091de532d3d72ba6b4"
+    ],
+    [
+      "summary.csv",
+      384,
+      "ed5bd6c044695e9c20502627f45839fa7232e447f0f3cdefd8ca4457db31f2de"
+    ],
+    [
+      "directions-current.csv",
+      229,
+      "9dd1205b8ff99b6008eaa522fa1c88337aef43567028ba1ed694c2257b257c7c"
+    ]
+  ],
+  "geometry": {
+    "bump": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "cover": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "exit": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "hands": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "noAid": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "open": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "reserve": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "sides": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "primary": "square",
+  "prior": "quarantined",
+  "programs": {
+    "1": "a9015195d2f2e70bcd0558f7dfc6790fd14eca5bf329744741cdf55894734e49",
+    "2": "001d7f40a5f39a042803b9b47c98f0df548bb4992690918cf88e2c80e8f1271e",
+    "main": "07b32ea1e87caab4b32679ca6babf9047d9e30c4a27b6d0f059c309ee48f2ac2"
+  },
+  "rankEligible": false,
+  "raw": {
+    "full-bump": [
+      158,
+      "9457be9278822da6ef0f4f79801022af6c857db5ae1aac0949069870ab3468fe"
+    ],
+    "full-cover": [
+      158,
+      "314311879de2ec8a3a9fabcb4ba9fe19d3f382e451576bd8ec2a4ec8ad03beed"
+    ],
+    "full-exit": [
+      1408,
+      "48f252f8d65f00d4d41436183747cb18eabd10e5de327a34d7eb12ba5434f102"
+    ],
+    "full-hands": [
+      158,
+      "b23211cfcba7a827692aae27fee120540e87bc66348af0334652190307e21aff"
+    ],
+    "full-noAid": [
+      158,
+      "87c1ff14bb816e595770b1ead4985453a9d07473b8f8efbc217d7db0da08124b"
+    ],
+    "full-open": [
+      158,
+      "f579a01c0888c53a8c0de79f445f18df1ce5e1331d710338cc6572fa71022092"
+    ],
+    "full-reserve": [
+      158,
+      "fac19d25d62f0f236b15a0ef0b343e4d97cd9c46982f7ecda57fdabf78223c4d"
+    ],
+    "full-sides": [
+      158,
+      "6f69041f8fdc568c277b15b12dc2c71ae7c5d892cb060e9278a73f4d7f7a276d"
+    ],
+    "ref-bump": [
+      158,
+      "2d576688f566bf39bd8566fa988f02ac9a7c731a1c3bf3f53dc48076cdf01000"
+    ],
+    "ref-cover": [
+      158,
+      "023139f543ccb150a21b3957f9c1c47222f58b572165bdd60e5cd43e1c2eee14"
+    ],
+    "ref-exit": [
+      1408,
+      "27f19818513f810f609371a8a0c9b498be854b2b811c6c8f75358249b843ab6a"
+    ],
+    "ref-hands": [
+      158,
+      "ceadcfd3c6af78508c1cbcc4a2bf1d6d2b460aa4518a3a33d73336c821a9cf30"
+    ],
+    "ref-noAid": [
+      158,
+      "241249e077ff48f06709d40165c328a8741c628b180db10ab33ee4e82437c8fb"
+    ],
+    "ref-open": [
+      158,
+      "8d8c554894983aabbdb2d958e83568c4a98f2cba1ae9609a6f7f9764f7419b6f"
+    ],
+    "ref-reserve": [
+      158,
+      "bc381eee8beb2679b5a33ea0678277f07cfb3db786119db68f695253ffb8286e"
+    ],
+    "ref-sides": [
+      158,
+      "80ba3b41e5f547dc0dc1a54622c609c02554c529e8fb6ee4b20f42e4e8bfcafd"
+    ]
+  },
+  "reason": "shared road and H6 endpoint occupancy",
+  "rows": 22528
+}

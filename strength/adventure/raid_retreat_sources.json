@@ -1,0 +1,31 @@
+{
+  "sanctuary": ["adventure/adventure-hotdq.json", "/adventureData/0/data/1/entries/8/entries/9", "0e7522f893d22caf62dfa0d7fbe4dfee12babbffb9cbe08f4ad2c5fda584ce61"],
+  "rules": {
+    "initiative": ["book/book-xphb.json", "/bookData/0/data/1/entries/16/entries/2/entries/2", "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"],
+    "turn": ["book/book-xphb.json", "/bookData/0/data/1/entries/16/entries/2/entries/3", "6a1b6865160ad0a0cc00a4dfd506353b03ec046347c255f44a1ced8610406040"],
+    "attack": ["book/book-xphb.json", "/bookData/0/data/1/entries/16/entries/4", "bb6c6ab890792e3cc7ddc01bb0c01e024f9baf73cac5767c6b377aed2f1ae699"],
+    "sight": ["book/book-xphb.json", "/bookData/0/data/1/entries/15/entries/2", "ea1ae0ad1b23b9d0e01358121e90fd332df73947b6a9c271c9c392f01bc8a64b"],
+    "opportunity": ["book/book-xphb.json", "/bookData/0/data/1/entries/16/entries/7/entries/2", "7c64139d3570132a662ee276c4e37fb102def62e4d76b4f02130985475fbf164"],
+    "life": ["book/book-xphb.json", "/bookData/0/data/1/entries/17/entries/9", "cb728a1d79a4f986d12c2954d16ded420c421f558e6f3056a1b2257d0d210dcf"],
+    "speed": ["variantrules.json", "/variantrule/205", "b37fbe272077360a241018848d044481890b5e19bc1d125cade5889a93e62571"],
+    "shortRest": ["variantrules.json", "/variantrule/195", "3d5bd4a9cef1c5f5969b0678efc54ee84ec456d4865da3eb2b0a764ea4a824cd"],
+    "longRest": ["variantrules.json", "/variantrule/147", "8e4401307279c9fdaa94916ce964a32b34a8b4008edcd7ea3f6ac96fb2a85052"],
+    "dash": ["actions.json", "/action/6", "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc"],
+    "disengage": ["actions.json", "/action/9", "db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589"],
+    "dodge": ["actions.json", "/action/11", "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6"],
+    "influence": ["actions.json", "/action/27", "46c1d269efb45157c49374b936109d538109a97bcf92619366ee2b2cb5bae033"],
+    "utilize": ["actions.json", "/action/46", "a4d0209a477e9044bc3687badd5af090f100ab754eafb14d2a7cdcbec7962bbe"],
+    "incapacitated": ["conditionsdiseases.json", "/condition/13", "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f"],
+    "prone": ["conditionsdiseases.json", "/condition/23", "0a991aba5476f5d5cea8df2d924673346311a9492a7d92cb981d9e25eff68137"],
+    "unconscious": ["conditionsdiseases.json", "/condition/29", "d5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741"],
+    "critical": ["variantrules.json", "/variantrule/38", "f56973351721fa5ae7cbfe49c3b59e076d8086ab29d38c757a5b1c06288fb27d"],
+    "unarmed": ["variantrules.json", "/variantrule/225", "ac5cc098dd8bea2f5acd3edc550e29843fe7586ceeac0ffe19d7dd3a88ddf01a"]
+  },
+  "monsters": {
+    "Cultist": [["bestiary/bestiary-mm.json", "/monster/94", "40c9995f43a54b523017ebacc4640ef745b00be77f25b3e57466f5f6639ba2c1"], "Scimitar"],
+    "Kobold": [["bestiary/bestiary-mm.json", "/monster/244", "f986bb33a082d903957bb7e54c8cf2336bbafb7c52e2f7b08372ec98380cab6f"], "Dagger"],
+    "Ambush Drake": [["bestiary/bestiary-hotdq.json", "/monster/0", "e3ac572cd580bf71b73223753d8bcebd6343288a43bee86b5c1436d1fa17329e"], "Bite"],
+    "Dragonclaw": [["bestiary/bestiary-hotdq.json", "/monster/4", "8991ded31c1e9bbad950d3f9179b0adff0b8d15ebaf277092d7cd11ddd3a59e3"], "Scimitar"],
+    "Commoner": [["bestiary/bestiary-mm.json", "/monster/86", "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"], null]
+  }
+}

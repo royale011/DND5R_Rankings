@@ -1,0 +1,277 @@
+{
+  "scope": "first reviewed source-location boundaries; not full module loot coverage or acquisition probabilities",
+  "indexSha256": "f7213c1ea465b8933deea4e90c0f480f6fbe172078d5feffa3dd8511b8d38890",
+  "discoveryCases": 23,
+  "discoveryCandidateBlocks": 44,
+  "reviewedCandidates": [
+    {
+      "card": "1E",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-tfof.json",
+      "pointer": "/adventureData/0/data/1/entries/10/entries/14/entries/3/entries/1",
+      "objectSha256": "e2deb984cf0389cc68126f35cfc049acb7ee28c6ea17ab8e6383e5963d893615",
+      "documentSha256": "7b30ac4074b7028c011a2ac46fa9dda1ea3d66f8a10cc7a9ebcaf41590cda87c",
+      "ancestors": [
+        "The Forge of Fury",
+        "The Foundry",
+        "42. Desecrated Shrine",
+        "Treasure"
+      ],
+      "reviewedMeaning": "在更深的Foundry区域，不自动加入Mountain Door开场库存。",
+      "mentionedSpells": [
+        {
+          "name": "Web",
+          "count": 1
+        },
+        {
+          "name": "Spider Climb",
+          "count": 1
+        }
+      ],
+      "reviewNotes": [
+        "卷轴实际在42区祭坛附近骨堆下的容器中；到场搜取是示例路线，取物者、远程方法与是否交战依真实行动判断",
+        "不能用尚未知的后续宝物替本次初始选法作决定"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "1E",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-tfof.json",
+      "pointer": "/adventureData/0/data/1/entries/10/entries/21/entries/2/entries/2",
+      "objectSha256": "6a6d7772988801ca5cd1ee3f28bc2c9917d1635303c8cce5fd7c43f7491f892e",
+      "documentSha256": "7b30ac4074b7028c011a2ac46fa9dda1ea3d66f8a10cc7a9ebcaf41590cda87c",
+      "ancestors": [
+        "The Forge of Fury",
+        "The Foundry",
+        "49. Idalla's Den",
+        "Treasure"
+      ],
+      "reviewedMeaning": "深层图书室有四张明确卷轴；可额外添加内容是DM选择，不是固定库存。",
+      "mentionedSpells": [
+        {
+          "name": "Alarm",
+          "count": 1
+        },
+        {
+          "name": "Disguise Self",
+          "count": 1
+        },
+        {
+          "name": "Enlarge/Reduce",
+          "count": 1
+        },
+        {
+          "name": "Shield",
+          "count": 1
+        }
+      ],
+      "reviewNotes": [
+        "卷轴在49区图书室；应真正取得，不能把示例中的本人入场当统一硬前提",
+        "密格金币/宝石与书架卷轴分别定位",
+        "可选附加卷轴的数量与内容保持未定"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "2A",
+      "sourcePath": "5etools-src/data/adventure/adventure-skt.json",
+      "pointer": "/adventureData/0/data/2/entries/4/entries/9/entries/1/entries/7",
+      "objectSha256": "44ec2928639a8bd05ffb09c70589926b316c415bc9eceeb3b14244b36f343c20",
+      "documentSha256": "e611a27241452328236a6067f8c7ded674abf7e3ec6f699fa188168e72bc54dd",
+      "ancestors": [
+        "Chapter 2: Rumblings",
+        "Goldenfields",
+        "Goldenfields Quests",
+        "Shalvus Martholio's Quest",
+        "Treasure"
+      ],
+      "reviewedMeaning": "属于Goldenfields的另一支委托，不因同章就计入Triboar冒险日。",
+      "mentionedSpells": [
+        {
+          "choice": "one spell of level5 or lower",
+          "count": 1
+        }
+      ],
+      "reviewNotes": [
+        "原段以Zira成立并被调用的人情为条件；Shalvus委托是印本引路，不据此禁止其他合法取得人情的途径",
+        "由Zira实际提供一张卷轴；法术与允许书目另核",
+        "不能假设不同城镇分支全部已完成"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "2A",
+      "sourcePath": "5etools-src/data/adventure/adventure-skt.json",
+      "pointer": "/adventureData/0/data/2/entries/5/entries/6/entries/1/entries/3",
+      "objectSha256": "9587ac1deb45a492b3e0bcdabcb9ac6c8828854cb1d482ab9105219d8e253231",
+      "documentSha256": "e611a27241452328236a6067f8c7ded674abf7e3ec6f699fa188168e72bc54dd",
+      "ancestors": [
+        "Chapter 2: Rumblings",
+        "Triboar",
+        "Triboar Quests",
+        "Darathra Shendrel's Quest",
+        "Treasure"
+      ],
+      "reviewedMeaning": "袭击后的委托奖励，需要继续去Everlund；不是本次防御的开场六卷轴。",
+      "mentionedSpells": [
+        {
+          "name": "Dispel Magic",
+          "count": 1
+        },
+        {
+          "name": "Fly",
+          "count": 1
+        },
+        {
+          "name": "Magic Weapon",
+          "count": 1
+        },
+        {
+          "name": "Sending",
+          "count": 1
+        },
+        {
+          "name": "Tongues",
+          "count": 1
+        },
+        {
+          "name": "Water Breathing",
+          "count": 1
+        }
+      ],
+      "reviewNotes": [
+        "Darathra存活，或实际被复活后提供委托",
+        "接受并执行其委托，携徽章去Everlund，实际见到Krowen",
+        "仅见到Krowen而未进行这项委托时，原书明确不提供卷轴",
+        "传送网络权限、徽章交接、卷轴交付是不同事件"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "2E",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-dit.json",
+      "pointer": "/adventureData/0/data/1/entries/5/entries/6",
+      "objectSha256": "7ffb736d6c5111c560bc4a569b029e9ce0d309074dea8ca3b85bf067ba4a7abe",
+      "documentSha256": "31d30138014761ffc0d1949f07ed12c49353960b6eccde9b7e22f4f2af8f5a24",
+      "ancestors": [
+        "Dead in Thay",
+        "The Doomvault",
+        "Resting"
+      ],
+      "reviewedMeaning": "允许离开并返回地城时的可选Syranna安排，卷轴数量没有给定。",
+      "mentionedSpells": [
+        {
+          "name": "Teleportation Circle",
+          "count": null
+        }
+      ],
+      "reviewNotes": [
+        "战役实际采用该离开/返回分支",
+        "Syranna实际提供指向gatehouse圆环的卷轴",
+        "消耗作返程与用于抄录会竞争同一实例",
+        "不推导无限供应、免费永久入书或任意未绑定落点"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "2E",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-dit.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/1/entries/8",
+      "objectSha256": "ebe8ea8c9f62222ad91bccc833ce4fb3973a933fdc9e6e821476e2ede9628d8d",
+      "documentSha256": "31d30138014761ffc0d1949f07ed12c49353960b6eccde9b7e22f4f2af8f5a24",
+      "ancestors": [
+        "Dead in Thay",
+        "Masters' Domain",
+        "Hall of Necromancy",
+        "31. Undying Laboratory",
+        "Treasure"
+      ],
+      "reviewedMeaning": "Darkvision卷轴由Phaia携带；共享钥印的交涉不自动交出全部随身物品。",
+      "mentionedSpells": [
+        {
+          "name": "Darkvision",
+          "count": 1
+        }
+      ],
+      "reviewNotes": [
+        "实际取得Phaia所持卷轴，保留所用交涉/战斗/取物条件与代价"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    },
+    {
+      "card": "2E",
+      "sourcePath": "5etools-src/data/adventure/adventure-tftyp-dit.json",
+      "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/2/entries/3",
+      "objectSha256": "a6535bf5e1472f5cd9a2d9344e4034c140207a2be123e860a0f59a7b2e4c461e",
+      "documentSha256": "31d30138014761ffc0d1949f07ed12c49353960b6eccde9b7e22f4f2af8f5a24",
+      "ancestors": [
+        "Dead in Thay",
+        "Masters' Domain",
+        "Hall of Necromancy",
+        "32. Wizards' Court",
+        "Cells"
+      ],
+      "reviewedMeaning": "Cell A搜索明确所得为魔法书与六卷轴，后者仅三种法术；随后Lahnis拥有的特殊仪式卷轴另列，不自动视作同次搜索所得。",
+      "mentionedSpells": [
+        {
+          "name": "Detect Magic",
+          "count": 2
+        },
+        {
+          "name": "Identify",
+          "count": 2
+        },
+        {
+          "name": "Remove Curse",
+          "count": 2
+        }
+      ],
+      "reviewNotes": [
+        "Cell A搜索是明列取得路线；替代获取方法、入口与守卫后果依真实执行核对",
+        "Tome of the Stilled Tongue本身不是已写好整表法术的保证：DMG与XDMG物品说明均称其余页为空白",
+        "Lahnis另拥有解除灵魂束缚的仪式卷轴，具体位置与交付另核；它也不是自动获得一项普通Wizard法术"
+      ],
+      "notesAreRuntimePreconditions": false,
+      "sourceSpellPrintingBinding": null,
+      "executionBound": false
+    }
+  ],
+  "supportingSources": [
+    {
+      "path": "5etools-src/data/adventure/adventure-skt.json",
+      "pointer": "/adventureData/0/data/2/entries/2",
+      "objectSha256": "4c98c3e81fe0fa08709f613d6fef376bed2cdd47a8ff58783fdbee3250d9110e",
+      "documentSha256": "e611a27241452328236a6067f8c7ded674abf7e3ec6f699fa188168e72bc54dd"
+    },
+    {
+      "path": "5etools-src/data/adventure/adventure-skt.json",
+      "pointer": "/adventureData/0/data/2/entries/5/entries/6/entries/1",
+      "objectSha256": "8589c25f7f553b16aa9c92c8ba92cc0350fc696ff6becc0844c2682798338abe",
+      "documentSha256": "e611a27241452328236a6067f8c7ded674abf7e3ec6f699fa188168e72bc54dd"
+    },
+    {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2408",
+      "objectSha256": "9fad3bf867c40290b6389f2747d6ece4bda93a4b9098832b7c57bb9e697d259a",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    },
+    {
+      "path": "5etools-src/data/items.json",
+      "pointer": "/item/2409",
+      "objectSha256": "8bb0901a1e10b6bae0c598fbddea1e67ee3127cbacfc14dcf2f34966f1a02272",
+      "documentSha256": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155"
+    }
+  ],
+  "remaining": "Review remaining candidate blocks, actual initial resources, prior campaign history and reachable acquisition routes; lexical nonmatches are not absence evidence. Spell/item printings must be explicitly bound before execution."
+}

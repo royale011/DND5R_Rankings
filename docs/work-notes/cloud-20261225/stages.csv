@@ -1,0 +1,113 @@
+﻿lane,retry,origin,answer,feature,batch,variant,attack,attempted,cloud,previous,blocked,indirect,blindShots,reserve,dispel,targets,entryLoss,endSaves,moved,feet,escaped,combatants,guardHits,clericLostTurn,clericDead,breaks,counter,fifth,pact,laterCounters,team,deaths,who,clear,separated,lost,call,pending,continued,read,route,full,gates,stop,at
+square,2,middle,move,plain,first,fresh,fog,1,1,1,0,1,0,1,0,4,38,4,3,55,2,2,2,0,1,1,2,0,2,1,2,2,cleric wizard,1,1,0,0,0,0,0,0,0,0,separated,14472
+square,2,middle,move,plain,first,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,0,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+alternating,2,middle,move,plain,first,fresh,fog,1,1,1,0,1,0,1,0,4,38,4,3,60,2,2,2,0,1,1,2,0,2,1,2,2,cleric wizard,1,1,0,0,0,0,0,0,0,0,separated,14472
+alternating,2,middle,move,plain,first,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,0,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+square,19,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,51,1,3,55,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,19,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,51,1,3,55,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,19,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,51,1,3,60,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,19,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,51,1,3,60,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,24,middle,move,plain,more,fixed,fog,3,1,0,0,0,0,0,0,4,75,1,3,55,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+square,24,middle,move,plain,more,fresh,fog,3,1,0,0,0,0,0,0,4,75,1,3,55,3,3,1,1,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+square,24,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+square,24,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,2,1,1,0,0,3,cleric rogue warlock,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+alternating,24,middle,move,plain,more,fixed,fog,3,1,0,0,0,0,0,0,4,75,1,3,60,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+alternating,24,middle,move,plain,more,fresh,fog,3,1,0,0,0,0,0,0,4,75,1,3,60,3,3,1,1,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+alternating,24,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+alternating,24,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,2,1,1,0,0,3,cleric rogue warlock,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+square,26,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,65,3,2,40,2,2,2,1,1,0,2,0,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+square,26,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,65,3,2,40,2,2,2,1,1,0,2,0,2,1,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14466
+square,26,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25338
+square,26,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25338
+alternating,26,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,65,3,2,45,2,2,2,1,1,0,2,0,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+alternating,26,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,65,3,2,45,2,2,2,1,1,0,2,0,2,1,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14466
+alternating,26,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25338
+alternating,26,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25338
+square,27,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,72,1,3,55,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,27,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,72,1,3,55,3,3,1,1,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,27,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25344
+square,27,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,27,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,72,1,3,60,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,27,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,72,1,3,60,3,3,1,1,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,27,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,0,4,0,,1,0,0,0,0,0,0,1,1,2,done,25344
+alternating,27,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,28,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14484
+square,28,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14460
+alternating,28,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14484
+alternating,28,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14460
+square,39,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,52,1,3,55,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+square,39,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,52,2,3,55,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+square,39,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14496
+square,39,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14472
+alternating,39,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,52,1,3,60,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+alternating,39,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,52,2,3,60,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+alternating,39,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14496
+alternating,39,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14472
+square,41,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,84,5,1,20,1,1,2,1,1,0,2,0,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14472
+square,41,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,84,5,3,45,2,1,2,0,0,0,2,0,2,1,0,3,rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14484
+square,41,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,3,1,2,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22002
+square,41,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,0,0,0,no time to study,25368
+alternating,41,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,84,5,1,25,1,1,2,1,1,0,2,0,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14472
+alternating,41,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,84,5,3,50,2,1,2,0,0,0,2,0,2,1,0,2,rogue wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14472
+alternating,41,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,3,1,2,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22002
+alternating,41,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,1,0,4,0,,1,0,0,0,0,0,0,0,0,0,no time to study,25368
+square,42,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,62,1,3,55,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+square,42,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,62,1,3,55,3,3,1,1,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+square,42,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+square,42,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+alternating,42,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,62,1,3,60,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+alternating,42,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,62,1,3,60,3,3,1,1,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21996
+alternating,42,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+alternating,42,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14502
+square,45,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,33,1,3,55,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,45,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,33,2,3,55,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,45,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,2,1,4,0,,1,0,0,0,0,0,0,0,0,0,no time to study,25344
+alternating,45,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,33,1,3,60,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,45,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,33,2,3,60,3,3,1,0,1,0,1,1,1,0,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,45,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,2,1,4,0,,1,0,0,0,0,0,0,0,0,0,no time to study,25344
+square,46,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,50,1,3,55,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+square,46,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,50,1,3,55,3,3,1,1,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+square,46,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14490
+square,46,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,1,0,0,2,cleric wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14490
+alternating,46,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,50,1,3,60,3,3,1,0,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+alternating,46,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,50,1,3,60,3,3,1,1,1,1,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+alternating,46,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14490
+alternating,46,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,1,0,0,2,cleric wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14490
+square,49,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,66,1,3,55,3,3,1,0,1,1,2,1,2,1,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,49,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,66,2,4,70,3,3,1,0,0,1,2,0,2,1,3,0,,1,1,0,0,0,0,0,0,0,0,separated,14466
+square,49,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,2,1,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+square,49,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,2,1,4,0,,1,0,0,0,0,0,0,1,1,2,done,25350
+alternating,49,middle,move,plain,more,fixed,fog,1,1,0,0,0,0,1,0,4,66,1,3,60,3,3,1,0,1,1,2,1,2,1,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,49,middle,move,plain,more,fresh,fog,1,1,0,0,0,0,1,0,4,66,2,4,75,3,3,1,0,0,1,2,0,2,1,3,0,,1,1,0,0,0,0,0,0,0,0,separated,14466
+alternating,49,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,2,1,2,1,3,1,cleric,1,0,0,1,0,1,1,1,1,2,done,21984
+alternating,49,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,1,2,1,4,0,,1,0,0,0,0,0,0,1,1,2,done,25350
+square,52,middle,move,plain,more,fixed,fog,2,1,1,0,1,0,0,0,4,36,4,1,20,1,1,2,1,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+square,52,middle,move,plain,more,fresh,fog,2,1,1,0,1,0,0,0,4,36,3,1,20,1,1,2,1,1,1,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14454
+square,52,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+square,52,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14454
+alternating,52,middle,move,plain,more,fixed,fog,2,1,1,0,1,0,0,0,4,36,4,1,20,1,1,2,1,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+alternating,52,middle,move,plain,more,fresh,fog,2,1,1,0,1,0,0,0,4,36,3,1,20,1,1,2,1,1,1,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14454
+alternating,52,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,1,1,0,0,3,cleric warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14478
+alternating,52,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,1,1,0,0,4,cleric rogue warlock wizard,0,0,1,0,0,0,0,0,0,0,alarm casualties,14454
+square,63,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,32,1,3,55,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22008
+square,63,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,32,2,3,55,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22008
+square,63,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,3,1,2,1,2,1,wizard,1,0,0,1,1,0,0,0,0,0,requested,14490
+alternating,63,middle,move,plain,more,fixed,fog,2,1,0,0,0,0,0,0,4,32,1,3,60,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22008
+alternating,63,middle,move,plain,more,fresh,fog,2,1,0,0,0,0,0,0,4,32,2,3,60,3,3,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,22008
+alternating,63,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,3,1,2,1,2,1,wizard,1,0,0,1,1,0,0,0,0,0,requested,14490
+square,2,middle,move,plain,first,fixed,fog,1,1,1,0,1,0,1,0,4,38,2,2,40,2,2,2,1,1,1,2,0,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+square,2,middle,move,plain,first,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25416
+alternating,2,middle,move,plain,first,fixed,fog,1,1,1,0,1,0,1,0,4,38,2,2,45,2,2,2,1,1,1,2,0,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+alternating,2,middle,move,plain,first,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25416
+square,19,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25398
+square,19,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25398
+alternating,19,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25398
+alternating,19,middle,move,plain,more,fresh,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25398
+square,28,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,52,3,2,40,2,2,2,1,1,0,1,0,1,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+square,28,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,52,2,2,40,2,2,2,1,1,0,1,0,1,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+alternating,28,middle,move,plain,more,fixed,fog,1,1,1,1,1,1,1,0,4,52,3,2,45,2,2,2,1,1,0,1,0,1,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+alternating,28,middle,move,plain,more,fresh,fog,1,1,1,1,1,1,1,0,4,52,2,2,45,2,2,2,1,1,0,1,0,1,0,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21990
+square,45,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25392
+alternating,45,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,2,1,3,1,cleric,1,0,0,1,0,1,0,0,0,0,no time to study,25392
+square,63,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984
+alternating,63,middle,move,plain,more,fixed,fire,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,3,1,2,1,0,3,cleric warlock wizard,1,0,0,1,0,1,1,0,0,1,outpost,21984

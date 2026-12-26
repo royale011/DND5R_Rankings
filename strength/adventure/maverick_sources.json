@@ -1,0 +1,24 @@
+{
+  "edition": "ExploringEberron24",
+  "book": {
+    "path": "5etools-homebrew/collection/Keith Baker; Exploring Eberron - 2024.json",
+    "sha256": "33caa3ba7ce2d127bfbca9e5ead27c0bf7b69f4456752c19aec3e9cdb0038f97",
+    "subclass": "/subclass/3",
+    "entry": "/subclassFeature/10",
+    "spells": "/subclassFeature/11",
+    "prototype": "/subclassFeature/9",
+    "shortRest": "/subclassFeature/14",
+    "finalBreakthrough": "/subclassFeature/15"
+  },
+  "parent": {
+    "path": "5etools-src/data/class/class-artificer.json",
+    "sha256": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "class": "/class/1",
+    "spellcasting": "/classFeature/0"
+  },
+  "advancement": {
+    "path": "5etools-src/data/book/book-xphb.json",
+    "sha256": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "table": "/bookData/0/data/2/entries/4/entries/3"
+  }
+}

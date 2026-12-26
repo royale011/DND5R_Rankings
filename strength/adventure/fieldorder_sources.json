@@ -1,0 +1,22 @@
+[
+  ["bless", "spells/spells-xphb.json", "/spell/35", "a3e491b4af93c1f5e79733d5f6eb40762896e588dbc09a2a136deae2cfd3ede8"],
+  ["guidance", "spells/spells-xphb.json", "/spell/171", "0bc91bb41b340340221573d6cb4e76971acfc766d760e1656d161626b4d90d03"],
+  ["initiative", "book/book-xphb.json", "/bookData/0/data/1/entries/16/entries/2/entries/2", "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"],
+  ["components", "book/book-xphb.json", "/bookData/0/data/7/entries/3/entries/6", "81bb378336a9b1c43a42d1772ef457958b9ac7e201b342634fb38c82e6d3675f"],
+  ["targets", "book/book-xphb.json", "/bookData/0/data/7/entries/3/entries/8/entries/1", "12e28c9100ce0ead70f245193857678f5c5411d9b2d8609aeaed3f75295eb405"],
+  ["slotTurn", "book/book-xphb.json", "/bookData/0/data/7/entries/3/entries/4/entries/1", "b79ea9119c79f1287ca850bf353d285d89e26366169176c06e59c8956e9f9ba7"],
+  ["advantage", "variantrules.json", "/variantrule/5", "064d813a16d5e6588380c6da4f19927c041676682b925aeb1152bff531f6c813"],
+  ["disadvantage", "variantrules.json", "/variantrule/56", "7265e7540ebf2c594a002bb68b57ce0511799598022bddd4a706e8641dea8678"],
+  ["save", "book/book-xphb.json", "/bookData/0/data/1/entries/11/entries/4", "cefa4ae424b966dfd6fb68743550481560e1efacac0a2da716b0a1f26748e7b3"],
+  ["concentration", "conditionsdiseases.json", "/status/2", "be5b2601e1c4b4464bdf2ffcf825626788e928f80252afdb6fb35e704df02bef"],
+  ["exhaustion", "conditionsdiseases.json", "/condition/7", "8f0c39fe8ea53634c2f6d39f47b55b05a81f1b5f0c0cb6f95dc7adc02d42a3ae"],
+  ["incapacitated", "conditionsdiseases.json", "/condition/13", "df82dcac74cf85647cb27c56180bbe7d5f3e36b4136e88717b4a1473727b1c9f"],
+  ["paralyzed", "conditionsdiseases.json", "/condition/17", "073f887ff32a983eba8cb572d66f005d33499863147f8a52f9545be9036c233b"],
+  ["petrified", "conditionsdiseases.json", "/condition/19", "523be1e5a5548c954a6a3cdd5f616f995f12248c76f52fc6ac46ba6c7b509a2c"],
+  ["restrained", "conditionsdiseases.json", "/condition/25", "e4e5d557295f74ad392f90cf1e13d7be4be6a69d7873fc8393fb25e82a994396"],
+  ["stunned", "conditionsdiseases.json", "/condition/27", "a77e2c6f76ddfb74c2f4e156f652d81cb90d79f7f9712b580fbe25c6ca5848c2"],
+  ["unconscious", "conditionsdiseases.json", "/condition/29", "d5febdfa354deb3154ba093c08e6d7e8d842a1ffec88f7a4a27538764b897741"],
+  ["amulet", "items.json", "/item/76", "a92dbe263d94ef12ef9900a8806c854b833c3d6a1401bb7784e3f022b8160eb6"],
+  ["danger", "class/class-barbarian.json", "/classFeature/28", "f0a520d7d01785e26e6418f44496fce8cf1f1c0c761111de05c3d3b67feaeb20"],
+  ["feral", "class/class-barbarian.json", "/classFeature/37", "ea868fb96e6fc7f380fad2b779048b8396244f3065fef71e1ef11f8bf8032a99"]
+]

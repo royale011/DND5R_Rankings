@@ -1,0 +1,97 @@
+{
+  "guard": [
+    "adventure/adventure-kftgv.json",
+    "/adventureData/0/data/8/entries/6/entries/1",
+    "610b6f6a8547757dad5d48420bab784117f9a65744ec2257a0279fa4476029fa"
+  ],
+  "display": [
+    "adventure/adventure-kftgv.json",
+    "/adventureData/0/data/8/entries/7/entries/3/entries/16/entries/2",
+    "e89ab6b9124a5914a813fd9461fc1acde0d7ad9243506c77623f3869d19fb52c"
+  ],
+  "vault-return": [
+    "adventure/adventure-kftgv.json",
+    "/adventureData/0/data/8/entries/8",
+    "65500a9effd7352201cad75b0bab4de2774839be7c14f29ad9199e17ba8ec0de"
+  ],
+  "intro": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/6/entries/2",
+    "1a438e45c369944cfe621886a7b2d6e3bd75046ecc927fcf422418fff2c6a3a7"
+  ],
+  "stairs": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/6/entries/3",
+    "cafc21dd375870c114c344de30289dadeed9becee78cde147a6af25f8e0a81ba"
+  ],
+  "rescue": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/6/entries/4",
+    "e6d2acf37d802b61af259de49b616ce554f9baf520fa3d2b2e1e033d8375e424"
+  ],
+  "after": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/6/entries/5",
+    "6fa4d134893f70fb04383aff5907813ca344ca74da5b9cd01c1f33754be44b92"
+  ],
+  "map": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/7/entries/0",
+    "fafcd5c9dd280a2d23f26b579310c61dfed14d5332d5d559631eb7d134b1389e"
+  ],
+  "prior": [
+    "adventure/adventure-jttrc.json",
+    "/adventureData/0/data/8/entries/8/entries/3",
+    "c3fd5f9f5cc8f799a25bbce7914d0e2c4cb0fb49a88c5afe38cdc877755c641b"
+  ],
+  "source-locks": [
+    "adventure/adventure-drde-bts.json",
+    "/adventureData/0/data/1/entries/7/entries/6/entries/4",
+    "bdde3ce4fca9094d36d3d1fe7afc9c1b6e7f1fd8e6bd2b796700d4cf14fc2264"
+  ],
+  "approach": [
+    "adventure/adventure-drde-bts.json",
+    "/adventureData/0/data/1/entries/7/entries/1",
+    "a1c307fb8b758de47cf70acd5552469b9942970dc04d64ef43e3c8ac89a52b58"
+  ],
+  "miners": [
+    "adventure/adventure-pabtso.json",
+    "/adventureData/0/data/6/entries/5/entries/6/entries/3",
+    "979fbfed8fb24b0c0cc4ff5713ea192b5cbfec1a6201a90d1315bda472fa1f4d"
+  ],
+  "stages": [
+    "adventure/adventure-pabtso.json",
+    "/adventureData/0/data/6/entries/4/entries/1",
+    "129ae7d2fe3263ac4004a9c941e8c15a4d6fdc85cf19dc5df27dd4dce309a988"
+  ],
+  "dash": [
+    "actions.json",
+    "/action/6",
+    "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc"
+  ],
+  "help": [
+    "actions.json",
+    "/action/21",
+    "de4ece3fff7adf4f0b08a4ee6f16168d3c563c1344c17e76ca622567e82e5c88"
+  ],
+  "difficult": [
+    "variantrules.json",
+    "/variantrule/53",
+    "db82f92442e925d4bd535dfa9836d85adb2710e5c1575d6bfbdee9b886349f8b"
+  ],
+  "Tonalli": [
+    "bestiary/bestiary-jttrc.json",
+    "/monster/59",
+    "7c00f8647c1643385c68cfeb916a65051f10180d83b395e55b3bbb5e44fd2389"
+  ],
+  "priest": [
+    "bestiary/bestiary-mm.json",
+    "/monster/318",
+    "296c20e9b4bdccdb129229e558b7e8e0df6067d2df1a537674933b0552e663f3"
+  ],
+  "dwarf": [
+    "bestiary/template.json",
+    "/monsterTemplate/52",
+    "bb85ac8c964deae3738a382241224c70909c3410001befebd2645030e49a62da"
+  ]
+}

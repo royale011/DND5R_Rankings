@@ -1,0 +1,4882 @@
+{
+  "scope": "source roster/design only, no execution or scores",
+  "sourceSnapshot": "5etools-src@59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "counts": {
+    "upperInitial": 118,
+    "dungeonInitial": 361,
+    "totalInitial": 479,
+    "notIncluding": "party, project guides/mounts, historical three dead prisoners, future crawler arrivals"
+  },
+  "countInterpretations": [
+    "U19 wolf keeper and D2 Keeper distinct under their explicit room/stat descriptions; same-tag ambiguity retained.",
+    "4 west W guards additional; D8 south W is one of its six.",
+    "5 G lookouts and random rebel parties allocated within78."
+  ],
+  "groups": [
+    {
+      "idPrefix": "u01-gate-hill",
+      "count": 2,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U1",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/1",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "d985bff23bcf2a4d3a25b27e8f8f963b503dd5d2425c2e8d26c5c07a0062e68c"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Asleep on the initial visit; if attacked and not killed within one round they alert U1B. No duplicated guards on later visits.",
+      "actorIds": [
+        "u01-gate-hill-01",
+        "u01-gate-hill-02"
+      ]
+    },
+    {
+      "idPrefix": "u01b-tower-hill",
+      "count": 1,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U1B",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/2",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "4db1835660ba75793432c8c18f188caac666fe7a5fc15302aa9e31c0f29fb7b6"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Dozing. Actual hoop/bar strike alerts upper level; no automatic timer-only alarm.",
+      "actorIds": [
+        "u01b-tower-hill-01"
+      ]
+    },
+    {
+      "idPrefix": "u02-sleeper",
+      "count": 1,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U2",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "124418d5b160088adde4731a2e884d1b8f0241264bcdb085d9b12da87eef0d8f"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Sleeping female, distinct from subchief currently in U11. Source Stealth DC8 and loud-noise wake.",
+      "actorIds": [
+        "u02-sleeper-01"
+      ]
+    },
+    {
+      "idPrefix": "u03-young-hill",
+      "count": 12,
+      "statUid": "Orc|MM",
+      "initialArea": "U3",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "db12751f844196f2f701704bc216bfc0eeeb84015cda45aee1c96fae46592c09"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Young hill giants using Orc statistics; fiction identity and proxy stat type kept separate. No extra count from random encounters.",
+      "actorIds": [
+        "u03-young-hill-01",
+        "u03-young-hill-02",
+        "u03-young-hill-03",
+        "u03-young-hill-04",
+        "u03-young-hill-05",
+        "u03-young-hill-06",
+        "u03-young-hill-07",
+        "u03-young-hill-08",
+        "u03-young-hill-09",
+        "u03-young-hill-10",
+        "u03-young-hill-11",
+        "u03-young-hill-12"
+      ]
+    },
+    {
+      "idPrefix": "u04-sleeper",
+      "count": 2,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U4",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "29099189d347e5d00d95e8a214eef6980cc5fcccca6d8617e18cefe51dbdb91e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Two of ten beds occupied, not ten giants.",
+      "actorIds": [
+        "u04-sleeper-01",
+        "u04-sleeper-02"
+      ]
+    },
+    {
+      "idPrefix": "u05-maid",
+      "count": 3,
+      "statUid": "Ogre|MM",
+      "initialArea": "U5",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/6",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "259993759f9e01c196504cf6cb96aa2c43ac66ba298a963fd1424cf3ef1ae6d5"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "Source servant proxy; stop fighting/cooperate under the stated matron-hoard condition.",
+      "actorIds": [
+        "u05-maid-01",
+        "u05-maid-02",
+        "u05-maid-03"
+      ]
+    },
+    {
+      "idPrefix": "u05-matron",
+      "count": 1,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U5",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/6",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "259993759f9e01c196504cf6cb96aa2c43ac66ba298a963fd1424cf3ef1ae6d5"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Orders servants; key on this same entity.",
+      "actorIds": [
+        "u05-matron-01"
+      ]
+    },
+    {
+      "idPrefix": "u07-bear",
+      "count": 1,
+      "statUid": "Cave Bear|MM",
+      "initialArea": "U7",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/8",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "d7c774693c35d5702b20ddcc4ca17cb8e80a920c932bda94b4903084ba0e3c55"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/76",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "3548d45edb78b663510073bb56b9efb8e27e49776a47b3967a21303a9d5a522c"
+      },
+      "notes": "Grutha pet; distinct from chief bear U11; source smell/attack behavior.",
+      "actorIds": [
+        "u07-bear-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-nosnra",
+      "count": 1,
+      "statUid": "Chief Nosnra|TftYP",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-tftyp.json",
+        "pointer": "/monster/9",
+        "fileSha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f",
+        "objectSha256": "cbe04d5d51e82c9d6c139b81ebbd12f85c5e3633c1e5e621076e16efdec5e936"
+      },
+      "notes": "Frost Giant parent, no immunities, AC17; actual wall ballista and six projectiles.",
+      "actorIds": [
+        "u11-nosnra-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-grutha",
+      "count": 1,
+      "statUid": "Grutha|TftYP",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-tftyp.json",
+        "pointer": "/monster/39",
+        "fileSha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f",
+        "objectSha256": "3e128bc95312e2ecbcf8f9ec3754d7df120ea16837be25b511eb64a97598f4e4"
+      },
+      "notes": "Same wife referred to in U7.",
+      "actorIds": [
+        "u11-grutha-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-bear",
+      "count": 1,
+      "statUid": "Cave Bear|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/76",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "3548d45edb78b663510073bb56b9efb8e27e49776a47b3967a21303a9d5a522c"
+      },
+      "notes": "Chief pet under table, distinct from U7 pet.",
+      "actorIds": [
+        "u11-bear-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-subchief",
+      "count": 1,
+      "statUid": "Hill Giant Subchief|TftYP",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-tftyp.json",
+        "pointer": "/monster/44",
+        "fileSha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f",
+        "objectSha256": "2f01d6730b024fb63bdef6fb9fa3bf9c900cc796b4dfecb858cc83116e7c8bb9"
+      },
+      "notes": "Stone Giant parent without Stone Camouflage; armor origin splint per adventure.",
+      "actorIds": [
+        "u11-subchief-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-cloud",
+      "count": 1,
+      "statUid": "Cloud Giant|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/84",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "4a11f66a8a3771ffa609dafdd2aa1a5a4047efb4d8e0586c6dc9a7d5f9da35ac"
+      },
+      "notes": "Same visitor lodged U14; innate spells remain real capabilities, not a new copy on random encounter.",
+      "actorIds": [
+        "u11-cloud-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-stone-visitor",
+      "count": 1,
+      "statUid": "Stone Giant|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/372",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "9c28733dc309ee3d7d36dbcd97c1bf0e0dbbf10e0b664009ca048d7204ab7872"
+      },
+      "notes": "Same visitor lodged U14; superior of two D28 miners.",
+      "actorIds": [
+        "u11-stone-visitor-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-hill",
+      "count": 6,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Six ordinary giants plus the separately listed sergeant make source seven. A/B source pool.",
+      "actorIds": [
+        "u11-hill-01",
+        "u11-hill-02",
+        "u11-hill-03",
+        "u11-hill-04",
+        "u11-hill-05",
+        "u11-hill-06"
+      ]
+    },
+    {
+      "idPrefix": "u11-sergeant",
+      "count": 1,
+      "statUid": "Hill Giant Sergeant|TftYP",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-tftyp.json",
+        "pointer": "/monster/42",
+        "fileSha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f",
+        "objectSha256": "08ce892761434a50f74cf319805e561084a9a7c05812b27d5fe1de676782d04a"
+      },
+      "notes": "Included in seven; alias U25 owner, not another U25 actor.",
+      "overrides": {
+        "ac": 16,
+        "hp": 115
+      },
+      "actorIds": [
+        "u11-sergeant-01"
+      ]
+    },
+    {
+      "idPrefix": "u11-servant",
+      "count": 6,
+      "statUid": "Ogre|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "Giant servant proxy, distinct from eight actual ogres.",
+      "actorIds": [
+        "u11-servant-01",
+        "u11-servant-02",
+        "u11-servant-03",
+        "u11-servant-04",
+        "u11-servant-05",
+        "u11-servant-06"
+      ]
+    },
+    {
+      "idPrefix": "u11-ogre",
+      "count": 8,
+      "statUid": "Ogre|MM",
+      "initialArea": "U11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fca505d709207889db88325330742f4e6120b3ffcdb974f4e55383f811bef199"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "A/B source pool; largest carries U21 chest key; exact key-holder identity fixed before briefing.",
+      "actorIds": [
+        "u11-ogre-01",
+        "u11-ogre-02",
+        "u11-ogre-03",
+        "u11-ogre-04",
+        "u11-ogre-05",
+        "u11-ogre-06",
+        "u11-ogre-07",
+        "u11-ogre-08"
+      ]
+    },
+    {
+      "idPrefix": "u17-slave",
+      "count": 29,
+      "statUid": "Commoner|MM",
+      "initialArea": "U17",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/19",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "0ed1fa248b68a2e06a47b49a4ef3999025e14af76e0b76f96e3fecb6bf7d3193"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Orc slaves flee conflict, no automatic combat equipment.",
+      "actorIds": [
+        "u17-slave-01",
+        "u17-slave-02",
+        "u17-slave-03",
+        "u17-slave-04",
+        "u17-slave-05",
+        "u17-slave-06",
+        "u17-slave-07",
+        "u17-slave-08",
+        "u17-slave-09",
+        "u17-slave-10",
+        "u17-slave-11",
+        "u17-slave-12",
+        "u17-slave-13",
+        "u17-slave-14",
+        "u17-slave-15",
+        "u17-slave-16",
+        "u17-slave-17",
+        "u17-slave-18",
+        "u17-slave-19",
+        "u17-slave-20",
+        "u17-slave-21",
+        "u17-slave-22",
+        "u17-slave-23",
+        "u17-slave-24",
+        "u17-slave-25",
+        "u17-slave-26",
+        "u17-slave-27",
+        "u17-slave-28",
+        "u17-slave-29"
+      ]
+    },
+    {
+      "idPrefix": "u17-servant",
+      "count": 5,
+      "statUid": "Ogre|MM",
+      "initialArea": "U17",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/19",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "0ed1fa248b68a2e06a47b49a4ef3999025e14af76e0b76f96e3fecb6bf7d3193"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "Flee and call for help.",
+      "actorIds": [
+        "u17-servant-01",
+        "u17-servant-02",
+        "u17-servant-03",
+        "u17-servant-04",
+        "u17-servant-05"
+      ]
+    },
+    {
+      "idPrefix": "u17-young-ogre",
+      "count": 6,
+      "statUid": "Orc|MM",
+      "initialArea": "U17",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/19",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "0ed1fa248b68a2e06a47b49a4ef3999025e14af76e0b76f96e3fecb6bf7d3193"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Young ogres using Orc statistics; flee/call for help.",
+      "actorIds": [
+        "u17-young-ogre-01",
+        "u17-young-ogre-02",
+        "u17-young-ogre-03",
+        "u17-young-ogre-04",
+        "u17-young-ogre-05",
+        "u17-young-ogre-06"
+      ]
+    },
+    {
+      "idPrefix": "u19-servant",
+      "count": 6,
+      "statUid": "Ogre|MM",
+      "initialArea": "U19",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/22",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "989befaec08f5b8dbd23e99829c7b29b1c496b286d609bd43edfb305dfff285a"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "Mixed response to wolf keeper fight; no all-or-none obedient combat assumption.",
+      "actorIds": [
+        "u19-servant-01",
+        "u19-servant-02",
+        "u19-servant-03",
+        "u19-servant-04",
+        "u19-servant-05",
+        "u19-servant-06"
+      ]
+    },
+    {
+      "idPrefix": "u19-wolf-keeper",
+      "count": 1,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "U19",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/22",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "989befaec08f5b8dbd23e99829c7b29b1c496b286d609bd43edfb305dfff285a"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Text says Hill Giant here; source link points to The Keeper|TftYP, whose stat object is D2 Stone proxy. Do not merge two explicitly occupied rooms.",
+      "identityIssue": "same linked display name, incompatible room/stat descriptions; default distinct text-defined residents; retain unresolved link ambiguity",
+      "alarmPolicy": "cries for help in round current HP drops below half maximum, not the global giant morale rule",
+      "actorIds": [
+        "u19-wolf-keeper-01"
+      ]
+    },
+    {
+      "idPrefix": "u20-injured-slave",
+      "count": 2,
+      "statUid": "Commoner|MM",
+      "initialArea": "U20",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/23",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "1ae01e8f46ae671d91a6040fb75007a82a6f73fa2a047ad9260e150c9d7268cb"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Too injured to work, exact current HP not specified. Not presumed full, 0HP or dead. Knows U19/U17/U11 and rebellion, not Frost Rift.",
+      "currentHealth": "unknown injured; bind before healing/transport/combat",
+      "actorIds": [
+        "u20-injured-slave-01",
+        "u20-injured-slave-02"
+      ]
+    },
+    {
+      "idPrefix": "u21-ogre",
+      "count": 5,
+      "statUid": "Ogre|MM",
+      "initialArea": "U21",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/24",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "65a518bb8dc52b35d1a81f56e6b60388662688ef0391251934441f7a2c1eb768"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/294",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ea049008aed0775d8bdcaeef23550085c1edc2f02fec246dd681375f4faac9a7"
+      },
+      "notes": "Separate from U11 eight and U17 six young ogres.",
+      "actorIds": [
+        "u21-ogre-01",
+        "u21-ogre-02",
+        "u21-ogre-03",
+        "u21-ogre-04",
+        "u21-ogre-05"
+      ]
+    },
+    {
+      "idPrefix": "u22-dire-wolf",
+      "count": 14,
+      "statUid": "Dire Wolf|MM",
+      "initialArea": "U22",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/7/entries/25",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "81ada5f7393f737394f89faf4cc335fdd01962f49ee21c064fc2fe04024f6d07"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/106",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "92be53aae73c21ef6930eca353175dd0760fd84b64b0272e9024d422ef509d11"
+      },
+      "notes": "Whip from U19 causes retreat/cowering as source says; random four drawn from these same fourteen.",
+      "actorIds": [
+        "u22-dire-wolf-01",
+        "u22-dire-wolf-02",
+        "u22-dire-wolf-03",
+        "u22-dire-wolf-04",
+        "u22-dire-wolf-05",
+        "u22-dire-wolf-06",
+        "u22-dire-wolf-07",
+        "u22-dire-wolf-08",
+        "u22-dire-wolf-09",
+        "u22-dire-wolf-10",
+        "u22-dire-wolf-11",
+        "u22-dire-wolf-12",
+        "u22-dire-wolf-13",
+        "u22-dire-wolf-14"
+      ]
+    },
+    {
+      "idPrefix": "d02-keeper",
+      "count": 1,
+      "statUid": "The Keeper|TftYP",
+      "initialArea": "D2",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/2",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "583fe007e5bfe61428019b0f229aaa33ef76fa768913a53be66815f432bf98d9"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-tftyp.json",
+        "pointer": "/monster/117",
+        "fileSha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f",
+        "objectSha256": "53ddaa162b4bc9667ca850ffed1f7ab437a942deff29ceb9e380f838afd75a90"
+      },
+      "notes": "Stone Giant proxy, no camouflage; named item and source attacks. Separate default from U19 wolf keeper.",
+      "actorIds": [
+        "d02-keeper-01"
+      ]
+    },
+    {
+      "idPrefix": "d02-ape",
+      "count": 2,
+      "statUid": "Ape|MM",
+      "initialArea": "D2",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/2",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "583fe007e5bfe61428019b0f229aaa33ef76fa768913a53be66815f432bf98d9"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/31",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "99ca247e342f7cf13fca91ea0739d6c5be8e3eb42a8385bbb1e257cdf6de3f0d"
+      },
+      "notes": "One north of door, one on platform above. One may accompany same keeper on random encounter.",
+      "overrides": {
+        "hp": 30
+      },
+      "actorIds": [
+        "d02-ape-01",
+        "d02-ape-02"
+      ]
+    },
+    {
+      "idPrefix": "d03-bugbear",
+      "count": 2,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D3",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "Actual gong; may feign surrender and later ring/flee.",
+      "actorIds": [
+        "d03-bugbear-01",
+        "d03-bugbear-02"
+      ]
+    },
+    {
+      "idPrefix": "d03-merchant",
+      "count": 1,
+      "statUid": "Noble|MM",
+      "initialArea": "D3-cell1",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/289",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "b3b0e81031bdc29d84f510683a937c6e89fa55673cf77793cefde15d191d5f11"
+      },
+      "notes": "Insane from mistreatment; exact mental mechanic and current equipment unresolved, not an armed fresh Noble.",
+      "actorIds": [
+        "d03-merchant-01"
+      ]
+    },
+    {
+      "idPrefix": "d03-engineer",
+      "count": 1,
+      "statUid": "Commoner|MM",
+      "initialArea": "D3-cell2",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Cannot currently aid rescuers; future service is not a current ally action.",
+      "actorIds": [
+        "d03-engineer-01"
+      ]
+    },
+    {
+      "idPrefix": "d03-knight",
+      "count": 1,
+      "statUid": "Knight|MM",
+      "initialArea": "D3-cell3",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/243",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "05b43645fc14db818bb731de659e36299249f02a836dc6b91303fac002d86c5c"
+      },
+      "notes": "Chained elf; source current HP14; must actually free/equip before combat service.",
+      "overrides": {
+        "currentHp": 14
+      },
+      "equipment": "actual arms/armor not certified by generic template",
+      "actorIds": [
+        "d03-knight-01"
+      ]
+    },
+    {
+      "idPrefix": "d03-wight",
+      "count": 3,
+      "statUid": "Wight|MM",
+      "initialArea": "D3-cell4",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/421",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "24f3fecc4aecea7344020e6f9e38bab3a524bca4ade62a0c262eb7a16640e3d4"
+      },
+      "notes": "Not literal skeletons; cell has separate lock/force conditions.",
+      "actorIds": [
+        "d03-wight-01",
+        "d03-wight-02",
+        "d03-wight-03"
+      ]
+    },
+    {
+      "idPrefix": "d03-rebel",
+      "count": 5,
+      "statUid": "Orc|MM",
+      "initialArea": "D3-cell5",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a51d2eed70012beb77a22001585bc5a7afa7617b149dac5e3115e59e18a2f20e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Five living prisoners; three killed/eaten are historical victims, not new living entities. Knowledge guides to D19 only.",
+      "actorIds": [
+        "d03-rebel-01",
+        "d03-rebel-02",
+        "d03-rebel-03",
+        "d03-rebel-04",
+        "d03-rebel-05"
+      ]
+    },
+    {
+      "idPrefix": "d4-bugbear",
+      "count": 8,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D4",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/1",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "522c3c99b3de6d6a2deee12808a0c2f69de8c67ce0787206e9738f06332ab0a1"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "D4 alert, D5/6 asleep; physical arms/proxy changes must be bound.",
+      "actorIds": [
+        "d4-bugbear-01",
+        "d4-bugbear-02",
+        "d4-bugbear-03",
+        "d4-bugbear-04",
+        "d4-bugbear-05",
+        "d4-bugbear-06",
+        "d4-bugbear-07",
+        "d4-bugbear-08"
+      ]
+    },
+    {
+      "idPrefix": "d5-bugbear",
+      "count": 9,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D5",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/2",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "f4b3b61ccb367145fde64ff1f446d3420d1942fc2f6cd0c950553cfa290fbfe6"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "D4 alert, D5/6 asleep; physical arms/proxy changes must be bound.",
+      "actorIds": [
+        "d5-bugbear-01",
+        "d5-bugbear-02",
+        "d5-bugbear-03",
+        "d5-bugbear-04",
+        "d5-bugbear-05",
+        "d5-bugbear-06",
+        "d5-bugbear-07",
+        "d5-bugbear-08",
+        "d5-bugbear-09"
+      ]
+    },
+    {
+      "idPrefix": "d6-bugbear",
+      "count": 8,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D6",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "897485af56039e5e948f4c4cc3bf962701a3a140de24d1465b3e8635be3187c2"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "D4 alert, D5/6 asleep; physical arms/proxy changes must be bound.",
+      "actorIds": [
+        "d6-bugbear-01",
+        "d6-bugbear-02",
+        "d6-bugbear-03",
+        "d6-bugbear-04",
+        "d6-bugbear-05",
+        "d6-bugbear-06",
+        "d6-bugbear-07",
+        "d6-bugbear-08"
+      ]
+    },
+    {
+      "idPrefix": "d07-chief",
+      "count": 1,
+      "statUid": "Bugbear Chief|MM",
+      "initialArea": "D7",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "79c747aeb0fdb6d5f49dc23aa4ce8757e257a6a411afff9bc5aa7e0fce48a318"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/69",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "576a442953b8e8f21c81dd63b63f3e1ac43b0f271a09b47811f2c90a115a9a47"
+      },
+      "notes": "Captain has own save advantages; source longsword override is not generic morningstar.",
+      "overrides": {
+        "longswordDamage": "2d8+2 slashing"
+      },
+      "actorIds": [
+        "d07-chief-01"
+      ]
+    },
+    {
+      "idPrefix": "d07-lieutenant",
+      "count": 4,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D7",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "79c747aeb0fdb6d5f49dc23aa4ce8757e257a6a411afff9bc5aa7e0fce48a318"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "Source longsword override.",
+      "overrides": {
+        "longswordDamage": "2d8+2 slashing"
+      },
+      "actorIds": [
+        "d07-lieutenant-01",
+        "d07-lieutenant-02",
+        "d07-lieutenant-03",
+        "d07-lieutenant-04"
+      ]
+    },
+    {
+      "idPrefix": "d08-bugbear",
+      "count": 6,
+      "statUid": "Bugbear|MM",
+      "initialArea": "D8",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/4/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "49842a9527b1e475b6590aee1419d0ddf283b1c69cc04edf8e06973f3771dff0"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "Exactly one of these six at south W by barricade; not seventh.",
+      "actorIds": [
+        "d08-bugbear-01",
+        "d08-bugbear-02",
+        "d08-bugbear-03",
+        "d08-bugbear-04",
+        "d08-bugbear-05",
+        "d08-bugbear-06"
+      ]
+    },
+    {
+      "idPrefix": "d12to14-watch",
+      "count": 4,
+      "statUid": "Bugbear|MM",
+      "initialArea": "four W west of complex",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "ce57fe84ae32ffe83948d196151dae7371028ad6aca8fda8e8ea150e8a955e8d"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/68",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb"
+      },
+      "notes": "Count four is visual reading of exact map6.2, independently of D8 south W.",
+      "countEvidence": {
+        "map": "003-atg02.webp",
+        "sha256": "0cb888f0993f4f63bff03d23e7b335230dc0468214dc5f33bd66657c0b472cca",
+        "marks": [
+          [
+            365,
+            1690
+          ],
+          [
+            476,
+            1740
+          ],
+          [
+            522,
+            1726
+          ],
+          [
+            520,
+            1812
+          ]
+        ],
+        "coordinates": "approximate source pixels, not runtime feet"
+      },
+      "actorIds": [
+        "d12to14-watch-01",
+        "d12to14-watch-02",
+        "d12to14-watch-03",
+        "d12to14-watch-04"
+      ]
+    },
+    {
+      "idPrefix": "d9-orc",
+      "count": 6,
+      "statUid": "Orc|MM",
+      "initialArea": "D9",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "56c0f89c55e83c3840f61d815c9a58a544869f652081aadf3e6524bd89e6f68a"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d9-orc-01",
+        "d9-orc-02",
+        "d9-orc-03",
+        "d9-orc-04",
+        "d9-orc-05",
+        "d9-orc-06"
+      ]
+    },
+    {
+      "idPrefix": "d9-civilian",
+      "count": 18,
+      "statUid": "Commoner|MM",
+      "initialArea": "D9",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/3",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "56c0f89c55e83c3840f61d815c9a58a544869f652081aadf3e6524bd89e6f68a"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d9-civilian-01",
+        "d9-civilian-02",
+        "d9-civilian-03",
+        "d9-civilian-04",
+        "d9-civilian-05",
+        "d9-civilian-06",
+        "d9-civilian-07",
+        "d9-civilian-08",
+        "d9-civilian-09",
+        "d9-civilian-10",
+        "d9-civilian-11",
+        "d9-civilian-12",
+        "d9-civilian-13",
+        "d9-civilian-14",
+        "d9-civilian-15",
+        "d9-civilian-16",
+        "d9-civilian-17",
+        "d9-civilian-18"
+      ]
+    },
+    {
+      "idPrefix": "d10-orc",
+      "count": 7,
+      "statUid": "Orc|MM",
+      "initialArea": "D10",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "84077b9ea0a7c8527db8d70f7138d68e404af3a928d63d8ce0c42ca7779f3f7d"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d10-orc-01",
+        "d10-orc-02",
+        "d10-orc-03",
+        "d10-orc-04",
+        "d10-orc-05",
+        "d10-orc-06",
+        "d10-orc-07"
+      ]
+    },
+    {
+      "idPrefix": "d10-civilian",
+      "count": 23,
+      "statUid": "Commoner|MM",
+      "initialArea": "D10",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "84077b9ea0a7c8527db8d70f7138d68e404af3a928d63d8ce0c42ca7779f3f7d"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d10-civilian-01",
+        "d10-civilian-02",
+        "d10-civilian-03",
+        "d10-civilian-04",
+        "d10-civilian-05",
+        "d10-civilian-06",
+        "d10-civilian-07",
+        "d10-civilian-08",
+        "d10-civilian-09",
+        "d10-civilian-10",
+        "d10-civilian-11",
+        "d10-civilian-12",
+        "d10-civilian-13",
+        "d10-civilian-14",
+        "d10-civilian-15",
+        "d10-civilian-16",
+        "d10-civilian-17",
+        "d10-civilian-18",
+        "d10-civilian-19",
+        "d10-civilian-20",
+        "d10-civilian-21",
+        "d10-civilian-22",
+        "d10-civilian-23"
+      ]
+    },
+    {
+      "idPrefix": "d11-orc",
+      "count": 5,
+      "statUid": "Orc|MM",
+      "initialArea": "D11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "dbc1129c12fccfe52e2ce06d6292d6321c4c67eac322a8c70501c5e68d299994"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d11-orc-01",
+        "d11-orc-02",
+        "d11-orc-03",
+        "d11-orc-04",
+        "d11-orc-05"
+      ]
+    },
+    {
+      "idPrefix": "d11-civilian",
+      "count": 20,
+      "statUid": "Commoner|MM",
+      "initialArea": "D11",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/5/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "dbc1129c12fccfe52e2ce06d6292d6321c4c67eac322a8c70501c5e68d299994"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d11-civilian-01",
+        "d11-civilian-02",
+        "d11-civilian-03",
+        "d11-civilian-04",
+        "d11-civilian-05",
+        "d11-civilian-06",
+        "d11-civilian-07",
+        "d11-civilian-08",
+        "d11-civilian-09",
+        "d11-civilian-10",
+        "d11-civilian-11",
+        "d11-civilian-12",
+        "d11-civilian-13",
+        "d11-civilian-14",
+        "d11-civilian-15",
+        "d11-civilian-16",
+        "d11-civilian-17",
+        "d11-civilian-18",
+        "d11-civilian-19",
+        "d11-civilian-20"
+      ]
+    },
+    {
+      "idPrefix": "d12-orc",
+      "count": 13,
+      "statUid": "Orc|MM",
+      "initialArea": "D12",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "586136e8ae8f77b96d31c0f2898a66acb7a97b5ad26420214f0691c02c2ce786"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d12-orc-01",
+        "d12-orc-02",
+        "d12-orc-03",
+        "d12-orc-04",
+        "d12-orc-05",
+        "d12-orc-06",
+        "d12-orc-07",
+        "d12-orc-08",
+        "d12-orc-09",
+        "d12-orc-10",
+        "d12-orc-11",
+        "d12-orc-12",
+        "d12-orc-13"
+      ]
+    },
+    {
+      "idPrefix": "d12-civilian",
+      "count": 35,
+      "statUid": "Commoner|MM",
+      "initialArea": "D12",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/4",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "586136e8ae8f77b96d31c0f2898a66acb7a97b5ad26420214f0691c02c2ce786"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d12-civilian-01",
+        "d12-civilian-02",
+        "d12-civilian-03",
+        "d12-civilian-04",
+        "d12-civilian-05",
+        "d12-civilian-06",
+        "d12-civilian-07",
+        "d12-civilian-08",
+        "d12-civilian-09",
+        "d12-civilian-10",
+        "d12-civilian-11",
+        "d12-civilian-12",
+        "d12-civilian-13",
+        "d12-civilian-14",
+        "d12-civilian-15",
+        "d12-civilian-16",
+        "d12-civilian-17",
+        "d12-civilian-18",
+        "d12-civilian-19",
+        "d12-civilian-20",
+        "d12-civilian-21",
+        "d12-civilian-22",
+        "d12-civilian-23",
+        "d12-civilian-24",
+        "d12-civilian-25",
+        "d12-civilian-26",
+        "d12-civilian-27",
+        "d12-civilian-28",
+        "d12-civilian-29",
+        "d12-civilian-30",
+        "d12-civilian-31",
+        "d12-civilian-32",
+        "d12-civilian-33",
+        "d12-civilian-34",
+        "d12-civilian-35"
+      ]
+    },
+    {
+      "idPrefix": "d13-orc",
+      "count": 5,
+      "statUid": "Orc|MM",
+      "initialArea": "D13",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "1dba6d8ca56be760332cc04681c049a3b37d072d30e179d9f0d4f63beaae80f1"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d13-orc-01",
+        "d13-orc-02",
+        "d13-orc-03",
+        "d13-orc-04",
+        "d13-orc-05"
+      ]
+    },
+    {
+      "idPrefix": "d13-civilian",
+      "count": 19,
+      "statUid": "Commoner|MM",
+      "initialArea": "D13",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/5",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "1dba6d8ca56be760332cc04681c049a3b37d072d30e179d9f0d4f63beaae80f1"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d13-civilian-01",
+        "d13-civilian-02",
+        "d13-civilian-03",
+        "d13-civilian-04",
+        "d13-civilian-05",
+        "d13-civilian-06",
+        "d13-civilian-07",
+        "d13-civilian-08",
+        "d13-civilian-09",
+        "d13-civilian-10",
+        "d13-civilian-11",
+        "d13-civilian-12",
+        "d13-civilian-13",
+        "d13-civilian-14",
+        "d13-civilian-15",
+        "d13-civilian-16",
+        "d13-civilian-17",
+        "d13-civilian-18",
+        "d13-civilian-19"
+      ]
+    },
+    {
+      "idPrefix": "d14-orc",
+      "count": 10,
+      "statUid": "Orc|MM",
+      "initialArea": "D14",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/6",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "61ec6395f0ef775f43350f280cb190f8588a0f7b33e1a6a67da1361eab101c27"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Unarmed; do not give template weapons. Prison/gate and willingness conditions apply.",
+      "equipment": "unarmed; unlisted armor remains an acquisition/condition question",
+      "actorIds": [
+        "d14-orc-01",
+        "d14-orc-02",
+        "d14-orc-03",
+        "d14-orc-04",
+        "d14-orc-05",
+        "d14-orc-06",
+        "d14-orc-07",
+        "d14-orc-08",
+        "d14-orc-09",
+        "d14-orc-10"
+      ]
+    },
+    {
+      "idPrefix": "d14-civilian",
+      "count": 6,
+      "statUid": "Commoner|MM",
+      "initialArea": "D14",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/6/entries/6",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "61ec6395f0ef775f43350f280cb190f8588a0f7b33e1a6a67da1361eab101c27"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Unarmed orc civilian slaves, not bonus combatants.",
+      "actorIds": [
+        "d14-civilian-01",
+        "d14-civilian-02",
+        "d14-civilian-03",
+        "d14-civilian-04",
+        "d14-civilian-05",
+        "d14-civilian-06"
+      ]
+    },
+    {
+      "idPrefix": "d15-hill",
+      "count": 2,
+      "statUid": "Hill Giant|MM",
+      "initialArea": "D15",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/7",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "5fb15f62bd629094a42b8f593a7e04abe652c03f63a58f706c0a73cf2824b500"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/221",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "726ed96db9c780d456a3f0e0e12c9d6dcf7c339eda9ed93313323128d9851c62"
+      },
+      "notes": "Dozing torture-chamber guards.",
+      "actorIds": [
+        "d15-hill-01",
+        "d15-hill-02"
+      ]
+    },
+    {
+      "idPrefix": "d16-fire",
+      "count": 2,
+      "statUid": "Fire Giant|MM",
+      "initialArea": "D16",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/8",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fd7440a4ded874d17414b51c5e12e3db949f63c46f0437e4b9bb568a131c03f9"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/140",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "866eec970a56b847c878336ce0ee296bdc864bf35fe05821694b07e3dcdc3504"
+      },
+      "notes": "Armorer and smith; clattering northern equipment alerts them.",
+      "actorIds": [
+        "d16-fire-01",
+        "d16-fire-02"
+      ]
+    },
+    {
+      "idPrefix": "d16-dwarf-civilian",
+      "count": 4,
+      "statUid": "Commoner|MM",
+      "initialArea": "D16",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/8",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fd7440a4ded874d17414b51c5e12e3db949f63c46f0437e4b9bb568a131c03f9"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Chained, wants escape; not an auto-equipped fighting ally.",
+      "actorIds": [
+        "d16-dwarf-civilian-01",
+        "d16-dwarf-civilian-02",
+        "d16-dwarf-civilian-03",
+        "d16-dwarf-civilian-04"
+      ]
+    },
+    {
+      "idPrefix": "d16-dwarf-veteran",
+      "count": 1,
+      "statUid": "Veteran|MM",
+      "initialArea": "D16",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/8",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "fd7440a4ded874d17414b51c5e12e3db949f63c46f0437e4b9bb568a131c03f9"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/405",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "231f033005effe7913a9c79cb9f0dd63cf36c1d74945e18ad6cac1d98e03b987"
+      },
+      "notes": "Chained; joins only on promised equal treasure share and chance to fight giants; must equip actual arms.",
+      "actorIds": [
+        "d16-dwarf-veteran-01"
+      ]
+    },
+    {
+      "idPrefix": "d19-orog",
+      "count": 2,
+      "statUid": "Orog|MM",
+      "initialArea": "D19",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/12",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "7008ff34af2be5e103d8fa01862c06c58185e2da264b597d41a2088a9cb93c03"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/300",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "ccdd2c2eda4fbdfb7d4684cfc5abdff07574bd979d4fcd2ec0f5b221dc514c13"
+      },
+      "notes": "Part of 78-person rebel population.",
+      "actorIds": [
+        "d19-orog-01",
+        "d19-orog-02"
+      ]
+    },
+    {
+      "idPrefix": "d19-orc",
+      "count": 26,
+      "statUid": "Orc|MM",
+      "initialArea": "D19/G posts",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/12",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "7008ff34af2be5e103d8fa01862c06c58185e2da264b597d41a2088a9cb93c03"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/297",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d720d044b0dc652c14ae4c16d3235ffa0efff9a62c65c16920107b7e80cf5502"
+      },
+      "notes": "Five G lookouts allocated from this same population; twelve random raiders are not extra copies.",
+      "deployment": {
+        "gPosts": 5,
+        "gCoordinatesPixels": [
+          [
+            1267,
+            2023
+          ],
+          [
+            1325,
+            2023
+          ],
+          [
+            1667,
+            2023
+          ],
+          [
+            1890,
+            2023
+          ],
+          [
+            1395,
+            2238
+          ]
+        ],
+        "weaponsTotalCrossbows": 7,
+        "randomRaidingParty": 12
+      },
+      "actorIds": [
+        "d19-orc-01",
+        "d19-orc-02",
+        "d19-orc-03",
+        "d19-orc-04",
+        "d19-orc-05",
+        "d19-orc-06",
+        "d19-orc-07",
+        "d19-orc-08",
+        "d19-orc-09",
+        "d19-orc-10",
+        "d19-orc-11",
+        "d19-orc-12",
+        "d19-orc-13",
+        "d19-orc-14",
+        "d19-orc-15",
+        "d19-orc-16",
+        "d19-orc-17",
+        "d19-orc-18",
+        "d19-orc-19",
+        "d19-orc-20",
+        "d19-orc-21",
+        "d19-orc-22",
+        "d19-orc-23",
+        "d19-orc-24",
+        "d19-orc-25",
+        "d19-orc-26"
+      ]
+    },
+    {
+      "idPrefix": "d19-civilian",
+      "count": 50,
+      "statUid": "Commoner|MM",
+      "initialArea": "D19",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/12",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "7008ff34af2be5e103d8fa01862c06c58185e2da264b597d41a2088a9cb93c03"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/86",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96"
+      },
+      "notes": "Completes source 78. Source weapons are cast-offs; do not assume every civilian has full Orc stats.",
+      "actorIds": [
+        "d19-civilian-01",
+        "d19-civilian-02",
+        "d19-civilian-03",
+        "d19-civilian-04",
+        "d19-civilian-05",
+        "d19-civilian-06",
+        "d19-civilian-07",
+        "d19-civilian-08",
+        "d19-civilian-09",
+        "d19-civilian-10",
+        "d19-civilian-11",
+        "d19-civilian-12",
+        "d19-civilian-13",
+        "d19-civilian-14",
+        "d19-civilian-15",
+        "d19-civilian-16",
+        "d19-civilian-17",
+        "d19-civilian-18",
+        "d19-civilian-19",
+        "d19-civilian-20",
+        "d19-civilian-21",
+        "d19-civilian-22",
+        "d19-civilian-23",
+        "d19-civilian-24",
+        "d19-civilian-25",
+        "d19-civilian-26",
+        "d19-civilian-27",
+        "d19-civilian-28",
+        "d19-civilian-29",
+        "d19-civilian-30",
+        "d19-civilian-31",
+        "d19-civilian-32",
+        "d19-civilian-33",
+        "d19-civilian-34",
+        "d19-civilian-35",
+        "d19-civilian-36",
+        "d19-civilian-37",
+        "d19-civilian-38",
+        "d19-civilian-39",
+        "d19-civilian-40",
+        "d19-civilian-41",
+        "d19-civilian-42",
+        "d19-civilian-43",
+        "d19-civilian-44",
+        "d19-civilian-45",
+        "d19-civilian-46",
+        "d19-civilian-47",
+        "d19-civilian-48",
+        "d19-civilian-49",
+        "d19-civilian-50"
+      ]
+    },
+    {
+      "idPrefix": "d20-troglodyte",
+      "count": 23,
+      "statUid": "Troglodyte|MM",
+      "initialArea": "D20",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "db022198757a50221585ffcb335be82d596960c155085232f01b0bde48ba3048"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/394",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "02c38fa2b8176a16037aa89185e89c18d8db501eefc7cd27f3d7c0f9dff34dcf"
+      },
+      "notes": "Adult tribe; holy-gem trigger and uneasy truce.",
+      "actorIds": [
+        "d20-troglodyte-01",
+        "d20-troglodyte-02",
+        "d20-troglodyte-03",
+        "d20-troglodyte-04",
+        "d20-troglodyte-05",
+        "d20-troglodyte-06",
+        "d20-troglodyte-07",
+        "d20-troglodyte-08",
+        "d20-troglodyte-09",
+        "d20-troglodyte-10",
+        "d20-troglodyte-11",
+        "d20-troglodyte-12",
+        "d20-troglodyte-13",
+        "d20-troglodyte-14",
+        "d20-troglodyte-15",
+        "d20-troglodyte-16",
+        "d20-troglodyte-17",
+        "d20-troglodyte-18",
+        "d20-troglodyte-19",
+        "d20-troglodyte-20",
+        "d20-troglodyte-21",
+        "d20-troglodyte-22",
+        "d20-troglodyte-23"
+      ]
+    },
+    {
+      "idPrefix": "d20-young",
+      "count": 14,
+      "statUid": "Kobold|MM",
+      "initialArea": "D20",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/13",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "db022198757a50221585ffcb335be82d596960c155085232f01b0bde48ba3048"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/244",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "f986bb33a082d903957bb7e54c8cf2336bbafb7c52e2f7b08372ec98380cab6f"
+      },
+      "notes": "Young troglodytes using Kobold stats, not new kobold faction.",
+      "actorIds": [
+        "d20-young-01",
+        "d20-young-02",
+        "d20-young-03",
+        "d20-young-04",
+        "d20-young-05",
+        "d20-young-06",
+        "d20-young-07",
+        "d20-young-08",
+        "d20-young-09",
+        "d20-young-10",
+        "d20-young-11",
+        "d20-young-12",
+        "d20-young-13",
+        "d20-young-14"
+      ]
+    },
+    {
+      "idPrefix": "d21-adult-lizard",
+      "count": 2,
+      "statUid": "Giant Crocodile|MM",
+      "initialArea": "D21",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/14",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "f4ea98a54eeac50db540dd0237e4455582625cabb93b7fcd8c22e0551701a18e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/164",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "dfbd954146ff4d8df41714bb31eada626b3a613ac6452f4ded44be26deb8fa62"
+      },
+      "notes": "Subterranean lizard proxy; source changes explicit.",
+      "overrides": {
+        "climb": 30,
+        "swim": null,
+        "darkvision": 60
+      },
+      "actorIds": [
+        "d21-adult-lizard-01",
+        "d21-adult-lizard-02"
+      ]
+    },
+    {
+      "idPrefix": "d21-young-lizard",
+      "count": 4,
+      "statUid": "Giant Lizard|MM",
+      "initialArea": "D21",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/14",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "f4ea98a54eeac50db540dd0237e4455582625cabb93b7fcd8c22e0551701a18e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/171",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "be064a2268829c9187deaf4ddd00539d1b7104537c1ab5444523ce567196d9d1"
+      },
+      "notes": "Random 1d4 young draws from these four.",
+      "actorIds": [
+        "d21-young-lizard-01",
+        "d21-young-lizard-02",
+        "d21-young-lizard-03",
+        "d21-young-lizard-04"
+      ]
+    },
+    {
+      "idPrefix": "d23-crawler",
+      "count": 2,
+      "statUid": "Carrion Crawler|MM",
+      "initialArea": "D23",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/16",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "daab1e80b5a16852ffef94ac9569b40601f7411edba939d5f639c957ec336f8e"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/74",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "61e7b7496eff18a1097a7d2c1ffc3e7779c367806af03d6f11184e966b6ff21d"
+      },
+      "notes": "Initial two on first entry; source 30% per ten minutes,1d3 further arrivals require an explicit ongoing arrival clock/reservoir; not count2 forever.",
+      "actorIds": [
+        "d23-crawler-01",
+        "d23-crawler-02"
+      ]
+    },
+    {
+      "idPrefix": "d28-miner",
+      "count": 2,
+      "statUid": "Stone Giant|MM",
+      "initialArea": "D28",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/21",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "a2b4da24fd4d0b964ee73f3a89baa03814063cb8c7225c0a4aab98d7a213dea0"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/372",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "9c28733dc309ee3d7d36dbcd97c1bf0e0dbbf10e0b664009ca048d7204ab7872"
+      },
+      "notes": "Politely decline combat unless attacked/extorted; not automatic giant-allied enemies.",
+      "actorIds": [
+        "d28-miner-01",
+        "d28-miner-02"
+      ]
+    },
+    {
+      "idPrefix": "d30-manticore",
+      "count": 4,
+      "statUid": "Manticore|MM",
+      "initialArea": "D30",
+      "sourceRef": {
+        "path": "5etools-src/data/adventure/adventure-tftyp-atg.json",
+        "pointer": "/adventureData/0/data/1/entries/9/entries/23",
+        "fileSha256": "f37b768a357b296e88bf1915924099bd27f8d8c7e9d2b5202bcabadd77a90acd",
+        "objectSha256": "b255f0de8855dac2d41f0611ac4f8517cb1762d1ac3c0af0b276dbabf77391d6"
+      },
+      "statRef": {
+        "path": "5etools-src/data/bestiary/bestiary-mm.json",
+        "pointer": "/monster/264",
+        "fileSha256": "1de17a0363f1a74cf2f31fa4016677a72b102bd16e045680e46f40114eb0a5e8",
+        "objectSha256": "d9f43d30d3aa4ac79fe008f30f8aa35c1ece4acf55f2ed47c479a17029f63580"
+      },
+      "notes": "Each real24 spikes, LR regrowth; through bars only tail spikes, no bite/claw; traps/levers remain real.",
+      "actorIds": [
+        "d30-manticore-01",
+        "d30-manticore-02",
+        "d30-manticore-03",
+        "d30-manticore-04"
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "u01-gate-hill-01",
+      "groupId": "u01-gate-hill",
+      "initialArea": "U1",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u01-gate-hill-02",
+      "groupId": "u01-gate-hill",
+      "initialArea": "U1",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u01b-tower-hill-01",
+      "groupId": "u01b-tower-hill",
+      "initialArea": "U1B",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u02-sleeper-01",
+      "groupId": "u02-sleeper",
+      "initialArea": "U2",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u03-young-hill-01",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-02",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-03",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-04",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-05",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-06",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-07",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-08",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-09",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-10",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-11",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u03-young-hill-12",
+      "groupId": "u03-young-hill",
+      "initialArea": "U3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u04-sleeper-01",
+      "groupId": "u04-sleeper",
+      "initialArea": "U4",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u04-sleeper-02",
+      "groupId": "u04-sleeper",
+      "initialArea": "U4",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u05-maid-01",
+      "groupId": "u05-maid",
+      "initialArea": "U5",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u05-maid-02",
+      "groupId": "u05-maid",
+      "initialArea": "U5",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u05-maid-03",
+      "groupId": "u05-maid",
+      "initialArea": "U5",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u05-matron-01",
+      "groupId": "u05-matron",
+      "initialArea": "U5",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u07-bear-01",
+      "groupId": "u07-bear",
+      "initialArea": "U7",
+      "statUid": "Cave Bear|MM"
+    },
+    {
+      "id": "u11-nosnra-01",
+      "groupId": "u11-nosnra",
+      "initialArea": "U11",
+      "statUid": "Chief Nosnra|TftYP"
+    },
+    {
+      "id": "u11-grutha-01",
+      "groupId": "u11-grutha",
+      "initialArea": "U11",
+      "statUid": "Grutha|TftYP"
+    },
+    {
+      "id": "u11-bear-01",
+      "groupId": "u11-bear",
+      "initialArea": "U11",
+      "statUid": "Cave Bear|MM"
+    },
+    {
+      "id": "u11-subchief-01",
+      "groupId": "u11-subchief",
+      "initialArea": "U11",
+      "statUid": "Hill Giant Subchief|TftYP"
+    },
+    {
+      "id": "u11-cloud-01",
+      "groupId": "u11-cloud",
+      "initialArea": "U11",
+      "statUid": "Cloud Giant|MM"
+    },
+    {
+      "id": "u11-stone-visitor-01",
+      "groupId": "u11-stone-visitor",
+      "initialArea": "U11",
+      "statUid": "Stone Giant|MM"
+    },
+    {
+      "id": "u11-hill-01",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-hill-02",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-hill-03",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-hill-04",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-hill-05",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-hill-06",
+      "groupId": "u11-hill",
+      "initialArea": "U11",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u11-sergeant-01",
+      "groupId": "u11-sergeant",
+      "initialArea": "U11",
+      "statUid": "Hill Giant Sergeant|TftYP"
+    },
+    {
+      "id": "u11-servant-01",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-servant-02",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-servant-03",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-servant-04",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-servant-05",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-servant-06",
+      "groupId": "u11-servant",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-01",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-02",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-03",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-04",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-05",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-06",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-07",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u11-ogre-08",
+      "groupId": "u11-ogre",
+      "initialArea": "U11",
+      "statUid": "Ogre|MM",
+      "projectFixedInventoryRole": "largest U11 ogre; holder of the source U21 chest key"
+    },
+    {
+      "id": "u17-slave-01",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-02",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-03",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-04",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-05",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-06",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-07",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-08",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-09",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-10",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-11",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-12",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-13",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-14",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-15",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-16",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-17",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-18",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-19",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-20",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-21",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-22",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-23",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-24",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-25",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-26",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-27",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-28",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-slave-29",
+      "groupId": "u17-slave",
+      "initialArea": "U17",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u17-servant-01",
+      "groupId": "u17-servant",
+      "initialArea": "U17",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u17-servant-02",
+      "groupId": "u17-servant",
+      "initialArea": "U17",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u17-servant-03",
+      "groupId": "u17-servant",
+      "initialArea": "U17",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u17-servant-04",
+      "groupId": "u17-servant",
+      "initialArea": "U17",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u17-servant-05",
+      "groupId": "u17-servant",
+      "initialArea": "U17",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u17-young-ogre-01",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u17-young-ogre-02",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u17-young-ogre-03",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u17-young-ogre-04",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u17-young-ogre-05",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u17-young-ogre-06",
+      "groupId": "u17-young-ogre",
+      "initialArea": "U17",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "u19-servant-01",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-servant-02",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-servant-03",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-servant-04",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-servant-05",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-servant-06",
+      "groupId": "u19-servant",
+      "initialArea": "U19",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u19-wolf-keeper-01",
+      "groupId": "u19-wolf-keeper",
+      "initialArea": "U19",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "u20-injured-slave-01",
+      "groupId": "u20-injured-slave",
+      "initialArea": "U20",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u20-injured-slave-02",
+      "groupId": "u20-injured-slave",
+      "initialArea": "U20",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "u21-ogre-01",
+      "groupId": "u21-ogre",
+      "initialArea": "U21",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u21-ogre-02",
+      "groupId": "u21-ogre",
+      "initialArea": "U21",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u21-ogre-03",
+      "groupId": "u21-ogre",
+      "initialArea": "U21",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u21-ogre-04",
+      "groupId": "u21-ogre",
+      "initialArea": "U21",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u21-ogre-05",
+      "groupId": "u21-ogre",
+      "initialArea": "U21",
+      "statUid": "Ogre|MM"
+    },
+    {
+      "id": "u22-dire-wolf-01",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-02",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-03",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-04",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-05",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-06",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-07",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-08",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-09",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-10",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-11",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-12",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-13",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "u22-dire-wolf-14",
+      "groupId": "u22-dire-wolf",
+      "initialArea": "U22",
+      "statUid": "Dire Wolf|MM"
+    },
+    {
+      "id": "d02-keeper-01",
+      "groupId": "d02-keeper",
+      "initialArea": "D2",
+      "statUid": "The Keeper|TftYP"
+    },
+    {
+      "id": "d02-ape-01",
+      "groupId": "d02-ape",
+      "initialArea": "D2",
+      "statUid": "Ape|MM"
+    },
+    {
+      "id": "d02-ape-02",
+      "groupId": "d02-ape",
+      "initialArea": "D2",
+      "statUid": "Ape|MM"
+    },
+    {
+      "id": "d03-bugbear-01",
+      "groupId": "d03-bugbear",
+      "initialArea": "D3",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d03-bugbear-02",
+      "groupId": "d03-bugbear",
+      "initialArea": "D3",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d03-merchant-01",
+      "groupId": "d03-merchant",
+      "initialArea": "D3-cell1",
+      "statUid": "Noble|MM"
+    },
+    {
+      "id": "d03-engineer-01",
+      "groupId": "d03-engineer",
+      "initialArea": "D3-cell2",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d03-knight-01",
+      "groupId": "d03-knight",
+      "initialArea": "D3-cell3",
+      "statUid": "Knight|MM"
+    },
+    {
+      "id": "d03-wight-01",
+      "groupId": "d03-wight",
+      "initialArea": "D3-cell4",
+      "statUid": "Wight|MM"
+    },
+    {
+      "id": "d03-wight-02",
+      "groupId": "d03-wight",
+      "initialArea": "D3-cell4",
+      "statUid": "Wight|MM"
+    },
+    {
+      "id": "d03-wight-03",
+      "groupId": "d03-wight",
+      "initialArea": "D3-cell4",
+      "statUid": "Wight|MM"
+    },
+    {
+      "id": "d03-rebel-01",
+      "groupId": "d03-rebel",
+      "initialArea": "D3-cell5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d03-rebel-02",
+      "groupId": "d03-rebel",
+      "initialArea": "D3-cell5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d03-rebel-03",
+      "groupId": "d03-rebel",
+      "initialArea": "D3-cell5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d03-rebel-04",
+      "groupId": "d03-rebel",
+      "initialArea": "D3-cell5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d03-rebel-05",
+      "groupId": "d03-rebel",
+      "initialArea": "D3-cell5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d4-bugbear-01",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-02",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-03",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-04",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-05",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-06",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-07",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d4-bugbear-08",
+      "groupId": "d4-bugbear",
+      "initialArea": "D4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-01",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-02",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-03",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-04",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-05",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-06",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-07",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-08",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d5-bugbear-09",
+      "groupId": "d5-bugbear",
+      "initialArea": "D5",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-01",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-02",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-03",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-04",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-05",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-06",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-07",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d6-bugbear-08",
+      "groupId": "d6-bugbear",
+      "initialArea": "D6",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d07-chief-01",
+      "groupId": "d07-chief",
+      "initialArea": "D7",
+      "statUid": "Bugbear Chief|MM"
+    },
+    {
+      "id": "d07-lieutenant-01",
+      "groupId": "d07-lieutenant",
+      "initialArea": "D7",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d07-lieutenant-02",
+      "groupId": "d07-lieutenant",
+      "initialArea": "D7",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d07-lieutenant-03",
+      "groupId": "d07-lieutenant",
+      "initialArea": "D7",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d07-lieutenant-04",
+      "groupId": "d07-lieutenant",
+      "initialArea": "D7",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-01",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-02",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-03",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-04",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-05",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d08-bugbear-06",
+      "groupId": "d08-bugbear",
+      "initialArea": "D8-south-W",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d12to14-watch-01",
+      "groupId": "d12to14-watch",
+      "initialArea": "D12-14-W1",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d12to14-watch-02",
+      "groupId": "d12to14-watch",
+      "initialArea": "D12-14-W2",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d12to14-watch-03",
+      "groupId": "d12to14-watch",
+      "initialArea": "D12-14-W3",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d12to14-watch-04",
+      "groupId": "d12to14-watch",
+      "initialArea": "D12-14-W4",
+      "statUid": "Bugbear|MM"
+    },
+    {
+      "id": "d9-orc-01",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-orc-02",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-orc-03",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-orc-04",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-orc-05",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-orc-06",
+      "groupId": "d9-orc",
+      "initialArea": "D9",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d9-civilian-01",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-02",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-03",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-04",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-05",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-06",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-07",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-08",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-09",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-10",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-11",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-12",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-13",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-14",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-15",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-16",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-17",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d9-civilian-18",
+      "groupId": "d9-civilian",
+      "initialArea": "D9",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-orc-01",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-02",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-03",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-04",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-05",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-06",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-orc-07",
+      "groupId": "d10-orc",
+      "initialArea": "D10",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d10-civilian-01",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-02",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-03",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-04",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-05",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-06",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-07",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-08",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-09",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-10",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-11",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-12",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-13",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-14",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-15",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-16",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-17",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-18",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-19",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-20",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-21",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-22",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d10-civilian-23",
+      "groupId": "d10-civilian",
+      "initialArea": "D10",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-orc-01",
+      "groupId": "d11-orc",
+      "initialArea": "D11",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d11-orc-02",
+      "groupId": "d11-orc",
+      "initialArea": "D11",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d11-orc-03",
+      "groupId": "d11-orc",
+      "initialArea": "D11",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d11-orc-04",
+      "groupId": "d11-orc",
+      "initialArea": "D11",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d11-orc-05",
+      "groupId": "d11-orc",
+      "initialArea": "D11",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d11-civilian-01",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-02",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-03",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-04",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-05",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-06",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-07",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-08",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-09",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-10",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-11",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-12",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-13",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-14",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-15",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-16",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-17",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-18",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-19",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d11-civilian-20",
+      "groupId": "d11-civilian",
+      "initialArea": "D11",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-orc-01",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-02",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-03",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-04",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-05",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-06",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-07",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-08",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-09",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-10",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-11",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-12",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-orc-13",
+      "groupId": "d12-orc",
+      "initialArea": "D12",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d12-civilian-01",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-02",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-03",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-04",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-05",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-06",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-07",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-08",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-09",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-10",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-11",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-12",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-13",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-14",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-15",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-16",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-17",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-18",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-19",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-20",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-21",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-22",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-23",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-24",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-25",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-26",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-27",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-28",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-29",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-30",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-31",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-32",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-33",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-34",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d12-civilian-35",
+      "groupId": "d12-civilian",
+      "initialArea": "D12",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-orc-01",
+      "groupId": "d13-orc",
+      "initialArea": "D13",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d13-orc-02",
+      "groupId": "d13-orc",
+      "initialArea": "D13",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d13-orc-03",
+      "groupId": "d13-orc",
+      "initialArea": "D13",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d13-orc-04",
+      "groupId": "d13-orc",
+      "initialArea": "D13",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d13-orc-05",
+      "groupId": "d13-orc",
+      "initialArea": "D13",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d13-civilian-01",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-02",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-03",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-04",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-05",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-06",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-07",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-08",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-09",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-10",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-11",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-12",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-13",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-14",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-15",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-16",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-17",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-18",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d13-civilian-19",
+      "groupId": "d13-civilian",
+      "initialArea": "D13",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-orc-01",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-02",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-03",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-04",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-05",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-06",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-07",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-08",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-09",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-orc-10",
+      "groupId": "d14-orc",
+      "initialArea": "D14",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d14-civilian-01",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-civilian-02",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-civilian-03",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-civilian-04",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-civilian-05",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d14-civilian-06",
+      "groupId": "d14-civilian",
+      "initialArea": "D14",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d15-hill-01",
+      "groupId": "d15-hill",
+      "initialArea": "D15",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "d15-hill-02",
+      "groupId": "d15-hill",
+      "initialArea": "D15",
+      "statUid": "Hill Giant|MM"
+    },
+    {
+      "id": "d16-fire-01",
+      "groupId": "d16-fire",
+      "initialArea": "D16",
+      "statUid": "Fire Giant|MM"
+    },
+    {
+      "id": "d16-fire-02",
+      "groupId": "d16-fire",
+      "initialArea": "D16",
+      "statUid": "Fire Giant|MM"
+    },
+    {
+      "id": "d16-dwarf-civilian-01",
+      "groupId": "d16-dwarf-civilian",
+      "initialArea": "D16",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d16-dwarf-civilian-02",
+      "groupId": "d16-dwarf-civilian",
+      "initialArea": "D16",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d16-dwarf-civilian-03",
+      "groupId": "d16-dwarf-civilian",
+      "initialArea": "D16",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d16-dwarf-civilian-04",
+      "groupId": "d16-dwarf-civilian",
+      "initialArea": "D16",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d16-dwarf-veteran-01",
+      "groupId": "d16-dwarf-veteran",
+      "initialArea": "D16",
+      "statUid": "Veteran|MM"
+    },
+    {
+      "id": "d19-orog-01",
+      "groupId": "d19-orog",
+      "initialArea": "D19",
+      "statUid": "Orog|MM"
+    },
+    {
+      "id": "d19-orog-02",
+      "groupId": "d19-orog",
+      "initialArea": "D19",
+      "statUid": "Orog|MM"
+    },
+    {
+      "id": "d19-orc-01",
+      "groupId": "d19-orc",
+      "initialArea": "G1",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-02",
+      "groupId": "d19-orc",
+      "initialArea": "G2",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-03",
+      "groupId": "d19-orc",
+      "initialArea": "G3",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-04",
+      "groupId": "d19-orc",
+      "initialArea": "G4",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-05",
+      "groupId": "d19-orc",
+      "initialArea": "G5",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-06",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-07",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-08",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-09",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-10",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-11",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-12",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-13",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-14",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-15",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-16",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-17",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-18",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-19",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-20",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-21",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-22",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-23",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-24",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-25",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-orc-26",
+      "groupId": "d19-orc",
+      "initialArea": "D19/G posts",
+      "statUid": "Orc|MM"
+    },
+    {
+      "id": "d19-civilian-01",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-02",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-03",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-04",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-05",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-06",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-07",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-08",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-09",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-10",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-11",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-12",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-13",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-14",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-15",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-16",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-17",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-18",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-19",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-20",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-21",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-22",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-23",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-24",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-25",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-26",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-27",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-28",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-29",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-30",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-31",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-32",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-33",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-34",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-35",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-36",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-37",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-38",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-39",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-40",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-41",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-42",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-43",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-44",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-45",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-46",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-47",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-48",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-49",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d19-civilian-50",
+      "groupId": "d19-civilian",
+      "initialArea": "D19",
+      "statUid": "Commoner|MM"
+    },
+    {
+      "id": "d20-troglodyte-01",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-02",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-03",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-04",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-05",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-06",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-07",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-08",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-09",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-10",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-11",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-12",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-13",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-14",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-15",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-16",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-17",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-18",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-19",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-20",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-21",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-22",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-troglodyte-23",
+      "groupId": "d20-troglodyte",
+      "initialArea": "D20",
+      "statUid": "Troglodyte|MM"
+    },
+    {
+      "id": "d20-young-01",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-02",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-03",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-04",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-05",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-06",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-07",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-08",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-09",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-10",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-11",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-12",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-13",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d20-young-14",
+      "groupId": "d20-young",
+      "initialArea": "D20",
+      "statUid": "Kobold|MM"
+    },
+    {
+      "id": "d21-adult-lizard-01",
+      "groupId": "d21-adult-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Crocodile|MM"
+    },
+    {
+      "id": "d21-adult-lizard-02",
+      "groupId": "d21-adult-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Crocodile|MM"
+    },
+    {
+      "id": "d21-young-lizard-01",
+      "groupId": "d21-young-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Lizard|MM"
+    },
+    {
+      "id": "d21-young-lizard-02",
+      "groupId": "d21-young-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Lizard|MM"
+    },
+    {
+      "id": "d21-young-lizard-03",
+      "groupId": "d21-young-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Lizard|MM"
+    },
+    {
+      "id": "d21-young-lizard-04",
+      "groupId": "d21-young-lizard",
+      "initialArea": "D21",
+      "statUid": "Giant Lizard|MM"
+    },
+    {
+      "id": "d23-crawler-01",
+      "groupId": "d23-crawler",
+      "initialArea": "D23",
+      "statUid": "Carrion Crawler|MM"
+    },
+    {
+      "id": "d23-crawler-02",
+      "groupId": "d23-crawler",
+      "initialArea": "D23",
+      "statUid": "Carrion Crawler|MM"
+    },
+    {
+      "id": "d28-miner-01",
+      "groupId": "d28-miner",
+      "initialArea": "D28",
+      "statUid": "Stone Giant|MM"
+    },
+    {
+      "id": "d28-miner-02",
+      "groupId": "d28-miner",
+      "initialArea": "D28",
+      "statUid": "Stone Giant|MM"
+    },
+    {
+      "id": "d30-manticore-01",
+      "groupId": "d30-manticore",
+      "initialArea": "D30",
+      "statUid": "Manticore|MM"
+    },
+    {
+      "id": "d30-manticore-02",
+      "groupId": "d30-manticore",
+      "initialArea": "D30",
+      "statUid": "Manticore|MM"
+    },
+    {
+      "id": "d30-manticore-03",
+      "groupId": "d30-manticore",
+      "initialArea": "D30",
+      "statUid": "Manticore|MM"
+    },
+    {
+      "id": "d30-manticore-04",
+      "groupId": "d30-manticore",
+      "initialArea": "D30",
+      "statUid": "Manticore|MM"
+    }
+  ],
+  "projectForces": {
+    "force1": [
+      "u11-hill-01",
+      "u11-hill-02",
+      "u11-ogre-01",
+      "u11-ogre-02"
+    ],
+    "force2": [
+      "u11-hill-03",
+      "u11-hill-04",
+      "u11-ogre-03",
+      "u11-ogre-04"
+    ]
+  },
+  "doNotDuplicate": [
+    "U25 sergeant=U11 sergeant",
+    "U14 guests=U11 cloud/stone",
+    "U23 normal guards are an unidentified subset now atfeast, not eight new actors from stool count",
+    "random encounter source-room actors stay same HP/items/identity",
+    "source proxy statistics do not prove extra creature-specific grant/equipment changes"
+  ]
+}

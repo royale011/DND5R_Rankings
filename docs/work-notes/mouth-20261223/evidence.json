@@ -1,0 +1,128 @@
+{
+  "files": {
+    "docs/work-notes/niche-20261223/evidence.json": "baca7dc954fd8bbeeb1c4478fb9ed066f824d0a7329589b9e958659a5f0f0761",
+    "strength/adventure/branch_evidence.py": "0b42658fbe7068f6ad8111b7671dcb5ad56e758b2b79a028c0a3da6f70551e57",
+    "strength/adventure/cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/mouth_chase.py": "30f7e68db48e434b9d842789387d5f64a6468f0d1b4fa585176f901174e84991",
+    "strength/adventure/mouth_commands.mjs": "3185e8793d2383a78cec794bc630e0fb4cdd00c36ae3c6c993b63b1305347c22",
+    "strength/adventure/mouth_home.js.inc": "2109448e54298c5fc15dffe9545b861e30b8ceaab26e2b7f1d92e8b41f83da98",
+    "strength/adventure/mouth_ledger.py": "5614c1856954c7bd113208fd54cc71a11f4747644511f53e3b4cd83f71accf81",
+    "strength/adventure/mouth_proof.py": "d0fd1888a78da13656613affb44b5c75b575972a1f6fbc9d7885cf871ccd54e3",
+    "strength/adventure/mouth_report.py": "89f969fb2f2e6c71861478eceb89f8db1f1650146e78439c405758b286348518",
+    "strength/adventure/mouth_runs.py": "7b8bb5590d1de426991ac8cb706e852a4adaa4a705358330da604bbae565506f",
+    "strength/adventure/mouth_tables.py": "41032a472987f104ff4231304dabe480765adf2747188655d1fc227d8d4b4489",
+    "strength/adventure/mouth_turn.js.inc": "e90ae6fdd2a5dce7b9e563c3891dc32e310fc47ded319ae9efe59632d0fa6c97",
+    "strength/adventure/mouth_witness.py": "a99c41f02d6c022383b83955df576a0a326a05552b283e36d31f59661de55e47",
+    "strength/adventure/replay_csv.py": "7a87de35e27d2f6f5e0390ed8769b6edda4c85f6022ecdd5c2c2de759bfc0522",
+    "strength/adventure/turn_tables.py": "c1f2b813c0a3d158bfb3eb9124c3fcf0a2d3a0219352757be23538acc9521539"
+  },
+  "primary": "square",
+  "proof": {
+    "movement": {
+      "primary": "square",
+      "quarantined": {}
+    },
+    "pressure": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "rankEligible": false,
+  "rules": {
+    "actions.json#/action/11": "8b0c3b292a50a688d348145d5b0c4a335161d13a987b27083ad462eaafef1cf6",
+    "actions.json#/action/31": "2e490de5b304852461cf0ab174a5a86ca6266ba89953840e098c067905b01204",
+    "actions.json#/action/6": "321afcc200fc43d7d384dd2ee23279f2219f86f762988cfa129e0732c6696afc",
+    "actions.json#/action/9": "db2cdea57bc1a1dddc7d87db4446222005754240dabce07d696dded9b4a0e589",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/3/entries/4": "2e13174354637f9b468d5a3b1b912afb4a2e8c4d9cca956336ad9a9003749078",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/4/entries/5": "65e5923690401b0b23333b9091b35296d6b727e8033529262610748f575f84fe",
+    "adventure/adventure-pabtso.json#/adventureData/0/data/1/entries/7/entries/4/entries/9/entries/7": "add8f34821a367ac02dd54ce8349a17a0707bc465a4d9bb2a0e8f9e833b81d46",
+    "bestiary/bestiary-mm.json#/monster/196": "e45b3a67913119f3def784166eaac8059eec00f18b52a1c1d1c36217c34ec003",
+    "bestiary/bestiary-mm.json#/monster/425": "b60cee8fca8452f08864ef28699dc29bf6d80f17428d4005cbc0ba24b4378b18",
+    "bestiary/bestiary-mm.json#/monster/68": "adc639124cbc6c71d7ac127a0a99fd47fe68c12937ab0c88508bf20f363dedfb",
+    "book/book-xdmg.json#/bookData/0/data/1/entries/8/entries/5/entries/4/entries/1": "2c423bb40c070ef31b2089503a8e0849efc25b9a1cbf77d94e891e54bccba41f",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3/entries/2": "e012cd5ac51554498b2d79f43d28096c2baec18a6ada7fefd14adb8dad45349a",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/3/entries/9": "a8cbeaefd7fefe4fd39c7fed56e42c2e9193db63f52a1fbddd9f3b6b5ec47b75",
+    "variantrules.json#/variantrule/162": "204bd595de078c47051e3cc6400492104b5871c3707395c81acbd9abcc09e033",
+    "variantrules.json#/variantrule/29": "5b1a515f5913e4bcf24217515857a3975ac5290a020c7294b825473a35c99f10",
+    "variantrules.json#/variantrule/53": "db82f92442e925d4bd535dfa9836d85adb2710e5c1575d6bfbdee9b886349f8b"
+  },
+  "schema": "chimney-response-v1",
+  "scoresWritten": false,
+  "tables": [
+    [
+      "cases.csv",
+      333,
+      "9bbef69e4c39ab7b9e22bd9c4cbbc39003cbcc0ab823edcd12dcb2dd588881f7"
+    ],
+    [
+      "changes.csv",
+      936,
+      "2a93709f9f7c5958c2228f73e88b8c4053478d0362bd8b3e11b42e4eb96e12ae"
+    ],
+    [
+      "contacts.csv.gz",
+      7774,
+      "6fe632364759a23987a914537fe2d4300806ae960b545fd31bf8ec0fedd62c21"
+    ],
+    [
+      "decisions.csv",
+      122,
+      "2d5436c403e34b7d5d2908c8e55592a67b7e8d081179dd083dd1ab0377a232fd"
+    ],
+    [
+      "history.csv",
+      409,
+      "53528b775f1089a008ac3c274f8dc71238c14a6e374d2ba56634e656e291eb02"
+    ],
+    [
+      "messages.csv.gz",
+      3996,
+      "e31bb8863b0f33fd2596913414051518a08ae0771b2fdb9e9561b6d3fd55a18c"
+    ],
+    [
+      "paired.csv.gz",
+      79872,
+      "0baa2b4e1a0dd03c5cf1a920d3027b140747d76fd35d9f1a10e0f1b04e0ac923"
+    ],
+    [
+      "positions.csv.gz",
+      1411,
+      "2de373a3790a0177161995d3bf0c623c6bc9522c8ba61a3f62fb3f3608b92753"
+    ],
+    [
+      "pursuit.csv",
+      88,
+      "2fda63da76013c0587e1efa459097e5bf1a0c13ebe780126a41695e9524bb5c4"
+    ],
+    [
+      "records.csv.gz",
+      4329,
+      "c2e4bfe4ce396064e2b737f91d1497f50ec768a067dbb512f92e6a0e411ef066"
+    ],
+    [
+      "totals.csv",
+      1872,
+      "e4ae26ea4b26b95600c0ed8e539524df015219a09449db216cc032bdf2ee1164"
+    ]
+  ],
+  "versions": {
+    "0fb22ef998edcaf70cb949c0b235456a4de36d781082206034f78a70414a8e39": 111,
+    "1dbeb91da7d6341156270ddcbc19e29756da1d4555d7669a0ba846f826e54bfc": 20,
+    "568722c0deeccecb64a2a74ea1bde540433c93cac9d1cefa928e23071f6b5f0f": 1,
+    "56c2389d0934600748774c8faf83f22e0b2009090bde32a98bba378625c5a635": 10,
+    "5f2cc2582f570ea04da7049b2d559f4d48e3fb13067e72a092da204d3cf8db27": 6,
+    "6a2b76154aac940e74aaab000fc33ced57de75d3e30ac4c90a7ec4203c494df9": 3,
+    "6ba5af4912ef65ac249f45df0120d29740ab050d38eaf8a060485900f819f736": 1,
+    "6fb3bf09ac330ce03e5854528fe45bc4607089330f5edcfa062b039995ab389a": 7,
+    "7ba361fbed2a0f986b2572e7cfb64b5c3eed4c04932ad195ba619b6c38028bf1": 78,
+    "812654b9f92a1f283ebb444a9c825f31f0985220ec23a9034f615fcd8936af7d": 3,
+    "864b929a250b3cf2a2b1f71f4c6fe5734e84804fcf6039287efff5c220acee1b": 5,
+    "929139e5fe358cc4737a7a6592eda7f9fc6a10bc4a9c02eea9b35b7d9a8aba6b": 3,
+    "c5b69545691ed06766bbe8416bd62e2dff7f2fdb07d3db5234b8fe589194b392": 10,
+    "c65501dbdc8b72d27adc55fe070b3d048555c43b0b48b7cf6f57402f9870f4be": 56,
+    "d33296186414562108bdf5628e595af1e95abcb99e26ec7061b8ba4e4597a543": 11,
+    "e1d3d2fd6afd6eec3104500ebaf0ed9d97e4de914a4b1c7935e1fcb3580c9ed6": 6,
+    "f53efe559660ed40b5cc7121e04b3443e693257cc8707911510591e5f441f64d": 2
+  }
+}

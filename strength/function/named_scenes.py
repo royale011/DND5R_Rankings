@@ -27,7 +27,7 @@ def addr(key,variant,lv):
     return ROOT/"tmp/strength-vectors/function-builds"/f"L{lv:02}"/(sig+".scenes.gz")
 
 
-def request(store,key,variant,lv,n):
+def request(store,key,variant,lv,n, *, historical=False):
     source=card(store.root,key,lv,variant);t=tier(lv);first=5*(t-1)
     # Only the common reference and rear families are taken from this 512-world.
     # The entire first-seat roster and every one of its 16 lotteries are replaced.
@@ -39,7 +39,7 @@ def request(store,key,variant,lv,n):
     profiles=[req["profiles"][i] for i in numbers]
     for role in ("reference","bard"):
         req["families"][role]=[[[[[mapper[i] for i in ids],w] for ids,w in stock] for stock in period] for period in req["families"][role]]
-    hero=raw(source,req["world"]);ix=len(profiles);profiles.append(hero)
+    hero=raw(source,req["world"],historical=historical);ix=len(profiles);profiles.append(hero)
     req.update(profiles=profiles,vectorArcana=False)
     req["families"]["candidate"]=[[[[[ix],1.]] for _ in range(4)] for _ in range(4)]
     req["identities"]["candidate"]=key+("|"+variant if variant!="default" else "")

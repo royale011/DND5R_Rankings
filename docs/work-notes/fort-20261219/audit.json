@@ -1,0 +1,3760 @@
+{
+  "batches": {
+    "company": [
+      [
+        936151,
+        936161
+      ],
+      64,
+      [
+        "four",
+        "fourReady",
+        "fourBoth",
+        "five",
+        "six",
+        "sixty",
+        "hundred",
+        "long",
+        "ready",
+        "ring",
+        "wand",
+        "both",
+        "longReady",
+        "longBoth"
+      ]
+    ],
+    "roster": [
+      [
+        538049,
+        538079
+      ],
+      128,
+      [
+        "standard",
+        "prepared",
+        "distance",
+        "long",
+        "longPrepared",
+        "empty",
+        "alert",
+        "divide",
+        "yard",
+        "stairs",
+        "threshold",
+        "late"
+      ]
+    ],
+    "screen": [
+      [
+        811337,
+        811367
+      ],
+      64,
+      [
+        "standard"
+      ]
+    ],
+    "verify": [
+      [
+        123547,
+        123553
+      ],
+      128,
+      [
+        "standard",
+        "prepared",
+        "front",
+        "west",
+        "distance",
+        "long",
+        "longPrepared",
+        "empty",
+        "one",
+        "alert",
+        "divide",
+        "yard",
+        "cast",
+        "effect",
+        "formation",
+        "hall",
+        "always",
+        "late",
+        "noMove",
+        "threshold",
+        "stairs",
+        "uninformed"
+      ]
+    ]
+  },
+  "confirmation": {
+    "batches": [
+      784907,
+      784931
+    ],
+    "games": 32768,
+    "keys": [
+      [
+        "Rogue",
+        "base",
+        "",
+        "adventurers"
+      ],
+      [
+        "Ref",
+        "replacement",
+        "",
+        "adventurers"
+      ],
+      [
+        "Rogue",
+        "base",
+        "",
+        "mobile"
+      ],
+      [
+        "Ref",
+        "replacement",
+        "",
+        "mobile"
+      ]
+    ],
+    "perBatch": 2048
+  },
+  "files": [
+    [
+      "totals.csv.gz",
+      1800,
+      "a367a9997769a409925b846669bc95b255c63d4a9e3d05d8807746e3043a1d06"
+    ],
+    [
+      "stages.csv",
+      150,
+      "7e2aa6219659561dcdc26ee1b4ff926676c7f93f924b1c2a9fccc4a43dc9f9f8"
+    ],
+    [
+      "per-party.csv.gz",
+      6336,
+      "b4faa227c306db1ea6d1b26a6c0d01e16d2918714ad49cdf46cfc0fa4a56159e"
+    ],
+    [
+      "opposite.csv.gz",
+      7337,
+      "ecaef9e9f9e732a41ac2423d46b4de0c305c783818334d5046c331a935ecd49a"
+    ],
+    [
+      "directions.csv.gz",
+      4565,
+      "2bafef00a5edbce850dc6d9038ab373a94448a63fb0fc120c5cf4441cd585fe9"
+    ],
+    [
+      "screen-counts.csv.gz",
+      4384,
+      "e67a48425657e21228d3fc1e08e6232050b2dc2e1a03e9fe4a12dd848b9cb7db"
+    ],
+    [
+      "verify-counts.csv.gz",
+      2464,
+      "c913f46918f29dfba73f318a3b7776f75b8fc9aed557ca9f0c5f5a4f2b2f43b4"
+    ],
+    [
+      "teams.csv",
+      168,
+      "c9142229a90e8b7eab917f6a11b3c8a388fe61d3f269be22e72acf18fb921543"
+    ],
+    [
+      "roster-counts.csv.gz",
+      2688,
+      "d1eb92ed36f02c2efba28e90123794d73ca3a6a4cfb391ab7321f1b7249d1dce"
+    ],
+    [
+      "company-counts.csv.gz",
+      3136,
+      "bcc217381a3475e8a7f10824055182d9f803bde9d96f3f9b88017d1095b92bb6"
+    ],
+    [
+      "confirmation.csv",
+      90,
+      "7726328b6ee07c8dba0ba2ac7af689b791dd4617fc49d3a30cb634ad1c753923"
+    ],
+    [
+      "matches.csv",
+      12,
+      "5d6fa09763990754c238cfc4269b85427e1796fa977508afbe7e5038049e23bf"
+    ],
+    [
+      "history.csv",
+      56,
+      "4b3c0ed0bbf943a54d4fe0cad8de0c662e42f37bfb7c85acbe3cab4d42b6c896"
+    ]
+  ],
+  "formation": "station-only",
+  "games": {
+    "company": 200704,
+    "roster": 344064,
+    "screen": 280576,
+    "verify": 315392
+  },
+  "geometry": "6f32acfbcd1fdd2b4af354d449395e2120d99771cf71456eea02509333c17d87",
+  "hands": "f49a6b809a21fe848131f3cf2e512c7cd2e03a79f544246a2f27b30947a09903",
+  "program": {
+    "abveku.py": "e84cc602013b5b758314eddf35bbd00f0ed7fdbd6a0b7ba87de514c8effc2d06",
+    "fort_access.py": "22fbeefc7747eae007fe17ee0bd6caaed8bc5226fbd8ecdd9e3614d3edc0bf0d",
+    "fort_aid.py": "e26eae5cecaf5b0d5680158e9f506418d8aeec8573a10a15676b98a6ed1f6798",
+    "fort_attack.py": "c3c84914cbf3d8b9c463019123f64f30d53c92fef6f145dbd1a97da37d2ee69c",
+    "fort_cards.py": "8064d045863a382a3c2906edbacf8b6f941690cad602c898c754c423b77dec95",
+    "fort_company.py": "7aa5c1640b510192f4e9abdd61bad58bec572fc34da44034ddb98aa59aaf7fc6",
+    "fort_encounter.py": "b56d91910fc1522a5ef03a1b96795e5a135d3cdd834dcadba5c638ea4d3cca60",
+    "fort_field.py": "91869b8c05451a6a0c4f76d28174384466e25e95996e87fe1836b82edc3ca273",
+    "fort_finish.py": "286618bdfae7f3dab39b48afa2f5e2a2a8e47abf888a5abbae5739c57015c929",
+    "fort_follow.py": "9cb83d4f066a0a556e4e9d9e526d064bcbb2722bd6da8c150803338dbe4eaa2c",
+    "fort_heroes.py": "37dcad101e8dba7f218315d6a0a5b5def5510295c1aae5a14b04ebd50d33a634",
+    "fort_hostiles.py": "2881439d97fc570224a495d0c9f6c8dce689f80c835b3ee836d02d61a178c874",
+    "fort_map.mjs": "98273d209b7fa9770de5a2ec3d1e1700454b48826d2ab0c01ab62befd4faa721",
+    "fort_map.py": "52077591dd90ef284ec5c3650c268acdf3b8e32aa70e3e9ed569222247ffaa48",
+    "fort_orders.py": "8c5e3819a73d46666cf31bb7269af9abd9ac558e957ef0ed6244387a9e53d825",
+    "fort_report.py": "64f2e1250a93160fa23fcad4e9f0a92d0a3aa530eca122029f4952be991f76d4",
+    "fort_trials.py": "a3097d8e2bd6b41e776a2c6e419c3bd74d90595a5dc8734a64a9f542ece7edc5",
+    "fort_units.py": "142eef6d91e99137998f91599c87e4403aeaae7bf2e52067505ff6b3f2eb15a6",
+    "grid_geometry.mjs": "5846a6686e89934cdbc8ff3e40194a42af9e88eaa4db0fc3328bc894cd05cf4a",
+    "grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "landro_return.py": "b048fc197afd520bf611dd26e4053803378dd8f0a671b320af1d79eed8c6034c",
+    "militia_replay.py": "e0db8586384aa6afb01be83bc5295413335fb1b0526ccade9e3e3a324218bb61",
+    "rescue_targets.py": "535e81f9e9a7b9799d79986def27fa6f0492f1185b0a68ac38f2aebf35258def",
+    "station_attention.py": "2d83249d38f940476b816c4206a85d5815c9e82fee6f970fb8cf15322ce0f214",
+    "station_breach.py": "6f180d69953cb10f8da6ac6ac9c0fc4eab5d90f29c2ecd13cb932adacf899f17",
+    "station_cards.py": "048746910394d9299faea1890c3b6106685c88811ce0ed59ed82fd455d702e18",
+    "station_controls.py": "4ca8d48dea03bcd7072b72199e310cdea696a94fedca2287c1de705fdd886784",
+    "station_events.py": "dc4c926df9715ab8df3de852294ab79b0e005c12e57b035b997cbc3250e6431c",
+    "station_grid.py": "5216dc035c578d4a6aef5f728f899061a78eba907fd6ddd0ce8688d9ab9d4efc",
+    "station_hall.py": "972577ed2f797710dcb3c701f29c63bf2aa0bc6c02388af296c224433b4a8741",
+    "station_lines.py": "33cf56171384c281d053e1c4fc1bcfcc3b18083c1676d11146a14e60f196a064",
+    "station_link.py": "a086aacec7c550ea486e911eacebf15f89e74a163370576c2218c2d239ca8581",
+    "station_party.py": "3369682c998375a0920e02edf87b9894c9b7319cf5549effcc04f211fa5194f0",
+    "station_pressure.py": "07d582212a2fb89820679a114f7f88db9e1e7e76acb495e7438f8a8b336a765f",
+    "station_report.py": "69c87f2a3c57dcff35615be8cb3c442b707f175435259cbbdac2976c612aae2a",
+    "station_trials.py": "fb4b77f8dde8eabf77ab3102fb44f89d6694c3c1526ed816cad8129b855b2b12",
+    "trail_cards.py": "bece5097eb29cf4929e4b83cfb5263f7312fa9e677663b403ef3023ea6c1aa3d"
+  },
+  "rankEligible": false,
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "sources": "d7d33c13283f24988637d1d0ccf1916ef33b930e2bbbc301aca042bb26dd1dd6",
+  "witnesses": {
+    "Barbarian/Barbarian": {
+      "arm": "standard",
+      "gateHP": 0,
+      "lineup": [
+        "Barbarian",
+        "base",
+        "",
+        "mobile"
+      ],
+      "people": [
+        {
+          "dead": false,
+          "hp": 8,
+          "maximum": 148,
+          "name": "Barbarian",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 8,
+          "maximum": 108,
+          "name": "Paladin",
+          "remaining": [
+            4,
+            3,
+            1,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Divine Smite",
+              4
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              3
+            ]
+          ]
+        },
+        {
+          "dead": false,
+          "hp": 7,
+          "maximum": 94,
+          "name": "Monk",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 14,
+          "maximum": 107,
+          "name": "Bard",
+          "remaining": [
+            0,
+            3,
+            3,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              1
+            ]
+          ]
+        }
+      ],
+      "result": {
+        "allUp": 1,
+        "allied": 1,
+        "allyHealing": 5,
+        "attempted": 2,
+        "banished": 0,
+        "clear": 1,
+        "combatRounds": 12,
+        "counter": 0,
+        "court": 1,
+        "courtRound": 7,
+        "courtyardFoes": 3,
+        "damage": 1081,
+        "dead": 0,
+        "divert": 2,
+        "doorRound": 1,
+        "effort": 420,
+        "falls": 5,
+        "firstLoss": 0,
+        "gate": 1,
+        "hall": 1,
+        "heroSpent": 0,
+        "heroTarget": 0,
+        "livingZero": 0,
+        "lockActions": 0,
+        "met": 1,
+        "militiaDamage": 287,
+        "norDead": 0,
+        "norDying": 0,
+        "norUp": 1,
+        "otherUp": 3,
+        "othersDeath": 0,
+        "outAll": 1,
+        "ownDeath": 0,
+        "ownPending": 0,
+        "ownStable": 0,
+        "ownUp": 1,
+        "partyDamage": 794,
+        "pending": 0,
+        "post": 1,
+        "preSlots": 0,
+        "raised": 5,
+        "ready": 4,
+        "remaining": 0,
+        "removed": 7,
+        "roof": 1,
+        "roofKills": 3,
+        "slots": 9,
+        "stable": 0,
+        "standing": 4,
+        "stone": 1,
+        "stop": "cleared",
+        "stopped": 0,
+        "stunAttempt": 2,
+        "stunCanMove": 8,
+        "stunWalk": 0,
+        "turn": 15,
+        "turns": 37,
+        "waitHours": 0,
+        "walkToNor": 1,
+        "wardUsed": 0,
+        "withdrawn": 3,
+        "yardDamage": 350
+      },
+      "seed": 5380790023,
+      "story": [
+        [
+          1,
+          "guard",
+          "retreat",
+          "Kellen",
+          [
+            -3,
+            -3
+          ],
+          [
+            -6,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Merias",
+          [
+            0,
+            -3
+          ],
+          [
+            -3,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            2,
+            -3
+          ],
+          [
+            -1,
+            -9
+          ]
+        ],
+        [
+          1,
+          0,
+          "round-state",
+          [
+            148,
+            34,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              150
+            ],
+            [
+              "glabrezu-a",
+              7
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              274
+            ]
+          ],
+          148
+        ],
+        [
+          2,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            -1,
+            -9
+          ],
+          [
+            -2,
+            -11
+          ]
+        ],
+        [
+          2,
+          0,
+          "round-state",
+          [
+            148,
+            0,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              118
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              165
+            ]
+          ],
+          133
+        ],
+        [
+          3,
+          0,
+          "round-state",
+          [
+            48,
+            0,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              118
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              38
+            ]
+          ],
+          133
+        ],
+        [
+          4,
+          0,
+          "round-state",
+          [
+            26,
+            0,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              66
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          133
+        ],
+        [
+          5,
+          0,
+          "round-state",
+          [
+            4,
+            0,
+            35,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          133
+        ],
+        [
+          6,
+          0,
+          "round-state",
+          [
+            18,
+            8,
+            35,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              43
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          133
+        ],
+        [
+          7,
+          1,
+          "reinforcements",
+          "cleared"
+        ],
+        [
+          7,
+          0,
+          "round-state",
+          [
+            18,
+            8,
+            35,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              220
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          133
+        ],
+        [
+          8,
+          "marilith-b",
+          "land",
+          "marilith-b",
+          [
+            -5,
+            8
+          ],
+          true,
+          false
+        ],
+        [
+          8,
+          "Garos",
+          "land",
+          "Garos",
+          [
+            -4,
+            3
+          ],
+          false,
+          true
+        ],
+        [
+          8,
+          "Omina",
+          "round-state",
+          [
+            18,
+            8,
+            35,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              154
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          133
+        ],
+        [
+          9,
+          "Omina",
+          "land",
+          "Omina",
+          [
+            -4,
+            3
+          ],
+          false,
+          false
+        ],
+        [
+          9,
+          "Omina",
+          "round-state",
+          [
+            0,
+            8,
+            35,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              11
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          133
+        ],
+        [
+          10,
+          "Omina",
+          "round-state",
+          [
+            8,
+            8,
+            0,
+            29
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              0
+            ],
+            [
+              "Garos",
+              45
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          133
+        ],
+        [
+          11,
+          "Omina",
+          "round-state",
+          [
+            0,
+            8,
+            7,
+            14
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              0
+            ],
+            [
+              "Garos",
+              0
+            ],
+            [
+              "Omina",
+              33
+            ]
+          ],
+          133
+        ],
+        [
+          12,
+          "Omina",
+          "round-state",
+          [
+            8,
+            8,
+            7,
+            14
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              0
+            ],
+            [
+              "Garos",
+              0
+            ],
+            [
+              "Omina",
+              0
+            ]
+          ],
+          133
+        ],
+        [
+          13,
+          "after",
+          "arrive",
+          0,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              -1,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          1
+        ],
+        [
+          15,
+          "after",
+          "audience",
+          "allied",
+          true
+        ],
+        [
+          15,
+          "after",
+          "end-state",
+          "cleared",
+          4
+        ]
+      ],
+      "study": "roster"
+    },
+    "Barbarian/Ref": {
+      "arm": "standard",
+      "gateHP": 0,
+      "lineup": [
+        "Ref",
+        "replacement",
+        "",
+        "mobile"
+      ],
+      "people": [
+        {
+          "dead": true,
+          "hp": 0,
+          "maximum": 80,
+          "name": "Ref",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 0,
+          "maximum": 108,
+          "name": "Paladin",
+          "remaining": [
+            4,
+            3,
+            3,
+            1,
+            0
+          ],
+          "stable": true,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 0,
+          "maximum": 94,
+          "name": "Monk",
+          "remaining": [],
+          "stable": true,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 0,
+          "maximum": 107,
+          "name": "Bard",
+          "remaining": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "stable": true,
+          "uses": []
+        }
+      ],
+      "result": {
+        "allUp": 0,
+        "allied": 0,
+        "allyHealing": 0,
+        "attempted": 2,
+        "banished": 0,
+        "clear": 0,
+        "combatRounds": 8,
+        "counter": 0,
+        "court": 0,
+        "courtRound": 0,
+        "courtyardFoes": 1,
+        "damage": 413,
+        "dead": 1,
+        "divert": 2,
+        "doorRound": 1,
+        "effort": 389,
+        "falls": 4,
+        "firstLoss": 0,
+        "gate": 1,
+        "hall": 0,
+        "heroSpent": 0,
+        "heroTarget": 0,
+        "livingZero": 3,
+        "lockActions": 0,
+        "met": 0,
+        "militiaDamage": 294,
+        "norDead": 0,
+        "norDying": 0,
+        "norUp": 1,
+        "otherUp": 0,
+        "othersDeath": 0,
+        "outAll": 1,
+        "ownDeath": 1,
+        "ownPending": 0,
+        "ownStable": 0,
+        "ownUp": 0,
+        "partyDamage": 119,
+        "pending": 0,
+        "post": 0,
+        "preSlots": 0,
+        "raised": 0,
+        "ready": 0,
+        "remaining": 231,
+        "removed": 2,
+        "roof": 0,
+        "roofKills": 0,
+        "slots": 0,
+        "stable": 3,
+        "standing": 0,
+        "stone": 0,
+        "stop": "incapacitated",
+        "stopped": 0,
+        "stunAttempt": 2,
+        "stunCanMove": 3,
+        "stunWalk": 0,
+        "turn": 8,
+        "turns": 8,
+        "waitHours": 0,
+        "walkToNor": 0,
+        "wardUsed": 0,
+        "withdrawn": 3,
+        "yardDamage": 119
+      },
+      "seed": 5380790023,
+      "story": [
+        [
+          1,
+          "guard",
+          "retreat",
+          "Kellen",
+          [
+            -3,
+            -3
+          ],
+          [
+            -6,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Merias",
+          [
+            0,
+            -3
+          ],
+          [
+            -3,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            2,
+            -3
+          ],
+          [
+            -1,
+            -9
+          ]
+        ],
+        [
+          1,
+          0,
+          "round-state",
+          [
+            80,
+            34,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              150
+            ],
+            [
+              "glabrezu-a",
+              34
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              274
+            ]
+          ],
+          148
+        ],
+        [
+          2,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            -1,
+            -9
+          ],
+          [
+            -2,
+            -11
+          ]
+        ],
+        [
+          2,
+          0,
+          "round-state",
+          [
+            80,
+            0,
+            94,
+            107
+          ],
+          [
+            [
+              "marilith-a",
+              150
+            ],
+            [
+              "glabrezu-a",
+              4
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              165
+            ]
+          ],
+          133
+        ],
+        [
+          3,
+          0,
+          "round-state",
+          [
+            80,
+            0,
+            94,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              150
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              80
+            ]
+          ],
+          112
+        ],
+        [
+          4,
+          0,
+          "round-state",
+          [
+            0,
+            0,
+            94,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              131
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              31
+            ]
+          ],
+          112
+        ],
+        [
+          5,
+          0,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              131
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          112
+        ],
+        [
+          6,
+          0,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              131
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          112
+        ],
+        [
+          7,
+          0,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              131
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          112
+        ],
+        [
+          8,
+          0,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              131
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              100
+            ],
+            [
+              "rendelith",
+              0
+            ]
+          ],
+          112
+        ],
+        [
+          8,
+          0,
+          "end-state",
+          "incapacitated",
+          0
+        ]
+      ],
+      "study": "roster"
+    },
+    "Monk/Monk": {
+      "access": {
+        "allOptions": 1,
+        "closed": 1,
+        "fallback": 1,
+        "firstAvailableRounds": 3,
+        "firstTen": 1,
+        "force": 1,
+        "force1": 1,
+        "force10": 1,
+        "forceRounds": 3,
+        "hp": 80,
+        "key": 1,
+        "keyRounds": 2,
+        "noLocksmith": 1,
+        "physical": 1,
+        "rayRank": 0,
+        "readyForce": 1,
+        "replayed": 1,
+        "spentLock": 0,
+        "strike": 1,
+        "strikeRounds": 46,
+        "testedLock": 0,
+        "triedStrike": 1
+      },
+      "arm": "ready",
+      "gateHP": 80,
+      "lineup": [
+        "Monk",
+        "base",
+        "",
+        "mobile"
+      ],
+      "people": [
+        {
+          "dead": false,
+          "hp": 53,
+          "maximum": 109,
+          "name": "Monk",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 11,
+          "maximum": 108,
+          "name": "Paladin",
+          "remaining": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Aid",
+              4
+            ],
+            [
+              "Bless",
+              1
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              2
+            ],
+            [
+              "Divine Smite",
+              2
+            ],
+            [
+              "Divine Smite",
+              2
+            ]
+          ]
+        },
+        {
+          "dead": false,
+          "hp": 9,
+          "maximum": 94,
+          "name": "Monk",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 102,
+          "maximum": 122,
+          "name": "Bard",
+          "remaining": [
+            2,
+            3,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Wall of Force",
+              6
+            ],
+            [
+              "Wall of Force",
+              7
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              1
+            ]
+          ]
+        },
+        {
+          "dead": false,
+          "hp": 74,
+          "maximum": 134,
+          "name": "Fighter",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 72,
+          "maximum": 108,
+          "name": "Wizard",
+          "remaining": [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Mage Armor",
+              1
+            ],
+            [
+              "Counterspell",
+              3
+            ],
+            [
+              "Wall of Force",
+              5
+            ],
+            [
+              "Fireball",
+              3
+            ],
+            [
+              "Disintegrate",
+              6
+            ],
+            [
+              "Wall of Force",
+              5
+            ],
+            [
+              "Wall of Force",
+              7
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Counterspell",
+              4
+            ],
+            [
+              "Hypnotic Pattern",
+              4
+            ],
+            [
+              "Counterspell",
+              4
+            ],
+            [
+              "Magic Missile",
+              2
+            ],
+            [
+              "Magic Missile",
+              2
+            ]
+          ]
+        }
+      ],
+      "result": {
+        "allUp": 1,
+        "allied": 0,
+        "allyHealing": 2,
+        "assignedWand": 0,
+        "attempted": 5,
+        "banished": 0,
+        "clear": 1,
+        "combatRounds": 15,
+        "counter": 3,
+        "court": 1,
+        "courtRound": 3,
+        "courtyardFoes": 3,
+        "damage": 1081,
+        "dead": 0,
+        "divert": 3,
+        "doorRound": 0,
+        "effort": 354,
+        "falls": 2,
+        "firstLoss": 0,
+        "gate": 0,
+        "hall": 1,
+        "heroSpent": 0,
+        "heroTarget": 0,
+        "livingZero": 0,
+        "loaded": 0,
+        "lockActions": 0,
+        "met": 0,
+        "militiaDamage": 0,
+        "norDead": 0,
+        "norDying": 0,
+        "norUp": 1,
+        "otherUp": 5,
+        "othersDeath": 0,
+        "outAll": 1,
+        "ownDeath": 0,
+        "ownPending": 0,
+        "ownStable": 0,
+        "ownUp": 1,
+        "partyDamage": 1081,
+        "pending": 0,
+        "post": 1,
+        "preSlots": 3,
+        "raised": 2,
+        "ready": 6,
+        "remaining": 0,
+        "removed": 7,
+        "roof": 1,
+        "roofKills": 3,
+        "size": 6,
+        "slots": 30,
+        "spentRing": 0,
+        "stable": 0,
+        "standing": 6,
+        "stone": 0,
+        "stop": "cleared",
+        "stopped": 0,
+        "stunAttempt": 2,
+        "stunCanMove": 2,
+        "stunWalk": 0,
+        "turn": 16,
+        "turns": 86,
+        "waitHours": 0,
+        "walkToNor": 1,
+        "wandLost": 0,
+        "wandUses": 0,
+        "wandWorked": 0,
+        "wardUsed": 0,
+        "withdrawn": 3,
+        "yardDamage": 350
+      },
+      "seed": 9361510014,
+      "story": [
+        [
+          1,
+          "guard",
+          "retreat",
+          "Kellen",
+          [
+            -3,
+            -3
+          ],
+          [
+            -6,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Merias",
+          [
+            0,
+            -3
+          ],
+          [
+            -3,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            2,
+            -3
+          ],
+          [
+            -1,
+            -9
+          ]
+        ],
+        [
+          1,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              104
+            ],
+            [
+              "glabrezu-a",
+              100
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          2,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              83
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          3,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          4,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          5,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          6,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            102,
+            78,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              272
+            ]
+          ],
+          161
+        ],
+        [
+          7,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            102,
+            78,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              272
+            ]
+          ],
+          161
+        ],
+        [
+          8,
+          3,
+          "round-state",
+          [
+            109,
+            108,
+            55,
+            102,
+            78,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              272
+            ]
+          ],
+          161
+        ],
+        [
+          9,
+          3,
+          "round-state",
+          [
+            94,
+            108,
+            3,
+            102,
+            63,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              153
+            ]
+          ],
+          161
+        ],
+        [
+          10,
+          3,
+          "round-state",
+          [
+            64,
+            42,
+            0,
+            102,
+            54,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              40
+            ]
+          ],
+          161
+        ],
+        [
+          11,
+          1,
+          "reinforcements",
+          "cleared"
+        ],
+        [
+          11,
+          3,
+          "round-state",
+          [
+            64,
+            42,
+            0,
+            102,
+            74,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              220
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          12,
+          "marilith-b",
+          "land",
+          "marilith-b",
+          [
+            -5,
+            8
+          ],
+          true,
+          false
+        ],
+        [
+          12,
+          "Garos",
+          "land",
+          "Garos",
+          [
+            -4,
+            3
+          ],
+          false,
+          true
+        ],
+        [
+          12,
+          3,
+          "round-state",
+          [
+            53,
+            42,
+            11,
+            102,
+            74,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              170
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          13,
+          3,
+          "round-state",
+          [
+            53,
+            42,
+            9,
+            102,
+            74,
+            88
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              19
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          14,
+          "Omina",
+          "land",
+          "Omina",
+          [
+            -4,
+            3
+          ],
+          false,
+          false
+        ],
+        [
+          14,
+          3,
+          "round-state",
+          [
+            53,
+            11,
+            9,
+            102,
+            74,
+            72
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              0
+            ],
+            [
+              "Garos",
+              10
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          15,
+          3,
+          "round-state",
+          [
+            53,
+            11,
+            9,
+            102,
+            74,
+            72
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              0
+            ],
+            [
+              "Garos",
+              0
+            ],
+            [
+              "Omina",
+              0
+            ]
+          ],
+          161
+        ],
+        [
+          16,
+          "after",
+          "arrive",
+          4,
+          [
+            [
+              -2,
+              4
+            ],
+            [
+              -1,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          1
+        ],
+        [
+          16,
+          "after",
+          "called"
+        ],
+        [
+          16,
+          "after",
+          "end-state",
+          "cleared",
+          6
+        ]
+      ],
+      "study": "company"
+    },
+    "Monk/Ref": {
+      "arm": "ready",
+      "gateHP": 80,
+      "lineup": [
+        "Ref",
+        "replacement",
+        "",
+        "mobile"
+      ],
+      "people": [
+        {
+          "dead": false,
+          "hp": 0,
+          "maximum": 95,
+          "name": "Ref",
+          "remaining": [],
+          "stable": true,
+          "uses": []
+        },
+        {
+          "dead": true,
+          "hp": 0,
+          "maximum": 108,
+          "name": "Paladin",
+          "remaining": [
+            3,
+            3,
+            0,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Aid",
+              4
+            ],
+            [
+              "Bless",
+              1
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              3
+            ],
+            [
+              "Divine Smite",
+              3
+            ]
+          ]
+        },
+        {
+          "dead": true,
+          "hp": 0,
+          "maximum": 94,
+          "name": "Monk",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": true,
+          "hp": 0,
+          "maximum": 122,
+          "name": "Bard",
+          "remaining": [
+            0,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "stable": false,
+          "uses": [
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Synaptic Static",
+              5
+            ],
+            [
+              "Wall of Force",
+              6
+            ],
+            [
+              "Wall of Force",
+              7
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Hypnotic Pattern",
+              3
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              1
+            ],
+            [
+              "Healing Word",
+              2
+            ],
+            [
+              "Healing Word",
+              2
+            ]
+          ]
+        },
+        {
+          "dead": true,
+          "hp": 0,
+          "maximum": 134,
+          "name": "Fighter",
+          "remaining": [],
+          "stable": false,
+          "uses": []
+        },
+        {
+          "dead": false,
+          "hp": 0,
+          "maximum": 108,
+          "name": "Wizard",
+          "remaining": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "stable": true,
+          "uses": [
+            [
+              "Mage Armor",
+              1
+            ],
+            [
+              "Counterspell",
+              3
+            ],
+            [
+              "Wall of Force",
+              5
+            ],
+            [
+              "Fireball",
+              3
+            ],
+            [
+              "Fireball",
+              3
+            ],
+            [
+              "Disintegrate",
+              6
+            ],
+            [
+              "Wall of Force",
+              5
+            ],
+            [
+              "Wall of Force",
+              7
+            ],
+            [
+              "Hypnotic Pattern",
+              4
+            ],
+            [
+              "Counterspell",
+              4
+            ],
+            [
+              "Hypnotic Pattern",
+              4
+            ],
+            [
+              "Magic Missile",
+              2
+            ],
+            [
+              "Magic Missile",
+              2
+            ],
+            [
+              "Magic Missile",
+              2
+            ],
+            [
+              "Magic Missile",
+              1
+            ],
+            [
+              "Magic Missile",
+              1
+            ],
+            [
+              "Magic Missile",
+              1
+            ]
+          ]
+        }
+      ],
+      "result": {
+        "allUp": 0,
+        "allied": 0,
+        "allyHealing": 7,
+        "assignedWand": 0,
+        "attempted": 5,
+        "banished": 0,
+        "clear": 0,
+        "combatRounds": 25,
+        "counter": 2,
+        "court": 1,
+        "courtRound": 4,
+        "courtyardFoes": 3,
+        "damage": 717,
+        "dead": 4,
+        "divert": 5,
+        "doorRound": 0,
+        "effort": 661,
+        "falls": 15,
+        "firstLoss": 0,
+        "gate": 0,
+        "hall": 1,
+        "heroSpent": 0,
+        "heroTarget": 0,
+        "livingZero": 2,
+        "loaded": 0,
+        "lockActions": 0,
+        "met": 0,
+        "militiaDamage": 0,
+        "norDead": 0,
+        "norDying": 0,
+        "norUp": 1,
+        "otherUp": 0,
+        "othersDeath": 4,
+        "outAll": 1,
+        "ownDeath": 0,
+        "ownPending": 0,
+        "ownStable": 1,
+        "ownUp": 0,
+        "partyDamage": 717,
+        "pending": 0,
+        "post": 0,
+        "preSlots": 3,
+        "raised": 7,
+        "ready": 0,
+        "remaining": 364,
+        "removed": 4,
+        "roof": 1,
+        "roofKills": 0,
+        "size": 6,
+        "slots": 35,
+        "spentRing": 0,
+        "stable": 2,
+        "standing": 0,
+        "stone": 0,
+        "stop": "incapacitated",
+        "stopped": 0,
+        "stunAttempt": 2,
+        "stunCanMove": 1,
+        "stunWalk": 0,
+        "turn": 25,
+        "turns": 90,
+        "waitHours": 0,
+        "walkToNor": 0,
+        "wandLost": 0,
+        "wandUses": 0,
+        "wandWorked": 0,
+        "wardUsed": 0,
+        "withdrawn": 3,
+        "yardDamage": 350
+      },
+      "seed": 9361510014,
+      "story": [
+        [
+          1,
+          "guard",
+          "retreat",
+          "Kellen",
+          [
+            -3,
+            -3
+          ],
+          [
+            -6,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Merias",
+          [
+            0,
+            -3
+          ],
+          [
+            -3,
+            -9
+          ]
+        ],
+        [
+          1,
+          "guard",
+          "retreat",
+          "Serafina",
+          [
+            2,
+            -3
+          ],
+          [
+            -1,
+            -9
+          ]
+        ],
+        [
+          1,
+          3,
+          "round-state",
+          [
+            95,
+            108,
+            55,
+            122,
+            78,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              104
+            ],
+            [
+              "glabrezu-a",
+              100
+            ],
+            [
+              "glabrezu-b",
+              47
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          2,
+          3,
+          "round-state",
+          [
+            95,
+            108,
+            12,
+            122,
+            48,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              64
+            ],
+            [
+              "glabrezu-a",
+              100
+            ],
+            [
+              "glabrezu-b",
+              1
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          3,
+          3,
+          "round-state",
+          [
+            95,
+            85,
+            12,
+            122,
+            36,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              83
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          4,
+          3,
+          "round-state",
+          [
+            95,
+            85,
+            12,
+            122,
+            6,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          5,
+          3,
+          "round-state",
+          [
+            95,
+            85,
+            12,
+            122,
+            21,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          6,
+          3,
+          "round-state",
+          [
+            95,
+            85,
+            12,
+            122,
+            39,
+            108
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              294
+            ]
+          ],
+          161
+        ],
+        [
+          7,
+          3,
+          "round-state",
+          [
+            82,
+            85,
+            12,
+            96,
+            39,
+            95
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              287
+            ]
+          ],
+          161
+        ],
+        [
+          8,
+          3,
+          "round-state",
+          [
+            82,
+            85,
+            12,
+            96,
+            39,
+            95
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              287
+            ]
+          ],
+          161
+        ],
+        [
+          9,
+          3,
+          "round-state",
+          [
+            82,
+            85,
+            12,
+            96,
+            39,
+            95
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              287
+            ]
+          ],
+          161
+        ],
+        [
+          10,
+          3,
+          "round-state",
+          [
+            52,
+            85,
+            0,
+            66,
+            39,
+            65
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              230
+            ]
+          ],
+          161
+        ],
+        [
+          11,
+          3,
+          "round-state",
+          [
+            27,
+            48,
+            0,
+            54,
+            39,
+            40
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              157
+            ]
+          ],
+          161
+        ],
+        [
+          12,
+          3,
+          "round-state",
+          [
+            11,
+            0,
+            1,
+            39,
+            39,
+            10
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              36
+            ]
+          ],
+          161
+        ],
+        [
+          13,
+          3,
+          "round-state",
+          [
+            1,
+            0,
+            1,
+            4,
+            39,
+            12
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              18
+            ]
+          ],
+          161
+        ],
+        [
+          14,
+          5,
+          "reinforcements",
+          "cleared"
+        ],
+        [
+          14,
+          3,
+          "round-state",
+          [
+            1,
+            11,
+            1,
+            4,
+            39,
+            12
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              220
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          15,
+          "marilith-b",
+          "land",
+          "marilith-b",
+          [
+            -5,
+            8
+          ],
+          true,
+          false
+        ],
+        [
+          15,
+          "Garos",
+          "land",
+          "Garos",
+          [
+            -4,
+            3
+          ],
+          false,
+          true
+        ],
+        [
+          15,
+          3,
+          "round-state",
+          [
+            1,
+            16,
+            1,
+            4,
+            39,
+            12
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              162
+            ],
+            [
+              "Garos",
+              136
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          16,
+          3,
+          "round-state",
+          [
+            1,
+            13,
+            0,
+            4,
+            39,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          17,
+          "Omina",
+          "land",
+          "Omina",
+          [
+            -4,
+            3
+          ],
+          false,
+          false
+        ],
+        [
+          17,
+          3,
+          "round-state",
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          18,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          19,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          20,
+          3,
+          "round-state",
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          21,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          22,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          23,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          24,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          25,
+          3,
+          "round-state",
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            [
+              "marilith-a",
+              0
+            ],
+            [
+              "glabrezu-a",
+              0
+            ],
+            [
+              "glabrezu-b",
+              0
+            ],
+            [
+              "rendelith",
+              0
+            ],
+            [
+              "marilith-b",
+              153
+            ],
+            [
+              "Garos",
+              130
+            ],
+            [
+              "Omina",
+              81
+            ]
+          ],
+          161
+        ],
+        [
+          25,
+          3,
+          "end-state",
+          "incapacitated",
+          0
+        ]
+      ],
+      "study": "company"
+    }
+  }
+}

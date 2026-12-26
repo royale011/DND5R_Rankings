@@ -1,0 +1,74 @@
+{
+  "distance": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "files": {
+    "docs/work-notes/raid-orders-20261223/evidence.json": "86e7c6b966ccb1f68677b12de76200d8ae440b975d26dc2d1f59f60d7353a7ad",
+    "docs/work-notes/triboar-recovery-20261223/evidence.json": "91b8850a4f4dab81f505f46df10cdc331738f65888520af0f4c48f91573cf20f",
+    "strength/adventure/grid_policy.py": "333879410744074820896ce40f9535a3b6db549822c283257e8bc55f39d0ff96",
+    "strength/adventure/passage_targets.json": "13cdbba932f0eca9c8dc92a65354d046728c16d49d36ba0a0fb44e572d778bfc",
+    "strength/adventure/raiders_tables.py": "4480866bbad3d73b395dac00bb2866cf7d6f4477ce7916f249d91ff90d17a0ff",
+    "strength/adventure/town_clock.py": "6af6985507fe2ad0939d70086040f83563f6809255411a5b999f09323985bc70",
+    "strength/adventure/town_departure.py": "0c8da9b9bc72f9aac58e13a0ef8df3498b025f66959f24d2dcfa854ef517ee43",
+    "strength/adventure/town_handoff.py": "d3c70f28435a1aa4da898e29aab46fede412db3e35c8193f5e2b00a09212e5ab",
+    "strength/adventure/town_heat.py": "a565813f6724171c411ce8c2361792b7b599fb4d19db084fb2226986e9077f1f",
+    "strength/adventure/town_result.py": "9b5afd42f23c934be50d68b9c42c15d1e745c64d0ea2ceb502e7c741528c3761",
+    "strength/adventure/town_watch.py": "808fe5a17d3c0ce6fc81ee4a7253defd1479bb72369f5b706703a497302d3f90"
+  },
+  "primary": "square",
+  "rankEligible": false,
+  "schema": "local-departure-v1",
+  "scoresWritten": false,
+  "sources": {
+    "adventure/adventure-skt.json#/adventureData/0/data/2/entries/5/entries/4/entries/4": "ea7c0b29edca99b17299eb3f5fe09dbcc1a981c1d88c0ac1ca41442e17d548d5",
+    "adventure/adventure-skt.json#/adventureData/0/data/2/entries/5/entries/5": "1655317e52e9182b5411595e855e027514209b60d74fdea5ff0a9f6a703bb694",
+    "adventure/adventure-skt.json#/adventureData/0/data/2/entries/5/entries/5/entries/9": "43334d3e02731ab709235eb137e1cf4a59383eb2cbd94066e16127ad98915bc2",
+    "bestiary/bestiary-mm.json#/monster/261": "88b4b25ea69626ff065bd2e6bbad878e39a6c4b9a7e227ae8d612b45d3246513",
+    "bestiary/bestiary-mm.json#/monster/86": "e4e875a5bb8ce4a55b9ecf24a58513041846c1dd2cb9e4e6fc7dd74dc3486a96",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/3": "6a1b6865160ad0a0cc00a4dfd506353b03ec046347c255f44a1ced8610406040",
+    "book/book-xphb.json#/bookData/0/data/1/entries/16/entries/3": "b0799c41b6b10736715e93e7bbb64fee5eaddeb027c5e9589b357886613f26b1",
+    "book/book-xphb.json#/bookData/0/data/1/entries/17/entries/9": "cb728a1d79a4f986d12c2954d16ded420c421f558e6f3056a1b2257d0d210dcf",
+    "conditionsdiseases.json#/condition/23": "0a991aba5476f5d5cea8df2d924673346311a9492a7d92cb981d9e25eff68137",
+    "trapshazards.json#/hazard/42": "7a8f60b8e8ff2ad5cb529a037a5bf7fd18f6a09b0eeebc87f46fe32990956f2f",
+    "trapshazards.json#/hazard/7": "29d0d15f5eb0b4d355e338d9962f54feda11058770cb513cfd2269aff7a22bb7",
+    "variantrules.json#/variantrule/199": "d67db679bf94acf7b48c4256445a997b71afc40d1690fa77c600cd2835da863d"
+  },
+  "tables": [
+    [
+      "endings.csv.gz",
+      2132,
+      "0d2df2c63fb926159609ab85dce0f93caa368aa391ca9220ad0e80697714ff29"
+    ],
+    [
+      "exits.csv.gz",
+      10944,
+      "8e6803f0e4cb8ca4c5dda46cc85a6ca62cfb43efc873620bd8beb042eb71ce1b"
+    ],
+    [
+      "clock.csv.gz",
+      8628,
+      "37b3902df576f16d55e15d56b6d9695b862756aa6513c2d8774cca9a0584e609"
+    ],
+    [
+      "totals.csv",
+      684,
+      "a26fe994ef56d95f7e9aeada7e7641268addd47762b52430cfbc5fb357078d85"
+    ],
+    [
+      "pairs.csv.gz",
+      5472,
+      "cb1f0f63d03a24d445999e78411e43bbefa1207cf143d0e17b89f771bcc7ae72"
+    ],
+    [
+      "shifts.csv",
+      2730,
+      "273f8b3ae2822d6cd847c704a7f1624cb404078575a3ee7ea82ee45fc85c804c"
+    ],
+    [
+      "history.csv",
+      1165,
+      "0a6e705ae4940986f889790656d02318cd19ea51e5f1e7071eb51aa8bc187556"
+    ]
+  ]
+}

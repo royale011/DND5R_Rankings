@@ -21,6 +21,7 @@ __pycache__/
 /tools/*.py
 !/tools/build_review_skill_bundles.py
 !/tools/audit_design_scores.py
+!/tools/audit_icecrown.py
 !/tools/ranking_scale.py
 !/tools/rebuild_class_leaderboards_from_reviews.py
 !/tools/rebuild_official_review_checklist.py

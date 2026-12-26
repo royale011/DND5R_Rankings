@@ -1,0 +1,525 @@
+﻿mode,level,seed,stage,plan,since,care,wizard,cleric,kelson,gateHelp,alarm,interrupted,asked,restHP,hd,wizardDispel,disruption,outcome,full,delivery,two,n31,n33,allUp,noneUp,dead,stable,dying,up,priestDead,heroDead,last,slots,priestLow,priestHigh,urgent,help,dispel,third,attempts,firstGate,newAlarm,tag,id
+square,9,1,last,continue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,2,3,2,0,0,0,0,0,0,joining,f9db47848f2288ce9571d56cb1429307a5a372c3c6821f18fee8a5441a7529d1
+alternating,9,1,last,continue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,2,3,2,0,0,0,0,0,0,joining,8c25ebaa41bcefbe3809b224061940c788acb17787f87c02186a953c4fa5f3d6
+square,9,3,last,continue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,306,7,0,3,3,0,0,0,0,0,0,joining,acc31d84c7a169e74267fc8bdc45e78df5a58b98262f94779887a37793f63cd9
+alternating,9,3,last,continue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,306,7,0,3,3,0,0,0,0,0,0,joining,6d10e478db195ad5dac286433887b53caff3cc44e0990642bc7f55b0c778f60b
+square,9,6,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,5,1,3,3,0,0,0,0,0,0,joining,6829957fc9266093cc0b938a491c4864a570e0d47f9ec0bf04707ba1d8cb73b6
+alternating,9,6,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,5,1,3,3,0,0,0,0,0,0,joining,daadebda8b9a6659298263b436a166183a591bb3ccff7b0377702af76ba4bb48
+square,9,9,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,3,3,3,0,0,0,0,0,0,0,joining,7ed340c24a712c7027fed2e7b2b15d0c1fda65e131cf994e5189f4f01fc4897e
+alternating,9,9,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,3,3,3,0,0,0,0,0,0,0,joining,ebe10eadd01c7b109453dc3881ffd02b5642cdee0e06cc1f2a95a8417b40bcb5
+square,9,12,patient,no-relay,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,joining,af6e912ddc68f305de6e01c499997758271d2ca1c422c5c2f830c9255f9ac66c
+square,9,12,patient,continue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,joining,a368ea2bb9a913ab7b8b51689a6198e82773f5a44697744c69190d9a22f15607
+square,9,12,patient,quiet,138,cleric=stable,,14508,,,,0,1,,,,g31(16+2)=25 g33(7+11)=20,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,21972,13,0,3,3,0,2,2,2,1,0,joining,f8a03399272bbe85914c4aec1577ae45d3c8168155419733a849dd301327a031
+alternating,9,12,patient,no-relay,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,joining,8abcb8d46700ea98f4dc02cc66b999947b07b740ccc3927f28bf08a3c2191537
+alternating,9,12,patient,continue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,joining,d7091272db83dc3fbf019569d8d6331089669b12e50a2caef18c1702b80e258f
+alternating,9,12,patient,quiet,138,cleric=stable,,14508,,,,0,1,,,,g31(16+2)=25 g33(7+11)=20,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,21972,13,0,3,3,0,2,2,2,1,0,joining,4d2b166429f0f8203d7f1c3a9f739cbdccad727dc3d9dde1524ae986b61905ae
+square,9,16,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,joining,680d51456f0ced40f2935049ab111648cbc7dd33d35014e185affcc19de0f071
+alternating,9,16,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,joining,1982d131af79e3f92cd4657364d9f830cafc85c5a2bac7d9f0c93a287c12a108
+square,9,18,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,9,0,3,4,0,0,0,0,0,0,joining,dfb52a183299198023920bd499c04d4dcf92210df9f23993337a19347a58b943
+alternating,9,18,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,9,0,3,4,0,0,0,0,0,0,joining,ef905ed5a83118d1c2cac48c6d2ab312653547e336b44ccc5c2a8d04a120b8fb
+square,9,20,last,continue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,joining,7a884886366ecc04040a58b9f5fa030fd2c5e5f5a99356f7df2fbd5a77ab1bef
+alternating,9,20,last,continue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,joining,b26d499d50084da71b3529b0e2ef396dbdf8b4f0878c28c8f8ea9baa168c2ccb
+square,9,24,patient,no-relay,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,joining,9cffc2da87a3a6f9c9534c48a3fb1d27a2026817d9605ab38b297fd0ec87f1bc
+square,9,24,patient,continue,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,joining,8f39cf3ccd4187aa10305b138dd141ffd2001830c768298b06b7a0bc9a78e0bb
+alternating,9,24,patient,no-relay,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,joining,3e55fbb1c94a041b6f5d233e98c95eba45e34e5382e0feb88ae1056d4dc32077
+alternating,9,24,patient,continue,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,joining,65074c1288860353d53ee3de61918770cb4293544cc4ecc202ad1872a77cbbe3
+square,9,25,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,8,2,3,3,0,0,0,0,0,0,joining,64b080c0ac1a0339d9d7c65551c8e4bd5bd3a5f5a1d92c8477e4e0e822ba3341
+alternating,9,25,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,8,2,3,3,0,0,0,0,0,0,joining,8fc5acf6e61d7dfbe6881c967be1e3c8b865a245c94ad3bb35d5c2edb9124885
+square,9,26,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,10,2,3,5,0,0,0,0,0,0,joining,35656b78be7a3864c99e978265564850d136608c0ce614fe71b4933231bcc13b
+alternating,9,26,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,10,2,3,5,0,0,0,0,0,0,joining,6e01a88ac781e63c28611c2870bafeb9b5655b5c2c5527b9f9aacf6ab0ee178c
+square,9,31,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,13,0,3,8,0,0,1,0,0,0,joining,442e857e028cca587787338c8287f0194ddb10b186f9381b138cc933810418b5
+alternating,9,31,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,13,0,3,8,0,0,1,0,0,0,joining,b4c3c3a260f7e922c61868d87d568130e72c4ae01751a5ba0d23e155a3377b9c
+square,9,32,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,5,0,0,0,0,0,0,joining,34f62889186098e36ead989f1ea13c5f142894d589e58420e5a32324180d7cfe
+alternating,9,32,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,5,0,0,0,0,0,0,joining,de931a169fa05a9a37c01716926b7042e5d6bce91b44d7e820bf20a8c7cc9142
+square,9,310002,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,3,5,0,0,0,0,0,0,joining,40f2df37adf7ed767f60302dbe0fe3c362419559e7e45bc136a4a4d14b13bdd0
+alternating,9,310002,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,3,5,0,0,0,0,0,0,joining,18e59f890fc13ac26c559b9e5ed6fb15d75ae1a2822744a82b217fb883d4cbd9
+square,9,310003,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,7,2,3,2,0,0,0,0,0,0,joining,344f2da1fd03497fafc3c0eae53deab98187f06e60a641340de57a91b53dda51
+alternating,9,310003,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,7,2,3,2,0,0,0,0,0,0,joining,eca365f74345f2a4f8fadd5206be72fb2a9345e90f46cb42358a9fbec382cf31
+square,9,310004,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,joining,a95fdfd0f291be8cd9aefbf4bb5b1b8e22e957cc44f399fa158464d9a9f28dca
+alternating,9,310004,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,joining,40098f59b784841f9c8e89fca3b2c6a88ae51e1ae2004fe01b8291b4a33326c7
+square,9,310005,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,15,0,3,10,0,0,3,0,0,0,joining,ae9fc45f7e075dc6ae294325141c8dc476f3da2c9f1f9eb25c0ab34ab3fa817d
+alternating,9,310005,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,15,0,3,10,0,0,3,0,0,0,joining,283f7c3015070ae0c3dbfdc3cc06a8d7971bee0f45093e9e793d8a22d19898fd
+square,9,310009,patient,no-relay,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,joining,0ec0f782da5d7630498fae473978ff225874b1874c26a23819d2db4f837304df
+square,9,310009,patient,continue,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,joining,0eacb9b364b37240db09d7d482155ba90ba4005a0ce8bca6a938e496d65d5b37
+alternating,9,310009,patient,no-relay,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,joining,fdc76e523e94690d66844df2b9741786bea3765811c2ad9e85cee78f0096955c
+alternating,9,310009,patient,continue,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,joining,03cacd4db878af89a320ed5d74692ddfb8776748d2256ac9e12162b13bffc423
+square,9,310013,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,3,0,0,0,0,0,0,joining,d446d68d6473f15a5941859b698e1896d518ef8c3feb82d546fe3c85b8f52afe
+alternating,9,310013,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,3,0,0,0,0,0,0,joining,bf93d3709046688049016d03ce905b06c8f3e9d345b43b6addb763056481035a
+square,9,310015,contact,continue,120,wizard=stable cleric=dead rogue=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,150,7,1,3,2,0,0,0,0,0,0,joining,537769b625d4855e8f8fb705fbe3480f771b3e62906bb4afdb2cd2065dc89c34
+alternating,9,310015,contact,continue,120,wizard=stable cleric=dead rogue=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,150,7,1,3,2,0,0,0,0,0,0,joining,cef782ca467da1a6f9e7f79f4c5f1bf7bfcdd72e8faf4f4fa5217334ce079744
+square,9,310019,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,3,3,4,0,0,0,0,0,0,joining,54ce3f346e595e084e447574f955b58d1964bfb40d926cf0d5980d6e53c5501b
+alternating,9,310019,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,3,3,4,0,0,0,0,0,0,joining,a090064ee247d542f7aeb2a2f33fbb2be7a30bc4bfeaf246b8950681180b9b6a
+square,9,310022,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,9,2,3,5,0,0,0,0,0,0,joining,d1d010c39c0869aa92f0bbf8fc4cc7980077d5a594a5bc8a736d8e280584aaf0
+alternating,9,310022,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,9,2,3,5,0,0,0,0,0,0,joining,cd2e8689acc1a50636c977134e2682f8fa5c97c395d9eeae73c4b742b3526ffb
+square,9,310025,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,5,0,0,0,0,0,0,joining,d76bf6c310c186440d3e00e3db14012c8175bb22c96652f1693772ca1c8011de
+alternating,9,310025,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,5,0,0,0,0,0,0,joining,1ec3d1b5b2c9e1a2e4bd2e143e33467cecebf2718c15cceffe9e21f0e1f8213f
+square,9,310028,last,continue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,joining,e9dd61b6bb4baf5d45ecdc4fdf66a2d1276761db9169498a6b6d5481b8f463f8
+alternating,9,310028,last,continue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,joining,0f4077f5db399966006c2fd1e66d6d2e56ec05af760298e434c3a20b8bd55727
+square,10,4,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,joining,17ee38270d644e3eddd8214ce87a7e0542afbb42c12b29e17b086d7304a70c4e
+alternating,10,4,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,joining,584f8c12e0c25cf2deeb6e55e9040e5381752cc3529a069dcdecd412afa2ce72
+square,10,15,last,continue,96,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,0,114,4,3,3,1,0,0,0,0,0,0,joining,4f416150d9e79bbb63d50c923acfd430641f684a183b75185c99ff84dd0608ad
+alternating,10,15,last,continue,96,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,0,114,4,3,3,1,0,0,0,0,0,0,joining,239b4fc9c6ad749ede1b21ef470c7ed7f13165fb20bc37fe41db8c165b91829d
+square,10,16,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,joining,267325c1467d3ef8a3fde345beb01ac74be35c3b546849c462a2a704d9a3408d
+alternating,10,16,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,joining,8c088252463ff77a810c3a3e54432f3992250d41a51211ef9509110b1b8df5cd
+square,10,18,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,joining,f138bcd4c6eb43468580cbf31988f730cda506f8c7a57e16da8ca2b914852523
+alternating,10,18,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,joining,e722c331e2c7b3f39354ca43147fe01b491c0e1edbe25bdee7a4f45828daf03b
+square,10,19,white,recover,60,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,5,2,3,2,0,0,0,0,0,0,joining,9aee36d6dd27e9122d636bf5cc7168aab25ef573de66e06febc9200bbd77cf44
+square,10,19,white,relay,60,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,0,0,1,1,2,0,0,96,5,2,3,2,0,0,0,0,0,0,joining,639c74e7ca3fd83d71a73c90c0a2c326e2f3b07ae2b9ce92c5792d60d179c88e
+square,10,19,white,continue,60,,,,,,,0,1,,,,g31(9+16)=25 g33(14+16)=25,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,3,4,0,2,3,2,1,0,joining,c7c89dcf7d6b368f0c809a5b7a69bca811c2e957ad4ea0818c5e4a12fa94aff2
+alternating,10,19,white,recover,60,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,5,2,3,2,0,0,0,0,0,0,joining,40506fe2e4b38eb7eeb0e4a8f45114ab584bcfc663cb23329dcd784015bf5162
+alternating,10,19,white,relay,60,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,0,0,1,1,2,0,0,96,5,2,3,2,0,0,0,0,0,0,joining,6a6ea3d8cb71fba7765e8c36bffa84e2d580d753adda8b0294e1992aecd10590
+alternating,10,19,white,continue,60,,,,,,,0,1,,,,g31(9+16)=25 g33(14+16)=25,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,3,4,0,2,3,2,1,0,joining,a72b19a550e0726d41af9ca9efcfd502b4eb17c482c18c2ba6dd37a2a78b8e23
+square,10,23,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,7,2,3,2,0,0,0,0,0,0,joining,caa970243b141b19f16ce15dbe800da59c77283e95b88ac535df13f5a9dbd1c0
+alternating,10,23,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,7,2,3,2,0,0,0,0,0,0,joining,a06ededdcb628aac171c7bc522be337496eb9c9e0c16163b689ab4e0aaa63768
+square,10,26,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,4,2,3,1,0,0,0,0,0,0,joining,cb4f8e2fc3c8766ee248b1fdbdbfa0679f64e024c57eb830b7a8c49ede6baa58
+alternating,10,26,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,4,2,3,1,0,0,0,0,0,0,joining,5467ace20fd612baa67dac7c4e58e040bef93cf1d50aa8809b301124b1b882cc
+square,10,30,white,recover,66,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,4,2,3,2,0,0,0,0,0,0,joining,bd97a1d3d907bbebcaab041cf5625619e26dbb1ebbb29ce3d5fe75f93792b9ef
+square,10,30,white,relay,66,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,4,2,3,2,0,0,0,0,0,0,joining,ed54432ee5e88bfd16f6360f528120fc1ec0f817ab830a1cf6899877cd0766fd
+square,10,30,white,continue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,5,0,2,2,2,1,0,joining,b22d0b8f2baafafdef9fa68425eb8c6d1af15acdb173a664c8e49c6b076cd35f
+alternating,10,30,white,recover,66,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,4,2,3,2,0,0,0,0,0,0,joining,0fb3ca91223743ee199f2ced134991c078f63758dd542b9d3af8de1998cfb109
+alternating,10,30,white,relay,66,,,,,,,0,0,,,,,white gate permission,0,0,0,0,0,0,0,0,0,1,3,0,0,72,4,2,3,2,0,0,0,0,0,0,joining,e96b781019e0bd126626bbeb22437f429f7add567aef82b29de2032649c5dd2e
+alternating,10,30,white,continue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,5,0,2,2,2,1,0,joining,e47013850e191188b90ca880bfeae9aebad04d4c53a6aa2cb72302a83f04a83c
+square,10,31,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,4,0,0,0,0,0,0,joining,926f81a356b7f537df0a383b30f323a25fdd13ed698eb7f881de394eaf705c2e
+alternating,10,31,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,4,0,0,0,0,0,0,joining,b771301ba721d064008e585f3dbc954210ecc0eef1fa27bba1d97d6ea615546f
+square,10,310007,patient,no-relay,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,joining,a619a28b6a6b55565a7b8b5365612e0dd67be535f81b7100c4f3765840cca1ee
+square,10,310007,patient,continue,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,joining,58c24ccf9d249963caaa45d2604e88417d8a1757d1ce7379b93c72dde84c74a9
+alternating,10,310007,patient,no-relay,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,joining,999a617ecb655799ad4f4e3e92762d3bdf24efeb5c396882179a49525d2e8911
+alternating,10,310007,patient,continue,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,joining,f5d01b51aba9ef3b0bc387be92ac18a565681df788f73dc8dfd4af9761b7ac2b
+square,10,310012,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,joining,dc8d2be831718ee6663bb3ad41976777842ad75bcb4bb94fb56053b9cbc1c30c
+alternating,10,310012,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,joining,b1d2ac758ff475219c9c2ff68b28b7f0ac552a72099d137c0527c459ccdbb439
+square,10,310013,patient,no-relay,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,joining,9ed2649e86674b7b0295e9580a8fa96dd1583b8c0fb02f401abfde0a70aa9670
+square,10,310013,patient,continue,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,joining,8d5e62f13a1a42963e7a054169db2f2768ab6b0d75f75e41eb39561d9d5b2805
+alternating,10,310013,patient,no-relay,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,joining,933bf488ed2abb795401f1bb5e7b3d6df6afca09f7737d2829164b2ee857ab83
+alternating,10,310013,patient,continue,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,joining,57c50f70eca59da3a40dcfb338237aed1d03f1f8774e33882831edc94a2efb22
+square,10,310015,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,5,3,3,3,0,0,0,0,0,0,joining,6eb5ee268f2f6dbf668e075fd3c2be0aed2f2ca8debee8ba472772dd9f35f094
+alternating,10,310015,last,continue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,5,3,3,3,0,0,0,0,0,0,joining,1ba3cdb10124dccf550d04cbeb493244b18c927890bf2ecb367c3de95941d711
+square,10,310020,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,8,0,0,1,0,0,0,joining,aa05bbb6051ceb0f4c58b028dc297dd81ec6e01319d9ffe034f150982c5e65c3
+alternating,10,310020,last,continue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,8,0,0,1,0,0,0,joining,b97638147aeed0c4cc94a587ddbff9d4b29797afb499357cb714db3aef1525c8
+square,10,310031,patient,no-relay,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,6,0,0,0,2,1,0,joining,7ce5e20a04b0d7f926b531e2865374dc2d4387043a5cc0cdd4086ce7ba608573
+square,10,310031,patient,continue,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,6,0,0,0,2,1,0,joining,9dd570cef6d1a229ea06b34587f974f270eed11da4587e30291caeb697a4f946
+alternating,10,310031,patient,no-relay,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,6,0,0,0,2,1,0,joining,2e5b512765b8c37c1fe7985708935132b457c5aeb57c7b46c69ea2d7ea878774
+alternating,10,310031,patient,continue,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,6,0,0,0,2,1,0,joining,bd62b97eed2605d95042735f01cf514c316a2aa3cf59bd6a3c0509ae9b1dd049
+square,9,12,patient,dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,b2bd4cb8bdf731f59c789d81cc8b7892a576ddff4d5c9002c132f4bb3460164d
+square,9,12,patient,rest,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,0f7d875af4c2b2102040c57ec8d16f71d11dec79894d497e16940e8840924897
+square,9,12,patient,rest-dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,898ca49baa9aa9ed77dcdc49d7d935cd6b2ec8ddc0f94d22cbcf7a8c1035c8ca
+alternating,9,12,patient,dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,7c041dfdff4f30b0445bdb98403606171270e6e3e8e56a2d23ec5c452a5210e2
+alternating,9,12,patient,rest,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,c3f6e205be548e1720467661046598ab69bd9b9644b98fac4f65f280fcb5fee0
+alternating,9,12,patient,rest-dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,breathing,6e254f41c98ee82e27ba67ab146d52ba07dbc684fd03512d923202edf79eb30f
+square,9,24,patient,dispel,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,7d14b61be8a4da02e63fcc748f89aee5f936913d8c144ea9766e066d9a577762
+square,9,24,patient,rest,144,cleric=dead,,,,,undead,0,2,56,0,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,0d11d86ec28b3e2ea91d9246b59280f5c9348f1db0cecb949928c0d018a95037
+square,9,24,patient,rest-dispel,144,cleric=dead,,,,,undead,0,2,56,0,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,bd981c876e3d6e280741d135e9f4426aeeba94167f6bbe3016fe36d4488f0979
+alternating,9,24,patient,dispel,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,80ae6cd84621c925e101f7ea68d622381b2c9284f406e3656b7b05cfbadfc49e
+alternating,9,24,patient,rest,144,cleric=dead,,,,,undead,0,2,56,0,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,771bf82ca386c30f8a480ee24cd236406dbb4dee46065e8c7472113036fc815a
+alternating,9,24,patient,rest-dispel,144,cleric=dead,,,,,undead,0,2,56,0,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,breathing,b587b8348f93f926ffb9180ce3767231eb53ef85c598c733784bee3c60d780e6
+square,9,310009,patient,dispel,144,cleric=stable warlock=stable,,7320,,,,0,1,,,4,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,17,0,2,8,0,2,3,2,1,0,breathing,98802074fec55d6385ece804475db671a7f14f6a4aeed64a5068074847b20651
+square,9,310009,patient,rest,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,breathing,4904b83e9b2d6553b652735d65088e5919cf5ea88635359cc555cc3561df300d
+square,9,310009,patient,rest-dispel,144,cleric=stable warlock=stable,,7320,,,,0,1,,,4,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,17,0,2,8,0,2,3,2,1,0,breathing,d404833fe70be4c32cf91be6be0e54df27d4ff9624898eee5b73efd53ccddd59
+alternating,9,310009,patient,dispel,144,cleric=stable warlock=stable,,7320,,,,0,1,,,4,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,17,0,2,8,0,2,3,2,1,0,breathing,980ddf781831d535f491c2b61f26a56dafb11bc87887b261a72d91107de72860
+alternating,9,310009,patient,rest,144,cleric=stable warlock=stable,,7320,,,,0,1,,,,g31(13+10)=22 g33(9)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11112,16,0,2,8,0,1,3,2,1,0,breathing,66e12362f67851afc7efb643a998b78fe76364e1cc57a461f92ca5bd63d5ad9b
+alternating,9,310009,patient,rest-dispel,144,cleric=stable warlock=stable,,7320,,,,0,1,,,4,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,17,0,2,8,0,2,3,2,1,0,breathing,caa480753c14f1fd986c5b9f35b8c8fc3c8cc94ae63545f6b441e4c71574c554
+square,10,310007,patient,dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,af9d538000bda831c9e0581384f128f11cb7592dfabc1b5fd46a5eeab6973e78
+square,10,310007,patient,rest,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,f64d4b5d0cfa5dbcfa5e3374a96aaa31f37baaa66396fdc8809a88c4851c96af
+square,10,310007,patient,rest-dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,4ad9f2f11ce17fbbe8018205d8934cd519cdf8149e65695c7ee9e266595da8dc
+alternating,10,310007,patient,dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,9c6831845b1e810102c9bef829b311bb1c3ff087e5a27efc5362a545ee550842
+alternating,10,310007,patient,rest,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,d17e8258255caef04870da03ec11e3e082532ce43e306de8d7ccbafbad0f595a
+alternating,10,310007,patient,rest-dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,breathing,e4c66c38b40e16295765c6575aa6eee6e07e2e5441bb6b859501e0797e699357
+square,10,310013,patient,dispel,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,ca15f1b6d43e951d9c06ba1e3561fca8e2239b485c513ab9440da63c62a3a391
+square,10,310013,patient,rest,138,cleric=dead,,,,,Troll,0,2,61,2,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,d43335d6a9f98650ea3cbe13ad112b0311c8298ce5c8ff4874322337edb75a51
+square,10,310013,patient,rest-dispel,138,cleric=dead,,,,,Troll,0,2,61,2,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,b6d6df7cb65359157aea4daecb4ebb020b16c11e14f7c46693f5dae703b88dd7
+alternating,10,310013,patient,dispel,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,4aa9d73877a9c411a56df7c38134b528d19fb5cfddde0ac91997c267ac285240
+alternating,10,310013,patient,rest,138,cleric=dead,,,,,Troll,0,2,61,2,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,31f550996a50d7aa756c9c2cf204bcab2ca3fe9afb62b620b88de5ff942dff3a
+alternating,10,310013,patient,rest-dispel,138,cleric=dead,,,,,Troll,0,2,61,2,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,breathing,aac7ba2d80d6db86d6ff37d198c56ad34100178e6e6ce09d21a6f11d089045ba
+square,10,310031,patient,dispel,162,cleric=dead,,,10956,,,0,2,,,4 4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,13,0,3,6,0,2,0,2,1,0,breathing,806f5334f59f8a55822ccfb896b65bda5b69002a2ab4e64bcebb0b02f7477e48
+square,10,310031,patient,rest,162,cleric=dead,,,10956,,,0,2,59,0,,g31(2)=11 g31(17)=26 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11040,11,0,3,6,0,0,0,3,1,0,breathing,d10565977c3e84532111c8dfb907ce13f38980238ae7e69edfc077ba8196b179
+square,10,310031,patient,rest-dispel,162,cleric=dead,,,10956,,,0,2,59,0,4 4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,13,0,3,6,0,2,0,2,1,0,breathing,4159de9113a33407add13815cb7c2b6aaac8baab973bbd5dad1be238a48be911
+alternating,10,310031,patient,dispel,162,cleric=dead,,,10956,,,0,2,,,4 4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,13,0,3,6,0,2,0,2,1,0,breathing,3d23e48babe77af6d27f01ecd7a3e27b95b9de00c4822a1d595a86a94a293682
+alternating,10,310031,patient,rest,162,cleric=dead,,,10956,,,0,2,59,0,,g31(2)=11 g31(17)=26 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11040,11,0,3,6,0,0,0,3,1,0,breathing,97e8e852b5e0ca6cec0e95b4430e57791924d3fadae58cd9f643eb6daa837635
+alternating,10,310031,patient,rest-dispel,162,cleric=dead,,,10956,,,0,2,59,0,4 4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,13,0,3,6,0,2,0,2,1,0,breathing,1d03812db124a2f83e2da4b17c5cb9804da26d53f3ca66cedb6c9388b7f3c950
+square,9,12,patient,coach,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,coach,0bb095ba42cbff3e84390967f8aa1f0ba8163e93b3d5f2904533bab879134946
+square,9,12,patient,coach-dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,coach,ba6827038120a8595126d7cff7afce807336c39bbc0626b1d3b859ab0d866dc2
+alternating,9,12,patient,coach,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,coach,8518ce3e855f9c964ca93e1f3b2b6180df5a0d8fa85ba3e510d6ef87d6ebeb4e
+alternating,9,12,patient,coach-dispel,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,coach,6dea9848091ef751291cf2d49c800c2a0e393aa029ca756c166dd174a703c92b
+square,9,24,patient,coach,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,coach,f1522e65c17ddfaa1fb615e566b6267ecdf6f9d205d5074b61fc4aa723a72abd
+square,9,24,patient,coach-dispel,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,coach,fe735145a761215572bebc1fb92821947adf832a296cb49148febaa9c134df95
+alternating,9,24,patient,coach,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,coach,2d4f1a3c1a16e8e08577c239c17033e1e2f9a6953edb23ee882a30fa7897609f
+alternating,9,24,patient,coach-dispel,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,coach,a3cde9dcebc30406e7d80e576c536ea02ade248ca3561f6a492f11408457fbf4
+square,9,310009,patient,coach,144,cleric=stable warlock=stable,,7320,,g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11124,16,0,2,8,1,1,3,2,1,0,coach,aecde28c651b45c85cf17b54891b08f29e9c1381d01d0415ea407c958989d04c
+square,9,310009,patient,coach-dispel,144,cleric=stable warlock=stable,,7320,,g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11124,16,0,2,8,1,1,3,2,1,0,coach,7b410334d9a0d9bfe482cb46c677854890cf3e967951cd2f45c4eb275d5a5f86
+alternating,9,310009,patient,coach,144,cleric=stable warlock=stable,,7320,,g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11124,16,0,2,8,1,1,3,2,1,0,coach,2cdf905a3444ffcfd4f1a1b58505130f8743330922c8ab15b07a1180266ccc43
+alternating,9,310009,patient,coach-dispel,144,cleric=stable warlock=stable,,7320,,g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11124,16,0,2,8,1,1,3,2,1,0,coach,29e322356688f2808aafa35070d40ab3a134b92f9056e3c0f4008376b7adef80
+square,10,310007,patient,coach,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,coach,226476c933a340c547b2d9ca7baeda1c15a9975966d48fda1202ff4c430f7923
+square,10,310007,patient,coach-dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,coach,850e7d8c124f28e644c4eda1f444d9c978c9c109bb5a2f87dbff040fefca5194
+alternating,10,310007,patient,coach,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,coach,bd79646bfaea936acf98576110c3677573fbf8f192503646326fc881b7ca6b53
+alternating,10,310007,patient,coach-dispel,132,cleric=stable,,3708,,,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7512,16,0,3,5,0,2,2,2,1,0,coach,dd5deecec9bc5c46a715cad0437585711b355d8c406db3f6a1900d970fa61c9e
+square,10,310013,patient,coach,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,coach,b9e60f6715ba8cd5b319cf1b6796d7c4fd6366326328b87b80dd3b72996d9268
+square,10,310013,patient,coach-dispel,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,coach,9b89ae44087295996e29528594e9fe46fe5272e6508e330876c0d74dd12307fb
+alternating,10,310013,patient,coach,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,coach,6303db82e39e3a446d20cb21434c2b598561378e5550232920ce228a4230f871
+alternating,10,310013,patient,coach-dispel,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,coach,aeadf400c1d75a4b783755c193aeafb9d2df97db9377b0bf5a2ddc59775c8147
+square,10,310031,patient,coach,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,6,1,0,0,2,1,0,coach,9087923472f079e3a500b90210d268176d6460b2f9f0b3df9caaa8ff5ae11375
+square,10,310031,patient,coach-dispel,162,cleric=dead,,,10956,g31,,0,2,,,4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11052,12,0,3,6,1,1,0,2,1,0,coach,137b818b785abf09f1f0fa6bf988ba31a3cb9a93a1f57540a075a7deb859f226
+alternating,10,310031,patient,coach,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,6,1,0,0,2,1,0,coach,f470a66920304d003b8d12719460779ba1b2e77e0d18071cacc6d3568bc47458
+alternating,10,310031,patient,coach-dispel,162,cleric=dead,,,10956,g31,,0,2,,,4,g31(2+13)=22 g33(20+6)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11052,12,0,3,6,1,1,0,2,1,0,coach,e5aa51ceca75b8c849ff787de1c74fb541ce8a3a3a940cb6ef7cf316aa4e4b62
+square,9,1,last,first,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,2,3,2,0,0,0,0,0,0,cooperate,fa9df952eaee3d94850e8ce92adb3df32e6e73a7806c966e679966a3b7276bbb
+alternating,9,1,last,first,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,2,3,2,0,0,0,0,0,0,cooperate,ddd42d3c81d065e1b5ab348edbb0bb465e19cff4d6994a5f948ad5e2cd5e5a57
+square,9,3,last,first,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,306,7,0,3,3,0,0,0,0,0,0,cooperate,f1b65451887af35e9a30b6316b362642352cb35b5217a0b338652001e89dad23
+alternating,9,3,last,first,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,306,7,0,3,3,0,0,0,0,0,0,cooperate,044311ccc3585889e6dc8d8ca6c4f2d5932294d0d0126f5929d02e2cc0075deb
+square,9,6,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,5,1,3,3,0,0,0,0,0,0,cooperate,a69c073e48423fdbb3d92cfb4eb6946f6935e732615b038388d0c05cecd62654
+alternating,9,6,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,5,1,3,3,0,0,0,0,0,0,cooperate,11a7d155d72f4b1c6296cc3aa9347fe25e73d43124bc8231e7c2e981261d434a
+square,9,9,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,3,3,3,0,0,0,0,0,0,0,cooperate,275ce0347d639b8456f1d6a8db45807127d38cb547f0e6404bb0580027b01d30
+alternating,9,9,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,3,3,3,0,0,0,0,0,0,0,cooperate,90c58b55b18d5ffdb5e60701d20c471466bb831c8f51b5139b10a055dac5e179
+square,9,12,patient,first,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,cooperate,240895c5da489fd6d2386042ab136b5aeff7cd4b181c8655672977c50d9e67ed
+alternating,9,12,patient,first,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,cooperate,0f257f9bd2ff5bf4074054547ddfc87e5b632a85f78b9de7b48d96ca6f25e006
+square,9,16,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,cooperate,a586ce8be44f47a4efb7e177d5f3b4a65f06f382880354b7ffdea232406eab74
+alternating,9,16,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,cooperate,d47361ef4913f084cce4e9732695a2276b6fd9cba6781ca584666d05e05b1368
+square,9,18,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,9,0,3,4,0,0,0,0,0,0,cooperate,1d2fd5c2fd88520f666e5c284315bb61bef20ee975e5037c57553c09faef4bca
+alternating,9,18,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,9,0,3,4,0,0,0,0,0,0,cooperate,88b928bcd98e298f5a12fa6dfd8f27694095987e60792b6854f9c46604d0b927
+square,9,20,last,first,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,cooperate,4b296d60672eed9808d77c7c7441bcbb49b8ce87b9048879a98fde5f08e77bfb
+alternating,9,20,last,first,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,cooperate,9cf66bf47ecdab95d3e00c2beade7ce6c1962c4bf3746c790ff60dbeb9fb80af
+square,9,24,patient,first,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,cooperate,0e4791ea2e710c7e4eaf139ea082d967234d5dbc8aced73f8f0afbce4f9d15ae
+alternating,9,24,patient,first,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,cooperate,09f7052a5e7baf6115100605a1120ce42436f1da68649616d427dcc7103cc4dc
+square,9,25,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,8,2,3,3,0,0,0,0,0,0,cooperate,e5aa0cf76db3d59fd16c3fae2897be4fa454d7de3accbf4ee239f15d60aa3cec
+alternating,9,25,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,8,2,3,3,0,0,0,0,0,0,cooperate,d5349745ea1a2ae7886a94b1d9fb9d56ef505012b6196fa882fb4e6753e239c8
+square,9,26,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,10,2,3,5,0,0,0,0,0,0,cooperate,5f64d8d1ec489306350b9d2d2346745545ec659317ab93b3993bc28fb79a917c
+alternating,9,26,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,10,2,3,5,0,0,0,0,0,0,cooperate,101f198a10215cb2e4fe2d89744b410abc1f46ec07787b678c7043f9b3baa305
+square,9,31,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,13,0,3,8,0,0,1,0,0,0,cooperate,4880d9735406958fe0fadcbbf1c5f7f26f6647b694c54e91cf21f1622aa00a42
+alternating,9,31,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,13,0,3,8,0,0,1,0,0,0,cooperate,f04b558047e63ab708a9ef732f1a092a4fcc7371df6f68df3de82b52338f0277
+square,9,32,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,5,0,0,0,0,0,0,cooperate,cf30d5f8ee1243065fd301e7c8c95f353022009d8699d07df70d128c0f3e697d
+alternating,9,32,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,5,0,0,0,0,0,0,cooperate,1c5c789f76cd6faef4f32274fa9866f61c5bf3bb7c2bc69abbd74613b6372e5a
+square,9,310002,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,3,5,0,0,0,0,0,0,cooperate,511fe8d15410e5093f391d4d4f16f35ce687e4cdf0e6b45e57777839dbe459d6
+alternating,9,310002,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,3,5,0,0,0,0,0,0,cooperate,aeb40bd177bcc357cc7272d8389695b35eabb2756725a1036ed00ded52d10e49
+square,9,310003,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,7,2,3,2,0,0,0,0,0,0,cooperate,719ebc3de22c789b30faae1778ec35c8299e15c641c5dbeb0e26a5706839ebfb
+alternating,9,310003,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,7,2,3,2,0,0,0,0,0,0,cooperate,428a1a57c8abf9593b57d7d9408cfd42ffc54b67c78dbb0c5db0be47221ad404
+square,9,310004,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,cooperate,a0d12742f9f2f1be4feda5d9453ad2294ec701f92a669ee1d413315cbae3089b
+alternating,9,310004,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,cooperate,dfa3360942bbeb0d2dbc23e2071c63d88df63b2c6f777482b6c89774719ef6c2
+square,9,310005,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,15,0,3,10,0,0,3,0,0,0,cooperate,f84abc0181feb1a2c23a2af89544ac137274943b329b6b41add127de3b23ae0a
+alternating,9,310005,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,15,0,3,10,0,0,3,0,0,0,cooperate,5bab00513688e78346bc28483242d6ee17c079275d78577a8deb071c3e1bd6c5
+square,9,310009,patient,first,144,cleric=stable warlock=stable,,7320,,g31 g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,15,0,2,8,2,0,2,2,1,0,cooperate,04f251b6c35015afaac8a4849d1182551b65be651dd482fdd6c57af94bbb6a68
+alternating,9,310009,patient,first,144,cleric=stable warlock=stable,,7320,,g31 g33,,0,1,,,,g31(13+10)=22 g33(9+6)=18,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,11118,15,0,2,8,2,0,2,2,1,0,cooperate,47adaab985e8f7bc1071df642ba6e377b816c307a33630b58b1ce3cbeeebee80
+square,9,310013,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,3,0,0,0,0,0,0,cooperate,6ae6ad787a358294f8ab574624acde43f982243adf47c7eda9992d6f398b8882
+alternating,9,310013,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,3,0,0,0,0,0,0,cooperate,591fa484014bdd61534f8346638799429b2f7e39a08dfa96e807dd072f4b9ba0
+square,9,310015,contact,first,120,wizard=stable cleric=dead rogue=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,150,7,1,3,2,0,0,0,0,0,0,cooperate,7f916e401537113d395ed8ef29184c79dfe85017374aa1e570a0865cd2685bef
+alternating,9,310015,contact,first,120,wizard=stable cleric=dead rogue=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,150,7,1,3,2,0,0,0,0,0,0,cooperate,842790b633e9db40ce6c7f643af31fa1016645709c7d3f64935cea89fd568e4e
+square,9,310019,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,3,3,4,0,0,0,0,0,0,cooperate,60ce131b81727f4f13d8a7c9aab5a7a68ebd11f45643a5d81d70a4780eb6b619
+alternating,9,310019,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,3,3,4,0,0,0,0,0,0,cooperate,6a3e5c32333e500407c398ce950d0a8d41cfbd835009ca3776f2c13049bcf57a
+square,9,310022,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,9,2,3,5,0,0,0,0,0,0,cooperate,588c2f1bb835b2f53aadd43991a4c8c09d4dba39bddd12fd98e87738712f077c
+alternating,9,310022,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,9,2,3,5,0,0,0,0,0,0,cooperate,5cefb842dfcc20e3d1e50272694af08cebb425d7bc36acfb72ac197939cbd4ac
+square,9,310025,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,5,0,0,0,0,0,0,cooperate,d79de7b71870e4a22852b4233fd3a79865567e6efddc41a01c4ecc6d310849cc
+alternating,9,310025,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,5,0,0,0,0,0,0,cooperate,39f9c4fd3e57e9e0d17027831796ee574df3b01523392bd8a0251728adcfb7bc
+square,9,310028,last,first,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,cooperate,59dd3252f1f956652066edb331a8bffa31c5268cffb6dac856db13b6273275b0
+alternating,9,310028,last,first,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,cooperate,137eaf50c37b51cff2d62b526d25bb1c658884efd25274e71661b7ec288e773c
+square,10,4,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,cooperate,4466431b4899d63d94d7e65d8594dc28aa8db9ad11220dfa2aadbd1d88c1ed5b
+alternating,10,4,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,cooperate,d7ad87c28dfeef14736799ac3c6b570d2703f9146ad65fc783d15b250f1d319f
+square,10,15,last,first,96,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,0,114,4,3,3,1,0,0,0,0,0,0,cooperate,649ff45bc2322428d4da23515f9646ff369dffa8037f4d1d54e376f4868ef1a7
+alternating,10,15,last,first,96,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,0,114,4,3,3,1,0,0,0,0,0,0,cooperate,770658580bc9ec5a34c9e07e23e0a392359f3acf6ce3edce8b713e20761bd427
+square,10,16,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,cooperate,1935a9979995e2126ac943a28e9f4d3431b22948bf84890c750cf1adc67866d3
+alternating,10,16,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,cooperate,f44f386be1b575ec1ae51ae11daad3e17ccdd6cd36adadd3e650775cef0d17de
+square,10,18,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,cooperate,d56fb9e2bede9edd208953a207e1942c8859706037e42e5e25f1567c02a19529
+alternating,10,18,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,cooperate,b08a5819f3e6a50238491e8972cc2433bd3d3f2b7a02550f0d2dc33d74a1f342
+square,10,19,white,first,60,,,,,g31 g33,,0,1,,,,g31(9+16)=25 g33(14+16)=25,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,252,13,0,3,4,2,0,1,2,1,0,cooperate,cbe35aa6822a8a55c9a4444ee5fd342f828eff2d43ae0a486758bbcfab39ceca
+alternating,10,19,white,first,60,,,,,g31 g33,,0,1,,,,g31(9+16)=25 g33(14+16)=25,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,252,13,0,3,4,2,0,1,2,1,0,cooperate,d36a3daa3e73d5c6f40b2c481f9e74a17960d81c4b987bf2b1b1942971322d78
+square,10,23,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,7,2,3,2,0,0,0,0,0,0,cooperate,d9eb91151a3bbbc0f3cb5ba1e6c8489f32ee9cda157def8941145fe23a2e159b
+alternating,10,23,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,7,2,3,2,0,0,0,0,0,0,cooperate,17af5d20be392b049a0e5bf05a0972aa8586a8845195db2007fc328b0458c243
+square,10,26,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,4,2,3,1,0,0,0,0,0,0,cooperate,ad9951b890a325dfdd03f3f021d77ae5d5fa3205fe791cc0a430d56c50f7e33d
+alternating,10,26,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,4,2,3,1,0,0,0,0,0,0,cooperate,ae1432d1385a28715fcef091fc00b2ecff19c32789d831e854bf0090ba0a5002
+square,10,30,white,first,66,,,,,g31 g33,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,252,12,0,3,5,2,0,0,2,1,0,cooperate,003b7554757d22b46a43b3424e5c2bf6a56bdf686829934b8a3f8d97b0ac0dee
+alternating,10,30,white,first,66,,,,,g31 g33,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,252,12,0,3,5,2,0,0,2,1,0,cooperate,5eedeb9e9027bc0493d1b9f2d151cc22d327622c981ec47d139348ff5f7100e7
+square,10,31,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,4,0,0,0,0,0,0,cooperate,440eaa226b8d0322e80a9f9ad48eb4a77aac050b874d72b638a331e36b8f3504
+alternating,10,31,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,4,0,0,0,0,0,0,cooperate,e31cb0af228bf80716c6200cfe77a76dd35ff86331eec83b4111e3290a3fdd4c
+square,10,310007,patient,first,132,cleric=stable,,3708,,g31 g33,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7518,14,0,3,5,2,0,0,2,1,0,cooperate,600d01c61f44a947859c653e403a9dc8018ea18b62da26dcdb79fce2a1b1e1a9
+alternating,10,310007,patient,first,132,cleric=stable,,3708,,g31 g33,,0,1,,,,g31(18+15)=27 g33(2+6)=15,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,7518,14,0,3,5,2,0,0,2,1,0,cooperate,7f04952e9958fb4aa60e6fa1250879b265c4293dac7837ecb5a1733dd9051661
+square,10,310012,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,cooperate,e3d65b47217636bbe6258969e09c59baf0cc8c9f83b206f47b6deb356bfd16ba
+alternating,10,310012,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,cooperate,4c53aa1727f515020daa22615f4b25eb194cb20ec7ead1634ab11e17eb8615d7
+square,10,310013,patient,first,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,cooperate,e1c2418de5f3519072d51e0a60e2f4335ccd9f7a8d14539bf4c2df556bb87de8
+alternating,10,310013,patient,first,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,8,0,3,3,0,0,0,0,0,1,cooperate,b7ee68dc4d52d7a926cb85822025213c15d1fe0d538830ab4eb3e207a3ac36f8
+square,10,310015,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,5,3,3,3,0,0,0,0,0,0,cooperate,26cbb198cd472b3464289b7c48918713f3f2a8e4f6be0a06d891b80f6417f90e
+alternating,10,310015,last,first,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,5,3,3,3,0,0,0,0,0,0,cooperate,503ff2ca9427d80cd82a97fd13cb3d18ce1e140f5d5308cfaa8e7b3c42e2d16a
+square,10,310020,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,8,0,0,1,0,0,0,cooperate,2e7eb27c1874d50591187d78945a07fadc8db70bdedef3b54cd0fa53a0ddffcd
+alternating,10,310020,last,first,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,8,0,0,1,0,0,0,cooperate,910b242bf50676a2396dc3396a63cda3f7cd789d7fe0994dd77eede9348bdd11
+square,10,310031,patient,first,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,6,1,0,0,2,1,0,cooperate,c335396c183507f1c21237b3c6cbe03a6e47c542a71be587aeb5d2eabb770952
+alternating,10,310031,patient,first,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,6,1,0,0,2,1,0,cooperate,c547a1e9655624f44257bfc6983f3cd52decfdd6d6a9c3b1976c4486dd28c08b
+square,9,1,last,rank2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,5,1,3,2,0,0,0,0,0,0,boost,90276ee9e7b4f057f9f1933b42c4de70e08f5e93cf69be88ce289ceae048026e
+square,9,1,last,rank4-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,3,2,1,0,0,0,0,0,0,boost,8491b103166e941bdc0cc5a5c2d74fe423af3ac1956225def8700017d0b625e2
+square,9,1,last,rank2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,5,1,3,2,0,0,0,0,0,0,boost,d643bcf512e54b791dabeef7dd5ce1bf77bc3cf483490ee385f9c400570e05df
+square,9,1,last,rank4-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,3,2,1,0,0,0,0,0,0,boost,66c9f0489a6b5227e6feb58b11dccc2bd9f759876a21fa4757b9f2d90e6daaf8
+alternating,9,1,last,rank2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,5,1,3,2,0,0,0,0,0,0,boost,09b2b39aa08e82168a85025dd13d40be5d7aacc1eb6dfbc3d0f1e08f5d7a24f8
+alternating,9,1,last,rank4-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,3,2,1,0,0,0,0,0,0,boost,42783449fad9ab5179a7721c01057a4b8f00faf7eea7b235f522e7b827a77cc1
+alternating,9,1,last,rank2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,5,1,3,2,0,0,0,0,0,0,boost,486ee88edc79e781381b0cfe7c319c9c2b85bb2900b0b14eee57037db2d1bfec
+alternating,9,1,last,rank4-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,0,4,0,0,0,0,120,4,3,2,1,0,0,0,0,0,0,boost,dcfdcaf1a6debd8ed7d25fc0e51b5a3173fae02f6bdb1514a829ab5373b19d5a
+square,9,3,contact,rank2-rogue,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,boost,401512d35b7fc70830b39c7835c614d79bfb56c12e1c1fe6f8a3eb508d0f0ae1
+square,9,3,patient,rank4-rogue,132,cleric=stable,,,7332,,undead,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,10,0,2,3,0,0,0,0,0,1,boost,d0839fdb777ae47241d8ff0f03f73abb4b27f9e0a03f737d24e93894ff752e55
+square,9,3,contact,rank2-warlock,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,boost,d26c02642200f074733c7dccfa921e94d08bf5f85c89330c146ef618692cb9f6
+square,9,3,patient,rank4-warlock,132,cleric=stable,,,7332,,undead,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,10,0,2,3,0,0,0,0,0,1,boost,aaa0ae430ff7da3c190e42383cc17e308809d2ee3d1c6a245e8d1ed0d821485c
+alternating,9,3,contact,rank2-rogue,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,boost,a5411b2533d8ce1c6e4d9f2f38c35b2b7fbf77915268c8cb8437c28f256d80e1
+alternating,9,3,patient,rank4-rogue,132,cleric=stable,,,7332,,undead,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,10,0,2,3,0,0,0,0,0,1,boost,c77418bb46c89722d06b4c67635ae2b437d847be132c0f19443f959148e09ce3
+alternating,9,3,contact,rank2-warlock,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,boost,a137e20f8c6cb9805ba258ca327b0054f9312aeaf16502a2a715e0f6ab7be8d0
+alternating,9,3,patient,rank4-warlock,132,cleric=stable,,,7332,,undead,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,10,0,2,3,0,0,0,0,0,1,boost,b15edbe7fb08bc894309a11b27eb03ae6d68f167ef5353a2271cfc9c9274fe28
+square,9,6,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,boost,ca6dd2a0f7d3874c8be40cbda2609d86962bd110f1f35b85df7489a4e81a7845
+square,9,6,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,2,2,4,0,0,0,0,0,0,boost,729bce6dc614bf985d27fa1e6917e3c10c0a4ca14a3f433fa080ee7217c6fccd
+square,9,6,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,boost,bdbd0d45be0423e5a56e30cca53256d084b78346581182f19acce4aa35fc2542
+square,9,6,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,2,2,4,0,0,0,0,0,0,boost,ea276becafdfabeb2d76655570ad3f8d89ad63fdb8b4e97455204f23623d5c66
+alternating,9,6,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,boost,1a252073ea3b692289db5b90e61a5e4276eeff9b164058bf1eee0bf54cd1acd4
+alternating,9,6,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,2,2,4,0,0,0,0,0,0,boost,f2257a3b5c2253a46e69f4086f4f89d43d1b27c1bc15eceb79b021aa42fa87a9
+alternating,9,6,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,7,0,3,4,0,0,0,0,0,0,boost,b3ad95b839f1e720fbc233ae2f39c4fb857aef5c8f11027fce4a9de7211728f7
+alternating,9,6,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,318,7,2,2,4,0,0,0,0,0,0,boost,59934ef1d435689d81bff6923cb7e30a629d3666f7cf689e793cf7651240144b
+square,9,9,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,2,3,0,0,0,0,0,0,0,boost,6089ff8d3f961a2eb99f538a7d2a1c32796a1bd2e408fde98e96ee92522ed8d5
+square,9,9,last,rank4-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,3,2,0,0,0,0,0,0,0,boost,fa5ab40beae468ea6a1054e2ec4eb8d1eaff39cde083345a9d1d5e8116fbb99f
+square,9,9,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,2,3,0,0,0,0,0,0,0,boost,9b5413f821455b448a1cbc98ade8b02893f8d269eaf6ea561f0e201c7d83e2ab
+square,9,9,last,rank4-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,3,2,0,0,0,0,0,0,0,boost,6bc4f35ded006054d4612babae611ecf5e5dfb0fdb2eecf57e8a88c75549a64e
+alternating,9,9,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,2,3,0,0,0,0,0,0,0,boost,33b725a3083a678beaa48e6a97083dda5e2af443fb3939a4cd864140f2a75f53
+alternating,9,9,last,rank4-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,3,2,0,0,0,0,0,0,0,boost,d849911edcf9fd6fc293fff8a4ba321bea8bd69b56d89c8d55dbf5b8ad294db3
+alternating,9,9,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,2,3,0,0,0,0,0,0,0,boost,b9a405ce10dac1bad90008e4fa02c9c0fe44931108742493ff68c71d6a76e934
+alternating,9,9,last,rank4-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,312,4,3,2,0,0,0,0,0,0,0,boost,4f1597e3ff7576ca9025c3ea1088c003a6df552e92d4437a3df24097a28deb00
+square,9,12,patient,rank2-rogue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,boost,819521b667be8122c689d7743137848f2f450613789d23e66345dbdece568339
+square,9,12,patient,rank2-warlock,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,boost,98ce9bf0c418b8f499799d3cc01f16f9629afbf04eee9ae4024ee279d8d2c565
+alternating,9,12,patient,rank2-rogue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,boost,acaba1770d31c4aa2e54a169d957ce1358930ac725ed351d24a8ee11ce8502df
+alternating,9,12,patient,rank2-warlock,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,boost,cb29bd7e40cca4875e90a0d8f64511718f1fb31691573760183de4535a5a6c8a
+square,9,18,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,8,0,3,2,0,0,0,0,0,0,boost,429be3d15e24374809b0f65dd9f4c94962b7dcf6715314c4adf77cf2ead93bd1
+alternating,9,18,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,312,8,0,3,2,0,0,0,0,0,0,boost,f7312916b473723cdb9c1d4784ca2d04b836c385401e4170365099ae9b6c699e
+square,9,20,last,rank2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,boost,d41bdc9036d7ba405a32d3cbc9932d3649fe5e25c53762945653c0a37c799e9e
+square,9,20,last,rank2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,boost,0e71d07230971ad082dcd2a0840fddfce7258b69cf907553780ab5a72c218b1e
+alternating,9,20,last,rank2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,boost,8fd97543aff1eee81f5e2e6159a9b16f1e5b7438bcf8a14affeff4ad3e63a315
+alternating,9,20,last,rank2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,boost,6d91ea1d3596e1749bf7582e970fc7d4daa1368796975f09987da0da1fb2dc43
+square,9,22,patient,rank2-rogue,150,cleric=stable,,3714,,,,0,1,,,,g31(18+19)=28 g33(11+15)=24,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,3810,14,0,3,2,0,2,2,2,1,0,boost,0e942dee001bce67d419dbe095e210072d7b4876b63ac6ec5e261a83d828488c
+alternating,9,22,patient,rank2-rogue,150,cleric=stable,,3714,,,,0,1,,,,g31(18+19)=28 g33(11+15)=24,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,3810,14,0,3,2,0,2,2,2,1,0,boost,ee0c70c2afc715a4a7cae274872b279634bbb12a4fd08350c24ba6328b4096b0
+square,9,23,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,8,0,3,2,0,0,0,0,0,0,boost,05f6ab0b34f4cba049e1ad6c3383d4f0e179c9fcd6823a1278a2e04d35c98089
+square,9,23,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,8,0,3,2,0,0,0,0,0,0,boost,5b7ca877e07d488aa0c35f154a57d2be6ff595d720fabe4fa5b62c46dfdee1e3
+alternating,9,23,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,8,0,3,2,0,0,0,0,0,0,boost,311e225ae0313c99832b6ac447773ddc70969a364770e2f963ffb62a5f2fce0a
+alternating,9,23,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,8,0,3,2,0,0,0,0,0,0,boost,2a9733e725544393020e6b6ebeba7a3f2def4ab7e1d9546c45c839bb7ec30705
+square,9,25,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,1,3,3,0,0,0,0,0,0,boost,1884c62129c1297b527d6b1254eba6ed0222683bf675780be2c1886cd95c86d8
+square,9,25,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,2,2,3,0,0,0,0,0,0,boost,d665518f025686d90795a1c9273104fe5c2f2467cb73d2f8f58c01154de730a5
+square,9,25,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,1,3,3,0,0,0,0,0,0,boost,1aa47a592971c1c700284a2eb898f31f79477d50d2bd5f1cda6ecac10e0470c2
+square,9,25,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,10,2,2,4,0,0,0,0,0,0,boost,e2c6e138919a565107acb144115474ae1449afae089a814f7d32e161fcac23dd
+alternating,9,25,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,1,3,3,0,0,0,0,0,0,boost,2c21eb9b37768751039b74f59c14c5b31cfcdca48d1147f7ae9b6e80047de8db
+alternating,9,25,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,2,2,3,0,0,0,0,0,0,boost,ed327a3876346698892f242cbeb132d8f4a1ac90f36779ba4d61da91c0b32a19
+alternating,9,25,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,9,1,3,3,0,0,0,0,0,0,boost,d6e94b28cbd3ca8a2b6335733071fa3cceb430f0f7810d4196ea0db4fa25e468
+alternating,9,25,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,10,2,2,4,0,0,0,0,0,0,boost,be318a2efe42fb77c310ab8e0727ce240898cb7bd781d673b79bcdf616332d1d
+square,9,26,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,1,3,5,0,0,0,0,0,0,boost,5ea3a12f0f8324e86e9f31ad5335877ae5bc31661ced6fa5afee1da3d9812bd5
+square,9,26,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,1,3,5,0,0,0,0,0,0,boost,df8422252083ad67a740ab592ae597b428d088114cf98ff7571feb655ff4e3a5
+square,9,26,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,0,2,5,0,0,0,0,0,0,boost,fe54bc0073d8ec16615176a4f2c323c11fedb4a99f16c91460f04f29e8732fa3
+alternating,9,26,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,1,3,5,0,0,0,0,0,0,boost,fe2bc848122613e081e4d60a362d6d65a057af991e1284709b80c2dc271674c9
+alternating,9,26,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,1,3,5,0,0,0,0,0,0,boost,d181d258600f5fda2b1cbac70c5ee6ba2f646a1e5e6a8f30678c7681fa5b0d9a
+alternating,9,26,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,11,0,2,5,0,0,0,0,0,0,boost,bba05e579afc8b1fa65c968edc59714a4093708c84e43b4af933174bcbedcc84
+square,9,31,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,14,0,3,8,0,0,2,0,0,0,boost,790791a8e53a6497debb1f20933e631d5f7aacf698114858eb176bac0053cf24
+alternating,9,31,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,14,0,3,8,0,0,2,0,0,0,boost,4483271f858b09853fb062ba0e2125b53677a3ac2e6518b381c61b4fdbd4a362
+square,9,32,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,0f9c12efe726654e6430daf670655c279292f032b66073b5e46bec5a4c7abd36
+square,9,32,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,boost,3aaac62d891c636cce6b46aae2af478fb9536733edcf2582d8e1fbe67fec76d2
+square,9,32,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,766427298d012d1be4a7086307d26a8a9a6a9db08257727052fbc2f33caf8f1d
+alternating,9,32,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,c1e3d609e6840d9b851a4b05ae61547911977113ed09a033fe1c83b412977707
+alternating,9,32,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,boost,ade580f827867e2fee3e4b8015655c6318422459b07a9eabccec87da2acadff6
+alternating,9,32,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,a7855703f4e13018dd53e06093b1c0105cf00e04e7267bc1fd90652a4f85d263
+square,9,310002,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,cb9f1cc65385216350e6e58ef1411ddb71b225aa19a597a73cc8d6f0cf6bc4d0
+square,9,310002,patient,rank4-rogue,156,cleric=stable warlock=stable,,10926,,,Gnoll,1,1,,,,,alert,0,0,0,0,0,1,0,0,0,0,4,0,0,14412,13,0,2,5,0,0,0,0,0,1,boost,05b8c39f485253c8622be27ee109928fa516f153c4602f79d3c5eeeaecd9c9e6
+square,9,310002,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,f1f01c32396fe1def38c19d75141b4246028869a48b855fcc73e626b52417f3c
+square,9,310002,patient,rank4-warlock,150,cleric=stable warlock=stable,,10926,,,Gnoll,1,1,,,,,alert,0,0,0,0,0,1,0,0,0,0,4,0,0,14412,12,0,2,4,0,0,0,0,0,1,boost,183830e0d9d3b035f6207ac9cba2bad4b840aeedaa2fc03c7bff5d42a5169fed
+alternating,9,310002,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,bfe3620baef377532e82d8ba8617ef436cd652e0eb3ff2b66ffbaf167868bc99
+alternating,9,310002,patient,rank4-rogue,156,cleric=stable warlock=stable,,10926,,,Gnoll,1,1,,,,,alert,0,0,0,0,0,1,0,0,0,0,4,0,0,14412,13,0,2,5,0,0,0,0,0,1,boost,9a87b6513ef8428c67582f5fd94bcb6ebe53401ff44da95bd7f3693c37db8e77
+alternating,9,310002,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,796f474705ee1979cfa466853a9a195de8b1f3122ae55277ad8837f7ab650cea
+alternating,9,310002,patient,rank4-warlock,150,cleric=stable warlock=stable,,10926,,,Gnoll,1,1,,,,,alert,0,0,0,0,0,1,0,0,0,0,4,0,0,14412,12,0,2,4,0,0,0,0,0,1,boost,daa743afd96a4a6bdd15bcc6a2511b7522157bbee9f562ded983cae871891c30
+square,9,310003,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,8,1,3,2,0,0,0,0,0,0,boost,0adfc5684d68c62ad5fb23579407d6c0ef980b8417d168b2b4dcddb22806353e
+square,9,310003,contact,rank4-rogue,132,,,,,,,0,0,,,,,unable to examine,0,0,0,0,0,0,0,1,0,2,1,1,0,132,12,0,2,6,0,0,0,0,0,0,boost,309c61e96f58769358deed87d4916e13354e058de79c2ee4ee54667a2041b485
+square,9,310003,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,8,1,3,2,0,0,0,0,0,0,boost,134c36cf7b3708776a6638b68ba7176b67e929f2d8e1f92b9b15eebac3cd3ba4
+alternating,9,310003,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,8,1,3,2,0,0,0,0,0,0,boost,d4be0ca5f2c783baf6a4537cddf2be232cf2ee93936910bbd4168acfb0423e29
+alternating,9,310003,contact,rank4-rogue,132,,,,,,,0,0,,,,,unable to examine,0,0,0,0,0,0,0,1,0,2,1,1,0,132,12,0,2,6,0,0,0,0,0,0,boost,ce2fa81c1fdc05d618f9d89f93659842f24b45c8acffb406c4aab540be166580
+alternating,9,310003,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,8,1,3,2,0,0,0,0,0,0,boost,2e60a97436bcf8468b998dad3d105f3d408af469dc61378349e3a6d2db6e54e2
+square,9,310004,last,rank2-rogue,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,boost,53855bfb678b571db0c2a19a6b2fb83146c680b6dd6ef927d94868d35545b835
+square,9,310004,last,rank2-warlock,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,boost,9fd3d9b4887e3cbd76dbb96ed02715eebd188c6b32ad182ae6b98885d1fc74bd
+alternating,9,310004,last,rank2-rogue,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,boost,3c0524635f141641dede432b6123fe4b214929f0378ecc9ea651fbdee901bf82
+alternating,9,310004,last,rank2-warlock,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,boost,c363fee486d05154a24c7144c94771bcd99077240b63a397d170a4be56e7952b
+square,9,310005,contact,rank2-rogue,168,,,,,,,0,0,,,,,unable to examine,0,0,0,0,0,0,0,0,3,0,1,0,0,168,16,0,2,10,0,0,3,0,0,0,boost,2359895270e4ea1856167629ddca02cebb4f7121b937acdd857e2ad5654e3ee9
+square,9,310005,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,16,0,2,10,0,0,3,0,0,0,boost,4e1a9eba13029b97c7aaa99fdf4ba748d136ef10a67cba9faaa164d398a039ab
+alternating,9,310005,contact,rank2-rogue,168,,,,,,,0,0,,,,,unable to examine,0,0,0,0,0,0,0,0,3,0,1,0,0,168,16,0,2,10,0,0,3,0,0,0,boost,a9249f1788917ef5aefa7651e5626a53fc9c9d73079abb70fdee9db8acfa7d2e
+alternating,9,310005,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,16,0,2,10,0,0,3,0,0,0,boost,269faccbda80aa08f9eb60be2a3b998e49a7f2c16fe756c4a1f3a1c6278545d1
+square,9,310013,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,9f7bec0e6089a2fa36e504664646669f4cc3ba56069118e023f4aed04682d5de
+square,9,310013,patient,rank4-rogue,162,cleric=dead rogue=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,192,10,0,2,3,0,0,0,0,0,0,boost,8df933024e159dd84a7b00b9726a6e6bdaa8d5d875385957c1296e68cd9c1018
+square,9,310013,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,03fca6bcd66387ae6b9bfd2d310e27eed4241087fae50daab793ea05359cec3a
+square,9,310013,patient,rank4-warlock,162,cleric=dead rogue=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,192,10,0,2,3,0,0,0,0,0,0,boost,f267badff8175837807ff3d40e3d095cd9d38828ba909598279cd956a12261e3
+alternating,9,310013,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,e502a44541c07857ee777b6702d86a32bdf85ad4765b8362de687ea77743a501
+alternating,9,310013,patient,rank4-rogue,162,cleric=dead rogue=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,192,10,0,2,3,0,0,0,0,0,0,boost,d57349b887a50c8cbe28e1b018420925f16298ce30d410a03b61538237537f97
+alternating,9,310013,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,8,0,3,2,0,0,0,0,0,0,boost,54153bdce668bf34ede353f9595fea01fb829e1be6af41f89dcefdd302e7b116
+alternating,9,310013,patient,rank4-warlock,162,cleric=dead rogue=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,192,10,0,2,3,0,0,0,0,0,0,boost,f25997594bc125df405fa9dc77c8434854198aa3d5c9c57c4a9635221138cbcd
+square,9,310015,patient,rank2-rogue,138,cleric=dead,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,2,0,0,2,1,1,7362,9,0,3,2,0,0,0,1,1,0,boost,1a776d8d8d0a56bd4a1a86bed79098d1f30b118dbbeca5e083bc2605899078cf
+square,9,310015,patient,rank2-warlock,138,cleric=dead,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,2,0,0,2,1,1,7362,9,0,3,2,0,0,0,1,1,0,boost,0030eecadb796a087c347074833fcb426a8ef1a6485249f0c8dc4a33471c06df
+alternating,9,310015,patient,rank2-rogue,138,cleric=dead,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,2,0,0,2,1,1,7362,9,0,3,2,0,0,0,1,1,0,boost,582f85691d1aee3119850db4c23169628e8285df76a1006fbca08ca4f9d800d0
+alternating,9,310015,patient,rank2-warlock,138,cleric=dead,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,2,0,0,2,1,1,7362,9,0,3,2,0,0,0,1,1,0,boost,a32a62ac88858b3d7202d9032c4343d5b4ffeb00889ea4321d75498e8607ee78
+square,9,310021,patient,rank2-warlock,150,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,180,11,0,3,4,0,0,0,0,0,0,boost,2676ffbd0c34f42f859e6e12d6d9a2d72737e0f3c165e481c114e3be639b636c
+alternating,9,310021,patient,rank2-warlock,150,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,180,11,0,3,4,0,0,0,0,0,0,boost,02e3487bb87f40a7660b872dc166051308b6a78fa6b5bb68fef0c3e731b77918
+square,9,310022,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,0,3,6,0,0,0,0,0,0,boost,734ea4a2be68c5c2e4bae36bcba0646f1c2c44406cf36ac2c376c016385a48a4
+square,9,310022,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,0,2,6,0,0,0,0,0,0,boost,dd78bca2cf985cd7afb8973a4dbbed64976980f7d54b003e87968e3aec3292e7
+square,9,310022,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,10,1,3,5,0,0,0,0,0,0,boost,cf478fee27cceeb699da23300988b32c2747f49593863cc2678db6fa25345895
+square,9,310022,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,1,2,6,0,0,0,0,0,0,boost,4f8d77e561fdccb43ab6f328c8d7813300bfb03ec2462204c853ebb6d8b83e9a
+alternating,9,310022,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,0,3,6,0,0,0,0,0,0,boost,21c8e0f81b07e24fd0d0b9ee45908ebb13d7d4f9eedb78e9a08fedf2864cc71b
+alternating,9,310022,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,0,2,6,0,0,0,0,0,0,boost,4ceaa66d95c96168220b198cf2f60f8182b417588fb9057806e1c8c1e7a8a9fb
+alternating,9,310022,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,10,1,3,5,0,0,0,0,0,0,boost,2b11ce0a017c51aa2e6b0b6dbd91e0b19ad76a9911245c7586e3bd1ce4b505cc
+alternating,9,310022,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,0,318,12,1,2,6,0,0,0,0,0,0,boost,e9a98971de308548cf138923c7d05b39ea7fd583c91a6b615c51a3f86bf17a1d
+square,9,310025,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,4,0,0,0,0,0,0,boost,851e49917790a6d3ba6b88bfba479d1e7af4d906321b867c1138abace471eafc
+square,9,310025,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,12,0,2,5,0,0,0,0,0,0,boost,e186915b3d15828c88ea18dcd5cde136c320ade977c63531c2b1e9ce6b6ec50f
+square,9,310025,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,4,0,0,0,0,0,0,boost,c86f60323ad77d0a12363b29eb31c27755abb82f7b05dbda57069e9e0bf79fee
+square,9,310025,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,14,0,2,7,0,0,0,0,0,0,boost,d3cf5faf86ab57659cb64b6e463f6f525b5efe3d75ce88c85851aef419b8fb6f
+alternating,9,310025,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,4,0,0,0,0,0,0,boost,f5b3f133624d02a89a1aead4dfcb58910dd4dbce90d45f4890068218d71c0786
+alternating,9,310025,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,12,0,2,5,0,0,0,0,0,0,boost,0ecc5126f70762a2bf6fd389ed4b704492b9dec979c81723afa82ad6be9ea262
+alternating,9,310025,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,318,11,0,3,4,0,0,0,0,0,0,boost,71be573e2ce41bc094d86548b8273cf9e94320a4da53e6dc450f2387eb3a629d
+alternating,9,310025,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,14,0,2,7,0,0,0,0,0,0,boost,29a300bc8de303dd8a81c11bb1822658fb8f1aa378edf7aa64cda1d6f67f4f70
+square,9,310028,last,rank2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,boost,d75faea0687a528b00c30777ead30fe1af2270f763b40861bef894193fb912f9
+square,9,310028,last,rank4-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,boost,5e45eac53bc898fcd5716c33168ec913ebc41e43bdbe36b24ec050ef60195fdd
+square,9,310028,last,rank2-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,boost,a7bc8b365c7099d7741512d8b7ac9eb0e27fe53ccce7de5c65d554d2c3d1b052
+square,9,310028,last,rank4-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,boost,a34538ee1643aff1fa1f59fd52359a680abecf9591f07bd32e2158ce2d4d77ff
+alternating,9,310028,last,rank2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,boost,b5e76818a6621867dc57fde4486e149489c5b8037918816360f55da702bdb9e7
+alternating,9,310028,last,rank4-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,boost,f33542c2b5f368cd5fb6be813b3c3e18ce91e3c3e35a0b56ce1c4e378704dbb2
+alternating,9,310028,last,rank2-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,boost,c4d98a5f726d63da0b90907da89c4f09d3c6ad7cf8ba9b5c789b405084d4a658
+alternating,9,310028,last,rank4-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,boost,782bbc6e8843cc30382be49528a99414ae853570f1e95e7513c08cc189a2633f
+square,10,4,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,5,0,0,0,0,0,0,boost,2e918f8f9c97539abf88337e32d79d850359161dbc208c24b332de5caa4de5ab
+square,10,4,patient,rank4-rogue,198,cleric=dead warlock=stable rogue=dead,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,2,1,0,1,1,0,234,12,0,2,5,0,0,0,0,0,0,boost,27e2aac3527ed564539993688604464745b6ca8f2a45539f190752e1c0a9b39f
+square,10,4,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,5,0,0,0,0,0,0,boost,349972d36f32553f0d25fc3cd273d04b19a9edb68a8d51e533e2ff924c18169c
+square,10,4,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,75308f09185c966fa2d45cb20742ac726ba3c28e92e5ee66609ef4fe679c3e84
+alternating,10,4,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,5,0,0,0,0,0,0,boost,c83a5f7069d2594a13a2826b1a6ce057ad8aebea761bace06c0bc1b219cbea97
+alternating,10,4,patient,rank4-rogue,198,cleric=dead warlock=stable rogue=dead,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,2,1,0,1,1,0,234,12,0,2,5,0,0,0,0,0,0,boost,b373cf2a9064d1844ba5df9ad3f98682cafdead7e74aeda711c482f8273b9ea3
+alternating,10,4,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,5,0,0,0,0,0,0,boost,e9edc17c0f131ddec98f6774e273dfb37280fc63339a3b7e2f661ed8adfa649e
+alternating,10,4,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,3925f0fac9e0507ee01b6a86ae811c51781439ef138012a1690d898263211bba
+square,10,16,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,4,0,0,0,0,0,0,boost,63733167e46c76c2642588ffb87fff313108c8d3b5a7651b88c54b6d9929fad9
+square,10,16,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,4,0,0,0,0,0,0,boost,9a11f710e393c5a03ebf09bee1336d1a6cf41ef08bf1676fb23c180702cb20a5
+alternating,10,16,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,4,0,0,0,0,0,0,boost,d8e3880f33abbaf2b4e62db80958b14d4444a06ea29055f73618054abaaec89c
+alternating,10,16,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,4,0,0,0,0,0,0,boost,4195fbd141063b935fe5c9db407ddb88271bf3b765750532eca7e73b988df589
+square,10,18,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,3,0,0,0,0,0,0,boost,172520db9f7c6eae6d853bf0b56534cabdd855acb30fdb701eaffcd09d295d5c
+square,10,18,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,3,0,0,0,0,0,0,boost,5eb64e7256ad0525ced3847ba9af6f86ba389d721630fe07a82ee839eccf0985
+alternating,10,18,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,3,0,0,0,0,0,0,boost,62bc45952752fa3f0330014a66354c0719ecdcb0296d63a2a1a5c018ec5c248e
+alternating,10,18,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,318,7,0,3,3,0,0,0,0,0,0,boost,f300396eacc2f4f7237b17f82c5f57b5800a1bf104dec5cb9fe8c3c526f50dc2
+square,10,20,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,1,312,12,0,3,6,0,0,0,0,0,0,boost,63cb6b3d3fb84f5a423a9f278c3983e6dfd153995ef96fcf4dd53873289d2c82
+square,10,20,patient,rank2-warlock,168,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,198,15,0,3,8,0,0,2,0,0,0,boost,ca44736db150deb7c9e3ec0c3c51a6f9ffd0d3530c7c1c4303222cc3a15279c9
+alternating,10,20,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,1,1,312,12,0,3,6,0,0,0,0,0,0,boost,c16d0c539f3d3d3296dd73a39fb7f6d9e2b16ae83e112b116dc0e5e587d852da
+alternating,10,20,patient,rank2-warlock,168,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,198,15,0,3,8,0,0,2,0,0,0,boost,e79229560aa49d2c53b404ae70ad72394834fabfdb7c747873b826e626db5fd4
+square,10,26,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,boost,d26d758a9b04326d18de93938f1c71b24c448ac883b2401218a61dc8c3ef7b58
+square,10,26,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,66a2b10aeeb0951880c3fd373139ae84e92f636887c60bce526b9527222784b1
+square,10,26,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,boost,5132bdf77aa3f7e58e90e24345a2d0d617a6007db409afa7224f0fb0a0da1e36
+square,10,26,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,57a006747c88c281ded9e7b7f6d72bdae3b915c01fb4812ade650b413a32acc4
+alternating,10,26,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,boost,244f8940276785186949e6f17100386ca4f9c9ebd8a8e87ebfbbf5edf5cec2ac
+alternating,10,26,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,feadfc7e3412752dd810a65c8171c9d4080fa605532603346015985cf6ddef93
+alternating,10,26,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,boost,4669b8c8d0775e128e95844713cb42a01c30ed05445b39b4ada8148f650cc86b
+alternating,10,26,last,rank4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,boost,07c25801897fe457f0a9d682387d6e7033f121f9c6ee4c5c15c5e9a423c7c4a6
+square,10,30,white,rank2-rogue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,4,0,2,2,2,1,0,boost,4ffb5725a0bc29094d67e2748b548190d8de5a640fc44a7351873eb67bfe9be9
+square,10,30,white,rank4-rogue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,2,5,0,2,2,2,1,0,boost,5b04a6fe0d202d421bc0473e56c1386225e6f372c6c20f255990af40f265c72a
+square,10,30,white,rank2-warlock,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,4,0,2,2,2,1,0,boost,72ad97870509602cea74cad53ef06798fc24bc480255228d6847093d2ea515b0
+square,10,30,white,rank4-warlock,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,2,5,0,2,2,2,1,0,boost,6e45156a7de02eb5c57bfdd96f26461659944062ed69f4b30da1612d486539a8
+alternating,10,30,white,rank2-rogue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,4,0,2,2,2,1,0,boost,fbf4366afd555a27d62bb0caa1e7dbe0ea4fdb66e29ed76f08f7f1e983d1edec
+alternating,10,30,white,rank4-rogue,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,2,5,0,2,2,2,1,0,boost,5db0df89ade0e886a5334a0feb8ea70210522cea22b59e8e262a2546c9751cae
+alternating,10,30,white,rank2-warlock,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,14,0,3,4,0,2,2,2,1,0,boost,7a8d9ade65545155494611140d63a469542ceb8546199c329d237cb59d9a47e5
+alternating,10,30,white,rank4-warlock,66,,,,,,,0,1,,,,g31(13+10)=22 g33(5+12)=21,complete,1,1,1,1,1,1,0,0,0,0,4,0,0,240,15,0,2,5,0,2,2,2,1,0,boost,7a09e8f86fad264f0f68c8395eba04a55b3eb93be53fc3ed40c41a0091d64d16
+square,10,31,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,8e605fcc9b668b84fb6f41b87dc169924b93062ec9d3947d11d392261e42ac60
+square,10,31,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,2,4,0,0,0,0,0,0,boost,0d7bb3f8a5cf1723ee9f070a2189b70793a491375ff099328948ce8b6cd80eff
+square,10,31,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,4ff530f8d2dcd803afe998f286df98bce427b38bb40ed58c0278c09d3ebc50d2
+alternating,10,31,last,rank2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,1d25f3f1a0831b97d6149f45194e8612891d007bad8ff3c1e3c002f9a5299978
+alternating,10,31,last,rank4-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,10,0,2,4,0,0,0,0,0,0,boost,8a629020fe4a80981f49151e33efb2c5f82dfff2d7dc947330585ead6591ee34
+alternating,10,31,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,0,4,0,0,0,0,318,9,0,3,3,0,0,0,0,0,0,boost,f2c709a44c9da072f54af74dde326c7eb1d4aee2146377957755ae356b1ae6ec
+square,10,310012,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,boost,7f990278aeb0f3c5b0294f9d6559ac9451191857c515962df8f10d617e3f91ac
+square,10,310012,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,boost,010a9b53a83a58206114e13306f8d5066c9a6bd3896b4533c737a207b384f245
+alternating,10,310012,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,boost,c0f8f082ff50479006f080423189fe1f7f47e4a6affd6e0eac26861368c5ce55
+alternating,10,310012,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,boost,b648c7d746928434758c2607a7c7daf1c35a462978ce676fc3ac5dcd6380409e
+square,10,310013,last,rank2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,306,7,0,3,2,0,0,0,0,0,0,boost,02e5de18f61f346a96a39601a5cecfb476d06575b03e15da295b996156cde8a3
+square,10,310013,patient,rank4-rogue,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,9,0,2,3,0,0,0,0,0,1,boost,3692810116b25b6e628e325bb8c2f8332bb44f695b8804cc97177ed6c7b2f305
+square,10,310013,patient,rank2-warlock,138,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,168,8,0,3,2,0,0,0,0,0,0,boost,1378e56fc1a63c9f7de62624ced21ad87ba9aa603e42dce8aa5533353c8ce5fd
+square,10,310013,patient,rank4-warlock,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,9,0,2,3,0,0,0,0,0,1,boost,c0868c5b61fd01d85c9deb6d7bc69ee58881fb54a6be9e2e9f54cb1a3712f755
+alternating,10,310013,last,rank2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,306,7,0,3,2,0,0,0,0,0,0,boost,e1643234b3306629e55a4fe486bb027cd940eb7f5d9791ff302134be0f5302d5
+alternating,10,310013,patient,rank4-rogue,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,9,0,2,3,0,0,0,0,0,1,boost,82eb278b498ba28b4b5c7b4072ab837e9ec1729abf192befb09068e178f0518c
+alternating,10,310013,patient,rank2-warlock,138,cleric=dead warlock=stable,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,1,1,0,2,1,0,168,8,0,3,2,0,0,0,0,0,0,boost,a5208a29b9ec278a4f5dabd55eee591026efd857bd4dfd9f90e33eb7fc4e4cac
+alternating,10,310013,patient,rank4-warlock,138,cleric=dead,,,,,Troll,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,9,0,2,3,0,0,0,0,0,1,boost,8f957833b727ef6771f1ab4d7a4b3524aba7262ce6d53ee1a53806e288d6ae8d
+square,10,310015,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,6,2,3,3,0,0,0,0,0,0,boost,51f98037ada4409898e33e1b689228c2d1787f27147cb9d2178be3ccfaf09c4c
+square,10,310015,last,rank4-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,7,2,2,3,0,0,0,0,0,0,boost,6b87a419823637cf5aa91605404aca02775bc2d1bd950f6012f80a72cbf94d81
+square,10,310015,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,6,2,3,3,0,0,0,0,0,0,boost,1760f12b981a81b044103442ee1c108f6dd87ba7427adfa0b697ce737b8b0428
+square,10,310015,last,rank4-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,7,3,2,3,0,0,0,0,0,0,boost,a03d5fe83c8a6fcb2abfbc7a8eb3654d995c2dbcb90393cd2ce88c437f0d18e3
+alternating,10,310015,last,rank2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,6,2,3,3,0,0,0,0,0,0,boost,8d204b3fd42ab0f57ad1e08cccafa5d3de24110cf7d27410de7df3bc665739eb
+alternating,10,310015,last,rank4-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,7,2,2,3,0,0,0,0,0,0,boost,615fc877451b8ef5504ca708826b2e6ebc4ceb7a68bff7b9f9961ed100dc251f
+alternating,10,310015,last,rank2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,6,2,3,3,0,0,0,0,0,0,boost,3e417a5fcd5b4f48179374b22e765ec75674cbc4a1c1aa1d4daab6afcbcc00a8
+alternating,10,310015,last,rank4-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,7,3,2,3,0,0,0,0,0,0,boost,0167a26cc523b44102f87e4f843d79722c5821741e1a1cc01a123bc0b258c0a3
+square,10,310020,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,7,0,0,1,0,0,0,boost,7c56b8a85f53c4ff222b01110d9862a11fcbd2e333cc21a12b31b1814631a697
+alternating,10,310020,last,rank2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,318,13,0,3,7,0,0,1,0,0,0,boost,50f64e063ae29944afc508b34fde73575273835535d84543417a430f2f6147ca
+square,10,310031,patient,rank2-warlock,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,5,0,0,0,2,1,0,boost,9af41617da76d6a68246e9f9a3c61485e800492bec97c7f787cea837b56742d9
+alternating,10,310031,patient,rank2-warlock,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,5,0,0,0,2,1,0,boost,bd38971a558163643b0cea958a730014016b7931aa8e18ea3de852067920df4d
+square,9,12,patient,lower0-none,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,reserve,d525670dee0d2dbb7dcb1598d864782d0ad80bf437f3d3ce5924511b0ce215bc
+square,9,12,patient,lower2-rogue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,reserve,0f3d82946b57c414cc01792c46e742d34cf4c532400e4050c057b7188ad599ab
+square,9,12,patient,lower2-warlock,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,reserve,87a8c8453ef352fa3f6e0c350f8f47bb32068aae32d8d3819f3aae33a8b4cd08
+alternating,9,12,patient,lower0-none,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,1,3,2,0,0,0,0,0,1,reserve,0b3c82a47e8aaf5296d625afa796b4354c95e310cf478d6440121268ac006df4
+alternating,9,12,patient,lower2-rogue,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,reserve,6d0f507f7aaa95c4c6d89f1ef0f9db78acf9dfcf28785312968a966cb3f6372c
+alternating,9,12,patient,lower2-warlock,138,cleric=stable,,,,,thayan,0,1,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,9,0,3,2,0,0,0,0,0,1,reserve,395c3ecc4755b927dfa5e54c879f2dd87ce9753af7b9c435d79f8488febbed14
+square,9,16,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,reserve,d145281d85fca2dc1d39edf4a120602ba591ebb472f5e1aadfde548a1f6ad9ff
+alternating,9,16,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,1,318,12,1,3,6,0,0,0,0,0,0,reserve,9e8ccab2176fef285207bf955d17412fe87f5d10348aac9057e75f88686d78cf
+square,9,20,last,lower0-none,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,reserve,f3ef7f1527668f2e61c51be82cf2951823213d0dd56f1390bfd7108ac9a602b2
+square,9,20,last,lower2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,reserve,4ab04a5010c51a86387732e1a1f36d58e68027af647fe2d981d5264f2df650b2
+square,9,20,last,lower2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,reserve,4d2a53645b04b0bc59d13a7f2fbc6b77b4da99a5cd0ad665bdc6f2c6e6d3554d
+alternating,9,20,last,lower0-none,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,222,6,2,3,3,0,0,0,0,0,0,reserve,9bebdc45fabd5f08b81c0197b8001fa0985ea6e7829e064ad1a6eaca9f01722f
+alternating,9,20,last,lower2-rogue,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,2,2,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,reserve,77dc5d6890da12e6ffcf5f129b975f8deea1bb6e9d4ba0319c9f36b90a0f8963
+alternating,9,20,last,lower2-warlock,102,,,,,,,0,0,,,,,courtyard approach,0,0,0,0,0,0,1,3,1,0,0,0,1,204,8,1,3,4,0,0,0,0,0,0,reserve,a3440d5a559feb37a6c9d73c5c660cc6d4ce190563b4bfd82574dcca0bb2f9e8
+square,9,24,patient,lower0-none,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,reserve,43d58ad202b6f60d02ca500bb1b5edafd9f302fb591bd6d9f7c81082c0b82baf
+alternating,9,24,patient,lower0-none,144,cleric=dead,,,,,undead,0,2,,,,,alert,0,0,0,0,0,0,0,1,0,0,3,1,0,14412,6,3,3,0,0,0,0,0,0,1,reserve,7879554abc40a5f26098193423b412f53e0276a74385cfc87666f0cf413137f2
+square,9,32,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,reserve,971e848f6e4c8601098ffb8221ae3ab1c6411dce9f66cd0cd99cfb50988c3998
+square,9,32,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,reserve,8184a11735137e7714cf013b56ac2711d3818ee6d68d86c92d522e16c63d85e7
+square,9,32,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,reserve,60271cd66caeb2884d4fc6ab6ad37e91db489951ffb6870d4866371d31679d9c
+square,9,32,last,lower4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,reserve,b950f991a693a53293072358b3232f551263254844e1811ac691ea8aaad68a90
+alternating,9,32,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,reserve,5763e9b69603efba8a6c4958bfd2e2d4980607f8d3faaaa852556ef894fed361
+alternating,9,32,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,3,4,0,0,0,0,0,0,reserve,9c4ef18c76e153c043fc45218b593a9fde7584c50d7e9d4ac29d82ecefac6f96
+alternating,9,32,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,9,0,3,3,0,0,0,0,0,0,reserve,28d4121b023fb95bfd64010ce51fc3c4e9990eba25f71c03775bf22b1d19963f
+alternating,9,32,last,lower4-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,4,0,0,0,1,1,318,10,0,2,4,0,0,0,0,0,0,reserve,2200f9bd4686e527afe5649f4e3c29a7b3a9307409acebdeaf45ab15bee4a1a8
+square,9,310004,last,lower0-none,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,reserve,d96faf0455a2624c88b5c1effdf30bbf5c2e4d94e89bc4fa7657a1eaa80a6cfc
+square,9,310004,last,lower2-rogue,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,reserve,42f4444fd37e8042888910e90dd60e496d1b8b40dd4851bcd9222a8af261d8b6
+square,9,310004,last,lower2-warlock,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,reserve,3054662435015fe36528db79a5fb41d1d2684e68a72d901184e91158840ee430
+alternating,9,310004,last,lower0-none,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,0,1,312,12,0,3,7,0,0,0,0,0,0,reserve,cfeb03cc4c56e293a721d7422c037a6dbc00572bb8f546cba4781b1ed6eeb135
+alternating,9,310004,last,lower2-rogue,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,0,0,324,15,0,3,9,0,0,3,0,0,0,reserve,ceb8a8a7d5ef03c4ac36b661fe064d5ae51b4acb13c5406025a5578dcce50a67
+alternating,9,310004,last,lower2-warlock,324,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,0,324,13,0,3,7,0,0,1,0,0,0,reserve,270db4cc86fe3f1dc1a7dbecf1448bfd30a285e19174157df9a4b3178c49ee43
+square,9,310024,missing,lower0-none,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,11,0,0,3,4,1,0,reserve,1cadbc7cde7faf380a187391b7b20e7769dd7d2ecb0ed8044ec23dde3cc7e839
+square,9,310024,missing,lower2-rogue,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,reserve,062cd46559f1a8ffef9a4b89dc3f25aff1b27415fc4200e4dd46973aedd12de2
+square,9,310024,missing,lower2-warlock,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,reserve,7f78af1a0a4462133362af8f8226a1073bb80fe31f403554c8a79aa9ea38cb2f
+alternating,9,310024,missing,lower0-none,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,11,0,0,3,4,1,0,reserve,b1d2633186f09f0901a18fa356dd2afcbd05cace20908bde40b79814f5340fd2
+alternating,9,310024,missing,lower2-rogue,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,reserve,3453b76903945987335ccc66c89c8b6099cbcdf8eff41cb8c864f4442ed204fd
+alternating,9,310024,missing,lower2-warlock,174,rogue=dead,,,,,,0,2,,,,g31(5)=14 g31(10)=19 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,10,0,0,3,4,1,0,reserve,6b944d6b25aaf2fcc7da5cc74104a93ee6d1f2934df57568f95b813edad7e6c3
+square,9,310028,last,lower0-none,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,reserve,d9b77d83e5a0a94ad2c4deeec7cb9b45b835a71a6e6ac8b26879b33cbe4d6c9e
+square,9,310028,last,lower2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,reserve,8a0975acec418939aed4e55763b64d5df9f6d815565cf99f2faf898ec3a9b317
+square,9,310028,last,lower4-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,reserve,783a0def2aefb037b990e2dfd69e6d95c5a274e7c09d6841c1e677175ac6a061
+square,9,310028,last,lower2-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,reserve,5b64d16bf7dba127bfe9ff565258a521bb76278ac785ebf4ec91dd8f40a7acb4
+square,9,310028,last,lower4-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,reserve,2cf8d260ccd39d449e0ae6f6660d820d3d281a503445f7aac8107d798507b9a6
+alternating,9,310028,last,lower0-none,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,7,2,3,3,0,0,0,0,0,0,reserve,eeb6e13815050f2b3b51cf8a1aa61921578aa0669ab41678efb59dee3c96fe1e
+alternating,9,310028,last,lower2-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,8,1,3,3,0,0,0,0,0,0,reserve,5815b8d0bcb6820c01d813d79a7b21db55cb7c07f8260ed7d98ff2b3d57145ac
+alternating,9,310028,last,lower4-rogue,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,reserve,77760296cdb79ec7e87f5a7754dea912b046a3f09953f70bd1306cc96cee10a1
+alternating,9,310028,last,lower2-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,9,0,3,4,0,0,0,0,0,0,reserve,6b1a66e9eaa2bdde64fb56575d696e2a9f994c124811ad6ff3c0154ceaa28ccd
+alternating,9,310028,last,lower4-warlock,306,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,2,2,0,0,0,1,306,11,1,2,6,0,0,0,0,0,0,reserve,102303417debca174b7354c8a7e2d67e6d68081f2c05b3236f7a3bb910545188
+square,10,4,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,reserve,b8516004234c9fc2737b48c8e455643bc45d353b46b007efa50f646279ca87a4
+square,10,4,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,reserve,4feb86797b203da0cb8ba8978bda18b8da3b5b693b1f59cd6adb762448093922
+square,10,4,patient,lower4-rogue,198,cleric=dead warlock=stable rogue=dead,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,2,1,0,1,1,0,234,13,0,2,6,0,0,0,0,0,0,reserve,4be7b5fd48aa0716d64cc18ce106433f50ac6efe5540d97a6e4d406bdedcfcf1
+square,10,4,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,reserve,c4dd6cb4c7975d1ac24681617c581d78087ecd5e6ed4eef844579cc7f9c140b5
+alternating,10,4,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,11,0,3,6,0,0,0,0,0,0,reserve,921ac3ca04e9db2bbb58933b8732ed4e856e3afee1f54f56dc05dd6358eb832c
+alternating,10,4,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,reserve,eccff88851cb0dbffdbc6f84a2e4b77f7e12422cc6284493d2615286f9192f15
+alternating,10,4,patient,lower4-rogue,198,cleric=dead warlock=stable rogue=dead,,,,,,0,2,,,,,requested,0,0,0,0,0,0,0,2,1,0,1,1,0,234,13,0,2,6,0,0,0,0,0,0,reserve,28a341a3396c3ec64d389abcfded7ec64cd4ad6eb7c1584da77717d93bfa3344
+alternating,10,4,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,318,12,0,3,6,0,0,0,0,0,0,reserve,0d4bdddf9ea3b468b15e289cf5c80dd42353f77e6db34971409dda11f68e1098
+square,10,16,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,reserve,00fa0c485d86da69743abcfb069578cf617cf1fdc8bc6ce81f228e360f4ea781
+square,10,16,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,reserve,fae5abf84c127b6fcf8f077b9d53fe9a4cd7e18d3f34fb010ef0caad242ab2c3
+square,10,16,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,reserve,172cc45c2f8fb32363002487461531f05e251dc80194c49e1c73af1c503bfca8
+alternating,10,16,last,lower0-none,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,11,0,3,5,0,0,0,0,0,0,reserve,102881b02dd31f35726a101ed79a02bc6627b1f324cf340ebfaf935238a57c8e
+alternating,10,16,last,lower2-rogue,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,reserve,9a73ccede08151ecb752fb548619ae86ca36b0c5ef17505fb3e2b1f635644b66
+alternating,10,16,last,lower2-warlock,318,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,1,3,0,0,1,0,318,12,0,3,5,0,0,0,0,0,0,reserve,928ba8a61f6d287e722089a296ad100e51b2e4e8238590c951e7e29f4e960658
+square,10,310012,last,lower0-none,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,reserve,9b1910e2150195ba5e5d7c9e72c0f64a24170ab18f4faade09588d5c4e464b24
+square,10,310012,last,lower2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,reserve,28e9cbba6b09c1ac99d94686dbd9ad632e001832948ee2cfd4ee8e93d880dd43
+square,10,310012,last,lower2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,reserve,8eba9d8a26dfaa0add9fb8a83a310c134c2b66c0e2b0e6a478d5e8f86913518d
+alternating,10,310012,last,lower0-none,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,9,1,3,5,0,0,0,0,0,0,reserve,54a1ad98e1d1415475fa2b7e5639e2583f92cfbaf8e9fef8d2d306767eceba50
+alternating,10,310012,last,lower2-rogue,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,reserve,7958c5e345238a8bfe3d2009f5ddba431869d84ef94989b0b90df6dfd35ff8b4
+alternating,10,310012,last,lower2-warlock,312,,,,,,,0,0,,,,,courtyard,0,0,0,0,0,0,1,3,1,0,0,1,1,312,10,0,3,5,0,0,0,0,0,0,reserve,46b9fa6cd58bb7be068204ed87e1f1d68c0214e2affb483aa484f5119446f579
+square,9,3,contact,field-2-rogue,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,field,c94f78747c61161099965a9476bd59dcf82ed2b53a126ef506887bfc7111dc68
+square,9,3,contact,field-2-warlock,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,field,012b56ae636dd8cf2f3eb8a1c4a19ceae563ffd3b3d014f6578816d33b631020
+alternating,9,3,contact,field-2-rogue,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,field,7360d621f91e8a66b645d25dcfbd7fc4fcbb837e0d95297a63fcd668c9378641
+alternating,9,3,contact,field-2-warlock,114,wizard=dying wizard=stable cleric=stable rogue=stable,3720,,,,undead,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,8,0,3,2,0,0,0,0,0,1,field,0615878a37286458aa789844fa5ed55296bead9c126cdadcf4c21957243393a2
+square,9,310003,contact,field-4-rogue,132,wizard=dying wizard=dying wizard=stable cleric=dead warlock=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,174,12,0,2,6,0,0,0,0,0,0,field,0c12d13324b28f33ab08418291c6e851309387fe4a97ada097ba35dc5292a29c
+alternating,9,310003,contact,field-4-rogue,132,wizard=dying wizard=dying wizard=stable cleric=dead warlock=stable,,,,,,0,1,,,,,requested,0,0,0,0,0,0,0,1,2,0,1,1,0,174,12,0,2,6,0,0,0,0,0,0,field,2c871451efa7ce6b6d741816cbdb7cae01328108f2dc3d93e6b452e73a4d7c83
+square,9,310005,contact,field-2-rogue,168,wizard=stable cleric=stable warlock=stable,10968,,,,Wight,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,16,0,2,10,0,0,3,0,0,1,field,52fa44362d857b2b92508176cc7665aace6cfa83c5b324c009cc8502faa3fd14
+alternating,9,310005,contact,field-2-rogue,168,wizard=stable cleric=stable warlock=stable,10968,,,,Wight,0,0,,,,,alert,0,0,0,0,0,0,0,0,1,0,3,0,0,14412,16,0,2,10,0,0,3,0,0,1,field,7119973d66372efc3b60293ce146effd2c1d8e8091bd0b9daed18d2873795957
+square,9,310015,patient,field-2-rogue,138,cleric=dead wizard=stable,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,1,1,0,2,1,0,7380,9,0,3,2,0,0,0,1,1,0,field,fc0e381e186742760fc874e86fdf759fe930733b2d469e4f4c826cde1fcd024f
+square,9,310015,patient,field-help-2-rogue,138,cleric=dead,,,7332,g31 g33,,0,2,,,,g31(2+18)=27 g33(16+5)=25,complete,1,1,1,1,1,0,0,1,0,0,3,1,0,7416,10,0,3,2,2,0,0,2,1,0,field,ef89f0ca645fe15ea0210dafb829982f8eeeae3651cca43eb911aea54686bd88
+square,9,310015,patient,field-2-warlock,138,cleric=dead wizard=stable,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,1,1,0,2,1,0,7380,9,0,3,2,0,0,0,1,1,0,field,39211a61c4612c6cefacb69936a1113ad77b5990b64da0e1861c7241e8ce365c
+square,9,310015,patient,field-help-2-warlock,138,cleric=dead,,,7332,g31 g33,,0,2,,,,g31(2+18)=27 g33(16+5)=25,complete,1,1,1,1,1,0,0,1,0,0,3,1,0,7416,10,0,3,2,2,0,0,2,1,0,field,afc8473e0d95746f0b5a2ee784c32fa4ae6f71a2446eb889a5a0d97b5cdc2902
+alternating,9,310015,patient,field-2-rogue,138,cleric=dead wizard=stable,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,1,1,0,2,1,0,7380,9,0,3,2,0,0,0,1,1,0,field,271e8c31e25aa556b3b423421e1c10a3d7dccb84a779be87baabda97ab72cd82
+alternating,9,310015,patient,field-help-2-rogue,138,cleric=dead,,,7332,g31 g33,,0,2,,,,g31(2+18)=27 g33(16+5)=25,complete,1,1,1,1,1,0,0,1,0,0,3,1,0,7416,10,0,3,2,2,0,0,2,1,0,field,231fc0aac5bb0ed86538dc81645d74c1afd3e9bc48ddf7bf2c69512bab9b29f9
+alternating,9,310015,patient,field-2-warlock,138,cleric=dead wizard=stable,,,7332,,,0,2,,,,g31(2)=11,holder unavailable,0,0,0,0,0,0,0,1,1,0,2,1,0,7380,9,0,3,2,0,0,0,1,1,0,field,735b3f62f4cdaa51cbc7eda03ad5bbb863b6eca2ec48599e982defb3a306b069
+alternating,9,310015,patient,field-help-2-warlock,138,cleric=dead,,,7332,g31 g33,,0,2,,,,g31(2+18)=27 g33(16+5)=25,complete,1,1,1,1,1,0,0,1,0,0,3,1,0,7416,10,0,3,2,2,0,0,2,1,0,field,f87b8cc6ae0adef83437cc7bedc65648c1016f5168ed92fa1c8d58020f1c1c33
+square,9,310024,missing,field-4-warlock,174,rogue=dead,,,,,,0,2,,,,g31(5+9)=18 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,9,0,1,3,3,1,0,field,c1d4ca983af4186d93046587bdacd03c9049c0df20b07d9c7c0e4d8b92e35ab0
+alternating,9,310024,missing,field-4-warlock,174,rogue=dead,,,,,,0,2,,,,g31(5+9)=18 g33(2)=11 g33(16)=25,complete,1,1,1,1,1,0,0,1,0,0,3,0,0,318,19,0,0,9,0,1,3,3,1,0,field,609993a98eb7efb76ab5f3e155e92d3ca5b18ff538c5d119d976a8523f1c11bb
+square,10,27,,field-2-rogue,,,,,,,,0,1,,,,g31(2+5)=14 g33(1)=10 g33(11)=20,partial,0,1,0,0,1,1,0,0,0,0,4,0,0,3960,19,0,0,8,0,1,3,3,1,0,field,c37f3f4418d310bc8a2dfcca5e99e6eb22728138d87a5472f97c6194df68ea52
+alternating,10,27,,field-2-rogue,,,,,,,,0,1,,,,g31(2+5)=14 g33(1)=10 g33(11)=20,partial,0,1,0,0,1,1,0,0,0,0,4,0,0,3960,19,0,0,8,0,1,3,3,1,0,field,9d8ecbddd69ee87f9efa92ee4b57679293e443dbf18fa76cd71d85d44c85c885
+square,10,310031,patient,field-2-warlock,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,5,0,0,0,2,1,0,field,aee1dbc0100d8067cc2d3f8cdaf70c162087619bf7f97d976160525b611d4d1d
+square,10,310031,patient,field-help-2-warlock,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,5,1,0,0,2,1,0,field,8f9c79d28943ba626d44a43ab970bd792f21c0ea3d1c7aab6585718249a0f602
+alternating,10,310031,patient,field-2-warlock,162,cleric=dead,,,10956,,,0,2,,,,g31(2)=11 g33(20)=29,partial,0,1,0,0,1,0,0,1,1,0,2,1,0,11034,11,0,3,5,0,0,0,2,1,0,field,65679a3dbc5cd89458e4ab7e43164042a2fa685d197c0624d65fa9bbd0159c7c
+alternating,10,310031,patient,field-help-2-warlock,162,cleric=dead,,,10956,g31,,0,2,,,,g31(2+13)=22 g33(20)=29,complete,1,1,1,1,1,0,0,1,1,0,2,1,0,11046,11,0,3,5,1,0,0,2,1,0,field,230284286f79db9b4ec12c47476d88456388b45d85051c1dcaf239e7472efc62

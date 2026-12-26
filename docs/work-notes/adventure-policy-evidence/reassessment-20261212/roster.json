@@ -1,0 +1,380 @@
+{
+  "edition": "v2.41.4-strength-1d3c266b34a63cca",
+  "proof": {
+    "build_proof_sha256": "ee8837d4017dbadf268d3df7eeac66e203195207917dfe8ad8468c4602167971",
+    "formal_sha256": "d59f1b10ccddfa309247b1b14146f4903f26f70c1830db7e31c7c761a44e01b0",
+    "identity_registry_sha256": "42dfd7be73381ad6f64581f5abdfde91f1f70c7e1ad69caabe6049c2857f185f",
+    "plan_file_sha256": "d7c0f14a8c92e7e26f278fbc45d8660c410ed49d07a07fb39faba63860603f0b",
+    "plan_sha256": "c2d5e7d4ec3e06dc3dd71a5a0b92f673fc721fdc14f3487e0f79fd3a62caf8b7",
+    "published_scope_sha256": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+    "release_sha256": "b2ee970b594dee6059a5d2bd71dd69ed3a18e7e476c1ea31ce06641a429c04d4",
+    "tables_sha256": "99f61b78e17dab66dc49dfb8521fd8f238cd179542dce2c10cb8dfbb38db4c0b"
+  },
+  "formal_count": 574,
+  "cold_admitted_count": 559,
+  "native_admission_counts": {
+    "default-base": 13,
+    "default-subclass": 4,
+    "opt-in-subclass-registry": 12
+  },
+  "scope_counts": {
+    "historical": 33,
+    "included": 559,
+    "unverified": 3
+  },
+  "scoring_blockers": [
+    "source projections do not prove acquired/paid actions or complete effects",
+    "native admission does not establish legal selections across levels, branches, or modules",
+    "missing verified complete same-party day and role/task replays at the published conditions"
+  ],
+  "ranking_eligible": false,
+  "scope": "public-roster-reconciliation-only",
+  "index": {
+    "plan_pins": {
+      "public-scope.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+      "resource-index.sqlite3": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+      "resource-manifest.json": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7"
+    },
+    "status": "verified-index",
+    "verified_hashes": {
+      "public-scope.csv": "9e52fbf67e11f37ca336710ebb451a87234f501cafc2947c7e66ba89b48bef37",
+      "resource-index.sqlite3": "1687362d26edaf53238789b1518ff4b06979da1837a1327715873fcc0d666f80",
+      "resource-manifest.json": "7141f8997f667c55699823d2489be1b2c9d7e97f6b667f694ad5e1a0f03f91f7"
+    }
+  },
+  "native_probe": {
+    "battle": "b1386cc098a322f2d1cc1b75e03b1f46fe43759fa310a4fe04243fe559e86b36",
+    "bundle": "15825c11947d98a9032a8962f1003651e09b0a8a971fbac90b0e5eb5dbe78f8e",
+    "contrasts": [
+      {
+        "actions": [
+          [
+            0,
+            "Wizard",
+            "ask"
+          ],
+          [
+            6,
+            "Wizard",
+            "rest"
+          ],
+          [
+            3606,
+            "Wizard",
+            "Passwall"
+          ],
+          [
+            3612,
+            "Wizard",
+            "walk"
+          ],
+          [
+            3618,
+            "Wizard",
+            "walk"
+          ],
+          [
+            3624,
+            "Cleric",
+            "walk"
+          ],
+          [
+            3630,
+            "Cleric",
+            "walk"
+          ],
+          [
+            3636,
+            "Warlock",
+            "walk"
+          ],
+          [
+            3642,
+            "Warlock",
+            "walk"
+          ],
+          [
+            3648,
+            "Rogue",
+            "walk"
+          ],
+          [
+            3654,
+            "Rogue",
+            "walk"
+          ],
+          [
+            3660,
+            "Wizard",
+            "engage"
+          ],
+          [
+            3672,
+            "Wizard",
+            "pickup"
+          ],
+          [
+            3678,
+            "Wizard",
+            "send"
+          ],
+          [
+            3684,
+            "Wizard",
+            "wait"
+          ]
+        ],
+        "faults": [],
+        "materialFailure": false,
+        "picks": [
+          [
+            "Wizard",
+            null
+          ],
+          [
+            "Cleric",
+            null
+          ],
+          [
+            "Warlock",
+            null
+          ],
+          [
+            "Rogue",
+            null
+          ]
+        ],
+        "rankEligible": false,
+        "receipt": true,
+        "received": true,
+        "seed": 821,
+        "teleport": true,
+        "time": 3702,
+        "variant": "ordinary"
+      },
+      {
+        "actions": [
+          [
+            0,
+            "Wizard",
+            "ask"
+          ],
+          [
+            6,
+            "Wizard",
+            "rest"
+          ],
+          [
+            3606,
+            "Wizard",
+            "Passwall"
+          ],
+          [
+            3612,
+            "Wizard",
+            "walk"
+          ],
+          [
+            3618,
+            "Wizard",
+            "walk"
+          ],
+          [
+            3624,
+            "Cleric",
+            "walk"
+          ],
+          [
+            3630,
+            "Cleric",
+            "walk"
+          ],
+          [
+            3636,
+            "Warlock",
+            "walk"
+          ],
+          [
+            3642,
+            "Warlock",
+            "walk"
+          ],
+          [
+            3648,
+            "Rogue",
+            "walk"
+          ],
+          [
+            3654,
+            "Rogue",
+            "walk"
+          ],
+          [
+            3660,
+            "Wizard",
+            "engage"
+          ],
+          [
+            3672,
+            "Wizard",
+            "pickup"
+          ],
+          [
+            3678,
+            "Wizard",
+            "send"
+          ],
+          [
+            3684,
+            "Wizard",
+            "wait"
+          ]
+        ],
+        "faults": [],
+        "materialFailure": false,
+        "picks": [
+          [
+            "Wizard",
+            null
+          ],
+          [
+            "Cleric",
+            null
+          ],
+          [
+            "Warlock",
+            null
+          ],
+          [
+            "Rogue",
+            null
+          ]
+        ],
+        "rankEligible": false,
+        "receipt": false,
+        "received": false,
+        "seed": 821,
+        "teleport": true,
+        "time": 3702,
+        "variant": "absent"
+      },
+      {
+        "actions": [
+          [
+            0,
+            "Wizard",
+            "ask"
+          ],
+          [
+            6,
+            "Wizard",
+            "rest"
+          ],
+          [
+            3606,
+            "Wizard",
+            "Passwall"
+          ],
+          [
+            3612,
+            "Wizard",
+            "wait"
+          ]
+        ],
+        "faults": [],
+        "materialFailure": true,
+        "picks": [
+          [
+            "Wizard",
+            null
+          ],
+          [
+            "Cleric",
+            null
+          ],
+          [
+            "Warlock",
+            null
+          ],
+          [
+            "Rogue",
+            null
+          ]
+        ],
+        "rankEligible": false,
+        "receipt": false,
+        "received": false,
+        "seed": 821,
+        "teleport": false,
+        "time": 3702,
+        "variant": "iron"
+      }
+    ],
+    "party": "ad01d774c989622b7c694bf40a8746459db6827e2c95442f43c42dae52bc8f2d",
+    "probe_sha256": "d99de9f3ee31cca9de741d27016cfb5f39764400719c83451a178c3511fe4b7e",
+    "ranking_eligible": false,
+    "raw_stdout_sha256": "37df08f4dd1ac590d0540c4440d9e9387b7fffc65e05278e96d752d486dbe6b3",
+    "scope": "authored-joint-route-only",
+    "selections": [
+      "Wizard:13:0:0:0:0",
+      "Cleric:13:0:0:0:0",
+      "Warlock:13:0:0:0:0",
+      "Rogue:13:0:0:0:0"
+    ],
+    "subjects": [
+      "Wizard",
+      "Cleric",
+      "Warlock",
+      "Rogue"
+    ]
+  },
+  "formal_only": [
+    "build:制图师奇械师 ／ 盗贼：Dora 探险支援",
+    "build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手",
+    "build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台",
+    "build:圣武士 ／ 吟游诗人：光环辅助施法者",
+    "build:圣武士 ／ 魔契师：魅力武器前排",
+    "build:天界宗主魔契师：The Celestial Generalist（跨版本通才）",
+    "build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探",
+    "build:战士 1 ／ 法师 X：护甲法师",
+    "build:战士 ／ 奇械师：魔法装备武器平台",
+    "build:战士 ／ 游侠：远程武器专家",
+    "build:月亮德鲁伊 ／ 武僧：形态防御游击",
+    "build:术士 ／ 魔契师：Sorlock 爆发炮台",
+    "build:武僧 ／ 游侠：高速多段攻击猎手",
+    "build:牧师 1 ／ 法师 X：神术装甲法师",
+    "build:诡术师游荡者 ／ 法师：技能控制混合"
+  ],
+  "native_registry": {
+    "Artificer": "default-base",
+    "Barbarian": "default-base",
+    "Bard": "default-base",
+    "Cleric": "default-base",
+    "Cleric/Life Domain/XPHB": "default-subclass",
+    "Cleric/Light Domain/XPHB": "opt-in-subclass-registry",
+    "Cleric/Trickery Domain/XPHB": "opt-in-subclass-registry",
+    "Cleric/War Domain/XPHB": "opt-in-subclass-registry",
+    "Druid": "default-base",
+    "Fighter": "default-base",
+    "Monk": "default-base",
+    "Paladin": "default-base",
+    "Ranger": "default-base",
+    "Rogue": "default-base",
+    "Rogue/Arcane Trickster/XPHB": "default-subclass",
+    "Sorcerer": "default-base",
+    "Sorcerer/Aberrant Sorcery/XPHB": "opt-in-subclass-registry",
+    "Sorcerer/Clockwork Sorcery/XPHB": "opt-in-subclass-registry",
+    "Sorcerer/Draconic Sorcery/XPHB": "opt-in-subclass-registry",
+    "Warlock": "default-base",
+    "Warlock/Archfey Patron/XPHB": "opt-in-subclass-registry",
+    "Warlock/Celestial Patron/XPHB": "opt-in-subclass-registry",
+    "Warlock/Fiend Patron/XPHB": "default-subclass",
+    "Warlock/Great Old One Patron/XPHB": "opt-in-subclass-registry",
+    "Wizard": "default-base",
+    "Wizard/Abjurer/XPHB": "opt-in-subclass-registry",
+    "Wizard/Diviner/XPHB": "opt-in-subclass-registry",
+    "Wizard/Evoker/XPHB": "default-subclass",
+    "Wizard/Illusionist/XPHB": "opt-in-subclass-registry"
+  },
+  "census_receipt": "91a4daa85cc3b797b93df63788465eceeabecbb61e3be060f4c46a0b64278c79"
+}

@@ -1,0 +1,34 @@
+﻿grid,batch,team,seat,plan,seed,arm,at,saw,newSight,position,lostAtPostLeft,lostAtPostWaited,postDeathsLeft,postDeathsWaited,reportedLeft,reportedWaited,installedLeft,installedWaited,slotsLeft,slotsWaited,previous,result
+square,prior,fixed,Druid,quiet,316412019,ordinary,41234,93,,,0,0,0,0,1,1,1,1,1,1,returned,returned
+square,prior,fixed,Druid/Circle of the Moon/XPHB,quiet,316412019,ordinary,41234,93,,,0,0,0,0,1,1,1,1,1,1,returned,returned
+square,prior,mixed,Druid,aura,316412019,ordinary,41228,93,,,0,0,0,0,1,1,,,0,0,returned,returned
+square,prior,mixed,Druid/Circle of the Moon/XPHB,aura,316412019,ordinary,41228,93,,,0,0,0,0,1,1,,,0,0,returned,returned
+square,check,fixed,Druid,quiet,356412023,ordinary,41216,93,41222,93,1,1,1,0,0,0,0,0,1,2,dead-after,stable-left
+square,check,mixed,Druid,aura,356412023,ordinary,41210,93,41216,93,1,2,1,1,0,0,,,0,0,dead-after,no-responder
+square,prior,fixed,Druid,survey,316412009,open,41252,93,41258,93,1,0,0,0,0,1,0,0,1,2,stable-left,safe
+square,prior,fixed,Druid,survey,316412009,open-first,41252,93,41258,93,1,0,0,0,0,1,0,0,1,2,stable-left,safe
+square,prior,fixed,Druid,survey,316412029,open,41210,93,41216,93,0,0,0,0,1,1,1,1,1,2,safe,safe
+square,prior,fixed,Druid,survey,316412029,open-first,41210,93,41216,93,0,0,0,0,1,1,1,1,1,2,safe,safe
+square,prior,fixed,Druid,survey,326412017,open,41246,93,41252,93,1,0,0,0,0,1,0,0,1,2,stable-left,safe
+square,prior,fixed,Druid,survey,326412017,open-first,41246,93,41252,93,1,0,0,0,0,1,0,0,1,2,stable-left,safe
+square,prior,fixed,Druid,survey,326412018,open,41216,93,41222,93,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+square,prior,fixed,Druid,survey,326412018,open-first,41216,93,41222,93,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+square,check,fixed,Druid,survey,356412001,open-first,41228,93,41234,93,0,0,0,0,1,1,0,0,1,2,safe,safe
+square,check,fixed,Druid,survey,356412026,open,41216,93,41222,93,1,0,1,0,0,1,0,1,1,2,dead-after,safe
+square,check,fixed,Druid,survey,356412026,open-first,41216,93,41222,93,1,0,1,0,0,1,0,1,1,2,dead-after,safe
+square,check,fixed,Druid,survey,366412003,open,41210,93,41216,93,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+square,check,fixed,Druid,survey,366412003,open-first,41210,93,41216,93,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+square,check,fixed,Druid,survey,366412030,open-first,41222,93,41228,93,1,0,1,0,0,1,0,0,1,2,dead-after,safe
+square,check,fixed,Druid,survey,366412032,open,41210,93,41216,93,1,0,1,0,0,1,0,1,1,2,dead-after,safe
+square,check,fixed,Druid,survey,366412032,open-first,41210,93,41216,93,1,0,1,0,0,1,0,1,1,2,dead-after,safe
+alternating,check,fixed,Druid,quiet,356412023,ordinary,41240,88,41246,88,1,2,1,2,0,0,0,0,1,2,dead-after,no-responder
+alternating,prior,fixed,Druid,survey,316412009,open,41276,88,41282,88,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+alternating,prior,fixed,Druid,survey,316412009,open-first,41276,88,41282,88,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+alternating,prior,fixed,Druid,survey,316412029,open,41234,88,41240,88,1,2,1,1,0,0,0,0,1,1,dead-after,no-responder
+alternating,prior,fixed,Druid,survey,316412029,open-first,41234,88,41240,88,1,2,1,1,0,0,0,0,1,1,dead-after,no-responder
+alternating,check,fixed,Druid,survey,356412001,open,41252,88,41258,88,1,2,0,1,0,0,0,0,1,1,stable-left,no-responder
+alternating,check,fixed,Druid,survey,356412001,open-first,41252,88,41258,88,1,2,0,1,0,0,0,0,1,1,stable-left,no-responder
+alternating,check,fixed,Druid,survey,356412026,open,41240,88,41246,88,1,1,1,1,0,0,0,0,1,2,dead-after,dead-after
+alternating,check,fixed,Druid,survey,356412026,open-first,41240,88,41246,88,1,1,1,1,0,0,0,0,1,2,dead-after,dead-after
+alternating,check,fixed,Druid,survey,366412003,open-first,41234,88,41240,88,1,1,0,0,0,0,0,0,1,2,stable-left,stable-left
+alternating,check,fixed,Druid,survey,366412030,open-first,41246,88,41252,88,1,1,1,1,0,0,0,0,1,2,dead-after,dead-after

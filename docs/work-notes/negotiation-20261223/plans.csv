@@ -1,0 +1,13 @@
+﻿tactic,plan,batch,replayed,before,added,lost,eligible,entered,accepted,helper,fallback,slot2,wizardActions,confirmed,route,nodes,dead,down
+chase,self,A,64,18,2,0,20,29,22,0,2,2,50,20,20,40,42,87
+chase,self,B,64,23,1,0,25,38,24,0,1,1,62,24,24,48,37,64
+chase,self,both,128,41,3,0,45,67,46,0,3,3,112,44,44,88,79,151
+chase,team,A,64,18,2,0,20,29,22,22,0,0,41,20,20,40,42,87
+chase,team,B,64,23,2,0,25,38,25,34,1,1,52,25,25,50,36,64
+chase,team,both,128,41,4,0,45,67,47,56,1,1,93,45,45,90,78,151
+defend-chase,self,A,64,12,13,0,30,39,29,0,14,14,68,25,27,51,28,64
+defend-chase,self,B,64,20,13,0,38,51,35,0,17,17,89,33,33,66,26,37
+defend-chase,self,both,128,32,26,0,68,90,64,0,31,31,157,58,60,117,54,101
+defend-chase,team,A,64,12,13,0,30,39,29,35,9,9,57,25,27,51,28,64
+defend-chase,team,B,64,20,17,0,38,51,38,46,7,7,71,37,37,74,24,37
+defend-chase,team,both,128,32,30,0,68,90,67,81,16,16,128,62,64,125,52,101

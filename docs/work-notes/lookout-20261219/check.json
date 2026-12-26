@@ -1,0 +1,39 @@
+{
+  "batches": [
+    541999,
+    542021
+  ],
+  "files": [
+    [
+      "check-counts.csv.gz",
+      336,
+      "1a28ddbafd28b931d56ebabb6dbd264085ce1db4535d8079de186c2dac72d24e"
+    ],
+    [
+      "check-pairs.csv.gz",
+      504,
+      "cb1be510ae1f586186214f195d79db2b882bfdf3d092401a1a9405e41cef18da"
+    ],
+    [
+      "confirmation.csv",
+      12,
+      "614667070501cbd4beecda69e276b39ad0050f22fd68c798c38e9a579e42ac19"
+    ],
+    [
+      "rotation.csv",
+      572,
+      "d879ef6b1f268138f1b90f71230c52ae2fa8ee25df795b8d331fbc8f6c19a3c7"
+    ]
+  ],
+  "program": {
+    "watch_check.py": "fc92dacdc15bb95ebf2a063db492023c9f871a1291df055f6b4f3dd4c22d29b6",
+    "watch_cycle.py": "080653c8c264a8646e490b6924e986b7fdcd32587b5854003266571bbf7f9488",
+    "watch_report.py": "e201542c45c463f8d19202f4eab684fb7e7ff0c463ef0c09cae1d34ae3a745b6"
+  },
+  "rankEligible": false,
+  "selection": {
+    "primary": "square",
+    "quarantined": {}
+  },
+  "verified": "88e0a82fbed0123fa02d97281405f7970c164ca3c4e7ed712fa6b241b434c7ff"
+}

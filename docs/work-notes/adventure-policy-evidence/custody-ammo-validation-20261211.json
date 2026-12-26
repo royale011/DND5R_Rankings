@@ -1,0 +1,213 @@
+{
+  "schema": "pc-custody-ammo-replay-v1",
+  "date": "2026-12-11",
+  "host": "NERO-PC",
+  "physicalCores": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "allMechanismCommandsCompleted": true,
+  "unknownCompletions": 0,
+  "coresReleasedToRoot": true,
+  "nodeTestCases": 124,
+  "plainScriptEntries": 4,
+  "mechanismAttempts": 14,
+  "mechanismFailures": 0,
+  "mechanismRetries": 0,
+  "rootProgramsUnchanged": true,
+  "rootHead": "3cffe2e24b79f876dc894f153ebc8fee14439c2c",
+  "rootWorkingTreeBytes": true,
+  "rootFingerprintsSha256": "444ebd94291e67f455d81ff1c1885ccfd6fe5fd60711f63ef094ee397e893233",
+  "payloadManifestSha256": "ad4fc9f590b578814066a59cb9c3ea0a0fab247e11b5a44c6a80cce16ea878e6",
+  "archiveSha256": "d40fa899ef3ea2a91d74102daa6fa9c74200ec1cecce49242b03bab8e1172cb6",
+  "records": [
+    {
+      "id": "cunning",
+      "cpu": 0,
+      "affinityMask": 1,
+      "exitCode": 0,
+      "testCount": 13,
+      "countMode": "node-test",
+      "elapsed": 6.374833790003322,
+      "stdoutSha256": "75fa07acc61a6b696eeccc1cac640828e314029e2f6f423928e9376c200ca0b1",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "cunning-common-session",
+      "cpu": 2,
+      "affinityMask": 4,
+      "exitCode": 0,
+      "testCount": null,
+      "countMode": "plain-script",
+      "elapsed": 4.88406892499188,
+      "stdoutSha256": "ce29adc72a8571c2fac231b21da41f1eaf77c0aadbd746b0d4afae90322e8997",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "custody",
+      "cpu": 4,
+      "affinityMask": 16,
+      "exitCode": 0,
+      "testCount": 8,
+      "countMode": "node-test",
+      "elapsed": 5.497977207007352,
+      "stdoutSha256": "0d1c7be2ecd3c5cd7fc7ff2bc1275ba91e5d1f52f1df9e7820f7008d3d14838c",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "custody-armor",
+      "cpu": 6,
+      "affinityMask": 64,
+      "exitCode": 0,
+      "testCount": 2,
+      "countMode": "node-test",
+      "elapsed": 4.839288315037265,
+      "stdoutSha256": "c60f3ac16551926a9c70ec7cc954277e105d27021b98c203da12185cf8101ebd",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "ammunition",
+      "cpu": 8,
+      "affinityMask": 256,
+      "exitCode": 0,
+      "testCount": 12,
+      "countMode": "node-test",
+      "elapsed": 5.220106452994514,
+      "stdoutSha256": "50db78ccd88a8aa4b3ac5e4700d4e5813d78de199e60a6490671cd195409a82c",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "inventory-identity",
+      "cpu": 10,
+      "affinityMask": 1024,
+      "exitCode": 0,
+      "testCount": 8,
+      "countMode": "node-test",
+      "elapsed": 5.260999569029082,
+      "stdoutSha256": "67a3962a7dd7c65b9dcdba5cbcb38527d0ee94f86e3b6270e432fb4141367816",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "verbal-context",
+      "cpu": 12,
+      "affinityMask": 4096,
+      "exitCode": 0,
+      "testCount": 5,
+      "countMode": "node-test",
+      "elapsed": 4.946595607034396,
+      "stdoutSha256": "b6eb9f62790941f06d7cceebe3e3677b3e3f7bc1e0394b72ffaaa1aafaeb4cb6",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tome-common-battle",
+      "cpu": 14,
+      "affinityMask": 16384,
+      "exitCode": 0,
+      "testCount": null,
+      "countMode": "plain-script",
+      "elapsed": 4.838272510969546,
+      "stdoutSha256": "7aada161ce540151900dc3ca993899349345ba0c4af402d336416dbf802bca44",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tome-partial",
+      "cpu": 14,
+      "affinityMask": 16384,
+      "exitCode": 0,
+      "testCount": null,
+      "countMode": "plain-script",
+      "elapsed": 1.5348073550267145,
+      "stdoutSha256": "a1ebc8446cd526d8a04a8f9837fe2f8c73b99dd3f0969a859657357bb4ae2d30",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tome-complete",
+      "cpu": 6,
+      "affinityMask": 64,
+      "exitCode": 0,
+      "testCount": null,
+      "countMode": "plain-script",
+      "elapsed": 1.9021363059873693,
+      "stdoutSha256": "a0a7b09daa983546946ae8f6b2c6e55eda6dda669f546a015528db3cb53598f7",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "scribing",
+      "cpu": 2,
+      "affinityMask": 4,
+      "exitCode": 0,
+      "testCount": 31,
+      "countMode": "node-test",
+      "elapsed": 2.7500133760040626,
+      "stdoutSha256": "67e853367ab1cd0cf045184436d50067bb9ac5fa9cdc8616113d85e3357ef53d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "rmi",
+      "cpu": 12,
+      "affinityMask": 4096,
+      "exitCode": 0,
+      "testCount": 31,
+      "countMode": "node-test",
+      "elapsed": 2.4018497939687222,
+      "stdoutSha256": "c441b1a219668305c26c25958f8fbe7ce13f0b5c6a0d3dabc8642cca8b66efe5",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "rmi-wizard-combo",
+      "cpu": 8,
+      "affinityMask": 256,
+      "exitCode": 0,
+      "testCount": 1,
+      "countMode": "node-test",
+      "elapsed": 1.4701678599813022,
+      "stdoutSha256": "90907e689d9998d6ce741823e7dbd8a4d6cd3b94063f53c505c2ab2a1bb0069e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "session",
+      "cpu": 10,
+      "affinityMask": 1024,
+      "exitCode": 0,
+      "testCount": 13,
+      "countMode": "node-test",
+      "elapsed": 1.2515774850035086,
+      "stdoutSha256": "a0a252e1c31c3ff5dd866b8df4651a2e3f7e570a7e1a3a7ef27a265b7ab8a620",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "pcPythonSuiteRun": false,
+  "pcSourceColdRebuild": false,
+  "newScores": false,
+  "preflightExceptions": [
+    {
+      "kind": "local-socket-denied",
+      "record": "pc-preflight-channel.log",
+      "remoteCommandStarted": false,
+      "resolution": "Existing private channel retried after tool auto-approval; original failure retained."
+    },
+    {
+      "kind": "read-only-node-version-query",
+      "record": "pc-preflight-request.json",
+      "mechanismTest": false,
+      "affinityMeasured": false,
+      "v8PoolExplicit": false,
+      "scope": "The preliminary --version query reused the previous audit helper. All14 actual mechanism Node processes were individually pinned/measured."
+    }
+  ],
+  "scope": "Selected actual-source Node mechanisms and assertions; not complete 3A, attacks/recovery, full PC Python, cold construction or formal rankings.",
+  "privateArchiveManifestSha256": "54ac0db7be758380b31a7a637eeaf2e3adfe4d00af377135e8c8751e4622517f",
+  "flowIntegration": {
+    "pythonTests": 15,
+    "seconds": 48.067,
+    "nodeTestsInsidePython": 111,
+    "allPassed": true,
+    "resultsSha256": "84c4bba2ee9dae934b5df497c5c9aa3c21ece16469075da06d98d6b6f4d9d930"
+  }
+}

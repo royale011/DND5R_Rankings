@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法伊亚会谈条件吗？ · 冒险日 2E</title>
+<style>
+:root{color-scheme:light dark;--paper:#f9f8f0;--card:#fff;--ink:#183835;--sub:#46635c;--a:#176457;--b:#984515;--stroke:#d3dcd5;--wash:#e8f1e9}
+@media(prefers-color-scheme:dark){:root{--paper:#11211d;--card:#1b302a;--ink:#e4f2eb;--sub:#b7cfc3;--a:#8addbd;--b:#ffbb87;--stroke:#405e51;--wash:#254738}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:18px 4% 50px}nav,footer{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;font-size:.93rem}
+nav{border-bottom:1px solid var(--stroke);padding-bottom:12px}nav b{margin-right:auto}a{color:var(--a);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.36}h1{font-size:clamp(1.75rem,5vw,2.65rem);margin:26px 0 10px}h2{font-size:1.35rem}
+p{margin:10px 0}section{border-block:1px solid var(--stroke);padding:6px 0 15px;margin:18px 0}
+.controls,.cards{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:18px}
+label,article{min-width:0}label{font-size:.94rem;font-weight:620}select{display:block;width:100%;font:inherit;font-weight:400;min-height:44px;padding:7px;background:var(--card);color:inherit;border:1px solid var(--stroke);border-radius:6px;margin-top:5px}select:disabled{opacity:.65}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.detail{background:var(--wash);padding:10px 15px;border-left:4px solid var(--a);margin:16px 0}article{--key:var(--a);background:var(--card);border-radius:6px;border-top:4px solid var(--key);padding:10px 16px}
+article+article{--key:var(--b)}article b{color:var(--key)}article strong{display:block;font:700 clamp(1.8rem,5vw,2.5rem)/1.35 serif;color:var(--key);margin:6px 0}
+table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:7px 6px;border-bottom:1px solid var(--stroke)}tr>:first-child{text-align:left}tbody th{font-weight:400}tr.result{font-weight:700;background:var(--wash)}
+small,.muted,footer{font-size:.92rem;color:var(--sub)}summary{color:var(--a);cursor:pointer;font-weight:600}details{margin:20px 0}
+@media(max-width:650px){.controls{grid-template-columns:1fr}.cards{gap:9px}article{padding:8px}body{font-size:15px}td,th{padding:6px 3px;font-size:.94rem}nav b{flex:1 0 100%}}
+</style>
+<main>
+<nav><b>冒险日 2E　死于赛尔</b><a href="court.html">最新庭院重放</a><a href="steading.html">巨人据点</a><a href="index.html">权重预览</a></nav>
+<h1>法伊亚会谈条件吗？</h1>
+<p class="detail">本页保留前次交涉试验。当时少算了两间有人的学徒宿舍，查书路线也没有逐门找。涉及庭院、替代情报和补员的结果，请看<a href="court.html">修正后的同场比较</a>。</p>
+<p>四人队穿过兵营来到庭院。法师、牧师、魔契师和游荡者得去实验室救人、问出线索，再干扰两处黑门，让后队实际通过。法伊亚想保命，也有自己的钥印。她会不会相信眼前这群人肯放她走？</p>
+<div class="controls">
+<label>队伍怎样开口<select id="policy">
+<option value="assured">牧师协助魔契师说服</option>
+<option value="promise">魔契师独自说服</option>
+<option value="volley">牧师先攻击，魔契师说服</option>
+<option value="first">魔契师来不及，游荡者接手</option>
+<option value="second">允许接手，法伊亚观察两轮</option>
+<option value="half">严格对照 · 先到半血才能谈</option>
+<option value="clear">退路对照 · 法伊亚有把握脱身</option>
+<option value="wait-brief">推迟开口，法伊亚只看一轮</option>
+<option value="wait">推迟开口，法伊亚观察两轮</option>
+<option value="dodge">推迟开口，两轮且不追加攻击</option>
+<option value="wait-half">推迟开口，两轮且要求半血</option>
+</select></label>
+<label>看哪些开局<select id="batch"><option value="both">九级和十级 · 两批合计</option><option value="A">第一批开局</option><option value="B">第二批开局</option><option value="L9">只看九级</option><option value="L10">只看十级</option></select></label>
+<label>交涉无果后，能否查书补救<select id="books"><option value="">暂不查书</option><option value="-west-alcove">第一间有线索</option><option value="-east-alcove">第二间有线索</option><option value="-elsewhere">两间都没有相关线索</option></select></label>
+<p id="scope" class="muted"></p>
+</div>
+<div aria-live="polite">
+<p class="detail" id="explain"></p>
+<div class="cards"><article><b>尽快离开庭院</b><strong id="rush"></strong><small>确认交接的场次</small></article><article><b>迎击已现身的援军</b><strong id="guard"></strong><small>确认交接的场次</small></article></div>
+<p class="muted">每列分别重放同一批开局。下表各行记录不同的事件，不能相加。未走完的路线仍然可能成功。</p>
+<section><h2>从进门到后队通行</h2>
+<table><thead><tr><th scope="col">实际发生的事</th><th scope="col">尽快走</th><th scope="col">迎击</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="research" class="muted"></p></section></div>
+<details><summary>为什么能谈，为什么有时不能</summary>
+<p>法伊亚能看见刚刚伤到她的人。若这类伤害再来一次就足以击倒她，或眼前还有其他能行动的敌人，她会考虑保命。若她相信能直接走掉，就优先撤离。其余情况下，队伍愿意让她带着钥印自行离开，才有说服的机会。这里按她仍抱敌意、对承诺犹豫处理。谁能说话，谁就得用自己的动作和加值。</p>
+<p>法伊亚何时信任退路、哪些藏书有用都是本题的条件。原作没有为这些情形规定出现比例。图书室每间耗时一小时，查书期间不恢复法术位。队伍记得庭院仍有敌人时，暂不派法师独自折返。</p>
+</details>
+<p class="muted">九、十级各一支指定配置的队伍。两路都允许巨魔目睹过门后短追。本页只展示实测组合，不计算职业净增，也不改变正式权重。</p>
+<footer><a href="../work-notes/parley-20261223/outcomes.csv">全部条件表</a><a href="../work-notes/parley-20261223/paired.csv">同场差异</a><a href="../work-notes/parley-20261223/books.csv">查书与交付</a></footer>
+</main>
+<script>
+const data=@@DATA@@,by=id=>document.getElementById(id);
+const explanation={
+ assured:'牧师放弃这次攻击，用动作帮魔契师说明放行条件。对方仍有敌意，协助抵消了劣势。',
+ promise:'魔契师承诺不追击。法伊亚担心受到追击，但仍怀疑承诺是否可信。魔契师以劣势说服。',
+ volley:'牧师在有机会时用圣火术继续施压。魔契师得独自说服法伊亚，伤害不能代替承诺。',
+ first:'若魔契师还没提出条件，游荡者可以用自己的动作接手。给魔契师的协助不会跟着换人，遭到拒绝也不能重掷。',
+ second:'法伊亚多留一轮观察。队员可以趁这段时间赶到，敌人也可能再攻击一次。已经说过的话不会重新检定。',
+ half:'和牧师协助组同样的开局与交涉时机。只有法伊亚剩下不超过 33 点生命才允许交涉，仍需说服她。',
+ clear:'即使感到危险，她也相信可以先走。她自己持钥印到黑门，再前往门房。到门房不代表逃出地城。',
+ 'wait-brief':'若法伊亚还未降到半血，小队准备下一轮再施压。她只观察一轮，有机会赶在第二次攻击前离开。',
+ wait:'若法伊亚还未降到半血，小队推迟开口。她多留一轮，法师可用仍有的手段再出手一次，守军也能行动。',
+ dodge:'提议时点与推迟施压组相同，法师若能再次出手，改用闪避。其余人按相同方式交涉。',
+ 'wait-half':'同行动顺序下，再要求双方开口前法伊亚已降到半血。没有免掉说服检定。'
+};
+function update(){
+ const key=by('policy').value,b=by('books'),deck=data[by('batch').value];
+ b.disabled=!['assured','clear'].includes(key);
+ if(b.disabled)b.value='';
+ by('scope').textContent=b.disabled?'查书对照只实跑了「牧师协助」和「有把握脱身」两组。':'先救下 Kelson，再根据离开庭院时亲眼看到的守军判断能否折返。';
+ const x=deck[key+b.value],a=x.chase,c=x['defend-chase'];
+ by('rush').textContent=a.complete+' / '+a.n;by('guard').textContent=c.complete+' / '+c.n;
+ by('explain').textContent=explanation[key];
+ const rows=[['inLab','法师进入实验室'],['secondShots','法师再次出手'],['offered','有人实际提出条件'],['rogue','游荡者接手开口'],['danger','提出条件时对方感到危险'],['preferredFlight','有把握先逃走'],['checks','实际尝试说服'],['heard','听到法伊亚的答复'],['rescued','Kelson 得到治疗']];
+ if(b.value)rows.push(['read','开始查阅图书室'],['bothViaBooks','查书后确认交接']);
+ rows.push(['followup','后队实际通过'],['complete','两门都受干扰且后队通过']);
+ by('rows').innerHTML=rows.map(([k,s])=>'<tr'+(k==='complete'?' class="result"':'')+'><th scope="row">'+s+'</th><td>'+a[k]+'</td><td>'+c[k]+'</td></tr>').join('');
+ by('research').textContent=b.value?'下一条线索的位置在出发前固定。第一次查到需要的内容就返回，没查到才继续找。':'后队能通过时，队伍可能只干扰了一处黑门。二者分开记录。';
+}
+for(const el of document.querySelectorAll('select'))el.addEventListener('change',update);
+update();
+</script></html>

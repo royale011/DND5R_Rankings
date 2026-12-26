@@ -1,0 +1,47 @@
+[
+  {
+    "case": "four Bard positions all resolve to one spell",
+    "accepted": false,
+    "error": "Invalid: duplicate current source position"
+  },
+  {
+    "case": "Tome accepts one cantrip under three letter-case spellings",
+    "accepted": false,
+    "error": "Invalid: Tome chooses five distinct spells"
+  },
+  {
+    "case": "Tome fails to exclude differently cased known Guidance",
+    "accepted": false,
+    "error": "Invalid: already prepared by another active source, including known cantrips"
+  },
+  {
+    "case": "Ritual Caster fills PB4 with only two distinct spells",
+    "accepted": false,
+    "error": "Invalid: initial choice count is current PB"
+  },
+  {
+    "case": "normal character progression invents level21 PB7 ritual choice",
+    "accepted": false,
+    "error": "Invalid: outside supported integer character levels"
+  },
+  {
+    "case": "Wizard21 source rest window accepted while model excludes it",
+    "accepted": false,
+    "error": "Invalid: outside supported integer source class levels"
+  },
+  {
+    "case": "Wizard21 model baseline correctly rejects",
+    "accepted": false,
+    "error": "Invalid: outside actual model/published career"
+  },
+  {
+    "case": "EFA Artificer membership helper",
+    "helper_result": true,
+    "actual_source_membership": [
+      {
+        "name": "Artificer",
+        "source": "EFA"
+      }
+    ]
+  }
+]

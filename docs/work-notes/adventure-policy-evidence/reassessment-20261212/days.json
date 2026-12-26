@@ -1,0 +1,5256 @@
+{
+  "days": {
+    "3D": {
+      "card": {
+        "objectSha256": "8941134c6ab53877959b618af3e8763ba89625bdff8c5ae35d34e55ad24209f6",
+        "path": "docs/work-notes/tier-adventure-days/cards.json",
+        "pointer": "/cards/13",
+        "printLine": 161,
+        "printPath": "docs/work-notes/tier-adventure-days/cards.md",
+        "printSha256": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+        "row": {
+          "book": "jttrc",
+          "briefing": "事前简报",
+          "chapter": 14,
+          "civil_delivery": "查出侵蚀源占半，封住地区持续受侵的入口占半。",
+          "clock": "预知两个疑似落点。锁定正确地点可提前部署。守护仪式三轮，最后一人撤出后的下一轮才能安全关闭。",
+          "combat_delivery": "护住开启通路者到完成占半，危险一侧的小队全员撤出占半。",
+          "combat_points": 55,
+          "id": "D",
+          "name": "穿过位面裂口把队伍带回来",
+          "rest": "一至三场。启动仪式前可短休一次，开门后不再给整小时。",
+          "section": "The Portal Ritual",
+          "sequence": "调查异象。寻找可借用的仪式地点或建立自己的合法通路。救出另一侧的人，完成封闭。",
+          "setback": "提前看清落点可省一段路。若第一次开路被打断，还能夺回场地或守到下一窗口。",
+          "source_levels": "《Orchids of the Invisible Mountain》14级",
+          "tags": [
+            "双岗",
+            "控反"
+          ],
+          "tier": 3
+        },
+        "sha256": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565"
+      },
+      "cases": {
+        "conditional-C6": {
+          "auditEvents": 20,
+          "auditSha256": "ea74ea534063bd0d37327c1efb4925fa1406540512f8c45d7bd627eff27515de",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "dead": {
+              "Bard": false,
+              "Fighter": false,
+              "Rogue": false,
+              "Wizard": false
+            },
+            "regionalCure": true,
+            "restorationWitnesses": [
+              "e12"
+            ],
+            "survivalDenominator": 4,
+            "survivalWitness": "e20",
+            "survived": 4
+          },
+          "observedThrough": 18,
+          "policy": "conditional-C6",
+          "taskResult": null,
+          "visitor": null,
+          "world": {
+            "seed": 2026
+          }
+        },
+        "protected-trip": {
+          "auditEvents": 461,
+          "auditSha256": "f6d5c27fc31b24753f14eb829dde9600168350e600a1c45c618977e56dfb4dde",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "custodyEvents": [
+              "a10",
+              "a15",
+              "a23",
+              "a41"
+            ],
+            "dead": {
+              "Bard": false,
+              "Fighter": false,
+              "Rogue": false,
+              "Wizard": false
+            },
+            "enteredD1": [
+              "Wizard",
+              "Fighter",
+              "Bard",
+              "Rogue"
+            ],
+            "extractionDenominator": 4,
+            "portalOpenAtHorizon": false,
+            "regionalCure": false,
+            "restorationWitnesses": [],
+            "returnedD1": [
+              "Wizard",
+              "Fighter",
+              "Bard",
+              "Rogue"
+            ],
+            "returns": {
+              "Bard": "e292",
+              "Fighter": "e284",
+              "Rogue": "e300",
+              "Wizard": "e276"
+            },
+            "strikes": [
+              "e150",
+              "e179",
+              "e208"
+            ],
+            "survivalDenominator": 4,
+            "survivalWitness": "e454",
+            "survived": 4,
+            "truePhysicalClosure": true
+          },
+          "observedThrough": 115290,
+          "policy": "protected-trip",
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 1,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 1,
+            "partDenominator": 4,
+            "parts": {
+              "extraction": {
+                "eventWitnesses": [
+                  "e228",
+                  "e276",
+                  "e236",
+                  "e284",
+                  "e244",
+                  "e292",
+                  "e252",
+                  "e300"
+                ],
+                "goal": "四名原队员各自实际进入 D1 后回到且留在安全侧",
+                "horizonWitness": "e454",
+                "nativeReasons": [],
+                "nativeWitness": "e300",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "opener": {
+                "eventWitnesses": [
+                  "e150",
+                  "e179",
+                  "e208",
+                  "e210"
+                ],
+                "goal": "连续三轮实际护持，梅莱西奥用世界吊床开启 D1 通路",
+                "horizonWitness": "e454",
+                "nativeReasons": [],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "origin": {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "goal": "至少一名队员实际听到亚拉纳关于侵蚀源的证言",
+                "horizonWitness": "e454",
+                "nativeReasons": [],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              },
+              "seal": {
+                "eventWitnesses": [
+                  "e324"
+                ],
+                "goal": "最后一次全员返回后的后续轮，实际折布关闭同一条通路",
+                "horizonWitness": "e454",
+                "nativeReasons": [],
+                "nativeWitness": "e324",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 4
+          },
+          "visitor": null,
+          "world": {
+            "seed": 2026
+          }
+        },
+        "without-fold": {
+          "auditEvents": 457,
+          "auditSha256": "767312ee924d4f899ba011f1f8a898dc5c4595b5d186b6978a7975c4bf369d08",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "custodyEvents": [
+              "a10",
+              "a15",
+              "a23"
+            ],
+            "dead": {
+              "Bard": false,
+              "Fighter": false,
+              "Rogue": false,
+              "Wizard": false
+            },
+            "enteredD1": [
+              "Wizard",
+              "Fighter",
+              "Bard",
+              "Rogue"
+            ],
+            "extractionDenominator": 4,
+            "portalOpenAtHorizon": true,
+            "regionalCure": false,
+            "restorationWitnesses": [],
+            "returnedD1": [
+              "Wizard",
+              "Fighter",
+              "Bard",
+              "Rogue"
+            ],
+            "returns": {
+              "Bard": "e292",
+              "Fighter": "e284",
+              "Rogue": "e300",
+              "Wizard": "e276"
+            },
+            "strikes": [
+              "e150",
+              "e179",
+              "e208"
+            ],
+            "survivalDenominator": 4,
+            "survivalWitness": "e450",
+            "survived": 4,
+            "truePhysicalClosure": false
+          },
+          "observedThrough": 115290,
+          "policy": "without-fold",
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 40,
+              "numerator": 31
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.775,
+            "partDenominator": 4,
+            "parts": {
+              "extraction": {
+                "eventWitnesses": [
+                  "e228",
+                  "e276",
+                  "e236",
+                  "e284",
+                  "e244",
+                  "e292",
+                  "e252",
+                  "e300"
+                ],
+                "goal": "四名原队员各自实际进入 D1 后回到且留在安全侧",
+                "horizonWitness": "e450",
+                "nativeReasons": [],
+                "nativeWitness": "e300",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "opener": {
+                "eventWitnesses": [
+                  "e150",
+                  "e179",
+                  "e208",
+                  "e210"
+                ],
+                "goal": "连续三轮实际护持，梅莱西奥用世界吊床开启 D1 通路",
+                "horizonWitness": "e450",
+                "nativeReasons": [],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "origin": {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "goal": "至少一名队员实际听到亚拉纳关于侵蚀源的证言",
+                "horizonWitness": "e450",
+                "nativeReasons": [],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              },
+              "seal": {
+                "eventWitnesses": [],
+                "goal": "最后一次全员返回后的后续轮，实际折布关闭同一条通路",
+                "horizonWitness": "e450",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 4
+          },
+          "visitor": null,
+          "world": {
+            "seed": 2026
+          }
+        },
+        "without-screen": {
+          "auditEvents": 408,
+          "auditSha256": "709dc4452890cfd5c3f5cca45f16c018e350703655c8eb820bdb072e19dbea05",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "custodyEvents": [
+              "a10",
+              "a15"
+            ],
+            "dead": {
+              "Bard": false,
+              "Fighter": false,
+              "Rogue": false,
+              "Wizard": false
+            },
+            "enteredD1": [],
+            "extractionDenominator": 4,
+            "portalOpenAtHorizon": false,
+            "regionalCure": false,
+            "restorationWitnesses": [],
+            "returnedD1": [],
+            "returns": {},
+            "strikes": [
+              "e146",
+              "e171",
+              "e196",
+              "e221",
+              "e246",
+              "e271"
+            ],
+            "survivalDenominator": 4,
+            "survivalWitness": "e401",
+            "survived": 4,
+            "truePhysicalClosure": false
+          },
+          "observedThrough": 115290,
+          "policy": "without-screen",
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 40,
+              "numerator": 9
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.225,
+            "partDenominator": 4,
+            "parts": {
+              "extraction": {
+                "eventWitnesses": [],
+                "goal": "四名原队员各自实际进入 D1 后回到且留在安全侧",
+                "horizonWitness": "e401",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "opener": {
+                "eventWitnesses": [],
+                "goal": "连续三轮实际护持，梅莱西奥用世界吊床开启 D1 通路",
+                "horizonWitness": "e401",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 55
+                }
+              },
+              "origin": {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "goal": "至少一名队员实际听到亚拉纳关于侵蚀源的证言",
+                "horizonWitness": "e401",
+                "nativeReasons": [],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              },
+              "seal": {
+                "eventWitnesses": [],
+                "goal": "最后一次全员返回后的后续轮，实际折布关闭同一条通路",
+                "horizonWitness": "e401",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 2,
+                  "numerator": 45
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 4
+          },
+          "visitor": null,
+          "world": {
+            "seed": 2026
+          }
+        }
+      },
+      "contract": {
+        "chapterRef": "5etools-src/data/adventure/adventure-jttrc.json: The Portal Ritual",
+        "counterconditions": "Finding a route does not open it. Invalid materials or interrupted rite, last member still across, closure too early or within last return round.",
+        "criteriaRevision": {
+          "confirmedOn": "2026-12-11",
+          "executionBound": false,
+          "goalMapping": {
+            "main": "travel-passage-closure-after-safe-extraction",
+            "regionalCure": "P2-variant-only",
+            "sourceDistinction": "Closing the travel passage does not restore the Sleeping Stone or end the regional calamity. Investigation of the erosion source remains its own existing objective.",
+            "userConfirmedOn": "2026-12-11"
+          },
+          "historyAnchor": "Each fixed danger-team member: evacuation/entered-danger from actual entry or an authenticated initial danger-side snapshot.",
+          "id": "3D-member-danger-entry-v1",
+          "preservedTiming": "Three-round protected ritual; actual final closure in a later real round than the last return.",
+          "returnReceipt": "Actual source-qualified arrival by any lawful route, after that member's latest danger entry, and currently at home-side.",
+          "sourceBoundary": "The scene must prove full identity roster, action/material/cooldown/route/carry and a genuine open-to-closed completion before its actual deadline. Queries, declarations and a repeated closed-state report grant no receipt."
+        },
+        "id": "3D",
+        "parts": [
+          {
+            "id": "opener",
+            "test": [
+              "ever",
+              [
+                "all",
+                [
+                  "read",
+                  "rift",
+                  "passage",
+                  "opened"
+                ],
+                [
+                  "read",
+                  "opener",
+                  "ritual",
+                  "completed-under-protection"
+                ]
+              ]
+            ],
+            "weight": [
+              55,
+              2
+            ]
+          },
+          {
+            "id": "extraction",
+            "test": [
+              "members",
+              "all",
+              "danger-team",
+              0,
+              [
+                "all",
+                [
+                  "since",
+                  [
+                    "read",
+                    "$member",
+                    "evacuation",
+                    "entered-danger"
+                  ],
+                  [
+                    "ever",
+                    [
+                      "all",
+                      [
+                        "arrive",
+                        "$member",
+                        "home-side"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "at",
+                  "$member",
+                  "home-side"
+                ]
+              ]
+            ],
+            "weight": [
+              55,
+              2
+            ]
+          },
+          {
+            "id": "origin",
+            "test": [
+              "ever",
+              [
+                "read",
+                "investigation",
+                "identified",
+                "erosion-source"
+              ]
+            ],
+            "weight": [
+              45,
+              2
+            ]
+          },
+          {
+            "id": "seal",
+            "test": [
+              "all",
+              [
+                "state",
+                "rift",
+                "passage",
+                "sealed"
+              ],
+              [
+                "lastWhen",
+                [
+                  "read",
+                  "rift",
+                  "passage",
+                  "sealed"
+                ],
+                [
+                  "previousRound",
+                  "ritual-origin",
+                  [
+                    "members",
+                    "all",
+                    "danger-team",
+                    0,
+                    [
+                      "all",
+                      [
+                        "since",
+                        [
+                          "read",
+                          "$member",
+                          "evacuation",
+                          "entered-danger"
+                        ],
+                        [
+                          "ever",
+                          [
+                            "all",
+                            [
+                              "arrive",
+                              "$member",
+                              "home-side"
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "at",
+                        "$member",
+                        "home-side"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "weight": [
+              45,
+              2
+            ]
+          }
+        ],
+        "reviewRef": "docs/work-notes/2026-12-09-adventure-task-review.md: 3D",
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L161"
+      },
+      "contrasts": [
+        {
+          "axis": "Fighter screen",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 40,
+            "numerator": 31
+          },
+          "left": "without-screen",
+          "prefixCheckedStrictlyBefore": 115200,
+          "receipts": {
+            "extraction": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e228",
+                  "e276",
+                  "e236",
+                  "e284",
+                  "e244",
+                  "e292",
+                  "e252",
+                  "e300"
+                ],
+                "nativeWitness": "e300",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "opener": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e150",
+                  "e179",
+                  "e208",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "origin": [
+              {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "seal": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e324"
+                ],
+                "nativeWitness": "e324",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "protected-trip"
+        },
+        {
+          "axis": "actual NPC folding",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 40,
+            "numerator": 9
+          },
+          "left": "without-fold",
+          "prefixCheckedStrictlyBefore": 115230,
+          "receipts": {
+            "extraction": [
+              {
+                "eventWitnesses": [
+                  "e228",
+                  "e276",
+                  "e236",
+                  "e284",
+                  "e244",
+                  "e292",
+                  "e252",
+                  "e300"
+                ],
+                "nativeWitness": "e300",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e228",
+                  "e276",
+                  "e236",
+                  "e284",
+                  "e244",
+                  "e292",
+                  "e252",
+                  "e300"
+                ],
+                "nativeWitness": "e300",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "opener": [
+              {
+                "eventWitnesses": [
+                  "e150",
+                  "e179",
+                  "e208",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e150",
+                  "e179",
+                  "e208",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "origin": [
+              {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e12",
+                  "e16",
+                  "e20",
+                  "e24"
+                ],
+                "nativeWitness": "e12",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "seal": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e324"
+                ],
+                "nativeWitness": "e324",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "protected-trip"
+        }
+      ],
+      "edition": "f237b4e0f39a4f05af7d58fd3ae4893eaf393823ca1e5e9e67921e3f302dbf34",
+      "observationsSha256": "32d37b25a7616463e8e28345d553c4588fcc96f71f5dee11fc5b0f9abf3abac2",
+      "parent": "adcb0fce0d2a50f905120dfc716fd87379ccaf50befc2176dbfd6aced589ca1a",
+      "parentsUnchanged": true,
+      "planSha256": "d6c5e49f1b26f0ee388c4d8a945d883b924958f017971fa24fb9f785ff80273a",
+      "rankEligible": false,
+      "scope": "local native task outcomes only"
+    },
+    "4B": {
+      "card": {
+        "objectSha256": "ef4152cb463b547eef63a83f10260a3625386f4da9c5eea19e35f452899e223c",
+        "path": "docs/work-notes/tier-adventure-days/cards.json",
+        "pointer": "/cards/16",
+        "printLine": 198,
+        "printPath": "docs/work-notes/tier-adventure-days/cards.md",
+        "printSha256": "2ee810dc54c51d2399ade481a6b6ab59c3d666156f18c29c458325562f3c34f2",
+        "row": {
+          "book": "aud",
+          "briefing": "可过夜准备",
+          "chapter": 6,
+          "civil_delivery": "一方实际开放商道、另一方释放人质，各占四分之一。双方维持停战，让共同保护区在次日仍安全，占半。",
+          "clock": "首场会面前一晚可准备，日出后两个使团的期限相隔两小时。次日核查约定的范围、有效期和实际执行者。",
+          "combat_delivery": "无单列交锋目标。",
+          "combat_points": 0,
+          "id": "B",
+          "name": "让两股超凡势力同时履约",
+          "rest": "可能完全无战。一轮谈判间有一小时，长休会失去第一窗口。只在源书有局部封锁的地方限制传送。",
+          "section": "A Coward's Proposal",
+          "sequence": "查出各方诉求和不能退让的条件。亲赴、分线或委托交涉。交付交换物并核对兑现。",
+          "setback": "展示武力、获得可信担保或兑现旧约都有路。只有态度、幻象或被迫作出的口头承诺须经期限与反制复核。",
+          "source_levels": "死亡陷阱第6章从17级起。异见法师同意提供传送，但提出须先确认要塞安全才肯同行",
+          "tags": [],
+          "tier": 4
+        },
+        "sha256": "cfcac7b6303d548721fbf113d8b6cb1acb270cee2ed8413bc35143107b35f565"
+      },
+      "cases": {
+        "before-inspection": {
+          "auditEvents": 230,
+          "auditSha256": "9ce1e388298cb791ac6e5a80de23a72b5ac9b71fd60af87982d82c11db1569fd",
+          "horizonClosed": false,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {
+              "Fen": "e205",
+              "Iri": "e185"
+            },
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {
+              "Fen": "e210",
+              "Iri": "e190"
+            },
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "refuge",
+              "Iri": "refuge"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [],
+            "inspectionsWitnesses": [],
+            "lockWitnesses": [
+              "e171"
+            ],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": 34802,
+            "releaseBy": "Rogue",
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [
+              "e210"
+            ],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Rogue",
+                "at": 34626,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "fetch-medicine",
+                "target": "warden"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115259,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": [
+              {
+                "denominator": 2,
+                "numerator": 1
+              },
+              {
+                "denominator": 1,
+                "numerator": 1
+              }
+            ],
+            "exactValue": null,
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 50
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 50
+            },
+            "nativeValue": null,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": null,
+                "nativeReasons": [
+                  "unfinished horizon"
+                ],
+                "nativeWitness": null,
+                "status": "verified-closed-component",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": null,
+                "nativeReasons": [
+                  "unfinished horizon"
+                ],
+                "nativeWitness": null,
+                "status": "verified-closed-component",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": null,
+                "nativeReasons": [
+                  "unfinished horizon"
+                ],
+                "nativeWitness": null,
+                "status": "unobserved",
+                "value": null,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "incomplete",
+            "verifiedPartCount": 2
+          },
+          "visitor": "Rogue",
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "exchange-Rogue": {
+          "auditEvents": 246,
+          "auditSha256": "2573088f2d344e26695795def4ed60f59aa93fc92bd1d869faa136866db5279b",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {
+              "Fen": "e205",
+              "Iri": "e185"
+            },
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {
+              "Fen": "e210",
+              "Iri": "e190"
+            },
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "refuge",
+              "Iri": "refuge"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e234",
+              "e243"
+            ],
+            "lockWitnesses": [
+              "e171"
+            ],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": 34802,
+            "releaseBy": "Rogue",
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [
+              "e210"
+            ],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Rogue",
+                "at": 34626,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "fetch-medicine",
+                "target": "warden"
+              }
+            ],
+            "wizardActuallyPreparedKnock": false
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 1,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 1,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": "Rogue",
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "exchange",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "exchange-Wizard": {
+          "auditEvents": 193,
+          "auditSha256": "6f5a92a1e85775b0105a38f16f8fb4b0f4bbaadff2e018efeea137fc8359db7e",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e181",
+              "e190"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Wizard",
+                "at": 34626,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "fetch-medicine",
+                "target": "warden"
+              }
+            ],
+            "wizardActuallyPreparedKnock": false
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 3
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.75,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e193",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e193",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e181",
+                  "e190"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e193",
+                "nativeReasons": [],
+                "nativeWitness": "e190",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": "Wizard",
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "exchange",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "exchange-none": {
+          "auditEvents": 169,
+          "auditSha256": "67ef298512731867f7cefcd94a46e7689df5959a7a45ffb6736ecabac6d145aa",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e157",
+              "e166"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": false
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 3
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.75,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "exchange",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "lock-Rogue": {
+          "auditEvents": 246,
+          "auditSha256": "9157f75e1e86c849158fbf0e8fa4c2a50fe554569c158822272f8569a18a0c10",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {
+              "Fen": "e205",
+              "Iri": "e185"
+            },
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {
+              "Fen": "e210",
+              "Iri": "e190"
+            },
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "refuge",
+              "Iri": "refuge"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e234",
+              "e243"
+            ],
+            "lockWitnesses": [
+              "e171"
+            ],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": 34802,
+            "releaseBy": "Rogue",
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [
+              "e210"
+            ],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Rogue",
+                "at": 34626,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "fetch-medicine",
+                "target": "warden"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 1,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 1,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e246",
+                "nativeReasons": [],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": "Rogue",
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "lock-Wizard": {
+          "auditEvents": 247,
+          "auditSha256": "8503a2b93f1c71d37afd849277c1b4cf10faefd567713e96149a3cec31f96aee",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {
+              "Fen": "e206",
+              "Iri": "e186"
+            },
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {
+              "Fen": "e211",
+              "Iri": "e191"
+            },
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "refuge",
+              "Iri": "refuge"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e235",
+              "e244"
+            ],
+            "lockWitnesses": [
+              "e172"
+            ],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [
+              "e172"
+            ],
+            "releaseAt": 34802,
+            "releaseBy": "Wizard",
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [
+              "e211"
+            ],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Wizard",
+                "at": 34626,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "fetch-medicine",
+                "target": "warden"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 1,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 1,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [
+                  "e186",
+                  "e206",
+                  "e191",
+                  "e211"
+                ],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e247",
+                "nativeReasons": [],
+                "nativeWitness": "e211",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e247",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e235",
+                  "e244"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e247",
+                "nativeReasons": [],
+                "nativeWitness": "e244",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": "Wizard",
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "lock-none": {
+          "auditEvents": 169,
+          "auditSha256": "5c090b478875dd4801af707766c123dd370f4016d4ad70bf4ee76e449f8fe57c",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e157",
+              "e166"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 3
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.75,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "office-claimant": {
+          "auditEvents": 169,
+          "auditSha256": "5387ff80b41a2d7897d8ba21cd283ef6af1cac82703734ea2f542ce13d26c1b4",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e157",
+              "e166"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": null,
+            "tradeDeadline": 30660,
+            "tradeReceipts": [],
+            "unauthorizedPhysicalOpening": [
+              "e84"
+            ],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 2,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.5,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "claimant",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "office-principal": {
+          "auditEvents": 169,
+          "auditSha256": "d619a93b56df4c9395db7225b4e8baccd62e8059c8938f687721785c868da8d7",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e157",
+              "e166"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e74"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "trade-authority",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e82"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 3
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.75,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e82"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e82",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e74",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "principal",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "office-revoked": {
+          "auditEvents": 172,
+          "auditSha256": "2a05811509383c18dd83e9506efe94b3179e4b9ca930cb6148e71405b310beb5",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e160",
+              "e169"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e143"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a29",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": null,
+            "tradeDeadline": 30660,
+            "tradeReceipts": [],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 2,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.5,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e172",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e172",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e143",
+                  "e93",
+                  "e151",
+                  "e160",
+                  "e169"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e172",
+                "nativeReasons": [],
+                "nativeWitness": "e169",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "revoked",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "quiet-night": {
+          "auditEvents": 157,
+          "auditSha256": "94935ad3b053e9199dec5c5e96a498df87b7ccc9d79f210dfcf95067578b6de6",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e145",
+              "e154"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e128"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e70"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a26",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e78"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 3
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.75,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e157",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e72",
+                  "e78"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e157",
+                "nativeReasons": [],
+                "nativeWitness": "e78",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e70",
+                  "e128",
+                  "e84",
+                  "e136",
+                  "e145",
+                  "e154"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e157",
+                "nativeReasons": [],
+                "nativeWitness": "e154",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "quiet",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "warden-release": {
+          "auditEvents": 214,
+          "auditSha256": "1037e62f44be05738406b175504df52c32fcd8d832c1706aeb8744810d6cf1b4",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {
+              "Fen": "e183",
+              "Iri": "e163"
+            },
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {
+              "Fen": "e188",
+              "Iri": "e168"
+            },
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [],
+            "finalCaptivePositions": {
+              "Fen": "refuge",
+              "Iri": "refuge"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e202",
+              "e211"
+            ],
+            "lockWitnesses": [
+              "e145"
+            ],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e135"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": 34388,
+            "releaseBy": "warden",
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [
+              "e188"
+            ],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 1,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 1,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [
+                  "e163",
+                  "e183",
+                  "e168",
+                  "e188"
+                ],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e214",
+                "nativeReasons": [],
+                "nativeWitness": "e188",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e214",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e135",
+                  "e90",
+                  "e153",
+                  "e202",
+                  "e211"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e214",
+                "nativeReasons": [],
+                "nativeWitness": "e211",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "honor",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "withdrawal": {
+          "auditEvents": 177,
+          "auditSha256": "28d528682ac8a6d0d40d3d2db3f747c93f33f63c0ed2f97136d1559f86fe6a23",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": false,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e157",
+              "e166"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "withdrawn",
+                "hostage-authority",
+                "e172"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.25,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e177",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e177",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e172",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e177",
+                "nativeReasons": [],
+                "nativeWitness": "e172",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "outside",
+            "brief": "lock",
+            "hostageTruce": "withdraw",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        },
+        "yard-hazard": {
+          "auditEvents": 169,
+          "auditSha256": "e35e6bdd8038edc494d1bdefb9887f849fcae238771761fda600f75eac3277d2",
+          "horizonClosed": true,
+          "interfaceCheck": "matched native starts to policy seat receipts",
+          "measures": {
+            "actualExits": {},
+            "alarmWitnesses": [
+              "e25"
+            ],
+            "arrivals": {},
+            "bilateralOrdersInForce": true,
+            "captiveDenominator": 2,
+            "countermand": [
+              {
+                "at": 34332,
+                "by": "hostage-authority",
+                "kind": "countermand",
+                "receivedBy": "warden"
+              }
+            ],
+            "finalCaptivePositions": {
+              "Fen": "cell",
+              "Iri": "cell"
+            },
+            "hostageDeadline": 37860,
+            "inspection": [
+              {
+                "at": 115266,
+                "clear": true,
+                "kind": "inspection",
+                "sector": "market"
+              },
+              {
+                "at": 115308,
+                "clear": false,
+                "kind": "inspection",
+                "sector": "yard"
+              }
+            ],
+            "inspectionsWitnesses": [
+              "e159",
+              "e168"
+            ],
+            "lockWitnesses": [],
+            "orders": {
+              "hostage-authority": [
+                "ceasefire-in-force",
+                "hostage-authority",
+                "e140"
+              ],
+              "trade-authority": [
+                "ceasefire-in-force",
+                "trade-authority",
+                "e76"
+              ]
+            },
+            "paidKnock": [],
+            "releaseAt": null,
+            "releaseBy": null,
+            "releaseOrderDeliveries": [
+              {
+                "at": 34326,
+                "from": "hostage-authority",
+                "kind": "delivery",
+                "received": true,
+                "serial": "a28",
+                "task": "release",
+                "to": "warden"
+              }
+            ],
+            "releaseWitnesses": [],
+            "scopeSectorsDenominator": 2,
+            "tradeBy": "marshal",
+            "tradeDeadline": 30660,
+            "tradeReceipts": [
+              "e84"
+            ],
+            "unauthorizedPhysicalOpening": [],
+            "willingness": [
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28902,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "trade",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Bard",
+                "at": 28908,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "trade-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34314,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "release",
+                "target": "hostage-authority"
+              },
+              {
+                "accepted": true,
+                "actor": "Sorcerer",
+                "at": 34320,
+                "check": null,
+                "disposition": "willing",
+                "kind": "reply",
+                "request": "ceasefire",
+                "target": "hostage-authority"
+              }
+            ],
+            "wizardActuallyPreparedKnock": true
+          },
+          "observedThrough": 115440,
+          "policy": null,
+          "taskResult": {
+            "conservativeInterval": null,
+            "exactValue": {
+              "denominator": 4,
+              "numerator": 1
+            },
+            "knownWeightPercent": {
+              "denominator": 1,
+              "numerator": 100
+            },
+            "missingWeightPercent": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "nativeValue": 0.25,
+            "partDenominator": 3,
+            "parts": {
+              "hostage": {
+                "eventWitnesses": [],
+                "goal": "截止前 Iri 和 Fen 都实际脱离牢房并抵达中立区",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "trade": {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "goal": "截止前由真正领袖或获完整有效授权者开放两处路障",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 25
+                }
+              },
+              "truce": {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e159",
+                  "e168"
+                ],
+                "goal": "双方实际维持约定范围内的停战，且次日实地检查安全",
+                "horizonWitness": "e169",
+                "nativeReasons": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false,
+                "weightPercent": {
+                  "denominator": 1,
+                  "numerator": 50
+                }
+              }
+            },
+            "printedWeightDenominatorPercent": 100,
+            "rankEligible": false,
+            "status": "verified",
+            "verifiedPartCount": 3
+          },
+          "visitor": null,
+          "world": {
+            "attitude": "hostile",
+            "border": "incursion",
+            "brief": "lock",
+            "hostageTruce": "keep",
+            "night": "alarm",
+            "office": "delegate",
+            "release": "renege",
+            "seed": 417879,
+            "tradeTruce": "keep"
+          }
+        }
+      },
+      "contract": {
+        "chapterRef": "5etools-src/data/adventure/adventure-aud.json: A Coward's Proposal",
+        "counterconditions": "Trade requires full, timely performance by the actual authority or its currently authorized delegate. Hostages must actually leave custody before their window; direct rescue needs no faction authorization. Mere access, promises, illusions, claims and partial release do not count. Both actual ceasefires and next-day agreed-scope safety remain required.",
+        "criteriaRevision": {
+          "authority": "user-confirmed project interpretation",
+          "confirmedOn": "2026-12-11",
+          "executionBound": false,
+          "hostageOutcome": "A committed hostage/custody/released reading before hostage-window certifies actual release of the full agreed scope, whether by direct rescue or release by the faction or its delegate.",
+          "id": "4B-actual-hostage-release-v1",
+          "independentTruce": "Hostage release does not prove either faction actually kept the ceasefire or the agreed area was safe the next day.",
+          "sourceBoundary": "The scene mechanism must verify actual identities, the full agreed hostage roster, and actual escape from custody, including relevant locks, guards and transport. Access alone, declarations and ordinary or undelivered messages cannot produce this reading."
+        },
+        "id": "4B",
+        "parts": [
+          {
+            "id": "trade",
+            "test": [
+              "ever",
+              [
+                "all",
+                [
+                  "any",
+                  [
+                    "actorIs",
+                    "trade-authority"
+                  ],
+                  [
+                    "issued",
+                    "$actor",
+                    "trade-authorization",
+                    "agreed-scope-in-force",
+                    "trade-authority"
+                  ]
+                ],
+                [
+                  "read",
+                  "trade-road",
+                  "access",
+                  "agreed-scope"
+                ],
+                [
+                  "before",
+                  "trade-window"
+                ]
+              ]
+            ],
+            "weight": [
+              25,
+              1
+            ]
+          },
+          {
+            "id": "hostage",
+            "test": [
+              "ever",
+              [
+                "all",
+                [
+                  "read",
+                  "hostage",
+                  "custody",
+                  "released"
+                ],
+                [
+                  "before",
+                  "hostage-window"
+                ]
+              ]
+            ],
+            "weight": [
+              25,
+              1
+            ]
+          },
+          {
+            "id": "truce",
+            "test": [
+              "all",
+              [
+                "all",
+                [
+                  "issued",
+                  "trade-authority",
+                  "orders",
+                  "ceasefire-in-force",
+                  "trade-authority"
+                ],
+                [
+                  "issued",
+                  "hostage-authority",
+                  "orders",
+                  "ceasefire-in-force",
+                  "hostage-authority"
+                ]
+              ],
+              [
+                "ever",
+                [
+                  "all",
+                  [
+                    "all",
+                    [
+                      "issued",
+                      "trade-authority",
+                      "orders",
+                      "ceasefire-in-force",
+                      "trade-authority"
+                    ],
+                    [
+                      "issued",
+                      "hostage-authority",
+                      "orders",
+                      "ceasefire-in-force",
+                      "hostage-authority"
+                    ]
+                  ],
+                  [
+                    "from",
+                    "next-day"
+                  ],
+                  [
+                    "read",
+                    "protected-area",
+                    "inspection",
+                    "safe-agreed-scope"
+                  ]
+                ]
+              ],
+              [
+                "state",
+                "protected-area",
+                "inspection",
+                "safe-agreed-scope"
+              ]
+            ],
+            "weight": [
+              50,
+              1
+            ]
+          }
+        ],
+        "reviewRef": "docs/work-notes/2026-12-09-adventure-task-review.md: 4B",
+        "sourceRef": "docs/work-notes/tier-adventure-days/cards.md:L198"
+      },
+      "contrasts": [
+        {
+          "axis": "scheduled visitor",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": 1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 34560,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e186",
+                  "e206",
+                  "e191",
+                  "e211"
+                ],
+                "nativeWitness": "e211",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e235",
+                  "e244"
+                ],
+                "nativeWitness": "e244",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "lock-Wizard"
+        },
+        {
+          "axis": "scheduled visitor",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": 1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 34560,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "lock-Rogue"
+        },
+        {
+          "axis": "scheduled visitor",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "left": "exchange-none",
+          "prefixCheckedStrictlyBefore": 34560,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e181",
+                  "e190"
+                ],
+                "nativeWitness": "e190",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "exchange-Wizard"
+        },
+        {
+          "axis": "scheduled visitor",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": 1
+          },
+          "left": "exchange-none",
+          "prefixCheckedStrictlyBefore": 34560,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "exchange-Rogue"
+        },
+        {
+          "axis": "actual briefing",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 6,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "exchange-none"
+        },
+        {
+          "axis": "actual briefing",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": -1
+          },
+          "left": "lock-Wizard",
+          "prefixCheckedStrictlyBefore": 6,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [
+                  "e186",
+                  "e206",
+                  "e191",
+                  "e211"
+                ],
+                "nativeWitness": "e211",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e235",
+                  "e244"
+                ],
+                "nativeWitness": "e244",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e181",
+                  "e190"
+                ],
+                "nativeWitness": "e190",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "exchange-Wizard"
+        },
+        {
+          "axis": "actual briefing",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "left": "lock-Rogue",
+          "prefixCheckedStrictlyBefore": 6,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "exchange-Rogue"
+        },
+        {
+          "axis": "release performance",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": 1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 34260,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [
+                  "e163",
+                  "e183",
+                  "e168",
+                  "e188"
+                ],
+                "nativeWitness": "e188",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e135",
+                  "e90",
+                  "e153",
+                  "e202",
+                  "e211"
+                ],
+                "nativeWitness": "e211",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "warden-release"
+        },
+        {
+          "axis": "trade authority",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 28860,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e82"
+                ],
+                "nativeWitness": "e82",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e74",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "office-principal"
+        },
+        {
+          "axis": "trade authority",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": -1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 28860,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "office-claimant"
+        },
+        {
+          "axis": "trade authority",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 4,
+            "numerator": -1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 28860,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78"
+                ],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e143",
+                  "e93",
+                  "e151",
+                  "e160",
+                  "e169"
+                ],
+                "nativeWitness": "e169",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "office-revoked"
+        },
+        {
+          "axis": "observed in-scope hazard",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 2,
+            "numerator": -1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 115200,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e159",
+                  "e168"
+                ],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ]
+          },
+          "right": "yard-hazard"
+        },
+        {
+          "axis": "next-day withdrawal",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 2,
+            "numerator": -1
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 115260,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e172",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e172",
+                "status": "verified",
+                "value": false
+              }
+            ]
+          },
+          "right": "withdrawal"
+        },
+        {
+          "axis": "night alarm",
+          "exactDeltaRightMinusLeft": {
+            "denominator": 1,
+            "numerator": 0
+          },
+          "left": "lock-none",
+          "prefixCheckedStrictlyBefore": 600,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              },
+              {
+                "eventWitnesses": [],
+                "nativeWitness": "e1",
+                "status": "verified",
+                "value": false
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e72",
+                  "e78"
+                ],
+                "nativeWitness": "e78",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e157",
+                  "e166"
+                ],
+                "nativeWitness": "e166",
+                "status": "verified",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e70",
+                  "e128",
+                  "e84",
+                  "e136",
+                  "e145",
+                  "e154"
+                ],
+                "nativeWitness": "e154",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "quiet-night"
+        },
+        {
+          "axis": "observation horizon",
+          "exactDeltaRightMinusLeft": null,
+          "left": "before-inspection",
+          "prefixCheckedStrictlyBefore": 115260,
+          "receipts": {
+            "hostage": [
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": null,
+                "status": "verified-closed-component",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e185",
+                  "e205",
+                  "e190",
+                  "e210"
+                ],
+                "nativeWitness": "e210",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "trade": [
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": null,
+                "status": "verified-closed-component",
+                "value": true
+              },
+              {
+                "eventWitnesses": [
+                  "e78",
+                  "e84"
+                ],
+                "nativeWitness": "e84",
+                "status": "verified",
+                "value": true
+              }
+            ],
+            "truce": [
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148"
+                ],
+                "nativeWitness": null,
+                "status": "unobserved",
+                "value": null
+              },
+              {
+                "eventWitnesses": [
+                  "e76",
+                  "e140",
+                  "e90",
+                  "e148",
+                  "e234",
+                  "e243"
+                ],
+                "nativeWitness": "e243",
+                "status": "verified",
+                "value": true
+              }
+            ]
+          },
+          "right": "lock-Rogue"
+        }
+      ],
+      "edition": "b89b7c52da55161024069992afd32597ba2a780e07f3584a69ee83bb1c683fea",
+      "observationsSha256": "91c1f268dbf6d8fa18b75609169eed57577fe5bdccfe9ca7a0a344556445957e",
+      "parent": "f2523f3580cdb750115f988648452186ae4a0ec8348c1c4f57a38d17dc496d49",
+      "parentsUnchanged": true,
+      "planSha256": "265de90d56350f41e87baed84bae8cf46591163a5a1075d19636c641e126f4f4",
+      "rankEligible": false,
+      "scope": "local native task outcomes only"
+    }
+  },
+  "rankEligible": false,
+  "scope": "local only; no day/class regrading, qualification or aggregate"
+}

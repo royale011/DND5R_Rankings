@@ -1,0 +1,212 @@
+{
+  "chamber": {
+    "counts": {
+      "bare": 1024,
+      "call": 1024,
+      "darts": 1410,
+      "defer": 512,
+      "delayed": 610,
+      "funded": 1024,
+      "guard": 1410,
+      "last": 1024,
+      "plain": 1024,
+      "pray": 1024,
+      "prompt": 610,
+      "rays": 1410,
+      "rite": 1024,
+      "save": 1024,
+      "search": 1410,
+      "signal": 1024,
+      "wave": 512
+    },
+    "files": {
+      "combined/Cleric-funded.json.gz": "ece9ccb07b557ce347be704ae146204efbd949ac8c287b40b933d67ab6dd8146",
+      "combined/Cleric-signal.json.gz": "db9564a5d30a2043213d4c378ea209f6ae41c85c707b80b6d483b4d682b7fe43",
+      "combined/Ref-funded.json.gz": "1faef4b3117e42b88c645ca136d3e22b3d7aeb2bba4481d8d49a256575cc2ef0",
+      "combined/Ref-signal.json.gz": "150c308744ff8aa03e4f4ed9dae67fb01f03f04c451100fad76bf159bdfae9c8",
+      "defer/defer.json.gz": "1deb049f60c543929c11eade255138de1b2b300e331362a83aa64fa1af133559",
+      "march/Cleric-0-darts.json.gz": "73326597debcd7b7dd7e8a7c82b829afae88827736e7770107b73f21af2f4974",
+      "march/Cleric-0-guard.json.gz": "4b1868f20d71579115cbb505166d404c6bebffac057ade34bac77834ff6c1105",
+      "march/Cleric-0-rays.json.gz": "72c7a175df1c25bc170a85b13072cf859cae8c0f0b0bbba0ab7ae3b6a18e644e",
+      "march/Cleric-0-search.json.gz": "10cd9cb728762baeba254c51da112b232bd8fdfa0619ee7d178d975122e0e205",
+      "march/Cleric-1-darts.json.gz": "51443b561816e7942d3ab6d2506ff482bca42ba51a46985dbe2e351b8e973afa",
+      "march/Cleric-1-guard.json.gz": "c87cb604b5b03ea61c967611aa7a1beabad878ea7bcbac10f4d298728f5caab5",
+      "march/Cleric-1-rays.json.gz": "35a56d37e469783be57afe06bdfa123c53d4543e71597169924a3c1b327ed0d5",
+      "march/Cleric-1-search.json.gz": "aee8a17efc60c413226539f6746f99869936977df4d90c590bcd3959caa836b2",
+      "march/Ref-0-darts.json.gz": "b454e0a9fa48e97af2ef40381c5358605e024a13d434152368437b1d0d28143e",
+      "march/Ref-0-guard.json.gz": "b6486c1aea2b64848ac85a07a7206468bca0ea2d09b445f56b3b41684e142c0c",
+      "march/Ref-0-rays.json.gz": "2d15a8b87470e01b5a0fa2b7ff7ba9fbb6566d38af4ea433222abf4439059d7f",
+      "march/Ref-0-search.json.gz": "d2ebece135ffe8d3858df657e6d9694c947c3dcb36b06f20dc7af7392a862891",
+      "march/Ref-1-darts.json.gz": "bda30eb14ecdb1d8ef1349a13b739282d864aa9ac962aa6d5f6c2a388d94e700",
+      "march/Ref-1-guard.json.gz": "c4ae47c4675d88818c15a56bcdaab62c7bfb3dec453c2b5c343664c7c0e4a240",
+      "march/Ref-1-rays.json.gz": "cd0f5822b82f5833415171580412cb2bc2c451eff21aaa8ff4393a0078591c3b",
+      "march/Ref-1-search.json.gz": "123a56ea5acbdcbd70c79a46a610be0f025ebd33db6edfe1f9b771015cd944a2",
+      "recovery1/Cleric-bare.json.gz": "9b8310cbe449e24de511dfbcefe84c30998ac447826c0cf8c4f9195a4f984e2d",
+      "recovery1/Cleric-pray.json.gz": "352125cd997a8377bf4f9787607c67a4a4199521adb10b3319bc660aa169aea6",
+      "recovery1/Cleric-rite.json.gz": "a04f869ab68ab299178c68e441ca127a09d584e22a5555582f5c4a4817c69fbd",
+      "recovery1/Ref-bare.json.gz": "c869590723db9b321a3cb3fb0cbe2038de3afcc5237018418814ec867d57a46e",
+      "recovery1/Ref-pray.json.gz": "6d4ac620fda59bdadc11882b154262691b428da7f89cdf9a0e8f51c6ff8d7975",
+      "recovery1/Ref-rite.json.gz": "e00c6fcc8db2d83b2690ede5c8ac3951888f27b5816cb611a48a9a107bcb9a79",
+      "recovery1/Ref-wave.json.gz": "622a228cc7fca9101a9153d8cd854364492dcb6f86a63b523c17cc409f7d895e",
+      "reserve/Cleric-call.json.gz": "1e3b100945413324a8995679ae2a5151e94c5f1a9bc5a36a34d2d961ec97f81e",
+      "reserve/Cleric-last.json.gz": "a230cb7f836f0a67a3fbecf0fe5ab27a4e8c75c32b547c14febec57c2144cf73",
+      "reserve/Cleric-plain.json.gz": "634568b0b939de05bce4f817d2c8e81d27bb918231991ea5d51d8ac7e796aca1",
+      "reserve/Cleric-save.json.gz": "0ab5311f564285c855929cc9391521bb75297fedb338151d5b4525ed928f3810",
+      "reserve/Ref-call.json.gz": "6a470f65d469f94a584955da18c609450b78d398246b8024409ff60a54fe3876",
+      "reserve/Ref-last.json.gz": "b5ae344e7260a15b4ac575dbd1418ec86adba22fbc63cbd440deb3faf51872be",
+      "reserve/Ref-plain.json.gz": "3f90752f22f0c0e5b7919f6391eb13ac6f57f99706664060af68636e518e2c48",
+      "reserve/Ref-save.json.gz": "088fcb1029873985a38f2ca00b4256ad3b358eb87522576a433da731c75d44ba",
+      "retreat/Cleric-0-call.json.gz": "4640ac820e4bb3c9d8a95be408c4743fce11193dc26c8d7f4d6ab9045bd9776f",
+      "retreat/Cleric-0-last.json.gz": "05852c86d936a0e1f1cb9f0fb63526fa06348ef8b89deb57b0d390a2b1665d37",
+      "retreat/Ref-0-call.json.gz": "cb1d336d278a5f827b2863bf0b6a4013edfc3bb3c0d1708ecea32fc4e827fff8",
+      "retreat/Ref-0-last.json.gz": "534e1425f6ea1ba2431226a99e9d9bf54cb4b0b6b17fdd9485493e09e5f5175a"
+    },
+    "grid": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "clock": {
+    "candidates": 163,
+    "clocks": "866b75ffa32ea12a1906807142912a4658f62aaa41f4297f278a1c8979c3657a",
+    "combinations": 7564,
+    "facts": "f05e9b3b4fe155da1272e0754277d0ad97810283589f92322307a3da6db438f0",
+    "staged": 153,
+    "unit": 1024
+  },
+  "code": {
+    "cordon_air.mjs": "1e6804fb5da22a5652fa933c656e1650d3a25d4ff8b03f336abc3085e8465860",
+    "cordon_audit.py": "5028699feabcead391b368a9e9a113efee82e1a05112fc01233f1e12fe5bfe54",
+    "cordon_care.py": "a186da83372e5616e787936432f813811971635649df41562ae832038aabc0b9",
+    "cordon_clock.py": "a9a490d9b60268c08871d188bb7fa0ea544bd576a41d1cbada9c480c90dc1dca",
+    "cordon_edition.py": "27b8c35a964bc8668cbbdc50129170d7177ccf3a0e4422aff3f6b96920e44109",
+    "cordon_grants.py": "aecb5335b7e08571d628f39724e73a1d10c57a2268bffada1771c8c3cd16c415",
+    "cordon_mend.py": "20c63219d39602be1ae775c858818a50c7e5bb23a0579e6789e42410930bce21",
+    "cordon_muster.js.inc": "0d839f2b939b3d99d0a70806c19d651a5216c638c07f46465eaff9af6cace624",
+    "cordon_payments.py": "793d3561f9a839f51dbfe0342037bd962b77140d94bcda62578d3c4171df948c",
+    "cordon_report.py": "6d16e4d662fee77448abc1eb6363ca9aedc1a0332899153ea3f5b6f632f5181a",
+    "cordon_reserve.py": "bf2fc4a871dca3410b54b396718b67531d76d2d5b4166e83ba251953435db9f4",
+    "cordon_resources.py": "3d5f455efc67be205c92929f5ee330aec5e8399b37d02ca342204ff2812f55b2",
+    "cordon_return.py": "cbef423122132cff33dad85aed9d69b241f185445f47ac544a4019953a7ee99c",
+    "cordon_tables.py": "de98b7b51ebb303046f823cd5f0be6acc9cadc29779b5cfe8b873f5c694008c0",
+    "cordon_trials.py": "fcc1ae6cc4fddba6a9db6180176646931c5ce0c3726c30806c5fa0bd2e8f0915",
+    "cordon_turns.mjs": "f8355f930ddcef2cb94766985d7a8f8630f61bb30bf7f4f68858321a524664b2"
+  },
+  "directions": {
+    "both": 20,
+    "opposite": 49,
+    "total": 816
+  },
+  "pins": "fc33b71887122803d41eb79941af061a83bed79a06e2b79664648c43eef84205",
+  "rankEligible": false,
+  "stationGrid": {
+    "floor": {
+      "alternating": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      },
+      "square": {
+        "breach": 3,
+        "inside": 31,
+        "outside": 1242
+      }
+    },
+    "selection": {
+      "primary": "square",
+      "quarantined": {}
+    }
+  },
+  "tables": [
+    [
+      "before.csv.gz",
+      1410,
+      "6e896cf8d8a7841952fe3ea49de7af6eba320e887a03d2d5598f216aee52adcd"
+    ],
+    [
+      "bridge.csv.gz",
+      610,
+      "71ff8a140d7b50cc4e07cc6eeb31745c548973552f7370b0cf45bf45bcbe67e6"
+    ],
+    [
+      "cases.csv.gz",
+      27648,
+      "11e5797db62821e74fbf881b584db9fa2de85574d41c9a43a25b2525d23cffe4"
+    ],
+    [
+      "countered.csv",
+      86,
+      "55d9ae148708c6c93ed0883e231b044237eb9d7e2cb9567ed9ddcfe61a515b7a"
+    ],
+    [
+      "direction.csv",
+      816,
+      "60eb98b5289bc098470690c3fbef5f05a4c30aaf0d9097e2f48f628c6ebe5c46"
+    ],
+    [
+      "engagement.csv.gz",
+      51678,
+      "bd4854b2aeee75e7132a9d3b9c654d3ee89af89984cbaf09925e4a89be59e817"
+    ],
+    [
+      "history.csv",
+      189,
+      "ad86adbe50e902d046aa59dcdc0b9a3729473dcf6d747188e13e85bd4aff0e00"
+    ],
+    [
+      "interactions.csv",
+      176,
+      "e21af7daee1262620fa5b87711c20925e21f89cd9840b13e7f72b32c1ae3d15f"
+    ],
+    [
+      "loss.csv",
+      104,
+      "807a348b928aec7b0a54964dcf26c97288ac69244f114e79748121117c8d1791"
+    ],
+    [
+      "matched.csv",
+      102,
+      "cd6764bfa5ba63d6083518b3cb94926adf68f582ebdbfa925bfc1fdebfa8385f"
+    ],
+    [
+      "paired.csv",
+      216,
+      "e0394d86afb2fabb1540d1b7757e243c4af72868e40bc6541c63b51ee477744d"
+    ],
+    [
+      "recovery.csv.gz",
+      2608,
+      "a48d51314d925e3fe52c80ce20d7079505f290c516cdf9705fa73d9c6dc72045"
+    ],
+    [
+      "resources.csv.gz",
+      6656,
+      "fd9a475b729298ac103e768054b2e71b6e5bdd429792d4e900a95c78f89b451f"
+    ],
+    [
+      "spending.csv.gz",
+      11020,
+      "43ab5e00c4a7b338ef8173aacf2be306498310ca44df90aaefdd52a8a4ca16ea"
+    ],
+    [
+      "station.csv.gz",
+      37264,
+      "a5473ff85f824a60037077e796b2f52b1f193ba8e13de9a68e16e61d7f167744"
+    ],
+    [
+      "teams.csv",
+      432,
+      "4a2bdc37a19c1c64e09b36d79e79065e4d07b11302bcda4128d28aa7fb9000a4"
+    ],
+    [
+      "time.csv",
+      68,
+      "8b0d481c9163a8851f62273fc4caa92fbbbc91c28c2847e3c3b11b91693625a3"
+    ],
+    [
+      "treatment.csv.gz",
+      2601,
+      "7bf4c42da86bab4bddbabe72e1c57116f286613d98ba02184887a6d572a21b3c"
+    ]
+  ]
+}

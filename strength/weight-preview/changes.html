@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>队伍做得更好，净增为什么反而变小？ · 4D 工坊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#173830;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1040px;margin:auto;padding:40px 28px 64px}h1{font:700 clamp(26px,3.9vw,38px)/1.4 Georgia,"Noto Serif SC",serif;margin:8px 0}h2{font-size:18px;margin:0 0 10px}p{margin:6px 0}header p,footer,.note{color:#435d53;font-size:.92rem}small{letter-spacing:.07em;font-weight:700;color:#106453}.box{padding:20px;border:1px solid #d5dfd7;border-radius:12px;background:#fff;margin:18px 0}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}label{font-weight:600;font-size:.9rem}select{display:block;font:inherit;font-weight:400;width:100%;margin-top:4px;border:1px solid #9eb3a7;padding:9px;border-radius:7px;color:inherit;background:#fcfdfb}button{font:inherit;font-size:.85rem;padding:6px 12px;background:#fff;color:#075847;border:1px solid #89aea1;border-radius:16px;cursor:pointer}button:hover{background:#dbece5}.picks{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0 12px}select:focus-visible,button:focus-visible{outline:3px solid #ab632e;outline-offset:2px}
+.row{display:grid;grid-template-columns:6.1em minmax(11em,1fr) 2fr 6em;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #e6eee9;font-variant-numeric:tabular-nums}.row:last-child{border:0}.trend{position:relative;height:18px;background:#f2f4f0;border-radius:4px}.trend:before{position:absolute;content:"";left:50%;top:-3px;bottom:-3px;width:1px;background:#698177}.trend i{position:absolute;top:2px;height:14px;border-radius:3px}.row b{text-align:right}.gain{color:#006553}.loss{color:#a0401a}.call{background:#e1efe9;padding:16px;border-left:4px solid #14735b;border-radius:0 8px 8px 0;margin:16px 0}.call strong{font-size:1.08rem}.warn{background:#fbecdc;border-color:#ad5726}.label{font-weight:600;color:#3c5b50}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.94rem;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dbe4db;padding:8px 6px;white-space:nowrap}th:first-child,td:first-child{text-align:left}caption{text-align:left;font-weight:650;margin:14px 0 3px}a{color:#006653}footer{margin-top:20px}details summary{cursor:pointer;font-weight:650}details p{margin:12px 0}
+@media(max-width:670px){main{padding:18px 13px 44px}.box{padding:15px}.controls{grid-template-columns:1fr;gap:9px}.row{grid-template-columns:4.7em 1fr 5em;gap:5px;font-size:.91rem}.trend{grid-row:2;grid-column:1/4}.row b{grid-column:3;grid-row:1}.row span:nth-child(2){text-align:center}.scroll{font-size:.86rem}th,td{padding:7px 4px}h2{font-size:1rem}}
+</style>
+<main>
+<header><small>5R　／　17 级工坊　／　条件对照</small>
+<h1>队伍得分和净增为何反着走？</h1>
+<p>游荡者独自处理另一间房里的本体。法柱旁有法师、魔契师和你选的队员。把这个位置换成普通替补，两支队各跑同一批 128 个开场。</p></header>
+<section class="box">
+<div class="controls">
+<label>换入的本职<select id="who"><option value="Cleric">牧师</option><option value="Paladin">圣武士</option><option value="Wizard">法师</option><option value="Fighter">战士</option><option value="Barbarian">野蛮人</option></select></label>
+<label>游荡者的先攻位置<select id="order"><option value="between">中间 · 敌人之后，第二名队员之前</option><option value="early">最前 · 早于固定法师</option><option value="late">最后 · 晚于魔契师</option></select></label>
+<label>原做法<select id="before"></select></label><label>改成<select id="after"></select></label>
+</div>
+<div class="picks"><button id="positive">两队都提高</button><button id="negative">两队都下降</button><button id="cost">成果相同，代价不同</button><button id="swap">交换做法</button></div>
+<p id="terms" class="note"></p>
+</section>
+<section class="box" aria-live="polite" aria-atomic="true">
+<h2>看两队的任务分和差额</h2>
+<div id="bars"></div>
+<div class="call" id="flag"><strong id="headline"></strong><p id="why"></p></div>
+<p id="debits" class="note"></p>
+</section>
+<section class="box">
+<h2>哪一步改变了结果？</h2>
+<p class="note">下表显示新做法比原做法多完成或少完成几次。死亡按人次计算，另列，不加入任务分。</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>结果</th><th>评测队</th><th>替补队</th><th>净增变化</th></tr></thead><tbody id="goals"></tbody></table></div>
+<div class="scroll" tabindex="0"><table><caption>拆开两批开场看均分变化</caption><thead><tr><th>批次</th><th>评测队</th><th>替补队</th><th>净增变化</th></tr></thead><tbody id="panels"></tbody></table></div>
+<p class="note">每批 64 场，任务满分 100。分值保留两位小数，先用原始次数相减再显示。小幅差异可能随开场改变。</p></section>
+<details class="box"><summary>这些数字适用到哪里？</summary>
+<p>此处假定队伍已经分路到位，游荡者见过带名字的画像，认得眼前的人。其他人知道分工，看不到另一间房。保留反应的敌人不知道法术名和目标。停柱和四人按时撤回各占 42.5 分，压制本体占 15 分。</p>
+<p>只结算实际执行的路线，沿用两段各 20 尺的通道。后续附赠动作疾走另做核对。守卫区、入场前如何到达和其他可证明的退路不在本组分数内。选法师时两名法师分别支付资源。额外等待用于观察时间不足时谁能补救。</p></details>
+<footer>结果不写入正式榜单。可离线使用。<a href="https://github.com/royale011/DND5R_Rankings/blob/codex/adventure-policy-20261209/strength/adventure/coordination.md">判断依据和复算说明</a></footer>
+</main>
+<script id="evidence" type="application/json">@@TRIALS@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), db=JSON.parse(el('evidence').textContent);
+const menu={
+direct:['立即尝试','直接尝试停柱。'],
+clock:['约好先等一轮','约好让游荡者先动手，法柱旁先回避一轮。'],
+posted:['按公开的先攻配合','知道游荡者的行动机会已到，就可以动手。不知道那一击的结果。'],
+link:['用心灵联结等首次回话','法师用祈愿术复制拉瑞心灵联结，收到首次回话就可动手。'],
+patient:['据回话再等一次','通过心灵联结得知同伴还在处理本体时，最多再等一轮。'],
+signal:['牧师用短讯术询问','有牧师时由他用神圣干预施展短讯术，收到回答后以手势转告。没有牧师就按事前约定等一轮。'],
+pressure:['额外等一轮 · 压力对照','预先安排等两轮，观察留给停柱的时间变少时，两队各能做到什么。']
+};
+for(const id of ['before','after'])for(const [key,[label]]of Object.entries(menu))el(id).add(new Option(label,key));
+const num=v=>v.toFixed(2), delta=v=>(v>0?'+':'')+num(v),count=v=>(v>0?'+':'')+v;
+const sum=({panels:[a,b]})=>a.map((v,i)=>v+b[i]);
+const score=([p,s,h],n)=>((p+s)*42.5+h*15)/n;
+function row(place,labels){
+ const tr=document.createElement('tr');
+ for(const value of labels){const c=document.createElement('td');c.textContent=value;tr.append(c)}
+ el(place).append(tr);
+}
+function render(){
+ const [who,order,a,b]=['who','order','before','after'].map(id=>el(id).value);
+ const [u,v,w,z]=[who,'Ref'].flatMap(s=>[a,b].map(p=>db[[s,order,p].join('/')]));
+ const [x,y,l,r]=[u,v,w,z].map(sum);
+ const [t0,t1,c0,c1]=[x,y,l,r].map(m=>score(m,128));
+ const td=t1-t0,rd=c1-c0,net=td-rd;
+ const top=Math.max(1,Math.abs(td),Math.abs(rd),Math.abs(net));
+ el('terms').textContent=menu[a][1]+(a===b?'':menu[b][1])+' 等候期间仍会按现场伤情提前行动。';
+ el('bars').replaceChildren();
+ for(const [label,first,last] of [['评测队',t0,t1],['替补队',c0,c1],['职业净增',t0-c0,t1-c1]]){
+   const n=last-first,box=document.createElement('div');box.className='row';
+   const tag=document.createElement('span'), pair=document.createElement('span'),bar=document.createElement('div'),piece=document.createElement('i'),value=document.createElement('b');
+   tag.textContent=label;tag.className='label';pair.textContent=num(first)+' → '+num(last);
+   bar.className='trend';bar.setAttribute('aria-hidden','true');const pct=Math.abs(n)/top*50;
+   piece.style.cssText='width:'+pct+'%;left:'+(n<0?50-pct:50)+'%;background:'+(n<0?'#b6562c':'#17725c');bar.append(piece);
+   value.textContent=delta(n);value.className=n>0?'gain':n<0?'loss':'';
+   box.append(tag,pair,bar,value);el('bars').append(box);
+ }
+ el('flag').classList.toggle('warn',td*net<0);
+ el('headline').textContent=td*net<0?(td>0?'评测队进步了，替补队进步更多。':'两队都退步，替补队损失更大。'):
+   td===0&&net!==0?'评测队均分没变，差距来自替补队。':net===0?'两队之间的分差没变。':'评测队均分和净增同向变化。';
+ el('why').textContent='净增是评测队均分减去替补队均分。这次净增变化了 '+delta(net)+' 分。'+(td*net<0?'不能只看净增来选打法。':'');
+ const cost=o=>o.link?'九环位 '+o.link+' 个':o.use?'神圣干预 '+o.use+' 次，收到回复 '+o.answer+' 次':'没用联络法术';
+ const equalCost=(o,p)=>cost(o)===cost(p);
+ const compareCost=(o,p)=>equalCost(o,p)?cost(o):cost(o)+' → '+cost(p);
+ el('debits').textContent=equalCost(u,w)&&equalCost(v,z)?
+    (equalCost(u,v)&&!u.link&&!u.use?'两种做法下，两队都没为联络消耗法术或职业资源。':'128 场合计，两队各自的联络消耗为 '+compareCost(u,v)+'。'):
+    '128 场联络消耗合计。评测队 '+compareCost(u,v)+'。替补队 '+compareCost(w,z)+'。';
+ el('goals').replaceChildren();el('panels').replaceChildren();
+ ['停柱','四人撤回','压制本体','死亡人次'].forEach((tag,i)=>{
+   const m=y[i]-x[i],p=r[i]-l[i];row('goals',[tag,count(m),count(p),i===3?'另列':delta((m-p)*[42.5,42.5,15][i]/128)+' 分']);
+ });
+ for(const i of [0,1]){
+   const [f,g,h,j]=[u,v,w,z].map(o=>score(o.panels[i],64));
+   row('panels',['第 '+(i+1)+' 批',delta(g-f),delta(j-h),delta((g-f)-(j-h))]);
+ }
+}
+function preset(order,before,after){el('who').value='Cleric';el('order').value=order;el('before').value=before;el('after').value=after;render()}
+el('positive').onclick=()=>preset('between','direct','posted');
+el('negative').onclick=()=>preset('early','direct','clock');
+el('cost').onclick=()=>preset('late','posted','link');
+el('swap').onclick=()=>{const x=el('before').value;el('before').value=el('after').value;el('after').value=x;render()};
+document.querySelectorAll('select').forEach(s=>s.onchange=render);
+preset('between','direct','posted');
+</script>
+</html>

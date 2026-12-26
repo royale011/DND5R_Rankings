@@ -1,0 +1,908 @@
+{
+  "bounds": {
+    "hurry": {
+      "outfitted": [
+        [
+          "803/1024",
+          "13/16"
+        ],
+        [
+          "803/1024",
+          "13/16"
+        ],
+        [
+          "803/1024",
+          "13/16"
+        ],
+        [
+          "803/1024",
+          "13/16"
+        ]
+      ],
+      "silence": [
+        [
+          "787/1024",
+          "201/256"
+        ],
+        [
+          "407/512",
+          "13/16"
+        ],
+        [
+          "407/512",
+          "13/16"
+        ],
+        [
+          "407/512",
+          "13/16"
+        ]
+      ],
+      "silentReturn": [
+        [
+          "201/256",
+          "831/1024"
+        ],
+        [
+          "201/256",
+          "831/1024"
+        ],
+        [
+          "201/256",
+          "831/1024"
+        ],
+        [
+          "201/256",
+          "831/1024"
+        ]
+      ]
+    },
+    "ordinary": {
+      "outfitted": [
+        [
+          "945/1024",
+          "973/1024"
+        ],
+        [
+          "945/1024",
+          "973/1024"
+        ],
+        [
+          "945/1024",
+          "973/1024"
+        ],
+        [
+          "945/1024",
+          "973/1024"
+        ]
+      ],
+      "silence": [
+        [
+          "929/1024",
+          "929/1024"
+        ],
+        [
+          "973/1024",
+          "973/1024"
+        ],
+        [
+          "973/1024",
+          "973/1024"
+        ],
+        [
+          "973/1024",
+          "973/1024"
+        ]
+      ],
+      "silentReturn": [
+        [
+          "957/1024",
+          "973/1024"
+        ],
+        [
+          "957/1024",
+          "973/1024"
+        ],
+        [
+          "957/1024",
+          "973/1024"
+        ],
+        [
+          "957/1024",
+          "973/1024"
+        ]
+      ]
+    },
+    "react": {
+      "outfitted": [
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ]
+      ],
+      "silence": [
+        [
+          "227/256",
+          "929/1024"
+        ],
+        [
+          "457/512",
+          "935/1024"
+        ],
+        [
+          "457/512",
+          "935/1024"
+        ],
+        [
+          "457/512",
+          "935/1024"
+        ]
+      ],
+      "silentReturn": [
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ],
+        [
+          "57/64",
+          "935/1024"
+        ]
+      ]
+    }
+  },
+  "bySample": {
+    "development": {
+      "hurry": {
+        "generic": {
+          "avoidedDeath": 2,
+          "gained": 3,
+          "lost": 19,
+          "newDeath": 19
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 1,
+          "gained": 2,
+          "lost": 0,
+          "newDeath": 1
+        },
+        "total": {
+          "adaptive": {
+            "complete": 316,
+            "deaths": 174,
+            "entry": 453,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 14,
+            "open": 27
+          },
+          "queue": {
+            "complete": 332,
+            "deaths": 157,
+            "entry": 453,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 14,
+            "open": 28
+          },
+          "selective": {
+            "complete": 334,
+            "deaths": 157,
+            "entry": 453,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 14,
+            "open": 26
+          },
+          "signal": {
+            "complete": 332,
+            "deaths": 157,
+            "entry": 453,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 10,
+            "open": 28
+          }
+        }
+      },
+      "ordinary": {
+        "generic": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 441,
+            "deaths": 49,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 22,
+            "open": 22
+          },
+          "queue": {
+            "complete": 441,
+            "deaths": 49,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 22,
+            "open": 22
+          },
+          "selective": {
+            "complete": 441,
+            "deaths": 49,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 22,
+            "open": 22
+          },
+          "signal": {
+            "complete": 441,
+            "deaths": 49,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 22,
+            "open": 22
+          }
+        }
+      },
+      "react": {
+        "generic": {
+          "avoidedDeath": 1,
+          "gained": 3,
+          "lost": 14,
+          "newDeath": 12
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 2,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 407,
+            "deaths": 83,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 3,
+            "open": 23
+          },
+          "queue": {
+            "complete": 418,
+            "deaths": 72,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 3,
+            "open": 23
+          },
+          "selective": {
+            "complete": 420,
+            "deaths": 72,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 3,
+            "open": 21
+          },
+          "signal": {
+            "complete": 418,
+            "deaths": 72,
+            "entry": 488,
+            "gaps": 0,
+            "n": 512,
+            "offRoad": 3,
+            "open": 23
+          }
+        }
+      }
+    },
+    "new": {
+      "hurry": {
+        "generic": {
+          "avoidedDeath": 0,
+          "gained": 1,
+          "lost": 4,
+          "newDeath": 4
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 1,
+          "gained": 2,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 87,
+            "deaths": 35,
+            "entry": 113,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 3,
+            "open": 7
+          },
+          "queue": {
+            "complete": 90,
+            "deaths": 31,
+            "entry": 113,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 3,
+            "open": 8
+          },
+          "selective": {
+            "complete": 92,
+            "deaths": 30,
+            "entry": 113,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 3,
+            "open": 7
+          },
+          "signal": {
+            "complete": 90,
+            "deaths": 31,
+            "entry": 113,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 0,
+            "open": 8
+          }
+        }
+      },
+      "react": {
+        "generic": {
+          "avoidedDeath": 2,
+          "gained": 3,
+          "lost": 2,
+          "newDeath": 2
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 1,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 97,
+            "deaths": 26,
+            "entry": 116,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 0,
+            "open": 8
+          },
+          "queue": {
+            "complete": 96,
+            "deaths": 26,
+            "entry": 116,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 0,
+            "open": 9
+          },
+          "selective": {
+            "complete": 97,
+            "deaths": 26,
+            "entry": 116,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 0,
+            "open": 8
+          },
+          "signal": {
+            "complete": 96,
+            "deaths": 26,
+            "entry": 116,
+            "gaps": 0,
+            "n": 128,
+            "offRoad": 0,
+            "open": 9
+          }
+        }
+      }
+    },
+    "new1": {
+      "hurry": {
+        "generic": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 2,
+          "newDeath": 2
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 43,
+            "deaths": 17,
+            "entry": 57,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 1,
+            "open": 4
+          },
+          "queue": {
+            "complete": 45,
+            "deaths": 15,
+            "entry": 57,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 1,
+            "open": 4
+          },
+          "selective": {
+            "complete": 45,
+            "deaths": 15,
+            "entry": 57,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 1,
+            "open": 4
+          },
+          "signal": {
+            "complete": 45,
+            "deaths": 15,
+            "entry": 57,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          }
+        }
+      },
+      "react": {
+        "generic": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 1,
+          "newDeath": 1
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 48,
+            "deaths": 14,
+            "entry": 60,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          },
+          "queue": {
+            "complete": 49,
+            "deaths": 13,
+            "entry": 60,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          },
+          "selective": {
+            "complete": 49,
+            "deaths": 13,
+            "entry": 60,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          },
+          "signal": {
+            "complete": 49,
+            "deaths": 13,
+            "entry": 60,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          }
+        }
+      }
+    },
+    "new2": {
+      "hurry": {
+        "generic": {
+          "avoidedDeath": 0,
+          "gained": 1,
+          "lost": 2,
+          "newDeath": 2
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 1,
+          "gained": 2,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 44,
+            "deaths": 18,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 2,
+            "open": 3
+          },
+          "queue": {
+            "complete": 45,
+            "deaths": 16,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 2,
+            "open": 4
+          },
+          "selective": {
+            "complete": 47,
+            "deaths": 15,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 2,
+            "open": 3
+          },
+          "signal": {
+            "complete": 45,
+            "deaths": 16,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          }
+        }
+      },
+      "react": {
+        "generic": {
+          "avoidedDeath": 2,
+          "gained": 3,
+          "lost": 1,
+          "newDeath": 1
+        },
+        "queue": {
+          "avoidedDeath": 0,
+          "gained": 0,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "selective": {
+          "avoidedDeath": 0,
+          "gained": 1,
+          "lost": 0,
+          "newDeath": 0
+        },
+        "total": {
+          "adaptive": {
+            "complete": 49,
+            "deaths": 12,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          },
+          "queue": {
+            "complete": 47,
+            "deaths": 13,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 5
+          },
+          "selective": {
+            "complete": 48,
+            "deaths": 13,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 4
+          },
+          "signal": {
+            "complete": 47,
+            "deaths": 13,
+            "entry": 56,
+            "gaps": 0,
+            "n": 64,
+            "offRoad": 0,
+            "open": 5
+          }
+        }
+      }
+    }
+  },
+  "checksums": {
+    "continuations": "11fdef4296dbdde60ee04619156668aea901bf7de571091f79c76b78ff4c8753",
+    "extra": "2f9cacbace5605ce6e359a3ff638d86ef771eb39a0e344aebd1115cd740ad8d3",
+    "programs": "24c9690d7dfc3fb33aa321ac2a9540d620b4647cc9d4d950663174c976e133b5",
+    "unresolved": "43a27e9d95b70a023cf7daaaaa1fb54650541de6cd57fd33ec53384711ece8c0",
+    "waiting": "530e4b19bb9a9a1f78118878530a4eabe46eb96daca681608b2868075b2fe7ed"
+  },
+  "files": {
+    "gatehouse_adapt.py": "09cbcf1c798ae43642593f40ba825acde4c4cdd12d5557c74b040a05afb9cee6",
+    "gatehouse_followup.py": "7a88345a03543f527dd9f4363ab920cb8e0796a9cd5a06acedbfe8aa260f6a6a",
+    "gatehouse_replay.mjs": "2af221391bf9e8c10fbb8c955dbe7ed029472e8c77028c625d4b5ca3bc565ea6",
+    "gatehouse_results.py": "07ce11c397d3945a0cfe7882c021ffb3581b0c3905507ec4168f0839e6a65f09"
+  },
+  "journeys": {
+    "hurry": {
+      "outfitted": {
+        "back": 6,
+        "completedBy": [
+          6,
+          6,
+          6
+        ],
+        "contact": 8,
+        "dead": 0,
+        "down": 0,
+        "entry": 10,
+        "falls": 0,
+        "firstGrab": 3,
+        "kitUses": 0,
+        "n": 14,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silence": {
+        "back": 13,
+        "completedBy": [
+          0,
+          13,
+          13
+        ],
+        "contact": 1,
+        "dead": 0,
+        "down": 0,
+        "entry": 14,
+        "falls": 5,
+        "firstGrab": 1,
+        "kitUses": 0,
+        "n": 14,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silentReturn": {
+        "back": 7,
+        "completedBy": [
+          7,
+          7,
+          7
+        ],
+        "contact": 6,
+        "dead": 1,
+        "down": 1,
+        "entry": 10,
+        "falls": 3,
+        "firstGrab": 3,
+        "kitUses": 0,
+        "n": 14,
+        "oneTurnStopped": 0,
+        "stable": 0
+      }
+    },
+    "ordinary": {
+      "outfitted": {
+        "back": 1,
+        "completedBy": [
+          1,
+          1,
+          1
+        ],
+        "contact": 21,
+        "dead": 0,
+        "down": 0,
+        "entry": 15,
+        "falls": 0,
+        "firstGrab": 8,
+        "kitUses": 0,
+        "n": 22,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silence": {
+        "back": 22,
+        "completedBy": [
+          0,
+          22,
+          22
+        ],
+        "contact": 0,
+        "dead": 0,
+        "down": 0,
+        "entry": 22,
+        "falls": 9,
+        "firstGrab": 0,
+        "kitUses": 0,
+        "n": 22,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silentReturn": {
+        "back": 13,
+        "completedBy": [
+          13,
+          13,
+          13
+        ],
+        "contact": 9,
+        "dead": 0,
+        "down": 0,
+        "entry": 15,
+        "falls": 2,
+        "firstGrab": 3,
+        "kitUses": 0,
+        "n": 22,
+        "oneTurnStopped": 0,
+        "stable": 0
+      }
+    },
+    "react": {
+      "outfitted": {
+        "back": 2,
+        "completedBy": [
+          2,
+          2,
+          2
+        ],
+        "contact": 1,
+        "dead": 0,
+        "down": 0,
+        "entry": 2,
+        "falls": 0,
+        "firstGrab": 0,
+        "kitUses": 0,
+        "n": 3,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silence": {
+        "back": 3,
+        "completedBy": [
+          0,
+          3,
+          3
+        ],
+        "contact": 0,
+        "dead": 0,
+        "down": 0,
+        "entry": 3,
+        "falls": 0,
+        "firstGrab": 0,
+        "kitUses": 0,
+        "n": 3,
+        "oneTurnStopped": 0,
+        "stable": 0
+      },
+      "silentReturn": {
+        "back": 2,
+        "completedBy": [
+          2,
+          2,
+          2
+        ],
+        "contact": 1,
+        "dead": 0,
+        "down": 0,
+        "entry": 2,
+        "falls": 0,
+        "firstGrab": 0,
+        "kitUses": 0,
+        "n": 3,
+        "oneTurnStopped": 0,
+        "stable": 0
+      }
+    }
+  },
+  "patients": {
+    "queue": {
+      "coLocatedGuard": 0,
+      "immediateSpell": 0,
+      "lift": 3,
+      "noHelper": 5,
+      "stableMembers": 46,
+      "stops": 34,
+      "visible": 13
+    },
+    "selective": {
+      "coLocatedGuard": 0,
+      "immediateSpell": 0,
+      "lift": 3,
+      "noHelper": 5,
+      "stableMembers": 46,
+      "stops": 30,
+      "visible": 13
+    }
+  },
+  "rankEligible": false
+}

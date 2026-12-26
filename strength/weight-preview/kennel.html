@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁放出了狼？ · 冒险日 1A</title>
+<style>
+:root{--ink:#142e2d;--sub:#49635f;--green:#086253;--paper:#fbfaf3;--line:#cbd8cf;--warm:#964519}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:972px;margin:auto;width:92%;padding:18px 0 55px}
+nav,.row{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}nav,small,.sub,footer{font-size:.91rem;color:var(--sub)}
+nav{border-bottom:1px solid var(--line);padding-bottom:13px}a{color:var(--green);text-underline-offset:4px}
+h1,h2{font-family:serif;line-height:1.38;text-wrap:balance}h1{font-size:clamp(1.72rem,5vw,2.6rem);margin:.7em 0 .2em}
+h2{font-size:1.35rem;margin:0}p{max-width:56em;margin:.5em 0}
+fieldset{display:grid;grid-template-columns:1fr 2.25fr;gap:14px;border:0;padding:0;margin:19px 0 0;min-width:0}
+label{color:var(--green);font-size:.9rem;font-weight:600;min-width:0}
+select{width:100%;display:block;min-width:0;font:inherit;font-size:.98rem;font-weight:500;border:1px solid #9eb5ab;border-radius:6px;padding:9px 6px;color:var(--ink);background:white;margin-top:4px}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+section{margin:20px 0;padding:18px 22px;background:white;border:1px solid var(--line);border-radius:9px}
+.bars{margin:18px 0}.bars div{display:grid;grid-template-columns:7em 1fr 2.6em;align-items:center;gap:9px;margin:.5em 0}
+.bars b{background:#e5eee9;height:15px;border-radius:3px;overflow:hidden}.bars i{display:block;background:#207461;height:100%}
+.bars .risk i{background:#bc6735}output{font-weight:700;text-align:right}
+#net{padding-left:12px;border-left:3px solid #b26a39}
+table{border-collapse:collapse;width:100%;margin:10px 0 15px;font-size:.94rem}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+thead th{color:var(--sub)}tbody th{font-weight:500}footer{margin-top:18px}
+@media(max-width:675px){fieldset{grid-template-columns:1fr 1fr;gap:9px}label:last-child{grid-column:1/-1}label:first-child{grid-column:1/-1}section{padding:14px}
+.route{border:0;border-left:1px solid var(--line);display:block;margin:16px 5px}.route li{margin:10px 0;padding-left:16px;position:relative}
+li:before{position:absolute;left:-6px;top:12px}th,td{padding:7px 2px;font-size:.82rem}.bars div{font-size:.91rem;grid-template-columns:6em 1fr 2em}
+h2{font-size:1.17rem}}
+
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0;padding:16px 0;border-block:1px solid var(--line)}
+.facts output{display:block;text-align:left;font-size:clamp(1.5rem,5vw,2rem);line-height:1.2;color:var(--green)}
+.facts div:last-child output{color:var(--warm)}
+.facts small{display:block;margin:5px 0;text-wrap:balance}
+.room{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:.9em 0}
+.room div{border-top:3px solid #478577;background:#ebf2ed;padding:8px 10px;font-size:.9rem}
+.room strong{display:block;font-size:1.2rem}select{max-width:100%}
+@media(max-width:500px){.room{grid-template-columns:1fr 1fr}.facts small{font-size:.82rem}.facts{gap:6px}}
+</style>
+<main>
+<nav><b>冒险日 1A　犬舍与支援</b><a href="advance.html">← 回到战前准备</a><a href="responder.html">两轮内谁赶得来 →</a></nav>
+<h1>谁放出了狼？</h1>
+<p>逃兵伸手解链，狼群自己挣脱，两件事可能发生在同一场交锋里。哪怕狼群挣断了链子，队伍原本也可能要打这一场。</p>
+<fieldset aria-label="调查条件">
+<label>斜向量距<select id="grid"><option value="square">固定五尺</option><option value="alternating">5／10 尺交替</option></select></label>
+<label>狼群与地精的关系，以及队员的反应<select id="plan">
+<option value="bond">两人都照料狼群，看到挣链便示警</option>
+<option value="keeperA">只有靠前的甲负责照料</option>
+<option value="keeperB">只有靠后的乙负责照料</option>
+<option value="immediate">受刺激时立刻看得出来</option>
+<option value="loose">等看见固定桩松动才示警</option>
+<option value="guarded">各凭所见，不互相示警</option>
+<option value="stand">留在视线内持续观察</option>
+<option value="fire">朝看守出手就足以激怒狼群</option>
+</select></label></fieldset>
+<section aria-live="polite">
+<div class="row"><h2>狼群挣脱改变了几场？</h2><small id="cohort"></small></div>
+<p id="context"></p>
+<div class="facts">
+<div><output id="breaks"></output><small>狼群挣脱</small></div>
+<div><output id="overlap"></output><small>原本就会放狼</small></div>
+<div><output id="extra"></output><small>新增脱困场次</small></div>
+</div>
+<div class="bars" id="bars"></div>
+<p id="net"></p><p class="sub">上面的数字是固定其他行动与骰子、枚举狼群力量检定得到的期望次数。不是饲养者在真实团里出现的概率。每种走法用相同的逃跑开局，换量距可能改变此前是否分队、是否有人逃跑。</p>
+</section>
+<section>
+<h2>同一批遭遇，换一种应对</h2>
+<p class="sub">这张表沿用原先骰序，按实际执行计数。默认狼群认得据点里的地精，没有特别保护某个饲养者。</p>
+<table><thead><tr><th>做法</th><th>脱困</th><th>交战</th><th>咬中</th><th>控制</th><th>未决</th></tr></thead><tbody id="choices"></tbody></table>
+<p class="sub">脱困、交战和控制岗哨按发生过的场次记。咬中按命中队员的总次数记。确认控制需要有人到岗，伤员得到处理。撤至西岸仍不算脱险。</p>
+<p id="focus"></p>
+</section>
+<section>
+<h2>两轮以后，谁过来调查？</h2>
+<p id="signal"></p>
+<div class="room" id="rooms"></div>
+<p id="staff"></p>
+<p class="sub">H6 有五名普通地精，H7 有三名，H8 有两名。人数足够，仍需核对路线、先攻和原处的岗位。调查者是否出手、是否向桥哨报信还没有结算。</p>
+</section>
+<footer>同一开局下的对照只看犬舍这一段，未改正式分数。<br>
+<a href="../work-notes/2026-12-22-kennel.md">原作依据与裁定</a>　<a href="../work-notes/kennel-20261222/paired.csv">同场差值</a>
+</footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const labels={ordinary:'先应对狼',handler:'先拦解链者',placate:'尝试安抚',retreat:'尝试退开',literal:'狼也攻击地精'};
+const explain={bond:'目睹任一看守倒下后才激怒。见到狼群挣链，队员互相示警并尽量让开。',keeperA:'事先指定甲为饲养者。乙倒下不会触发额外保护。',keeperB:'事先指定乙为饲养者。甲倒下不会触发额外保护。',immediate:'两人都照料过狼群。能看出狼被激怒的队员可用本回合剩余移动退开。',loose:'两人都照料过狼群。第一次成功撼动固定桩后才有明确迹象。',guarded:'两人都照料过狼群。队员只根据本人看见的挣链和倒地行动。',stand:'即使看见挣链也继续留在原处。最长观察 20 轮，已开始的交战另等到调查时点。',fire:'两人都照料过狼群。看见朝逃兵出手便触发，即使没命中。'};
+function update(){
+ const g=$('grid').value,k=$('plan').value,read=arm=>data.raw[g+'/'+arm],base=read('ordinary'),r=data.tree[g+'/'+k],p=data.rooms[g];
+ const fmt=n=>Number(n.toFixed(3)).toString();
+ $('cohort').textContent='有人逃往犬舍的 '+r.n+' 条记录';
+ $('context').textContent=explain[k]+' 有 '+r.provoked+' 条触发。';
+ for(const [id,value]of [['breaks',r.breaks],['overlap',r.already],['extra',r.new]])$(id).textContent=fmt(value);
+ $('bars').replaceChildren();
+ for(const [title,v]of [['无特殊关系',base.free],['所选条件',r.free]]){
+  const div=document.createElement('div');div.innerHTML='<span>'+title+'</span><b><i style="width:'+100*v/r.n+'%"></i></b><output>'+fmt(v)+'</output>';$('bars').append(div);
+ }
+ $('net').textContent='至少有一只狼恢复自由的场次，从 '+base.free+' 变为预期 '+fmt(r.free)+'。同一场只计一次。';
+ $('choices').replaceChildren();
+ for(const [label,name]of Object.entries(labels)){
+  const v=read(label),row=document.createElement('tr');
+  row.innerHTML='<th scope="row">'+name+'</th>'+['free','fight','hits','control','open'].map(key=>'<td>'+v[key]+'</td>').join('');
+  $('choices').append(row);
+ }
+ const a=read('handler');
+ $('focus').textContent='优先拦截亲眼看见的解链者，获释的狼从 '+base.freed+' 只降到 '+a.freed+' 只。这些数量累计了不同场次。'+(read('literal').back?' 狼也攻击地精时，另有 '+read('literal').back+' 场退到西岸。':'');
+ $('signal').textContent='按默认做法真正发生了 '+base.fight+' 场交战。调查时钟从双方第一次实际交手开始。';
+ $('rooms').replaceChildren();
+ p.forEach((n,i)=>{const div=document.createElement('div');div.innerHTML='来 '+(i+1)+' 人<strong>'+n+' 场</strong>';$('rooms').append(div)});
+ $('staff').textContent='如果只从 H8 派人，有 '+(p[2]+p[3])+' 场人数不够。只从 H7 派人，也有 '+p[3]+' 场人数不够。';
+}
+$('grid').value=data.primary;
+$('plan').onchange=$('grid').onchange=update;update();
+</script>
+</html>

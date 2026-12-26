@@ -7,15 +7,19 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "50fc39ac190840ee0033c880b36e989c1d85284c1f8b1d2e9db7e8d123d301c4"
+          "sha256": "587007fe5355e7808403491b789c6b5b311e5b30183901634ef53d92750a5729"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "2872e25c9e148f4fc275cb876e55ec5e1fae6ee89c638eb97ea07b8c2c9a5a2a"
+          "sha256": "ae70f3ed0da6a399c4e84fd492bd597ed4b53077b90e3dc768941f0ec1d6e01f"
+        },
+        {
+          "path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
+          "sha256": "a5a70d88d98572b05186ca188fda111efde0c4f5d66a5c5dd63672a8d0263e4f"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/casting-and-access.md",
-          "sha256": "23dd1e88635ca74d4f85782e2c5246b22d6539b588de67d3ae895a85426f48b2"
+          "sha256": "083c1f787afc7608652e8125c61e0261495de18b3a5751698f5e1af492a1eaf4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/design-calibration.md",
@@ -35,7 +39,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/leaderboards.md",
-          "sha256": "352ad88a9dae2d5137c20f42519235837f9d92d05a4418f7017c6449cba37a13"
+          "sha256": "d945ec489075d1c669817ff4a9863116764a3898ea8a74fd08e79b69d5fc4913"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/legacy-class-cases.md",
@@ -47,7 +51,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "1e3ed35db42c13547c711b86b528b9e9fff4766fcd6191561321568d86c3e854"
+          "sha256": "0cf44d61907e1f07d98a83ff278cf20b7227897555f10ccd7bcb3b213522ce19"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -63,7 +67,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/ranking-scale.md",
-          "sha256": "edb7247ad6fe16c4639ebc33bf4149c80f87420c8a3d014db789ff3f4ae420fa"
+          "sha256": "5a0671d169844d3d4e6ce7a798c398f95758273ae85adf269eca080eaec1b15e"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/reader-language.md",
@@ -71,7 +75,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/resources-and-overlap.md",
-          "sha256": "8e3375ef81156b75aa303118498c634ead83e816cbedc8a9de18409f0811fd9a"
+          "sha256": "192e0c205060cb7bb60ece35aada2fd378aa03f558b003ba47f6cee2c1490b93"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-output.md",
@@ -87,11 +91,11 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/rules-interactions.md",
-          "sha256": "0baa164c9fdd4ea6cafd07e2852c3341a10c894dc0457db692dfd0108ae4f812"
+          "sha256": "f42a9f19f159b6a8005a44e7152c6e5fc1f1f9ccea14177687f05bdf4b616eb4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-evidence.md",
-          "sha256": "3c252748500684af71cca3b6efa0f0f073122855a2f724843c62ea0ae1710eb8"
+          "sha256": "1b26672649e83d7c9421c949f267212f860cc0cfb2784372e1477033bdddcaa8"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-lookup.md",
@@ -111,16 +115,16 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/strength-vectors.md",
-          "sha256": "ce73fc8537d609c060a68d8295384b2d05c0b2b244512ce5a1682447640de452"
+          "sha256": "a980bf4cc2ec01a67f4e1cf1aed64e18022105c47aa7595f4115f9e61c1c4bb5"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/version-precedence.md",
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "efd43bc3ed50019d6953c28fcbe6b9e6c1b54b6a1b93516d21d5a9c630277f43",
-      "bytes": 258412,
-      "sha256": "78b31b6a297064139aee0fd7a1ef7eebc8ce63aaaaaf14ed9fa4bc469ced6e5e"
+      "source_fingerprint": "e71750572cc1dd89f1f089d2ff7f3b70a3ac773cd11ed2cf13c492547aa465d8",
+      "bytes": 508169,
+      "sha256": "c508ce107a0311fe5961c2f4b9eeebd4a4699e9976f31e7f16119f289c517dce"
     },
     {
       "profile": "homebrew-dnd-ranking-review",
@@ -128,11 +132,11 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "50fc39ac190840ee0033c880b36e989c1d85284c1f8b1d2e9db7e8d123d301c4"
+          "sha256": "587007fe5355e7808403491b789c6b5b311e5b30183901634ef53d92750a5729"
         },
         {
           "path": ".codex/skills/homebrew-dnd-ranking-review/SKILL.md",
-          "sha256": "db1e21fd687450bc1140cf8355aeeb359ed67d0d770084e157f92d45f8999409"
+          "sha256": "7b00ec4b969dde4d40999b4c013762a9cf8097049c6fd8f6c14aad2cd2c5ff20"
         },
         {
           "path": ".codex/skills/homebrew-dnd-ranking-review/references/archive-and-paths.md",
@@ -151,8 +155,12 @@
           "sha256": "0d8d798a39bd717c6d34c5750777ddf00f720795b0421bcabbde1e35f4e1086a"
         },
         {
+          "path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
+          "sha256": "a5a70d88d98572b05186ca188fda111efde0c4f5d66a5c5dd63672a8d0263e4f"
+        },
+        {
           "path": ".codex/skills/official-dnd-ranking-review/references/casting-and-access.md",
-          "sha256": "23dd1e88635ca74d4f85782e2c5246b22d6539b588de67d3ae895a85426f48b2"
+          "sha256": "083c1f787afc7608652e8125c61e0261495de18b3a5751698f5e1af492a1eaf4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/design-calibration.md",
@@ -172,7 +180,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/leaderboards.md",
-          "sha256": "352ad88a9dae2d5137c20f42519235837f9d92d05a4418f7017c6449cba37a13"
+          "sha256": "d945ec489075d1c669817ff4a9863116764a3898ea8a74fd08e79b69d5fc4913"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/legacy-class-cases.md",
@@ -184,7 +192,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "1e3ed35db42c13547c711b86b528b9e9fff4766fcd6191561321568d86c3e854"
+          "sha256": "0cf44d61907e1f07d98a83ff278cf20b7227897555f10ccd7bcb3b213522ce19"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -200,7 +208,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/ranking-scale.md",
-          "sha256": "edb7247ad6fe16c4639ebc33bf4149c80f87420c8a3d014db789ff3f4ae420fa"
+          "sha256": "5a0671d169844d3d4e6ce7a798c398f95758273ae85adf269eca080eaec1b15e"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/reader-language.md",
@@ -208,7 +216,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/resources-and-overlap.md",
-          "sha256": "8e3375ef81156b75aa303118498c634ead83e816cbedc8a9de18409f0811fd9a"
+          "sha256": "192e0c205060cb7bb60ece35aada2fd378aa03f558b003ba47f6cee2c1490b93"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-output.md",
@@ -224,11 +232,11 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/rules-interactions.md",
-          "sha256": "0baa164c9fdd4ea6cafd07e2852c3341a10c894dc0457db692dfd0108ae4f812"
+          "sha256": "f42a9f19f159b6a8005a44e7152c6e5fc1f1f9ccea14177687f05bdf4b616eb4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-evidence.md",
-          "sha256": "3c252748500684af71cca3b6efa0f0f073122855a2f724843c62ea0ae1710eb8"
+          "sha256": "1b26672649e83d7c9421c949f267212f860cc0cfb2784372e1477033bdddcaa8"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-lookup.md",
@@ -248,16 +256,16 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/strength-vectors.md",
-          "sha256": "ce73fc8537d609c060a68d8295384b2d05c0b2b244512ce5a1682447640de452"
+          "sha256": "a980bf4cc2ec01a67f4e1cf1aed64e18022105c47aa7595f4115f9e61c1c4bb5"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/version-precedence.md",
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "c3a23bae9f346c46e1bac274f2ddbd3a93826b5afde349060ea22e0f31fd83ea",
-      "bytes": 282472,
-      "sha256": "f64144dbda7449d9b6d7f71ce7bbe086fc403b796248c5ffc7c495298f4972a7"
+      "source_fingerprint": "e70297f74a278c552296e5e0df66ddf4d52204b61bafd5505f76c340a13614e1",
+      "bytes": 524627,
+      "sha256": "5078e7b9bc29ca1eaa8fde4c9ea6a776d37fe08847b9a17279394c965a73c0cf"
     },
     {
       "profile": "strixhaven-ua-ranking-review",
@@ -265,23 +273,27 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "50fc39ac190840ee0033c880b36e989c1d85284c1f8b1d2e9db7e8d123d301c4"
+          "sha256": "587007fe5355e7808403491b789c6b5b311e5b30183901634ef53d92750a5729"
         },
         {
           "path": ".codex/skills/strixhaven-ua-ranking-review/SKILL.md",
-          "sha256": "4cdf662a67cf6d7aacb3a01c3fbbc9b298028b201b2515c57db084bff0e7331c"
+          "sha256": "421cdcbc7cebb1fdb94ecdb6e2f66ae91a6d03d05eb5368a003c2cdee0779622"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "2872e25c9e148f4fc275cb876e55ec5e1fae6ee89c638eb97ea07b8c2c9a5a2a"
+          "sha256": "ae70f3ed0da6a399c4e84fd492bd597ed4b53077b90e3dc768941f0ec1d6e01f"
         },
         {
           "path": ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md",
           "sha256": "8771bfc212ceb4d0cf21eacb571e2ea4a6012ae350470cd899a23440aa431be5"
         },
         {
+          "path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
+          "sha256": "a5a70d88d98572b05186ca188fda111efde0c4f5d66a5c5dd63672a8d0263e4f"
+        },
+        {
           "path": ".codex/skills/official-dnd-ranking-review/references/casting-and-access.md",
-          "sha256": "23dd1e88635ca74d4f85782e2c5246b22d6539b588de67d3ae895a85426f48b2"
+          "sha256": "083c1f787afc7608652e8125c61e0261495de18b3a5751698f5e1af492a1eaf4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/design-calibration.md",
@@ -301,7 +313,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/leaderboards.md",
-          "sha256": "352ad88a9dae2d5137c20f42519235837f9d92d05a4418f7017c6449cba37a13"
+          "sha256": "d945ec489075d1c669817ff4a9863116764a3898ea8a74fd08e79b69d5fc4913"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/legacy-class-cases.md",
@@ -313,7 +325,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "1e3ed35db42c13547c711b86b528b9e9fff4766fcd6191561321568d86c3e854"
+          "sha256": "0cf44d61907e1f07d98a83ff278cf20b7227897555f10ccd7bcb3b213522ce19"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -329,7 +341,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/ranking-scale.md",
-          "sha256": "edb7247ad6fe16c4639ebc33bf4149c80f87420c8a3d014db789ff3f4ae420fa"
+          "sha256": "5a0671d169844d3d4e6ce7a798c398f95758273ae85adf269eca080eaec1b15e"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/reader-language.md",
@@ -337,7 +349,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/resources-and-overlap.md",
-          "sha256": "8e3375ef81156b75aa303118498c634ead83e816cbedc8a9de18409f0811fd9a"
+          "sha256": "192e0c205060cb7bb60ece35aada2fd378aa03f558b003ba47f6cee2c1490b93"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-output.md",
@@ -353,11 +365,11 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/rules-interactions.md",
-          "sha256": "0baa164c9fdd4ea6cafd07e2852c3341a10c894dc0457db692dfd0108ae4f812"
+          "sha256": "f42a9f19f159b6a8005a44e7152c6e5fc1f1f9ccea14177687f05bdf4b616eb4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-evidence.md",
-          "sha256": "3c252748500684af71cca3b6efa0f0f073122855a2f724843c62ea0ae1710eb8"
+          "sha256": "1b26672649e83d7c9421c949f267212f860cc0cfb2784372e1477033bdddcaa8"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-lookup.md",
@@ -377,16 +389,16 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/strength-vectors.md",
-          "sha256": "ce73fc8537d609c060a68d8295384b2d05c0b2b244512ce5a1682447640de452"
+          "sha256": "a980bf4cc2ec01a67f4e1cf1aed64e18022105c47aa7595f4115f9e61c1c4bb5"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/version-precedence.md",
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "1e8d385cf89538d42937f6c574a4939d366ca91962af21e9fd74f8773933e1cf",
-      "bytes": 269436,
-      "sha256": "a4dabf8a3bdc3758f0e421c7111a10ce676c122254d55d78d5be5738bab43e72"
+      "source_fingerprint": "79fc1bdfd85422777f8cffc1bd1f18a76a7058e95bc7996064bd8f2d172c7024",
+      "bytes": 523003,
+      "sha256": "9f21ddd793ee8d2e3ebfc785c4e8016a7767f5a7b31dc684103e70b5beefe26d"
     },
     {
       "profile": "theurgy-ua-ranking-review",
@@ -394,15 +406,15 @@
       "inputs": [
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-core.md",
-          "sha256": "50fc39ac190840ee0033c880b36e989c1d85284c1f8b1d2e9db7e8d123d301c4"
+          "sha256": "587007fe5355e7808403491b789c6b5b311e5b30183901634ef53d92750a5729"
         },
         {
           "path": ".codex/skills/theurgy-ua-ranking-review/SKILL.md",
-          "sha256": "9a714712166823d06b71c065d93a859d8d18854b0953ed2a97f7d2558dd7b2d9"
+          "sha256": "d2f21e82e60ca03c68a300ac503003a8c685e8e02597c9938fb5caa0f3c6ceee"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/SKILL.md",
-          "sha256": "2872e25c9e148f4fc275cb876e55ec5e1fae6ee89c638eb97ea07b8c2c9a5a2a"
+          "sha256": "ae70f3ed0da6a399c4e84fd492bd597ed4b53077b90e3dc768941f0ec1d6e01f"
         },
         {
           "path": ".codex/skills/theurgy-ua-ranking-review/references/domain-mapping.md",
@@ -413,8 +425,12 @@
           "sha256": "d7fa6696a312f45ecddf5480cab58e9f6c49c56cb51c0846ce54a1b44116f726"
         },
         {
+          "path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
+          "sha256": "a5a70d88d98572b05186ca188fda111efde0c4f5d66a5c5dd63672a8d0263e4f"
+        },
+        {
           "path": ".codex/skills/official-dnd-ranking-review/references/casting-and-access.md",
-          "sha256": "23dd1e88635ca74d4f85782e2c5246b22d6539b588de67d3ae895a85426f48b2"
+          "sha256": "083c1f787afc7608652e8125c61e0261495de18b3a5751698f5e1af492a1eaf4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/design-calibration.md",
@@ -434,7 +450,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/leaderboards.md",
-          "sha256": "352ad88a9dae2d5137c20f42519235837f9d92d05a4418f7017c6449cba37a13"
+          "sha256": "d945ec489075d1c669817ff4a9863116764a3898ea8a74fd08e79b69d5fc4913"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/legacy-class-cases.md",
@@ -446,7 +462,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/module-reviews.md",
-          "sha256": "1e3ed35db42c13547c711b86b528b9e9fff4766fcd6191561321568d86c3e854"
+          "sha256": "0cf44d61907e1f07d98a83ff278cf20b7227897555f10ccd7bcb3b213522ce19"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/open-effects.md",
@@ -462,7 +478,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/ranking-scale.md",
-          "sha256": "edb7247ad6fe16c4639ebc33bf4149c80f87420c8a3d014db789ff3f4ae420fa"
+          "sha256": "5a0671d169844d3d4e6ce7a798c398f95758273ae85adf269eca080eaec1b15e"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/reader-language.md",
@@ -470,7 +486,7 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/resources-and-overlap.md",
-          "sha256": "8e3375ef81156b75aa303118498c634ead83e816cbedc8a9de18409f0811fd9a"
+          "sha256": "192e0c205060cb7bb60ece35aada2fd378aa03f558b003ba47f6cee2c1490b93"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/review-output.md",
@@ -486,11 +502,11 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/rules-interactions.md",
-          "sha256": "0baa164c9fdd4ea6cafd07e2852c3341a10c894dc0457db692dfd0108ae4f812"
+          "sha256": "f42a9f19f159b6a8005a44e7152c6e5fc1f1f9ccea14177687f05bdf4b616eb4"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-evidence.md",
-          "sha256": "3c252748500684af71cca3b6efa0f0f073122855a2f724843c62ea0ae1710eb8"
+          "sha256": "1b26672649e83d7c9421c949f267212f860cc0cfb2784372e1477033bdddcaa8"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/source-lookup.md",
@@ -510,16 +526,16 @@
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/strength-vectors.md",
-          "sha256": "ce73fc8537d609c060a68d8295384b2d05c0b2b244512ce5a1682447640de452"
+          "sha256": "a980bf4cc2ec01a67f4e1cf1aed64e18022105c47aa7595f4115f9e61c1c4bb5"
         },
         {
           "path": ".codex/skills/official-dnd-ranking-review/references/version-precedence.md",
           "sha256": "e7a2cd9e893f456dfaebbb8a5b33de582bffec131b8da854e5f6d72a0335121d"
         }
       ],
-      "source_fingerprint": "71d8d7fdbb30c417df8e6409ee1f157caaf3e36ff8f89ec67e4d12ebd2c2c2d6",
-      "bytes": 275964,
-      "sha256": "f439ec9434f5aa727fc3052b9fe32ea9c434356aec79261f560cb31c4b2f4e81"
+      "source_fingerprint": "a0bd4f73d4de2eea94643fa74d603f19b5681ba0c55bc35a5a8c1ad7a3121b1a",
+      "bytes": 530191,
+      "sha256": "157fc193512da770a7dc4acf0a030ea10764928c422825bad2231ca1e4076aab"
     }
   ]
 }

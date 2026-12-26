@@ -1,0 +1,60 @@
+{
+  "editions": {
+    "reference": [
+      "a7179c4527e55bb0e28ededd94a23be81e248dcbcbb4c8b29f843c2ef04dbc7a",
+      "50aa3e3b1e55c9954ea6a22a15feb6cf321ad84f26f3cb57c7247bacec4a860b"
+    ],
+    "regular": [
+      "7782be127a251baaa2492272a962833af6b4e03315b1bd4eca34c08ca307d6c9",
+      "62b084ccf53cf7736f0fee1e456a64ad4bfcf74ecdbf656a23ec27c811ce60f1"
+    ],
+    "translation": [
+      "99036e0399e1f8ce5261c6cdcc4f919ced6ca36ac5ef5ce7ac3195692bad1c70",
+      "970b4ad9fc0c6e95872dfb09b729b7f0ac1893051de56138a04231540c685e15"
+    ]
+  },
+  "files": {
+    "drake_order.py": "18f77a0ff744d234944a5810bb6f3f60890b1c9baaa88d4d8952768a9b7e0b27",
+    "drake_proof.py": "0ae11ea9d10e703c9de1babd158259ce5cd8a0a5be9fe34b57c4b2b89fd726bf",
+    "rule": {
+      "ref": "5etools-src/data/book/book-xphb.json#/bookData/0/data/1/entries/16/entries/2/entries/2",
+      "sha256": "588c2015e1bf5c5d8382020fbfe2b1c4c979931807f26e56e7c9175acc0b11e6"
+    },
+    "turns": "231261e58b5a03f5f94cb606038d7fada9160a758e5dc24ddb1ea714d082601f"
+  },
+  "geometry": "continuous",
+  "rankEligible": false,
+  "scoresWritten": false,
+  "tables": [
+    [
+      "individual.csv",
+      120,
+      "a24b9c4116cc9016fbea392369bde37a9dded13c563edfca1eed0c6989c4df50"
+    ],
+    [
+      "grouped.csv",
+      120,
+      "7d6de11282c85d7c0a083f565227c15a92b1ff781df7f432b9616adc08d5f34a"
+    ],
+    [
+      "moments.csv.gz",
+      2824,
+      "e72fbdeab500ae303b9a85fff2f121d42f0de08e2e401397c47bff653db92979"
+    ],
+    [
+      "comparison.csv",
+      384,
+      "c27850500f09f5c5b474bce2535663ef8b02d2bea2eb7085e89d2dde7aa34fad"
+    ],
+    [
+      "routines.csv",
+      48,
+      "2368cf59a0573fb0f3d133c692390663daf7c0e9532716f8036a38994abb1a9e"
+    ],
+    [
+      "history.csv",
+      9,
+      "70138c1af6c2cc809fd04c10b51ce3de114311f8e4d7794ba95883d2b8ceb907"
+    ]
+  ]
+}

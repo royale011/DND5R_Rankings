@@ -5,7 +5,7 @@ from collections import Counter,defaultdict
 from contextlib import closing
 import json
 
-from . import baseline, basis
+from . import baseline, basis, build_scope
 from .contracts import LEVELS
 from .scoring import Scores
 from .storage import checksum, new_database, read_only
@@ -76,10 +76,12 @@ def build(folder,*,build_dir=None):
             return func.build_gate(identity, 'default' if shelf == 'same' else shelf, tier, env)
 
         result=basis.build(folder, providers=terms, gate_provider=gate, roster_name=ROSTER, basis_name=MATRIX)
-    bank,stages=load(folder)
-    if result['level_team_environments']!=1280 or len(stages)!=64 or len(bank.by_key)!=16:
+    bank,stages=load(folder, archive=True)
+    sources=build_scope.catalog()
+    if (result['level_team_environments']!=sum(len(row.classes) for row in sources.values())*4 or
+            len(stages)!=len(sources)*4 or set(bank.by_key)!={r.key for r in sources.values()}):
         raise ValueError('Incomplete measured build careers')
-    proof={**result,'complete':True,'kind':'independent-named-builds','scores':64,'careers':16,'manuscripts':15,'damage_edition':edition,
+    proof={**result,'complete':True,'kind':'independent-named-builds','scores':len(stages),'careers':len(sources),'manuscripts':len({k for k,v in sources}),'damage_edition':edition,
            'parent_evidence':parent_proof,'roster_sha256':checksum(folder/ROSTER),'matrix_sha256':checksum(folder/MATRIX)}
     from .damage.named_rules import PLANS
     from .damage.named_cards import PERSONAL_ARCHIVE
@@ -92,7 +94,7 @@ def build(folder,*,build_dir=None):
             metadata.append({'identity':r['id'],'variant':r['variant'],'initial_scores':raw['stats'],
                              'printed_complete_start':plan['source_fixes'],'source_path':raw['source_path'],
                              'assumptions':raw['model_assumptions'],'card_proof':r['proof']})
-    if len(metadata)!=16:raise ValueError('The build bank needs 16 distinct printed starting points')
+    if {(r['identity'],r['variant']) for r in metadata}!=set(sources):raise ValueError('Missing printed starting points')
     proof['character_sources']=metadata
     proof['physical_and_functional_inputs']={
         PERSONAL_ARCHIVE:checksum(folder/PERSONAL_ARCHIVE),RESULTS:checksum((build_dir or folder)/RESULTS),
@@ -102,13 +104,16 @@ def build(folder,*,build_dir=None):
     return proof
 
 
-def load(folder,policy=None):
-    bank = Scores(folder, MATRIX, baseline_name=ROSTER)
+def load(folder,policy=None,*,archive=False):
+    """By default expose only fixed multiclass routes. The signed archive is immutable."""
+    keys = None if archive else {row.key for row in build_scope.admitted().values()}
+    bank = Scores(folder, MATRIX, baseline_name=ROSTER, include_keys=keys)
     return bank, bank.evaluate(policy)
 
 
-def first_multiclass(folder):
+def first_multiclass(folder, *, archive=False):
     """Identify the actual first added class on each attested route, not the order in the title."""
+    active=None if archive else build_scope.admitted()
     routes=defaultdict(dict)
     with closing(read_only(folder/ROSTER)) as db:
         for r in db.execute('SELECT v.subject,v.identity,v.variant,s.level_limit FROM build_variant v JOIN subject s ON s.id=v.subject'):
@@ -121,6 +126,12 @@ def first_multiclass(folder):
                 if json.loads(encoded)!=dict(counts):
                     raise ValueError(('build progression disagrees with paid classes',r['identity'],r['variant'],level))
                 if switch is None and cl!=start:switch=(level,cl)
+            if active is not None and r['identity'].startswith('build:'):
+                key = r['identity'],r['variant']
+                if key not in active:
+                    continue
+                if tuple(p[1] for p in progression) != active[key].classes:
+                    raise ValueError(('printed and measured routes disagree',key))
             routes[r['identity']][r['variant']]=(start,switch)
     if any('default' not in variants for variants in routes.values()):raise ValueError('missing default build path')
     return dict(routes)
@@ -167,7 +178,7 @@ def tables(folder,output,*,policy=None,paired=None):
                                                 '混合队净增pp','诗人队净增pp','冒险日贡献pp','伤害贡献pp','岗位贡献pp','受控题贡献pp',*EXTRA_FIELDS],detail))
     from dataclasses import asdict
     from .policy import Policy
-    result={'source':proof,'display_scale':SCORE_VERSION,'band_policy':BAND_VERSION,'batch_review':REVIEW_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
+    result={'source':proof,'admission':build_scope.summary(build_scope.catalog()),'display_scale':SCORE_VERSION,'band_policy':BAND_VERSION,'batch_review':REVIEW_VERSION,'percentile_reference':REFERENCE_ID,'policy':asdict(policy or Policy()),
             'files':{n:checksum(output/n) for n in ('具名构筑.csv','具名阶段明细.csv')}}
     write_json(output/'build-scores-manifest.json',result)
     return result

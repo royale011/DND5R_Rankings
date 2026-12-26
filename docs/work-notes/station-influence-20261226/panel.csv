@@ -1,0 +1,985 @@
+﻿grid,batch,repeat,index,identity,n,first,pendingRescue,arrived,delivered,starts,rescueNet,deliveryNet,scale,dead,saved,stillOpen,rankEligible
+square,a,1,0,Ref,286,82,489,14,0,0,0,0,3432,270,340,534,False
+square,a,1,1,Artificer,286,196,410,42,0,0,114,0,3432,261,445,438,False
+square,a,1,2,Barbarian,286,280,351,72,3,3,198,27,3432,268,413,463,False
+square,a,1,3,Bard,286,179,408,21,1,1,97,9,3432,189,687,268,False
+square,a,1,4,Cleric,286,292,348,71,5,5,210,45,3432,296,442,406,False
+square,a,1,5,Druid,286,237,380,55,2,2,155,18,3432,290,422,432,False
+square,a,1,6,Fighter,286,236,392,51,0,0,154,0,3432,206,419,519,False
+square,a,1,7,Monk,286,299,357,80,4,4,217,36,3432,298,393,453,False
+square,a,1,8,Paladin,286,285,363,67,2,2,203,18,3432,251,492,401,False
+square,a,1,9,Ranger,286,185,413,40,1,1,103,9,3432,305,426,413,False
+square,a,1,10,Rogue,286,175,426,38,1,1,93,9,3432,279,387,478,False
+square,a,1,11,Sorcerer,286,160,433,9,0,0,78,0,3432,177,674,293,False
+square,a,1,12,Warlock,286,148,428,29,0,0,66,0,3432,271,383,490,False
+square,a,1,13,Wizard,286,127,460,14,0,0,45,0,3432,144,778,222,False
+square,a,1,14,Barbarian/Path of the Berserker/XPHB,286,321,329,82,6,6,239,54,3432,281,434,429,False
+square,a,1,15,Barbarian/Path of the World Tree/XPHB,286,288,349,78,4,4,206,36,3432,279,399,466,False
+square,a,1,16,Barbarian/Path of the Zealot/XPHB,286,336,319,91,2,2,254,18,3432,282,410,452,False
+square,a,1,17,Bard/College of Lore/XPHB,286,180,409,26,0,0,98,0,3432,196,644,304,False
+square,a,1,18,Bard/College of Valor/XPHB,286,176,417,21,0,0,94,0,3432,191,647,306,False
+square,a,1,19,Fighter/Battle Master/XPHB,286,256,387,58,2,2,174,18,3432,219,432,493,False
+square,a,1,20,Fighter/Champion/XPHB,286,271,370,66,1,1,189,9,3432,216,443,485,False
+square,a,1,21,Fighter/Psi Warrior/XPHB,286,318,338,83,0,0,236,0,3432,233,436,475,False
+square,a,1,22,Fighter/Samurai/XGE,286,263,371,64,0,0,181,0,3432,220,418,506,False
+square,a,1,23,Monk/Warrior of Mercy/XPHB,286,388,296,101,2,2,306,18,3432,328,409,407,False
+square,a,1,24,Monk/Warrior of the Open Hand/XPHB,286,285,365,75,2,2,203,18,3432,291,393,460,False
+square,a,1,25,Paladin/Oath of Devotion/XPHB,286,329,333,80,3,3,247,27,3432,260,507,377,False
+square,a,1,26,Paladin/Oath of Vengeance/XPHB,286,317,342,77,2,2,235,18,3432,263,502,379,False
+square,a,1,27,Ranger/Gloom Stalker/XPHB,286,201,412,46,1,1,119,9,3432,290,434,420,False
+square,a,1,28,Ranger/Hunter/XPHB,286,194,414,42,2,2,112,18,3432,297,435,412,False
+square,a,1,29,Ranger/Swarmkeeper/TCE,286,187,415,41,2,2,105,18,3432,299,439,406,False
+square,a,1,30,Rogue/Assassin/XPHB,286,162,438,36,0,0,80,0,3432,269,387,488,False
+square,a,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,210,387,47,0,0,128,0,3432,283,433,428,False
+square,a,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,229,390,57,0,0,147,0,3432,295,396,453,False
+square,a,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,383,55,2,2,158,18,3432,293,441,410,False
+square,a,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,380,61,2,2,158,18,3432,298,433,413,False
+square,a,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,224,397,52,2,2,142,18,3432,307,398,439,False
+square,a,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,164,430,36,0,0,82,0,3432,299,372,473,False
+square,a,1,37,build:战士 ／ 奇械师：魔法装备武器平台,286,381,296,97,2,2,299,18,3432,254,466,424,False
+square,a,1,38,build:战士 ／ 游侠：远程武器专家,286,346,321,88,2,2,264,18,3432,278,458,408,False
+square,a,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,181,411,37,0,0,99,0,3432,295,400,449,False
+square,a,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,145,444,27,2,2,63,18,3432,286,370,488,False
+square,a,2,0,Ref,286,82,489,14,1,1,0,0,6864,532,685,1071,False
+square,a,2,1,Artificer,286,196,410,42,0,0,228,-9,6864,520,896,872,False
+square,a,2,2,Barbarian,286,280,351,72,5,4,396,36,6864,540,810,938,False
+square,a,2,3,Bard,286,179,408,21,1,1,194,0,6864,363,1384,541,False
+square,a,2,4,Cleric,286,292,348,71,9,8,420,72,6864,570,894,824,False
+square,a,2,5,Druid,286,237,380,55,2,2,310,9,6864,571,846,871,False
+square,a,2,6,Fighter,286,236,392,51,0,0,308,-9,6864,410,834,1044,False
+square,a,2,7,Monk,286,299,357,80,6,6,434,45,6864,595,782,911,False
+square,a,2,8,Paladin,286,285,363,67,3,3,406,18,6864,501,969,818,False
+square,a,2,9,Ranger,286,185,413,40,1,1,206,0,6864,601,847,840,False
+square,a,2,10,Rogue,286,175,426,38,1,1,186,0,6864,543,777,968,False
+square,a,2,11,Sorcerer,286,160,433,9,0,0,156,-9,6864,352,1352,584,False
+square,a,2,12,Warlock,286,148,428,29,1,1,132,0,6864,532,772,984,False
+square,a,2,13,Wizard,286,127,460,14,0,0,90,-9,6864,285,1553,450,False
+square,a,2,14,Barbarian/Path of the Berserker/XPHB,286,321,329,82,7,7,478,54,6864,556,839,893,False
+square,a,2,15,Barbarian/Path of the World Tree/XPHB,286,288,349,78,7,6,412,54,6864,551,793,944,False
+square,a,2,16,Barbarian/Path of the Zealot/XPHB,286,336,319,91,3,2,508,18,6864,549,823,916,False
+square,a,2,17,Bard/College of Lore/XPHB,286,180,409,26,0,0,196,-9,6864,371,1315,602,False
+square,a,2,18,Bard/College of Valor/XPHB,286,176,417,21,0,0,188,-9,6864,368,1294,626,False
+square,a,2,19,Fighter/Battle Master/XPHB,286,256,387,58,3,3,348,18,6864,436,858,994,False
+square,a,2,20,Fighter/Champion/XPHB,286,271,370,66,1,1,378,0,6864,427,881,980,False
+square,a,2,21,Fighter/Psi Warrior/XPHB,286,318,338,83,0,0,472,-9,6864,457,875,956,False
+square,a,2,22,Fighter/Samurai/XGE,286,263,371,64,0,0,362,-9,6864,423,836,1029,False
+square,a,2,23,Monk/Warrior of Mercy/XPHB,286,388,296,101,9,8,612,72,6864,626,837,825,False
+square,a,2,24,Monk/Warrior of the Open Hand/XPHB,286,285,365,75,3,3,406,18,6864,589,782,917,False
+square,a,2,25,Paladin/Oath of Devotion/XPHB,286,329,333,80,5,4,494,36,6864,509,1002,777,False
+square,a,2,26,Paladin/Oath of Vengeance/XPHB,286,317,342,77,2,2,470,9,6864,523,991,774,False
+square,a,2,27,Ranger/Gloom Stalker/XPHB,286,201,412,46,1,1,238,0,6864,575,878,835,False
+square,a,2,28,Ranger/Hunter/XPHB,286,194,414,42,2,2,224,9,6864,582,869,837,False
+square,a,2,29,Ranger/Swarmkeeper/TCE,286,187,415,41,3,3,210,18,6864,588,873,827,False
+square,a,2,30,Rogue/Assassin/XPHB,286,162,438,36,0,0,160,-9,6864,533,778,977,False
+square,a,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,210,387,47,0,0,256,-9,6864,554,861,873,False
+square,a,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,229,390,57,1,1,294,0,6864,582,797,909,False
+square,a,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,383,55,2,2,316,9,6864,587,878,823,False
+square,a,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,380,61,2,2,316,9,6864,588,859,841,False
+square,a,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,224,397,52,3,3,284,18,6864,611,796,881,False
+square,a,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,164,430,36,0,0,164,-9,6864,598,747,943,False
+square,a,2,37,build:战士 ／ 奇械师：魔法装备武器平台,286,381,296,97,5,4,598,36,6864,514,945,829,False
+square,a,2,38,build:战士 ／ 游侠：远程武器专家,286,346,321,88,3,3,528,18,6864,548,935,805,False
+square,a,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,181,411,37,0,0,198,-9,6864,598,803,887,False
+square,a,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,145,444,27,2,2,126,9,6864,565,744,979,False
+square,a,4,0,Ref,286,82,489,14,1,1,0,0,13728,1058,1365,2153,False
+square,a,4,1,Artificer,286,196,410,42,0,0,456,-9,13728,1042,1793,1741,False
+square,a,4,2,Barbarian,286,280,351,72,7,6,792,54,13728,1084,1618,1874,False
+square,a,4,3,Bard,286,179,408,21,1,1,388,0,13728,734,2744,1098,False
+square,a,4,4,Cleric,286,292,348,71,16,15,840,135,13728,1149,1777,1650,False
+square,a,4,5,Druid,286,237,380,55,8,8,620,63,13728,1130,1703,1743,False
+square,a,4,6,Fighter,286,236,392,51,3,3,616,18,13728,822,1674,2080,False
+square,a,4,7,Monk,286,299,357,80,11,9,868,90,13728,1193,1567,1816,False
+square,a,4,8,Paladin,286,285,363,67,4,3,812,27,13728,1016,1948,1612,False
+square,a,4,9,Ranger,286,185,413,40,2,2,412,9,13728,1203,1683,1690,False
+square,a,4,10,Rogue,286,175,426,38,3,3,372,18,13728,1074,1557,1945,False
+square,a,4,11,Sorcerer,286,160,433,9,0,0,312,-9,13728,698,2710,1168,False
+square,a,4,12,Warlock,286,148,428,29,2,2,264,9,13728,1053,1541,1982,False
+square,a,4,13,Wizard,286,127,460,14,0,0,180,-9,13728,564,3105,907,False
+square,a,4,14,Barbarian/Path of the Berserker/XPHB,286,321,329,82,10,8,956,81,13728,1115,1684,1777,False
+square,a,4,15,Barbarian/Path of the World Tree/XPHB,286,288,349,78,9,7,824,72,13728,1099,1590,1887,False
+square,a,4,16,Barbarian/Path of the Zealot/XPHB,286,336,319,91,7,5,1016,54,13728,1096,1669,1811,False
+square,a,4,17,Bard/College of Lore/XPHB,286,180,409,26,0,0,392,-9,13728,735,2630,1211,False
+square,a,4,18,Bard/College of Valor/XPHB,286,176,417,21,0,0,376,-9,13728,724,2594,1258,False
+square,a,4,19,Fighter/Battle Master/XPHB,286,256,387,58,5,4,696,36,13728,869,1715,1992,False
+square,a,4,20,Fighter/Champion/XPHB,286,271,370,66,1,1,756,0,13728,844,1752,1980,False
+square,a,4,21,Fighter/Psi Warrior/XPHB,286,318,338,83,2,2,944,9,13728,920,1752,1904,False
+square,a,4,22,Fighter/Samurai/XGE,286,263,371,64,3,3,724,18,13728,858,1681,2037,False
+square,a,4,23,Monk/Warrior of Mercy/XPHB,286,388,296,101,16,14,1224,135,13728,1272,1691,1613,False
+square,a,4,24,Monk/Warrior of the Open Hand/XPHB,286,285,365,75,9,8,812,72,13728,1167,1573,1836,False
+square,a,4,25,Paladin/Oath of Devotion/XPHB,286,329,333,80,7,5,988,54,13728,1032,2001,1543,False
+square,a,4,26,Paladin/Oath of Vengeance/XPHB,286,317,342,77,5,3,940,36,13728,1067,1976,1533,False
+square,a,4,27,Ranger/Gloom Stalker/XPHB,286,201,412,46,1,1,476,0,13728,1135,1753,1688,False
+square,a,4,28,Ranger/Hunter/XPHB,286,194,414,42,4,4,448,27,13728,1143,1735,1698,False
+square,a,4,29,Ranger/Swarmkeeper/TCE,286,187,415,41,5,4,420,36,13728,1175,1734,1667,False
+square,a,4,30,Rogue/Assassin/XPHB,286,162,438,36,0,0,320,-9,13728,1057,1556,1963,False
+square,a,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,210,387,47,1,1,512,0,13728,1105,1714,1757,False
+square,a,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,229,390,57,3,3,588,18,13728,1170,1600,1806,False
+square,a,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,383,55,7,6,632,54,13728,1140,1779,1657,False
+square,a,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,380,61,4,4,632,27,13728,1167,1720,1689,False
+square,a,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,224,397,52,3,3,568,18,13728,1205,1585,1786,False
+square,a,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,164,430,36,0,0,328,-9,13728,1190,1491,1895,False
+square,a,4,37,build:战士 ／ 奇械师：魔法装备武器平台,286,381,296,97,7,6,1196,54,13728,1004,1868,1704,False
+square,a,4,38,build:战士 ／ 游侠：远程武器专家,286,346,321,88,6,3,1056,45,13728,1081,1862,1633,False
+square,a,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,181,411,37,0,0,396,-9,13728,1186,1611,1779,False
+square,a,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,145,444,27,2,2,252,9,13728,1135,1480,1961,False
+square,a,8,0,Ref,286,82,489,14,1,1,0,0,27456,2135,2725,4292,False
+square,a,8,1,Artificer,286,196,410,42,1,1,912,0,27456,2066,3588,3498,False
+square,a,8,2,Barbarian,286,280,351,72,14,9,1584,117,27456,2134,3202,3816,False
+square,a,8,3,Bard,286,179,408,21,1,1,776,0,27456,1478,5460,2214,False
+square,a,8,4,Cleric,286,292,348,71,36,23,1680,315,27456,2263,3586,3303,False
+square,a,8,5,Druid,286,237,380,55,11,9,1240,90,27456,2284,3396,3472,False
+square,a,8,6,Fighter,286,236,392,51,6,6,1232,45,27456,1664,3336,4152,False
+square,a,8,7,Monk,286,299,357,80,22,13,1736,189,27456,2337,3122,3693,False
+square,a,8,8,Paladin,286,285,363,67,12,8,1624,99,27456,2053,3888,3211,False
+square,a,8,9,Ranger,286,185,413,40,3,3,824,18,27456,2413,3360,3379,False
+square,a,8,10,Rogue,286,175,426,38,4,4,744,27,27456,2148,3108,3896,False
+square,a,8,11,Sorcerer,286,160,433,9,0,0,624,-9,27456,1408,5406,2338,False
+square,a,8,12,Warlock,286,148,428,29,2,2,528,9,27456,2100,3076,3976,False
+square,a,8,13,Wizard,286,127,460,14,0,0,360,-9,27456,1120,6228,1804,False
+square,a,8,14,Barbarian/Path of the Berserker/XPHB,286,321,329,82,19,13,1912,162,27456,2195,3365,3592,False
+square,a,8,15,Barbarian/Path of the World Tree/XPHB,286,288,349,78,22,13,1648,189,27456,2172,3164,3816,False
+square,a,8,16,Barbarian/Path of the Zealot/XPHB,286,336,319,91,17,11,2032,144,27456,2143,3323,3686,False
+square,a,8,17,Bard/College of Lore/XPHB,286,180,409,26,0,0,784,-9,27456,1439,5271,2442,False
+square,a,8,18,Bard/College of Valor/XPHB,286,176,417,21,0,0,752,-9,27456,1455,5214,2483,False
+square,a,8,19,Fighter/Battle Master/XPHB,286,256,387,58,6,5,1392,45,27456,1744,3409,3999,False
+square,a,8,20,Fighter/Champion/XPHB,286,271,370,66,5,4,1512,36,27456,1703,3501,3948,False
+square,a,8,21,Fighter/Psi Warrior/XPHB,286,318,338,83,4,4,1888,27,27456,1852,3518,3782,False
+square,a,8,22,Fighter/Samurai/XGE,286,263,371,64,4,4,1448,27,27456,1752,3351,4049,False
+square,a,8,23,Monk/Warrior of Mercy/XPHB,286,388,296,101,36,21,2448,315,27456,2512,3405,3235,False
+square,a,8,24,Monk/Warrior of the Open Hand/XPHB,286,285,365,75,16,10,1624,135,27456,2282,3133,3737,False
+square,a,8,25,Paladin/Oath of Devotion/XPHB,286,329,333,80,14,9,1976,117,27456,2067,3986,3099,False
+square,a,8,26,Paladin/Oath of Vengeance/XPHB,286,317,342,77,16,11,1880,135,27456,2143,3962,3047,False
+square,a,8,27,Ranger/Gloom Stalker/XPHB,286,201,412,46,2,2,952,9,27456,2268,3503,3381,False
+square,a,8,28,Ranger/Hunter/XPHB,286,194,414,42,8,7,896,63,27456,2298,3454,3400,False
+square,a,8,29,Ranger/Swarmkeeper/TCE,286,187,415,41,8,5,840,63,27456,2359,3464,3329,False
+square,a,8,30,Rogue/Assassin/XPHB,286,162,438,36,1,1,640,0,27456,2105,3108,3939,False
+square,a,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,210,387,47,1,1,1024,0,27456,2228,3422,3502,False
+square,a,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,229,390,57,12,8,1176,99,27456,2284,3235,3633,False
+square,a,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,383,55,12,10,1264,99,27456,2264,3542,3346,False
+square,a,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,240,380,61,14,11,1264,117,27456,2284,3451,3417,False
+square,a,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,224,397,52,7,6,1136,54,27456,2416,3183,3553,False
+square,a,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,164,430,36,2,2,656,9,27456,2411,2988,3753,False
+square,a,8,37,build:战士 ／ 奇械师：魔法装备武器平台,286,381,296,97,13,11,2392,108,27456,1996,3747,3409,False
+square,a,8,38,build:战士 ／ 游侠：远程武器专家,286,346,321,88,13,7,2112,108,27456,2169,3687,3296,False
+square,a,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,181,411,37,2,2,792,9,27456,2375,3228,3549,False
+square,a,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,145,444,27,3,2,504,18,27456,2267,2955,3930,False
+square,b,1,0,Ref,286,80,486,12,0,0,0,0,3432,281,293,570,False
+square,b,1,1,Artificer,286,216,383,48,3,3,136,27,3432,295,436,413,False
+square,b,1,2,Barbarian,286,287,347,67,3,3,207,27,3432,307,395,442,False
+square,b,1,3,Bard,286,196,389,20,2,2,116,18,3432,180,665,299,False
+square,b,1,4,Cleric,286,321,315,83,6,6,241,54,3432,315,440,389,False
+square,b,1,5,Druid,286,277,354,67,8,8,197,72,3432,302,420,422,False
+square,b,1,6,Fighter,286,265,379,67,2,2,185,18,3432,239,361,544,False
+square,b,1,7,Monk,286,299,340,83,3,3,219,27,3432,288,337,519,False
+square,b,1,8,Paladin,286,323,332,71,3,3,243,27,3432,323,437,384,False
+square,b,1,9,Ranger,286,227,398,48,0,0,147,0,3432,308,395,441,False
+square,b,1,10,Rogue,286,197,414,38,0,0,117,0,3432,288,335,521,False
+square,b,1,11,Sorcerer,286,178,397,10,0,0,98,0,3432,163,684,297,False
+square,b,1,12,Warlock,286,153,437,30,1,1,73,9,3432,264,339,541,False
+square,b,1,13,Wizard,286,132,413,13,0,0,52,0,3432,144,747,253,False
+square,b,1,14,Barbarian/Path of the Berserker/XPHB,286,318,325,80,5,5,238,45,3432,313,398,433,False
+square,b,1,15,Barbarian/Path of the World Tree/XPHB,286,290,348,73,7,7,210,63,3432,309,384,451,False
+square,b,1,16,Barbarian/Path of the Zealot/XPHB,286,339,313,86,7,7,259,63,3432,307,392,445,False
+square,b,1,17,Bard/College of Lore/XPHB,286,231,374,26,1,1,151,9,3432,183,676,285,False
+square,b,1,18,Bard/College of Valor/XPHB,286,193,397,20,0,0,113,0,3432,185,677,282,False
+square,b,1,19,Fighter/Battle Master/XPHB,286,265,357,64,4,4,185,36,3432,244,393,507,False
+square,b,1,20,Fighter/Champion/XPHB,286,295,364,76,1,1,215,9,3432,237,384,523,False
+square,b,1,21,Fighter/Psi Warrior/XPHB,286,309,340,75,1,1,229,9,3432,264,393,487,False
+square,b,1,22,Fighter/Samurai/XGE,286,294,352,74,1,1,214,9,3432,248,382,514,False
+square,b,1,23,Monk/Warrior of Mercy/XPHB,286,394,279,107,6,6,314,54,3432,315,409,420,False
+square,b,1,24,Monk/Warrior of the Open Hand/XPHB,286,290,345,81,2,2,210,18,3432,289,325,530,False
+square,b,1,25,Paladin/Oath of Devotion/XPHB,286,352,321,81,3,3,272,27,3432,303,434,407,False
+square,b,1,26,Paladin/Oath of Vengeance/XPHB,286,321,344,70,5,5,241,45,3432,304,440,400,False
+square,b,1,27,Ranger/Gloom Stalker/XPHB,286,248,372,60,1,1,168,9,3432,329,388,427,False
+square,b,1,28,Ranger/Hunter/XPHB,286,258,369,54,3,3,178,27,3432,300,423,421,False
+square,b,1,29,Ranger/Swarmkeeper/TCE,286,236,387,50,0,0,156,0,3432,310,398,436,False
+square,b,1,30,Rogue/Assassin/XPHB,286,208,399,44,0,0,128,0,3432,274,349,521,False
+square,b,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,224,381,51,0,0,144,0,3432,330,391,423,False
+square,b,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,278,366,70,3,3,198,27,3432,304,418,422,False
+square,b,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,278,357,67,1,1,198,9,3432,321,376,447,False
+square,b,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,289,359,71,4,4,209,36,3432,289,438,417,False
+square,b,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,268,360,63,3,3,188,27,3432,322,412,410,False
+square,b,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,184,398,40,1,1,104,9,3432,321,369,454,False
+square,b,1,37,build:战士 ／ 奇械师：魔法装备武器平台,286,353,304,86,3,3,273,27,3432,268,476,400,False
+square,b,1,38,build:战士 ／ 游侠：远程武器专家,286,361,310,96,4,4,281,36,3432,281,438,425,False
+square,b,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,228,394,49,1,1,148,9,3432,331,388,425,False
+square,b,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,150,425,37,0,0,70,0,3432,281,316,547,False
+square,b,2,0,Ref,286,80,486,12,0,0,0,0,6864,563,586,1139,False
+square,b,2,1,Artificer,286,216,383,48,3,3,272,27,6864,591,861,836,False
+square,b,2,2,Barbarian,286,287,347,67,4,3,414,36,6864,605,780,903,False
+square,b,2,3,Bard,286,196,389,20,3,2,232,27,6864,364,1329,595,False
+square,b,2,4,Cleric,286,321,315,83,15,14,482,135,6864,601,885,802,False
+square,b,2,5,Druid,286,277,354,67,10,9,394,90,6864,613,825,850,False
+square,b,2,6,Fighter,286,265,379,67,2,2,370,18,6864,473,715,1100,False
+square,b,2,7,Monk,286,299,340,83,6,4,438,54,6864,585,671,1032,False
+square,b,2,8,Paladin,286,323,332,71,5,3,486,45,6864,636,865,787,False
+square,b,2,9,Ranger,286,227,398,48,2,2,294,18,6864,612,802,874,False
+square,b,2,10,Rogue,286,197,414,38,0,0,234,0,6864,565,670,1053,False
+square,b,2,11,Sorcerer,286,178,397,10,1,1,196,9,6864,325,1368,595,False
+square,b,2,12,Warlock,286,153,437,30,1,1,146,9,6864,511,673,1104,False
+square,b,2,13,Wizard,286,132,413,13,0,0,104,0,6864,290,1499,499,False
+square,b,2,14,Barbarian/Path of the Berserker/XPHB,286,318,325,80,9,7,476,81,6864,603,795,890,False
+square,b,2,15,Barbarian/Path of the World Tree/XPHB,286,290,348,73,9,8,420,81,6864,611,753,924,False
+square,b,2,16,Barbarian/Path of the Zealot/XPHB,286,339,313,86,10,7,518,90,6864,608,782,898,False
+square,b,2,17,Bard/College of Lore/XPHB,286,231,374,26,2,2,302,18,6864,365,1359,564,False
+square,b,2,18,Bard/College of Valor/XPHB,286,193,397,20,1,1,226,9,6864,364,1363,561,False
+square,b,2,19,Fighter/Battle Master/XPHB,286,265,357,64,5,5,370,45,6864,484,768,1036,False
+square,b,2,20,Fighter/Champion/XPHB,286,295,364,76,2,2,430,18,6864,470,763,1055,False
+square,b,2,21,Fighter/Psi Warrior/XPHB,286,309,340,75,1,1,458,9,6864,524,782,982,False
+square,b,2,22,Fighter/Samurai/XGE,286,294,352,74,1,1,428,9,6864,494,762,1032,False
+square,b,2,23,Monk/Warrior of Mercy/XPHB,286,394,279,107,16,13,628,144,6864,605,834,849,False
+square,b,2,24,Monk/Warrior of the Open Hand/XPHB,286,290,345,81,7,5,420,63,6864,568,657,1063,False
+square,b,2,25,Paladin/Oath of Devotion/XPHB,286,352,321,81,7,4,544,63,6864,612,863,813,False
+square,b,2,26,Paladin/Oath of Vengeance/XPHB,286,321,344,70,8,7,482,72,6864,612,883,793,False
+square,b,2,27,Ranger/Gloom Stalker/XPHB,286,248,372,60,3,3,336,27,6864,646,784,858,False
+square,b,2,28,Ranger/Hunter/XPHB,286,258,369,54,4,4,356,36,6864,590,844,854,False
+square,b,2,29,Ranger/Swarmkeeper/TCE,286,236,387,50,3,3,312,27,6864,610,809,869,False
+square,b,2,30,Rogue/Assassin/XPHB,286,208,399,44,1,1,256,9,6864,536,703,1049,False
+square,b,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,224,381,51,2,2,288,18,6864,648,799,841,False
+square,b,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,278,366,70,10,10,396,90,6864,585,863,840,False
+square,b,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,278,357,67,5,4,396,45,6864,616,768,904,False
+square,b,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,289,359,71,8,6,418,72,6864,563,893,832,False
+square,b,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,268,360,63,4,3,376,36,6864,629,818,841,False
+square,b,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,184,398,40,2,1,208,18,6864,635,743,910,False
+square,b,2,37,build:战士 ／ 奇械师：魔法装备武器平台,286,353,304,86,6,5,546,54,6864,530,951,807,False
+square,b,2,38,build:战士 ／ 游侠：远程武器专家,286,361,310,96,7,7,562,63,6864,565,861,862,False
+square,b,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,228,394,49,2,2,296,18,6864,651,773,864,False
+square,b,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,150,425,37,0,0,140,0,6864,544,633,1111,False
+square,b,4,0,Ref,286,80,486,12,0,0,0,0,13728,1127,1175,2274,False
+square,b,4,1,Artificer,286,216,383,48,5,3,544,45,13728,1188,1718,1670,False
+square,b,4,2,Barbarian,286,287,347,67,6,3,828,54,13728,1216,1546,1814,False
+square,b,4,3,Bard,286,196,389,20,5,2,464,45,13728,746,2653,1177,False
+square,b,4,4,Cleric,286,321,315,83,21,17,964,189,13728,1223,1733,1620,False
+square,b,4,5,Druid,286,277,354,67,17,12,788,153,13728,1257,1645,1674,False
+square,b,4,6,Fighter,286,265,379,67,4,4,740,36,13728,943,1442,2191,False
+square,b,4,7,Monk,286,299,340,83,12,7,876,108,13728,1181,1353,2042,False
+square,b,4,8,Paladin,286,323,332,71,7,4,972,63,13728,1261,1728,1587,False
+square,b,4,9,Ranger,286,227,398,48,4,3,588,36,13728,1236,1603,1737,False
+square,b,4,10,Rogue,286,197,414,38,0,0,468,0,13728,1127,1342,2107,False
+square,b,4,11,Sorcerer,286,178,397,10,1,1,392,9,13728,655,2735,1186,False
+square,b,4,12,Warlock,286,153,437,30,1,1,292,9,13728,1027,1347,2202,False
+square,b,4,13,Wizard,286,132,413,13,0,0,208,0,13728,593,2989,994,False
+square,b,4,14,Barbarian/Path of the Berserker/XPHB,286,318,325,80,16,9,952,144,13728,1213,1560,1803,False
+square,b,4,15,Barbarian/Path of the World Tree/XPHB,286,290,348,73,12,9,840,108,13728,1220,1489,1867,False
+square,b,4,16,Barbarian/Path of the Zealot/XPHB,286,339,313,86,19,13,1036,171,13728,1224,1567,1785,False
+square,b,4,17,Bard/College of Lore/XPHB,286,231,374,26,3,2,604,27,13728,744,2721,1111,False
+square,b,4,18,Bard/College of Valor/XPHB,286,193,397,20,1,1,452,9,13728,728,2717,1131,False
+square,b,4,19,Fighter/Battle Master/XPHB,286,265,357,64,8,7,740,72,13728,979,1523,2074,False
+square,b,4,20,Fighter/Champion/XPHB,286,295,364,76,3,3,860,27,13728,955,1520,2101,False
+square,b,4,21,Fighter/Psi Warrior/XPHB,286,309,340,75,3,3,916,27,13728,1042,1566,1968,False
+square,b,4,22,Fighter/Samurai/XGE,286,294,352,74,2,2,856,18,13728,965,1534,2077,False
+square,b,4,23,Monk/Warrior of Mercy/XPHB,286,394,279,107,32,18,1256,288,13728,1260,1665,1651,False
+square,b,4,24,Monk/Warrior of the Open Hand/XPHB,286,290,345,81,15,9,840,135,13728,1156,1336,2084,False
+square,b,4,25,Paladin/Oath of Devotion/XPHB,286,352,321,81,12,7,1088,108,13728,1229,1727,1620,False
+square,b,4,26,Paladin/Oath of Vengeance/XPHB,286,321,344,70,11,8,964,99,13728,1216,1761,1599,False
+square,b,4,27,Ranger/Gloom Stalker/XPHB,286,248,372,60,4,4,672,36,13728,1289,1557,1730,False
+square,b,4,28,Ranger/Hunter/XPHB,286,258,369,54,7,7,712,63,13728,1174,1687,1715,False
+square,b,4,29,Ranger/Swarmkeeper/TCE,286,236,387,50,7,4,624,63,13728,1226,1624,1726,False
+square,b,4,30,Rogue/Assassin/XPHB,286,208,399,44,2,2,512,18,13728,1096,1407,2073,False
+square,b,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,224,381,51,3,2,576,27,13728,1300,1589,1687,False
+square,b,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,278,366,70,12,11,792,108,13728,1190,1687,1699,False
+square,b,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,278,357,67,10,6,792,90,13728,1221,1551,1804,False
+square,b,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,289,359,71,14,8,836,126,13728,1146,1779,1651,False
+square,b,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,268,360,63,6,3,752,54,13728,1276,1631,1669,False
+square,b,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,184,398,40,2,1,416,18,13728,1281,1476,1819,False
+square,b,4,37,build:战士 ／ 奇械师：魔法装备武器平台,286,353,304,86,8,5,1092,72,13728,1103,1890,1583,False
+square,b,4,38,build:战士 ／ 游侠：远程武器专家,286,361,310,96,13,13,1124,117,13728,1179,1688,1709,False
+square,b,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,228,394,49,2,2,592,18,13728,1303,1536,1737,False
+square,b,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,150,425,37,0,0,280,0,13728,1086,1269,2221,False
+square,b,8,0,Ref,286,80,486,12,0,0,0,0,27456,2256,2348,4548,False
+square,b,8,1,Artificer,286,216,383,48,7,5,1088,63,27456,2349,3440,3363,False
+square,b,8,2,Barbarian,286,287,347,67,11,6,1656,99,27456,2447,3056,3649,False
+square,b,8,3,Bard,286,196,389,20,10,3,928,90,27456,1481,5320,2351,False
+square,b,8,4,Cleric,286,321,315,83,39,25,1928,351,27456,2402,3501,3249,False
+square,b,8,5,Druid,286,277,354,67,22,15,1576,198,27456,2514,3271,3367,False
+square,b,8,6,Fighter,286,265,379,67,6,5,1480,54,27456,1901,2878,4373,False
+square,b,8,7,Monk,286,299,340,83,24,13,1752,216,27456,2346,2710,4096,False
+square,b,8,8,Paladin,286,323,332,71,16,6,1944,144,27456,2502,3457,3193,False
+square,b,8,9,Ranger,286,227,398,48,6,5,1176,54,27456,2468,3201,3483,False
+square,b,8,10,Rogue,286,197,414,38,1,1,936,9,27456,2233,2688,4231,False
+square,b,8,11,Sorcerer,286,178,397,10,1,1,784,9,27456,1311,5472,2369,False
+square,b,8,12,Warlock,286,153,437,30,2,2,584,18,27456,2074,2687,4391,False
+square,b,8,13,Wizard,286,132,413,13,0,0,416,0,27456,1180,5995,1977,False
+square,b,8,14,Barbarian/Path of the Berserker/XPHB,286,318,325,80,32,14,1904,288,27456,2438,3123,3591,False
+square,b,8,15,Barbarian/Path of the World Tree/XPHB,286,290,348,73,21,11,1680,189,27456,2448,2942,3762,False
+square,b,8,16,Barbarian/Path of the Zealot/XPHB,286,339,313,86,34,17,2072,306,27456,2440,3137,3575,False
+square,b,8,17,Bard/College of Lore/XPHB,286,231,374,26,10,5,1208,90,27456,1484,5446,2222,False
+square,b,8,18,Bard/College of Valor/XPHB,286,193,397,20,2,2,904,18,27456,1455,5440,2257,False
+square,b,8,19,Fighter/Battle Master/XPHB,286,265,357,64,14,10,1480,126,27456,1954,3040,4158,False
+square,b,8,20,Fighter/Champion/XPHB,286,295,364,76,7,4,1720,63,27456,1889,3060,4203,False
+square,b,8,21,Fighter/Psi Warrior/XPHB,286,309,340,75,7,5,1832,63,27456,2096,3145,3911,False
+square,b,8,22,Fighter/Samurai/XGE,286,294,352,74,7,5,1712,63,27456,1920,3093,4139,False
+square,b,8,23,Monk/Warrior of Mercy/XPHB,286,394,279,107,64,32,2512,576,27456,2544,3336,3272,False
+square,b,8,24,Monk/Warrior of the Open Hand/XPHB,286,290,345,81,30,14,1680,270,27456,2312,2701,4139,False
+square,b,8,25,Paladin/Oath of Devotion/XPHB,286,352,321,81,25,12,2176,225,27456,2487,3436,3229,False
+square,b,8,26,Paladin/Oath of Vengeance/XPHB,286,321,344,70,15,9,1928,135,27456,2426,3516,3210,False
+square,b,8,27,Ranger/Gloom Stalker/XPHB,286,248,372,60,7,6,1344,63,27456,2576,3110,3466,False
+square,b,8,28,Ranger/Hunter/XPHB,286,258,369,54,13,11,1424,117,27456,2346,3370,3436,False
+square,b,8,29,Ranger/Swarmkeeper/TCE,286,236,387,50,9,6,1248,81,27456,2446,3238,3468,False
+square,b,8,30,Rogue/Assassin/XPHB,286,208,399,44,6,4,1024,54,27456,2167,2818,4167,False
+square,b,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,224,381,51,5,4,1152,45,27456,2617,3179,3356,False
+square,b,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,278,366,70,25,18,1584,225,27456,2374,3397,3381,False
+square,b,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,278,357,67,25,12,1584,225,27456,2444,3133,3575,False
+square,b,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,289,359,71,30,13,1672,270,27456,2290,3557,3305,False
+square,b,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,268,360,63,11,3,1504,99,27456,2556,3240,3356,False
+square,b,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,184,398,40,2,1,832,18,27456,2562,2946,3644,False
+square,b,8,37,build:战士 ／ 奇械师：魔法装备武器平台,286,353,304,86,21,14,2184,189,27456,2226,3770,3156,False
+square,b,8,38,build:战士 ／ 游侠：远程武器专家,286,361,310,96,28,19,2248,252,27456,2379,3363,3410,False
+square,b,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,228,394,49,4,4,1184,36,27456,2610,3068,3474,False
+square,b,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,150,425,37,0,0,560,0,27456,2198,2536,4418,False
+square,all,1,0,Ref,572,162,975,26,0,0,0,0,6864,551,633,1104,False
+square,all,1,1,Artificer,572,412,793,90,3,3,250,27,6864,556,881,851,False
+square,all,1,2,Barbarian,572,567,698,139,6,6,405,54,6864,575,808,905,False
+square,all,1,3,Bard,572,375,797,41,3,3,213,27,6864,369,1352,567,False
+square,all,1,4,Cleric,572,613,663,154,11,11,451,99,6864,611,882,795,False
+square,all,1,5,Druid,572,514,734,122,10,10,352,90,6864,592,842,854,False
+square,all,1,6,Fighter,572,501,771,118,2,2,339,18,6864,445,780,1063,False
+square,all,1,7,Monk,572,598,697,163,7,7,436,63,6864,586,730,972,False
+square,all,1,8,Paladin,572,608,695,138,5,5,446,45,6864,574,929,785,False
+square,all,1,9,Ranger,572,412,811,88,1,1,250,9,6864,613,821,854,False
+square,all,1,10,Rogue,572,372,840,76,1,1,210,9,6864,567,722,999,False
+square,all,1,11,Sorcerer,572,338,830,19,0,0,176,0,6864,340,1358,590,False
+square,all,1,12,Warlock,572,301,865,59,1,1,139,9,6864,535,722,1031,False
+square,all,1,13,Wizard,572,259,873,27,0,0,97,0,6864,288,1525,475,False
+square,all,1,14,Barbarian/Path of the Berserker/XPHB,572,639,654,162,11,11,477,99,6864,594,832,862,False
+square,all,1,15,Barbarian/Path of the World Tree/XPHB,572,578,697,151,11,11,416,99,6864,588,783,917,False
+square,all,1,16,Barbarian/Path of the Zealot/XPHB,572,675,632,177,9,9,513,81,6864,589,802,897,False
+square,all,1,17,Bard/College of Lore/XPHB,572,411,783,52,1,1,249,9,6864,379,1320,589,False
+square,all,1,18,Bard/College of Valor/XPHB,572,369,814,41,0,0,207,0,6864,376,1324,588,False
+square,all,1,19,Fighter/Battle Master/XPHB,572,521,744,122,6,6,359,54,6864,463,825,1000,False
+square,all,1,20,Fighter/Champion/XPHB,572,566,734,142,2,2,404,18,6864,453,827,1008,False
+square,all,1,21,Fighter/Psi Warrior/XPHB,572,627,678,158,1,1,465,9,6864,497,829,962,False
+square,all,1,22,Fighter/Samurai/XGE,572,557,723,138,1,1,395,9,6864,468,800,1020,False
+square,all,1,23,Monk/Warrior of Mercy/XPHB,572,782,575,208,8,8,620,72,6864,643,818,827,False
+square,all,1,24,Monk/Warrior of the Open Hand/XPHB,572,575,710,156,4,4,413,36,6864,580,718,990,False
+square,all,1,25,Paladin/Oath of Devotion/XPHB,572,681,654,161,6,6,519,54,6864,563,941,784,False
+square,all,1,26,Paladin/Oath of Vengeance/XPHB,572,638,686,147,7,7,476,63,6864,567,942,779,False
+square,all,1,27,Ranger/Gloom Stalker/XPHB,572,449,784,106,2,2,287,18,6864,619,822,847,False
+square,all,1,28,Ranger/Hunter/XPHB,572,452,783,96,5,5,290,45,6864,597,858,833,False
+square,all,1,29,Ranger/Swarmkeeper/TCE,572,423,802,91,2,2,261,18,6864,609,837,842,False
+square,all,1,30,Rogue/Assassin/XPHB,572,370,837,80,0,0,208,0,6864,543,736,1009,False
+square,all,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,434,768,98,0,0,272,0,6864,613,824,851,False
+square,all,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,507,756,127,3,3,345,27,6864,599,814,875,False
+square,all,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,518,740,122,3,3,356,27,6864,614,817,857,False
+square,all,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,529,739,132,6,6,367,54,6864,587,871,830,False
+square,all,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,492,757,115,5,5,330,45,6864,629,810,849,False
+square,all,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,348,828,76,1,1,186,9,6864,620,741,927,False
+square,all,1,37,build:战士 ／ 奇械师：魔法装备武器平台,572,734,600,183,5,5,572,45,6864,522,942,824,False
+square,all,1,38,build:战士 ／ 游侠：远程武器专家,572,707,631,184,6,6,545,54,6864,559,896,833,False
+square,all,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,409,805,86,1,1,247,9,6864,626,788,874,False
+square,all,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,295,869,64,2,2,133,18,6864,567,686,1035,False
+square,all,2,0,Ref,572,162,975,26,1,1,0,0,13728,1095,1271,2210,False
+square,all,2,1,Artificer,572,412,793,90,3,3,500,18,13728,1111,1757,1708,False
+square,all,2,2,Barbarian,572,567,698,139,9,7,810,72,13728,1145,1590,1841,False
+square,all,2,3,Bard,572,375,797,41,4,3,426,27,13728,727,2713,1136,False
+square,all,2,4,Cleric,572,613,663,154,24,22,902,207,13728,1171,1779,1626,False
+square,all,2,5,Druid,572,514,734,122,12,11,704,99,13728,1184,1671,1721,False
+square,all,2,6,Fighter,572,501,771,118,2,2,678,9,13728,883,1549,2144,False
+square,all,2,7,Monk,572,598,697,163,12,10,872,99,13728,1180,1453,1943,False
+square,all,2,8,Paladin,572,608,695,138,8,6,892,63,13728,1137,1834,1605,False
+square,all,2,9,Ranger,572,412,811,88,3,3,500,18,13728,1213,1649,1714,False
+square,all,2,10,Rogue,572,372,840,76,1,1,420,0,13728,1108,1447,2021,False
+square,all,2,11,Sorcerer,572,338,830,19,1,1,352,0,13728,677,2720,1179,False
+square,all,2,12,Warlock,572,301,865,59,2,2,278,9,13728,1043,1445,2088,False
+square,all,2,13,Wizard,572,259,873,27,0,0,194,-9,13728,575,3052,949,False
+square,all,2,14,Barbarian/Path of the Berserker/XPHB,572,639,654,162,16,14,954,135,13728,1159,1634,1783,False
+square,all,2,15,Barbarian/Path of the World Tree/XPHB,572,578,697,151,16,14,832,135,13728,1162,1546,1868,False
+square,all,2,16,Barbarian/Path of the Zealot/XPHB,572,675,632,177,13,9,1026,108,13728,1157,1605,1814,False
+square,all,2,17,Bard/College of Lore/XPHB,572,411,783,52,2,2,498,9,13728,736,2674,1166,False
+square,all,2,18,Bard/College of Valor/XPHB,572,369,814,41,1,1,414,0,13728,732,2657,1187,False
+square,all,2,19,Fighter/Battle Master/XPHB,572,521,744,122,8,8,718,63,13728,920,1626,2030,False
+square,all,2,20,Fighter/Champion/XPHB,572,566,734,142,3,3,808,18,13728,897,1644,2035,False
+square,all,2,21,Fighter/Psi Warrior/XPHB,572,627,678,158,1,1,930,0,13728,981,1657,1938,False
+square,all,2,22,Fighter/Samurai/XGE,572,557,723,138,1,1,790,0,13728,917,1598,2061,False
+square,all,2,23,Monk/Warrior of Mercy/XPHB,572,782,575,208,25,21,1240,216,13728,1231,1671,1674,False
+square,all,2,24,Monk/Warrior of the Open Hand/XPHB,572,575,710,156,10,8,826,81,13728,1157,1439,1980,False
+square,all,2,25,Paladin/Oath of Devotion/XPHB,572,681,654,161,12,8,1038,99,13728,1121,1865,1590,False
+square,all,2,26,Paladin/Oath of Vengeance/XPHB,572,638,686,147,10,9,952,81,13728,1135,1874,1567,False
+square,all,2,27,Ranger/Gloom Stalker/XPHB,572,449,784,106,4,4,574,27,13728,1221,1662,1693,False
+square,all,2,28,Ranger/Hunter/XPHB,572,452,783,96,6,6,580,45,13728,1172,1713,1691,False
+square,all,2,29,Ranger/Swarmkeeper/TCE,572,423,802,91,6,6,522,45,13728,1198,1682,1696,False
+square,all,2,30,Rogue/Assassin/XPHB,572,370,837,80,1,1,416,0,13728,1069,1481,2026,False
+square,all,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,434,768,98,2,2,544,9,13728,1202,1660,1714,False
+square,all,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,507,756,127,11,11,690,90,13728,1167,1660,1749,False
+square,all,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,518,740,122,7,6,712,54,13728,1203,1646,1727,False
+square,all,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,529,739,132,10,8,734,81,13728,1151,1752,1673,False
+square,all,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,492,757,115,7,6,660,54,13728,1240,1614,1722,False
+square,all,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,348,828,76,2,1,372,9,13728,1233,1490,1853,False
+square,all,2,37,build:战士 ／ 奇械师：魔法装备武器平台,572,734,600,183,11,9,1144,90,13728,1044,1896,1636,False
+square,all,2,38,build:战士 ／ 游侠：远程武器专家,572,707,631,184,10,10,1090,81,13728,1113,1796,1667,False
+square,all,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,409,805,86,2,2,494,9,13728,1249,1576,1751,False
+square,all,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,295,869,64,2,2,266,9,13728,1109,1377,2090,False
+square,all,4,0,Ref,572,162,975,26,1,1,0,0,27456,2185,2540,4427,False
+square,all,4,1,Artificer,572,412,793,90,5,3,1000,36,27456,2230,3511,3411,False
+square,all,4,2,Barbarian,572,567,698,139,13,9,1620,108,27456,2300,3164,3688,False
+square,all,4,3,Bard,572,375,797,41,6,3,852,45,27456,1480,5397,2275,False
+square,all,4,4,Cleric,572,613,663,154,37,32,1804,324,27456,2372,3510,3270,False
+square,all,4,5,Druid,572,514,734,122,25,20,1408,216,27456,2387,3348,3417,False
+square,all,4,6,Fighter,572,501,771,118,7,7,1356,54,27456,1765,3116,4271,False
+square,all,4,7,Monk,572,598,697,163,23,16,1744,198,27456,2374,2920,3858,False
+square,all,4,8,Paladin,572,608,695,138,11,7,1784,90,27456,2277,3676,3199,False
+square,all,4,9,Ranger,572,412,811,88,6,5,1000,45,27456,2439,3286,3427,False
+square,all,4,10,Rogue,572,372,840,76,3,3,840,18,27456,2201,2899,4052,False
+square,all,4,11,Sorcerer,572,338,830,19,1,1,704,0,27456,1353,5445,2354,False
+square,all,4,12,Warlock,572,301,865,59,3,3,556,18,27456,2080,2888,4184,False
+square,all,4,13,Wizard,572,259,873,27,0,0,388,-9,27456,1157,6094,1901,False
+square,all,4,14,Barbarian/Path of the Berserker/XPHB,572,639,654,162,26,17,1908,225,27456,2328,3244,3580,False
+square,all,4,15,Barbarian/Path of the World Tree/XPHB,572,578,697,151,21,16,1664,180,27456,2319,3079,3754,False
+square,all,4,16,Barbarian/Path of the Zealot/XPHB,572,675,632,177,26,18,2052,225,27456,2320,3236,3596,False
+square,all,4,17,Bard/College of Lore/XPHB,572,411,783,52,3,2,996,18,27456,1479,5351,2322,False
+square,all,4,18,Bard/College of Valor/XPHB,572,369,814,41,1,1,828,0,27456,1452,5311,2389,False
+square,all,4,19,Fighter/Battle Master/XPHB,572,521,744,122,13,11,1436,108,27456,1848,3238,4066,False
+square,all,4,20,Fighter/Champion/XPHB,572,566,734,142,4,4,1616,27,27456,1799,3272,4081,False
+square,all,4,21,Fighter/Psi Warrior/XPHB,572,627,678,158,5,5,1860,36,27456,1962,3318,3872,False
+square,all,4,22,Fighter/Samurai/XGE,572,557,723,138,5,5,1580,36,27456,1823,3215,4114,False
+square,all,4,23,Monk/Warrior of Mercy/XPHB,572,782,575,208,48,32,2480,423,27456,2532,3356,3264,False
+square,all,4,24,Monk/Warrior of the Open Hand/XPHB,572,575,710,156,24,17,1652,207,27456,2323,2909,3920,False
+square,all,4,25,Paladin/Oath of Devotion/XPHB,572,681,654,161,19,12,2076,162,27456,2261,3728,3163,False
+square,all,4,26,Paladin/Oath of Vengeance/XPHB,572,638,686,147,16,11,1904,135,27456,2283,3737,3132,False
+square,all,4,27,Ranger/Gloom Stalker/XPHB,572,449,784,106,5,5,1148,36,27456,2424,3310,3418,False
+square,all,4,28,Ranger/Hunter/XPHB,572,452,783,96,11,11,1160,90,27456,2317,3422,3413,False
+square,all,4,29,Ranger/Swarmkeeper/TCE,572,423,802,91,12,8,1044,99,27456,2401,3358,3393,False
+square,all,4,30,Rogue/Assassin/XPHB,572,370,837,80,2,2,832,9,27456,2153,2963,4036,False
+square,all,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,434,768,98,4,3,1088,27,27456,2405,3303,3444,False
+square,all,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,507,756,127,15,14,1380,126,27456,2360,3287,3505,False
+square,all,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,518,740,122,17,12,1424,144,27456,2361,3330,3461,False
+square,all,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,529,739,132,18,12,1468,153,27456,2313,3499,3340,False
+square,all,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,492,757,115,9,6,1320,72,27456,2481,3216,3455,False
+square,all,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,348,828,76,2,1,744,9,27456,2471,2967,3714,False
+square,all,4,37,build:战士 ／ 奇械师：魔法装备武器平台,572,734,600,183,15,11,2288,126,27456,2107,3758,3287,False
+square,all,4,38,build:战士 ／ 游侠：远程武器专家,572,707,631,184,19,16,2180,162,27456,2260,3550,3342,False
+square,all,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,409,805,86,2,2,988,9,27456,2489,3147,3516,False
+square,all,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,295,869,64,2,2,532,9,27456,2221,2749,4182,False
+square,all,8,0,Ref,572,162,975,26,1,1,0,0,54912,4391,5073,8840,False
+square,all,8,1,Artificer,572,412,793,90,8,6,2000,63,54912,4415,7028,6861,False
+square,all,8,2,Barbarian,572,567,698,139,25,15,3240,216,54912,4581,6258,7465,False
+square,all,8,3,Bard,572,375,797,41,11,4,1704,90,54912,2959,10780,4565,False
+square,all,8,4,Cleric,572,613,663,154,75,48,3608,666,54912,4665,7087,6552,False
+square,all,8,5,Druid,572,514,734,122,33,24,2816,288,54912,4798,6667,6839,False
+square,all,8,6,Fighter,572,501,771,118,12,11,2712,99,54912,3565,6214,8525,False
+square,all,8,7,Monk,572,598,697,163,46,26,3488,405,54912,4683,5832,7789,False
+square,all,8,8,Paladin,572,608,695,138,28,14,3568,243,54912,4555,7345,6404,False
+square,all,8,9,Ranger,572,412,811,88,9,8,2000,72,54912,4881,6561,6862,False
+square,all,8,10,Rogue,572,372,840,76,5,5,1680,36,54912,4381,5796,8127,False
+square,all,8,11,Sorcerer,572,338,830,19,1,1,1408,0,54912,2719,10878,4707,False
+square,all,8,12,Warlock,572,301,865,59,4,4,1112,27,54912,4174,5763,8367,False
+square,all,8,13,Wizard,572,259,873,27,0,0,776,-9,54912,2300,12223,3781,False
+square,all,8,14,Barbarian/Path of the Berserker/XPHB,572,639,654,162,51,27,3816,450,54912,4633,6488,7183,False
+square,all,8,15,Barbarian/Path of the World Tree/XPHB,572,578,697,151,43,24,3328,378,54912,4620,6106,7578,False
+square,all,8,16,Barbarian/Path of the Zealot/XPHB,572,675,632,177,51,28,4104,450,54912,4583,6460,7261,False
+square,all,8,17,Bard/College of Lore/XPHB,572,411,783,52,10,5,1992,81,54912,2923,10717,4664,False
+square,all,8,18,Bard/College of Valor/XPHB,572,369,814,41,2,2,1656,9,54912,2910,10654,4740,False
+square,all,8,19,Fighter/Battle Master/XPHB,572,521,744,122,20,15,2872,171,54912,3698,6449,8157,False
+square,all,8,20,Fighter/Champion/XPHB,572,566,734,142,12,8,3232,99,54912,3592,6561,8151,False
+square,all,8,21,Fighter/Psi Warrior/XPHB,572,627,678,158,11,9,3720,90,54912,3948,6663,7693,False
+square,all,8,22,Fighter/Samurai/XGE,572,557,723,138,11,9,3160,90,54912,3672,6444,8188,False
+square,all,8,23,Monk/Warrior of Mercy/XPHB,572,782,575,208,100,53,4960,891,54912,5056,6741,6507,False
+square,all,8,24,Monk/Warrior of the Open Hand/XPHB,572,575,710,156,46,24,3304,405,54912,4594,5834,7876,False
+square,all,8,25,Paladin/Oath of Devotion/XPHB,572,681,654,161,39,21,4152,342,54912,4554,7422,6328,False
+square,all,8,26,Paladin/Oath of Vengeance/XPHB,572,638,686,147,31,20,3808,270,54912,4569,7478,6257,False
+square,all,8,27,Ranger/Gloom Stalker/XPHB,572,449,784,106,9,8,2296,72,54912,4844,6613,6847,False
+square,all,8,28,Ranger/Hunter/XPHB,572,452,783,96,21,18,2320,180,54912,4644,6824,6836,False
+square,all,8,29,Ranger/Swarmkeeper/TCE,572,423,802,91,17,11,2088,144,54912,4805,6702,6797,False
+square,all,8,30,Rogue/Assassin/XPHB,572,370,837,80,7,5,1664,54,54912,4272,5926,8106,False
+square,all,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,434,768,98,6,5,2176,45,54912,4845,6601,6858,False
+square,all,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,507,756,127,37,26,2760,324,54912,4658,6632,7014,False
+square,all,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,518,740,122,37,22,2848,324,54912,4708,6675,6921,False
+square,all,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,529,739,132,44,24,2936,387,54912,4574,7008,6722,False
+square,all,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,492,757,115,18,9,2640,153,54912,4972,6423,6909,False
+square,all,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,348,828,76,4,3,1488,27,54912,4973,5934,7397,False
+square,all,8,37,build:战士 ／ 奇械师：魔法装备武器平台,572,734,600,183,34,25,4576,297,54912,4222,7517,6565,False
+square,all,8,38,build:战士 ／ 游侠：远程武器专家,572,707,631,184,41,26,4360,360,54912,4548,7050,6706,False
+square,all,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,409,805,86,6,6,1976,45,54912,4985,6296,7023,False
+square,all,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,295,869,64,3,2,1064,18,54912,4465,5491,8348,False
+alternating,a,1,0,Ref,286,66,483,9,0,0,0,0,3432,267,353,524,False
+alternating,a,1,1,Artificer,286,221,378,47,1,1,155,9,3432,247,479,418,False
+alternating,a,1,2,Barbarian,286,307,331,79,2,2,241,18,3432,284,397,463,False
+alternating,a,1,3,Bard,286,167,414,15,0,0,101,0,3432,163,678,303,False
+alternating,a,1,4,Cleric,286,311,345,80,9,9,245,81,3432,260,481,403,False
+alternating,a,1,5,Druid,286,264,372,68,0,0,198,0,3432,266,452,426,False
+alternating,a,1,6,Fighter,286,256,373,59,0,0,190,0,3432,193,449,502,False
+alternating,a,1,7,Monk,286,299,344,82,2,2,233,18,3432,276,385,483,False
+alternating,a,1,8,Paladin,286,325,338,79,1,1,259,9,3432,261,456,427,False
+alternating,a,1,9,Ranger,286,176,414,40,0,0,110,0,3432,277,424,443,False
+alternating,a,1,10,Rogue,286,182,411,35,1,1,116,9,3432,240,426,478,False
+alternating,a,1,11,Sorcerer,286,173,411,10,0,0,107,0,3432,173,717,254,False
+alternating,a,1,12,Warlock,286,129,454,27,0,0,63,0,3432,253,400,491,False
+alternating,a,1,13,Wizard,286,111,452,7,0,0,45,0,3432,151,746,247,False
+alternating,a,1,14,Barbarian/Path of the Berserker/XPHB,286,323,323,83,3,3,257,27,3432,269,411,464,False
+alternating,a,1,15,Barbarian/Path of the World Tree/XPHB,286,329,318,84,2,2,263,18,3432,274,418,452,False
+alternating,a,1,16,Barbarian/Path of the Zealot/XPHB,286,355,306,91,3,3,289,27,3432,275,444,425,False
+alternating,a,1,17,Bard/College of Lore/XPHB,286,191,403,16,1,1,125,9,3432,156,701,287,False
+alternating,a,1,18,Bard/College of Valor/XPHB,286,166,425,17,0,0,100,0,3432,188,635,321,False
+alternating,a,1,19,Fighter/Battle Master/XPHB,286,259,384,61,1,1,193,9,3432,208,457,479,False
+alternating,a,1,20,Fighter/Champion/XPHB,286,292,354,72,0,0,226,0,3432,197,451,496,False
+alternating,a,1,21,Fighter/Psi Warrior/XPHB,286,290,355,74,0,0,224,0,3432,225,437,482,False
+alternating,a,1,22,Fighter/Samurai/XGE,286,282,367,66,0,0,216,0,3432,206,422,516,False
+alternating,a,1,23,Monk/Warrior of Mercy/XPHB,286,388,283,101,3,3,322,27,3432,312,450,382,False
+alternating,a,1,24,Monk/Warrior of the Open Hand/XPHB,286,305,340,82,3,3,239,27,3432,256,402,486,False
+alternating,a,1,25,Paladin/Oath of Devotion/XPHB,286,330,324,86,3,3,264,27,3432,276,462,406,False
+alternating,a,1,26,Paladin/Oath of Vengeance/XPHB,286,308,336,78,1,1,242,9,3432,261,469,414,False
+alternating,a,1,27,Ranger/Gloom Stalker/XPHB,286,220,395,50,0,0,154,0,3432,265,480,399,False
+alternating,a,1,28,Ranger/Hunter/XPHB,286,192,404,44,0,0,126,0,3432,260,431,453,False
+alternating,a,1,29,Ranger/Swarmkeeper/TCE,286,191,402,45,0,0,125,0,3432,272,424,448,False
+alternating,a,1,30,Rogue/Assassin/XPHB,286,191,411,42,1,1,125,9,3432,246,415,483,False
+alternating,a,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,216,384,48,1,1,150,9,3432,283,422,439,False
+alternating,a,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,276,344,67,1,1,210,9,3432,259,437,448,False
+alternating,a,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,267,350,65,2,2,201,18,3432,283,455,406,False
+alternating,a,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,282,342,70,1,1,216,9,3432,276,455,413,False
+alternating,a,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,239,381,56,1,1,173,9,3432,298,413,433,False
+alternating,a,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,179,413,42,0,0,113,0,3432,288,371,485,False
+alternating,a,1,37,build:战士 ／ 奇械师：魔法装备武器平台,286,391,273,97,2,2,325,18,3432,266,477,401,False
+alternating,a,1,38,build:战士 ／ 游侠：远程武器专家,286,355,306,93,1,1,289,9,3432,276,456,412,False
+alternating,a,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,186,419,39,0,0,120,0,3432,280,394,470,False
+alternating,a,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,138,425,25,0,0,72,0,3432,259,410,475,False
+alternating,a,2,0,Ref,286,66,483,9,0,0,0,0,6864,532,706,1050,False
+alternating,a,2,1,Artificer,286,221,378,47,1,1,310,9,6864,500,953,835,False
+alternating,a,2,2,Barbarian,286,307,331,79,2,2,482,18,6864,580,783,925,False
+alternating,a,2,3,Bard,286,167,414,15,0,0,202,0,6864,328,1359,601,False
+alternating,a,2,4,Cleric,286,311,345,80,15,14,490,135,6864,519,938,831,False
+alternating,a,2,5,Druid,286,264,372,68,0,0,396,0,6864,515,896,877,False
+alternating,a,2,6,Fighter,286,256,373,59,0,0,380,0,6864,380,896,1012,False
+alternating,a,2,7,Monk,286,299,344,82,7,6,466,63,6864,553,775,960,False
+alternating,a,2,8,Paladin,286,325,338,79,3,3,518,27,6864,538,916,834,False
+alternating,a,2,9,Ranger,286,176,414,40,0,0,220,0,6864,556,848,884,False
+alternating,a,2,10,Rogue,286,182,411,35,2,1,232,18,6864,479,848,961,False
+alternating,a,2,11,Sorcerer,286,173,411,10,0,0,214,0,6864,350,1434,504,False
+alternating,a,2,12,Warlock,286,129,454,27,1,1,126,9,6864,506,804,978,False
+alternating,a,2,13,Wizard,286,111,452,7,0,0,90,0,6864,305,1495,488,False
+alternating,a,2,14,Barbarian/Path of the Berserker/XPHB,286,323,323,83,6,6,514,54,6864,547,820,921,False
+alternating,a,2,15,Barbarian/Path of the World Tree/XPHB,286,329,318,84,2,2,526,18,6864,542,836,910,False
+alternating,a,2,16,Barbarian/Path of the Zealot/XPHB,286,355,306,91,6,6,578,54,6864,556,886,846,False
+alternating,a,2,17,Bard/College of Lore/XPHB,286,191,403,16,2,2,250,18,6864,314,1403,571,False
+alternating,a,2,18,Bard/College of Valor/XPHB,286,166,425,17,0,0,200,0,6864,369,1266,653,False
+alternating,a,2,19,Fighter/Battle Master/XPHB,286,259,384,61,4,4,386,36,6864,401,926,961,False
+alternating,a,2,20,Fighter/Champion/XPHB,286,292,354,72,1,1,452,9,6864,381,899,1008,False
+alternating,a,2,21,Fighter/Psi Warrior/XPHB,286,290,355,74,1,1,448,9,6864,434,881,973,False
+alternating,a,2,22,Fighter/Samurai/XGE,286,282,367,66,0,0,432,0,6864,411,843,1034,False
+alternating,a,2,23,Monk/Warrior of Mercy/XPHB,286,388,283,101,5,4,644,45,6864,605,888,795,False
+alternating,a,2,24,Monk/Warrior of the Open Hand/XPHB,286,305,340,82,6,5,478,54,6864,525,799,964,False
+alternating,a,2,25,Paladin/Oath of Devotion/XPHB,286,330,324,86,6,6,528,54,6864,541,918,829,False
+alternating,a,2,26,Paladin/Oath of Vengeance/XPHB,286,308,336,78,3,3,484,27,6864,512,936,840,False
+alternating,a,2,27,Ranger/Gloom Stalker/XPHB,286,220,395,50,0,0,308,0,6864,543,956,789,False
+alternating,a,2,28,Ranger/Hunter/XPHB,286,192,404,44,1,1,252,9,6864,516,861,911,False
+alternating,a,2,29,Ranger/Swarmkeeper/TCE,286,191,402,45,1,1,250,9,6864,537,855,896,False
+alternating,a,2,30,Rogue/Assassin/XPHB,286,191,411,42,1,1,250,9,6864,492,823,973,False
+alternating,a,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,216,384,48,1,1,300,9,6864,556,855,877,False
+alternating,a,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,276,344,67,3,2,420,27,6864,511,885,892,False
+alternating,a,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,267,350,65,2,2,402,18,6864,560,905,823,False
+alternating,a,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,282,342,70,3,3,432,27,6864,542,918,828,False
+alternating,a,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,239,381,56,1,1,346,9,6864,583,814,891,False
+alternating,a,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,179,413,42,0,0,226,0,6864,569,746,973,False
+alternating,a,2,37,build:战士 ／ 奇械师：魔法装备武器平台,286,391,273,97,2,2,650,18,6864,505,956,827,False
+alternating,a,2,38,build:战士 ／ 游侠：远程武器专家,286,355,306,93,1,1,578,9,6864,531,917,840,False
+alternating,a,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,186,419,39,1,1,240,9,6864,565,790,933,False
+alternating,a,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,138,425,25,0,0,144,0,6864,519,824,945,False
+alternating,a,4,0,Ref,286,66,483,9,0,0,0,0,13728,1064,1412,2100,False
+alternating,a,4,1,Artificer,286,221,378,47,3,3,620,27,13728,1003,1917,1656,False
+alternating,a,4,2,Barbarian,286,307,331,79,4,3,964,36,13728,1151,1574,1851,False
+alternating,a,4,3,Bard,286,167,414,15,0,0,404,0,13728,637,2751,1188,False
+alternating,a,4,4,Cleric,286,311,345,80,34,25,980,306,13728,1036,1891,1649,False
+alternating,a,4,5,Druid,286,264,372,68,6,6,792,54,13728,1066,1811,1699,False
+alternating,a,4,6,Fighter,286,256,373,59,0,0,760,0,13728,767,1795,2014,False
+alternating,a,4,7,Monk,286,299,344,82,8,7,932,72,13728,1102,1531,1943,False
+alternating,a,4,8,Paladin,286,325,338,79,4,3,1036,36,13728,1082,1824,1670,False
+alternating,a,4,9,Ranger,286,176,414,40,1,1,440,9,13728,1095,1703,1778,False
+alternating,a,4,10,Rogue,286,182,411,35,2,1,464,18,13728,956,1690,1930,False
+alternating,a,4,11,Sorcerer,286,173,411,10,1,1,428,9,13728,685,2878,1013,False
+alternating,a,4,12,Warlock,286,129,454,27,1,1,252,9,13728,1003,1604,1969,False
+alternating,a,4,13,Wizard,286,111,452,7,1,1,180,9,13728,601,2999,976,False
+alternating,a,4,14,Barbarian/Path of the Berserker/XPHB,286,323,323,83,11,9,1028,99,13728,1084,1645,1847,False
+alternating,a,4,15,Barbarian/Path of the World Tree/XPHB,286,329,318,84,5,5,1052,45,13728,1083,1675,1818,False
+alternating,a,4,16,Barbarian/Path of the Zealot/XPHB,286,355,306,91,8,7,1156,72,13728,1090,1772,1714,False
+alternating,a,4,17,Bard/College of Lore/XPHB,286,191,403,16,3,2,500,27,13728,620,2803,1153,False
+alternating,a,4,18,Bard/College of Valor/XPHB,286,166,425,17,1,1,400,9,13728,736,2523,1317,False
+alternating,a,4,19,Fighter/Battle Master/XPHB,286,259,384,61,4,4,772,36,13728,810,1842,1924,False
+alternating,a,4,20,Fighter/Champion/XPHB,286,292,354,72,1,1,904,9,13728,773,1787,2016,False
+alternating,a,4,21,Fighter/Psi Warrior/XPHB,286,290,355,74,2,2,896,18,13728,892,1757,1927,False
+alternating,a,4,22,Fighter/Samurai/XGE,286,282,367,66,0,0,864,0,13728,820,1695,2061,False
+alternating,a,4,23,Monk/Warrior of Mercy/XPHB,286,388,283,101,16,12,1288,144,13728,1165,1796,1615,False
+alternating,a,4,24,Monk/Warrior of the Open Hand/XPHB,286,305,340,82,6,5,956,54,13728,1062,1597,1917,False
+alternating,a,4,25,Paladin/Oath of Devotion/XPHB,286,330,324,86,9,9,1056,81,13728,1105,1839,1632,False
+alternating,a,4,26,Paladin/Oath of Vengeance/XPHB,286,308,336,78,3,3,968,27,13728,1043,1848,1685,False
+alternating,a,4,27,Ranger/Gloom Stalker/XPHB,286,220,395,50,1,1,616,9,13728,1080,1905,1591,False
+alternating,a,4,28,Ranger/Hunter/XPHB,286,192,404,44,3,2,504,27,13728,1010,1728,1838,False
+alternating,a,4,29,Ranger/Swarmkeeper/TCE,286,191,402,45,3,3,500,27,13728,1058,1727,1791,False
+alternating,a,4,30,Rogue/Assassin/XPHB,286,191,411,42,1,1,500,9,13728,972,1642,1962,False
+alternating,a,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,216,384,48,3,3,600,27,13728,1092,1725,1759,False
+alternating,a,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,276,344,67,9,6,840,81,13728,1032,1764,1780,False
+alternating,a,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,267,350,65,6,6,804,54,13728,1092,1823,1661,False
+alternating,a,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,282,342,70,11,9,864,99,13728,1059,1858,1659,False
+alternating,a,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,239,381,56,2,2,692,18,13728,1175,1629,1772,False
+alternating,a,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,179,413,42,0,0,452,0,13728,1136,1492,1948,False
+alternating,a,4,37,build:战士 ／ 奇械师：魔法装备武器平台,286,391,273,97,2,2,1300,18,13728,1000,1897,1679,False
+alternating,a,4,38,build:战士 ／ 游侠：远程武器专家,286,355,306,93,6,6,1156,54,13728,1047,1852,1677,False
+alternating,a,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,186,419,39,3,2,480,27,13728,1114,1592,1870,False
+alternating,a,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,138,425,25,0,0,288,0,13728,1040,1644,1892,False
+alternating,a,8,0,Ref,286,66,483,9,0,0,0,0,27456,2124,2824,4204,False
+alternating,a,8,1,Artificer,286,221,378,47,6,5,1240,54,27456,2007,3825,3320,False
+alternating,a,8,2,Barbarian,286,307,331,79,8,6,1928,72,27456,2226,3140,3786,False
+alternating,a,8,3,Bard,286,167,414,15,1,1,808,9,27456,1285,5481,2386,False
+alternating,a,8,4,Cleric,286,311,345,80,58,30,1960,522,27456,2087,3736,3329,False
+alternating,a,8,5,Druid,286,264,372,68,15,9,1584,135,27456,2137,3627,3388,False
+alternating,a,8,6,Fighter,286,256,373,59,1,1,1520,9,27456,1538,3610,4004,False
+alternating,a,8,7,Monk,286,299,344,82,20,15,1864,180,27456,2206,3086,3860,False
+alternating,a,8,8,Paladin,286,325,338,79,16,11,2072,144,27456,2173,3693,3286,False
+alternating,a,8,9,Ranger,286,176,414,40,5,3,880,45,27456,2188,3422,3542,False
+alternating,a,8,10,Rogue,286,182,411,35,4,2,928,36,27456,1914,3375,3863,False
+alternating,a,8,11,Sorcerer,286,173,411,10,1,1,856,9,27456,1362,5758,2032,False
+alternating,a,8,12,Warlock,286,129,454,27,3,2,504,27,27456,1992,3212,3948,False
+alternating,a,8,13,Wizard,286,111,452,7,1,1,360,9,27456,1193,6004,1955,False
+alternating,a,8,14,Barbarian/Path of the Berserker/XPHB,286,323,323,83,22,16,2056,198,27456,2120,3291,3741,False
+alternating,a,8,15,Barbarian/Path of the World Tree/XPHB,286,329,318,84,10,9,2104,90,27456,2138,3341,3673,False
+alternating,a,8,16,Barbarian/Path of the Zealot/XPHB,286,355,306,91,16,11,2312,144,27456,2177,3491,3484,False
+alternating,a,8,17,Bard/College of Lore/XPHB,286,191,403,16,3,2,1000,27,27456,1235,5586,2331,False
+alternating,a,8,18,Bard/College of Valor/XPHB,286,166,425,17,2,2,800,18,27456,1475,5029,2648,False
+alternating,a,8,19,Fighter/Battle Master/XPHB,286,259,384,61,7,6,1544,63,27456,1583,3682,3887,False
+alternating,a,8,20,Fighter/Champion/XPHB,286,292,354,72,5,5,1808,45,27456,1549,3600,4003,False
+alternating,a,8,21,Fighter/Psi Warrior/XPHB,286,290,355,74,5,5,1792,45,27456,1784,3500,3868,False
+alternating,a,8,22,Fighter/Samurai/XGE,286,282,367,66,1,1,1728,9,27456,1630,3395,4127,False
+alternating,a,8,23,Monk/Warrior of Mercy/XPHB,286,388,283,101,39,26,2576,351,27456,2313,3621,3218,False
+alternating,a,8,24,Monk/Warrior of the Open Hand/XPHB,286,305,340,82,16,12,1912,144,27456,2137,3202,3813,False
+alternating,a,8,25,Paladin/Oath of Devotion/XPHB,286,330,324,86,20,13,2112,180,27456,2202,3667,3283,False
+alternating,a,8,26,Paladin/Oath of Vengeance/XPHB,286,308,336,78,11,10,1936,99,27456,2092,3724,3336,False
+alternating,a,8,27,Ranger/Gloom Stalker/XPHB,286,220,395,50,6,3,1232,54,27456,2182,3812,3158,False
+alternating,a,8,28,Ranger/Hunter/XPHB,286,192,404,44,5,3,1008,45,27456,2037,3438,3677,False
+alternating,a,8,29,Ranger/Swarmkeeper/TCE,286,191,402,45,8,5,1000,72,27456,2136,3449,3567,False
+alternating,a,8,30,Rogue/Assassin/XPHB,286,191,411,42,4,3,1000,36,27456,1944,3290,3918,False
+alternating,a,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,216,384,48,5,4,1200,45,27456,2202,3421,3529,False
+alternating,a,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,276,344,67,17,14,1680,153,27456,2089,3507,3556,False
+alternating,a,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,267,350,65,21,11,1608,189,27456,2156,3678,3318,False
+alternating,a,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,282,342,70,27,15,1728,243,27456,2130,3709,3313,False
+alternating,a,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,239,381,56,4,4,1384,36,27456,2369,3267,3516,False
+alternating,a,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,179,413,42,3,3,904,27,27456,2261,3012,3879,False
+alternating,a,8,37,build:战士 ／ 奇械师：魔法装备武器平台,286,391,273,97,12,8,2600,108,27456,2007,3868,3277,False
+alternating,a,8,38,build:战士 ／ 游侠：远程武器专家,286,355,306,93,11,10,2312,99,27456,2100,3719,3333,False
+alternating,a,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,186,419,39,3,2,960,27,27456,2249,3176,3727,False
+alternating,a,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,138,425,25,2,2,576,18,27456,2086,3295,3771,False
+alternating,b,1,0,Ref,286,96,476,16,0,0,0,0,3432,309,294,541,False
+alternating,b,1,1,Artificer,286,228,391,54,1,1,132,9,3432,283,454,407,False
+alternating,b,1,2,Barbarian,286,287,347,74,3,3,191,27,3432,325,359,460,False
+alternating,b,1,3,Bard,286,193,389,19,0,0,97,0,3432,186,666,292,False
+alternating,b,1,4,Cleric,286,309,345,77,4,4,213,36,3432,310,434,400,False
+alternating,b,1,5,Druid,286,260,370,61,1,1,164,9,3432,315,371,458,False
+alternating,b,1,6,Fighter,286,247,388,61,2,2,151,18,3432,247,347,550,False
+alternating,b,1,7,Monk,286,298,351,81,2,2,202,18,3432,284,348,512,False
+alternating,b,1,8,Paladin,286,307,334,68,1,1,211,9,3432,305,404,435,False
+alternating,b,1,9,Ranger,286,220,386,50,1,1,124,9,3432,319,365,460,False
+alternating,b,1,10,Rogue,286,194,406,43,3,3,98,27,3432,293,322,529,False
+alternating,b,1,11,Sorcerer,286,186,392,14,0,0,90,0,3432,189,687,268,False
+alternating,b,1,12,Warlock,286,160,436,35,1,1,64,9,3432,302,300,542,False
+alternating,b,1,13,Wizard,286,126,427,10,0,0,30,0,3432,162,746,236,False
+alternating,b,1,14,Barbarian/Path of the Berserker/XPHB,286,338,322,89,5,5,242,45,3432,315,378,451,False
+alternating,b,1,15,Barbarian/Path of the World Tree/XPHB,286,301,339,77,2,2,205,18,3432,331,347,466,False
+alternating,b,1,16,Barbarian/Path of the Zealot/XPHB,286,340,325,89,3,3,244,27,3432,307,359,478,False
+alternating,b,1,17,Bard/College of Lore/XPHB,286,223,380,24,0,0,127,0,3432,174,680,290,False
+alternating,b,1,18,Bard/College of Valor/XPHB,286,179,415,18,0,0,83,0,3432,195,641,308,False
+alternating,b,1,19,Fighter/Battle Master/XPHB,286,265,369,64,3,3,169,27,3432,242,405,497,False
+alternating,b,1,20,Fighter/Champion/XPHB,286,297,349,76,1,1,201,9,3432,249,361,534,False
+alternating,b,1,21,Fighter/Psi Warrior/XPHB,286,313,340,82,3,3,217,27,3432,285,360,499,False
+alternating,b,1,22,Fighter/Samurai/XGE,286,297,348,75,4,4,201,36,3432,254,361,529,False
+alternating,b,1,23,Monk/Warrior of Mercy/XPHB,286,430,260,116,7,7,334,63,3432,327,397,420,False
+alternating,b,1,24,Monk/Warrior of the Open Hand/XPHB,286,287,361,78,3,3,191,27,3432,286,335,523,False
+alternating,b,1,25,Paladin/Oath of Devotion/XPHB,286,324,322,78,3,3,228,27,3432,302,408,434,False
+alternating,b,1,26,Paladin/Oath of Vengeance/XPHB,286,323,328,75,1,1,227,9,3432,300,421,423,False
+alternating,b,1,27,Ranger/Gloom Stalker/XPHB,286,281,347,71,2,2,185,18,3432,323,365,456,False
+alternating,b,1,28,Ranger/Hunter/XPHB,286,259,364,60,2,2,163,18,3432,299,399,446,False
+alternating,b,1,29,Ranger/Swarmkeeper/TCE,286,226,384,52,2,2,130,18,3432,313,364,467,False
+alternating,b,1,30,Rogue/Assassin/XPHB,286,213,407,48,2,2,117,18,3432,284,340,520,False
+alternating,b,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,205,402,43,0,0,109,0,3432,289,396,459,False
+alternating,b,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,296,346,73,7,7,200,63,3432,299,397,448,False
+alternating,b,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,285,350,70,3,3,189,27,3432,320,384,440,False
+alternating,b,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,304,348,77,5,5,208,45,3432,320,398,426,False
+alternating,b,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,257,370,64,0,0,161,0,3432,310,373,461,False
+alternating,b,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,175,431,35,0,0,79,0,3432,335,350,459,False
+alternating,b,1,37,build:战士 ／ 奇械师：魔法装备武器平台,286,351,306,90,1,1,255,9,3432,256,482,406,False
+alternating,b,1,38,build:战士 ／ 游侠：远程武器专家,286,398,290,102,5,5,302,45,3432,299,438,407,False
+alternating,b,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,242,380,49,1,1,146,9,3432,305,392,447,False
+alternating,b,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,166,419,40,1,1,70,9,3432,298,323,523,False
+alternating,b,2,0,Ref,286,96,476,16,0,0,0,0,6864,615,588,1085,False
+alternating,b,2,1,Artificer,286,228,391,54,1,1,264,9,6864,554,898,836,False
+alternating,b,2,2,Barbarian,286,287,347,74,6,5,382,54,6864,630,723,935,False
+alternating,b,2,3,Bard,286,193,389,19,0,0,194,0,6864,367,1336,585,False
+alternating,b,2,4,Cleric,286,309,345,77,11,11,426,99,6864,603,868,817,False
+alternating,b,2,5,Druid,286,260,370,61,3,3,328,27,6864,605,752,931,False
+alternating,b,2,6,Fighter,286,247,388,61,3,3,302,27,6864,483,687,1118,False
+alternating,b,2,7,Monk,286,298,351,81,5,5,404,45,6864,567,692,1029,False
+alternating,b,2,8,Paladin,286,307,334,68,2,2,422,18,6864,595,812,881,False
+alternating,b,2,9,Ranger,286,220,386,50,3,3,248,27,6864,614,736,938,False
+alternating,b,2,10,Rogue,286,194,406,43,3,3,196,27,6864,583,636,1069,False
+alternating,b,2,11,Sorcerer,286,186,392,14,0,0,180,0,6864,363,1397,528,False
+alternating,b,2,12,Warlock,286,160,436,35,1,1,128,9,6864,585,602,1101,False
+alternating,b,2,13,Wizard,286,126,427,10,0,0,60,0,6864,325,1492,471,False
+alternating,b,2,14,Barbarian/Path of the Berserker/XPHB,286,338,322,89,9,8,484,81,6864,637,747,904,False
+alternating,b,2,15,Barbarian/Path of the World Tree/XPHB,286,301,339,77,6,5,410,54,6864,645,699,944,False
+alternating,b,2,16,Barbarian/Path of the Zealot/XPHB,286,340,325,89,7,6,488,63,6864,621,729,938,False
+alternating,b,2,17,Bard/College of Lore/XPHB,286,223,380,24,0,0,254,0,6864,348,1356,584,False
+alternating,b,2,18,Bard/College of Valor/XPHB,286,179,415,18,0,0,166,0,6864,385,1282,621,False
+alternating,b,2,19,Fighter/Battle Master/XPHB,286,265,369,64,3,3,338,27,6864,486,796,1006,False
+alternating,b,2,20,Fighter/Champion/XPHB,286,297,349,76,2,2,402,18,6864,480,716,1092,False
+alternating,b,2,21,Fighter/Psi Warrior/XPHB,286,313,340,82,4,4,434,36,6864,550,717,1021,False
+alternating,b,2,22,Fighter/Samurai/XGE,286,297,348,75,4,4,402,36,6864,482,709,1097,False
+alternating,b,2,23,Monk/Warrior of Mercy/XPHB,286,430,260,116,12,12,668,108,6864,622,801,865,False
+alternating,b,2,24,Monk/Warrior of the Open Hand/XPHB,286,287,361,78,7,7,382,63,6864,558,673,1057,False
+alternating,b,2,25,Paladin/Oath of Devotion/XPHB,286,324,322,78,5,4,456,45,6864,593,812,883,False
+alternating,b,2,26,Paladin/Oath of Vengeance/XPHB,286,323,328,75,1,1,454,9,6864,587,847,854,False
+alternating,b,2,27,Ranger/Gloom Stalker/XPHB,286,281,347,71,3,3,370,27,6864,639,728,921,False
+alternating,b,2,28,Ranger/Hunter/XPHB,286,259,364,60,4,3,326,36,6864,581,805,902,False
+alternating,b,2,29,Ranger/Swarmkeeper/TCE,286,226,384,52,5,4,260,45,6864,609,740,939,False
+alternating,b,2,30,Rogue/Assassin/XPHB,286,213,407,48,2,2,234,18,6864,575,672,1041,False
+alternating,b,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,205,402,43,1,1,218,9,6864,576,804,908,False
+alternating,b,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,296,346,73,17,12,400,153,6864,582,803,903,False
+alternating,b,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,285,350,70,10,8,378,90,6864,615,792,881,False
+alternating,b,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,304,348,77,11,7,416,99,6864,617,809,862,False
+alternating,b,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,257,370,64,2,2,322,18,6864,610,753,925,False
+alternating,b,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,175,431,35,1,1,158,9,6864,661,704,923,False
+alternating,b,2,37,build:战士 ／ 奇械师：魔法装备武器平台,286,351,306,90,4,3,510,36,6864,510,969,809,False
+alternating,b,2,38,build:战士 ／ 游侠：远程武器专家,286,398,290,102,7,7,604,63,6864,588,862,838,False
+alternating,b,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,242,380,49,2,2,292,18,6864,600,781,907,False
+alternating,b,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,166,419,40,1,1,140,9,6864,583,647,1058,False
+alternating,b,4,0,Ref,286,96,476,16,0,0,0,0,13728,1230,1176,2170,False
+alternating,b,4,1,Artificer,286,228,391,54,1,1,528,9,13728,1103,1788,1685,False
+alternating,b,4,2,Barbarian,286,287,347,74,7,6,764,63,13728,1268,1436,1872,False
+alternating,b,4,3,Bard,286,193,389,19,1,1,388,9,13728,741,2667,1168,False
+alternating,b,4,4,Cleric,286,309,345,77,19,17,852,171,13728,1232,1707,1637,False
+alternating,b,4,5,Druid,286,260,370,61,8,8,656,72,13728,1210,1516,1850,False
+alternating,b,4,6,Fighter,286,247,388,61,3,3,604,27,13728,973,1371,2232,False
+alternating,b,4,7,Monk,286,298,351,81,9,7,808,81,13728,1142,1405,2029,False
+alternating,b,4,8,Paladin,286,307,334,68,5,5,844,45,13728,1177,1636,1763,False
+alternating,b,4,9,Ranger,286,220,386,50,4,4,496,36,13728,1221,1467,1888,False
+alternating,b,4,10,Rogue,286,194,406,43,3,3,392,27,13728,1177,1266,2133,False
+alternating,b,4,11,Sorcerer,286,186,392,14,0,0,360,0,13728,733,2782,1061,False
+alternating,b,4,12,Warlock,286,160,436,35,1,1,256,9,13728,1179,1194,2203,False
+alternating,b,4,13,Wizard,286,126,427,10,1,1,120,9,13728,653,2985,938,False
+alternating,b,4,14,Barbarian/Path of the Berserker/XPHB,286,338,322,89,15,10,968,135,13728,1298,1493,1785,False
+alternating,b,4,15,Barbarian/Path of the World Tree/XPHB,286,301,339,77,8,7,820,72,13728,1289,1394,1893,False
+alternating,b,4,16,Barbarian/Path of the Zealot/XPHB,286,340,325,89,11,10,976,99,13728,1265,1452,1859,False
+alternating,b,4,17,Bard/College of Lore/XPHB,286,223,380,24,1,1,508,9,13728,709,2707,1160,False
+alternating,b,4,18,Bard/College of Valor/XPHB,286,179,415,18,0,0,332,0,13728,774,2565,1237,False
+alternating,b,4,19,Fighter/Battle Master/XPHB,286,265,369,64,5,5,676,45,13728,969,1589,2018,False
+alternating,b,4,20,Fighter/Champion/XPHB,286,297,349,76,4,3,804,36,13728,968,1433,2175,False
+alternating,b,4,21,Fighter/Psi Warrior/XPHB,286,313,340,82,5,5,868,45,13728,1105,1420,2051,False
+alternating,b,4,22,Fighter/Samurai/XGE,286,297,348,75,4,4,804,36,13728,975,1402,2199,False
+alternating,b,4,23,Monk/Warrior of Mercy/XPHB,286,430,260,116,24,20,1336,216,13728,1257,1608,1711,False
+alternating,b,4,24,Monk/Warrior of the Open Hand/XPHB,286,287,361,78,11,9,764,99,13728,1131,1352,2093,False
+alternating,b,4,25,Paladin/Oath of Devotion/XPHB,286,324,322,78,12,9,912,108,13728,1163,1638,1775,False
+alternating,b,4,26,Paladin/Oath of Vengeance/XPHB,286,323,328,75,6,6,908,54,13728,1157,1708,1711,False
+alternating,b,4,27,Ranger/Gloom Stalker/XPHB,286,281,347,71,4,4,740,36,13728,1277,1454,1845,False
+alternating,b,4,28,Ranger/Hunter/XPHB,286,259,364,60,4,3,652,36,13728,1177,1596,1803,False
+alternating,b,4,29,Ranger/Swarmkeeper/TCE,286,226,384,52,6,5,520,54,13728,1223,1467,1886,False
+alternating,b,4,30,Rogue/Assassin/XPHB,286,213,407,48,5,4,468,45,13728,1160,1346,2070,False
+alternating,b,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,205,402,43,2,2,436,18,13728,1148,1605,1823,False
+alternating,b,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,296,346,73,27,18,800,243,13728,1203,1566,1807,False
+alternating,b,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,285,350,70,17,13,756,153,13728,1244,1581,1751,False
+alternating,b,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,304,348,77,23,15,832,207,13728,1248,1616,1712,False
+alternating,b,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,257,370,64,3,3,644,27,13728,1223,1539,1814,False
+alternating,b,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,175,431,35,3,3,316,27,13728,1308,1421,1847,False
+alternating,b,4,37,build:战士 ／ 奇械师：魔法装备武器平台,286,351,306,90,10,7,1020,90,13728,1050,1940,1586,False
+alternating,b,4,38,build:战士 ／ 游侠：远程武器专家,286,398,290,102,11,11,1208,99,13728,1178,1708,1690,False
+alternating,b,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,242,380,49,3,3,584,27,13728,1207,1547,1822,False
+alternating,b,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,166,419,40,1,1,280,9,13728,1181,1288,2107,False
+alternating,b,8,0,Ref,286,96,476,16,0,0,0,0,27456,2457,2352,4343,False
+alternating,b,8,1,Artificer,286,228,391,54,2,2,1056,18,27456,2180,3593,3379,False
+alternating,b,8,2,Barbarian,286,287,347,74,14,10,1528,126,27456,2538,2878,3736,False
+alternating,b,8,3,Bard,286,193,389,19,1,1,776,9,27456,1467,5341,2344,False
+alternating,b,8,4,Cleric,286,309,345,77,35,24,1704,315,27456,2473,3391,3288,False
+alternating,b,8,5,Druid,286,260,370,61,17,13,1312,153,27456,2413,3053,3686,False
+alternating,b,8,6,Fighter,286,247,388,61,5,4,1208,45,27456,1927,2736,4489,False
+alternating,b,8,7,Monk,286,298,351,81,23,15,1616,207,27456,2289,2795,4068,False
+alternating,b,8,8,Paladin,286,307,334,68,13,8,1688,117,27456,2357,3300,3495,False
+alternating,b,8,9,Ranger,286,220,386,50,8,7,992,72,27456,2432,2939,3781,False
+alternating,b,8,10,Rogue,286,194,406,43,8,6,784,72,27456,2337,2539,4276,False
+alternating,b,8,11,Sorcerer,286,186,392,14,1,1,720,9,27456,1450,5561,2141,False
+alternating,b,8,12,Warlock,286,160,436,35,2,1,512,18,27456,2317,2390,4445,False
+alternating,b,8,13,Wizard,286,126,427,10,1,1,240,9,27456,1296,5970,1886,False
+alternating,b,8,14,Barbarian/Path of the Berserker/XPHB,286,338,322,89,23,15,1936,207,27456,2585,2969,3598,False
+alternating,b,8,15,Barbarian/Path of the World Tree/XPHB,286,301,339,77,17,10,1640,153,27456,2563,2801,3788,False
+alternating,b,8,16,Barbarian/Path of the Zealot/XPHB,286,340,325,89,21,16,1952,189,27456,2534,2910,3708,False
+alternating,b,8,17,Bard/College of Lore/XPHB,286,223,380,24,4,3,1016,36,27456,1413,5423,2316,False
+alternating,b,8,18,Bard/College of Valor/XPHB,286,179,415,18,0,0,664,0,27456,1531,5135,2486,False
+alternating,b,8,19,Fighter/Battle Master/XPHB,286,265,369,64,7,5,1352,63,27456,1931,3171,4050,False
+alternating,b,8,20,Fighter/Champion/XPHB,286,297,349,76,7,5,1608,63,27456,1959,2852,4341,False
+alternating,b,8,21,Fighter/Psi Warrior/XPHB,286,313,340,82,9,9,1736,81,27456,2221,2844,4087,False
+alternating,b,8,22,Fighter/Samurai/XGE,286,297,348,75,9,8,1608,81,27456,1969,2819,4364,False
+alternating,b,8,23,Monk/Warrior of Mercy/XPHB,286,430,260,116,54,33,2672,486,27456,2507,3247,3398,False
+alternating,b,8,24,Monk/Warrior of the Open Hand/XPHB,286,287,361,78,22,15,1528,198,27456,2259,2683,4210,False
+alternating,b,8,25,Paladin/Oath of Devotion/XPHB,286,324,322,78,28,17,1824,252,27456,2332,3284,3536,False
+alternating,b,8,26,Paladin/Oath of Vengeance/XPHB,286,323,328,75,17,12,1816,153,27456,2316,3432,3404,False
+alternating,b,8,27,Ranger/Gloom Stalker/XPHB,286,281,347,71,7,6,1480,63,27456,2567,2919,3666,False
+alternating,b,8,28,Ranger/Hunter/XPHB,286,259,364,60,10,8,1304,90,27456,2351,3198,3603,False
+alternating,b,8,29,Ranger/Swarmkeeper/TCE,286,226,384,52,9,8,1040,81,27456,2448,2939,3765,False
+alternating,b,8,30,Rogue/Assassin/XPHB,286,213,407,48,11,7,936,99,27456,2289,2702,4161,False
+alternating,b,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,286,205,402,43,3,3,872,27,27456,2306,3214,3632,False
+alternating,b,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,286,296,346,73,42,24,1600,378,27456,2425,3115,3612,False
+alternating,b,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,285,350,70,39,20,1512,351,27456,2484,3164,3504,False
+alternating,b,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,286,304,348,77,45,25,1664,405,27456,2491,3234,3427,False
+alternating,b,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,286,257,370,64,7,6,1288,63,27456,2444,3060,3648,False
+alternating,b,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,286,175,431,35,3,3,632,27,27456,2616,2832,3704,False
+alternating,b,8,37,build:战士 ／ 奇械师：魔法装备武器平台,286,351,306,90,13,8,2040,117,27456,2109,3852,3191,False
+alternating,b,8,38,build:战士 ／ 游侠：远程武器专家,286,398,290,102,24,16,2416,216,27456,2331,3439,3382,False
+alternating,b,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,286,242,380,49,5,4,1168,45,27456,2420,3068,3664,False
+alternating,b,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,286,166,419,40,1,1,560,9,27456,2366,2572,4214,False
+alternating,all,1,0,Ref,572,162,959,25,0,0,0,0,6864,576,647,1065,False
+alternating,all,1,1,Artificer,572,449,769,101,2,2,287,18,6864,530,933,825,False
+alternating,all,1,2,Barbarian,572,594,678,153,5,5,432,45,6864,609,756,923,False
+alternating,all,1,3,Bard,572,360,803,34,0,0,198,0,6864,349,1344,595,False
+alternating,all,1,4,Cleric,572,620,690,157,13,13,458,117,6864,570,915,803,False
+alternating,all,1,5,Druid,572,524,742,129,1,1,362,9,6864,581,823,884,False
+alternating,all,1,6,Fighter,572,503,761,120,2,2,341,18,6864,440,796,1052,False
+alternating,all,1,7,Monk,572,597,695,163,4,4,435,36,6864,560,733,995,False
+alternating,all,1,8,Paladin,572,632,672,147,2,2,470,18,6864,566,860,862,False
+alternating,all,1,9,Ranger,572,396,800,90,1,1,234,9,6864,596,789,903,False
+alternating,all,1,10,Rogue,572,376,817,78,4,4,214,36,6864,533,748,1007,False
+alternating,all,1,11,Sorcerer,572,359,803,24,0,0,197,0,6864,362,1404,522,False
+alternating,all,1,12,Warlock,572,289,890,62,1,1,127,9,6864,555,700,1033,False
+alternating,all,1,13,Wizard,572,237,879,17,0,0,75,0,6864,313,1492,483,False
+alternating,all,1,14,Barbarian/Path of the Berserker/XPHB,572,661,645,172,8,8,499,72,6864,584,789,915,False
+alternating,all,1,15,Barbarian/Path of the World Tree/XPHB,572,630,657,161,4,4,468,36,6864,605,765,918,False
+alternating,all,1,16,Barbarian/Path of the Zealot/XPHB,572,695,631,180,6,6,533,54,6864,582,803,903,False
+alternating,all,1,17,Bard/College of Lore/XPHB,572,414,783,40,1,1,252,9,6864,330,1381,577,False
+alternating,all,1,18,Bard/College of Valor/XPHB,572,345,840,35,0,0,183,0,6864,383,1276,629,False
+alternating,all,1,19,Fighter/Battle Master/XPHB,572,524,753,125,4,4,362,36,6864,450,862,976,False
+alternating,all,1,20,Fighter/Champion/XPHB,572,589,703,148,1,1,427,9,6864,446,812,1030,False
+alternating,all,1,21,Fighter/Psi Warrior/XPHB,572,603,695,156,3,3,441,27,6864,510,797,981,False
+alternating,all,1,22,Fighter/Samurai/XGE,572,579,715,141,4,4,417,36,6864,460,783,1045,False
+alternating,all,1,23,Monk/Warrior of Mercy/XPHB,572,818,543,217,10,10,656,90,6864,639,847,802,False
+alternating,all,1,24,Monk/Warrior of the Open Hand/XPHB,572,592,701,160,6,6,430,54,6864,542,737,1009,False
+alternating,all,1,25,Paladin/Oath of Devotion/XPHB,572,654,646,164,6,6,492,54,6864,578,870,840,False
+alternating,all,1,26,Paladin/Oath of Vengeance/XPHB,572,631,664,153,2,2,469,18,6864,561,890,837,False
+alternating,all,1,27,Ranger/Gloom Stalker/XPHB,572,501,742,121,2,2,339,18,6864,588,845,855,False
+alternating,all,1,28,Ranger/Hunter/XPHB,572,451,768,104,2,2,289,18,6864,559,830,899,False
+alternating,all,1,29,Ranger/Swarmkeeper/TCE,572,417,786,97,2,2,255,18,6864,585,788,915,False
+alternating,all,1,30,Rogue/Assassin/XPHB,572,404,818,90,3,3,242,27,6864,530,755,1003,False
+alternating,all,1,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,421,786,91,1,1,259,9,6864,572,818,898,False
+alternating,all,1,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,572,690,140,8,8,410,72,6864,558,834,896,False
+alternating,all,1,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,552,700,135,5,5,390,45,6864,603,839,846,False
+alternating,all,1,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,586,690,147,6,6,424,54,6864,596,853,839,False
+alternating,all,1,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,496,751,120,1,1,334,9,6864,608,786,894,False
+alternating,all,1,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,354,844,77,0,0,192,0,6864,623,721,944,False
+alternating,all,1,37,build:战士 ／ 奇械师：魔法装备武器平台,572,742,579,187,3,3,580,27,6864,522,959,807,False
+alternating,all,1,38,build:战士 ／ 游侠：远程武器专家,572,753,596,195,6,6,591,54,6864,575,894,819,False
+alternating,all,1,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,428,799,88,1,1,266,9,6864,585,786,917,False
+alternating,all,1,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,304,844,65,1,1,142,9,6864,557,733,998,False
+alternating,all,2,0,Ref,572,162,959,25,0,0,0,0,13728,1147,1294,2135,False
+alternating,all,2,1,Artificer,572,449,769,101,2,2,574,18,13728,1054,1851,1671,False
+alternating,all,2,2,Barbarian,572,594,678,153,8,7,864,72,13728,1210,1506,1860,False
+alternating,all,2,3,Bard,572,360,803,34,0,0,396,0,13728,695,2695,1186,False
+alternating,all,2,4,Cleric,572,620,690,157,26,25,916,234,13728,1122,1806,1648,False
+alternating,all,2,5,Druid,572,524,742,129,3,3,724,27,13728,1120,1648,1808,False
+alternating,all,2,6,Fighter,572,503,761,120,3,3,682,27,13728,863,1583,2130,False
+alternating,all,2,7,Monk,572,597,695,163,12,11,870,108,13728,1120,1467,1989,False
+alternating,all,2,8,Paladin,572,632,672,147,5,5,940,45,13728,1133,1728,1715,False
+alternating,all,2,9,Ranger,572,396,800,90,3,3,468,27,13728,1170,1584,1822,False
+alternating,all,2,10,Rogue,572,376,817,78,5,4,428,45,13728,1062,1484,2030,False
+alternating,all,2,11,Sorcerer,572,359,803,24,0,0,394,0,13728,713,2831,1032,False
+alternating,all,2,12,Warlock,572,289,890,62,2,2,254,18,13728,1091,1406,2079,False
+alternating,all,2,13,Wizard,572,237,879,17,0,0,150,0,13728,630,2987,959,False
+alternating,all,2,14,Barbarian/Path of the Berserker/XPHB,572,661,645,172,15,14,998,135,13728,1184,1567,1825,False
+alternating,all,2,15,Barbarian/Path of the World Tree/XPHB,572,630,657,161,8,7,936,72,13728,1187,1535,1854,False
+alternating,all,2,16,Barbarian/Path of the Zealot/XPHB,572,695,631,180,13,12,1066,117,13728,1177,1615,1784,False
+alternating,all,2,17,Bard/College of Lore/XPHB,572,414,783,40,2,2,504,18,13728,662,2759,1155,False
+alternating,all,2,18,Bard/College of Valor/XPHB,572,345,840,35,0,0,366,0,13728,754,2548,1274,False
+alternating,all,2,19,Fighter/Battle Master/XPHB,572,524,753,125,7,7,724,63,13728,887,1722,1967,False
+alternating,all,2,20,Fighter/Champion/XPHB,572,589,703,148,3,3,854,27,13728,861,1615,2100,False
+alternating,all,2,21,Fighter/Psi Warrior/XPHB,572,603,695,156,5,5,882,45,13728,984,1598,1994,False
+alternating,all,2,22,Fighter/Samurai/XGE,572,579,715,141,4,4,834,36,13728,893,1552,2131,False
+alternating,all,2,23,Monk/Warrior of Mercy/XPHB,572,818,543,217,17,16,1312,153,13728,1227,1689,1660,False
+alternating,all,2,24,Monk/Warrior of the Open Hand/XPHB,572,592,701,160,13,12,860,117,13728,1083,1472,2021,False
+alternating,all,2,25,Paladin/Oath of Devotion/XPHB,572,654,646,164,11,10,984,99,13728,1134,1730,1712,False
+alternating,all,2,26,Paladin/Oath of Vengeance/XPHB,572,631,664,153,4,4,938,36,13728,1099,1783,1694,False
+alternating,all,2,27,Ranger/Gloom Stalker/XPHB,572,501,742,121,3,3,678,27,13728,1182,1684,1710,False
+alternating,all,2,28,Ranger/Hunter/XPHB,572,451,768,104,5,4,578,45,13728,1097,1666,1813,False
+alternating,all,2,29,Ranger/Swarmkeeper/TCE,572,417,786,97,6,5,510,54,13728,1146,1595,1835,False
+alternating,all,2,30,Rogue/Assassin/XPHB,572,404,818,90,3,3,484,27,13728,1067,1495,2014,False
+alternating,all,2,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,421,786,91,2,2,518,18,13728,1132,1659,1785,False
+alternating,all,2,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,572,690,140,20,14,820,180,13728,1093,1688,1795,False
+alternating,all,2,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,552,700,135,12,10,780,108,13728,1175,1697,1704,False
+alternating,all,2,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,586,690,147,14,10,848,126,13728,1159,1727,1690,False
+alternating,all,2,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,496,751,120,3,3,668,27,13728,1193,1567,1816,False
+alternating,all,2,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,354,844,77,1,1,384,9,13728,1230,1450,1896,False
+alternating,all,2,37,build:战士 ／ 奇械师：魔法装备武器平台,572,742,579,187,6,5,1160,54,13728,1015,1925,1636,False
+alternating,all,2,38,build:战士 ／ 游侠：远程武器专家,572,753,596,195,8,8,1182,72,13728,1119,1779,1678,False
+alternating,all,2,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,428,799,88,3,3,532,27,13728,1165,1571,1840,False
+alternating,all,2,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,304,844,65,1,1,284,9,13728,1102,1471,2003,False
+alternating,all,4,0,Ref,572,162,959,25,0,0,0,0,27456,2294,2588,4270,False
+alternating,all,4,1,Artificer,572,449,769,101,4,4,1148,36,27456,2106,3705,3341,False
+alternating,all,4,2,Barbarian,572,594,678,153,11,9,1728,99,27456,2419,3010,3723,False
+alternating,all,4,3,Bard,572,360,803,34,1,1,792,9,27456,1378,5418,2356,False
+alternating,all,4,4,Cleric,572,620,690,157,53,42,1832,477,27456,2268,3598,3286,False
+alternating,all,4,5,Druid,572,524,742,129,14,14,1448,126,27456,2276,3327,3549,False
+alternating,all,4,6,Fighter,572,503,761,120,3,3,1364,27,27456,1740,3166,4246,False
+alternating,all,4,7,Monk,572,597,695,163,17,14,1740,153,27456,2244,2936,3972,False
+alternating,all,4,8,Paladin,572,632,672,147,9,8,1880,81,27456,2259,3460,3433,False
+alternating,all,4,9,Ranger,572,396,800,90,5,5,936,45,27456,2316,3170,3666,False
+alternating,all,4,10,Rogue,572,376,817,78,5,4,856,45,27456,2133,2956,4063,False
+alternating,all,4,11,Sorcerer,572,359,803,24,1,1,788,9,27456,1418,5660,2074,False
+alternating,all,4,12,Warlock,572,289,890,62,2,2,508,18,27456,2182,2798,4172,False
+alternating,all,4,13,Wizard,572,237,879,17,2,2,300,18,27456,1254,5984,1914,False
+alternating,all,4,14,Barbarian/Path of the Berserker/XPHB,572,661,645,172,26,19,1996,234,27456,2382,3138,3632,False
+alternating,all,4,15,Barbarian/Path of the World Tree/XPHB,572,630,657,161,13,12,1872,117,27456,2372,3069,3711,False
+alternating,all,4,16,Barbarian/Path of the Zealot/XPHB,572,695,631,180,19,17,2132,171,27456,2355,3224,3573,False
+alternating,all,4,17,Bard/College of Lore/XPHB,572,414,783,40,4,3,1008,36,27456,1329,5510,2313,False
+alternating,all,4,18,Bard/College of Valor/XPHB,572,345,840,35,1,1,732,9,27456,1510,5088,2554,False
+alternating,all,4,19,Fighter/Battle Master/XPHB,572,524,753,125,9,9,1448,81,27456,1779,3431,3942,False
+alternating,all,4,20,Fighter/Champion/XPHB,572,589,703,148,5,4,1708,45,27456,1741,3220,4191,False
+alternating,all,4,21,Fighter/Psi Warrior/XPHB,572,603,695,156,7,7,1764,63,27456,1997,3177,3978,False
+alternating,all,4,22,Fighter/Samurai/XGE,572,579,715,141,4,4,1668,36,27456,1795,3097,4260,False
+alternating,all,4,23,Monk/Warrior of Mercy/XPHB,572,818,543,217,40,32,2624,360,27456,2422,3404,3326,False
+alternating,all,4,24,Monk/Warrior of the Open Hand/XPHB,572,592,701,160,17,14,1720,153,27456,2193,2949,4010,False
+alternating,all,4,25,Paladin/Oath of Devotion/XPHB,572,654,646,164,21,18,1968,189,27456,2268,3477,3407,False
+alternating,all,4,26,Paladin/Oath of Vengeance/XPHB,572,631,664,153,9,9,1876,81,27456,2200,3556,3396,False
+alternating,all,4,27,Ranger/Gloom Stalker/XPHB,572,501,742,121,5,5,1356,45,27456,2357,3359,3436,False
+alternating,all,4,28,Ranger/Hunter/XPHB,572,451,768,104,7,5,1156,63,27456,2187,3324,3641,False
+alternating,all,4,29,Ranger/Swarmkeeper/TCE,572,417,786,97,9,8,1020,81,27456,2281,3194,3677,False
+alternating,all,4,30,Rogue/Assassin/XPHB,572,404,818,90,6,5,968,54,27456,2132,2988,4032,False
+alternating,all,4,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,421,786,91,5,5,1036,45,27456,2240,3330,3582,False
+alternating,all,4,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,572,690,140,36,24,1640,324,27456,2235,3330,3587,False
+alternating,all,4,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,552,700,135,23,19,1560,207,27456,2336,3404,3412,False
+alternating,all,4,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,586,690,147,34,24,1696,306,27456,2307,3474,3371,False
+alternating,all,4,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,496,751,120,5,5,1336,45,27456,2398,3168,3586,False
+alternating,all,4,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,354,844,77,3,3,768,27,27456,2444,2913,3795,False
+alternating,all,4,37,build:战士 ／ 奇械师：魔法装备武器平台,572,742,579,187,12,9,2320,108,27456,2050,3837,3265,False
+alternating,all,4,38,build:战士 ／ 游侠：远程武器专家,572,753,596,195,17,17,2364,153,27456,2225,3560,3367,False
+alternating,all,4,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,428,799,88,6,5,1064,54,27456,2321,3139,3692,False
+alternating,all,4,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,304,844,65,1,1,568,9,27456,2221,2932,3999,False
+alternating,all,8,0,Ref,572,162,959,25,0,0,0,0,54912,4581,5176,8547,False
+alternating,all,8,1,Artificer,572,449,769,101,8,7,2296,72,54912,4187,7418,6699,False
+alternating,all,8,2,Barbarian,572,594,678,153,22,16,3456,198,54912,4764,6018,7522,False
+alternating,all,8,3,Bard,572,360,803,34,2,2,1584,18,54912,2752,10822,4730,False
+alternating,all,8,4,Cleric,572,620,690,157,93,54,3664,837,54912,4560,7127,6617,False
+alternating,all,8,5,Druid,572,524,742,129,32,22,2896,288,54912,4550,6680,7074,False
+alternating,all,8,6,Fighter,572,503,761,120,6,5,2728,54,54912,3465,6346,8493,False
+alternating,all,8,7,Monk,572,597,695,163,43,30,3480,387,54912,4495,5881,7928,False
+alternating,all,8,8,Paladin,572,632,672,147,29,19,3760,261,54912,4530,6993,6781,False
+alternating,all,8,9,Ranger,572,396,800,90,13,10,1872,117,54912,4620,6361,7323,False
+alternating,all,8,10,Rogue,572,376,817,78,12,8,1712,108,54912,4251,5914,8139,False
+alternating,all,8,11,Sorcerer,572,359,803,24,2,2,1576,18,54912,2812,11319,4173,False
+alternating,all,8,12,Warlock,572,289,890,62,5,3,1016,45,54912,4309,5602,8393,False
+alternating,all,8,13,Wizard,572,237,879,17,2,2,600,18,54912,2489,11974,3841,False
+alternating,all,8,14,Barbarian/Path of the Berserker/XPHB,572,661,645,172,45,31,3992,405,54912,4705,6260,7339,False
+alternating,all,8,15,Barbarian/Path of the World Tree/XPHB,572,630,657,161,27,19,3744,243,54912,4701,6142,7461,False
+alternating,all,8,16,Barbarian/Path of the Zealot/XPHB,572,695,631,180,37,27,4264,333,54912,4711,6401,7192,False
+alternating,all,8,17,Bard/College of Lore/XPHB,572,414,783,40,7,5,2016,63,54912,2648,11009,4647,False
+alternating,all,8,18,Bard/College of Valor/XPHB,572,345,840,35,2,2,1464,18,54912,3006,10164,5134,False
+alternating,all,8,19,Fighter/Battle Master/XPHB,572,524,753,125,14,11,2896,126,54912,3514,6853,7937,False
+alternating,all,8,20,Fighter/Champion/XPHB,572,589,703,148,12,10,3416,108,54912,3508,6452,8344,False
+alternating,all,8,21,Fighter/Psi Warrior/XPHB,572,603,695,156,14,14,3528,126,54912,4005,6344,7955,False
+alternating,all,8,22,Fighter/Samurai/XGE,572,579,715,141,10,9,3336,90,54912,3599,6214,8491,False
+alternating,all,8,23,Monk/Warrior of Mercy/XPHB,572,818,543,217,93,59,5248,837,54912,4820,6868,6616,False
+alternating,all,8,24,Monk/Warrior of the Open Hand/XPHB,572,592,701,160,38,27,3440,342,54912,4396,5885,8023,False
+alternating,all,8,25,Paladin/Oath of Devotion/XPHB,572,654,646,164,48,30,3936,432,54912,4534,6951,6819,False
+alternating,all,8,26,Paladin/Oath of Vengeance/XPHB,572,631,664,153,28,22,3752,252,54912,4408,7156,6740,False
+alternating,all,8,27,Ranger/Gloom Stalker/XPHB,572,501,742,121,13,9,2712,117,54912,4749,6731,6824,False
+alternating,all,8,28,Ranger/Hunter/XPHB,572,451,768,104,15,11,2312,135,54912,4388,6636,7280,False
+alternating,all,8,29,Ranger/Swarmkeeper/TCE,572,417,786,97,17,13,2040,153,54912,4584,6388,7332,False
+alternating,all,8,30,Rogue/Assassin/XPHB,572,404,818,90,15,10,1936,135,54912,4233,5992,8079,False
+alternating,all,8,31,build:制图师奇械师 ／ 盗贼：Dora 探险支援,572,421,786,91,8,7,2072,72,54912,4508,6635,7161,False
+alternating,all,8,32,build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,572,572,690,140,59,38,3280,531,54912,4514,6622,7168,False
+alternating,all,8,33,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,552,700,135,60,31,3120,540,54912,4640,6842,6822,False
+alternating,all,8,34,build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,572,586,690,147,72,40,3392,648,54912,4621,6943,6740,False
+alternating,all,8,35,build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,572,496,751,120,11,10,2672,99,54912,4813,6327,7164,False
+alternating,all,8,36,build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,572,354,844,77,6,6,1536,54,54912,4877,5844,7583,False
+alternating,all,8,37,build:战士 ／ 奇械师：魔法装备武器平台,572,742,579,187,25,16,4640,225,54912,4116,7720,6468,False
+alternating,all,8,38,build:战士 ／ 游侠：远程武器专家,572,753,596,195,35,26,4728,315,54912,4431,7158,6715,False
+alternating,all,8,39,build:月亮德鲁伊 ／ 武僧：形态防御游击,572,428,799,88,8,6,2128,72,54912,4669,6244,7391,False
+alternating,all,8,40,build:诡术师游荡者 ／ 法师：技能控制混合,572,304,844,65,3,3,1136,27,54912,4452,5867,7985,False

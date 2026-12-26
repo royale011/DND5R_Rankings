@@ -1,0 +1,17 @@
+﻿side,level,seat,id,hp,speed,perception,stealth,armor,origins,prepared,basis,offers,packet
+full,1,Wizard,wizard,8,30,3,4,,5etools-src/data/races.json#/race/94,Find Familiar|Mage Armor|Magic Missile|Shield,spellbook/slot|spellbook/ritual|wizard-ritual/ritual,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,1,Cleric,cleric,10,30,5,2,Chain Shirt,5etools-src/data/races.json#/race/94,Bless|Command|Cure Wounds|Healing Word,,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,1,Warlock,warlock,10,30,3,2,Leather Armor,5etools-src/data/races.json#/race/94,Armor of Agathys|Hex,pact-tome/slot|pact-tome/ritual,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,1,Rogue,rogue,10,30,3,7,Leather Armor,5etools-src/data/races.json#/race/94,,,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,2,Wizard,wizard,14,30,3,4,,5etools-src/data/races.json#/race/94,Burning Hands|Feather Fall|Mage Armor|Magic Missile|Shield,spellbook/slot|spellbook/ritual|wizard-ritual/ritual,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,2,Cleric,cleric,17,30,5,2,Breastplate,5etools-src/data/races.json#/race/94,Bless|Command|Cure Wounds|Healing Word|Shield of Faith,,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,2,Warlock,warlock,17,30,3,2,Leather Armor,5etools-src/data/races.json#/race/94,Armor of Agathys|Hellish Rebuke|Hex,pact-tome/slot|pact-tome/ritual,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+full,2,Rogue,rogue,17,30,3,7,Leather Armor,5etools-src/data/races.json#/race/94,,,0,77d5d2fb12360d0bd3ab9167d2bde32fb4ee88ca2405183525953d4c4cb6d1c9
+ref,1,Ref,wizard,8,30,2,2,Scale Mail,,,,0,a788b710819778b2ab325c14d0daa8765d3dd5d7d488a5ac381889fb7931089e
+ref,1,Cleric,cleric,10,30,5,2,Chain Shirt,5etools-src/data/races.json#/race/94,Bless|Command|Cure Wounds|Healing Word,,0,a788b710819778b2ab325c14d0daa8765d3dd5d7d488a5ac381889fb7931089e
+ref,1,Warlock,warlock,10,30,3,2,Leather Armor,5etools-src/data/races.json#/race/94,Armor of Agathys|Hex,pact-tome/slot|pact-tome/ritual,0,a788b710819778b2ab325c14d0daa8765d3dd5d7d488a5ac381889fb7931089e
+ref,1,Rogue,rogue,10,30,3,7,Leather Armor,5etools-src/data/races.json#/race/94,,,0,a788b710819778b2ab325c14d0daa8765d3dd5d7d488a5ac381889fb7931089e
+ref,2,Ref,wizard,14,30,2,2,Scale Mail,,,,0,bf5d44a14dc27e510d56d063292f76edfb3f5f9bc2bfaf087b25a7b26810c639
+ref,2,Cleric,cleric,17,30,5,2,Breastplate,5etools-src/data/races.json#/race/94,Bless|Command|Cure Wounds|Healing Word|Shield of Faith,,0,bf5d44a14dc27e510d56d063292f76edfb3f5f9bc2bfaf087b25a7b26810c639
+ref,2,Warlock,warlock,17,30,3,2,Leather Armor,5etools-src/data/races.json#/race/94,Armor of Agathys|Hellish Rebuke|Hex,pact-tome/slot|pact-tome/ritual,0,bf5d44a14dc27e510d56d063292f76edfb3f5f9bc2bfaf087b25a7b26810c639
+ref,2,Rogue,rogue,17,30,3,7,Leather Armor,5etools-src/data/races.json#/race/94,,,0,bf5d44a14dc27e510d56d063292f76edfb3f5f9bc2bfaf087b25a7b26810c639

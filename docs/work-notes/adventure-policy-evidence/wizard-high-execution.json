@@ -1,0 +1,754 @@
+{
+  "scope": "Same-source high Wizard mechanism receipts, not build frequency or task effects",
+  "rankEligible": false,
+  "rawTraceSha256": "5c5290500d961cf0a152e980a18aca0d38056fe88435a67e4ee94e7f5dc357f7",
+  "cases": [
+    {
+      "label": "initial-18",
+      "pick": "Wizard:18:0:0:0:0",
+      "seconds": 6,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [],
+      "history": [],
+      "bookCount": 40,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Dispel Magic",
+        "Feather Fall",
+        "Fireball",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "initial-19",
+      "pick": "Wizard:19:0:0:0:0",
+      "seconds": 6,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [],
+      "history": [],
+      "bookCount": 42,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Fireball",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "initial-20",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 6,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "mastery-free-and-slot",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 18,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "one-mastery-and-real-vacancy",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 28800,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Web|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 28800,
+          "kind": "signature-rest-recovery",
+          "restKind": "long-rest",
+          "cleared": [],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": true,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        },
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 28800,
+          "kind": "mastery-replaced",
+          "dropped": "Scorching Ray|XPHB",
+          "chosen": "Web|XPHB",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/27",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/27",
+            "name": "Spell Mastery"
+          },
+          "ordinaryVacancies": 1
+        }
+      ],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Scorching Ray"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "mastery-through-successive-real-rests",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 115200,
+      "mastery": [
+        "Chromatic Orb|XPHB",
+        "Web|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 28800,
+          "kind": "signature-rest-recovery",
+          "restKind": "long-rest",
+          "cleared": [],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": true,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        },
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 28800,
+          "kind": "mastery-replaced",
+          "dropped": "Scorching Ray|XPHB",
+          "chosen": "Web|XPHB",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/27",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/27",
+            "name": "Spell Mastery"
+          },
+          "ordinaryVacancies": 1
+        },
+        {
+          "eventId": "rest-event-5",
+          "actorId": "w",
+          "at": 115200,
+          "kind": "signature-rest-recovery",
+          "restKind": "long-rest",
+          "cleared": [],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": true,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        },
+        {
+          "eventId": "rest-event-5",
+          "actorId": "w",
+          "at": 115200,
+          "kind": "mastery-replaced",
+          "dropped": "Magic Missile|XPHB",
+          "chosen": "Chromatic Orb|XPHB",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/27",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/27",
+            "name": "Spell Mastery"
+          },
+          "ordinaryVacancies": 2
+        }
+      ],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Magic Missile",
+        "Scorching Ray"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "copied-book-to-mastery",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 43206,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Shatter|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 43200,
+          "kind": "signature-rest-recovery",
+          "restKind": "long-rest",
+          "cleared": [],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": true,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        },
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 43200,
+          "kind": "mastery-replaced",
+          "dropped": "Scorching Ray|XPHB",
+          "chosen": "Shatter|XPHB",
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/27",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/27",
+            "name": "Spell Mastery"
+          },
+          "ordinaryVacancies": 0
+        }
+      ],
+      "bookCount": 45,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "signature-separate-and-real-recovery",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 36012,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 1
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [
+        {
+          "eventId": "rest-event-2",
+          "actorId": "w",
+          "at": 7206,
+          "kind": "signature-rest-recovery",
+          "restKind": "short-rest",
+          "cleared": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": false,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        },
+        {
+          "eventId": "rest-event-5",
+          "actorId": "w",
+          "at": 36012,
+          "kind": "signature-rest-recovery",
+          "restKind": "long-rest",
+          "cleared": [],
+          "available": [
+            "Fireball",
+            "Glyph of Warding"
+          ],
+          "nativeLongRestAlreadyReset": true,
+          "sourceRef": {
+            "path": "5etools-src/data/class/class-wizard.json",
+            "pointer": "/classFeature/29",
+            "sha256": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+            "visibility": "public",
+            "sourceId": "XPHB:5etools-src/data/class/class-wizard.json#/classFeature/29",
+            "name": "Signature Spells"
+          }
+        }
+      ],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    },
+    {
+      "label": "signature-high-slot",
+      "pick": "Wizard:20:0:0:0:0",
+      "seconds": 12,
+      "mastery": [
+        "Magic Missile|XPHB",
+        "Scorching Ray|XPHB"
+      ],
+      "signature": [
+        {
+          "uid": "Fireball|XPHB",
+          "remaining": 0
+        },
+        {
+          "uid": "Glyph of Warding|XPHB",
+          "remaining": 1
+        }
+      ],
+      "history": [],
+      "bookCount": 44,
+      "ordinaryPrepared": [
+        "Alarm",
+        "Arcane Eye",
+        "Chromatic Orb",
+        "Cone of Cold",
+        "Contingency",
+        "Counterspell",
+        "Detect Magic",
+        "Dimension Door",
+        "Disintegrate",
+        "Dispel Magic",
+        "Feather Fall",
+        "Globe of Invulnerability",
+        "Greater Invisibility",
+        "Hypnotic Pattern",
+        "Invisibility",
+        "Knock",
+        "Mage Armor",
+        "Misty Step",
+        "Passwall",
+        "Polymorph",
+        "Shield",
+        "Sleep",
+        "Teleportation Circle",
+        "Wall of Force",
+        "Web"
+      ],
+      "slots": [
+        4,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "sessionMechanismAssessment": {
+        "executionFaults": [],
+        "scorable": true
+      }
+    }
+  ]
+}

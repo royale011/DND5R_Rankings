@@ -1,0 +1,86 @@
+{
+  "baseline": {
+    "commit": "903cfa97f8794854558681cb8186aaaf412944be",
+    "vendors": {
+      "5etools-cn": {
+        "commit": "d78937125d5e3b4983dbf5ea86986ac6b313723f",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      },
+      "5etools-homebrew": {
+        "commit": "7af8199d26e986a7ba01c13ca212c06a6fa46e04",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      },
+      "5etools-src": {
+        "commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      },
+      "5etools-unearthed-arcana": {
+        "commit": "7c93aee12ef49937c09aa9a6a76c2199d0f142f1",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      },
+      "DND2014_legacy": {
+        "commit": "3a119510202d495a37606880ec47526e3a367d01",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      },
+      "DND5e_chm": {
+        "commit": "aa85d1685dd0c226007c5e84e96cb1364a21b29b",
+        "payload": "hardlinks to audited public archive; never edit",
+        "git": "independent metadata with read-only local object alternate"
+      }
+    },
+    "cpus": [
+      13
+    ],
+    "root": "/tmp/native-spell-loadout-rules/repo",
+    "source_payloads_read_only": true,
+    "score_changes": false
+  },
+  "files": {
+    "5etools-src/data/class/class-bard.json": "6a5529d642061f3b8c84304051b0c2fe61c1040e930ad39275396460fb9dcf27",
+    "5etools-src/data/class/class-cleric.json": "1d9100e7546ead72d1ee59d888f53b7d2ba228d94641761666a311c83d374851",
+    "5etools-src/data/class/class-druid.json": "e0292c6e303254d9fed96d10336886118f04deedc3fbfee83db839fda6c5dfa0",
+    "5etools-src/data/class/class-paladin.json": "3a282030fe790e9f8ce07768caadce5e8f211c6840b74f3616fdccfb5aa0b53f",
+    "5etools-src/data/class/class-ranger.json": "f899dca581eeac5c8b30af37fa4da8773d5dd9d742bacf6f4bfc314b963d875a",
+    "5etools-src/data/class/class-sorcerer.json": "25cee9c9c50750db33fc988287acddc4b54329079cde4302bc97dfda301ae91e",
+    "5etools-src/data/class/class-warlock.json": "34d319fdef0b5184150b5c182038fe3ee7be89746efca4579a50e6a58fc93bb4",
+    "5etools-src/data/class/class-wizard.json": "a9a751eee25b43742ddf73d459ddea1839214fde676c69c4455ccd1bf9955e70",
+    "5etools-src/data/class/class-artificer.json": "7f26e424a66cf06b3671cdd2e3a05bfe334b33fa5ddce5a27f8885bd4c6a01d6",
+    "5etools-src/data/book/book-xphb.json": "68a466006371a0c1863da6851c3cc2d1f968ce569a7795c9c190a3293795eaba",
+    "5etools-src/data/class/class-fighter.json": "00ade2185686e9bb289b06071bd9cd2bff33c9565bfa6f71f176b2f2c51a2fa3",
+    "5etools-src/data/class/class-rogue.json": "a58cad58bb99170a89e98d460c7cf429a7e5ce7ce1eb6587f61617c1cd5459fb",
+    "5etools-src/data/feats.json": "7463fcbe9d5f3d01428b6c3433186c6b5c405d0187d976de2c081f9edcd5fbc2",
+    "5etools-src/data/optionalfeatures.json": "691c686e2f76cfdb8c01c89d2d9e9351887a66e33b4f95e6bf0868656b1c5992",
+    "5etools-src/data/variantrules.json": "497cc894d3c2680c170cb29d827d48597670b0ba033e2691d8b92e6e4c056c6c",
+    "5etools-src/data/backgrounds.json": "97b576f45f8770aaba058c6b0b6b21380bba572a63c869a4d33bbcb5e3f05565",
+    "5etools-src/data/class/class-barbarian.json": "62e28af3b409568a6cbf067e228052f38d4815c3bf20584eaaf407c2df0ba6c0",
+    "5etools-src/data/class/class-monk.json": "cadfc1b35e4fa44a11cc2a0bc054a139e4f1262ba8a7acb3b806783d3db7c8fb",
+    "5etools-src/data/book/book-xdmg.json": "470dea013ba2fbb1ec0c063aac0e2fc157f726d7efaca584cfb4256ca402e701",
+    "5etools-src/data/items.json": "044746d2f531ff83174fe327c9a6592a132607e17f66a8a2a546a904f28d5155",
+    "5etools-homebrew/class/Benjamin Huffman; The Magus - 2024.json": "ea6f92d23774815d17db6fd3bbdb003575fa9e9cd40f36ce3c610152186d7831",
+    "5etools-homebrew/collection/Loot Tavern; Heliana's Guide To Monster Hunting.json": "f26d1196df1d180b033186b6a00f2355b0a97686fad09baa82cce43469cdd5a1",
+    "5etools-src/data/class/class-sidekick.json": "8075ac640418e7ea9558a4f173cf11d011020c00d5f8b994eaa33759d5849a7f",
+    "5etools-homebrew/collection/Palaeo Games; Dr Dhrolins Dictionary of Dinosaurs - 2024.json": "0912ea907908ae9bc89a1e9fe28fa371cfa6348d959aa6dd7575ced1176be8b0",
+    "5etools-homebrew/class/Mage Hand Press; Gunslinger.json": "df6e85e2dded78d2bbdd29646a632de072b9ca034d4fe2515dbe84d99da8fde2",
+    "5etools-homebrew/class/MCDM Productions; The Illrigger Revised.json": "a8c94b3ef0c8c4a98fd0f5585314aef7d4616d544026d0ee3d1044b399ec505d",
+    "5etools-homebrew/collection/Ghostfire Gaming; Grim Hollow - Player's Guide - 2024.json": "db3789f0851c868dbf28b3843f6782e38110228d7692cb780dca79454235c488",
+    "5etools-homebrew/class/Matthew Mercer; Blood Hunter (2022).json": "00c08ba8d0067cf2b8b0754ab8e3826f375f569ce9e9f9fd58302560aa02f5e3",
+    "5etools-src/data/spells/spells-xphb.json": "4f5dc87ee487a9c2efb461bfe392cb5a7f4a47757edd8a87ab58d3821728dcf7",
+    "Rankings/法师/神圣奇术/README.md": "5a7f193f1af70739f112f0a799b600729194fcc3bb16970e562b0316e83b9092",
+    ".codex/skills/theurgy-ua-ranking-review/references/domain-mapping.md": "48b58af3e3f5d55dd889e5e1d200095e795b136819aab74efa35fe03b4a5e25e",
+    ".codex/skills/strixhaven-ua-ranking-review/references/college-mapping.md": "8771bfc212ceb4d0cf21eacb571e2ea4a6012ae350470cd899a23440aa431be5",
+    ".codex/skills/official-dnd-ranking-review/references/srd521-compat.md": "0130535fadbe9c47a8587d6a35ef24137002069081093f05b46c9afca2796415"
+  },
+  "methodology": {
+    "original_path": ".codex/skills/official-dnd-ranking-review/references/adventure-strategies.md",
+    "snapshot": "methodology/adventure-strategies.md",
+    "sha256": "a0cede269f8dea5862a20b6d3fe3f81134ddc282cad455028b77ea5038f8440a",
+    "actual_read": true,
+    "source_tree_baseline_unchanged": true
+  },
+  "web_rulings": "official-rulings.json; short excerpt fingerprint, not a full-page snapshot"
+}

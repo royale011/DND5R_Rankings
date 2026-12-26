@@ -1,0 +1,30 @@
+{
+  "worlds": 64,
+  "prefixPairs": {
+    "brief": 32,
+    "office": 32,
+    "release": 32,
+    "hostageTruce": 32,
+    "border": 32
+  },
+  "releasedBy": {
+    "warden": 32,
+    "Wizard": 8,
+    "none": 8,
+    "Rogue": 16
+  },
+  "achieved": {
+    "trade": 32,
+    "hostage": 56,
+    "truce": 16
+  },
+  "edition": "b89b7c52da55161024069992afd32597ba2a780e07f3584a69ee83bb1c683fea",
+  "plan": "a54c0e96149de65ab6884e4093d7d821147c7e5e0f15be7bbb6dab29beb9fbf1",
+  "program": {
+    "parley_check.mjs": "d32f3a62bf289fe2de8410d48caae8f6b8fb0eb8f1723cd26e83450e628616dc",
+    "parley_check.py": "fc5d3bac3227d703d8d703f0b6364ffc82e760a76b4bc56f451460f629b155c7"
+  },
+  "observations": "2bbcee48800f170998fd244124c4618640f0dcd620d82811b309ae26ecf9122a",
+  "rankingEligible": false,
+  "scope": "new combinations in one existing local scenario; no population weights"
+}

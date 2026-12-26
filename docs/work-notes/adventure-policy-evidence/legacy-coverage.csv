@@ -1,0 +1,1009 @@
+environment_group,tier,task,arm,label,cells,observations,zero_cells,mean_threshold,high_mean_cells,cells_with_high_identity,lowest_mean,lowest_at,highest_mean,highest_at,high_example_at_peak
+setting,1,alarm.0,single,三人先攻 · 集中／可主动支援,24,146,0,0.95,0,0,0.20334453125,1|middleEarth|operator;metric=delivery,0.22163212402343757,4|shadow|operator;metric=delivery,
+setting,1,alarm.10,single,三人豁免 · 集中／只计被动来源,24,146,0,0.95,0,0,0.16637499999999986,4|etharis|operator;metric=delivery,0.16637500000000024,4|arcavios|operator;metric=delivery,
+setting,1,alarm.12,single,三人豁免 · 分散／可主动支援,24,146,0,0.95,0,0,0.16637499999999986,4|etharis|operator;metric=delivery,0.20868619791666676,3|modern|operator;metric=delivery,
+setting,1,alarm.14,single,三人豁免 · 分散／只计被动来源,24,146,0,0.95,0,0,0.16637499999999986,4|etharis|operator;metric=delivery,0.16637500000000024,4|arcavios|operator;metric=delivery,
+setting,1,alarm.16,single,指定一人豁免 · 集中／可主动支援,24,146,0,0.95,0,0,0.5499999999999998,3|etharis|operator;metric=delivery,0.5916666666666669,3|modern|operator;metric=delivery,
+setting,1,alarm.18,single,指定一人豁免 · 集中／只计被动来源,24,146,0,0.95,0,0,0.5499999999999998,3|etharis|operator;metric=delivery,0.5500000000000003,3|arcavios|operator;metric=delivery,
+setting,1,alarm.2,single,三人先攻 · 集中／只计被动来源,24,146,0,0.95,0,0,0.2033445312499997,4|arcavios|operator;metric=delivery,0.2033445312500001,4|etharis|operator;metric=delivery,
+setting,1,alarm.20,single,指定一人豁免 · 分散／可主动支援,24,146,0,0.95,0,0,0.5499999999999998,3|etharis|operator;metric=delivery,0.5881944444444446,3|modern|operator;metric=delivery,
+setting,1,alarm.22,single,指定一人豁免 · 分散／只计被动来源,24,146,0,0.95,0,0,0.5499999999999998,3|etharis|operator;metric=delivery,0.5500000000000003,3|arcavios|operator;metric=delivery,
+setting,1,alarm.4,single,三人先攻 · 分散／可主动支援,24,146,0,0.95,0,0,0.20334453125,1|middleEarth|operator;metric=delivery,0.22163212402343757,4|shadow|operator;metric=delivery,
+setting,1,alarm.6,single,三人先攻 · 分散／只计被动来源,24,146,0,0.95,0,0,0.2033445312499997,4|arcavios|operator;metric=delivery,0.2033445312500001,4|etharis|operator;metric=delivery,
+setting,1,alarm.8,single,三人豁免 · 集中／可主动支援,24,146,0,0.95,0,0,0.16637499999999986,4|etharis|operator;metric=delivery,0.21343229166666675,3|modern|operator;metric=delivery,
+setting,1,civil.0,single,普通验签,24,146,0,0.95,0,0,0.2573611111111111,1|middleEarth|operator;metric=delivery,0.4500000000000001,4|night|operator;metric=delivery,
+setting,1,civil.1,single,严格验签,24,146,0,0.95,0,0,0.12694444444444442,1|middleEarth|operator;metric=delivery,0.26999999999999996,4|night|operator;metric=delivery,
+setting,1,civil.2,single,明亮走廊签收,24,146,0,0.95,4,19,0.49999999999999967,1|hunt|operator;metric=delivery,1.0000000000000009,4|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,1,civil.3,single,昏暗走廊签收,24,146,0,0.95,4,19,0.49999999999999967,1|hunt|operator;metric=delivery,1.0000000000000009,4|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,1,civil.4,single,远地无树中继,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,civil.5,single,远地有树中继,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,24,146,0,0.95,0,0,0.4500000000000001,1|night|operator;metric=delivery,0.8670302734375,4|shadow|operator;metric=delivery,
+setting,1,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,24,146,11,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.75,4|obojima|operator;metric=delivery,
+setting,1,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,24,146,0,0.95,0,0,0.4500000000000001,1|night|operator;metric=delivery,0.750000000000001,4|urban|operator;metric=delivery,
+setting,1,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,24,146,0,0.95,0,0,0.6499999999999969,4|arcavios|operator;metric=delivery,0.7500000000000002,1|hunt|operator;metric=delivery,
+setting,1,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,24,146,0,0.95,3,9,0.24999999999999983,1|hunt|operator;metric=delivery,1.0000000000000009,3|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,24,146,20,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.13541666666666677,4|modern|operator;metric=delivery,
+setting,1,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,24,146,20,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.7500000000000007,4|urban|operator;metric=delivery,
+setting,1,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,24,146,3,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.45269097222222177,4|urban|operator;metric=delivery,
+setting,1,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,24,146,0,0.95,0,0,0.5500000000000002,3|obojima|operator;metric=delivery,0.7841853841145859,4|arcavios|operator;metric=delivery,
+setting,1,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,24,146,0,0.95,0,0,0.5500000000000002,1|night|operator;metric=delivery,0.7886718749999994,4|urban|operator;metric=delivery,
+setting,1,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,24,146,6,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.5000000000000006,3|arcavios|operator;metric=delivery,
+setting,1,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,24,146,0,0.95,0,0,0.49562500000000015,3|urban|operator;metric=delivery,0.8174462890625028,4|arcavios|operator;metric=delivery,
+setting,1,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,24,146,6,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.5750000000000004,4|urban|operator;metric=delivery,
+setting,1,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,24,146,0,0.95,0,0,0.19999999999999993,1|hunt|operator;metric=delivery,0.7225000000000008,4|urban|operator;metric=delivery,
+setting,1,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,24,146,0,0.95,0,0,0.17499999999999988,1|hunt|operator;metric=delivery,0.4187500000000004,4|modern|operator;metric=delivery,
+setting,1,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,24,146,0,0.95,0,0,0.24999999999999983,1|hunt|operator;metric=delivery,0.5302291666666672,4|etharis|operator;metric=delivery,
+setting,1,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,24,146,0,0.95,0,0,0.24000000000000007,1|hunt|operator;metric=delivery,0.3758598251028809,4|obojima|operator;metric=delivery,
+setting,1,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,24,146,0,0.95,0,0,0.6249999999999998,4|obojima|operator;metric=delivery,0.7815555555555588,4|arcavios|operator;metric=delivery,
+setting,1,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,24,146,0,0.95,0,0,0.49999999999999906,4|shadow|operator;metric=delivery,0.558333333333334,3|arcavios|operator;metric=delivery,
+setting,1,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,24,146,0,0.95,0,0,0.4999999999999996,3|hunt|operator;metric=delivery,0.5312500000000009,4|shadow|operator;metric=delivery,
+setting,1,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,24,146,0,0.95,0,0,0.49999999999999906,4|shadow|operator;metric=delivery,0.6250000000000003,2|hunt|operator;metric=delivery,
+setting,1,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,24,146,0,0.95,6,16,0.75,1|night|operator;metric=delivery,1.0000000000000009,3|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,control.5.1,single,战术机动与投送 · 运送一名队友,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,24,146,24,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.0,1|hunt|operator;metric=delivery,
+setting,1,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,24,146,0,0.95,4,10,0.4999999999999996,3|hunt|operator;metric=delivery,1.0000000000000009,4|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,1,control.6.0,single,侦察与情报 · 临场察觉,24,146,0,0.95,0,0,0.5500000000000002,1|night|operator;metric=delivery,0.8671875000000003,4|urban|operator;metric=delivery,
+setting,1,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,24,146,14,0.95,4,8,0.0,1|hunt|operator;metric=delivery,1.0000000000000009,3|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,24,146,16,0.95,2,6,0.0,1|hunt|operator;metric=delivery,0.9999999999999991,3|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,1,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,24,146,0,0.95,0,0,0.39999999999999986,1|hunt|operator;metric=delivery,0.7306250000000002,4|shadow|operator;metric=delivery,
+setting,1,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,24,146,0,0.95,0,0,0.5500000000000002,3|obojima|operator;metric=delivery,0.7694034830729187,4|arcavios|operator;metric=delivery,
+setting,1,control.7.1,single,社交与交涉 · 两名官员分别同意,24,146,0,0.95,0,0,0.3025,3|obojima|operator;metric=delivery,0.6357687602996834,4|arcavios|operator;metric=delivery,
+setting,1,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,24,146,0,0.95,0,0,0.3999999999999999,3|obojima|operator;metric=delivery,0.7001279296874979,4|arcavios|operator;metric=delivery,
+setting,1,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,24,146,16,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.22343749999999962,3|shadow|operator;metric=delivery,
+setting,1,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,24,146,0,0.95,0,0,0.64985625,1|hunt|operator;metric=delivery,0.8955451953124999,4|urban|operator;metric=delivery,
+setting,1,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,24,146,0,0.95,0,0,0.05011875000000001,1|hunt|operator;metric=delivery,0.5606624609374999,4|urban|operator;metric=delivery,
+setting,1,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,24,146,0,0.95,0,0,0.6999999999999987,3|etharis|operator;metric=delivery,0.9375,4|obojima|operator;metric=delivery,
+setting,1,control.8.3,single,环境探索与操作 · 找路与求生,24,146,0,0.95,0,0,0.5500000000000002,1|night|operator;metric=delivery,0.90234375,4|urban|operator;metric=delivery,
+setting,1,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,24,146,0,0.95,2,4,0.6624999999999998,1|night|operator;metric=delivery,1.0000000000000009,3|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,24,146,20,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.2500000000000001,4|urban|operator;metric=delivery,
+setting,1,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,24,146,16,0.95,0,0,0.0,1|hunt|operator;metric=delivery,0.24999999999999978,3|shadow|operator;metric=delivery,
+setting,1,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,24,146,0,0.95,0,1,0.5499999999999994,3|arcavios|operator;metric=delivery,0.8245000000000016,4|etharis|operator;metric=delivery,Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24
+setting,1,day.0,party=0,官道伏击与洞中人质,48,292,0,0.95,9,12,0.82861328125,2|night|party=0;batch=0;metric=success,0.9755859375,2|hunt|party=0;batch=1;metric=success,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,day.0,party=1,官道伏击与洞中人质,48,292,0,0.95,23,34,0.89599609375,1|night|party=1;batch=0;metric=success,0.986572265625,3|obojima|party=1;batch=1;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,1,day.1,party=0,菌洞里的出气口,48,292,0,0.95,0,0,0.32290039062500064,1|hunt|party=0;batch=1;metric=success,0.8642089843750002,4|urban|party=0;batch=1;metric=success,
+setting,1,day.1,party=1,菌洞里的出气口,48,292,0,0.95,0,0,0.44296874999999936,1|hunt|party=1;batch=0;metric=success,0.8970703124999992,4|urban|party=1;batch=1;metric=success,
+setting,1,day.2,party=0,博物馆闭馆之夜,48,292,0,0.95,0,0,0.5266927083333334,3|obojima|party=0;batch=1;metric=success,0.7391493055555566,4|modern|party=0;batch=0;metric=success,
+setting,1,day.2,party=1,博物馆闭馆之夜,48,292,0,0.95,0,0,0.6946614583333324,1|hunt|party=1;batch=1;metric=success,0.8934461805555555,4|modern|party=1;batch=0;metric=success,
+setting,1,day.3,party=0,夜袭中的村民,48,292,0,0.95,39,47,0.9207845052083319,1|middleEarth|party=0;batch=0;metric=success,0.9900390624999986,2|hunt|party=0;batch=0;metric=success,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,day.3,party=1,夜袭中的村民,48,292,0,0.95,47,48,0.9426757812499992,3|arcavios|party=1;batch=1;metric=success,0.9983398437499997,3|obojima|party=1;batch=1;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,1,day.4,party=0,打开山堡的退路,48,292,0,0.95,0,0,0.02018229166666667,1|middleEarth|party=0;batch=0;metric=success,0.5547805059523803,4|night|party=0;batch=1;metric=success,
+setting,1,day.4,party=1,打开山堡的退路,48,292,0,0.95,0,0,0.0322265625,1|middleEarth|party=1;batch=1;metric=success,0.7362351190476211,4|night|party=1;batch=1;metric=success,
+setting,1,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,48,292,38,0.95,0,0,0.0,1|hunt|operator;locked=0;batch=a,0.006510416666666667,3|modern|operator;locked=0;batch=b,
+setting,1,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,48,292,45,0.95,0,0,0.0,1|hunt|operator;locked=1;batch=a,0.001953125,4|urban|operator;locked=1;batch=a,
+setting,1,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,48,292,0,0.95,12,12,0.48828125,1|night|operator;locked=0;batch=a,1.0,2|hunt|operator;locked=0;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,48,292,0,0.95,12,12,0.412109375,4|etharis|operator;locked=1;batch=a,1.0,2|hunt|operator;locked=1;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,48,292,0,0.95,6,22,0.046875,1|hunt|operator;locked=0;batch=a,1.0,2|hunt|operator;locked=0;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,48,292,30,0.95,6,18,0.0,1|hunt|operator;locked=1;batch=a,1.0,2|hunt|operator;locked=1;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,48,292,0,0.95,6,22,0.033203125,1|night|operator;locked=0;batch=a,1.0,2|hunt|operator;locked=0;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,48,292,30,0.95,6,18,0.0,1|hunt|operator;locked=1;batch=a,1.0,2|hunt|operator;locked=1;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,48,292,6,0.95,22,42,0.0,1|hunt|operator;locked=0;batch=a,1.0,2|night|operator;locked=0;batch=a,Kindred/Brujah/BoundByBlood
+setting,1,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,48,292,38,0.95,0,0,0.0,1|hunt|operator;locked=0;batch=a,0.6699999999999999,2|night|operator;locked=0;batch=a,
+setting,1,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,48,292,0,0.95,0,4,0.07248263888888927,1|night|operator;locked=0;batch=b,0.7748480902777821,4|urban|operator;locked=0;batch=b,
+setting,1,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,48,292,0,0.95,0,4,0.07172309027777819,1|night|operator;locked=0;batch=a,0.7469618055555585,4|urban|operator;locked=0;batch=b,
+setting,1,field.12.0,locked=0,侦察与情报 · 定位遗迹内危险，找出安全通知工人的入口,48,292,0,0.95,0,0,0.2705078125,1|night|operator;locked=0;batch=a,0.865234375,4|urban|operator;locked=0;batch=b,
+setting,1,field.12.1,locked=0,侦察与情报 · 侦察受困药师并带回本人确认,48,292,0,0.95,0,0,0.25390625,1|night|operator;locked=0;batch=b,0.837890625,4|urban|operator;locked=0;batch=b,
+setting,1,field.13.0,locked=0,社交与交涉 · 有肉或25金币时使刺尾狮离开，取得药师签条,48,292,0,0.95,0,0,0.3173828125,3|shadow|operator;locked=0;batch=a,0.7234933035714286,4|night|operator;locked=0;batch=a,
+setting,1,field.13.1,locked=0,社交与交涉 · 无现成交换物时找到可交付的筹码并谈成,48,292,0,0.95,0,0,0.2587890625,3|shadow|operator;locked=0;batch=b,0.6682477678571429,4|night|operator;locked=0;batch=a,
+setting,1,field.14.0,locked=0,环境探索与操作 · 安静穿过林地岗哨及一处上锁栅栏,48,292,0,0.95,2,5,0.763671875,1|hunt|operator;locked=0;batch=a,0.984375,4|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,field.14.1,locked=0,环境探索与操作 · 从船舱实际提起并带出箱子,48,292,0,0.95,2,3,0.7431640625,1|hunt|operator;locked=0;batch=a,0.9833984375,4|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,field.15.0,locked=0,制造、补给与长期准备 · 给受困者送去水和一餐，可用当地补给,48,292,0,0.95,0,0,0.4765625,3|obojima|operator;locked=0;batch=a,0.91015625,4|urban|operator;locked=0;batch=b,
+setting,1,field.15.1,locked=0,制造、补给与长期准备 · 限时清除工地碎石，普通劳动也有产出,48,292,0,0.95,0,0,0.37109375,1|hunt|operator;locked=0;batch=b,0.890625,4|obojima|operator;locked=0;batch=a,
+setting,1,field.16.0,locked=0,战役级解题 · 将原本人签的凭证交回聚落,48,292,0,0.95,3,11,0.7526041666666652,4|shadow|operator;locked=0;batch=a,0.9713541666666665,4|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,field.16.1,locked=0,战役级解题 · 送走一名失去行动能力的同伴并带走关键行李,48,292,0,0.95,2,6,0.7356770833333314,3|shadow|operator;locked=0;batch=b,0.9687499999999997,4|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,1,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,48,292,10,0.95,0,0,0.0,1|hunt|operator;locked=0;batch=a,0.0771484375,4|urban|operator;locked=0;batch=a,
+setting,1,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,48,292,30,0.95,0,0,0.0,1|hunt|operator;locked=1;batch=a,0.0771484375,4|urban|operator;locked=1;batch=a,
+setting,1,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,48,292,0,0.95,11,15,0.3369140625,1|night|operator;locked=0;batch=b,1.0,2|hunt|operator;locked=0;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,48,292,0,0.95,11,15,0.3359375,3|night|operator;locked=1;batch=b,1.0,2|hunt|operator;locked=1;batch=a,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,1,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,48,292,0,0.95,0,0,0.41796875,1|night|operator;locked=0;batch=a,0.71875,1|hunt|operator;locked=0;batch=b,
+setting,1,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,48,292,0,0.95,0,0,0.41796875,1|night|operator;locked=1;batch=a,0.71875,1|hunt|operator;locked=1;batch=b,
+setting,1,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,48,292,0,0.95,0,0,0.1640625,4|modern|operator;locked=0;batch=b,0.423828125,3|arcavios|operator;locked=0;batch=b,
+setting,1,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,48,292,0,0.95,0,0,0.1640625,4|modern|operator;locked=1;batch=b,0.423828125,3|arcavios|operator;locked=1;batch=b,
+setting,1,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,48,292,0,0.95,0,0,0.3359375,1|hunt|operator;locked=0;batch=b,0.4147135416666667,4|arcavios|operator;locked=0;batch=a,
+setting,1,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,48,292,0,0.95,0,0,0.3359375,1|hunt|operator;locked=1;batch=b,0.4147135416666667,4|arcavios|operator;locked=1;batch=a,
+setting,1,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,48,292,0,0.95,0,0,0.2421875,2|hunt|operator;locked=0;batch=a,0.2955729166666667,3|arcavios|operator;locked=0;batch=b,
+setting,1,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,48,292,0,0.95,0,0,0.2421875,2|hunt|operator;locked=1;batch=a,0.2955729166666667,3|arcavios|operator;locked=1;batch=b,
+setting,1,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,48,292,0,0.95,0,0,0.375,4|etharis|operator;locked=0;batch=a,0.4446614583333333,3|arcavios|operator;locked=0;batch=a,
+setting,1,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,48,292,0,0.95,0,0,0.375,4|etharis|operator;locked=1;batch=a,0.4446614583333333,3|arcavios|operator;locked=1;batch=a,
+setting,1,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,48,292,0,0.95,0,0,0.638671875,1|hunt|operator;locked=0;batch=a,0.6920572916666666,3|arcavios|operator;locked=0;batch=a,
+setting,1,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,48,292,0,0.95,0,0,0.638671875,1|hunt|operator;locked=1;batch=a,0.6920572916666666,3|arcavios|operator;locked=1;batch=a,
+setting,1,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,48,292,0,0.95,19,23,0.29296875,1|night|operator;locked=0;batch=b,1.0,4|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,1,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,48,292,0,0.95,2,8,0.203125,3|obojima|operator;locked=0;batch=a,0.986328125,4|arcavios|operator;locked=0;batch=b,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,1,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,48,292,0,0.95,0,0,0.4189453125,4|night|operator;locked=0;batch=b,0.7587890625,4|urban|operator;locked=0;batch=a,
+setting,1,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,48,292,40,0.95,0,0,0.0,1|hunt|operator;locked=0;batch=a,0.23860677083333334,4|modern|operator;locked=0;batch=a,
+setting,1,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,48,292,48,0.95,0,0,0.0,1|hunt|operator;locked=0;batch=a,0.0,1|hunt|operator;locked=0;batch=a,
+setting,1,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,48,292,0,0.95,0,0,0.203125,2|middleEarth|operator;locked=0;batch=b,0.296875,4|etharis|operator;locked=0;batch=a,
+setting,1,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,48,292,0,0.95,0,0,0.732421875,3|shadow|operator;locked=0;batch=b,0.892578125,2|hunt|operator;locked=0;batch=b,
+setting,1,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,48,292,0,0.95,0,0,0.734375,4|arcavios|operator;locked=0;batch=b,0.78125,1|hunt|operator;locked=0;batch=a,
+setting,1,ward.0,single,五轮守闸 · 箭阵／集中／齐射,24,146,0,0.95,0,0,0.45765625,1|hunt|operator;metric=delivery,0.64599853515625,4|urban|operator;metric=delivery,
+setting,1,ward.1,single,五轮守闸 · 箭阵／集中／集火,24,146,0,0.95,0,0,0.5291406249999999,1|hunt|operator;metric=delivery,0.8355859375,4|urban|operator;metric=delivery,
+setting,1,ward.2,single,五轮守闸 · 箭阵／分散／齐射,24,146,0,0.95,0,0,0.45765625,1|hunt|operator;metric=delivery,0.63662353515625,4|urban|operator;metric=delivery,
+setting,1,ward.3,single,五轮守闸 · 箭阵／分散／集火,24,146,0,0.95,0,0,0.5355859375,1|hunt|operator;metric=delivery,0.84642578125,4|urban|operator;metric=delivery,
+setting,1,ward.4,single,五轮守闸 · 光耀／集中／齐射,24,146,0,0.95,0,0,0.379140625,1|hunt|operator;metric=delivery,0.48237327473958214,4|modern|operator;metric=delivery,
+setting,1,ward.5,single,五轮守闸 · 光耀／集中／集火,24,146,0,0.95,0,0,0.31000000000000005,1|hunt|operator;metric=delivery,0.6246484375,4|urban|operator;metric=delivery,
+setting,1,ward.6,single,五轮守闸 · 光耀／分散／齐射,24,146,0,0.95,0,0,0.379140625,1|hunt|operator;metric=delivery,0.42247395833334,4|obojima|operator;metric=delivery,
+setting,1,ward.7,single,五轮守闸 · 光耀／分散／集火,24,146,0,0.95,0,0,0.31000000000000005,1|hunt|operator;metric=delivery,0.6234765625,4|urban|operator;metric=delivery,
+setting,2,alarm.0,single,三人先攻 · 集中／可主动支援,54,263,0,0.95,0,0,0.20334453125,5|middleEarth|operator;metric=delivery,0.2794642843627932,8|shadow|operator;metric=delivery,
+setting,2,alarm.10,single,三人豁免 · 集中／只计被动来源,54,263,0,0.95,0,0,0.06399999999999997,5|etharis|operator;metric=delivery,0.06400000000000015,8|arcavios|operator;metric=delivery,
+setting,2,alarm.12,single,三人豁免 · 分散／可主动支援,54,263,0,0.95,0,0,0.06399999999999997,5|etharis|operator;metric=delivery,0.09722916666666676,10|arcavios|operator;metric=delivery,
+setting,2,alarm.14,single,三人豁免 · 分散／只计被动来源,54,263,0,0.95,0,0,0.06399999999999997,5|etharis|operator;metric=delivery,0.06400000000000015,8|arcavios|operator;metric=delivery,
+setting,2,alarm.16,single,指定一人豁免 · 集中／可主动支援,54,263,0,0.95,0,0,0.3999999999999998,8|etharis|operator;metric=delivery,0.45347222222222167,10|arcavios|operator;metric=delivery,
+setting,2,alarm.18,single,指定一人豁免 · 集中／只计被动来源,54,263,0,0.95,0,0,0.39999999999999963,5|modern|operator;metric=delivery,0.4000000000000006,8|arcavios|operator;metric=delivery,
+setting,2,alarm.2,single,三人先攻 · 集中／只计被动来源,54,263,0,0.95,0,0,0.20334453124999954,8|arcavios|operator;metric=delivery,0.2033445312500003,8|etharis|operator;metric=delivery,
+setting,2,alarm.20,single,指定一人豁免 · 分散／可主动支援,54,263,0,0.95,0,0,0.3999999999999998,8|etharis|operator;metric=delivery,0.45347222222222167,10|arcavios|operator;metric=delivery,
+setting,2,alarm.22,single,指定一人豁免 · 分散／只计被动来源,54,263,0,0.95,0,0,0.39999999999999963,5|modern|operator;metric=delivery,0.4000000000000006,8|arcavios|operator;metric=delivery,
+setting,2,alarm.4,single,三人先攻 · 分散／可主动支援,54,263,0,0.95,0,0,0.20334453125,5|middleEarth|operator;metric=delivery,0.2794642843627932,8|shadow|operator;metric=delivery,
+setting,2,alarm.6,single,三人先攻 · 分散／只计被动来源,54,263,0,0.95,0,0,0.20334453124999954,8|arcavios|operator;metric=delivery,0.2033445312500003,8|etharis|operator;metric=delivery,
+setting,2,alarm.8,single,三人豁免 · 集中／可主动支援,54,263,0,0.95,0,0,0.06399999999999997,5|etharis|operator;metric=delivery,0.09722916666666676,10|arcavios|operator;metric=delivery,
+setting,2,civil.0,single,普通验签,54,263,0,0.95,0,0,0.13347222222222216,5|middleEarth|operator;metric=delivery,0.33749999999999997,9|night|operator;metric=delivery,
+setting,2,civil.1,single,严格验签,54,263,0,0.95,0,0,0.03965687499999998,8|shadow|operator;metric=delivery,0.17999999999999997,9|night|operator;metric=delivery,
+setting,2,civil.2,single,明亮走廊签收,54,263,0,0.95,13,30,0.33333333333333276,8|urban|operator;metric=delivery,1.0000000000000009,7|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,civil.3,single,昏暗走廊签收,54,263,0,0.95,13,30,0.33333333333333276,8|urban|operator;metric=delivery,1.0000000000000009,7|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,civil.4,single,远地无树中继,54,263,54,0.95,0,0,0.0,5|arcavios|operator;metric=delivery,0.0,5|arcavios|operator;metric=delivery,
+setting,2,civil.5,single,远地有树中继,54,263,54,0.95,0,0,0.0,5|arcavios|operator;metric=delivery,0.0,5|arcavios|operator;metric=delivery,
+setting,2,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,54,263,0,0.95,7,14,0.45084228515624997,5|night|operator;metric=delivery,1.0000000000000002,10|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,54,263,6,0.95,5,10,0.0,5|arcavios|operator;metric=delivery,1.0000000000000002,7|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,54,263,0,0.95,0,0,0.3083333333333334,5|night|operator;metric=delivery,0.7518333333333358,9|urban|operator;metric=delivery,
+setting,2,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,54,263,0,0.95,0,0,0.6541666666666668,5|obojima|operator;metric=delivery,0.8583333333333332,9|night|operator;metric=delivery,
+setting,2,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,54,263,0,0.95,6,24,0.07142857142857141,5|night|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,54,263,20,0.95,3,11,0.0,5|etharis|operator;metric=delivery,0.9999999999999999,8|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,54,263,36,0.95,6,11,0.0,5|arcavios|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,54,263,0,0.95,0,0,0.01666666666666662,8|shadow|operator;metric=delivery,0.24929119582403272,10|urban|operator;metric=delivery,
+setting,2,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,54,263,0,0.95,6,9,0.5118750000000002,5|obojima|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,54,263,48,0.95,1,3,0.0,5|arcavios|operator;metric=delivery,1.0000000000000009,10|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,54,263,50,0.95,0,1,0.0,5|arcavios|operator;metric=delivery,0.7499999999999992,10|urban|operator;metric=delivery,
+setting,2,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,54,263,0,0.95,0,0,0.40306712962962954,5|middleEarth|operator;metric=delivery,0.8018539713541637,9|arcavios|operator;metric=delivery,
+setting,2,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,54,263,6,0.95,0,0,0.0,5|middleEarth|operator;metric=delivery,0.8607500000000015,9|shadow|operator;metric=delivery,
+setting,2,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,54,263,0,0.95,4,6,0.22500000000000003,5|middleEarth|operator;metric=delivery,1.0000000000000009,9|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,54,263,16,0.95,1,4,0.0,5|night|operator;metric=delivery,1.0000000000000009,9|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,54,263,0,0.95,0,0,0.24999999999999994,5|middleEarth|operator;metric=delivery,0.6367499999999995,9|obojima|operator;metric=delivery,
+setting,2,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,54,263,30,0.95,0,0,0.0,5|hunt|operator;metric=delivery,0.6964999999999972,9|shadow|operator;metric=delivery,
+setting,2,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,54,263,26,0.95,8,17,0.0,5|etharis|operator;metric=delivery,1.000000000000001,7|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,54,263,26,0.95,4,9,0.0,5|etharis|operator;metric=delivery,1.0000000000000009,9|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,54,263,0,0.95,0,0,0.19250000000000006,5|night|operator;metric=delivery,0.4919139567904189,9|obojima|operator;metric=delivery,
+setting,2,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,54,263,0,0.95,0,0,0.6249999999999978,8|etharis|operator;metric=delivery,0.8014032916666647,10|arcavios|operator;metric=delivery,
+setting,2,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,54,263,0,0.95,0,0,0.49999999999999795,8|etharis|operator;metric=delivery,0.6243854166666655,10|arcavios|operator;metric=delivery,
+setting,2,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,54,263,0,0.95,0,0,0.4999999999999996,5|hunt|operator;metric=delivery,0.5937500000000011,8|urban|operator;metric=delivery,
+setting,2,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,54,263,0,0.95,0,0,0.49999999999999795,8|etharis|operator;metric=delivery,0.635416666666664,10|arcavios|operator;metric=delivery,
+setting,2,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,54,263,8,0.95,18,36,0.0,5|hunt|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.5.1,single,战术机动与投送 · 运送一名队友,54,263,26,0.95,10,21,0.0,5|etharis|operator;metric=delivery,1.0000000000000009,7|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,54,263,40,0.95,0,0,0.0,5|arcavios|operator;metric=delivery,0.12500000000000003,5|urban|operator;metric=delivery,
+setting,2,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,54,263,8,0.95,18,42,0.0,5|hunt|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.6.0,single,侦察与情报 · 临场察觉,54,263,0,0.95,4,5,0.41571428571428565,5|night|operator;metric=delivery,1.0000000000000002,7|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,54,263,30,0.95,2,6,0.0,5|hunt|operator;metric=delivery,1.0000000000000009,9|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,54,263,30,0.95,0,12,0.0,5|hunt|operator;metric=delivery,0.828125,8|modern|operator;metric=delivery,Wizard/Theurgy/City Domain (UA)/UAModernMagic
+setting,2,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,54,263,0,0.95,2,3,0.15000000000000005,5|night|operator;metric=delivery,1.0000000000000002,9|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,54,263,0,0.95,0,2,0.4140625000000002,5|shadow|operator;metric=delivery,0.7533928571428571,9|night|operator;metric=delivery,
+setting,2,control.7.1,single,社交与交涉 · 两名官员分别同意,54,263,0,0.95,0,0,0.17374023437499977,8|shadow|operator;metric=delivery,0.6165196611493423,9|arcavios|operator;metric=delivery,
+setting,2,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,54,263,0,0.95,0,0,0.30624999999999947,5|shadow|operator;metric=delivery,0.676113967285156,9|arcavios|operator;metric=delivery,
+setting,2,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,54,263,30,0.95,0,0,0.0,5|hunt|operator;metric=delivery,0.25312499999999977,10|modern|operator;metric=delivery,
+setting,2,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,54,263,0,0.95,9,16,0.44400312500000005,5|middleEarth|operator;metric=delivery,1.0000000000000009,7|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,54,263,0,0.95,0,0,0.013959375000000003,5|middleEarth|operator;metric=delivery,0.326885,9|urban|operator;metric=delivery,
+setting,2,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,54,263,0,0.95,5,7,0.5750000000000002,5|night|operator;metric=delivery,1.0000000000000002,7|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.8.3,single,环境探索与操作 · 找路与求生,54,263,0,0.95,2,2,0.39999999999999997,5|night|operator;metric=delivery,1.0000000000000002,9|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,54,263,0,0.95,8,15,0.47499999999999976,5|night|operator;metric=delivery,1.000000000000001,5|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,54,263,42,0.95,0,1,0.0,5|arcavios|operator;metric=delivery,0.25000000000000006,5|urban|operator;metric=delivery,
+setting,2,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,54,263,26,0.95,0,0,0.0,5|hunt|operator;metric=delivery,0.5000000000000006,7|urban|operator;metric=delivery,
+setting,2,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,54,263,0,0.95,0,8,0.39999999999999963,8|urban|operator;metric=delivery,0.7737499999999966,8|etharis|operator;metric=delivery,Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24
+setting,2,day.5,party=0,巨人来取城下的遗物,108,526,0,0.95,3,9,0.386100260416666,5|middleEarth|party=0;batch=0;metric=success,0.9605468749999944,9|shadow|party=0;batch=1;metric=success,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,day.5,party=1,巨人来取城下的遗物,108,526,0,0.95,24,26,0.43513997395833165,5|hunt|party=1;batch=0;metric=success,0.9912109374999994,10|urban|party=1;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,day.6,party=0,让失控城镇停机,108,526,0,0.95,3,7,0.6969238281250006,5|obojima|party=0;batch=0;metric=success,0.9563964843749989,9|urban|party=0;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,day.6,party=1,让失控城镇停机,108,526,0,0.95,31,47,0.8105957031249981,7|obojima|party=1;batch=0;metric=success,1.0,10|urban|party=1;batch=1;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,day.7,party=0,被全城遗忘的功绩,108,526,0,0.95,0,0,0.3958333333333337,7|etharis|party=0;batch=0;metric=success,0.6799045138888901,9|arcavios|party=0;batch=0;metric=success,
+setting,2,day.7,party=1,被全城遗忘的功绩,108,526,0,0.95,9,16,0.6420200892857145,6|night|party=1;batch=0;metric=success,0.9726562499999996,9|obojima|party=1;batch=1;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,day.8,party=0,火场之后还有风暴,108,526,0,0.95,0,0,0.4129286024305566,5|middleEarth|party=0;batch=0;metric=success,0.8530761718749987,10|obojima|party=0;batch=1;metric=success,
+setting,2,day.8,party=1,火场之后还有风暴,108,526,0,0.95,46,66,0.7592215401785689,5|night|party=1;batch=0;metric=success,0.999365234375,10|obojima|party=1;batch=1;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,day.9,party=0,多区地城的警报,108,526,0,0.95,0,0,0.04121093750000032,5|obojima|party=0;batch=0;metric=success,0.6999999999999934,9|shadow|party=0;batch=0;metric=success,
+setting,2,day.9,party=1,多区地城的警报,108,526,0,0.95,0,4,0.1015787760416662,5|hunt|party=1;batch=0;metric=success,0.9446614583333321,10|arcavios|party=1;batch=1;metric=success,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,2,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,108,526,103,0.95,0,0,0.0,5|arcavios|operator;locked=0;batch=a,0.0302734375,10|modern|operator;locked=0;batch=b,
+setting,2,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,108,526,108,0.95,0,0,0.0,5|arcavios|operator;locked=1;batch=a,0.0,5|arcavios|operator;locked=1;batch=a,
+setting,2,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,108,526,0,0.95,108,108,0.9793526785714286,10|night|operator;locked=0;batch=a,1.0,5|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,2,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,108,526,0,0.95,108,108,0.96484375,10|night|operator;locked=1;batch=a,1.0,5|arcavios|operator;locked=1;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,2,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,108,526,0,0.95,12,60,0.5129123263888888,9|middleEarth|operator;locked=0;batch=a,1.0,5|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,108,526,60,0.95,12,48,0.0,5|etharis|operator;locked=1;batch=a,1.0,5|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,108,526,0,0.95,12,58,0.513671875,10|night|operator;locked=0;batch=a,1.0,5|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,108,526,60,0.95,12,48,0.0,5|etharis|operator;locked=1;batch=a,1.0,5|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,108,526,16,0.95,46,88,0.0,5|hunt|operator;locked=0;batch=a,1.0,5|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,108,526,108,0.95,0,0,0.0,5|arcavios|operator;locked=0;batch=a,0.0,5|arcavios|operator;locked=0;batch=a,
+setting,2,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,108,526,0,0.95,0,2,0.09162326388888918,10|night|operator;locked=0;batch=a,0.7512152777777759,9|urban|operator;locked=0;batch=a,
+setting,2,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,108,526,0,0.95,0,0,0.09123263888888926,6|night|operator;locked=0;batch=a,0.7455295138888897,9|urban|operator;locked=0;batch=a,
+setting,2,field.12.0,locked=0,侦察与情报 · 从水上和可见舱室取得要塞情报四项,108,526,0,0.95,0,16,0.17257254464285715,5|night|operator;locked=0;batch=b,0.9231770833333334,7|arcavios|operator;locked=0;batch=b,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,2,field.12.1,locked=0,侦察与情报 · 在淹没的密室调查并取得完整攻击时间,108,526,0,0.95,0,23,0.14174107142857142,10|night|operator;locked=0;batch=b,0.9143880208333334,7|arcavios|operator;locked=0;batch=b,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,2,field.13.0,locked=0,社交与交涉 · 完成一次自愿证言，取得守方合作,108,526,0,0.95,0,0,0.171875,10|shadow|operator;locked=0;batch=a,0.7448381696428571,10|night|operator;locked=0;batch=a,
+setting,2,field.13.1,locked=0,社交与交涉 · 有物证后争取两支互不从属的驻军履约,108,526,0,0.95,0,0,0.1279296875,6|shadow|operator;locked=0;batch=a,0.7000558035714286,10|night|operator;locked=0;batch=a,
+setting,2,field.14.0,locked=0,环境探索与操作 · 下潜取样再无声离开水下巡逻,108,526,0,0.95,8,18,0.49344308035714285,8|night|operator;locked=0;batch=b,1.0,7|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.14.1,locked=0,环境探索与操作 · 白羽山通过一段打滑的旋筒并把绳路固定,108,526,0,0.95,8,18,0.4771205357142857,8|night|operator;locked=0;batch=b,1.0,7|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.15.0,locked=0,制造、补给与长期准备 · 隐修院在夜袭前封一处入口并备淡水,108,526,0,0.95,16,16,0.3961588541666667,7|hunt|operator;locked=0;batch=a,1.0,7|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.15.1,locked=0,制造、补给与长期准备 · 取得让红龙沉睡的当地材料并交付，普通火药无此授权,108,526,0,0.95,8,8,0.294921875,5|obojima|operator;locked=0;batch=a,1.0,7|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.16.0,locked=0,战役级解题 · 把要塞情报和水下接应坐标准时交给舰队,108,526,0,0.95,7,13,0.6276041666666672,7|night|operator;locked=0;batch=a,1.0,9|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.16.1,locked=0,战役级解题 · 让三名不具水下能力的同伴进出淹没层,108,526,0,0.95,2,4,0.5722656250000007,6|night|operator;locked=0;batch=a,1.0,10|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,2,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,108,526,59,0.95,0,0,0.0,5|arcavios|operator;locked=0;batch=a,0.063232421875,10|modern|operator;locked=0;batch=b,
+setting,2,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,108,526,73,0.95,0,0,0.0,5|arcavios|operator;locked=1;batch=a,0.033203125,10|urban|operator;locked=1;batch=b,
+setting,2,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,108,526,0,0.95,60,62,0.4612630208333333,6|arcavios|operator;locked=0;batch=a,1.0,5|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,108,526,0,0.95,60,60,0.4381510416666667,6|arcavios|operator;locked=1;batch=a,1.0,5|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,108,526,0,0.95,0,0,0.423828125,10|obojima|operator;locked=0;batch=a,0.615234375,8|arcavios|operator;locked=0;batch=b,
+setting,2,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,108,526,0,0.95,0,0,0.423828125,10|obojima|operator;locked=1;batch=a,0.615234375,8|arcavios|operator;locked=1;batch=b,
+setting,2,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,108,526,0,0.95,0,0,0.142578125,6|etharis|operator;locked=0;batch=a,0.44140625,7|middleEarth|operator;locked=0;batch=a,
+setting,2,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,108,526,0,0.95,0,0,0.142578125,6|etharis|operator;locked=1;batch=a,0.44140625,7|middleEarth|operator;locked=1;batch=a,
+setting,2,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,108,526,0,0.95,0,0,0.19921875,10|etharis|operator;locked=0;batch=a,0.291015625,6|arcavios|operator;locked=0;batch=a,
+setting,2,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,108,526,0,0.95,0,0,0.19921875,10|etharis|operator;locked=1;batch=a,0.291015625,6|arcavios|operator;locked=1;batch=a,
+setting,2,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,108,526,0,0.95,0,0,0.142578125,6|etharis|operator;locked=0;batch=a,0.21484375,6|arcavios|operator;locked=0;batch=b,
+setting,2,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,108,526,0,0.95,0,0,0.142578125,6|etharis|operator;locked=1;batch=a,0.21484375,6|arcavios|operator;locked=1;batch=b,
+setting,2,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,108,526,0,0.95,0,0,0.27734375,10|etharis|operator;locked=0;batch=a,0.396484375,7|arcavios|operator;locked=0;batch=b,
+setting,2,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,108,526,0,0.95,0,0,0.27734375,10|etharis|operator;locked=1;batch=a,0.396484375,7|arcavios|operator;locked=1;batch=b,
+setting,2,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,108,526,0,0.95,0,0,0.5,9|etharis|operator;locked=0;batch=a,0.5989583333333334,10|arcavios|operator;locked=0;batch=a,
+setting,2,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,108,526,0,0.95,0,0,0.5,9|etharis|operator;locked=1;batch=a,0.5989583333333334,10|arcavios|operator;locked=1;batch=a,
+setting,2,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,108,526,0,0.95,108,108,0.9768880208333334,5|modern|operator;locked=0;batch=b,1.0,5|hunt|operator;locked=0;batch=a,Blood Hunter/Order of the Mutant/BH2022
+setting,2,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,108,526,0,0.95,50,74,0.478515625,5|arcavios|operator;locked=0;batch=b,1.0,7|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,108,526,0,0.95,2,10,0.1416015625,6|night|operator;locked=0;batch=b,1.0,9|shadow|operator;locked=0;batch=a,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,2,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,108,526,50,0.95,0,0,0.0,5|etharis|operator;locked=0;batch=a,0.802734375,9|shadow|operator;locked=0;batch=b,
+setting,2,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,108,526,66,0.95,0,0,0.0,5|arcavios|operator;locked=0;batch=a,0.703125,10|shadow|operator;locked=0;batch=a,
+setting,2,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,108,526,0,0.95,16,34,0.10546875,7|obojima|operator;locked=0;batch=a,1.0,7|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,2,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,108,526,0,0.95,0,0,0.451171875,8|night|operator;locked=0;batch=a,0.861328125,10|shadow|operator;locked=0;batch=a,
+setting,2,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,108,526,0,0.95,0,0,0.66015625,6|arcavios|operator;locked=0;batch=b,0.787109375,9|arcavios|operator;locked=0;batch=b,
+setting,2,ward.0,single,五轮守闸 · 箭阵／集中／齐射,54,263,0,0.95,0,1,0.47015082465277774,5|middleEarth|operator;metric=delivery,0.8734406249999987,9|shadow|operator;metric=delivery,
+setting,2,ward.1,single,五轮守闸 · 箭阵／集中／集火,54,263,0,0.95,0,1,0.4973969184027778,5|middleEarth|operator;metric=delivery,0.8388703124999988,9|shadow|operator;metric=delivery,
+setting,2,ward.2,single,五轮守闸 · 箭阵／分散／齐射,54,263,0,0.95,0,1,0.47015082465277774,5|middleEarth|operator;metric=delivery,0.8734406249999987,9|shadow|operator;metric=delivery,
+setting,2,ward.3,single,五轮守闸 · 箭阵／分散／集火,54,263,0,0.95,0,1,0.5009125434027778,5|middleEarth|operator;metric=delivery,0.8347687499999987,9|shadow|operator;metric=delivery,
+setting,2,ward.4,single,五轮守闸 · 光耀／集中／齐射,54,263,0,0.95,0,0,0.34325520833333334,5|hunt|operator;metric=delivery,0.5530664062499986,9|urban|operator;metric=delivery,
+setting,2,ward.5,single,五轮守闸 · 光耀／集中／集火,54,263,0,0.95,0,1,0.28777777777777785,5|middleEarth|operator;metric=delivery,0.575576904296875,9|urban|operator;metric=delivery,
+setting,2,ward.6,single,五轮守闸 · 光耀／分散／齐射,54,263,0,0.95,0,0,0.34325520833333334,5|hunt|operator;metric=delivery,0.5530664062499986,9|urban|operator;metric=delivery,
+setting,2,ward.7,single,五轮守闸 · 光耀／分散／集火,54,263,0,0.95,0,0,0.28777777777777785,5|middleEarth|operator;metric=delivery,0.5762360839843751,9|urban|operator;metric=delivery,
+setting,3,alarm.0,single,三人先攻 · 集中／可主动支援,51,162,0,0.95,0,0,0.20334453125,11|night|operator;metric=delivery,0.27946428436279647,14|humblewood|operator;metric=delivery,
+setting,3,alarm.10,single,三人豁免 · 集中／只计被动来源,51,162,0,0.95,0,0,0.02699999999999978,16|humblewood|operator;metric=delivery,0.027000000000000024,12|arcavios|operator;metric=delivery,
+setting,3,alarm.12,single,三人豁免 · 分散／可主动支援,51,162,0,0.95,0,0,0.02699999999999978,16|humblewood|operator;metric=delivery,0.051984375000000145,16|arcavios|operator;metric=delivery,
+setting,3,alarm.14,single,三人豁免 · 分散／只计被动来源,51,162,0,0.95,0,0,0.02699999999999978,16|humblewood|operator;metric=delivery,0.027000000000000024,12|arcavios|operator;metric=delivery,
+setting,3,alarm.16,single,指定一人豁免 · 集中／可主动支援,51,162,0,0.95,0,0,0.2999999999999999,11|etharis|operator;metric=delivery,0.36319444444444376,15|arcavios|operator;metric=delivery,
+setting,3,alarm.18,single,指定一人豁免 · 集中／只计被动来源,51,162,0,0.95,0,0,0.29999999999999855,16|arcavios|operator;metric=delivery,0.3000000000000026,16|humblewood|operator;metric=delivery,
+setting,3,alarm.2,single,三人先攻 · 集中／只计被动来源,51,162,0,0.95,0,0,0.2033445312499994,16|arcavios|operator;metric=delivery,0.20334453125000068,14|humblewood|operator;metric=delivery,
+setting,3,alarm.20,single,指定一人豁免 · 分散／可主动支援,51,162,0,0.95,0,0,0.2999999999999999,11|etharis|operator;metric=delivery,0.36319444444444376,15|arcavios|operator;metric=delivery,
+setting,3,alarm.22,single,指定一人豁免 · 分散／只计被动来源,51,162,0,0.95,0,0,0.29999999999999855,16|arcavios|operator;metric=delivery,0.3000000000000026,16|humblewood|operator;metric=delivery,
+setting,3,alarm.4,single,三人先攻 · 分散／可主动支援,51,162,0,0.95,0,0,0.20334453125,11|night|operator;metric=delivery,0.27946428436279647,14|humblewood|operator;metric=delivery,
+setting,3,alarm.6,single,三人先攻 · 分散／只计被动来源,51,162,0,0.95,0,0,0.2033445312499994,16|arcavios|operator;metric=delivery,0.20334453125000068,14|humblewood|operator;metric=delivery,
+setting,3,alarm.8,single,三人豁免 · 集中／可主动支援,51,162,0,0.95,0,0,0.02699999999999978,16|humblewood|operator;metric=delivery,0.051984375000000145,16|arcavios|operator;metric=delivery,
+setting,3,civil.0,single,普通验签,51,162,0,0.95,0,0,0.06854203124999997,16|humblewood|operator;metric=delivery,0.315,16|night|operator;metric=delivery,
+setting,3,civil.1,single,严格验签,51,162,9,0.95,0,0,0.0,11|shadow|operator;metric=delivery,0.165,16|night|operator;metric=delivery,
+setting,3,civil.2,single,明亮走廊签收,51,162,0,0.95,6,12,0.37333333333333263,12|urban|operator;metric=delivery,1.0000000000000002,11|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,civil.3,single,昏暗走廊签收,51,162,0,0.95,6,12,0.37333333333333263,12|urban|operator;metric=delivery,1.0000000000000002,11|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,civil.4,single,远地无树中继,51,162,0,0.95,0,0,0.12999999999999984,12|etharis|operator;metric=delivery,0.33000000000000007,16|shadow|operator;metric=delivery,
+setting,3,civil.5,single,远地有树中继,51,162,0,0.95,0,0,0.12999999999999984,12|etharis|operator;metric=delivery,0.33000000000000007,16|shadow|operator;metric=delivery,
+setting,3,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,51,162,0,0.95,25,30,0.6528960902166364,11|shadow|operator;metric=delivery,1.0000000000000002,16|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,51,162,1,0.95,6,11,0.0,11|shadow|operator;metric=delivery,1.0000000000000002,11|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,51,162,0,0.95,0,0,0.22166666666666668,11|night|operator;metric=delivery,0.8226562500000032,16|humblewood|operator;metric=delivery,
+setting,3,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,51,162,0,0.95,0,1,0.6216666666666663,11|obojima|operator;metric=delivery,0.8957812499999808,16|humblewood|operator;metric=delivery,
+setting,3,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,51,162,6,0.95,6,6,0.0,11|night|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,51,162,0,0.95,10,24,0.10833333333333336,11|night|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,51,162,33,0.95,0,6,0.0,11|etharis|operator;metric=delivery,0.8125000000000002,11|urban|operator;metric=delivery,
+setting,3,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,51,162,0,0.95,0,0,0.013787878787878792,11|night|operator;metric=delivery,0.3460715734470978,15|urban|operator;metric=delivery,
+setting,3,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,51,162,0,0.95,6,16,0.5028958333333333,11|obojima|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,51,162,0,0.95,0,0,0.09140624999999994,11|etharis|operator;metric=delivery,0.5414062500000006,16|shadow|operator;metric=delivery,
+setting,3,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,51,162,47,0.95,0,0,0.0,11|arcavios|operator;metric=delivery,0.06249999999999995,16|modern|operator;metric=delivery,
+setting,3,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,51,162,0,0.95,0,0,0.32947916666666666,12|urban|operator;metric=delivery,0.7768539713541683,13|arcavios|operator;metric=delivery,
+setting,3,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,51,162,0,0.95,0,0,0.18476190476190477,11|night|operator;metric=delivery,0.8472500000000037,16|etharis|operator;metric=delivery,
+setting,3,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,51,162,0,0.95,26,30,0.4102619047619048,11|night|operator;metric=delivery,0.9879525781250006,16|modern|operator;metric=delivery,Warlock/Ghost in the Machine (UA)/UAModernMagic
+setting,3,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,51,162,0,0.95,8,13,0.21666666666666673,11|night|operator;metric=delivery,0.9853259635416671,16|modern|operator;metric=delivery,Warlock/Ghost in the Machine (UA)/UAModernMagic
+setting,3,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,51,162,0,0.95,0,0,0.3080158730158731,11|night|operator;metric=delivery,0.7645314236111119,14|obojima|operator;metric=delivery,
+setting,3,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,51,162,24,0.95,0,0,0.0,11|hunt|operator;metric=delivery,0.32325000000000625,14|humblewood|operator;metric=delivery,
+setting,3,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,51,162,12,0.95,12,30,0.0,11|night|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,51,162,12,0.95,8,20,0.0,11|night|operator;metric=delivery,1.0,13|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,3,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,51,162,0,0.95,0,0,0.12500000000000003,11|night|operator;metric=delivery,0.6044171692748824,15|obojima|operator;metric=delivery,
+setting,3,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,51,162,0,0.95,0,0,0.625,11|night|operator;metric=delivery,0.8050150000000036,16|arcavios|operator;metric=delivery,
+setting,3,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,51,162,0,0.95,0,0,0.499999999999994,16|humblewood|operator;metric=delivery,0.6314322916666635,15|arcavios|operator;metric=delivery,
+setting,3,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,51,162,0,0.95,0,0,0.5000000000000001,11|night|operator;metric=delivery,0.5937500000000011,16|shadow|operator;metric=delivery,
+setting,3,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,51,162,0,0.95,0,0,0.499999999999994,16|humblewood|operator;metric=delivery,0.6475694444444456,16|arcavios|operator;metric=delivery,
+setting,3,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,51,162,6,0.95,6,6,0.0,11|night|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.5.1,single,战术机动与投送 · 运送一名队友,51,162,0,0.95,25,39,0.21666666666666673,11|night|operator;metric=delivery,1.0000000000000122,14|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,3,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,51,162,0,0.95,0,0,0.10833333333333323,12|shadow|operator;metric=delivery,0.5000000000000061,14|humblewood|operator;metric=delivery,
+setting,3,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,51,162,6,0.95,6,6,0.0,11|night|operator;metric=delivery,1.0000000000000004,11|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,control.6.0,single,侦察与情报 · 临场察觉,51,162,0,0.95,6,7,0.30857142857142844,11|night|operator;metric=delivery,1.0000000000000002,11|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,51,162,27,0.95,6,12,0.0,11|etharis|operator;metric=delivery,1.0000000000000016,14|arcavios|operator;metric=delivery,Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,3,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,51,162,21,0.95,0,15,0.0,11|etharis|operator;metric=delivery,0.8487857142857091,14|humblewood|operator;metric=delivery,
+setting,3,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,51,162,0,0.95,4,4,0.049999999999999996,11|night|operator;metric=delivery,1.0000000000000002,13|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,51,162,0,0.95,0,4,0.30000000000000027,12|shadow|operator;metric=delivery,0.7300000000000001,15|night|operator;metric=delivery,
+setting,3,control.7.1,single,社交与交涉 · 两名官员分别同意,51,162,0,0.95,0,0,0.08999999999999918,16|shadow|operator;metric=delivery,0.5604895830243397,14|arcavios|operator;metric=delivery,
+setting,3,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,51,162,0,0.95,0,0,0.21337812499999978,12|shadow|operator;metric=delivery,0.6289504158528642,13|arcavios|operator;metric=delivery,
+setting,3,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,51,162,20,0.95,0,0,0.0,11|hunt|operator;metric=delivery,0.37499999999999983,13|hunt|operator;metric=delivery,
+setting,3,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,51,162,0,0.95,18,27,0.4635733333333332,11|night|operator;metric=delivery,1.0000000000000122,14|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,3,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,51,162,0,0.95,7,19,0.22011333333333336,11|night|operator;metric=delivery,1.0000000000000122,14|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,3,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,51,162,0,0.95,6,6,0.515,11|night|operator;metric=delivery,1.0000000000000002,11|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.8.3,single,环境探索与操作 · 找路与求生,51,162,0,0.95,4,5,0.2999999999999999,11|night|operator;metric=delivery,1.0000000000000002,13|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,51,162,0,0.95,4,15,0.35833333333333334,11|night|operator;metric=delivery,1.0000000000000002,13|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,51,162,0,0.95,0,10,0.17333333333333176,16|humblewood|operator;metric=delivery,0.8622222222222229,15|hunt|operator;metric=delivery,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,3,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,51,162,18,0.95,0,0,0.0,11|hunt|operator;metric=delivery,0.5000000000000002,11|urban|operator;metric=delivery,
+setting,3,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,51,162,0,0.95,0,18,0.2999999999999996,16|urban|operator;metric=delivery,0.7237499999999965,12|etharis|operator;metric=delivery,Sorcerer/Wretched Bloodline Sorcery/GrimHollowPG24
+setting,3,day.10,party=0,巨人前哨与袭击命令,102,324,0,0.95,0,2,0.11360212053571396,11|night|party=0;batch=0;metric=success,0.9111653645833281,14|arcavios|party=0;batch=1;metric=success,
+setting,3,day.10,party=1,巨人前哨与袭击命令,102,324,0,0.95,47,54,0.8208658854166648,11|hunt|party=1;batch=0;metric=success,0.9962890625,14|obojima|party=1;batch=0;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,day.11,party=0,阻断地区蔓延的灾厄,102,324,0,0.95,0,0,0.1086914062499997,11|obojima|party=0;batch=1;metric=success,0.9025390624999972,16|humblewood|party=0;batch=0;metric=success,
+setting,3,day.11,party=1,阻断地区蔓延的灾厄,102,324,0,0.95,20,36,0.6900390624999971,11|obojima|party=1;batch=0;metric=success,0.9974609374999999,15|urban|party=1;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,day.12,party=0,两支盟军和一份作战计划,102,324,0,0.95,0,0,0.37239583333333326,12|etharis|party=0;batch=0;metric=success,0.6309523809523815,15|night|party=0;batch=0;metric=success,
+setting,3,day.12,party=1,两支盟军和一份作战计划,102,324,0,0.95,28,35,0.6844308035714288,12|night|party=1;batch=0;metric=success,0.9726562499999998,16|obojima|party=1;batch=0;metric=success,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,day.13,party=0,穿过位面裂口把队伍带回来,102,324,0,0.95,0,0,0.2475795200892856,11|night|party=0;batch=1;metric=success,0.6937011718749994,15|urban|party=0;batch=1;metric=success,
+setting,3,day.13,party=1,穿过位面裂口把队伍带回来,102,324,0,0.95,17,29,0.6252162388392852,12|night|party=1;batch=0;metric=success,0.972900390625,16|urban|party=1;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,day.14,party=0,截断十轮召唤,102,324,0,0.95,0,0,0.05000000000000045,11|obojima|party=0;batch=0;metric=success,0.6999999999999934,11|shadow|party=0;batch=0;metric=success,
+setting,3,day.14,party=1,截断十轮召唤,102,324,0,0.95,44,55,0.5848632812499965,15|obojima|party=1;batch=0;metric=success,0.9906249999999996,16|shadow|party=1;batch=0;metric=success,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,3,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,102,324,0,0.95,12,60,0.23828125,13|night|operator;locked=0;batch=b,1.0,15|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,102,324,0,0.95,12,48,0.130859375,15|night|operator;locked=1;batch=a,0.99609375,15|urban|operator;locked=1;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,102,324,0,0.95,54,69,0.705078125,13|obojima|operator;locked=0;batch=a,1.0,11|shadow|operator;locked=0;batch=a,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,3,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,102,324,0,0.95,33,33,0.166015625,13|urban|operator;locked=1;batch=b,0.9951171875,15|hunt|operator;locked=1;batch=b,Tamer/Infuser/HelianasGuidetoMonsterHunting
+setting,3,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,102,324,0,0.95,12,60,0.662109375,15|humblewood|operator;locked=0;batch=a,1.0,11|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,102,324,54,0.95,12,48,0.0,11|etharis|operator;locked=1;batch=a,1.0,11|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,102,324,0,0.95,12,48,0.66015625,13|shadow|operator;locked=0;batch=b,1.0,11|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,102,324,102,0.95,0,0,0.0,11|arcavios|operator;locked=1;batch=a,0.0,11|arcavios|operator;locked=1;batch=a,
+setting,3,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,102,324,12,0.95,42,90,0.0,11|night|operator;locked=0;batch=a,1.0,11|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,102,324,0,0.95,0,0,0.16015625,11|arcavios|operator;locked=0;batch=b,0.828125,15|humblewood|operator;locked=0;batch=a,
+setting,3,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,102,324,0,0.95,0,12,0.061149691358024554,16|night|operator;locked=0;batch=b,0.6392023533950615,15|urban|operator;locked=0;batch=a,
+setting,3,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,102,324,0,0.95,0,12,0.061101466049382595,15|night|operator;locked=0;batch=a,0.6359953703703716,12|urban|operator;locked=0;batch=a,
+setting,3,field.12.0,locked=0,侦察与情报 · 取得可核验的飞船设备记录并询问科学家,102,324,0,0.95,0,24,0.1015625,14|night|operator;locked=0;batch=b,0.9108072916666666,11|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,3,field.12.1,locked=0,侦察与情报 · 从不同位置补全八步仪式中尚缺的两步,102,324,0,0.95,16,40,0.057896205357142856,11|night|operator;locked=0;batch=b,1.0,12|shadow|operator;locked=0;batch=a,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,3,field.13.0,locked=0,社交与交涉 · 让恢复清醒的科学家自愿教授操作,102,324,0,0.95,0,0,0.0869140625,11|shadow|operator;locked=0;batch=a,0.7784598214285714,16|night|operator;locked=0;batch=b,
+setting,3,field.13.1,locked=0,社交与交涉 · 以真实名字与线索取得向导或哨兵合作,102,324,0,0.95,0,0,0.052734375,15|humblewood|operator;locked=0;batch=b,0.7127511160714286,13|night|operator;locked=0;batch=b,
+setting,3,field.14.0,locked=0,环境探索与操作 · 有合适钥匙卡进入安保区，又能读懂设备,102,324,0,0.95,8,10,0.22628348214285715,12|night|operator;locked=0;batch=a,1.0,13|obojima|operator;locked=0;batch=b,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,field.14.1,locked=0,环境探索与操作 · 无高权限钥匙卡时寻路或取得合法替代,102,324,0,0.95,0,0,0.17340959821428573,11|night|operator;locked=0;batch=a,0.8310546875,16|urban|operator;locked=0;batch=b,
+setting,3,field.15.0,locked=0,制造、补给与长期准备 · 协助修理一台受损机器人并恢复交付,102,324,0,0.95,12,12,0.28515625,11|obojima|operator;locked=0;batch=b,1.0,11|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.15.1,locked=0,制造、补给与长期准备 · 带足水和保护蓝宝石的运输条件穿过沙区,102,324,0,0.95,12,12,0.2294921875,11|obojima|operator;locked=0;batch=a,1.0,11|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.16.0,locked=0,战役级解题 · 哨兵倒地时保住蓝宝石并送抵金库,102,324,0,0.95,8,17,0.4172247023809538,11|night|operator;locked=0;batch=b,0.9921875000000001,15|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,field.16.1,locked=0,战役级解题 · 保住哨兵本体和蓝宝石，两份任务各自兑现,102,324,0,0.95,0,0,0.37007068452381037,12|night|operator;locked=0;batch=a,0.8958333333333323,16|urban|operator;locked=0;batch=b,
+setting,3,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,102,324,0,0.95,1,13,0.33984375,15|night|operator;locked=0;batch=b,0.9501953125,16|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,102,324,0,0.95,0,0,0.27734375,13|obojima|operator;locked=1;batch=b,0.9296875,15|urban|operator;locked=1;batch=b,
+setting,3,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,102,324,0,0.95,56,68,0.6806640625,11|night|operator;locked=0;batch=b,0.9964192708333334,14|arcavios|operator;locked=0;batch=b,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,3,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,102,324,0,0.95,0,0,0.189453125,11|night|operator;locked=1;batch=b,0.6481119791666666,15|hunt|operator;locked=1;batch=a,
+setting,3,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,102,324,0,0.95,0,0,0.400390625,11|shadow|operator;locked=0;batch=b,0.6484375,12|arcavios|operator;locked=0;batch=b,
+setting,3,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,102,324,0,0.95,0,0,0.400390625,11|shadow|operator;locked=1;batch=b,0.6484375,12|arcavios|operator;locked=1;batch=b,
+setting,3,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,102,324,0,0.95,0,0,0.130859375,11|hunt|operator;locked=0;batch=b,0.41015625,12|obojima|operator;locked=0;batch=b,
+setting,3,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,102,324,0,0.95,0,0,0.130859375,11|hunt|operator;locked=1;batch=b,0.41015625,12|obojima|operator;locked=1;batch=b,
+setting,3,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,102,324,0,0.95,0,0,0.333984375,15|etharis|operator;locked=0;batch=b,0.4700520833333333,15|arcavios|operator;locked=0;batch=a,
+setting,3,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,102,324,0,0.95,0,0,0.333984375,15|etharis|operator;locked=1;batch=b,0.4700520833333333,15|arcavios|operator;locked=1;batch=a,
+setting,3,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,102,324,0,0.95,0,0,0.048828125,15|etharis|operator;locked=0;batch=b,0.091796875,11|arcavios|operator;locked=0;batch=a,
+setting,3,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,102,324,0,0.95,0,0,0.048828125,15|etharis|operator;locked=1;batch=b,0.091796875,11|arcavios|operator;locked=1;batch=a,
+setting,3,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,102,324,0,0.95,0,0,0.369140625,11|etharis|operator;locked=0;batch=a,0.47265625,14|arcavios|operator;locked=0;batch=b,
+setting,3,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,102,324,0,0.95,0,0,0.369140625,11|etharis|operator;locked=1;batch=a,0.47265625,14|arcavios|operator;locked=1;batch=b,
+setting,3,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,102,324,0,0.95,0,0,0.36328125,15|etharis|operator;locked=0;batch=a,0.44921875,12|arcavios|operator;locked=0;batch=b,
+setting,3,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,102,324,0,0.95,0,0,0.36328125,15|etharis|operator;locked=1;batch=a,0.44921875,12|arcavios|operator;locked=1;batch=b,
+setting,3,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,102,324,0,0.95,93,95,0.7626953125,11|etharis|operator;locked=0;batch=b,1.0,11|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,102,324,0,0.95,52,66,0.353515625,11|night|operator;locked=0;batch=b,1.0,11|hunt|operator;locked=0;batch=a,Blood Hunter/Order of the Mutant/BH2022
+setting,3,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,102,324,0,0.95,12,37,0.2649739583333333,11|hunt|operator;locked=0;batch=a,0.9794921875,16|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,3,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,102,324,36,0.95,0,0,0.0,11|hunt|operator;locked=0;batch=a,0.7880859375,15|humblewood|operator;locked=0;batch=b,
+setting,3,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,102,324,0,0.95,12,12,0.408203125,15|humblewood|operator;locked=0;batch=a,1.0,11|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,3,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,102,324,0,0.95,30,66,0.076171875,16|night|operator;locked=0;batch=a,1.0,11|shadow|operator;locked=0;batch=a,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,3,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,102,324,0,0.95,0,0,0.3785807291666667,12|hunt|operator;locked=0;batch=b,0.91015625,14|humblewood|operator;locked=0;batch=a,
+setting,3,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,102,324,0,0.95,0,0,0.580078125,12|arcavios|operator;locked=0;batch=b,0.666015625,15|arcavios|operator;locked=0;batch=a,
+setting,3,ward.0,single,五轮守闸 · 箭阵／集中／齐射,51,162,0,0.95,0,0,0.43127929687500005,11|night|operator;metric=delivery,0.8636400181361592,16|humblewood|operator;metric=delivery,
+setting,3,ward.1,single,五轮守闸 · 箭阵／集中／集火,51,162,0,0.95,0,6,0.466875,11|night|operator;metric=delivery,0.842842375837052,16|humblewood|operator;metric=delivery,
+setting,3,ward.2,single,五轮守闸 · 箭阵／分散／齐射,51,162,0,0.95,0,0,0.43127929687500005,11|night|operator;metric=delivery,0.8636400181361592,16|humblewood|operator;metric=delivery,
+setting,3,ward.3,single,五轮守闸 · 箭阵／分散／集火,51,162,0,0.95,0,0,0.4658496093750001,11|night|operator;metric=delivery,0.8395051478794628,16|humblewood|operator;metric=delivery,
+setting,3,ward.4,single,五轮守闸 · 光耀／集中／齐射,51,162,0,0.95,0,0,0.30955078125,11|night|operator;metric=delivery,0.5873951904296861,16|modern|operator;metric=delivery,
+setting,3,ward.5,single,五轮守闸 · 光耀／集中／集火,51,162,0,0.95,0,0,0.27,11|night|operator;metric=delivery,0.539239617919921,16|modern|operator;metric=delivery,
+setting,3,ward.6,single,五轮守闸 · 光耀／分散／齐射,51,162,0,0.95,0,0,0.30955078125,11|night|operator;metric=delivery,0.5873951904296861,16|modern|operator;metric=delivery,
+setting,3,ward.7,single,五轮守闸 · 光耀／分散／集火,51,162,0,0.95,0,0,0.27,11|night|operator;metric=delivery,0.5328601562499997,15|modern|operator;metric=delivery,
+setting,4,alarm.0,single,三人先攻 · 集中／可主动支援,37,119,0,0.95,0,0,0.20334453125,17|night|operator;metric=delivery,0.34224615388416113,20|drakkenheim|operator;metric=delivery,
+setting,4,alarm.10,single,三人豁免 · 集中／只计被动来源,37,119,0,0.95,0,0,0.007999999999999912,17|humblewood|operator;metric=delivery,0.008,17|urban|operator;metric=delivery,
+setting,4,alarm.12,single,三人豁免 · 分散／可主动支援,37,119,0,0.95,0,0,0.007999999999999995,17|hunt|operator;metric=delivery,0.052458072916666716,18|arcavios|operator;metric=delivery,
+setting,4,alarm.14,single,三人豁免 · 分散／只计被动来源,37,119,0,0.95,0,0,0.007999999999999912,17|humblewood|operator;metric=delivery,0.008,17|urban|operator;metric=delivery,
+setting,4,alarm.16,single,指定一人豁免 · 集中／可主动支援,37,119,0,0.95,0,0,0.19999999999999996,17|hunt|operator;metric=delivery,0.3598611111111107,18|arcavios|operator;metric=delivery,
+setting,4,alarm.18,single,指定一人豁免 · 集中／只计被动来源,37,119,0,0.95,0,0,0.19999999999999868,17|humblewood|operator;metric=delivery,0.19999999999999998,17|obojima|operator;metric=delivery,
+setting,4,alarm.2,single,三人先攻 · 集中／只计被动来源,37,119,0,0.95,0,0,0.2033445312499994,17|arcavios|operator;metric=delivery,0.20334453125000052,17|humblewood|operator;metric=delivery,
+setting,4,alarm.20,single,指定一人豁免 · 分散／可主动支援,37,119,0,0.95,0,0,0.19999999999999996,17|hunt|operator;metric=delivery,0.35291666666666616,18|arcavios|operator;metric=delivery,
+setting,4,alarm.22,single,指定一人豁免 · 分散／只计被动来源,37,119,0,0.95,0,0,0.19999999999999868,17|humblewood|operator;metric=delivery,0.19999999999999998,17|obojima|operator;metric=delivery,
+setting,4,alarm.4,single,三人先攻 · 分散／可主动支援,37,119,0,0.95,0,0,0.20334453125,17|night|operator;metric=delivery,0.34224615388416113,20|drakkenheim|operator;metric=delivery,
+setting,4,alarm.6,single,三人先攻 · 分散／只计被动来源,37,119,0,0.95,0,0,0.2033445312499994,17|arcavios|operator;metric=delivery,0.20334453125000052,17|humblewood|operator;metric=delivery,
+setting,4,alarm.8,single,三人豁免 · 集中／可主动支援,37,119,0,0.95,0,0,0.007999999999999995,17|hunt|operator;metric=delivery,0.055758854166666684,18|arcavios|operator;metric=delivery,
+setting,4,civil.0,single,普通验签,37,119,0,0.95,0,0,0.025629953124999945,17|humblewood|operator;metric=delivery,0.6388750000000002,20|obojima|operator;metric=delivery,
+setting,4,civil.1,single,严格验签,37,119,13,0.95,0,0,0.0,17|humblewood|operator;metric=delivery,0.42625000000000024,20|obojima|operator;metric=delivery,
+setting,4,civil.2,single,明亮走廊签收,37,119,0,0.95,0,0,0.3124999999999999,17|obojima|operator;metric=delivery,0.8125000000000001,20|drakkenheim|operator;metric=delivery,
+setting,4,civil.3,single,昏暗走廊签收,37,119,0,0.95,0,0,0.3124999999999999,17|obojima|operator;metric=delivery,0.8125000000000001,20|drakkenheim|operator;metric=delivery,
+setting,4,civil.4,single,远地无树中继,37,119,0,0.95,0,0,0.09375,17|hunt|operator;metric=delivery,0.21874999999999994,17|shadow|operator;metric=delivery,
+setting,4,civil.5,single,远地有树中继,37,119,0,0.95,0,0,0.09375,17|hunt|operator;metric=delivery,0.21874999999999994,17|shadow|operator;metric=delivery,
+setting,4,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,37,119,0,0.95,33,33,0.9018807550271354,17|hunt|operator;metric=delivery,1.0,19|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,37,119,0,0.95,4,8,0.2249999999999995,17|urban|operator;metric=delivery,1.0,17|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,37,119,0,0.95,1,1,0.12500000000000003,17|night|operator;metric=delivery,1.0,20|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,37,119,0,0.95,1,5,0.7416822916666663,17|obojima|operator;metric=delivery,0.9743854166666664,20|night|operator;metric=delivery,Kindred/Brujah/BoundByBlood
+setting,4,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,37,119,0,0.95,0,0,0.25,17|night|operator;metric=delivery,0.9375000000000084,17|humblewood|operator;metric=delivery,
+setting,4,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,37,119,0,0.95,16,29,0.24999999999999997,17|obojima|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,37,119,32,0.95,0,1,0.0,17|arcavios|operator;metric=delivery,0.33333333333332976,20|arcavios|operator;metric=delivery,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,37,119,0,0.95,0,0,0.009722222222222219,17|obojima|operator;metric=delivery,0.38468055555555586,20|urban|operator;metric=delivery,
+setting,4,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,37,119,0,0.95,22,26,0.5005208333333332,17|hunt|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,37,119,0,0.95,8,20,0.0703125,17|hunt|operator;metric=delivery,0.9661458333333482,20|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,37,119,28,0.95,1,4,0.0,17|arcavios|operator;metric=delivery,0.9999999999999992,20|urban|operator;metric=delivery,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,37,119,0,0.95,1,5,0.23593749999999963,17|urban|operator;metric=delivery,1.0,20|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,37,119,0,0.95,0,0,0.19999999999999998,17|night|operator;metric=delivery,0.8482500000000033,17|shadow|operator;metric=delivery,
+setting,4,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,37,119,0,0.95,25,29,0.4312053571428572,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,37,119,0,0.95,20,24,0.25,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,37,119,0,0.95,0,0,0.31309523809523804,17|night|operator;metric=delivery,0.7660833333333354,18|shadow|operator;metric=delivery,
+setting,4,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,37,119,16,0.95,0,0,0.0,17|hunt|operator;metric=delivery,0.29825000000000296,17|humblewood|operator;metric=delivery,
+setting,4,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,37,119,8,0.95,8,20,0.0,17|night|operator;metric=delivery,0.9999999999999999,17|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,4,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,37,119,8,0.95,8,20,0.0,17|night|operator;metric=delivery,0.9999999999999999,17|shadow|operator;metric=delivery,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,4,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,37,119,0,0.95,0,0,0.09,17|night|operator;metric=delivery,0.6349005677673508,19|obojima|operator;metric=delivery,
+setting,4,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,37,119,0,0.95,0,0,0.625,17|night|operator;metric=delivery,0.8038483333333376,17|arcavios|operator;metric=delivery,
+setting,4,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,37,119,0,0.95,0,0,0.5,17|night|operator;metric=delivery,0.8125000000000252,17|humblewood|operator;metric=delivery,
+setting,4,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,37,119,0,0.95,0,0,0.5,17|night|operator;metric=delivery,0.6716269841269842,20|drakkenheim|operator;metric=delivery,
+setting,4,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,37,119,0,0.95,0,0,0.49999999999999994,17|shadow|operator;metric=delivery,0.6475694444444445,17|arcavios|operator;metric=delivery,
+setting,4,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,37,119,4,0.95,0,0,0.0,17|night|operator;metric=delivery,0.9375000000000084,17|humblewood|operator;metric=delivery,
+setting,4,control.5.1,single,战术机动与投送 · 运送一名队友,37,119,0,0.95,20,29,0.49999999999999994,17|obojima|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,37,119,0,0.95,8,20,0.125,17|hunt|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,37,119,4,0.95,0,0,0.0,17|night|operator;metric=delivery,0.8750000000000112,17|humblewood|operator;metric=delivery,
+setting,4,control.6.0,single,侦察与情报 · 临场察觉,37,119,0,0.95,4,8,0.2,17|night|operator;metric=delivery,1.0,17|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,37,119,0,0.95,16,21,0.25,17|hunt|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,37,119,21,0.95,2,4,0.0,17|etharis|operator;metric=delivery,1.0000000000000233,20|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,37,119,4,0.95,10,16,0.0,17|night|operator;metric=delivery,1.0,17|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,37,119,0,0.95,1,5,0.19999999999999538,17|humblewood|operator;metric=delivery,1.0,20|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.7.1,single,社交与交涉 · 两名官员分别同意,37,119,0,0.95,0,4,0.039999999999998814,17|humblewood|operator;metric=delivery,0.6729374999999996,20|obojima|operator;metric=delivery,
+setting,4,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,37,119,0,0.95,1,9,0.17499999999999988,17|urban|operator;metric=delivery,1.0,20|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,37,119,12,0.95,0,0,0.0,17|night|operator;metric=delivery,0.5967713541666608,19|arcavios|operator;metric=delivery,
+setting,4,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,37,119,0,0.95,16,21,0.59692375,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,37,119,0,0.95,8,20,0.2528412499999999,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,37,119,0,0.95,4,4,0.4468749999999997,17|urban|operator;metric=delivery,1.0,17|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.8.3,single,环境探索与操作 · 找路与求生,37,119,0,0.95,1,5,0.2,17|night|operator;metric=delivery,1.0,20|obojima|operator;metric=delivery,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,37,119,0,0.95,11,27,0.24000000000000016,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,37,119,0,0.95,9,25,0.13333333333333333,17|night|operator;metric=delivery,1.0000000000000233,17|humblewood|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+setting,4,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,37,119,12,0.95,0,4,0.0,17|hunt|operator;metric=delivery,0.7499999999999982,17|shadow|operator;metric=delivery,
+setting,4,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,37,119,0,0.95,1,13,0.19999999999999937,17|urban|operator;metric=delivery,1.0000000000000007,20|drakkenheim|operator;metric=delivery,Apothecary/Alienist/GuideDrakkenheim
+setting,4,day.15,party=0,冰冠的救援与攻坚,74,238,0,0.95,0,0,0.04462890625000028,17|night|party=0;batch=0;metric=success,0.9427734374999927,18|shadow|party=0;batch=0;metric=success,
+setting,4,day.15,party=1,冰冠的救援与攻坚,74,238,0,0.95,60,68,0.8080078124999964,17|night|party=1;batch=0;metric=success,1.0,19|humblewood|party=1;batch=0;metric=success,Wizard/Leyline Magic/HumblewoodTales
+setting,4,day.16,party=0,让两股超凡势力同时履约,74,238,0,0.95,8,8,0.5891927083333334,18|hunt|party=0;batch=0;metric=success,1.0,17|urban|party=0;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,day.16,party=1,让两股超凡势力同时履约,74,238,0,0.95,14,16,0.6803385416666666,17|hunt|party=1;batch=1;metric=success,1.0,17|urban|party=1;batch=0;metric=success,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,day.17,party=0,让一支军团穿过位面出口,74,238,0,0.95,0,0,0.19482421875000114,17|obojima|party=0;batch=0;metric=success,0.6570312500000034,20|drakkenheim|party=0;batch=1;metric=success,
+setting,4,day.17,party=1,让一支军团穿过位面出口,74,238,0,0.95,26,32,0.7977539062500051,19|night|party=1;batch=0;metric=success,0.9865234374999996,20|humblewood|party=1;batch=1;metric=success,Wizard/Leyline Magic/HumblewoodTales
+setting,4,day.18,party=0,破除钢铁法师的魔像工坊,74,238,0,0.95,0,0,0.23754882812500167,18|obojima|party=0;batch=1;metric=success,0.8670410156250019,20|humblewood|party=0;batch=1;metric=success,
+setting,4,day.18,party=1,破除钢铁法师的魔像工坊,74,238,0,0.95,57,60,0.7922851562500003,17|obojima|party=1;batch=1;metric=success,1.0,18|humblewood|party=1;batch=0;metric=success,Wizard/Leyline Magic/HumblewoodTales
+setting,4,day.19,party=0,阻止维克那重写多元宇宙,74,238,0,0.95,0,0,0.1512044270833335,18|obojima|party=0;batch=1;metric=success,0.7666666666666654,17|humblewood|party=0;batch=0;metric=success,
+setting,4,day.19,party=1,阻止维克那重写多元宇宙,74,238,0,0.95,47,65,0.6788085937500002,17|obojima|party=1;batch=1;metric=success,1.0,18|humblewood|party=1;batch=0;metric=success,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,74,238,0,0.95,74,74,0.984375,17|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,74,238,0,0.95,74,74,0.95703125,19|night|operator;locked=1;batch=a,1.0,17|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,74,238,0,0.95,66,66,0.875,20|night|operator;locked=0;batch=a,1.0,17|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,74,238,0,0.95,42,51,0.87109375,20|urban|operator;locked=1;batch=a,1.0,17|arcavios|operator;locked=1;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,74,238,0,0.95,34,58,0.75390625,20|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,74,238,40,0.95,10,34,0.0,17|etharis|operator;locked=1;batch=a,1.0,17|urban|operator;locked=1;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,74,238,0,0.95,34,58,0.759765625,18|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,74,238,74,0.95,0,0,0.0,17|arcavios|operator;locked=1;batch=a,0.0,17|arcavios|operator;locked=1;batch=a,
+setting,4,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,74,238,16,0.95,26,58,0.0,17|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,74,238,0,0.95,35,53,0.22237723214285715,19|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,74,238,0,0.95,0,8,0.03940972222222216,19|night|operator;locked=0;batch=a,0.8218171296296298,20|urban|operator;locked=0;batch=b,
+setting,4,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,74,238,0,0.95,0,8,0.040089699074073996,17|night|operator;locked=0;batch=b,0.7207899305555561,20|urban|operator;locked=0;batch=a,
+setting,4,field.12.0,locked=0,侦察与情报 · 查到口令并把它带进正确的房间,74,238,0,0.95,18,34,0.031529017857142856,19|night|operator;locked=0;batch=b,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.12.1,locked=0,侦察与情报 · 重建仪式主持者与投影、容器之间的证据,74,238,8,0.95,18,34,0.0,17|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.13.0,locked=0,社交与交涉 · 核验密探身份并使两次信息交接可兑现,74,238,0,0.95,0,0,0.04296875,18|humblewood|operator;locked=0;batch=a,0.927734375,20|obojima|operator;locked=0;batch=b,
+setting,4,field.13.1,locked=0,社交与交涉 · 获知可核对的口令后由任何能说或打手势的人交付,74,238,16,0.95,0,0,0.0,17|humblewood|operator;locked=0;batch=a,0.8984375,20|obojima|operator;locked=0;batch=b,
+setting,4,field.14.0,locked=0,环境探索与操作 · 跨过有明确局部限制的影暮要塞边界,74,238,0,0.95,2,10,0.5238560267857143,20|drakkenheim|operator;locked=0;batch=a,1.0,20|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,field.14.1,locked=0,环境探索与操作 · 取出瘟疫装置的凭证后安全离开多处危险,74,238,0,0.95,2,8,0.49595424107142855,19|night|operator;locked=0;batch=b,1.0,20|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,field.15.0,locked=0,制造、补给与长期准备 · 在两处工坊之间按时交付器具和补给,74,238,0,0.95,2,2,0.3056640625,18|obojima|operator;locked=0;batch=b,0.9833984375,20|obojima|operator;locked=0;batch=b,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,field.15.1,locked=0,制造、补给与长期准备 · 指定的缚魂香炉已毁，须区分一般制造与独有权限,74,238,0,0.95,2,2,0.2255859375,19|obojima|operator;locked=0;batch=b,0.9697265625,20|obojima|operator;locked=0;batch=a,Rogue/Waxwork Rogue/ObojimaTallGrass
+setting,4,field.16.0,locked=0,战役级解题 · 已有香炉时护送到场并在可用窗口完成封魂,74,238,0,0.95,1,8,0.6229538690476188,17|night|operator;locked=0;batch=b,0.9544270833333328,20|urban|operator;locked=0;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,field.16.1,locked=0,战役级解题 · 香炉缺席时争取短期中断和长期封魂，两项分记,74,238,0,0.95,2,26,0.47786458333333615,17|shadow|operator;locked=0;batch=b,0.9765624999999996,17|urban|operator;locked=0;batch=a,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,74,238,0,0.95,58,58,0.931640625,19|obojima|operator;locked=0;batch=b,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,74,238,0,0.95,33,34,0.927734375,17|humblewood|operator;locked=1;batch=b,1.0,17|urban|operator;locked=1;batch=b,Druid/Circle of the City/ValdaPlayerPack2
+setting,4,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,74,238,0,0.95,62,62,0.81640625,19|night|operator;locked=0;batch=b,1.0,17|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,74,238,0,0.95,48,48,0.8203125,19|night|operator;locked=1;batch=a,1.0,17|arcavios|operator;locked=1;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,74,238,0,0.95,0,0,0.013671875,18|modern|operator;locked=0;batch=a,0.666015625,19|obojima|operator;locked=0;batch=a,
+setting,4,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,74,238,0,0.95,0,0,0.013671875,18|modern|operator;locked=1;batch=a,0.666015625,19|obojima|operator;locked=1;batch=a,
+setting,4,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,74,238,14,0.95,0,0,0.0,17|modern|operator;locked=0;batch=a,0.392578125,20|etharis|operator;locked=0;batch=a,
+setting,4,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,74,238,14,0.95,0,0,0.0,17|modern|operator;locked=1;batch=a,0.392578125,20|etharis|operator;locked=1;batch=a,
+setting,4,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,74,238,0,0.95,0,0,0.330078125,18|hunt|operator;locked=0;batch=a,0.54296875,20|humblewood|operator;locked=0;batch=b,
+setting,4,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,74,238,0,0.95,0,0,0.330078125,18|etharis|operator;locked=1;batch=a,0.4615885416666667,20|arcavios|operator;locked=1;batch=a,
+setting,4,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,74,238,4,0.95,0,0,0.0,18|hunt|operator;locked=0;batch=b,0.017578125,17|arcavios|operator;locked=0;batch=a,
+setting,4,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,74,238,8,0.95,0,0,0.0,18|etharis|operator;locked=1;batch=b,0.018229166666666668,19|arcavios|operator;locked=1;batch=b,
+setting,4,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,74,238,0,0.95,0,0,0.36328125,19|hunt|operator;locked=0;batch=b,0.5377604166666666,18|arcavios|operator;locked=0;batch=b,
+setting,4,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,74,238,0,0.95,0,0,0.36328125,19|etharis|operator;locked=1;batch=b,0.4772135416666667,18|arcavios|operator;locked=1;batch=b,
+setting,4,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,74,238,0,0.95,0,0,0.1796875,20|drakkenheim|operator;locked=0;batch=a,0.2721354166666667,19|arcavios|operator;locked=0;batch=b,
+setting,4,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,74,238,0,0.95,0,0,0.1796875,20|drakkenheim|operator;locked=1;batch=a,0.2565104166666667,17|arcavios|operator;locked=1;batch=a,
+setting,4,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,74,238,0,0.95,60,70,0.8297526041666666,17|hunt|operator;locked=0;batch=a,1.0,17|arcavios|operator;locked=0;batch=a,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+setting,4,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,74,238,0,0.95,0,8,0.21875,17|obojima|operator;locked=0;batch=a,0.94921875,20|night|operator;locked=0;batch=b,
+setting,4,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,74,238,8,0.95,23,55,0.0,17|obojima|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,74,238,34,0.95,0,0,0.0,17|hunt|operator;locked=0;batch=a,0.16015625,20|humblewood|operator;locked=0;batch=b,
+setting,4,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,74,238,32,0.95,0,0,0.0,17|hunt|operator;locked=0;batch=a,0.533203125,19|humblewood|operator;locked=0;batch=b,
+setting,4,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,74,238,0,0.95,26,50,0.49609375,18|night|operator;locked=0;batch=a,1.0,17|humblewood|operator;locked=0;batch=a,Wizard/Leyline Magic/HumblewoodTales
+setting,4,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,74,238,0,0.95,16,21,0.427734375,18|urban|operator;locked=0;batch=a,0.9921875,19|shadow|operator;locked=0;batch=b,Wizard/Shadow Arcane Tradition/BookOfEbonTides
+setting,4,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,74,238,0,0.95,0,0,0.494140625,18|arcavios|operator;locked=0;batch=b,0.552734375,20|arcavios|operator;locked=0;batch=a,
+setting,4,ward.0,single,五轮守闸 · 箭阵／集中／齐射,37,119,0,0.95,0,0,0.43860351562500005,17|night|operator;metric=delivery,0.8792999999999983,17|humblewood|operator;metric=delivery,
+setting,4,ward.1,single,五轮守闸 · 箭阵／集中／集火,37,119,0,0.95,0,3,0.468486328125,17|night|operator;metric=delivery,0.8792999999999983,17|humblewood|operator;metric=delivery,
+setting,4,ward.2,single,五轮守闸 · 箭阵／分散／齐射,37,119,0,0.95,0,0,0.43860351562500005,17|night|operator;metric=delivery,0.8721222656249983,17|humblewood|operator;metric=delivery,
+setting,4,ward.3,single,五轮守闸 · 箭阵／分散／集火,37,119,0,0.95,0,0,0.46819335937499995,17|night|operator;metric=delivery,0.8602423828124983,17|humblewood|operator;metric=delivery,
+setting,4,ward.4,single,五轮守闸 · 光耀／集中／齐射,37,119,0,0.95,0,0,0.31716796875000003,17|night|operator;metric=delivery,0.831625195312494,17|humblewood|operator;metric=delivery,
+setting,4,ward.5,single,五轮守闸 · 光耀／集中／集火,37,119,0,0.95,0,0,0.27,17|night|operator;metric=delivery,0.8306671874999983,17|humblewood|operator;metric=delivery,
+setting,4,ward.6,single,五轮守闸 · 光耀／分散／齐射,37,119,0,0.95,0,0,0.31716796875000003,17|night|operator;metric=delivery,0.831625195312494,17|humblewood|operator;metric=delivery,
+setting,4,ward.7,single,五轮守闸 · 光耀／分散／集火,37,119,0,0.95,0,0,0.27,17|night|operator;metric=delivery,0.7462555664062483,17|humblewood|operator;metric=delivery,
+standard,1,alarm.0,single,三人先攻 · 集中／可主动支援,4,2488,0,0.95,0,0,0.21728242184359764,1|standard|operator;metric=delivery,0.22428896890824396,4|standard|operator;metric=delivery,
+standard,1,alarm.10,single,三人豁免 · 集中／只计被动来源,4,2488,0,0.95,0,0,0.16637500000000133,1|standard|operator;metric=delivery,0.16637500000000133,1|standard|operator;metric=delivery,
+standard,1,alarm.12,single,三人豁免 · 分散／可主动支援,4,2488,0,0.95,0,0,0.18888542504019443,1|standard|operator;metric=delivery,0.19232839700170332,4|standard|operator;metric=delivery,
+standard,1,alarm.14,single,三人豁免 · 分散／只计被动来源,4,2488,0,0.95,0,0,0.16637500000000133,1|standard|operator;metric=delivery,0.16637500000000133,1|standard|operator;metric=delivery,
+standard,1,alarm.16,single,指定一人豁免 · 集中／可主动支援,4,2488,0,0.95,0,0,0.5720726152197281,1|standard|operator;metric=delivery,0.5756585275991495,4|standard|operator;metric=delivery,
+standard,1,alarm.18,single,指定一人豁免 · 集中／只计被动来源,4,2488,0,0.95,0,0,0.5500000000000064,1|standard|operator;metric=delivery,0.5500000000000064,1|standard|operator;metric=delivery,
+standard,1,alarm.2,single,三人先攻 · 集中／只计被动来源,4,2488,0,0.95,0,0,0.21728242184359764,1|standard|operator;metric=delivery,0.21815200544651722,4|standard|operator;metric=delivery,
+standard,1,alarm.20,single,指定一人豁免 · 分散／可主动支援,4,2488,0,0.95,0,0,0.5707161039657083,1|standard|operator;metric=delivery,0.5739695873526317,4|standard|operator;metric=delivery,
+standard,1,alarm.22,single,指定一人豁免 · 分散／只计被动来源,4,2488,0,0.95,0,0,0.5500000000000064,1|standard|operator;metric=delivery,0.5500000000000064,1|standard|operator;metric=delivery,
+standard,1,alarm.4,single,三人先攻 · 分散／可主动支援,4,2488,0,0.95,0,0,0.21728242184359764,1|standard|operator;metric=delivery,0.22428896890824396,4|standard|operator;metric=delivery,
+standard,1,alarm.6,single,三人先攻 · 分散／只计被动来源,4,2488,0,0.95,0,0,0.21728242184359764,1|standard|operator;metric=delivery,0.21815200544651722,4|standard|operator;metric=delivery,
+standard,1,alarm.8,single,三人豁免 · 集中／可主动支援,4,2488,0,0.95,0,0,0.19073960636053205,1|standard|operator;metric=delivery,0.19459398111168125,4|standard|operator;metric=delivery,
+standard,1,civil.0,single,普通验签,4,2488,0,0.95,0,0,0.2790951475938669,1|standard|operator;metric=delivery,0.3346074207637284,4|standard|operator;metric=delivery,
+standard,1,civil.1,single,严格验签,4,2488,0,0.95,0,0,0.1425513192490611,1|standard|operator;metric=delivery,0.18152951325127892,4|standard|operator;metric=delivery,
+standard,1,civil.2,single,明亮走廊签收,4,2488,0,0.95,0,4,0.5202974276527331,1|standard|operator;metric=delivery,0.6999095659163989,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,civil.3,single,昏暗走廊签收,4,2488,0,0.95,0,4,0.5202974276527331,1|standard|operator;metric=delivery,0.6999095659163989,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,civil.4,single,远地无树中继,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,civil.5,single,远地有树中继,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,4,2488,0,0.95,0,2,0.5812319409860017,1|standard|operator;metric=delivery,0.8452150160178566,4|standard|operator;metric=delivery,Monk
+standard,1,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,4,2488,1,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.624579354233654,4|standard|operator;metric=delivery,
+standard,1,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,4,2488,0,0.95,0,0,0.5588189978563807,1|standard|operator;metric=delivery,0.5676922561629186,4|standard|operator;metric=delivery,
+standard,1,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,4,2488,0,0.95,0,0,0.6843683011789877,1|standard|operator;metric=delivery,0.6865685492185363,4|standard|operator;metric=delivery,
+standard,1,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,4,2488,0,0.95,0,4,0.4087620578778135,1|standard|operator;metric=delivery,0.5475448821007503,4|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,1,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,4,2488,2,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.05437767952840301,4|standard|operator;metric=delivery,
+standard,1,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,4,2488,0,0.95,0,4,0.05305466237942122,1|standard|operator;metric=delivery,0.1509244372990354,4|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,1,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,4,2488,0,0.95,0,0,0.09219357080653795,1|standard|operator;metric=delivery,0.2082052571478908,4|standard|operator;metric=delivery,
+standard,1,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,4,2488,0,0.95,0,2,0.6241754955034188,1|standard|operator;metric=delivery,0.6721151556289652,4|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,1,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,4,2488,0,0.95,0,0,0.6228831725616324,1|standard|operator;metric=delivery,0.6713068731299137,4|standard|operator;metric=delivery,
+standard,1,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,4,2488,0,0.95,0,0,0.11200428724544481,1|standard|operator;metric=delivery,0.3417403536977492,4|standard|operator;metric=delivery,
+standard,1,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,4,2488,0,0.95,0,0,0.5225085488469686,1|standard|operator;metric=delivery,0.5708721092493964,4|standard|operator;metric=delivery,
+standard,1,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,4,2488,0,0.95,0,0,0.1709726688102884,1|standard|operator;metric=delivery,0.3115825371306072,4|standard|operator;metric=delivery,
+standard,1,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,4,2488,0,0.95,0,0,0.2981692122186483,1|standard|operator;metric=delivery,0.453449404163794,4|standard|operator;metric=delivery,
+standard,1,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,4,2488,0,0.95,0,0,0.235024785637729,1|standard|operator;metric=delivery,0.31978992357761965,4|standard|operator;metric=delivery,
+standard,1,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,4,2488,0,0.95,0,0,0.35779977224008425,1|standard|operator;metric=delivery,0.4145354777535353,4|standard|operator;metric=delivery,
+standard,1,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,4,2488,0,0.95,0,0,0.24819858324070707,1|standard|operator;metric=delivery,0.2812959714034006,4|standard|operator;metric=delivery,
+standard,1,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,4,2488,0,0.95,0,2,0.6742436751964995,1|standard|operator;metric=delivery,0.686414846820293,4|standard|operator;metric=delivery,Cleric/War Domain/XPHB
+standard,1,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,4,2488,0,0.95,0,0,0.528300844051447,1|standard|operator;metric=delivery,0.5436478429796355,4|standard|operator;metric=delivery,
+standard,1,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,4,2488,0,0.95,0,0,0.51554461414791,1|standard|operator;metric=delivery,0.5269719821811361,4|standard|operator;metric=delivery,
+standard,1,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,4,2488,0,0.95,0,0,0.5343690861970792,3|standard|operator;metric=delivery,0.5397951312131565,4|standard|operator;metric=delivery,
+standard,1,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,4,2488,0,0.95,0,4,0.7612540192926045,1|standard|operator;metric=delivery,0.8831055734190781,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,control.5.1,single,战术机动与投送 · 运送一名队友,4,2488,4,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0,1|standard|operator;metric=delivery,
+standard,1,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,4,2488,2,0.95,0,0,0.0,1|standard|operator;metric=delivery,0.0008038585209003208,3|standard|operator;metric=delivery,
+standard,1,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,4,2488,0,0.95,0,3,0.5008038585209004,1|standard|operator;metric=delivery,0.6963647731332611,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,control.6.0,single,侦察与情报 · 临场察觉,4,2488,0,0.95,0,2,0.6656042231879676,1|standard|operator;metric=delivery,0.7261499490087108,4|standard|operator;metric=delivery,Wizard/Diviner/XPHB
+standard,1,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,4,2488,0,0.95,0,4,0.27692926045016075,1|standard|operator;metric=delivery,0.3010450160771705,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,4,2488,0,0.95,0,4,0.2327170418006431,1|standard|operator;metric=delivery,0.2620578778135048,4|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,1,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,4,2488,0,0.95,0,0,0.490270799839232,1|standard|operator;metric=delivery,0.5377372111133412,4|standard|operator;metric=delivery,
+standard,1,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,4,2488,0,0.95,0,2,0.6167215917654765,1|standard|operator;metric=delivery,0.6681121573832182,4|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,1,control.7.1,single,社交与交涉 · 两名官员分别同意,4,2488,0,0.95,0,2,0.39734957988776004,1|standard|operator;metric=delivery,0.4638010625723453,4|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,1,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,4,2488,0,0.95,0,2,0.47434034930164903,1|standard|operator;metric=delivery,0.5406710943780146,4|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,1,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,4,2488,0,0.95,0,0,0.05975683279742762,1|standard|operator;metric=delivery,0.0687645699356914,4|standard|operator;metric=delivery,
+standard,1,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,4,2488,0,0.95,0,0,0.6841838201335184,1|standard|operator;metric=delivery,0.7247727154585376,4|standard|operator;metric=delivery,
+standard,1,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,4,2488,0,0.95,0,0,0.057778621021528496,1|standard|operator;metric=delivery,0.09768104192236002,4|standard|operator;metric=delivery,
+standard,1,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,4,2488,0,0.95,0,2,0.7179908561093213,1|standard|operator;metric=delivery,0.7477892810490349,4|standard|operator;metric=delivery,Rogue/Dark Petitioner/ChroniclesOfEberron
+standard,1,control.8.3,single,环境探索与操作 · 找路与求生,4,2488,0,0.95,0,2,0.635677920685965,1|standard|operator;metric=delivery,0.7035473779698167,4|standard|operator;metric=delivery,Druid/Circle of the Stars/XPHB
+standard,1,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,4,2488,0,0.95,0,4,0.7537153336012926,1|standard|operator;metric=delivery,0.796784365370444,4|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,1,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,4,2488,0,0.95,0,3,0.03657556270096463,1|standard|operator;metric=delivery,0.0564710610932476,4|standard|operator;metric=delivery,Artificer/Forge Adept/ExploringEberron24
+standard,1,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,4,2488,0,0.95,0,0,0.0630024115755627,1|standard|operator;metric=delivery,0.07041800643086818,4|standard|operator;metric=delivery,
+standard,1,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,4,2488,0,0.95,0,4,0.5867363344051493,3|standard|operator;metric=delivery,0.6312885852090068,4|standard|operator;metric=delivery,Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer
+standard,1,day.0,party=0,官道伏击与洞中人质,8,4976,0,0.95,4,8,0.8842104945535445,3|standard|party=0;batch=0;metric=success,0.9647733682221539,2|standard|party=0;batch=0;metric=success,Gunslinger/Deadeye/ValdaGunslinger
+standard,1,day.0,party=1,官道伏击与洞中人质,8,4976,0,0.95,4,8,0.9364964157055429,3|standard|party=1;batch=0;metric=success,0.9831742289748606,2|standard|party=1;batch=0;metric=success,Gunslinger/Deadeye/ValdaGunslinger
+standard,1,day.1,party=0,菌洞里的出气口,8,4976,0,0.95,0,1,0.6623795904913911,3|standard|party=0;batch=0;metric=success,0.8431674380777691,2|standard|party=0;batch=0;metric=success,
+standard,1,day.1,party=1,菌洞里的出气口,8,4976,0,0.95,0,8,0.815589535581338,3|standard|party=1;batch=0;metric=success,0.9474454407523343,2|standard|party=1;batch=0;metric=success,Monster Hunter/Carver Guild/GrimHollowPG24
+standard,1,day.2,party=0,博物馆闭馆之夜,8,4976,0,0.95,0,7,0.9076634127994059,3|standard|party=0;batch=1;metric=success,0.9272953364626767,4|standard|party=0;batch=0;metric=success,Bard/College of Eloquence/TCE
+standard,1,day.2,party=1,博物馆闭馆之夜,8,4976,0,0.95,8,8,0.9723392498838174,1|standard|party=1;batch=0;metric=success,0.9843383764530683,4|standard|party=1;batch=1;metric=success,Warlock/Astral Griffon Patron/24GriffonsSaddlebag1
+standard,1,day.3,party=0,夜袭中的村民,8,4976,0,0.95,0,0,0.553529421692871,1|standard|party=0;batch=0;metric=success,0.625355554316973,2|standard|party=0;batch=1;metric=success,
+standard,1,day.3,party=1,夜袭中的村民,8,4976,0,0.95,0,1,0.5880608512657586,1|standard|party=1;batch=0;metric=success,0.6923447945646887,4|standard|party=1;batch=1;metric=success,
+standard,1,day.4,party=0,打开山堡的退路,8,4976,0,0.95,8,8,0.977279491363231,1|standard|party=0;batch=0;metric=success,0.9961953656849757,4|standard|party=0;batch=0;metric=success,Barbarian/Fundamental Chaos/MercerFundamentalChaos
+standard,1,day.4,party=1,打开山堡的退路,8,4976,0,0.95,8,8,0.9982077055805366,1|standard|party=1;batch=0;metric=success,0.999979614061558,4|standard|party=1;batch=0;metric=success,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,8,4976,0,0.95,0,0,0.00021273990152733118,1|standard|operator;locked=0;batch=a,0.0019295744573954983,3|standard|operator;locked=0;batch=b,
+standard,1,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,8,4976,1,0.95,0,0,0.0,2|standard|operator;locked=1;batch=a,0.0006021088725884244,1|standard|operator;locked=1;batch=b,
+standard,1,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,8,4976,0,0.95,0,4,0.4663399944734727,1|standard|operator;locked=0;batch=b,0.5530232616559485,3|standard|operator;locked=0;batch=a,Artificer/Artillerist/EFA
+standard,1,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,8,4976,0,0.95,0,4,0.3972890185389871,2|standard|operator;locked=1;batch=a,0.449210114801045,3|standard|operator;locked=1;batch=a,Cleric/Twilight Domain/TCE
+standard,1,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,8,4976,0,0.95,0,8,0.35923762183480706,1|standard|operator;locked=0;batch=a,0.545560094704582,3|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,8,4976,0,0.95,0,8,0.20345156752411575,1|standard|operator;locked=1;batch=a,0.2274260198954984,3|standard|operator;locked=1;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,8,4976,0,0.95,0,8,0.3516943830385852,1|standard|operator;locked=0;batch=a,0.5477581453476688,3|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,8,4976,0,0.95,0,8,0.2034641278135048,1|standard|operator;locked=1;batch=b,0.22740325437098072,4|standard|operator;locked=1;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,8,4976,0,0.95,0,8,0.028135048231511254,1|standard|operator;locked=0;batch=a,0.5451503152632636,4|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,8,4976,0,0.95,0,0,0.0005385852090032138,1|standard|operator;locked=0;batch=a,0.05111200428724563,2|standard|operator;locked=0;batch=a,
+standard,1,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,8,4976,0,0.95,0,6,0.2937546839412499,1|standard|operator;locked=0;batch=b,0.41152607712331873,4|standard|operator;locked=0;batch=a,Artificer/Maverick/ExploringEberron24
+standard,1,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,8,4976,0,0.95,0,6,0.2661346075746895,1|standard|operator;locked=0;batch=b,0.3921867836709983,4|standard|operator;locked=0;batch=a,Artificer/Maverick/ExploringEberron24
+standard,1,field.12.0,locked=0,侦察与情报 · 定位遗迹内危险，找出安全通知工人的入口,8,4976,0,0.95,0,2,0.631024057075525,1|standard|operator;locked=0;batch=a,0.7008313881239325,4|standard|operator;locked=0;batch=a,Druid/Circle of Symbiosis/SGEHPP
+standard,1,field.12.1,locked=0,侦察与情报 · 侦察受困药师并带回本人确认,8,4976,0,0.95,0,6,0.6266935783950462,1|standard|operator;locked=0;batch=a,0.6621881466586491,4|standard|operator;locked=0;batch=a,Druid/Circle of the Stars/XPHB
+standard,1,field.13.0,locked=0,社交与交涉 · 有肉或25金币时使刺尾狮离开，取得药师签条,8,4976,0,0.95,8,8,1.0,1|standard|operator;locked=0;batch=a,1.0,1|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,1,field.13.1,locked=0,社交与交涉 · 无现成交换物时找到可交付的筹码并谈成,8,4976,0,0.95,0,4,0.5356412930503919,2|standard|operator;locked=0;batch=a,0.5889948805045468,4|standard|operator;locked=0;batch=a,Druid/Circle of the Stars/XPHB
+standard,1,field.14.0,locked=0,环境探索与操作 · 安静穿过林地岗哨及一处上锁栅栏,8,4976,0,0.95,0,0,0.3202804123857014,1|standard|operator;locked=0;batch=a,0.3951763386128416,4|standard|operator;locked=0;batch=b,
+standard,1,field.14.1,locked=0,环境探索与操作 · 从船舱实际提起并带出箱子,8,4976,0,0.95,0,4,0.11586003441519292,1|standard|operator;locked=0;batch=a,0.1577709725432074,4|standard|operator;locked=0;batch=a,Pugilist/Squared Circle/Pugilist2024
+standard,1,field.15.0,locked=0,制造、补给与长期准备 · 给受困者送去水和一餐，可用当地补给,8,4976,0,0.95,0,2,0.5996936417852567,1|standard|operator;locked=0;batch=b,0.6550624491700792,4|standard|operator;locked=0;batch=a,Druid/Circle of the Stars/XPHB
+standard,1,field.15.1,locked=0,制造、补给与长期准备 · 限时清除工地碎石，普通劳动也有产出,8,4976,0,0.95,0,0,0.19999999999999954,1|standard|operator;locked=0;batch=a,0.19999999999999954,1|standard|operator;locked=0;batch=a,
+standard,1,field.16.0,locked=0,战役级解题 · 将原本人签的凭证交回聚落,8,4976,0,0.95,0,8,0.5962151039834958,1|standard|operator;locked=0;batch=a,0.6660589874365702,4|standard|operator;locked=0;batch=b,Apothecary/Mutagenist/GuideDrakkenheim
+standard,1,field.16.1,locked=0,战役级解题 · 送走一名失去行动能力的同伴并带走关键行李,8,4976,0,0.95,0,4,0.21968279774165997,1|standard|operator;locked=0;batch=a,0.3612538917271654,3|standard|operator;locked=0;batch=a,Pugilist/Squared Circle/Pugilist2024
+standard,1,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,8,4976,0,0.95,0,0,0.009445337620578777,1|standard|operator;locked=0;batch=a,0.029573593875602894,4|standard|operator;locked=0;batch=a,
+standard,1,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,8,4976,0,0.95,0,0,0.0034215013313906753,1|standard|operator;locked=1;batch=a,0.015584964077572348,4|standard|operator;locked=1;batch=a,
+standard,1,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,8,4976,0,0.95,0,4,0.44280279717644694,1|standard|operator;locked=0;batch=b,0.5572749196141479,4|standard|operator;locked=0;batch=b,Cleric/Twilight Domain/TCE
+standard,1,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,8,4976,0,0.95,0,4,0.4090195438102894,1|standard|operator;locked=1;batch=b,0.4871712344252412,4|standard|operator;locked=1;batch=a,Cleric/Twilight Domain/TCE
+standard,1,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,8,4976,0,0.95,0,0,0.4352218775120579,1|standard|operator;locked=0;batch=a,0.49287988595257237,2|standard|operator;locked=0;batch=b,
+standard,1,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,8,4976,0,0.95,0,0,0.4245228660068328,1|standard|operator;locked=1;batch=a,0.4836519983420418,2|standard|operator;locked=1;batch=b,
+standard,1,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,8,4976,0,0.95,0,0,0.18669064635249197,4|standard|operator;locked=0;batch=b,0.2462303431471061,2|standard|operator;locked=0;batch=a,
+standard,1,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,8,4976,0,0.95,0,0,0.1723860467745177,4|standard|operator;locked=1;batch=b,0.23266052049839228,2|standard|operator;locked=1;batch=a,
+standard,1,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,8,4976,0,0.95,0,0,0.34817200688303857,1|standard|operator;locked=0;batch=b,0.37774913334003213,4|standard|operator;locked=0;batch=a,
+standard,1,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,8,4976,0,0.95,0,0,0.3481154855807878,1|standard|operator;locked=1;batch=b,0.3777083123995177,4|standard|operator;locked=1;batch=a,
+standard,1,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,8,4976,0,0.95,0,0,0.24909173407355306,2|standard|operator;locked=0;batch=a,0.28902795920418006,1|standard|operator;locked=0;batch=b,
+standard,1,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,8,4976,0,0.95,0,0,0.2489912517584405,2|standard|operator;locked=1;batch=a,0.28895573754019294,1|standard|operator;locked=1;batch=b,
+standard,1,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,8,4976,0,0.95,0,0,0.3861284163987138,4|standard|operator;locked=0;batch=a,0.4351904767885852,2|standard|operator;locked=0;batch=b,
+standard,1,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,8,4976,0,0.95,0,0,0.38607817524115756,4|standard|operator;locked=1;batch=a,0.43516535620980706,2|standard|operator;locked=1;batch=b,
+standard,1,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,8,4976,0,0.95,0,0,0.6433992539188103,1|standard|operator;locked=0;batch=b,0.6787870842544212,4|standard|operator;locked=0;batch=a,
+standard,1,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,8,4976,0,0.95,0,0,0.6433458726889068,1|standard|operator;locked=1;batch=b,0.6786410708902733,4|standard|operator;locked=1;batch=a,
+standard,1,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,8,4976,0,0.95,2,6,0.4128755526527331,1|standard|operator;locked=0;batch=b,0.9566799544061495,4|standard|operator;locked=0;batch=b,Barbarian
+standard,1,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,8,4976,0,0.95,0,4,0.2771404303155145,1|standard|operator;locked=0;batch=b,0.7280245961866961,4|standard|operator;locked=0;batch=b,Pugilist/Dog and Hound/Pugilist2024
+standard,1,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,8,4976,0,0.95,0,5,0.5891725595357717,1|standard|operator;locked=0;batch=b,0.6862369058983119,4|standard|operator;locked=0;batch=a,Pugilist/Squared Circle/Pugilist2024
+standard,1,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,8,4976,0,0.95,0,0,0.05594156639368971,1|standard|operator;locked=0;batch=b,0.11481321279642283,4|standard|operator;locked=0;batch=a,
+standard,1,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,8,4976,8,0.95,0,0,0.0,1|standard|operator;locked=0;batch=a,0.0,1|standard|operator;locked=0;batch=a,
+standard,1,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,8,4976,0,0.95,0,0,0.2329894430767685,3|standard|operator;locked=0;batch=b,0.2703390336113344,4|standard|operator;locked=0;batch=a,
+standard,1,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,8,4976,0,0.95,0,0,0.7855165733018489,1|standard|operator;locked=0;batch=b,0.8223449118267685,2|standard|operator;locked=0;batch=b,
+standard,1,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,8,4976,0,0.95,0,0,0.740619818880627,4|standard|operator;locked=0;batch=b,0.7801831604200161,1|standard|operator;locked=0;batch=a,
+standard,1,ward.0,single,五轮守闸 · 箭阵／集中／齐射,4,2488,0,0.95,0,0,0.5103176130844732,1|standard|operator;metric=delivery,0.5436303182751185,4|standard|operator;metric=delivery,
+standard,1,ward.1,single,五轮守闸 · 箭阵／集中／集火,4,2488,0,0.95,0,0,0.6205062202216497,1|standard|operator;metric=delivery,0.6584242266263509,4|standard|operator;metric=delivery,
+standard,1,ward.2,single,五轮守闸 · 箭阵／分散／齐射,4,2488,0,0.95,0,0,0.5042942713566798,1|standard|operator;metric=delivery,0.5257821805473586,4|standard|operator;metric=delivery,
+standard,1,ward.3,single,五轮守闸 · 箭阵／分散／集火,4,2488,0,0.95,0,0,0.5987986449541115,1|standard|operator;metric=delivery,0.6359941882232624,4|standard|operator;metric=delivery,
+standard,1,ward.4,single,五轮守闸 · 光耀／集中／齐射,4,2488,0,0.95,0,0,0.3886201266077152,1|standard|operator;metric=delivery,0.4228495176325507,4|standard|operator;metric=delivery,
+standard,1,ward.5,single,五轮守闸 · 光耀／集中／集火,4,2488,0,0.95,0,0,0.3955700788262829,1|standard|operator;metric=delivery,0.4686431934221788,4|standard|operator;metric=delivery,
+standard,1,ward.6,single,五轮守闸 · 光耀／分散／齐射,4,2488,0,0.95,0,0,0.3886201266077152,1|standard|operator;metric=delivery,0.3997454972409213,4|standard|operator;metric=delivery,
+standard,1,ward.7,single,五轮守闸 · 光耀／分散／集火,4,2488,0,0.95,0,0,0.3526043603044632,1|standard|operator;metric=delivery,0.41597418269150643,4|standard|operator;metric=delivery,
+standard,2,alarm.0,single,三人先攻 · 集中／可主动支援,6,3712,0,0.95,0,0,0.2341065559817572,5|standard|operator;metric=delivery,0.2504828629058755,10|standard|operator;metric=delivery,
+standard,2,alarm.10,single,三人豁免 · 集中／只计被动来源,6,3712,0,0.95,0,0,0.06400000000000004,5|standard|operator;metric=delivery,0.07226839287014561,8|standard|operator;metric=delivery,
+standard,2,alarm.12,single,三人豁免 · 分散／可主动支援,6,3712,0,0.95,0,0,0.07997622191126787,5|standard|operator;metric=delivery,0.08590159548341436,10|standard|operator;metric=delivery,
+standard,2,alarm.14,single,三人豁免 · 分散／只计被动来源,6,3712,0,0.95,0,0,0.06400000000000004,5|standard|operator;metric=delivery,0.06574535339805831,8|standard|operator;metric=delivery,
+standard,2,alarm.16,single,指定一人豁免 · 集中／可主动支援,6,3712,0,0.95,0,0,0.42746171623794527,5|standard|operator;metric=delivery,0.44461533002966785,10|standard|operator;metric=delivery,
+standard,2,alarm.18,single,指定一人豁免 · 集中／只计被动来源,6,3712,0,0.95,0,0,0.40000000000000396,5|standard|operator;metric=delivery,0.4109084587378678,8|standard|operator;metric=delivery,
+standard,2,alarm.2,single,三人先攻 · 集中／只计被动来源,6,3712,0,0.95,0,0,0.21892878468539426,5|standard|operator;metric=delivery,0.22052979217311833,9|standard|operator;metric=delivery,
+standard,2,alarm.20,single,指定一人豁免 · 分散／可主动支援,6,3712,0,0.95,0,0,0.4257945471597019,5|standard|operator;metric=delivery,0.4344774072950403,10|standard|operator;metric=delivery,
+standard,2,alarm.22,single,指定一人豁免 · 分散／只计被动来源,6,3712,0,0.95,0,0,0.40000000000000396,5|standard|operator;metric=delivery,0.40363615291262483,8|standard|operator;metric=delivery,
+standard,2,alarm.4,single,三人先攻 · 分散／可主动支援,6,3712,0,0.95,0,0,0.2341065559817572,5|standard|operator;metric=delivery,0.2500248568930573,10|standard|operator;metric=delivery,
+standard,2,alarm.6,single,三人先攻 · 分散／只计被动来源,6,3712,0,0.95,0,0,0.21892878468539426,5|standard|operator;metric=delivery,0.22029002806510864,9|standard|operator;metric=delivery,
+standard,2,alarm.8,single,三人豁免 · 集中／可主动支援,6,3712,0,0.95,0,0,0.08132307182836991,5|standard|operator;metric=delivery,0.0979936793208625,10|standard|operator;metric=delivery,
+standard,2,civil.0,single,普通验签,6,3712,0,0.95,0,0,0.1890024647570489,5|standard|operator;metric=delivery,0.21247475554942857,10|standard|operator;metric=delivery,
+standard,2,civil.1,single,严格验签,6,3712,0,0.95,0,0,0.07598429599480248,5|standard|operator;metric=delivery,0.0903555244751853,10|standard|operator;metric=delivery,
+standard,2,civil.2,single,明亮走廊签收,6,3712,0,0.95,0,6,0.4391300464451607,5|standard|operator;metric=delivery,0.6916127292340873,10|standard|operator;metric=delivery,Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+standard,2,civil.3,single,昏暗走廊签收,6,3712,0,0.95,0,6,0.4391300464451607,5|standard|operator;metric=delivery,0.6916127292340873,10|standard|operator;metric=delivery,Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+standard,2,civil.4,single,远地无树中继,6,3712,6,0.95,0,0,0.0,5|standard|operator;metric=delivery,0.0,5|standard|operator;metric=delivery,
+standard,2,civil.5,single,远地有树中继,6,3712,6,0.95,0,0,0.0,5|standard|operator;metric=delivery,0.0,5|standard|operator;metric=delivery,
+standard,2,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,6,3712,0,0.95,1,6,0.6550898134629684,5|standard|operator;metric=delivery,0.9509805082779706,10|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,2,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,6,3712,0,0.95,0,4,0.17120013844230067,5|standard|operator;metric=delivery,0.7048428263214709,10|standard|operator;metric=delivery,Barbarian/Path of the Depths/LoRDToB
+standard,2,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,6,3712,0,0.95,0,2,0.44996159342622055,5|standard|operator;metric=delivery,0.5594310081805118,10|standard|operator;metric=delivery,Fighter/Samurai/XGE
+standard,2,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,6,3712,0,0.95,0,6,0.7078032057756399,5|standard|operator;metric=delivery,0.7444177355850637,10|standard|operator;metric=delivery,Artificer/Forge Adept/ExploringEberron24
+standard,2,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,6,3712,0,0.95,0,6,0.5466447280278671,5|standard|operator;metric=delivery,0.661449905609493,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,6,3712,0,0.95,0,6,0.11497968024294392,5|standard|operator;metric=delivery,0.4652997835011386,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,6,3712,0,0.95,0,6,0.1644560557341908,5|standard|operator;metric=delivery,0.27454153182308516,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,6,3712,0,0.95,0,0,0.09696473617670574,5|standard|operator;metric=delivery,0.14285644904403627,10|standard|operator;metric=delivery,
+standard,2,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,6,3712,0,0.95,0,6,0.612220913788961,5|standard|operator;metric=delivery,0.6675146711950679,10|standard|operator;metric=delivery,Cleric/Dragon Domain/ValdaPlayerPack2
+standard,2,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,6,3712,4,0.95,0,2,0.0,5|standard|operator;metric=delivery,0.08191747572815526,10|standard|operator;metric=delivery,Bard/College of Whistles/CrookedMoon24
+standard,2,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,6,3712,4,0.95,0,2,0.0,5|standard|operator;metric=delivery,0.13976537216828477,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,6,3712,0,0.95,0,0,0.4696918753768088,5|standard|operator;metric=delivery,0.5170508937102497,10|standard|operator;metric=delivery,
+standard,2,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,6,3712,0,0.95,0,1,0.43588221776282243,5|standard|operator;metric=delivery,0.6013465884597732,10|standard|operator;metric=delivery,Fighter/Sorrow Knight/DnDBeyondDrops
+standard,2,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,6,3712,0,0.95,0,3,0.5550039807956911,5|standard|operator;metric=delivery,0.6980678465340947,10|standard|operator;metric=delivery,Warlock/Stone Sovereign Patron/FoEQuickstone
+standard,2,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,6,3712,0,0.95,0,3,0.129816258582865,5|standard|operator;metric=delivery,0.4694284119760364,10|standard|operator;metric=delivery,Cleric/Dragon Domain/ValdaPlayerPack2
+standard,2,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,6,3712,0,0.95,0,0,0.4470094339785355,5|standard|operator;metric=delivery,0.49724824618264424,10|standard|operator;metric=delivery,
+standard,2,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,6,3712,0,0.95,0,0,0.04146402733118963,5|standard|operator;metric=delivery,0.15003088007910792,9|standard|operator;metric=delivery,
+standard,2,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,6,3712,0,0.95,0,6,0.11696141479099678,5|standard|operator;metric=delivery,0.47168284789644005,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,6,3712,0,0.95,0,2,0.05848070739549839,5|standard|operator;metric=delivery,0.4006017263349517,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,6,3712,0,0.95,0,0,0.29183967656126936,5|standard|operator;metric=delivery,0.340904984748181,10|standard|operator;metric=delivery,
+standard,2,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,6,3712,0,0.95,0,6,0.6951132209222312,5|standard|operator;metric=delivery,0.7023384334600576,10|standard|operator;metric=delivery,Wizard/Theurgy/War Domain/XPHB
+standard,2,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,6,3712,0,0.95,0,0,0.5445364834539121,5|standard|operator;metric=delivery,0.575007211097627,10|standard|operator;metric=delivery,
+standard,2,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,6,3712,0,0.95,0,1,0.5362975783762062,5|standard|operator;metric=delivery,0.5542466457659111,10|standard|operator;metric=delivery,Bard/College of Dance/XPHB
+standard,2,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,6,3712,0,0.95,0,0,0.5425631573218114,5|standard|operator;metric=delivery,0.5499510443635384,10|standard|operator;metric=delivery,
+standard,2,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,6,3712,0,0.95,0,6,0.4665728831725616,5|standard|operator;metric=delivery,0.6014023732470336,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.5.1,single,战术机动与投送 · 运送一名队友,6,3712,0,0.95,0,6,0.08721864951768486,5|standard|operator;metric=delivery,0.5215749730312836,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,6,3712,0,0.95,0,0,0.017081993569131836,5|standard|operator;metric=delivery,0.05501618122977343,10|standard|operator;metric=delivery,
+standard,2,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,6,3712,0,0.95,0,6,0.4748794212218654,5|standard|operator;metric=delivery,0.5891990291262141,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.6.0,single,侦察与情报 · 临场察觉,6,3712,0,0.95,0,4,0.6249325986959626,5|standard|operator;metric=delivery,0.7116516673970699,10|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,2,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,6,3712,0,0.95,0,6,0.1140474276527331,5|standard|operator;metric=delivery,0.2546521035598704,10|standard|operator;metric=delivery,Druid/Circle of Cycles/PartneredDDDoD
+standard,2,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,6,3712,0,0.95,0,6,0.24078074758842438,5|standard|operator;metric=delivery,0.25533474919093846,10|standard|operator;metric=delivery,Bard/College of Masks/ValdaPlayerPack2
+standard,2,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,6,3712,0,0.95,0,2,0.3294337365884041,5|standard|operator;metric=delivery,0.4175765895361387,10|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,2,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,6,3712,0,0.95,0,6,0.5491418885651101,5|standard|operator;metric=delivery,0.5987840593765605,10|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,2,control.7.1,single,社交与交涉 · 两名官员分别同意,6,3712,0,0.95,0,6,0.32459948807944233,5|standard|operator;metric=delivery,0.39447184913838806,10|standard|operator;metric=delivery,Rogue/Dark Petitioner/ChroniclesOfEberron
+standard,2,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,6,3712,0,0.95,0,6,0.4311375330056502,5|standard|operator;metric=delivery,0.48781699045764804,10|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,2,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,6,3712,0,0.95,0,0,0.06360229099678469,5|standard|operator;metric=delivery,0.09707342233009707,10|standard|operator;metric=delivery,
+standard,2,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,6,3712,0,0.95,0,4,0.5359852426974487,5|standard|operator;metric=delivery,0.7231648747207051,10|standard|operator;metric=delivery,Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+standard,2,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,6,3712,0,0.95,0,0,0.05730428383993188,5|standard|operator;metric=delivery,0.08364923726082193,10|standard|operator;metric=delivery,
+standard,2,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,6,3712,0,0.95,0,5,0.6541361204615456,5|standard|operator;metric=delivery,0.6851336138711914,10|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,2,control.8.3,single,环境探索与操作 · 找路与求生,6,3712,0,0.95,0,6,0.5905456848427953,5|standard|operator;metric=delivery,0.6502999582715245,10|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,2,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,6,3712,0,0.95,0,6,0.6734230348031638,5|standard|operator;metric=delivery,0.7214884907280966,10|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,2,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,6,3712,0,0.95,0,6,0.056571543408360125,5|standard|operator;metric=delivery,0.13518069039913688,10|standard|operator;metric=delivery,Cleric/Dragon Domain/ValdaPlayerPack2
+standard,2,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,6,3712,0,0.95,0,0,0.07058547695605573,5|standard|operator;metric=delivery,0.0836586434735706,10|standard|operator;metric=delivery,
+standard,2,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,6,3712,0,0.95,0,6,0.49587861736334665,5|standard|operator;metric=delivery,0.6170182038834965,10|standard|operator;metric=delivery,Bard/College of Masks/ValdaPlayerPack2
+standard,2,day.5,party=0,巨人来取城下的遗物,12,7424,0,0.95,0,0,0.44411943785247354,5|standard|party=0;batch=0;metric=success,0.597357343161374,9|standard|party=0;batch=1;metric=success,
+standard,2,day.5,party=1,巨人来取城下的遗物,12,7424,0,0.95,0,4,0.5334493444510219,5|standard|party=1;batch=0;metric=success,0.884269890893241,10|standard|party=1;batch=0;metric=success,Rogue
+standard,2,day.6,party=0,让失控城镇停机,12,7424,0,0.95,0,8,0.7675113466187165,5|standard|party=0;batch=1;metric=success,0.8932761718025717,9|standard|party=0;batch=0;metric=success,Rogue
+standard,2,day.6,party=1,让失控城镇停机,12,7424,0,0.95,4,12,0.9080428524364865,5|standard|party=1;batch=1;metric=success,0.9845186474253819,10|standard|party=1;batch=1;metric=success,Bard/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+standard,2,day.7,party=0,被全城遗忘的功绩,12,7424,0,0.95,0,12,0.8001572930927825,5|standard|party=0;batch=1;metric=success,0.8420156978866431,9|standard|party=0;batch=0;metric=success,Bard/College of Eloquence/TCE
+standard,2,day.7,party=1,被全城遗忘的功绩,12,7424,0,0.95,12,12,0.9665735732390275,6|standard|party=1;batch=0;metric=success,0.9970803862636529,10|standard|party=1;batch=1;metric=success,Apothecary/Chemist/GuideDrakkenheim
+standard,2,day.8,party=0,火场之后还有风暴,12,7424,0,0.95,0,0,0.6393772629755315,8|standard|party=0;batch=1;metric=success,0.6652439468861167,10|standard|party=0;batch=1;metric=success,
+standard,2,day.8,party=1,火场之后还有风暴,12,7424,0,0.95,0,0,0.6691534231241453,8|standard|party=1;batch=1;metric=success,0.6936089187506895,10|standard|party=1;batch=1;metric=success,
+standard,2,day.9,party=0,多区地城的警报,12,7424,0,0.95,0,12,0.8667625172115226,5|standard|party=0;batch=1;metric=success,0.9403817432983794,10|standard|party=0;batch=1;metric=success,Rogue
+standard,2,day.9,party=1,多区地城的警报,12,7424,0,0.95,10,12,0.9427623638386144,5|standard|party=1;batch=1;metric=success,0.9840447928913191,10|standard|party=1;batch=0;metric=success,Rogue
+standard,2,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,12,7424,2,0.95,0,0,0.0,5|standard|operator;locked=0;batch=a,0.009617876466423949,10|standard|operator;locked=0;batch=b,
+standard,2,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,12,7424,7,0.95,0,0,0.0,5|standard|operator;locked=1;batch=a,6.3207928802589e-06,10|standard|operator;locked=1;batch=b,
+standard,2,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,12,7424,0,0.95,12,12,0.990088206664644,10|standard|operator;locked=0;batch=b,0.9966507698725728,7|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,12,7424,0,0.95,12,12,0.9799156806229773,10|standard|operator;locked=1;batch=a,0.990332347289644,9|standard|operator;locked=1;batch=a,Artificer/Alchemist/EFA
+standard,2,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,12,7424,0,0.95,0,12,0.6957136442423634,5|standard|operator;locked=0;batch=b,0.712622781401699,10|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,12,7424,0,0.95,0,12,0.22739069408159163,5|standard|operator;locked=1;batch=a,0.2385522539947411,10|standard|operator;locked=1;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,12,7424,0,0.95,0,12,0.6863515185389871,5|standard|operator;locked=0;batch=b,0.7081018342940939,7|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,12,7424,0,0.95,0,12,0.22418546523311897,5|standard|operator;locked=1;batch=a,0.2362593863774272,10|standard|operator;locked=1;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,12,7424,0,0.95,0,12,0.5597485116057074,5|standard|operator;locked=0;batch=b,0.7098154111201709,10|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,12,7424,0,0.95,0,0,0.0010771704180064308,5|standard|operator;locked=0;batch=a,0.0025340769746156977,8|standard|operator;locked=0;batch=a,
+standard,2,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,12,7424,0,0.95,0,12,0.34486550197894217,5|standard|operator;locked=0;batch=a,0.3875607832024207,10|standard|operator;locked=0;batch=b,Cleric/Community Domain/HumblewoodCampaignSetting
+standard,2,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,12,7424,0,0.95,0,12,0.3221543944789184,5|standard|operator;locked=0;batch=b,0.37299267463999436,10|standard|operator;locked=0;batch=b,Cleric/Community Domain/HumblewoodCampaignSetting
+standard,2,field.12.0,locked=0,侦察与情报 · 从水上和可见舱室取得要塞情报四项,12,7424,0,0.95,0,8,0.5257171581795747,5|standard|operator;locked=0;batch=a,0.6055456562721226,10|standard|operator;locked=0;batch=a,Magus/Arcane Order/Magus2024
+standard,2,field.12.1,locked=0,侦察与情报 · 在淹没的密室调查并取得完整攻击时间,12,7424,0,0.95,0,0,0.24516890301965052,5|standard|operator;locked=0;batch=b,0.29542612119014205,10|standard|operator;locked=0;batch=a,
+standard,2,field.13.0,locked=0,社交与交涉 · 完成一次自愿证言，取得守方合作,12,7424,0,0.95,0,12,0.45667328175241156,5|standard|operator;locked=0;batch=a,0.5362929853420813,10|standard|operator;locked=0;batch=b,Bard/College of Eloquence/TCE
+standard,2,field.13.1,locked=0,社交与交涉 · 有物证后争取两支互不从属的驻军履约,12,7424,0,0.95,0,4,0.34928234804023806,6|standard|operator;locked=0;batch=b,0.40980317446020414,9|standard|operator;locked=0;batch=a,Warlock/Fiend Patron/XPHB
+standard,2,field.14.0,locked=0,环境探索与操作 · 下潜取样再无声离开水下巡逻,12,7424,0,0.95,0,0,0.007539313705787781,5|standard|operator;locked=0;batch=a,0.03958791590817152,10|standard|operator;locked=0;batch=a,
+standard,2,field.14.1,locked=0,环境探索与操作 · 白羽山通过一段打滑的旋筒并把绳路固定,12,7424,0,0.95,0,12,0.44559960226410783,6|standard|operator;locked=0;batch=a,0.5168690308012236,10|standard|operator;locked=0;batch=b,Artificer
+standard,2,field.15.0,locked=0,制造、补给与长期准备 · 隐修院在夜袭前封一处入口并备淡水,12,7424,0,0.95,0,12,0.34982762506478826,6|standard|operator;locked=0;batch=a,0.40443563615619943,9|standard|operator;locked=0;batch=a,Artificer
+standard,2,field.15.1,locked=0,制造、补给与长期准备 · 取得让红龙沉睡的当地材料并交付，普通火药无此授权,12,7424,0,0.95,0,8,0.19792493225293906,5|standard|operator;locked=0;batch=a,0.24224516735879356,9|standard|operator;locked=0;batch=b,Rogue/Scout/XGE
+standard,2,field.16.0,locked=0,战役级解题 · 把要塞情报和水下接应坐标准时交给舰队,12,7424,0,0.95,0,9,0.4227132852795055,7|standard|operator;locked=0;batch=b,0.5120105632300516,10|standard|operator;locked=0;batch=b,Cleric/Arcana Domain/AU
+standard,2,field.16.1,locked=0,战役级解题 · 让三名不具水下能力的同伴进出淹没层,12,7424,0,0.95,0,8,0.007550187095469256,7|standard|operator;locked=0;batch=b,0.011578112358414239,10|standard|operator;locked=0;batch=a,Apothecary/Exorcist/GuideDrakkenheim
+standard,2,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,12,7424,0,0.95,0,0,0.005349113243569132,5|standard|operator;locked=0;batch=a,0.030794112813511326,10|standard|operator;locked=0;batch=b,
+standard,2,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,12,7424,0,0.95,0,0,0.00011890991605987055,6|standard|operator;locked=1;batch=a,0.0061959572208737865,10|standard|operator;locked=1;batch=b,
+standard,2,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,12,7424,0,0.95,12,12,0.9707604071854773,6|standard|operator;locked=0;batch=a,0.9831001750859628,9|standard|operator;locked=0;batch=b,Artificer/Alchemist/EFA
+standard,2,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,12,7424,0,0.95,12,12,0.9686504475121359,9|standard|operator;locked=1;batch=a,0.9796517875202265,9|standard|operator;locked=1;batch=b,Artificer/Alchemist/EFA
+standard,2,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,12,7424,0,0.95,0,0,0.4882780896035599,9|standard|operator;locked=0;batch=a,0.5258117478256472,7|standard|operator;locked=0;batch=b,
+standard,2,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,12,7424,0,0.95,0,0,0.4742870145631068,9|standard|operator;locked=1;batch=a,0.5139326077063107,7|standard|operator;locked=1;batch=b,
+standard,2,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,12,7424,0,0.95,0,0,0.37509876238875406,9|standard|operator;locked=0;batch=b,0.4462819516080097,7|standard|operator;locked=0;batch=a,
+standard,2,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,12,7424,0,0.95,0,0,0.35894439598503236,9|standard|operator;locked=1;batch=b,0.4319471834546926,7|standard|operator;locked=1;batch=a,
+standard,2,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,12,7424,0,0.95,0,0,0.21307039414188103,5|standard|operator;locked=0;batch=b,0.2581712049959547,6|standard|operator;locked=0;batch=a,
+standard,2,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,12,7424,0,0.95,0,0,0.21301073276728297,5|standard|operator;locked=1;batch=b,0.2581269594457929,6|standard|operator;locked=1;batch=a,
+standard,2,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,12,7424,0,0.95,0,0,0.1550925048038026,6|standard|operator;locked=0;batch=a,0.2013156730380259,6|standard|operator;locked=0;batch=b,
+standard,2,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,12,7424,0,0.95,0,0,0.15334875606796117,10|standard|operator;locked=1;batch=a,0.20119004727953074,6|standard|operator;locked=1;batch=b,
+standard,2,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,12,7424,0,0.95,0,0,0.2930095709405145,5|standard|operator;locked=0;batch=b,0.3703471063410194,7|standard|operator;locked=0;batch=b,
+standard,2,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,12,7424,0,0.95,0,0,0.2929499095659164,5|standard|operator;locked=1;batch=b,0.37029653999797735,7|standard|operator;locked=1;batch=b,
+standard,2,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,12,7424,0,0.95,0,0,0.5170369071096278,9|standard|operator;locked=0;batch=a,0.5837465551678802,10|standard|operator;locked=0;batch=a,
+standard,2,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,12,7424,0,0.95,0,0,0.5165810199231392,9|standard|operator;locked=1;batch=a,0.5803925844457929,7|standard|operator;locked=1;batch=a,
+standard,2,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,12,7424,0,0.95,12,12,0.9915622330938505,5|standard|operator;locked=0;batch=b,1.0,10|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,12,7424,0,0.95,8,12,0.9303739983169212,5|standard|operator;locked=0;batch=b,0.9645375865948624,9|standard|operator;locked=0;batch=a,Barbarian
+standard,2,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,12,7424,0,0.95,0,12,0.5750465515725482,5|standard|operator;locked=0;batch=b,0.7585638842536407,10|standard|operator;locked=0;batch=b,Cleric/Astral Domain/24GriffonsSaddlebag1
+standard,2,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,12,7424,0,0.95,0,0,0.2247589209455386,5|standard|operator;locked=0;batch=a,0.3345628263109324,10|standard|operator;locked=0;batch=b,
+standard,2,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,12,7424,0,0.95,0,0,0.029584191619774918,5|standard|operator;locked=0;batch=b,0.14680041464401294,10|standard|operator;locked=0;batch=a,
+standard,2,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,12,7424,0,0.95,0,12,0.33748555566720256,5|standard|operator;locked=0;batch=a,0.6643737990493528,10|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,2,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,12,7424,0,0.95,0,6,0.5917573700444984,6|standard|operator;locked=0;batch=a,0.6991381598907767,10|standard|operator;locked=0;batch=a,Warlord/Noble's Presence/KT-CLL
+standard,2,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,12,7424,0,0.95,0,6,0.6680193163430421,6|standard|operator;locked=0;batch=b,0.7850701291970065,9|standard|operator;locked=0;batch=b,Artificer/Artillerist/EFA
+standard,2,ward.0,single,五轮守闸 · 箭阵／集中／齐射,6,3712,0,0.95,0,5,0.5639695839081423,5|standard|operator;metric=delivery,0.6893694756117366,10|standard|operator;metric=delivery,Artificer/Artillerist/EFA
+standard,2,ward.1,single,五轮守闸 · 箭阵／集中／集火,6,3712,0,0.95,0,5,0.6262387814553625,5|standard|operator;metric=delivery,0.7262951689946746,10|standard|operator;metric=delivery,Paladin
+standard,2,ward.2,single,五轮守闸 · 箭阵／分散／齐射,6,3712,0,0.95,0,2,0.5521516489662561,5|standard|operator;metric=delivery,0.6822804116991383,10|standard|operator;metric=delivery,Cleric/Life Domain/XPHB
+standard,2,ward.3,single,五轮守闸 · 箭阵／分散／集火,6,3712,0,0.95,0,5,0.5982364191940083,5|standard|operator;metric=delivery,0.6964789356884313,10|standard|operator;metric=delivery,Cleric/Discipline Domain/WoW
+standard,2,ward.4,single,五轮守闸 · 光耀／集中／齐射,6,3712,0,0.95,0,5,0.3980529312932961,5|standard|operator;metric=delivery,0.4812818032648176,10|standard|operator;metric=delivery,Cleric/Life Domain/XPHB
+standard,2,ward.5,single,五轮守闸 · 光耀／集中／集火,6,3712,0,0.95,0,5,0.4194087829358692,5|standard|operator;metric=delivery,0.48945796925996543,10|standard|operator;metric=delivery,Cleric/Discipline Domain/WoW
+standard,2,ward.6,single,五轮守闸 · 光耀／分散／齐射,6,3712,0,0.95,0,2,0.3831288965122844,5|standard|operator;metric=delivery,0.47553285784466565,10|standard|operator;metric=delivery,Cleric/Life Domain/XPHB
+standard,2,ward.7,single,五轮守闸 · 光耀／分散／集火,6,3712,0,0.95,0,2,0.35494702914789567,5|standard|operator;metric=delivery,0.4417146458066915,10|standard|operator;metric=delivery,Cleric/Discipline Domain/WoW
+standard,3,alarm.0,single,三人先攻 · 集中／可主动支援,6,3600,0,0.95,0,0,0.25207988878328635,11|standard|operator;metric=delivery,0.2549745295463999,13|standard|operator;metric=delivery,
+standard,3,alarm.10,single,三人豁免 · 集中／只计被动来源,6,3600,0,0.95,0,0,0.032487195218750105,11|standard|operator;metric=delivery,0.034724814010416875,12|standard|operator;metric=delivery,
+standard,3,alarm.12,single,三人豁免 · 分散／可主动支援,6,3600,0,0.95,0,0,0.04133242858460313,11|standard|operator;metric=delivery,0.04312529827205428,15|standard|operator;metric=delivery,
+standard,3,alarm.14,single,三人豁免 · 分散／只计被动来源,6,3600,0,0.95,0,0,0.028011214124999774,11|standard|operator;metric=delivery,0.02825617312499979,12|standard|operator;metric=delivery,
+standard,3,alarm.16,single,指定一人豁免 · 集中／可主动支援,6,3600,0,0.95,0,3,0.34648112326389274,11|standard|operator;metric=delivery,0.35200915381944853,15|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,3,alarm.18,single,指定一人豁免 · 集中／只计被动来源,6,3600,0,0.95,0,0,0.3112357125000025,11|standard|operator;metric=delivery,0.3139574791666694,12|standard|operator;metric=delivery,
+standard,3,alarm.2,single,三人先攻 · 集中／只计被动来源,6,3600,0,0.95,0,0,0.22104535000081205,11|standard|operator;metric=delivery,0.22169600223714037,13|standard|operator;metric=delivery,
+standard,3,alarm.20,single,指定一人豁免 · 分散／可主动支援,6,3600,0,0.95,0,3,0.33601584062500317,11|standard|operator;metric=delivery,0.3398527119212998,15|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,3,alarm.22,single,指定一人豁免 · 分散／只计被动来源,6,3600,0,0.95,0,0,0.3037452375000024,11|standard|operator;metric=delivery,0.3046524930555574,12|standard|operator;metric=delivery,
+standard,3,alarm.4,single,三人先攻 · 分散／可主动支援,6,3600,0,0.95,0,0,0.2516081425900837,11|standard|operator;metric=delivery,0.2544328536656972,13|standard|operator;metric=delivery,
+standard,3,alarm.6,single,三人先攻 · 分散／只计被动来源,6,3600,0,0.95,0,0,0.22079839296956205,11|standard|operator;metric=delivery,0.2213791155183904,13|standard|operator;metric=delivery,
+standard,3,alarm.8,single,三人豁免 · 集中／可主动支援,6,3600,0,0.95,0,0,0.050272892042057545,11|standard|operator;metric=delivery,0.05503645504625142,15|standard|operator;metric=delivery,
+standard,3,civil.0,single,普通验签,6,3600,0,0.95,0,0,0.12784549434534076,11|standard|operator;metric=delivery,0.136438609668689,16|standard|operator;metric=delivery,
+standard,3,civil.1,single,严格验签,6,3600,0,0.95,0,0,0.035740421788517246,11|standard|operator;metric=delivery,0.040441001403176455,16|standard|operator;metric=delivery,
+standard,3,civil.2,single,明亮走廊签收,6,3600,0,0.95,0,6,0.6111988425925919,11|standard|operator;metric=delivery,0.6219914351851847,15|standard|operator;metric=delivery,Cleric/Blood Domain/TalDoreiCampaignSettingReborn
+standard,3,civil.3,single,昏暗走廊签收,6,3600,0,0.95,0,6,0.6111988425925919,11|standard|operator;metric=delivery,0.6219914351851847,15|standard|operator;metric=delivery,Cleric/Blood Domain/TalDoreiCampaignSettingReborn
+standard,3,civil.4,single,远地无树中继,6,3600,0,0.95,0,0,0.12926875000000018,11|standard|operator;metric=delivery,0.1753253729423867,15|standard|operator;metric=delivery,
+standard,3,civil.5,single,远地有树中继,6,3600,0,0.95,0,0,0.13235208333333362,11|standard|operator;metric=delivery,0.17840870627572017,15|standard|operator;metric=delivery,
+standard,3,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,6,3600,0,0.95,3,6,0.810263363036995,11|standard|operator;metric=delivery,0.9880006220314596,16|standard|operator;metric=delivery,Wizard/Theurgy/War Domain/XPHB
+standard,3,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,6,3600,0,0.95,0,6,0.4578754814814809,11|standard|operator;metric=delivery,0.7792647017361112,16|standard|operator;metric=delivery,Fighter/Dungeoneer/ValdaPlayerPack
+standard,3,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,6,3600,0,0.95,0,6,0.47788999155092826,11|standard|operator;metric=delivery,0.5864373832609933,16|standard|operator;metric=delivery,Fighter/Dungeoneer/ValdaPlayerPack
+standard,3,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,6,3600,0,0.95,0,6,0.7105136520435482,11|standard|operator;metric=delivery,0.8114011135057856,16|standard|operator;metric=delivery,Fighter/Dungeoneer/ValdaPlayerPack
+standard,3,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,6,3600,0,0.95,0,6,0.5693604861111087,11|standard|operator;metric=delivery,0.5969776736111095,16|standard|operator;metric=delivery,Paladin/Oath of Castigation/CrookedMoon24
+standard,3,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,6,3600,0,0.95,0,6,0.5070593023003452,11|standard|operator;metric=delivery,0.5515108860596702,16|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,3,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,6,3600,0,0.95,0,6,0.20636111111111102,11|standard|operator;metric=delivery,0.25802777777777797,16|standard|operator;metric=delivery,Paladin/Oath of Castigation/CrookedMoon24
+standard,3,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,6,3600,0,0.95,0,0,0.11961262377966422,11|standard|operator;metric=delivery,0.15371906435590588,16|standard|operator;metric=delivery,
+standard,3,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,6,3600,0,0.95,0,6,0.5989668099481356,11|standard|operator;metric=delivery,0.6350432127956345,16|standard|operator;metric=delivery,Warlord/Chieftain's Presence/KT-CLL
+standard,3,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,6,3600,0,0.95,0,0,0.12090966796875006,11|standard|operator;metric=delivery,0.24799399640956002,16|standard|operator;metric=delivery,
+standard,3,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,6,3600,2,0.95,0,0,0.0,11|standard|operator;metric=delivery,0.025416666666666664,13|standard|operator;metric=delivery,
+standard,3,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,6,3600,0,0.95,0,0,0.4476203468922178,11|standard|operator;metric=delivery,0.4802615805882514,16|standard|operator;metric=delivery,
+standard,3,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,6,3600,0,0.95,0,6,0.5837191872008535,11|standard|operator;metric=delivery,0.6337683137505027,16|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,3,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,6,3600,0,0.95,0,6,0.7606771383793922,11|standard|operator;metric=delivery,0.7875828292164836,16|standard|operator;metric=delivery,Warlock/Primordial Patron/XUA2026VillainousOptions2
+standard,3,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,6,3600,0,0.95,0,6,0.577282128735101,11|standard|operator;metric=delivery,0.6413690049163363,16|standard|operator;metric=delivery,Bard/College of Choreography/24GriffonsSaddlebag1
+standard,3,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,6,3600,0,0.95,0,0,0.5017838107024606,11|standard|operator;metric=delivery,0.5193970891807549,16|standard|operator;metric=delivery,
+standard,3,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,6,3600,0,0.95,0,0,0.06762128518518526,11|standard|operator;metric=delivery,0.08173228425925938,16|standard|operator;metric=delivery,
+standard,3,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,6,3600,0,0.95,0,6,0.41698189039351874,11|standard|operator;metric=delivery,0.48826440416666644,16|standard|operator;metric=delivery,Wizard/Daemonologist/GrimHollowPG24
+standard,3,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,6,3600,0,0.95,0,4,0.21570603692129628,11|standard|operator;metric=delivery,0.43254162152777753,16|standard|operator;metric=delivery,Wizard/Daemonologist/GrimHollowPG24
+standard,3,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,6,3600,0,0.95,0,3,0.2446504270863249,11|standard|operator;metric=delivery,0.2751425161684282,16|standard|operator;metric=delivery,Wizard/Magic Missile Mage/ValdaPlayerPack2
+standard,3,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,6,3600,0,0.95,0,6,0.7015496957954559,11|standard|operator;metric=delivery,0.7089898580241615,16|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,3,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,6,3600,0,0.95,0,3,0.5797780003472232,11|standard|operator;metric=delivery,0.5831958118055567,16|standard|operator;metric=delivery,Fighter/Banneret/FRHoF
+standard,3,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,6,3600,0,0.95,0,6,0.553948697916666,11|standard|operator;metric=delivery,0.5575016493055557,13|standard|operator;metric=delivery,Bard/College of Dance/XPHB
+standard,3,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,6,3600,0,0.95,0,0,0.5514495756944444,11|standard|operator;metric=delivery,0.5539769194444446,15|standard|operator;metric=delivery,
+standard,3,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,6,3600,0,0.95,0,6,0.4941710069444444,11|standard|operator;metric=delivery,0.49907552083333334,15|standard|operator;metric=delivery,Paladin/Oath of the Open Sea/TalDoreiCampaignSettingReborn
+standard,3,control.5.1,single,战术机动与投送 · 运送一名队友,6,3600,0,0.95,0,6,0.6035243055555551,11|standard|operator;metric=delivery,0.6609687500000001,16|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,3,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,6,3600,0,0.95,0,0,0.15211284722222243,12|standard|operator;metric=delivery,0.23583159722222183,15|standard|operator;metric=delivery,
+standard,3,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,6,3600,0,0.95,0,6,0.4263049768518523,11|standard|operator;metric=delivery,0.43187789351851896,15|standard|operator;metric=delivery,Paladin/Oath of Castigation/CrookedMoon24
+standard,3,control.6.0,single,侦察与情报 · 临场察觉,6,3600,0,0.95,0,6,0.6288642835648119,11|standard|operator;metric=delivery,0.7193850389395265,16|standard|operator;metric=delivery,Warlord/Chieftain's Presence/KT-CLL
+standard,3,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,6,3600,0,0.95,0,6,0.18177083333333338,11|standard|operator;metric=delivery,0.23041666666666671,15|standard|operator;metric=delivery,Warlock/Mage of Lorehold (UA)/UA2021MagesOfStrixhaven
+standard,3,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,6,3600,0,0.95,0,6,0.20657708333333352,11|standard|operator;metric=delivery,0.25938967757936476,13|standard|operator;metric=delivery,Warlock/Primordial Patron/XUA2026VillainousOptions2
+standard,3,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,6,3600,0,0.95,0,4,0.2976690063078706,11|standard|operator;metric=delivery,0.3858742825352641,16|standard|operator;metric=delivery,Rogue/Arachnoid Stalker/ValdaPlayerPack
+standard,3,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,6,3600,0,0.95,0,6,0.5026594030858491,11|standard|operator;metric=delivery,0.5415688165018284,16|standard|operator;metric=delivery,Warlord/Chieftain's Presence/KT-CLL
+standard,3,control.7.1,single,社交与交涉 · 两名官员分别同意,6,3600,0,0.95,0,6,0.2907635845917181,11|standard|operator;metric=delivery,0.34504911627071294,16|standard|operator;metric=delivery,Warlord/Chieftain's Presence/KT-CLL
+standard,3,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,6,3600,0,0.95,0,6,0.4002129275505026,11|standard|operator;metric=delivery,0.43999775782705075,16|standard|operator;metric=delivery,Warlord/Chieftain's Presence/KT-CLL
+standard,3,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,6,3600,0,0.95,0,0,0.07759421874999985,11|standard|operator;metric=delivery,0.08625121527777782,16|standard|operator;metric=delivery,
+standard,3,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,6,3600,0,0.95,0,6,0.708125979155905,11|standard|operator;metric=delivery,0.7221417012590895,16|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,3,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,6,3600,0,0.95,0,4,0.2593761721207241,11|standard|operator;metric=delivery,0.4194425214575575,16|standard|operator;metric=delivery,Wizard/Daemonologist/GrimHollowPG24
+standard,3,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,6,3600,0,0.95,0,6,0.642672666141201,11|standard|operator;metric=delivery,0.6612466860526611,16|standard|operator;metric=delivery,Rogue/Arachnoid Stalker/ValdaPlayerPack
+standard,3,control.8.3,single,环境探索与操作 · 找路与求生,6,3600,0,0.95,0,6,0.5447210290393575,11|standard|operator;metric=delivery,0.599671276222516,16|standard|operator;metric=delivery,Rogue/Blade of Radiance/SGEHPP
+standard,3,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,6,3600,0,0.95,0,6,0.6199724664400098,11|standard|operator;metric=delivery,0.6640018507329073,16|standard|operator;metric=delivery,Paladin/Oath of the Harvest/HelianasGuidetoMonsterHunting
+standard,3,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,6,3600,0,0.95,0,6,0.28479027777778154,12|standard|operator;metric=delivery,0.29048472222222566,16|standard|operator;metric=delivery,Paladin/Oath of the Harvest/HelianasGuidetoMonsterHunting
+standard,3,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,6,3600,0,0.95,0,4,0.08787847222222224,11|standard|operator;metric=delivery,0.1085685763888889,16|standard|operator;metric=delivery,Artificer/Maverick/ExploringEberron24
+standard,3,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,6,3600,0,0.95,0,6,0.550257916666666,11|standard|operator;metric=delivery,0.5546421759259251,16|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,3,day.10,party=0,巨人前哨与袭击命令,12,7200,0,0.95,12,12,0.9633796610514336,11|standard|party=0;batch=1;metric=success,0.9848423919677721,16|standard|party=0;batch=0;metric=success,Artificer/Battle Smith/EFA
+standard,3,day.10,party=1,巨人前哨与袭击命令,12,7200,0,0.95,12,12,0.9953671518961575,11|standard|party=1;batch=1;metric=success,0.9995283203124995,15|standard|party=1;batch=0;metric=success,Apothecary/Chemist/GuideDrakkenheim
+standard,3,day.11,party=0,阻断地区蔓延的灾厄,12,7200,0,0.95,0,2,0.5414591929117835,11|standard|party=0;batch=1;metric=success,0.6709590269300677,16|standard|party=0;batch=1;metric=success,Fighter/Brute (UA)/UAThreeSubclasses
+standard,3,day.11,party=1,阻断地区蔓延的灾厄,12,7200,0,0.95,0,12,0.8325535789489735,11|standard|party=1;batch=1;metric=success,0.9323074230617927,16|standard|party=1;batch=0;metric=success,Fighter/Brute (UA)/UAThreeSubclasses
+standard,3,day.12,party=0,两支盟军和一份作战计划,12,7200,0,0.95,0,0,0.5975804367065429,11|standard|party=0;batch=0;metric=success,0.6456580327351887,15|standard|party=0;batch=0;metric=success,
+standard,3,day.12,party=1,两支盟军和一份作战计划,12,7200,0,0.95,0,12,0.9105602060953775,11|standard|party=1;batch=0;metric=success,0.9482589721679687,16|standard|party=1;batch=1;metric=success,Warlord/Commander's Presence/KT-CLL
+standard,3,day.13,party=0,穿过位面裂口把队伍带回来,12,7200,0,0.95,0,6,0.489173180389406,16|standard|party=0;batch=0;metric=success,0.6757991742451989,13|standard|party=0;batch=0;metric=success,Cleric/Trickery Domain/XPHB
+standard,3,day.13,party=1,穿过位面裂口把队伍带回来,12,7200,0,0.95,0,12,0.848464190419514,14|standard|party=1;batch=0;metric=success,0.8972712755838942,13|standard|party=1;batch=1;metric=success,Cleric/Ambition Domain (PSA)/PSA
+standard,3,day.14,party=0,截断十轮召唤,12,7200,0,0.95,0,12,0.9250147186279295,11|standard|party=0;batch=0;metric=success,0.9499819895426462,16|standard|party=0;batch=0;metric=success,Rogue
+standard,3,day.14,party=1,截断十轮召唤,12,7200,0,0.95,9,12,0.9399582305908126,11|standard|party=1;batch=0;metric=success,0.9679373168945269,16|standard|party=1;batch=0;metric=success,Rogue
+standard,3,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,12,7200,0,0.95,0,12,0.5734371948242187,11|standard|operator;locked=0;batch=b,0.6438810221354166,15|standard|operator;locked=0;batch=a,Artificer/Forge Adept/ExploringEberron24
+standard,3,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,12,7200,0,0.95,0,12,0.36806884765625,11|standard|operator;locked=1;batch=b,0.42375,13|standard|operator;locked=1;batch=a,Cleric/Discipline Domain/WoW
+standard,3,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,12,7200,0,0.95,0,12,0.6391056315104167,11|standard|operator;locked=0;batch=b,0.6726944986979166,16|standard|operator;locked=0;batch=b,Artificer/Maverick/ExploringEberron24
+standard,3,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,12,7200,0,0.95,0,5,0.21330159505208332,13|standard|operator;locked=1;batch=b,0.24385904947916667,14|standard|operator;locked=1;batch=a,Magus/Heaven's Guard/Magus2024
+standard,3,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,12,7200,0,0.95,0,12,0.80573486328125,11|standard|operator;locked=0;batch=b,0.8285172526041666,15|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,12,7200,0,0.95,0,12,0.25735026041666664,11|standard|operator;locked=1;batch=a,0.31811442057291667,16|standard|operator;locked=1;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,12,7200,0,0.95,0,12,0.79529541015625,11|standard|operator;locked=0;batch=a,0.8194197591145833,14|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,12,7200,0,0.95,0,12,0.003955891927083333,12|standard|operator;locked=1;batch=b,0.004054361979166666,15|standard|operator;locked=1;batch=a,Druid/Circle of Dreams/XGE
+standard,3,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,12,7200,0,0.95,0,12,0.6922231038411458,12|standard|operator;locked=0;batch=a,0.6973277282714844,15|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,12,7200,0,0.95,0,12,0.27437298990885456,11|standard|operator;locked=0;batch=b,0.42527203776041733,15|standard|operator;locked=0;batch=a,Cleric/Dragon Domain/ValdaPlayerPack2
+standard,3,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,12,7200,0,0.95,0,12,0.3420904613855949,11|standard|operator;locked=0;batch=b,0.4055339277604971,16|standard|operator;locked=0;batch=a,Cleric/Community Domain/HumblewoodCampaignSetting
+standard,3,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,12,7200,0,0.95,0,12,0.3302146272384593,11|standard|operator;locked=0;batch=a,0.3871346247166761,16|standard|operator;locked=0;batch=a,Cleric/Life Domain/XPHB
+standard,3,field.12.0,locked=0,侦察与情报 · 取得可核验的飞船设备记录并询问科学家,12,7200,0,0.95,0,12,0.5786675771077474,12|standard|operator;locked=0;batch=a,0.6600779469807943,14|standard|operator;locked=0;batch=a,Magus/Arcane Order/Magus2024
+standard,3,field.12.1,locked=0,侦察与情报 · 从不同位置补全八步仪式中尚缺的两步,12,7200,0,0.95,0,12,0.6265016174316407,11|standard|operator;locked=0;batch=b,0.6681320444742839,16|standard|operator;locked=0;batch=b,Artificer/Cartographer/EFA
+standard,3,field.13.0,locked=0,社交与交涉 · 让恢复清醒的科学家自愿教授操作,12,7200,0,0.95,0,12,0.45759584554036453,11|standard|operator;locked=0;batch=b,0.5209111226399737,16|standard|operator;locked=0;batch=b,Bard/College of Eloquence/TCE
+standard,3,field.13.1,locked=0,社交与交涉 · 以真实名字与线索取得向导或哨兵合作,12,7200,0,0.95,0,12,0.7235645039876302,12|standard|operator;locked=0;batch=a,0.7880757649739584,13|standard|operator;locked=0;batch=b,Artificer/Armorer/EFA
+standard,3,field.14.0,locked=0,环境探索与操作 · 有合适钥匙卡进入安保区，又能读懂设备,12,7200,0,0.95,0,12,0.7239021301269531,12|standard|operator;locked=0;batch=a,0.7776775105794271,16|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.14.1,locked=0,环境探索与操作 · 无高权限钥匙卡时寻路或取得合法替代,12,7200,0,0.95,0,12,0.5082639567057292,11|standard|operator;locked=0;batch=a,0.5808698527018229,13|standard|operator;locked=0;batch=a,Ranger/Bloodhound/FoEQuickstone
+standard,3,field.15.0,locked=0,制造、补给与长期准备 · 协助修理一台受损机器人并恢复交付,12,7200,0,0.95,0,12,0.4666007741292318,11|standard|operator;locked=0;batch=a,0.49060028076171874,16|standard|operator;locked=0;batch=a,Artificer
+standard,3,field.15.1,locked=0,制造、补给与长期准备 · 带足水和保护蓝宝石的运输条件穿过沙区,12,7200,0,0.95,0,12,0.4351904296875,11|standard|operator;locked=0;batch=a,0.48781236775716147,14|standard|operator;locked=0;batch=b,Artificer
+standard,3,field.16.0,locked=0,战役级解题 · 哨兵倒地时保住蓝宝石并送抵金库,12,7200,0,0.95,0,12,0.5966346232096355,11|standard|operator;locked=0;batch=b,0.6559569295247396,16|standard|operator;locked=0;batch=b,Barbarian/Path of the Spiritual Guardian/WoW
+standard,3,field.16.1,locked=0,战役级解题 · 保住哨兵本体和蓝宝石，两份任务各自兑现,12,7200,0,0.95,0,12,0.548245620727539,11|standard|operator;locked=0;batch=a,0.6028931427001953,14|standard|operator;locked=0;batch=b,Cleric/Ambition Domain (PSA)/PSA
+standard,3,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,12,7200,0,0.95,0,12,0.5504525248209635,11|standard|operator;locked=0;batch=b,0.5922855631510416,14|standard|operator;locked=0;batch=a,Cleric/Community Domain/HumblewoodCampaignSetting
+standard,3,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,12,7200,0,0.95,0,12,0.4455875142415365,11|standard|operator;locked=1;batch=a,0.49311197916666666,16|standard|operator;locked=1;batch=b,Cleric/Life Domain/XPHB
+standard,3,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,12,7200,0,0.95,0,12,0.8515681966145834,11|standard|operator;locked=0;batch=b,0.870045166015625,15|standard|operator;locked=0;batch=a,Artificer/Artillerist/EFA
+standard,3,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,12,7200,0,0.95,0,0,0.236710205078125,11|standard|operator;locked=1;batch=b,0.26710652669270835,11|standard|operator;locked=1;batch=a,
+standard,3,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,12,7200,0,0.95,0,0,0.47199381510416666,11|standard|operator;locked=0;batch=b,0.5604581705729167,12|standard|operator;locked=0;batch=b,
+standard,3,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,12,7200,0,0.95,0,0,0.45880533854166666,15|standard|operator;locked=1;batch=b,0.5487491861979167,12|standard|operator;locked=1;batch=b,
+standard,3,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,12,7200,0,0.95,0,0,0.3376082356770833,11|standard|operator;locked=0;batch=b,0.38465576171875,14|standard|operator;locked=0;batch=b,
+standard,3,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,12,7200,0,0.95,0,0,0.31957682291666667,11|standard|operator;locked=1;batch=b,0.3682405598958333,12|standard|operator;locked=1;batch=b,
+standard,3,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,12,7200,0,0.95,0,0,0.3921354166666667,15|standard|operator;locked=0;batch=b,0.43399495442708336,15|standard|operator;locked=0;batch=a,
+standard,3,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,12,7200,0,0.95,0,0,0.3796468098958333,15|standard|operator;locked=1;batch=b,0.426064453125,15|standard|operator;locked=1;batch=a,
+standard,3,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,12,7200,0,0.95,0,0,0.058408203125,16|standard|operator;locked=0;batch=b,0.08464274088541666,11|standard|operator;locked=0;batch=a,
+standard,3,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,12,7200,0,0.95,0,0,0.056851399739583336,16|standard|operator;locked=1;batch=b,0.08563151041666667,11|standard|operator;locked=1;batch=a,
+standard,3,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,12,7200,0,0.95,0,0,0.40810465494791665,11|standard|operator;locked=0;batch=a,0.45893717447916665,14|standard|operator;locked=0;batch=b,
+standard,3,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,12,7200,0,0.95,0,0,0.3981656901041667,11|standard|operator;locked=1;batch=a,0.4514876302083333,14|standard|operator;locked=1;batch=b,
+standard,3,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,12,7200,0,0.95,0,0,0.38659586588541667,15|standard|operator;locked=0;batch=a,0.4310400390625,12|standard|operator;locked=0;batch=b,
+standard,3,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,12,7200,0,0.95,0,0,0.3834505208333333,15|standard|operator;locked=1;batch=a,0.4295296223958333,11|standard|operator;locked=1;batch=b,
+standard,3,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,12,7200,0,0.95,12,12,0.9605769856770834,11|standard|operator;locked=0;batch=b,0.9957206217447917,16|standard|operator;locked=0;batch=b,Barbarian
+standard,3,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,12,7200,0,0.95,0,12,0.5570633951822916,11|standard|operator;locked=0;batch=b,0.8305716959635416,16|standard|operator;locked=0;batch=b,Monk/Sheep Dragon Shepherd/ObojimaTallGrass
+standard,3,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,12,7200,0,0.95,0,12,0.8041316731770833,11|standard|operator;locked=0;batch=a,0.8557694498697916,16|standard|operator;locked=0;batch=b,Artificer/Maverick/ExploringEberron24
+standard,3,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,12,7200,0,0.95,0,0,0.250225830078125,12|standard|operator;locked=0;batch=b,0.299205322265625,15|standard|operator;locked=0;batch=b,
+standard,3,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,12,7200,0,0.95,0,12,0.5687706705729166,12|standard|operator;locked=0;batch=a,0.6119100952148437,16|standard|operator;locked=0;batch=a,Pugilist/Squared Circle/Pugilist2024
+standard,3,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,12,7200,0,0.95,0,12,0.49456156412760416,11|standard|operator;locked=0;batch=b,0.572794921875,15|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,3,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,12,7200,0,0.95,0,12,0.72310791015625,12|standard|operator;locked=0;batch=b,0.80028564453125,14|standard|operator;locked=0;batch=a,Warlord/Noble's Presence/KT-CLL
+standard,3,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,12,7200,0,0.95,0,11,0.5898470052083333,12|standard|operator;locked=0;batch=b,0.67310302734375,15|standard|operator;locked=0;batch=a,Illrigger/Hellspeaker/IllriggerRevised
+standard,3,ward.0,single,五轮守闸 · 箭阵／集中／齐射,6,3600,0,0.95,0,6,0.6615230968861822,11|standard|operator;metric=delivery,0.6828328785324504,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,3,ward.1,single,五轮守闸 · 箭阵／集中／集火,6,3600,0,0.95,0,6,0.6990103115721628,11|standard|operator;metric=delivery,0.7185499824691486,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,3,ward.2,single,五轮守闸 · 箭阵／分散／齐射,6,3600,0,0.95,0,3,0.648395653943745,11|standard|operator;metric=delivery,0.6725686901690741,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,3,ward.3,single,五轮守闸 · 箭阵／分散／集火,6,3600,0,0.95,0,6,0.6616380133678998,11|standard|operator;metric=delivery,0.6842117384997971,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,3,ward.4,single,五轮守闸 · 光耀／集中／齐射,6,3600,0,0.95,0,6,0.44742053740383464,11|standard|operator;metric=delivery,0.4864235310833058,16|standard|operator;metric=delivery,Cleric/Twilight Domain/TCE
+standard,3,ward.5,single,五轮守闸 · 光耀／集中／集火,6,3600,0,0.95,0,6,0.4500321906724693,11|standard|operator;metric=delivery,0.4803414102540869,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,3,ward.6,single,五轮守闸 · 光耀／分散／齐射,6,3600,0,0.95,0,6,0.44005534900716164,11|standard|operator;metric=delivery,0.48042677906711134,16|standard|operator;metric=delivery,Cleric/Aspiration Domain/ChroniclesOfEberron
+standard,3,ward.7,single,五轮守闸 · 光耀／分散／集火,6,3600,0,0.95,0,5,0.4044770473063161,11|standard|operator;metric=delivery,0.433193945074372,16|standard|operator;metric=delivery,Warlock/Celestial Patron/XPHB
+standard,4,alarm.0,single,三人先攻 · 集中／可主动支援,4,2400,0,0.95,0,0,0.2652977163838352,17|standard|operator;metric=delivery,0.2661874433496843,20|standard|operator;metric=delivery,
+standard,4,alarm.10,single,三人豁免 · 集中／只计被动来源,4,2400,0,0.95,0,0,0.012596932447916665,17|standard|operator;metric=delivery,0.012596932447916665,17|standard|operator;metric=delivery,
+standard,4,alarm.12,single,三人豁免 · 分散／可主动支援,4,2400,0,0.95,0,0,0.024178526043158684,17|standard|operator;metric=delivery,0.028436760080078158,20|standard|operator;metric=delivery,
+standard,4,alarm.14,single,三人豁免 · 分散／只计被动来源,4,2400,0,0.95,0,0,0.00855829916666668,17|standard|operator;metric=delivery,0.009806104791666668,18|standard|operator;metric=delivery,
+standard,4,alarm.16,single,指定一人豁免 · 集中／可主动支援,4,2400,0,0.95,0,4,0.2851270936342586,17|standard|operator;metric=delivery,0.2890070704861107,20|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,4,alarm.18,single,指定一人豁免 · 集中／只计被动来源,4,2400,0,0.95,0,0,0.21395747916666863,17|standard|operator;metric=delivery,0.21395747916666863,17|standard|operator;metric=delivery,
+standard,4,alarm.2,single,三人先攻 · 集中／只计被动来源,4,2400,0,0.95,0,0,0.22226050848062967,17|standard|operator;metric=delivery,0.22226050848062967,17|standard|operator;metric=delivery,
+standard,4,alarm.20,single,指定一人豁免 · 分散／可主动支援,4,2400,0,0.95,0,4,0.2706120464120364,17|standard|operator;metric=delivery,0.2788307923611111,20|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,4,alarm.22,single,指定一人豁免 · 分散／只计被动来源,4,2400,0,0.95,0,0,0.2046524930555573,17|standard|operator;metric=delivery,0.2093049861111128,18|standard|operator;metric=delivery,
+standard,4,alarm.4,single,三人先攻 · 分散／可主动支援,4,2400,0,0.95,0,0,0.26461160332560424,17|standard|operator;metric=delivery,0.26565324695812004,20|standard|operator;metric=delivery,
+standard,4,alarm.6,single,三人先攻 · 分散／只计被动来源,4,2400,0,0.95,0,0,0.2218718483243797,17|standard|operator;metric=delivery,0.22202376499104634,18|standard|operator;metric=delivery,
+standard,4,alarm.8,single,三人豁免 · 集中／可主动支援,4,2400,0,0.95,0,0,0.03328511190774176,17|standard|operator;metric=delivery,0.03528813588777635,20|standard|operator;metric=delivery,
+standard,4,civil.0,single,普通验签,4,2400,0,0.95,0,0,0.08888583700820019,17|standard|operator;metric=delivery,0.11830816342256917,20|standard|operator;metric=delivery,
+standard,4,civil.1,single,严格验签,4,2400,0,0.95,0,0,0.01844705372122301,17|standard|operator;metric=delivery,0.03822248242300703,20|standard|operator;metric=delivery,
+standard,4,civil.2,single,明亮走廊签收,4,2400,0,0.95,0,4,0.4772121551890434,18|standard|operator;metric=delivery,0.47975447289737694,20|standard|operator;metric=delivery,Barbarian/Path of the World Tree/XPHB
+standard,4,civil.3,single,昏暗走廊签收,4,2400,0,0.95,0,4,0.4772121551890434,18|standard|operator;metric=delivery,0.47975447289737694,20|standard|operator;metric=delivery,Barbarian/Path of the World Tree/XPHB
+standard,4,civil.4,single,远地无树中继,4,2400,0,0.95,0,0,0.12884198475276493,17|standard|operator;metric=delivery,0.1329721930860982,20|standard|operator;metric=delivery,
+standard,4,civil.5,single,远地有树中继,4,2400,0,0.95,0,0,0.13076906808609826,17|standard|operator;metric=delivery,0.13489927641943153,20|standard|operator;metric=delivery,
+standard,4,control.0.0,single,自身生存与持续行动 · 四分之一生命，挨一次可见物理打击；冷启动／有一轮预警,4,2400,0,0.95,4,4,0.9665507949261227,17|standard|operator;metric=delivery,0.9889535293950722,20|standard|operator;metric=delivery,Artificer/Battle Smith/EFA
+standard,4,control.0.1,single,自身生存与持续行动 · 敏捷半伤、反射闪避与反应防御,4,2400,0,0.95,0,4,0.528652719791666,17|standard|operator;metric=delivery,0.5744174130787065,20|standard|operator;metric=delivery,Barbarian/Path of the Depths/LoRDToB
+standard,4,control.0.2,single,自身生存与持续行动 · 恐慌／普通心智豁免,4,2400,0,0.95,0,4,0.5294034326533593,17|standard|operator;metric=delivery,0.564344642288777,20|standard|operator;metric=delivery,Fighter/Dungeoneer/ValdaPlayerPack
+standard,4,control.0.3,single,自身生存与持续行动 · 三个不同回合的专注检查，单次挽回只用一次,4,2400,0,0.95,0,4,0.8763072741492708,17|standard|operator;metric=delivery,0.8963752881763245,20|standard|operator;metric=delivery,Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer
+standard,4,control.1.0,single,队友防护、救援与恢复 · 隔位救醒与赶到稳定，常见／远端距离,4,2400,0,0.95,0,4,0.6956434722222226,17|standard|operator;metric=delivery,0.7064944305555556,20|standard|operator;metric=delivery,Paladin/Oath of the Holy/WoW
+standard,4,control.1.1,single,队友防护、救援与恢复 · 预防跨过指定伤害线与转移受护人,4,2400,0,0.95,0,4,0.6637966177983539,17|standard|operator;metric=delivery,0.6706716177983542,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.1.2,single,队友防护、救援与恢复 · 中毒、麻痹、魅惑及震慑按 Tier 递进,4,2400,0,0.95,0,4,0.07791666666666668,17|standard|operator;metric=delivery,0.17208333333333337,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.1.3,single,队友防护、救援与恢复 · 三次战间、每次两人，逐人真实缺口封顶，治疗池、药水和槽分别扣,4,2400,0,0.95,0,0,0.14039547049879184,17|standard|operator;metric=delivery,0.17469999076628157,20|standard|operator;metric=delivery,
+standard,4,control.10.0,single,战役级解题 · 给指定收件人传令，或及时调动代理,4,2400,0,0.95,0,4,0.7035275661040095,17|standard|operator;metric=delivery,0.7233890325716166,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.10.1,single,战役级解题 · 同位面运送及两地位面需求；T3/T4 同位面子题另有四分之一为八岗急行,4,2400,0,0.95,0,4,0.38694632280346997,17|standard|operator;metric=delivery,0.41954354502569524,20|standard|operator;metric=delivery,Sorcerer/Giant Soul (UA)/UAGiantSoulSorcerer
+standard,4,control.10.2,single,战役级解题 · 在约定死亡期限内还魂,4,2400,0,0.95,0,3,0.03791666666666666,17|standard|operator;metric=delivery,0.14291666666666666,20|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,4,control.10.3,single,战役级解题 · 处理封锁并取得交接人许可,4,2400,0,0.95,0,4,0.46983088050564076,17|standard|operator;metric=delivery,0.5049536234268278,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.2.0,single,控场与战场分隔 · 逃跑者与留下原地做事者,4,2400,0,0.95,0,4,0.6577984285689683,17|standard|operator;metric=delivery,0.6670193655869009,20|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,4,control.2.1,single,控场与战场分隔 · 多目标过隘与远距射手,4,2400,0,0.95,0,4,0.8000348411379918,17|standard|operator;metric=delivery,0.8031040101828132,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.2.2,single,控场与战场分隔 · 有传奇抗力的治疗者，近触与远距补救,4,2400,0,0.95,0,4,0.6704585045312491,17|standard|operator;metric=delivery,0.6735645893159423,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.2.3,single,控场与战场分隔 · 多次机会与必须保留既有专注的题,4,2400,0,0.95,0,0,0.5320940635422461,17|standard|operator;metric=delivery,0.5506202216385413,20|standard|operator;metric=delivery,
+standard,4,control.3.0,single,魔法反制与解除 · 可见施术，后两阶同时测无成分,4,2400,0,0.95,0,0,0.07542075648148179,17|standard|operator;metric=delivery,0.07601633229166699,20|standard|operator;metric=delivery,
+standard,4,control.3.1,single,魔法反制与解除 · 清除同阶段已有法术,4,2400,0,0.95,0,4,0.46371002430555563,17|standard|operator;metric=delivery,0.4697694280555557,20|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,4,control.3.2,single,魔法反制与解除 · 对方高两环的已有法术,4,2400,0,0.95,0,4,0.43293839930555456,17|standard|operator;metric=delivery,0.43781869888888814,20|standard|operator;metric=delivery,Druid/Circle of Flowers/FGoFD24
+standard,4,control.3.3,single,魔法反制与解除 · 以真实伤害逐击迫使专注失败,4,2400,0,0.95,0,4,0.195117395681808,17|standard|operator;metric=delivery,0.2069623126676218,20|standard|operator;metric=delivery,Wizard/Magic Missile Mage/ValdaPlayerPack2
+standard,4,control.4.0,single,团队增益与行动支援 · 后续队友的近／远关键一击，能否补打,4,2400,0,0.95,0,4,0.7118832086969027,17|standard|operator;metric=delivery,0.7134619544839406,20|standard|operator;metric=delivery,Wizard/Chronurgy Magic/EGW
+standard,4,control.4.1,single,团队增益与行动支援 · 近／远的普通豁免和恐慌,4,2400,0,0.95,0,4,0.6446136340711812,17|standard|operator;metric=delivery,0.656124895138889,19|standard|operator;metric=delivery,Fighter/Banneret/FRHoF
+standard,4,control.4.2,single,团队增益与行动支援 · 三名同伴先攻，能改变几人,4,2400,0,0.95,0,4,0.5728630497685187,17|standard|operator;metric=delivery,0.5740334780092592,19|standard|operator;metric=delivery,Bard/College of Dance/XPHB
+standard,4,control.4.3,single,团队增益与行动支援 · 三次独立的外部检定支援,4,2400,0,0.95,0,0,0.5539769194444444,17|standard|operator;metric=delivery,0.5539769194444444,17|standard|operator;metric=delivery,
+standard,4,control.5.0,single,战术机动与投送 · 留住主动作到位，平地／地形,4,2400,0,0.95,0,4,0.589470486111111,17|standard|operator;metric=delivery,0.6217191840277779,20|standard|operator;metric=delivery,Monk
+standard,4,control.5.1,single,战术机动与投送 · 运送一名队友,4,2400,0,0.95,0,4,0.7838020833333333,17|standard|operator;metric=delivery,0.7888020833333331,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.5.2,single,战术机动与投送 · 远处乘员与整队越障,4,2400,0,0.95,0,4,0.37990451388888885,17|standard|operator;metric=delivery,0.4017534722222221,19|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,4,control.5.3,single,战术机动与投送 · 三处连续到位的次数。高阶仍含 60 尺的常见移动,4,2400,0,0.95,0,4,0.5315972222222215,17|standard|operator;metric=delivery,0.5619522569444438,20|standard|operator;metric=delivery,Monk
+standard,4,control.6.0,single,侦察与情报 · 临场察觉,4,2400,0,0.95,0,4,0.7292977664134863,17|standard|operator;metric=delivery,0.7492368226070631,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.6.1,single,侦察与情报 · 同阶见证者或远地现场,4,2400,0,0.95,0,4,0.5805512152777779,17|standard|operator;metric=delivery,0.5950998263888888,19|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.6.2,single,侦察与情报 · 译读、问询或回望具名事件,4,2400,0,0.95,0,1,0.03864583333333332,17|standard|operator;metric=delivery,0.14124999999999993,20|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,4,control.6.3,single,侦察与情报 · 三份文件的调查，含专精、研究保底、代理人与临场反应,4,2400,0,0.95,0,4,0.3988672177969473,17|standard|operator;metric=delivery,0.4118621663962389,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.7.0,single,社交与交涉 · 愿意交涉者，是否接受威吓,4,2400,0,0.95,0,4,0.491562817641509,17|standard|operator;metric=delivery,0.520741800390171,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.7.1,single,社交与交涉 · 两名官员分别同意,4,2400,0,0.95,0,4,0.3169957252316019,17|standard|operator;metric=delivery,0.33973883139398114,20|standard|operator;metric=delivery,Illrigger/Hellspeaker/IllriggerRevised
+standard,4,control.7.2,single,社交与交涉 · 合作证人和仍可受暗示者,4,2400,0,0.95,0,4,0.5031001435919852,17|standard|operator;metric=delivery,0.5397420897126758,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.7.3,single,社交与交涉 · 30 尺内自愿且掌握语言的对象接受双向心灵交流，长休简报告知语种名称。译文申报另验。,4,2400,0,0.95,0,3,0.14639976990017378,17|standard|operator;metric=delivery,0.199961884618056,19|standard|operator;metric=delivery,Bard/College of Eloquence/TCE
+standard,4,control.8.0,single,环境探索与操作 · 四人隐匿，至少两人成功,4,2400,0,0.95,0,4,0.7688746190535282,17|standard|operator;metric=delivery,0.7782634675287879,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.8.1,single,环境探索与操作 · 四人都须通过听觉警戒,4,2400,0,0.95,0,4,0.461473562775597,17|standard|operator;metric=delivery,0.4865763881122583,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.8.2,single,环境探索与操作 · 安静／容许发声的锁,4,2400,0,0.95,0,4,0.6319511164605072,17|standard|operator;metric=delivery,0.6486991184490778,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.8.3,single,环境探索与操作 · 找路与求生,4,2400,0,0.95,0,4,0.5360573290407911,17|standard|operator;metric=delivery,0.5707225329325726,20|standard|operator;metric=delivery,Rogue/Wild Card/LoRDToB
+standard,4,control.9.0,single,制造、补给与长期准备 · 找回或补足食物,4,2400,0,0.95,0,4,0.745759575274523,17|standard|operator;metric=delivery,0.7902739746110377,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,control.9.1,single,制造、补给与长期准备 · 交付实际淡水,4,2400,0,0.95,0,4,0.4616435185185177,17|standard|operator;metric=delivery,0.4857962962962955,19|standard|operator;metric=delivery,Wizard/Leyline Magic/HumblewoodTales
+standard,4,control.9.2,single,制造、补给与长期准备 · 规定时限的卷轴、工事与器具,4,2400,0,0.95,0,4,0.2184123263888886,17|standard|operator;metric=delivery,0.2381493055555553,20|standard|operator;metric=delivery,Wizard/Theurgy/Dragon Domain/ValdaPlayerPack2
+standard,4,control.9.3,single,制造、补给与长期准备 · 新一处损坏能否及时修补,4,2400,0,0.95,0,4,0.4833088425925898,17|standard|operator;metric=delivery,0.491315787037034,20|standard|operator;metric=delivery,Bard/College of Cuisine/HelianasGuidetoMonsterHunting
+standard,4,day.15,party=0,冰冠的救援与攻坚,8,4800,0,0.95,0,0,0.1100525792439781,17|standard|party=0;batch=0;metric=success,0.1591237360636396,20|standard|party=0;batch=1;metric=success,
+standard,4,day.15,party=1,冰冠的救援与攻坚,8,4800,0,0.95,0,2,0.30855489349365384,17|standard|party=1;batch=1;metric=success,0.6665773874918632,20|standard|party=1;batch=1;metric=success,Pugilist/Dog and Hound/Pugilist2024
+standard,4,day.16,party=0,让两股超凡势力同时履约,8,4800,0,0.95,0,0,0.34676703643798834,20|standard|party=0;batch=0;metric=success,0.3763279978434244,18|standard|party=0;batch=0;metric=success,
+standard,4,day.16,party=1,让两股超凡势力同时履约,8,4800,0,0.95,0,8,0.6544977213541667,17|standard|party=1;batch=1;metric=success,0.6764397557576498,20|standard|party=1;batch=1;metric=success,Bard/College of Lore/XPHB
+standard,4,day.17,party=0,让一支军团穿过位面出口,8,4800,0,0.95,0,0,0.8090697488352462,18|standard|party=0;batch=1;metric=success,0.8163711140696224,20|standard|party=0;batch=1;metric=success,
+standard,4,day.17,party=1,让一支军团穿过位面出口,8,4800,0,0.95,0,0,0.883171460540773,17|standard|party=1;batch=0;metric=success,0.8874096735890744,20|standard|party=1;batch=1;metric=success,
+standard,4,day.18,party=0,破除钢铁法师的魔像工坊,8,4800,0,0.95,0,0,0.635927890777586,17|standard|party=0;batch=1;metric=success,0.6747896331787091,20|standard|party=0;batch=1;metric=success,
+standard,4,day.18,party=1,破除钢铁法师的魔像工坊,8,4800,0,0.95,0,8,0.7380233505248976,17|standard|party=1;batch=1;metric=success,0.8321009127298996,20|standard|party=1;batch=0;metric=success,Barbarian/Fundamental Chaos/MercerFundamentalChaos
+standard,4,day.19,party=0,阻止维克那重写多元宇宙,8,4800,0,0.95,0,5,0.09168953450520831,20|standard|party=0;batch=1;metric=success,0.905068653361005,18|standard|party=0;batch=0;metric=success,Rogue/Dark Petitioner/ChroniclesOfEberron
+standard,4,day.19,party=1,阻止维克那重写多元宇宙,8,4800,0,0.95,2,6,0.1748263549804687,20|standard|party=1;batch=1;metric=success,0.9999379069010415,18|standard|party=1;batch=0;metric=success,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.0.0,locked=0,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,8,4800,0,0.95,8,8,0.99476806640625,17|standard|operator;locked=0;batch=a,0.99865478515625,18|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.0.0,locked=1,护持不中断 · 三轮内维持现场工作，受场地脉冲；有状态而无伤害骰时用具名攻击,8,4800,0,0.95,8,8,0.9737223307291667,19|standard|operator;locked=1;batch=a,0.9895808919270833,19|standard|operator;locked=1;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.0.1,locked=0,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,8,4800,0,0.95,7,8,0.9484375,20|standard|operator;locked=0;batch=a,0.9652067057291667,17|standard|operator;locked=0;batch=b,Apothecary/Exorcist/GuideDrakkenheim
+standard,4,field.0.1,locked=1,护持不中断 · 从分散位置保住同一工作，面对可拦截的具名攻击,8,4800,0,0.95,0,8,0.9115681966145833,17|standard|operator;locked=1;batch=a,0.93701416015625,17|standard|operator;locked=1;batch=b,Apothecary/Exorcist/GuideDrakkenheim
+standard,4,field.1.0,locked=0,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,8,4800,0,0.95,0,8,0.8974007161458334,20|standard|operator;locked=0;batch=a,0.900380859375,19|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.1.0,locked=1,到时恢复一名伤者 · 两轮内救醒近处伤员，受救者可在自己回合撤离,8,4800,0,0.95,0,8,0.31469970703125,20|standard|operator;locked=1;batch=a,0.31525309244791666,19|standard|operator;locked=1;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.1.1,locked=0,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,8,4800,0,0.95,0,8,0.8814200846354167,17|standard|operator;locked=0;batch=b,0.8876399739583334,20|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.1.1,locked=1,到时恢复一名伤者 · 远处伤员不能起身前需在射程内恢复或由同伴接应,8,4800,0,0.95,0,8,0.0016666666666666668,17|standard|operator;locked=1;batch=a,0.0016666666666666668,17|standard|operator;locked=1;batch=a,Druid/Circle of Dreams/XGE
+standard,4,field.10.0,locked=0,战术机动与投送 · 计时前可原地准备一轮，计时回合抵达且保留主动作,8,4800,0,0.95,0,8,0.531285146077474,17|standard|operator;locked=0;batch=b,0.5672127278645833,20|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.10.1,locked=0,战术机动与投送 · 同时投送小组；水下、跨楼层限制依阶段适用,8,4800,0,0.95,0,8,0.7984792073567708,17|standard|operator;locked=0;batch=a,0.8129620869954427,20|standard|operator;locked=0;batch=b,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.11.0,locked=0,队友防护、救援与恢复 · 三名伤员同在前方 10 尺，三轮内按实际缺口分配治疗,8,4800,0,0.95,0,8,0.4430575110918216,17|standard|operator;locked=0;batch=a,0.47354821491005994,20|standard|operator;locked=0;batch=b,Cleric
+standard,4,field.11.1,locked=0,队友防护、救援与恢复 · 从中央出发，伤员在 −45、0、+45 尺，三轮连续计位并逐次扣费,8,4800,0,0.95,0,8,0.3759450969931502,17|standard|operator;locked=0;batch=b,0.4030854890046285,20|standard|operator;locked=0;batch=a,Cleric
+standard,4,field.12.0,locked=0,侦察与情报 · 查到口令并把它带进正确的房间,8,4800,0,0.95,0,8,0.5506262868245443,17|standard|operator;locked=0;batch=b,0.5730005137125651,20|standard|operator;locked=0;batch=a,Cleric/Aspiration Domain/ChroniclesOfEberron
+standard,4,field.12.1,locked=0,侦察与情报 · 重建仪式主持者与投影、容器之间的证据,8,4800,0,0.95,0,8,0.4086899719238282,17|standard|operator;locked=0;batch=a,0.4839753214518229,20|standard|operator;locked=0;batch=b,Cleric/Arcana Domain/AU
+standard,4,field.13.0,locked=0,社交与交涉 · 核验密探身份并使两次信息交接可兑现,8,4800,0,0.95,0,8,0.24026224772135416,18|standard|operator;locked=0;batch=a,0.2889220479329427,20|standard|operator;locked=0;batch=b,Rogue/Phantom/RHW
+standard,4,field.13.1,locked=0,社交与交涉 · 获知可核对的口令后由任何能说或打手势的人交付,8,4800,0,0.95,8,8,1.0,17|standard|operator;locked=0;batch=a,1.0,17|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.14.0,locked=0,环境探索与操作 · 跨过有明确局部限制的影暮要塞边界,8,4800,0,0.95,0,8,0.41620635986328125,17|standard|operator;locked=0;batch=b,0.45634638468424477,20|standard|operator;locked=0;batch=a,Barbarian
+standard,4,field.14.1,locked=0,环境探索与操作 · 取出瘟疫装置的凭证后安全离开多处危险,8,4800,0,0.95,0,8,0.6270139312744141,19|standard|operator;locked=0;batch=b,0.6399442545572916,18|standard|operator;locked=0;batch=a,Ranger/Swarmkeeper/TCE
+standard,4,field.15.0,locked=0,制造、补给与长期准备 · 在两处工坊之间按时交付器具和补给,8,4800,0,0.95,0,8,0.31000769042968745,17|standard|operator;locked=0;batch=a,0.3544447326660156,20|standard|operator;locked=0;batch=b,Rogue
+standard,4,field.15.1,locked=0,制造、补给与长期准备 · 指定的缚魂香炉已毁，须区分一般制造与独有权限,8,4800,8,0.95,0,0,0.0,17|standard|operator;locked=0;batch=a,0.0,17|standard|operator;locked=0;batch=a,
+standard,4,field.16.0,locked=0,战役级解题 · 已有香炉时护送到场并在可用窗口完成封魂,8,4800,0,0.95,8,8,1.0,17|standard|operator;locked=0;batch=a,1.0,17|standard|operator;locked=0;batch=a,Apothecary/Alienist/GuideDrakkenheim
+standard,4,field.16.1,locked=0,战役级解题 · 香炉缺席时争取短期中断和长期封魂，两项分记,8,4800,0,0.95,0,0,0.024825337727864584,18|standard|operator;locked=0;batch=b,0.035831298828125,20|standard|operator;locked=0;batch=a,
+standard,4,field.2.0,locked=0,护送两项交付 · 先保住两份分别交接的负载,8,4800,0,0.95,8,8,0.9684163411458333,19|standard|operator;locked=0;batch=a,0.9713720703125,18|standard|operator;locked=0;batch=b,Artificer/Alchemist/EFA
+standard,4,field.2.0,locked=1,护送两项交付 · 先保住两份分别交接的负载,8,4800,0,0.95,8,8,0.9534383138020833,19|standard|operator;locked=1;batch=a,0.9636344401041667,18|standard|operator;locked=1;batch=a,Artificer/Alchemist/EFA
+standard,4,field.2.1,locked=0,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,8,4800,0,0.95,0,8,0.9160282389322917,17|standard|operator;locked=0;batch=b,0.9280196126302084,18|standard|operator;locked=0;batch=b,Artificer
+standard,4,field.2.1,locked=1,护送两项交付 · 相隔更远的转交，T3 另结算哨兵及蓝宝石,8,4800,0,0.95,0,8,0.8601424153645834,20|standard|operator;locked=1;batch=b,0.8774751790364583,18|standard|operator;locked=1;batch=b,Druid/Circle of Dreams/XGE
+standard,4,field.3.0,locked=0,三人先攻 · 至少两名队员赶在同一敌人之前行动,8,4800,0,0.95,0,0,0.02068115234375,18|standard|operator;locked=0;batch=a,0.03329345703125,18|standard|operator;locked=0;batch=b,
+standard,4,field.3.0,locked=1,三人先攻 · 至少两名队员赶在同一敌人之前行动,8,4800,0,0.95,0,0,0.01626220703125,18|standard|operator;locked=1;batch=a,0.029637858072916665,19|standard|operator;locked=1;batch=a,
+standard,4,field.3.1,locked=0,三人先攻 · 三人都须抢先，允许范围内的先攻增量,8,4800,0,0.95,0,0,0.00025309244791666666,19|standard|operator;locked=0;batch=a,0.0017423502604166667,18|standard|operator;locked=0;batch=b,
+standard,4,field.3.1,locked=1,三人先攻 · 三人都须抢先，允许范围内的先攻增量,8,4800,0,0.95,0,0,4.8828125e-06,19|standard|operator;locked=1;batch=a,0.0015372721354166667,18|standard|operator;locked=1;batch=b,
+standard,4,field.4.0,locked=0,三人豁免 · 至少两人通过该场具名豁免,8,4800,0,0.95,0,0,0.4191129557291667,18|standard|operator;locked=0;batch=a,0.4526472981770833,17|standard|operator;locked=0;batch=b,
+standard,4,field.4.0,locked=1,三人豁免 · 至少两人通过该场具名豁免,8,4800,0,0.95,0,0,0.3741935221354167,18|standard|operator;locked=1;batch=a,0.40910970052083334,17|standard|operator;locked=1;batch=b,
+standard,4,field.4.1,locked=0,三人豁免 · 三人全过，分散后核对覆盖与反应,8,4800,0,0.95,0,0,0.005577799479166667,18|standard|operator;locked=0;batch=b,0.01370361328125,18|standard|operator;locked=0;batch=a,
+standard,4,field.4.1,locked=1,三人豁免 · 三人全过，分散后核对覆盖与反应,8,4800,0,0.95,0,0,0.00267822265625,18|standard|operator;locked=1;batch=b,0.0152685546875,19|standard|operator;locked=1;batch=b,
+standard,4,field.5.0,locked=0,指定一人豁免 · 指定的一人过本地关键豁免,8,4800,0,0.95,0,0,0.4450553385416667,18|standard|operator;locked=0;batch=a,0.47607096354166667,18|standard|operator;locked=0;batch=b,
+standard,4,field.5.0,locked=1,指定一人豁免 · 指定的一人过本地关键豁免,8,4800,0,0.95,0,0,0.3997550455729167,19|standard|operator;locked=1;batch=b,0.444111328125,20|standard|operator;locked=1;batch=b,
+standard,4,field.5.1,locked=0,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,8,4800,0,0.95,0,0,0.19886393229166666,20|standard|operator;locked=0;batch=a,0.242001953125,19|standard|operator;locked=0;batch=b,
+standard,4,field.5.1,locked=1,指定一人豁免 · 在三个实际距离中指定一人，核对反应范围,8,4800,0,0.95,0,0,0.19355875651041668,20|standard|operator;locked=1;batch=a,0.23694417317708333,17|standard|operator;locked=1;batch=a,
+standard,4,field.6.0,locked=0,自身生存与持续行动 · 本人约在半血，挨两次具名打击并保留主动作,8,4800,0,0.95,8,8,0.9654069010416667,17|standard|operator;locked=0;batch=a,0.9925281778971354,20|standard|operator;locked=0;batch=a,Barbarian
+standard,4,field.6.1,locked=0,自身生存与持续行动 · 本人约在四成血，承受两次场地威胁；需要主动作自救只交一半,8,4800,0,0.95,0,8,0.6400264485677083,17|standard|operator;locked=0;batch=a,0.703001708984375,20|standard|operator;locked=0;batch=a,Barbarian
+standard,4,field.7.0,locked=0,控场与战场分隔 · 阻止移动目标，地面／封路手段可奏效,8,4800,0,0.95,0,8,0.7836316935221355,17|standard|operator;locked=0;batch=b,0.8214338684082031,20|standard|operator;locked=0;batch=b,Artificer
+standard,4,field.7.1,locked=0,控场与战场分隔 · 敌人原地操作，须让其失去行动，T4 另有一次传奇抗力,8,4800,0,0.95,0,0,0.03495722452799479,19|standard|operator;locked=0;batch=b,0.04073486328125,18|standard|operator;locked=0;batch=b,
+standard,4,field.8.0,locked=0,魔法反制与解除 · 见到施术时反制。T3 另测安保员使用非魔法设备,8,4800,0,0.95,0,0,0.1190917460123698,18|standard|operator;locked=0;batch=b,0.1552569580078125,20|standard|operator;locked=0;batch=b,
+standard,4,field.8.1,locked=0,魔法反制与解除 · 解除已有法效；T4 现场为九环禁锢与口令的特例,8,4800,0,0.95,0,8,0.7401307881673175,18|standard|operator;locked=0;batch=a,0.7726234944661459,20|standard|operator;locked=0;batch=b,Cleric/Arcana Domain/AU
+standard,4,field.9.0,locked=0,团队增益与行动支援 · 协助盟友命中，目标可接近，盟友在协助生效后攻击,8,4800,0,0.95,0,8,0.5930777994791666,20|standard|operator;locked=0;batch=b,0.6258756510416666,20|standard|operator;locked=0;batch=a,Warlord/Noble's Presence/KT-CLL
+standard,4,field.9.1,locked=0,团队增益与行动支援 · 让标定的队员在另一处通过豁免,8,4800,0,0.95,0,8,0.5089054361979166,17|standard|operator;locked=0;batch=b,0.5563785807291667,20|standard|operator;locked=0;batch=a,Illrigger/Hellspeaker/IllriggerRevised
+standard,4,ward.0,single,五轮守闸 · 箭阵／集中／齐射,4,2400,0,0.95,0,4,0.6904329491641643,17|standard|operator;metric=delivery,0.6942224970618045,20|standard|operator;metric=delivery,Cleric/Twilight Domain/TCE
+standard,4,ward.1,single,五轮守闸 · 箭阵／集中／集火,4,2400,0,0.95,0,4,0.7221443675491255,17|standard|operator;metric=delivery,0.7252612284897008,19|standard|operator;metric=delivery,Druid/Circle of Dreams/XGE
+standard,4,ward.2,single,五轮守闸 · 箭阵／分散／齐射,4,2400,0,0.95,0,3,0.682251519220659,17|standard|operator;metric=delivery,0.6856794402643224,20|standard|operator;metric=delivery,Artificer/Artillerist/EFA
+standard,4,ward.3,single,五轮守闸 · 箭阵／分散／集火,4,2400,0,0.95,0,4,0.6893045068157684,20|standard|operator;metric=delivery,0.6921861485804436,19|standard|operator;metric=delivery,Druid/Circle of Dreams/XGE
+standard,4,ward.4,single,五轮守闸 · 光耀／集中／齐射,4,2400,0,0.95,0,4,0.5493771902529543,17|standard|operator;metric=delivery,0.5752915510251878,20|standard|operator;metric=delivery,Cleric/Twilight Domain/TCE
+standard,4,ward.5,single,五轮守闸 · 光耀／集中／集火,4,2400,0,0.95,0,4,0.5506843067280176,17|standard|operator;metric=delivery,0.5623837770197764,19|standard|operator;metric=delivery,Cleric/Peace Domain/TCE
+standard,4,ward.6,single,五轮守闸 · 光耀／分散／齐射,4,2400,0,0.95,0,3,0.5479403155988202,17|standard|operator;metric=delivery,0.5736672225814486,20|standard|operator;metric=delivery,Artificer/Artillerist/EFA
+standard,4,ward.7,single,五轮守闸 · 光耀／分散／集火,4,2400,0,0.95,0,4,0.48318509919981817,20|standard|operator;metric=delivery,0.49349787454446375,19|standard|operator;metric=delivery,Cleric/Peace Domain/TCE

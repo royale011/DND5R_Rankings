@@ -1,0 +1,163 @@
+{
+  "baseline": "56f728044b1c99de67896bbc6b1e09ab1dc775d03ddc832a75df6c7f195547f8",
+  "bases": {
+    "class-always-prepared": 6955,
+    "selected-class-cantrip": 518,
+    "selected-from-typed-spellbook": 1638,
+    "selected-mystic-arcanum": 12248
+  },
+  "byClass": {
+    "Artificer": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 1070,
+      "originalNames": 3407
+    },
+    "Barbarian": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 72,
+      "originalNames": 72
+    },
+    "Bard": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 6445,
+      "originalNames": 32691
+    },
+    "Cleric": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 3712,
+      "originalNames": 12789
+    },
+    "Druid": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 2930,
+      "coveredNamesOnOption": 760,
+      "locatedNames": 2930,
+      "options": 2930,
+      "originalNames": 15350
+    },
+    "Fighter": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 93,
+      "originalNames": 605
+    },
+    "Monk": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 61,
+      "originalNames": 481
+    },
+    "Paladin": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 968,
+      "coveredNamesOnOption": 316,
+      "locatedNames": 1659,
+      "options": 1025,
+      "originalNames": 5088
+    },
+    "Psion": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 4,
+      "originalNames": 4
+    },
+    "Pugilist": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 15,
+      "originalNames": 15
+    },
+    "Ranger": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 990,
+      "coveredNamesOnOption": 300,
+      "locatedNames": 990,
+      "options": 990,
+      "originalNames": 4716
+    },
+    "Rogue": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 66,
+      "originalNames": 729
+    },
+    "Sorcerer": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 3811,
+      "originalNames": 16961
+    },
+    "Tamer": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 204,
+      "originalNames": 708
+    },
+    "Warlock": {
+      "additionalRoutesPending": 1376,
+      "affectedOptions": 4632,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 13624,
+      "options": 6617,
+      "originalNames": 54105
+    },
+    "Wizard": {
+      "additionalRoutesPending": 144,
+      "affectedOptions": 110,
+      "coveredNamesOnOption": 1,
+      "locatedNames": 2156,
+      "options": 7844,
+      "originalNames": 50303
+    },
+    "base:Tamer": {
+      "additionalRoutesPending": 0,
+      "affectedOptions": 0,
+      "coveredNamesOnOption": 0,
+      "locatedNames": 0,
+      "options": 51,
+      "originalNames": 177
+    }
+  },
+  "edition": "adventure-known-proof-v1",
+  "effectCoverage": false,
+  "identities": 335,
+  "paymentAuthority": false,
+  "plan": "12ecaf6765ab894c1d9d63dea75f00f1803fc7161bdcf0d224a87d6bbda8daef",
+  "rankingEligible": false,
+  "receipts": "a52da7a999c00cc019d79d9258b77d0d485da71873bc36b58fa69fc9a9c12c51",
+  "totals": {
+    "additionalRoutesPending": 1520,
+    "affectedOptions": 9630,
+    "coveredNamesOnOption": 1377,
+    "identityLevels": 5061,
+    "locatedNames": 21359,
+    "options": 35010,
+    "originalNames": 198201
+  }
+}

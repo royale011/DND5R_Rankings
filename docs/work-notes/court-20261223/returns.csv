@@ -1,0 +1,1669 @@
+﻿run,seed,level,tactic,proposal,source,dispatch,option,rooms,first,relief,seen,interrupted,hoursCompleted,seconds,at,stop,nodes,received,complete,dead,down
+company,2,9,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7590,,2,True,True,0,0
+company,5,9,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+company,10,9,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7584,,2,True,True,0,0
+company,29,9,chase,assured,d9,post,return,,,,,0,0,0,168,wounded on return,0,False,False,1,1
+company,30,9,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,310001,9,chase,assured,d9,post,return,d0 d11 d10 d9,228,3654,,0,1,3600,3930,,2,True,True,0,0
+company,310007,9,chase,assured,d9,post,return,d0 d11 d10 d9,216,3654,,0,1,3600,3918,,2,True,True,0,0
+company,310010,9,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,310016,9,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3642,,0,2,7200,7584,,2,True,True,0,0
+company,1,10,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+company,7,10,chase,assured,d9,post,return,d0 d11 d10 d9,204,3648,,0,1,3600,3906,,2,True,True,0,0
+company,10,10,chase,assured,d9,post,return,,,,,0,0,0,162,wounded on return,0,False,False,1,1
+company,11,10,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3930,,2,True,True,0,0
+company,14,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,22,10,chase,assured,d9,post,return,,,,,0,0,0,204,wounded on return,0,False,False,1,2
+company,310001,10,chase,assured,d9,post,return,,,,,0,0,0,192,wounded on return,0,False,False,2,1
+company,310003,10,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+company,310004,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3648,,0,2,7200,7590,,2,True,True,0,0
+company,310006,10,chase,assured,d9,post,return,,,,,0,0,0,174,wounded on return,0,False,False,2,0
+company,310008,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,310011,10,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+company,310014,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,310017,10,chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+company,310024,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+company,310025,10,chase,assured,d9,post,return,d0 d11 d10 d9,210,3648,,0,1,3600,3912,,1,True,False,0,0
+company,310027,10,chase,assured,d9,post,return,d0 d11 d10 d9,216,3648,,0,1,3600,3918,,2,True,True,0,0
+company,310032,10,chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3648,,0,2,7200,7584,,2,True,True,0,0
+company,2,9,defend-chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7590,,2,True,True,0,0
+company,10,9,defend-chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11160,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,28,9,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7524,,2,True,True,0,0
+watch,28,9,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,28,9,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,28,9,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11112,more sources needed,0,False,False,0,0
+company,28,9,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,28,9,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,28,9,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9360,,2,True,True,0,0
+pause,28,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,28,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,28,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+alternate,28,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+pause,28,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+alternate,28,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7500,,2,True,True,0,0
+watch,310006,9,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310006,9,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310006,9,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11088,more sources needed,0,False,False,0,0
+company,310006,9,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7590,,2,True,True,0,0
+company,310006,9,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11130,,2,True,True,0,0
+company,310006,9,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9336,,2,True,True,0,0
+pause,310006,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310006,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,310006,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310006,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,310006,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310006,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7614,,2,True,True,0,0
+watch,310007,9,defend-chase,assured,d9,post,,d0 d11 d10 d9,198,3654,,0,1,3600,3900,,2,True,True,0,0
+watch,310007,9,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,198,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310007,9,defend-chase,assured,d9,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+watch,310007,9,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,198,3654,,0,2,7200,7560,,2,True,True,0,0
+watch,310007,9,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,198,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310007,9,defend-chase,assured,d6,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+watch,310007,9,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3654,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310007,9,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3654,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310007,9,defend-chase,assured,personal,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+company,310007,9,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+company,310007,9,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,198,3654,3708,1,1,7110,7428,,2,True,True,0,0
+company,310007,9,defend-chase,assured,d9,court,early,d0 d11 d10 d9,198,1854,1908,1,0,1710,1980,research contact,0,False,False,0,0
+pause,310007,9,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+alternate,310007,9,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+pause,310007,9,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+alternate,310007,9,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+pause,310007,9,defend-chase,assured,d9,column,light,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+alternate,310007,9,defend-chase,assured,d9,column,light,d0 d11 d10 d9,204,3654,,0,1,3600,3954,,2,True,True,0,0
+company,310008,9,defend-chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11154,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7518,,2,True,True,0,0
+watch,310010,9,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310010,9,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310010,9,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11106,more sources needed,0,False,False,0,0
+company,310010,9,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,310010,9,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+company,310010,9,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9354,,2,True,True,0,0
+pause,310010,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7632,,1,True,False,0,0
+alternate,310010,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7644,,1,True,False,0,0
+pause,310010,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7626,,2,True,True,0,0
+alternate,310010,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7626,,2,True,True,0,0
+pause,310010,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7626,,2,True,True,0,0
+alternate,310010,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7626,,2,True,True,0,0
+company,310016,9,defend-chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3642,,0,2,7200,7584,,2,True,True,0,0
+watch,310032,9,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310032,9,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,310032,9,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310032,9,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310032,9,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3966,,2,True,True,0,0
+watch,310032,9,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310032,9,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310032,9,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310032,9,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310032,9,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310032,9,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11154,,2,True,True,0,0
+company,310032,9,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6,240,1854,1974,1,0,1734,2046,research contact,0,False,False,1,0
+pause,310032,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7650,outpost,1,False,False,2,2
+alternate,310032,9,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7650,outpost,1,False,False,2,2
+pause,310032,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7644,,2,True,True,0,0
+alternate,310032,9,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7644,,2,True,True,0,0
+pause,310032,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7644,,2,True,True,0,0
+alternate,310032,9,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7644,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,210,3654,3708,1,1,7098,7458,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,1,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3654,3708,1,2,10698,11118,,2,True,True,0,0
+watch,1,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,1,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,1,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,3708,1,2,10698,11076,more sources needed,0,False,False,0,0
+company,1,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,1,3600,3960,,2,True,True,0,0
+company,1,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7434,,2,True,True,0,0
+company,1,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,1,5298,5658,,2,True,True,0,0
+pause,1,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,216,3654,,0,1,3600,3972,outpost,1,False,False,4,0
+alternate,1,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,216,3654,,0,1,3600,3972,outpost,1,False,False,4,0
+pause,1,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,216,3654,,0,1,3600,3960,,2,True,True,0,0
+alternate,1,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,216,3654,,0,1,3600,3960,,2,True,True,0,0
+pause,1,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,216,3654,,0,1,3600,3960,,2,True,True,0,0
+alternate,1,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,216,3654,,0,1,3600,3960,,2,True,True,0,0
+watch,2,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,2,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,2,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+watch,2,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,2,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,2,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+watch,2,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,2,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,2,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+company,2,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+company,2,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,1,True,False,0,0
+company,2,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,0,1
+pause,2,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7638,outpost,1,False,False,1,3
+alternate,2,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7638,outpost,1,False,False,1,3
+pause,2,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,2,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,2,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,2,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+company,7,10,defend-chase,assured,d9,post,return,d0 d11 d10 d9,210,3648,,0,1,3600,3912,,2,True,True,0,0
+company,10,10,defend-chase,assured,d9,post,return,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3648,,0,2,7200,7584,,2,True,True,0,0
+company,11,10,defend-chase,assured,d9,post,return,d0 d11 d10 d9,222,3654,,0,1,3600,3930,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11172,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,12,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7536,,2,True,True,0,0
+watch,12,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,12,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,12,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11124,more sources needed,0,False,False,0,0
+company,12,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7626,,2,True,True,0,0
+company,12,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11148,,2,True,True,0,0
+company,12,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9372,,2,True,True,0,0
+pause,12,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,12,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,12,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,12,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,12,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,12,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7620,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,228,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,228,3654,3708,1,1,7080,7440,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,228,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,228,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,13,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,228,3654,3708,1,2,10680,11100,,2,True,True,0,0
+watch,13,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,,0,2,7200,7548,more sources needed,0,False,False,0,0
+watch,13,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,,0,2,7200,7548,more sources needed,0,False,False,0,0
+watch,13,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,3708,1,2,10680,11052,more sources needed,0,False,False,0,0
+company,13,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,228,3654,3708,1,1,3600,3960,,2,True,True,0,0
+company,13,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,228,3654,3708,1,0,3480,3726,study still unsafe,0,False,False,0,1
+company,13,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,228,1854,1908,1,1,5280,5640,,2,True,True,0,0
+pause,13,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,234,3654,,0,1,3600,3990,,2,True,True,0,0
+alternate,13,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,234,3654,,0,1,3600,3990,,2,True,True,0,0
+pause,13,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,234,3654,,0,1,3600,3978,,1,True,False,0,0
+alternate,13,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,234,3654,,0,1,3600,3990,,2,True,True,0,0
+pause,13,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,234,3654,,0,1,3600,3972,,2,True,True,0,0
+alternate,13,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,234,3654,,0,1,3600,3972,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11184,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,24,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7548,,2,True,True,0,0
+watch,24,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,24,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,24,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11136,more sources needed,0,False,False,0,0
+company,24,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7632,,2,True,True,0,0
+company,24,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,24,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9384,,2,True,True,0,0
+pause,24,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,24,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,24,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,24,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,24,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,24,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+watch,27,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3942,,1,True,False,0,0
+watch,27,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3954,,1,True,False,0,0
+watch,27,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,27,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7602,,1,True,False,0,0
+watch,27,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7614,,1,True,False,0,0
+watch,27,10,defend-chase,assured,d6,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,27,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,10,defend-chase,assured,personal,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,27,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,27,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,1,7086,7446,,1,True,False,0,0
+company,27,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,0,1686,1980,research contact,0,False,False,0,1
+pause,27,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,228,3654,,0,1,3600,3996,,1,True,False,0,1
+alternate,27,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,228,3654,,0,1,3600,3996,,1,True,False,0,1
+pause,27,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,228,3654,,0,1,3600,3984,,1,True,False,0,0
+alternate,27,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,228,3654,,0,1,3600,3996,,2,True,True,0,0
+pause,27,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,228,3654,,0,1,3600,3978,,2,True,True,0,0
+alternate,27,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,228,3654,,0,1,3600,3978,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,216,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,216,3648,,0,1,3600,3924,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,216,3648,3702,1,1,7086,7428,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,216,3648,3702,1,2,10686,11088,,2,True,True,0,0
+watch,310001,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310001,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310001,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,3702,1,2,10686,11046,more sources needed,0,False,False,0,0
+company,310001,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,216,3648,3702,1,1,3600,3942,,2,True,True,0,0
+company,310001,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,216,3648,3702,1,1,7086,7416,,2,True,True,0,0
+company,310001,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,216,1848,1902,1,1,5286,5628,,2,True,True,0,0
+pause,310001,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,222,3648,,0,1,3600,3978,,2,True,True,2,0
+alternate,310001,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,222,3648,,0,1,3600,3978,,2,True,True,2,0
+pause,310001,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,222,3648,,0,1,3600,3960,,2,True,True,0,0
+alternate,310001,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,222,3648,,0,1,3600,3960,,2,True,True,0,0
+pause,310001,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,222,3648,,0,1,3600,3960,,2,True,True,0,0
+alternate,310001,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,222,3648,,0,1,3600,3960,,2,True,True,0,0
+watch,310008,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310008,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310008,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310008,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,310008,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310008,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310008,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310008,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310008,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310008,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310008,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11142,,2,True,True,0,0
+company,310008,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+pause,310008,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,310008,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,310008,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310008,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,310008,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310008,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+watch,310009,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,216,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,310009,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,216,3648,,0,1,3600,3924,,2,True,True,0,0
+watch,310009,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+watch,310009,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310009,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310009,10,defend-chase,assured,d6,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+watch,310009,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310009,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310009,10,defend-chase,assured,personal,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+company,310009,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+company,310009,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,216,3648,3702,1,1,7086,7416,,2,True,True,0,0
+company,310009,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,216,1848,1902,1,0,1686,1974,research contact,0,False,False,0,1
+pause,310009,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,222,3648,,0,1,3600,3978,outpost,1,False,False,1,3
+alternate,310009,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,222,3648,,0,1,3600,3978,outpost,1,False,False,1,3
+pause,310009,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,222,3648,,0,1,3600,3954,,2,True,True,0,0
+alternate,310009,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,222,3648,,0,1,3600,3954,,2,True,True,0,0
+pause,310009,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,222,3648,,0,1,3600,3954,,2,True,True,0,0
+alternate,310009,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,222,3648,,0,1,3600,3954,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,204,3654,3708,1,1,7104,7428,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3654,3708,1,2,10704,11088,,2,True,True,0,0
+watch,310011,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310011,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310011,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,3708,1,2,10704,11046,more sources needed,0,False,False,0,0
+company,310011,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,1,3600,3924,,2,True,True,0,0
+company,310011,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7422,,2,True,True,0,0
+company,310011,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,1,5304,5628,,2,True,True,0,0
+pause,310011,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,210,3654,,0,1,3600,3948,,2,True,True,0,0
+alternate,310011,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,210,3654,,0,1,3600,3948,,2,True,True,0,0
+pause,310011,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,210,3654,,0,1,3600,3942,,2,True,True,0,0
+alternate,310011,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,210,3654,,0,1,3600,3942,,2,True,True,0,0
+pause,310011,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,210,3654,,0,1,3600,3942,,2,True,True,0,0
+alternate,310011,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,210,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310014,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310014,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310014,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310014,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,310014,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310014,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310014,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310014,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310014,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310014,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310014,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,310014,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+pause,310014,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310014,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,310014,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+alternate,310014,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7614,,2,True,True,0,0
+pause,310014,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+alternate,310014,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7608,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,10740,11142,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,234,3654,3774,1,1,7140,7506,,2,True,True,0,0
+watch,310016,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310016,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310016,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,3774,1,2,10740,11094,more sources needed,0,False,False,0,0
+company,310016,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,7200,7602,,2,True,True,0,0
+company,310016,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,10740,11136,,2,True,True,0,0
+company,310016,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,1854,1974,1,2,8940,9342,,2,True,True,0,0
+pause,310016,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7626,,2,True,True,0,0
+alternate,310016,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7626,,2,True,True,0,0
+pause,310016,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,310016,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7620,,2,True,True,0,0
+pause,310016,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7620,,2,True,True,0,0
+alternate,310016,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7620,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,210,3654,3708,1,1,7098,7446,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3654,3708,1,2,10698,11106,,2,True,True,0,0
+watch,310017,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310017,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310017,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,3708,1,2,10698,11064,more sources needed,0,False,False,0,0
+company,310017,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,1,3600,3948,,2,True,True,0,0
+company,310017,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7428,,2,True,True,0,0
+company,310017,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,1,5298,5646,,2,True,True,0,0
+pause,310017,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+alternate,310017,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+pause,310017,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+alternate,310017,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+pause,310017,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+alternate,310017,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,216,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310022,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,310022,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7596,,1,True,False,0,0
+watch,310022,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+watch,310022,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3960,,2,True,True,0,0
+watch,310022,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3960,,1,True,False,0,0
+watch,310022,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+watch,310022,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310022,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310022,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+company,310022,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+company,310022,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11136,,1,True,False,0,0
+company,310022,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6,240,1854,1974,1,0,1734,2046,research contact,0,False,False,0,1
+pause,310022,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7638,,2,True,True,0,0
+alternate,310022,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7638,,2,True,True,0,0
+pause,310022,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7638,,2,True,True,0,0
+alternate,310022,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7638,,2,True,True,0,0
+pause,310022,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7632,,2,True,True,0,0
+alternate,310022,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,246,3654,,0,2,7200,7632,,2,True,True,0,0
+watch,310025,10,defend-chase,assured,d9,post,,d0 d11 d10 d9,204,3648,,0,1,3600,3906,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,d9,entrance,,d0 d11 d10 d9,204,3648,,0,1,3600,3912,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,d9,court,,d0 d11 d10 d9,204,3648,3702,1,1,7098,7452,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7566,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7572,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3648,3702,1,2,10698,11112,,1,True,False,0,0
+watch,310025,10,defend-chase,assured,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310025,10,defend-chase,assured,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310025,10,defend-chase,assured,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,3702,1,2,10698,11058,more sources needed,0,False,False,0,0
+company,310025,10,defend-chase,assured,d9,court,resume,d0 d11 d10 d9,204,3648,3702,1,1,3600,3954,,1,True,False,0,0
+company,310025,10,defend-chase,assured,d9,court,pair,d0 d11 d10 d9,204,3648,3702,1,1,7098,7410,,1,True,False,0,0
+company,310025,10,defend-chase,assured,d9,court,early,d0 d11 d10 d9,204,1848,1902,1,1,5298,5652,,1,True,False,0,0
+pause,310025,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,210,3648,,0,1,3600,3942,,1,True,False,0,0
+alternate,310025,10,defend-chase,assured,d9,column,delay,d0 d11 d10 d9,210,3648,,0,1,3600,3942,,1,True,False,0,0
+pause,310025,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,210,3648,,0,1,3600,3942,,1,True,False,0,0
+alternate,310025,10,defend-chase,assured,d9,column,waiting,d0 d11 d10 d9,210,3648,,0,1,3600,3954,,2,True,True,0,0
+pause,310025,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,210,3648,,0,1,3600,3948,,2,True,True,0,0
+alternate,310025,10,defend-chase,assured,d9,column,light,d0 d11 d10 d9,210,3648,,0,1,3600,3948,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11148,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d6,post,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3930,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d6,entrance,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3936,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,d6,court,,d1 d2 d3 d4 d5 d6,216,3648,3768,1,1,7152,7512,,2,True,True,0,0
+watch,310032,10,defend-chase,assured,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310032,10,defend-chase,assured,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310032,10,defend-chase,assured,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,3768,1,2,10752,11100,more sources needed,0,False,False,0,0
+company,310032,10,defend-chase,assured,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,7200,7596,,2,True,True,0,0
+company,310032,10,defend-chase,assured,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11142,,2,True,True,0,0
+company,310032,10,defend-chase,assured,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,1848,1968,1,2,8952,9348,,2,True,True,0,0
+pause,310032,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+alternate,310032,10,defend-chase,assured,d9,column,delay,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+pause,310032,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+alternate,310032,10,defend-chase,assured,d9,column,waiting,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+pause,310032,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+alternate,310032,10,defend-chase,assured,d9,column,light,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7614,,2,True,True,0,0
+watch,8,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,8,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3648,,0,2,7200,7596,,2,True,True,0,0
+watch,8,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,234,3648,3768,1,0,3534,3840,research contact,0,False,False,0,1
+watch,8,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,234,3648,,0,1,3600,3948,,2,True,True,0,0
+watch,8,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,234,3648,,0,1,3600,3960,,2,True,True,0,0
+watch,8,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,234,3648,3768,1,0,3534,3840,research contact,0,False,False,0,1
+watch,8,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,8,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,8,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,234,3648,3768,1,0,3534,3840,research contact,0,False,False,0,1
+company,8,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,234,3648,3768,1,0,3534,3840,research contact,0,False,False,0,1
+company,8,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3648,3768,1,2,10734,11142,,2,True,True,0,0
+company,8,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,234,1848,1968,1,0,1734,2040,research contact,0,False,False,0,1
+watch,13,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,13,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,13,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+watch,13,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,13,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,13,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+watch,13,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,13,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,13,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+company,13,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+company,13,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7422,,2,True,True,0,0
+company,13,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,0,1704,1980,research contact,0,False,False,0,1
+watch,14,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,14,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,14,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,234,3654,3774,1,0,3540,3846,research contact,0,False,False,1,0
+watch,14,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,14,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,14,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,234,3654,3774,1,0,3540,3846,research contact,0,False,False,1,0
+watch,14,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,14,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,14,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,234,3654,3774,1,0,3540,3846,research contact,0,False,False,1,0
+company,14,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,234,3654,3774,1,0,3540,3846,research contact,0,False,False,1,0
+company,14,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,10740,11136,,2,True,True,0,0
+company,14,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,234,1854,1974,1,0,1740,2046,research contact,0,False,False,1,0
+watch,17,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,216,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,17,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,216,3654,,0,1,3600,3930,,2,True,True,0,0
+watch,17,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,216,3654,3708,1,0,3492,3780,research contact,0,False,False,0,1
+watch,17,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,216,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,17,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,216,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,17,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,216,3654,3708,1,0,3492,3780,research contact,0,False,False,0,1
+watch,17,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,17,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,17,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,216,3654,3708,1,0,3492,3780,research contact,0,False,False,0,1
+company,17,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,216,3654,3708,1,0,3492,3780,research contact,0,False,False,0,1
+company,17,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,216,3654,3708,1,1,7092,7434,,2,True,True,0,0
+company,17,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,216,1854,1908,1,0,1692,1980,research contact,0,False,False,0,1
+watch,21,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,192,3648,,0,1,3600,3894,,2,True,True,0,0
+watch,21,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,192,3648,,0,1,3600,3900,,2,True,True,0,0
+watch,21,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,192,3648,3702,1,1,7110,7458,,2,True,True,0,0
+watch,21,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,192,3648,,0,2,7200,7554,,2,True,True,0,0
+watch,21,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,192,3648,,0,2,7200,7560,,2,True,True,0,0
+watch,21,9,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,192,3648,3702,1,2,10710,11118,,2,True,True,0,0
+watch,21,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,21,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,21,9,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,3702,1,2,10710,11076,more sources needed,0,False,False,0,0
+company,21,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,192,3648,3702,1,1,3600,3948,,2,True,True,0,0
+company,21,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,192,3648,3702,1,0,3510,3750,study still unsafe,0,False,False,1,0
+company,21,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,192,1848,1902,1,1,5310,5658,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11154,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,22,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7518,,2,True,True,0,0
+watch,22,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,22,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,22,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11106,more sources needed,0,False,False,0,0
+company,22,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,22,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+company,22,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9354,,2,True,True,0,0
+watch,27,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+watch,27,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,27,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,1,0
+watch,27,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,27,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,27,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,1,0
+watch,27,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,1,0
+company,27,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,1,0
+company,27,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,1,7086,7434,,2,True,True,0,0
+company,27,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,0,1686,1980,research contact,0,False,False,1,0
+watch,28,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,28,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,28,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11160,,2,True,True,0,0
+watch,28,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,28,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,28,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7524,,2,True,True,0,0
+watch,28,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,28,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,28,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11112,more sources needed,0,False,False,0,0
+company,28,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,28,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,28,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9360,,2,True,True,0,0
+watch,29,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3648,,0,1,3600,3906,,2,True,True,0,0
+watch,29,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,29,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+watch,29,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,29,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,29,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+watch,29,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,29,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,29,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+company,29,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+company,29,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3648,3702,1,1,7098,7422,,2,True,True,0,0
+company,29,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1848,1902,1,0,1698,1974,research contact,0,False,False,1,0
+watch,30,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,30,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,30,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11166,,2,True,True,0,0
+watch,30,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,30,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,30,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7530,,2,True,True,0,0
+watch,30,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,30,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,30,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11118,more sources needed,0,False,False,0,0
+company,30,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7614,,2,True,True,0,0
+company,30,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11142,,2,True,True,0,0
+company,30,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9366,,2,True,True,0,0
+watch,310001,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310001,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,310001,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,1,0
+watch,310001,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310001,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310001,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,1,0
+watch,310001,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310001,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310001,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,1,0
+company,310001,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,1,0
+company,310001,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7422,,2,True,True,0,0
+company,310001,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,0,1698,1980,research contact,0,False,False,1,0
+watch,310006,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7500,,2,True,True,0,0
+watch,310006,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310006,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310006,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11088,more sources needed,0,False,False,0,0
+company,310006,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7590,,2,True,True,0,0
+company,310006,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11130,,2,True,True,0,0
+company,310006,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9336,,2,True,True,0,0
+watch,310007,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,198,3654,,0,1,3600,3900,,2,True,True,0,0
+watch,310007,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,198,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310007,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+watch,310007,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,198,3654,,0,2,7200,7560,,2,True,True,0,0
+watch,310007,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,198,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310007,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+watch,310007,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3654,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310007,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3654,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310007,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+company,310007,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,198,3654,3708,1,0,3510,3780,research contact,0,False,False,0,0
+company,310007,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,198,3654,3708,1,1,7110,7428,,2,True,True,0,0
+company,310007,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,198,1854,1908,1,0,1710,1980,research contact,0,False,False,0,0
+watch,310010,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11154,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7518,,2,True,True,0,0
+watch,310010,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310010,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310010,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11106,more sources needed,0,False,False,0,0
+company,310010,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,310010,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+company,310010,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9354,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,10746,11136,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3648,,0,1,3600,3936,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3648,,0,1,3600,3948,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3648,3768,1,1,7146,7500,,2,True,True,0,0
+watch,310012,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310012,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310012,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,3768,1,2,10746,11088,more sources needed,0,False,False,0,0
+company,310012,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,7200,7590,,2,True,True,0,0
+company,310012,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,10746,11130,,2,True,True,0,0
+company,310012,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1848,1968,1,2,8946,9336,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3654,3708,1,1,7104,7440,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3654,3708,1,2,10704,11100,,2,True,True,0,0
+watch,310017,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310017,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310017,9,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,3708,1,2,10704,11058,more sources needed,0,False,False,0,0
+company,310017,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,1,3600,3936,,2,True,True,0,0
+company,310017,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7422,,2,True,True,0,0
+company,310017,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,1,5304,5640,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11148,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3960,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7512,,2,True,True,0,0
+watch,310018,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310018,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310018,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11100,more sources needed,0,False,False,0,0
+company,310018,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7602,,2,True,True,0,0
+company,310018,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11130,,2,True,True,0,0
+company,310018,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9348,,2,True,True,0,0
+watch,310020,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310020,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310020,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,310020,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310020,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310020,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,310020,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310020,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310020,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,310020,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,310020,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11142,,2,True,True,0,0
+company,310020,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,228,1854,1974,1,0,1746,2046,research contact,0,False,False,0,1
+watch,310023,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3654,3708,1,1,7104,7440,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3654,3708,1,2,10704,11100,,2,True,True,0,0
+watch,310023,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310023,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310023,9,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,3708,1,2,10704,11058,more sources needed,0,False,False,0,0
+company,310023,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,1,3600,3936,,2,True,True,0,0
+company,310023,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7416,,2,True,True,0,0
+company,310023,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,1,5304,5640,,2,True,True,0,0
+watch,310024,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310024,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7608,,1,True,False,0,0
+watch,310024,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310024,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310024,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3972,,1,True,False,0,0
+watch,310024,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310024,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310024,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310024,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310024,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310024,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11154,,1,True,False,0,0
+company,310024,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,240,1854,1974,1,0,1734,2046,research contact,0,False,False,1,0
+watch,310027,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+watch,310027,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3930,,2,True,True,0,0
+watch,310027,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,310027,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310027,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310027,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,310027,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310027,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310027,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,310027,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,310027,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,0,3486,3744,study still unsafe,0,False,False,0,1
+company,310027,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,0,1686,1980,research contact,0,False,False,0,1
+watch,310029,9,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3648,,0,1,3600,3906,,2,True,True,0,0
+watch,310029,9,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3648,,0,1,3600,3912,,2,True,True,0,0
+watch,310029,9,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+watch,310029,9,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,310029,9,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,310029,9,defend-chase,clear,d6,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+watch,310029,9,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310029,9,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310029,9,defend-chase,clear,personal,court,,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+company,310029,9,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3648,3702,1,0,3498,3774,research contact,0,False,False,1,0
+company,310029,9,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3648,3702,1,1,7098,7416,,2,True,True,0,0
+company,310029,9,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1848,1902,1,0,1698,1974,research contact,0,False,False,1,0
+watch,310030,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310030,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,,0,2,7200,7590,,2,True,True,0,0
+watch,310030,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,1,0
+watch,310030,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3648,,0,1,3600,3942,,2,True,True,0,0
+watch,310030,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3648,,0,1,3600,3954,,2,True,True,0,0
+watch,310030,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,1,0
+watch,310030,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310030,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310030,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,1,0
+company,310030,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,1,0
+company,310030,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,3768,1,2,10740,11136,,2,True,True,0,0
+company,310030,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,228,1848,1968,1,0,1740,2040,research contact,0,False,False,1,0
+watch,310032,9,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310032,9,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,310032,9,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310032,9,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310032,9,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3966,,2,True,True,0,0
+watch,310032,9,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+watch,310032,9,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310032,9,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310032,9,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310032,9,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,1,0
+company,310032,9,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11154,,2,True,True,0,0
+company,310032,9,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,240,1854,1974,1,0,1734,2046,research contact,0,False,False,1,0
+watch,1,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,1,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,1,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3654,3708,1,1,7098,7458,,2,True,True,0,0
+watch,1,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,1,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,1,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3654,3708,1,2,10698,11118,,2,True,True,0,0
+watch,1,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,1,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,1,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,3708,1,2,10698,11076,more sources needed,0,False,False,0,0
+company,1,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,1,3600,3960,,2,True,True,0,0
+company,1,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7434,,2,True,True,0,0
+company,1,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,1,5298,5658,,2,True,True,0,0
+watch,2,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,2,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,2,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+watch,2,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,2,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,2,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+watch,2,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,2,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,2,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+company,2,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,0,1
+company,2,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,1,True,False,0,0
+company,2,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,0,1
+watch,5,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,198,3648,,0,1,3600,3900,,2,True,True,0,0
+watch,5,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,198,3648,,0,1,3600,3906,,2,True,True,0,0
+watch,5,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,198,3648,3702,1,1,7104,7440,,2,True,True,0,0
+watch,5,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,198,3648,,0,2,7200,7560,,2,True,True,0,0
+watch,5,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,198,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,5,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,198,3648,3702,1,2,10704,11100,,2,True,True,0,0
+watch,5,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,5,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,5,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3648,3702,1,2,10704,11058,more sources needed,0,False,False,0,0
+company,5,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,198,3648,3702,1,1,3600,3936,,2,True,True,0,0
+company,5,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,198,3648,3702,1,1,7104,7416,,2,True,True,0,0
+company,5,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,198,1848,1902,1,1,5304,5640,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11136,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3930,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3936,,2,True,True,0,0
+watch,8,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,216,3648,3768,1,1,7152,7500,,2,True,True,0,0
+watch,8,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,8,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,8,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,3768,1,2,10752,11088,more sources needed,0,False,False,0,0
+company,8,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,7200,7584,,2,True,True,0,0
+company,8,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11124,,2,True,True,0,0
+company,8,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,1848,1968,1,2,8952,9336,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,192,3648,,0,1,3600,3894,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,192,3648,,0,1,3600,3906,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,192,3648,3702,1,1,7110,7434,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,192,3648,,0,2,7200,7554,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,192,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,9,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,192,3648,3702,1,2,10710,11094,,2,True,True,0,0
+watch,9,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,9,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,9,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3648,3702,1,2,10710,11052,more sources needed,0,False,False,0,0
+company,9,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,192,3648,3702,1,1,3600,3924,,2,True,True,0,0
+company,9,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,192,3648,3702,1,1,7110,7416,,2,True,True,0,0
+company,9,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,192,1848,1902,1,1,5310,5634,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11172,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,12,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7536,,2,True,True,0,0
+watch,12,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,12,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,12,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11124,more sources needed,0,False,False,0,0
+company,12,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7626,,2,True,True,0,0
+company,12,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11148,,2,True,True,0,0
+company,12,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9372,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,228,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,228,3654,3708,1,1,7080,7440,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,228,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,228,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,13,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,228,3654,3708,1,2,10680,11100,,2,True,True,0,0
+watch,13,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,,0,2,7200,7548,more sources needed,0,False,False,0,0
+watch,13,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,,0,2,7200,7548,more sources needed,0,False,False,0,0
+watch,13,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,228,3654,3708,1,2,10680,11052,more sources needed,0,False,False,0,0
+company,13,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,228,3654,3708,1,1,3600,3960,,2,True,True,0,0
+company,13,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,228,3654,3708,1,0,3480,3726,study still unsafe,0,False,False,0,1
+company,13,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,228,1854,1908,1,1,5280,5640,,2,True,True,0,0
+watch,14,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,14,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,14,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,14,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,14,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,14,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,14,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,14,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,14,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,14,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,14,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11142,,2,True,True,0,0
+company,14,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+watch,17,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3930,,2,True,True,0,0
+watch,17,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,17,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,222,3654,3708,1,1,7086,7458,,1,True,False,0,0
+watch,17,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,17,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,17,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,222,3654,3708,1,2,10686,11118,,1,True,False,0,0
+watch,17,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,17,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,17,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,3708,1,2,10686,11064,more sources needed,0,False,False,0,0
+company,17,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,1,3600,3972,,1,True,False,0,0
+company,17,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,1,7086,7428,,2,True,True,0,0
+company,17,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,1,5286,5658,,1,True,False,0,0
+watch,21,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,21,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,21,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+watch,21,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,21,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,21,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+watch,21,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,21,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,21,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+company,21,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,0,3504,3780,research contact,0,False,False,0,1
+company,21,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7422,,2,True,True,0,0
+company,21,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,0,1704,1980,research contact,0,False,False,0,1
+watch,22,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,22,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,22,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11160,,2,True,True,0,0
+watch,22,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,22,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3966,,2,True,True,0,0
+watch,22,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,1,7134,7524,,2,True,True,0,0
+watch,22,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,22,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,22,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,3774,1,2,10734,11112,more sources needed,0,False,False,0,0
+company,22,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,7200,7626,,2,True,True,0,0
+company,22,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11142,,2,True,True,0,0
+company,22,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,1854,1974,1,2,8934,9360,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11184,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,24,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7548,,2,True,True,0,0
+watch,24,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,24,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,24,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11136,more sources needed,0,False,False,0,0
+company,24,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7632,,2,True,True,0,0
+company,24,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,24,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9384,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3648,,0,1,3600,3912,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3648,3702,1,1,7092,7434,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,25,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3648,3702,1,2,10692,11094,,2,True,True,0,0
+watch,25,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,25,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,25,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3648,3702,1,2,10692,11052,more sources needed,0,False,False,0,0
+company,25,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3648,3702,1,1,3600,3942,,2,True,True,0,0
+company,25,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3648,3702,1,0,3492,3726,study still unsafe,0,False,False,1,0
+company,25,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1848,1902,1,1,5292,5634,,2,True,True,0,0
+watch,27,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3942,,1,True,False,0,0
+watch,27,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3954,,1,True,False,0,0
+watch,27,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,27,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7602,,1,True,False,0,0
+watch,27,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7614,,1,True,False,0,0
+watch,27,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,27,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,27,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,27,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,27,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,1,7086,7446,,1,True,False,0,0
+company,27,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,0,1686,1980,research contact,0,False,False,0,1
+watch,28,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,28,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,28,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,28,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,28,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,28,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,28,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,28,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,28,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,28,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,28,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+company,28,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,228,1854,1974,1,0,1746,2046,research contact,0,False,False,0,1
+watch,29,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,1,True,False,0,0
+watch,29,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,1,True,False,0,0
+watch,29,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3654,3708,1,1,7098,7440,,1,True,False,0,0
+watch,29,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,1,True,False,0,0
+watch,29,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,1,True,False,0,0
+watch,29,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3654,3708,1,2,10698,11100,,1,True,False,0,0
+watch,29,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,29,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,29,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,3708,1,2,10698,11058,more sources needed,0,False,False,0,0
+company,29,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,1,3600,3942,,1,True,False,0,0
+company,29,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7428,,1,True,False,0,0
+company,29,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,1,5298,5640,,1,True,False,0,0
+watch,32,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,32,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,32,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,32,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,32,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,32,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,32,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,32,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,32,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,32,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,32,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11148,,2,True,True,0,0
+company,32,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+watch,310001,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,216,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,216,3648,,0,1,3600,3924,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,216,3648,3702,1,1,7086,7428,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,216,3648,3702,1,2,10686,11088,,2,True,True,0,0
+watch,310001,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310001,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310001,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,3702,1,2,10686,11046,more sources needed,0,False,False,0,0
+company,310001,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,216,3648,3702,1,1,3600,3942,,2,True,True,0,0
+company,310001,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,216,3648,3702,1,1,7086,7416,,2,True,True,0,0
+company,310001,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,216,1848,1902,1,1,5286,5628,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7602,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11160,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3960,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3966,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,1,7134,7524,,2,True,True,0,0
+watch,310002,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310002,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310002,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,3774,1,2,10734,11106,more sources needed,0,False,False,0,0
+company,310002,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,7200,7626,,2,True,True,0,0
+company,310002,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11142,,2,True,True,0,0
+company,310002,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,1854,1974,1,2,8934,9360,,2,True,True,0,0
+watch,310003,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310003,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3924,,2,True,True,0,0
+watch,310003,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,0,1
+watch,310003,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310003,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310003,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,0,1
+watch,310003,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310003,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310003,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,0,1
+company,310003,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,0,3498,3780,research contact,0,False,False,0,1
+company,310003,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7422,,2,True,True,0,0
+company,310003,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,0,1698,1980,research contact,0,False,False,0,1
+watch,310004,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,10746,11136,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3648,,0,1,3600,3936,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3648,,0,1,3600,3942,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3648,3768,1,1,7146,7500,,2,True,True,0,0
+watch,310004,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310004,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310004,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3648,3768,1,2,10746,11088,more sources needed,0,False,False,0,0
+company,310004,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,7200,7590,,2,True,True,0,0
+company,310004,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3648,3768,1,2,10746,11124,,2,True,True,0,0
+company,310004,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1848,1968,1,2,8946,9336,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11166,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,1,7152,7530,,2,True,True,0,0
+watch,310006,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310006,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310006,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,3774,1,2,10752,11118,more sources needed,0,False,False,0,0
+company,310006,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,7200,7614,,2,True,True,0,0
+company,310006,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,310006,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,1854,1974,1,2,8952,9366,,2,True,True,0,0
+watch,310008,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310008,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310008,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310008,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,310008,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310008,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310008,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310008,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310008,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310008,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310008,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11142,,2,True,True,0,0
+company,310008,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+watch,310009,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,216,3648,,0,1,3600,3918,,2,True,True,0,0
+watch,310009,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,216,3648,,0,1,3600,3924,,2,True,True,0,0
+watch,310009,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+watch,310009,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310009,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,216,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310009,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+watch,310009,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310009,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,216,3648,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310009,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+company,310009,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,216,3648,3702,1,0,3486,3774,research contact,0,False,False,0,1
+company,310009,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,216,3648,3702,1,1,7086,7416,,2,True,True,0,0
+company,310009,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,216,1848,1902,1,0,1686,1974,research contact,0,False,False,0,1
+watch,310011,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3654,,0,1,3600,3906,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3654,3708,1,1,7104,7428,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7566,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3654,3708,1,2,10704,11088,,2,True,True,0,0
+watch,310011,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310011,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310011,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3654,3708,1,2,10704,11046,more sources needed,0,False,False,0,0
+company,310011,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3654,3708,1,1,3600,3924,,2,True,True,0,0
+company,310011,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3654,3708,1,1,7104,7422,,2,True,True,0,0
+company,310011,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1854,1908,1,1,5304,5628,,2,True,True,0,0
+watch,310014,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310014,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310014,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310014,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3936,,2,True,True,0,0
+watch,310014,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,222,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310014,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+watch,310014,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310014,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,222,3654,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310014,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310014,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,222,3654,3774,1,0,3552,3846,research contact,0,False,False,1,0
+company,310014,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11136,,2,True,True,0,0
+company,310014,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,222,1854,1974,1,0,1752,2046,research contact,0,False,False,1,0
+watch,310016,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,10740,11142,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,234,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,234,3654,3774,1,1,7140,7506,,2,True,True,0,0
+watch,310016,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310016,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,,0,2,7200,7536,more sources needed,0,False,False,0,0
+watch,310016,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,234,3654,3774,1,2,10740,11094,more sources needed,0,False,False,0,0
+company,310016,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,7200,7602,,2,True,True,0,0
+company,310016,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,3654,3774,1,2,10740,11136,,2,True,True,0,0
+company,310016,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,234,1854,1974,1,2,8940,9342,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,210,3654,,0,1,3600,3912,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,210,3654,,0,1,3600,3918,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,210,3654,3708,1,1,7098,7446,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7572,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,210,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,210,3654,3708,1,2,10698,11106,,2,True,True,0,0
+watch,310017,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310017,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310017,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,210,3654,3708,1,2,10698,11064,more sources needed,0,False,False,0,0
+company,310017,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,210,3654,3708,1,1,3600,3948,,2,True,True,0,0
+company,310017,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,210,3654,3708,1,1,7098,7428,,2,True,True,0,0
+company,310017,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,210,1854,1908,1,1,5298,5646,,2,True,True,0,0
+watch,310018,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310018,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310018,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,310018,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310018,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3954,,2,True,True,0,0
+watch,310018,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+watch,310018,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310018,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310018,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,310018,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,228,3654,3774,1,0,3546,3846,research contact,0,False,False,0,1
+company,310018,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11142,,2,True,True,0,0
+company,310018,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,228,1854,1974,1,0,1746,2046,research contact,0,False,False,0,1
+watch,310019,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,198,3648,,0,1,3600,3900,,2,True,True,0,0
+watch,310019,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,198,3648,,0,1,3600,3906,,2,True,True,0,0
+watch,310019,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,198,3648,3702,1,0,3504,3774,research contact,0,False,False,1,0
+watch,310019,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,198,3648,,0,2,7200,7560,,2,True,True,0,0
+watch,310019,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,198,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,310019,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,198,3648,3702,1,0,3504,3774,research contact,0,False,False,1,0
+watch,310019,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310019,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,198,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310019,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,198,3648,3702,1,0,3504,3774,research contact,0,False,False,1,0
+company,310019,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,198,3648,3702,1,0,3504,3774,research contact,0,False,False,1,0
+company,310019,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,198,3648,3702,1,1,7104,7416,,2,True,True,0,0
+company,310019,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,198,1848,1902,1,0,1704,1974,research contact,0,False,False,1,0
+watch,310021,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,222,3654,,0,1,3600,3924,,2,True,True,0,0
+watch,310021,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,222,3654,,0,1,3600,3930,,2,True,True,0,0
+watch,310021,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,310021,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310021,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,222,3654,,0,2,7200,7590,,2,True,True,0,0
+watch,310021,10,defend-chase,clear,d6,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+watch,310021,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310021,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,222,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310021,10,defend-chase,clear,personal,court,,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,310021,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,222,3654,3708,1,0,3486,3780,research contact,0,False,False,0,1
+company,310021,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,222,3654,3708,1,1,7086,7416,,2,True,True,0,0
+company,310021,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,222,1854,1908,1,0,1686,1980,research contact,0,False,False,0,1
+watch,310022,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7596,,2,True,True,0,0
+watch,310022,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,,0,2,7200,7596,,1,True,False,0,0
+watch,310022,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+watch,310022,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3960,,2,True,True,0,0
+watch,310022,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,240,3654,,0,1,3600,3960,,1,True,False,0,0
+watch,310022,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+watch,310022,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310022,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,240,3654,,0,2,7200,7542,more sources needed,0,False,False,0,0
+watch,310022,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+company,310022,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,240,3654,3774,1,0,3534,3846,research contact,0,False,False,0,1
+company,310022,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,240,3654,3774,1,2,10734,11136,,1,True,False,0,0
+company,310022,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,240,1854,1974,1,0,1734,2046,research contact,0,False,False,0,1
+watch,310023,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,192,3642,,0,1,3600,3894,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,192,3642,,0,1,3600,3900,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,192,3642,3696,1,1,7104,7416,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,192,3642,,0,2,7200,7554,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,192,3642,,0,2,7200,7560,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,192,3642,3696,1,2,10704,11076,,2,True,True,0,0
+watch,310023,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3642,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,310023,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3642,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,310023,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,192,3642,3696,1,2,10704,11034,more sources needed,0,False,False,0,0
+company,310023,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,192,3642,3696,1,1,3600,3912,,2,True,True,0,0
+company,310023,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,192,3642,3696,1,1,7104,7410,,2,True,True,0,0
+company,310023,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,192,1842,1896,1,1,5304,5616,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7578,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,,0,2,7200,7584,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11154,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3942,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3654,,0,1,3600,3948,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3654,3774,1,1,7146,7518,,2,True,True,0,0
+watch,310024,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310024,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310024,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3654,3774,1,2,10746,11106,more sources needed,0,False,False,0,0
+company,310024,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,7200,7608,,2,True,True,0,0
+company,310024,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11136,,2,True,True,0,0
+company,310024,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,1854,1974,1,2,8946,9354,,2,True,True,0,0
+watch,310025,10,defend-chase,clear,d9,post,,d0 d11 d10 d9,204,3648,,0,1,3600,3906,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,d9,entrance,,d0 d11 d10 d9,204,3648,,0,1,3600,3912,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,d9,court,,d0 d11 d10 d9,204,3648,3702,1,1,7098,7452,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,d6,post,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7566,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,d6,entrance,,d0 d11 d10 d9 d8 d7 d6,204,3648,,0,2,7200,7572,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,d6,court,,d0 d11 d10 d9 d8 d7 d6,204,3648,3702,1,2,10698,11112,,1,True,False,0,0
+watch,310025,10,defend-chase,clear,personal,post,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310025,10,defend-chase,clear,personal,entrance,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,,0,2,7200,7524,more sources needed,0,False,False,0,0
+watch,310025,10,defend-chase,clear,personal,court,,d0 d11 d10 d9 d8 d7 d6 d5 d4 d3 d2 d1,204,3648,3702,1,2,10698,11058,more sources needed,0,False,False,0,0
+company,310025,10,defend-chase,clear,d9,court,resume,d0 d11 d10 d9,204,3648,3702,1,1,3600,3954,,1,True,False,0,0
+company,310025,10,defend-chase,clear,d9,court,pair,d0 d11 d10 d9,204,3648,3702,1,1,7098,7410,,1,True,False,0,0
+company,310025,10,defend-chase,clear,d9,court,early,d0 d11 d10 d9,204,1848,1902,1,1,5298,5652,,1,True,False,0,0
+watch,310026,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,,0,2,7200,7578,,2,True,True,0,0
+watch,310026,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,,0,2,7200,7584,,2,True,True,0,0
+watch,310026,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,0,1
+watch,310026,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,228,3648,,0,1,3600,3942,,2,True,True,0,0
+watch,310026,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,228,3648,,0,1,3600,3948,,2,True,True,0,0
+watch,310026,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,0,1
+watch,310026,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310026,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,228,3648,,0,2,7200,7530,more sources needed,0,False,False,0,0
+watch,310026,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,0,1
+company,310026,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,228,3648,3768,1,0,3540,3840,research contact,0,False,False,0,1
+company,310026,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3648,3768,1,2,10740,11148,,2,True,True,0,0
+company,310026,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,228,1848,1968,1,0,1740,2040,research contact,0,False,False,0,1
+watch,310028,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,210,3642,,0,2,7200,7572,,2,True,True,0,0
+watch,310028,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,210,3642,,0,2,7200,7578,,2,True,True,0,0
+watch,310028,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6,210,3642,3762,1,0,3552,3834,research contact,0,False,False,0,1
+watch,310028,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,210,3642,,0,1,3600,3936,,2,True,True,0,0
+watch,310028,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,210,3642,,0,1,3600,3942,,2,True,True,0,0
+watch,310028,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,210,3642,3762,1,0,3552,3834,research contact,0,False,False,0,1
+watch,310028,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,210,3642,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,310028,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,210,3642,,0,2,7200,7512,more sources needed,0,False,False,0,0
+watch,310028,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6,210,3642,3762,1,0,3552,3834,research contact,0,False,False,0,1
+company,310028,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6,210,3642,3762,1,0,3552,3834,research contact,0,False,False,0,1
+company,310028,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,210,3642,3762,1,2,10752,11136,,2,True,True,0,0
+company,310028,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6,210,1842,1962,1,0,1752,2034,research contact,0,False,False,0,1
+watch,310032,10,defend-chase,clear,d9,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7566,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,d9,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,,0,2,7200,7572,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,d9,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11148,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,d6,post,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3930,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,d6,entrance,,d1 d2 d3 d4 d5 d6,216,3648,,0,1,3600,3936,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,d6,court,,d1 d2 d3 d4 d5 d6,216,3648,3768,1,1,7152,7512,,2,True,True,0,0
+watch,310032,10,defend-chase,clear,personal,post,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310032,10,defend-chase,clear,personal,entrance,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,,0,2,7200,7518,more sources needed,0,False,False,0,0
+watch,310032,10,defend-chase,clear,personal,court,,d1 d2 d3 d4 d5 d6 d7 d8 d9 d10 d11 d0,216,3648,3768,1,2,10752,11100,more sources needed,0,False,False,0,0
+company,310032,10,defend-chase,clear,d9,court,resume,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,7200,7596,,2,True,True,0,0
+company,310032,10,defend-chase,clear,d9,court,pair,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,3648,3768,1,2,10752,11142,,2,True,True,0,0
+company,310032,10,defend-chase,clear,d9,court,early,d1 d2 d3 d4 d5 d6 d7 d8 d9,216,1848,1968,1,2,8952,9348,,2,True,True,0,0
+token,1,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,2,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,3,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,4,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,5,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,108,laboratory entry,0,False,False,0,1
+token,6,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,108,courtyard approach,0,False,False,0,4
+token,7,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,8,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,9,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,10,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,laboratory companions,0,False,False,1,0
+token,11,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,12,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,Kelson,0,False,False,0,1
+token,13,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,14,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,15,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,16,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,Kelson,0,False,False,0,3
+token,17,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,18,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,laboratory entry,0,False,False,0,4
+token,19,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,20,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,21,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,102,laboratory entry,0,False,False,0,2
+token,22,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,23,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,24,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,102,laboratory entry,0,False,False,1,2
+token,25,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,26,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,27,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,162,laboratory companions,0,False,False,0,1
+token,28,9,defend-hold,assured,d9,court,leave,d1 d2 d3 d4 d5 d6 d7 d8 d9,222,3654,3774,1,2,10752,11160,,2,True,True,0,0
+token,29,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,30,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,31,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,144,courtyard,0,False,False,0,1
+token,32,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310001,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,laboratory companions,0,False,False,1,0
+token,310002,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310003,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,162,Kelson,0,False,False,1,0
+token,310004,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310005,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,108,courtyard approach,0,False,False,1,2
+token,310006,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310007,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310008,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310009,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,laboratory entry,0,False,False,0,4
+token,310010,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310011,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310012,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310013,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,150,courtyard,0,False,False,3,1
+token,310014,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310015,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,150,Kelson,0,False,False,1,0
+token,310016,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310017,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310018,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,228,,2,True,True,0,0
+token,310019,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310020,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310021,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,156,courtyard,0,False,False,1,3
+token,310022,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,laboratory entry,0,False,False,0,1
+token,310023,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,216,,2,True,True,0,0
+token,310024,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,228,,2,True,True,0,0
+token,310025,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,courtyard approach,0,False,False,0,4
+token,310026,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310027,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,310028,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310029,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310030,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310031,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,310032,9,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,1,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,2,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,3,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,4,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,contact,0,False,False,2,2
+token,5,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,186,,2,True,True,0,0
+token,6,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,7,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,186,,2,True,True,0,0
+token,8,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,9,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,10,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,11,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,12,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,13,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,courtyard,0,False,False,0,3
+token,14,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,108,laboratory entry,0,False,False,0,2
+token,15,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,72,barracks,0,False,False,0,0
+token,16,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,17,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,18,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,19,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,60,white gate permission,0,False,False,0,1
+token,20,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,Kelson,0,False,False,1,1
+token,21,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,216,,2,True,True,0,0
+token,22,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,23,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,144,occupied return,0,False,False,0,0
+token,24,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,25,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,222,,2,True,True,0,0
+token,26,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,27,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,28,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,29,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,30,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,31,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,228,,2,True,True,0,0
+token,32,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310001,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310002,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310003,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,204,,2,True,True,0,0
+token,310004,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310005,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310006,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310007,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,laboratory companions,0,False,False,0,1
+token,310008,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310009,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310010,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310011,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310012,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310013,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310014,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310015,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,96,courtyard approach,0,False,False,1,3
+token,310016,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310017,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310018,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,Kelson,0,False,False,1,1
+token,310019,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310020,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,216,,2,True,True,0,0
+token,310021,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310022,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310023,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,186,,2,True,True,0,0
+token,310024,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,198,,2,True,True,0,0
+token,310025,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310026,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,72,white gate permission,0,False,False,0,1
+token,310027,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310028,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,210,,2,True,True,0,0
+token,310029,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310030,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,192,,2,True,True,0,0
+token,310031,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,laboratory entry,0,False,False,0,4
+token,310032,10,defend-hold,assured,d9,court,leave,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,1,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,2,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,3,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,4,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,5,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,108,courtyard approach,0,False,False,0,1
+token,6,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,7,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,8,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,9,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,10,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,11,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,12,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,Kelson,0,False,False,0,1
+token,13,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,222,,2,True,True,0,0
+token,14,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,114,courtyard approach,0,False,False,1,2
+token,15,9,defend-hold,assured,d9,court,carry,d0 d11 d10 d9,234,3648,3702,1,0,3468,3774,research contact,0,False,False,0,1
+token,16,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,laboratory entry,0,False,False,0,4
+token,17,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,18,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,laboratory entry,0,False,False,0,4
+token,19,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,20,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,21,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,108,laboratory entry,0,False,False,0,2
+token,22,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,23,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,24,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,144,courtyard,0,False,False,1,3
+token,25,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,26,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,27,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,168,laboratory companions,0,False,False,0,1
+token,28,9,defend-hold,assured,d9,court,carry,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11160,,2,True,True,0,0
+token,29,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,30,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,31,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,32,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310001,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310002,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310003,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,310004,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310005,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,310006,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310007,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310008,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310009,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,84,white gate permission,0,False,False,0,1
+token,310010,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310011,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310012,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310013,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,156,courtyard,0,False,False,3,1
+token,310014,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310015,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,156,Kelson,0,False,False,1,0
+token,310016,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310017,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310018,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,310019,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310020,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310021,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,114,laboratory entry,0,False,False,0,4
+token,310022,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,laboratory entry,0,False,False,0,1
+token,310023,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,222,,2,True,True,0,0
+token,310024,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,240,,2,True,True,0,0
+token,310025,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,108,white gate permission,0,False,False,0,2
+token,310026,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310027,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,310028,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310029,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310030,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310031,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,310032,9,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,1,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,2,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,3,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,144,occupied return,0,False,False,0,0
+token,4,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,144,contact,0,False,False,2,2
+token,5,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,192,,2,True,True,0,0
+token,6,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,150,laboratory companions,0,False,False,1,0
+token,7,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,8,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,9,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,10,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,11,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,12,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,13,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,108,courtyard approach,0,False,False,0,3
+token,14,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,222,,2,True,True,0,0
+token,15,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,72,barracks,0,False,False,0,0
+token,16,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,17,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,246,,2,True,True,0,0
+token,18,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,19,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,60,white gate permission,0,False,False,0,1
+token,20,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,240,,2,True,True,0,0
+token,21,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,222,,2,True,True,0,0
+token,22,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,23,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,150,occupied return,0,False,False,0,0
+token,24,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,25,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,228,,2,True,True,0,0
+token,26,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,144,occupied return,0,False,False,0,0
+token,27,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,28,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,29,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,30,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,31,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,174,Kelson,0,False,False,0,2
+token,32,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310001,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310002,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310003,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,210,,2,True,True,0,0
+token,310004,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310005,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310006,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310007,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,contact,0,False,False,0,4
+token,310008,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310009,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310010,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310011,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310012,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310013,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310014,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,310015,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,108,courtyard approach,0,False,False,2,2
+token,310016,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310017,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310018,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,144,courtyard,0,False,False,2,2
+token,310019,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310020,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,laboratory entry,0,False,False,1,3
+token,310021,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310022,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,310023,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,192,,2,True,True,0,0
+token,310024,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,204,,2,True,True,0,0
+token,310025,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310026,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,72,white gate permission,0,False,False,0,1
+token,310027,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310028,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,216,,2,True,True,0,0
+token,310029,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,132,Kelson,0,False,False,3,0
+token,310030,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,198,,2,True,True,0,0
+token,310031,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,150,occupied return,0,False,False,0,0
+token,310032,10,defend-hold,assured,d9,court,carry,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,1,9,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,2,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,3,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,4,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,5,9,defend-hold,assured,d9,court,use,,,,,0,0,0,108,courtyard approach,0,False,False,0,1
+token,6,9,defend-hold,assured,d9,court,use,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,7,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,8,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,9,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,10,9,defend-hold,assured,d9,court,use,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,11,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,12,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,13,9,defend-hold,assured,d9,court,use,,,,,0,0,0,222,,2,True,True,0,0
+token,14,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,courtyard approach,0,False,False,1,2
+token,15,9,defend-hold,assured,d9,court,use,d0 d11 d10 d9,234,3648,3702,1,0,3468,3774,research contact,0,False,False,0,1
+token,16,9,defend-hold,assured,d9,court,use,,,,,0,0,0,126,laboratory entry,0,False,False,0,4
+token,17,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,18,9,defend-hold,assured,d9,court,use,,,,,0,0,0,120,laboratory entry,0,False,False,0,4
+token,19,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,20,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,21,9,defend-hold,assured,d9,court,use,,,,,0,0,0,174,,2,True,True,0,0
+token,22,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,23,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,24,9,defend-hold,assured,d9,court,use,,,,,0,0,0,144,courtyard,0,False,False,1,3
+token,25,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,26,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,27,9,defend-hold,assured,d9,court,use,,,,,0,0,0,204,,2,True,True,0,0
+token,28,9,defend-hold,assured,d9,court,use,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11160,,2,True,True,0,0
+token,29,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,30,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,31,9,defend-hold,assured,d9,court,use,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,32,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310001,9,defend-hold,assured,d9,court,use,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310002,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,310003,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,310004,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310005,9,defend-hold,assured,d9,court,use,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,310006,9,defend-hold,assured,d9,court,use,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310007,9,defend-hold,assured,d9,court,use,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310008,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310009,9,defend-hold,assured,d9,court,use,,,,,0,0,0,84,white gate permission,0,False,False,0,1
+token,310010,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310011,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310012,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310013,9,defend-hold,assured,d9,court,use,,,,,0,0,0,156,courtyard,0,False,False,3,1
+token,310014,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310015,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310016,9,defend-hold,assured,d9,court,use,,,,,0,0,0,102,contact on return,0,False,False,0,0
+token,310017,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310018,9,defend-hold,assured,d9,court,use,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,310019,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310020,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310021,9,defend-hold,assured,d9,court,use,,,,,0,0,0,114,laboratory entry,0,False,False,0,4
+token,310022,9,defend-hold,assured,d9,court,use,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310023,9,defend-hold,assured,d9,court,use,,,,,0,0,0,222,,2,True,True,0,0
+token,310024,9,defend-hold,assured,d9,court,use,,,,,0,0,0,240,,2,True,True,0,0
+token,310025,9,defend-hold,assured,d9,court,use,,,,,0,0,0,108,white gate permission,0,False,False,0,2
+token,310026,9,defend-hold,assured,d9,court,use,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310027,9,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,310028,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310029,9,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310030,9,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310031,9,defend-hold,assured,d9,court,use,,,,,0,0,0,210,,2,True,True,0,0
+token,310032,9,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,1,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,2,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,3,10,defend-hold,assured,d9,court,use,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,4,10,defend-hold,assured,d9,court,use,,,,,0,0,0,144,contact,0,False,False,2,2
+token,5,10,defend-hold,assured,d9,court,use,,,,,0,0,0,174,,2,True,True,0,0
+token,6,10,defend-hold,assured,d9,court,use,,,,,0,0,0,150,laboratory companions,0,False,False,1,0
+token,7,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,8,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,9,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,10,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,11,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,12,10,defend-hold,assured,d9,court,use,,,,,0,0,0,114,contact on return,0,False,False,0,0
+token,13,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,courtyard approach,0,False,False,0,3
+token,14,10,defend-hold,assured,d9,court,use,,,,,0,0,0,222,,2,True,True,0,0
+token,15,10,defend-hold,assured,d9,court,use,,,,,0,0,0,72,barracks,0,False,False,0,0
+token,16,10,defend-hold,assured,d9,court,use,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,17,10,defend-hold,assured,d9,court,use,,,,,0,0,0,246,,2,True,True,0,0
+token,18,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,19,10,defend-hold,assured,d9,court,use,,,,,0,0,0,60,white gate permission,0,False,False,0,1
+token,20,10,defend-hold,assured,d9,court,use,,,,,0,0,0,240,,2,True,True,0,0
+token,21,10,defend-hold,assured,d9,court,use,,,,,0,0,0,222,,2,True,True,0,0
+token,22,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,23,10,defend-hold,assured,d9,court,use,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,24,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,25,10,defend-hold,assured,d9,court,use,,,,,0,0,0,228,,2,True,True,0,0
+token,26,10,defend-hold,assured,d9,court,use,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,27,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,28,10,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,29,10,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,30,10,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,31,10,defend-hold,assured,d9,court,use,,,,,0,0,0,174,Kelson,0,False,False,0,2
+token,32,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310001,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,contact on return,0,False,False,0,0
+token,310002,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310003,10,defend-hold,assured,d9,court,use,,,,,0,0,0,192,,2,True,True,0,0
+token,310004,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310005,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310006,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310007,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,contact,0,False,False,0,4
+token,310008,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,310009,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310010,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310011,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310012,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,310013,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310014,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,310015,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,courtyard approach,0,False,False,2,2
+token,310016,10,defend-hold,assured,d9,court,use,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310017,10,defend-hold,assured,d9,court,use,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310018,10,defend-hold,assured,d9,court,use,,,,,0,0,0,144,courtyard,0,False,False,2,2
+token,310019,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310020,10,defend-hold,assured,d9,court,use,,,,,0,0,0,120,laboratory entry,0,False,False,1,3
+token,310021,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310022,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310023,10,defend-hold,assured,d9,court,use,,,,,0,0,0,174,,2,True,True,0,0
+token,310024,10,defend-hold,assured,d9,court,use,,,,,0,0,0,186,,2,True,True,0,0
+token,310025,10,defend-hold,assured,d9,court,use,,,,,0,0,0,102,contact on return,0,False,False,0,0
+token,310026,10,defend-hold,assured,d9,court,use,,,,,0,0,0,72,white gate permission,0,False,False,0,1
+token,310027,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310028,10,defend-hold,assured,d9,court,use,,,,,0,0,0,198,,2,True,True,0,0
+token,310029,10,defend-hold,assured,d9,court,use,,,,,0,0,0,132,Kelson,0,False,False,3,0
+token,310030,10,defend-hold,assured,d9,court,use,,,,,0,0,0,180,,2,True,True,0,0
+token,310031,10,defend-hold,assured,d9,court,use,,,,,0,0,0,150,occupied return,0,False,False,0,0
+token,310032,10,defend-hold,assured,d9,court,use,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,1,9,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,2,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,3,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,4,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,5,9,defend-hold,assured,d9,court,both,,,,,0,0,0,108,courtyard approach,0,False,False,0,1
+token,6,9,defend-hold,assured,d9,court,both,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,7,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,8,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,9,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,10,9,defend-hold,assured,d9,court,both,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,11,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,12,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,13,9,defend-hold,assured,d9,court,both,,,,,0,0,0,222,,2,True,True,0,0
+token,14,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,courtyard approach,0,False,False,1,2
+token,15,9,defend-hold,assured,d9,court,both,d0 d11 d10 d9,234,3648,3702,1,0,3468,3774,research contact,0,False,False,0,1
+token,16,9,defend-hold,assured,d9,court,both,,,,,0,0,0,126,laboratory entry,0,False,False,0,4
+token,17,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,18,9,defend-hold,assured,d9,court,both,,,,,0,0,0,120,laboratory entry,0,False,False,0,4
+token,19,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,20,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,21,9,defend-hold,assured,d9,court,both,,,,,0,0,0,174,,2,True,True,0,0
+token,22,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,23,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,24,9,defend-hold,assured,d9,court,both,,,,,0,0,0,144,courtyard,0,False,False,1,3
+token,25,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,26,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,27,9,defend-hold,assured,d9,court,both,,,,,0,0,0,204,,2,True,True,0,0
+token,28,9,defend-hold,assured,d9,court,both,d1 d2 d3 d4 d5 d6 d7 d8 d9,228,3654,3774,1,2,10746,11160,,2,True,True,0,0
+token,29,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,30,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,31,9,defend-hold,assured,d9,court,both,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,32,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310001,9,defend-hold,assured,d9,court,both,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310002,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,310003,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,310004,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310005,9,defend-hold,assured,d9,court,both,,,,,0,0,0,78,white gate permission,0,False,False,0,1
+token,310006,9,defend-hold,assured,d9,court,both,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310007,9,defend-hold,assured,d9,court,both,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,310008,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310009,9,defend-hold,assured,d9,court,both,,,,,0,0,0,84,white gate permission,0,False,False,0,1
+token,310010,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310011,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310012,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310013,9,defend-hold,assured,d9,court,both,,,,,0,0,0,156,courtyard,0,False,False,3,1
+token,310014,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310015,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310016,9,defend-hold,assured,d9,court,both,,,,,0,0,0,102,contact on return,0,False,False,0,0
+token,310017,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310018,9,defend-hold,assured,d9,court,both,,,,,0,0,0,150,courtyard,0,False,False,1,3
+token,310019,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310020,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310021,9,defend-hold,assured,d9,court,both,,,,,0,0,0,114,laboratory entry,0,False,False,0,4
+token,310022,9,defend-hold,assured,d9,court,both,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,310023,9,defend-hold,assured,d9,court,both,,,,,0,0,0,222,,2,True,True,0,0
+token,310024,9,defend-hold,assured,d9,court,both,,,,,0,0,0,240,,2,True,True,0,0
+token,310025,9,defend-hold,assured,d9,court,both,,,,,0,0,0,108,white gate permission,0,False,False,0,2
+token,310026,9,defend-hold,assured,d9,court,both,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310027,9,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,310028,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310029,9,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310030,9,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310031,9,defend-hold,assured,d9,court,both,,,,,0,0,0,210,,2,True,True,0,0
+token,310032,9,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,1,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,2,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,3,10,defend-hold,assured,d9,court,both,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,4,10,defend-hold,assured,d9,court,both,,,,,0,0,0,144,contact,0,False,False,2,2
+token,5,10,defend-hold,assured,d9,court,both,,,,,0,0,0,174,,2,True,True,0,0
+token,6,10,defend-hold,assured,d9,court,both,,,,,0,0,0,150,laboratory companions,0,False,False,1,0
+token,7,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,8,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,9,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,10,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,11,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,12,10,defend-hold,assured,d9,court,both,,,,,0,0,0,114,contact on return,0,False,False,0,0
+token,13,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,courtyard approach,0,False,False,0,3
+token,14,10,defend-hold,assured,d9,court,both,,,,,0,0,0,222,,2,True,True,0,0
+token,15,10,defend-hold,assured,d9,court,both,,,,,0,0,0,72,barracks,0,False,False,0,0
+token,16,10,defend-hold,assured,d9,court,both,,,,,0,0,0,114,courtyard approach,0,False,False,0,4
+token,17,10,defend-hold,assured,d9,court,both,,,,,0,0,0,246,,2,True,True,0,0
+token,18,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,19,10,defend-hold,assured,d9,court,both,,,,,0,0,0,60,white gate permission,0,False,False,0,1
+token,20,10,defend-hold,assured,d9,court,both,,,,,0,0,0,240,,2,True,True,0,0
+token,21,10,defend-hold,assured,d9,court,both,,,,,0,0,0,222,,2,True,True,0,0
+token,22,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,23,10,defend-hold,assured,d9,court,both,,,,,0,0,0,132,occupied return,0,False,False,0,0
+token,24,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,25,10,defend-hold,assured,d9,court,both,,,,,0,0,0,228,,2,True,True,0,0
+token,26,10,defend-hold,assured,d9,court,both,,,,,0,0,0,126,occupied return,0,False,False,0,0
+token,27,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,occupied return,0,False,False,0,0
+token,28,10,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,29,10,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,30,10,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,31,10,defend-hold,assured,d9,court,both,,,,,0,0,0,174,Kelson,0,False,False,0,2
+token,32,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310001,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,contact on return,0,False,False,0,0
+token,310002,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310003,10,defend-hold,assured,d9,court,both,,,,,0,0,0,192,,2,True,True,0,0
+token,310004,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310005,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310006,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310007,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,contact,0,False,False,0,4
+token,310008,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,310009,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310010,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310011,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310012,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0
+token,310013,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310014,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,laboratory companions,0,False,False,1,0
+token,310015,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,courtyard approach,0,False,False,2,2
+token,310016,10,defend-hold,assured,d9,court,both,,,,,0,0,0,114,occupied return,0,False,False,0,0
+token,310017,10,defend-hold,assured,d9,court,both,,,,,0,0,0,138,occupied return,0,False,False,0,0
+token,310018,10,defend-hold,assured,d9,court,both,,,,,0,0,0,144,courtyard,0,False,False,2,2
+token,310019,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310020,10,defend-hold,assured,d9,court,both,,,,,0,0,0,120,laboratory entry,0,False,False,1,3
+token,310021,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310022,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,contact on return,0,False,False,0,0
+token,310023,10,defend-hold,assured,d9,court,both,,,,,0,0,0,174,,2,True,True,0,0
+token,310024,10,defend-hold,assured,d9,court,both,,,,,0,0,0,186,,2,True,True,0,0
+token,310025,10,defend-hold,assured,d9,court,both,,,,,0,0,0,102,contact on return,0,False,False,0,0
+token,310026,10,defend-hold,assured,d9,court,both,,,,,0,0,0,72,white gate permission,0,False,False,0,1
+token,310027,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310028,10,defend-hold,assured,d9,court,both,,,,,0,0,0,198,,2,True,True,0,0
+token,310029,10,defend-hold,assured,d9,court,both,,,,,0,0,0,132,Kelson,0,False,False,3,0
+token,310030,10,defend-hold,assured,d9,court,both,,,,,0,0,0,180,,2,True,True,0,0
+token,310031,10,defend-hold,assured,d9,court,both,,,,,0,0,0,150,occupied return,0,False,False,0,0
+token,310032,10,defend-hold,assured,d9,court,both,,,,,0,0,0,108,occupied return,0,False,False,0,0

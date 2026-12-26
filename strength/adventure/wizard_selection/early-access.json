@@ -1,0 +1,62 @@
+{
+  "schema": "wizard-selection-xphb-early-access-v1",
+  "general_release": "2024-09-17",
+  "accessed_at": "2026-12-10",
+  "scope": "Reviewed real-world availability routes under explicit sample/table permission. Entitlements are declarations, not live account or purchase checks; publication is not every-table authorization.",
+  "sources": {
+    "gencon-official": {
+      "url": "https://www.dndbeyond.com/posts/1778-how-to-get-the-2024-players-handbook-six-weeks",
+      "title": "How to Get the 2024 Player’s Handbook Six Weeks Early at Gen Con",
+      "published_at": null,
+      "summary": "Gen Con 2024 physical sales first open August 1 at 15:00 EDT. A ticket reserves a purchase opportunity, not ownership; require an actual acquired-copy/access record. Later access to an already acquired copy does not require remaining at the event.",
+      "quote": "Thursday, August 1: 3:00 p.m. - 6:00 p.m. EDT",
+      "quote_sha256": "1c4dff581d3aee3dde1c4786695f4fdff96bae3f02ea2e9caee829c9229980e4"
+    },
+    "ddb-preorder-official": {
+      "url": "https://www.dndbeyond.com/posts/1760-preorder-bonuses-for-the-2024-players-handbook-and",
+      "title": "Preorder Bonuses for the 2024 Player's Handbook and More!",
+      "published_at": null,
+      "summary": "For subscribers who preordered the digital PHB: Master access starts September 3, Hero September 10, versus September 17 general release. Subscription alone is not title entitlement; actual access and table allowance remain separate.",
+      "quote": "Hero Tier subscribers get access on September 10.",
+      "quote_sha256": "67d7664db8c4cadf4265c9cb64022140874671e362e0965afc56f97bbfc5376d"
+    }
+  },
+  "routes": {
+    "gencon-physical": {
+      "not_before": "2024-08-01",
+      "opening_at": "2024-08-01T15:00:00-04:00",
+      "required_refs": [
+        "access_ref",
+        "acquisition_ref"
+      ],
+      "source": "gencon-official"
+    },
+    "ddb-master": {
+      "not_before": "2024-09-03",
+      "required_refs": [
+        "access_ref",
+        "digital_preorder_ref",
+        "subscription_ref"
+      ],
+      "source": "ddb-preorder-official"
+    },
+    "ddb-hero": {
+      "not_before": "2024-09-10",
+      "required_refs": [
+        "access_ref",
+        "digital_preorder_ref",
+        "subscription_ref"
+      ],
+      "source": "ddb-preorder-official"
+    }
+  },
+  "record_contract": {
+    "early_access": "policy.early_access.XPHB is one record or a list; every record names a reviewed route and actual access evidence",
+    "accessible_on": "date on which this sample actually had authorized early access; coarse dates use the relevant publisher/event calendar",
+    "accessible_through": "optional end of the witnessed interval; later dates remain unknown",
+    "accessible_at": "actual timezone-aware access instant; required for first-day Gen Con choices",
+    "sample_at_or_selected_at": "sample_at fixes a current first-day sample; selected_at separately dates a historical first-day choice. Timezone-aware instants must match their dates. A later sample instant cannot backdate historical access.",
+    "other_routes": "Unknown/Gap pending their evidence, not a claim that all other early access is illegal",
+    "printing_version": "This checks admission of the title; it does not infer that every historical first printing equals the current pinned errata text"
+  }
+}
