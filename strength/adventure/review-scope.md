@@ -8,7 +8,7 @@
 
 [防护、附身与四项交付](../../docs/work-notes/2026-12-26-spirits.md)分别由 [spirit_cases](spirit_cases.py) 和 [quest_returns](quest_returns.py) 核实。
 
-[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。[十六级尖塔](spire_resources.py)仍为 `pending`。[五级画像](lily_goals.py)为 `comparison`，八份验收事实供两种方案读取。要获得两套结果，先交同一份现场记录。没有直接指定受害人配比时拒绝给单一读数。一次试算只占一个题位。见[复测与尚未解决的部分](../../docs/work-notes/2026-12-26-lily-verdicts.md)。
+[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。[十六级尖塔](spire_delivery.py)为 `pilot`，安全停靠和四人抵达各一半。见[接送实测与分项](../../docs/work-notes/2026-12-26-landing.md)。[五级画像](lily_goals.py)为 `comparison`，八份验收事实供两种方案读取。要获得两套结果，先交同一份现场记录。没有直接指定受害人配比时拒绝给单一读数。一次试算只占一个题位。见[复测与尚未解决的部分](../../docs/work-notes/2026-12-26-lily-verdicts.md)。
 
 ```python
 from strength.adventure.lily_goals import PEOPLE, Receipt, read, paired

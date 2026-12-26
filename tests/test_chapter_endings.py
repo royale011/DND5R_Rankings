@@ -22,7 +22,7 @@ class Endings(unittest.TestCase):
             self.assertEqual(t.value(dict.fromkeys(dict(parts), None)), Span(0, 1))
         for n, k in [(5, "spa"), (16, "spire")]:
             self.assertEqual(
-                current(n, k).kind, "comparison" if k == "spa" else "pending"
+                current(n, k).kind, "comparison" if k == "spa" else "pilot"
             )
             self.assertRaises(ValueError, current(n, k).value, {"arrival": True})
 

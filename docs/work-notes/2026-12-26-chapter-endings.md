@@ -2,7 +2,7 @@
 
 2026 年 12 月 26 日 · [原文位置和校验值](../../strength/adventure/ending_sources.json) · [候选验收程序](../../strength/adventure/chapter_endings.py) · [逐题范围](new-targets-20261226/selection.csv) · [十六级试算](ascent-20261226/transport.csv.gz)
 
-**绕过某一场战斗后，后续局面照实际结果走。** [《冰冠堡垒》第一章](https://forge.ecrooks.net/codex/sources/ICC/2)的委托写了清出飞艇停靠点。L7 可以走常规登船路线。第一章的层高说明也直接允许飞行或传送跳过 L7 和飞艇。提前到达上层、停靠点安全、已经登船是三件事。这里有两项原作能验证的后果，暂不把它们合成一个分数。
+**绕过某一场战斗后，后续局面照实际结果走。** [《冰冠堡垒》第一章](https://forge.ecrooks.net/codex/sources/ICC/2)的委托写了清出飞艇停靠点。L7 可以走常规登船路线。第一章的层高说明也直接允许飞行或传送跳过 L7 和飞艇。提前到达上层、停靠点安全、已经登船是三件事。后续已确认[停靠和登高各占一半](2026-12-26-landing.md)。下文的法术覆盖率保留作对照。
 
 ## 十六级，谁能先把四个人带过去
 

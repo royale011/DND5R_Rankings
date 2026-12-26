@@ -50,6 +50,10 @@ LABELS = {
     ("4E", 20): "拆除三处半位面并实际放逐维克那",
 }
 CLOSE = {
+    "spire": (
+        "清出可供飞艇安全停靠的 L7，全队抵达 P1",
+        "两项各半。继承人员、伤势、资源与时刻。登船另记，允许分批或改走飞行、传送。须核实最后一人到达时原队四人均已在上层。",
+    ),
     "rhyme": (
         "按原作把邪灵重新封入书中并终止诅咒",
         "处理魅惑、暂时压制和最终封印分开。原书被毁时还须核实附近可供封入的书。",
@@ -101,6 +105,7 @@ CLOSE = {
 }
 # A published day reward is never inferred from a source pointer or a successful partial experiment.
 PILOTS = {
+    "spire": (("dock", F(1, 2)), ("ascent", F(1, 2))),
     "rhyme": (("bound", F(1)),),
     "shard": tuple((f"spirit/{i}", F(1, 16)) for i in range(1, 5))
     + (("repair", F(3, 4)),),
@@ -312,6 +317,7 @@ def targets():
                     kind = "pilot"
                     proof = {
                         "colossus": "carrier_costs.py",
+                        "spire": "spire_delivery.py",
                         "pyarados": "continuation_review.py",
                         "frozen": "patient_delivery.py",
                         "miners": "patient_delivery.py",
