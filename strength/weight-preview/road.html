@@ -137,6 +137,8 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <small>单位为百分点。前两列是相对普通替补的净增。只算已确认的成果，民团试用救援 25%、交石 75%，巨像按上方选择计算，完成交付仍是满分。沿用首次取件分工，未合并额外取件尝试和接合碎片的对照。安危另查。长弓与前排的差异来自配法，不代表误差范围。</small>
 <p id="rangeNote"></p>
 <div id="boundView"><h3>计入未决后续，能分出先后吗？</h3>
+<label class="wide">民团救援的后续条件<select id="follow"><option value="0">保留原有宽范围</option><option value="1">保留可能另有帮手的开局</option><option value="2">按当前出发时的实际部署</option><option value="3">撤离的守军也不再折返</option><optgroup label="再假定围攻正在继续，回城不暂停"><option value="4">保留卷轴或自备传送的可能性</option><option value="5">只有自备传送可尝试近处</option><option value="6">一律从约定岔路步行</option></optgroup></select></label>
+<p id="limitations" class="muted"></p>
 <p id="relation" class="callout" aria-live="polite"></p>
 <table><thead><tr><th scope="col">两题净增</th><th scope="col">下界</th><th scope="col">上界</th></tr></thead><tbody id="boundRows"></tbody></table>
 <p id="slack"></p>
@@ -150,7 +152,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <p>131 个子职与本职在两套量距下的山路记录逐场相同。记录只覆盖停点、时钟、巡逻队员、撤离和部分资源。有些能力尚未接入，有些当时没有合适机会。新增对照不会把旧条件的结果改掉。</p></section>
 <footer><a href="../work-notes/rotation-pairs-20261226/pairs.csv">配对与未决范围</a><a href="../work-notes/two-missions-20261226/comparison.csv">跨题首批 93 对</a><a href="../work-notes/paired-kits-20261226/pairs.csv">另 38 对</a><a href="../work-notes/close-training-20261226/situations.csv">近身射击</a><a href="../work-notes/ability-confirmation-20261226/estimates.csv">能力重放</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
 </main><script>
-const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat:earlierCases,added,rogueTactics,blades,roleSlice,originSlice,stageShare,returnStudy}=@@PAYLOAD@@;
+const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat:earlierCases,added,rogueTactics,stops,blades,roleSlice,originSlice,stageShare,returnStudy}=@@PAYLOAD@@;
 const id=k=>document.getElementById(k),cols=['square','alternating'],all=roles.map((_,i)=>i);
 const names={base:'本职',build:'具名构筑',replacement:'普通替补',identical:'全部留存记录相同',different:'获救者相同，其他记录不同',cancel:'总数相同，逐场有得有失',shift:'至少有一种量距的合计不同'};
 for(const j of all.filter(i=>roles[i][2]==='base'))id('group').append(new Option(roles[j][0],String(j)));
@@ -190,8 +192,12 @@ function showRoles(){
  const common=id('originSelect').value==='common';
  const claim=id('prize').value,wave=id('waves').value,job=id('styleJob').value;
  const ground=id('ground').value;
- const {counts,scale,remaining,added,unknown,reserve,room,tail}=returnStudy[common?'farmer':'original'][g][wave][job][ground][claim];
+ const {counts,scale,remaining,added,unknown,reserve,room:wide,tail:control}=returnStudy[common?'farmer':'original'][g][wave][job][ground][claim];
  const w=Number(id('shareFront').value);
+ const stop=Number(id('follow').value),prior=stops.original[g][wave],detour=stops[common?'farmer':'original'][g][wave];
+ const tail=control-prior['reserve/off'][stop];
+ const room=Object.fromEntries([i,j].map(k=>[k,[wide[k][0]-detour['archer/'+k][stop],wide[k][1]-prior['front/'+k][stop]]]));
+ id('limitations').textContent=['即使当时无人能行动，仍保留未查明的后续。','若开场可能另有能独立行动的帮手，相关路线仍保留未决范围。这份名单还不完备。','山路上原队和巡逻队都已死亡或稳定、敌人仍可行动，且没有后手时，结束当次尝试。','沿用实际部署。若原队和在场守军都已无力行动，留在后方的伤员也不能接手，再假定已离开的守军不回来。','已撤的守军不再折返。山路回城后若还有人可能施展传送术，或还有卷轴和可能读卷的人，税站交付仍待定。这里也允许偏离委托人指定的落点。','已撤的守军不再折返。借来的卷轴只能去岔路，走回去来不及。仍可能用自备法术赶回的路线保留未决。','已撤的守军不再折返。山路回城后，只考虑从岔路步行，赶不上十分钟内的围攻。这组限制最严。'][stop]+(stop===4||stop===5?' 传讯石没随队回来的也另留未决。':'')+' 各组保留已经救出的人，不重算生还。这里只调整未决范围，不加上另测的破门、交接或折返收益。';
  const left=counts[i],right=counts[j],x=left[0]-right[0],y=left[1]-right[1];
  const name=k=>subjects[k][0],details=k=>name(k)+'（'+subjects[k][1]+'）';
  const mix=t=>t[0]*(100-w)+t[1]*w;
@@ -214,7 +220,7 @@ function showRoles(){
  const trend=x*y<0?'两条打法给出的先后相反。前排份额约为 '+(100*x/(x-y)).toFixed(2)+'% 时持平。':x===0&&y===0?'两条打法都持平。':x===0||y===0?'其中一条打法持平。':'两条打法下先后相同。';
  id('rangeNote').textContent=trend+(i===j?'':' 若让双方分别选不同打法，甲减乙的差会落在 '+val(100*(Math.min(...left)-Math.max(...right)))+' 到 '+val(100*(Math.max(...left)-Math.min(...right)))+' 个百分点之间。这个范围也包含配法本身的差别。');
 }
-for(const k of ['roleA','roleB','grid','waves','styleJob','originSelect','prize','ground','shareFront'])id(k).addEventListener('input',showRoles);
+for(const k of ['roleA','roleB','grid','waves','styleJob','originSelect','prize','ground','follow','shareFront'])id(k).addEventListener('input',showRoles);
 id('even').onclick=()=>{id('shareFront').value='50';showRoles()};
 showRoles();
 function reviewWindow(subject,grid){

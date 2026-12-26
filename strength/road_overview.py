@@ -331,6 +331,54 @@ def returns():
     return records
 
 
+def interruption_controls():
+    """For one timing study only. Reductions are in raw station score units, not additional points."""
+    result = {}
+
+    def identity(row):
+        return tuple(row[name] for name in ("origin", "style", "name", "grid", "batch"))
+
+    extra = data(ROOT / "docs/work-notes/return-clocks-20261226/acceptance.csv")
+    windows = {identity(row): row for row in extra}
+    require(len(windows) == len(extra) == 114, "incomplete time controls")
+    for t in data(ROOT / "docs/work-notes/remaining-actions-20261226/branches.csv"):
+        n = int(t["starts"])
+        key = t["style"] + "/" + t["name"]
+        variants = (
+            result.setdefault(t["origin"], {})
+            .setdefault(t["grid"], {})
+            .setdefault(t["batch"], {})
+        )
+        require(
+            key not in variants
+            and n == (572 if t["batch"] == "all" else 286)
+            and t["rankEligible"] == "False",
+            "incomplete match",
+        )
+        caps = [
+            int(t[k])
+            for k in ("original", "plusSupport", "deployed", "stayAway", "lower")
+        ]
+        second = windows.pop(identity(t))
+        require(
+            second["rankEligible"] == "False"
+            and int(second["denominator"]) == 96 * n
+            and int(second["earned"]) == caps[-1]
+            and int(second["priorCap"]) == caps[-2],
+            "wrong departure set",
+        )
+        caps[-1:-1] = [
+            int(second[k]) for k in ("loanOpenCap", "ownOpenCap", "timedForkCap")
+        ]
+        require(
+            caps == sorted(caps, reverse=True) and 0 <= caps[-1] <= caps[0] <= 96 * n,
+            "bad envelope",
+        )
+        variants[key] = [caps[0] - v for v in caps[:-1]]
+    require(not windows, "unused schedule")
+    return result
+
+
 def supplemental(seats):
     notes = ROOT / "docs/work-notes"
     results = {}
@@ -670,6 +718,7 @@ def payload():
         "windowsBySeat": windows_by_seat,
         "added": added,
         "rogueTactics": rogue_tactics,
+        "stops": interruption_controls(),
         "roleSlice": control,
         "originSlice": backgrounds,
         "stageShare": stages,

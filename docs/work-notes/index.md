@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [围攻的十分钟，谁还来得及](2026-12-26-remaining-actions.md)按现场分别核对到站、撤回、破门和交石。[切换七种后续](../weight-preview/road.html#sameKit)。
+
 - [什么情况下能分出先后](2026-12-26-day-ranges.md)核对分数范围、整段生涯的环境选择与「并列待定」。查看[两题未决](../weight-preview/road.html#sameKit)。
 
 - [巨像上层的未决能否改变结论](2026-12-26-overlap.md)按实际交付复核同一批开局，分开比较五种假设。
