@@ -55,5 +55,11 @@ class Rest(unittest.TestCase):
         s["pool"]["book"] = False
         after = self.one(s, recoverFours=0)
         self.assertEqual(after["state"]["pool"]["fourth"], 0)
-        with self.assertRaises(subprocess.CalledProcessError):
-            r.replay([(s, r.request("short"))])
+        reply = subprocess.run(
+            ["node", "--v8-pool-size=1", str(r.HERE / "spire_rest.mjs")],
+            input=r.encode([(s, r.request("short"))]),
+            capture_output=True,
+            check=False,
+        )
+        self.assertNotEqual(reply.returncode, 0)
+        self.assertIn(b"cannot recover", reply.stderr)
