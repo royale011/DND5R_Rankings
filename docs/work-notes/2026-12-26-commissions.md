@@ -6,6 +6,8 @@
 
 下文把原作、通用规则、项目暂定裁定和假设下的试算分开。原书入口可能要求相应书目权限。[核对程序](../../strength/adventure/hook_choices.py)把任务原文、卷轴、四级人物卡和结局分别固定。[法术与验收](../../strength/adventure/hollow_rulings.py)另查新旧规则。
 
+[离体后的第一次交锋](2026-12-26-metalworks.md)接续这里的机会核对，查看防护善恶是否能帮助接应者。
+
 ## 防护和解除要分开判
 
 [5R 的附身词条](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Possession)说明预防与终止分别适用什么法术。模组没有说只能用上述两道法术。它写明了这两道法术带来的具体结果。对其他法术，要看它自己的条文能否解决这里实际存在的效果。
