@@ -3,6 +3,7 @@
 import json
 import sys
 from collections import Counter
+from dataclasses import replace
 from fractions import Fraction as F
 from functools import lru_cache
 from itertools import product
@@ -19,6 +20,11 @@ from strength.adventure.validation import digest, encode
 
 PUBLIC = ROOT / "docs/work-notes/portrait-20261226"
 PINS = {
+    "5/7": "e8d990c79728b4fc088131bf0d06fbe15c5c5567d5553b262e4a6cb8d9c42824",
+    "5/9/10/4": "985675f1c8e755aebc2a9a6c5017331f554f612ca515767058d1ffbdd2081dc8",
+    "5/10/7": "3ac9766f94e53475afa6719361097e011e0e05642a52a51d6373b152b11523fd",
+    "5/9/6/2": "9d924063c3f68544bbb0d30088b7ff99e758c32f5e3fb0040a02efac82e61ece",
+    "5/10/4": "1068d5dea6ffa56a1df03760b4d26a5f3b25cfaf8cbeebacbc712b65f3549709",
     "4": "a1fa0348cb486db1fb884a735a5d780d39ebd5d4efabe62bef29fb2fb6b02198",
     "5/5/6": "0875875e9d082255933a8b77d7c04954fee86597cee6a43d72a736cf1418b9ac",
     "5/10/8": "c3e482a90c090b6bc160dc2c9de61f1ab89f8e94cdc4a6064cb25f1ca0bc0dd1",
@@ -52,6 +58,15 @@ def selection():
         and (5, "spa") in at_five
         and plan.allocation()[5, "spa"] == F(1, 18),
         "wrong shares",
+    )
+    without = replace(plan, cases=tuple(t for t in plan.cases if t.key != "spa"))
+    base, cut = plan.allocation(), without.allocation()
+    require(
+        not without.gaps
+        and set(base) - set(cut) == {(5, "spa")}
+        and all(v == (F(1, 12) if k[0] == 5 else base[k]) for k, v in cut.items())
+        and sum(cut.values()) == sum(base.values()) == 1,
+        "changed level outside trial",
     )
     review = {
         "scope": "local",
@@ -87,6 +102,8 @@ def selection():
         decision=bank.disposition(review),
         level=5,
         activeSlot=False,
+        tierSlots=[len(base), len(cut)],
+        ifRemoved={k: str(v) for (lv, k), v in cut.items() if lv == 5},
         others=sorted(k for _, k in at_five if k != "spa"),
     )
 
@@ -225,6 +242,110 @@ FIELDS = (
 )
 
 
+# Exactly four objects. Keep only 0..3 successes. The missing probability
+# mass represents finishing all four before a new actor is needed.
+BACKLASH = Counter(map(sum, product(range(1, 7), repeat=4)))
+NO_TRY = (F(1), F(), F(), F())
+
+
+@lru_cache(None)
+def capacity_until_stop(p, hp, retry):
+    """Separate a single backlash from repeated safe attempts. No healing or free resets."""
+    require(
+        type(p) is F
+        and 0 <= p <= 1
+        and type(hp) is int
+        and hp > 0
+        and type(retry) is bool,
+        "invalid pulling conditions",
+    )
+    if hp <= 24:
+        return NO_TRY
+    after = [F()] * 4
+    if retry:
+        for hit, n in BACKLASH.items():
+            for j, v in enumerate(capacity_until_stop(p, hp - hit, retry)):
+                after[j] += n * v / (6**4)
+    else:
+        after[0] = F(1)
+    # First attempt failed with actual damage or succeeded and left HP intact.
+    result = []
+    for value in after:
+        result.append((1 - p) * value + (p * result[-1] if result else 0))
+    return tuple(result)
+
+
+@lru_cache(None)
+def combine(a, b):
+    return tuple(sum(a[j] * b[i - j] for j in range(i + 1)) for i in range(4))
+
+
+@lru_cache(None)
+def relay(group, *, retry, help_available):
+    """A quiet room, conscious non-cursed actors, no deadline, no rest or active perks.
+
+    Actors can hand the next attempt to a fresh ally. A helper can still
+    assist while consciously declining the next risky pull. Each such
+    attempt consumes another Help action, never a permanent source of advantage.
+    """
+    require(
+        0 <= len(group) <= 4
+        and type(retry) is bool
+        and type(help_available) is bool
+        and all(
+            type(m) is int and type(trained) is bool and type(hp) is int and hp > 0
+            for m, trained, hp in group
+        ),
+        "bad eligibility or activation",
+    )
+    trained_count = sum(t[1] for t in group)
+    v = NO_TRY
+    for mod, trained, hp in group:
+        helper = help_available and trained_count > trained
+        p = screen.house.d20(mod, 18, int(helper))
+        v = combine(v, capacity_until_stop(p, hp, retry))
+    all_four = 1 - sum(v)
+    mean_share = all_four + sum(i * q for i, q in enumerate(v)) / 4
+    one = 1 - v[0]
+    require(0 <= all_four <= mean_share <= one <= 1, "bad cap")
+    return one, mean_share, all_four
+
+
+def slots(card):
+    if "Dispel Magic" not in card["known"]:
+        return 0
+    pact = card["pact"]
+    return sum(card["slots"][2:]) + (pact["count"] if pact and pact["rank"] >= 3 else 0)
+
+
+def diagnostic(team):
+    # The spell threshold tests supply only. It is never a successful rescue.
+    group = tuple(sorted((a[0], a[1], a[6]) for a in team))
+    allowance = sum(a[7] for a in team)
+    return (
+        *relay(group, retry=False, help_available=False),
+        *relay(group, retry=True, help_available=False),
+        *relay(group, retry=True, help_available=True),
+        allowance >= 1,
+        allowance >= 4,
+    )
+
+
+EXTRA = (
+    "firstBacklash",
+    "shareBacklash",
+    "fourBacklash",
+    "firstSafe",
+    "shareSafe",
+    "fourSafe",
+    "firstHelp",
+    "shareHelp",
+    "fourHelp",
+    "oneSlot",
+    "fourSlots",
+)
+
+
 def ritual(root):
     # Re-read the original selections. The short opening export intentionally
     # kept prepared and stored spells, not every ritual available from a book.
@@ -236,11 +357,15 @@ def ritual(root):
             for _, choices in idx.options(name, 5, 0, 0):
                 for s in choices:
                     indexed[digest(s)] = (
-                        "Find Familiar" in s["ritual"] and s["cls"] == "Wizard"
+                        "Find Familiar" in s["ritual"] and s["cls"] == "Wizard",
+                        s["hp"],
                     )
     for name, v in idx.admitted():
         c = idx.named_cards.card(root / "cards", name, 5, v)
-        indexed[digest(c)] = "Find Familiar" in c["spells"]["written"].get("Wizard", ())
+        indexed[digest(c)] = (
+            "Find Familiar" in c["spells"]["written"].get("Wizard", ()),
+            c["hit_points"],
+        )
     return indexed
 
 
@@ -252,8 +377,8 @@ def tables(root):
         if lv == 5:
             for _, cards in f:
                 for card in cards:
-                    card["bookCast"] = book[card["proof"]]
-            pop[k, v] = screen.distribution(f, tag)
+                    card["bookCast"], card["hp"] = book[card["proof"]]
+            pop[k, v] = screen.distribution(f, lambda c: (*tag(c), c["hp"], slots(c)))
             roles[k, v] = role
     require(len(pop) == 570, "missing fifth-level sheet")
     partners = screen.bin_companions(pop)
@@ -262,7 +387,10 @@ def tables(root):
     def one(probe):
         out = Counter()
         for choices, p in partners.items():
-            for k, v in zip(FIELDS, trial((probe, *choices)), strict=True):
+            team = (probe, *choices)
+            for k, v in zip(
+                FIELDS + EXTRA, trial(team) + diagnostic(team), strict=True
+            ):
                 out[k] += p * v
         return out
 
@@ -276,6 +404,12 @@ def tables(root):
     ref = averages["Ref", ""]
     items = []
     changes = []
+    follow = []
+    before_after = (
+        ("fourBacklash", "fourSafe"),
+        ("fourSafe", "fourHelp"),
+        ("oneSlot", "fourSlots"),
+    )
     for key, t in averages.items():
         k, var = key
         items.append(
@@ -289,8 +423,37 @@ def tables(root):
                 rankEligible=False,
             )
         )
+        require(
+            t["oneSlot"] >= t["fourSlots"]
+            and t["firstSafe"] >= t["firstBacklash"] >= t["check"]
+            and t["fourHelp"] >= t["fourSafe"] >= t["fourBacklash"],
+            "unexpected relay",
+        )
+        follow.append(
+            dict(
+                identity=k,
+                variant=var,
+                role=roles[key],
+                **{a: float(t[a]) for a in EXTRA},
+                **{a + "Delta": float(t[a] - ref[a]) for a in EXTRA},
+                rankEligible=False,
+            )
+        )
         if k == "Ref":
             continue
+        for x, y in before_after:
+            changes.append(
+                ledger.flow(
+                    "5/portrait/" + y,
+                    k,
+                    var,
+                    roles[key],
+                    "slot-supply" if y == "fourSlots" else "four-paintings",
+                    "Ref",
+                    (t[x], t[y], ref[x], ref[y]),
+                    lambda n: (n, n),
+                )
+            )
         for policy in (
             "help",
             "requireDispel",
@@ -310,14 +473,20 @@ def tables(root):
             changes.append(z)
     history = data(screen.PUBLIC / "history.csv")
     require(len(history) == 2031, "missing history")
-    for policy in ("help", "requireDispel", "steedIfConfirmed", "eitherIfConfirmed"):
+    for policy in (
+        "help",
+        "requireDispel",
+        "steedIfConfirmed",
+        "eitherIfConfirmed",
+        *(y for x, y in before_after),
+    ):
         scope = "5/portrait/" + policy
         totals = Counter(t["known"] for t in changes if t["scope"] == scope)
         require(sum(totals.values()) == 569, "lost route")
         history.append(
             dict(scope=scope, n=569, **{k: totals[k] for k in ledger.LABELS})
         )
-    return {"agents": items, "changes": changes, "history": history}
+    return {"agents": items, "changes": changes, "history": history, "relay": follow}
 
 
 def run(root=None, out=None):
@@ -345,7 +514,9 @@ def run(root=None, out=None):
     tabs = v.pop("tables")
     require(meta == v, "changed inputs")
     for (f, n, h), k in zip(
-        tabs, ("agents.csv.gz", "changes.csv.gz", "history.csv"), strict=True
+        tabs,
+        ("agents.csv.gz", "changes.csv.gz", "history.csv", "relay.csv.gz"),
+        strict=True,
     ):
         require(
             f == k
