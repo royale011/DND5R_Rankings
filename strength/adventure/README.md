@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[从全部参评路线核对起始选择](../../docs/work-notes/2026-12-26-opening-cards.md)，查看普通位、契约位、已有法术与不同等级的任务。
+
 [18 级守杖与追踪](sanctum.md)分别检查交手、脱身、问话和抵达。若有一队没有破封考验，19 级另起共同条件，不回填战役结果。
 
 [当期目标和分项](mission_registry.py)逐一匹配试排的等级、任务、出发条件和适用的验收规则。新评测先读[核验说明](review-scope.md)。取件、离场、交付是不同事件。查看[真实用绳和回援](../../docs/weight-preview/ropes.html)及[十三等级两题的未决范围](../../docs/weight-preview/road.html#sameKit)。
