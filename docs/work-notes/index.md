@@ -2,6 +2,9 @@
 
 ## 当前评测
 
+- [剑客为什么用不上拿手的招式](2026-12-26-ally-defense.md)比较普通游荡者、精魂守卫和秘酿武者的实际行动。[按席位切换](../weight-preview/road.html)
+- [看得见纸条却跑不到，谁能接手](2026-12-26-mine-groups.md)把七级矿洞交给 286 组不同搭档，再看本队变化和净增方向。[矿洞分工试算](../weight-preview/goldwarren.html)
+
 - [巨像自毁后怎样算交付](2026-12-26-after-blast.md)按实际撤出、过门和未决上下界复核。[取件前的补救与急救](2026-12-26-engine-recovery.md)区分检定机会和团队贡献。[条件切换](../weight-preview/road.html#sameKit)
 - [两条打法下的先后](2026-12-26-matched.md)核查同配法、跨配法、同背景与不同取件人。另有[1C 正门和巡逻表](2026-12-26-curator.md)。
 

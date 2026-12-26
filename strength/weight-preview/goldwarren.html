@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁来捡纸条？ · 七级矿洞试算</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f4ec;--face:#fffef8;--ink:#173c35;--text:#48655d;--line:#c6d4ca;--wash:#e3eee5;--green:#146453;--gold:#a65124;--copper:#e3ae72}
+@media(prefers-color-scheme:dark){:root{--paper:#101e1d;--face:#172e2a;--ink:#e0f1de;--text:#b7d1c1;--line:#48625b;--wash:#23443b;--green:#95debc;--gold:#ffba8b;--copper:#ca894c}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:24px 4% 50px}nav,footer,.shortcuts{display:flex;align-items:center;flex-wrap:wrap;gap:6px 17px;font-size:.92rem}
+nav b{margin-right:auto}a{color:inherit;text-underline-offset:4px}header{margin:36px 0 22px;max-width:46em}
+h1,h2{font-family:serif;line-height:1.32;text-wrap:balance;margin:7px 0 13px}h1{font-size:clamp(2rem,5vw,2.85rem)}h2{font-size:1.57rem}
+p{margin:.45em 0 .65em}.note,small,footer{color:var(--text);font-size:.91rem}small{display:block}.tag{color:var(--gold);font-weight:650;font-size:.9rem;letter-spacing:.07em}
+section{background:var(--face);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}.grid label{min-width:0}.wide{grid-column:1/-1}
+select,input,button{font:inherit;border:1px solid var(--line);color:inherit;background:var(--face);border-radius:6px;cursor:pointer;padding:7px 9px;min-height:43px}
+input,select{margin-top:4px;display:block;width:100%}input{cursor:text}.shortcuts{gap:6px;margin:.7em 0}button:hover,button:focus-visible{background:var(--wash)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.details{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1rem}.tracks{display:grid;grid-template-columns:max-content 1fr 5em;align-items:center;gap:7px 12px;margin:1rem 0}.tracks output{text-align:right}.bar{background:var(--wash);height:16px;overflow:hidden;border-radius:3px}.bar i{display:block;height:100%;background:var(--green)}#peerBar{background:var(--copper)}
+#identity,#title{overflow-wrap:anywhere}.callout{padding:12px;border-left:4px solid var(--green);background:var(--wash)}
+table{border-collapse:collapse;table-layout:fixed;width:100%;margin:1rem 0}th,td{padding:9px 4px;border-bottom:1px solid var(--line);text-align:right}th:first-child{text-align:left;width:30%}td{white-space:nowrap}thead{color:var(--text)}tr.current{background:var(--wash);font-weight:650}
+@media(max-width:660px){.grid{grid-template-columns:1fr}section{padding:16px 13px}th,td{font-size:.85rem;padding:9px 2px}.tracks{gap:7px;font-size:.92rem}#team{font-size:.9rem}}
+@media(max-width:390px){th,td{font-size:.78rem}th:first-child{width:25%}main{padding:16px 3% 44px}section{padding:15px 9px}}
+</style>
+</head>
+<body><main>
+<nav><b>冒险日研究　七级</b><a href="road.html">十三级救援</a><a href="index.html">权重预览</a></nav>
+<header><div class="tag">《耀光城之旅》 · 矿洞取证 · 有剧透</div>
+<h1>看见纸条的人，<wbr>来得及捡吗？</h1>
+<p>转盘一震，王子 Kirina 可能摔倒，衣袋里的纸条随之落地。小队要先发现，再趁他捡回去之前赶到。实物能帮小队更早说清发生了什么。</p>
+<p class="note">这里只看这段取证和后续指控。小队已经决定操作转盘，Kirina 在盘上且没操作，他有 70% 的机会倒地。没有给这段情节在整场冒险中出现的频率赋值。</p></header>
+<section aria-label="选择角色与环境">
+<div class="grid">
+<label>筛选角色<input id="find" type="search" placeholder="中文名、英文名或来源" autocomplete="off"></label>
+<label>范围<select id="group"><option value="all">全部</option><option value="base">本职</option><option value="subclass">子职</option><option value="build">具名构筑</option><option value="replacement">普通替补</option></select></label>
+<label class="wide"><span id="found"></span><select id="seat"></select></label></div>
+<div class="shortcuts"><button data-seat="Rogue">游荡者</button><button data-seat="Bard">诗人</button><button data-seat="Monk">武僧</button><button data-seat="Wizard">法师</button><button data-seat="build:战士 ／ 游侠：远程武器专家">远程武器专家</button></div>
+<div class="grid details">
+<label>另外三名队友<select id="team"><option value="trios">轮换全部 286 组三人搭档</option><option value="Ref">护卫、向导和普通队员</option><option value="Bard">护卫、向导和诗人</option></select></label>
+<label>斜格量距<select id="ruler"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label>
+<label>到能拾取的位置<select id="area"><option value="rubble">绕过碎石</option><option value="near">就在附近</option><option value="reach">远处的通道</option><option value="observerFalls">观察者也站在转盘上</option><option value="spentBonus">已用附赠动作</option><option value="dash">主动作也能用来疾走</option></select></label>
+<label>取证机会<select id="turn"><option value="take">只有观察者来得及</option><option value="pass">能传话，队友也来得及</option><option value="returned">王子先捡回，目击者能接近他</option><option value="follow">可接手，错过后也能尝试巧手</option></select></label>
+</div><p id="scene" class="note"></p></section>
+<section id="panel" aria-live="polite">
+<div class="tag">取得纸条的概率</div><h2 id="title"></h2><div class="note" id="identity"></div>
+<div class="tracks">
+<span>本队</span><div class="bar"><i id="ownBar"></i></div><output id="own"></output>
+<span>替补队</span><div class="bar"><i id="peerBar"></i></div><output id="peer"></output>
+</div><p id="gap" class="callout"></p>
+<table><thead><tr><th scope="col">纸条</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">差值</th></tr></thead><tbody id="papers"></tbody></table>
+<small>各行单独试算。接手需要观察者在自己的回合及时示意，另一人能在 Kirina 前行动并赶到。巧手只给亲眼看见落下和收回、随后能接近他的人一次机会。表中差值为百分点。</small>
+<h2 class="details">到了主管面前呢？</h2>
+<p>沿用上面选的取证机会。小队已救出知情矿工、见过符文和陷害经过，并争取到 Simbon 支持。还要问出合谋经过。若纸条在手，就有实物佐证。否则可请主管差人向矿工核实。</p>
+<table><thead><tr><th scope="col">确认拘押</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">差值</th></tr></thead><tbody id="proof"></tbody></table>
+<p class="callout" id="contrast"></p><p id="clock"></p>
+<small>两队能取得口供的次数不同，等候总时长也会变化。这里假设等到伤员能开口，可信的手下问完并送回口供共需 34 分钟。没有把节约的时间自动换成任务分。未接入的能力和抵达这里之前的损耗仍须另查。</small></section>
+<footer>七级条件试算 · 无正式排名<a href="../work-notes/mine-groups-20261226/summary.csv">各条件汇总</a><a href="../work-notes/paired-changes-20261226/opposites.csv.gz">反向变化明细</a></footer>
+<script>
+const {profiles,charts,feet,fields}=@@DATA@@;
+const el=k=>document.getElementById(k),fixed=x=>Math.abs(x)<.0005?'0.000':x.toFixed(3);
+const delta=x=>Math.abs(x)<.0005?'0.000':(x>0?'+':'')+fixed(x);
+const base=profiles.find(t=>t[1]==='Ref')[3];
+const scenarios={
+ take:'观察者在 Kirina 之前行动，只能本人去捡。',
+ pass:'观察者先行动，再轮到负责接应的同伴，然后才到 Kirina。只有本人赶不到时才请同伴去捡。',
+ returned:'Kirina 先把纸条捡了回去。原目击者稍后有机会贴近他，用巧手取纸条。',
+ follow:'先试本人或同伴拾取。没取到时，亲眼看过 Kirina 收回纸条的观察者还有机会贴近他尝试巧手。'
+};
+function view(){
+ const key=el('turn').value,m=el('ruler').value,a=el('area').value;
+ el('scene').textContent='这条路需要 '+feet[m][a]+' 尺移动。'+scenarios[key];
+ const empty=el('seat').value==='';el('panel').hidden=empty;if(empty)return;
+ const [label,id,,row]=profiles[Number(el('seat').value)],data=charts[m][a][el('team').value];
+ el('title').textContent=label;el('identity').textContent=id;
+ const read=k=>[data[row][fields.indexOf(k)],data[base][fields.indexOf(k)]];
+ const cell=([title,k])=>{
+   const [x,y]=read(k),tr=document.createElement('tr');
+   if(k===key)tr.className='current';
+   for(const [i,v]of [title,fixed(x)+'%',fixed(y)+'%',delta(x-y)].entries()){
+     const p=document.createElement(i?'td':'th');if(!i)p.scope='row';p.textContent=v;tr.append(p)
+   }
+   return tr
+ };
+ const [x,y]=read(key);
+ for(const [t,p]of [['own',x],['peer',y]]){el(t).value=fixed(p)+'%';el(t+'Bar').style.width=p+'%'}
+ el('gap').textContent='换掉这一席，其他队友和条件保持相同。本队相对替补队的差距为 '+delta(x-y)+' 个百分点。';
+ el('papers').replaceChildren(...[['先发现','noticed'],['本人捡','take'],['可接手','pass'],['收回后取','returned'],['两次机会','follow']].map(cell));
+ const direct={take:'direct',pass:'early',returned:'late',follow:'mixed'}[key];
+ el('proof').replaceChildren(...[['须有实物',direct],['可代查','verified']].map(cell));
+ const [f,g]=read(direct),[v,b]=read('verified'),diff=v-f-(b-g);
+ el('contrast').textContent='允许代查后，本队提高 '+fixed(v-f)+' 个百分点，替补队提高 '+fixed(b-g)+' 个百分点。两队差距变化 '+delta(diff)+' 个百分点。'+(diff<-.0005?'替补队的提升更大。':'');
+ const wait=(all,quick)=>all?((all-quick)*34/all).toFixed(2)+' 分钟':'无成功记录';
+ el('clock').textContent='算入所有开局，本队平均等候 '+((v-f)*.34).toFixed(2)+' 分钟，替补队 '+((b-g)*.34).toFixed(2)+' 分钟。只看成功拘押的开局，本队为 '+wait(v,f)+'，替补队为 '+wait(b,g)+'。';
+}
+function filter(index=el('seat').value){
+ const search=el('find').value.trim().toLowerCase(),scope=el('group').value;
+ const options=profiles.map(([title,k,g],i)=>!((scope==='all'||scope===g)&&(title+' '+k).toLowerCase().includes(search))?null:new Option(title,i)).filter(Boolean);
+ el('found').textContent=options.length?'可选 '+options.length+' 个位置':'没有匹配的角色';
+ el('seat').replaceChildren(...options);if(options.some(o=>o.value===String(index)))el('seat').value=index;
+ view()
+}
+for(const k of ['find','group'])el(k).oninput=()=>filter();
+for(const k of ['seat','team','ruler','turn','area'])el(k).oninput=view;
+for(const b of document.querySelectorAll('[data-seat]'))b.onclick=()=>{el('find').value='';el('group').value='all';filter(profiles.findIndex(v=>v[1]===b.dataset.seat))};
+document.querySelector('[data-seat=Bard]').click()
+</script>
+</main></body></html>

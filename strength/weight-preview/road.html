@@ -44,7 +44,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 #status{margin-top:1rem}th:first-child{width:32%}.wide{display:block}.wide select{display:block}
 </style>
 </head><body><main>
-<nav><b>冒险日研究　十三级</b><a href="volunteers.html">税站与巨像</a><a href="index.html">权重预览</a></nav>
+<nav><b>冒险日研究　十三级</b><a href="goldwarren.html">七级矿洞</a><a href="volunteers.html">税站与巨像</a><a href="index.html">权重预览</a></nav>
 <header><div class="tag">山路救援　·　四人小队</div>
 <h1>救下的人一样多，<wbr>经过也一样吗？</h1>
 <p>每个位置有 572 次开局，轮换全部 286 组搭档两遍。每次遇到三名巡逻队员。这里看山路实际发生的事，不据此排职业名次。</p>
@@ -55,7 +55,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <label>中文名、英文名或来源<input type="search" id="search" autocomplete="off" placeholder="例如　兽心、Wild Heart"></label>
 <label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label></div>
 <label class="wide"><span id="matched"></span><select id="seat"></select></label>
-<div id="examples"><button data-check="neko">猫剑士</button><button data-check="viking">维京人</button><button data-check="dungeon">地城探索家</button><button data-example="base:Gunslinger/ValdaGunslinger">铳士</button><button data-example="Gunslinger/Pistolero/ValdaPlayerPack2">Pistolero</button><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
+<div id="examples"><button data-check="swash">剑客</button><button data-check="guardian">精魂守卫</button><button data-check="brew">秘酿武者</button><button data-check="neko">猫剑士</button><button data-check="viking">维京人</button><button data-check="dungeon">地城探索家</button><button data-example="base:Gunslinger/ValdaGunslinger">铳士</button><button data-example="Gunslinger/Pistolero/ValdaPlayerPack2">Pistolero</button><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
 </section>
 <section id="reader" aria-live="polite"><div class="tag" id="section"></div><h2 id="title"></h2><small id="code"></small>
 <p>每组 1,716 人次。<span class="sign">绿色为确认脱险</span>，<span class="shade">红色为确认死亡</span>，斜线为安危未决。</p>
@@ -81,6 +81,16 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <small>安危按每支初始队伍的平均人次，保留三位小数。巨像的「撤出」指活着离开爆炸范围。过门还要带齐碎片并实际通过椭圆门，单列在下方。两者不重复计分。</small>
 <p id="gatePeople"></p>
 </details>
+<div id="swash" hidden>
+<h3>主动贴近敌人，能换来更多交付吗？</h3>
+<p>另用两批新开局复查。每行两边各 572 场，都拿短剑和短弓。这里始终同时启用剑客的两项能力，只跟随上面的量距和取件分工切换。</p>
+<table><thead><tr><th scope="col">巨像交付</th><th scope="col">游荡者</th><th scope="col">剑客</th><th scope="col">差值</th></tr></thead><tbody id="duelPaths"></tbody></table>
+<label class="wide">查看具体打法<select id="pressure"><option value="aim">沿用原来打法</option><option value="step">主动近战再撤开</option><option value="pressure">受威胁时才撤开</option></select></label>
+<p id="stance" class="muted"></p>
+<p id="footworkLog" class="callout"></p>
+<table><thead><tr><th scope="col">任务结果</th><th scope="col">游荡者</th><th scope="col">剑客</th><th scope="col">差值</th></tr></thead><tbody id="rogueScore"></tbody></table>
+<small>山路按脱险人次，交石合计按实际到站后各重放八次。其余各行按巨像里的人次，生还另列。比较同一行看子职差别，沿同一列看打法的影响。没有替角色挑每场成绩最高的行动。</small>
+</div>
 <div id="swords" hidden><h3>如果这名战士也带一把长剑呢？</h3>
 <p>固定原来的力量和敏捷。各组都付 15 金币、背 3 磅长剑，保留长弓。短剑和长剑都选削弱对手下一击的精通效果。先只换武器，再试维京人的额外伤害。</p>
 <table><thead><tr><th scope="col">近身选择</th><th scope="col">救出<br>人次</th><th scope="col">到站</th><th scope="col">交石<br>合计</th><th scope="col">巨像<br>交付</th></tr></thead><tbody id="swordData"></tbody></table>
@@ -134,7 +144,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <p>131 个子职与本职在两套量距下的山路记录逐场相同。记录只覆盖停点、时钟、巡逻队员、撤离和部分资源。有些能力尚未接入，有些当时没有合适机会。新增对照不会把旧条件的结果改掉。</p></section>
 <footer><a href="../work-notes/rotation-pairs-20261226/pairs.csv">配对与未决范围</a><a href="../work-notes/two-missions-20261226/comparison.csv">跨题首批 93 对</a><a href="../work-notes/paired-kits-20261226/pairs.csv">另 38 对</a><a href="../work-notes/close-training-20261226/situations.csv">近身射击</a><a href="../work-notes/ability-confirmation-20261226/estimates.csv">能力重放</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
 </main><script>
-const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat,blades,roleSlice,originSlice,stageShare,returnStudy}=@@PAYLOAD@@;
+const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat:earlierCases,added,rogueTactics,blades,roleSlice,originSlice,stageShare,returnStudy}=@@PAYLOAD@@;
 const id=k=>document.getElementById(k),cols=['square','alternating'],all=roles.map((_,i)=>i);
 const names={base:'本职',build:'具名构筑',replacement:'普通替补',identical:'全部留存记录相同',different:'获救者相同，其他记录不同',cancel:'总数相同，逐场有得有失',shift:'至少有一种量距的合计不同'};
 for(const j of all.filter(i=>roles[i][2]==='base'))id('group').append(new Option(roles[j][0],String(j)));
@@ -143,7 +153,16 @@ function tr(values,heading=false){
  const row=document.createElement('tr');
  values.forEach((v,n)=>{const el=document.createElement(!n||heading?'th':'td');el.textContent=v;if(!n||heading)el.scope=heading?'col':'row';row.append(el)});return row
 }
+const windowsBySeat={...earlierCases,...added};
 const options={
+ defend:['干扰攻击并保护同伴','狂暴中用武器命中后，干扰敌人攻击别人。另用反应保护看得见的队友。两项会互相改变触发机会。'],
+ shield:['先保护受到伤害的同伴','狂暴中，三十尺内看得见的其他队员受到伤害时，用反应减免 3d6。也包括结伴行动的巡逻民兵。其他正在狂暴的受击者暂时另查。'],
+ wait:['等到同伴已半血再保护','同样用反应减免 3d6。只在伤害发生前，这名同伴的生命值已经不超过一半时使用。'],
+ distract:['干扰敌人攻击别人','狂暴中用武器命中后，直到自己下回合开始，让这个敌人攻击其他人时有劣势。这批队友里没有第二名精魂守卫。'],
+ stand:['倒地后只花五尺起身','只改实际起身时的移动花费。巨像取件后只查从上层地面起步的那一次。没有把节约的移动直接换成脱险。'],
+ both:['单挑偷袭和近身脱离','仍按原来的方法选武器和瞄准。额外偷袭只在普通偷袭未生效时计算。下方用另一批开局比较三种打法。'],
+ footwork:['近战后免受该敌人借机攻击','自己回合内做过近战攻击检定就可以，即便没打中。原打法经常原地瞄准，攻击后就走不了。'],
+ duel:['单挑也有机会偷袭','敌人在自己五尺内，身旁没有其他生物，攻击没有劣势。仍须满足偷袭的其他条件。这张卡魅力调整值为零。'],
  force:['莽夫的武器加伤','用熟练的长弓或短剑命中并造成伤害，多掷 1d6。这里没有加入豁免加值。'],
  first:['首轮攻击优势','首轮的攻击检定有优势。原本已有优势时，不再加一颗骰。'],
  hunt:['对特定生物加伤','每回合首次用武器命中合格目标时，多掷 1d10。山路上的恶魔和前室的怪兽符合条件，入口的构装体不符合。'],
@@ -197,7 +216,7 @@ function reviewWindow(subject,grid){
  if(!panel)return;
  const sel=id('effort'),keys=Object.keys(panel).filter(t=>t!=='off'),old=sel.value;
  sel.replaceChildren(...keys.map(k=>new Option(options[k][0],k)));
- sel.value=keys.includes(old)?old:keys.includes('first+hunt')?'first+hunt':keys[0];
+ sel.value=keys.includes(old)?old:keys.includes('first+hunt')?'first+hunt':keys.includes('defend')?'defend':keys[0];
  const p=sel.value,who=id('carrier').value;
  const a=panel.off,b=panel[p],r=a.road8,l=b.road8,x=a[who],y=b[who];
  id('clause').textContent=options[p][1];
@@ -211,6 +230,22 @@ function reviewWindow(subject,grid){
  const life=(name,u,v,n)=>[['本人撤出','selfSafe'],['同伴撤出','friends'],['死亡','dead'],['未决','open']].map(([label,key])=>tr([name+' · '+label,(u[key]/n).toFixed(3),(v[key]/n).toFixed(3),signed((v[key]-u[key])/n,3)]));
  id('wellbeing').replaceChildren(...life('民团',r,l,4576),...life('巨像',x,y,572));
  id('gatePeople').textContent='巨像过门人次，关闭能力时本人 '+x.selfCrossed+'，同伴 '+x.friendsCrossed+'。开启后本人 '+y.selfCrossed+'，同伴 '+y.friendsCrossed+'。每组共 572 场。';
+ id('swash').hidden=entry.tag!=='swash';
+ if(entry.tag==='swash'){
+   const pane=rogueTactics[grid],keys=['aim','step','pressure'],choice=id('pressure').value;
+   const names=['原打法','主动近战','遇险后撤'];
+   const paths=keys.map((k,i)=>report(names[i],pane[k].rogue[who].finish,pane[k].swash[who].finish));
+   paths[keys.indexOf(choice)].classList.add('sign');
+   id('duelPaths').replaceChildren(...paths);
+   id('stance').textContent={
+     aim:'能原地瞄准时，花附赠动作换取攻击优势。之后这回合不能再移动。',
+     step:'只要有可见通路、移动够用，就尝试靠近最近的敌人。攻击后再看能不能退到它够不到的地方。',
+     pressure:'敌人已在五尺内，自己生命值不超过一半或已移动过，并且看得见退路、还有附赠动作时，才考虑攻击后撤开。'
+   }[choice];
+   const base=pane[choice].rogue,sub=pane[choice].swash,z=sub[who];
+   id('footworkLog').textContent='巨像里有 '+z.firedStart+' 个开局用上了额外偷袭或脱身手段。共多打出 '+z.used_duel+' 次偷袭，免去 '+z.used_opportunity+' 次借机攻击机会。相较同打法游荡者，'+z.higher+' 场从未确认变为交付，'+z.worse+' 场相反。';
+   id('rogueScore').replaceChildren(...[['山路脱险','first'],['交石合计','finish'],['本人撤出','selfSafe'],['同伴撤出','friends'],['死亡','dead'],['未决','open']].map(([s,k],n)=>report(s,base[n<2?'road':who][k],sub[n<2?'road':who][k])));
+ }
  id('swords').hidden=entry.tag!=='viking';
  if(entry.tag==='viking'){
    const kit=blades[grid],row=([k,n])=>tr([n,...kit.road[k],...kit[who][k]]);
@@ -303,7 +338,7 @@ function sample(k){
  id('search').value='';id('group').value=id('filter').value='any';filter(all.find(i=>roles[i][1]===k))
 }
 for(const k of ['search','group','filter'])id(k).addEventListener('input',()=>filter());
-for(const k of ['grid','seat','effort','carrier'])id(k).addEventListener('input',panel);
+for(const k of ['grid','seat','effort','carrier','pressure'])id(k).addEventListener('input',panel);
 for(const button of document.querySelectorAll('[data-example]'))button.onclick=()=>sample(button.dataset.example);
 for(const button of document.querySelectorAll('[data-check]'))button.onclick=()=>sample(Object.keys(windowsBySeat).find(k=>windowsBySeat[k].tag===button.dataset.check));
 sample('Barbarian/Path of the Wild Heart/XPHB')

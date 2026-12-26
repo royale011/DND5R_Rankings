@@ -265,6 +265,124 @@ def returns():
     return records
 
 
+def supplemental(seats):
+    notes = ROOT / "docs/work-notes"
+    results = {}
+    for r in data(notes / "ally-defense-20261226/outcomes.csv"):
+        if r["batch"] != "all":
+            continue
+        name = r["identity"]
+        require(
+            not seats[name]["tag"]
+            and int(r["n"]) == 572
+            and r["rankEligible"] == "False",
+            "unrelated opening",
+        )
+        sub = results.setdefault(
+            name, {"tag": r["tag"], "nodes": seats[name]["nodes"], "cases": {}}
+        )
+        trial = sub["cases"].setdefault(r["grid"], {}).setdefault(r["arm"], {})
+        k = "road8" if r["task"] == "road" else r["task"]
+        scale = int(r["denominator"])
+        row = {
+            field: int(r[field])
+            for field in (
+                "firedStart",
+                "higher",
+                "lowerThanOff",
+                "first",
+                "arrived",
+                "unresolved",
+                "visits",
+                "finish",
+                "selfSafe",
+                "friends",
+                "selfCrossed",
+                "friendsCrossed",
+                "dead",
+                "open",
+                "lowerNet",
+            )
+        }
+        n = 4576 if k == "road8" else 572
+        require(
+            k not in trial
+            and r["tag"] == sub["tag"]
+            and scale == (54912 if k == "road8" else 572)
+            and 0 <= row["higher"] + row["lowerThanOff"] <= row["firedStart"] <= 572
+            and row["selfCrossed"] <= row["selfSafe"] <= n
+            and row["friendsCrossed"] <= row["friends"] <= 3 * n
+            and row["selfSafe"] + row["friends"] + row["dead"] + row["open"] == 4 * n,
+            "mismatched beneficiaries",
+        )
+        if k == "road8":
+            require(row["visits"] == 8 * row["arrived"], "changed station weight")
+        trial[k] = dict(**row, scale=scale, unconfirmed=n - row["finish"])
+    expected = {
+        "guardian": {"off", "defend", "distract", "shield", "wait"},
+        "swash": {"off", "both", "duel", "footwork"},
+        "brew": {"off", "stand"},
+    }
+    require(
+        len(results) == 3 and {u["tag"] for u in results.values()} == set(expected),
+        "wrong group",
+    )
+    for person in results.values():
+        require(
+            set(person["cases"]) == set(GRIDS)
+            and all(
+                set(arms) == expected[person["tag"]]
+                and all(set(v) == {"road8", "same", "fast"} for v in arms.values())
+                for arms in person["cases"].values()
+            ),
+            "incomplete observation",
+        )
+    replay = {}
+    for r in data(notes / "rogue-confirm-20261226/observed.csv"):
+        if r["batch"] != "all":
+            continue
+        keys = (r["grid"], r["plan"], r["subject"])
+        p = replay
+        for t in keys:
+            p = p.setdefault(t, {})
+        require(
+            r["task"] not in p and int(r["n"]) == 572 and r["rankEligible"] == "False",
+            "mixed observation",
+        )
+        p[r["task"]] = {
+            k: int(r[k])
+            for k in (
+                "engagedStart",
+                "firedStart",
+                "used_duel",
+                "used_saved",
+                "used_opportunity",
+                "first",
+                "finish",
+                "higher",
+                "worse",
+                "selfSafe",
+                "friends",
+                "dead",
+                "open",
+            )
+        }
+    require(
+        set(replay) == set(GRIDS)
+        and all(
+            set(a) == {"aim", "step", "pressure"}
+            and all(
+                set(b) == {"rogue", "swash"}
+                and all(set(c) == {"road", "same", "fast"} for c in b.values())
+                for b in a.values()
+            )
+            for a in replay.values()
+        ),
+        "missing method",
+    )
+    return results, replay
+
+
 def payload():
     later = returns()
     stages = milestones()
@@ -305,6 +423,7 @@ def payload():
                                 "inconsistent unresolved",
                             )
     windows_by_seat, blades = windows(ROOT / "docs/work-notes/ability-review-20261226")
+    added, rogue_tactics = supplemental(windows_by_seat)
     lookup = {
         x["身份"]: x
         for table in ("本职", "T3-子职")
@@ -483,6 +602,8 @@ def payload():
         "shots": shots,
         "duties": duties,
         "windowsBySeat": windows_by_seat,
+        "added": added,
+        "rogueTactics": rogue_tactics,
         "roleSlice": control,
         "originSlice": backgrounds,
         "stageShare": stages,
