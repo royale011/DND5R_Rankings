@@ -56,6 +56,21 @@ export function reviewGoal(id, level, variant = 'main') {
     Object.hasOwn(native,id) ? native[id] : current(id,level);
   const namesAndWeights = c => JSON.stringify(c.parts.map(p => [p.id,p.weight]));
   if (namesAndWeights(live)!==namesAndWeights(previous)) throw Error('unreviewed weights');
+  // Neither reading a theft log alone nor defending the Rod without
+  // a witnessed resolution certifies the new 18th-level mission.
+  if (variant === 'main' && id === '4E' && level === 18) {
+    const [pursuit, secret] = live.parts;
+    const intercepted = ['ever', ['all',
+      ['state','Kas','sanctum','defeated'],
+      ['state','artifact','sanctum','secured-by-party'],
+      ['state','party','ritual-location','confirmed-from-Kas']]];
+    const followed = ['ever', ['all',
+      ['state','Kas','sanctum','escaped-without-rod'],
+      ['state','artifact','sanctum','secured-by-party'],
+      ['state','party','Kas-trail','verified-outlook-to-ridge']]];
+    return freeze({id,variant,source:'sanctuary_branch.py',independent:true,
+      parts:[{...pursuit,test:['any',pursuit.test,intercepted,followed]},secret],monitor:null});
+  }
   const source = variant === 'archive' ? 'card_contracts.mjs' : paths[id] ?? 'current_contracts.mjs';
   // These independent replay methods certify actual group location or a
   // compatible simultaneous retreat. A generic monitor alone cannot do so.

@@ -23,7 +23,7 @@ class Targets(unittest.TestCase):
                 "selection.csv": 53,
                 "summary.csv": 12,
                 "verification.csv": 262,
-                "decisions.csv": 12,
+                "decisions.csv": 18,
                 "earlier.csv": 216,
                 "limits.csv": 20,
             },
@@ -90,16 +90,19 @@ class Crossings(unittest.TestCase):
     def test_defending_and_chasing_are_alternatives(self):
         self.assertEqual(len(ambush.checked()), 12)
         win = ambush.Sanctuary(False, None, True, True, True, False)
-        self.assertIsNone(win.measure())
-        self.assertEqual(win.measure(True), mission.Span.point(F(7, 10)))
-        self.assertIsNone(
-            ambush.Sanctuary(False, None, False, True, False, True).measure(True)
+        self.assertIsNone(win.measure(False))
+        self.assertEqual(win.measure(), mission.Span.point(F(7, 10)))
+        self.assertEqual(
+            ambush.Sanctuary(False, None, False, True, False, True).measure(),
+            mission.Span(F(3, 10), 1),
         )
-        self.assertIsNone(
-            ambush.Sanctuary(False, None, True, True, False, True).measure(True)
+        self.assertEqual(
+            ambush.Sanctuary(False, None, True, True, False, True).measure(),
+            mission.Span(F(3, 10), 1),
         )
-        self.assertIsNone(
-            ambush.Sanctuary(False, None, True, False, True, True).measure(True)
+        self.assertEqual(
+            ambush.Sanctuary(False, None, True, False, True, True).measure(),
+            mission.Span(F(3, 10), 1),
         )
         self.assertIsNone(ambush.connect(win, previous=None, received=None))
         self.assertRaises(
@@ -145,3 +148,75 @@ class Crossings(unittest.TestCase):
                 v["earlyTested"] is False and v["rankEligible"] is False for v in ratios
             )
         )
+
+    def test_only_a_verified_bypass_can_use_common_starts(self):
+        win = ambush.Passage(
+            ambush.Sanctuary(False, None, True, True, True, False), True
+        )
+        wait = ambush.Passage(
+            ambush.Sanctuary(False, None, False, True, False, False), False
+        )
+        self.assertEqual(wait.state.measure(), mission.Span(0, F(7, 10)))
+        crew = ("pc", "b", "c", "d")
+        transit = {"hp": 73, "paid": [2, 3]}
+        trace = day.Trace("4E", 18, crew, "square", 111, 325, digest(transit))
+        late = ambush.Passage(
+            ambush.Sanctuary(True, True, False, False, False, True),
+            False,
+            trace,
+            transit,
+        )
+
+        def departure(actor, **patch):
+            roster = [actor, *crew[1:]]
+            values = {
+                "level": 19,
+                "origin": "Carapace-Ridge",
+                "condition": "same defenses",
+                "seal": "breached",
+                "ritualKnown": False,
+                "roster": roster,
+                "second": 0,
+                "grid": "square",
+                "seed": 123,
+                "paid": {i: digest([i, "remaining"]) for i in roster},
+            }
+            values.update(patch)
+            return ambush.RidgeStart(
+                day.Trace(
+                    "4E", 19, tuple(roster), "square", values["seed"], 0, digest(values)
+                ),
+                values,
+                values["condition"],
+            )
+
+        a = departure("pc")
+        b = departure("replacement")
+        self.assertEqual(ambush.paired(late, wait, seat=0).route, "pending")
+        result = ambush.paired(late, win, seat=0, common=(a, b))
+        self.assertEqual(result.route, "separate")
+        self.assertIsNone(result.campaign[1])
+        self.assertEqual(result.campaign[0].at, 325)
+        self.assertTrue(all(not o.continuation and o.at == 0 for o in result.openings))
+        self.assertEqual(ambush.paired(late, late, seat=0).route, "carry")
+        self.assertRaises(ValueError, ambush.paired, late, win, seat=0)
+        self.assertRaises(ValueError, ambush.paired, late, late, seat=0, common=(a, b))
+        self.assertRaises(ValueError, ambush.paired, wait, win, seat=0, common=(a,))
+        for diff in (
+            {"seed": 124},
+            {"ritualKnown": True},
+            {"condition": "other"},
+            {"seal": "closed"},
+            {"paid": {}},
+        ):
+            self.assertRaises(
+                ValueError,
+                ambush.paired,
+                late,
+                win,
+                seat=0,
+                common=(a, departure("replacement", **diff)),
+            )
+        b.balance["second"] = 99
+        self.assertRaises(ValueError, ambush.paired, late, win, seat=0, common=(a, b))
+        self.assertRaises(ValueError, ambush.Passage(wait.state, True).evidence)

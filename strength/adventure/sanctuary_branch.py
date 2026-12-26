@@ -44,6 +44,40 @@ def checked():
 
 
 @dataclass(frozen=True)
+class Trail:
+    """One actual pursuit, with independent evidence of Kas's itinerary.
+
+    A direction heard over the wind can guide play. Neither the compass
+    bearing nor the DM's knowledge of Kas's base establishes his presence.
+    The pursuit record is distinct from chapter 10's broken-seal trial.
+    """
+
+    witness: str
+    lead: str
+    departure: int
+    outlook: int
+    confirmation: int
+    ridge: int
+    destination_verified: bool
+
+    def __post_init__(self):
+        times = self.departure, self.outlook, self.confirmation, self.ridge
+        require(
+            type(self.witness) is str
+            and self.witness.strip()
+            and self.lead in ("battle", "footprints", "blood", "account", "sighting")
+            and type(self.destination_verified) is bool
+            and all(type(v) is int and v >= 0 for v in times)
+            and self.departure < self.outlook <= self.confirmation <= self.ridge,
+            "unverified timeline or traveler",
+        )
+
+    @property
+    def confirmed(self):
+        return self.destination_verified and self.lead != "battle"
+
+
+@dataclass(frozen=True)
 class Sanctuary:
     # Recorded results. None is still unresolved. Not seeing a branch isn't False.
     carried_away: bool | None
@@ -52,6 +86,7 @@ class Sanctuary:
     secured_rod: bool
     location_heard: bool
     heard_malaina: bool | None
+    empty_trail: Trail | None = None
 
     def __post_init__(self):
         require(
@@ -79,6 +114,22 @@ class Sanctuary:
             "duplicated artifact or enemy",
         )
 
+        require(
+            self.empty_trail is None
+            or (
+                isinstance(self.empty_trail, Trail)
+                and self.carried_away is False
+                and self.secured_rod
+                and not self.defeated_here
+                and self.arrived_after_theft is None
+            ),
+            "conflicting trail",
+        )
+
+    @property
+    def followed(self):
+        return self.empty_trail is not None and self.empty_trail.confirmed
+
     @property
     def prevented(self):
         return (
@@ -88,15 +139,20 @@ class Sanctuary:
             and self.location_heard
         )
 
-    def measure(self, allow_early=False):
+    def measure(self, allow_early=True):
+        """Score one confirmed route. False replays the old theft-only question."""
         require(type(allow_early) is bool, "select a fixed treatment")
         goal = active.current(18, "4E")
         if self.carried_away is True:
             first = self.arrived_after_theft
-        elif allow_early and self.prevented:
+        elif allow_early and (self.prevented or self.followed):
             first = True
+        elif allow_early and self.carried_away is False:
+            # Observed protection is not victory. If the encounter is still open,
+            # only the independent secret, if actually obtained, has been earned.
+            first = None
         else:
-            # No claim for the conditional incident. Neither defeat nor full success.
+            # No observed decision point, or the conditional pursuit was never entered.
             return None
         return goal.value({"pursuit": first, "secret": self.heard_malaina})
 
@@ -107,7 +163,7 @@ def connect(state, *, previous, received):
         require(previous is None and received is None, "invented link")
         return None
     require(
-        previous
+        isinstance(previous, active.continuity_start.Trace)
         and previous.continuous
         and previous.level == 18
         and previous.key == "4E",
@@ -124,11 +180,159 @@ def connect(state, *, previous, received):
     )
 
 
+@dataclass(frozen=True)
+class Passage:
+    """An observation at the seal, including an actual bypass, never a promise to skip."""
+
+    state: Sanctuary
+    skipped: bool
+    previous: active.continuity_start.Trace | None = None
+    received: dict | None = None
+
+    def evidence(self):
+        require(
+            type(self.skipped) is bool and isinstance(self.state, Sanctuary),
+            "unverified chapter",
+        )
+        if self.skipped:
+            require(
+                (self.state.prevented or self.state.followed)
+                and self.previous is None
+                and self.received is None,
+                "no shortcut from an incomplete interception or actual pursuit",
+            )
+            return None
+        require(
+            not self.state.followed,
+            "no breached seal on a verified empty-handed pursuit",
+        )
+        return connect(self.state, previous=self.previous, received=self.received)
+
+
+@dataclass(frozen=True)
+class RidgeStart:
+    """A separately prepared pair of Lv19 inputs. Contents are checked upstream, never synthesized here."""
+
+    trace: active.continuity_start.Trace
+    balance: dict
+    condition: str
+
+    def verify(self):
+        t = self.trace
+        require(
+            isinstance(t, active.continuity_start.Trace)
+            and t.key == "4E"
+            and t.level == 19
+            and t.grid in ("square", "alternating")
+            and type(t.party) is tuple
+            and all(type(n) is str and n.strip() for n in t.party)
+            and t.continuous
+            and type(self.condition) is str
+            and bool(self.condition.strip())
+            and type(self.balance) is dict
+            and self.balance.get("level") == 19
+            and self.balance.get("origin") == "Carapace-Ridge"
+            and self.balance.get("condition") == self.condition
+            and self.balance.get("ritualKnown") is False
+            and self.balance.get("seal") == "breached"
+            and type(self.balance.get("roster")) is list
+            and tuple(self.balance["roster"]) == t.party
+            and type(self.balance.get("seed")) is int
+            and type(self.balance.get("second")) is int
+            and self.balance.get("second") == t.second
+            and self.balance.get("grid") == t.grid
+            and self.balance.get("seed") == t.seed
+            and type(self.balance.get("paid")) is dict
+            and set(self.balance["paid"]) == set(t.party)
+            and all(
+                type(e) is str and len(e) == 64 and set(e) <= set("0123456789abcdef")
+                for e in self.balance["paid"].values()
+            )
+            and digest(self.balance) == t.digest,
+            "missing or changed independent departure",
+        )
+        return active.continuity_start.Open("independent", t.digest, t.second)
+
+
+@dataclass(frozen=True)
+class Comparison:
+    route: str
+    campaign: tuple
+    openings: tuple
+
+    def __post_init__(self):
+        require(
+            self.route in ("separate", "carry", "pending")
+            and len(self.campaign) == 2
+            and (
+                len(self.openings) == 2
+                if self.route != "pending"
+                else not self.openings
+            ),
+            "incomplete comparison",
+        )
+
+
+def paired(left, right, *, seat, common=None):
+    """Select the source of TWO comparison inputs, not the score of either side."""
+    require(
+        type(seat) is int
+        and seat in range(4)
+        and isinstance(left, Passage)
+        and isinstance(right, Passage),
+        "invalid legs",
+    )
+    campaign = left.evidence(), right.evidence()
+
+    def same(a, b):
+        require(
+            (a.grid, a.seed) == (b.grid, b.seed)
+            and all(a.party[j] == b.party[j] for j in range(4) if j != seat),
+            "different grid, dice, or teammates",
+        )
+
+    if not (left.skipped or right.skipped):
+        require(common is None, "no reset after an actual pursuit")
+        if None in campaign:
+            return Comparison("pending", campaign, ())
+        same(left.previous, right.previous)
+        return Comparison("carry", campaign, campaign)
+    require(
+        type(common) is tuple
+        and len(common) == 2
+        and all(isinstance(x, RidgeStart) for x in common),
+        "one-sided or missing common start",
+    )
+    openings = tuple(x.verify() for x in common)
+    a, b = common
+    same(a.trace, b.trace)
+    require(
+        a.condition == b.condition
+        and a.trace.second == b.trace.second
+        and all(
+            a.balance["paid"][a.trace.party[j]] == b.balance["paid"][b.trace.party[j]]
+            for j in range(4)
+            if j != seat
+        ),
+        "unmatched starting conditions",
+    )
+    for past, own in zip((left, right), common, strict=True):
+        if past.previous:
+            require(
+                past.previous.party == own.trace.party
+                and past.previous.grid == own.trace.grid,
+                "replaced the other campaign",
+            )
+    return Comparison("separate", campaign, openings)
+
+
 def receipt_tests():
     # Truth cases only; none establishes how often the party is present or wins.
     conditions = {
         "not-yet": (None, None, False, False, False, None),
         "only-keep": (False, None, False, True, False, None),
+        "standing-watch": (False, None, False, False, False, False),
+        "blocked-with-secret": (False, None, False, True, False, True),
         "enemy-fled": (False, None, False, True, True, False),
         "did-not-hear": (False, None, True, True, False, None),
         "missing-rod": (False, None, True, False, True, True),
@@ -143,7 +347,7 @@ def receipt_tests():
     out = []
     for label, params in conditions.items():
         state = Sanctuary(*params)
-        a, b = state.measure(), state.measure(True)
+        a, b = state.measure(False), state.measure()
         out.append(
             {
                 "case": label,
@@ -157,9 +361,44 @@ def receipt_tests():
                 else ("unresolved" if state.carried_away else "not-entered"),
                 "oldLow": a.low if a else "",
                 "oldHigh": a.high if a else "",
-                "alternateLow": b.low if b else "",
-                "alternateHigh": b.high if b else "",
+                "mainLow": b.low if b else "",
+                "mainHigh": b.high if b else "",
                 "proceed19": bool(state.arrived_after_theft),
+                "automatic19": 0,
+                "rankEligible": False,
+            }
+        )
+    for name, kind, proved in (
+        ("heard-fighting", "battle", True),
+        ("unknown-fate", "footprints", False),
+        ("followed", "footprints", True),
+        ("followed-secret", "account", True),
+    ):
+        secret = name == "followed-secret"
+        s = Sanctuary(
+            False,
+            None,
+            False,
+            True,
+            False,
+            secret,
+            Trail("pc", kind, 10, 40, 52, 110, proved),
+        )
+        v = s.measure()
+        out.append(
+            {
+                "case": name,
+                "stolen": False,
+                "defeated": False,
+                "retained": True,
+                "informed": False,
+                "secret": secret,
+                "ridge": kind if proved else "unverified",
+                "oldLow": "",
+                "oldHigh": "",
+                "mainLow": v.low,
+                "mainHigh": v.high,
+                "proceed19": False,
                 "automatic19": 0,
                 "rankEligible": False,
             }

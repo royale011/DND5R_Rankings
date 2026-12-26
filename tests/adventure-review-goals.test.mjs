@@ -48,6 +48,19 @@ test('all earlier component shares survive. Only a reviewed denominator changes'
   assert.equal(reviewGoal('3D',14).monitor,ritual('3D'));
   assert.equal(reviewGoal('1B',2).monitor,seagrowContract({native:true}));
   assert.equal(reviewGoal('3D',14,'archive').monitor,cardContract('3D'));
+  const live18=reviewGoal('4E',18), old18=reviewGoal('4E',18,'archive');
+  assert.equal(live18.independent,true);
+  assert.equal(live18.source,'sanctuary_branch.py');
+  assert.equal(live18.monitor,null);
+  assert.deepEqual(live18.parts[0].test.slice(0,2),['any',old18.parts[0].test]);
+  assert.equal(live18.parts[0].test[2][1].length,4);
+  assert.equal(live18.parts[0].test.length,4);
+  assert.deepEqual(live18.parts[0].test[3][1].slice(1),[
+    ['state','Kas','sanctum','escaped-without-rod'],
+    ['state','artifact','sanctum','secured-by-party'],
+    ['state','party','Kas-trail','verified-outlook-to-ridge']]);
+  assert.deepEqual(live18.parts[1],old18.parts[1]);
+  for(const level of [17,19,20])assert.deepEqual(reviewGoal('4E',level).parts,reviewGoal('4E',level,'archive').parts);
   for(const k of ['1E','4D']) {
     assert.equal(reviewGoal(k).monitor,null);
     assert.equal(reviewGoal(k).independent,true);

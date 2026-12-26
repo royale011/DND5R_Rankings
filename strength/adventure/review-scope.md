@@ -40,7 +40,7 @@ python -B -m unittest discover -s tests -p 'test_adventure_mission_registry.py'
 | 3D | [仪式](breach_contract.mjs)以有效窗口内真正开门为准。后续个人回程和通路关闭仍要各自成立 | 是否持续护持和受伤另记 |
 | 4D | [撤退](passage.md)必须有同一局面下兼容其他战果的退路。[两路撤回](outpost.md)允许原队员安全分开 | 不能以简单的全员同处一地代替能力验证。旧图的体型问题见[后续修正](pursuit.md) |
 
-1E 和 4D 必须另核对逐人证据。`reviewGoal` 对这两题返回 `independent: true` 和空的 `monitor`，分项仍可查。4E 要给实际等级。归档时显式选 `archive`。1A 和 2D 的目标从验过的原生运行包取出，保留包和目标文件的指纹。核对入口不会改写封存包。2D 在副本中更新救援的验收时点，再与新目标逐项核对。旧版的 `current_contracts.mjs` 负责当时的题卡和 1B 调整，单独加载它不能覆盖其后各题自己的改动。
+1E、4D 和 [4E 的 18 级](sanctum.md)必须另核对实际证据。`reviewGoal` 对这三题返回 `independent: true` 和空的 `monitor`，分项仍可查。4E 要给实际等级。归档时显式选 `archive`。1A 和 2D 的目标从验过的原生运行包取出，保留包和目标文件的指纹。核对入口不会改写封存包。2D 在副本中更新救援的验收时点，再与新目标逐项核对。旧版的 `current_contracts.mjs` 负责当时的题卡和 1B 调整，单独加载它不能覆盖其后各题自己的改动。
 
 ## 从已判结果读上下界
 

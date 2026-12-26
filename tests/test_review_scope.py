@@ -38,4 +38,4 @@ class Scope(unittest.TestCase):
         )
         self.assertFalse(any(row["rankEligible"] for row in plan))
         self.assertEqual(sum(row["thisStudy"] for row in plan), 80)
-        self.assertEqual({q["day"] for q in targets if q["separate"]}, {"1E", "4D"})
+        self.assertEqual({q["day"] for q in targets if q["separate"]}, {"1E", "4D", "4E.18"})
