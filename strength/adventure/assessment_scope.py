@@ -70,6 +70,14 @@ def build():
         for name, value in t.parts:
             group = name.split("/")[0]
             shapes[group].update(count=1, price=value)
+        labels = " / ".join(
+            f"{k} × {c['count']} = {c['price']}" for k, c in shapes.items()
+        )
+        if t.choices:
+            labels = " | ".join(
+                policy + " " + ", ".join(f"{k} {price}" for k, price in parts)
+                for policy, parts in t.choices
+            )
         scope.append(
             {
                 "tier": t.tier,
@@ -82,11 +90,8 @@ def build():
                 "conditions": t.scope,
                 "state": t.kind,
                 "procedure": t.proof,
-                "parts": len(t.parts),
-                "unitWeights": " / ".join(
-                    f"{k} × {charged['count']} = {charged['price']}"
-                    for k, charged in shapes.items()
-                ),
+                "parts": t.units,
+                "unitWeights": labels,
                 "exposure": t.weight,
                 "extent": current.budget(*key),
                 "routes": count,
@@ -104,7 +109,7 @@ def build():
     summary = []
     for tier in range(1, 5):
         active = Counter()
-        for kind in ("registered", "pilot", "pending"):
+        for kind in ("registered", "pilot", "comparison", "pending"):
             q = weights[tier, kind]
             active.update(q)
             summary.append(
@@ -127,6 +132,17 @@ def goal_steps():
     # Confirm current lookup keeps the old per-part denominators, including
     # all 1,000 main travelers and the distinct individual rescue slots.
     for (level, k), target in current.targets().items():
+        if target.choices:
+            current.lily_goals.self_check(target)
+            # Record one unit per fact, never an additional day per pricing.
+            for name, _ in target.choices[0][1]:
+                yield (
+                    level,
+                    k,
+                    name,
+                    tuple(dict(p)[name] for policy, p in target.choices),
+                )
+            continue
         if not target.parts:
             continue
         seen = set()
@@ -319,7 +335,7 @@ def tables():
     plans, weights = build()
     goals = Counter((n, k) for n, k, _, _ in goal_steps())
     require(
-        set(goals) == {(n, k) for (n, k), x in current.targets().items() if x.parts},
+        set(goals) == {(n, k) for (n, k), x in current.targets().items() if x.units},
         "missing scoring tests",
     )
     rows = [*verify_patrol(), *verify_giant()]
@@ -353,6 +369,7 @@ def meta():
                 sys.modules[__name__],
                 current.review_scope,
                 current.continuity_start,
+                current.lily_goals,
                 current.chapter_endings,
                 current.chapter_endings.mine,
                 current.chapter_endings.gates,

@@ -89,8 +89,19 @@ def verify():
     return {"sources": ly.verify(), "links": digest(PINS), "version": BASE_COMBAT}
 
 
-def change(original):
-    require(sha(original) == BASE_COMBAT, "inspect current native cold combat")
+ENGINES = {
+    "standard": BASE_COMBAT,
+    "named": "9fa34c5547f366c596e14e6b8b1895b605943b5291534f32f5b3945d01198351",
+    "named-steel": "c6956fef0a71f11dad78d5ceaecc96ccb8ef12ec28f77e869017bc7d69d1110f",
+    "warlord316": "0c44ac2b54768b4f529ed355c6863060363eb813a95a66cf8fcc51025ebdc586",
+}
+
+
+def change(original, edition="standard"):
+    require(
+        edition in ENGINES and sha(original) == ENGINES[edition],
+        "inspect current native cold combat",
+    )
     code = original.decode()
 
     def edit(pattern, new):
@@ -113,9 +124,10 @@ def change(original):
         "if(!living.includes(i))throw Error('ineligible target');",
     )
     edit("const m=e.m,d=day.r;", "const m=e.m,d=opt.tower.attack(e,round);")
+    guard = "&&!e.steelDefeated" if edition == "named-steel" else ""
     edit(
-        "for(let j=0;j<m.swings&&a.hp>0;j++){",
-        "for(let j=0;j<m.swings&&a.hp>0;j++){d.swing(j);",
+        "for(let j=0;j<m.swings&&a.hp>0" + guard + ";j++){",
+        "for(let j=0;j<m.swings&&a.hp>0" + guard + ";j++){d.swing(j);",
     )
     edit(
         "m.printedType||(m.name==='Lichen Lich'?",

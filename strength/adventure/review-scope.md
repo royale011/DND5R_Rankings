@@ -8,7 +8,15 @@
 
 [防护、附身与四项交付](../../docs/work-notes/2026-12-26-spirits.md)分别由 [spirit_cases](spirit_cases.py) 和 [quest_returns](quest_returns.py) 核实。
 
-[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。两个未核定完整分项的候选仍为 `pending`。[五级画像](portrait_rules.py)和[十六级尖塔](spire_resources.py)的局部试算不得冒充两次完整出发。
+[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。[十六级尖塔](spire_resources.py)仍为 `pending`。[五级画像](lily_goals.py)为 `comparison`，八份验收事实供两种方案读取。要获得两套结果，先交同一份现场记录。没有直接指定受害人配比时拒绝给单一读数。一次试算只占一个题位。见[复测与尚未解决的部分](../../docs/work-notes/2026-12-26-lily-verdicts.md)。
+
+```python
+from strength.adventure.lily_goals import PEOPLE, Receipt, read, paired
+from strength.adventure.mission_registry import current
+facts = read([Receipt(name, ended=60) for name in PEOPLE], at=120)
+result = paired(current(5, "spa"), facts)
+assert all((float(s.low), float(s.high)) == (0.25, 1) for s in result.values())
+```
 
 ## 先核实这个等级有没有这道题
 

@@ -11,6 +11,7 @@ from strength.adventure import (
     continuity_start,
     current_bank,
     day_ranges,
+    lily_goals,
     review_scope,
 )
 from strength.adventure.captive_report import data
@@ -139,11 +140,17 @@ class Target:
     weight: F
     kind: str
     parts: tuple[tuple[str, F], ...]
+    choices: tuple[tuple[str, tuple[tuple[str, F], ...]], ...] = ()
+
+    @property
+    def units(self):
+        return len(self.choices[0][1]) if self.choices else len(self.parts)
 
     def __post_init__(self):
         require(
-            self.kind in ("registered", "pilot", "pending")
-            and bool(self.parts) == (self.kind != "pending")
+            self.kind in ("registered", "pilot", "pending", "comparison")
+            and bool(self.parts) == (self.kind in ("registered", "pilot"))
+            and bool(self.choices) == (self.kind == "comparison")
             and self.start
             and self.goal
             and self.scope
@@ -151,49 +158,78 @@ class Target:
             and 0 < self.weight <= 1,
             "missing task",
         )
-        if self.parts:
+        if self.choices:
             require(
-                len(dict(self.parts)) == len(self.parts)
-                and all(t and isinstance(q, F) and q > 0 for t, q in self.parts)
-                and sum(dict(self.parts).values()) == 1,
+                (self.level, self.key) == (5, "spa")
+                and self.choices == lily_goals.PLANS,
+                "unverified comparison",
+            )
+        checks = (
+            [parts for _, parts in self.choices]
+            if self.choices
+            else [self.parts]
+            if self.parts
+            else []
+        )
+        for parts in checks:
+            require(
+                len(dict(parts)) == len(parts)
+                and all(t and isinstance(q, F) and q > 0 for t, q in parts)
+                and sum(dict(parts).values()) == 1,
                 "unpriced outcome",
             )
 
     @property
     def signature(self):
-        return digest(
-            [
-                self.key,
-                self.level,
-                self.tier,
-                self.book,
-                self.chain,
-                self.start,
-                self.goal,
-                self.scope,
-                self.proof,
-                self.source,
-                self.source_digest,
-                str(self.weight),
-                self.kind,
-                [[k, str(w)] for k, w in self.parts],
-            ]
-        )
+        spec = [
+            self.key,
+            self.level,
+            self.tier,
+            self.book,
+            self.chain,
+            self.start,
+            self.goal,
+            self.scope,
+            self.proof,
+            self.source,
+            self.source_digest,
+            str(self.weight),
+            self.kind,
+            [[k, str(w)] for k, w in self.parts],
+        ]
+        if self.choices:
+            spec.append(
+                [
+                    [name, [[k, str(p)] for k, p in parts]]
+                    for name, parts in self.choices
+                ]
+            )
+        return digest(spec)
 
-    def value(self, results):
+    def value(self, results, *, policy=None):
+        if self.choices:
+            require(
+                type(policy) is str and policy in dict(self.choices),
+                "choose exactly one trial allocation",
+            )
+            lily_goals.validate(results)
+            parts = dict(self.choices)[policy]
+        else:
+            require(policy is None, "inapplicable policy")
+            parts = self.parts
         # Only a scene-specific adjudicator may set False. Absence of a completed
         # mission, or following a branch that bypasses this condition, is not False.
         require(
-            self.parts
+            parts
             and type(results) is dict
-            and set(results) == set(dict(self.parts))
+            and set(results) == set(dict(parts))
             and all(type(v) is bool or v is None for v in results.values()),
             "unreviewed, missing, or other goal",
         )
         if self.kind == "registered":
             return Span(*review_scope.confirmed_bounds(self.key, self.level, results))
-        low = sum((w for k, w in self.parts if results[k] is True), F())
-        left = sum((w for k, w in self.parts if results[k] is None), F())
+        low = sum((w for k, w in parts if results[k] is True), F())
+        left = sum((w for k, w in parts if results[k] is None), F())
         return Span(low, low + left)
 
 
@@ -241,6 +277,7 @@ def targets():
                 limit = "无须先起疑就能自己保管或留守。击败、保杖、获知地点须齐备，或在失窃后实际追到甲壳脊。卡斯空手离去时须验证去向、保住法杖且实际追到。三条路只计一份。"
             if tag == "4E" and n == 19:
                 limit = "已走过的路保留前段支出。若跳章或未发生破封，整对另用同一条件比较，不能单方恢复或自动加分。"
+            choices = ()
             if unit.status == "reference":
                 k = (tag, n) if tag == "4E" else tag
                 description = LABELS[k]
@@ -255,7 +292,15 @@ def targets():
                     candidate["level"] == n and candidate["book"].lower() == unit.book,
                     "wrong chapter",
                 )
-                if tag in chapter_endings.CASES:
+                if tag == "spa":
+                    require(n == 5, "wrong chapter")
+                    description = "查明变貌交易，逐人核实解咒与脱险"
+                    limit += " 每人解咒占其份额的 25%，真正脱险再计 75%。优先找人和四人等份并列试算。"
+                    kind = "comparison"
+                    parts = ()
+                    choices = lily_goals.PLANS
+                    proof = "lily_goals.py"
+                elif tag in chapter_endings.CASES:
                     lv, description, note, parts = chapter_endings.CASES[tag]
                     require(n == lv, "different trial level")
                     limit += " " + note
@@ -317,6 +362,7 @@ def targets():
                 schedule[n, tag],
                 kind,
                 parts,
+                choices,
             )
     require(
         active.keys() == schedule.keys()

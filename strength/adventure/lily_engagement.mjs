@@ -10,13 +10,13 @@ import { face } from './outpost_gate.mjs';
 
 const labels = ['Morgan', 'kitchen', 'sentry'];
 
-export async function native(dir) {
+export async function native(dir, section = dir) {
   const load = (k) =>
     import(pathToFileURL(dir + '/runtime/standard/tier-adventure-days/trial/' + k + '.mjs').href);
   const { Day } = await load('actions');
   const { prepareProfiles } = await load('actors');
   const { battle, enemy, setup, readyCombat } = await load('combat');
-  const { actors, world, names, tools } = JSON.parse(readFileSync(dir + '/field.json'));
+  const { actors, world, names, tools, extra = {} } = JSON.parse(readFileSync(section + '/field.json'));
   world.window = { lily: 0 };
   world.sccBarbsMode = 'on';
   world.monsters['Green Hag'] = {
@@ -40,7 +40,7 @@ export async function native(dir) {
     swings: 1,
     printedType: 'slashing',
   };
-  return { Day, prepareProfiles, battle, enemy, setup, readyCombat, actors, world, names, tools };
+  return { Day, prepareProfiles, battle, enemy, setup, readyCombat, actors, world, names, tools, extra };
 }
 
 export function entrance(actors, { inventory = {}, returned = true, skill = true } = {}) {
@@ -51,18 +51,26 @@ export function entrance(actors, { inventory = {}, returned = true, skill = true
     const x = a.card;
     const strengthHelp = actors.some((b) => b !== a && b.card.trained.includes('Athletics'));
     menu.push({ who: a, index: 0, method: 'Athletics', aid: strengthHelp });
-    const tools = Object.keys(x.levels)
-      .map((k) => inventory[k])
-      .find((q) => q?.held && q.trained);
-    if (!returned || !tools) continue;
+    const tools =
+      x.lock ??
+      Object.keys(x.levels)
+        .map((k) => inventory[k])
+        .find((q) => q?.held && q.trained);
+    if (!returned || !tools?.held || !tools.trained) continue;
     assert.ok(tools.modifier === x.skill[2] && x.skill[2] === x.stat[1] + 3, 'unverified tool bonus');
     const extra = actors.some(
       (b) =>
         b !== a && Object.keys(b.card.levels).some((k) => inventory[k]?.trained && inventory[k]?.held),
     );
-    menu.push({ who: a, index: 2, method: 'Tools', aid: (skill && tools.sleight) || extra });
+    menu.push({
+      who: a,
+      index: 2,
+      method: 'Tools',
+      aid: (skill && tools.sleight) || extra,
+      value: skill && tools.sleight ? Math.max(x.skill[2], tools.sleightMod ?? x.skill[2]) : x.skill[2],
+    });
   }
-  const score = (o) => o.who.card.skill[o.index] + (o.aid ? 3.325 : 0);
+  const score = (o) => (o.value ?? o.who.card.skill[o.index]) + (o.aid ? 3.325 : 0);
   // Prefer the less noisy tool when the expected totals tie.
   menu.sort((a, b) => score(b) - score(a) || b.index - a.index);
   return menu[0];
@@ -132,7 +140,7 @@ export function visit(cards, seed, conditions, log = false) {
   c.note('separation-observed');
   // Work until the first real success or loss of the opening. Choose based on the
   // party's trained capability, not on the next d20. Other attempts and entry routes remain open.
-  const { who, index, method, aid } = entrance(c.actors, conditions);
+  const { who, index, method, aid, value } = entrance(c.actors, conditions);
   out.door = 1;
   out.usingTools = Number(method === 'Tools');
   let opened = false;
@@ -141,7 +149,7 @@ export function visit(cards, seed, conditions, log = false) {
     c.spend(6);
     const roll = Math.max(c.roll('T13', who, 20), aid ? c.roll('T13-help', who, 20) : 0);
     c.note('tower-door', who.id, method, roll);
-    opened = roll + who.card.skill[index] >= 15;
+    opened = roll + (value ?? who.card.skill[index]) >= 15;
   }
   if (!opened) return end('door-retry');
   c.spend(6);
@@ -210,14 +218,15 @@ function transfer(a, c, initialState) {
   assert.ok(a.hp > 0 && !a.dead && a.hp <= c.hp);
   q.hp = a.hp;
   assert.equal(a.hd, q.dice.length);
-  q.slots = q.slots.map((_, i) => (c.levels.Warlock ? 0 : (a.slots[i] ?? 0)));
+  q.slots = q.slots.map((_, i) => (c.levels.Warlock && !a.p.named ? 0 : (a.slots[i] ?? 0)));
   q.stock.wind = Number(a.wind);
   q.stock.song = a.inspire;
   if (c.levels.Cleric) q.stock.spark = a.channel;
   if (c.levels.Paladin) q.stock.lay = a.lay;
   if (c.celestial) q.stock.light = a.healPool;
   if (c.mercy) q.stock.focus = a.focus;
-  if (c.levels.Warlock) q.stock.pact = a.slots[2];
+  if (c.levels.Warlock) q.stock.pact = a.p.named ? a.namedPact : a.slots[2];
+  if (c.freeWord && a.used.has('Healing Word')) q.stock.freeWord = 0;
   return q;
 }
 

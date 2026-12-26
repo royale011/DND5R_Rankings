@@ -21,7 +21,7 @@ class Targets(unittest.TestCase):
             checker.run(),
             {
                 "selection.csv": 53,
-                "summary.csv": 12,
+                "summary.csv": 16,
                 "verification.csv": 262,
                 "decisions.csv": 18,
                 "earlier.csv": 216,
@@ -30,9 +30,9 @@ class Targets(unittest.TestCase):
         )
         self.assertEqual(
             Counter(t.kind for t in self.entries.values()),
-            Counter(registered=28, pilot=23, pending=2),
+            Counter(registered=28, pilot=23, comparison=1, pending=1),
         )
-        self.assertEqual(sum(len(t.parts) for t in self.entries.values()), 1123)
+        self.assertEqual(sum(t.units for t in self.entries.values()), 1131)
 
     def test_actual_target(self):
         self.assertEqual(
