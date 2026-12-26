@@ -48,6 +48,14 @@ LABELS = {
     ("4E", 20): "拆除三处半位面并实际放逐维克那",
 }
 CLOSE = {
+    "frozen": (
+        "在有效时间内把解药送到村里，分别核实四名家人是否服药",
+        "Irven、Fenton、Honor、Magic 各占四分之一试算。另查全家获救。取药、队员自用、送达、服用分记。",
+    ),
+    "miners": (
+        "分别救出 Wallin、Elise、Karthim",
+        "只测首次面对碎片守卫前。三名矿工确认脱险各占三分之一试算。向 Halia 报告和矿脉分成另记。",
+    ),
     "colossus": (
         "带齐第二、第三块碎片，实际通过椭圆门返回印记城",
         "取得第三块是升级和自毁节点。先核实可以到达的下层回援。未经证实的上层后续保留未决。",
@@ -59,6 +67,10 @@ CLOSE = {
 }
 # A published day reward is never inferred from a source pointer or a successful partial experiment.
 PILOTS = {
+    "frozen": tuple(
+        ("cured/" + p, F(1, 4)) for p in ("Irven", "Fenton", "Honor", "Magic")
+    ),
+    "miners": tuple(("safe/" + p, F(1, 3)) for p in ("Wallin", "Elise", "Karthim")),
     "colossus": (("delivery", F(1)),),
     "pyarados": (
         ("Yaris", F(1, 12)),
@@ -192,11 +204,12 @@ def targets():
                     description, limit = CLOSE[tag]
                     parts = PILOTS[tag]
                     kind = "pilot"
-                    proof = (
-                        "carrier_costs.py"
-                        if tag == "colossus"
-                        else "continuation_review.py"
-                    )
+                    proof = {
+                        "colossus": "carrier_costs.py",
+                        "pyarados": "continuation_review.py",
+                        "frozen": "patient_delivery.py",
+                        "miners": "patient_delivery.py",
+                    }[tag]
                     if tag == "pyarados":
                         require(
                             unit.chain == "pyarados-militia",
