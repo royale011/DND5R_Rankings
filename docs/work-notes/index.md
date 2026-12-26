@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [什么情况下能分出先后](2026-12-26-day-ranges.md)核对分数范围、整段生涯的环境选择与「并列待定」。查看[两题未决](../weight-preview/road.html#sameKit)。
+
 - [巨像上层的未决能否改变结论](2026-12-26-overlap.md)按实际交付复核同一批开局，分开比较五种假设。
 - [谁有机会追问、谁能补救](2026-12-26-testimony.md)按七级开场核对灵光一闪、诗人激励、战术思维与辩解。查看[问话试算](../weight-preview/goldwarren.html#speech)。
 

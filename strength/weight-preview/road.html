@@ -135,7 +135,13 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <p id="choiceSense" class="callout" aria-live="polite"></p>
 <table><thead><tr><th scope="col">打法</th><th scope="col">甲</th><th scope="col">乙</th><th scope="col">甲减乙</th></tr></thead><tbody id="roleNumbers"></tbody></table>
 <small>单位为百分点。前两列是相对普通替补的净增。只算已确认的成果，民团试用救援 25%、交石 75%，巨像按上方选择计算，完成交付仍是满分。沿用首次取件分工，未合并额外取件尝试和接合碎片的对照。安危另查。长弓与前排的差异来自配法，不代表误差范围。</small>
-<p id="rangeNote"></p><details><summary>巨像还有多少场没确认交付？</summary>
+<p id="rangeNote"></p>
+<div id="boundView"><h3>计入未决后续，能分出先后吗？</h3>
+<p id="relation" class="callout" aria-live="polite"></p>
+<table><thead><tr><th scope="col">两题净增</th><th scope="col">下界</th><th scope="col">上界</th></tr></thead><tbody id="boundRows"></tbody></table>
+<p id="slack"></p>
+<small>单位为百分点。下界给替补所有仍未排除的成果，上界给参评队所有仍未排除的成果。甲减乙用的是同一支替补队，所以这一项会抵消。上下界没有假定某一种后续更常见，也不是抽样误差。这里没有算整个阶段的成绩。</small></div>
+<details><summary>巨像还有多少场没确认交付？</summary>
 <p id="returnNote" class="muted"></p>
 <table><thead><tr><th scope="col">队伍</th><th scope="col">待确认</th><th scope="col">其中在上层</th><th scope="col">回援新增</th></tr></thead><tbody id="unsettled"></tbody></table>
 <small>“上层”指至少一块碎片还在上层。未确认还包括没有完成取件的开局。这里不能把未知后续当成失败，已确认净增也不能代替完整成绩。</small></details><small>拖动只改变这张表的试算。每种打法分到的份额和它重放了多少次无关。未决后续和还没接入的规则都可能改变结果。</small></details></section>
@@ -184,7 +190,7 @@ function showRoles(){
  const common=id('originSelect').value==='common';
  const claim=id('prize').value,wave=id('waves').value,job=id('styleJob').value;
  const ground=id('ground').value;
- const {counts,scale,remaining,added,unknown,reserve}=returnStudy[common?'farmer':'original'][g][wave][job][ground][claim];
+ const {counts,scale,remaining,added,unknown,reserve,room,tail}=returnStudy[common?'farmer':'original'][g][wave][job][ground][claim];
  const w=Number(id('shareFront').value);
  const left=counts[i],right=counts[j],x=left[0]-right[0],y=left[1]-right[1];
  const name=k=>subjects[k][0],details=k=>name(k)+'（'+subjects[k][1]+'）';
@@ -196,6 +202,12 @@ function showRoles(){
  id('roleNumbers').replaceChildren(row('长弓',100*left[0],100*right[0]),row('前排',100*left[1],100*right[1]),row('合计',mix(left),mix(right)));
  const gap=mix(left)-mix(right);
  id('choiceSense').textContent=gap===0?'按当前份额，两者的已确认贡献相同。':name(gap>0?i:j)+'的已确认贡献高 '+(Math.abs(gap)/scale).toFixed(3)+' 个百分点。';
+ const limit=(t,upper)=>signed((upper?Math.ceil(t*1000/scale):Math.floor(t*1000/scale))/1000,3);
+ const span=(label,lo,hi)=>tr([label,limit(lo,false),limit(hi,true)]);
+ const lo=i===j?0:gap-mix(room[j]),hi=i===j?0:gap+mix(room[i]);
+ id('relation').textContent=i===j?'同一席位和同一份证据，差为零。':lo>0?'整个范围内甲都较高。':hi<0?'整个范围内乙都较高。':lo===0&&hi===0?'两者同分。':'并列待定。当前证据不能确定甲、乙的先后。';
+ id('boundRows').replaceChildren(span('甲',mix(left)-100*tail,mix(left)+mix(room[i])),span('乙',mix(right)-100*tail,mix(right)+mix(room[j])),span('甲减乙',lo,hi));
+ id('slack').textContent='仍未排除的任务收益，甲队至多 '+limit(mix(room[i]),true)+'，乙队至多 '+limit(mix(room[j]),true)+'，普通替补队至多 '+limit(100*tail,true)+' 个百分点。';
  const listing=(label,k,n)=>tr([label,remaining[k][n],unknown[k][n],added[k][n]]);
  id('returnNote').textContent=(ground==='lit'?'这组假定下层通道安全、物品可见，按实际拿齐、带出及过门结算。':'原观察停止时，尚未加入下层回援。')+'普通替补还有 '+reserve+' 场待确认。';
  id('unsettled').replaceChildren(listing('甲弓',i,0),listing('甲前排',i,1),listing('乙弓',j,0),listing('乙前排',j,1));

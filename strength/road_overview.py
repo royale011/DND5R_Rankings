@@ -218,8 +218,56 @@ def milestones():
     return result
 
 
+def _road_uncertainty():
+    values = {}
+    for origin, folder in (("original", "style-check"), ("farmer", "common-origin")):
+        for t in data(ROOT / f"docs/work-notes/{folder}-20261226/outcomes.csv"):
+            if t["job"] != "road" or t["repeat"] != "8":
+                continue
+            k = origin, t["grid"], t["batch"], t["style"], t["name"]
+            d = int(t["denominator"])
+            pair = int(t["lower"]), int(t["upper"])
+            require(
+                k not in values
+                and 0 <= pair[0] <= pair[1] <= d == 96 * int(t["starts"])
+                and t["rankEligible"] == "False",
+                "wrong day bounds",
+            )
+            values[k] = pair
+    return values
+
+
+def _verify_windows(rows):
+    checked = 0
+    for x in data(ROOT / "docs/work-notes/day-ranges-20261226/scenarios.csv"):
+        table = rows[x["origin"]][x["grid"]][x["batch"]][x["exit"]]["lit"]["delivery"]
+        n = table["scale"]
+
+        def fraction(k, table=table, x=x, n=n):
+            a, b = table[k][x["name"]]
+            return {
+                "archer": Fraction(a, n),
+                "front": Fraction(b, n),
+                "mean": Fraction(a + b, 2 * n),
+            }[x["style"]]
+
+        known = fraction("counts")
+        require(
+            x["rankEligible"] == "False"
+            and known == Fraction(x["confirmed"])
+            and fraction("room") == Fraction(x["actorOpen"])
+            and Fraction(table["tail"], n) == Fraction(x["reserveOpen"])
+            and known + fraction("room") == Fraction(x["high"])
+            and known - Fraction(table["tail"], n) == Fraction(x["low"]),
+            "range differs from replay",
+        )
+        checked += 1
+    require(checked == 432, "partial interval check")
+
+
 def returns():
     records = {}
+    pending = _road_uncertainty()
     for x in data(ROOT / "docs/work-notes/conditional-return-20261226/intervals.csv"):
         require(x["rankEligible"] == "False", "unreviewed conditional score")
         unit = 2 * 12 * 8 * int(x["starts"])
@@ -236,6 +284,7 @@ def returns():
                 {
                     "scale": unit,
                     "counts": {},
+                    "room": {},
                     "unknown": {},
                     "added": {},
                     "remaining": {},
@@ -244,6 +293,21 @@ def returns():
             )
             at = ("archer", "front").index(x["style"])
             value = Fraction(x[item + "TwoTasks"]) * unit
+            header = (x["input"], x["grid"], x["batch"])
+            lo, hi = pending[*header, x["style"], x["name"]]
+            base, ceiling = pending[*header, "reserve", "off"]
+            # Here both giant outcomes can still have at most full delivery.
+            # This is a broad diagnostic, not a model of how often it happens.
+            half = unit // 2
+            more = hi - lo - Fraction(x[item + "Low"]) * half
+            tail = ceiling - base + Fraction(x[item + "High"]) * half
+            require(
+                more.denominator == tail.denominator == 1
+                and table.setdefault("tail", int(tail)) == tail
+                and value == lo - base + Fraction(x[item + "Known"]) * half
+                and -unit <= value - tail <= value <= value + more <= unit,
+                "unmatched reserve or unbounded outcome",
+            )
             require(
                 value.denominator == 1
                 and table["scale"] == unit
@@ -255,6 +319,7 @@ def returns():
             )
             for key, n in (
                 ("counts", int(value)),
+                ("room", int(more)),
                 ("unknown", int(x["upperRoom"])),
                 ("added", int(x["added"])),
                 ("remaining", int(x["open"])),
@@ -262,6 +327,7 @@ def returns():
                 row = table[key].setdefault(x["name"], [None, None])
                 require(row[at] is None, "duplicated role")
                 row[at] = n
+    _verify_windows(records)
     return records
 
 
