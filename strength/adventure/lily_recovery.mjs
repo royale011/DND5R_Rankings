@@ -167,7 +167,24 @@ export class Recovery {
     this.now = clock.now;
     this.start = this.now;
     this.limit = clock.until;
-    this.actors = cards.map((c, i) => accept(c, entry[i], String(i), clock.now));
+    this.present = cards.map((c, i) => {
+      if (entry[i].status === 'dead') {
+        assert.ok(
+          entry[i].hp === 0 &&
+            entry[i].proof === c.proof &&
+            entry[i].confirmed === true &&
+            nat(entry[i].at) &&
+            entry[i].at <= clock.now,
+          'no death record',
+        );
+        return null;
+      }
+      assert.ok(!Object.hasOwn(entry[i], 'status'), 'unresolved actor');
+      return accept(c, entry[i], String(i), clock.now);
+    });
+    this.actors = this.present.filter(Boolean);
+    this.absences = entry.map((v, i) => (this.present[i] ? null : Object.freeze({ ...v })));
+    assert.ok(this.actors.length > 0, 'no surviving actor');
     this.seed = seed;
     this.draw = draw;
     this.counters = new Map();
@@ -265,14 +282,14 @@ export class Recovery {
   authority() {
     return (this.rests ??= new RestAuthority({
       clock: () => this.now,
-      health: (id) => ({ hp: this.actors[id].hp, dead: false }),
-      revision: (id) => this.actors[id].rev,
+      health: (id) => ({ hp: this.present[id].hp, dead: false }),
+      revision: (id) => this.present[id].rev,
       actors: this.actors.map((a) => ({ id: a.id, lastLongRestFinished: a.prior })),
-      recover: (e) => this.reset(this.actors[e.actorId], e.kind),
+      recover: (e) => this.reset(this.present[e.actorId], e.kind),
     }));
   }
 
-  // Given a site with independently verified cover. All four can rest.
+  // Given a site with verified cover for everyone still participating.
   // A real interruption ends this observation. Resuming the long rest
   // needs a new safety assessment, never an assumed completion.
   pause(kind, { stopAfter = null } = {}) {
@@ -484,15 +501,19 @@ export class Recovery {
   }
 
   snapshot() {
-    return this.actors.map((a) => ({
-      proof: a.card.proof,
-      hp: a.hp,
-      dice: a.dice.slice(),
-      slots: a.slots.slice(),
-      stock: { ...a.stock },
-      prayer: a.prayer,
-      cursed: a.cursed,
-      prior: a.prior,
-    }));
+    return this.present.map((a, i) =>
+      !a
+        ? { ...this.absences[i] }
+        : {
+            proof: a.card.proof,
+            hp: a.hp,
+            dice: a.dice.slice(),
+            slots: a.slots.slice(),
+            stock: { ...a.stock },
+            prayer: a.prayer,
+            cursed: a.cursed,
+            prior: a.prior,
+          },
+    );
   }
 }
