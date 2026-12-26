@@ -48,6 +48,14 @@ LABELS = {
     ("4E", 20): "拆除三处半位面并实际放逐维克那",
 }
 CLOSE = {
+    "codex": (
+        "按寻书委托，把《天界秘典》实际交还 Vasil",
+        "试算只用金库委托。停止仪式、Markos 本人或遗体到家、家族出资复活分别核实，另一个委托不叠加。",
+    ),
+    "hollow": (
+        "核实解除受害者的诅咒、消灭邪魔和 Serapio 活着见到母亲",
+        "双委托试算先看分离后实际消灭邪魔、保全 Serapio 并送回。两份委托先等份，解除诅咒、亲自击杀各占四分之一。只接受一项或由他人善后另查。",
+    ),
     "frozen": (
         "在有效时间内把解药送到村里，分别核实四名家人是否服药",
         "Irven、Fenton、Honor、Magic 各占四分之一试算。另查全家获救。取药、队员自用、送达、服用分记。",
@@ -67,6 +75,8 @@ CLOSE = {
 }
 # A published day reward is never inferred from a source pointer or a successful partial experiment.
 PILOTS = {
+    "codex": (("book", F(1)),),
+    "hollow": (("ends", F(1, 4)), ("defeated", F(1, 4)), ("delivered", F(1, 2))),
     "frozen": tuple(
         ("cured/" + p, F(1, 4)) for p in ("Irven", "Fenton", "Honor", "Magic")
     ),
@@ -209,6 +219,8 @@ def targets():
                         "pyarados": "continuation_review.py",
                         "frozen": "patient_delivery.py",
                         "miners": "patient_delivery.py",
+                        "codex": "hook_choices.py",
+                        "hollow": "hollow_rulings.py",
                     }[tag]
                     if tag == "pyarados":
                         require(

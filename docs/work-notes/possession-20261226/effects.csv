@@ -1,0 +1,29 @@
+﻿spell,level,treatAsPossession,resultWhenValid,listedWindow,automaticDeath,rankEligible
+Antimagic Field,8,False,no-separation-proof,0,False,False
+Antimagic Field,8,True,no-separation-proof,0,False,False
+Banishment,4,False,no-separation-proof,0,False,False
+Banishment,4,True,no-separation-proof,0,False,False
+Calm Emotions,2,False,no-separation-proof,0,False,False
+Calm Emotions,2,True,no-separation-proof,0,False,False
+Detect Evil and Good,1,False,no-separation-proof,0,False,False
+Detect Evil and Good,1,True,no-separation-proof,0,False,False
+Dispel Evil and Good,5,False,unproved-classification,0,False,False
+Dispel Evil and Good,5,True,ends-possession,0,False,False
+Dispel Magic,3,False,no-separation-proof,0,False,False
+Dispel Magic,3,True,no-separation-proof,0,False,False
+Greater Restoration,5,False,curse-ruling,0,False,False
+Greater Restoration,5,True,curse-ruling,0,False,False
+Hallow,5,False,no-separation-proof,0,False,False
+Hallow,5,True,while-inside,0,False,False
+Lesser Restoration,2,False,separate-300,300,False,False
+Lesser Restoration,2,True,separate-300,300,False,False
+Magic Circle,3,False,circle-only,0,False,False
+Magic Circle,3,True,circle-only,0,False,False
+Protection from Evil and Good,1,False,ward-only,0,False,False
+Protection from Evil and Good,1,True,ward-only,0,False,False
+Protection from Poison,2,False,no-separation-proof,0,False,False
+Protection from Poison,2,True,no-separation-proof,0,False,False
+Remove Curse,3,False,separate-300,300,False,False
+Remove Curse,3,True,separate-300,300,False,False
+Sanctuary,1,False,no-separation-proof,0,False,False
+Sanctuary,1,True,no-separation-proof,0,False,False
