@@ -2,6 +2,9 @@
 
 ## 当前评测
 
+- [谁先用绳](2026-12-26-line-priority.md)核对十三个本职和普通替补在巨像的分工与回援。[切换队伍与现场](../weight-preview/ropes.html)
+- [先攻与抗性](2026-12-26-order-and-damage.md)核对九个子职、两次先攻、混合伤害及取件后的安危。
+
 - [围攻的十分钟，谁还来得及](2026-12-26-remaining-actions.md)按现场分别核对到站、撤回、破门和交石。[切换七种后续](../weight-preview/road.html#sameKit)。
 
 - [什么情况下能分出先后](2026-12-26-day-ranges.md)核对分数范围、整段生涯的环境选择与「并列待定」。查看[两题未决](../weight-preview/road.html#sameKit)。
