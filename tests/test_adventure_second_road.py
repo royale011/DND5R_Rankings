@@ -1,6 +1,6 @@
 import unittest
 
-from strength.adventure import fork_measurement as study
+from strength.adventure import via_fork_report as study
 from strength.adventure.captive_report import data
 
 

@@ -19,7 +19,7 @@ python -B -m strength.volunteer_choices
 - [第二个任务](second_mission.py)只沿用同一批能复核的人物卡。两种取件安排共用分歧前的状态。[接回可用动作](restored_actions.py)只在指定人物上生效，退出时恢复原来的执行方法。[备选策略](priority_actions.py)、[移动](visible_movement.py)与[受击](incoming_attacks.py)另行核对。观察动作时必须保留当时地图生效的路径与占格规则。观察前后应能重现相同的付款和结果。
 - [税站接续](action_arrival.py)把动作带入后段，留在后方的人仍然缺席。功力、灵能骰和引导神力按本人余量和确有凭据的恢复核对。[重复核算](ability_confirmation.py)按 1、2、4、8 取同一串后段记录的前几次。每个开局的整题份额不变。表中 `change12` 为山路增减人次乘重复数、再加交付增减乘九，除以 `scale` 得到试算变化。两种量距和分批、合批结果互不相加。
 - [原队留守](remaining_party.py)重放到过税站的原记录。不能凭前两栏相同推定第三栏的战斗过程也相同。[逐条核实](remaining_report.py)只对已证明的人员、敌人和当时行动机会下结论。允许已撤离者主动回援时，结局为未决。若按不再回来试，`limited` 是仍未验收交付的场次。另一列 `handOpen` 保留原范围。
-- [再次出发](via_fork.py)从原先抵达安全处后的治疗记录接续。传送术付费、卷轴持有人、同意、行动顺序、十尺范围和落点分别核实。先走四英里半，再按原来最后半英里的视听与行进程序处理，取消前一场的七十尺行进奖励。只有假设沿路没有再受阻拦、首次接近才开战，才进入这批税站交锋。原有三名民兵在城内，不加入战斗。[复核表](fork_measurement.py)按真实进入的组数记录 `entered`。从山路起算时，这些行进都已超过时限。按交付净增试算仍除以全部开局，不除以到站的场次。两份生还变化只涵盖实际重放的部分。
+- [再次出发](via_fork.py)从原先抵达安全处后的治疗记录接续。传送术付费、卷轴持有人、同意、行动顺序、十尺范围和落点分别核实。先走四英里半，再按原来最后半英里的视听与行进程序处理，取消前一场的七十尺行进奖励。只有假设沿路没有再受阻拦、首次接近才开战，才进入这批税站交锋。原有三名民兵在城内，不加入战斗。[复核表](via_fork_report.py)按真实进入的组数记录 `entered`。从山路起算时，这些行进都已超过时限。按交付净增试算仍除以全部开局，不除以到站的场次。两份生还变化只涵盖实际重放的部分。
 
 ## 需要重新执行时
 
@@ -53,7 +53,7 @@ python -B -m strength.adventure.ability_measurement "$w/confirmation" "$w/observ
 python -B -m strength.adventure.remaining_party "$roles" "$w/remain" "$n"
 python -B -m strength.adventure.remaining_report "$w/remain" "$w/ending"
 python -B -m strength.adventure.via_fork "$roles" "$w/secondTrip" "$n"
-python -B -m strength.adventure.fork_measurement "$w/secondTrip" "$w/return"
+python -B -m strength.adventure.via_fork_report "$w/secondTrip" "$w/return"
 ```
 
 后两组沿用已签收的 41 席记录。前面 11 项干预的名单、配法和执行条件各有来源。不能因为都用了同样的开局，就把不同版本的前后段接起来。
