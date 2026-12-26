@@ -48,7 +48,7 @@ def armory(log, room, quantity, enabled):
     return quantity - t["shots"]
 
 
-def party(arm, seat, raw):
+def party(arm, seat, raw, people):
     z, paths, logs, series = raw
     enabled = arm == "enabled"
     require(
@@ -77,10 +77,10 @@ def party(arm, seat, raw):
             )
         )
         results["road", n] = row
-    for kind, v in zip(
-        study.AREAS[1:], study.paired.validate_modes(paths), strict=True
+    for kind, v, who in zip(
+        study.AREAS[1:], study.paired.validate_modes(paths), people, strict=True
     ):
-        row = study.colossus(v)
+        row = study.colossus(v, who)
         row["active"] = int(
             any(logs.get(site, {}).get("proficiency") for site in ("den", "mouth"))
         )
@@ -160,8 +160,22 @@ def compute(out):
                     len(arms) == 3 and arms[0][:3] == arms[1][:3] and not arms[1][3],
                     "not matched",
                 )
-                before = party("parent", slot, arms[0])
-                after = party("enabled", slot, arms[2])
+                before = party(
+                    "parent",
+                    slot,
+                    arms[0],
+                    study.exit_confirm.identities(
+                        "spears", seed, slot, "parent", "", g, arms[0][1]
+                    ),
+                )
+                after = party(
+                    "enabled",
+                    slot,
+                    arms[2],
+                    study.exit_confirm.identities(
+                        "spears", seed, slot, "enabled", "", g, arms[2][1]
+                    ),
+                )
                 ends = []
                 for result, sample in ((before, arms[0]), (after, arms[2])):
                     entry = result["road", study.N]
@@ -189,12 +203,20 @@ def compute(out):
                     len(field) == (study.N if field[0]["arrived"] else 1),
                     "uncounted reserve",
                 )
-                giant = study.paired.validate_modes(inputs[3])
+                people = study.exit_confirm.identities(
+                    "cards", seed, slot, "reserve", "off", g, inputs[3]
+                )
+                giant = [
+                    study.colossus(a, b)
+                    for a, b in zip(
+                        study.paired.validate_modes(inputs[3]), people, strict=True
+                    )
+                ]
                 for (mission, n), x in before.items():
                     refact = (
                         study.field(field, n)
                         if mission == "road"
-                        else study.colossus(giant[study.AREAS.index(mission) - 1])
+                        else giant[study.AREAS.index(mission) - 1]
                     )
                     score = pair(x, after[mission, n], refact)
                     for batch in ("all", "a" if j < 286 else "b"):

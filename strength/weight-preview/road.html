@@ -40,6 +40,7 @@ input[type=search]{display:block;width:100%;background:var(--face);color:inherit
 #examples{gap:6px;display:flex;flex-wrap:wrap;margin-top:.8rem}#examples button{font-size:.9rem;min-height:36px}
 h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--rust)}.track b{background:repeating-linear-gradient(115deg,var(--wash) 0 6px,var(--line) 6px 9px)}
 #exposure h3{margin-top:1.25em}#exposure summary{font-weight:650;cursor:pointer;color:var(--brand);padding:.7rem 0}#exposure details{border-top:1px solid var(--line)}#exposure table:has(#activated) th:first-child,#exposure table:has(#swordData) th:first-child,#exposure table:has(#spearData) th:first-child{width:23%}#exposure td{white-space:nowrap}#exposure h3{text-wrap:balance}@media(max-width:460px){#exposure{padding:18px 13px}#exposure th,#exposure td{padding:8px 3px;font-size:.85rem}#exposure table:has(#wellbeing) th:first-child{width:34%}}#exposure select{max-width:100%}
+#sameKit summary{cursor:pointer;font:bold 1.24rem/1.6 serif}#sameKit .tag{margin-top:1rem}#sameKit th:first-child{width:20%}#sameKit td{white-space:nowrap}#sameKit button{font-size:.88rem}#sameKit details details{margin:1rem 0}#sameKit details details summary{font:600 1rem/1.6 system-ui;color:var(--brand)}#sameKit label{min-width:0}#ground{font-size:.91rem}@media(max-width:440px){#sameKit{padding:16px 10px}#sameKit td{font-size:.8rem;padding:8px 1px}#sameKit th{font-size:.79rem;padding:6px 1px}}
 #status{margin-top:1rem}th:first-child{width:32%}.wide{display:block}.wide select{display:block}
 </style>
 </head><body><main>
@@ -77,7 +78,8 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <details><summary>查看与普通替补的差距和原队安危</summary>
 <p id="residual"></p>
 <table><thead><tr><th scope="col">整队结果</th><th scope="col">关闭</th><th scope="col">开启</th><th scope="col">变化</th></tr></thead><tbody id="wellbeing"></tbody></table>
-<small>安危按每个初始队伍的平均人次，保留三位小数。确认撤出、死亡、安危未决分别结算，不计入这次任务分。</small>
+<small>安危按每支初始队伍的平均人次，保留三位小数。巨像的「撤出」指活着离开爆炸范围。过门还要带齐碎片并实际通过椭圆门，单列在下方。两者不重复计分。</small>
+<p id="gatePeople"></p>
 </details>
 <div id="swords" hidden><h3>如果这名战士也带一把长剑呢？</h3>
 <p>固定原来的力量和敏捷。各组都付 15 金币、背 3 磅长剑，保留长弓。短剑和长剑都选削弱对手下一击的精通效果。先只换武器，再试维京人的额外伤害。</p>
@@ -107,12 +109,32 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <h3>巨像里的贴身选择</h3>
 <table><thead><tr><th scope="col">走法</th><th scope="col">交付</th><th scope="col">本人死亡</th><th scope="col">同伴死亡</th></tr></thead><tbody id="point"></tbody></table>
 <small>前半是站位，后半是贴身后的武器选择。按原定分工取件。死亡列按人次计，同伴包含另三人。换分工的对照另列在明细中。</small></div></section>
+<section id="sameKit"><details><summary>换一套打法，子职的优势还在吗？</summary>
+<div class="tag">两道十三级任务 · 独立开局</div>
+<p>同一批队友轮流和六个角色合作。长弓组近身用短剑，前排组穿板甲、用长剑和矛。每条路线都跑完两道题再取平均。这里只比较实际测过的部分，不代表完整子职排名。</p>
+<div class="pair"><label>角色甲<select id="roleA"></select></label><label>角色乙<select id="roleB"></select></label>
+<label>开局<select id="waves"><option value="all">合计 572 场</option><option value="a">第一批 286 场</option><option value="b">第二批 286 场</option></select></label>
+<label>巨像取件<select id="styleJob"><option value="same">原分工</option><option value="fast">优先选行动较快的人</option></select></label></div>
+<div class="pair"><label>长弓组背景<select id="originSelect"><option value="original">保留原卡的起始条件</option><option value="common">和前排一样选农民背景</option></select></label>
+<label>巨像计分条件<select id="prize"><option value="delivery">按交付计分</option><option value="removal">取出占 25%，交付占 75%</option><option value="extraction">带出占 25%，交付占 75%</option></select></label></div>
+<label class="wide">巨像自毁后<select id="ground"><option value="prior">只看原路线已确认交付</option><option value="lit">下层可通行，计实际回援</option></select></label>
+<p id="scopeSide" class="muted"></p>
+<div class="summary"><label for="shareFront">前排打法的试算份额</label><output class="mark" id="roleWeight" for="shareFront"></output></div>
+<input type="range" id="shareFront" min="0" max="100" value="50" step="1">
+<div class="summary"><span>全用长弓</span><button type="button" id="even">恢复等份</button><span>全用前排</span></div>
+<p id="choiceSense" class="callout" aria-live="polite"></p>
+<table><thead><tr><th scope="col">打法</th><th scope="col">甲</th><th scope="col">乙</th><th scope="col">甲减乙</th></tr></thead><tbody id="roleNumbers"></tbody></table>
+<small>单位为百分点。前两列是相对普通替补的净增。只算已确认的成果，民团试用救援 25%、交石 75%，巨像按上方选择计算，完成交付仍是满分。沿用首次取件分工，未合并额外取件尝试和接合碎片的对照。安危另查。长弓与前排的差异来自配法，不代表误差范围。</small>
+<p id="rangeNote"></p><details><summary>巨像还有多少场没确认交付？</summary>
+<p id="returnNote" class="muted"></p>
+<table><thead><tr><th scope="col">队伍</th><th scope="col">待确认</th><th scope="col">其中在上层</th><th scope="col">回援新增</th></tr></thead><tbody id="unsettled"></tbody></table>
+<small>“上层”指至少一块碎片还在上层。未确认还包括没有完成取件的开局。这里不能把未知后续当成失败，已确认净增也不能代替完整成绩。</small></details><small>拖动只改变这张表的试算。每种打法分到的份额和它重放了多少次无关。未决后续和还没接入的规则都可能改变结果。</small></details></section>
 <section><h2>怎样读这次观察</h2>
 <p>同一开局只替换一个席位。救出后自愿回防的人，后来遇难也不扣回这一项。山路未决的人没有被判死。表中没有把全队的生还净增加回任务分。</p>
 <p>131 个子职与本职在两套量距下的山路记录逐场相同。记录只覆盖停点、时钟、巡逻队员、撤离和部分资源。有些能力尚未接入，有些当时没有合适机会。新增对照不会把旧条件的结果改掉。</p></section>
 <footer><a href="../work-notes/rotation-pairs-20261226/pairs.csv">配对与未决范围</a><a href="../work-notes/two-missions-20261226/comparison.csv">跨题首批 93 对</a><a href="../work-notes/paired-kits-20261226/pairs.csv">另 38 对</a><a href="../work-notes/close-training-20261226/situations.csv">近身射击</a><a href="../work-notes/ability-confirmation-20261226/estimates.csv">能力重放</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
 </main><script>
-const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat,blades}=@@PAYLOAD@@;
+const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat,blades,roleSlice,originSlice,stageShare,returnStudy}=@@PAYLOAD@@;
 const id=k=>document.getElementById(k),cols=['square','alternating'],all=roles.map((_,i)=>i);
 const names={base:'本职',build:'具名构筑',replacement:'普通替补',identical:'全部留存记录相同',different:'获救者相同，其他记录不同',cancel:'总数相同，逐场有得有失',shift:'至少有一种量距的合计不同'};
 for(const j of all.filter(i=>roles[i][2]==='base'))id('group').append(new Option(roles[j][0],String(j)));
@@ -133,6 +155,37 @@ const options={
  lives:['倒下前用回气','生命值降至零但未立即死亡时，在昏迷前用一次回气。平时用掉的次数会减少可用次数。']
 };
 const signed=(n,places=0)=>(n>0?'+':'')+n.toFixed(places);
+const subjects={
+ viking:['维京人','精通武器的额外伤害'],fighter:['战士','本职对照'],neko:['猫剑士','倒下前回气'],brute:['莽夫','武器加伤'],dungeon:['地城探索家','首轮优势和对特定生物加伤'],breaker:['破锋者','自己回合内的豁免优势']
+};
+for(const k of ['roleA','roleB'])for(const [key,[name]]of Object.entries(subjects))id(k).append(new Option(name,key));
+id('roleB').value='fighter';
+function showRoles(){
+ const i=id('roleA').value,j=id('roleB').value,g=id('grid').value;
+ const common=id('originSelect').value==='common';
+ const claim=id('prize').value,wave=id('waves').value,job=id('styleJob').value;
+ const ground=id('ground').value;
+ const {counts,scale,remaining,added,unknown,reserve}=returnStudy[common?'farmer':'original'][g][wave][job][ground][claim];
+ const w=Number(id('shareFront').value);
+ const left=counts[i],right=counts[j],x=left[0]-right[0],y=left[1]-right[1];
+ const name=k=>subjects[k][0],details=k=>name(k)+'（'+subjects[k][1]+'）';
+ const mix=t=>t[0]*(100-w)+t[1]*w;
+ const val=t=>signed(t/scale,3);
+ const row=(label,a,b)=>tr([label,val(a),val(b),val(a-b)]);
+ id('roleWeight').textContent=w+'%';
+ id('scopeSide').textContent=(g==='square'?'斜格每格五尺':'斜格五、十尺交替')+'。甲为'+details(i)+'，乙为'+details(j)+'。'+(common?'长弓组改用农民背景，技能与升级顺序一起调整，两边都是 160 点生命值。':'原长弓组 134 点生命值，前排组 160 点。');
+ id('roleNumbers').replaceChildren(row('长弓',100*left[0],100*right[0]),row('前排',100*left[1],100*right[1]),row('合计',mix(left),mix(right)));
+ const gap=mix(left)-mix(right);
+ id('choiceSense').textContent=gap===0?'按当前份额，两者的已确认贡献相同。':name(gap>0?i:j)+'的已确认贡献高 '+(Math.abs(gap)/scale).toFixed(3)+' 个百分点。';
+ const listing=(label,k,n)=>tr([label,remaining[k][n],unknown[k][n],added[k][n]]);
+ id('returnNote').textContent=(ground==='lit'?'这组假定下层通道安全、物品可见，按实际拿齐、带出及过门结算。':'原观察停止时，尚未加入下层回援。')+'普通替补还有 '+reserve+' 场待确认。';
+ id('unsettled').replaceChildren(listing('甲弓',i,0),listing('甲前排',i,1),listing('乙弓',j,0),listing('乙前排',j,1));
+ const trend=x*y<0?'两条打法给出的先后相反。前排份额约为 '+(100*x/(x-y)).toFixed(2)+'% 时持平。':x===0&&y===0?'两条打法都持平。':x===0||y===0?'其中一条打法持平。':'两条打法下先后相同。';
+ id('rangeNote').textContent=trend+(i===j?'':' 若让双方分别选不同打法，甲减乙的差会落在 '+val(100*(Math.min(...left)-Math.max(...right)))+' 到 '+val(100*(Math.max(...left)-Math.min(...right)))+' 个百分点之间。这个范围也包含配法本身的差别。');
+}
+for(const k of ['roleA','roleB','grid','waves','styleJob','originSelect','prize','ground','shareFront'])id(k).addEventListener('input',showRoles);
+id('even').onclick=()=>{id('shareFront').value='50';showRoles()};
+showRoles();
 function reviewWindow(subject,grid){
  const entry=windowsBySeat[subject];
  id('exposure').hidden=!entry;
@@ -157,6 +210,7 @@ function reviewWindow(subject,grid){
  id('residual').textContent='只看已确认的成果。相对同一批队友搭配普通替补，民团的净增'+movement(r,l)+' 个百分点，巨像的净增'+movement(x,y)+' 个百分点。';
  const life=(name,u,v,n)=>[['本人撤出','selfSafe'],['同伴撤出','friends'],['死亡','dead'],['未决','open']].map(([label,key])=>tr([name+' · '+label,(u[key]/n).toFixed(3),(v[key]/n).toFixed(3),signed((v[key]-u[key])/n,3)]));
  id('wellbeing').replaceChildren(...life('民团',r,l,4576),...life('巨像',x,y,572));
+ id('gatePeople').textContent='巨像过门人次，关闭能力时本人 '+x.selfCrossed+'，同伴 '+x.friendsCrossed+'。开启后本人 '+y.selfCrossed+'，同伴 '+y.friendsCrossed+'。每组共 572 场。';
  id('swords').hidden=entry.tag!=='viking';
  if(entry.tag==='viking'){
    const kit=blades[grid],row=([k,n])=>tr([n,...kit.road[k],...kit[who][k]]);

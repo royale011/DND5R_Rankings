@@ -2,6 +2,9 @@
 
 ## 当前评测
 
+- [巨像自毁后怎样算交付](2026-12-26-after-blast.md)按实际撤出、过门和未决上下界复核。[取件前的补救与急救](2026-12-26-engine-recovery.md)区分检定机会和团队贡献。[条件切换](../weight-preview/road.html#sameKit)
+- [两条打法下的先后](2026-12-26-matched.md)核查同配法、跨配法、同背景与不同取件人。另有[1C 正门和巡逻表](2026-12-26-curator.md)。
+
 - [同分时，先看角色能不能用上能力](2026-12-26-ability-review.md)从 85 个子职的原文追到七个子职的具体动作。维京人另有长弓和力量两组本职对照。[按席位切换](../weight-preview/road.html)
 
 - [行程中给多少分，实际能拉开多少差距](2026-12-26-score-spread.md)核实 9,444 次到站、75,552 次后段交锋和十三个本职的同场差额。[切换两道题的条件](../weight-preview/volunteers.html#spread)

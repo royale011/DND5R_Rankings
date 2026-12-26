@@ -33,7 +33,7 @@ def events(arm, evidence):
         yield room, z
 
 
-def read_items(grid, items, slot, repeats, used):
+def read_items(grid, items, slot, repeats, used, seed):
     require(
         len(items) == 4 and items[1] == items[2], "parent differs from disabled card"
     )
@@ -52,10 +52,13 @@ def read_items(grid, items, slot, repeats, used):
             t["activated"] += int(bool(v["proficiency"]))
         for n in evaluation.REPEATS:
             stats["road", n, arm] = study.field(scored, n)
-        for k, item in zip(
-            study.AREAS[1:], study.paired.validate_modes(paths), strict=True
+        people = study.exit_confirm.identities(
+            "blades", seed, slot, arm, "", grid, paths
+        )
+        for k, item, who in zip(
+            study.AREAS[1:], study.paired.validate_modes(paths), people, strict=True
         ):
-            stats[k, 1, arm] = study.colossus(item)
+            stats[k, 1, arm] = study.colossus(item, who)
     return stats
 
 
@@ -84,7 +87,7 @@ def total(folder):
             repeats = {(g, a): p for g, a, p in obs}
             require(len(repeats) == len(obs), "duplicate sword arm")
             for grid, items in rows:
-                stats = read_items(grid, items, seat, repeats, hits)
+                stats = read_items(grid, items, seat, repeats, hits, seed)
                 for (area, n, arm), left in stats.items():
                     for group in ("all", "a" if j < 286 else "b"):
                         t = values[grid, area, n, arm, group]

@@ -83,3 +83,32 @@ python -B tools/build_review_skill_bundles.py --check
 - `resume.csv.gz` 的 delivered 是拿到两件物品并实际通过椭圆门，returned 为四人都回来。每一条都是同一开场的单独重放。从同一题的不同策略中取到的交付、人员结局和余量不能交叉拼接。每人可能是已过门、已死亡或仍未确定过门。后者可能包含仍在行动、受困或尚可救起的人。程序到达观察上限的结果只计已确认成果。该表与 `station.csv.gz` 里的确认脱险不共用终点。
 - `robust.csv` 检查是否能找到固定例子在六批全部与另一对方向相反。[另一组四批](choice_probe.py)各自重新轮换 286 组队友。`grouping.csv` 只改打法份额，对照从头登记的三分法和另一种二分法。`challenge.csv.gz` 与 `missile.csv.gz` 以相同原卡和固定的新开场检查具体选法。附加分支单独付费、验证，均不获得默认权重。
 - 固定斜格五尺与交替五／十尺分别核对。复现同一规则内的重大距离、射程或范围冲突才整批隔离固定五尺。交替量距须通过独立检查才能接替，两者都出错则停下修复。不因职业先后不同择尺。
+
+## 同一打法内比较
+
+[实测说明](../../docs/work-notes/2026-12-26-matched.md) · [按份额切换](../../docs/weight-preview/road.html#sameKit)
+
+[配法比较](matched_styles.py)复用 [Schedule](choice_balance.py)。输入的路线标识只覆盖这次的十三级卡。相同任务先用同一替补，按任务条件保留两批和合计。默认份额与替代份额都先结算整条路线，不把多出来的武器或背景对照计为第三条常规打法。
+
+- [新开局](style_trials.py)使用 `362083` 和 `362103` 两批。每轮独立核对 286 个组合。取件前用[共同状态](assignment_entry.py)核对时钟、人物、生命值、位置、物资和使用记录。到达引擎室看 `engine`，后来成功传送看 `arrived`，最终交付看 `delivered`。历史程序按原输入复核，新增对照不能沿用要求两种分工传送结果相同的判断。
+- [逐批表](style_report.py)里 `point` 是等份值，`archer` 和 `front` 是两条打法的值。`pairs` 按前一人减后一人。`matchedFlip` 为同打法下顺序会翻转。`unmatchedLow` 至 `unmatchedHigh` 则容许两人用不同打法。只在同打法差额异号时解两线相交的前排份额 `threshold`。`dropLow`、`dropHigh` 与 `dropSwitches` 删除一组三人搭档的两次出场后再算，用于查敏感性。`broadLow`、`broadHigh` 另查未确认结果，不能解释成样本波动。比率按原分数保存，转成百分点乘以 100。
+- [重建长弓背景](same_origin.py)必须按新购点与实际取得时点构建。只重放长弓组，前排与替补按原序逐项验证。由[同背景对照](origin_results.py)替换这一份长弓结果，再算全部指标。保留原来的份额和观察单位。
+
+```bash
+export PYTHONPATH="$PWD:$PWD/tests" PYTHONDONTWRITEBYTECODE=1 DND5R_SOURCE_ONLY_ROSTER=1
+python -B -m strength.adventure.style_report
+python -B -m strength.adventure.origin_results
+python -B -m unittest test_adventure_styles_matched
+```
+
+重放输入按[同卡复核](companions.md#重放同卡能力和两条战士路线)准备。并发不超过可用物理核心数，最多十六个。确认原样本与提交的逐场证据一致后再检查同背景表。
+
+```bash
+w=$(mktemp -d /tmp/5r-trial-XXXXXXXX)
+export TMPDIR="$w" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+n=1
+python -B -m strength.adventure.style_trials "$roles" "$w/matched" "$n"
+python -B -m strength.adventure.style_report "$w/matched" "$w/roles"
+python -B -m strength.adventure.same_origin "$roles" "$w/farmer" "$n"
+python -B -m strength.adventure.origin_results "$w/farmer" "$w/paired"
+```

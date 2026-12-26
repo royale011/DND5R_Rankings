@@ -78,6 +78,15 @@ def windows(source):
             row.update(
                 {k: int(t[k]) for k in ("first", "unresolved", "arrived", "visits")}
             )
+        else:
+            row.update({k: int(t[k]) for k in ("selfCrossed", "friendsCrossed")})
+            require(
+                0 <= row["selfCrossed"] <= row["selfSafe"]
+                and 0 <= row["friendsCrossed"] <= row["friends"]
+                and row["selfSafe"] + row["friends"] + row["dead"] + row["open"]
+                == 2288,
+                "incompatible exit counts",
+            )
         require(part not in layer, "duplicate arm")
         layer[part] = row
     for person in people.values():
@@ -142,7 +151,159 @@ def windows(source):
     return people, kit
 
 
+def role_slice(folder):
+    # Use common integer denominators. Do not round a task, build, or branch before pairing.
+    ledger = {}
+    for row in data(folder / "styles.csv"):
+        if row["repeat"] != "8":
+            continue
+        n = 572 if row["batch"] == "all" else 286
+        scale = 2 * 12 * 8 * n
+        values = [Fraction(row[k]) * scale for k in ("archer", "front")]
+        require(
+            all(m.denominator == 1 for m in values)
+            and sum(values) == 2 * scale * Fraction(row["point"])
+            and row["rankEligible"] == "False",
+            "wrong class scale",
+        )
+        panel = (
+            ledger.setdefault(row["grid"], {})
+            .setdefault(row["batch"], {})
+            .setdefault(row["exit"], {"scale": scale, "counts": {}})
+        )
+        require(row["name"] not in panel["counts"], "duplicate route")
+        panel["counts"][row["name"]] = [int(v) for v in values]
+    for g in GRIDS:
+        for batch in ("a", "b", "all"):
+            for role in ("same", "fast"):
+                require(
+                    set(ledger[g][batch][role]["counts"])
+                    == {"fighter", "brute", "neko", "dungeon", "breaker", "viking"},
+                    "unpaired seat",
+                )
+    return ledger
+
+
+def milestones():
+    result = {}
+    for r in data(ROOT / "docs/work-notes/rod-shares-20261226/seats.csv"):
+        if r["method"] != "prior" or r["style"] == "mean":
+            continue
+        scale = 2 * 12 * 8 * (572 if r["batch"] == "all" else 286)
+        panel = (
+            result.setdefault(r["input"], {})
+            .setdefault(r["grid"], {})
+            .setdefault(r["batch"], {})
+            .setdefault(r["exit"], {})
+        )
+        for kind in ("removal", "extraction"):
+            values = panel.setdefault(kind, {"scale": scale, "counts": {}})[
+                "counts"
+            ].setdefault(r["name"], [None, None])
+            at = ("archer", "front").index(r["style"])
+            amount = scale * Fraction(r[kind])
+            require(values[at] is None and amount.denominator == 1, "mixed awards")
+            values[at] = int(amount)
+    for source in ("original", "farmer"):
+        for grid in GRIDS:
+            for b in ("a", "b", "all"):
+                for role in ("same", "fast"):
+                    for phase in ("removal", "extraction"):
+                        row = result[source][grid][b][role][phase]
+                        require(
+                            len(row["counts"]) == 6
+                            and all(None not in s for s in row["counts"].values()),
+                            "missing outcomes",
+                        )
+    return result
+
+
+def returns():
+    records = {}
+    for x in data(ROOT / "docs/work-notes/conditional-return-20261226/intervals.csv"):
+        require(x["rankEligible"] == "False", "unreviewed conditional score")
+        unit = 2 * 12 * 8 * int(x["starts"])
+        parent = (
+            records.setdefault(x["input"], {})
+            .setdefault(x["grid"], {})
+            .setdefault(x["batch"], {})
+            .setdefault(x["exit"], {})
+            .setdefault(x["condition"], {})
+        )
+        for item in ("delivery", "removal", "extraction"):
+            table = parent.setdefault(
+                item,
+                {
+                    "scale": unit,
+                    "counts": {},
+                    "unknown": {},
+                    "added": {},
+                    "remaining": {},
+                    "reserve": int(x["reserveOpen"]),
+                },
+            )
+            at = ("archer", "front").index(x["style"])
+            value = Fraction(x[item + "TwoTasks"]) * unit
+            require(
+                value.denominator == 1
+                and table["scale"] == unit
+                and table["reserve"] == int(x["reserveOpen"])
+                and Fraction(x[item + "Low"])
+                <= Fraction(x[item + "Known"])
+                <= Fraction(x[item + "High"]),
+                "payment or uncertainty changed",
+            )
+            for key, n in (
+                ("counts", int(value)),
+                ("unknown", int(x["upperRoom"])),
+                ("added", int(x["added"])),
+                ("remaining", int(x["open"])),
+            ):
+                row = table[key].setdefault(x["name"], [None, None])
+                require(row[at] is None, "duplicated role")
+                row[at] = n
+    return records
+
+
 def payload():
+    later = returns()
+    stages = milestones()
+    control = role_slice(ROOT / "docs/work-notes/style-check-20261226")
+    backgrounds = role_slice(ROOT / "docs/work-notes/common-origin-20261226")
+    for setting, base in (("original", control), ("farmer", backgrounds)):
+        for grid in GRIDS:
+            for batch in ("a", "b", "all"):
+                for mode in ("same", "fast"):
+                    paid = later[setting][grid][batch][mode]
+                    for key, entry in paid["prior"].items():
+                        old = (
+                            base[grid][batch][mode]
+                            if key == "delivery"
+                            else stages[setting][grid][batch][mode][key]
+                        )
+                        require(
+                            old["counts"] == entry["counts"]
+                            and old["scale"] == entry["scale"],
+                            "unrelated recovery",
+                        )
+                        after = paid["lit"][key]
+                        require(
+                            set(after["counts"]) == set(old["counts"])
+                            and all(None not in q for q in after["counts"].values()),
+                            "partial return",
+                        )
+                        for who, pending in after["remaining"].items():
+                            require(
+                                entry["unknown"][who] == after["unknown"][who]
+                                and [
+                                    v + w
+                                    for v, w in zip(
+                                        pending, after["added"][who], strict=True
+                                    )
+                                ]
+                                == entry["remaining"][who],
+                                "inconsistent unresolved",
+                            )
     windows_by_seat, blades = windows(ROOT / "docs/work-notes/ability-review-20261226")
     lookup = {
         x["身份"]: x
@@ -322,6 +483,10 @@ def payload():
         "shots": shots,
         "duties": duties,
         "windowsBySeat": windows_by_seat,
+        "roleSlice": control,
+        "originSlice": backgrounds,
+        "stageShare": stages,
+        "returnStudy": later,
         "blades": blades,
     }
 

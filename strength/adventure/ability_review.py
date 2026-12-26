@@ -65,6 +65,7 @@ def fingerprint(folder):
         "openings": 572,
         "repeats": list(summary.REPEATS),
         "sourceRoster": 85,
+        "endpoints": sha((study.exit_confirm.PUBLIC / "evidence.json").read_bytes()),
         "prior": {
             p.relative_to(ROOT).as_posix(): sha(p.read_bytes()) for p in baseline
         },

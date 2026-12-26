@@ -7,6 +7,7 @@ from contextlib import ExitStack
 from itertools import product
 
 from strength.adventure import ability_station as repeat
+from strength.adventure import exit_confirm
 from strength.adventure import opening_review as road
 from strength.adventure import rotation_report as reference
 from strength.adventure import rotation_scoring as rotation
@@ -151,7 +152,18 @@ def field(scores, n):
     return out
 
 
-def colossus(outcome):
+def colossus(outcome, terminal):
+    require(
+        terminal["dead"] == outcome["dead"]
+        and terminal["crossed"] == outcome["crossed"]
+        and terminal["selfSafe"]
+        + terminal["friends"]
+        + terminal["dead"]
+        + terminal["open"]
+        == 4
+        and 0 <= terminal["friends"] <= 3,
+        "incompatible endpoint",
+    )
     return Counter(
         starts=1,
         engine=outcome["engine"],
@@ -160,10 +172,7 @@ def colossus(outcome):
         lower=outcome["delivered"],
         upper=1,
         unconfirmed=1 - outcome["delivered"],
-        selfSafe=outcome["heroOut"],
-        friends=outcome["crossed"] - outcome["heroOut"],
-        dead=outcome["dead"],
-        open=4 - outcome["dead"] - outcome["crossed"],
+        **terminal,
     )
 
 
@@ -222,7 +231,12 @@ def historical(cases, folder, stack):
                         "changed reserve route",
                     )
                 modes = paired.validate_modes(paths)
-                roster[key] = scores, list(map(colossus, modes)), counts
+                people = exit_confirm.identities("cards", seed, slot, tag, a, g, paths)
+                roster[key] = (
+                    scores,
+                    [colossus(x, y) for x, y in zip(modes, people, strict=True)],
+                    counts,
+                )
         require(not rest, "orphan repeat")
         yield j, seed, roster
     # The input deck also has one trailer for legal hands never sampled in the rotations.
