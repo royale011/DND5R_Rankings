@@ -39,6 +39,7 @@ input[type=search]{display:block;width:100%;background:var(--face);color:inherit
 .pair{gap:14px}.pair label,.pair select{min-width:0}select{width:100%}
 #examples{gap:6px;display:flex;flex-wrap:wrap;margin-top:.8rem}#examples button{font-size:.9rem;min-height:36px}
 h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--rust)}.track b{background:repeating-linear-gradient(115deg,var(--wash) 0 6px,var(--line) 6px 9px)}
+#exposure h3{margin-top:1.25em}#exposure summary{font-weight:650;cursor:pointer;color:var(--brand);padding:.7rem 0}#exposure details{border-top:1px solid var(--line)}#exposure table:has(#activated) th:first-child,#exposure table:has(#swordData) th:first-child,#exposure table:has(#spearData) th:first-child{width:23%}#exposure td{white-space:nowrap}#exposure h3{text-wrap:balance}@media(max-width:460px){#exposure{padding:18px 13px}#exposure th,#exposure td{padding:8px 3px;font-size:.85rem}#exposure table:has(#wellbeing) th:first-child{width:34%}}#exposure select{max-width:100%}
 #status{margin-top:1rem}th:first-child{width:32%}.wide{display:block}.wide select{display:block}
 </style>
 </head><body><main>
@@ -53,13 +54,41 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <label>中文名、英文名或来源<input type="search" id="search" autocomplete="off" placeholder="例如　兽心、Wild Heart"></label>
 <label>斜格量距<select id="grid"><option value="square">每格 5 尺</option><option value="alternating">5、10 尺交替</option></select></label></div>
 <label class="wide"><span id="matched"></span><select id="seat"></select></label>
-<div id="examples"><button data-example="base:Gunslinger/ValdaGunslinger">铳士</button><button data-example="Gunslinger/Pistolero/ValdaPlayerPack2">Pistolero</button><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
+<div id="examples"><button data-check="neko">猫剑士</button><button data-check="viking">维京人</button><button data-check="dungeon">地城探索家</button><button data-example="base:Gunslinger/ValdaGunslinger">铳士</button><button data-example="Gunslinger/Pistolero/ValdaPlayerPack2">Pistolero</button><button data-example="Barbarian/Path of the Wild Heart/XPHB">兽心道途</button><button data-example="Monk/Warrior of the Elements/XPHB">四象武者</button><button data-example="Paladin/Oath of the Ancients/XPHB">古贤之誓</button><button data-example="Gunslinger/Spellslinger/ValdaGunslinger">Spellslinger</button></div>
 </section>
 <section id="reader" aria-live="polite"><div class="tag" id="section"></div><h2 id="title"></h2><small id="code"></small>
 <p>每组 1,716 人次。<span class="sign">绿色为确认脱险</span>，<span class="shade">红色为确认死亡</span>，斜线为安危未决。</p>
 <div id="bars"></div>
 <table><thead><tr><th>现场记录</th><th>脱险</th><th>死亡</th><th>未决</th></tr></thead><tbody id="counts"></tbody></table>
 <p id="status" class="callout"></p><p id="why" class="muted"></p></section>
+<section id="exposure" hidden aria-live="polite">
+<div class="tag">补充核对 · 十三级</div>
+<h2 id="exposureName"></h2>
+<p id="exposureIntro"></p>
+<div id="pairs">
+<div class="pair"><label>试用的能力<select id="effort"></select></label><label>巨像由谁取件<select id="carrier"><option value="same">按原分工</option><option value="fast">优先选行动较快的人</option></select></label></div>
+<p id="clause" class="callout"></p>
+<h3>用上后，几场任务的得分变了？</h3>
+<table><thead><tr><th scope="col">各 572 场</th><th scope="col">用上</th><th scope="col">提高</th><th scope="col">降低</th><th scope="col">持平</th></tr></thead><tbody id="activated"></tbody></table>
+<small>后三列只统计用上这项能力的开局，每场只计一次。民团题试用山路 25%、交石 75%。到站才重放八次，先按原开局取平均。巨像按实际交付。持平时，队员安危和消耗仍可能变化。</small>
+<h3>从救援跟到交付</h3>
+<table><thead><tr><th scope="col">确认结果</th><th scope="col">关闭</th><th scope="col">开启</th><th scope="col">变化</th></tr></thead><tbody id="gains"></tbody></table>
+<p id="openness" class="muted"></p>
+<details><summary>查看与普通替补的差距和原队安危</summary>
+<p id="residual"></p>
+<table><thead><tr><th scope="col">整队结果</th><th scope="col">关闭</th><th scope="col">开启</th><th scope="col">变化</th></tr></thead><tbody id="wellbeing"></tbody></table>
+<small>安危按每个初始队伍的平均人次，保留三位小数。确认撤出、死亡、安危未决分别结算，不计入这次任务分。</small>
+</details>
+<div id="swords" hidden><h3>如果这名战士也带一把长剑呢？</h3>
+<p>固定原来的力量和敏捷。各组都付 15 金币、背 3 磅长剑，保留长弓。短剑和长剑都选削弱对手下一击的精通效果。先只换武器，再试维京人的额外伤害。</p>
+<table><thead><tr><th scope="col">近身选择</th><th scope="col">救出<br>人次</th><th scope="col">到站</th><th scope="col">交石<br>合计</th><th scope="col">巨像<br>交付</th></tr></thead><tbody id="swordData"></tbody></table>
+<small>这组单独核对了精通效果，只比较表内各行。到站后仍各测八次。</small>
+<h3>改用力量战士的配法</h3>
+<p>双方都选农民背景、健壮和防御战斗风格，穿板甲，用长剑和八支矛。力量 20，敏捷 10。山路用过的矛会从库存扣除。下表只开关维京人的伤害加值。</p>
+<table><thead><tr><th scope="col">力量路线</th><th scope="col">救出<br>人次</th><th scope="col">到站</th><th scope="col">交石<br>合计</th><th scope="col">巨像<br>交付</th></tr></thead><tbody id="spearData"></tbody></table>
+<p id="spearResult" class="callout"></p>
+<small>两种配法各有一个战士本职作对照。只有同一张表内的差，才适合用来看这项能力的作用。</small></div>
+</div></section>
 <section id="other" hidden><div class="tag">同一张人物卡 · 另做一次对照</div><h2 id="focus"></h2><p id="story"></p>
 <table><thead id="testHead"></thead><tbody id="detail"></tbody></table><small id="caution"></small></section>
 <section id="again" hidden><div class="tag">两道委托 · 重新接入动作</div><h2>同一张卡，能用上这些能力之后呢？</h2>
@@ -83,7 +112,7 @@ h2,#code{overflow-wrap:anywhere}.track{height:19px}.track em{background:var(--ru
 <p>131 个子职与本职在两套量距下的山路记录逐场相同。记录只覆盖停点、时钟、巡逻队员、撤离和部分资源。有些能力尚未接入，有些当时没有合适机会。新增对照不会把旧条件的结果改掉。</p></section>
 <footer><a href="../work-notes/rotation-pairs-20261226/pairs.csv">配对与未决范围</a><a href="../work-notes/two-missions-20261226/comparison.csv">跨题首批 93 对</a><a href="../work-notes/paired-kits-20261226/pairs.csv">另 38 对</a><a href="../work-notes/close-training-20261226/situations.csv">近身射击</a><a href="../work-notes/ability-confirmation-20261226/estimates.csv">能力重放</a><a href="../work-notes/level13-readiness-20261226/readiness.csv">下载 548 席记录</a><a href="../work-notes/ability-replay-20261226/stability.csv">税站重放</a><a href="../work-notes/spellshot-20261226/slots.csv">法术位明细</a></footer>
 </main><script>
-const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties}=@@PAYLOAD@@;
+const {roles,probes,spells,diagnosis,variants,repeats,weapons,shots,duties,windowsBySeat,blades}=@@PAYLOAD@@;
 const id=k=>document.getElementById(k),cols=['square','alternating'],all=roles.map((_,i)=>i);
 const names={base:'本职',build:'具名构筑',replacement:'普通替补',identical:'全部留存记录相同',different:'获救者相同，其他记录不同',cancel:'总数相同，逐场有得有失',shift:'至少有一种量距的合计不同'};
 for(const j of all.filter(i=>roles[i][2]==='base'))id('group').append(new Option(roles[j][0],String(j)));
@@ -92,8 +121,53 @@ function tr(values,heading=false){
  const row=document.createElement('tr');
  values.forEach((v,n)=>{const el=document.createElement(!n||heading?'th':'td');el.textContent=v;if(!n||heading)el.scope=heading?'col':'row';row.append(el)});return row
 }
+const options={
+ force:['莽夫的武器加伤','用熟练的长弓或短剑命中并造成伤害，多掷 1d6。这里没有加入豁免加值。'],
+ first:['首轮攻击优势','首轮的攻击检定有优势。原本已有优势时，不再加一颗骰。'],
+ hunt:['对特定生物加伤','每回合首次用武器命中合格目标时，多掷 1d10。山路上的恶魔和前室的怪兽符合条件，入口的构装体不符合。'],
+ 'first+hunt':['两项一起用','首轮攻击优势与对特定生物的加伤同时生效。第一项能改变第二项的使用机会，按实际交锋计算。'],
+ heart:['徒手打击加伤','固定选择 Forged Heart。每回合首次徒手命中生物多掷一个武艺骰，匕首不触发。其他选择待查。'],
+ turn:['自己回合内的豁免优势','只在有明确回合顺序的交锋里，检查自己回合掷出的豁免。自动失败和别人回合的豁免不适用。'],
+ magic:['狂暴期间的魔法抗性','只在狂暴中对已核实的魔法效果取得豁免优势。恶魔的舞蹈、前室的凝视都没有标为魔法。'],
+ axe:['特定武器的精通加伤','原卡用长弓和短剑。战斧、长剑和矛都没用上。下方另测双方均携带并精通长剑的情形。'],
+ lives:['倒下前用回气','生命值降至零但未立即死亡时，在昏迷前用一次回气。平时用掉的次数会减少可用次数。']
+};
+const signed=(n,places=0)=>(n>0?'+':'')+n.toFixed(places);
+function reviewWindow(subject,grid){
+ const entry=windowsBySeat[subject];
+ id('exposure').hidden=!entry;
+ if(!entry)return;
+ const panel=entry.cases[grid];
+ id('pairs').hidden=!panel;
+ id('exposureName').textContent=panel?'补入一项能力，结果会变吗？':'已核对原文，尚待重放';
+ id('exposureIntro').textContent=panel?'上方是原有记录。这一组保留同一张卡、同一批队友和对手，只切换下列能力。':'原文中，十三级及以前有 '+entry.nodes+' 条记录，含标题和引用。条数不能代表能力多少。当前的同分还不能说明题目没能拉开差距。';
+ if(!panel)return;
+ const sel=id('effort'),keys=Object.keys(panel).filter(t=>t!=='off'),old=sel.value;
+ sel.replaceChildren(...keys.map(k=>new Option(options[k][0],k)));
+ sel.value=keys.includes(old)?old:keys.includes('first+hunt')?'first+hunt':keys[0];
+ const p=sel.value,who=id('carrier').value;
+ const a=panel.off,b=panel[p],r=a.road8,l=b.road8,x=a[who],y=b[who];
+ id('clause').textContent=options[p][1];
+ id('activated').replaceChildren(...[['民团',l],['巨像',y]].map(([name,m])=>tr([name,m.firedStart,m.higher,m.lowerThanOff,m.firedStart-m.higher-m.lowerThanOff])));
+ const report=(n,t,m)=>tr([n,t,m,signed(m-t)]);
+ id('gains').replaceChildren(report('脱险人次',r.first,l.first),report('到站场次',r.arrived,l.arrived),report('交石合计',r.finish,l.finish),report('巨像交付',x.finish,y.finish));
+ id('openness').textContent='开启后，山路仍有 '+l.unresolved+' 人次安危未决。实际进行 '+l.visits+' 次税站交锋。巨像有 '+y.unconfirmed+' 场未确认交付。未确认不等于已失败。';
+ const net=t=>signed(100*t.lowerNet/t.scale,3);
+ const movement=(u,v)=>net(u)===net(v)?'两组均为 '+net(v):'从 '+net(u)+' 变成 '+net(v);
+ id('residual').textContent='只看已确认的成果。相对同一批队友搭配普通替补，民团的净增'+movement(r,l)+' 个百分点，巨像的净增'+movement(x,y)+' 个百分点。';
+ const life=(name,u,v,n)=>[['本人撤出','selfSafe'],['同伴撤出','friends'],['死亡','dead'],['未决','open']].map(([label,key])=>tr([name+' · '+label,(u[key]/n).toFixed(3),(v[key]/n).toFixed(3),signed((v[key]-u[key])/n,3)]));
+ id('wellbeing').replaceChildren(...life('民团',r,l,4576),...life('巨像',x,y,572));
+ id('swords').hidden=entry.tag!=='viking';
+ if(entry.tag==='viking'){
+   const kit=blades[grid],row=([k,n])=>tr([n,...kit.road[k],...kit[who][k]]);
+   id('swordData').replaceChildren(...[['short','短剑'],['long','长剑'],['mastery','长剑加伤']].map(row));
+   id('spearData').replaceChildren(...[['Base','战士'],['Active','维京人']].map(row));
+   const shift=(a,n)=>signed(a.safeNet/n,3);
+   id('spearResult').textContent='按已确认的结果，民团任务变化 '+signed(kit.road.change,3)+' 个百分点，巨像任务变化 '+signed(kit[who].change,3)+' 个百分点。每队确认撤出人次分别变化 '+shift(kit.road,4576)+' 和 '+shift(kit[who],572)+'。';
+ }
+}
 function panel(){
- const reader=id('reader'),other=id('other');other.hidden=true;id('again').hidden=true;id('gun').hidden=true;id('near').hidden=true;
+ const reader=id('reader'),other=id('other');other.hidden=true;id('exposure').hidden=true;id('again').hidden=true;id('gun').hidden=true;id('near').hidden=true;
  reader.hidden=id('seat').value==='';
  if(reader.hidden)return;
  const num=Number(id('seat').value),r=roles[num],g=id('grid').value,pos=4+cols.indexOf(g);
@@ -113,9 +187,10 @@ function panel(){
  id('status').textContent=sub?'按当前量距，和本职相比，多确认 '+main[3]+' 人次，也少确认 '+main[4]+' 人次。获救者不同的有 '+main[5]+' 场，其他字段也算在内时共有 '+main[7]+' 场记录不同。':num===0?'普通替补只替换待评席位，其他队友仍有自己的职业能力。':'与普通替补比较，确认脱险的人次'+delta+'。';
  id('why').textContent=sub?'两把尺分别比较，归类为“'+names[r[2]]+'”。不同配法和未实现的能力都可能影响读数。':'具名构筑按路线查看。不同路线没有合并为同一份子职成绩。';
  if(sub&&main[7]===0)id('status').textContent='按当前量距，572 场中两边救出的都是同一批人，其他留存的山路记录也相同。';
+ reviewWindow(r[1],g);
  const check=diagnosis[r[1]];
  if(check){
-   id('why').textContent+=check[0]?' 这组用于决策的人物卡与本职一致，换到巨像也没有产生差别。':check[1]?' 换到巨像后，合看两种量距和分工，'+check[1]+' 个开局至少有一项记录改变，其中 '+check[2]+' 个开局的交付结果不同。':' 决策所用的卡有区别，换到巨像仍未观察到差别。';
+   id('why').textContent+=check[0]?' 补入专属动作前，两边用于决策的人物卡相同，换到巨像也没观察到差别。':check[1]?' 换到巨像后，合看两种量距和分工，'+check[1]+' 个开局至少有一项记录改变，其中 '+check[2]+' 个开局的交付结果不同。':' 决策所用的卡有区别，换到巨像仍未观察到差别。';
  }
  const pair=variants[r[1]]?.[g];
  if(pair){
@@ -174,7 +249,8 @@ function sample(k){
  id('search').value='';id('group').value=id('filter').value='any';filter(all.find(i=>roles[i][1]===k))
 }
 for(const k of ['search','group','filter'])id(k).addEventListener('input',()=>filter());
-for(const k of ['grid','seat'])id(k).addEventListener('input',panel);
+for(const k of ['grid','seat','effort','carrier'])id(k).addEventListener('input',panel);
 for(const button of document.querySelectorAll('[data-example]'))button.onclick=()=>sample(button.dataset.example);
+for(const button of document.querySelectorAll('[data-check]'))button.onclick=()=>sample(Object.keys(windowsBySeat).find(k=>windowsBySeat[k].tag===button.dataset.check));
 sample('Barbarian/Path of the Wild Heart/XPHB')
 </script></body></html>

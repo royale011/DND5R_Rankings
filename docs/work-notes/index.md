@@ -2,6 +2,8 @@
 
 ## 当前评测
 
+- [同分时，先看角色能不能用上能力](2026-12-26-ability-review.md)从 85 个子职的原文追到七个子职的具体动作。维京人另有长弓和力量两组本职对照。[按席位切换](../weight-preview/road.html)
+
 - [行程中给多少分，实际能拉开多少差距](2026-12-26-score-spread.md)核实 9,444 次到站、75,552 次后段交锋和十三个本职的同场差额。[切换两道题的条件](../weight-preview/volunteers.html#spread)
 
 - [3A 西路受阻，还能不能换路找图](2026-12-26-foyer.md)复核门厅改道与疾走，另测假宝箱和蝎狮的射线。[逐场查看](../weight-preview/steading.html#turn) · [1C 改道时间](../weight-preview/gallery.html#stalls)

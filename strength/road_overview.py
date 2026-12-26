@@ -38,7 +38,112 @@ def marked(z):
     return "shift"
 
 
+def windows(source):
+    # Labels refer to individual clauses. Never turn the node count into a ratio.
+    people = {
+        row["identity"]: {"tag": row["probe"], "nodes": int(row["nodes"]), "cases": {}}
+        for row in data(source / "subjects.csv")
+    }
+    for t in data(source / "results.csv"):
+        if t["tag"] == "reserve" or t["batch"] != "all":
+            continue
+        case = people[t["identity"]]
+        require(
+            case["tag"] == t["tag"]
+            and int(t["starts"]) == 572
+            and t["rankEligible"] == "False",
+            "instrument mismatch",
+        )
+        layer = case["cases"].setdefault(t["grid"], {}).setdefault(t["arm"], {})
+        part = "road" + t["repeat"] if t["mission"] == "road" else t["mission"]
+        row = {
+            k: int(t[k])
+            for k in (
+                "firedStart",
+                "higher",
+                "lowerThanOff",
+                "finish",
+                "unconfirmed",
+                "delta",
+                "scale",
+                "selfSafe",
+                "friends",
+                "dead",
+                "open",
+                "lifeOnlyAfterUse",
+                "lowerNet",
+            )
+        }
+        if part.startswith("road"):
+            row.update(
+                {k: int(t[k]) for k in ("first", "unresolved", "arrived", "visits")}
+            )
+        require(part not in layer, "duplicate arm")
+        layer[part] = row
+    for person in people.values():
+        require(
+            not person["tag"] or set(person["cases"]) == set(GRIDS), "missing ruler"
+        )
+        for panel in person["cases"].values():
+            require(
+                "off" in panel
+                and len(panel) >= 2
+                and all(
+                    set(row) == {"road1", "road2", "road4", "road8", "same", "fast"}
+                    for row in panel.values()
+                ),
+                "missing off or matched ending",
+            )
+    kit = {}
+    for t in data(source / "weapons.csv"):
+        if t["batch"] == "all" and (t["mission"] != "road" or t["repeat"] == "8"):
+            rows = kit.setdefault(t["grid"], {}).setdefault(t["mission"], {})
+            for suffix in ("Before", "After"):
+                values = [
+                    int(t[field + suffix])
+                    for field in (
+                        ("first", "arrived", "finish")
+                        if t["mission"] == "road"
+                        else ("finish",)
+                    )
+                ]
+                arm = t[suffix.lower()]
+                require(rows.setdefault(arm, values) == values, "changed mastery")
+    require(
+        len(people) == 85
+        and sum(bool(v["tag"]) for v in people.values()) == 7
+        and set(kit) == set(GRIDS)
+        and all(
+            set(z) == {"short", "long", "mastery"}
+            for tests in kit.values()
+            for z in tests.values()
+        ),
+        "source or mastery sample incomplete",
+    )
+    for t in data(source.parent / "spear-pair-20261226/comparison.csv"):
+        if t["batch"] != "all" or t["mission"] == "road" and t["repeat"] != "8":
+            continue
+        row = kit[t["grid"]][t["mission"]]
+        fields = (
+            ("first", "arrived", "finish") if t["mission"] == "road" else ("finish",)
+        )
+        for suffix in ("Base", "Active"):
+            row[suffix] = [int(t[k + suffix]) for k in fields]
+        row["safeNet"] = sum(
+            int(t[k + "Active"]) - int(t[k + "Base"]) for k in ("selfSafe", "friends")
+        )
+        row["change"] = int(t["change"]) * 100 / int(t["scale"])
+    require(
+        all(
+            "Active" in t and "Base" in t for arm in kit.values() for t in arm.values()
+        ),
+        "missing matched build",
+    )
+    return people, kit
+
+
 def payload():
+    windows_by_seat, blades = windows(ROOT / "docs/work-notes/ability-review-20261226")
     lookup = {
         x["身份"]: x
         for table in ("本职", "T3-子职")
@@ -216,6 +321,8 @@ def payload():
         "weapons": weapons,
         "shots": shots,
         "duties": duties,
+        "windowsBySeat": windows_by_seat,
+        "blades": blades,
     }
 
 

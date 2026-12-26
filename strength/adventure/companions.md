@@ -82,3 +82,35 @@ python -B -m unittest test_adventure_mission_pairing test_adventure_rotation_pai
 ```
 
 后两份核查读取仓库内已签收的前段表，不自动把工作目录当作正式来源。若改变了前段，先比较两份原始记录、付款和程序版本，再用更新过的存档重算下游。
+
+## 重放同卡能力和两条战士路线
+
+[为什么会同分](../../docs/work-notes/2026-12-26-ability-review.md)按原文、装备、触发、代价和完整结果分别核对。以下命令在项目根目录运行。重新生成需要 [出发准备](field-kits.md)提到的角色输入。将 `roles` 设为对应目录，运行和测试副本放在同步目录外。`n` 至多取可用物理核数，脚本上限 16。
+
+```bash
+export PYTHONPATH="$PWD:$PWD/tests" PYTHONDONTWRITEBYTECODE=1 DND5R_SOURCE_ONLY_ROSTER=1
+python -B -m strength.adventure.ability_review
+python -B -m strength.adventure.spear_results
+python -B -m unittest test_adventure_spear_pair test_adventure_ability_windows
+```
+
+```bash
+w=$(mktemp -d /tmp/5r-abilities-XXXXXXXX)
+export TMPDIR="$w" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+n=1
+python -B -m strength.adventure.ability_trials "$roles" "$w/run1" "$n"
+python -B -m strength.adventure.ability_station "$roles" "$w/run1" "$w/fort" "$n"
+python -B -m strength.adventure.longsword_control "$roles" "$w/sword" "$n"
+python -B -m strength.adventure.longsword_station "$roles" "$w/sword" "$w/blade" "$n"
+python -B -m strength.adventure.ability_review "$w/run1" "$w/fort" "$w/sword" "$w/blade" "$w/review"
+python -B -m strength.adventure.spear_trials "$roles" "$w/spears" "$n"
+python -B -m strength.adventure.spear_results "$w/spears" "$w/strength"
+python -B -m strength.adventure.ability_witness "$roles" > "$w/recorded.json"
+```
+
+- [公开身份与原文](ability_sources.py)核对职业、版本、子职简称、等级与原文条目。兼容旧版的引用按来源中对应的条目对照。没有把标题当动作。未试的项目仍要回到原文判断。个人私设不可放进这些表。
+- [原卡](ability_trials.py)的 `off` 组与既有山路停点、巨像两种分工记录逐场对照。原队和替补都保留实际结果。[到站重放](ability_station.py)在原状态上只换税站的事件骰，固定携行、库存、入场时刻、民兵和物资。加载后续重走同一段时先核对记录，计一次。接续缺失时保留未决。
+- [触发](ability_window.py)和[结果核对](ability_outcomes.py)中，`seen` 分别指进入检查的命中、攻击检定、豁免骰或将要降到零的伤害。`met` 指满足目标、时点等要求。`shared` 为已有优势，`spent` 为本回合已用或余量不够，`fired` 为实际改变了掷法、伤害或恢复量。按房间列出的次数不可相加当成开局数。一个开局内首次实用的时点可以不同。
+- [分项](ability_summary.py)的 `road` 只在实际到站时重复。民兵安危按 572 个开局各三人，交付按各自重复数求平均。原队生还按每个初始队伍算，分母为 `starts × repeat`，未进税站的原队保留相同比重。`same` 和 `fast` 是另一题的两个对照。`delta` 比同卡关闭，`lowerNet` 比同队替补，两者各除以 `scale`，乘 100 得到百分点。`broadLow` 和 `broadHigh` 允许未确认交付仍有机会，用于检查后续是否仍可能改变判断。`lifeOnlyAfterUse` 按同开局的原队安危合计数改变、已确认任务分持平计。没有把它加到任务分里。
+- [逐条路线](ability_paths.py)区分撤走、到站、扫清山路仍未到站及其他停点。末项没有认定死亡。`changes` 只定位交付有变化、任务和生还变化方向相反或任务改善而确认死亡也增加等开局。回到完整分母看贡献。[逐次受击](ability_witness.py)另取猫剑士在固定五尺下改变交石或任务与确认脱险反向的开局，和肌肉法师改变交石的开局。重放核对原凭据后输出两侧的山路与税站事件。数组第四项是从零起的后段编号。没有交石变化的个案取第一次。十三个解释性开局不另计入主样本。
+- [敏捷路线](longsword_control.py)分别尝试用短剑和长剑触发削弱，单独核对[换武器的后果](longsword_results.py)。[力量路线](spear_pair.py)从 27 点购点、农民、四次属性值提升重建起始属性和技能，按职业与背景的金币选项及原来同级普通装备预算核对。支出 1,537 金币。出发前 151 磅，另按相同规则分配共同补给。长剑两手近战。另一手可抽矛投掷，每次扣一支，进入后段保留实际余量，负重按出发时验收。只跟踪投掷支数，未测战后回收。两边都有武器精通，实际命中后，只在对手下次攻击且尚未轮到本人时施加削弱。[两种量距对照](spear_results.py)的 `own` 与 `paired` 分别按当前路线、四种情况共同比对分组，各自覆盖全部开局，不相加。
