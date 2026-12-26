@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[五级疗养院的回访与进门](../../docs/work-notes/2026-12-27-ilmar.md)用 [lily_consent](lily_consent.py) 核实当前可得到的支持与信息，用 [lily_entry_rates](lily_entry_rates.py) 核实有掩护与自行开锁后的结果。此前的 [lily_meeting](lily_meeting.py) 保留作对照。
+
 [从全部参评路线核对起始选择](../../docs/work-notes/2026-12-26-opening-cards.md)，查看普通位、契约位、已有法术与不同等级的任务。
 
 [18 级守杖与追踪](sanctum.md)分别检查交手、脱身、问话和抵达。若有一队没有破封考验，19 级另起共同条件，不回填战役结果。
