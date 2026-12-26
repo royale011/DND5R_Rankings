@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[塔楼的警报、抵达和后续](../../docs/work-notes/2026-12-27-tower.md)从 [lily_paths](lily_paths.py) 核对两套量距，从 [lily_timing](lily_timing.py) 看哪些伤势和职业次数跨阶段保留。[lily_relief](lily_relief.py) 和 [lily_warning](lily_warning.py) 分别比较目标与救援条件。
+
 [五级疗养院的回访与进门](../../docs/work-notes/2026-12-27-ilmar.md)用 [lily_consent](lily_consent.py) 核实当前可得到的支持与信息，用 [lily_entry_rates](lily_entry_rates.py) 核实有掩护与自行开锁后的结果。此前的 [lily_meeting](lily_meeting.py) 保留作对照。
 
 [从全部参评路线核对起始选择](../../docs/work-notes/2026-12-26-opening-cards.md)，查看普通位、契约位、已有法术与不同等级的任务。
