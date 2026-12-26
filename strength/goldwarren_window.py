@@ -15,6 +15,75 @@ SOURCE = ROOT / "strength/weight-preview/goldwarren.html"
 PAGE = ROOT / "docs/weight-preview/goldwarren.html"
 
 
+def questioning(roster, unit):
+    folder = ROOT / "docs/work-notes/testimony-20261226"
+    profiles = {
+        (t["identity"], t["variant"]): int(t["profile"])
+        for t in data(folder / "profiles.csv")
+    }
+    require(profiles.keys() == roster.keys(), "other cohort")
+    stages = {}
+    for pos in data(folder / "paths.csv"):
+        g, k = pos["mode"], pos["location"]
+        require(unit[g][k] == int(pos["cost"]), "different route")
+        stages.setdefault(g, {})[k] = int(pos["stage"])
+    require(
+        {g: set(t) for g, t in stages.items()} == {g: set(t) for g, t in unit.items()},
+        "unpriced path",
+    )
+    mapping = [profiles[key] for key in roster]
+    stock = json.loads(
+        (ROOT / "docs/work-notes/questions-20261226/grants.json").read_bytes()
+    )
+    labels = {(k[0], k[2]): [status, *pack[:4]] for k, _, status, pack in stock}
+    result = {}
+    for t in data(folder / "results.csv.gz"):
+        j = int(t["profile"])
+        target = result.setdefault(t["simbon"] + t["stock"], {}).setdefault(
+            t["stage"] + t["plan"], {}
+        )
+        require(
+            j not in target
+            and t["rankEligible"] == "False"
+            and 0 <= F(t["detained"]) <= F(t["admission"]) <= 1
+            and F(t["net"]) == F(t["detained"]) - F(t["ref"]),
+            "invalid receipt",
+        )
+        target[j] = [
+            round(float(F(t[field])) * 100, 8)
+            for field in (
+                "admission",
+                "detained",
+                "checks",
+                "offer",
+                "die",
+                "react",
+                "wind",
+                "reused",
+            )
+        ]
+    wanted = {"0one", "0two", "0four"} | {
+        str(i) + k
+        for values in stages.values()
+        for i in values.values()
+        for k in ("take", "pass", "returned", "follow")
+    }
+    require(
+        set(result) == {"00", "10", "01", "11"}
+        and all(
+            set(arm) == wanted and all(set(p) == set(mapping) for p in arm.values())
+            for arm in result.values()
+        ),
+        "incomplete decisions",
+    )
+    return {
+        "actors": mapping,
+        "grants": [labels[k] for k in roster],
+        "stages": stages,
+        "board": result,
+    }
+
+
 def payload():
     lookup = {
         r["身份"]: r["中文名"] or r["英文名"]
@@ -82,6 +151,7 @@ def payload():
         "charts": values,
         "feet": unit,
         "fields": list(CUES),
+        "talk": questioning(roster, unit),
     }
 
 

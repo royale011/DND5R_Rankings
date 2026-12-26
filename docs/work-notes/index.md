@@ -2,6 +2,9 @@
 
 ## 当前评测
 
+- [巨像上层的未决能否改变结论](2026-12-26-overlap.md)按实际交付复核同一批开局，分开比较五种假设。
+- [谁有机会追问、谁能补救](2026-12-26-testimony.md)按七级开场核对灵光一闪、诗人激励、战术思维与辩解。查看[问话试算](../weight-preview/goldwarren.html#speech)。
+
 - [剑客为什么用不上拿手的招式](2026-12-26-ally-defense.md)比较普通游荡者、精魂守卫和秘酿武者的实际行动。[按席位切换](../weight-preview/road.html)
 - [看得见纸条却跑不到，谁能接手](2026-12-26-mine-groups.md)把七级矿洞交给 286 组不同搭档，再看本队变化和净增方向。[矿洞分工试算](../weight-preview/goldwarren.html)
 

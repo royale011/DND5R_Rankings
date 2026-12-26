@@ -16,7 +16,7 @@ section{background:var(--face);border:1px solid var(--line);border-radius:12px;p
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}.grid label{min-width:0}.wide{grid-column:1/-1}
 select,input,button{font:inherit;border:1px solid var(--line);color:inherit;background:var(--face);border-radius:6px;cursor:pointer;padding:7px 9px;min-height:43px}
 input,select{margin-top:4px;display:block;width:100%}input{cursor:text}.shortcuts{gap:6px;margin:.7em 0}button:hover,button:focus-visible{background:var(--wash)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.details{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1rem}.tracks{display:grid;grid-template-columns:max-content 1fr 5em;align-items:center;gap:7px 12px;margin:1rem 0}.tracks output{text-align:right}.bar{background:var(--wash);height:16px;overflow:hidden;border-radius:3px}.bar i{display:block;height:100%;background:var(--green)}#peerBar{background:var(--copper)}
+summary{cursor:pointer;color:var(--green);font-weight:650;padding:6px 0}#paidRows th{overflow-wrap:anywhere}#speech label.wide select{font-size:.96rem}.details{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1rem}.tracks{display:grid;grid-template-columns:max-content 1fr 5em;align-items:center;gap:7px 12px;margin:1rem 0}.tracks output{text-align:right}.bar{background:var(--wash);height:16px;overflow:hidden;border-radius:3px}.bar i{display:block;height:100%;background:var(--green)}#peerBar{background:var(--copper)}
 #identity,#title{overflow-wrap:anywhere}.callout{padding:12px;border-left:4px solid var(--green);background:var(--wash)}
 table{border-collapse:collapse;table-layout:fixed;width:100%;margin:1rem 0}th,td{padding:9px 4px;border-bottom:1px solid var(--line);text-align:right}th:first-child{text-align:left;width:30%}td{white-space:nowrap}thead{color:var(--text)}tr.current{background:var(--wash);font-weight:650}
 @media(max-width:660px){.grid{grid-template-columns:1fr}section{padding:16px 13px}th,td{font-size:.85rem;padding:9px 2px}.tracks{gap:7px;font-size:.92rem}#team{font-size:.9rem}}
@@ -54,9 +54,27 @@ table{border-collapse:collapse;table-layout:fixed;width:100%;margin:1rem 0}th,td
 <table><thead><tr><th scope="col">确认拘押</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">差值</th></tr></thead><tbody id="proof"></tbody></table>
 <p class="callout" id="contrast"></p><p id="clock"></p>
 <small>两队能取得口供的次数不同，等候总时长也会变化。这里假设等到伤员能开口，可信的手下问完并送回口供共需 34 分钟。没有把节约的时间自动换成任务分。未接入的能力和抵达这里之前的损耗仍须另查。</small></section>
+<section id="speech" aria-live="polite" hidden>
+<div class="tag">补充试算 · 286 组队友轮换</div>
+<h2>几个人有机会问出真相？</h2>
+<p>上表沿用一人主谈，只看技能。下面把同一批队友带到摊牌现场，分别看王子是否帮忙、队伍还能付出什么。每人最多问一项自己掌握的不同事实，问出合谋经过就停。</p>
+<div class="grid">
+<label>Simbon 的态度<select id="support"><option value="1">已获支持</option><option value="0">没有获得支持</option></select></label>
+<label>当前余量<select id="stock"><option value="1">每名合格角色各留一次</option><option value="0">暂时只用技能</option></select></label>
+<label class="wide">重点比较<select id="voices"><option value="one">一人主谈</option><option value="note">事前取得纸条才多问一项</option><option value="two">两人都能独立提问</option><option value="four">四人都有不同问题，宽松对照</option></select></label>
+</div><p id="talkPlan" class="note"></p>
+<table><thead><tr><th scope="col">拘押</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">差值</th></tr></thead><tbody id="voiceRows"></tbody></table>
+<p id="speaking" class="callout"></p>
+<details><summary>查看两支队伍的行动和资源</summary>
+<p class="note">假定距离、视线、动作和时机都允许。一场检定只用一种补救。战术思维补过才扣回气。诗人激励先交给队友，实掷另计。灵光一闪要有反应。原卡的保底和技能照用。这里没有另外加神导术。</p>
+<p id="eligibility"></p>
+<table><thead><tr><th scope="col">每百场</th><th scope="col">本队</th><th scope="col">替补队</th><th scope="col">差值</th></tr></thead><tbody id="paidRows"></tbody></table>
+<small>检查次数包含反驳。诗人发出的骰子若没用掉，仍在时限内且由原持有人反驳时可以再用。两列都包括三名队友的实际支出。</small></details>
+<p class="note">这是同一段话的不同处理方式。只在纸条改变提问机会的条件下才跟随上方路线。其他三行的提问人数单独指定。都允许及时核实口供，不给重复同一请求的免费重试。</p>
+</section>
 <footer>七级条件试算 · 无正式排名<a href="../work-notes/mine-groups-20261226/summary.csv">各条件汇总</a><a href="../work-notes/paired-changes-20261226/opposites.csv.gz">反向变化明细</a></footer>
 <script>
-const {profiles,charts,feet,fields}=@@DATA@@;
+const {profiles,charts,feet,fields,talk}=@@DATA@@;
 const el=k=>document.getElementById(k),fixed=x=>Math.abs(x)<.0005?'0.000':x.toFixed(3);
 const delta=x=>Math.abs(x)<.0005?'0.000':(x>0?'+':'')+fixed(x);
 const base=profiles.find(t=>t[1]==='Ref')[3];
@@ -66,10 +84,33 @@ const scenarios={
  returned:'Kirina 先把纸条捡了回去。原目击者稍后有机会贴近他，用巧手取纸条。',
  follow:'先试本人或同伴拾取。没取到时，亲眼看过 Kirina 收回纸条的观察者还有机会贴近他尝试巧手。'
 };
+function hearing(index,m,a,k){
+ const mode=el('support').value+el('stock').value,selection=el('voices').value;
+ const source=talk.board[mode],load=talk.actors[index],ref=talk.actors[profiles.findIndex(v=>v[1]==='Ref')];
+ const record=plan=>source[plan==='note'?talk.stages[m][a]+k:'0'+plan];
+ const put=(label,x,y,bold=false,pct=false)=>{
+  const row=document.createElement('tr');
+  if(bold)row.className='current';
+  for(const [i,z]of [label,fixed(x)+(pct?'%':''),fixed(y)+(pct?'%':''),delta(x-y)].entries()){
+   const cell=document.createElement(i?'td':'th');if(!i)cell.scope='row';cell.textContent=z;row.append(cell)
+  }return row
+ };
+ el('voiceRows').replaceChildren(...[['一人','one'],['看纸条','note'],['两人','two'],['四人','four']].map(([title,key])=>{
+   const r=record(key);return put(title,r[load][1],r[ref][1],selection===key,true)
+ }));
+ const v=record(selection),x=v[load],y=v[ref];
+ el('talkPlan').textContent=mode[0]==='1'?'Simbon 会帮助问话，最后也会反驳 Kirina 的辩解。':'问话失去 Simbon 带来的优势。取得口供并补齐证据后，队伍还得自行反驳。';
+ el('speaking').textContent='本队问出口供的机会是 '+fixed(x[0])+'%，确认拘押的机会是 '+fixed(x[1])+'%。后者相对替补队变化 '+delta(x[1]-y[1])+' 个百分点。';
+ const [status,wind,die,count,flash]=talk.grants[index];
+ const abilities=[wind?'战术思维':'',die?'诗人激励 1d'+die:'',flash?'灵光一闪 +'+flash:''].filter(Boolean);
+ el('eligibility').textContent=status==='unverified'?'所选席位涉及跨版特性。这次只用既有技能，未补入尚待核实的本职支援。':abilities.length?'本次核实到所选席位可以使用'+abilities.join('、')+'。是否用上还取决于所选余量和分工。':'未在所选席位加入这三项特性。队友仍按各自的职业和余量行动。';
+ el('paidRows').replaceChildren(...['检定','发激励','掷激励','灵光一闪','扣回气','留到反驳'].map((name,j)=>put(name,x[j+2],y[j+2])));
+}
 function view(){
  const key=el('turn').value,m=el('ruler').value,a=el('area').value;
  el('scene').textContent='这条路需要 '+feet[m][a]+' 尺移动。'+scenarios[key];
- const empty=el('seat').value==='';el('panel').hidden=empty;if(empty)return;
+ const empty=el('seat').value==='';el('panel').hidden=empty;el('speech').hidden=empty||el('team').value!=='trios';if(empty)return;
+ if(!el('speech').hidden)hearing(Number(el('seat').value),m,a,key);
  const [label,id,,row]=profiles[Number(el('seat').value)],data=charts[m][a][el('team').value];
  el('title').textContent=label;el('identity').textContent=id;
  const read=k=>[data[row][fields.indexOf(k)],data[base][fields.indexOf(k)]];
@@ -100,7 +141,7 @@ function filter(index=el('seat').value){
  view()
 }
 for(const k of ['find','group'])el(k).oninput=()=>filter();
-for(const k of ['seat','team','ruler','turn','area'])el(k).oninput=view;
+for(const k of ['seat','team','ruler','turn','area','support','stock','voices'])el(k).oninput=view;
 for(const b of document.querySelectorAll('[data-seat]'))b.onclick=()=>{el('find').value='';el('group').value='all';filter(profiles.findIndex(v=>v[1]===b.dataset.seat))};
 document.querySelector('[data-seat=Bard]').click()
 </script>
