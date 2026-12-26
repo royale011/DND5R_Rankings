@@ -1,0 +1,109 @@
+﻿identity,variant,condition,healer,method,cost,gap,combined,rankEligible
+Bard,,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+Bard,,near,Cleric,drag,grapple/slot/word,65,False,False
+Bard,,edge,Cleric,drag,grapple/slot/word,65,False,False
+Bard,,edgePush,Cleric,push,shove/slot/word,65,False,False
+Bard,,outside,Cleric,ordinary,slot/word,65,False,False
+Cleric,,near,Cleric,drag,grapple/slot/word,65,False,False
+Cleric,,edge,Cleric,drag,grapple/slot/word,65,False,False
+Cleric,,edgePush,Cleric,push,shove/slot/word,65,False,False
+Cleric,,outside,Cleric,ordinary,slot/cure,65,False,False
+Monk,,protected,Cleric,wind,focus/wind/ally/slot/cure,65,True,False
+Monk/Warrior of Mercy/XPHB,,far,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,second,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,protected,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,protected,Cleric,wind,focus/wind/ally/slot/cure,65,True,False
+Monk/Warrior of Mercy/XPHB,,step,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,near,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,near,Cleric,drag,grapple/focus/flurry-heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,edge,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,edge,Cleric,drag,grapple/focus/flurry-heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,noHand,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,approach,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,approach,Cleric,drag,grapple/focus/flurry-heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,edgeGrip,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,edgePush,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,edgePush,Cleric,push,shove/focus/flurry-heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,nearPush,Cleric,wind,focus/wind/focus/heal,65,False,False
+Monk/Warrior of Mercy/XPHB,,outside,Cleric,ordinary,focus/heal,65,False,False
+Paladin,,near,Cleric,drag,grapple/hands/1,65,False,False
+Paladin,,edge,Cleric,drag,grapple/hands/1,65,False,False
+Paladin,,edgePush,Cleric,push,shove/hands/1,65,False,False
+Paladin,,outside,Cleric,ordinary,hands/1,65,False,False
+Ranger,,outside,Cleric,ordinary,slot/cure,65,False,False
+Warlock,,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+Warlock/Celestial Patron/XPHB,,far,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,second,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,protected,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+Warlock/Celestial Patron/XPHB,,step,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,near,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,near,Cleric,drag,grapple/light/1,65,False,False
+Warlock/Celestial Patron/XPHB,,edge,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,edge,Cleric,drag,grapple/light/1,65,False,False
+Warlock/Celestial Patron/XPHB,,noHand,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,approach,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,edgeGrip,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,edgePush,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,edgePush,Cleric,push,shove/light/1,65,False,False
+Warlock/Celestial Patron/XPHB,,nearPush,Cleric,door,slot/door/light/1,105,False,False
+Warlock/Celestial Patron/XPHB,,outside,Cleric,ordinary,slot/cure,65,False,False
+Wizard,,second,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+Wizard,,protected,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+Wizard,,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+Wizard,,noSignal,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+Wizard,,slowed,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+build:制图师奇械师 ／ 盗贼：Dora 探险支援,default,near,Cleric,drag,grapple/slot/word,65,False,False
+build:制图师奇械师 ／ 盗贼：Dora 探险支援,default,edge,Cleric,drag,grapple/slot/word,65,False,False
+build:制图师奇械师 ／ 盗贼：Dora 探险支援,default,edgePush,Cleric,push,shove/slot/word,65,False,False
+build:制图师奇械师 ／ 盗贼：Dora 探险支援,default,outside,Cleric,ordinary,slot/cure,65,False,False
+build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,default,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,default,near,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,default,edge,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,default,edgePush,Cleric,push,shove/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：Pistolero 中程炮手,default,outside,Cleric,ordinary,slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,step,Cleric,drag,grapple/surge/dash/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,near,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,edge,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,approach,Cleric,drag,grapple/surge/dash/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,edgePush,Cleric,push,shove/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,Fighter2_turret,outside,Cleric,ordinary,slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,default,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,default,near,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,default,edge,Cleric,drag,grapple/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,default,edgePush,Cleric,push,shove/slot/word,65,False,False
+build:勇气吟游诗人 ／ 魔契师：咒唤微元素炮台,default,outside,Cleric,ordinary,slot/word,65,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,far,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,second,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,protected,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,protected,Cleric,door,slot/door/ally/slot/word,105,True,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,step,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,near,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,near,Cleric,drag,grapple/hands/1,65,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,edge,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,edge,Cleric,drag,grapple/hands/1,65,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,noHand,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,approach,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,edgeGrip,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,edgePush,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,edgePush,Cleric,push,shove/hands/1,65,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,nearPush,Cleric,door,slot/door/hands/1,105,False,False
+build:天界宗主魔契师：The Celestial Generalist（跨版本通才）,default,outside,Cleric,ordinary,hands/1,65,False,False
+build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,default,second,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,default,protected,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,default,noSignal,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,default,slowed,Cleric,maze,slot/maze/ally/slot/cure,30,True,False
+build:奇械师 1 ／ 预言师法师 X：塔拉什克侦探,default,outside,Cleric,ordinary,slot/cure,65,False,False
+build:战士 ／ 奇械师：魔法装备武器平台,default,outside,Cleric,ordinary,slot/cure,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,step,Cleric,drag,grapple/surge/dash/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,near,Cleric,drag,grapple/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,edge,Cleric,drag,grapple/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,approach,Cleric,drag,grapple/surge/dash/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,edgePush,Cleric,push,shove/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,nearPush,Cleric,push,shove/shove/shove/origin/word,65,False,False
+build:战士 ／ 游侠：远程武器专家,default,outside,Cleric,ordinary,origin/word,65,False,False
+build:月亮德鲁伊 ／ 武僧：形态防御游击,default,near,Cleric,drag,grapple/slot/word,65,False,False
+build:月亮德鲁伊 ／ 武僧：形态防御游击,default,edge,Cleric,drag,grapple/slot/word,65,False,False
+build:月亮德鲁伊 ／ 武僧：形态防御游击,default,edgePush,Cleric,push,shove/slot/word,65,False,False
+build:月亮德鲁伊 ／ 武僧：形态防御游击,default,outside,Cleric,ordinary,slot/cure,65,False,False
