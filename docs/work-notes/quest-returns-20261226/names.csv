@@ -1,0 +1,249 @@
+﻿evidence,transmitted,preserved,closed,low,high,rankEligible
+,False,False,False,0,1,False
+,False,False,True,0,0,False
+,False,True,False,0,1,False
+,False,True,True,0,0,False
+,True,False,False,0,1,False
+,True,False,True,0,0,False
+,True,True,False,0,1,False
+,True,True,True,0,0,False
+expression,False,False,False,0,1,False
+expression,False,False,True,0,0,False
+expression,False,True,False,0,1,False
+expression,False,True,True,0,0,False
+expression,True,False,False,0,1,False
+expression,True,False,True,0,0,False
+expression,True,True,False,0,1,False
+expression,True,True,True,0,0,False
+gesture,False,False,False,0,1,False
+gesture,False,False,True,0,0,False
+gesture,False,True,False,0,1,False
+gesture,False,True,True,0,0,False
+gesture,True,False,False,0,1,False
+gesture,True,False,True,0,0,False
+gesture,True,True,False,0,1,False
+gesture,True,True,True,0,0,False
+movement,False,False,False,0,1,False
+movement,False,False,True,0,0,False
+movement,False,True,False,0,1,False
+movement,False,True,True,0,0,False
+movement,True,False,False,0,1,False
+movement,True,False,True,0,0,False
+movement,True,True,False,0,1,False
+movement,True,True,True,0,0,False
+sound,False,False,False,0,1,False
+sound,False,False,True,0,0,False
+sound,False,True,False,0,1,False
+sound,False,True,True,0,0,False
+sound,True,False,False,0,1,False
+sound,True,False,True,0,0,False
+sound,True,True,False,0,1,False
+sound,True,True,True,0,0,False
+voice,False,False,False,0,1,False
+voice,False,False,True,0,0,False
+voice,False,True,False,0,1,False
+voice,False,True,True,0,0,False
+voice,True,False,False,0,1,False
+voice,True,False,True,0,0,False
+voice,True,True,False,1/3,1,False
+voice,True,True,True,1/3,1/3,False
+expression / gesture,False,False,False,0,1,False
+expression / gesture,False,False,True,0,0,False
+expression / gesture,False,True,False,0,1,False
+expression / gesture,False,True,True,0,0,False
+expression / gesture,True,False,False,0,1,False
+expression / gesture,True,False,True,0,0,False
+expression / gesture,True,True,False,0,1,False
+expression / gesture,True,True,True,0,0,False
+expression / movement,False,False,False,0,1,False
+expression / movement,False,False,True,0,0,False
+expression / movement,False,True,False,0,1,False
+expression / movement,False,True,True,0,0,False
+expression / movement,True,False,False,0,1,False
+expression / movement,True,False,True,0,0,False
+expression / movement,True,True,False,0,1,False
+expression / movement,True,True,True,0,0,False
+expression / sound,False,False,False,0,1,False
+expression / sound,False,False,True,0,0,False
+expression / sound,False,True,False,0,1,False
+expression / sound,False,True,True,0,0,False
+expression / sound,True,False,False,0,1,False
+expression / sound,True,False,True,0,0,False
+expression / sound,True,True,False,0,1,False
+expression / sound,True,True,True,0,0,False
+expression / voice,False,False,False,0,1,False
+expression / voice,False,False,True,0,0,False
+expression / voice,False,True,False,0,1,False
+expression / voice,False,True,True,0,0,False
+expression / voice,True,False,False,0,1,False
+expression / voice,True,False,True,0,0,False
+expression / voice,True,True,False,1/3,1,False
+expression / voice,True,True,True,1/3,1/3,False
+gesture / movement,False,False,False,0,1,False
+gesture / movement,False,False,True,0,0,False
+gesture / movement,False,True,False,0,1,False
+gesture / movement,False,True,True,0,0,False
+gesture / movement,True,False,False,0,1,False
+gesture / movement,True,False,True,0,0,False
+gesture / movement,True,True,False,0,1,False
+gesture / movement,True,True,True,0,0,False
+gesture / sound,False,False,False,0,1,False
+gesture / sound,False,False,True,0,0,False
+gesture / sound,False,True,False,0,1,False
+gesture / sound,False,True,True,0,0,False
+gesture / sound,True,False,False,0,1,False
+gesture / sound,True,False,True,0,0,False
+gesture / sound,True,True,False,0,1,False
+gesture / sound,True,True,True,0,0,False
+gesture / voice,False,False,False,0,1,False
+gesture / voice,False,False,True,0,0,False
+gesture / voice,False,True,False,0,1,False
+gesture / voice,False,True,True,0,0,False
+gesture / voice,True,False,False,0,1,False
+gesture / voice,True,False,True,0,0,False
+gesture / voice,True,True,False,1/3,1,False
+gesture / voice,True,True,True,1/3,1/3,False
+movement / sound,False,False,False,0,1,False
+movement / sound,False,False,True,0,0,False
+movement / sound,False,True,False,0,1,False
+movement / sound,False,True,True,0,0,False
+movement / sound,True,False,False,0,1,False
+movement / sound,True,False,True,0,0,False
+movement / sound,True,True,False,0,1,False
+movement / sound,True,True,True,0,0,False
+movement / voice,False,False,False,0,1,False
+movement / voice,False,False,True,0,0,False
+movement / voice,False,True,False,0,1,False
+movement / voice,False,True,True,0,0,False
+movement / voice,True,False,False,0,1,False
+movement / voice,True,False,True,0,0,False
+movement / voice,True,True,False,1/3,1,False
+movement / voice,True,True,True,1/3,1/3,False
+sound / voice,False,False,False,0,1,False
+sound / voice,False,False,True,0,0,False
+sound / voice,False,True,False,0,1,False
+sound / voice,False,True,True,0,0,False
+sound / voice,True,False,False,0,1,False
+sound / voice,True,False,True,0,0,False
+sound / voice,True,True,False,1/3,1,False
+sound / voice,True,True,True,1/3,1/3,False
+expression / gesture / movement,False,False,False,0,1,False
+expression / gesture / movement,False,False,True,0,0,False
+expression / gesture / movement,False,True,False,0,1,False
+expression / gesture / movement,False,True,True,0,0,False
+expression / gesture / movement,True,False,False,0,1,False
+expression / gesture / movement,True,False,True,0,0,False
+expression / gesture / movement,True,True,False,0,1,False
+expression / gesture / movement,True,True,True,0,0,False
+expression / gesture / sound,False,False,False,0,1,False
+expression / gesture / sound,False,False,True,0,0,False
+expression / gesture / sound,False,True,False,0,1,False
+expression / gesture / sound,False,True,True,0,0,False
+expression / gesture / sound,True,False,False,0,1,False
+expression / gesture / sound,True,False,True,0,0,False
+expression / gesture / sound,True,True,False,0,1,False
+expression / gesture / sound,True,True,True,0,0,False
+expression / gesture / voice,False,False,False,0,1,False
+expression / gesture / voice,False,False,True,0,0,False
+expression / gesture / voice,False,True,False,0,1,False
+expression / gesture / voice,False,True,True,0,0,False
+expression / gesture / voice,True,False,False,0,1,False
+expression / gesture / voice,True,False,True,0,0,False
+expression / gesture / voice,True,True,False,1/3,1,False
+expression / gesture / voice,True,True,True,1/3,1/3,False
+expression / movement / sound,False,False,False,0,1,False
+expression / movement / sound,False,False,True,0,0,False
+expression / movement / sound,False,True,False,0,1,False
+expression / movement / sound,False,True,True,0,0,False
+expression / movement / sound,True,False,False,0,1,False
+expression / movement / sound,True,False,True,0,0,False
+expression / movement / sound,True,True,False,0,1,False
+expression / movement / sound,True,True,True,0,0,False
+expression / movement / voice,False,False,False,0,1,False
+expression / movement / voice,False,False,True,0,0,False
+expression / movement / voice,False,True,False,0,1,False
+expression / movement / voice,False,True,True,0,0,False
+expression / movement / voice,True,False,False,0,1,False
+expression / movement / voice,True,False,True,0,0,False
+expression / movement / voice,True,True,False,1/3,1,False
+expression / movement / voice,True,True,True,1/3,1/3,False
+expression / sound / voice,False,False,False,0,1,False
+expression / sound / voice,False,False,True,0,0,False
+expression / sound / voice,False,True,False,0,1,False
+expression / sound / voice,False,True,True,0,0,False
+expression / sound / voice,True,False,False,0,1,False
+expression / sound / voice,True,False,True,0,0,False
+expression / sound / voice,True,True,False,2/3,1,False
+expression / sound / voice,True,True,True,2/3,2/3,False
+gesture / movement / sound,False,False,False,0,1,False
+gesture / movement / sound,False,False,True,0,0,False
+gesture / movement / sound,False,True,False,0,1,False
+gesture / movement / sound,False,True,True,0,0,False
+gesture / movement / sound,True,False,False,0,1,False
+gesture / movement / sound,True,False,True,0,0,False
+gesture / movement / sound,True,True,False,0,1,False
+gesture / movement / sound,True,True,True,0,0,False
+gesture / movement / voice,False,False,False,0,1,False
+gesture / movement / voice,False,False,True,0,0,False
+gesture / movement / voice,False,True,False,0,1,False
+gesture / movement / voice,False,True,True,0,0,False
+gesture / movement / voice,True,False,False,0,1,False
+gesture / movement / voice,True,False,True,0,0,False
+gesture / movement / voice,True,True,False,1/3,1,False
+gesture / movement / voice,True,True,True,1/3,1/3,False
+gesture / sound / voice,False,False,False,0,1,False
+gesture / sound / voice,False,False,True,0,0,False
+gesture / sound / voice,False,True,False,0,1,False
+gesture / sound / voice,False,True,True,0,0,False
+gesture / sound / voice,True,False,False,0,1,False
+gesture / sound / voice,True,False,True,0,0,False
+gesture / sound / voice,True,True,False,1/3,1,False
+gesture / sound / voice,True,True,True,1/3,1/3,False
+movement / sound / voice,False,False,False,0,1,False
+movement / sound / voice,False,False,True,0,0,False
+movement / sound / voice,False,True,False,0,1,False
+movement / sound / voice,False,True,True,0,0,False
+movement / sound / voice,True,False,False,0,1,False
+movement / sound / voice,True,False,True,0,0,False
+movement / sound / voice,True,True,False,1/3,1,False
+movement / sound / voice,True,True,True,1/3,1/3,False
+expression / gesture / movement / sound,False,False,False,0,1,False
+expression / gesture / movement / sound,False,False,True,0,0,False
+expression / gesture / movement / sound,False,True,False,0,1,False
+expression / gesture / movement / sound,False,True,True,0,0,False
+expression / gesture / movement / sound,True,False,False,0,1,False
+expression / gesture / movement / sound,True,False,True,0,0,False
+expression / gesture / movement / sound,True,True,False,0,1,False
+expression / gesture / movement / sound,True,True,True,0,0,False
+expression / gesture / movement / voice,False,False,False,0,1,False
+expression / gesture / movement / voice,False,False,True,0,0,False
+expression / gesture / movement / voice,False,True,False,0,1,False
+expression / gesture / movement / voice,False,True,True,0,0,False
+expression / gesture / movement / voice,True,False,False,0,1,False
+expression / gesture / movement / voice,True,False,True,0,0,False
+expression / gesture / movement / voice,True,True,False,1/3,1,False
+expression / gesture / movement / voice,True,True,True,1/3,1/3,False
+expression / gesture / sound / voice,False,False,False,0,1,False
+expression / gesture / sound / voice,False,False,True,0,0,False
+expression / gesture / sound / voice,False,True,False,0,1,False
+expression / gesture / sound / voice,False,True,True,0,0,False
+expression / gesture / sound / voice,True,False,False,0,1,False
+expression / gesture / sound / voice,True,False,True,0,0,False
+expression / gesture / sound / voice,True,True,False,2/3,1,False
+expression / gesture / sound / voice,True,True,True,2/3,2/3,False
+expression / movement / sound / voice,False,False,False,0,1,False
+expression / movement / sound / voice,False,False,True,0,0,False
+expression / movement / sound / voice,False,True,False,0,1,False
+expression / movement / sound / voice,False,True,True,0,0,False
+expression / movement / sound / voice,True,False,False,0,1,False
+expression / movement / sound / voice,True,False,True,0,0,False
+expression / movement / sound / voice,True,True,False,2/3,1,False
+expression / movement / sound / voice,True,True,True,2/3,2/3,False
+gesture / movement / sound / voice,False,False,False,0,1,False
+gesture / movement / sound / voice,False,False,True,0,0,False
+gesture / movement / sound / voice,False,True,False,0,1,False
+gesture / movement / sound / voice,False,True,True,0,0,False
+gesture / movement / sound / voice,True,False,False,0,1,False
+gesture / movement / sound / voice,True,False,True,0,0,False
+gesture / movement / sound / voice,True,True,False,2/3,1,False
+gesture / movement / sound / voice,True,True,True,2/3,2/3,False

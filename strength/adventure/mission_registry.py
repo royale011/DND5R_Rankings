@@ -48,6 +48,30 @@ LABELS = {
     ("4E", 20): "拆除三处半位面并实际放逐维克那",
 }
 CLOSE = {
+    "rhyme": (
+        "按原作把邪灵重新封入书中并终止诅咒",
+        "处理魅惑、暂时压制和最终封印分开。原书被毁时还须核实附近可供封入的书。",
+    ),
+    "shard": (
+        "逐个释放四位同伴的灵魂，Rilago 借助自愿宿主修复心脏",
+        "只试原作合作路线。释放四人合计四分之一，另看实际修复和止震。",
+    ),
+    "salvage": (
+        "把装有有效票据和契约的箱子交还 Aubreck",
+        "搬上甲板或交接到小艇仍有后续。沉船不是自动失败。",
+    ),
+    "axe": (
+        "将 Golden Axe 实际归还 Frody",
+        "保有乐器和归还分别判定。不能用取得乐器重复计分。",
+    ),
+    "pages": (
+        "把失窃书页完整交回烛堡的守书人",
+        "拿到祭坛上的书页后仍要交回。击倒敌人不自动取件。",
+    ),
+    "express": (
+        "按金库委托交付三个完整真名",
+        "确保能记录和传达声音、表情与动作。三项等份试算，其他委托另列。",
+    ),
     "codex": (
         "按寻书委托，把《天界秘典》实际交还 Vasil",
         "试算只用金库委托。停止仪式、Markos 本人或遗体到家、家族出资复活分别核实，另一个委托不叠加。",
@@ -75,6 +99,13 @@ CLOSE = {
 }
 # A published day reward is never inferred from a source pointer or a successful partial experiment.
 PILOTS = {
+    "rhyme": (("bound", F(1)),),
+    "shard": tuple((f"spirit/{i}", F(1, 16)) for i in range(1, 5))
+    + (("repair", F(3, 4)),),
+    "salvage": (("delivery", F(1)),),
+    "axe": (("delivery", F(1)),),
+    "pages": (("delivery", F(1)),),
+    "express": tuple((k, F(1, 3)) for k in ("Karnyros", "Errtok", "Hexalanthe")),
     "codex": (("book", F(1)),),
     "hollow": (("ends", F(1, 4)), ("defeated", F(1, 4)), ("delivered", F(1, 2))),
     "frozen": tuple(
@@ -221,6 +252,11 @@ def targets():
                         "miners": "patient_delivery.py",
                         "codex": "hook_choices.py",
                         "hollow": "hollow_rulings.py",
+                        "rhyme": "spirit_cases.py",
+                        "shard": "spirit_cases.py",
+                        **dict.fromkeys(
+                            ("salvage", "axe", "express", "pages"), "quest_returns.py"
+                        ),
                     }[tag]
                     if tag == "pyarados":
                         require(

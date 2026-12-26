@@ -30,9 +30,9 @@ class Targets(unittest.TestCase):
         )
         self.assertEqual(
             Counter(t.kind for t in self.entries.values()),
-            Counter(registered=28, pilot=6, pending=19),
+            Counter(registered=28, pilot=12, pending=13),
         )
-        self.assertEqual(sum(len(t.parts) for t in self.entries.values()), 1096)
+        self.assertEqual(sum(len(t.parts) for t in self.entries.values()), 1108)
 
     def test_actual_target(self):
         self.assertEqual(
