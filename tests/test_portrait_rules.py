@@ -142,6 +142,32 @@ class Restoration(unittest.TestCase):
         self.assertEqual(p.diagnostic((a, b, a, b))[-2:], (True, True))
         self.assertEqual(p.diagnostic((b, b, b, b))[-2:], (False, False))
 
+    def test_same_actions_different_beneficiaries(self):
+        # The identity of the first named person is known *in this control*.
+        # Equal per-person weighting is 75% total for the other three.
+        people = [v for v in data(p.PUBLIC / "relay.csv.gz") if v["identity"] != "Ref"]
+        self.assertEqual(len(people), 569)
+        for key, small, large in (
+            ("Safe", 5.372517425, 16.117552276),
+            ("Help", 6.383683037, 19.151049111),
+        ):
+            for other, n, peak in ((F(1, 4), 1, small), (F(3, 4), 32, large)):
+                pairs = []
+                for row in people:
+                    main = F(row["first" + key + "Delta"])
+                    equal = F(row["share" + key + "Delta"])
+                    rest = (4 * equal - main) / 3
+                    after = main * (1 - other) + other * rest
+                    if other == F(3, 4):
+                        self.assertEqual(after, equal)
+                    pairs.append((main, after))
+                change = [abs(a - b) for a, b in pairs if a * b < 0]
+                self.assertEqual(len(change), n)
+                self.assertLess(max(change), F(4, 1000))
+                self.assertAlmostEqual(
+                    100 * float(max(abs(a - b) for a, b in pairs)), peak
+                )
+
     def test_report(self):
         p.run()
         t = data(p.PUBLIC / "agents.csv.gz")
