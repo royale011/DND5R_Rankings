@@ -1,0 +1,129 @@
+"""A local-only view of observed tower branches. Do not import released scores."""
+
+import json
+import sys
+from fractions import Fraction as F
+from pathlib import Path
+
+from strength.adventure import lily_help_check as extra
+from strength.adventure import lily_roles as study
+from strength.adventure.captive_report import data
+from strength.adventure.chain_catalog import require
+from strength.storage import ROOT
+
+NAMES = ROOT / "data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca"
+PAGE = ROOT / "docs/weight-preview/lily.html"
+SOURCE = ROOT / "strength/weight-preview/lily.html"
+COLUMNS = ("n", "entered", "first", "second", "third", "fourth", "dead", "ended")
+STYLES = ("team", "team3", "pool", "repeat")
+GRIDS = ("square", "alternating")
+
+
+def labels(actors):
+    names = {
+        s["身份"]: s["中文名"]
+        for key in ("本职", "T2-子职")
+        for s in data(NAMES / (key + ".csv"))
+    }
+    result = []
+    for row in actors:
+        n, v, r = (row[q] for q in ("identity", "variant", "role"))
+        if n in names:
+            label = names[n]
+        elif r == "build":
+            label = n.removeprefix("build:")
+            if "咒唤微元素炮台" in label:
+                label += " · " + ("战士二级" if v == "Fighter2_turret" else "原案")
+        else:
+            require(n == "Ref", "missing name")
+            label = "普通替补"
+        result.append([n, v, r, label])
+    return result
+
+
+def collect():
+    people = labels(study.identities()[0])
+    lookup = {(n, v): i for i, (n, v, r, t) in enumerate(people)}
+    reference = lookup["Ref", ""]
+    table = {}
+    for path, field in (
+        (study.PUBLIC / "dispatch.csv.gz", "style"),
+        (extra.PUBLIC / "account.csv.gz", "support"),
+    ):
+        for r in data(path):
+            if r[field] not in STYLES:
+                continue
+            index = lookup[r["identity"], r["variant"]]
+            key = (index, r[field], r["mode"], int(r["batch"]))
+            require(
+                r["rankEligible"] == "False" and key not in table,
+                "not the planned conditions",
+            )
+            table[key] = r
+    output = []
+    for i, (n, v, role, name) in enumerate(people):
+        sets = []
+        for style in STYLES:
+            if (i, style, "square", 0) not in table:
+                require(style in ("pool", "repeat"), "no team")
+                continue
+            for mode in GRIDS:
+                checkpoints = [table[i, style, mode, b] for b in (0, 1, 2)]
+                parts = []
+                for wave, r in enumerate(checkpoints):
+                    nums = [int(r[k]) for k in COLUMNS]
+                    count, entered, first, second, third, fourth, dead, end = nums
+                    require(
+                        count == (4576 if wave else 9152)
+                        and count
+                        >= entered
+                        >= end
+                        >= first
+                        >= second
+                        >= third
+                        >= fourth
+                        >= 0
+                        and 0 <= dead <= 4 * entered,
+                        "missing people",
+                    )
+                    for policy, price in (("lost", 75), ("equal", 25)):
+                        ref = table[reference, style, mode, wave]
+                        d0, d1, d2, d3 = (int(r[x]) - int(ref[x]) for x in COLUMNS[2:6])
+                        value = F(
+                            3 * price * d0 + (100 - price) * (d1 + d2 + d3), 300 * count
+                        )
+                        require(value == F(r[policy + "Net"]), "not the paired reading")
+                    if wave:
+                        parts.append(nums)
+                require(
+                    [sum(v) for v in zip(*parts, strict=True)]
+                    == [int(checkpoints[0][k]) for k in COLUMNS],
+                    "incomplete pair",
+                )
+                sets.extend(parts)
+        output.append([n, v, role, name, sets])
+    require(
+        len(people) == 570
+        and len(table) == 7008
+        and sum(len(e[-1]) == 16 for e in output) == 14,
+        "incomplete view",
+    )
+    return {"ref": reference, "actors": output}
+
+
+def render(source=SOURCE):
+    template = source.read_text()
+    require(template.count("@@PAYLOAD@@") == 1, "unknown template")
+    return template.replace(
+        "@@PAYLOAD@@",
+        json.dumps(collect(), ensure_ascii=False, separators=(",", ":")).replace(
+            "<", "\\u003c"
+        ),
+    ).encode()
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        require(PAGE.read_bytes() == render(), "outdated view")
+    else:
+        Path(sys.argv[1]).write_bytes(render())

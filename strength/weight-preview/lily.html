@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四幅画，先救谁？ · 美丽的代价</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f4ec;--face:#fffef9;--ink:#153a34;--dim:#516964;--line:#cad6ca;--good:#126958;--bad:#a54425;--wash:#e3eee4;--soft:#ebdbc5;--axis:#819a8d;--tone:#134d43;--light:#eff6df}
+@media(prefers-color-scheme:dark){:root{--paper:#0e211f;--face:#162f2c;--ink:#e6f2e7;--dim:#b2cbc0;--line:#3d5a54;--good:#8addc1;--bad:#ffaf89;--wash:#21443d;--soft:#50331f;--axis:#95b3a6;--tone:#a4e3c6;--light:#142d26}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1080px;padding:24px 30px 52px;margin:auto}h1,h2,p,figure{margin:0}a{color:var(--good);text-underline-offset:.2em}header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:8px 0 21px}h1{font:700 clamp(30px,4vw,44px)/1.35 Georgia,"Noto Serif CJK SC",serif;letter-spacing:.04em;margin:5px 0}h2{font-size:18px;line-height:1.4}.muted,small,.subtle{color:var(--dim);font-size:14px}
+.eyebrow{color:var(--good);font-size:14px;font-weight:700;letter-spacing:.07em}
+header svg{color:var(--good);width:156px;flex:none}section,.strip{border:1px solid var(--line);border-radius:16px;background:var(--face);padding:19px 22px;margin:14px 0;min-width:0}
+label{display:grid;gap:5px;font-size:14px;font-weight:600;min-width:0}
+input,select,button{color:inherit;font:inherit;border:1px solid var(--line);min-width:0;padding:9px;border-radius:8px;background:var(--face);width:100%}select,button,input[type=range]{cursor:pointer}
+button{white-space:nowrap;width:auto;padding:5px 12px;font-size:14px}input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--axis);outline-offset:2px}button[aria-pressed=true]{color:var(--light);background:var(--tone);border-color:var(--tone)}
+.setup{display:grid;grid-template-columns:1fr 1.85fr .88fr .88fr;gap:14px}.setup>p{grid-column:1/-1;overflow-wrap:anywhere}.pills{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:14px}.layout section{margin:0}.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.plate{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+.big{display:block;font-weight:650;font-size:36px;letter-spacing:-.025em;line-height:1.25;margin:5px 0}.good{color:var(--good)}.bad{color:var(--bad)}.badge{font-size:13px;background:var(--wash);border-radius:20px;display:inline-block;padding:4px 10px}
+input[type=range]{accent-color:var(--good);margin:2px 0;padding:0;height:25px}.share{font-size:21px;color:var(--good)}
+#scores{margin:10px 0 6px;font-size:15px}#scores b{font-weight:650}
+figure{margin-top:18px}.bars{margin:5px 0}.person{display:grid;grid-template-columns:84px minmax(70px,1fr) 62px;align-items:center;gap:7px;font-size:15px;height:42px}.person b{text-align:right}.track{position:relative;height:38px;display:flex;align-items:center}.track:before{content:'';position:absolute;left:50%;background:var(--axis);top:0;bottom:0;width:1px}.track i{display:block;height:15px;position:absolute;border-radius:3px;background:var(--good)}.track i.minus{background:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}.grid div{padding:10px 12px;border-left:2px solid var(--line)}.grid strong{display:block;font-size:19px}
+table{width:100%;border-collapse:collapse;font-size:15px}caption{font-weight:700;text-align:left;font-size:18px;margin-bottom:9px}th,td{text-align:right;padding:8px 3px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px}summary{font-weight:600;cursor:pointer}.disclose p{margin-top:9px}section p+p{margin-top:6px}#title{overflow-wrap:anywhere}
+@media (max-width:810px){main{padding:15px}.setup{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setup label:nth-child(2){grid-column:1/-1;grid-row:2}.setup label:first-child{grid-row:1;grid-column:1/-1}header svg{width:96px}.layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:16px}.big{font-size:30px}}
+@media(max-width:530px){header svg{display:none}.setup label select,.setup label input{font-size:16px}.person{font-size:14px;grid-template-columns:74px minmax(60px,1fr) 55px}main{padding:12px}.grid{gap:6px}.grid div{padding:7px}.grid strong{font-size:16px}th,td{font-size:13px;padding:8px 1px}section{padding:13px}button{padding:7px 10px}h2{font-size:17px}.subtle{font-size:13px}}
+</style>
+</head><body><main>
+<header><div><p class="eyebrow">五级 · 美丽的代价　/　条件试算</p><h1>四幅画，先救谁？</h1>
+<p>队伍先找失踪的法萨科斯。调整他占多少分，看看同一场救援会得到怎样的评价。</p></div>
+<svg viewBox="0 0 165 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+<path d="M9 39 24 18 39 39M47 29 62 8 77 29M85 35 100 14 115 35M123 26 138 5 153 26"/>
+<g fill="var(--wash)"><rect x="7" y="38" width="34" height="46" rx="3"/><rect x="45" y="28" width="34" height="46" rx="3"/><rect x="83" y="34" width="34" height="46" rx="3"/><rect x="121" y="25" width="34" height="46" rx="3"/></g>
+<path d="M13 65 22 53 28 61 34 55 M13 70H34 M62 38 70 50 62 63 54 50Z M100 45V69 M89 56H111 M93 49 107 63 M93 63 107 49 M141 36A12 12 0 1 0 149 55A13 13 0 0 1 141 36Z"/>
+</svg></header>
+<section class="setup">
+<label>查找角色<input id="find" type="search" placeholder="中文名或英文名" autocomplete="off"></label>
+<label>参评路线<select id="actor"></select></label>
+<label>开门机会<select id="turns"><option value="0">一次</option><option value="1">最多三次</option></select></label>
+<label>斜格量距<select id="measure"><option value="0">固定 5 尺</option><option value="1">5、10 交替</option></select></label>
+<p id="title" class="muted"></p></section>
+<div class="layout" id="experiment">
+<section><div class="row"><h2>法萨科斯的份额</h2><strong class="share" id="part">25%</strong></div>
+<input type="range" id="weight" min="25" max="75" value="25" step="1" aria-label="法萨科斯的份额">
+<div class="row"><button id="all" type="button">四人等份</button><button type="button" id="one">优先找人</button></div>
+<p class="muted" id="share"></p>
+<div class="plate"><h2>相对替补的差额</h2><p class="muted">占本题满分的百分点</p>
+<output aria-live="polite" class="big" id="net"></output>
+<p id="scores"></p><div id="split" class="muted"></div>
+</div></section>
+<section><div class="row"><h2>队伍多完成了多少次</h2><span id="number" class="badge"></span></div>
+<figure><div id="chart" class="bars"></div><figcaption class="muted">左边是少完成的次数，右边是多完成的次数。四行共用同一把尺。</figcaption></figure>
+<div class="plate"><p id="why"></p><p class="muted" id="twobatch"></p></div>
+</section></div>
+<section id="checks"><div class="row"><h2>核对同一批开局</h2>
+<label>进塔前的支援<select id="support"><option value="0">战术思维与队内分工</option><option value="1">再给足事前支援机会</option></select></label></div>
+<p class="muted" id="help"></p>
+<div class="grid" id="facts"></div>
+<table><caption>每人已核实的份额</caption><thead><tr><th>受助人</th><th>分值占比</th><th>本队</th><th>替补队</th></tr></thead><tbody id="people"></tbody></table>
+<p class="muted" style="margin-top:10px">两队的进塔机会、战斗、治疗和毁画各自结算。分值只用在最后一步。同一人解咒给本人那份的 25%，脱险再给余下 75%。</p>
+<label style="display:flex;gap:9px;align-items:flex-start;margin-top:13px"><input type="checkbox" id="shrine" style="width:18px;flex:none;height:18px">暂不计两队中希尔瓦莉的脱险余款，只确认解咒</label>
+<p id="limits" class="muted"></p></section>
+<section><details class="disclose"><summary>这些数字能说明什么</summary>
+<p>这是「有机会在白天入塔、三名鬼婆分开、战后另有证据确认余敌撤离」的一条路线。原队与普通替补各配相同三名伙伴，允许各自分工。按实际伤势和剩余资源处理画像，保留长休前的成果。先解救法萨科斯，再处理戈巴、闪光和希尔瓦莉。能试第四幅的条件包括见过此前恢复、同类画都能接近。这里不假定已经知道画中人的名字。</p>
+<p>每批 286 组队友，各 16 个开局。没有进塔的仍留在分母，其他入口与后续尚未核实。这里的差额不能当成整章职业净增。四人均已得到保护是本页的条件之一。取消希尔瓦莉的脱险余款只用于查看这一项的影响。</p>
+<p>两端是现有的两套配比。中间各点只作敏感性测试。没有把行动次数、风险或伤亡另外折成分数，也未改变正式榜单。</p>
+</details></section>
+<footer><p>本页可离线使用。姓名来自项目目录，数字只来自本轮对照。</p><p><a href="../work-notes/2026-12-27-choices.md">复算与限制</a>　<a href="../work-notes/2026-12-27-tower.md">报警和交锋</a>　<a href="index.html">调权页</a></p></footer>
+</main>
+<script id="data" type="application/json">@@PAYLOAD@@</script>
+<script>
+'use strict'
+const id=s=>document.getElementById(s)
+const {actors,ref}=JSON.parse(id("data").textContent)
+const names=['法萨科斯','戈巴','闪光','希尔瓦莉']
+const categories={'base':'本职','subclass':'子职','build':'构筑'}
+const number=n=>n.toLocaleString('zh-CN')
+const delta=(n,d=2)=>n===0?'0':Math.abs(n)<.005&&d>0?(n>0?'＋':'−')+'不足 0.01':(n>0?'+':'−')+Math.abs(n).toFixed(d)
+const color=n=>n===0?'':n>0?'good':'bad'
+const selected=()=>Number(id('actor').value)
+const label=i=>{let [key,v,role,n]=actors[i];return categories[role]+' · '+n+(role==='subclass'?' · '+key.split('/').at(-1):'')}
+const element=(tag,words,css='')=>{const e=document.createElement(tag);e.textContent=words;e.className=css;return e}
+const set=(tag,words)=>{id(tag).textContent=words}
+const findKey=key=>actors.findIndex(a=>a[0]===key)
+function match(reset=false){
+ const term=id('find').value.toLowerCase().trim()
+ const keep=reset?findKey('Ranger'):selected()
+ const list=actors.flatMap((a,i)=>i!==ref&&[a[0],a[1],label(i)].join(' ').toLowerCase().includes(term)?[i]:[])
+ const choices=id('actor')
+ choices.replaceChildren(...list.map(i=>new Option(label(i),String(i))))
+ const none=list.length===0
+ for(const k of ['experiment','checks'])id(k).style.display=none?'none':''
+ for(const k of ['turns','measure','actor'])id(k).disabled=none
+ if(none){set('title','没有匹配的路线。可输入职业、子职或构筑名。');return}
+ choices.value=String(list.includes(keep)?keep:list[0])
+ update()
+}
+function totals(i,sequence,pass){
+ const lanes=actors[i][4],j=2*sequence
+ return pass===0?lanes[j].map((z,p)=>z+lanes[j+1][p]):lanes[j+pass-1]
+}
+function update(){
+ if(id('actor').selectedIndex<0)return
+ const i=selected(),arm=id('support')
+ arm.disabled=actors[i][4].length!==16
+ if(arm.disabled)arm.value='0'
+ const route=Number(arm.value)*4+Number(id('turns').value)*2+Number(id('measure').value)
+ const pct=Number(id('weight').value)
+ const unit=id('shrine').checked?1:4
+ const prices=[pct*3,100-pct,100-pct,100-pct]
+ const target=totals(i,route,0),base=totals(ref,route,0)
+ const gains=names.map((_,j)=>target[j+2]-base[j+2])
+ const cash=(g,scale=unit)=>g.reduce((n,x,j)=>n+x*prices[j]*(j===3?scale:4),0)
+ const net=(w,scale=unit)=>{
+   const a=totals(i,route,w),b=totals(ref,route,w)
+   return cash(names.map((_,j)=>a[j+2]-b[j+2]),scale)/(12*a[0])
+ }
+ const value=net(0),a=net(1),b=net(2)
+ const score=g=>(cash(g.slice(2,6))/(12*g[0])).toFixed(2)+'%'
+ set("part",pct+'%')
+ set("share",'其余三人各占 '+((100-pct)/3).toFixed(2)+'%')
+ id('one').setAttribute('aria-pressed',pct===75)
+ id('all').setAttribute('aria-pressed',pct===25)
+ set('title',label(i)+'　'+actors[i][0])
+ set('number','每队 '+number(target[0])+' 个开局')
+ set('net',delta(value))
+ id('net').className='big '+color(value)
+ set('scores','本队 '+score(target)+'　替补队 '+score(base))
+ set('split','第一批 '+delta(a)+'，第二批 '+delta(b))
+ set('twobatch',a*b>0?'两批差额同向。只有这里列出的条件得到验证。':'两批没有共同支持一个方向，暂时分不清。')
+ const first=gains[0]*4,rest=gains[1]*4+gains[2]*4+gains[3]*unit
+ const threshold=(rest-3*first)!==0?100*rest/(rest-3*first):NaN
+ const val=w=>(3*first*w+rest*(100-w))/(12*target[0])
+ const change=threshold>=25&&threshold<=75?'法萨科斯占约 '+threshold.toFixed(2)+'% 时两队持平。':'在这段范围内，两队差额没有变号。'
+ set('why','四人等份时 '+delta(val(25))+'，优先找人时 '+delta(val(75))+'。'+change)
+ const scale=Math.max(1,...gains.map(Math.abs))
+ const graph=id('chart'),body=id('people')
+ graph.replaceChildren();body.replaceChildren()
+ names.forEach((who,j)=>{
+    const n=gains[j],bar=element('i','',n<0?'minus':''), width=Math.abs(n)*50/scale
+    const group=element('div','','person'),track=element('div','','track')
+    bar.style.width=width+'%';bar.style.left=(n<0?50-width:50)+'%'
+    track.append(bar);group.append(element('span',who),track,element('b',delta(n,0),color(n)));graph.append(group)
+    const tr=element('tr','')
+    for(const text of [who,(prices[j]/3).toFixed(2)+'%',number(target[j+2]),number(base[j+2])])tr.append(element('td',text))
+    body.append(tr)
+ })
+ id('facts').replaceChildren(...[['进塔次数',1],['结束当地交锋',7],['四次解咒都完成',5],['原队死亡人次',6]].map(([label,col])=>{
+    const z=element('div','')
+    z.append(element('small',label),element('strong',number(target[col])+' / '+number(base[col])))
+    return z
+ }))
+ set('help','下列数字都按本队 / 替补队列出。'+(arm.disabled?'这条路线尚无额外支援对照。':arm.value==='1'?'有条件时可在开门前施放神导术、给出激励，或由符合条件的魂刃用灵振诀窍。':'角色能用自己的职业能力，门前额外支援单独试算。'))
+ const low=net(0,4)-target[5]*prices[3]/(4*target[0])
+ const high=net(0,4)+base[5]*prices[3]/(4*base[0])
+ const down=Math.floor(low*100)/100,up=Math.ceil(high*100)/100
+ set('limits','表内列解咒人次。若只剩希尔瓦莉能否脱险尚未证实，两队分别保留可能的后续，差额范围约为 '+delta(down)+' 至 '+delta(up)+' 个百分点。')
+}
+id('find').addEventListener('input',()=>match())
+for(const k of ['actor','turns','measure','support','shrine'])id(k).addEventListener('change',update)
+id('weight').addEventListener('input',update)
+for(const [k,p]of [['all',25],['one',75]])id(k).addEventListener('click',()=>{id('weight').value=p;update()})
+match(true)
+</script></body></html>
