@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[清场后能不能继续](../../docs/work-notes/2026-12-27-aid.md)用 [lily_backup_report](lily_backup_report.py) 看预留、伤势和及时救起，用 [lily_convergence](lily_convergence.py) 检查同一批队友下两种职业的差异。
+
 [厨房里的施法与支出](../../docs/work-notes/2026-12-27-kitchen.md)由 [lily_aim_report](lily_aim_report.py) 核查交点和各队能用的法术、[lily_fuel](lily_fuel.py) 复查首次强化、扣骰和战后差异。
 
 [逐卡复核](../../docs/work-notes/2026-12-27-shares.md)由 [lily_deal](lily_deal.py) 为每份出发配法安排相同的队友、[lily_shares](lily_shares.py) 按原份额合回。与原抽样和独立开局分开比较。
