@@ -28,9 +28,9 @@ CASES = {
     ),
     "pangil": (
         10,
-        "平息威胁并说明原因，另查是否救下 Pangil ng Buwan",
-        "原委获委托人认可与活着解除腐化暂各一半。击杀后报告仍可能被接受。单独救出的居民及镇上后续另列。",
-        (("report", F(1, 2)), ("saved", F(1, 2))),
+        "查明原因并回报，核实 Pangil ng Buwan 解除腐化和安全脱险",
+        "真实报告获认可占 50%，龙还活着时解除腐化占 12.5%，确认脱险再计 37.5%。死亡后仍可据实报告。已经完成的成果保留，居民与后续伤亡另列。",
+        (("report", F(1, 2)), ("cleared", F(1, 8)), ("saved", F(3, 8))),
     ),
     "festival": (
         11,
@@ -192,14 +192,35 @@ def hunters(*, arrived, stood_down, unable):
     return 10 * (5 - len(unable)) if arrived and not stood_down else 0
 
 
-def pangil(hits, *, alive, accepted, accounted, closed):
-    check(alive, accepted, accounted, closed)
-    freed = not any(blisters(hits))
-    require(not accepted or accounted and (freed or not alive), "incomplete account")
+def pangil_facts(*, alive, cleared_alive, secured, accepted, accounted, closed):
+    """Chronological facts. Stabilization alone does not settle an ongoing pursuit."""
+    check(alive, cleared_alive, secured, accepted, accounted, closed)
+    require(not secured or cleared_alive, "unconfirmed clearance")
+    require(
+        not accepted or accounted and (cleared_alive or not alive), "incomplete account"
+    )
     return {
         "report": result(accepted, closed),
-        "saved": result(freed and alive, closed),
+        "cleared": result(cleared_alive, closed or not alive),
+        "saved": result(secured, closed or not alive),
     }
+
+
+def pangil(hits, *, alive, cleared_alive, secured, accepted, accounted, closed):
+    destroyed = not any(blisters(hits))
+    require(
+        (not cleared_alive or destroyed)
+        and (not (alive and destroyed) or cleared_alive),
+        "verify four objects and life at clearance",
+    )
+    return pangil_facts(
+        alive=alive,
+        cleared_alive=cleared_alive,
+        secured=secured,
+        accepted=accepted,
+        accounted=accounted,
+        closed=closed,
+    )
 
 
 def festival(*, side, neutralized, escaped, reunited, held, reported, closed):

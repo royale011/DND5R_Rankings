@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[十级救龙](../../docs/work-notes/2026-12-27-pangil.md)先用 [pangil_window](pangil_window.py) 查原文、早期线索和射程，再用 [pangil_clash](pangil_clash.py) 重放龙和猎人的行动。[pangil_exit](pangil_exit.py) 继续脱险，保留后续未明与替代份额，交战结束不自动取得报告分。
+
 [十二级议员的条件和交书](../../docs/work-notes/2026-12-27-nightsea.md)用 [nightsea_terms](nightsea_terms.py) 分开核对角色实际知道的请求、许诺意图、原件和副本。常规与能力对照不共用一份承诺。
 
 [同一请求被拒绝以后](../../docs/work-notes/2026-12-27-requests.md)由 [second_request](second_request.py) 从 4B 旧包派生新版，另用 [foundry_answer](foundry_answer.py) 区分战斗中第一次迟疑与失败后的再次尝试。[直接接触](../../docs/work-notes/2026-12-27-reach.md)对应 [foundry_reach](foundry_reach.py)，只核实主动分离的时机和当时能用的资源。

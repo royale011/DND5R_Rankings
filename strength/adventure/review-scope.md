@@ -22,6 +22,8 @@ assert all((float(s.low), float(s.high)) == (0.25, 1) for s in result.values())
 
 ## 先核实这个等级有没有这道题
 
+十级 [Pangil](../../docs/work-notes/2026-12-27-pangil.md) 使用实际观察的 `report`、`cleared` 和 `saved`，各占 1/2、1/8、3/8。按时点核对先后。确认安全获救包含先前已解除腐化，未解除腐化就已经死亡不能再算获救。同理，四级《空心矿井》确实消灭了邪魔时，全村诅咒已经解除。
+
 四级《空心矿井》从 Paloma 的请求开始，两队均按[三个实际结果](../../docs/work-notes/2026-12-27-homecoming.md)验收。用 [Contact.known](foundry_trail.py) 只取当时已经掌握的消息。即使没先见到母亲，也可能从别处找到工场、救人并完成交付。用 [Commission.report](foundry_landing.py) 按实际观察时点验收。确认分离前后的事实，杀死仍受控的宿主不得取得活着送回的分。见[验收和时限](../../docs/work-notes/2026-12-27-hollow.md)。
 
 新评测先调用 [mission_registry.current](mission_registry.py)，参数依次为实际等级和题目。它继承 `current_bank.plan` 的选题与份额，核对 [continuity_start](continuity_start.py) 的出发依据、[review_goals.mjs](review_goals.mjs) 与各题现场验收的分工。不能把早期候选简介或标题直接作为完成条件。以下例子里，已取件且撤出、仍没确认交付时，保留整个交付范围。未执行的题不能调用这个例子补值。

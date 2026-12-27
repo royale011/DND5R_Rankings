@@ -237,6 +237,15 @@ class Target:
             and all(type(v) is bool or v is None for v in results.values()),
             "unreviewed, missing, or other goal",
         )
+        if self.key in ("pangil", "hollow"):
+            later, prior = (
+                ("saved", "cleared") if self.key == "pangil" else ("defeated", "ends")
+            )
+            require(
+                (results[later] is not True or results[prior] is True)
+                and (results[prior] is not False or results[later] is False),
+                "impossible linked outcomes",
+            )
         if self.kind == "registered":
             return Span(*review_scope.confirmed_bounds(self.key, self.level, results))
         low = sum((w for k, w in parts if results[k] is True), F())

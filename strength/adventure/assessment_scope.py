@@ -143,6 +143,28 @@ def goal_steps():
             continue
         if not target.parts:
             continue
+        if k in ("pangil", "hollow"):
+            # The second increment is observable only after its prerequisite.
+            later, prior = (
+                ("saved", "cleared") if k == "pangil" else ("defeated", "ends")
+            )
+            for part, weight in target.parts:
+                trial = dict.fromkeys(dict(target.parts), False)
+                if part == later:
+                    trial[prior] = True
+                offset = target.value(trial)
+                trial[part] = True
+                require(
+                    target.value(trial) == offset + current.Span.point(weight),
+                    "inflated outcome",
+                )
+                trial[part] = None
+                require(
+                    target.value(trial) == offset + current.Span(0, weight),
+                    "open outcome",
+                )
+                yield level, k, part, weight
+            continue
         seen = set()
         marks = dict.fromkeys((p for p, z in target.parts), False)
         for part, weight in target.parts:

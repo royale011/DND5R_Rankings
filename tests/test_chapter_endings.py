@@ -115,6 +115,8 @@ class Endings(unittest.TestCase):
             x = case.pangil(
                 hits if live else (),
                 alive=live,
+                cleared_alive=live,
+                secured=live,
                 accepted=submitted,
                 accounted=submitted,
                 closed=True,
@@ -127,6 +129,8 @@ class Endings(unittest.TestCase):
             case.pangil,
             hits[:3],
             alive=True,
+            cleared_alive=False,
+            secured=False,
             accepted=True,
             accounted=True,
             closed=True,
@@ -135,10 +139,54 @@ class Endings(unittest.TestCase):
             self.score(
                 "pangil",
                 case.pangil(
-                    hits[:3], alive=True, accepted=False, accounted=False, closed=False
+                    hits[:3],
+                    alive=True,
+                    cleared_alive=False,
+                    secured=False,
+                    accepted=False,
+                    accounted=False,
+                    closed=False,
                 ),
             ),
             Span(0, 1),
+        )
+
+    def test_rescue_order(self):
+        strikes = [(i, 15, "fire") for i in range(4)]
+
+        def read(*, alive=True, cleared=True, safe=False, sent=False, closed=False):
+            return self.score(
+                "pangil",
+                case.pangil(
+                    strikes,
+                    alive=alive,
+                    cleared_alive=cleared,
+                    secured=safe,
+                    accepted=sent,
+                    accounted=sent,
+                    closed=closed,
+                ),
+            )
+
+        self.assertEqual(read(), Span(F(1, 8), 1))
+        self.assertEqual(read(alive=False), Span(F(1, 8), F(5, 8)))
+        self.assertEqual(read(alive=False, sent=True), Span.point(F(5, 8)))
+        self.assertEqual(
+            read(alive=False, cleared=False, sent=True), Span.point(F(1, 2))
+        )
+        self.assertEqual(read(alive=False, safe=True, sent=True), Span.point(1))
+        self.assertRaises(ValueError, read, alive=False, safe=True, cleared=False)
+        self.assertRaises(ValueError, read, cleared=False)
+        self.assertRaises(
+            ValueError,
+            case.pangil,
+            strikes[:3],
+            alive=True,
+            cleared_alive=True,
+            secured=True,
+            accepted=False,
+            accounted=False,
+            closed=False,
         )
 
     def test_allegiance(self):

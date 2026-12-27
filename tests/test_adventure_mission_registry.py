@@ -32,7 +32,22 @@ class Targets(unittest.TestCase):
             Counter(t.kind for t in self.entries.values()),
             Counter(registered=28, pilot=25),
         )
-        self.assertEqual(sum(t.units for t in self.entries.values()), 1133)
+        self.assertEqual(sum(t.units for t in self.entries.values()), 1134)
+
+    def test_linked_goals(self):
+        for key, level, prior, later in (
+            ("pangil", 10, "cleared", "saved"),
+            ("hollow", 4, "ends", "defeated"),
+        ):
+            t = mission.current(level, key)
+            flags = dict.fromkeys(dict(t.parts), None)
+            flags[later] = True
+            self.assertRaises(ValueError, t.value, flags)
+            flags[prior] = False
+            flags[later] = None
+            self.assertRaises(ValueError, t.value, flags)
+            flags[prior] = True
+            self.assertEqual(t.value(flags).low, dict(t.parts)[prior])
 
     def test_actual_target(self):
         self.assertEqual(
