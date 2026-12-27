@@ -6,7 +6,7 @@ from fractions import Fraction as F
 from strength import bands, holdout_report, percentiles, road_overview
 from strength import range_table as tables
 from strength import score_ranges as ranges
-from strength.adventure import day_ranges
+from strength.adventure import matched_days as day_ranges
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import require
 from strength.adventure.live_pilot import ROOT
@@ -106,7 +106,7 @@ def compare():
 
 
 def scope():
-    plans = list(day_ranges.days(20))
+    plans = day_ranges.verify_schedule(20)
     prior = data(ROOT / "docs/work-notes/review-scope-20261225/bank.csv")
     require(
         dict(plans) == {(int(r["level"]), r["key"]): F(r["assigned"]) for r in prior},
@@ -114,7 +114,7 @@ def scope():
     )
     for cap in (1, 4, 5, 7, 10, 13, 16, 20):
         weights = Counter()
-        for (level, _), value in day_ranges.days(cap):
+        for (level, _), value in day_ranges.verify_schedule(cap):
             weights[tier(level)] += value
         require(
             weights == Counter(dict.fromkeys(ranges.eligible_levels(cap), 1)),
