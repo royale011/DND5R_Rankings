@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[逐卡复核](../../docs/work-notes/2026-12-27-shares.md)由 [lily_deal](lily_deal.py) 为每份出发配法安排相同的队友、[lily_shares](lily_shares.py) 按原份额合回。与原抽样和独立开局分开比较。
+
 [正门能不能直接砍](../../docs/work-notes/2026-12-27-breach.md)由 [lily_breach](lily_breach.py) 按实际攻击和剩余时间重放，[lily_woodwork](lily_woodwork.py) 逐行核对。主动等候只在 [refresh_window](refresh_window.mjs) 核实安全、同意与后续时间后交给现场短休程序。
 
 [掷骰前能知道什么](../../docs/work-notes/2026-12-27-foreknowledge.md)用 [lily_foresight](lily_foresight.py) 分别核对真值、告知的点数、视野和次数，用 [lily_breaks](lily_breaks.py) 重放晨间留有空档、主动等待与错过接触时机。两组仅供复核。
