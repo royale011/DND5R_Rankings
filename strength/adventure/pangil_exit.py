@@ -38,7 +38,7 @@ class After(clash.Fight):
         self.last = i
 
 
-def trace(m, seed, role, key):
+def trace(m, seed, role, key, *, edition="XMM"):
     at, wait, hold, strong, stun, arcs, inspect, *extra = clash.SCENES[key]
     state = After(
         m,
@@ -51,6 +51,7 @@ def trace(m, seed, role, key):
         study=inspect,
         intervene=extra[2] if extra else "stop",
         covered=extra[3] if len(extra) > 3 else 0,
+        edition=edition,
     )
     return state, state.finish()
 
@@ -337,8 +338,11 @@ def continue_turn(first, option):
     }
 
 
-def replay():
-    records = data(clash.PUBLIC / "contact.csv")
+def replay(edition="XMM"):
+    require(edition in SOURCE.monsters.BOOKS, "unreviewed hunters")
+    records = data(
+        clash.PUBLIC / ("contact.csv" if edition == "XMM" else "contact-2014.csv")
+    )
     frozen = {
         (q["mode"], q["plan"], q["replaced"], int(q["batch"])): q for q in records
     }
@@ -349,7 +353,7 @@ def replay():
         before = [Counter() for _ in range(3)]
         terminal = {(option, b): Counter() for option, b in product(ARMS, range(3))}
         for t, seed in enumerate(SOURCE.SEEDS):
-            state, stop = trace(mode, seed, role, scenario)
+            state, stop = trace(mode, seed, role, scenario, edition=edition)
             for b in (t // 512, 2):
                 before[b].update(stop)
             if not stop["cleared"]:
@@ -446,11 +450,15 @@ def build(out=None):
     c = json.loads(previous.read_bytes())
     require(
         c["code"] == sha(Path(clash.__file__).read_bytes())
+        and c["reference"][2] == sha((clash.PUBLIC / "contact-2014.csv").read_bytes())
         and c["table"][2] == sha((clash.PUBLIC / "contact.csv").read_bytes()),
         "stale fight",
     )
-    stat = read("bestiary/bestiary-mm.json", "/monster/405")
-    require("100/400" in str(stat["action"][-1]), "crossbow reach")
+    stat = [
+        read("bestiary/bestiary-xmm.json", "/monster/465"),
+        read("bestiary/bestiary-mm.json", "/monster/405"),
+    ]
+    require(all("100/400" in str(s["action"][-1]) for s in stat), "crossbow reach")
     meta = {
         "rankEligible": False,
         "previous": sha(previous.read_bytes()),
@@ -459,6 +467,18 @@ def build(out=None):
     }
     if out is None:
         saved = json.loads((PUBLIC / "evidence.json").read_bytes())
+        for (name, n, h), (target, count) in zip(
+            saved.pop("reference"),
+            (("flight-2014.csv", 1800), ("early-2014.csv.gz", 4320)),
+            strict=True,
+        ):
+            require(
+                name == target
+                and n == count
+                and sha((PUBLIC / name).read_bytes()) == h
+                and len(data(PUBLIC / name)) == n,
+                "changed legacy record",
+            )
         name, n, h = saved.pop("table")
         extra, amount, stamp = saved.pop("control")
         require(
@@ -489,6 +509,11 @@ def build(out=None):
         out.mkdir()
         meta["table"] = save(out, "flight", rows)
         meta["control"] = save(out, "early", credit(rows), compress=True)
+        old = replay("MM")
+        meta["reference"] = [
+            save(out, "flight-2014", old),
+            save(out, "early-2014", credit(old), compress=True),
+        ]
         (out / "evidence.json").write_bytes(encode(meta))
         print(meta["table"])
 

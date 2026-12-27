@@ -4,6 +4,10 @@
 
 ### 从一个问题开始复查
 
+[哪些法术能带进题目](../../docs/work-notes/2026-12-27-openings.md)用 [current_openings](current_openings.py) 和 [chapter_menu](chapter_menu.py) 查成长、份额和实际章节。[六级取琴和证人](../../docs/work-notes/2026-12-27-mandolin.md)由 [celestial_six](celestial_six.py)、[axe_return](axe_return.py)、[hearing_preparation](hearing_preparation.py) 分开核实。
+
+[旧模组换版](../../docs/work-notes/2026-12-27-monsters.md)用 [monster_editions](monster_editions.py) 核查旧名、官方替代表和程序依赖。[edition_changes](edition_changes.py) 对两支队伍按实际条件分别重放后的结果做比较。
+
 [十级救龙](../../docs/work-notes/2026-12-27-pangil.md)先用 [pangil_window](pangil_window.py) 查原文、早期线索和射程，再用 [pangil_clash](pangil_clash.py) 重放龙和猎人的行动。[pangil_exit](pangil_exit.py) 继续脱险，保留后续未明与替代份额，交战结束不自动取得报告分。
 
 [十二级议员的条件和交书](../../docs/work-notes/2026-12-27-nightsea.md)用 [nightsea_terms](nightsea_terms.py) 分开核对角色实际知道的请求、许诺意图、原件和副本。常规与能力对照不共用一份承诺。

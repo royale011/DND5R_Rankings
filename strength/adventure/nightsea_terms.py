@@ -11,9 +11,9 @@ from pathlib import Path
 
 from strength.adventure import benefit_review as ledger
 from strength.adventure import chapter_endings as ends
+from strength.adventure import current_openings
 from strength.adventure import foundry_reach as last
 from strength.adventure import opening_checks as cards
-from strength.adventure import opening_index
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import read, require
 from strength.adventure.chapter_trials import save
@@ -24,7 +24,7 @@ from strength.adventure.validation import digest, encode
 PUBLIC = ROOT / "docs/work-notes/sea-terms-20261227"
 HERE = "adventure/adventure-jttrc.json"
 ROOT_KEY = "/adventureData/0/data/12/entries/"
-LEVEL = "be91cb830cf436b7e4db46b789243f63df38d57904d637ed1f457844e5b4505b"
+LEVEL = "bdc5b26e76d329d2ed5e4187575116b4bc5097f1c673502a0c0c66f49dd68695"
 COAST = ("Atiba-Pa", "Djeneba")
 CITY = ("Zisatta", "Broumane")
 WEEK = 7 * 86400
@@ -543,7 +543,7 @@ def trials(root):
     roster = {}
     info = {}
     raw = []
-    for key, role, lv, var, grp in opening_index.records(root):
+    for key, role, lv, var, grp in current_openings.records(root, 12):
         if lv != 12:
             continue
         raw.append(digest([key, role, lv, var, grp]))

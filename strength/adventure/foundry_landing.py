@@ -10,7 +10,7 @@ from itertools import product
 from pathlib import Path
 
 from strength.adventure import benefit_review as ledger
-from strength.adventure import burden_sheets, opening_index
+from strength.adventure import burden_sheets, current_openings
 from strength.adventure import grid_policy as grid
 from strength.adventure import hollow_rulings as terms
 from strength.adventure import opening_checks as cards
@@ -240,7 +240,7 @@ def loadouts(root):
     info = {}
     menu = []
     raw = []
-    for n, role, level, v, options in opening_index.records(root):
+    for n, role, level, v, options in current_openings.records(root, 4):
         if level != 4:
             continue
         raw.append(digest([n, role, level, v, options]))
@@ -676,7 +676,7 @@ def build(root, out):
     print(proof, [(k, len(v)) for k, v in pieces.items()])
 
 
-LEVEL = "8bc6a8743b0dd48660b5aeca903d5f5f0bd21cb366218b4380bf6b4daa9c0eb2"
+LEVEL = "7ee7605d94f92c17656ba27913932aca718cd209cdd60e4583f708980c8708cc"
 
 
 def meta(opening):

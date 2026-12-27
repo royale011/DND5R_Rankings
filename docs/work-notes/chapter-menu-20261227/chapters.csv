@@ -1,0 +1,64 @@
+﻿level,day,main,role,pointer,name,body,rankEligible
+1,1A,True,main,adventure/adventure-pabtso.json#/adventureData/0/data/1,Chapter 1: A Dangerous Journey,91786bb66cd39d89ee9d043ee53fecb428a895e5c6b7480821c4047427864516,False
+1,1B,True,main,adventure/adventure-dosi.json#/adventureData/0/data/2,Chapter 2: Seagrow Caves,7aa6a5348f4f695535d6ccea2d5ff2c41f8d27d7a5e2f7eb890fa2fed68b43ed,False
+1,1C,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/1,The Murkmire Malevolence,d9024211cd9571204b12c6de230712b10e7a00d61f02eb9799865f1c5c9a0df1,False
+1,1D,False,anchor,adventure/adventure-hotdq.json#/adventureData/0/data/0,Campaign Overview,b68ad42169cfdf188d8c292a8f76f9019ae4b5126059a6e85bf871053b4ae8ed,False
+1,1D,True,main,adventure/adventure-hotdq.json#/adventureData/0/data/1,Chapter 1: Greenest in Flames,7a80acd741e305428420ff75ad578c57366a5ad43235ce69da3bb4ad290e231b,False
+2,1B,True,main,adventure/adventure-dosi.json#/adventureData/0/data/2,Chapter 2: Seagrow Caves,7aa6a5348f4f695535d6ccea2d5ff2c41f8d27d7a5e2f7eb890fa2fed68b43ed,False
+2,frozen,True,main,adventure/adventure-fs.json#/adventureData/0/data/0,Frozen Sick,c886f82e7480334018bac2a0639f9659a2110e1e881f66e83f12323a6ae1acd1,False
+3,1E,True,main,adventure/adventure-tftyp-tfof.json#/adventureData/0/data/1,The Forge of Fury,0809e57824a16d8c24a67bfbe7cea589f72cbcc3c9dee44e513f7d4d1958ad16,False
+3,codex,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/3,Reach for the Stars,72c3588d31f0490c3c9a299ddf281e8b7c68d793842ae97e3ef373ef311f56bd,False
+4,hollow,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/4,The Fiend of Hollow Mine,b67a477961e4c65104f97047f408169f8b0f3a801d32bd5cbe93e468188db492,False
+4,rhyme,True,main,adventure/adventure-cm.json#/adventureData/0/data/6,Shemshime's Bedtime Rhyme,f3333c84a85136cb6e28d952a343bcf347e6b130e2e741fcc5fd3725558c75f1,False
+4,salvage,True,main,adventure/adventure-gos.json#/adventureData/0/data/4,Chapter 4: Salvage Operation,f94445d7106040ec9d98df9b226f79200d3501a1dd58d13a13a9231bbb295234,False
+5,2A,False,anchor,adventure/adventure-skt.json#/adventureData/0/data/0,Dramatis Personae,eb6253081f62f7009dbd88878f2f43b94f7855e3bce796ed6653ec31397ffe51,False
+5,2A,True,main,adventure/adventure-skt.json#/adventureData/0/data/2,Chapter 2: Rumblings,68f6c2d1e82d039e5493add69bc25e1334903bb8b5a287b21afb382ca67c95c2,False
+5,2B,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/5,Tockworth's Clockworks,5f3459e09f28d9dbe00c680ddcbe499d7f2ae4584efbc363f3fe5564a90cb968,False
+5,spa,True,main,adventure/adventure-cm.json#/adventureData/0/data/7,The Price of Beauty,9e9078e163e28666755c092770edaa5e9353e470c803f06cf2d6e514cd74a975,False
+6,2C,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/6,Sins of Our Elders,16d7f5686704c09651d67596f151c5ff65502178a302cc4972680dc97cfc3271,False
+6,axe,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/7,Axe from the Grave,3fac635c4b75e6c1a4ce3e78d0c7620a0cf411ad2fb74a4ac6fb03c6c53f79e6,False
+7,gold,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/7,Gold for Fools and Princes,1f0529ed7119701d82c88114b45d814a9874e3b429494a5be47bbf4c3e40f91b,False
+7,miners,True,main,adventure/adventure-pabtso.json#/adventureData/0/data/6,Chapter 6: The Shattered Obelisk,a445cb1c74c9f40103e4e5492542193ba121245fbd99a2eead6037e95b2652f1,False
+8,memories,True,main,adventure/adventure-dsotdq.json#/adventureData/0/data/6,Chapter 6: City of Lost Names,b0117bbac35e6b71e0df48931634fb7254ca5d74570c5e27819bb33b86763e05,False
+8,shard,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/9,Shard of the Accursed,b808c636550deaf780cd07e0e67a4d30f23c2dfd30c5df147b3624d29d5b4acb,False
+9,2E,True,main,adventure/adventure-tftyp-dit.json#/adventureData/0/data/1,Dead in Thay,aac1d06da471d40f925dc91d4a29443241e123ca1644dda565cde52a92dc8356,False
+9,express,True,main,adventure/adventure-kftgv.json#/adventureData/0/data/11,Affair on the Concordant Express,ef9a4515593ef3bb05d2b3b87e59f7c2620b47bd008bf6f74fa7b517ffc8f473,False
+10,2D,True,main,adventure/adventure-drde-bts.json#/adventureData/0/data/1,Before the Storm,84dc78c3ade07cbc964bc3b26f212efbc42cdbf94f00eeb88e496530391a92f7,False
+10,pangil,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/10,Between Tangled Roots,8f523fcf103db76f76f4d1e9d28a47e7665ced21ad3795531067ab76c07f2678,False
+11,3A,True,main,adventure/adventure-tftyp-atg.json#/adventureData/0/data/1,Against the Giants,134c2d533df781fdd8ea7eb476ec55204384ae807e70c3b51abe8d94c262e688,False
+11,festival,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/11,Shadow of the Sun,086bf1111785f138a138c570c49625d64f4dbff2f5bf3be782affe75d4cc1782,False
+12,nightsea,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/12,The Nightsea's Succor,7de9d7246c0c9baddf3ef3416b044e30654a04214267ac9a2756215a08bc4f72,False
+12,pages,True,main,adventure/adventure-cm.json#/adventureData/0/data/14,The Book of Inner Alchemy,a7cca0b8d5cffc011937b2898b52c9a1566316e8dc17ed088d67a90270e67229,False
+13,colossus,True,main,adventure/adventure-veor.json#/adventureData/0/data/4,Chapter 4: The Ruined Colossus,8106287bf854972219028c2272867983243f5b1365a18eb90dcc845c6ab49e69,False
+13,pyarados,True,main,adventure/adventure-aud.json#/adventureData/0/data/4,Chapter 4: Peril in Pyarados,6f745976286c528e884ac4ea363a1f5351c307706bcb5f091452c1110ecec1b3,False
+14,3D,True,main,adventure/adventure-jttrc.json#/adventureData/0/data/14,Orchids of the Invisible Mountain,e0388519fcaad54f87e3d24e660feecfe8cf3c206b4ae0c4588070f19c204726,False
+14,3E,True,main,adventure/adventure-rot.json#/adventureData/0/data/8,Chapter 17: Tiamat's Return,c01dafb731dc19110f61858f236aa99935f6ff41fc013a4556d33d6d8220024b,False
+14,mark,True,main,adventure/adventure-cm.json#/adventureData/0/data/16,The Scrivener's Tale,d0c640c613cb48327edaa4369a86bdc9c991a8633d3ddca3db7205e0ed36229c,False
+15,3C,True,main,adventure/adventure-aud.json#/adventureData/0/data/5,Chapter 5: Rebel Alliances,ba0838003d8fdd066c1e13415ab018c8bf44977e87390ca0e9cffe026d48da35,False
+15,3E,True,main,adventure/adventure-rot.json#/adventureData/0/data/8,Chapter 17: Tiamat's Return,c01dafb731dc19110f61858f236aa99935f6ff41fc013a4556d33d6d8220024b,False
+15,scroll,True,main,adventure/adventure-cm.json#/adventureData/0/data/17,Alkazaar's Appendix,c4b7c129c08bf2f1818ea69a6da214888cd056d87c5974c1b3d85e1ca1a3c093,False
+16,3B,True,main,adventure/adventure-cm.json#/adventureData/0/data/18,Xanthoria,d7157eb000157a3fd016040fb353696208fa8603f7ec9ec6aa1cc96db8f23c9e,False
+16,spire,True,main,adventure/adventure-icc.json#/adventureData/0/data/1,Chapter 1: The Lower Spire,72aad9e2d3fce36bfe1d610fe45fdf6fd7e5474290bc884e671d1863dd825264,False
+17,4B,True,main,adventure/adventure-aud.json#/adventureData/0/data/6,Chapter 6: Precipice of Oblivion,a7ea23d20f8ee46e7e29fde060c71b9c7ce6d6e0af17c669281bcf1ae53d6955,False
+17,4B,False,continuity,adventure/adventure-aud.json#/adventureData/0/data/7,Chapter 7: Szass Tam Must Die,fd4e832d7f4de692a3be4d44afc84a8e7ccf7daa067039c944150bc002c2484b,False
+17,4C,True,main,adventure/adventure-tofw.json#/adventureData/0/data/3,Part 3: Secret Realities,7b3a622be552c134a970f7a2c50697d76173f458b35fe4a052cac51adca65f1e,False
+17,4D,True,main,adventure/adventure-wdmm.json#/adventureData/0/data/23,Level 23: Mad Wizard's Lair,6d1061909a1272247bfd03a2f00f4720315a962b7fde2dde23b2f3eba1430b61,False
+17,4E,True,main,adventure/adventure-veor.json#/adventureData/0/data/8,Chapter 8: The Dragon Queen's Pride,1bb3cafbafd654d690a17b1b87ceb9472b9f347265d2c56ecf413283c2b29a2b,False
+17,apparatus,True,main,adventure/adventure-icc.json#/adventureData/0/data/2,Chapter 2: The Plagueworks,4222883d20bbf43f343e7895b6e7ec69257e0e6233740ce1873f3e3bb8594fa2,False
+18,4D,True,main,adventure/adventure-wdmm.json#/adventureData/0/data/23,Level 23: Mad Wizard's Lair,6d1061909a1272247bfd03a2f00f4720315a962b7fde2dde23b2f3eba1430b61,False
+18,4E,False,continuity,adventure/adventure-veor.json#/adventureData/0/data/2,Chapter 2: The Wizards Three,b5e3eb0afe24a2fabfe68909bd0247b01369a8f2d6668febddecadd733a3d85c,False
+18,4E,True,main,adventure/adventure-veor.json#/adventureData/0/data/9,Chapter 9: The Betrayer Revealed,84a3a26e850639da936207fadc48cea430183a19e9556693e322076e51e5ef1e,False
+18,4E,False,continuity,adventure/adventure-veor.json#/adventureData/0/data/10,Chapter 10: The War of Pandesmos,f1e54884ffaad7c724302930cf1d7038a6b8b14cd079317c1aeb621467267f8f,False
+18,trapdoor,True,main,adventure/adventure-aud.json#/adventureData/0/data/6,Chapter 6: Precipice of Oblivion,a7ea23d20f8ee46e7e29fde060c71b9c7ce6d6e0af17c669281bcf1ae53d6955,False
+18,trapdoor,False,continuity,adventure/adventure-aud.json#/adventureData/0/data/7,Chapter 7: Szass Tam Must Die,fd4e832d7f4de692a3be4d44afc84a8e7ccf7daa067039c944150bc002c2484b,False
+19,4A,True,main,adventure/adventure-icc.json#/adventureData/0/data/4,Chapter 4: Frostwing Hall,86df7f3331cf1053ad4bd2b6d4ed5f8d1165f74b1926e79743686f72f6939e7c,False
+19,4D,True,main,adventure/adventure-wdmm.json#/adventureData/0/data/23,Level 23: Mad Wizard's Lair,6d1061909a1272247bfd03a2f00f4720315a962b7fde2dde23b2f3eba1430b61,False
+19,4E,False,continuity,adventure/adventure-veor.json#/adventureData/0/data/2,Chapter 2: The Wizards Three,b5e3eb0afe24a2fabfe68909bd0247b01369a8f2d6668febddecadd733a3d85c,False
+19,4E,False,continuity,adventure/adventure-veor.json#/adventureData/0/data/9,Chapter 9: The Betrayer Revealed,84a3a26e850639da936207fadc48cea430183a19e9556693e322076e51e5ef1e,False
+19,4E,True,main,adventure/adventure-veor.json#/adventureData/0/data/10,Chapter 10: The War of Pandesmos,f1e54884ffaad7c724302930cf1d7038a6b8b14cd079317c1aeb621467267f8f,False
+19,guardians,False,continuity,adventure/adventure-aud.json#/adventureData/0/data/6,Chapter 6: Precipice of Oblivion,a7ea23d20f8ee46e7e29fde060c71b9c7ce6d6e0af17c669281bcf1ae53d6955,False
+19,guardians,True,main,adventure/adventure-aud.json#/adventureData/0/data/7,Chapter 7: Szass Tam Must Die,fd4e832d7f4de692a3be4d44afc84a8e7ccf7daa067039c944150bc002c2484b,False
+20,4D,True,main,adventure/adventure-wdmm.json#/adventureData/0/data/23,Level 23: Mad Wizard's Lair,6d1061909a1272247bfd03a2f00f4720315a962b7fde2dde23b2f3eba1430b61,False
+20,4E,False,continuity,adventure/adventure-veor.json#/adventureData/0/data/10,Chapter 10: The War of Pandesmos,f1e54884ffaad7c724302930cf1d7038a6b8b14cd079317c1aeb621467267f8f,False
+20,4E,True,main,adventure/adventure-veor.json#/adventureData/0/data/11,Chapter 11: Eve of Ruin,5fa1ae5fcd1810006439492bf199c667d28e143baaef6b36a486379727a0b32e,False
+20,throne,True,main,adventure/adventure-icc.json#/adventureData/0/data/5,Chapter 5: The Frozen Throne,42b88a2f4b1f35063783857276c37196890ec7ad0647eb0883a74bc2ee80b5fd,False

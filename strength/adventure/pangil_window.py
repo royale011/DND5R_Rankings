@@ -16,11 +16,12 @@ from pathlib import Path
 from strength.adventure import benefit_review as ledger
 from strength.adventure import (
     burden_sheets,
+    current_openings,
     inputs,
-    opening_index,
 )
 from strength.adventure import chapter_endings as ends
 from strength.adventure import grid_policy as grid
+from strength.adventure import monster_editions as monsters
 from strength.adventure import nightsea_terms as council
 from strength.adventure import opening_checks as cards
 from strength.adventure.captive_report import data
@@ -35,7 +36,7 @@ from strength.resources.cold_cards import options
 PUBLIC = ROOT / "docs/work-notes/pangil-20261227"
 BOOK = "adventure/adventure-jttrc.json"
 BASE = "/adventureData/0/data/10/entries/"
-LEVEL = "8796d4250633c3d35cf85071d007bcbe995b146506dc9c040ad6874b9275448e"
+LEVEL = "c5ad041a8394dcbe615fbfbbaf00f4bae4d44f88e82f1de6c216555e3a0a68af"
 CELLS = ((7, 6), (14, 5), (14, 13), (4, 15))
 START = ((9, 17), (10, 17), (10, 16), (9, 16))
 TEAM = ("Fighter", "Rogue", "Wizard", "Druid")
@@ -45,6 +46,19 @@ TRICKS = {
 }
 SPELLS = "spells/spells-xphb.json"
 SEEDS = tuple(i + n for i in (48503000, 48614000) for n in range(512))
+
+
+@cache
+def veteran(edition):
+    # The chapter supplies the per-hunter damage and arrival trigger.
+    # Use the ordinary card only for fields it leaves to that card.
+    stat = monsters.ordinary("Veteran", edition, source="MM", variant=False)
+    require(
+        "100/400" in str(stat["action"][-1])
+        and stat["action"][-1]["name"] == "Heavy Crossbow",
+        "recheck the flight boundary",
+    )
+    return monsters.modifier(stat)
 
 
 def sources():
@@ -58,6 +72,7 @@ def sources():
         ("class/class-rogue.json", (24, 29, 38), "classFeature"),
         ("bestiary/bestiary-jttrc.json", (14,), "monster"),
         ("bestiary/bestiary-mm.json", (405,), "monster"),
+        ("bestiary/bestiary-xmm.json", (465,), "monster"),
         ("items-base.json", (115, 177), "baseitem"),
         (
             SPELLS,
@@ -226,7 +241,9 @@ def attack(stream, role, r, seat, shot, *, ac, steady, threatened=False, potent=
     ) + bonus, kind
 
 
-def strike(m, seed, replaced, *, covered, study, pressure=None, speak=True):
+def strike(
+    m, seed, replaced, *, covered, study, pressure=None, speak=True, edition="XMM"
+):
     names = tuple("Ref" if n == replaced else n for n in TEAM)
     require(
         replaced in (*TEAM, "none")
@@ -258,7 +275,7 @@ def strike(m, seed, replaced, *, covered, study, pressure=None, speak=True):
         turn = sorted(
             range(5),
             key=lambda i: (
-                -(1 if i == 4 else active[names[i]][2])
+                -(veteran(edition) if i == 4 else active[names[i]][2])
                 - stream.number(f"init/{i}", 20),
                 stream.number(f"tie/{i}", 2**32),
             ),
@@ -401,7 +418,7 @@ def race():
     return info, observations
 
 
-def pursuit():
+def pursuit(edition="XMM"):
     results = {}
     for name, pledge, talk in (
         ("arrived", Stand(1), True),
@@ -414,7 +431,14 @@ def pursuit():
         for m, who in product(grid.MODES, ("none", *TEAM)):
             for i, seed in enumerate(SEEDS):
                 row = strike(
-                    m, seed, who, covered=True, study=True, pressure=pledge, speak=talk
+                    m,
+                    seed,
+                    who,
+                    covered=True,
+                    study=True,
+                    pressure=pledge,
+                    speak=talk,
+                    edition=edition,
                 )
                 ready = int(row["last"] > 0)
                 require(
@@ -513,7 +537,7 @@ COLUMNS = (
 def study(root):
     roster = {}
     raw = []
-    for k, role, lv, v, grp in opening_index.records(root):
+    for k, role, lv, v, grp in current_openings.records(root, 10):
         if lv != 10:
             continue
         raw.append(digest([k, role, lv, v, grp]))
@@ -671,6 +695,8 @@ def build(root=None, out=None):
     meta = {
         "rankEligible": False,
         "source": sources(),
+        "edition": {k: veteran(k) for k in monsters.BOOKS},
+        "resolver": sha(Path(monsters.__file__).read_bytes()),
         "code": sha(Path(__file__).read_bytes()),
         "terms": sha(Path(council.__file__).read_bytes()),
         "path": LEVEL,
@@ -680,7 +706,12 @@ def build(root=None, out=None):
     }
     info, groups = race()
     meta["grid"] = info
-    tests = {"groups": groups, "timing": cases(), "hunters": pursuit()}
+    tests = {
+        "groups": groups,
+        "timing": cases(),
+        "hunters": pursuit(),
+        "hunters-2014": pursuit("MM"),
+    }
     if root is None:
         prior = json.loads((PUBLIC / "evidence.json").read_bytes())
         saved = prior.pop("tables")
@@ -691,6 +722,7 @@ def build(root=None, out=None):
                 ("groups.csv", 90),
                 ("timing.csv", 30),
                 ("hunters.csv", 180),
+                ("hunters-2014.csv", 180),
                 ("path.csv.gz", 1132),
                 ("effects.csv.gz", 2260),
                 ("history.csv", 2109),

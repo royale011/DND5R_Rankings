@@ -9,9 +9,9 @@ from functools import cache
 from itertools import product
 from pathlib import Path
 
+from strength.adventure import current_openings
 from strength.adventure import foundry_landing as landing
 from strength.adventure import opening_checks as cards
-from strength.adventure import opening_index
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import read, require
 from strength.adventure.chapter_trials import save
@@ -221,7 +221,7 @@ def assess(root):
     pop = {}
     profiles = {}
     raw = []
-    for key, role, lv, var, groups in opening_index.records(root):
+    for key, role, lv, var, groups in current_openings.records(root, 4):
         if lv != 4:
             continue
         raw.append(digest([key, role, lv, var, groups]))

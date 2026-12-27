@@ -9,11 +9,11 @@ from itertools import pairwise, product
 from math import prod
 from pathlib import Path
 
+from strength.adventure import current_openings
 from strength.adventure import foundry_parley as voice
 from strength.adventure import foundry_release as scene
 from strength.adventure import grid_policy as grid
 from strength.adventure import opening_checks as cards
-from strength.adventure import opening_index
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import read, require
 from strength.adventure.chapter_trials import save
@@ -192,7 +192,7 @@ def mark(c, k):
         if k == CHAIN:
             require(
                 c["proof"]
-                == "c642c6715a39e0b434a1ffd2de63fa3548474d370eb334cbd1e04ff8ec6173a8"
+                == "4e683a16e8b772b2dc755e5b4e2e3be18aca3542bb28c3cf6f766b00d21bc7f5"
                 and "Find Familiar" in c["free"]
                 and c["levels"] == {"Paladin": 1, "Warlock": 3}
                 and method == "pact",
@@ -273,7 +273,7 @@ def census(root):
     pop = {}
     raw = []
     groups = Counter()
-    for k, name, lv, var, grp in opening_index.records(root):
+    for k, name, lv, var, grp in current_openings.records(root, 4):
         if lv != 4:
             continue
         raw.append(digest([k, name, lv, var, grp]))

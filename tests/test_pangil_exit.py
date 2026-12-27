@@ -87,7 +87,7 @@ class Screen(TestCase):
                 counts["stopped"] += int(b["fell"] and not a["fell"])
             if a["cleared"] and not b["cleared"]:
                 counts["wall"] += 1
-        self.assertEqual(counts, {"wall": 29, "split": 32, "stopped": 29})
+        self.assertEqual(counts, {"wall": 32, "split": 37, "stopped": 33})
 
     def test_tables(self):
         after.build()

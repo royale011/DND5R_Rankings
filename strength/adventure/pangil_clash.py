@@ -123,6 +123,7 @@ class Fight:
         intervene="stop",
         covered=0,
         stay=False,
+        edition="XMM",
     ):
         require(
             mode in grid.MODES
@@ -180,10 +181,11 @@ class Fight:
         self.truce = False
         self.counter = Counter()
         self.round = 0
+        tracker = base.veteran(edition)
         self.order = sorted(
             range(6),
             key=lambda i: (
-                -(stats()[self.names[i]][3] if i < 4 else 1)
+                -(stats()[self.names[i]][3] if i < 4 else tracker if i == 4 else 1)
                 - self.draw.number(f"init/{i}", 20),
                 self.draw.number(f"tie/{i}", 2**32),
             ),
@@ -718,7 +720,7 @@ class Fight:
         )
 
 
-def simulate(mode, seed, replaced, policy):
+def simulate(mode, seed, replaced, policy, *, edition="XMM"):
     arrival, warning, hold, potent, stun, breath, study, *extra = policy
     return Fight(
         mode,
@@ -734,6 +736,7 @@ def simulate(mode, seed, replaced, policy):
         stay=len(extra) > 1 and extra[1] == "stay",
         intervene=extra[2] if len(extra) > 2 else "stop",
         covered=extra[3] if len(extra) > 3 else 0,
+        edition=edition,
     ).finish()
 
 
@@ -820,7 +823,7 @@ SCENES = {
 }
 
 
-def measure():
+def measure(edition="XMM"):
     groups = {}
     # Same task, weapon and monster rolls wherever the physical action
     # survives the intervention. Keep the base opening for every comparison.
@@ -828,7 +831,7 @@ def measure():
         if rule == "potent" and who == "Druid":
             continue
         for k, seed in enumerate(base.SEEDS):
-            outcome = simulate(mode, seed, who, SCENES[rule])
+            outcome = simulate(mode, seed, who, SCENES[rule], edition=edition)
             for b in (k // 512, 2):
                 by = groups.setdefault((mode, rule, b, who), Counter())
                 by.update(outcome)
@@ -888,6 +891,14 @@ def build(out=None):
     }
     if out is None:
         saved = json.loads((PUBLIC / "evidence.json").read_bytes())
+        older, amount, stamp = saved.pop("reference")
+        require(
+            older == "contact-2014.csv"
+            and amount == 624
+            and len(data(PUBLIC / older)) == amount
+            and sha((PUBLIC / older).read_bytes()) == stamp,
+            "changed legacy conditions",
+        )
         name, n, h = saved.pop("table")
         require(
             saved == meta
@@ -904,6 +915,7 @@ def build(out=None):
     table = measure()
     out.mkdir()
     meta["table"] = save(out, "contact", table)
+    meta["reference"] = save(out, "contact-2014", measure("MM"))
     (out / "evidence.json").write_bytes(encode(meta))
     print(meta["grid"], meta["table"])
 

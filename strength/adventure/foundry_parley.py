@@ -13,9 +13,9 @@ from functools import cache
 from pathlib import Path
 
 from strength.adventure import benefit_review as ledger
+from strength.adventure import current_openings
 from strength.adventure import foundry_trail as trail
 from strength.adventure import opening_checks as cards
-from strength.adventure import opening_index
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import require
 from strength.adventure.chapter_trials import save
@@ -250,7 +250,7 @@ def trials(root):
     raw = []
     pop = {}
     roles = {}
-    for key, role, lv, var, groups in opening_index.records(root):
+    for key, role, lv, var, groups in current_openings.records(root, 4):
         if lv != 4:
             continue
         raw.append(digest([key, role, lv, var, groups]))
