@@ -33,7 +33,10 @@ def inputs():
     observe.audit()
     target = mission_registry.current(5, "spa")
     require(
-        target.kind == "comparison" and target.weight == F(1, 18),
+        target.kind == "pilot"
+        and target.weight == F(1, 18)
+        and target.primary == steps.PRIMARY
+        and target.parts == steps.MAIN_PARTS,
         "unassigned or overweight",
     )
     return {

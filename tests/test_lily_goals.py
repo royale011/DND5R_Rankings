@@ -14,13 +14,22 @@ class Stages(unittest.TestCase):
         cls.task = plan.current(5, "spa")
 
     def test_two_readings_one_case(self):
-        self.assertEqual(self.task.kind, "comparison")
+        self.assertEqual(self.task.kind, "pilot")
+        self.assertEqual(self.task.primary, "equal")
+        self.assertEqual(
+            dict(self.task.parts),
+            {
+                f"{k}/{p}": share
+                for p in case.PEOPLE
+                for k, share in (("cure", F(1, 16)), ("safe", F(3, 16)))
+            },
+        )
         self.assertEqual((self.task.units, self.task.weight), (8, F(1, 18)))
         self.assertEqual(plan.budget(5, "spa"), F(25, 9))
         self.assertEqual([k for k, v in self.task.choices], ["lost", "equal"])
         all_people = [R(who, 10, 20) for who in case.PEOPLE]
         before = case.read(all_people, 9)
-        self.assertRaises(ValueError, self.task.value, before)
+        self.assertEqual(self.task.value(before), Span(0, 1))
         self.assertRaises(ValueError, self.task.value, before, policy="convenient")
         self.assertRaises(
             ValueError,
@@ -32,6 +41,28 @@ class Stages(unittest.TestCase):
             both = case.paired(self.task, case.read(all_people, now))
             self.assertEqual(both, dict.fromkeys(("lost", "equal"), Span(left, 1)))
         case.self_check(self.task)
+
+    def test_default_cannot_cherry_pick(self):
+        from dataclasses import replace
+
+        for person in case.PEOPLE:
+            one = [R(k, 1, 2) if k == person else R(k, lost_at=1) for k in case.PEOPLE]
+            q = case.read(one, 2)
+            self.assertEqual(self.task.value(q), Span.point(F(1, 4)))
+            self.assertEqual(
+                self.task.value(q, policy=case.CONTROL),
+                Span.point(F(3, 4) if person == "Falthrax" else F(1, 12)),
+            )
+            self.assertEqual(
+                self.task.value(case.read(one, 1)), Span(F(1, 16), F(1, 4))
+            )
+        self.assertRaises(
+            ValueError, replace, self.task, parts=dict(self.task.choices)[case.CONTROL]
+        )
+        self.assertRaises(ValueError, replace, self.task, choices=())
+        self.assertRaises(
+            ValueError, self.task.value, q | {"cure/Gorba": None, "safe/Gorba": True}
+        )
 
     def test_bonus_survives_later_loss(self):
         x = [R("Falthrax", 1, None, None, 2)] + [

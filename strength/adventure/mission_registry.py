@@ -149,13 +149,25 @@ class Target:
 
     @property
     def units(self):
-        return len(self.choices[0][1]) if self.choices else len(self.parts)
+        return len(self.parts)
+
+    @property
+    def primary(self):
+        return lily_goals.PRIMARY if self.choices else None
+
+    def allocation(self, policy=None):
+        if policy is None:
+            return self.parts
+        require(
+            type(policy) is str and policy in dict(self.choices), "inapplicable policy"
+        )
+        return dict(self.choices)[policy]
 
     def __post_init__(self):
         require(
-            self.kind in ("registered", "pilot", "pending", "comparison")
+            self.kind in ("registered", "pilot", "pending")
             and bool(self.parts) == (self.kind in ("registered", "pilot"))
-            and bool(self.choices) == (self.kind == "comparison")
+            and bool(self.choices) == ((self.level, self.key) == (5, "spa"))
             and self.start
             and self.goal
             and self.scope
@@ -165,7 +177,8 @@ class Target:
         )
         if self.choices:
             require(
-                (self.level, self.key) == (5, "spa")
+                self.kind == "pilot"
+                and self.parts == lily_goals.MAIN_PARTS
                 and self.choices == lily_goals.PLANS,
                 "unverified comparison",
             )
@@ -212,16 +225,9 @@ class Target:
         return digest(spec)
 
     def value(self, results, *, policy=None):
+        parts = self.allocation(policy)
         if self.choices:
-            require(
-                type(policy) is str and policy in dict(self.choices),
-                "choose exactly one trial allocation",
-            )
             lily_goals.validate(results)
-            parts = dict(self.choices)[policy]
-        else:
-            require(policy is None, "inapplicable policy")
-            parts = self.parts
         # Only a scene-specific adjudicator may set False. Absence of a completed
         # mission, or following a branch that bypasses this condition, is not False.
         require(
@@ -300,9 +306,9 @@ def targets():
                 if tag == "spa":
                     require(n == 5, "wrong chapter")
                     description = "查明变貌交易，逐人核实解咒与脱险"
-                    limit += " 每人解咒占其份额的 25%，真正脱险再计 75%。优先找人和四人等份并列试算。"
-                    kind = "comparison"
-                    parts = ()
+                    limit += " 主评四人等份，每人占 25%。解咒先计本人份额的 25%，真正脱险再计 75%。优先找回法萨科斯只作对照。"
+                    kind = "pilot"
+                    parts = lily_goals.MAIN_PARTS
                     choices = lily_goals.PLANS
                     proof = "lily_goals.py"
                 elif tag in chapter_endings.CASES:

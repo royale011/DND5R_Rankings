@@ -8,13 +8,15 @@
 
 [防护、附身与四项交付](../../docs/work-notes/2026-12-26-spirits.md)分别由 [spirit_cases](spirit_cases.py) 和 [quest_returns](quest_returns.py) 核实。
 
-[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。[十六级尖塔](spire_delivery.py)为 `pilot`，安全停靠和四人抵达各一半。见[接送实测与分项](../../docs/work-notes/2026-12-26-landing.md)。[五级画像](lily_goals.py)为 `comparison`，八份验收事实供两种方案读取。要获得两套结果，先交同一份现场记录。没有直接指定受害人配比时拒绝给单一读数。一次试算只占一个题位。见[复测与尚未解决的部分](../../docs/work-notes/2026-12-26-lily-verdicts.md)。
+[另十一项验收](../../docs/work-notes/2026-12-26-chapter-endings.md)使用 [chapter_endings](chapter_endings.py)，与[原书对应各段](ending_sources.json)一起检查。[十六级尖塔](spire_delivery.py)为 `pilot`，安全停靠和四人抵达各一半。见[接送实测与分项](../../docs/work-notes/2026-12-26-landing.md)。[五级画像](lily_goals.py)为 `pilot`，八个验收事实只占一个题位。默认按四人等份读取，每人解咒和脱险分别占本题 1/16 和 3/16。优先找人用同一次行动另算对照，不能并入主评。见[确认主次的依据](../../docs/work-notes/2026-12-27-choices.md)。见[复测与尚未解决的部分](../../docs/work-notes/2026-12-26-lily-verdicts.md)。
 
 ```python
 from strength.adventure.lily_goals import PEOPLE, Receipt, read, paired
 from strength.adventure.mission_registry import current
 facts = read([Receipt(name, ended=60) for name in PEOPLE], at=120)
-result = paired(current(5, "spa"), facts)
+goal = current(5, "spa")
+result = paired(goal, facts)
+assert goal.value(facts) == result["equal"]
 assert all((float(s.low), float(s.high)) == (0.25, 1) for s in result.values())
 ```
 

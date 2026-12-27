@@ -126,8 +126,22 @@ class Mix(unittest.TestCase):
     def test_carry_or_independent(self):
         m = self.menu
         probe = replace(self.key, level=5, day="spa")
-        self.assertRaises(ValueError, replace, m, key=probe)
+        implicit = replace(m, key=probe)
         dedicated = replace(m, key=probe, policy="equal")
+        self.assertEqual(implicit, dedicated)
+        self.assertEqual(implicit.signature, dedicated.signature)
+        alt = replace(implicit, policy="lost")
+        self.assertRaisesRegex(
+            ValueError,
+            "control allocation",
+            mix.collect,
+            alt,
+            None,
+            None,
+            (),
+            (),
+            registered=alt.signature,
+        )
         self.assertNotEqual(
             dedicated.signature, replace(dedicated, policy="lost").signature
         )

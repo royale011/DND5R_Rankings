@@ -5,10 +5,12 @@ import sys
 from fractions import Fraction as F
 from pathlib import Path
 
+from strength.adventure import lily_goals as goals
 from strength.adventure import lily_help_check as extra
 from strength.adventure import lily_roles as study
 from strength.adventure.captive_report import data
 from strength.adventure.chain_catalog import require
+from strength.adventure.mission_registry import current
 from strength.storage import ROOT
 
 NAMES = ROOT / "data/strength/score-tables/v2.41.4-strength-1d3c266b34a63cca"
@@ -42,6 +44,26 @@ def labels(actors):
 
 
 def collect():
+    task = current(5, "spa")
+    require(
+        task.primary == goals.PRIMARY and task.parts == goals.MAIN_PARTS,
+        "different primary",
+    )
+    allocations = {}
+    for name, parts in task.choices:
+        who = [
+            dict(parts)["cure/" + p] + dict(parts)["safe/" + p] for p in goals.PEOPLE
+        ]
+        require(
+            who[1:] == [who[1]] * 3
+            and all(
+                dict(parts)["cure/" + p] == w / 4
+                for p, w in zip(goals.PEOPLE, who, strict=True)
+            ),
+            "nonuniform timing model",
+        )
+        allocations[name] = int(100 * who[0])
+    require(allocations == {"equal": 25, "lost": 75}, "unexpected probe")
     people = labels(study.identities()[0])
     lookup = {(n, v): i for i, (n, v, r, t) in enumerate(people)}
     reference = lookup["Ref", ""]
@@ -86,7 +108,7 @@ def collect():
                         and 0 <= dead <= 4 * entered,
                         "missing people",
                     )
-                    for policy, price in (("lost", 75), ("equal", 25)):
+                    for policy, price in allocations.items():
                         ref = table[reference, style, mode, wave]
                         d0, d1, d2, d3 = (int(r[x]) - int(ref[x]) for x in COLUMNS[2:6])
                         value = F(
@@ -108,7 +130,12 @@ def collect():
         and sum(len(e[-1]) == 16 for e in output) == 14,
         "incomplete view",
     )
-    return {"ref": reference, "actors": output}
+    return {
+        "ref": reference,
+        "actors": output,
+        "primary": allocations[task.primary],
+        "control": allocations[goals.CONTROL],
+    }
 
 
 def render(source=SOURCE):

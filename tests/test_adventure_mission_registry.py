@@ -30,7 +30,7 @@ class Targets(unittest.TestCase):
         )
         self.assertEqual(
             Counter(t.kind for t in self.entries.values()),
-            Counter(registered=28, pilot=24, comparison=1),
+            Counter(registered=28, pilot=25),
         )
         self.assertEqual(sum(t.units for t in self.entries.values()), 1133)
 

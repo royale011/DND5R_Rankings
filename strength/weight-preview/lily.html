@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>四幅画，先救谁？ · 美丽的代价</title>
+<title>四幅画，怎么算分？ · 美丽的代价</title>
 <style>
 :root{color-scheme:light dark;--paper:#f5f4ec;--face:#fffef9;--ink:#153a34;--dim:#516964;--line:#cad6ca;--good:#126958;--bad:#a54425;--wash:#e3eee4;--soft:#ebdbc5;--axis:#819a8d;--tone:#134d43;--light:#eff6df}
 @media(prefers-color-scheme:dark){:root{--paper:#0e211f;--face:#162f2c;--ink:#e6f2e7;--dim:#b2cbc0;--line:#3d5a54;--good:#8addc1;--bad:#ffaf89;--wash:#21443d;--soft:#50331f;--axis:#95b3a6;--tone:#a4e3c6;--light:#142d26}}
@@ -24,8 +24,8 @@ footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px
 @media(max-width:530px){header svg{display:none}.setup label select,.setup label input{font-size:16px}.person{font-size:14px;grid-template-columns:74px minmax(60px,1fr) 55px}main{padding:12px}.grid{gap:6px}.grid div{padding:7px}.grid strong{font-size:16px}th,td{font-size:13px;padding:8px 1px}section{padding:13px}button{padding:7px 10px}h2{font-size:17px}.subtle{font-size:13px}}
 </style>
 </head><body><main>
-<header><div><p class="eyebrow">五级 · 美丽的代价　/　条件试算</p><h1>四幅画，先救谁？</h1>
-<p>队伍先找失踪的法萨科斯。调整他占多少分，看看同一场救援会得到怎样的评价。</p></div>
+<header><div><p class="eyebrow">五级 · 美丽的代价　/　条件试算</p><h1>四幅画，怎么算分？</h1>
+<p>主评给四人各 25%。先救谁由现场决定。切换配比，可用同一场救援比较两种评价。</p></div>
 <svg viewBox="0 0 165 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
 <path d="M9 39 24 18 39 39M47 29 62 8 77 29M85 35 100 14 115 35M123 26 138 5 153 26"/>
 <g fill="var(--wash)"><rect x="7" y="38" width="34" height="46" rx="3"/><rect x="45" y="28" width="34" height="46" rx="3"/><rect x="83" y="34" width="34" height="46" rx="3"/><rect x="121" y="25" width="34" height="46" rx="3"/></g>
@@ -40,9 +40,9 @@ footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px
 <div class="layout" id="experiment">
 <section><div class="row"><h2>法萨科斯的份额</h2><strong class="share" id="part">25%</strong></div>
 <input type="range" id="weight" min="25" max="75" value="25" step="1" aria-label="法萨科斯的份额">
-<div class="row"><button id="all" type="button">四人等份</button><button type="button" id="one">优先找人</button></div>
+<div class="row"><button id="all" type="button">主评 · 四人等份</button><button type="button" id="one">对照 · 优先找人</button></div>
 <p class="muted" id="share"></p>
-<div class="plate"><h2>相对替补的差额</h2><p class="muted">占本题满分的百分点</p>
+<div class="plate"><div class="row"><h2>相对替补的差额</h2><span class="badge" id="reading"></span></div><p class="muted">占本题满分的百分点</p>
 <output aria-live="polite" class="big" id="net"></output>
 <p id="scores"></p><div id="split" class="muted"></div>
 </div></section>
@@ -61,7 +61,7 @@ footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px
 <section><details class="disclose"><summary>这些数字能说明什么</summary>
 <p>这是「有机会在白天入塔、三名鬼婆分开、战后另有证据确认余敌撤离」的一条路线。原队与普通替补各配相同三名伙伴，允许各自分工。按实际伤势和剩余资源处理画像，保留长休前的成果。先解救法萨科斯，再处理戈巴、闪光和希尔瓦莉。能试第四幅的条件包括见过此前恢复、同类画都能接近。这里不假定已经知道画中人的名字。</p>
 <p>每批 286 组队友，各 16 个开局。没有进塔的仍留在分母，其他入口与后续尚未核实。这里的差额不能当成整章职业净增。四人均已得到保护是本页的条件之一。取消希尔瓦莉的脱险余款只用于查看这一项的影响。</p>
-<p>两端是现有的两套配比。中间各点只作敏感性测试。没有把行动次数、风险或伤亡另外折成分数，也未改变正式榜单。</p>
+<p>主评中每人解除诅咒占本题 6.25%，脱险再计 18.75%。优先找人时，法萨科斯占 75%，其他三人各占 1/12。这项对照与滑块中间值都不并入主评。没有把行动次数、风险或伤亡另外折成分数，也未改变正式榜单。</p>
 </details></section>
 <footer><p>本页可离线使用。姓名来自项目目录，数字只来自本轮对照。</p><p><a href="../work-notes/2026-12-27-choices.md">复算与限制</a>　<a href="../work-notes/2026-12-27-tower.md">报警和交锋</a>　<a href="index.html">调权页</a></p></footer>
 </main>
@@ -69,7 +69,7 @@ footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px
 <script>
 'use strict'
 const id=s=>document.getElementById(s)
-const {actors,ref}=JSON.parse(id("data").textContent)
+const {actors,ref,primary,control}=JSON.parse(id("data").textContent)
 const names=['法萨科斯','戈巴','闪光','希尔瓦莉']
 const categories={'base':'本职','subclass':'子职','build':'构筑'}
 const number=n=>n.toLocaleString('zh-CN')
@@ -116,9 +116,10 @@ function update(){
  const value=net(0),a=net(1),b=net(2)
  const score=g=>(cash(g.slice(2,6))/(12*g[0])).toFixed(2)+'%'
  set("part",pct+'%')
+ set('reading',pct===primary?'主评配比':pct===control?'优先找人对照':'自选配比')
  set("share",'其余三人各占 '+((100-pct)/3).toFixed(2)+'%')
- id('one').setAttribute('aria-pressed',pct===75)
- id('all').setAttribute('aria-pressed',pct===25)
+ id('one').setAttribute('aria-pressed',pct===control)
+ id('all').setAttribute('aria-pressed',pct===primary)
  set('title',label(i)+'　'+actors[i][0])
  set('number','每队 '+number(target[0])+' 个开局')
  set('net',delta(value))
@@ -130,7 +131,7 @@ function update(){
  const threshold=(rest-3*first)!==0?100*rest/(rest-3*first):NaN
  const val=w=>(3*first*w+rest*(100-w))/(12*target[0])
  const change=threshold>=25&&threshold<=75?'法萨科斯占约 '+threshold.toFixed(2)+'% 时两队持平。':'在这段范围内，两队差额没有变号。'
- set('why','四人等份时 '+delta(val(25))+'，优先找人时 '+delta(val(75))+'。'+change)
+ set('why','等份主评 '+delta(val(primary))+'，优先找人对照 '+delta(val(control))+'。'+change)
  const scale=Math.max(1,...gains.map(Math.abs))
  const graph=id('chart'),body=id('people')
  graph.replaceChildren();body.replaceChildren()
@@ -157,6 +158,7 @@ function update(){
 id('find').addEventListener('input',()=>match())
 for(const k of ['actor','turns','measure','support','shrine'])id(k).addEventListener('change',update)
 id('weight').addEventListener('input',update)
-for(const [k,p]of [['all',25],['one',75]])id(k).addEventListener('click',()=>{id('weight').value=p;update()})
+for(const [k,p]of [['all',primary],['one',control]])id(k).addEventListener('click',()=>{id('weight').value=p;update()})
+id('weight').value=primary
 match(true)
 </script></body></html>

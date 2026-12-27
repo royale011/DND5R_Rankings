@@ -10,6 +10,8 @@ from strength.score_ranges import Span
 PEOPLE = ("Falthrax", "Gorba", "Glitter", "Sylvarie")
 CURE = F(1, 4)
 SAFE = 1 - CURE
+PRIMARY = "equal"
+CONTROL = "lost"
 ALLOCATION = (
     ("lost", (F(3, 4), F(1, 12), F(1, 12), F(1, 12))),
     ("equal", (F(1, 4),) * 4),
@@ -25,6 +27,7 @@ PLANS = tuple(
     )
     for policy, shares in ALLOCATION
 )
+MAIN_PARTS = dict(PLANS)[PRIMARY]
 STATES = (
     (True, True),
     (True, False),
@@ -38,7 +41,7 @@ STATES = (
 def validate(facts):
     require(
         type(facts) is dict
-        and set(facts) == set(dict(PLANS[0][1]))
+        and set(facts) == set(dict(MAIN_PARTS))
         and all(x is None or type(x) is bool for x in facts.values()),
         "need all eight verdicts",
     )
@@ -123,7 +126,10 @@ def flags(evidence):
 
 def paired(target, facts):
     require(
-        (target.level, target.key) == (5, "spa") and target.choices == PLANS,
+        (target.level, target.key) == (5, "spa")
+        and target.choices == PLANS
+        and target.parts == MAIN_PARTS
+        and target.primary == PRIMARY,
         "wrong chapter",
     )
     validate(facts)
@@ -135,6 +141,9 @@ def self_check(target):
     for states in product(STATES, repeat=4):
         values = flags(dict(zip(PEOPLE, states, strict=True)))
         applied = paired(target, values)
+        require(
+            target.value(values) == applied[PRIMARY], "incorrect primary allocation"
+        )
         for name, shares in ALLOCATION:
             low = high = F()
             for share, (c, s) in zip(shares, states, strict=True):

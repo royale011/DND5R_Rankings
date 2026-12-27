@@ -78,15 +78,11 @@ class Menu:
             "uncertified local selection",
         )
         goal = mission_registry.current(self.key.level, self.key.day)
-        require(
-            bool(goal.units)
-            and (
-                self.policy in dict(goal.choices)
-                if goal.choices
-                else self.policy is None
-            ),
-            "unselected goal",
-        )
+        require(bool(goal.units), "unselected goal")
+        goal.allocation(self.policy)
+        # Bind implicit and explicit primary reads to the same receipt.
+        if self.policy is None and goal.primary is not None:
+            object.__setattr__(self, "policy", goal.primary)
 
     @property
     def signature(self):
@@ -154,6 +150,10 @@ def collect(menu, rotation, design, profiles, reserve, *, registered):
     or different reference conditions their own independently paired run.
     """
     require(type(menu) is Menu, "unknown task")
+    goal = mission_registry.current(menu.key.level, menu.key.day)
+    require(
+        menu.policy == goal.primary, "control allocation cannot enter the primary day"
+    )
     control = tuple(reserve)
     require(menu.signature == registered, "opening or evaluation policy changed")
     expected = dict(menu.choices)

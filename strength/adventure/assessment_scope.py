@@ -75,8 +75,11 @@ def build():
         )
         if t.choices:
             labels = " | ".join(
-                policy + " " + ", ".join(f"{k} {price}" for k, price in parts)
-                for policy, parts in t.choices
+                ("主评 " if policy == t.primary else "对照 ")
+                + policy
+                + " "
+                + ", ".join(f"{k} {price}" for k, price in parts)
+                for policy, parts in sorted(t.choices, key=lambda p: p[0] != t.primary)
             )
         scope.append(
             {
@@ -135,13 +138,8 @@ def goal_steps():
         if target.choices:
             current.lily_goals.self_check(target)
             # Record one unit per fact, never an additional day per pricing.
-            for name, _ in target.choices[0][1]:
-                yield (
-                    level,
-                    k,
-                    name,
-                    tuple(dict(p)[name] for policy, p in target.choices),
-                )
+            for name, price in target.parts:
+                yield level, k, name, price
             continue
         if not target.parts:
             continue
