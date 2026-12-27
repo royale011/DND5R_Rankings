@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[厨房里的施法与支出](../../docs/work-notes/2026-12-27-kitchen.md)由 [lily_aim_report](lily_aim_report.py) 核查交点和各队能用的法术、[lily_fuel](lily_fuel.py) 复查首次强化、扣骰和战后差异。
+
 [逐卡复核](../../docs/work-notes/2026-12-27-shares.md)由 [lily_deal](lily_deal.py) 为每份出发配法安排相同的队友、[lily_shares](lily_shares.py) 按原份额合回。与原抽样和独立开局分开比较。
 
 [正门能不能直接砍](../../docs/work-notes/2026-12-27-breach.md)由 [lily_breach](lily_breach.py) 按实际攻击和剩余时间重放，[lily_woodwork](lily_woodwork.py) 逐行核对。主动等候只在 [refresh_window](refresh_window.mjs) 核实安全、同意与后续时间后交给现场短休程序。
