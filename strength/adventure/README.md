@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[掷骰前能知道什么](../../docs/work-notes/2026-12-27-foreknowledge.md)用 [lily_foresight](lily_foresight.py) 分别核对真值、告知的点数、视野和次数，用 [lily_breaks](lily_breaks.py) 重放晨间留有空档、主动等待与错过接触时机。两组仅供复核。
+
 [神殿接应](../../docs/work-notes/2026-12-27-exit.md)由 [lily_crossing](lily_crossing.py) 复算正门、[lily_effects](lily_effects.py) 复核实际施法者与恢复时机、[lily_roof_review](lily_roof_review.py) 核实其他出口。条件重放分支各自收费，不合并不同策略的成功部分。
 
 [四人差额与开门分工](../../docs/work-notes/2026-12-27-choices.md)先查 [lily_anonymous](lily_anonymous.py) 的观察条件，再核 [lily_roles](lily_roles.py) 的角色次数、[lily_help_check](lily_help_check.py) 的额外支援与 [lily_lock_chance](lily_lock_chance.py) 的门口骰面。[lily_pairs](lily_pairs.py) 按同一批开局拆开双方进塔与单方进塔，供[离线试算](../../docs/weight-preview/lily.html)核对。
