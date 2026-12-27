@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[四级的双委托](../../docs/work-notes/2026-12-27-hollow.md)用 [foundry_landing](foundry_landing.py) 验收。由 [foundry_duel](foundry_duel.py) 核实单次分离窗口，[foundry_reprise](foundry_reprise.py) 继承既有交锋，[foundry_handoff](foundry_handoff.py) 核对实际接收与剩余时间。[两种生命值](../../docs/work-notes/2026-12-27-foundry.md)不混用。
+
 [清场后能不能继续](../../docs/work-notes/2026-12-27-aid.md)用 [lily_backup_report](lily_backup_report.py) 看预留、伤势和及时救起，用 [lily_convergence](lily_convergence.py) 检查同一批队友下两种职业的差异。
 
 [厨房里的施法与支出](../../docs/work-notes/2026-12-27-kitchen.md)由 [lily_aim_report](lily_aim_report.py) 核查交点和各队能用的法术、[lily_fuel](lily_fuel.py) 复查首次强化、扣骰和战后差异。
