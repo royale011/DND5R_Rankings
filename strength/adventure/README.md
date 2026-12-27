@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[本职记录能否复用](../../docs/work-notes/2026-12-27-parent.md)包含新子职计算预算和三个局部试验。`python -B -m strength.adventure.parent_review` 核验两批同伴与直接重算的对应关系。
+
 [单个子职要算多久](../../docs/work-notes/2026-12-27-light.md)提供[本地试算页](../../docs/work-notes/light-20261227/estimate.html)。[轻量程序](light_review.py)分别验证少记快照后的事件序列和完整程序的逐事件记录，[逐题比较](day_overlap.csv)只用于选题复核。没有修改正式评分入口。
 
 [双机全量估算](../../docs/work-notes/2026-12-27-capacity.md)按两批各 286 组同伴核对参评席和普通替补。运行 `python -B -m strength.adventure.capacity_report` 复核计数与估算。[3A 状态复用](road_reuse.py)另从原程序逐事件核查。估时不改变权重。
