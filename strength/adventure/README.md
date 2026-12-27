@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[双机全量估算](../../docs/work-notes/2026-12-27-capacity.md)按两批各 286 组同伴核对参评席和普通替补。运行 `python -B -m strength.adventure.capacity_report` 复核计数与估算。[3A 状态复用](road_reuse.py)另从原程序逐事件核查。估时不改变权重。
+
 新版多条件入口为 [matched_days](matched_days.py)。执行器先按实际开局产生证据，3A 用 `both_roads` 把两条路绑定到揭晓前的同一状态，再用 `measure` 或带配法的 `collect`，最后交给同模块的 `combine` 或 `with_other_domains`。历史 [day_ranges](day_ranges.py) 与 [local_mix](local_mix.py) 继续复现原来的版本。
 
 [3A 同路和分路](../../docs/work-notes/2026-12-27-sorties.md)依次核对 [giant_versions](giant_versions.py)、[giant_posts](giant_posts.py)、[giant_choices](giant_choices.py)、[giant_reserve](giant_reserve.py) 和 [giant_equal](giant_equal.py)。[1E 已经活着撤出的人](../../docs/work-notes/2026-12-27-gate.md)依次查 [gate_versions](gate_versions.py)、[gate_recovery](gate_recovery.py)、[gate_witness](gate_witness.py) 和 [gate_choice](gate_choice.py)。[精确合并和性能验证](../../docs/work-notes/2026-12-27-scaling.md)限于已核实的步骤。
