@@ -4,7 +4,9 @@
 
 ### 从一个问题开始复查
 
-[到母亲住处的线索](../../docs/work-notes/2026-12-27-vecindad.md)由 [foundry_trail](foundry_trail.py) 检查。取得地址、接受委托、追到工场各有时点。不同承诺不直接相减。
+[到母亲住处的线索](../../docs/work-notes/2026-12-27-vecindad.md)由 [foundry_trail](foundry_trail.py) 检查。取得地址、接受委托、追到工场各有时点。两队都按[共同目标与实际送回](../../docs/work-notes/2026-12-27-homecoming.md)比较。由 [foundry_home](foundry_home.py) 和 [foundry_aftercare](foundry_aftercare.py) 接续室内急救、报信、指路和伤员安置。
+
+[交涉后能否送回](../../docs/work-notes/2026-12-27-peace.md)分别用 [foundry_parley](foundry_parley.py) 枚举全名册的初步机会，用 [foundry_release](foundry_release.py) 接续两支四人队的分离与实战。
 
 [四级的双委托](../../docs/work-notes/2026-12-27-hollow.md)用 [foundry_landing](foundry_landing.py) 验收。由 [foundry_duel](foundry_duel.py) 核实单次分离窗口，[foundry_reprise](foundry_reprise.py) 继承既有交锋，[foundry_handoff](foundry_handoff.py) 核对实际接收与剩余时间。[两种生命值](../../docs/work-notes/2026-12-27-foundry.md)不混用。
 

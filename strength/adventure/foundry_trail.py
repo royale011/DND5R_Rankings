@@ -3,7 +3,7 @@
 import json
 import sys
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from fractions import Fraction as F
 from functools import cache
 from itertools import product
@@ -330,34 +330,51 @@ class Contact:
             if self.via != "independent":
                 require(before(self.chased, self.factory), "no chase")
 
-    def has_both(self, at):
+    def known(self, at):
+        """Only the actual visit, statements and directions received so far."""
         require(type(at) is int and at >= self.paloma, "unassigned first contract")
-        return self.accepted is not None and self.accepted <= at
+        hidden = {
+            key: None
+            for key in ("address", "met", "asked", "accepted", "chased", "factory")
+            if (t := getattr(self, key)) is not None and t > at
+        }
+        if "factory" in hidden:
+            hidden.update(via=None, evidence=None)
+        return replace(self, **hidden) if hidden else self
+
+    def has_both(self, at):
+        return self.known(at).accepted is not None
 
     def receipt(self, at, event):
+        here = self.known(at)
+        require(isinstance(event, landing.Commission), "expected a witnessed history")
+        result = event.report(at)
+        accepted = event.accepted_rosa
         require(
-            isinstance(event, landing.Commission)
-            and self.has_both(at)
-            and self.factory is not None
-            and self.factory <= at
-            and (event.accepted_paloma, event.accepted_rosa)
-            == (self.paloma, self.accepted)
+            event.accepted_paloma == here.paloma
+            and (accepted if accepted is not None and accepted <= at else None)
+            == here.accepted
             and all(
-                q is None or q >= self.factory
+                q is None or q > at or (here.factory is not None and q >= here.factory)
                 for q in (event.destroyed, event.separated, event.delivered)
             ),
             "different task or time",
         )
-        return event.report(at)
+        return result
 
 
 def merge(at, a, b):
-    """Compare like with like. Keep mismatches in the cohort without
-    equating a different task with a zero or a completed mission."""
+    """Describe the promises. They never select the cohort or the weights."""
     sa, sb = a.has_both(at), b.has_both(at)
     if not (sa and sb):
         return "single" if not (sa or sb) else "only-first" if sa else "only-second"
     return "together"
+
+
+def compare(at, a, first, b, second):
+    """Both parties have the same starting time and the same three outcomes."""
+    require(a.paloma == b.paloma, "different opening")
+    return a.receipt(at, first) - b.receipt(at, second)
 
 
 PAIRS = (

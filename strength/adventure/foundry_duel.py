@@ -6,6 +6,7 @@ The unsolved portion after losing the three inside remains explicitly open.
 import json
 import sys
 from collections import Counter
+from dataclasses import dataclass
 from functools import cache
 from itertools import pairwise, product
 from pathlib import Path
@@ -129,12 +130,70 @@ def audit(mode, key, route):
     )
 
 
-def run(seed, mode, hp, policy, lanes, *, entry=None):
+@cache
+def reserve_card():
+    with start.inputs.full_vocabulary():
+        c = start.options("Ref", 4, 0, 0)[0][1][0]
+    kit = burden_sheets.kit("Ref", 4)
+    require(
+        digest(c) == "ed0f98cc62dd5df99c69a9babfc0f6f0f9bcadfa1cde324e88f2cb49490565a3"
+        and kit["baseAC"] == c["ac"] == 16
+        and c["hp"] == 26
+        and c["atts"] == 1
+        and c["stat"][1] == c["save"][2] == c["pb"] == c["skills"][12] == 2
+        and c["speed"] == 30
+        and {"Shortbow", "Arrows (20)", "Dagger"} <= {i[0] for i in kit["items"]}
+        and kit["load100"] <= kit["normal100"],
+        "ordinary substitute",
+    )
+    return c
+
+
+@dataclass(frozen=True)
+class Calmed:
+    """Cooperative descent in the one-minute opening. No prior knockout."""
+
+    seconds: int
+    wind: int
+    replacement: bool
+    spread: bool
+    new_order: bool
+
+    def __post_init__(self):
+        require(
+            type(self.seconds) is int
+            and 0 < self.seconds < 60
+            and self.seconds % 6 == 0
+            and all(
+                type(x) is bool for x in (self.replacement, self.spread, self.new_order)
+            )
+            and type(self.wind) is int
+            and 0 <= self.wind <= (0 if self.replacement else 3),
+            "peaceful entry",
+        )
+
+
+def run(seed, mode, hp, policy, lanes, *, entry=None, on_victory=None, calmed=None):
     team = verified()
+    substitute = False
+    if calmed is not None:
+        require(
+            isinstance(calmed, Calmed)
+            and entry is None
+            and policy == "normal"
+            and hp == 78,
+            "incompatible arrivals",
+        )
+        substitute = calmed.replacement
+        if substitute:
+            c = reserve_card()
+            team = team | {
+                "Fighter": {"hp": c["hp"], "dex": c["stat"][1], "con": c["save"][2]}
+            }
     require(hp in (1, 78) and policy in SCENES and mode in grid.MODES, "cohort")
     stream = Stream(seed)
     shifted = policy in ("spread", "reserve", "allReady", "guarded")
-    spots = SPREAD if shifted else POSTS
+    spots = SPREAD if shifted or (calmed and calmed.spread) else POSTS
     forecast = policy in ("reserve", "readSpell", "allReady", "guarded")
     ability = {p: team[p]["dex"] for p in (*INSIDE, "Druid")} | {ENEMY: 3}
     order = sorted(
@@ -145,16 +204,20 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
         ),
     )
     at = order.index("Druid")
-    order = (order[at:] + order[:at])[1:]
-    # Witnessed post-KO situation. Hero uses a slot on their own turn.
-    # Paid earlier on different turns: armor and Feather Fall.
+    if calmed and calmed.new_order:
+        order.remove("Druid")
+    else:
+        order = (order[at:] + order[:at])[1:]
     require(
         team["Druid"]["slots"][:2] == [4, 3] and team["Wizard"]["slots"][:2] == [4, 3],
         "entry",
     )
     tired = policy in ("tired", "readyTired", "preHeal", "spread", "reserve", "guarded")
-    # Armor before entry, then Feather Fall on the earlier knockout.
-    slots = [team["Wizard"]["slots"][0] - 2, team["Wizard"]["slots"][1]]
+    # Armor before entry. Feather Fall only follows an actual knockout.
+    slots = [
+        team["Wizard"]["slots"][0] - 1 - int(calmed is None),
+        team["Wizard"]["slots"][1],
+    ]
     if tired:
         slots[0] -= 2
         slots[1] -= 2
@@ -178,6 +241,9 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
     sick = set()
     surge = not tired
     wind = 0 if tired else 3
+    if calmed:
+        surge = not substitute
+        wind = calmed.wind
     arrows = {"Rogue": 20, "Fighter": 20}
     breath = True
     shield = False
@@ -225,7 +291,7 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
     # the shield and getting the clear sight lines in this test. Everyone
     # initially has time to position; the door stays open until transfer.
     # Existing initiative gives a full prior round for any readied attacks.
-    setup = 120 + count["pre"] * 6 + 6 * int(ready)
+    setup = calmed.seconds if calmed else 120 + count["pre"] * 6 + 6 * int(ready)
     if entry is not None:
         setup += entry.field_seconds
         # Keep the enemy's previous state too. The final Ready round, if
@@ -262,13 +328,17 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
         a, b = [stream.number(tag + "/attack/" + str(i), 20) for i in (0, 1)]
         roll = a if has_edge == poisoned else max(a, b) if has_edge else min(a, b)
         cover = 0 if close or policy == "noCover" else 2
-        hit = roll == 20 or roll != 1 and roll + 6 >= 13 + cover
+        ordinary = substitute and p == "Fighter"
+        hit = roll == 20 or roll != 1 and roll + (4 if ordinary else 6) >= 13 + cover
         if not hit:
             return
         k = critical if roll == 20 else 1
-        power = stream.dice(tag + "/weapon", k, 6 if close or rogue else 8) + (
-            0 if light else 4
-        )
+        if ordinary:
+            power = stream.dice(tag + "/weapon", k, 4 if close else 6) + 2
+        else:
+            power = stream.dice(tag + "/weapon", k, 6 if close or rogue else 8) + (
+                0 if light else 4
+            )
         adjacent = any(
             x != p and y.hp > 0 and distance(pos, spots[x], mode) <= 5
             for x, y in bodies.items()
@@ -292,12 +362,18 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
                 reaction = False
                 count["released"] = 1
     count["beforeTurn"] = int(hp <= 0)
+    # Each cycle runs from just after the Druid's cast until just before
+    # their next turn. Preserve the observed cycle, including a ready kill.
+    cycles = 0
+    last = None
     for rd in range(50):
         if hp <= 0 or not any(x.hp for x in bodies.values()):
             break
+        cycles += 1
         for p in order:
             if hp <= 0:
                 break
+            last = p
             label = f"{rd}/{p}"
             live = tuple(k for k, v in bodies.items() if v.hp)
             if p == ENEMY:
@@ -419,21 +495,34 @@ def run(seed, mode, hp, policy, lanes, *, entry=None):
                 a.heal(4 + stream.number(label + "/heal", 10))
                 wind -= 1
             weapon(p, label, moved=moved)
-            if p == "Fighter" and hp > 0:
+            if p == "Fighter" and not substitute and hp > 0:
                 if surge:
                     surge = False
                     weapon(p, label + "/surge")
                 if not heal and distance(spots[p], pos, mode) <= 5:
                     weapon(p, label + "/light", light=True)
-    win = hp <= 0 and rd < 50
+    win = hp <= 0
     require(
         available == sum(slots) + count["reserved"] + count["shield"] + count["magic"]
         and min(slots) >= 0,
         "unexpected use",
     )
     require(count["pre"] + spent1 + spent2 == atStart[0], "unpaid treatment")
+    if win and on_victory is not None:
+        # Continue after the actual finishing turn, never from a fresh round.
+        import copy
+
+        cut = order.index(last) + 1 if last is not None else 0
+        on_victory(
+            tuple(order[cut:] + order[:cut]),
+            copy.deepcopy(bodies),
+            spots.copy(),
+            frozenset(sick),
+            cycles,
+        )
     return {
         "victory": int(win),
+        "victoryCycle": cycles if win else 0,
         "secondsBefore": setup,
         "leftMageSlots": sum(slots),
         "leftHealingSlots": spent1 + spent2,

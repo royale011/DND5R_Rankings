@@ -4,7 +4,7 @@
 
 [二级与七级的逐人试算](../../docs/work-notes/2026-12-26-patients.md)由 [patient_delivery](patient_delivery.py) 验收。读到的任务收益只适用于该处已执行的分支。
 
-[书的去向和救出受控者](../../docs/work-notes/2026-12-26-commissions.md)须先确认实际委托。由 [hook_choices](hook_choices.py) 核查终点和机会，[hollow_rulings](hollow_rulings.py) 核实特殊法术与双委托试算。
+[书的去向和救出受控者](../../docs/work-notes/2026-12-26-commissions.md)分别核实委托入口和共同结果。由 [hook_choices](hook_choices.py) 核查终点和机会，[hollow_rulings](hollow_rulings.py) 核实特殊法术与双委托试算。
 
 [防护、附身与四项交付](../../docs/work-notes/2026-12-26-spirits.md)分别由 [spirit_cases](spirit_cases.py) 和 [quest_returns](quest_returns.py) 核实。
 
@@ -22,7 +22,7 @@ assert all((float(s.low), float(s.high)) == (0.25, 1) for s in result.values())
 
 ## 先核实这个等级有没有这道题
 
-四级《空心矿井》只在确实接受两项委托时使用双委托份额。用 [Commission.report](foundry_landing.py) 按实际观察时点验收。确认分离前后的事实，杀死仍受控的宿主不得取得活着送回的分。见[验收和时限](../../docs/work-notes/2026-12-27-hollow.md)。
+四级《空心矿井》从 Paloma 的请求开始，两队均按[三个实际结果](../../docs/work-notes/2026-12-27-homecoming.md)验收。用 [Contact.known](foundry_trail.py) 只取当时已经掌握的消息。即使没先见到母亲，也可能从别处找到工场、救人并完成交付。用 [Commission.report](foundry_landing.py) 按实际观察时点验收。确认分离前后的事实，杀死仍受控的宿主不得取得活着送回的分。见[验收和时限](../../docs/work-notes/2026-12-27-hollow.md)。
 
 新评测先调用 [mission_registry.current](mission_registry.py)，参数依次为实际等级和题目。它继承 `current_bank.plan` 的选题与份额，核对 [continuity_start](continuity_start.py) 的出发依据、[review_goals.mjs](review_goals.mjs) 与各题现场验收的分工。不能把早期候选简介或标题直接作为完成条件。以下例子里，已取件且撤出、仍没确认交付时，保留整个交付范围。未执行的题不能调用这个例子补值。
 

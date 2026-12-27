@@ -331,8 +331,9 @@ def sites():
 
 @dataclass(frozen=True)
 class Commission:
-    """Times are seconds after the shared start. Transfer is the actual living
-    handover. Destruction is independently witnessed, never inferred from a KO."""
+    """Times in seconds. Paloma anchors the common opening. Rosa's request
+    is optional history. Delivery is a witnessed living handover to her.
+    Destruction must also be witnessed, never inferred from a KO."""
 
     accepted_paloma: int | None
     accepted_rosa: int | None
@@ -368,14 +369,8 @@ class Commission:
             return t is not None and t <= now
 
         require(
-            seen(self.accepted_paloma) and seen(self.accepted_rosa),
-            "both clients must have been accepted",
-        )
-        require(
-            all(
-                t is None or t >= max(self.accepted_paloma, self.accepted_rosa)
-                for t in values[2:]
-            ),
+            seen(self.accepted_paloma)
+            and all(t is None or t >= self.accepted_paloma for t in values[1:]),
             "wrong commission clock",
         )
         require(

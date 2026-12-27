@@ -179,7 +179,7 @@ def separation(spell, cast_at, zero_at, *, outside_confirmed, host_alive):
 def prices(
     *, ends, defeated, delivered, independent=False, first=F(1, 2), outcome=F(1, 2)
 ):
-    """Two actual commissions only. Do not double pay any of the mechanisms."""
+    """Three shared outcomes. Do not pay extra for a promise or the means used."""
     require(
         all(x is None or type(x) is bool for x in (ends, defeated, delivered))
         and type(first) is type(outcome) is F

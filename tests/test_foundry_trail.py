@@ -4,6 +4,7 @@ from fractions import Fraction as F
 
 from strength.adventure import foundry_trail as path
 from strength.adventure.captive_report import data
+from strength.score_ranges import Span
 
 
 class Visit(unittest.TestCase):
@@ -27,6 +28,47 @@ class Visit(unittest.TestCase):
         self.assertEqual(one.receipt(26, event).low, F(3, 4))
         self.assertRaises(ValueError, other.receipt, 26, event)
         self.assertRaises(ValueError, one.receipt, 26, replace(event, delivered=14))
+
+    def test_late_offer_never_governs_earlier_outcomes(self):
+        lead = path.Contact(0, factory=15, via="independent", evidence="witness")
+        later = replace(lead, address=49, met=60, asked=61, accepted=62)
+        self.assertEqual(later.known(10), path.Contact(0))
+        self.assertEqual(later.known(45), lead)
+        unasked = path.landing.Commission(
+            0, None, separated=16, destroyed=30, outside_observed=True, delivered=60
+        )
+        informed = replace(unasked, accepted_rosa=62)
+        for stamp, expected in (
+            (9, Span(0, 1)),
+            (30, Span(F(1, 2), 1)),
+            (59, Span(F(1, 2), 1)),
+            (60, Span.point(1)),
+            (62, Span.point(1)),
+        ):
+            self.assertEqual(lead.receipt(stamp, unasked), expected)
+            self.assertEqual(later.receipt(stamp, informed), expected)
+        self.assertEqual(later.receipt(60, unasked), Span.point(1))
+        self.assertRaises(ValueError, later.receipt, 62, unasked)
+        self.assertRaises(ValueError, path.Contact(0).receipt, 30, unasked)
+        self.assertRaises(ValueError, lead.receipt, 30, replace(unasked, separated=12))
+        self.assertEqual(
+            path.compare(65, lead, unasked, later, informed), Span.point(0)
+        )
+        self.assertEqual(
+            path.compare(
+                65, lead, unasked, path.Contact(0), path.landing.Commission(0, None)
+            ),
+            Span(0, 1),
+        )
+        self.assertRaises(
+            ValueError,
+            path.compare,
+            65,
+            lead,
+            unasked,
+            path.Contact(1),
+            path.landing.Commission(1, None),
+        )
 
     def test_shared_check(self):
         role = (0, 2, False, 1, False, False)

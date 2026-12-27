@@ -17,8 +17,20 @@ class Landing(unittest.TestCase):
         self.assertEqual(note.report(39), Span(0, 1))
         self.assertEqual(note.report(55), Span(F(1, 2), 1))
         self.assertEqual(note.report(200), Span.point(F(1)))
+        for when in (None, 1, 2, 40):
+            self.assertEqual(
+                x.Commission(1, when, delivered=2).report(2), Span(F(1, 2), 1)
+            )
+            self.assertEqual(
+                x.Commission(1, when, destroyed=2, died_under_control=2).report(2),
+                Span.point(F(1, 2)),
+            )
         with self.assertRaises(ValueError):
-            x.Commission(1, None, delivered=2).report(2)
+            x.Commission(None, 1, delivered=2).report(2)
+        with self.assertRaises(ValueError):
+            x.Commission(1, None, delivered=0).report(2)
+        with self.assertRaises(ValueError):
+            x.Commission(1, 0).report(2)
         with self.assertRaises(ValueError):
             x.Commission(1, 1, delivered=200, external=20).report(201)
         with self.assertRaises(ValueError):
