@@ -16,8 +16,10 @@ button{white-space:nowrap;width:auto;padding:5px 12px;font-size:14px}input:focus
 .big{display:block;font-weight:650;font-size:36px;letter-spacing:-.025em;line-height:1.25;margin:5px 0}.good{color:var(--good)}.bad{color:var(--bad)}.badge{font-size:13px;background:var(--wash);border-radius:20px;display:inline-block;padding:4px 10px}
 input[type=range]{accent-color:var(--good);margin:2px 0;padding:0;height:25px}.share{font-size:21px;color:var(--good)}
 #scores{margin:10px 0 6px;font-size:15px}#scores b{font-weight:650}
+.variation{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.variation select{width:100%}select:disabled{opacity:.68;cursor:default}#pathcost{margin-top:12px;font-weight:600}
+@media(max-width:530px){.variation{grid-template-columns:1fr}}
 figure{margin-top:18px}.bars{margin:5px 0}.person{display:grid;grid-template-columns:84px minmax(70px,1fr) 62px;align-items:center;gap:7px;font-size:15px;height:42px}.person b{text-align:right}.track{position:relative;height:38px;display:flex;align-items:center}.track:before{content:'';position:absolute;left:50%;background:var(--axis);top:0;bottom:0;width:1px}.track i{display:block;height:15px;position:absolute;border-radius:3px;background:var(--good)}.track i.minus{background:var(--bad)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}.grid div{padding:10px 12px;border-left:2px solid var(--line)}.grid strong{display:block;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}.grid div{padding:10px 12px;border-left:2px solid var(--line)}.grid strong{display:block;font-size:19px}#pathcost{margin-bottom:12px}
 table{width:100%;border-collapse:collapse;font-size:15px}caption{font-weight:700;text-align:left;font-size:18px;margin-bottom:9px}th,td{text-align:right;padding:8px 3px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
 footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px}summary{font-weight:600;cursor:pointer}.disclose p{margin-top:9px}section p+p{margin-top:6px}#title{overflow-wrap:anywhere}
 @media (max-width:810px){main{padding:15px}.setup{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.setup label:nth-child(2){grid-column:1/-1;grid-row:2}.setup label:first-child{grid-row:1;grid-column:1/-1}header svg{width:96px}.layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:16px}.big{font-size:30px}}
@@ -46,30 +48,47 @@ footer{color:var(--dim);font-size:14px;margin:16px 0 0}footer>p+p{margin-top:6px
 <output aria-live="polite" class="big" id="net"></output>
 <p id="scores"></p><div id="split" class="muted"></div>
 </div></section>
-<section><div class="row"><h2>队伍多完成了多少次</h2><span id="number" class="badge"></span></div>
+<section><div class="row"><h2>两队解咒相差多少次</h2><span id="number" class="badge"></span></div>
 <figure><div id="chart" class="bars"></div><figcaption class="muted">左边是少完成的次数，右边是多完成的次数。四行共用同一把尺。</figcaption></figure>
 <div class="plate"><p id="why"></p><p class="muted" id="twobatch"></p></div>
 </section></div>
-<section id="checks"><div class="row"><h2>核对同一批开局</h2>
-<label>进塔前的支援<select id="support"><option value="0">战术思维与队内分工</option><option value="1">再给足事前支援机会</option></select></label></div>
+<section id="checks"><h2>核对同一批开局</h2>
+<div class="variation"><label>画像前的支援<select id="support">
+<option value="cooperate">目睹反噬后再用强化属性</option>
+<option value="restored">保留法术位，不用强化属性</option>
+<option value="proactive">动手前就考虑强化属性</option>
+<option value="noMaterial">仅测试灵能免材料</option>
+<option value="otherOnly">仅由另一人维持强化属性</option>
+<option value="base">前次对照 · 不加门前支援</option>
+<option value="gift">前次对照 · 另有门前支援</option>
+</select></label>
+<label>希尔瓦莉的退路<select id="exit">
+<option value="door">沿地面接应</option>
+<option value="known">另有绳索及可见的 30 尺落点</option>
+<option value="tall">落点升到 35 尺</option>
+<option value="companions">屋顶仅由三名同伴尝试</option>
+<option value="lateAnchor">上去才发现内侧不能系绳</option>
+<option value="easy">另有能安全攀爬的外墙</option>
+</select></label></div>
 <p class="muted" id="help"></p>
-<div class="grid" id="facts"></div>
-<table><caption>每人已核实的份额</caption><thead><tr><th>受助人</th><th>分值占比</th><th>本队</th><th>替补队</th></tr></thead><tbody id="people"></tbody></table>
+<div class="grid" id="facts"></div><p id="pathcost"></p>
+<table><caption>解咒人次与分值占比</caption><thead><tr><th>受助人</th><th>分值占比</th><th>本队</th><th>替补队</th></tr></thead><tbody id="people"></tbody></table>
 <p class="muted" style="margin-top:10px">两队的进塔机会、战斗、治疗和毁画各自结算。分值只用在最后一步。同一人解咒给本人那份的 25%，脱险再给余下 75%。</p>
 <label style="display:flex;gap:9px;align-items:flex-start;margin-top:13px"><input type="checkbox" id="shrine" style="width:18px;flex:none;height:18px">暂不计两队中希尔瓦莉的脱险余款，只确认解咒</label>
 <p id="limits" class="muted"></p></section>
 <section><details class="disclose"><summary>这些数字能说明什么</summary>
 <p>这是「有机会在白天入塔、三名鬼婆分开、战后另有证据确认余敌撤离」的一条路线。原队与普通替补各配相同三名伙伴，允许各自分工。按实际伤势和剩余资源处理画像，保留长休前的成果。先解救法萨科斯，再处理戈巴、闪光和希尔瓦莉。能试第四幅的条件包括见过此前恢复、同类画都能接近。这里不假定已经知道画中人的名字。</p>
-<p>每批 286 组队友，各 16 个开局。没有进塔的仍留在分母，其他入口与后续尚未核实。这里的差额不能当成整章职业净增。四人均已得到保护是本页的条件之一。取消希尔瓦莉的脱险余款只用于查看这一项的影响。</p>
+<p>每批 286 组队友，各 16 个开局。没有进塔的仍留在分母，其他入口与后续尚未核实。这里的差额不能当成整章职业净增。前三人的庇护仍按给定条件处理，希尔瓦莉另查开门、见面与本人离开。前次对照沿用原先假定四人均有庇护的条件。只看解咒可以检查希尔瓦莉这一项的影响。</p>
+<p>切换屋顶对照只重放有条件实际尝试的部分。现场须有足够长的绳索、照明、可用落点和系绳处。外墙能否安全攀爬、何时知道锚点情况都会影响接应。能用迷踪步只说明施法者可能先上去。没有给这些条件分配出现概率。</p>
 <p>主评中每人解除诅咒占本题 6.25%，脱险再计 18.75%。优先找人时，法萨科斯占 75%，其他三人各占 1/12。这项对照与滑块中间值都不并入主评。没有把行动次数、风险或伤亡另外折成分数，也未改变正式榜单。</p>
 </details></section>
-<footer><p>本页可离线使用。姓名来自项目目录，数字只来自本轮对照。</p><p><a href="../work-notes/2026-12-27-choices.md">复算与限制</a>　<a href="../work-notes/2026-12-27-tower.md">报警和交锋</a>　<a href="index.html">调权页</a></p></footer>
+<footer><p>本页可离线使用。姓名来自项目目录，数字只来自本轮对照。</p><p><a href="../work-notes/2026-12-27-exit.md">接应与支援</a>　<a href="../work-notes/2026-12-27-choices.md">配比与限制</a>　<a href="../work-notes/2026-12-27-tower.md">报警和交锋</a>　<a href="index.html">调权页</a></p></footer>
 </main>
 <script id="data" type="application/json">@@PAYLOAD@@</script>
 <script>
 'use strict'
 const id=s=>document.getElementById(s)
-const {actors,ref,primary,control}=JSON.parse(id("data").textContent)
+const {actors,ref,primary,control,replay}=JSON.parse(id("data").textContent)
 const names=['法萨科斯','戈巴','闪光','希尔瓦莉']
 const categories={'base':'本职','subclass':'子职','build':'构筑'}
 const number=n=>n.toLocaleString('zh-CN')
@@ -97,24 +116,46 @@ function totals(i,sequence,pass){
  const lanes=actors[i][4],j=2*sequence
  return pass===0?lanes[j].map((z,p)=>z+lanes[j+1][p]):lanes[j+pass-1]
 }
+function readTrial(i,sequence,pass,choice,route){
+ const si=replay.names.indexOf(choice)
+ if(si===-1){
+   const earlier=totals(i,sequence+(choice==='gift'?4:0),pass)
+   return [...earlier,earlier[5]]
+ }
+ const k=si*8+sequence*2
+ const rows=replay.items[i]
+ const g=pass===0?rows[k].map((a,l)=>a+rows[k+1][l]):[...rows[k+pass-1]]
+ const roof=replay.roofs.indexOf(route)
+ if(roof>=0){
+    if(si!==0)throw Error('本组没有配对的屋顶接应')
+    g[8]+=g[9+roof]
+ }
+ return g
+}
 function update(){
  if(id('actor').selectedIndex<0)return
  const i=selected(),arm=id('support')
- arm.disabled=actors[i][4].length!==16
- if(arm.disabled)arm.value='0'
- const route=Number(arm.value)*4+Number(id('turns').value)*2+Number(id('measure').value)
+ const slot=arm.querySelector('[value="gift"]')
+ slot.disabled=actors[i][4].length!==16
+ if(arm.value==='gift'&&slot.disabled)arm.value='base'
+ const exit=id('exit')
+ const omit=id('shrine').checked
+ exit.disabled=arm.value!=='cooperate'||omit
+ if(exit.disabled)exit.value='door'
+ const route=Number(id('turns').value)*2+Number(id('measure').value)
  const pct=Number(id('weight').value)
- const unit=id('shrine').checked?1:4
+ const get=(who,w)=>readTrial(who,route,w,arm.value,exit.value)
+ const protection=g=>omit?0:g[8]
  const prices=[pct*3,100-pct,100-pct,100-pct]
- const target=totals(i,route,0),base=totals(ref,route,0)
+ const target=get(i,0),base=get(ref,0)
  const gains=names.map((_,j)=>target[j+2]-base[j+2])
- const cash=(g,scale=unit)=>g.reduce((n,x,j)=>n+x*prices[j]*(j===3?scale:4),0)
- const net=(w,scale=unit)=>{
-   const a=totals(i,route,w),b=totals(ref,route,w)
-   return cash(names.map((_,j)=>a[j+2]-b[j+2]),scale)/(12*a[0])
+ const cash=(g,safe=protection(g))=>4*(g[2]*prices[0]+g[3]*prices[1]+g[4]*prices[2])+(g[5]+3*safe)*prices[3]
+ const net=w=>{
+   const a=get(i,w),b=get(ref,w)
+   return (cash(a)-cash(b))/(12*a[0])
  }
  const value=net(0),a=net(1),b=net(2)
- const score=g=>(cash(g.slice(2,6))/(12*g[0])).toFixed(2)+'%'
+ const score=g=>(cash(g)/(12*g[0])).toFixed(2)+'%'
  set("part",pct+'%')
  set('reading',pct===primary?'主评配比':pct===control?'优先找人对照':'自选配比')
  set("share",'其余三人各占 '+((100-pct)/3).toFixed(2)+'%')
@@ -127,7 +168,7 @@ function update(){
  set('scores','本队 '+score(target)+'　替补队 '+score(base))
  set('split','第一批 '+delta(a)+'，第二批 '+delta(b))
  set('twobatch',a*b>0?'两批差额同向。只有这里列出的条件得到验证。':'两批没有共同支持一个方向，暂时分不清。')
- const first=gains[0]*4,rest=gains[1]*4+gains[2]*4+gains[3]*unit
+ const first=gains[0]*4,rest=gains[1]*4+gains[2]*4+gains[3]+3*(protection(target)-protection(base))
  const threshold=(rest-3*first)!==0?100*rest/(rest-3*first):NaN
  const val=w=>(3*first*w+rest*(100-w))/(12*target[0])
  const change=threshold>=25&&threshold<=75?'法萨科斯占约 '+threshold.toFixed(2)+'% 时两队持平。':'在这段范围内，两队差额没有变号。'
@@ -149,14 +190,19 @@ function update(){
     z.append(element('small',label),element('strong',number(target[col])+' / '+number(base[col])))
     return z
  }))
- set('help','下列数字都按本队 / 替补队列出。'+(arm.disabled?'这条路线尚无额外支援对照。':arm.value==='1'?'有条件时可在开门前施放神导术、给出激励，或由符合条件的魂刃用灵振诀窍。':'角色能用自己的职业能力，门前额外支援单独试算。'))
- const low=net(0,4)-target[5]*prices[3]/(4*target[0])
- const high=net(0,4)+base[5]*prices[3]/(4*base[0])
- const down=Math.floor(low*100)/100,up=Math.ceil(high*100)/100
- set('limits','表内列解咒人次。若只剩希尔瓦莉能否脱险尚未证实，两队分别保留可能的后续，差额范围约为 '+delta(down)+' 至 '+delta(up)+' 个百分点。')
+ const earlier=arm.value==='gift'||arm.value==='base'
+ const help=earlier?'前次对照沿用当时的支援清单并假定四人均已脱险。':exit.disabled?'本次只看地面接应。屋顶对照只在目睹反噬后考虑强化属性的那一组核过。':'先试地面通行。屋顶路线只补报正门没有打开后确认脱险的人次。'
+ set('help','下列数字按本队 / 替补队列出。'+help)
+ set('pathcost',(earlier?'假定获得庇护':'希尔瓦莉确认脱险')+'　'+number(target[8])+' / '+number(base[8]))
+ const gap=cash(target)-cash(base)
+ const divisor=12*target[0]
+ const down=Math.floor((gap-3*prices[3]*(base[5]-protection(base)))*100/divisor)/100
+ const up=Math.ceil((gap+3*prices[3]*(target[5]-protection(target)))*100/divisor)/100
+ const scope=(target[5]===protection(target)&&base[5]===protection(base))?'本条件下，已解咒者的脱险余款均已计入。':'只放开她尚未确认的脱险余款，差额约为 '+delta(down)+' 至 '+delta(up)+' 个百分点。'
+ set('limits',(omit?'两队都只计她的解咒部分。':'')+scope+'其他入口和余敌的影响没有计入。')
 }
 id('find').addEventListener('input',()=>match())
-for(const k of ['actor','turns','measure','support','shrine'])id(k).addEventListener('change',update)
+for(const k of ['actor','turns','measure','support','shrine','exit'])id(k).addEventListener('change',update)
 id('weight').addEventListener('input',update)
 for(const [k,p]of [['all',primary],['one',control]])id(k).addEventListener('click',()=>{id('weight').value=p;update()})
 id('weight').value=primary

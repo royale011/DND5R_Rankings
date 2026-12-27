@@ -43,6 +43,102 @@ def labels(actors):
     return result
 
 
+def exits(people):
+    """Join only the branch which really ran a given additional route."""
+    from strength.adventure import lily_effects, lily_roof_review
+
+    actions = ("cooperate", "restored", "proactive", "noMaterial", "otherOnly")
+    roofs = ("known", "tall", "lateAnchor", "companions", "easy")
+    body = {}
+    for r in data(lily_effects.PUBLIC / "rescue.csv.gz"):
+        pos = (
+            r["identity"],
+            r["variant"],
+            r["policy"],
+            r["entry"],
+            r["mode"],
+            int(r["batch"]),
+        )
+        require(pos not in body and r["rankEligible"] == "False", "duplicate branch")
+        body[pos] = r
+    moves = {}
+    for r in data(lily_roof_review.PUBLIC / "roof.csv.gz"):
+        if r["site"] not in roofs:
+            continue
+        pos = (
+            r["identity"],
+            r["variant"],
+            r["entry"],
+            r["mode"],
+            int(r["batch"]),
+            r["site"],
+        )
+        require(
+            pos not in moves and r["rankEligible"] == "False", "unknown roof exposure"
+        )
+        moves[pos] = r
+    result = []
+    for n, v, _, _ in people:
+        items = []
+        for method in actions:
+            for entry in ("team", "team3"):
+                for grid in GRIDS:
+                    for wave in (1, 2):
+                        row = body[n, v, method, entry, grid, wave]
+                        primary = [
+                            int(row[k])
+                            for k in (
+                                "n",
+                                "entered",
+                                "first",
+                                "second",
+                                "third",
+                                "fourth",
+                                "dead",
+                                "local",
+                                "freed",
+                            )
+                        ]
+                        total, entered, one, two, three, four, dead, local, safe = (
+                            primary
+                        )
+                        require(
+                            total == 4576
+                            and total
+                            >= entered
+                            >= local
+                            >= one
+                            >= two
+                            >= three
+                            >= four
+                            >= safe
+                            >= 0
+                            and 0 <= dead <= 4 * entered,
+                            "bad passage",
+                        )
+                        direct = 12 * (one + two + three) + 3 * four + 9 * safe
+                        tracked = 36 * one + 4 * (two + three) + four + 3 * safe
+                        require(
+                            direct == int(row["equal"]) and tracked == int(row["lost"]),
+                            "inconsistent stage price",
+                        )
+                        if method == "cooperate":
+                            for site in roofs:
+                                other = moves.get((n, v, entry, grid, wave, site))
+                                if other is None:
+                                    require(four == safe, "missing return")
+                                else:
+                                    require(
+                                        int(other["n"]) == four - safe
+                                        and int(other["safe"]) <= four - safe,
+                                        "unrelated door attempt",
+                                    )
+                                primary.append(int(other["safe"]) if other else 0)
+                        items.append(primary)
+        result.append(items)
+    return {"names": actions, "roofs": roofs, "items": result}
+
+
 def collect():
     task = current(5, "spa")
     require(
@@ -135,6 +231,7 @@ def collect():
         "actors": output,
         "primary": allocations[task.primary],
         "control": allocations[goals.CONTROL],
+        "replay": exits(people),
     }
 
 

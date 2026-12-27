@@ -4,6 +4,8 @@
 
 ### 从一个问题开始复查
 
+[神殿接应](../../docs/work-notes/2026-12-27-exit.md)由 [lily_crossing](lily_crossing.py) 复算正门、[lily_effects](lily_effects.py) 复核实际施法者与恢复时机、[lily_roof_review](lily_roof_review.py) 核实其他出口。条件重放分支各自收费，不合并不同策略的成功部分。
+
 [四人差额与开门分工](../../docs/work-notes/2026-12-27-choices.md)先查 [lily_anonymous](lily_anonymous.py) 的观察条件，再核 [lily_roles](lily_roles.py) 的角色次数、[lily_help_check](lily_help_check.py) 的额外支援与 [lily_lock_chance](lily_lock_chance.py) 的门口骰面。[lily_pairs](lily_pairs.py) 按同一批开局拆开双方进塔与单方进塔，供[离线试算](../../docs/weight-preview/lily.html)核对。
 
 [塔楼的警报、抵达和后续](../../docs/work-notes/2026-12-27-tower.md)从 [lily_paths](lily_paths.py) 核对两套量距，从 [lily_timing](lily_timing.py) 看哪些伤势和职业次数跨阶段保留。[lily_relief](lily_relief.py) 和 [lily_warning](lily_warning.py) 分别比较目标与救援条件。
