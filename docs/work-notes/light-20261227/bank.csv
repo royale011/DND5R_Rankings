@@ -1,0 +1,33 @@
+﻿set,tier,slots,chains,levels,single,kept,lost,downToOne,maxDayShare,moved,rankEligible
+support,1,7,7,4,2,1A 1C 1D 1B@2 frozen 1E hollow,,搬运 查证 解咒,1/4,17/48,False
+support,2,7,7,6,5,2A spa 2C miners shard 2E 2D,,强攻 时限 行程 防守,1/6,17/36,False
+support,3,10,10,6,2,3A nightsea colossus pyarados 3D mark 3C 3E@15 3B spire,,,1/6,5/18,False
+support,4,8,8,4,2,4B 4C 4D@17 4E@18 4A 4E@19 guardians 4E@20,,撤出,1/4,119/240,False
+swap,1,7,7,4,2,1A 1C 1D 1B@2 frozen 1E hollow,,搬运 查证 解咒,1/4,17/48,False
+swap,2,7,7,6,5,2A spa 2C miners shard 2E 2D,,强攻 时限 行程 防守,1/6,17/36,False
+swap,3,10,10,6,2,festival nightsea colossus pyarados 3D mark 3C 3E@15 3B spire,侦察 潜入,,1/6,5/18,False
+swap,4,8,8,4,2,4B 4C 4D@17 4E@18 4A 4E@19 guardians 4E@20,,撤出,1/4,119/240,False
+full,1,11,10,4,0,1A 1B@1 1C 1D 1B@2 frozen 1E codex hollow rhyme salvage,,,1/8,0,False
+full,2,13,13,6,0,2A 2B spa 2C axe gold miners memories shard 2E express 2D pangil,,,1/12,0,False
+full,3,14,13,6,0,3A festival nightsea pages colossus pyarados 3D 3E@14 mark 3C 3E@15 scroll 3B spire,,,1/12,0,False
+full,4,15,12,4,0,4B 4C 4D@17 4E@17 apparatus 4D@18 4E@18 trapdoor 4A 4D@19 4E@19 guardians 4D@20 4E@20 throne,,,1/12,0,False
+distinct,1,10,10,4,0,1A 1C 1D 1B@2 frozen 1E codex hollow rhyme salvage,,,1/8,1/16,False
+distinct,2,13,13,6,0,2A 2B spa 2C axe gold miners memories shard 2E express 2D pangil,,,1/12,0,False
+distinct,3,13,13,6,0,3A festival nightsea pages colossus pyarados 3D mark 3C 3E@15 scroll 3B spire,,,1/12,1/18,False
+distinct,4,12,12,4,0,4B 4C 4D@17 4E@17 apparatus 4E@18 trapdoor 4A 4E@19 guardians 4E@20 throne,,撤出,1/8,11/48,False
+focused,1,8,8,4,1,1A 1C 1D 1B@2 frozen 1E hollow salvage,,查证 解咒,1/4,13/48,False
+focused,2,9,9,6,4,2A 2B spa 2C miners shard 2E 2D pangil,,行程,1/6,1/3,False
+focused,3,10,10,6,2,3A festival nightsea colossus pyarados 3D 3C 3E@15 3B spire,解咒,后勤,1/6,1/4,False
+focused,4,9,9,4,1,4B 4C 4D@17 4E@17 4E@18 4A 4E@19 4E@20 throne,潜入,撤出 行程,1/4,17/40,False
+breadth,1,6,6,4,3,1A 1C 1D frozen 1E hollow,,搬运 操作 查证 行程 解咒,1/4,23/48,False
+breadth,2,6,6,6,6,2A 2C miners shard 2E 2D,,强攻 时限 查证 行程 解咒 防守,1/6,19/36,False
+breadth,3,8,8,6,4,3A nightsea colossus pyarados 3D mark 3C 3B,,救人,1/6,5/12,False
+breadth,4,7,7,4,2,4B 4C 4D@17 4E@18 4E@19 guardians 4E@20,,交付 撤出 救人,1/4,67/120,False
+minimum,1,5,5,4,3,1A 1C 1B@2 1E hollow,传讯 后勤 防守,分工 医治 搬运 查证 行程 解咒,1/4,13/24,False
+minimum,2,6,6,6,6,2A 2C miners shard 2E 2D,,强攻 时限 查证 行程 解咒 防守,1/6,19/36,False
+minimum,3,6,6,6,6,3A nightsea pyarados 3D 3E@15 spire,传讯 后勤 搬运 解咒,撤出,1/6,5/9,False
+minimum,4,5,5,4,3,4B 4C 4D@18 4A 4E@20,查证 潜入,交涉 侦察 拦截 撤出 行程 防守,1/4,161/240,False
+alternate,1,5,5,4,3,1A 1C 1B@2 1E hollow,传讯 后勤 防守,分工 医治 搬运 查证 行程 解咒,1/4,13/24,False
+alternate,2,6,6,6,6,2A 2C miners shard 2E 2D,,强攻 时限 查证 行程 解咒 防守,1/6,19/36,False
+alternate,3,6,6,6,6,festival nightsea pyarados 3D 3C spire,侦察 后勤 搬运 潜入 解咒,拦截 撤出 救人 查证,1/6,5/9,False
+alternate,4,5,5,4,3,4B 4C 4D@18 4A 4E@20,查证 潜入,交涉 侦察 拦截 撤出 行程 防守,1/4,161/240,False
