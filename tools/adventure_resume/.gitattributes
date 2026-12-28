@@ -1,0 +1,5 @@
+# Receipt and local program addresses use the exact bytes.
+*.py -text
+*.mjs -text
+*.inc -text
+*.in -text
