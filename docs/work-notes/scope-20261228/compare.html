@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换一个队友，还能沿用这次计算吗？</title>
+<style>
+:root{color-scheme:light;--bg:#f5f4ee;--ink:#152f39;--muted:#4e636b;--a:#00695b;--b:#975213;--rule:#ccd7d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:32px 28px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid var(--rule);padding-bottom:14px;color:var(--a);font-size:.86rem;font-weight:650}
+h1,h2,h3,p{margin:0} h1{font-size:clamp(1.7rem,4vw,2.65rem);line-height:1.3;margin:27px 0 12px}
+h2{font-size:1.29rem;margin:28px 0 10px}h3{font-size:1.08rem;margin-bottom:7px}
+p{max-width:76ch;margin-bottom:13px}
+.small,small{font-size:.9rem;color:var(--muted)}
+.panel{padding:22px;background:white;border:1px solid var(--rule);border-radius:12px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 16px}
+label{font-weight:650;font-size:.95rem}
+button,select{font:inherit;padding:9px 12px;border-radius:6px;border:1px solid #95aaa8;background:white;color:inherit}
+select{display:block;width:100%;max-width:100%;margin-top:6px}
+button{padding:4px 12px;cursor:pointer}
+:focus-visible{outline:3px solid #ab580a;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+strong{display:block;font-size:clamp(1.6rem,4vw,2.15rem);line-height:1.35;margin:4px 0 8px;color:var(--a)}
+.orange strong{color:var(--b)}
+.bar{height:18px;background:#eaece8;border-radius:5px;overflow:hidden;margin-bottom:9px}
+.bar i{display:block;height:100%;background:var(--a)}.orange i{background:var(--b)}
+.note{margin:18px 0 0;padding:11px 16px;border-left:3px solid var(--a);background:#e7f3ee}
+table{border-collapse:collapse;min-width:100%;background:white;white-space:nowrap;text-align:right;font-size:.94rem}th,td{padding:9px 13px;border-bottom:1px solid var(--rule)}th{background:#e8efec}th:first-child,td:first-child{text-align:left}
+.scroller{margin-bottom:12px;overflow:auto;border:1px solid var(--rule);border-radius:8px}
+tr:last-child td{border-bottom:0}
+a{color:var(--a);text-underline-offset:.2em}
+@media(max-width:640px){main{padding:19px 15px 42px}.filters,.grid{grid-template-columns:1fr;gap:12px}.panel{padding:16px}header{font-size:.78rem}th,td{padding:7px 10px}}
+</style></head><body>
+<main>
+<header>5R　／　冒险日计算对照　·　未用于排名<button id="reset">重置</button></header>
+<h1>换一个队友，还能沿用这次计算吗？</h1>
+<p>先固定一次开局。队友即便还没出手，也可能让你决定分队、留一个法术位或换人接手。选择任务和角色，看看哪些计算能省下来。</p>
+<div class="filters">
+<label>冒险日<select id="day"><option value="2A">2A　五级城镇遇袭</option><option value="3A">3A　十一级双路截击</option></select></label>
+<label>换谁的配法<select id="role"><option value="Cleric">牧师</option><option value="Wizard">法师</option><option value="Warlock">魔契师</option></select></label>
+</div>
+<div class="panel" aria-live="polite">
+<h3 id="detail"></h3>
+<p id="scope" class="small"></p>
+<div class="grid">
+<div><small>同伴固定，只换本人</small><strong id="same"></strong><div class="bar"><i id="ownBar"></i></div><small id="own"></small></div>
+<div class="orange"><small>同一开局，连同伴配法一起比较</small><strong id="joint"></strong><div class="bar"><i id="batchBar"></i></div><small id="all"></small></div>
+</div>
+<p class="note" id="reason"></p>
+</div>
+<p class="small">柱长表示按本轮已核实的行动，分开保留两份初始部署时要执行多少个位置。右边要求原本就需要一起比较这些同伴配法。只算一个新子职时，不能凭空减去队友的工作量。</p>
+<h2>实际跑完用了多久</h2>
+<p>包含两种量距或两种敌军路线。2A 的整批计时还包括换掉牧师的普通替补，所以下表的工作量大于上图。首批试跑也算在内，每个原始位置都保留自己的份额。</p>
+<div class="scroller" tabindex="0"><table>
+<thead><tr><th>任务</th><th>位置</th><th>实际执行</th><th>独立重放</th><th>自动选路</th><th>加上资料和核验</th></tr></thead><tbody id="clock"></tbody></table></div>
+<p class="small" id="timing"></p>
+<p id="joined" class="note"></p><h2>同一件事，分开看两支队伍</h2>
+<div class="grid">
+<section class="panel"><h3>2A　都救到八人会怎样？</h3>
+<p id="resident"></p>
+<p class="small">固定五尺和交替量距分别保留。实际移动和未决伤员分开核验。</p></section>
+<section class="panel"><h3>3A　治疗骰一次都没用</h3><p id="order"></p>
+<p class="small">提前分队也可能增加伤亡。保留原分工与替代分工，不按结局选择打法。</p></section>
+</div>
+<h2>同伴有 286 种组合，能共用哪一步？</h2>
+<p id="question"></p>
+<p>这里的计算只处理出发前说过的话和能否提议分队。战斗验证仍限于已接入的职业和配法，未实现的能力另记。时间与任务分数分开。</p>
+<p class="small"><a href="fixed.csv">固定同伴</a>　<a href="cost.csv">计时</a>　<a href="directions.csv">两队变化</a>　<a href="orders.csv">分队决定</a></p>
+</main><script>
+'use strict';
+const values={"city":[{"at":270.6847917,"condition":"alternating","day":"2A","dead":2.8827604,"party":"cleric","rankEligible":false,"relicMax":0.1915234,"relicMin":0.1915234,"residentMax":8.0,"residentMin":8.0,"sentMax":1.0,"sentMin":1.0,"teamMax":1.1172396,"teamMin":0.4883333},{"at":262.2635286,"condition":"square","day":"2A","dead":2.832513,"party":"cleric","rankEligible":false,"relicMax":0.198125,"relicMin":0.198125,"residentMax":7.4947917,"residentMin":7.4739583,"sentMax":1.0,"sentMin":1.0,"teamMax":1.167487,"teamMin":0.5902604},{"at":366.5733333,"condition":"alternating","day":"2A","dead":2.7997917,"party":"replacement","rankEligible":false,"relicMax":0.046875,"relicMin":0.046875,"residentMax":8.0,"residentMin":8.0,"sentMax":1.0,"sentMin":1.0,"teamMax":1.2002083,"teamMin":0.2864583},{"at":377.0327604,"condition":"square","day":"2A","dead":2.7790625,"party":"replacement","rankEligible":false,"relicMax":0.046875,"relicMin":0.046875,"residentMax":7.4583333,"residentMin":7.4375,"sentMax":1.0,"sentMin":1.0,"teamMax":1.2209375,"teamMin":0.2243229}],"groups":[{"actualKeys":1600,"arm":"cleric","condition":"alternating","day":"2A","openings":48,"rankEligible":false,"safeKeys":1536,"scoredOnly":61,"seenOnly":384,"units":3072},{"actualKeys":1600,"arm":"cleric","condition":"square","day":"2A","openings":48,"rankEligible":false,"safeKeys":1536,"scoredOnly":65,"seenOnly":384,"units":3072},{"actualKeys":400,"arm":"replacement","condition":"alternating","day":"2A","openings":48,"rankEligible":false,"safeKeys":384,"scoredOnly":51,"seenOnly":192,"units":768},{"actualKeys":400,"arm":"replacement","condition":"square","day":"2A","openings":48,"rankEligible":false,"safeKeys":384,"scoredOnly":51,"seenOnly":192,"units":768},{"actualKeys":348,"arm":"post","condition":"default","day":"3A","openings":8,"rankEligible":false,"safeKeys":288,"scoredOnly":11,"seenOnly":278,"units":1728},{"actualKeys":348,"arm":"post","condition":"split","day":"3A","openings":8,"rankEligible":false,"safeKeys":288,"scoredOnly":8,"seenOnly":288,"units":1728},{"actualKeys":348,"arm":"rotate","condition":"default","day":"3A","openings":8,"rankEligible":false,"safeKeys":288,"scoredOnly":11,"seenOnly":278,"units":1728},{"actualKeys":348,"arm":"rotate","condition":"split","day":"3A","openings":8,"rankEligible":false,"safeKeys":288,"scoredOnly":8,"seenOnly":288,"units":1728}],"road":[{"assignedHigh":55,"assignedLow":55,"deadAssigned":0,"deadInitially":0,"initialHigh":55,"initialLow":55,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":556,"untouched":false},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":557,"untouched":true},{"assignedHigh":55,"assignedLow":55,"deadAssigned":2,"deadInitially":2,"initialHigh":55,"initialLow":55,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":558,"untouched":true},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":559,"untouched":true},{"assignedHigh":10,"assignedLow":10,"deadAssigned":1,"deadInitially":1,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":560,"untouched":false},{"assignedHigh":55,"assignedLow":55,"deadAssigned":1,"deadInitially":0,"initialHigh":55,"initialLow":45,"matchedOrders":false,"matchedParent":true,"rankEligible":false,"slot":561,"untouched":false},{"assignedHigh":10,"assignedLow":10,"deadAssigned":2,"deadInitially":2,"initialHigh":55,"initialLow":55,"matchedOrders":true,"matchedParent":false,"rankEligible":false,"slot":562,"untouched":false},{"assignedHigh":55,"assignedLow":55,"deadAssigned":2,"deadInitially":1,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":false,"rankEligible":false,"slot":563,"untouched":false},{"assignedHigh":10,"assignedLow":10,"deadAssigned":1,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":false,"rankEligible":false,"slot":564,"untouched":false},{"assignedHigh":55,"assignedLow":55,"deadAssigned":1,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":false,"matchedParent":false,"rankEligible":false,"slot":565,"untouched":false},{"assignedHigh":55,"assignedLow":55,"deadAssigned":0,"deadInitially":2,"initialHigh":55,"initialLow":45,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":566,"untouched":false},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":567,"untouched":true},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":568,"untouched":false},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":55,"initialLow":55,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":569,"untouched":true},{"assignedHigh":100,"assignedLow":100,"deadAssigned":1,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":570,"untouched":true},{"assignedHigh":100,"assignedLow":100,"deadAssigned":0,"deadInitially":0,"initialHigh":100,"initialLow":100,"matchedOrders":true,"matchedParent":true,"rankEligible":false,"slot":571,"untouched":true}],"roles":[{"day":"2A","fixedTeams":384,"focus":"Wizard","nominalHands":384,"party":"replacement","positions":1536,"rankEligible":false,"samePartnersKeys":1536,"selfOnlyCollisions":384},{"day":"2A","fixedTeams":1536,"focus":"Wizard","nominalHands":384,"party":"ordinary","positions":6144,"rankEligible":false,"samePartnersKeys":6144,"selfOnlyCollisions":384},{"day":"2A","fixedTeams":1536,"focus":"Cleric","nominalHands":384,"party":"ordinary","positions":6144,"rankEligible":false,"samePartnersKeys":6144,"selfOnlyCollisions":384},{"day":"2A","fixedTeams":384,"focus":"Warlock","nominalHands":384,"party":"replacement","positions":1536,"rankEligible":false,"samePartnersKeys":768,"selfOnlyCollisions":384},{"day":"2A","fixedTeams":1536,"focus":"Warlock","nominalHands":384,"party":"ordinary","positions":6144,"rankEligible":false,"samePartnersKeys":3072,"selfOnlyCollisions":384},{"day":"3A","fixedTeams":1152,"focus":"Wizard","nominalHands":192,"party":"ordinary","positions":6912,"rankEligible":false,"samePartnersKeys":3456,"selfOnlyCollisions":192},{"day":"3A","fixedTeams":1152,"focus":"Cleric","nominalHands":192,"party":"ordinary","positions":6912,"rankEligible":false,"samePartnersKeys":2304,"selfOnlyCollisions":192},{"day":"3A","fixedTeams":1152,"focus":"Warlock","nominalHands":192,"party":"ordinary","positions":6912,"rankEligible":false,"samePartnersKeys":6912,"selfOnlyCollisions":192}],"signals":[{"different":"27/208","level":5,"localKeys":704,"one":"27/208","pool":"0","positions":21092,"rankEligible":false,"selfOnlyConflicts":1,"teamKeys":8,"teams":286},{"different":"83/143","level":11,"localKeys":286,"one":"15/26","pool":"15/26","positions":118212,"rankEligible":false,"selfOnlyConflicts":1,"teamKeys":7,"teams":286}],"times":[{"day":"2A","estimatedTailSec":437.4124,"fullCases":7680,"fullSec":1012.4291,"pilotCases":640,"pilotSec":63.7258,"ran":4000,"rankEligible":false,"referenceAndRestoreSec":35.263,"scheduledSec":543.2105,"shared":true,"tailSec":479.0923,"wins":4,"withChecksSec":578.4735},{"day":"3A","estimatedTailSec":159.9369,"fullCases":6912,"fullSec":1210.0517,"pilotCases":576,"pilotSec":62.6952,"ran":1392,"rankEligible":false,"referenceAndRestoreSec":6.4367,"scheduledSec":234.397,"shared":true,"tailSec":171.3597,"wins":4,"withChecksSec":240.8337}],"together":{"day":"3A","executed":576,"paired":3456,"positions":6912,"rankEligible":false,"startupAndRun":86.2042,"wall":87.2396}};
+const $=id=>document.getElementById(id),f=(x,n=1)=>x.toFixed(n),count=x=>x.toLocaleString('zh-CN');
+const duration=x=>Math.floor(Math.round(x)/60)+' 分 '+Math.round(x)%60+' 秒';
+function render(){
+ const day=$('day').value,role=$('role').value,city=day==='2A';
+ const row=values.roles.find(r=>r.day===day&&r.party==='ordinary'&&r.focus===role);
+ const n=row.positions,k=row.samePartnersKeys;
+ const joint=values.groups.filter(s=>s.day===day&&s.arm!=='replacement').reduce((a,b)=>a+b.safeKeys,0);
+ $('detail').textContent=city?'2A · 原队四人，包含两套量距':'3A · 原队四人，包含同路与分路';
+ $('scope').textContent='这批共有 '+count(n)+' 个位置。只换本人时，保留 '+count(row.fixedTeams)+' 个同伴与开局组合，每组试 '+n/row.fixedTeams+' 套配法。';
+ for(const [amount,key,bar,place] of [[k,'same','ownBar','own'],[joint,'joint','batchBar','all']]){
+   $(key).textContent=count(amount)+' / '+count(n);
+   $(bar).style.width=(100*amount/n)+'%';$(place).textContent='可以少算 '+count(n-amount)+' 个位置，约 '+f(100-100*amount/n)+'%。';
+ }
+ $('reason').textContent=(city?{
+ Wizard:'法师的护甲等级、攻击法术和防护预留会改变决策。固定队友后，四种配法都要保留。',
+ Cleric:'能否承诺援助，可能改变法师的预留。火球术的授权也要分别核对。只换牧师时，四种配法仍然要分开。',
+ Warlock:'本题中部分魔契师配法只在当前行动没有调用的项目上不同。若获得材料包或增加别的魔法手段，要重查。'
+ }:{
+ Wizard:'三种不同的能力与防护条件需要分开，即使某一次完全没有受到攻击。',
+ Cleric:'本次只核对已经接入的山路选择。若让牧师在出发前另用援助术，今天的分组便不够用。',
+ Warlock:'魔契师还可能持有地图和交付物品。不同角色的物品操作凭据不能互相转用，保留六套身份。'
+ })[role];
+ const job=values.times.find(r=>r.day===day);
+ $('timing').textContent=day+' 用原来就要算的 '+count(job.pilotCases)+' 个位置试跑。四组中有 '+job.wins+' 组支持共用，预估余下执行 '+duration(job.estimatedTailSec)+'，实际 '+duration(job.tailSec)+'。机器负载会影响时间。';
+}
+for(const c of values.times){
+ const row=document.createElement('tr');
+ for(const text of [c.day,count(c.fullCases),count(c.ran),duration(c.fullSec),duration(c.scheduledSec),duration(c.withChecksSec)]){
+  const cell=document.createElement('td');cell.textContent=text;row.append(cell)
+ }
+ $('clock').append(row)
+}
+const fixed=values.city.find(r=>r.party==='cleric'&&r.condition==='square'),ref=values.city.find(r=>r.party==='replacement'&&r.condition==='square');
+$('resident').textContent='固定五尺时，牧师队与替补队平均确认脱险人数的下限分别是 '+f(fixed.residentMin,3)+' 和 '+f(ref.residentMin,3)+'。交替量距下，两边都达到八人，净增降到零。';
+$('joined').textContent='另测 3A 的两份初始部署。营地确认相同分工后，'+count(values.together.paired)+' 对记录都可以共用后续。再加上配法分组，实际执行 '+count(values.together.executed)+' 个位置，用时 '+duration(values.together.wall)+'。这是已验证过的方案，不含首次校准和最初建表。';
+const case1=values.road.find(r=>r.slot===569);
+$('order').textContent='开局 28122303 中，原分工得 '+case1.initialLow+' 分，提前分队得 '+case1.assignedLow+' 分。没有治疗之光的队伍照样提前分队，也能取得相同的交付结果。';
+$('question').textContent='先合并相同的队友承诺，五级留位需要区分 '+values.signals[0].teamKeys+' 种输入，十一级分队需要区分 '+values.signals[1].teamKeys+' 种。每个职业和配法仍按原份额计算。';
+$('day').onchange=$('role').onchange=render;$('reset').onclick=()=>{$('day').value='2A';$('role').value='Cleric';render()};
+render();
+</script></body></html>
