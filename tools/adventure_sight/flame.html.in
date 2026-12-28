@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>处理一次行动的时间花在哪里</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3ed;color:#213c39;font:16px/1.65 system-ui,"Noto Sans SC",sans-serif;margin:0}main{width:min(1160px,100% - 32px);margin:35px auto 65px}h1{line-height:1.3;font-size:clamp(26px,4vw,41px);margin:.33em 0 .45em}p{max-width:55em}h2{font-size:20px}small{color:#516261}header{margin-bottom:22px}
+button,select{min-height:39px;border:1px solid #8b9e94;border-radius:6px;background:#fffdf7;color:#193c36;font:inherit;padding:4px 10px;cursor:pointer}button:hover,button:focus{background:#d6eee3}button:disabled{cursor:auto;color:#878e87;background:transparent}nav,.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}nav{padding:15px 0;border-block:1px solid #b4b9a9}nav label{display:flex;align-items:center;gap:8px}
+#trail{margin:20px 0 8px;font-weight:650;overflow-wrap:anywhere}#hint{font-size:14px;min-height:30px;overflow-wrap:anywhere}
+#panel{overflow:auto;max-height:min(58vh,560px);max-width:100%;padding:5px;background:#fffdf7;border-radius:7px;border:1px solid #dad5c6}
+canvas{display:block;cursor:zoom-in}
+table{width:100%;border-collapse:collapse;text-align:left;background:#fffdf7;font-size:15px}th,td{padding:8px 14px;border-bottom:1px solid #dedcd2}th:not(:first-child),td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}td:first-child{font-family:ui-monospace,monospace;overflow-wrap:anywhere;max-width:35vw}td button{background:none;color:#16685c;text-decoration:underline;border:0;min-height:24px;padding:0;text-align:left;max-width:100%;overflow-wrap:anywhere}
+a{color:#115c50}.foot{margin-top:21px;font-size:14px;color:#485856}
+@media(max-width:630px){main{margin-top:20px}td,th{padding:6px;font-size:13px}nav label{width:100%}select{flex-grow:1}#hint{min-height:52px}}
+</style>
+<main><header><small>两道冒险日　·　16 个物理核心　·　固定队友</small>
+<h1>处理一次行动的时间花在哪里</h1>
+<p>横条越宽，碰到这段调用的样本越多。自下往上读，每一层都由下方的函数调用。选中一段可以放大查看，切换前后两次测量时保留同一条路径。向上滚动看细节。横轴不表示先后顺序。</p></header>
+<nav><label>任务<select id="day"><option value="2A">2A　城镇</option><option value="3A">3A　巨人据点</option></select></label><label>程序<select id="which"><option value="0">剪枝后</option><option value="1">进一步优化后</option></select></label><button id="back">退一层</button><button id="clear">查看全部</button></nav>
+<div id="trail"></div><div id="hint" aria-live="polite"></div>
+<div id="panel"><canvas id="flame" role="img" aria-label="调用栈火焰图，下方表格提供函数用时明细"></canvas></div>
+<h2>这批运行中函数自身的采样占比</h2>
+<p><small>同一个函数可能从几处调用。点击函数名可查看它最常出现的一条调用路径。表内只计函数本身，图中包括下级调用。两列的样本总数可能不同。</small></p>
+<table><thead><tr><th>函数</th><th>剪枝后</th><th>进一步优化后</th></tr></thead><tbody id="rank"></tbody></table>
+<div class="foot"><p>Node.js 的 V8 采样器另跑 2A 的 384 个位置和 3A 的 192 个位置，请求采样间隔为 750 微秒。每组保留 16 个进程的全部调用栈计数。图中包含运行环境和内存回收，排除了 Python 等待子进程的时间。比较实际速度请查无采样时的<a href="wall.csv">单独计时</a>。</p></div></main>
+<script>
+'use strict';
+const sets=__STACKS__, get=k=>document.getElementById(k);
+const canvas=get('flame'),ctx=canvas.getContext('2d');
+let tree,indexes,leaf,zoom=[],bars=[],height=0,all;
+const pc=(v,tot)=>(100*v/tot).toFixed(2)+'%';
+const entry=(name,up)=>({name,up,n:0,own:0,children:new Map()});
+function expand(a){
+ const tree=entry('全部样本',null),leaves=new Map(),largest=new Map();
+ for(const [n,...path] of a.paths){
+  let v=tree; v.n+=n;
+  for(const key of path){
+   const name=a.functions[key];
+   if(!v.children.has(name))v.children.set(name,entry(name,v));
+   v=v.children.get(name);v.n+=n;
+  }
+  v.own+=n;
+  leaves.set(v.name,(leaves.get(v.name)||0)+n);
+  if(!largest.has(v.name)||largest.get(v.name).own<v.own)largest.set(v.name,v);
+ }
+ if(tree.n!==a.total)throw Error('样本数有误');
+ return {tree,leaves,largest};
+}
+function jump(node){
+ zoom=[];
+ while(node.up){zoom.unshift(node.name);node=node.up}
+ paint()
+}
+function refresh(){
+ all=sets.map(s=>expand(s[get('day').value]));
+ const [a,b]=all,keys=[...new Set([...a.leaves.keys(),...b.leaves.keys()])];
+ const part=(t,k)=>(t.leaves.get(k)||0)/t.tree.n;
+ const size=k=>Math.max(part(a,k),part(b,k));
+ keys.sort((x,y)=>size(y)-size(x));
+ const table=get('rank');table.replaceChildren();
+ for(const name of keys.slice(0,18)){
+  const row=table.insertRow(),btn=document.createElement('button');
+  btn.textContent=name;btn.onclick=()=>{let k=Number(get('which').value);if(!all[k].largest.has(name)){k=1-k;get('which').value=k}jump(all[k].largest.get(name));get('trail').scrollIntoView({block:'nearest'})};
+  row.insertCell().append(btn);
+  for(const r of all)row.insertCell().textContent=pc(r.leaves.get(name)||0,r.tree.n);
+ }
+ paint()
+}
+function tint(name){
+ let n=0;for(const t of name)n=(n*31+t.charCodeAt(0))>>>0;
+ return name==='全部样本'?'#bfdfce':'hsl('+(12+n%35)+' 78% '+(67+n%18)+'%)'
+}
+function describe(v){return v.name+'　'+v.n.toLocaleString('zh-CN')+' 个样本，含下级 '+pc(v.n,tree.n)+'，自身 '+pc(v.own,tree.n)}
+function paint(){
+ tree=all[Number(get('which').value)].tree;
+ let v=tree,valid=[];
+ for(const s of zoom){if(!v.children.has(s))break;v=v.children.get(s);valid.push(s)}
+ const missing=valid.length<zoom.length;zoom=valid;
+ const w=Math.max(300,get('panel').clientWidth-12);bars=[];
+ function visit(a,x,depth){
+  const width=w*a.n/v.n;
+  if(width<.8)return;
+  bars.push({a,x,width,depth});
+  for(const y of [...a.children.values()].sort((p,q)=>q.n-p.n||p.name.localeCompare(q.name))){visit(y,x,depth+1);x+=w*y.n/v.n}
+ }
+ visit(v,0,0);
+ height=21*(1+Math.max(...bars.map(b=>b.depth)));
+ const scale=window.devicePixelRatio||1;
+ canvas.width=w*scale;canvas.height=height*scale;canvas.style.width=w+'px';canvas.style.height=height+'px';ctx.scale(scale,scale);ctx.font='12px monospace';ctx.textBaseline='middle';
+ for(const b of bars){
+  const y=height-(b.depth+1)*21;
+  ctx.fillStyle=tint(b.a.name);ctx.fillRect(b.x,y,b.width-.5,20);ctx.fillStyle='#372513';
+  const length=Math.floor((b.width-7)/7.3);
+  if(length>2){const s=b.a.name;ctx.fillText(s.length>length?s.slice(0,length-1)+'…':s,b.x+3,y+10,b.width-5)}
+ }
+ get('trail').textContent=(missing?'新程序只找到这段共同路径　':'')+['全部样本',...zoom].join(' › ');
+ get('hint').textContent=describe(v);
+ get('back').disabled=get('clear').disabled=!zoom.length;
+ const panel=get('panel');panel.scrollTop=panel.scrollHeight;
+}
+function column(e){let x=e.offsetX,depth=Math.floor((height-e.offsetY)/21);return bars.find(b=>depth===b.depth&&x>=b.x&&x<b.x+b.width)?.a}
+canvas.onmousemove=e=>{let b=column(e);if(b)get('hint').textContent=describe(b)};
+canvas.onclick=e=>{const node=column(e);if(node)jump(node)};
+get('back').onclick=()=>{zoom.pop();paint()};get('clear').onclick=()=>{zoom=[];paint()};
+get('day').onchange=()=>{zoom=[];refresh()};get('which').onchange=paint;
+window.addEventListener('resize',paint); refresh();
+</script></html>
