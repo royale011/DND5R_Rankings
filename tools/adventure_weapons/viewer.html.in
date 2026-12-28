@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>战士换目标以后 · 十三级武器重放</title>
+<style>
+:root{--ink:#183530;--paper:#f2f1eb;--edge:#d7dcd3;--accent:#ab481b;--dim:#415d52}*{box-sizing:border-box}
+body{margin:auto;max-width:1000px;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,sans-serif;padding:26px 4% 46px;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(28px,5vw,50px);line-height:1.2;margin:10px 0 16px;letter-spacing:.015em}h2{font-size:21px;margin:10px 0}p{margin:6px 0}
+header{border-top:3px solid;padding:18px 0 12px}.note,small,label{color:var(--dim);font-size:14px}header small{letter-spacing:.1em;font-weight:650}
+form,.two,.stats{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px}
+.stats div{padding:9px 8px;border-top:2px solid var(--ink)}
+.stats b{display:block;font:600 clamp(27px,5vw,46px)/1.3 Georgia,serif;color:var(--accent)}
+section,article{border:1px solid var(--edge);border-radius:10px;background:#fffef9;padding:16px 20px;margin-top:18px}
+article{margin:0;border-left:4px solid var(--ink);background:white}article+article{border-left-color:var(--accent)}
+select{font:inherit;font-size:16px;color:var(--ink);background:#fffef9;width:100%;border:1px solid #7e9487;border-radius:5px;display:block;padding:9px}
+:focus-visible{outline:3px solid var(--accent)}table{border-collapse:collapse;width:100%;margin:12px 0}th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--edge)}tr>:first-child{text-align:left}
+td:last-child{color:#963b13;font-weight:600}header p{max-width:49em}small{display:block}footer{margin:24px 0}
+@media(max-width:660px){form,.two{grid-template-columns:1fr}.stats{gap:5px}.stats div{font-size:14px;padding:7px 1px}article,section{padding:11px}td,th{font-size:14px;padding:6px 3px}}
+</style>
+<header><small>十三级 · 战士行动重放 · 尚未进入正式评分</small>
+<h1>如果这一下没有打中</h1>
+<p>同一份装备，两种出手方式。先看第一次分歧，再查后面的救人和交付。每项任务有两批开局，各轮换 286 组队友。</p>
+</header>
+<form onsubmit="return false">
+<label>武器与配法<select id="build"><option value="dex">敏捷 · 长弓、短剑、长剑</option><option value="str">力量 · 长剑和矛</option><option value="great">力量 · 巨剑和矛</option></select></label>
+<label>量距<select id="grid"><option value="square">每格五尺</option><option value="alternating">斜格五尺、十尺交替</option></select></label>
+<label>任务<select id="task"><option value="giant">毁灭的巨像</option><option value="road">民团救援与税站</option></select></label>
+<label>要比较的变化<select id="policy"></select></label></form>
+<main aria-live="polite"></main>
+<section><h2>另外算一次新能力要多久</h2>
+<p>同一台机器的实测。固定 13 级，给本职战士加上维京人的一项能力。下表始终包括前两套配法、两套量距和两道任务，共 2,288 组。上方的选择不会改变计时。</p>
+<table><thead><tr><th>做法</th><th>运行秒数</th><th>含准备</th></tr></thead><tbody id="cost"></tbody></table>
+<p class="note">运行含逐条结果写入，另加准备会计入建图、装入角色等操作。后续独立比对、资料编写和其他评分不在表内。各项为单次运行，彼此不能相加。</p></section>
+<footer class="note">每组同伴、配法和开局保持原来的份额。没有把改打法、改量距或另派取件人的对照算成更多独立样本。生还单列，未决没有判作失败。所有数据随页面保存。</footer>
+<script>
+const input=__OBSERVED__;
+const find=id=>document.getElementById(id), build=find('build'),grid=find('grid'),task=find('task'),policy=find('policy');
+const strategies={
+ 'passive/protect':['考虑削弱对队友的保护','原有选择','优先保护','两边都有削弱。右边会考虑谁在威胁受伤队友、谁已经受到了削弱。'],
+ 'ordinary/passive':['只开关削弱，维持选择习惯','关闭精通','启用削弱','武器熟练保持不变。右边会在符合条件的命中后施加削弱。'],
+ 'fixedBonus/viking':['选武器前就考虑额外伤害','照旧选择','提前考虑','两边都有维京人加伤。右边已有攻击优势且没有明显不利时，会优先考虑能加伤的武器。'],
+ 'protect/precision':['能换时优先用短剑','原保护打法','优先短剑','决定目标后，如果能当场从两把剑中选一把，就用攻击加值高 5 点的短剑。已持长剑或不能换剑时照常执行。'],
+ 'protect/viking':['加上维京人能力并据此选武器','本职','维京人','包括命中后的额外伤害，以及按这个条件改变的选择。'],
+ 'noFocus/shorts':['选目标前考虑究明攻击','照旧选择','考虑优势','两边都结算落空后针对该敌人的优势。右边还会把它用来选择目标。'],
+ 'blade/step':['考虑先走近，再选目标','原位决策','考虑走近','两组都只精通两种剑。走近可能被拦截，抵达后还要重新选目标。'],
+ 'off/graze':['只开关巨剑擦掠','关闭擦掠','启用擦掠','命中不加这笔伤害。未命中则按力量调整值结算 5 点挥砍伤害，仍要核实实际扣血。'],
+ 'graze/guard':['有队友受威胁时改用削弱','始终擦掠','择机削弱','只有目标仍能攻击、正在威胁受伤的队友且还未受削弱，右边才会换用削弱。']
+};
+const text={Longbow:'长弓',Longsword:'长剑',Shortsword:'短剑',Spear:'矛',Greatsword:'巨剑',den:'前室',mouth:'入口',trail:'山路',station:'税站',overhang:'上方通道','exit-fast':'改派撤出','exit-same':'原分工撤出'};
+function options(){const prev=policy.value;
+ const pairs=build.value==='great'?['off/graze','graze/guard']:['passive/protect','ordinary/passive','fixedBonus/viking','protect/viking',...(build.value==='dex'?['protect/precision','noFocus/shorts','blade/step']:[])];
+ policy.replaceChildren(...pairs.map(k=>new Option(strategies[k][0],k)));
+ if(pairs.includes(prev))policy.value=prev;
+}
+const labels={cold:'从头重算',resume:'保留山路的整份副本',lookup:'先查本职行动',hot:'本职查询和山路副本',light:'另共用地图',routes:'地图加快速寻路',hybrid:'力量组跳过本职查询',fresh:'同样分工，重跑山路',compact:'同样分工，共用山路', 'second-compact':'共用山路复测','second-cold':'从头重算复测',parent:'预先生成本职记录'};
+find('cost').innerHTML=Object.entries(labels).map(([key,label])=>'<tr><td>'+label+'</td>'+input.seconds[key].map(s=>'<td>'+s.toFixed(2)+'</td>').join('')+'</tr>').join('');
+function show(){
+ const key=build.value+'/'+grid.value,p=policy.value,t=task.value,giant=t==='giant';
+ const group=input.groups[key],stats=group[t][p],all=group.total,[l,r]=p.split('/'),[_,a,b,note]=strategies[p];
+ const val=k=>stats[k]||0,example=input.cases[key+'/'+t+'/'+p];
+ const once=p==='passive/protect',e=once?'只换首个分歧动作':b;
+ const statsBlock=(c,label)=>'<div><b>'+c+'</b>'+label+'</div>';
+ const column=giant?[['mainGot','原分工交付'],['otherGot','改派交付'],['mainHero','本人脱险'],['mainTeam','队友脱险'],['mainDead','原队死亡'],['mainPending','安危未决']]:
+ [['safe','山路脱险'],['unknown','民兵安危未决'],['arrived','抵达税站'],['stone','交石次数'],['hero','本人脱险'],['team','队友脱险'],['dead','原队死亡'],['pending','安危未决']];
+ const table='<table><thead><tr><th>整批合计</th><th>'+a+'</th>'+(once?'<th>只换一次</th>':'')+'<th>'+b+'</th></tr></thead><tbody>'+column.map(([k,label])=>'<tr><td>'+label+'</td>'+[l,...(once?[l+'Once']:[]),r].map(name=>'<td>'+all[name][k]+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+ let demo='';
+ if(example){
+  const [seed,site,tick,action,sides,left,right]=example;
+  function box(title,side,end){
+   const [[target,weapon,,effect],,face,debit,,mark,hp]=side;
+   return '<article><strong>'+title+'</strong><p>'+text[weapon]+' → '+target+'，掷出 '+face[0]+'，未命中</p><p>目标生命 '+hp[0]+' → '+hp[1]+(debit?'，耗用弹药或矛 1 件':'')+'</p><small>宣告属性 '+(effect||'无')+'。下次攻击有优势的目标为 '+mark.map(x=>x[0]).join('、')+'。</small><p>'+(giant?(end[2]?'已交付':'交付未确认'):'确认救下 '+end[0]+' 人，'+(end[4]?'已交石':'交石未确认'))+'</p></article>';
+  }
+  demo='<section><h2>回看开局 '+seed+'</h2><p>'+(text[site]||site)+' · '+tick+' · '+action+'</p><div class="two">'+box(a,sides[0],left)+box(e,sides[1],right)+'</div><small>优先展示后续不同的开局。'+(once?'右边只改第一次分歧，随后重新按左边的偏好行动。':'两边各自沿用所选条件。')+'</small></section>';
+ }
+ document.querySelector('main').innerHTML='<section><h2>'+strategies[p][0]+'</h2><p>'+note+'</p><div class="stats">'+statsBlock(val('choice')+val('approach'),'行动先变')+statsBlock(val('hit'),'命中效果先变')+statsBlock(val('graze'),'落空效果先变')+'</div><p>每个开局只归入最早生效的一项。余下 '+(val('same')+val('miss'))+' 个没有改变执行过程。</p><p>'+(p==='protect/precision'?'首次有机会改用短剑时，短剑落空 '+val('shortMiss')+' 次。':val('choice')?'第一次出手选择不同时，换目标 '+val('target')+' 次，换武器 '+val('weapon')+' 次。两项会重叠。双方都没命中 '+val('missed')+' 次。':'')+(once?'其中只改这一次选择，就有 '+val('passiveTask')+' 个开局的'+(giant?'交付确认':'救人或首次交石确认')+'改变。':'')+'</p><small>本段统计首次运行。巨像交付用原分工，税站只取第一次。</small></section>'+demo+'<section><h2>按各自的路线走到最后</h2>'+table+'<small>'+(giant?'改派取件人只作对照。本人和队友均按原分工计人次。':'山路脱险和抵达各记一次。实际到站才重放八次，交石只计实际完成。原队的四项结果按每个开局八份加总，未到站保持原结果。')+(once?'“只换一次”在每条实际路线中只改第一次出手选择，随后沿用左边的偏好。':'')+'</small></section>';
+}
+build.addEventListener('change',()=>{options();show()});
+[grid,task,policy].forEach(x=>x.addEventListener('change',show));options();show();
+</script>
+</html>
