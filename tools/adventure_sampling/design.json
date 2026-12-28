@@ -1,0 +1,58 @@
+{
+  "version": "trial-1",
+  "signed": false,
+  "trios": {
+    "calibration": "3A-11",
+    "holdout": [
+      "1E-3",
+      "2E-9",
+      "2E-9-advantage"
+    ],
+    "check": [
+      26,
+      52,
+      104,
+      143,
+      208,
+      286
+    ],
+    "min": 52,
+    "batch": 13,
+    "target": 0.25
+  },
+  "calendar": {
+    "start": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "block": 64,
+    "scope": "original-calendar-corrections",
+    "reference": "official-subclasses-equal-class-2026-12-05-linear-v3",
+    "targetScore": 0.15,
+    "targetPP": 0.4,
+    "weights": "frozen"
+  },
+  "rescue": {
+    "check": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "min": 2,
+    "pairedBatches": 2,
+    "waveSize": 286,
+    "series": [
+      53000000,
+      56000000
+    ],
+    "holdout": 56000000,
+    "target": 0.5
+  },
+  "spread": 2,
+  "zeroVariance": "continue",
+  "rankEligible": false
+}
