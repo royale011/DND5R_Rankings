@@ -1,0 +1,573 @@
+﻿身份,阶段,旧分,变化,旧档,固定界线对照,同步移动对照,同步位置,固定跨线,同步跨线,rankEligible
+Artificer/Alchemist/EFA,1,40.553624,-0.109319,D+,D+,D+,3.461538,False,False,False
+Artificer/Armorer/EFA,1,43.383837,-0.020496,A+,A+,A,67.287072,False,True,False
+Artificer/Artillerist/EFA,1,43.071660,-0.036528,A,A,A,63.196163,False,False,False
+Artificer/Battle Smith/EFA,1,42.882682,-0.031212,A,B+,B+,59.606419,True,True,False
+Artificer/Cartographer/EFA,1,40.699731,-0.117872,D+,D+,D+,4.743590,False,False,False
+Artificer/Reanimator/RHW,1,40.478517,-0.103697,D+,D+,D+,1.410256,False,False,False
+Barbarian/Path of Wild Magic/TCE,1,41.585582,-0.244194,C,C-,C-,16.799354,True,True,False
+Barbarian/Path of the Battlerager/SCAG,1,41.614148,-0.244194,C,C-,C-,18.197956,True,True,False
+Barbarian/Path of the Beast/TCE,1,41.597650,-0.244194,C,C-,C-,17.498655,True,True,False
+Barbarian/Path of the Berserker/XPHB,1,42.811897,-0.245839,B+,B+,B,50.678680,False,True,False
+Barbarian/Path of the Elements/WoW,1,41.783715,-0.244194,C+,C,C,24.378698,True,True,False
+Barbarian/Path of the Giant/BGG,1,41.632254,-0.244194,C+,C-,C-,19.488973,True,True,False
+Barbarian/Path of the Spiritual Guardian/WoW,1,42.101474,-0.261172,B,C+,C,31.753631,True,True,False
+Barbarian/Path of the Storm Herald/XGE,1,41.667777,-0.244194,C+,C-,C-,20.188273,True,True,False
+Barbarian/Path of the Wild Heart/XPHB,1,42.136028,-0.244194,B,C+,C+,33.991393,True,True,False
+Barbarian/Path of the World Tree/XPHB,1,42.063052,-0.244194,B,C+,C,31.054330,True,True,False
+Barbarian/Path of the Zealot/XPHB,1,42.856871,-0.242959,A,B+,B+,54.326699,True,True,False
+Bard/College of Creation/TCE,1,42.441562,0.160466,B,B+,B+,53.592433,True,True,False
+Bard/College of Dance/XPHB,1,42.507825,0.158409,B+,B+,B+,56.529496,False,False,False
+Bard/College of Eloquence/TCE,1,43.155043,0.064575,A,A+,A,66.261431,True,False,False
+Bard/College of Glamour/XPHB,1,42.784920,0.160466,B+,A,A,61.401291,True,True,False
+Bard/College of Lore/XPHB,1,42.662151,0.133046,B+,B+,B+,58.580778,False,False,False
+Bard/College of Spirits/RHW,1,42.402690,0.160466,B,B+,B,49.944415,True,False,False
+Bard/College of Swords/XGE,1,42.406342,0.160466,B,B+,B,51.412946,True,False,False
+Bard/College of Valor/XPHB,1,42.467591,0.162767,B+,B+,B+,55.060965,False,False,False
+Bard/College of Whispers/XGE,1,42.416783,0.160466,B,B+,B+,52.182177,True,True,False
+Bard/College of the Moon/FRHoF,1,42.883216,0.133147,A,A,A,62.170522,False,False,False
+Cleric/Ambition Domain (PSA)/PSA,1,43.674933,0.403612,A+,S,S,81.311189,True,True,False
+Cleric/Arcana Domain/AU,1,45.153014,0.358003,S,S,S,91.031469,False,False,False
+Cleric/Death Domain/DMG,1,43.679743,0.403612,A+,S,S,81.695804,True,True,False
+Cleric/Discipline Domain/WoW,1,44.487635,0.293764,S,S,S,87.779720,False,False,False
+Cleric/Forge Domain/XGE,1,43.779272,0.378899,A+,S,S,82.849650,True,True,False
+Cleric/Grave Domain/RHW,1,43.721699,0.403612,A+,S,S,82.080420,True,True,False
+Cleric/Knowledge Domain/FRHoF,1,44.152433,0.395468,S,S,S,85.856643,False,False,False
+Cleric/Life Domain/XPHB,1,44.106142,0.403612,S,S,S,85.472028,False,False,False
+Cleric/Light Domain/XPHB,1,44.388619,0.327626,S,S,S,87.010490,False,False,False
+Cleric/Nature Domain/PHB,1,44.220707,0.403612,S,S,S,86.241259,False,False,False
+Cleric/Order Domain/TCE,1,43.878901,0.403612,S,S,S,83.618881,False,False,False
+Cleric/Peace Domain/TCE,1,43.964630,0.401669,S,S,S,84.003497,False,False,False
+Cleric/Shadow Domain/WoW,1,44.589136,0.360030,S,S,S,88.863636,False,False,False
+Cleric/Solidarity Domain (PSA)/PSA,1,43.741285,0.403612,A+,S,S,82.465035,True,True,False
+Cleric/Strength Domain (PSA)/PSA,1,43.850296,0.403612,S,S,S,83.234266,False,False,False
+Cleric/Tempest Domain/PHB,1,46.262361,0.389394,S,S,S,92.115385,False,False,False
+Cleric/Trickery Domain/XPHB,1,44.006060,0.403952,S,S,S,84.388112,False,False,False
+Cleric/Twilight Domain/TCE,1,44.313174,0.403612,S,S,S,87.395105,False,False,False
+Cleric/War Domain/XPHB,1,44.287204,0.344850,S,S,S,86.625874,False,False,False
+Cleric/Zeal Domain (PSA)/PSA,1,44.946295,0.426953,S,S,S,90.646853,False,False,False
+Druid/Circle of Dreams/XGE,1,46.848486,0.604915,S+,S+,S+,96.634615,False,False,False
+Druid/Circle of Spores/TCE,1,46.766512,0.604915,S+,S+,S+,94.711538,False,False,False
+Druid/Circle of Wildfire/TCE,1,46.715524,0.604693,S+,S+,S+,93.750000,False,False,False
+Druid/Circle of the Land/XPHB,1,46.970149,0.628188,S+,S+,S+,97.596154,False,False,False
+Druid/Circle of the Moon/XPHB,1,46.694723,0.604915,S,S+,S,92.788462,True,False,False
+Druid/Circle of the Sea/XPHB,1,47.337684,0.565295,S+,S+,S+,100.000000,False,False,False
+Druid/Circle of the Shepherd/XGE,1,46.844815,0.604915,S+,S+,S+,95.673077,False,False,False
+Druid/Circle of the Stars/XPHB,1,47.271447,0.541928,S+,S+,S+,98.557692,False,False,False
+Fighter/Arcane Archer/AU,1,43.106354,-0.038531,A,A,A,64.827864,False,False,False
+Fighter/Banneret/FRHoF,1,44.267533,-0.415160,S,S,S,80.069930,False,False,False
+Fighter/Battle Master/XPHB,1,45.237309,-0.386271,S,S,S,88.321678,False,False,False
+Fighter/Cavalier/XGE,1,43.854420,-0.413889,S,A+,A,68.918774,True,True,False
+Fighter/Champion/XPHB,1,44.918473,-0.456505,S,S,S,84.930070,False,False,False
+Fighter/Echo Knight/EGW,1,44.133161,-0.413889,S,A+,A+,75.174825,True,True,False
+Fighter/Eldritch Knight/XPHB,1,45.583590,0.041760,S,S,S,91.573427,False,False,False
+Fighter/Psi Warrior/XPHB,1,45.026189,0.041258,S,S,S,89.405594,False,False,False
+Fighter/Rune Knight/TCE,1,44.189505,-0.413506,S,A+,A+,77.272727,True,True,False
+Fighter/Samurai/XGE,1,43.927254,-0.413889,S,A+,A,69.618074,True,True,False
+Fighter/Sorrow Knight/DnDBeyondDrops,1,45.519636,-0.366046,S,S,S,90.104895,False,False,False
+Monk/Warrior of Mercy/XPHB,1,42.275654,0.884555,B,A+,A,65.527165,True,True,False
+Monk/Warrior of Mystic Brews/WoW,1,41.426660,0.863736,C-,B,C+,38.580778,True,True,False
+Monk/Warrior of Shadow/XPHB,1,41.428179,0.863736,C-,B,C+,39.629729,True,True,False
+Monk/Warrior of the Elements/XPHB,1,41.485054,0.862032,C,B,B,42.438587,True,True,False
+Monk/Warrior of the Mystic Arts/AU,1,41.709789,0.829057,C+,B+,B,49.210149,True,True,False
+Monk/Warrior of the Open Hand/XPHB,1,41.518092,0.862032,C,B,B,45.177515,True,True,False
+Monk/Way of the Ascendant Dragon/FTD,1,41.807413,0.837098,C+,B+,B+,55.795230,True,True,False
+Monk/Way of the Astral Self/TCE,1,41.484068,0.863736,C,B,B,43.137888,True,True,False
+Monk/Way of the Kensei/XGE,1,41.474627,0.863736,C-,B,B,41.098261,True,True,False
+Monk/Way of the Long Death/SCAG,1,41.426660,0.863736,C-,B,C+,38.580778,True,True,False
+Monk/Way of the Sun Soul/XGE,1,41.485011,0.863736,C,B,B,43.837188,True,True,False
+Paladin/Oath of Conquest/XGE,1,42.503132,0.010572,B+,B+,B,48.539986,False,True,False
+Paladin/Oath of Devotion/XPHB,1,43.058461,0.004310,A,A,A,64.157701,False,False,False
+Paladin/Oath of Glory/XPHB,1,42.488048,0.010572,B+,B+,B,47.898960,False,True,False
+Paladin/Oath of Redemption/XGE,1,42.418987,0.010725,B,B,B,46.616909,False,False,False
+Paladin/Oath of Vengeance/XPHB,1,43.428725,-0.046307,A+,A+,A,68.248610,False,True,False
+Paladin/Oath of the Ancients/XPHB,1,42.781573,-0.000503,B+,B+,B+,57.875650,False,False,False
+Paladin/Oath of the Crown/SCAG,1,42.345406,-0.000503,B,B,B,41.768424,False,False,False
+Paladin/Oath of the Ebon Blade/WoW,1,42.165960,-0.053838,B,B,C+,36.969249,False,True,False
+Paladin/Oath of the Holy/WoW,1,42.585136,0.011577,B+,B+,B+,52.887305,False,False,False
+Paladin/Oath of the Noble Genies/FRHoF,1,42.732214,-0.000332,B+,B+,B+,57.234624,False,False,False
+Paladin/Oath of the Watchers/TCE,1,42.454279,0.010572,B+,B+,B,47.257934,False,True,False
+Paladin/Oathbreaker/DMG,1,42.344413,0.010572,B,B,B,44.507352,False,False,False
+Ranger/Beast Master/XPHB,1,43.059074,0.734932,A,S,A+,77.972028,True,True,False
+Ranger/Demon Hunter/WoW,1,42.949792,0.733449,A,A+,A+,73.776224,True,True,False
+Ranger/Drakewarden/FTD,1,43.086275,0.730431,A,S,A+,78.671329,True,True,False
+Ranger/Fey Wanderer/XPHB,1,43.163388,0.722879,A+,S,S,80.769231,True,True,False
+Ranger/Gloom Stalker/XPHB,1,43.120510,0.699141,A,S,A+,79.370629,True,True,False
+Ranger/Hollow Warden/RHW,1,42.903710,0.733449,A,A+,A,71.678322,True,False,False
+Ranger/Horizon Walker/XGE,1,42.933895,0.733449,A,A+,A,73.076923,True,False,False
+Ranger/Hunter/XPHB,1,42.981193,0.737245,A,A+,A+,74.475524,True,True,False
+Ranger/Monster Slayer/XGE,1,42.927201,0.733449,A,A+,A,72.377622,True,False,False
+Ranger/Swarmkeeper/TCE,1,43.009144,0.723191,A,A+,A+,75.874126,True,True,False
+Ranger/Winter Walker/FRHoF,1,43.020625,0.733449,A,A+,A+,76.573427,True,True,False
+Rogue/Arcane Trickster/XPHB,1,42.243574,0.084279,B,B,B,40.363995,False,False,False
+Rogue/Assassin/XPHB,1,41.907298,0.084106,C+,B,C+,35.494890,True,False,False
+Rogue/Inquisitive/XGE,1,41.533951,0.088610,C,C,C,25.112964,False,False,False
+Rogue/Mastermind/XGE,1,41.544419,0.088610,C,C+,C,28.189887,True,False,False
+Rogue/Phantom/RHW,1,41.788619,0.088610,C+,C+,C,32.487897,False,True,False
+Rogue/Scion of the Three/FRHoF,1,41.534175,0.088610,C,C,C,26.651425,False,False,False
+Rogue/Scout/XGE,1,41.450861,0.440348,C-,C+,C,33.257127,True,True,False
+Rogue/Soulknife/XPHB,1,43.194611,0.342782,A+,A+,A,70.944056,False,True,False
+Rogue/Swashbuckler/WoW,1,41.534447,0.088610,C,C,C,27.420656,False,False,False
+Rogue/Thief/XPHB,1,41.533951,0.088610,C,C,C,25.882195,False,False,False
+Sorcerer/Aberrant Sorcery/XPHB,1,41.214438,-0.062288,C-,C-,C-,10.207101,False,False,False
+Sorcerer/Clockwork Sorcery/XPHB,1,41.380437,-0.064145,C-,C-,C-,15.295858,False,False,False
+Sorcerer/Divine Soul/XGE,1,41.488019,-0.064418,C,C-,C-,20.922539,True,True,False
+Sorcerer/Draconic Sorcery/XPHB,1,41.574187,-0.063821,C,C,C,23.644432,False,False,False
+Sorcerer/Lunar Sorcery/DSotDQ,1,40.715094,-0.064988,D+,D+,D+,6.538462,False,False,False
+Sorcerer/Pyromancer (PSK)/PSK,1,39.690673,-0.023758,D+,D,D+,0.384615,True,False,False
+Sorcerer/Shadow Sorcery/RHW,1,40.991982,-0.070440,D+,D+,D+,7.307692,False,False,False
+Sorcerer/Spellfire Sorcery/FRHoF,1,41.714493,-0.064988,C+,C+,C,28.959118,False,True,False
+Sorcerer/Storm Sorcery/XGE,1,40.482821,-0.064988,D+,D+,D+,2.435897,False,False,False
+Sorcerer/Wild Magic Sorcery/XPHB,1,40.711625,-0.064988,D+,D+,D+,5.769231,False,False,False
+Warlock/Archfey Patron/XPHB,1,41.890634,-0.103953,C+,C+,C,30.320065,False,True,False
+Warlock/Celestial Patron/XPHB,1,43.026823,-0.099310,A,A,A,60.632060,False,False,False
+Warlock/Fiend Patron/XPHB,1,42.201383,-0.209711,B,B,C+,36.264120,False,True,False
+Warlock/Great Old One Patron/XPHB,1,42.510985,-0.104097,B+,B,B,45.911781,True,True,False
+Warlock/The Fathomless/TCE,1,41.570047,-0.098117,C,C-,C,21.691770,True,False,False
+Warlock/The Genie/TCE,1,41.377285,-0.099310,C-,C-,C-,14.526627,False,False,False
+Warlock/The Hexblade/XGE,1,41.422538,-0.100256,C-,C-,C-,16.065089,False,False,False
+Warlock/The Undying/SCAG,1,41.206266,-0.099310,C-,C-,C-,8.076923,False,False,False
+Warlock/Undead Patron/RHW,1,41.228597,-0.099310,C-,C-,C-,9.437870,False,False,False
+Warlock/Vestige Patron/AU,1,42.003003,-0.097180,B,C+,C+,34.725659,True,True,False
+Wizard/Abjurer/XPHB,1,41.218608,0.045046,C-,C-,C-,13.846154,False,False,False
+Wizard/Bladesinger/FRHoF,1,41.099170,0.021032,D+,C-,C-,8.757396,True,True,False
+Wizard/Chronurgy Magic/EGW,1,42.155493,0.004387,B,B,C+,37.585620,False,True,False
+Wizard/Conjurer/AU,1,41.190002,0.045046,C-,C-,C-,12.662722,False,False,False
+Wizard/Diviner/XPHB,1,43.377788,0.149450,A+,A+,A,70.263583,False,True,False
+Wizard/Enchanter/AU,1,41.606178,0.043343,C,C+,C,29.639591,True,False,False
+Wizard/Evoker/XPHB,1,41.205656,0.045046,C-,C-,C-,13.254438,False,False,False
+Wizard/Graviturgy Magic/EGW,1,41.340889,0.034858,C-,C-,C-,18.843464,False,False,False
+Wizard/Illusionist/XPHB,1,41.180573,0.045046,C-,C-,C-,11.183432,False,False,False
+Wizard/Necromancer/AU,1,41.180573,0.045046,C-,C-,C-,11.183432,False,False,False
+Wizard/Order of Scribes/TCE,1,41.182548,0.045046,C-,C-,C-,12.071006,False,False,False
+Wizard/Transmuter/AU,1,41.445926,0.045046,C-,C,C,22.372243,True,True,False
+Wizard/War Magic/XGE,1,41.455650,0.044186,C-,C,C,22.963959,True,True,False
+Artificer/Alchemist/EFA,2,53.529084,-0.448173,S,A+,S,86.587771,True,False,False
+Artificer/Armorer/EFA,2,54.259540,-0.571677,S+,S,S,92.741617,True,True,False
+Artificer/Artillerist/EFA,2,55.310524,-0.680200,S+,S+,S+,98.397436,False,False,False
+Artificer/Battle Smith/EFA,2,55.056011,-0.662521,S+,S+,S+,97.115385,False,False,False
+Artificer/Cartographer/EFA,2,53.858294,-0.448473,S,S,S,91.459566,False,False,False
+Artificer/Reanimator/RHW,2,53.572685,-0.437629,S,S,S,88.254438,False,False,False
+Barbarian/Path of Wild Magic/TCE,2,47.142718,-0.971901,D+,D+,D+,9.440559,False,False,False
+Barbarian/Path of the Battlerager/SCAG,2,47.110055,-0.971901,D+,D+,D+,8.741259,False,False,False
+Barbarian/Path of the Beast/TCE,2,47.184921,-0.971901,C-,D+,C-,10.139860,True,False,False
+Barbarian/Path of the Berserker/XPHB,2,47.906545,-1.006235,C-,D+,C-,14.976690,True,False,False
+Barbarian/Path of the Elements/WoW,2,47.736259,-0.971901,C-,D+,C-,13.578089,True,False,False
+Barbarian/Path of the Giant/BGG,2,47.661758,-0.993957,C-,D+,C-,11.538462,True,False,False
+Barbarian/Path of the Spiritual Guardian/WoW,2,48.233919,-0.968200,C-,C-,C-,15.675991,False,False,False
+Barbarian/Path of the Storm Herald/XGE,2,47.787904,-0.971901,C-,D+,C-,14.277389,True,False,False
+Barbarian/Path of the Wild Heart/XPHB,2,47.104560,-0.971901,D+,D+,D+,8.041958,False,False,False
+Barbarian/Path of the World Tree/XPHB,2,47.612249,-0.971850,C-,D+,C-,10.839161,True,False,False
+Barbarian/Path of the Zealot/XPHB,2,47.750479,-1.006870,C-,D+,C-,12.878788,True,False,False
+Bard/College of Creation/TCE,2,51.442494,-0.123471,B+,B+,A,62.912856,False,True,False
+Bard/College of Dance/XPHB,2,51.859349,-0.088006,A,A,A,70.217859,False,False,False
+Bard/College of Eloquence/TCE,2,52.562735,-0.123471,A,A,S,80.147929,False,True,False
+Bard/College of Glamour/XPHB,2,52.651859,-0.595403,A+,A,A+,75.987090,True,False,False
+Bard/College of Lore/XPHB,2,52.065779,0.047520,A,A,A+,77.140936,False,True,False
+Bard/College of Spirits/RHW,2,51.512280,-0.123471,A,B+,A,64.066703,True,False,False
+Bard/College of Swords/XGE,2,51.415182,-0.119471,B+,B+,A,61.444325,False,True,False
+Bard/College of Valor/XPHB,2,51.585470,-0.117639,A,B+,A,65.220549,True,False,False
+Bard/College of Whispers/XGE,2,51.387937,-0.123471,B+,B,B+,59.975793,True,False,False
+Bard/College of the Moon/FRHoF,2,52.266834,-0.062337,A,A,A+,78.679398,False,True,False
+Cleric/Ambition Domain (PSA)/PSA,2,52.076168,-0.681917,A,B+,A,64.643626,True,False,False
+Cleric/Arcana Domain/AU,2,52.418453,-0.734088,A,A,A,68.279989,False,False,False
+Cleric/Death Domain/DMG,2,50.741039,-0.657294,C+,C,C+,34.877622,True,False,False
+Cleric/Discipline Domain/WoW,2,52.700166,-0.781174,A+,A,A,73.102474,True,True,False
+Cleric/Forge Domain/XGE,2,51.295288,-0.581546,B+,C+,B+,52.311727,True,False,False
+Cleric/Grave Domain/RHW,2,51.162290,-0.657340,B,C+,B,43.583916,True,False,False
+Cleric/Knowledge Domain/FRHoF,2,52.781755,-0.671585,A+,A,A+,76.564013,True,False,False
+Cleric/Life Domain/XPHB,2,51.762873,-0.669149,A,B,B+,59.014255,True,True,False
+Cleric/Light Domain/XPHB,2,52.230970,-0.850313,A,B+,A,63.489779,True,False,False
+Cleric/Nature Domain/PHB,2,53.598694,-0.697647,S,A+,S,82.278107,True,False,False
+Cleric/Order Domain/TCE,2,51.156034,-0.594091,B,C+,B,45.506993,True,False,False
+Cleric/Peace Domain/TCE,2,51.795203,-0.657585,A,B,B+,59.398870,True,True,False
+Cleric/Shadow Domain/WoW,2,51.097273,-0.697338,B,C+,B,42.430070,True,False,False
+Cleric/Solidarity Domain (PSA)/PSA,2,50.837928,-0.724576,C+,C,C+,36.031469,True,False,False
+Cleric/Strength Domain (PSA)/PSA,2,51.542424,-0.710466,A,C+,B+,54.057289,True,True,False
+Cleric/Tempest Domain/PHB,2,52.646368,-0.839712,A+,A,A,71.179398,True,True,False
+Cleric/Trickery Domain/XPHB,2,53.840012,-0.717235,S,S,S,87.421105,False,False,False
+Cleric/Twilight Domain/TCE,2,51.250404,-0.597796,B,C+,B,48.021786,True,False,False
+Cleric/War Domain/XPHB,2,52.427639,-0.776644,A,A,A,67.895374,False,False,False
+Cleric/Zeal Domain (PSA)/PSA,2,52.664989,-0.862269,A+,A,A,70.794782,True,True,False
+Druid/Circle of Dreams/XGE,2,54.074354,-0.697528,S,S,S,90.337771,False,False,False
+Druid/Circle of Spores/TCE,2,53.554361,-0.707298,S,A+,S,81.013314,True,False,False
+Druid/Circle of Wildfire/TCE,2,53.656619,-0.713363,S,A+,S,83.912722,True,False,False
+Druid/Circle of the Land/XPHB,2,54.092050,-0.801864,S,S,S,89.376233,False,False,False
+Druid/Circle of the Moon/XPHB,2,53.642876,-0.707298,S,A+,S,82.951183,True,False,False
+Druid/Circle of the Sea/XPHB,2,56.987633,-0.904585,S+,S+,S+,100.000000,False,False,False
+Druid/Circle of the Shepherd/XGE,2,53.745511,-0.707298,S,A+,S,84.874260,True,False,False
+Druid/Circle of the Stars/XPHB,2,54.927448,-0.865632,S+,S,S+,95.401874,True,False,False
+Fighter/Arcane Archer/AU,2,50.112207,0.286337,C,C+,B,41.888112,True,True,False
+Fighter/Banneret/FRHoF,2,52.184819,0.113806,A,A,A+,79.413663,False,True,False
+Fighter/Battle Master/XPHB,2,51.702641,-0.173805,A,A,A,65.954814,False,False,False
+Fighter/Cavalier/XGE,2,50.220521,0.105913,C+,C+,B,41.188811,False,True,False
+Fighter/Champion/XPHB,2,51.225478,0.075203,B,B+,A,62.178591,True,True,False
+Fighter/Echo Knight/EGW,2,50.781968,0.113806,C+,C+,B+,54.599247,False,True,False
+Fighter/Eldritch Knight/XPHB,2,51.317923,0.319165,B+,A,A,67.353416,True,True,False
+Fighter/Psi Warrior/XPHB,2,51.130857,-0.079230,B,B,B+,57.181280,False,True,False
+Fighter/Rune Knight/TCE,2,50.796770,0.119530,C+,C+,B+,55.298548,False,True,False
+Fighter/Samurai/XGE,2,51.175170,0.113806,B,B+,A,60.710059,True,True,False
+Fighter/Sorrow Knight/DnDBeyondDrops,2,51.145701,-0.079783,B,B,B+,57.880581,False,True,False
+Monk/Warrior of Mercy/XPHB,2,45.834218,-0.622591,D+,D,D+,6.643357,True,False,False
+Monk/Warrior of Mystic Brews/WoW,2,45.378643,-0.578072,D+,D,D+,3.846154,True,False,False
+Monk/Warrior of Shadow/XPHB,2,45.286550,-0.578072,D+,D,D+,1.048951,True,False,False
+Monk/Warrior of the Elements/XPHB,2,45.412780,-0.578097,D+,D,D+,5.244755,True,False,False
+Monk/Warrior of the Mystic Arts/AU,2,45.674402,-0.591285,D+,D,D+,5.944056,True,False,False
+Monk/Warrior of the Open Hand/XPHB,2,45.333752,-0.578097,D+,D,D+,1.748252,True,False,False
+Monk/Way of the Ascendant Dragon/FTD,2,46.357061,-0.573504,D+,D+,D+,7.342657,False,False,False
+Monk/Way of the Astral Self/TCE,2,45.345466,-0.578072,D+,D,D+,2.447552,True,False,False
+Monk/Way of the Kensei/XGE,2,45.354114,-0.578072,D+,D,D+,3.146853,True,False,False
+Monk/Way of the Long Death/SCAG,2,45.261336,-0.578072,D+,D,D+,0.349650,True,False,False
+Monk/Way of the Sun Soul/XGE,2,45.388621,-0.578072,D+,D,D+,4.545455,True,False,False
+Paladin/Oath of Conquest/XGE,2,49.558787,-0.950885,C-,C-,C-,18.269231,False,False,False
+Paladin/Oath of Devotion/XPHB,2,49.667251,-0.986733,C,C-,C-,18.910256,True,True,False
+Paladin/Oath of Glory/XPHB,2,51.007622,-0.949679,C+,C,C+,34.364802,True,False,False
+Paladin/Oath of Redemption/XGE,2,49.687282,-0.951464,C,C-,C,20.250583,True,False,False
+Paladin/Oath of Vengeance/XPHB,2,50.456479,-0.994160,C+,C-,C+,30.005828,True,False,False
+Paladin/Oath of the Ancients/XPHB,2,50.667477,-0.950373,C+,C,C+,32.185315,True,False,False
+Paladin/Oath of the Crown/SCAG,2,49.363556,-0.955677,C-,C-,C-,16.987179,False,False,False
+Paladin/Oath of the Ebon Blade/WoW,2,47.440971,-0.740905,C-,D+,C-,12.208625,True,False,False
+Paladin/Oath of the Holy/WoW,2,49.377022,-0.951198,C-,C-,C-,17.628205,False,False,False
+Paladin/Oath of the Noble Genies/FRHoF,2,49.903881,-0.959166,C,C-,C,22.231935,True,False,False
+Paladin/Oath of the Watchers/TCE,2,49.876759,-0.952576,C,C-,C,21.590909,True,False,False
+Paladin/Oathbreaker/DMG,2,49.299675,-0.950745,C-,C-,C-,16.346154,False,False,False
+Ranger/Beast Master/XPHB,2,49.677660,-0.706393,C,C-,C,23.601399,True,False,False
+Ranger/Demon Hunter/WoW,2,49.753281,-0.627709,C,C-,C,25.699301,True,False,False
+Ranger/Drakewarden/FTD,2,49.785072,-0.689541,C,C-,C,25.000000,True,False,False
+Ranger/Fey Wanderer/XPHB,2,52.219166,-0.623383,A,A,A,66.654115,False,False,False
+Ranger/Gloom Stalker/XPHB,2,49.861348,-0.714159,C,C-,C,27.167832,True,False,False
+Ranger/Hollow Warden/RHW,2,49.356369,-0.670372,C-,C-,C-,19.580420,False,False,False
+Ranger/Horizon Walker/XGE,2,50.081127,-0.627709,C,C-,C,29.335664,True,False,False
+Ranger/Hunter/XPHB,2,49.650838,-0.697512,C,C-,C,22.902098,True,False,False
+Ranger/Monster Slayer/XGE,2,49.430276,-0.670372,C-,C-,C,20.920746,False,True,False
+Ranger/Swarmkeeper/TCE,2,50.029921,-0.753920,C,C-,C,27.867133,True,False,False
+Ranger/Winter Walker/FRHoF,2,49.671506,-0.670372,C,C-,C,24.300699,True,False,False
+Rogue/Arcane Trickster/XPHB,2,51.444323,-0.836727,B+,C+,B,46.853147,True,True,False
+Rogue/Assassin/XPHB,2,51.422921,-0.935172,B+,C+,B,43.006993,True,True,False
+Rogue/Inquisitive/XGE,2,51.070849,-0.902413,B,C+,C+,36.608392,True,True,False
+Rogue/Mastermind/XGE,2,51.100750,-0.902413,B,C+,B,39.685315,True,False,False
+Rogue/Phantom/RHW,2,51.459301,-0.901677,B+,C+,B,44.930070,True,True,False
+Rogue/Scion of the Three/FRHoF,2,51.077362,-0.902413,B,C+,C+,38.531469,True,True,False
+Rogue/Scout/XGE,2,52.484137,-0.794018,A,A,A,69.448628,False,False,False
+Rogue/Soulknife/XPHB,2,54.241294,-0.510419,S,S,S+,93.767258,False,True,False
+Rogue/Swashbuckler/WoW,2,51.077362,-0.902413,B,C+,C+,38.531469,True,True,False
+Rogue/Thief/XPHB,2,51.077362,-0.902413,B,C+,C+,37.377622,True,True,False
+Sorcerer/Aberrant Sorcery/XPHB,2,51.464641,-0.923922,B+,C+,B,44.160839,True,True,False
+Sorcerer/Clockwork Sorcery/XPHB,2,52.760606,-0.926189,A+,A,A,71.756321,True,True,False
+Sorcerer/Divine Soul/XGE,2,51.736349,-0.919075,A,C+,B+,53.480366,True,True,False
+Sorcerer/Draconic Sorcery/XPHB,2,52.962534,-0.928955,A+,A,A+,74.448628,True,False,False
+Sorcerer/Lunar Sorcery/DSotDQ,2,51.511665,-0.930706,B+,C+,B,46.083916,True,True,False
+Sorcerer/Pyromancer (PSK)/PSK,2,50.644116,-0.938370,C+,C,C+,31.480186,True,False,False
+Sorcerer/Shadow Sorcery/RHW,2,51.217139,-0.949058,B,C+,B,40.454545,True,False,False
+Sorcerer/Spellfire Sorcery/FRHoF,2,53.105496,-0.930706,S,A,A+,77.910167,True,True,False
+Sorcerer/Storm Sorcery/XGE,2,50.815976,-0.930706,C+,C,C+,33.659674,True,False,False
+Sorcerer/Wild Magic Sorcery/XPHB,2,51.042739,-0.930706,C+,C,C+,35.454545,True,False,False
+Warlock/Archfey Patron/XPHB,2,52.764139,-0.732874,A+,A,A+,73.679398,True,False,False
+Warlock/Celestial Patron/XPHB,2,52.608721,-0.731114,A+,A,A,72.525551,True,True,False
+Warlock/Fiend Patron/XPHB,2,54.828599,-0.881919,S+,S,S+,94.536489,True,False,False
+Warlock/Great Old One Patron/XPHB,2,51.459145,-0.806267,B+,C+,B,48.598709,True,True,False
+Warlock/The Fathomless/TCE,2,52.873335,-0.837853,A+,A,A+,75.217859,True,False,False
+Warlock/The Genie/TCE,2,50.510095,-0.753120,C+,C,C+,32.890443,True,False,False
+Warlock/The Hexblade/XGE,2,50.234502,-0.742513,C+,C-,C+,30.710956,True,False,False
+Warlock/The Undying/SCAG,2,49.861856,-0.722055,C,C-,C,26.433566,True,False,False
+Warlock/Undead Patron/RHW,2,50.119716,-0.731114,C+,C-,C,28.601399,True,True,False
+Warlock/Vestige Patron/AU,2,51.487688,-0.799103,B+,C+,B+,51.143088,True,False,False
+Wizard/Abjurer/XPHB,2,51.688234,-0.599050,A,B,B+,58.526089,True,True,False
+Wizard/Bladesinger/FRHoF,2,51.611087,-0.644275,A,C+,B+,56.535772,True,True,False
+Wizard/Chronurgy Magic/EGW,2,53.376542,-0.489922,S,A+,S,81.789941,True,False,False
+Wizard/Conjurer/AU,2,51.269119,-0.589052,B+,C+,B+,50.462614,True,False,False
+Wizard/Diviner/XPHB,2,54.749438,-0.619364,S+,S,S+,96.178501,True,False,False
+Wizard/Enchanter/AU,2,53.679078,-0.608685,S,A+,S,85.650888,True,False,False
+Wizard/Evoker/XPHB,2,51.288355,-0.593920,B+,C+,B+,51.823561,True,False,False
+Wizard/Graviturgy Magic/EGW,2,51.402658,-0.638460,B+,C+,B+,52.799892,True,False,False
+Wizard/Illusionist/XPHB,2,51.267723,-0.589052,B,C+,B,49.870898,True,False,False
+Wizard/Necromancer/AU,2,51.238429,-0.589052,B,C+,B,47.533620,True,False,False
+Wizard/Order of Scribes/TCE,2,51.245182,-0.589052,B,C+,B,49.279182,True,False,False
+Wizard/Transmuter/AU,2,52.278312,-0.592384,A,A,A,68.768155,False,False,False
+Wizard/War Magic/XGE,2,51.575081,-0.613768,A,C+,B+,55.944056,True,True,False
+Artificer/Alchemist/EFA,3,57.731421,-0.359286,S,S,S,90.739645,False,False,False
+Artificer/Armorer/EFA,3,58.371567,-0.378046,S+,S,S+,94.842209,True,False,False
+Artificer/Artillerist/EFA,3,59.859190,-0.377181,S+,S+,S+,100.000000,False,False,False
+Artificer/Battle Smith/EFA,3,58.766216,-0.371293,S+,S+,S+,96.508876,False,False,False
+Artificer/Cartographer/EFA,3,57.767698,-0.407123,S,S,S,89.457594,False,False,False
+Artificer/Reanimator/RHW,3,58.156550,-0.370848,S+,S,S,93.175542,True,True,False
+Barbarian/Path of Wild Magic/TCE,3,43.971452,-1.251738,D+,D,D+,0.349650,True,False,False
+Barbarian/Path of the Battlerager/SCAG,3,44.017998,-1.251738,D+,D,D+,1.048951,True,False,False
+Barbarian/Path of the Beast/TCE,3,44.026984,-1.251738,D+,D,D+,2.447552,True,False,False
+Barbarian/Path of the Berserker/XPHB,3,46.142611,-1.345044,D+,D+,D+,5.944056,False,False,False
+Barbarian/Path of the Elements/WoW,3,44.342986,-1.251738,D+,D,D+,3.146853,True,False,False
+Barbarian/Path of the Giant/BGG,3,45.709222,-1.397680,D+,D+,D+,5.244755,False,False,False
+Barbarian/Path of the Spiritual Guardian/WoW,3,47.137207,-1.416402,C-,D+,D+,7.342657,True,True,False
+Barbarian/Path of the Storm Herald/XGE,3,44.025003,-1.251738,D+,D,D+,1.748252,True,False,False
+Barbarian/Path of the Wild Heart/XPHB,3,44.588397,-1.226980,D+,D,D+,3.846154,True,False,False
+Barbarian/Path of the World Tree/XPHB,3,45.313360,-1.429559,D+,D,D+,4.545455,True,False,False
+Barbarian/Path of the Zealot/XPHB,3,46.217203,-1.309898,D+,D+,D+,6.643357,False,False,False
+Bard/College of Creation/TCE,3,56.245385,-0.186423,A+,A,A,70.384615,True,True,False
+Bard/College of Dance/XPHB,3,56.541893,-0.177433,S,A+,A+,79.526627,True,True,False
+Bard/College of Eloquence/TCE,3,56.780964,-0.194103,S,S,S,83.402367,False,False,False
+Bard/College of Glamour/XPHB,3,56.534362,-0.220824,S,A+,A+,78.372781,True,True,False
+Bard/College of Lore/XPHB,3,57.869763,-0.105743,S,S,S,92.149901,False,False,False
+Bard/College of Spirits/RHW,3,56.237347,-0.186423,A,A,A,69.615385,False,False,False
+Bard/College of Swords/XGE,3,56.197681,-0.180250,A,A,A,68.076923,False,False,False
+Bard/College of Valor/XPHB,3,56.278107,-0.178646,A+,A,A,71.745562,True,True,False
+Bard/College of Whispers/XGE,3,56.228494,-0.186423,A,A,A,68.846154,False,False,False
+Bard/College of the Moon/FRHoF,3,56.664035,-0.176057,S,A+,S,82.633136,True,False,False
+Cleric/Ambition Domain (PSA)/PSA,3,57.859960,0.015587,S,S,S+,94.008876,False,True,False
+Cleric/Arcana Domain/AU,3,57.600038,0.004391,S,S,S,91.572978,False,False,False
+Cleric/Death Domain/DMG,3,56.314354,-0.037653,A+,A+,A+,77.026627,False,False,False
+Cleric/Discipline Domain/WoW,3,57.199497,-0.128884,S,S,S,87.647929,False,False,False
+Cleric/Forge Domain/XGE,3,56.523320,-0.038743,S,A+,S,82.056213,True,False,False
+Cleric/Grave Domain/RHW,3,56.343699,-0.037762,A+,A+,A+,77.795858,False,False,False
+Cleric/Knowledge Domain/FRHoF,3,58.178386,-0.021896,S+,S,S+,95.675542,True,False,False
+Cleric/Life Domain/XPHB,3,56.363227,-0.044244,A+,A+,A+,78.949704,False,False,False
+Cleric/Light Domain/XPHB,3,57.414833,-0.165182,S,S,S,88.032544,False,False,False
+Cleric/Nature Domain/PHB,3,56.467392,-0.041589,A+,A+,S,80.695266,False,True,False
+Cleric/Order Domain/TCE,3,56.349187,-0.049647,A+,A+,A+,77.411243,False,False,False
+Cleric/Peace Domain/TCE,3,56.505837,-0.044553,S,A+,S,81.671598,True,False,False
+Cleric/Shadow Domain/WoW,3,56.288640,-0.037653,A+,A+,A+,75.665680,False,False,False
+Cleric/Solidarity Domain (PSA)/PSA,3,56.308001,-0.040245,A+,A+,A+,76.642012,False,False,False
+Cleric/Strength Domain (PSA)/PSA,3,56.772226,-0.029380,S,S,S,84.363905,False,False,False
+Cleric/Tempest Domain/PHB,3,56.753694,-0.039299,S,S,S,83.979290,False,False,False
+Cleric/Trickery Domain/XPHB,3,58.526458,0.011444,S+,S+,S+,98.525641,False,False,False
+Cleric/Twilight Domain/TCE,3,56.220445,-0.050440,A,A,A+,74.097633,False,True,False
+Cleric/War Domain/XPHB,3,57.114796,-0.058146,S,S,S,87.263314,False,False,False
+Cleric/Zeal Domain (PSA)/PSA,3,57.036228,-0.028974,S,S,S,86.878698,False,False,False
+Druid/Circle of Dreams/XGE,3,54.918786,-0.194883,A,A,A,64.326923,False,False,False
+Druid/Circle of Spores/TCE,3,54.388474,-0.194883,B+,B+,B+,54.326923,False,False,False
+Druid/Circle of Wildfire/TCE,3,54.724410,-0.185131,A,B+,A,61.826923,True,False,False
+Druid/Circle of the Land/XPHB,3,55.032451,-0.203187,A,A,A,65.288462,False,False,False
+Druid/Circle of the Moon/XPHB,3,54.688780,-0.194883,A,B+,A,60.096154,True,False,False
+Druid/Circle of the Sea/XPHB,3,55.159767,-0.211779,A,A,A,66.250000,False,False,False
+Druid/Circle of the Shepherd/XGE,3,54.495036,-0.194883,B+,B+,B+,57.596154,False,False,False
+Druid/Circle of the Stars/XPHB,3,55.966315,-0.240964,A,A,A,67.211538,False,False,False
+Fighter/Arcane Archer/AU,3,51.071517,0.195012,C+,C+,C+,36.072261,False,False,False
+Fighter/Banneret/FRHoF,3,50.169261,0.127831,C,C,C+,32.692308,False,True,False
+Fighter/Battle Master/XPHB,3,50.607802,-0.031945,C+,C+,C+,34.090909,False,False,False
+Fighter/Cavalier/XGE,3,49.027787,0.071708,C,C,C,24.766900,False,False,False
+Fighter/Champion/XPHB,3,48.971926,0.114503,C,C,C,24.067599,False,False,False
+Fighter/Echo Knight/EGW,3,48.655588,0.128292,C,C,C,22.668998,False,False,False
+Fighter/Eldritch Knight/XPHB,3,52.163378,0.234331,C+,B,B,41.958042,True,True,False
+Fighter/Psi Warrior/XPHB,3,52.119558,0.229577,C+,C+,B,41.258741,False,True,False
+Fighter/Rune Knight/TCE,3,48.689304,0.136619,C,C,C,23.368298,False,False,False
+Fighter/Samurai/XGE,3,49.613878,0.121688,C,C,C,26.806527,False,False,False
+Fighter/Sorrow Knight/DnDBeyondDrops,3,50.507213,0.009188,C+,C+,C+,33.391608,False,False,False
+Monk/Warrior of Mercy/XPHB,3,47.067307,-0.671384,C-,C-,C-,14.335664,False,False,False
+Monk/Warrior of Mystic Brews/WoW,3,47.877570,-0.882037,C-,C-,C-,19.230769,False,False,False
+Monk/Warrior of Shadow/XPHB,3,46.296865,-0.564791,D+,D+,D+,8.741259,False,False,False
+Monk/Warrior of the Elements/XPHB,3,46.444072,-0.592754,C-,D+,C-,12.237762,True,False,False
+Monk/Warrior of the Mystic Arts/AU,3,46.852328,-0.623629,C-,D+,C-,13.636364,True,False,False
+Monk/Warrior of the Open Hand/XPHB,3,46.372560,-0.592754,C-,D+,D+,9.440559,True,True,False
+Monk/Way of the Ascendant Dragon/FTD,3,46.311721,-0.170016,D+,D+,C-,12.937063,False,True,False
+Monk/Way of the Astral Self/TCE,3,46.362018,-0.564791,D+,D+,C-,10.139860,False,True,False
+Monk/Way of the Kensei/XGE,3,46.372196,-0.564791,C-,D+,C-,10.839161,True,False,False
+Monk/Way of the Long Death/SCAG,3,46.285804,-0.564791,D+,D+,D+,8.041958,False,False,False
+Monk/Way of the Sun Soul/XGE,3,46.407370,-0.564791,C-,D+,C-,11.538462,True,False,False
+Paladin/Oath of Conquest/XGE,3,50.374699,-0.492390,C,C,C,28.117716,False,False,False
+Paladin/Oath of Devotion/XPHB,3,51.077777,-0.495351,C+,C+,C+,34.761072,False,False,False
+Paladin/Oath of Glory/XPHB,3,51.543315,-0.496895,C+,C+,C+,35.402098,False,False,False
+Paladin/Oath of Redemption/XGE,3,50.526521,-0.508972,C+,C,C+,30.040793,True,False,False
+Paladin/Oath of Vengeance/XPHB,3,51.982922,-0.490832,C+,C+,C+,36.742424,False,False,False
+Paladin/Oath of the Ancients/XPHB,3,50.594826,-0.518641,C+,C,C+,30.681818,True,False,False
+Paladin/Oath of the Crown/SCAG,3,50.314128,-0.505262,C,C,C,27.476690,False,False,False
+Paladin/Oath of the Ebon Blade/WoW,3,48.364663,-0.505567,C,C-,C,21.998834,True,False,False
+Paladin/Oath of the Holy/WoW,3,50.423471,-0.491490,C,C,C,28.758741,False,False,False
+Paladin/Oath of the Noble Genies/FRHoF,3,50.433954,-0.492390,C+,C,C,29.399767,True,True,False
+Paladin/Oath of the Watchers/TCE,3,50.666483,-0.487300,C+,C,C+,31.322844,True,False,False
+Paladin/Oathbreaker/DMG,3,50.180218,-0.492390,C,C,C,26.136364,False,False,False
+Ranger/Beast Master/XPHB,3,48.651004,-0.879266,C,C-,C,21.328671,True,False,False
+Ranger/Demon Hunter/WoW,3,47.683884,-0.868632,C-,C-,C-,17.132867,False,False,False
+Ranger/Drakewarden/FTD,3,47.972583,-0.884315,C-,C-,C-,19.930070,False,False,False
+Ranger/Fey Wanderer/XPHB,3,50.583687,-0.339166,C+,C,C+,31.993007,True,False,False
+Ranger/Gloom Stalker/XPHB,3,48.363874,-0.973397,C,C-,C,20.629371,True,False,False
+Ranger/Hollow Warden/RHW,3,47.403398,-0.868632,C-,C-,C-,15.034965,False,False,False
+Ranger/Horizon Walker/XGE,3,47.829943,-0.868632,C-,C-,C-,18.531469,False,False,False
+Ranger/Hunter/XPHB,3,47.710694,-0.866072,C-,C-,C-,17.832168,False,False,False
+Ranger/Monster Slayer/XGE,3,47.619719,-0.868632,C-,C-,C-,16.433566,False,False,False
+Ranger/Swarmkeeper/TCE,3,50.329358,-0.759120,C,C,C,25.466200,False,False,False
+Ranger/Winter Walker/FRHoF,3,47.523620,-0.868632,C-,C-,C-,15.734266,False,False,False
+Rogue/Arcane Trickster/XPHB,3,54.137540,-0.170178,B+,B,B+,51.923077,True,False,False
+Rogue/Assassin/XPHB,3,54.463785,-0.205438,B+,B+,B+,55.961538,False,False,False
+Rogue/Inquisitive/XGE,3,53.819247,-0.162056,B,B,B,48.076923,False,False,False
+Rogue/Mastermind/XGE,3,53.784208,-0.202284,B,B,B,45.769231,False,False,False
+Rogue/Phantom/RHW,3,54.505952,-0.202284,B+,B+,B+,58.461538,False,False,False
+Rogue/Scion of the Three/FRHoF,3,53.772384,-0.202284,B,B,B,45.000000,False,False,False
+Rogue/Scout/XGE,3,54.144941,-0.189995,B+,B,B+,51.153846,True,False,False
+Rogue/Soulknife/XPHB,3,54.793240,-0.234845,A,B+,A,62.692308,True,False,False
+Rogue/Swashbuckler/WoW,3,53.770800,-0.202284,B,B,B,43.461538,False,False,False
+Rogue/Thief/XPHB,3,53.772189,-0.202284,B,B,B,44.230769,False,False,False
+Sorcerer/Aberrant Sorcery/XPHB,3,52.410251,-0.206803,B,C+,C+,39.755245,True,True,False
+Sorcerer/Clockwork Sorcery/XPHB,3,54.459840,-0.288685,B+,B+,B+,53.461538,False,False,False
+Sorcerer/Divine Soul/XGE,3,53.702709,-0.072215,B,B,B,46.538462,False,False,False
+Sorcerer/Draconic Sorcery/XPHB,3,54.163079,-0.254805,B+,B,B,49.615385,True,True,False
+Sorcerer/Lunar Sorcery/DSotDQ,3,52.728387,-0.195321,B,B,B,42.692308,False,False,False
+Sorcerer/Pyromancer (PSK)/PSK,3,52.365505,-0.200773,B,C+,C+,38.986014,True,True,False
+Sorcerer/Shadow Sorcery/RHW,3,52.535594,-0.291606,B,C+,B,40.524476,True,False,False
+Sorcerer/Spellfire Sorcery/FRHoF,3,53.924737,-0.195321,B,B,B,48.846154,False,False,False
+Sorcerer/Storm Sorcery/XGE,3,52.223484,-0.195321,C+,C+,C+,37.447552,False,False,False
+Sorcerer/Wild Magic Sorcery/XPHB,3,52.359549,-0.195321,C+,C+,C+,38.216783,False,False,False
+Warlock/Archfey Patron/XPHB,3,54.441128,-0.165086,B+,B+,B+,56.730769,False,False,False
+Warlock/Celestial Patron/XPHB,3,56.936807,-0.156428,S,S,S,84.940828,False,False,False
+Warlock/Fiend Patron/XPHB,3,56.990409,-0.096816,S,S,S,85.710059,False,False,False
+Warlock/Great Old One Patron/XPHB,3,54.632029,-0.108495,A,B+,A,60.961538,True,False,False
+Warlock/The Fathomless/TCE,3,54.348753,-0.131846,B+,B+,B+,55.192308,False,False,False
+Warlock/The Genie/TCE,3,54.095549,-0.150699,B,B,B+,50.384615,False,True,False
+Warlock/The Hexblade/XGE,3,54.153869,-0.138342,B+,B,B+,52.692308,True,False,False
+Warlock/The Undying/SCAG,3,53.691609,-0.045598,B,B,B,47.307692,False,False,False
+Warlock/Undead Patron/RHW,3,54.500825,-0.156428,B+,B+,B+,59.230769,False,False,False
+Warlock/Vestige Patron/AU,3,54.823816,-0.136803,A,A,A,63.461538,False,False,False
+Wizard/Abjurer/XPHB,3,56.981676,-0.056008,S,S,S,86.390533,False,False,False
+Wizard/Bladesinger/FRHoF,3,56.291889,-0.028605,A+,A+,A+,76.153846,False,False,False
+Wizard/Chronurgy Magic/EGW,3,58.250151,0.172710,S+,S+,S+,97.445759,False,False,False
+Wizard/Conjurer/AU,3,56.470376,-0.031195,A+,A+,S,81.183432,False,True,False
+Wizard/Diviner/XPHB,3,58.573574,-0.054157,S+,S+,S+,98.037475,False,False,False
+Wizard/Enchanter/AU,3,57.236057,0.043172,S,S,S,88.520710,False,False,False
+Wizard/Evoker/XPHB,3,56.262384,-0.031220,A+,A,A+,75.177515,True,False,False
+Wizard/Graviturgy Magic/EGW,3,56.233566,-0.069985,A,A,A+,73.609467,False,True,False
+Wizard/Illusionist/XPHB,3,56.188647,-0.029732,A,A,A+,73.017751,False,True,False
+Wizard/Necromancer/AU,3,56.136248,-0.029732,A,A,A,72.426036,False,False,False
+Wizard/Order of Scribes/TCE,3,56.116752,-0.029732,A,A,A,71.065089,False,False,False
+Wizard/Transmuter/AU,3,56.430831,-0.029659,A+,A+,S,80.207101,False,True,False
+Wizard/War Magic/XGE,3,56.256442,-0.034659,A+,A,A+,74.585799,True,False,False
+Artificer/Alchemist/EFA,4,60.512610,-1.339192,S,A,A+,75.996055,True,True,False
+Artificer/Armorer/EFA,4,60.239423,-1.328128,S,A,A,70.867850,True,True,False
+Artificer/Artillerist/EFA,4,62.226882,-1.343739,S,S,S,86.508876,False,False,False
+Artificer/Battle Smith/EFA,4,63.915942,-1.366958,S,S,S,89.714004,False,False,False
+Artificer/Cartographer/EFA,4,59.812178,-1.477981,A+,A,A,66.380671,True,True,False
+Artificer/Reanimator/RHW,4,60.012648,-1.341361,S,A,A,68.047337,True,True,False
+Barbarian/Path of Wild Magic/TCE,4,46.228273,-1.211332,D+,D,D+,1.748252,True,False,False
+Barbarian/Path of the Battlerager/SCAG,4,46.142923,-1.211332,D+,D,D+,0.349650,True,False,False
+Barbarian/Path of the Beast/TCE,4,46.230421,-1.211332,D+,D,D+,2.447552,True,False,False
+Barbarian/Path of the Berserker/XPHB,4,48.412725,-1.233715,C-,D+,C-,12.237762,True,False,False
+Barbarian/Path of the Elements/WoW,4,46.751272,-1.211332,D+,D,D+,3.846154,True,False,False
+Barbarian/Path of the Giant/BGG,4,47.440615,-1.245853,D+,D+,D+,5.244755,False,False,False
+Barbarian/Path of the Spiritual Guardian/WoW,4,47.218420,-0.954295,D+,D+,D+,5.944056,False,False,False
+Barbarian/Path of the Storm Herald/XGE,4,46.268725,-1.211332,D+,D,D+,3.146853,True,False,False
+Barbarian/Path of the Wild Heart/XPHB,4,46.201315,-1.211332,D+,D,D+,1.048951,True,False,False
+Barbarian/Path of the World Tree/XPHB,4,47.256179,-1.211388,D+,D,D+,4.545455,True,False,False
+Barbarian/Path of the Zealot/XPHB,4,48.748181,-1.232321,C-,D+,C-,13.636364,True,False,False
+Bard/College of Creation/TCE,4,64.429895,-0.050529,S,S,S,91.923077,False,False,False
+Bard/College of Dance/XPHB,4,65.199268,-0.063849,S+,S+,S+,98.076923,False,False,False
+Bard/College of Eloquence/TCE,4,65.044127,-0.053757,S+,S+,S+,96.538462,False,False,False
+Bard/College of Glamour/XPHB,4,64.492120,-0.050529,S+,S,S+,94.230769,True,False,False
+Bard/College of Lore/XPHB,4,67.827771,0.001849,EX,EX,EX,100.000000,False,False,False
+Bard/College of Spirits/RHW,4,64.479586,-0.050529,S+,S,S+,93.461538,True,False,False
+Bard/College of Swords/XGE,4,64.445171,-0.050215,S,S,S,92.692308,False,False,False
+Bard/College of Valor/XPHB,4,64.779725,-0.046427,S+,S+,S+,95.769231,False,False,False
+Bard/College of Whispers/XGE,4,64.542443,-0.050529,S+,S+,S+,95.000000,False,False,False
+Bard/College of the Moon/FRHoF,4,65.066918,-0.075081,S+,S+,S+,97.307692,False,False,False
+Cleric/Ambition Domain (PSA)/PSA,4,59.705711,0.018477,A+,A+,S,82.598619,False,True,False
+Cleric/Arcana Domain/AU,4,65.988713,-0.207043,S+,S+,S+,99.038462,False,False,False
+Cleric/Death Domain/DMG,4,59.100874,0.018942,A,A,A+,74.778107,False,True,False
+Cleric/Discipline Domain/WoW,4,65.410026,-0.035086,S+,S+,S+,98.653846,False,False,False
+Cleric/Forge Domain/XGE,4,59.980968,0.047867,A+,S,S,84.521696,True,True,False
+Cleric/Grave Domain/RHW,4,59.137891,0.058441,A,A,A+,77.214004,False,True,False
+Cleric/Knowledge Domain/FRHoF,4,62.141478,-0.259593,S,S,S,88.880671,False,False,False
+Cleric/Life Domain/XPHB,4,59.236202,0.047521,A,A,A+,77.983235,False,True,False
+Cleric/Light Domain/XPHB,4,58.643662,-0.080213,A,A,A,67.214004,False,False,False
+Cleric/Nature Domain/PHB,4,59.100371,0.051093,A,A,A+,75.162722,False,True,False
+Cleric/Order Domain/TCE,4,59.126332,0.051093,A,A,A+,76.829389,False,True,False
+Cleric/Peace Domain/TCE,4,59.389889,0.018942,A,A,A+,79.906312,False,True,False
+Cleric/Shadow Domain/WoW,4,58.962056,0.018942,A,A,A,72.470414,False,False,False
+Cleric/Solidarity Domain (PSA)/PSA,4,59.054101,0.013366,A,A,A,72.855030,False,False,False
+Cleric/Strength Domain (PSA)/PSA,4,59.663236,0.013366,A+,A+,S,82.214004,False,True,False
+Cleric/Tempest Domain/PHB,4,59.547926,0.019057,A+,A+,S,81.060158,False,True,False
+Cleric/Trickery Domain/XPHB,4,60.105621,-0.001180,S,S,S,84.906312,False,False,False
+Cleric/Twilight Domain/TCE,4,59.194168,0.041838,A,A,A+,77.598619,False,True,False
+Cleric/War Domain/XPHB,4,59.540049,0.032295,A,A+,S,81.444773,True,True,False
+Cleric/Zeal Domain (PSA)/PSA,4,59.617503,0.004963,A+,A+,S,81.829389,False,True,False
+Druid/Circle of Dreams/XGE,4,58.912186,-1.189293,A,B+,A,63.705621,True,False,False
+Druid/Circle of Spores/TCE,4,58.014539,-1.190648,B+,B+,B+,56.960059,False,False,False
+Druid/Circle of Wildfire/TCE,4,58.263287,-1.168716,A,B+,A,61.383136,True,False,False
+Druid/Circle of the Land/XPHB,4,57.849042,-1.161295,B+,B+,B+,54.460059,False,False,False
+Druid/Circle of the Moon/XPHB,4,58.257179,-1.190648,A,B+,A,60.421598,True,False,False
+Druid/Circle of the Sea/XPHB,4,57.666633,-1.162186,B+,B,B+,52.729290,True,False,False
+Druid/Circle of the Shepherd/XGE,4,58.116763,-1.190648,A,B+,B+,58.690828,True,True,False
+Druid/Circle of the Stars/XPHB,4,59.473005,-1.183470,A,A,A,64.667160,False,False,False
+Fighter/Arcane Archer/AU,4,48.376197,-0.110747,C-,C-,C,25.874126,False,True,False
+Fighter/Banneret/FRHoF,4,52.478059,-0.217359,C+,C+,C+,35.116550,False,False,False
+Fighter/Battle Master/XPHB,4,53.598360,-3.674382,C+,C,C+,33.076923,True,False,False
+Fighter/Cavalier/XGE,4,48.246576,-0.258610,C-,D+,C-,16.573427,True,False,False
+Fighter/Champion/XPHB,4,50.344181,-0.522518,C+,C,C+,32.377622,True,False,False
+Fighter/Echo Knight/EGW,4,50.299459,-0.517200,C+,C,C+,31.678322,True,False,False
+Fighter/Eldritch Knight/XPHB,4,52.003078,0.213799,C+,C+,C+,34.417249,False,False,False
+Fighter/Psi Warrior/XPHB,4,52.295449,0.006033,C+,C+,C+,35.815851,False,False,False
+Fighter/Rune Knight/TCE,4,48.381361,-0.249499,C-,C-,C,21.678322,False,True,False
+Fighter/Samurai/XGE,4,52.541733,-0.098581,C+,C+,C+,36.515152,False,False,False
+Fighter/Sorrow Knight/DnDBeyondDrops,4,49.956977,-0.307513,C,C,C+,30.979021,False,True,False
+Monk/Warrior of Mercy/XPHB,4,50.126932,-1.194859,C+,C,C,28.041958,True,True,False
+Monk/Warrior of Mystic Brews/WoW,4,50.413551,-1.141646,C+,C,C,29.510490,True,True,False
+Monk/Warrior of Shadow/XPHB,4,49.170395,-1.072316,C,C-,C,20.209790,True,False,False
+Monk/Warrior of the Elements/XPHB,4,49.245656,-1.068947,C,C-,C,23.776224,True,False,False
+Monk/Warrior of the Mystic Arts/AU,4,48.036924,-1.057545,C-,D+,C-,10.839161,True,False,False
+Monk/Warrior of the Open Hand/XPHB,4,49.084503,-1.068947,C,C-,C-,19.510490,True,True,False
+Monk/Way of the Ascendant Dragon/FTD,4,49.472876,-0.946074,C,C-,C,26.573427,True,False,False
+Monk/Way of the Astral Self/TCE,4,49.396387,-1.148351,C,C-,C,25.174825,True,False,False
+Monk/Way of the Kensei/XGE,4,49.231733,-1.072316,C,C-,C,23.076923,True,False,False
+Monk/Way of the Long Death/SCAG,4,49.223225,-1.072316,C,C-,C,22.377622,True,False,False
+Monk/Way of the Sun Soul/XGE,4,49.280968,-1.072316,C,C-,C,24.475524,True,False,False
+Paladin/Oath of Conquest/XGE,4,53.938037,-0.249273,C+,C+,C+,39.364802,False,False,False
+Paladin/Oath of Devotion/XPHB,4,55.285480,-0.198777,B,B,B,43.851981,False,False,False
+Paladin/Oath of Glory/XPHB,4,55.116003,-0.264995,B,B,B,43.210956,False,False,False
+Paladin/Oath of Redemption/XGE,4,54.975355,-0.224122,B,B,B,42.569930,False,False,False
+Paladin/Oath of Vengeance/XPHB,4,56.157181,-0.210316,B,B,B+,50.744576,False,True,False
+Paladin/Oath of the Ancients/XPHB,4,54.163431,-0.205786,B,C+,B,40.646853,True,False,False
+Paladin/Oath of the Crown/SCAG,4,54.459468,-0.244007,B,B,B,41.287879,False,False,False
+Paladin/Oath of the Ebon Blade/WoW,4,50.488997,-0.184139,C+,C+,C+,33.747086,False,False,False
+Paladin/Oath of the Holy/WoW,4,54.562463,-0.205863,B,B,B,41.928904,False,False,False
+Paladin/Oath of the Noble Genies/FRHoF,4,54.001305,-0.249273,B,C+,B,40.005828,True,False,False
+Paladin/Oath of the Watchers/TCE,4,55.453108,-0.205243,B,B,B,45.192308,False,False,False
+Paladin/Oathbreaker/DMG,4,53.778786,-0.249273,C+,C+,C+,38.723776,False,False,False
+Ranger/Beast Master/XPHB,4,49.012038,-1.311420,C,D+,C-,14.335664,True,True,False
+Ranger/Demon Hunter/WoW,4,48.168180,-1.352506,C-,D+,D+,9.440559,True,True,False
+Ranger/Drakewarden/FTD,4,48.160302,-1.289604,C-,D+,C-,10.139860,True,False,False
+Ranger/Fey Wanderer/XPHB,4,55.107319,-0.007661,B,B,B,44.522145,False,False,False
+Ranger/Gloom Stalker/XPHB,4,48.541556,-1.286002,C-,D+,C-,12.937063,True,False,False
+Ranger/Hollow Warden/RHW,4,47.677739,-1.324792,D+,D+,D+,6.643357,False,False,False
+Ranger/Horizon Walker/XGE,4,48.461720,-1.324792,C-,D+,C-,11.538462,True,False,False
+Ranger/Hunter/XPHB,4,47.937346,-1.288748,D+,D+,D+,8.041958,False,False,False
+Ranger/Monster Slayer/XGE,4,48.090793,-1.298155,C-,D+,D+,8.741259,True,True,False
+Ranger/Swarmkeeper/TCE,4,49.401293,-1.407518,C,D+,C-,18.041958,True,True,False
+Ranger/Winter Walker/FRHoF,4,47.819437,-1.324792,D+,D+,D+,7.342657,False,False,False
+Rogue/Arcane Trickster/XPHB,4,53.068111,0.001810,C+,C+,C+,38.018648,False,False,False
+Rogue/Assassin/XPHB,4,48.802935,-0.018773,C,C-,C,27.307692,True,False,False
+Rogue/Inquisitive/XGE,4,47.974982,-0.007746,D+,D+,C-,15.839161,False,True,False
+Rogue/Mastermind/XGE,4,47.958181,-0.014600,D+,D+,C-,15.069930,False,True,False
+Rogue/Phantom/RHW,4,48.952020,-0.014832,C,C,C,28.776224,False,False,False
+Rogue/Scion of the Three/FRHoF,4,48.021896,-0.014600,C-,D+,C-,18.776224,True,False,False
+Rogue/Scout/XGE,4,49.584386,-0.014987,C,C,C+,30.244755,False,True,False
+Rogue/Soulknife/XPHB,4,53.039842,-0.006341,C+,C+,C+,37.249417,False,False,False
+Rogue/Swashbuckler/WoW,4,48.008079,-0.014600,C-,D+,C-,17.307692,True,False,False
+Rogue/Thief/XPHB,4,48.125502,-0.014600,C-,C-,C,20.944056,False,True,False
+Sorcerer/Aberrant Sorcery/XPHB,4,59.286377,-0.403416,A,A,A,69.842209,False,False,False
+Sorcerer/Clockwork Sorcery/XPHB,4,60.503351,-0.563386,S,A+,S,83.944773,True,False,False
+Sorcerer/Divine Soul/XGE,4,61.799493,-0.403783,S,S,S,87.534517,False,False,False
+Sorcerer/Draconic Sorcery/XPHB,4,59.899925,-0.386028,A+,A,S,80.483235,True,True,False
+Sorcerer/Lunar Sorcery/DSotDQ,4,59.149448,-0.403416,A,A,A,69.072978,False,False,False
+Sorcerer/Pyromancer (PSK)/PSK,4,59.387263,-0.413019,A,A,A,71.893491,False,False,False
+Sorcerer/Shadow Sorcery/RHW,4,59.747830,-0.413445,A+,A,A+,78.560158,True,False,False
+Sorcerer/Spellfire Sorcery/FRHoF,4,61.943905,-0.407172,S,S,S,88.303748,False,False,False
+Sorcerer/Storm Sorcery/XGE,4,59.478323,-0.403416,A,A,A+,73.431953,False,True,False
+Sorcerer/Wild Magic Sorcery/XPHB,4,59.505101,-0.403416,A,A,A+,74.201183,False,True,False
+Warlock/Archfey Patron/XPHB,4,56.385668,0.304428,B,B+,B+,55.325444,True,True,False
+Warlock/Celestial Patron/XPHB,4,60.328425,0.155687,S,S,S,85.483235,False,False,False
+Warlock/Fiend Patron/XPHB,4,59.698490,0.200375,A+,A+,S,83.175542,False,True,False
+Warlock/Great Old One Patron/XPHB,4,55.974584,-0.141271,B,B,B,48.264300,False,False,False
+Warlock/The Fathomless/TCE,4,56.543879,0.304428,B,B+,B+,57.825444,True,True,False
+Warlock/The Genie/TCE,4,59.660809,-0.304843,A+,A,A+,79.329389,True,False,False
+Warlock/The Hexblade/XGE,4,56.764614,0.257223,B+,B+,B+,59.556213,False,False,False
+Warlock/The Undying/SCAG,4,56.380491,0.304428,B,B+,B+,53.594675,True,True,False
+Warlock/Undead Patron/RHW,4,56.425472,0.304428,B,B+,B+,56.094675,True,True,False
+Warlock/Vestige Patron/AU,4,57.168266,0.150363,B+,B+,A,62.248521,False,True,False
+Wizard/Abjurer/XPHB,4,58.930382,-1.265324,A,B+,A,62.928994,True,False,False
+Wizard/Bladesinger/FRHoF,4,57.204322,-1.276844,B+,B,B+,50.128205,True,False,False
+Wizard/Chronurgy Magic/EGW,4,61.557433,2.424266,S,S,S,91.242604,False,False,False
+Wizard/Conjurer/AU,4,57.535885,-1.277115,B+,B,B+,51.952663,True,False,False
+Wizard/Diviner/XPHB,4,61.368266,-3.061647,S,A,A,65.443787,True,True,False
+Wizard/Enchanter/AU,4,62.750659,-0.023413,S,S,S,90.650888,False,False,False
+Wizard/Evoker/XPHB,4,57.183047,-1.276592,B+,B,B,48.944773,True,True,False
+Wizard/Graviturgy Magic/EGW,4,57.081457,-1.278742,B+,B,B,47.583826,True,True,False
+Wizard/Illusionist/XPHB,4,57.058277,-1.277115,B+,B,B,46.992110,True,True,False
+Wizard/Necromancer/AU,4,57.056739,-1.277115,B+,B,B,46.400394,True,True,False
+Wizard/Order of Scribes/TCE,4,57.055895,-1.277115,B+,B,B,45.808679,True,True,False
+Wizard/Transmuter/AU,4,57.300191,-1.276263,B+,B,B+,51.360947,True,False,False
+Wizard/War Magic/XGE,4,57.202637,-1.276709,B+,B,B,49.536489,True,True,False
