@@ -105,6 +105,19 @@ class Cold:
         if not buckets or abs(sum(buckets.values())-1)>1e-8:raise ValueError(('incomplete funded draws',who,lv,win,stock))
         return tuple({'profiles':tuple(bodies[q] for q in ks),'profile_keys':ks,'weight':w,'source':'printed-rules-and-growth'} for ks,w in buckets.items())
     def prepared(self,k,l,w,s,*,cohort):
+        # barbs_early_alias.physical and barbs_fixed_integrate.apply_early
+        # used the actual first seat before these subclasses came online.
+        # Inherit its paid spell swap only. Keep the publisher's opponents,
+        # samples, comparison seats and training seeds in one_packet.
+        if cohort == 1 and l <= 2 and k not in (REF, FIXED):
+            profile = self.names[k]
+            base = profile['class_name']
+            if (not profile['official'] and not profile['base']
+                    and ((base == 'Wizard' and l == 2) or base == 'Sorcerer')):
+                if self.paid.SHARES.get(base):
+                    raise ReplayRequired({'identity': k, 'level': l,
+                                          'reason': 'revalidate early funded seats'})
+                return self.prepared_tuple(base, l, w, s, 0, 'base')
         arm=self.current_arm if cohort==0 and k not in (REF,FIXED) else 'base'
         return self.prepared_tuple(k,l,w,s,cohort,arm)
     def executable(self,key,lv):

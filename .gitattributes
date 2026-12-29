@@ -30,3 +30,4 @@ dpr/**/*.mjs whitespace=-blank-at-eof,blank-at-eol,space-before-tab,cr-at-eol
 docs/work-notes/published-coverage/barbs_ambuscade.py whitespace=-blank-at-eof,-blank-at-eol,space-before-tab,cr-at-eol
 docs/work-notes/published-coverage/character_spells.py whitespace=-blank-at-eof,-blank-at-eol,space-before-tab,cr-at-eol
 docs/work-notes/published-coverage/official_damage_weapon.inc whitespace=-blank-at-eof,-blank-at-eol,space-before-tab,cr-at-eol
+tools/adventure_structures/** -text
