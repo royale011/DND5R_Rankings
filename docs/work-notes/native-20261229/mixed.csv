@@ -1,0 +1,13 @@
+stage,cases,diceRequests,mode,cores,sceneMS,diceMS,finalMS,totalMS,hot,reason,cold,rankEligible
+registered,232,3,cpu,16,84.9486,4.8743,1.1427,93.2685,cpu,inconclusive,cpu,False
+registered,232,3,sequential,16,86.9049,3.7212,1.1715,93.5011,cpu,inconclusive,cpu,False
+registered,232,3,reserve,15,81.9634,4.2557,1.1673,85.0033,cpu,inconclusive,cpu,False
+registered,232,3,share,16,82.1245,4.7855,1.1193,85.913,cpu,inconclusive,cpu,False
+separate,36,3,cpu,16,13.8145,8.6666,1.0062,23.7703,reserve,confirmed,cpu,False
+separate,36,3,sequential,16,14.1056,8.1341,1.0007,23.5939,reserve,confirmed,cpu,False
+separate,36,3,reserve,15,14.8014,8.2602,0.7139,17.5956,reserve,confirmed,cpu,False
+separate,36,3,share,16,14.62,9.2275,0.7097,17.4972,reserve,confirmed,cpu,False
+burst,232,144,cpu,16,82.941,137.4748,4.1021,226.6763,reserve,confirmed,cpu,False
+burst,232,144,sequential,16,87.73,50.8465,3.1804,143.5221,reserve,confirmed,cpu,False
+burst,232,144,reserve,15,88.5895,58.5841,1.6026,93.2698,reserve,confirmed,cpu,False
+burst,232,144,share,16,97.1056,69.0391,1.4972,101.9608,reserve,confirmed,cpu,False
