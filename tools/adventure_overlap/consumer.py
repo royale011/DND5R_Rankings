@@ -11,16 +11,25 @@ import hashlib, gzip, sys, json, shutil, heapq, time, gc
 from pathlib import Path
 from time import perf_counter_ns as tick
 from statistics import median
-from strength.node_memory import MiB
-from strength.adventure.chain_catalog import require
-from strength.adventure.validation import encode
+
+MiB = 1 << 20
+
+
+def require(ok, why):
+    if not ok:
+        raise ValueError(why)
+
+
+def encode(doc):
+    return json.dumps(
+        doc, sort_keys=True, ensure_ascii=False, allow_nan=False, separators=(",", ":")
+    ).encode()
+
 
 if __package__:
     from .receipt_plan import Plan
-    from .price_tables import validate, PROOFS
 else:
     from receipt_plan import Plan
-    from price_tables import validate, PROOFS
 
 
 def initial(layout):
@@ -251,6 +260,7 @@ ARMS = {
 
 def execute(kit, prices_file, source, disk, out):
     from turnover import run
+    from price_tables import validate, PROOFS
 
     calibrated = json.loads(prices_file.read_bytes())
     credits = hashlib.sha256(encode(calibrated)).hexdigest()

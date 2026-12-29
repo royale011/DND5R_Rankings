@@ -33,8 +33,10 @@ def report(folder, dest):
             round(float(r["waitingForFeedMS"]), 3),
             round(float(r["savedVsAMS"]), 3),
             int(r["wins"]),
+            host,
         ]
-        for r in rows("four-arms.csv")
+        for host, name in (("linux16", "four-arms.csv"), ("windows8", "four-pc.csv"))
+        for r in rows(name)
     ]
     text = Path(__file__).with_name("curve.html.in").read_text(encoding="utf-8")
     data = json.dumps([costs, pairs], separators=(",", ":")).replace("<", "\\u003c")

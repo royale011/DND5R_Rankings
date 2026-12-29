@@ -60,4 +60,6 @@ python3 "$u/ready.py" build "$cache" "$day" "$t/material"
 4. `retention.py ROOT FULL PAIR` 在已准备的两个运行包里产生两份公开资料清单，要求 `ROOT/sight/town`、`ROOT/sight/road`、`ROOT/day/ref/2E-fast` 均可核对。另带 `price_test.py receipt_plan.py`。在各自节点运行 `price_test.py DEST --run`。两机只比较共同的 3A 和 2E，保留全体用于 A 机的成本回放。缓存预算包含签收内容和索引开销，观察日志另记。第一次校准会在独立运行包生成部分已展开副本，再次测量要新目录。
 5. `consumer.py KIT COSTS FULL DISK OUT` 通过已校准的 680 份回执和独立数值包做受控交叉实验。按本机的 Python 搜索路径提供项目根、`strength` 与测试目录。用新进程隔开启动器高水位，Linux 同看 `VmHWM` 与 `ru_maxrss`。记录里的 `source` 与 `mixed` 分别为按题和混排，`feed` 与 `last` 是 D 组只启用单项调度的对照。严禁把受控生成的请求当作玩家实际采取的行动。
 
+在 Windows 复查交叉试验时，将已核过的共同输入与上一节的完整数值包放在新的临时目录。使用同机 `price_test.py` 和 `pipeline.py` 的记录，分别命名为 `prices.json` 和 `validation.json`。另加本目录的 `consumer.py portable_consumer.py local_plan.py`。运行 `python -IB portable_consumer.py DEST --run`，按目录内原始证明验证批量、版本和温度。没有原始输入时，只复算随项目提供的 `orders.json.xz`。两机时钟分表，图中按设备切换。
+
 CPU 回退必须使用同一组已登记的输入、顺序和随机流。身份不明、内存读数不可用或旧代码也无法通过验收就隔离结果。复现失败保留失败记录，不以空输出、部分答案、变动阈值或缩水任务继续报时。

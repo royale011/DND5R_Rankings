@@ -14,8 +14,8 @@
 <table><thead><tr><th>保留策略</th><th>毫秒</th><th>命中</th><th>边际秒/GiB</th></tr></thead><tbody id="body"></tbody></table>
 <p id="note" aria-live="polite"></p><small>边际值用相邻两档的配对节时除以增加的预算。负值表示本次加量反而更慢。曲线按容量的实际间距绘制，连接线仅供阅读。没有清空系统文件缓存。</small></section>
 <section><h2>请求可以改序时，先做什么？</h2>
-<p class="sub">只在 Linux 核显机试验。固定 592 次回执检查和 416 批独立投骰，模拟不同到达条件。每组四轮，条形从零起算。此处只调整已就绪任务的顺序。</p>
-<div class="filters"><label>外部顺序<select id="order"><option value="source">按题进入</option><option value="mixed">两题混排</option></select></label><label>容量<select id="room"><option>2</option><option>32</option></select>MiB</label></div>
+<p class="sub">随上方设备切换。固定 592 次回执检查和 416 批独立投骰，模拟不同到达条件。每组四轮，条形从零起算。此处只调整已就绪任务的顺序。</p>
+<div class="filters"><label>设备<select id="device"><option value="linux16">Linux · 16 核机</option><option value="windows8">Windows · 8 核机</option></select></label><label>外部顺序<select id="order"><option value="source">按题进入</option><option value="mixed">两题混排</option></select></label><label>容量<select id="room"><option>2</option><option>32</option></select>MiB</label></div>
 <figure id="bars"></figure><p id="delta" aria-live="polite"></p><small>只换缓存用已知的剩余需求决定保留。改派工时优先补充设备需要的同类工作，内存紧张时也优先完成最后一位使用者。配对节时先算同轮之差，再取中位数。</small></section>
 <footer>PR #4 研究记录　·　公开回执重放　·　没有改动角色得分或采样。图一按单核测读回和核验，图二计入排空、投骰结果落盘与核验，编译和设备冷启动另计。这些时间只对应所测工作。</footer>
 <script>
@@ -38,9 +38,9 @@ function draw(){
  svg.innerHTML=s;el('body').innerHTML=[base,...selected].map(r=>'<tr><td><i style="background:'+styles[r[3]][1]+'"></i>'+styles[r[3]][0]+'</td><td>'+r[5].toFixed(2)+'</td><td>'+r[6]+'</td><td>'+(r[4]?r[7].toFixed(3):'—')+'</td></tr>').join('');
  const diff=base[5]-selected.find(v=>v[3]==='demand')[5];
  el('note').textContent='在 '+k+' MiB 下，按已知需求保留的耗时中位数较无缓存'+(diff>0?'缩短':'增加')+' '+Math.abs(diff).toFixed(2)+' 毫秒。';
- const mode=groups.filter(r=>r[0]===val('order')&&r[1]===+val('room')&&r[2].length===1),labels=['A　最近使用','B　只换缓存','C　只改派工','D　两项都改'];
- el('bars').innerHTML=mode.map((r,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><div style="width:'+r[3]*100/155+'%"></div></div><strong>'+r[3].toFixed(2)+' ms</strong></div>').join('');
+ el('device').value=val('host');const mode=groups.filter(r=>r[0]===val('order')&&r[1]===+val('room')&&r[2].length===1&&r[8]===val("host")),labels=['A　最近使用','B　只换缓存','C　只改派工','D　两项都改'];
+ el('bars').innerHTML=mode.map((r,i)=>'<div class="bar"><span>'+labels[i]+'</span><div class="track"><div style="width:'+r[3]*100/(r[8]==="linux16"?155:340)+'%"></div></div><strong>'+r[3].toFixed(2)+' ms</strong></div>').join('');
  const r=mode[3];el('delta').textContent='D 相对 A 的配对节时为 '+r[6].toFixed(2)+' 毫秒，4 轮中快了 '+r[7]+' 轮。等待补充设备工作的时间从 '+mode[0][5].toFixed(2)+' 变为 '+r[5].toFixed(2)+' 毫秒。';
 }
-document.querySelectorAll('select').forEach(s=>s.onchange=draw);window.onresize=draw;draw();
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);el('device').onchange=()=>{el('host').value=val('device');draw()};window.onresize=draw;draw();
 </script></main></body></html>

@@ -185,7 +185,7 @@ class Residency(unittest.TestCase):
             out = Path(t)
             for script in (trace_tables, value, price_tables, schedule_tables):
                 script.report(EVIDENCE, out)
-            self.assertEqual(len(list(out.glob("*.csv"))), 11)
+            self.assertEqual(len(list(out.glob("*.csv"))), 12)
             for name in out.glob("*.csv"):
                 self.assertEqual(
                     name.read_bytes(), (EVIDENCE / name.name).read_bytes(), name.name
@@ -198,6 +198,13 @@ class Residency(unittest.TestCase):
                 (EVIDENCE / "cache.html").read_bytes(),
             )
             source = outcomes.xz(EVIDENCE / "scheduler.json.xz")
+            held = outcomes.xz(EVIDENCE / "orders.json.xz")
+            self.assertEqual(held["reference"], source["control"]["reference"])
+            self.assertEqual(len(held["rows"]), 96)
+            self.assertEqual(
+                {r["proof"] for r in held["rows"]},
+                {source["control"]["rows"][0]["proof"]},
+            )
             source["live"]["rows"][0]["objects"] -= 1
             with self.assertRaises(ValueError):
                 schedule_tables.long_run(source)

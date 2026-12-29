@@ -167,14 +167,15 @@ def releases(doc):
     return rows
 
 
-def controls(doc, part):
+def controls(doc, part, *, host=0):
     experiment = doc["control"]
     require(
         hashlib.sha256(encode(part)).hexdigest() == experiment["prior"]
         and not experiment["rankEligible"],
         "wrong costs",
     )
-    index, prices = validate(part, PROOFS[0])
+    index, prices = validate(part, PROOFS[host])
+    metric = "WorkingSet" if host else "Anon"
     keys = {i: index[i][0] + index[i][1] for i in range(384, 680)}
     expected = hashlib.sha256(
         encode([(j, p, index[j][1].hex()) for j in keys for p in (0, 1)])
@@ -283,8 +284,12 @@ def controls(doc, part):
                 eligibleBytes=mid(lambda r: r["lastEligible"]),
                 removedBytes=mid(lambda r: r["retired"]),
                 maxCharged=max(r["peak"] for r in v.values()),
-                peakAnon=max(r["peakAnon"] for r in v.values()),
-                anonDrop=mid(lambda r: r["peakAnon"] - r["afterAnon"]),
+                **{
+                    "peak" + metric: max(r["peak" + metric] for r in v.values()),
+                    metric.lower() + "Drop": mid(
+                        lambda r: r["peak" + metric] - r["after" + metric]
+                    ),
+                },
                 peakC=max(r["peakC"] for r in v.values()),
                 gcAndCoolMS=mid(lambda r: r["cool"]) / 1e6,
                 rankEligible=False,
@@ -333,6 +338,16 @@ def report(folder, out):
     table(out / "fleet.csv", long_run(doc))
     table(out / "release.csv", releases(doc))
     table(out / "four-arms.csv", controls(doc, observations[B[0]]))
+    more = xz(folder / "orders.json.xz")
+    require(
+        more["platform"] == "win32"
+        and more["cores"] == 8
+        and more["depth"] == selections[1]["slots"]
+        and more["devices"] == [doc["health"][B[1]]["backend"]]
+        and more["reference"] == doc["control"]["reference"],
+        "different controls",
+    )
+    table(out / "four-pc.csv", controls({"control": more}, observations[B[1]], host=1))
 
 
 if __name__ == "__main__":
