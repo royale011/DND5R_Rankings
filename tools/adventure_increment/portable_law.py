@@ -8,6 +8,7 @@ sys.path.insert(0, str(BASE))
 from host_compare import limit, check
 from devices import guarded, phys
 from node_memory import load, Budget, MiB
+from law_values import parse
 
 
 def stamp(b):
@@ -95,19 +96,10 @@ def run():
                 out.flush()
                 os.fsync(out.fileno())
             elapsed = start() - at
-            data = [
-                list(map(float, line.split()))
-                for line in path.read_bytes().splitlines()
-            ]
-            check(
-                len(data) == 14610
-                and all(
-                    len(r) == 13 and 0 <= r[2] <= 1 and r[-1] < 1e-10 for r in data
-                ),
-                "response",
-            )
+            data = parse(path.read_bytes())
+            check(len(data) == 14610, "response")
             binary = json.dumps(
-                [r[:4] for r in data], separators=(",", ":"), allow_nan=False
+                [r.moments() for r in data], separators=(",", ":"), allow_nan=False
             ).encode()
             if previous is None:
                 previous = binary
@@ -118,9 +110,9 @@ def run():
                     mode=name,
                     wall=elapsed,
                     accepted=start() - at,
-                    solve=int(sum(r[10] for r in data)),
-                    peak=int(max(r[9] for r in data)),
-                    cells=int(sum(r[5] for r in data)),
+                    solve=int(sum(r.solve_ns for r in data)),
+                    peak=int(max(r.peak for r in data)),
+                    cells=int(sum(r.cells for r in data)),
                 )
             )
     print(
@@ -128,6 +120,7 @@ def run():
             dict(
                 source=stamp((BASE / "absorb.cpp").read_bytes()),
                 input=stamp(rows),
+                format="LAW2",
                 values=stamp(previous),
                 cores=1,
                 compiler=version,

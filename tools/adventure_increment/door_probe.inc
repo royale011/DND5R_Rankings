@@ -44,4 +44,5 @@
     personal,steps:moments.map(q=>[q[0],q[1],q[2],digest(q)]),figures:credit.halfUnits,dead,paid,counts:count,burden:h.burden(),opening:prefix,
     material:r.state.material.map(x=>x.reason),journal:digest(history),state:digest(r.state),
     payments:traceKey(s),rankEligible:false};
+  result.casting=settle(query,begin,end,s.audit(),result);
   return result;

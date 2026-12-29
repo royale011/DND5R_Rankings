@@ -19,6 +19,7 @@ from strength.adventure.validation import encode, digest
 from strength.physical_workers import physical_cpus
 from stage_opening import SUB
 from caster13 import admitted
+from power_grants import check as check_powers
 
 ACTORS = ("Ref", "Fighter", SUB[0], "Cleric", SUB[1], "Wizard", SUB[2])
 BOTH = ("square", "alternating")
@@ -75,6 +76,7 @@ def inputs_seal(src):
                 continue
             if base == here and p.name not in (
                 "caster13.py",
+                "power_grants.py",
                 "rotate13.py",
                 "stage_opening.py",
             ):
@@ -203,6 +205,15 @@ def play(input, choices, paths, case, actors, variant, seal="", saved=None):
                         old_row = saved.get(identity)
                         if old_row is not None and old_row[5] == ticket:
                             meter["hit", task] += 1
+                            require(tuple(old_row[:5]) == identity, "not this seat")
+                            check_powers(
+                                name,
+                                slot,
+                                old_row[8],
+                                profile=j,
+                                share=weight,
+                                card=candidate,
+                            )
                             plays.append(old_row)
                             continue
                         events.clear()
@@ -237,6 +248,7 @@ def play(input, choices, paths, case, actors, variant, seal="", saved=None):
                                     "live",
                                 ),
                             ]
+                        check_powers(name, slot, actions, card=candidate)
                         meter[name, task] += now() - begin
                         plays.append(
                             [

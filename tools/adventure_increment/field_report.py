@@ -12,9 +12,9 @@ from strength.adventure.volunteer_trios import DETAIL
 from strength.adventure.volunteer_confirm import fresh
 from stage_opening import SUB
 from totals import load
+from power_grants import EVENTS as SKILLS, check as check_powers
 
 CORE = ("Ref", "Fighter", SUB[0])
-SKILLS = ("disciple", "preserve", "blessed", "potent", "empowered", "sculpt")
 
 
 def guarded(root, name):
@@ -140,16 +140,9 @@ def read_job(root, name, reference=None):
                     "road status",
                 )
                 counts["roadSafe"] += int(road[0]).bit_count() * w
+            check_powers(role, case[1].index(0), actions, profile=idx, share=w)
             for op in actions:
                 if op[0] in SKILLS:
-                    require(
-                        op[1] == case[1].index(0) and role in SUB[1:], "unowned power"
-                    )
-                    if op[0] == "sculpt":
-                        require(
-                            len(op[-1]) <= op[-2] + 1 and op[1] not in op[-1],
-                            "bad protection",
-                        )
                     details[k]["calls_" + op[0]] += 1
             for used in {op[0] for op in actions if op[0] in SKILLS}:
                 counts["any_" + used] += w

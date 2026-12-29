@@ -15,6 +15,9 @@ def key(q):
 
 
 def accepted(q, t):
+    from cast_ledger import check
+
+    check(q, t)
     require(
         not t["rankEligible"]
         and q["ruler"] in ("square", "alternating")
@@ -40,7 +43,7 @@ def accepted(q, t):
     )
 
 
-def run(edition, matrix, out, group, *, batch=8):
+def run(edition, matrix, out, group, *, batch=8, earlier=None):
     require(1 <= batch <= 128, "batch bound")
     begun = now()
     out.mkdir(exist_ok=True)
@@ -76,6 +79,31 @@ def run(edition, matrix, out, group, *, batch=8):
     cpus = physical_cpus()
     require(1 <= len(cpus) <= 8 and out.resolve().is_relative_to("/tmp"), "isolated")
 
+    carried = {}
+    if earlier is not None:
+        from pair_plan import PRIOR, RUNNER, sha
+        from cast_ledger import book
+        from twins import archive
+        from strength.adventure.continuity_edition import opened
+
+        # The earlier verifier rejected a legal approach when a stale
+        # patient was present. In the fixed sealed program the only
+        # treatment targets are patient (touch) and shoulder (arrival).
+        # Every old successful charge equals the actual recipient. There
+        # is no new action or changed actor in the corrected observer.
+        require(
+            earlier.resolve().is_relative_to("/tmp")
+            and earlier.resolve() != out.resolve()
+            and group == "baselines"
+            and bundle.name == book()["edition"]
+            and sha(source) == RUNNER
+            and os.getenv("D5R_ORIGINAL", "no") == "no"
+            and os.getenv("D5R_SNAPSHOT", "fixed") == "fixed",
+            "no migration",
+        )
+        opened(bundle)
+        old = archive()
+
     def task(n):
         chunk = jobs[n : n + batch]
         name = str(n)
@@ -85,16 +113,52 @@ def run(edition, matrix, out, group, *, batch=8):
                 bundle.name,
                 hashlib.sha256(source.read_bytes()).hexdigest(),
                 os.environ.get("D5R_ORIGINAL", "no"),
-                os.environ.get("D5R_SNAPSHOT","fixed"),
+                os.environ.get("D5R_SNAPSHOT", "fixed"),
             ]
         )
         path = out / (name + ".gz")
-        if path.exists():
+        history = earlier / path.name if earlier is not None else None
+        if path.exists() and history is not None and history.exists():
+            require(
+                gzip.decompress(path.read_bytes())
+                == gzip.decompress(history.read_bytes()),
+                "inconsistent restored result",
+            )
+        if path.exists() and not (history is not None and history.exists()):
             saved = json.loads(gzip.decompress(path.read_bytes()))
             require(
-                saved["claim"] == claim and saved["proof"] == digest(saved["rows"]),
+                saved["claim"] == claim
+                and saved["proof"] == digest(saved["rows"])
+                and [q for q, r in saved["rows"]] == chunk,
                 "changed inputs",
             )
+            for q, r in saved["rows"]:
+                accepted(q, r)
+            return saved["proof"], saved["ns"], True
+        if earlier is not None and (earlier / path.name).exists():
+            raw = gzip.decompress((earlier / path.name).read_bytes())
+            saved = json.loads(raw)
+            require(
+                saved["claim"] == digest([chunk, bundle.name, PRIOR, "no", "fixed"])
+                and saved["proof"] == digest(saved["rows"])
+                and [q for q, r in saved["rows"]] == chunk,
+                "unknown previous packet",
+            )
+            for q, r in saved["rows"]:
+                accepted(q, r)
+                require(
+                    old[key(q)]
+                    == digest({k: v for k, v in r.items() if k != "casting"}),
+                    "changed observation",
+                )
+            carried[n] = [PRIOR, saved["claim"], saved["proof"]]
+            # Preserve the previous program's actual identity on disk.
+            if not path.exists():
+                with path.open("xb") as handle:
+                    handle.write(gzip.compress(raw, 1, mtime=0))
+                    handle.flush()
+                    os.fsync(handle.fileno())
+            require(gzip.decompress(path.read_bytes()) == raw, "damaged transfer")
             return saved["proof"], saved["ns"], True
         f = out / (name + ".orders")
         temp = out / (name + ".answers")
@@ -141,6 +205,7 @@ def run(edition, matrix, out, group, *, batch=8):
         batch=batch,
         source=hashlib.sha256(source.read_bytes()).hexdigest(),
         earlier=sum(r[-1] for r in records),
+        recovered=sorted(carried.items()),
         program=bundle.name,
         proof=digest([r[1] for r in records]),
         time=now() - begun,
@@ -156,4 +221,5 @@ if __name__ == "__main__":
         *map(Path, sys.argv[1:4]),
         sys.argv[4],
         batch=int(sys.argv[5]) if len(sys.argv) > 5 else 8,
+        earlier=Path(sys.argv[6]) if len(sys.argv) > 6 else None,
     )

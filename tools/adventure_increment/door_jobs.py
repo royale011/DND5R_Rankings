@@ -26,13 +26,24 @@ def runner(root):
     requires = '  // Detect the common failure in which the slot exists and a legal spell\n  // is prepared but a base-only payment registry silently hides its use.\n  for (const [i,m] of h.party.actors.entries()){\n    const a=m.actor;\n    if (!["Cleric","Wizard"].includes(a.p.cls))continue;\n    for(const spell of (a.p.cls==="Wizard"?["Magic Missile"]:["Healing Word","Cure Wounds"])){\n      const routes=m.sourceInventory.filter(g=>g.resource===spell && g.families?.includes("slot"));\n      const permitted=routes.some(g=>m.io.enumerate({actorId:m.id,claim:{spell,route:"slot",grantId:g.grantId}},m.io.snapshot()).length>0);\n      const available=a.prepared.has(spell)&&!!a.can(spell,0,{adventureFamily:"slot"})&&h.referee.gear.free(m.id)>0;\n      assert.equal(permitted,available,m.id+"/"+picks[i]+"/"+spell);\n    }\n  }\n'
     require(script.count("  const front = playMountain") == 1, "preflight")
     script = script.replace(
-        "  const front = playMountain", requires + "  const front = playMountain"
+        "  const front = playMountain",
+        requires + "  const settle=trackCasts(h,picks);\n  const front = playMountain",
+    )
+    from cast_ledger import book, BOOK_SHA
+
+    charges = (
+        (HERE / "door_commit.inc")
+        .read_text()
+        .replace("__RIGHTS__", encode(book()).decode())
+        .replace("__RIGHTS_SHA__", BOOK_SHA)
     )
     return (
         front
+        + charges
         + (HERE / "journal.inc").read_text()
         + """
-async function play({seed,picks,ruler,hero}){
+async function play(query){
+  const {seed,picks,ruler,hero}=query;
   const choice='ordinary',policy='observe',plan='wake';
 """
         + script

@@ -9,6 +9,7 @@ from strength.adventure.chain_catalog import require
 from strength.damage import actions
 from strength.damage.handoff import COLUMNS
 from finite import line
+from law_values import parse
 from totals import load, rolls, db
 
 NOW = time.perf_counter_ns
@@ -19,7 +20,9 @@ def runsolver(binary, items, arm):
     raw = subprocess.run(
         [binary, arm], input=items, stdout=subprocess.PIPE, check=True
     ).stdout
-    return [list(map(float, l.split())) for l in raw.splitlines()]
+    result = parse(raw)
+    require(len(result) == len(items.splitlines()), "incomplete probability stream")
+    return result
 
 
 def validate(binary):
@@ -58,7 +61,7 @@ def validate(binary):
                 rs / count,
                 es / count,
                 ks / count,
-                math.sqrt((ss / count - (es / count) ** 2) / 256),
+                ss / count - (es / count) ** 2,
             ]
             tests.append((line(job, 256), truth))
     # Guaranteed critical with a spend on each hit. The 11th hit must
@@ -78,7 +81,8 @@ def validate(binary):
         results = runsolver(binary, samples, mode)
         for item, (_, truth) in zip(results, tests, strict=True):
             require(
-                max(abs(x - y) for x, y in zip(item[:4], truth, strict=True)) < 1e-11,
+                max(abs(x - y) for x, y in zip(item.moments()[:4], truth, strict=True))
+                < 1e-11,
                 "exhaustive check",
             )
         # On a one, this high-bonus attack still misses. Count the first
@@ -90,7 +94,8 @@ def validate(binary):
             for h in range(13)
         )
         require(
-            abs(values[0] - want) < 1e-10 and abs(values[1] - (1 - 0.05**12)) < 1e-11,
+            abs(values.raw - want) < 1e-10
+            and abs(values.effective - (1 - 0.05**12)) < 1e-11,
             "exhausted pool",
         )
     return len(tests) + 1
@@ -113,15 +118,14 @@ def bench(binary, where, archive, order=2):
             rows = runsolver(binary, b"".join(payload), name)
             stop = NOW()
             require(
-                len(rows) == len(items)
-                and all(max(q[-1], 0) < 1e-10 and 0 <= q[2] <= 1 for q in rows),
+                len(rows) == len(items) and all(q.mass_residual < 1e-10 for q in rows),
                 "normalization",
             )
             if name not in first:
                 first[name] = rows
             else:
                 require(
-                    [r[:9] for r in first[name]] == [r[:9] for r in rows],
+                    [r.moments() for r in first[name]] == [r.moments() for r in rows],
                     "unstable results",
                 )
             results.append(
@@ -130,14 +134,14 @@ def bench(binary, where, archive, order=2):
                     trial=trial,
                     elapsed=stop - begin,
                     verify=NOW() - stop,
-                    kernel=sum(q[-3] for q in rows),
-                    build=sum(q[-2] for q in rows),
-                    steps=int(sum(q[4] for q in rows)),
-                    cells=int(sum(q[5] for q in rows)),
-                    inner=int(sum(q[6] for q in rows)),
-                    maxWidth=int(max(q[7] for q in rows)),
-                    stateBuffer=int(max(q[8] for q in rows)),
-                    rss=int(max(q[9] for q in rows)),
+                    kernel=sum(q.solve_ns for q in rows),
+                    build=sum(q.build_ns for q in rows),
+                    steps=int(sum(q.steps for q in rows)),
+                    cells=int(sum(q.cells for q in rows)),
+                    inner=int(sum(q.additions for q in rows)),
+                    maxWidth=int(max(q.width for q in rows)),
+                    stateBuffer=int(max(q.buffer for q in rows)),
+                    rss=int(max(q.peak for q in rows)),
                 )
             )
             print(name, (stop - begin) / 1e9, flush=True)
@@ -146,16 +150,34 @@ def bench(binary, where, archive, order=2):
         h, category, t, n, reused = job
         old = json.loads(sampled[bytes.fromhex(h)])
         require(
-            len(old) == 4
-            and cap[:4] == full[:4],
+            len(old) == 4 and cap.moments() == full.moments(),
             "truncated divergence",
         )
-        proof.append([h, old, full[:4], cap[:4], int(full[-3]), int(cap[-3])])
+        proof.append(
+            [
+                h,
+                old,
+                full.compatibility(n),
+                cap.compatibility(n),
+                full.solve_ns,
+                cap.solve_ns,
+            ]
+        )
+    (where / "laws.json").write_bytes(
+        encode(
+            [
+                [item[0], *a.moments(), a.variance, a.mass_residual, b.mass_residual]
+                for item, a, b in zip(items, first["full"], first["cap"], strict=True)
+            ]
+        )
+    )
     (where / "verified.json").write_bytes(encode(proof))
     (where / "bench.json").write_bytes(
         encode(
             dict(
                 tests=tests,
+                format="LAW2",
+                fourthLegacyComponent="hypothetical screening reference only",
                 prepare=checked - start,
                 raw=digest(proof),
                 records=results,

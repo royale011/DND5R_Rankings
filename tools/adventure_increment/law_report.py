@@ -93,7 +93,7 @@ def ledger(root, out, remote=False):
             "fromParent",
             "originalNS",
             "reference",
-            "analytic",
+            "analyticCompatibility",
             "fullNS",
             "capNS",
         ],
@@ -116,7 +116,11 @@ def ledger(root, out, remote=False):
             "foreign program",
         )
         other = json.loads(other)
-        require(other == [r[3] for r in checks], "different host")
+        actual = load(root / "fixed/laws.json")
+        require(
+            q.get("format") == "LAW2" and other == [r[1:6] for r in actual],
+            "different host",
+        )
         info["secondary"] = q
     info["analysisNS"] = perf_counter_ns() - before
     (out / "jobs.json.xz").write_bytes(lzma.compress(encode(info), preset=2))
@@ -143,7 +147,18 @@ def winner(folder):
         )
         val = actions.unpack(data)
         return {
-            k: {p: val[k][p] for p in ("raw", "damage", "kill20", "se20", "route")}
+            k: {
+                p: val[k][p]
+                for p in (
+                    "raw",
+                    "damage",
+                    "kill20",
+                    "se20",
+                    "sampleComponent20",
+                    "route",
+                )
+                if p in val[k]
+            }
             for k in ("Xt", "sacrifice", "Xt20")
         }
 

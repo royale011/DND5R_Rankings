@@ -6,16 +6,17 @@ from time import perf_counter_ns as now
 from unittest.mock import patch
 from collections import Counter
 from strength.adventure.chain_catalog import require
-from strength.adventure.validation import encode
+from strength.adventure.validation import encode, digest
 from strength.damage import rebuild, rebuild_worker as worker, sampler
-from totals import rolls,load
+from totals import rolls, load
 from meter import evidence
 from numerical import SUB, compare, portfolio, runsolver
 from reissue import physical, stamp
 from finite import line, supported
+from screen import experiment
 
 
-def run(shared, archive, parent, binary, out, scope):
+def run(shared, archive, parent, binary, out, scope, policy="compatibility"):
     require(
         scope in ("keep", "choose", "incremental", "incrementalFull", "all", "allFull"),
         "method",
@@ -58,11 +59,15 @@ def run(shared, archive, parent, binary, out, scope):
         counts["combined"] += len(keys) - len(incoming)
         inputs = {}
         for k, v in incoming.items():
-            if k in pool:
+            z = supported(v)
+            # A legacy sampled answer is not an analytical answer, even if
+            # it belongs to the same parent at the same seed and resolution.
+            if k in pool and z:
+                counts["sampledPriorBypassed"] += 1
+            if k in pool and not z:
                 self.values[k] = json.loads(pool[k])
                 counts["baseReused"] += 1
                 continue
-            z = supported(v)
             if z and not (scope == "keep" and n == 256):
                 inputs[k] = line(v, n, z)
             elif k in prior:
@@ -74,10 +79,10 @@ def run(shared, archive, parent, binary, out, scope):
         if inputs:
             values = runsolver(binary, "".join(inputs.values()).encode(), kind)
             for k, r in zip(inputs, values, strict=True):
-                require(r[-1] < 1e-10 and 0 <= r[2] <= 1, "mass")
-                self.values[k] = r[:4]
+                require(r.mass_residual < 1e-10 and 0 <= r.kill <= 1, "mass")
+                self.values[k] = r.observation()
                 counts["numerical"] += 1
-                counts["ns"] += int(r[-3])
+                counts["ns"] += r.solve_ns
         answered = now()
         counts["costToPrepare"] += issued - t
         counts["numericalWithIPC"] += answered - issued
@@ -89,13 +94,16 @@ def run(shared, archive, parent, binary, out, scope):
         return ans
 
     work = out / "trial-only"
-    with patch.object(sampler.Sampler, "numeric", numerical):
+    with (
+        experiment(policy) as comparisons,
+        patch.object(sampler.Sampler, "numeric", numerical),
+    ):
         values = worker.run(
             work,
             shared,
             identity=[SUB],
             levels=[13],
-            source_revision="separate-diagnostic-" + scope,
+            source_revision="experiment-LAW2-" + policy + "-" + scope,
         )
     proof = rebuild.verify(work, values["edition"])
     require(
@@ -109,7 +117,14 @@ def run(shared, archive, parent, binary, out, scope):
     result = compare(reference, portfolio(work))
     original = rolls(archive)
     result.update(
+        requestsSHA=digest(streams),
         mode=scope,
+        screenPolicy=policy,
+        examined=dict(comparisons),
+        format="LAW2",
+        selectionMargin="separate policy",
+        analyticSamplingSE=None,
+        analyticNumericErrorBound=None,
         previous=len(original),
         requests=len(seen),
         unexpected=len(seen.keys() - original.keys()),
@@ -136,6 +151,8 @@ def run(shared, archive, parent, binary, out, scope):
                 == [r[3] for r in prior_orders if r[2] == n],
                 ("changed initial screen", n),
             )
+    if scope == "choose":
+        require(comparisons["analytic"] + comparisons["mixed"] > 0, "missed screening")
     if scope == "keep":
         require(
             not any(r["added"] or r["removed"] for r in result["summary"]),
@@ -153,4 +170,4 @@ def run(shared, archive, parent, binary, out, scope):
 
 
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:6]), sys.argv[6])
+    run(*map(Path, sys.argv[1:6]), *sys.argv[6:])

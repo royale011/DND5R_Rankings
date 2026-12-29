@@ -256,7 +256,9 @@ static void solve(const string& msg,bool absorbed) {
     static int64_t high=0;
     if(!(index++%64)||cin.peek()==EOF)high=peak();
     cout.precision(17);
-    cout<<raw/rounds<<' '<<eff/rounds<<' '<<min(1.,kill)<<' '<<sqrt(variance/trials)/rounds
+    // Variance is for the entire capped damage distribution. There was no
+    // sample. A legacy screening width belongs to the policy, not this row.
+    cout<<"LAW2 "<<raw/rounds<<' '<<eff/rounds<<' '<<min(1.,kill)<<' '<<variance<<' '<<rounds
         <<' '<<record.steps<<' '<<record.cells<<' '<<record.updates<<' '<<record.maxWidth
         <<' '<<record.bytes<<' '<<high<<' '<<end-start<<' '<<cost<<' '<<abs(mass-1)<<'\n';
 }

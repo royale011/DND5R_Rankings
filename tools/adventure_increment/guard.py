@@ -8,6 +8,66 @@ from strength.node_memory import Budget, load, MiB
 from strength.physical_workers import physical_cpus
 
 
+def fenced_process(command, stream):
+    """The monitor owns the only write end of a pipe. A separate process
+    watches for EOF to close this job even while the worker group is paused.
+    No process from outside this invocation can become a target."""
+    from contextlib import contextmanager
+
+    @contextmanager
+    def start():
+        r, w = os.pipe()
+        # The child is the group leader. Keep an additional small guardian
+        # outside that group. It has no timer that could restart computation.
+        with ExitStack() as cleanup:
+            cleanup.callback(os.close, r)
+            cleanup.callback(os.close, w)
+            p = subprocess.Popen(
+                command, start_new_session=True, stdout=stream, stderr=subprocess.STDOUT
+            )
+            try:
+                conn = os.pidfd_open(p.pid)
+                cleanup.callback(os.close, conn)
+                guard = subprocess.Popen(
+                    [
+                        sys.executable,
+                        "-IB",
+                        "-c",
+                        """import os,select,signal,sys
+r,pid,conn=map(int,sys.argv[1:])
+if not os.read(r,1) and not select.select([conn],[],[],0)[0]:
+    try:
+        if os.getpgid(pid)==pid:
+            os.killpg(pid,signal.SIGKILL)
+    except ProcessLookupError:pass
+""",
+                        str(r),
+                        str(p.pid),
+                        str(conn),
+                    ],
+                    start_new_session=True,
+                    pass_fds=(r, conn),
+                    stdin=subprocess.DEVNULL,
+                    stdout=stream,
+                    stderr=subprocess.STDOUT,
+                )
+                try:
+                    yield p, guard
+                finally:
+                    if p.poll() is None and os.getpgid(p.pid) == p.pid:
+                        os.killpg(p.pid, signal.SIGKILL)
+                        p.wait(timeout=5)
+                    if guard.poll() is None:
+                        os.write(w, b"x")
+                    guard.wait(timeout=5)
+            finally:
+                if p.poll() is None and os.getpgid(p.pid) == p.pid:
+                    os.killpg(p.pid, signal.SIGKILL)
+                    p.wait(timeout=5)
+
+    return start()
+
+
 def run(kit, out, cmd):
     sys.path.insert(0, str(kit))
     from devices import guarded
@@ -33,22 +93,30 @@ def run(kit, out, cmd):
             try:
                 _, watch = stack.enter_context(guarded(cpus))
                 break
-            except ValueError as exc:
-                if str(exc) != "busy" or now() - t >= 45_000_000_000:
+            except BlockingIOError:
+                if now() - t >= 1_200_000_000_000:
                     raise
-                time.sleep(1)
-        while watch() > 65 and now() - t < 95_000_000_000:
+                time.sleep(3)
+            except ValueError as exc:
+                if str(exc) != "busy" or now() - t >= 1_200_000_000_000:
+                    raise
+                time.sleep(2)
+        claimed = now()
+        while watch() > 65 and now() - claimed < 95_000_000_000:
             time.sleep(1)
         if watch() > 72:
             raise RuntimeError("warm host")
+        # The two-lane recovery hit the device guard during a short
+        # temperature spike. Pause earlier without relaxing its hard cutoff.
+        pause_at = 82 if len(cpus) > 1 else 87
         trace = []
         start = now()
         pauses = []
         held = False
-        with out.with_suffix(".log").open("xb") as stream:
-            p = subprocess.Popen(
-                cmd, start_new_session=True, stdout=stream, stderr=subprocess.STDOUT
-            )
+        with (
+            out.with_suffix(".log").open("xb") as stream,
+            fenced_process(cmd, stream) as (p, lease),
+        ):
 
             def send(action):
                 if p.poll() is None and os.getpgid(p.pid) == p.pid:
@@ -56,6 +124,8 @@ def run(kit, out, cmd):
 
             try:
                 while p.poll() is None:
+                    if lease.poll() is not None:
+                        raise RuntimeError("lost process lease")
                     c = watch()
                     snapshot = account.poll(1, 2)
                     if (
@@ -64,7 +134,7 @@ def run(kit, out, cmd):
                         or not disk()
                     ):
                         raise RuntimeError("insufficient room")
-                    if c >= (82 if len(cpus) > 2 else 87) and not held:
+                    if c >= pause_at and not held:
                         send(signal.SIGSTOP)
                         held = True
                         pauses.append([now() - start])
@@ -97,6 +167,7 @@ def run(kit, out, cmd):
                             intervals=interrupted,
                             peak=max((v for _, v in trace), default=None),
                             status="interrupted",
+                            pauseAt=pause_at,
                             rankEligible=False,
                         )
                     )
@@ -121,6 +192,7 @@ def run(kit, out, cmd):
             intervals=pauses,
             peak=max(v for _, v in trace),
             status=p.returncode,
+            pauseAt=pause_at,
         )
         out.write_text(json.dumps(report))
         print(
@@ -136,4 +208,12 @@ def run(kit, out, cmd):
 
 
 if __name__ == "__main__":
+
+    def shutdown(signum, _frame):
+        # Let the process-group cleanup run also on an interrupted console.
+        signal.signal(signum, signal.SIG_IGN)
+        raise SystemExit(128 + signum)
+
+    signal.signal(signal.SIGTERM, shutdown)
+    signal.signal(signal.SIGHUP, shutdown)
     run(Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3:])

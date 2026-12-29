@@ -15,6 +15,7 @@ from field_report import guarded, compare_trace
 from gate_pool import key
 from door_audit import all_rows
 from stage_opening import SUB
+from cast_ledger import check
 
 
 def compare_trials(root, labels):
@@ -50,6 +51,8 @@ def per_trial(index, actor, ruler, branch):
             and all(z["due"] < z["end"] and z["awakened"] for z in r["resumed"]),
             "unverified end",
         )
+
+        ledger = check(q, r)
         personal = r["personal"]
         x = F(q["weight"])
         pos = q["hero"]
@@ -58,13 +61,19 @@ def per_trial(index, actor, ruler, branch):
         )
         require(all(n >= 0 for n in slots), "unknown refresh")
         spent = sum(slots)
-        require(
-            spent >= personal.get("Cure Wounds", 0) + personal.get("Magic Missile", 0),
-            "unpaid casting",
-        )
-        if actor in ("Wizard", SUB[2]):
+        actor_id = "seat" + str(pos)
+        confirmed = [v for v in ledger if v[1] == actor_id and v[-1]]
+        require(sum(v[4] == "slot" for v in confirmed) == spent, "unattributed spend")
+        for name in (
+            "Cure Wounds",
+            "Magic Missile",
+            "Ray of Frost",
+            "Sacred Flame",
+            "Eldritch Blast",
+        ):
             require(
-                spent == personal.get("Magic Missile", 0), "unexpected wizard debit"
+                sum(v[3] == name for v in confirmed) == personal.get(name, 0),
+                "cast not reflected in actions",
             )
         for k, value in dict(
             minimum=F(r["figures"][0], 2),
@@ -90,6 +99,10 @@ def per_trial(index, actor, ruler, branch):
             "Ray of Frost",
         ):
             weights[k] += x * personal.get(k, 0)
+        weights["Healing Word"] += x * sum(
+            e[1] == "seat" + str(pos) and e[3] == "Healing Word" and e[-1]
+            for e in ledger
+        )
         traces.append(r["steps"])
         decisions.append([s for s in r["steps"] if s[2] == "pc-decision"])
         cash.append(r["payments"])
