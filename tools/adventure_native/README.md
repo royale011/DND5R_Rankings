@@ -116,3 +116,28 @@ time python3 -m strength.adventure.lily_convergence "$w/people" "$w/volume" "$w/
 python3 "$u/portions.py" "$w" "$t/stages.json" "$salvage" "$gold" "$spa"
 python3 "$u/portions.py" "$t/stages.json" "$t/scope.csv"
 ```
+
+## 短请求和联合分工
+
+只恢复统计不需要 GPU。沿用文首的环境与空目录，先核对原有对照，再执行以下命令。
+
+```bash
+python3 "$u/short_report.py" "$d" "$t/check"
+python3 "$u/balance_report.py" "$d" "$t/check"
+for n in requests independent templates session joint recheck; do cmp "$t/check/$n.csv" "$d/$n.csv"; done
+python3 -m unittest discover -s tests -p 'test_adventure_queue.py'
+```
+
+已生成上节的独立投骰包、且需要再跑硬件验证时，在原始资料所在机器先做一次 `python3 "$u/stage_queue.py" "$t/pilot" "$t/queue-source"`。重新按原 JS 生成独立种子的答案，核对分散请求的每个块起点。只在通过上节同一套资源保护的节点手动发起对应实验。每次必须指定新的本机输出文件。
+
+```bash
+python3 "$t/pilot/short_bench.py" "$disk/shortA.json" --run
+python3 "$t/pilot/independent.py" "$disk/shortB.json" --run
+python3 "$t/pilot/long_queue.py" "$disk/shortC.json" --run
+python3 "$t/pilot/cooperate.py" "$disk/shortD.json" --run
+DND5R_COALESCE=1 python3 "$t/pilot/cooperate.py" "$disk/shortE.json" --run
+```
+
+A 核对到达队列和跨包合并。B 用每项不同的种子验证只替换起点。C 测启动、第一项结果和连续 1,024 批。D、E 对照 CPU 与 GPU 的分工。D 首次测量时单独调度，用每类 20 包校准。E 加入合并与反向映射，用每类 12 个合并后的执行单元校准。现脚本不管合并与否都用后者的 12 个单元，保留首次实测记录。只允许同时就绪、不同选择之间没有依赖的请求共同执行。有效处理范围由试验输入和核验代码限定。真实未见过的输入仍交回原程序。
+
+使用 `pack` 归档函数时，将两机的上述五份结果放入独立目录，命名如 `shortA-flow.json`、`shortA-pc.json`。两机统计分别用 `linux16`、`windows8` 标识。这些是本次实验标签。程序按可用拓扑和运行时判断，不按机器名分配。凡是程序、前提或输入改变，旧时钟只作历史对照。重新制表先核对计算内容、每个位置和输出顺序。

@@ -1,0 +1,13 @@
+host,device,mode,medianMS,firstMS,rankEligible
+linux16,cpu,pack,3.59216,3.59216,False
+linux16,cpu,template,1.91883,1.91883,False
+linux16,cpu,lead,1.99659,0.08521,False
+linux16,gpu,pack,2.53065,2.53065,False
+linux16,gpu,template,0.8984,0.8984,False
+linux16,gpu,lead,0.73938,0.1186,False
+windows8,cpu,pack,4.185,4.185,False
+windows8,cpu,template,2.5148,2.5148,False
+windows8,cpu,lead,2.72815,0.224,False
+windows8,gpu,pack,2.453,2.453,False
+windows8,gpu,template,0.83755,0.83755,False
+windows8,gpu,lead,1.0277,0.22775,False
