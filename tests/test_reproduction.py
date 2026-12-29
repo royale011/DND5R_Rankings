@@ -29,6 +29,14 @@ from strength.storage import read_only, write_json
 
 
 class ReproductionTest(unittest.TestCase):
+    def test_fixed_text_includes_approved_editorial_corrections(self):
+        from strength.reproduction.checks import outputs
+        from strength.storage import ROOT
+
+        fixed = read(ROOT / "docs/work-notes/from-observations/expected.json")
+        actual = outputs(ROOT)
+        self.assertEqual(actual, {name: fixed[name] for name in actual})
+
     def test_archive_is_raw_and_complete(self):
         meta = verify_bundle(CHECKPOINT)
         self.assertEqual(len(meta["files"]), 44)
