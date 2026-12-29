@@ -1,16 +1,6 @@
 // A tie is consulted at the committed decision boundary, not by the
 // observation or capability queries. This file runs in one isolated worker.
-const {Dice}=await load('native-battle.mjs');
-const uniform=Dice.prototype.uniform;
 let trial;
-Dice.prototype.uniform=function(){
-  const prior=this.x,x=uniform.call(this);
-  if(trial){
-    if(!trial.streams.has(this))trial.streams.set(this,trial.streams.size);
-    trial.dice.push([trial.streams.get(this),prior,this.x]);
-  }
-  return x;
-};
 const {arms,tasks,mode}=JSON.parse(readFileSync(raw));
 const spot=mode==='witness';
 const offset=new Map([[429,['word',29,'seat0']],[328,['life',28,'seat1']],[336,['life',35,'seat3']]]);
@@ -68,11 +58,12 @@ async function solve([query,frame]){
   let remaining=spot?[...arms,'rev','mix',...arms.slice(1).map(x=>'flip/'+x)]:arms.slice();
   while(remaining.length){
     const arm=remaining.shift();
-    trial={query,frame,arm,channels:new Set(),hits:[],streams:new Map(),dice:[]};
+    trial={query,frame,arm,channels:new Set(),hits:[],dice:[]};
     const start=process.hrtime.bigint();
     const r=await play(query);
     const ns=Number(process.hrtime.bigint()-start);
     const {hits,dice,heals,priorProof}=trial;
+    const rollProof=trial.finish();
     const strategies=[arm];
     // Share only after proving that the exact same decisions would have
     // been made at all queried sites. A mismatch restarts at the opening.
@@ -88,7 +79,7 @@ async function solve([query,frame]){
     else {assert.deepEqual(r,control.r);assert.deepEqual(dice,control.dice);}
     const actual=r.personal['Preserve Life']??0;
     assert.ok(trial.channels.size>=actual);
-    const entry={r,strategies,hits,channels:trial.channels.size,stream:digest(dice),draws:dice.length,ns,priorProof};
+    const entry={r,strategies,hits,channels:trial.channels.size,...rollProof,ns,priorProof};
     if(spot)Object.assign(entry,{first,diceChange:diff(control.dice,dice),heals,
       paidChange:diff(control.r.casting.entries,r.casting.entries),healChange:diff(control.heals,heals)});
     if(arm.startsWith('flip/')){

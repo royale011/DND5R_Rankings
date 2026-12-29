@@ -232,3 +232,9 @@ python3 "$u/order_report.py" "$t" "$t/report" gate orderGate gateMatching
 - 民团原机可按下标的半开区间调用 `portion.py run`。第二台从同版源树取出所需的公开输入和程序，`repo` 保留仓库路径，`study` 是本目录的评测代码，另备 `signed13`、`fieldCold-data`、`fieldC-data`。不能漏掉由 Node 间接读取的几何脚本与怪物资料。监控模块、`fort_node.py` 和相对路径映射到文件摘要的 `entry.json` 放在运行包根目录。在 Windows 上以 `python -IB fort_node.py witness 299 1 1` 核对指定开局，通过后用 `all` 加起点、数量和可用物理核数分包。两边的 PYTHONHASHSEED 均为 0，程序按真实可用物理核分派。
 - 核对每一组的输入包摘要、起始位置、完整输出与原有对照。用 `fort_return.py` 读取已回传的包，恢复模式 `resume` 可接收不连续的下标。它只验证本机收到的部分。`portion.py join` 要求两端合起来恰好覆盖所有 572 个不同下标，并继续保留原始程序和逐件证据。中途失联且没有完整计时的部分要保留未知。小包列表、回传经过时间和核验时间都不能单独作为整篇等待时间。
 - 本轮的 `gate.json.xz`、`station.json.xz` 通过 `order_report.unpack` 读回策略分组，`analyse` 还原逐批净增、同分触发、特性和波动各表。与上一轮相似的文件名应按目录区分。完整回执保留在本地，公开文件只保留汇总所需的观察字段、反例和签名。
+
+### 校验骰流
+
+山门要在 `formation.attach` 完成之后，从实际的 `day.r` 和四个 `day.rd` 实例读出每次投骰。策略流不在这里取样。`actual_dice.inc` 复查各骰池的计数、返回字和先攻记录，拒绝没有实际掷骰的应答。每条共享路径仍与独算核对。改动前只监听原型，观察到空序列，不能作为复用证据。旧的两机计时只用于定位这次修复。
+
+同一组输入的修复前、后目录都在时，用 `python3 "$u/reconcile_rolls.py" "$old" "$current" "$t/report/rolls.json.xz"` 比较完整执行与支付结果，输出实际骰数、先攻数与轨迹摘要。这只用于从旧观察器迁移时核验，日常执行无需再生成空记录。已提交的回归用例可直接读回记录。

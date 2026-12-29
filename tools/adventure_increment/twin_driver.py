@@ -29,7 +29,8 @@ def build(source):
   const settle=trackCasts(h,picks,linked);
   emitTiming.create+=tick()-create;
   emitTiming.executions++;
-  sample={streams:new Map(),bag:[]};""",
+  sample={other:false,bag:[]};
+  const auditRolls=recordFormation(h.day,logOrder,sample.bag);""",
     )
     active = active.replace(
         """  result.casting=settle(query,begin,end,s.audit(),result);
@@ -37,7 +38,7 @@ def build(source):
         """  const checkAt=tick();
   const events=s.audit();
   result.casting=settle(query,begin,end,events,result);
-  const rolls=digest(sample.bag);
+  const rolls=auditRolls();
   emitTiming.settle+=tick()-checkAt;
   const paired=linked?linked.confirm(t.history,events,result):null;
   sample=null;
@@ -48,6 +49,7 @@ def build(source):
     )
     return (
         header
+        + (HERE / "actual_dice.inc").read_text()
         + (HERE / "paired.inc").read_text()
         + active
         + (HERE / "twins.inc").read_text()

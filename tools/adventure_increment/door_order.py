@@ -107,7 +107,16 @@ def assemble(edition, orders, folder):
     if(spot)trial.heals=history.filter(e=>e.action==='hp-restored'||e.action==='Preserve Life').map(e=>
       [e.at,e.actorId,e.action,e.spell,e.points,e.grants,e.before,e.after]);""",
     )
-    (folder / "runner.mjs").write_text(body + (HERE / "choice_trial.inc").read_text())
+    body = swap(
+        body,
+        "  const begin=h.day.party.map",
+        "  trial.finish=recordFormation(h.day,logOrder,trial.dice);\n  const begin=h.day.party.map",
+    )
+    (folder / "runner.mjs").write_text(
+        body
+        + (HERE / "actual_dice.inc").read_text()
+        + (HERE / "choice_trial.inc").read_text()
+    )
     (folder / "address").write_text(changed.name)
     print(changed.name)
 
@@ -130,7 +139,10 @@ def validate(q, groups, old, mode):
         answer = row["r"]
         accepted(q, answer)
         require(
-            answer["starts"] == reference["starts"] and len(row["stream"]) == 64,
+            answer["starts"] == reference["starts"]
+            and len(row["stream"]) == 64
+            and row["stream"] != digest([])
+            and row["draws"] >= row["initiative"] > 0,
             "start",
         )
         charges = [

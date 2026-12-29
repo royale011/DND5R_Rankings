@@ -3,14 +3,12 @@
 const {observeDuring,Dice}=await load('native-battle.mjs');
 const {digest:sealState}=await load('live_actor.mjs');
 let sample=null;
+// Only calls on a second account should reach this fallback while
+// its payment is being observed. No such call is authorised.
 const uniform=Dice.prototype.uniform;
 Dice.prototype.uniform=function(){
- const was=this.x,v=uniform.call(this);
- if(sample){
-    if(!sample.streams.has(this))sample.streams.set(this,sample.streams.size);
-    sample.bag.push([sample.streams.get(this),was,this.x]);
- }
- return v;
+  if(sample?.other)throw new Error('unexpected dice in payment');
+  return uniform.call(this);
 };
 const emitTiming={create:0,pay:0,bind:0,settle:0,executions:0};
 const tick=()=>Number(process.hrtime.bigint());
@@ -89,12 +87,14 @@ function parallel(first,peer,query,second){
     assert.deepEqual(inventory,companions[i].io.snapshot().state.inventory,'different custody');
     const m=companions[i];
     const count=sample.bag.length;
+    sample.other=true;
     const selected=observeDuring([{actor:two,id:m.id,sourceRef:m.selection,
       payRef:issued.edition+':runtime/standard/tier-adventure-days/trial/actors.mjs#Actor.pay'}],payments,()=>{
         const q=two.can(spell,0,{adventureFamily:family});
         assert.deepEqual(q,price);
         return two.pay(spell,q);
     });
+    sample.other=false;
     assert.equal(selected,true);
     assert.equal(count,sample.bag.length,'unexpected dice in payment');
     assert.ok(Number.isInteger(rank)&&rank>0);

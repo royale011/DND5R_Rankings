@@ -471,3 +471,105 @@ class Archive(Seated):
                 self.assertGreater(
                     by["square", "Ref", "balanced"], by["square", "Ref", "independent"]
                 )
+
+
+class InstanceDice(Seated):
+    def test_old_empty_fingerprint_must_be_refused(self):
+        from reconcile_rolls import proof
+
+        for invalid in (
+            {},
+            {"draws": 0, "initiative": 0, "stream": digest([])},
+            {"draws": 15, "initiative": 2, "stream": digest([])},
+            {"draws": 30, "initiative": 0, "stream": digest([1])},
+            {"draws": 40, "initiative": 41, "stream": digest([1])},
+        ):
+            with self.assertRaises(ValueError):
+                proof(invalid)
+
+    def test_existing_formation_instance_overrides_the_prototype(self):
+        from pathlib import Path
+        import subprocess
+
+        src = (TOOLS / "actual_dice.inc").read_text()
+        url = (Path(ROOT) / "strength/adventure/formation.mjs").resolve().as_uri()
+        programme = (
+            """import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
+const {attach,enterScene}=await import("""
+            + json.dumps(url)
+            + """);
+const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+"""
+            + src
+            + """
+let callbacks=0;
+class Die {
+  uniform(){callbacks++;return .5}
+  die(n){return 1+Math.floor(n*this.uniform())}
+}
+function run(inspect){
+ const day={r:new Die(),rd:[new Die(),new Die(),new Die(),new Die()]};
+ const frame=attach(day,37,'1E','post');
+ const bag=[],finish=inspect&&recordFormation(day,frame,bag);
+ if(inspect)assert.throws(()=>finish(),/empty formation/);
+ const scene=enterScene(day,[['lead','archer']]);
+ const first=scene.roll(0,{name:'A',init:1},day.r);
+ scene.at('movement/1');
+ const next=day.rd[2].die(6);
+ if(inspect){
+   const receipt=finish();
+   assert.equal(receipt.draws,2);assert.equal(receipt.initiative,1);
+   assert.equal(receipt.stream,digest(bag));
+   assert.deepEqual(bag.map(x=>[x[0],x[1],x[2],x[3]]),[['1E','initiative',0,0],['1E','movement/1',3,0]]);
+   day.r.uniform=()=>.25;
+   assert.throws(()=>finish(),/dice source changed/);
+ }
+ return [first,next,frame.ledger];
+}
+assert.deepEqual(run(false),run(true));
+assert.equal(callbacks,0);
+"""
+        )
+        subprocess.run(["node", "--input-type=module", "-e", programme], check=True)
+
+    def test_collected_tapes_and_unchanged_play(self):
+        data = json.loads(lzma.decompress((PROOFS / "rolls.json.xz").read_bytes()))
+        self.assertTrue(data["unchangedPlay"])
+        self.assertFalse(data["rankEligible"])
+        self.assertEqual(data["former"], digest([]))
+        for name, count in (
+            ("pairedDirect", 2288),
+            ("pairedCommon", 2288),
+            ("pairedCheck", 2288),
+            ("reverseSeparate", 176),
+            ("reverseShared", 176),
+            ("gateMatching", 165),
+            ("orderGate", 7073),
+        ):
+            r = data["summary"][name]
+            self.assertEqual(r["count"], count)
+            self.assertGreaterEqual(r["least"], r["first"])
+            self.assertGreater(r["first"], 0)
+            self.assertEqual(r["proof"], digest(data["rows"][name]))
+            self.assertTrue(
+                all(
+                    v[2] >= v[3] > 0 and v[4] != data["former"]
+                    for v in data["rows"][name]
+                )
+            )
+        for a, b in (
+            ("pairedDirect", "pairedCommon"),
+            ("reverseSeparate", "reverseShared"),
+        ):
+            self.assertEqual(data["rows"][a], data["rows"][b])
+        rows = json.loads(lzma.decompress((PROOFS / "gate.json.xz").read_bytes()))[
+            "witness"
+        ]["rows"]
+        for index, cases in rows:
+            for who, j, grid, w, variants in cases:
+                if who == "Cleric/Life Domain/XPHB":
+                    [reverse] = [q for q in variants if q["strategies"] == ["rev"]]
+                    self.assertEqual(
+                        reverse["first"]["n"], {328: 64, 336: 95, 429: 68}[index]
+                    )

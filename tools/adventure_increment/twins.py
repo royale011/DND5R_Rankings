@@ -38,7 +38,10 @@ def validate(block, receipts, old):
         for q, answer, rng in rows:
             accepted(q, answer)
             require(
-                len(rng) == 64
+                type(rng) is dict
+                and rng["draws"] >= rng["initiative"] > 0
+                and len(rng["stream"]) == 64
+                and rng["stream"] != digest([])
                 and digest({k: v for k, v in answer.items() if k != "casting"})
                 == old[key(q)],
                 "changed history",
