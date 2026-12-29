@@ -1,0 +1,9 @@
+host,batches,actual,before,remaining,cpu,gpu,firstMS,qualifiedMS,verifiedMS,subsequentPolicy,invalidated,rankEligible
+linux16,32,cpu,0,,32,0,2.8562,,52.1205,cpu,,False
+linux16,256,cpu,0,,256,0,2.7622,,435.5203,cpu,,False
+linux16,1024,overlap,1024,0,1024,0,4.3614,1982.7931,1995.5662,overlap,startup,False
+linux16,2048,overlap,991,1056,1501,547,3.3075,1733.957,2735.8643,cpu,startup,False
+windows8,32,cpu,0,,32,0,10.8052,,316.7111,cpu,,False
+windows8,256,cpu,0,,256,0,2.9182,,1184.1107,cpu,,False
+windows8,1024,overlap,895,128,909,115,3.6187,5491.0014,5679.3222,overlap,startup,False
+windows8,2048,overlap,147,1900,299,1749,6.6962,1333.9152,2875.6167,cpu,startup,False

@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5R · GPU 就绪前，CPU 已经算了多少</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182f37;--muted:#546969;--teal:#007452;--cold:#ba6116;--line:#d5e2de;--blue:#24549c}
+body{margin:0;background:#f1f5f4;color:var(--ink);font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:970px;margin:30px auto;padding:12px 25px}
+header{font-size:.8rem;letter-spacing:.12em;font-weight:700;color:var(--teal)}
+h1,h2,p{margin:0 0 8px}h1{font-size:clamp(1.6rem,4vw,2.28rem);line-height:1.25;margin-top:10px}h2{font-size:1.23rem}
+p,small{color:var(--muted)}small{display:block;font-size:.86rem}
+article{background:#fff;margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:22px}
+select,button{padding:8px 13px;font:inherit;background:white;color:var(--ink);border:1px solid #acbfbc;border-radius:8px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#153e45;border-color:#153e45}
+.options,.buttons,.legend{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.options{gap:14px;justify-content:space-between;margin:20px 0}select{max-width:100%}
+.legend{font-size:.85rem;gap:13px;color:var(--muted);margin:13px 0}
+.legend b{display:inline-block;height:12px;width:15px;vertical-align:middle;margin-right:5px}
+.orange{background:repeating-linear-gradient(-55deg,#ffc683 0px,#ffc683 6px,#ffe2b9 7px,#ffe2b9 11px)}
+.blue{background:var(--blue)}.teal{background:var(--teal)}
+.track{border-radius:5px;height:22px;position:relative;background:#edf2f2}
+.segment{position:absolute;top:0;bottom:0;border-radius:3px}
+.item{display:grid;grid-template-columns:126px 1fr 82px;gap:14px;align-items:center;margin:15px 0}
+.item strong{text-align:right}.summary{background:#ebf6f2;padding:15px;border-radius:10px;margin:20px 0 14px;color:#134a3d}
+table{width:100%;border-collapse:collapse;font-size:.94rem}td,th{padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+th{color:#456261;font-weight:550}.focus{color:var(--teal);font-weight:650}
+@media(max-width:610px){main{margin:6px auto;padding:14px}article{padding:14px}.item{font-size:.89rem;grid-template-columns:1fr auto;gap:5px}.track{grid-column:1/-1;grid-row:2;height:16px}.buttons{gap:4px}button{font-size:.93rem;padding:7px 11px}.legend{gap:5px 10px}table{font-size:.78rem}td,th{padding:8px 3px}.summary{font-size:.9rem}}
+</style>
+<main>
+<header>5R　/　执行时间对照　·　2026.12.29</header>
+<h1>GPU 就绪前，CPU 已经算了多少？</h1>
+<p>每批含 73 项独立数值请求，每项 8,192 次试验。切换主机和批数，对照先开工和先等待的结果。</p>
+<div class="options"><label>主机　<select id="host"><option value="linux16">A · 16 核与核显</option><option value="windows8">B · 8 核与 RTX 5080</option></select></label><div class="buttons" id="radios" role="group" aria-label="批数"></div></div>
+<article><h2>从出发到全部核验</h2>
+<div class="legend"><span><b class="blue"></b>只用 CPU</span><span><b class="orange"></b>启动及设备核验</span><span><b class="teal"></b>使用 GPU 后的阶段</span></div>
+<div id="bars"></div>
+<div class="summary" aria-live="polite" id="comment"></div>
+<small id="note"></small>
+</article>
+<article><h2>首个可信结果与任务分配</h2><table><thead><tr><th>方式</th><th>首项<br>毫秒</th><th>GPU 就绪<br>毫秒</th><th>CPU<br>批</th><th>GPU<br>批</th></tr></thead><tbody id="records"></tbody></table>
+<small style="margin-top:14px">异步时，橙色阶段内 CPU 已在工作。若队列已经排空，仍计入设备退出与核验的时间。这里的“只用 GPU”仍包含 CPU 侧的打包与验收。</small>
+</article>
+<article><h2>独立投骰与 2E 地城一起运行</h2><p>另在 A 上完整核验 104 个地城位置，再对照一份 1,024 批投骰队列。下列数值为三轮中位数。</p><div id="co"></div>
+<small>2E 由 CPU 执行，核显只接与该局无依赖的投骰。两者同时发生时不能把用时相加。此处为受控组合，不代表日常工作的真实占比。</small>
+</article>
+<small style="margin:15px 0">仅供性能研究。正式榜和评分口径不变。数值测试复用四套已核验输入，重复不增加评测样本。编译、准备输入、各轮间等待降温和跨机传输另计。</small>
+</main>
+<script>
+const info={"runs":[{"stage":"followup","host":"linux16","batches":256,"mode":"cpu","rounds":1,"firstMS":3.3259,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":256,"gpu":0,"lastMS":380.2884,"closedMS":0,"verifiedMS":384.5038,"outerMS":478.5776,"writeMS":2.5283,"checkMS":1.5654},{"stage":"followup","host":"linux16","batches":256,"mode":"reserve","rounds":1,"firstMS":3.3351,"qualifiedMS":1190.2944,"cpuBefore":256,"remaining":0,"cpu":256,"gpu":0,"lastMS":377.6574,"closedMS":1191.3161,"verifiedMS":1196.1162,"outerMS":1314.763,"writeMS":2.6859,"checkMS":1.6196},{"stage":"followup","host":"linux16","batches":1024,"mode":"cpu","rounds":3,"firstMS":3.1441,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":1024,"gpu":0,"lastMS":1713.8246,"closedMS":0,"verifiedMS":1728.4317,"outerMS":1812.6261,"writeMS":5.18,"checkMS":5.3725},{"stage":"followup","host":"linux16","batches":1024,"mode":"only","rounds":3,"firstMS":1110.798,"qualifiedMS":1109.9826,"cpuBefore":0,"remaining":1024,"cpu":0,"gpu":1024,"lastMS":1659.443,"closedMS":1661.2322,"verifiedMS":1674.8353,"outerMS":1794.1315,"writeMS":3.9326,"checkMS":4.9332},{"stage":"followup","host":"linux16","batches":1024,"mode":"reserve","rounds":3,"firstMS":4.2559,"qualifiedMS":1281.3546,"cpuBefore":808,"remaining":215,"cpu":916,"gpu":108,"lastMS":1466.4657,"closedMS":1468.2413,"verifiedMS":1479.4152,"outerMS":1608.3184,"writeMS":5.4548,"checkMS":5.1774},{"stage":"followup","host":"linux16","batches":1024,"mode":"serial","rounds":3,"firstMS":1122.0155,"qualifiedMS":1120.5756,"cpuBefore":0,"remaining":1024,"cpu":345,"gpu":679,"lastMS":1719.5835,"closedMS":1722.5949,"verifiedMS":1734.0661,"outerMS":1858.5495,"writeMS":5.7902,"checkMS":4.8703},{"stage":"followup","host":"linux16","batches":2048,"mode":"cpu","rounds":1,"firstMS":3.3659,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":2048,"gpu":0,"lastMS":3434.679,"closedMS":0,"verifiedMS":3452.7128,"outerMS":3539.5286,"writeMS":6.9571,"checkMS":10.4978},{"stage":"followup","host":"linux16","batches":2048,"mode":"reserve","rounds":1,"firstMS":4.6067,"qualifiedMS":1237.9537,"cpuBefore":778,"remaining":1269,"cpu":1405,"gpu":643,"lastMS":2369.4946,"closedMS":2372.0577,"verifiedMS":2389.7504,"outerMS":2520.4085,"writeMS":7.551,"checkMS":9.0864},{"stage":"followup","host":"windows8","batches":256,"mode":"cpu","rounds":1,"firstMS":5.8752,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":256,"gpu":0,"lastMS":803.4822,"closedMS":0,"verifiedMS":814.1316,"outerMS":974.4784,"writeMS":3.5972,"checkMS":6.9461},{"stage":"followup","host":"windows8","batches":256,"mode":"reserve","rounds":1,"firstMS":3.0781,"qualifiedMS":1173.4274,"cpuBefore":256,"remaining":0,"cpu":256,"gpu":0,"lastMS":841.2749,"closedMS":1190.5193,"verifiedMS":1200.435,"outerMS":1374.8907,"writeMS":2.6322,"checkMS":6.7634},{"stage":"followup","host":"windows8","batches":1024,"mode":"cpu","rounds":3,"firstMS":7.868,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":1024,"gpu":0,"lastMS":3317.1067,"closedMS":0,"verifiedMS":3336.2471,"outerMS":3544.8975,"writeMS":6.9189,"checkMS":11.5488},{"stage":"followup","host":"windows8","batches":1024,"mode":"only","rounds":3,"firstMS":999.3021,"qualifiedMS":998.3634,"cpuBefore":0,"remaining":1024,"cpu":0,"gpu":1024,"lastMS":1612.9474,"closedMS":1630.4625,"verifiedMS":1649.3908,"outerMS":1822.0431,"writeMS":6.3789,"checkMS":12.5928},{"stage":"followup","host":"windows8","batches":1024,"mode":"reserve","rounds":3,"firstMS":3.637,"qualifiedMS":1265.0515,"cpuBefore":347,"remaining":676,"cpu":461,"gpu":563,"lastMS":1710.8589,"closedMS":1726.4007,"verifiedMS":1744.7802,"outerMS":1939.0485,"writeMS":5.6383,"checkMS":12.183},{"stage":"followup","host":"windows8","batches":1024,"mode":"serial","rounds":3,"firstMS":971.4605,"qualifiedMS":970.3959,"cpuBefore":0,"remaining":1024,"cpu":178,"gpu":846,"lastMS":1711.2279,"closedMS":1735.8158,"verifiedMS":1754.1606,"outerMS":1940.0396,"writeMS":5.6929,"checkMS":11.9192},{"stage":"followup","host":"windows8","batches":2048,"mode":"cpu","rounds":1,"firstMS":2.5894,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":2048,"gpu":0,"lastMS":6595.7079,"closedMS":0,"verifiedMS":6626.0339,"outerMS":6787.7121,"writeMS":11.6497,"checkMS":17.9236},{"stage":"followup","host":"windows8","batches":2048,"mode":"reserve","rounds":1,"firstMS":3.401,"qualifiedMS":1308.9513,"cpuBefore":407,"remaining":1640,"cpu":732,"gpu":1316,"lastMS":2453.0416,"closedMS":2471.4515,"verifiedMS":2500.9629,"outerMS":2695.7568,"writeMS":11.042,"checkMS":17.4921},{"stage":"initial","host":"linux16","batches":32,"mode":"cpu","rounds":1,"firstMS":2.7017,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":32,"gpu":0,"lastMS":49.8596,"closedMS":0,"verifiedMS":51.7487,"outerMS":131.4709,"writeMS":1.5732,"checkMS":0.2331},{"stage":"initial","host":"linux16","batches":32,"mode":"full","rounds":1,"firstMS":3.6697,"qualifiedMS":130.4538,"cpuBefore":32,"remaining":0,"cpu":32,"gpu":0,"lastMS":66.029,"closedMS":131.0731,"verifiedMS":136.0138,"outerMS":236.8031,"writeMS":4.3323,"checkMS":0.4383},{"stage":"initial","host":"windows8","batches":32,"mode":"cpu","rounds":1,"firstMS":10.3429,"qualifiedMS":0,"cpuBefore":0,"remaining":0,"cpu":32,"gpu":0,"lastMS":82.4224,"closedMS":0,"verifiedMS":92.8833,"outerMS":258.4403,"writeMS":3.4232,"checkMS":6.993},{"stage":"initial","host":"windows8","batches":32,"mode":"full","rounds":1,"firstMS":6.7314,"qualifiedMS":1076.7764,"cpuBefore":32,"remaining":0,"cpu":32,"gpu":0,"lastMS":268.7741,"closedMS":1094.9038,"verifiedMS":1104.1395,"outerMS":1290.2003,"writeMS":1.6891,"checkMS":7.1093}],"co":[{"mode":"cpu","rounds":3,"vaultS":11.5592,"numericS":1.7463,"wallS":13.2846,"coolingS":2.0029},{"mode":"serial","rounds":3,"vaultS":11.5635,"numericS":2.1429,"wallS":13.7076,"coolingS":3.0043},{"mode":"overlap","rounds":3,"vaultS":11.8002,"numericS":2.3849,"wallS":11.8017,"coolingS":3.0048}]};
+const el=id=>document.getElementById(id),m=(n,d=0)=>Number(n).toLocaleString('zh-CN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const names={cpu:'只用 CPU',serial:'先等 GPU 再分工',only:'只用 GPU',reserve:'CPU 先行，留一核',full:'CPU 先行，全核'};
+let count=1024;
+for(const n of [32,256,1024,2048]){let b=document.createElement('button');b.textContent=m(n)+' 批';b.dataset.n=n;b.onclick=()=>{count=n;render()};el('radios').append(b)}
+function row(node,name,total,max,workload){
+ let v=document.createElement('div');v.className='item';let a=document.createElement('span');a.textContent=name;let t=document.createElement('div');t.className='track';
+ for(const [begin,end,color] of workload)if(end>begin){let z=document.createElement('i');z.className='segment '+color;z.style.left=100*begin/max+'%';z.style.width=100*(end-begin)/max+'%';t.append(z)}
+ let b=document.createElement('strong');b.textContent=m(total/1000,3)+' 秒';v.append(a,t,b);node.append(v)
+}
+function render(){
+ for(const b of el('radios').children)b.setAttribute('aria-pressed',+b.dataset.n===count);
+ const xs=info.runs.filter(x=>x.host===el('host').value&&x.batches===count);
+ const top=Math.max(...xs.map(v=>v.verifiedMS));const t=el('records'),g=el('bars');t.replaceChildren();g.replaceChildren();
+ for(const r of xs){
+   const end=r.verifiedMS, a=r.qualifiedMS;
+   const segments=r.mode==='cpu'?[[0,end,'blue']]:[[0,Math.min(end,a),'orange'],[a,end,r.gpu?'teal':'orange']];
+   row(g,names[r.mode],end,top,segments);
+   const tr=document.createElement('tr');if(['reserve','full'].includes(r.mode))tr.className='focus';
+   for(const v of [names[r.mode],m(r.firstMS,1),a?m(a):'—',m(r.cpu),m(r.gpu)]){let e=document.createElement('td');e.textContent=v;tr.append(e)}t.append(tr)
+ }
+ const q=xs.find(x=>x.mode==='reserve'||x.mode==='full'),cpu=xs.find(x=>x.mode==='cpu');
+ const gap=cpu.verifiedMS-q.verifiedMS;
+ el('comment').textContent=(q.gpu?'GPU 可以接单时，CPU 已完成约 '+m(q.cpuBefore)+' 批。GPU 最终接下 '+m(q.gpu)+' 批。':'CPU 已完成全部工作，GPU 没有接单。')+'相对 CPU 单跑，先行方案'+(gap>0?'少用':'多用')+m(Math.abs(gap))+' 毫秒。';
+ el('note').textContent=(q.rounds>1?'三轮分别取中位数，所列时点和数量可能来自不同轮次。':'单轮观察，不单独定门槛。')+(count===32?'这一组从全部物理核开始。':'这一组从启动时就留出一个物理核。')+' 包含结果写入、刷新和读回。'
+}
+el('host').onchange=render;render();
+for(const v of info.co){row(el('co'),({cpu:'CPU 依次完成',serial:'先地城再投骰',overlap:'两项同时执行'})[v.mode],v.wallS*1000,Math.max(...info.co.map(o=>o.wallS))*1000,[[0,1000*v.wallS,v.mode==='overlap'?'teal':'blue']])}
+</script></html>
