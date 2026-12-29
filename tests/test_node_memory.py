@@ -109,6 +109,28 @@ class Capacity(unittest.TestCase):
         reader.return_value = mem.State(16 * G, 2 * G, (("private limit", 160 * M),))
         self.assertFalse(b.claim_minimum("low", 128 * M))
 
+    def test_slow_collection_still_has_a_cooldown(self):
+        capacity = mem.Budget(
+            mem.Limits(), recover=64 * M, reader=lambda: mem.State(16 * G, 1500 * M)
+        )
+        clock = [0.0]
+
+        def slow():
+            clock[0] += 3.0
+
+        def attempt():
+            return capacity.recover_capacity(
+                400 * M, 1, minimum=256 * M, now=lambda: clock[0]
+            )
+
+        with patch.object(mem.gc, "collect", side_effect=slow):
+            for _ in range(6):
+                self.assertEqual(attempt().state, "minimum")
+            self.assertEqual(capacity.reclaims, 1)
+            clock[0] += 2.0
+            self.assertEqual(attempt().state, "minimum")
+            self.assertEqual(capacity.reclaims, 2)
+
     def test_zero_headroom_never_overrides_explicit_cap(self):
         b = mem.Budget(
             mem.Limits(maximum_used="90%"),

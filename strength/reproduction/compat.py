@@ -13,13 +13,17 @@ def legacy_model(model):
     return {**model, "authored": {**model["authored"], SCHEDULER: BEFORE}}
 
 # The resource roster imports REVIEW_SUCCESSIONS from the checklist generator.
-# Only the new score label and explanatory copy changed. The second pair is the
-# driver change that permits these exact two revisions to be read. Keep every
-# other source hash, resource receipt and input field mandatory.
+# This compatibility applies only to the roster consumed by source jobs.
+# f34d181e changed row_date() and main() (discovery and checklist copy).
+# Row and REVIEW_SUCCESSIONS stayed identical. Preserve the original edges,
+# and keep source versions, resource receipts and every other input mandatory.
+CHECKLIST = "tools/rebuild_official_review_checklist.py"
+INTERMEDIATE = "ef74b157ab4e5275c92e90c921393cea7fee3c84e6c806642cf183c076f766aa"
+PRE_DISCOVERY = "485dc1d48d340be0c776c12b80bb336a41057e1c4e8e45a414212450fbc67cbd"
 DISPLAY_ONLY = {
-    "tools/rebuild_official_review_checklist.py": (
+    CHECKLIST: (
         "3473bde0cdb8d7dc1f879c8ef543ba2763b718fa9d6329ce3b77c2d55834e9a6",
-        "485dc1d48d340be0c776c12b80bb336a41057e1c4e8e45a414212450fbc67cbd",
+        "b03c5646eb424c047bd61130ca4be51dd3152b28c8518b18a46ab54e62780427",
     ),
     "strength/source_build.py": (
         "80ae71e71c8a55ac02051ceb30e262aa29e9962c49e21d6cfa5d621769016555",
@@ -29,10 +33,12 @@ DISPLAY_ONLY = {
 
 
 def matching_dependency(name, recorded, live):
-    # The intervening version added the previous label. The solver imports
-    # roster declarations only, identical in both checklist-only changes.
-    if name=="tools/rebuild_official_review_checklist.py" and recorded=="ef74b157ab4e5275c92e90c921393cea7fee3c84e6c806642cf183c076f766aa":
-        return recorded==live or live==DISPLAY_ONLY[name][1]
+    if name == CHECKLIST:
+        oldest, current = DISPLAY_ONLY[CHECKLIST]
+        if live == PRE_DISCOVERY and recorded in (oldest, INTERMEDIATE):
+            return True
+        if live == current and recorded in (INTERMEDIATE, PRE_DISCOVERY):
+            return True
     return recorded == live or DISPLAY_ONLY.get(name) == (recorded, live)
 
 

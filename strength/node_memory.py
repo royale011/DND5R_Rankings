@@ -379,6 +379,9 @@ class Budget:
                 if release_cache is not None:
                     release_cache()
                 gc.collect()
+                # The collection itself can take longer than the cooldown.
+                # Keep the start guard for re-entry, then time from completion.
+                self._last_gc = now()
                 self.reclaims += 1
                 window = self._read(unit, maximum)
                 if window.slots or window.limiter == "unavailable":

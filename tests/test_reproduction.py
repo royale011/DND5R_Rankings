@@ -143,6 +143,20 @@ class ReproductionTest(unittest.TestCase):
             f.write_text("<!-- strength_edition: reproduced-abcd -->\n14.739\n", "utf8")
             self.assertNotEqual(before, normalized(f))
 
+    def test_discovery_only_preserves_reviewed_forward_edges(self):
+        from strength.reproduction.compat import (
+            CHECKLIST, DISPLAY_ONLY, PRE_DISCOVERY, INTERMEDIATE, matching_dependency,
+        )
+        old, current = DISPLAY_ONLY[CHECKLIST]
+        for source in (old, INTERMEDIATE, PRE_DISCOVERY):
+            self.assertTrue(matching_dependency(CHECKLIST, source, current))
+            self.assertFalse(matching_dependency(CHECKLIST, current, source))
+            self.assertFalse(matching_dependency("another.py", source, current))
+            self.assertFalse(matching_dependency(CHECKLIST, source, "unreviewed"))
+        for source in (old, INTERMEDIATE):
+            self.assertTrue(matching_dependency(CHECKLIST, source, PRE_DISCOVERY))
+        self.assertFalse(matching_dependency(CHECKLIST, old, INTERMEDIATE))
+
     def test_grade_only_changes_keep_exact_source_jobs_reusable(self):
         from strength.reproduction.compat import DISPLAY_ONLY, matching_inputs, matching_dependency
         from strength.storage import ROOT, checksum

@@ -7,7 +7,7 @@ from datetime import date
 from fractions import Fraction
 from unittest.mock import patch
 
-from strength.adventure.choice_evidence import Window, Discovery, Observation, summarize
+from strength.adventure.adoption_evidence import Window, Discovery, Observation, summarize
 from strength.adventure.validation import encode
 from strength.physical_workers import physical_cpus
 from tools.adventure_native import (

@@ -1,0 +1,16 @@
+left,right,sameCompiledKernel,count1,count2,rawKeys,identical
+firstcold,lifeCold,True,20213,18810,169,169
+firstwarm,lifeWarm,True,6556,0,0,0
+firstwarm,baseCleric,True,6556,18810,0,0
+root13,lifeWarm,True,16176,0,0,0
+root13,baseCleric,True,16176,18810,169,169
+firstcold,evokerCold,True,20213,39471,169,169
+firstwarm,evokerWarm,True,6556,14038,0,0
+firstwarm,baseWizard,True,6556,35371,0,0
+root13,evokerWarm,True,16176,14038,0,0
+root13,baseWizard,True,16176,35371,169,169
+lifeCold,evokerCold,True,18810,39471,1487,1487
+lifeWarm,evokerWarm,True,0,14038,0,0
+lifeWarm,baseWizard,True,0,35371,0,0
+baseCleric,evokerWarm,True,18810,14038,0,0
+baseCleric,baseWizard,True,18810,35371,1497,1497
